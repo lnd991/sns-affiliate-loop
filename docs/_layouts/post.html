@@ -4,8 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }} | {{ site.title }}</title>
-  <meta name="description" content="{{ page.description | default: site.description }}">
+  {% assign desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 120 %}
+  <meta name="description" content="{{ desc | default: site.description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% include analytics.html %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": {{ page.title | jsonify }},
+    "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+    "dateModified": {{ page.date | date_to_xmlschema | jsonify }},
+    "inLanguage": "ja",
+    "author": { "@type": "Organization", "name": {{ site.title | jsonify }} },
+    "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }} },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
+    "description": {{ desc | default: site.description | jsonify }}
+  }
+  </script>
 </head>
 <body>
   <header>
@@ -20,6 +36,19 @@
       {% endif %}
       {{ content }}
     </article>
+
+    {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
+    {% if others.size > 0 %}
+    <nav>
+      <h2>あわせて読みたい</h2>
+      <ul>
+        {% for p in others limit: 3 %}
+        <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    {% endif %}
+
     <p><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
   </main>
   <footer>

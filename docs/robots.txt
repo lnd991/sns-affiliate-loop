@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lnd991.github.io/sns-affiliate-loop/sitemap.xml
