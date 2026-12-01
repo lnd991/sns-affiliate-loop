@@ -2,8 +2,8 @@
 layout: post
 title: "撥水と防水の違い — 表記に騙されない見方"
 date: 2026-12-01 09:00:00 +0000
-image: /assets/img/post-008.svg
 
+affiliate: true
 ---
 
 <p>撥水」と「防水」は別物だ。撥水は表面で水を弾く性質、防水は水を通さない構造を指す。同じ「水に強い」でも、意味はまったく違う。</p>
@@ -12,3 +12,4 @@ image: /assets/img/post-008.svg
 <p>表記を見るときは単位も確認したい。水圧の数値は高いほど耐えられるが、測り方はメーカーで異なる。数値だけで比較せず、縫い目処理とファスナー構造を合わせて見る。</p>
 <p>ファスナーは最も浸水しやすい部分だ。止水ファスナーは噛み合わせに樹脂コーティングがあり、見た目で判別できる。通常のファスナーなら、上からフラップが覆われているかを見る。</p>
 <p>日常用途なら撥水で十分な場面が多い。通勤・買い物レベルで完全防水を選ぶと、重さと通気性の悪さで不便になる。用途と時間で選び分けるのが現実的だ。</p>
+<p class="cta"><a href="https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+7JK8H&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0eb4cf04.fd65a65c.0eb4cf05.fa3f041c%2Fa26120191304_4BIGBA_F171O2_2HOM_7JK8H%3Fpc%3Dhttp%253A%252F%252Fgora.golf.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fwww.rakuten.co.jp%252F" rel="sponsored noopener" target="_blank" data-affiliate="1">商品を見る(PR)</a></p>
