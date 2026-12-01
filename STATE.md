@@ -14,20 +14,25 @@
   - 2026-12-01 検証: ワークフローのauto-publish発火条件バグ(`== true` → 文字列比較)・allowlist空での素通り・Issue Close時のドラフト解決を修正。publish.shにHTTPステータス検証・プレースホルダー公開防止ガードを追加
   - 2026-12-01 実運用: 公開方式を GitHub Pages(静的/Jekyll)へ切替。auto-publish を実走し `docs/_posts/2026-12-01-iteration-004-gear-guide-draft.md` を公開(commit cf47a10)。Pagesビルド成功
   - 公開URL: https://lnd991.github.io/sns-affiliate-loop/2026/12/01/iteration-004-gear-guide-draft/
+  - 2026-12-01 計測: GA4導入(測定ID `G-K4MZLQ3E15`)。全ページにタグ出力、`affiliate_click` イベント実装。`g/collect` 送信を確認
 - blockers:
   - アフィリエイトリンク未挿入(提携プログラム未参加)。iteration-004は一般記事として公開済み
   - Human Gate承認の記録(Issue Close)は未使用。今回はauto-publish経路で公開
   - `ANTHROPIC_API_KEY` 未登録のため `draft` ジョブ(cron/通常dispatch)は未稼働
-  - 計測(Measure)未実装: クリック計測はアクセス解析の導入が必要
+  - GA4側のプロパティ設定は作成済みだが、データ反映とイベント確認は初回計測待ち
 - decision:
   - 実Publish先: **GitHub Pages(静的/Jekyll)**。`docs/_posts/` へ書き出し commit & push。API・認証情報・サーバー費用は不要
 - niche / kpi:
   - 公開チャネル: Blog / SEO型コンテンツ(SNS不使用 — 選択B)
   - アフィリエイト商品・ニッチ: 未確定(最終決定待ち。直近の回答: グッズ系(ハードコア/日常))
   - KPI: CTR / クリック数で先行管理
-- metrics: {}
+- metrics:
+  - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
+  - pageviews: 計測開始(データ蓄積中)
+  - affiliate_clicks: 0(リンク未挿入)
 - next_actions:
-  - Measure: アクセス解析(GA4等)を導入し、CTR/クリックを収集して `metrics` を更新する
+  - GA4リアルタイムで計測を確認し、数日分の表示回数を `metrics` に記録する
+  - アフィリエイト提携(A8.net / もしも / Amazonアソシエイト)に参加する
+  - 提携承認後、記事に実リンクを追記して再Publishする
   - Improve: 計測結果を次記事の企画に反映する(07〜08)
-  - アフィリエイト提携に参加したら、記事に実リンクを追記して再Publishする
   - 継続運用するなら `ANTHROPIC_API_KEY` を登録し、cronでの自動生成(auto_publish)を有効化する
