@@ -58,6 +58,11 @@ layout: null
       <p class="hero-eyebrow">PRACTICAL GEAR GUIDES</p>
       <h1>{{ site.title }}</h1>
       <p>{{ site.description }} 読み物を探して、今日から使えるギアの選び方を見つけましょう。</p>
+      <div class="site-stats" aria-label="サイト状況">
+        <div><strong>{{ site.posts | size }}</strong><span>公開記事</span></div>
+        <div><strong>4</strong><span>ガイド分類</span></div>
+        <div><strong>毎週</strong><span>更新方針</span></div>
+      </div>
       <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
         <label for="site-search-input">記事を検索</label>
         <input id="site-search-input" name="q" type="search" placeholder="バッグ、収納、雨対策…" autocomplete="off">
