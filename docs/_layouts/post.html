@@ -5,6 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }} | {{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
+  {% if site.analytics.ga4_id and site.analytics.ga4_id != "" %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.analytics.ga4_id }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.analytics.ga4_id }}');
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-affiliate]');
+      if (!a) return;
+      gtag('event', 'affiliate_click', {
+        link_url: a.href,
+        link_text: (a.textContent || '').trim().slice(0, 100),
+        page_path: location.pathname
+      });
+    });
+  </script>
+  {% endif %}
 </head>
 <body>
   <header>
@@ -14,9 +32,15 @@
     <article>
       <h1>{{ page.title }}</h1>
       <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
+      {% if page.affiliate %}
+      <p><small>本記事はアフィリエイト広告(商品リンク)を含みます。</small></p>
+      {% endif %}
       {{ content }}
     </article>
     <p><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
   </main>
+  <footer>
+    <p><a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a></p>
+  </footer>
 </body>
 </html>

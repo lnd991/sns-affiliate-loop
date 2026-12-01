@@ -69,7 +69,7 @@ POST_FILE="${POSTS_DIR}/${DATE}-${SLUG}.md"
 HTML=$(printf '%s\n' "${BODY}" | awk 'NF' | sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g' -e 's/^/<p>/' -e 's/$/<\/p>/')
 if [ -n "${LINK}" ]; then
   HTML="${HTML}
-<p><a href=\"${LINK}\" rel=\"sponsored noopener\" target=\"_blank\">詳細を見る</a></p>"
+<p class=\"cta\"><a href=\"${LINK}\" rel=\"sponsored noopener\" target=\"_blank\" data-affiliate=\"1\">商品を見る(PR)</a></p>"
 fi
 
 SAFE_TITLE=$(printf '%s' "${TITLE}" | sed 's/"/\\"/g')
@@ -83,11 +83,15 @@ if [ "${PUBLISH_MOCK:-true}" = "true" ]; then
 fi
 
 mkdir -p "${POSTS_DIR}" "${SITE_DIR}"
+AFFILIATE_FLAG=""
+if [ -n "${LINK}" ]; then AFFILIATE_FLAG="affiliate: true"; fi
+
 cat > "${POST_FILE}" <<EOF
 ---
 layout: post
 title: "${SAFE_TITLE}"
 date: ${DATE} 09:00:00 +0000
+${AFFILIATE_FLAG}
 ---
 
 ${HTML}

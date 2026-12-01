@@ -4,6 +4,9 @@ baseurl: "/sns-affiliate-loop"
 url: "https://lnd991.github.io"
 markdown: kramdown
 permalink: /:year/:month/:day/:title/
+analytics:
+  # GA4 の測定ID (G-XXXXXXXXXX)。空の場合はタグを出力しない。
+  ga4_id: ""
 defaults:
   - scope:
       path: ""

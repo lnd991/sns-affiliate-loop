@@ -63,6 +63,19 @@ SNSアフィリエイト経由で収益を得るためのループエンジニ�
 - 記事URL: `/YYYY/MM/DD/<slug>/`
 - 出力先の変更は `PUBLISH_STATIC_DIR`(既定 `docs`)、日付は `PUBLISH_DATE` で上書き可。
 
+### 収益導線とPR表記
+
+- ドラフトに `アフィリエイトリンク: <url>` を書くと、`publish.sh` が
+  - 記事末尾に CTA(`rel="sponsored"`, `data-affiliate="1"`)を出力
+  - front matter に `affiliate: true` を付与 → 記事冒頭にPR表記を自動表示
+- 提携前はリンク行を書かなければ、PR表記もCTAも出ない(プレースホルダー不要)。
+
+### アクセス解析(Measure)
+
+1. GA4 でプロパティを作成し、測定ID(`G-XXXXXXXXXX`)を取得する。
+2. `docs/_config.yml` の `analytics.ga4_id` に設定して push する(空ならタグは出力されない)。
+3. アフィリエイトリンクのクリックは `affiliate_click` イベントとして送信される。
+4. 計測手順: GA4 → レポート → エンゲージメント → イベント で `affiliate_click` の件数と、ページ別の表示回数を確認し、`STATE.md` の `metrics` に記録する。
 ### Publishの安全装置(scripts/publish.sh)
 
 - `PUBLISH_MOCK=true`(既定)では**書き込みもcommitもしない**(内容を表示するだけ)。
