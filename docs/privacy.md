@@ -1,12 +1,14 @@
 ---
 layout: null
+title: プライバシーポリシー
+permalink: /privacy.html
 ---
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>プライバシーポリシー | Loop Blog</title>
+  <title>プライバシーポリシー | {{ site.title }}</title>
   <meta name="description" content="Loop Blog のプライバシーポリシー">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% include analytics.html %}
@@ -19,7 +21,9 @@ layout: null
     </div>
   </header>
   <main>
-    <h1>プライバシーポリシー</h1>
+    <div class="hero">
+      <h1>プライバシーポリシー</h1>
+    </div>
 
     <h2>アクセス解析</h2>
     <p>当サイトでは、利用状況の把握のために Google Analytics 4 を使用する場合があります。Google Analytics は Cookie を用いて匿名の利用データを収集します。収集される情報に個人を特定するものは含まれません。Cookie の利用はブラウザの設定で拒否できます。</p>
@@ -33,7 +37,7 @@ layout: null
     <h2>お問い合わせ</h2>
     <p>当サイトに関するお問い合わせは、リポジトリの Issue よりご連絡ください。</p>
 
-    <p><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
+    <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
   </main>
 </body>
 </html>
