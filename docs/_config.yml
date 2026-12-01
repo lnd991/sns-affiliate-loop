@@ -11,6 +11,8 @@ permalink: /:year/:month/:day/:title/
 plugins:
   - jekyll-sitemap
   - jekyll-feed
+paginate: 12
+paginate_path: "/page:num/"
 analytics:
   # GA4 の測定ID (G-XXXXXXXXXX)。空の場合はタグを出力しない。
   ga4_id: "G-K4MZLQ3E15"

@@ -117,7 +117,8 @@ layout: null
     </nav>
 
     <ul class="post-list" id="topic-posts">
-      {% for post in site.posts offset:1 %}
+      {% for post in paginator.posts %}
+      {% unless paginator.page == 1 and post.url == latest.url %}
       {% assign topic = "choice" %}
       {% if post.title contains "収納" or post.title contains "保管" or post.title contains "ポケット" or post.title contains "配置" %}
         {% assign topic = "storage" %}
@@ -137,8 +138,25 @@ layout: null
           </div>
         </a>
       </li>
+      {% endunless %}
       {% endfor %}
     </ul>
+
+    {% if paginator.total_pages > 1 %}
+    <nav class="pagination" aria-label="記事ページ">
+      {% if paginator.previous_page %}
+      <a class="pagination-prev" href="{{ paginator.previous_page_path | relative_url }}" rel="prev">← 前のページ</a>
+      {% else %}
+      <span class="pagination-disabled">← 前のページ</span>
+      {% endif %}
+      <span class="pagination-status">{{ paginator.page }} / {{ paginator.total_pages }}</span>
+      {% if paginator.next_page %}
+      <a class="pagination-next" href="{{ paginator.next_page_path | relative_url }}" rel="next">次のページ →</a>
+      {% else %}
+      <span class="pagination-disabled">次のページ →</span>
+      {% endif %}
+    </nav>
+    {% endif %}
 
     <section class="sponsors">
       <h2>スポンサーリンク</h2>
