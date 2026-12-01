@@ -116,21 +116,14 @@ layout: null
       <button type="button" data-topic="carry">持ち歩き・旅行</button>
     </nav>
 
-    {% assign ad_variant = paginator.page | modulo: 9 %}
+    {% assign ad_variant = paginator.page | modulo: 7 %}
     {% assign sponsor_after = 6 %}
     {% if paginator.page > 1 %}{% assign sponsor_after = 3 %}{% endif %}
     <ul class="post-list" id="topic-posts">
       {% assign visible_posts = 0 %}
       {% for post in paginator.posts %}
       {% unless paginator.page == 1 and post.url == latest.url %}
-      {% assign topic = "choice" %}
-      {% if post.title contains "収納" or post.title contains "保管" or post.title contains "ポケット" or post.title contains "配置" %}
-        {% assign topic = "storage" %}
-      {% elsif post.title contains "洗浄" or post.title contains "手入れ" or post.title contains "匂い" or post.title contains "撥水" or post.title contains "防水" %}
-        {% assign topic = "care" %}
-      {% elsif post.title contains "旅行" or post.title contains "雨" or post.title contains "持ち出し" or post.title contains "背負い" or post.title contains "通勤" or post.title contains "初心者" %}
-        {% assign topic = "carry" %}
-      {% endif %}
+      {% assign topic = post.category | default: "choice" %}
       <li class="post-card" data-topic="{{ topic }}">
         <a href="{{ post.url | relative_url }}">
           {% if post.image %}
@@ -153,9 +146,7 @@ layout: null
           {% when 4 %}{% include sponsor-unit.html variant="eqh" %}
           {% when 5 %}{% include sponsor-unit.html variant="el4" %}
           {% when 6 %}{% include sponsor-unit.html variant="fhv" %}
-          {% when 7 %}{% include sponsor-unit.html variant="fg2" %}
-          {% when 8 %}{% include sponsor-unit.html variant="dmm1" %}
-          {% else %}{% include sponsor-unit.html variant="dmm2" %}
+          {% else %}{% include sponsor-unit.html variant="fg2" %}
         {% endcase %}
       </li>
       {% endif %}

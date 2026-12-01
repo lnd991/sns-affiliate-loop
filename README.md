@@ -1,83 +1,61 @@
-# SNS Affiliate Loop
+# Loop Blog 運用ガイド
 
-SNSアフィリエイト経由で収益を得るためのループエンジニアリング実装。
+日常・通勤・短期旅行で使う持ち歩きギアについて、調査に基づく記事を作成し、読者の選択と手入れに役立てるブログ運用リポジトリです。SNS投稿ではなく、Blog / SEOを主な公開チャネルとします。
 
-## 設計の要点
+## 現在の運用状態
 
-- **目的(レベル0)**: SNS経由でアフィリエイトCV(クリック→購入)を継続的に発生させる。
-- **内側ループ**: Research → Brief → Draft → Review → Publish → Measure → Improve
-  - フィードバックループ。計測結果を次期コンテンツに反映する。
-- **外側メタループ**: スケジュール実行 → `STATE.md` 読み取り → 実行 → 状態更新 → 次回。
+- 公開サイト: [Loop Blog](https://lnd991.github.io/sns-affiliate-loop/)
+- 公開記事: `docs/_posts/` の56本。トップページは12件ずつページ分割。
+- 公開方式: GitHub Pages / Jekyll。ホスティング設定は今回の運用改善対象に含めていません。
+- 自動化: ワークフローに記事生成・独立レビュー・Human Gate・allowlist付き公開を実装。定期生成には `ANTHROPIC_API_KEY` が必要で、未登録のため現在は停止中。
+- 計測: GA4でページ閲覧・広告クリック・検索・スクロールを計測。購入や申込みの成果はネットワーク側レポートで別に確認します。
 
-## 現在のPhase / Lレベル
+## 編集方針
 
-- **Phase 2(現行)**: L2 — 人間承認つき公開ループ。
-  - 生成ドラフトの確認→承認→公開(SNS API)。
-  - Phase 1(L1)は2026/12にIteration #1/#2を実施済み。
-- **Phase 3(予定)**: L3 — 計測後に限定範囲で無人公開。
+- 読者: 通勤、街歩き、短期旅行で荷物を持ち歩く人。
+- 主題: バッグ・ポーチ、雨対策、整理、手入れ、携行電源の選び方と使い方。
+- 商品を使ったように装ったり、出典のない仕様・価格・レビューを掲載したりしない。
+- 「実用的な確認手順」「用途別の判断軸」「失敗を避けるチェックリスト」を記事の中心に置く。
+- 調査出典を記事に残し、リンク先との関連が確認できない場合は商品リンクを付けない。
 
-## セットアップ手順(今後のステップ)
+## 広告・リンクの管理
 
-1. SNSプラットフォーム(X / Instagram / 等)とアフィリエイトネットワーク・商品を確定する。
-2. `.github/workflows/sns-affiliate-content-loop.yml` の cron 間隔を調整する。
-3. Anthropic APIキーをGitHub Secretsに登録する(claude-code-action用)。
-4. `STATE.md` にニッチ・KPI・目標を記載する。
+- 7種類のA8広告素材と楽天市場向けリンクはユーザー提供ですが、広告主・対象商品・個別プログラムの承認状態はリポジトリから確認できません。確認できるまでは、承認済み商品として紹介しないでください。
+- 楽天市場の汎用リンクを使う場合は、商品名を特定したCTAにせず「楽天市場を見る(PR)」と表示します。
+- ギアブログとの関連が薄いDMM証券広告はサイト上の掲載を停止しました。
+- 広告掲載記事にはPR表記を行います。広告ブロック回避や広告を偽装する実装は行いません。
 
-## Phase 1(L1): 週次アフィリエイト下書きリサーチループ(2026/12 実施済み)
+## 記事の作成・公開
 
-- トリガー: GitHub Actions cron(週次) / 手動実行
-- 自律範囲: Research → Brief → Draft → Review → 保存
-- 公開: しない
-- 実施: Iteration #1 → `drafts/20261201-first-iteration.md` / Iteration #2 → `drafts/iteration-002-concrete-draft.md`
+1. `prompts/01-research.md` と `prompts/02-draft.md` に沿って、根拠付きの新しいMarkdown記事を `drafts/` に作成します。
+2. ワークフロー内の別のClaude Actionが `prompts/03-review.md` に従って独立レビューします。PASS以外は保存・公開できません。
+3. PASS記事はHuman Gate用Issueを作成します。リポジトリ所有者が自動作成されたIssueをCloseすると公開処理へ進みます。
+4. allowlist付き自動公開は `workflow_dispatch` で明示的に指定した既存のPASS記事だけが対象です。生成したばかりの記事を自動で公開することはありません。
+5. 公開は `docs/_posts/` への書き出しとGit pushで行われ、GitHub Pagesがサイトを更新します。
 
-## Phase 2(L2): 人間承認つき公開ループ(現行)
+定期実行・通常のドラフト生成にはGitHub Secretsの `ANTHROPIC_API_KEY` が必要です。秘密情報をソースへ記載しないでください。
 
-- 自律範囲: Research → Brief → Draft → Review → **Human Gate(公開承認)** → Publish → Measure → Improve
-- 公開: 人間承認を経て GitHub Pages(静的 Blog/SEO)で公開。(選択B: SNS不使用ルート・無料)
-- 実装: GitHub Actionsでdraft/reviewまで実行。Publishは `scripts/publish.sh`(Content API経由)として実装済み。`PUBLISH_MOCK` 既定 `true`(dry-run)、実公開は `PUBLISH_MOCK=false`。
-- **承認フロー(実装済み)**: ドラフト生成ジョブ完了後、承認用GitHub Issueを自動作成。Issue Close(タイトル `Human Gate: Publish Approval — <draft>`)で `human-gate-publish` ジョブが発火し、承認後にPublishへ。
+## 公開スクリプト
 
-## Phase 3(L3): 限定範囲で無人公開
+初期状態はdry-runです。PASS済みの構造化Markdownを使って内容を確認します。
 
-- 計測後に限定範囲で無人公開する。
+```bash
+PUBLISH_MOCK=true bash scripts/publish.sh --draft drafts/example.md --mode human
+```
 
-### AI完全自動モード(実装済み設計)
+実公開は `PUBLISH_MOCK=false` を明示した場合のみ行われ、記事を生成した後にcommit・pushします。対象ドラフトは `## Article`、正しいカテゴリ、正確なPASS行を含み、プレースホルダーを残してはいけません。
 
-- `workflow_dispatch` 実行時に `auto_publish: true` を指定すると、`auto-publish` ジョブが発火する。
-- 自動公開の条件:
-  1. AI Reviewが **PASS** であること(ドラフトの「## Review」判定)。
-  2. ドラフト名が `allowlist`(許可リスト)に含まれること。
-- 許可リストの現行値(決定): `iteration-003-phase2-concrete-draft.md`(AI Review PASS)。
-- 条件を満たせば → 自動Publish(GitHub Pages, Blog/SEO) → Measure → Improve と完全自動で回る。
-- 条件を満たさない場合(FAIL / 許可リスト外)は自動Publishせず、Human Gate(Issue Close)フローに戻る。
+## 計測
 
-### 公開方式: GitHub Pages(静的・無料)
+- `affiliate_click`: サイト上の広告リンクのクリック。購入・成果ではありません。
+- `scroll_depth`, `site_search`: 読了到達とサイト内検索のイベント。
+- 購入・申込みはA8などの管理画面で別途確認し、数値を推測で補完しません。
+- 確認した期間・件数・出典・次の改善仮説を `STATE.md` に記録します。手順は `prompts/04-measure.md` を参照してください。
 
-外部API・認証情報・サーバー費用は不要。`scripts/publish.sh` がドラフトを Jekyll 記事として `docs/_posts/` に書き出し、commit & push する。GitHub Pages が `docs/` から自動ビルドする。
+## 運用ファイル
 
-1. リポジトリを **public** にする(無料プランで Pages を使う条件)。
-2. Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / Folder: **`/docs`** → Save。
-3. 数分後、`https://lnd991.github.io/sns-affiliate-loop/` で公開される。
-4. 記事の追加は `workflow_dispatch`(`auto_publish: true`, `allowlist: <draft>`)またはローカルで `PUBLISH_MOCK=false bash scripts/publish.sh --draft <draft>`。
-
-- 記事URL: `/YYYY/MM/DD/<slug>/`
-- 出力先の変更は `PUBLISH_STATIC_DIR`(既定 `docs`)、日付は `PUBLISH_DATE` で上書き可。
-
-### 収益導線とPR表記
-
-- ドラフトに `アフィリエイトリンク: <url>` を書くと、`publish.sh` が
-  - 記事末尾に CTA(`rel="sponsored"`, `data-affiliate="1"`)を出力
-  - front matter に `affiliate: true` を付与 → 記事冒頭にPR表記を自動表示
-- 提携前はリンク行を書かなければ、PR表記もCTAも出ない(プレースホルダー不要)。
-
-### アクセス解析(Measure)
-
-1. GA4 でプロパティを作成し、測定ID(`G-XXXXXXXXXX`)を取得する。
-2. `docs/_config.yml` の `analytics.ga4_id` に設定して push する(空ならタグは出力されない)。
-3. アフィリエイトリンクのクリックは `affiliate_click` イベントとして送信される。
-4. 計測手順: GA4 → レポート → エンゲージメント → イベント で `affiliate_click` の件数と、ページ別の表示回数を確認し、`STATE.md` の `metrics` に記録する。
-### Publishの安全装置(scripts/publish.sh)
-
-- `PUBLISH_MOCK=true`(既定)では**書き込みもcommitもしない**(内容を表示するだけ)。
-- ドラフトに `[..プレースホルダー..]` / `TODO` / `TBD` が残っている場合は**公開を拒否**(`ALLOW_PLACEHOLDER=true` で上書き)。
-- 差分が無い場合はコミットせず正常終了(再実行しても安全)。
+- `LOOP.md`: 自動化レベルとループ設計
+- `STATE.md`: 現状、決定、ブロッカー、計測、次の作業
+- `HANDOFF.md`: 次回作業向けの短い引き継ぎ
+- `prompts/`: 調査・記事生成・独立レビュー・計測
+- `.github/workflows/sns-affiliate-content-loop.yml`: 生成、レビュー、Human Gate、限定公開

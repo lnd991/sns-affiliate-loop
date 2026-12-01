@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "バッグのポケット配置 — 使いやすさは「探さない」で決まる"
+description: "バッグのポケットを持ち物と使用頻度に合わせて割り当て、外出中に探す時間を減らす方法です。"
+category: storage
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-017.svg
 affiliate: true

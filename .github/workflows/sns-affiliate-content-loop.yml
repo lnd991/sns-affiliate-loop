@@ -1,18 +1,18 @@
-name: SNS Affiliate Content Loop
+name: Blog Content Loop
 
 on:
   schedule:
-    # TODO: 実行頻度(毎日 / 毎週)に合わせて調整する
-    - cron: "0 9 * * 1" # 毎週月曜 09:00 (UTC) に実行される例
+    # Draft and independent review only; publication still requires a gate.
+    - cron: "0 9 * * 1" # Every Monday at 09:00 UTC
   workflow_dispatch:
     inputs:
       auto_publish:
-        description: 'AI自動公開モードを有効化する(許可リスト内のドラフトのみ)'
+        description: '既存の独立レビューPASS済みallowlist記事だけを公開する'
         required: false
         default: false
         type: boolean
       allowlist:
-        description: '自動公開を許可するドラフト名(カンマ区切り)。例: iteration-003-phase2-concrete-draft.md'
+        description: '独立レビューPASS済みのドラフト名(カンマ区切り)'
         required: false
         default: ''
         type: string
@@ -33,49 +33,114 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Run loop agent (draft generation / review)
+      - name: Generate one blog article draft
         uses: anthropics/claude-code-action@v1
         with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           prompt: |
-            You are the loop agent for the SNS affiliate content engine.
-
-            Follow LOOP.md and STATE.md. Current stage: L2 — generate drafts, review, update STATE.md. Publishing requires human approval (Human Gate).
-
-            Steps:
-            1. Read LOOP.md / STATE.md / prompts/.
-            2. Research: investigate affiliate products / trends / niche using context in STATE.md.
-            3. Draft: create SNS post drafts.
-            4. Review: run the quality gate. Fix if FAIL.
-            5. Update STATE.md and save drafts to drafts/.
-
-            Save all outputs under drafts/ and commit.
+            Read STATE.md and prompts/01-research.md and prompts/02-draft.md.
+            Create exactly one new blog article draft in drafts/ using the required format.
+            Do not modify existing drafts, STATE.md, site files, or publish anything.
+            Use Glob to check existing draft names and choose the next unused iteration number.
+            Use a new filename matching drafts/iteration-NNN-slug.md. Research only verifiable public sources.
+            Do not write a Review section; the next, separate action performs the independent review.
 
           allowedTools: "Read,Write,Glob,Grep,WebSearch"
 
-      - name: Commit drafts
+      - name: Resolve the new draft
+        id: draft_path
         run: |
+          set -euo pipefail
+          mapfile -t changed < <(git status --porcelain --untracked-files=all -- drafts)
+          if [ "${#changed[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly one changed draft file; found ${#changed[@]}."
+            exit 1
+          fi
+          STATUS="${changed[0]:0:2}"
+          DRAFT_PATH="${changed[0]:3}"
+          if [ "$STATUS" != "??" ]; then
+            echo "::error::The generator must create a new draft rather than modify an existing one."
+            exit 1
+          fi
+          if [[ ! "$DRAFT_PATH" =~ ^drafts/iteration-[0-9]{3,}-[a-z0-9-]+\.md$ ]]; then
+            echo "::error::Unexpected draft path: $DRAFT_PATH"
+            exit 1
+          fi
+          echo "path=$DRAFT_PATH" >> "$GITHUB_OUTPUT"
+
+      - name: Capture article body before review
+        id: article_before_review
+        env:
+          DRAFT_PATH: ${{ steps.draft_path.outputs.path }}
+        run: |
+          set -euo pipefail
+          if grep -q '^## Review' "$DRAFT_PATH"; then
+            echo "::error::The generator must not include a self-review section."
+            exit 1
+          fi
+          HASH="$(awk '/^## Review[[:space:]]*$/ { exit } { print }' "$DRAFT_PATH" | sha256sum | cut -d' ' -f1)"
+          echo "hash=$HASH" >> "$GITHUB_OUTPUT"
+
+      - name: Independently review the new draft
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            Read prompts/03-review.md and independently review only this draft:
+            ${{ steps.draft_path.outputs.path }}
+
+            This is a separate review session from the writer. Do not edit the article body.
+            Add a ## Review section with the exact PASS or FAIL format required by prompts/03-review.md.
+            If evidence, relevance, disclosure, or metadata cannot be verified, fail closed with FAIL.
+          allowedTools: "Read,Write,Glob,Grep,WebSearch"
+
+      - name: Validate and preview the reviewed draft
+        env:
+          DRAFT_PATH: ${{ steps.draft_path.outputs.path }}
+          ARTICLE_HASH: ${{ steps.article_before_review.outputs.hash }}
+          PUBLISH_MOCK: "true"
+          PUBLISH_STATIC_DIR: "docs"
+        run: |
+          set -euo pipefail
+          REVIEWED_HASH="$(awk '/^## Review[[:space:]]*$/ { exit } { print }' "$DRAFT_PATH" | sha256sum | cut -d' ' -f1)"
+          if [ "$REVIEWED_HASH" != "$ARTICLE_HASH" ]; then
+            echo "::error::The independent reviewer changed the article body."
+            exit 1
+          fi
+          grep -q '^## Review' "$DRAFT_PATH"
+          grep -Fxq -- '- 判定: **PASS**' "$DRAFT_PATH" || {
+            echo "::error::Independent review did not PASS; refusing to save a publishable draft."
+            exit 1
+          }
+          bash scripts/publish.sh --draft "$DRAFT_PATH" --mode human
+
+      - name: Commit reviewed draft
+        env:
+          DRAFT_PATH: ${{ steps.draft_path.outputs.path }}
+        run: |
+          set -euo pipefail
           git config user.name "loop-agent"
           git config user.email "loop-agent@users.noreply.github.com"
-          git add -A
-          git commit -m "loop: draft update $(date -u +%Y-%m-%d)" || true
+          git add "$DRAFT_PATH"
+          git commit -m "loop: reviewed draft $(date -u +%Y-%m-%d)"
           git push
 
       - name: Create Human Gate approval issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRAFT_PATH: ${{ steps.draft_path.outputs.path }}
         run: |
-          DRAFT=$(ls -1 drafts/*.md 2>/dev/null | sort | tail -n 1)
-          if [ -z "$DRAFT" ]; then
-            echo "No drafts found. Skip approval issue creation."
-            exit 0
-          fi
           gh issue create \
-            --title "Human Gate: Publish Approval — $(basename "$DRAFT")" \
-            --body "Loop draft generated: $DRAFT | phase: 2 / level: L2 | goal: SNSアフィリエイト経由の収益獲得 | Approve by closing this issue. After approval: Publish → Measure → Improve."
+            --title "Human Gate: Publish Approval — $(basename "$DRAFT_PATH")" \
+            --body "Independently reviewed blog draft: $DRAFT_PATH. Review result: PASS. Close this issue only to approve publication. Publishing is still subject to the publish script's validation."
 
   human-gate-publish:
-    # Human Gate: 承認Issue(タイトル完全一致)がCloseされた場合のみ実行
+    # Human Gate: 承認用Issueのタイトルprefixが一致し、Closeされた場合のみ実行
     if: >-
       github.event_name == 'issues' &&
       github.event.issue.state == 'closed' &&
+      github.event.issue.user.login == 'github-actions[bot]' &&
+      github.event.issue.closed_by.login == github.repository_owner &&
       startsWith(github.event.issue.title, 'Human Gate: Publish Approval')
     runs-on: ubuntu-latest
     steps:
@@ -88,13 +153,13 @@ jobs:
         run: |
           set -euo pipefail
           NAME="$(printf '%s' "$ISSUE_TITLE" | sed 's/^.*— *//')"
-          if [ ! -f "drafts/${NAME}" ]; then
+          if [[ ! "$NAME" =~ ^iteration-[0-9]{3,}-[a-z0-9-]+\.md$ ]] || [ ! -f "drafts/${NAME}" ]; then
             echo "::error::Approved draft not found: drafts/${NAME}"
             exit 1
           fi
           echo "path=drafts/${NAME}" >> "$GITHUB_OUTPUT"
 
-      - name: Publish via Content API (Human Gate passed)
+      - name: Publish reviewed draft (Human Gate passed)
         env:
           PUBLISH_MOCK: "false"
           PUBLISH_STATIC_DIR: "docs"
@@ -103,8 +168,8 @@ jobs:
           bash scripts/publish.sh --draft "${{ steps.draft.outputs.path }}" --mode human
 
   auto-publish:
-    # AI完全自動モード: workflow_dispatch で auto_publish=true 指定時のみ発火
-    # 条件: AI Review PASS + 許可リスト(allowlist)内のドラフトのみ自動公開
+    # Allowlist mode: workflow_dispatch で auto_publish=true 指定時のみ発火
+    # 条件: 独立レビューPASS + 許可リスト内のドラフトのみ公開
     if: github.event_name == 'workflow_dispatch' && github.event.inputs.auto_publish == 'true'
     runs-on: ubuntu-latest
     steps:
@@ -127,9 +192,13 @@ jobs:
             if [ -z "$name" ]; then
               continue
             fi
+            if [[ ! "$name" =~ ^iteration-[0-9]{3,}-[a-z0-9-]+\.md$ ]]; then
+              echo "Warning: invalid allowlist entry skipped: ${name}"
+              continue
+            fi
             candidate="drafts/${name}"
             if [ ! -f "$candidate" ]; then continue; fi
-            if ! grep -q '判定: \*\*PASS\*\*' "$candidate"; then
+            if ! grep -Fxq -- '- 判定: **PASS**' "$candidate"; then
               echo "Warning: AI Review is not PASS for ${candidate}. Skipped."
               continue
             fi
@@ -150,7 +219,7 @@ jobs:
             echo "path=${DRAFT_PATH}"
           } >> "$GITHUB_OUTPUT"
 
-      - name: Auto publish via Content API
+      - name: Auto publish reviewed drafts
         env:
           PUBLISH_MOCK: "false"
           PUBLISH_STATIC_DIR: "docs"

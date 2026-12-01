@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "冬のギア選び — 重ね着と素材で失敗しない"
+description: "冬の外出に必要な防寒着や小物を、移動時間・屋内外の温度差・手入れ方法から考えるチェックポイントです。"
+category: carry
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-018.svg
 affiliate: true

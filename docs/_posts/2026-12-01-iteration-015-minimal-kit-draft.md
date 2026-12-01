@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ミニマル派のギア構成 — 持ち物を7点に絞る"
+description: "持ち物を闇雲に減らさず、外出の目的と使用頻度から携行品を見直すためのシンプルな手順です。"
+category: choice
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-015.svg
 affiliate: true

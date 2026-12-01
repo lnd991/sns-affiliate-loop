@@ -109,7 +109,7 @@
       {% assign article_paragraphs = content | split: '</p>' %}
       {% if page.affiliate and article_paragraphs.size > 3 %}
         {% assign post_number = page.path | split: '/' | last | split: '-' | slice: 4, 1 | first | plus: 0 %}
-        {% assign inline_ad_variant = post_number | modulo: 9 %}
+        {% assign inline_ad_variant = post_number | modulo: 7 %}
         {% for paragraph in article_paragraphs %}
           {{ paragraph }}{% unless forloop.last %}</p>{% endunless %}
           {% if forloop.index == 3 %}
@@ -122,9 +122,7 @@
           {% when 3 %}{% include sponsor-unit.html variant="eqh" %}
           {% when 4 %}{% include sponsor-unit.html variant="el4" %}
           {% when 5 %}{% include sponsor-unit.html variant="fhv" %}
-          {% when 6 %}{% include sponsor-unit.html variant="fg2" %}
-          {% when 7 %}{% include sponsor-unit.html variant="dmm1" %}
-          {% else %}{% include sponsor-unit.html variant="dmm2" %}
+          {% else %}{% include sponsor-unit.html variant="fg2" %}
         {% endcase %}
       </aside>
           {% endif %}
@@ -134,9 +132,11 @@
       {% endif %}
 
       {% if page.affiliate_link %}
+      {% unless content contains 'data-affiliate="1"' %}
       <p class="cta">
-        <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta">商品を見る(PR)</a>
+        <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta">楽天市場を見る(PR)</a>
       </p>
+      {% endunless %}
       {% endif %}
 
     </article>

@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "リュックの背負い方 — 肩と腰の負担を減らす調整"
+description: "バックパックのストラップを順番に調整し、普段の荷物で背負い心地を確認する手順です。"
+category: carry
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-012.svg
 affiliate: true

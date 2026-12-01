@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ギアの匂い対策 — 防臭と乾燥の基本"
+description: "バッグや小物のにおいが気になるとき、素材表示を確認してから試せる乾燥と保管の基本をまとめます。"
+category: care
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-016.svg
 affiliate: true

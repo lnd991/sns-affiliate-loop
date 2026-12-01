@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ギアの買い替えタイミング — 見極めの5つのサイン"
+description: "見た目の古さだけで判断せず、損傷・使いにくさ・修理可否から買い替えを検討する目安を整理します。"
+category: care
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-019.svg
 affiliate: true

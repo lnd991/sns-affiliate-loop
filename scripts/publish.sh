@@ -25,50 +25,87 @@ MODE="${MODE:-human}"
 
 # --- Extract content -----------------------------------------------------
 BODY=""
-if grep -q '^## Draft' "${DRAFT}"; then
-  BODY=$(awk '/^## Draft/{f=1;next} /^## /{f=0} f' "${DRAFT}" \
-    | grep '本文:' \
-    | sed -e 's/^.*本文: *//' -e 's/^「//' -e 's/」$//') || true
+if grep -q '^## Article[[:space:]]*$' "${DRAFT}"; then
+  BODY=$(awk '
+    /^## Article[[:space:]]*$/ { in_article=1; next }
+    /^## Review[[:space:]]*$/ && in_article { exit }
+    in_article { print }
+  ' "${DRAFT}")
+elif grep -q '^## Draft' "${DRAFT}"; then
+  BODY=$(awk '
+    /^## Draft/ { in_draft=1; next }
+    /^## / { in_draft=0 }
+    in_draft && /^[[:space:]]*本文:/ {
+      sub(/^[[:space:]]*本文:[[:space:]]*/, "")
+      sub(/^「/, "")
+      sub(/」$/, "")
+      print
+    }
+  ' "${DRAFT}")
 fi
 if [ -z "${BODY}" ]; then
-  BODY=$(grep -oP '本文: .*' "${DRAFT}" | head -n1 | sed 's/^.*本文: //') || true
-fi
-if [ -z "${BODY}" ]; then
-  echo "Error: no draft text found ('本文:') in ${DRAFT}" >&2
+  echo "Error: no article body found (expected '## Article' or legacy '## Draft') in ${DRAFT}" >&2
   exit 1
 fi
 
 TITLE=$(grep -m1 '^# ' "${DRAFT}" | sed 's/^# //') || true
 TITLE="${TITLE:-$(basename "${DRAFT}" .md)}"
-DESCRIPTION=$(printf '%s\n' "${BODY}" | sed 's/<[^>]*>//g' | awk 'NF{print;exit}' | sed 's/^「//' | sed 's/」$//' | sed 's/"/\\"/g')
+DESCRIPTION=$(grep -m1 -E '^- (要約|説明):' "${DRAFT}" | sed -E 's/^- (要約|説明):[[:space:]]*//') || true
+DESCRIPTION="${DESCRIPTION:-$(printf '%s\n' "${BODY}" | awk 'NF{print;exit}')}"
 DESCRIPTION="${DESCRIPTION:-${TITLE}}"
+DESCRIPTION=$(printf '%s' "${DESCRIPTION}" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g')
 
-CATEGORY="choice"
-case "${TITLE}" in
-  *収納*|*保管*|*ポケット*|*荷造り*) CATEGORY="storage" ;;
-  *洗浄*|*手入れ*|*匂い*|*撥水*|*防水*|*ファスナー*) CATEGORY="care" ;;
-  *旅行*|*雨*|*持ち出し*|*背負い*|*通勤*|*初心者*) CATEGORY="carry" ;;
+CATEGORY=$(grep -m1 -E '^- カテゴリ:' "${DRAFT}" | sed -E 's/^- カテゴリ:[[:space:]]*//') || true
+if [ -z "${CATEGORY}" ]; then
+  CATEGORY="choice"
+  case "${TITLE}" in
+    *収納*|*保管*|*ポケット*|*荷造り*) CATEGORY="storage" ;;
+    *洗浄*|*手入れ*|*匂い*|*撥水*|*防水*|*ファスナー*) CATEGORY="care" ;;
+    *旅行*|*雨*|*持ち出し*|*背負い*|*通勤*|*初心者*) CATEGORY="carry" ;;
+  esac
+fi
+case "${CATEGORY}" in
+  choice|care|storage|carry) ;;
+  *) echo "Error: invalid category '${CATEGORY}' (expected choice, care, storage, or carry)." >&2; exit 1 ;;
 esac
 
 # Optional affiliate link line: "- アフィリエイトリンク: <url>"
-LINK=$(awk '/^## Draft/{f=1;next} /^## /{f=0} f' "${DRAFT}" \
-  | grep 'アフィリエイトリンク:' \
-  | sed -e 's/^.*アフィリエイトリンク: *//' -e 's/^`//' -e 's/`$//') || true
+LINK=$(grep -m1 -E '^- アフィリエイトリンク:' "${DRAFT}" \
+  | sed -E -e 's/^- アフィリエイトリンク:[[:space:]]*//' -e 's/^`//' -e 's/`$//') || true
 if printf '%s' "${LINK}" | grep -qE 'プレースホルダー|placeholder|^$'; then
   LINK=""
 fi
+if [ -n "${LINK}" ] && ! printf '%s' "${LINK}" | grep -qE '^https://[^[:space:]"]+$'; then
+  echo "Error: affiliate link must be a single HTTPS URL." >&2
+  exit 1
+fi
+
+if ! grep -Fxq -- '- 判定: **PASS**' "${DRAFT}"; then
+  echo "Error: draft must have an exact independent review result '- 判定: **PASS**'." >&2
+  exit 1
+fi
+if printf '%s' "${BODY}" | grep -qE '<[^>]+>'; then
+  echo "Error: raw HTML is not allowed in article content; use Markdown." >&2
+  exit 1
+fi
 
 # Optional hero image: "- 画像: /assets/img/post-011.svg"
-IMAGE=$(grep -m1 '画像:' "${DRAFT}" | sed -e 's/^.*画像: *//') || true
-if [ -n "${IMAGE}" ] && [ ! -f "${PUBLISH_STATIC_DIR:-docs}${IMAGE}" ]; then
-  echo "Warning: image not found: ${PUBLISH_STATIC_DIR:-docs}${IMAGE} (front matter skipped)" >&2
-  IMAGE=""
+IMAGE=$(grep -m1 -E '^- 画像:' "${DRAFT}" | sed -E 's/^- 画像:[[:space:]]*//') || true
+if [ -n "${IMAGE}" ]; then
+  if ! printf '%s' "${IMAGE}" | grep -qE '^/assets/img/[A-Za-z0-9._-]+$'; then
+    echo "Error: image must be a local path under /assets/img/." >&2
+    exit 1
+  fi
+  if [ ! -f "${PUBLISH_STATIC_DIR:-docs}${IMAGE}" ]; then
+    echo "Error: image not found: ${PUBLISH_STATIC_DIR:-docs}${IMAGE}" >&2
+    exit 1
+  fi
 fi
 
 # --- Safety guard: refuse to publish unresolved placeholders ------------
-if printf '%s' "${BODY}${LINK}" | grep -qE '\[[^]]*(プレースホルダー|placeholder)[^]]*\]|TODO|TBD'; then
+if grep -qE '\[[^]]*(プレースホルダー|placeholder)[^]]*\]|TODO|TBD' "${DRAFT}"; then
   if [ "${ALLOW_PLACEHOLDER:-false}" != "true" ]; then
-    echo "Error: draft still contains placeholders (affiliate link / TODO)." >&2
+    echo "Error: draft still contains placeholders or TODO/TBD text." >&2
     echo "       Fix the draft, or set ALLOW_PLACEHOLDER=true to override." >&2
     exit 1
   fi
@@ -82,15 +119,18 @@ DATE="${PUBLISH_DATE:-$(date -u +%F)}"
 SLUG=$(basename "${DRAFT}" .md | tr '[:upper:]' '[:lower:]' | sed -e 's/[^a-z0-9]\+/-/g' -e 's/^-//' -e 's/-$//')
 POST_FILE="${POSTS_DIR}/${DATE}-${SLUG}.md"
 
-HTML=$(printf '%s\n' "${BODY}" | awk 'NF' | sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g' -e 's/^/<p>/' -e 's/$/<\/p>/')
-
-SAFE_TITLE=$(printf '%s' "${TITLE}" | sed 's/"/\\"/g')
+SAFE_TITLE=$(printf '%s' "${TITLE}" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g')
 
 if [ "${PUBLISH_MOCK:-true}" = "true" ]; then
   echo "[MOCK][Publish] mode=${MODE} draft=${DRAFT} -> would write ${POST_FILE} (PUBLISH_MOCK=true)"
-  echo "--- title: ${TITLE}"
+  echo "--- metadata ---"
+  printf 'title: %s\n' "${TITLE}"
+  printf 'description: %s\n' "${DESCRIPTION}"
+  printf 'category: %s\n' "${CATEGORY}"
+  if [ -n "${IMAGE}" ]; then printf 'image: %s\n' "${IMAGE}"; fi
+  if [ -n "${LINK}" ]; then printf 'affiliate_link: %s\n' "${LINK}"; fi
   echo "--- body ---"
-  printf '%s\n' "${HTML}"
+  printf '%s\n' "${BODY}"
   exit 0
 fi
 
@@ -117,7 +157,7 @@ ${AFFILIATE_FLAG}
 ${AFFILIATE_LINK_LINE}
 ---
 
-${HTML}
+${BODY}
 EOF
 
 echo "Wrote ${POST_FILE}"
@@ -131,6 +171,6 @@ if git diff --cached --quiet; then
   exit 0
 fi
 git commit -m "publish: ${SLUG} (${DATE})"
-git pull --rebase --autostash origin "$(git rev-parse --abbrev-ref HEAD)" >/dev/null 2>&1 || true
+git pull --rebase --autostash origin "$(git branch --show-current)"
 git push
 echo "Publish OK. GitHub Pages will rebuild from ${SITE_DIR}/."
