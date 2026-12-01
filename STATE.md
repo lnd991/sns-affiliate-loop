@@ -41,7 +41,7 @@
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
   - published_posts: 44
   - pageviews: 計測開始(データ蓄積中)
-  - affiliate_clicks: 計測開始(CTA44記事 + 記事内DMMリンク + トップバナー2点)
+  - affiliate_clicks: 計測開始(CTA44記事 + 記事内DMMリンク + 複数A8バナー)
 - next_actions:
   - GA4リアルタイムで計測を確認し、数日分の表示回数を `metrics` に記録する
   - アフィリエイト提携(A8.net / もしも / Amazonアソシエイト)に参加する
