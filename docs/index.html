@@ -38,12 +38,7 @@ layout: null
     "alternateName": "Loop Blog ギアガイド",
     "url": {{ '/' | absolute_url | jsonify }},
     "inLanguage": "ja",
-    "description": {{ site.description | jsonify }},
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {{ '/search.html?q={search_term_string}' | absolute_url | jsonify }},
-      "query-input": "required name=search_term_string"
-    }
+    "description": {{ site.description | jsonify }}
   }
   </script>
 </head>
