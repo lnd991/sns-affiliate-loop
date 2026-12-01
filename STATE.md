@@ -39,9 +39,9 @@
   - KPI: CTR / クリック数で先行管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 36
+  - published_posts: 40
   - pageviews: 計測開始(データ蓄積中)
-  - affiliate_clicks: 計測開始(CTA36記事 + 記事内DMMリンク + トップバナー2点)
+  - affiliate_clicks: 計測開始(CTA40記事 + 記事内DMMリンク + トップバナー2点)
 - next_actions:
   - GA4リアルタイムで計測を確認し、数日分の表示回数を `metrics` に記録する
   - アフィリエイト提携(A8.net / もしも / Amazonアソシエイト)に参加する

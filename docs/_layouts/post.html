@@ -130,6 +130,7 @@
       <a id="share-x" href="#" rel="nofollow">X</a>
       <a id="share-line" href="#" rel="nofollow">LINE</a>
       <button id="share-copy" type="button">リンクをコピー</button>
+      <button id="print-page" type="button">印刷</button>
     </nav>
 
     {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
@@ -152,6 +153,7 @@
       <p><a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a> · {{ site.title }}</p>
     </div>
   </footer>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="ページ上部へ戻る">↑</button>
   <script>
     (function () {
       var bar = document.getElementById('reading-progress-bar');
@@ -166,6 +168,18 @@
       window.addEventListener('scroll', updateProgress, { passive: true });
       window.addEventListener('resize', updateProgress);
       updateProgress();
+
+      var backToTop = document.getElementById('back-to-top');
+      if (backToTop) {
+        function updateBackToTop() {
+          backToTop.classList.toggle('visible', window.scrollY > 700);
+        }
+        window.addEventListener('scroll', updateBackToTop, { passive: true });
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        updateBackToTop();
+      }
 
       var url = encodeURIComponent(location.href);
       var text = encodeURIComponent(document.title);
@@ -189,6 +203,9 @@
           });
         });
       }
+
+      var printButton = document.getElementById('print-page');
+      if (printButton) printButton.addEventListener('click', function () { window.print(); });
     }());
   </script>
 </body>

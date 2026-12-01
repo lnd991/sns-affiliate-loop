@@ -96,6 +96,46 @@ body {
   cursor: pointer;
 }
 
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--fg);
+  box-shadow: var(--shadow);
+  font-size: 1.1rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  z-index: 20;
+}
+.back-to-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+@media print {
+  header.site,
+  .reading-progress,
+  .share-links,
+  .related,
+  .back,
+  .article-sponsor,
+  .back-to-top,
+  footer.site { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  main { max-width: none; padding: 0; }
+  article.post { max-width: none; }
+  article.post .hero-img { max-height: 260px; object-fit: cover; }
+  a { color: #000; text-decoration: none; }
+}
+
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { opacity: 0.8; }
 a:focus-visible {
