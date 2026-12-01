@@ -89,7 +89,7 @@ layout: null
     </section>
 
     {% assign latest = site.posts.first %}
-    {% if latest %}
+    {% if paginator.page == 1 and latest %}
     <section class="featured" aria-labelledby="featured-title">
       <p class="section-eyebrow">LATEST GUIDE</p>
       <a href="{{ latest.url | relative_url }}">
