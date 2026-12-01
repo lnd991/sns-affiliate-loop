@@ -2,8 +2,8 @@
 layout: post
 title: "ハードコア系バッグを日常で使う — 容量と重量の見極め方"
 date: 2026-12-01 09:00:00 +0000
-image: /assets/img/post-005.svg
 
+affiliate: true
 ---
 
 <p>ハードコア系のバッグは収納力が魅力だが、日常で使うと「大きすぎた」が最も多い失敗になる。買う前に決めるべきは、見た目ではなく1日の持ち物の総量だ。</p>
@@ -12,3 +12,4 @@ image: /assets/img/post-005.svg
 <p>背負い心地は、肩ベルトの幅と背面板の硬さで決まる。ベルトが細いと荷重が一点に集中し、背面板が柔らかすぎると荷物の形が背中に当たる。</p>
 <p>開口部の形状も見落としやすい。ファスナーが大きく開かないモデルは、奥の物を取り出すたびに全体を下ろすことになる。日常用途では、開口部が大きく開く構造を優先したい。</p>
 <p>結論として、容量は「表記の7割」、重量は「空で1キロ以下」、開口部は「大きく開く」の3点で絞ると失敗が少ない。</p>
+<p class="cta"><a href="https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+699KH&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26120191304_4BIGBA_F171O2_2HOM_699KH%3Fpc%3Dhttp%253A%252F%252Fwww.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252F" rel="sponsored noopener" target="_blank" data-affiliate="1">商品を見る(PR)</a></p>
