@@ -7,7 +7,8 @@
   --accent-2: #8a7a5c;
   --card: #ffffff;
   --radius: 14px;
-  --max: 720px;
+  --max: 900px;
+  --text: 720px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -87,7 +88,7 @@ main { padding-top: 40px; padding-bottom: 64px; }
 .hero h1 { font-size: 1.55rem; line-height: 1.5; margin: 0 0 8px; }
 .hero p { color: var(--muted); margin: 0; font-size: 0.95rem; }
 
-.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 
 .post-card {
   background: var(--card);
@@ -165,6 +166,13 @@ footer.site {
 }
 
 footer.site a { color: var(--muted); }
+
+article.post,
+article.post .related,
+article.post .back,
+.hero,
+.related,
+.back { max-width: var(--text); margin-left: auto; margin-right: auto; }
 
 @media (max-width: 560px) {
   body { font-size: 16px; }

@@ -15,7 +15,9 @@
   - 2026-12-01 実運用: 公開方式を GitHub Pages(静的/Jekyll)へ切替。auto-publish を実走し `docs/_posts/2026-12-01-iteration-004-gear-guide-draft.md` を公開(commit cf47a10)。Pagesビルド成功
   - 公開URL: https://lnd991.github.io/sns-affiliate-loop/2026/12/01/iteration-004-gear-guide-draft/
   - 2026-12-01 計測: GA4導入(測定ID `G-K4MZLQ3E15`)。全ページにタグ出力、`affiliate_click` イベント実装。`g/collect` 送信を確認
-  - 2026-12-01 コンテンツ: シリーズ4本を公開(選び方・バッグ・ウェア・手入れ)。sitemap.xml / feed.xml も有効化
+  - 2026-12-01 コンテンツ: シリーズ12本を公開。sitemap.xml / feed.xml / robots.txt 有効化
+  - 2026-12-01 デザイン: CSS(ダークモード対応・2カラム一覧)、SVGヒーロー画像12点、JSON-LD、関連記事、パンくず代わりの戻りリンク
+  - 2026-12-01 自動化: ワークフローを複数記事一括公開に対応(`--allowlist` にカンマ区切り)
 - blockers:
   - アフィリエイトリンク未挿入(提携プログラム未参加)。iteration-004は一般記事として公開済み
   - Human Gate承認の記録(Issue Close)は未使用。今回はauto-publish経路で公開
@@ -29,7 +31,7 @@
   - KPI: CTR / クリック数で先行管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 4
+  - published_posts: 12
   - pageviews: 計測開始(データ蓄積中)
   - affiliate_clicks: 0(リンク未挿入)
 - next_actions:
