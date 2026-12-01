@@ -20,6 +20,8 @@
 本文: 失敗4は「色を揃えすぎる」。同じトーンで揃えると、どれが劣化しているか分からなくなる。1点だけ明るい色を入れると、買い替え時期が見える。
 本文: 失敗5は「セールでまとめ買い」。使う予定のない物を安さで買うと、結局使わない。欲しい物を1つだけ選び、1か月使ってから次を検討する方が満足度は高い。
 
+アフィリエイトリンク: https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+6IWSH&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0eb4779e.5d30c5ba.0eb4779f.b871e4e3%2Fa26120191304_4BIGBA_F171O2_2HOM_6IWSH%3Fpc%3Dhttp%253A%252F%252Ftravel.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Ftravel.rakuten.co.jp%252F
+
 ## Review(検証)
 
 - 判定: **PASS**

@@ -20,6 +20,8 @@
 本文: 濡れた後の処理も設計に入れる。帰宅後にバッグを開けて乾かす場所を決めておくと、匂いと金具の錆を防げる。
 本文: 雨の日専用の装備を増やすより、普段の装備に「防水ポーチ」と「カバー」を足す方が、結果として荷物が少なくなる。
 
+アフィリエイトリンク: https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+6UHGH&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0eac8dc2.9a477d4e.0eac8dc3.0aa56a48%2Fa26120191304_4BIGBA_F171O2_2HOM_6UHGH%3Fpc%3Dhttp%253A%252F%252Fbooks.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fbooks.rakuten.co.jp%252F
+
 ## Review(検証)
 
 - 判定: **PASS**

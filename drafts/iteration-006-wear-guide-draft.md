@@ -19,6 +19,8 @@
 本文: サイズも重要だ。タクティカル系は動きやすさ優先で丈が長く、袖が太いものが多い。普段着として着るなら、ワンサイズ下を試してシルエットを確認したい。
 本文: 最初の1点は「アウター」か「ボトムス」のどちらかに絞るのが現実的だ。小物から入ると、合わせる服が無くて結局着なくなる。
 
+アフィリエイトリンク: https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+686ZL&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26120191304_4BIGBA_F171O2_2HOM_686ZL%3Fpc%3Dhttp%253A%252F%252Fwww.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252F
+
 ## Review(検証)
 
 - 判定: **PASS**

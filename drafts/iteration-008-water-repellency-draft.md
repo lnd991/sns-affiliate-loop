@@ -19,6 +19,8 @@
 本文: ファスナーは最も浸水しやすい部分だ。止水ファスナーは噛み合わせに樹脂コーティングがあり、見た目で判別できる。通常のファスナーなら、上からフラップが覆われているかを見る。
 本文: 日常用途なら撥水で十分な場面が多い。通勤・買い物レベルで完全防水を選ぶと、重さと通気性の悪さで不便になる。用途と時間で選び分けるのが現実的だ。
 
+アフィリエイトリンク: https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+7JK8H&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0eb4cf04.fd65a65c.0eb4cf05.fa3f041c%2Fa26120191304_4BIGBA_F171O2_2HOM_7JK8H%3Fpc%3Dhttp%253A%252F%252Fgora.golf.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fwww.rakuten.co.jp%252F
+
 ## Review(検証)
 
 - 判定: **PASS**

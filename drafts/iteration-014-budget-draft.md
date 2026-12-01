@@ -20,6 +20,8 @@
 本文: セールは「買う予定の物」にだけ使う。予定外の割引は、使わない物を増やして結果的に高くつく。
 本文: 予算が限られるなら、点数を減らして1点に集中する。7点を安く揃えるより、3点を長く使う構成の方が満足度は高い。
 
+アフィリエイトリンク: https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+6U9QP&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0eac8dc2.9a477d4e.0eac8dc3.0aa56a48%2Fa26120191304_4BIGBA_F171O2_2HOM_6U9QP%3Fpc%3Dhttp%253A%252F%252Fbooks.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fbooks.rakuten.co.jp%252F
+
 ## Review(検証)
 
 - 判定: **PASS**

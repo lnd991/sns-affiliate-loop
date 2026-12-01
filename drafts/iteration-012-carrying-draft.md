@@ -20,6 +20,8 @@
 本文: ウエストベルトがあるモデルは、荷重の7割を腰で受ける意識で締める。腰で支えると肩の負担が減り、長時間の移動でも疲れにくい。
 本文: 最後に中身の配置を見直す。重い物は背中側の上部へ、軽い物は外側と下部へ。重心が背中に寄ると、歩行時の揺れが減る。
 
+アフィリエイトリンク: https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+6ZUCX&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhsc%2F0eb47f9f.7c63de63.0eb47f9e.272ecae3%2Fa26120191304_4BIGBA_F171O2_2HOM_6ZUCX
+
 ## Review(検証)
 
 - 判定: **PASS**

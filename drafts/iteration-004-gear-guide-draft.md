@@ -18,6 +18,8 @@
 本文: 基準3は色。黒やオリーブは合わせやすいが、傷が目立ちにくいぶん劣化を見落とす。明るい色を1点入れると、買い替え時期に気づける。
 本文: 失敗しやすいのは、勢いで揃えて全部を同じトーンにすること。まず1点だけ選び、1か月使ってから次を足すと、実際の使用頻度に合った構成になる。
 
+アフィリエイトリンク: https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+656YP&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26120191304_4BIGBA_F171O2_2HOM_656YP%3Fpc%3Dhttp%253A%252F%252Fwww.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252F
+
 ## Review(検証)
 
 - 判定: **PASS**

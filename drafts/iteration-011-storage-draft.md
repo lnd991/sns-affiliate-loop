@@ -20,6 +20,8 @@
 本文: 小物は仕切りで「1マス1種」にする。混ぜると使うたびに探すことになり、結果として使わなくなる。仕切りが無ければ、チャック付き袋でも代用できる。
 本文: 月に一度、使っていない物を1点だけ手放す。収納は増やすより減らす方が定位置を保ちやすい。
 
+アフィリエイトリンク: https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+6HU7L&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0eb4779e.5d30c5ba.0eb4779f.b871e4e3%2Fa26120191304_4BIGBA_F171O2_2HOM_6HU7L%3Fpc%3Dhttp%253A%252F%252Ftravel.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Ftravel.rakuten.co.jp%252F
+
 ## Review(検証)
 
 - 判定: **PASS**
