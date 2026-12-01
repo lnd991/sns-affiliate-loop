@@ -2,8 +2,8 @@
 layout: post
 title: "ギアを長く使うための手入れチェックリスト"
 date: 2026-12-01 09:00:00 +0000
-image: /assets/img/post-007.svg
 
+affiliate: true
 ---
 
 <p>ハードコア系のギアは頑丈だが、手入れを怠ると縫い目と金具から傷む。月に一度、次の5点を確認するだけで寿命は大きく変わる。</p>
@@ -12,3 +12,4 @@ image: /assets/img/post-007.svg
 <p>3点目は縫い目。ほつれは初期のうちに補修すれば数分で済む。放置すると荷重が一点に集中して裂ける。糸が白く毛羽立っていたら要注意だ。</p>
 <p>4点目は面ファスナー。毛羽立ちで粘着力が落ちたら、歯ブラシで挟まった繊維を除去する。それでも戻らない場合は交換時期と考える。</p>
 <p>5点目は保管。湿気は金具の錆と匂いの原因になる。風通しの良い場所で乾かし、密閉せずに保管する。長期保管の前に一度完全に乾かすことが重要だ。</p>
+<p class="cta"><a href="https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+67JU9&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26120191304_4BIGBA_F171O2_2HOM_67JU9%3Fpc%3Dhttp%253A%252F%252Fwww.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252F" rel="sponsored noopener" target="_blank" data-affiliate="1">商品を見る(PR)</a></p>
