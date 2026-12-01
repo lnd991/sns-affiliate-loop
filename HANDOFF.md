@@ -28,37 +28,33 @@
 
 ## 2. ブロッカー(実運用を止めている実体)
 
-1. **このディレクトリはgitリポジトリではない**(`.git` 無し / remote 無し)。
-   → GitHub Secrets の登録も `workflow_dispatch` も実行できない。
-   → 先に `git init` → remote 作成 → push が必要。
+1. **remote が未設定**。`.git` は作成・コミット済みだが、GitHub リポジトリへの push が未了。
+   → `workflow_dispatch` も Secrets 登録も remote 確立後。
+   → 次: `git remote add origin <url>` → `git push -u origin main`。
 2. **ドラフトが公開可能な状態ではない**。`drafts/iteration-003-phase2-concrete-draft.md` は
    - アフィリエイトリンク: `[アフィリエイトリンクプレースホルダー]`
    - ニッチ: 「グッズ系(ハードコア/日常)」で**未確定**
    - 本文は「SNSでアフィリエイト収益を上げるには…」というメタ的な文章で、商品記事ではない
    → このまま公開するとプレースホルダー記事が公開される。`publish.sh` は既定でこれを拒否する。
 3. **Human Gate承認の記録が無い**。Issue Close による承認が存在しないため、L2の承認済み状態ではない。
-4. `PUBLISH_API_URL` / `PUBLISH_API_TOKEN` の**実体(どのCMS/APIか)が未決定**。Secretsに入れる値が存在しない。
+4. **Secrets 未登録**。WordPress のアプリケーションパスワードが未発行・未登録。
 
 ## 3. 次セッションの開始手順(推奨順)
 
-### Step 0 — 前提を決める(人間の判断が必要)
-- 公開先を確定: WordPress REST API / microCMS / Contentful / GitHub Pages 等。
-  → `PUBLISH_API_URL` の形式と `PUBLISH_API_TOKEN` の取得元が決まる。
+### Step 0 — 公開先(決定済み: WordPress REST API)
+- エンドポイント: `{site}/wp-json/wp/v2/posts`
+- 認証: アプリケーションパスワード + Basic認証(`PUBLISH_API_USER:PUBLISH_API_TOKEN`)
+- 必要Secrets: `PUBLISH_API_URL` / `PUBLISH_API_USER` / `PUBLISH_API_TOKEN`
 
-### Step 1 — リポジトリ化
+### Step 1 — リポジトリ化(完了)
+- `.git` 作成済み、初回コミット済み、`.gitattributes` で `.sh`/`.yml` をLF固定。
+
+### Step 2 — remote + Secrets登録
 ```bash
-git init
-git add -A
-git commit -m "chore: loop engine initial import"
-# GitHub上で空リポジトリ作成後
 git remote add origin <repo-url>
 git push -u origin main
 ```
-
-### Step 2 — Secrets登録
-- `PUBLISH_API_URL`
-- `PUBLISH_API_TOKEN`
-(GitHub CLI: `gh secret set PUBLISH_API_URL`)
+- GitHub CLI: `gh secret set PUBLISH_API_URL` / `gh secret set PUBLISH_API_USER` / `gh secret set PUBLISH_API_TOKEN`
 
 ### Step 3 — ドラフトを公開可能にする(人間 + 生成)
 - `drafts/iteration-003-phase2-concrete-draft.md` の

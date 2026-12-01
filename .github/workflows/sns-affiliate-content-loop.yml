@@ -96,6 +96,7 @@ jobs:
         env:
           PUBLISH_MOCK: "false"
           PUBLISH_API_URL: ${{ secrets.PUBLISH_API_URL }}
+          PUBLISH_API_USER: ${{ secrets.PUBLISH_API_USER }}
           PUBLISH_API_TOKEN: ${{ secrets.PUBLISH_API_TOKEN }}
         run: |
           echo "Human Gate approved. Publishing draft: ${{ steps.draft.outputs.path }}"
@@ -142,6 +143,7 @@ jobs:
         env:
           PUBLISH_MOCK: "false"
           PUBLISH_API_URL: ${{ secrets.PUBLISH_API_URL }}
+          PUBLISH_API_USER: ${{ secrets.PUBLISH_API_USER }}
           PUBLISH_API_TOKEN: ${{ secrets.PUBLISH_API_TOKEN }}
         run: |
           echo "AI gate passed. Auto publishing draft: ${{ steps.gate.outputs.path }}"

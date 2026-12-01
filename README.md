@@ -51,11 +51,23 @@ SNSアフィリエイト経由で収益を得るためのループエンジニ�
 - 条件を満たせば → 自動Publish(コンテンツ公開API経由, Blog/SEO) → Measure → Improve と完全自動で回る。
 - 条件を満たさない場合(FAIL / 許可リスト外)は自動Publishせず、Human Gate(Issue Close)フローに戻る。
 
-### 実運用手順(AI完全自動モード)
+### 実運用手順(WordPress REST API)
 
-1. コンテンツ公開APIの認証情報(`PUBLISH_API_URL` / `PUBLISH_API_TOKEN`)をGitHub Secretsに設定する。`PUBLISH_MOCK=false` で実公開。
-2. GitHub Actionsで `workflow_dispatch` を実行し、以下を指定する:
+前提: WordPressサイトで **アプリケーションパスワード** を発行済みであること(ユーザー → プロフィール → アプリケーションパスワード)。
+
+1. GitHub Secretsに以下を登録する:
+   - `PUBLISH_API_URL`: サイトURL(例 `https://example.com`)。`/wp-json/wp/v2/posts` まで含めても可。
+   - `PUBLISH_API_USER`: WordPressのログインユーザー名。
+   - `PUBLISH_API_TOKEN`: 発行したアプリケーションパスワード。
+2. ワークフローは `PUBLISH_MOCK=false` で実公開する。既定の投稿ステータスは `publish`(`PUBLISH_STATUS=draft` で下書き止め)。
+3. GitHub Actionsで `workflow_dispatch` を実行し、以下を指定する:
    - `auto_publish`: `true`
    - `allowlist`: `iteration-003-phase2-concrete-draft.md`
-3. `auto-publish` ジョブがAI Review PASS + allowlistを通過 → Real Publish → Measure → Improve を実行する。
-4. 失敗時(FAIL / 許可リスト外 / allowlist空)は自動公開せず、Human Gate(Issue Close)フローに戻る。
+4. `auto-publish` ジョブがAI Review PASS + allowlistを通過 → Real Publish → Measure → Improve を実行する。
+5. 失敗時(FAIL / 許可リスト外 / allowlist空)は自動公開せず、Human Gate(Issue Close)フローに戻る。
+
+### Publishの安全装置(scripts/publish.sh)
+
+- `PUBLISH_MOCK=true`(既定)では外部通信せず終了。
+- ドラフトに `[..プレースホルダー..]` / `TODO` / `TBD` が残っている場合は**公開を拒否**(`ALLOW_PLACEHOLDER=true` で上書き)。
+- HTTP 401/403/404 は明示的にエラー終了し、原因別メッセージを出す。
