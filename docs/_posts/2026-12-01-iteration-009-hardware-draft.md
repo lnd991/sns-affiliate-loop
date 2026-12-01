@@ -2,8 +2,8 @@
 layout: post
 title: "金具の種類と耐久性 — ファスナー・バックル・Dリング"
 date: 2026-12-01 09:00:00 +0000
-image: /assets/img/post-009.svg
 
+affiliate: true
 ---
 
 <p>ギアの寿命を決めるのは、生地より金具であることが多い。壊れるときは決まってファスナーかバックルだ。3つの主要パーツの見方を押さえておきたい。</p>
@@ -12,3 +12,4 @@ image: /assets/img/post-009.svg
 <p>バックルはサイドリリース式が一般的で、左右から押して外す。寒い場所で手袋をしたまま操作するなら、押し込みが浅いモデルが扱いやすい。留め具が樹脂製か金属製かで、低温時の割れやすさが変わる。</p>
 <p>Dリングは取り付け方で強度が変わる。リング自体より、縫い付け部分のステッチ数と補強の有無が効く。荷重をかける用途では、リング単体の太さより根元の処理を見る。</p>
 <p>交換できる構造かどうかも確認したい。バックルやスライダーが交換可能なら、壊れても本体を捨てずに済む。購入時に交換部品の有無を確認しておくと長く使える。</p>
+<p class="cta"><a href="https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+7K7DT&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0eb4cf04.fd65a65c.0eb4cf05.fa3f041c%2Fa26120191304_4BIGBA_F171O2_2HOM_7K7DT%3Fpc%3Dhttp%253A%252F%252Fgora.golf.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fwww.rakuten.co.jp%252F" rel="sponsored noopener" target="_blank" data-affiliate="1">商品を見る(PR)</a></p>
