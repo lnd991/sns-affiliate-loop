@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "季節ごとのギア切り替え — しまう前に確認する4項目"
+description: "季節ギアをしまう前に確認する汚れ・湿気・金具・素材の4項目を解説します。"
+category: storage
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-024.svg
 affiliate: true

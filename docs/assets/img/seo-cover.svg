@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#31443b"/>
+      <stop offset="1" stop-color="#73806a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="995" cy="150" r="230" fill="#fff" opacity=".07"/>
+  <circle cx="995" cy="150" r="150" fill="none" stroke="#fff" stroke-width="4" opacity=".12"/>
+  <g fill="#fff" opacity=".96">
+    <text x="72" y="280" font-family="Helvetica,Arial,'Noto Sans JP',sans-serif" font-size="82" font-weight="700">Loop Blog</text>
+    <text x="76" y="348" font-family="Helvetica,Arial,'Noto Sans JP',sans-serif" font-size="34">ギアと暮らしを整える実用ガイド</text>
+  </g>
+  <text x="76" y="552" font-family="Helvetica,Arial,'Noto Sans JP',sans-serif" font-size="22" fill="#fff" opacity=".62">選び方 / 手入れ / 収納 / 持ち歩き</text>
+</svg>

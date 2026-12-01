@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ギアの重量配分 — 背中と腰へ負荷を分ける基本"
+description: "バッグの重心と重量配分を見直し、背中や肩・腰へ負担を分散する基本を解説します。"
+category: choice
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-026.svg
 affiliate: true

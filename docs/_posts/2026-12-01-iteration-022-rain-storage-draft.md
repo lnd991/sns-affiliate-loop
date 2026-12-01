@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "雨対策ギアの保管 — 湿気を持ち込まない3つの置き方"
+description: "雨具やバッグを濡れたまま保管しないための乾燥・通気・保管方法を紹介します。"
+category: storage
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-022.svg
 affiliate: true

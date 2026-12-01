@@ -10,6 +10,7 @@ permalink: /privacy.html
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>プライバシーポリシー | {{ site.title }}</title>
   <meta name="description" content="Loop Blog のプライバシーポリシー">
+  <meta name="robots" content="noindex,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="プライバシーポリシー | {{ site.title }}">

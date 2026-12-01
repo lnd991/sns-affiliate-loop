@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ギア旅行の荷造り — 荷物を半分にする配置術"
+description: "ギア旅行の荷物を用途別に分け、必要な物だけを使いやすく配置する基本を解説します。"
+category: storage
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-020.svg
 affiliate: true

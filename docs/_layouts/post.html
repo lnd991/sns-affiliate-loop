@@ -6,6 +6,7 @@
   <title>{{ page.title }} | {{ site.title }}</title>
   {% assign desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 120 %}
   <meta name="description" content="{{ desc | default: site.description }}">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:site_name" content="{{ site.title }}">
@@ -18,6 +19,13 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% endif %}
+  {% unless page.image %}<meta property="og:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">{% endunless %}
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title }}">
+  <meta name="twitter:description" content="{{ desc | default: site.description }}">
+  {% if page.image %}<meta name="twitter:image" content="{{ page.image | absolute_url }}">{% else %}<meta name="twitter:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">{% endif %}
   {% include analytics.html %}
   <script type="application/ld+json">
   {
@@ -32,6 +40,26 @@
     "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }} },
     "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
     "description": {{ desc | default: site.description | jsonify }}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "記事一覧",
+        "item": {{ '/' | absolute_url | jsonify }}
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": {{ page.title | jsonify }},
+        "item": {{ page.url | absolute_url | jsonify }}
+      }
+    ]
   }
   </script>
 </head>
@@ -56,7 +84,11 @@
       <p class="eyebrow">{{ site.title }}</p>
       <h1>{{ page.title }}</h1>
       {% assign minutes = content | strip_html | size | divided_by: 500 | plus: 1 %}
-      <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time><span aria-hidden="true"> · </span>{{ minutes }}分で読めます</p>
+      {% assign category_label = "選び方" %}
+      {% if page.category == "care" %}{% assign category_label = "手入れ・洗浄" %}
+      {% elsif page.category == "storage" %}{% assign category_label = "収納・保管" %}
+      {% elsif page.category == "carry" %}{% assign category_label = "持ち歩き・旅行" %}{% endif %}
+      <p class="meta"><span class="category-label">{{ category_label }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time><span aria-hidden="true"> · </span>{{ minutes }}分で読めます</p>
 
       {% if page.image %}
       <img class="hero-img" src="{{ page.image | relative_url }}" alt="" width="720" height="405">

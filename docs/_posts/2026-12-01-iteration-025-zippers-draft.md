@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ファスナー故障の予防 — 引っかかりを直す前にすること"
+description: "ファスナーの引っかかりや動作不良を無理に直さず、原因別に安全に対処する方法を紹介します。"
+category: care
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-025.svg
 affiliate: true

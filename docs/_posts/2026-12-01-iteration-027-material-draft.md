@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ギア素材の選び方 — コットン・ナイロン・複合材の違い"
+description: "コットン、ナイロン、複合材の特徴を用途別に比較し、ギア素材を選ぶ基準を解説します。"
+category: choice
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-027.svg
 affiliate: true

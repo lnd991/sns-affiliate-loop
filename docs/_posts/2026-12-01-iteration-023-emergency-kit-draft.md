@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ギア持ち出しの備え — 最低限揃える6点"
+description: "日常で安全に進めるための最低限の応急備品と、持ち物を増やさない選び方を解説します。"
+category: carry
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-023.svg
 affiliate: true

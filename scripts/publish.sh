@@ -40,6 +40,15 @@ fi
 
 TITLE=$(grep -m1 '^# ' "${DRAFT}" | sed 's/^# //') || true
 TITLE="${TITLE:-$(basename "${DRAFT}" .md)}"
+DESCRIPTION=$(printf '%s\n' "${BODY}" | sed 's/<[^>]*>//g' | awk 'NF{print;exit}' | sed 's/^「//' | sed 's/」$//' | sed 's/"/\\"/g')
+DESCRIPTION="${DESCRIPTION:-${TITLE}}"
+
+CATEGORY="choice"
+case "${TITLE}" in
+  *収納*|*保管*|*ポケット*|*荷造り*) CATEGORY="storage" ;;
+  *洗浄*|*手入れ*|*匂い*|*撥水*|*防水*|*ファスナー*) CATEGORY="care" ;;
+  *旅行*|*雨*|*持ち出し*|*背負い*|*通勤*|*初心者*) CATEGORY="carry" ;;
+esac
 
 # Optional affiliate link line: "- アフィリエイトリンク: <url>"
 LINK=$(awk '/^## Draft/{f=1;next} /^## /{f=0} f' "${DRAFT}" \
@@ -100,6 +109,8 @@ cat > "${POST_FILE}" <<EOF
 ---
 layout: post
 title: "${SAFE_TITLE}"
+description: "${DESCRIPTION}"
+category: ${CATEGORY}
 date: ${DATE} 09:00:00 +0000
 ${IMAGE_LINE}
 ${AFFILIATE_FLAG}

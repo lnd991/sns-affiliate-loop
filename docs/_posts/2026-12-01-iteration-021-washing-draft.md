@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "ギア洗浄の順番 — 素材別にやってはいけない3つ"
+description: "ギアの洗浄を素材別に安全に進めるため、洗う前の確認と避けるべき方法を解説します。"
+category: care
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-021.svg
 affiliate: true
