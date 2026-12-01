@@ -25,8 +25,10 @@ permissions:
 
 jobs:
   draft:
-    # 承認IssueのCloseイベントでは通常のドラフト生成ジョブは実行しない
-    if: github.event_name != 'issues'
+    # 承認IssueのClose、および自動公開モード(auto_publish=true)では生成ジョブを実行しない
+    if: >-
+      github.event_name != 'issues' &&
+      !(github.event_name == 'workflow_dispatch' && github.event.inputs.auto_publish == 'true')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
