@@ -3,7 +3,7 @@ layout: post
 title: "リュックの背負い方 — 肩と腰の負担を減らす調整"
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-012.svg
-
+affiliate: true
 ---
 
 <p>同じリュックでも、背負い方で疲れ方は大きく変わる。調整の順序は「長さ→肩→胸→腰」の4段階で、上から順に決めると崩れにくい。</p>
@@ -12,3 +12,4 @@ image: /assets/img/post-012.svg
 <p>チェストベルトは肩ベルトが開かないように留める程度でよい。締めすぎると呼吸が浅くなる。荷物が重いときだけ少し強める。</p>
 <p>ウエストベルトがあるモデルは、荷重の7割を腰で受ける意識で締める。腰で支えると肩の負担が減り、長時間の移動でも疲れにくい。</p>
 <p>最後に中身の配置を見直す。重い物は背中側の上部へ、軽い物は外側と下部へ。重心が背中に寄ると、歩行時の揺れが減る。</p>
+<p class="cta"><a href="https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+6ZUCX&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhsc%2F0eb47f9f.7c63de63.0eb47f9e.272ecae3%2Fa26120191304_4BIGBA_F171O2_2HOM_6ZUCX" rel="sponsored noopener" target="_blank" data-affiliate="1">商品を見る(PR)</a></p>
