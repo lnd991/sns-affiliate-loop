@@ -158,6 +158,11 @@ article.post p { margin: 0 0 1.25em; }
 
 .back { margin-top: 34px; font-size: 0.9rem; }
 
+.sponsors { margin-top: 44px; border-top: 1px solid var(--line); padding-top: 24px; max-width: var(--text); }
+.sponsors h2 { font-size: 0.95rem; color: var(--muted); margin: 0 0 14px; font-weight: 600; }
+.sponsors ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 16px; flex-wrap: wrap; }
+.sponsors img { display: block; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+
 footer.site {
   border-top: 1px solid var(--line);
   padding: 24px 0 40px;
