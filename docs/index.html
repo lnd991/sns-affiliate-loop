@@ -116,7 +116,9 @@ layout: null
       <button type="button" data-topic="carry">持ち歩き・旅行</button>
     </nav>
 
+    {% assign ad_variant = paginator.page | modulo: 9 %}
     <ul class="post-list" id="topic-posts">
+      {% assign visible_posts = 0 %}
       {% for post in paginator.posts %}
       {% unless paginator.page == 1 and post.url == latest.url %}
       {% assign topic = "choice" %}
@@ -138,6 +140,23 @@ layout: null
           </div>
         </a>
       </li>
+      {% assign visible_posts = visible_posts | plus: 1 %}
+      {% if visible_posts == 6 %}
+      <li class="sponsored-card" aria-label="スポンサー広告">
+        <span class="sponsor-kicker">SPONSORED</span>
+        {% case ad_variant %}
+          {% when 1 %}{% include sponsor-unit.html variant="dx" %}
+          {% when 2 %}{% include sponsor-unit.html variant="e80" %}
+          {% when 3 %}{% include sponsor-unit.html variant="e6" %}
+          {% when 4 %}{% include sponsor-unit.html variant="eqh" %}
+          {% when 5 %}{% include sponsor-unit.html variant="el4" %}
+          {% when 6 %}{% include sponsor-unit.html variant="fhv" %}
+          {% when 7 %}{% include sponsor-unit.html variant="fg2" %}
+          {% when 8 %}{% include sponsor-unit.html variant="dmm1" %}
+          {% else %}{% include sponsor-unit.html variant="dmm2" %}
+        {% endcase %}
+      </li>
+      {% endif %}
       {% endunless %}
       {% endfor %}
     </ul>
@@ -158,69 +177,12 @@ layout: null
     </nav>
     {% endif %}
 
-    <section class="sponsors">
-      <h2>スポンサーリンク</h2>
-      <p class="ad-fallback">広告が表示されない環境でも、記事本文とテキストリンクは利用できます。</p>
-      <ul>
-        <li>
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBA+F2DWVM+1WP2+6HES1" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="dmm-securities">
-            <img src="https://www29.a8.net/svt/bgt?aid=261201430911&amp;wid=001&amp;eno=01&amp;mid=s00000008903001089000&amp;mc=1" alt="DMM証券" width="100" height="100" loading="lazy">
-          </a>
-        </li>
-        <li>
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBA+F2DWVM+1WP2+61Z81" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="dmm-securities">
-            <img src="https://www22.a8.net/svt/bgt?aid=261201430911&amp;wid=001&amp;eno=01&amp;mid=s00000008903001017000&amp;mc=1" alt="DMM証券" width="100" height="100" loading="lazy">
-          </a>
-        </li>
-        <li class="wide-ad">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-4u56">
-            <img src="https://www22.a8.net/svt/bgt?aid=261201432842&amp;wid=001&amp;eno=01&amp;mid=s00000022569001006000&amp;mc=1" alt="スポンサー広告" width="300" height="250" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www11.a8.net/0.gif?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH" alt="" width="1" height="1" aria-hidden="true">
-        </li>
-        <li class="square-ad">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-e80t0y">
-            <img src="https://www24.a8.net/svt/bgt?aid=261201432860&amp;wid=001&amp;eno=01&amp;mid=s00000013309002014000&amp;mc=1" alt="スポンサー広告" width="250" height="250" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www10.a8.net/0.gif?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H" alt="" width="1" height="1" aria-hidden="true">
-        </li>
-        <li class="square-ad">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+E6TXTE+2GN4+75UEP" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-e6txte">
-            <img src="https://www28.a8.net/svt/bgt?aid=261201432858&amp;wid=001&amp;eno=01&amp;mid=s00000011488001203000&amp;mc=1" alt="スポンサー広告" width="250" height="250" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www10.a8.net/0.gif?a8mat=4BIGBC+E6TXTE+2GN4+75UEP" alt="" width="1" height="1" aria-hidden="true">
-        </li>
-        <li class="banner-ad">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-eqh8s2">
-            <img src="https://www24.a8.net/svt/bgt?aid=261201432891&amp;wid=001&amp;eno=01&amp;mid=s00000021455001006000&amp;mc=1" alt="スポンサー広告" width="468" height="60" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www19.a8.net/0.gif?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH" alt="" width="1" height="1" aria-hidden="true">
-        </li>
-        <li class="square-ad">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+EL4CC2+4V0U+ZRALD" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-el4cc2">
-            <img src="https://www29.a8.net/svt/bgt?aid=261201432882&amp;wid=001&amp;eno=01&amp;mid=s00000022683006006000&amp;mc=1" alt="スポンサー広告" width="300" height="250" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www19.a8.net/0.gif?a8mat=4BIGBC+EL4CC2+4V0U+ZRALD" alt="" width="1" height="1" aria-hidden="true">
-        </li>
-        <li class="square-ad">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-fhv6lu">
-            <img src="https://www27.a8.net/svt/bgt?aid=261201432937&amp;wid=001&amp;eno=01&amp;mid=s00000023787002005000&amp;mc=1" alt="スポンサー広告" width="300" height="250" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www13.a8.net/0.gif?a8mat=4BIGBC+FHV6LU+53JI+BXQOH" alt="" width="1" height="1" aria-hidden="true">
-        </li>
-        <li class="square-ad">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-fg2vsi">
-            <img src="https://www27.a8.net/svt/bgt?aid=261201432934&amp;wid=001&amp;eno=01&amp;mid=s00000000018040032000&amp;mc=1" alt="スポンサー広告" width="300" height="250" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www10.a8.net/0.gif?a8mat=4BIGBC+FG2VSI+50+6MC8W1" alt="" width="1" height="1" aria-hidden="true">
-        </li>
-      </ul>
-    </section>
   </main>
   <script>
     (function () {
       var buttons = document.querySelectorAll('.topic-filter button');
       var cards = document.querySelectorAll('#topic-posts .post-card');
+      var sponsoredCards = document.querySelectorAll('#topic-posts .sponsored-card');
       buttons.forEach(function (button) {
         button.addEventListener('click', function () {
           var topic = button.dataset.topic;
@@ -228,6 +190,9 @@ layout: null
           button.classList.add('active');
           cards.forEach(function (card) {
             card.hidden = topic !== 'all' && card.dataset.topic !== topic;
+          });
+          sponsoredCards.forEach(function (card) {
+            card.hidden = topic !== 'all';
           });
         });
       });

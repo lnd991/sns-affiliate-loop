@@ -106,7 +106,32 @@
       </aside>
       {% endif %}
 
+      {% assign article_paragraphs = content | split: '</p>' %}
+      {% if page.affiliate and article_paragraphs.size > 3 %}
+        {% assign post_number = page.path | split: '/' | last | split: '-' | slice: 4, 1 | first | plus: 0 %}
+        {% assign inline_ad_variant = post_number | modulo: 9 %}
+        {% for paragraph in article_paragraphs %}
+          {{ paragraph }}{% unless forloop.last %}</p>{% endunless %}
+          {% if forloop.index == 3 %}
+      <aside class="inline-sponsor" aria-label="スポンサー広告">
+        <span class="sponsor-kicker">SPONSORED</span>
+        {% case inline_ad_variant %}
+          {% when 0 %}{% include sponsor-unit.html variant="dx" %}
+          {% when 1 %}{% include sponsor-unit.html variant="e80" %}
+          {% when 2 %}{% include sponsor-unit.html variant="e6" %}
+          {% when 3 %}{% include sponsor-unit.html variant="eqh" %}
+          {% when 4 %}{% include sponsor-unit.html variant="el4" %}
+          {% when 5 %}{% include sponsor-unit.html variant="fhv" %}
+          {% when 6 %}{% include sponsor-unit.html variant="fg2" %}
+          {% when 7 %}{% include sponsor-unit.html variant="dmm1" %}
+          {% else %}{% include sponsor-unit.html variant="dmm2" %}
+        {% endcase %}
+      </aside>
+          {% endif %}
+        {% endfor %}
+      {% else %}
       {{ content }}
+      {% endif %}
 
       {% if page.affiliate_link %}
       <p class="cta">
@@ -114,45 +139,6 @@
       </p>
       {% endif %}
 
-      {% if page.affiliate %}
-      <aside class="article-sponsor" aria-label="スポンサー広告">
-        <p class="article-sponsor-label">スポンサーリンク</p>
-        <a class="a8-banner" href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-4u56">
-          <img src="https://www22.a8.net/svt/bgt?aid=261201432842&amp;wid=001&amp;eno=01&amp;mid=s00000022569001006000&amp;mc=1" alt="スポンサー広告" width="300" height="250" loading="lazy">
-        </a>
-        <img class="tracking-pixel" src="https://www11.a8.net/0.gif?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH" alt="" width="1" height="1" aria-hidden="true">
-        <div class="a8-ad-grid">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-e80t0y">
-            <img src="https://www24.a8.net/svt/bgt?aid=261201432860&amp;wid=001&amp;eno=01&amp;mid=s00000013309002014000&amp;mc=1" alt="スポンサー広告" width="250" height="250" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www10.a8.net/0.gif?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H" alt="" width="1" height="1" aria-hidden="true">
-          <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+E6TXTE+2GN4+75UEP" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-e6txte">
-            <img src="https://www28.a8.net/svt/bgt?aid=261201432858&amp;wid=001&amp;eno=01&amp;mid=s00000011488001203000&amp;mc=1" alt="スポンサー広告" width="250" height="250" loading="lazy">
-          </a>
-          <img class="tracking-pixel" src="https://www10.a8.net/0.gif?a8mat=4BIGBC+E6TXTE+2GN4+75UEP" alt="" width="1" height="1" aria-hidden="true">
-        </div>
-        <a class="a8-banner-wide" href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-eqh8s2">
-          <img src="https://www24.a8.net/svt/bgt?aid=261201432891&amp;wid=001&amp;eno=01&amp;mid=s00000021455001006000&amp;mc=1" alt="スポンサー広告" width="468" height="60" loading="lazy">
-        </a>
-        <img class="tracking-pixel" src="https://www19.a8.net/0.gif?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH" alt="" width="1" height="1" aria-hidden="true">
-        <a class="a8-banner-square" href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+EL4CC2+4V0U+ZRALD" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-el4cc2">
-          <img src="https://www29.a8.net/svt/bgt?aid=261201432882&amp;wid=001&amp;eno=01&amp;mid=s00000022683006006000&amp;mc=1" alt="スポンサー広告" width="300" height="250" loading="lazy">
-        </a>
-        <img class="tracking-pixel" src="https://www19.a8.net/0.gif?a8mat=4BIGBC+EL4CC2+4V0U+ZRALD" alt="" width="1" height="1" aria-hidden="true">
-        <a class="a8-banner-square" href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-fhv6lu">
-          <img src="https://www27.a8.net/svt/bgt?aid=261201432937&amp;wid=001&amp;eno=01&amp;mid=s00000023787002005000&amp;mc=1" alt="スポンサー広告" width="300" height="250" loading="lazy">
-        </a>
-        <img class="tracking-pixel" src="https://www13.a8.net/0.gif?a8mat=4BIGBC+FHV6LU+53JI+BXQOH" alt="" width="1" height="1" aria-hidden="true">
-        <a class="a8-banner-square" href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="a8-fg2vsi">
-          <img src="https://www27.a8.net/svt/bgt?aid=261201432934&amp;wid=001&amp;eno=01&amp;mid=s00000000018040032000&amp;mc=1" alt="スポンサー広告" width="300" height="250" loading="lazy">
-        </a>
-        <img class="tracking-pixel" src="https://www10.a8.net/0.gif?a8mat=4BIGBC+FG2VSI+50+6MC8W1" alt="" width="1" height="1" aria-hidden="true">
-        <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBA+F2DWVM+1WP2+61Z81" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="dmm-securities-article">
-          DMM証券の口座開設サービスを見る
-        </a>
-        <small>広告が表示されない場合も、掲載リンク経由で紹介料を得る場合があります。広告ブロック設定の変更は不要です。</small>
-      </aside>
-      {% endif %}
     </article>
 
     <nav class="share-links" aria-label="この記事を共有">
