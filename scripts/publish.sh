@@ -74,10 +74,6 @@ SLUG=$(basename "${DRAFT}" .md | tr '[:upper:]' '[:lower:]' | sed -e 's/[^a-z0-9
 POST_FILE="${POSTS_DIR}/${DATE}-${SLUG}.md"
 
 HTML=$(printf '%s\n' "${BODY}" | awk 'NF' | sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g' -e 's/^/<p>/' -e 's/$/<\/p>/')
-if [ -n "${LINK}" ]; then
-  HTML="${HTML}
-<p class=\"cta\"><a href=\"${LINK}\" rel=\"sponsored noopener\" target=\"_blank\" data-affiliate=\"1\">商品を見る(PR)</a></p>"
-fi
 
 SAFE_TITLE=$(printf '%s' "${TITLE}" | sed 's/"/\\"/g')
 
@@ -92,6 +88,11 @@ fi
 mkdir -p "${POSTS_DIR}" "${SITE_DIR}"
 AFFILIATE_FLAG=""
 if [ -n "${LINK}" ]; then AFFILIATE_FLAG="affiliate: true"; fi
+AFFILIATE_LINK_LINE=""
+if [ -n "${LINK}" ]; then
+  SAFE_LINK=$(printf '%s' "${LINK}" | sed 's/"/\\"/g')
+  AFFILIATE_LINK_LINE="affiliate_link: \"${SAFE_LINK}\""
+fi
 IMAGE_LINE=""
 if [ -n "${IMAGE}" ]; then IMAGE_LINE="image: ${IMAGE}"; fi
 
@@ -102,6 +103,7 @@ title: "${SAFE_TITLE}"
 date: ${DATE} 09:00:00 +0000
 ${IMAGE_LINE}
 ${AFFILIATE_FLAG}
+${AFFILIATE_LINK_LINE}
 ---
 
 ${HTML}

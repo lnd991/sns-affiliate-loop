@@ -11,8 +11,27 @@
     gtag('event', 'affiliate_click', {
       link_url: a.href,
       link_text: (a.textContent || '').trim().slice(0, 100),
+      ad_name: a.dataset.adName || 'article-cta',
       page_path: location.pathname
     });
   });
+
+  var reportedDepths = {};
+  function reportScrollDepth() {
+    var root = document.documentElement;
+    var scrollable = root.scrollHeight - root.clientHeight;
+    if (scrollable <= 0) return;
+    var percent = Math.round((root.scrollTop || document.body.scrollTop) / scrollable * 100);
+    [50, 75, 90].forEach(function (depth) {
+      if (percent >= depth && !reportedDepths[depth]) {
+        reportedDepths[depth] = true;
+        gtag('event', 'scroll_depth', {
+          percent: depth,
+          page_path: location.pathname
+        });
+      }
+    });
+  }
+  window.addEventListener('scroll', reportScrollDepth, { passive: true });
 </script>
 {% endif %}

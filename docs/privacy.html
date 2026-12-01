@@ -5,10 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>プライバシーポリシー | Loop Blog</title>
   <meta name="description" content="Loop Blog のプライバシーポリシー">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% include analytics.html %}
 </head>
 <body>
-  <header><a href="{{ site.baseurl }}/">{{ site.title }}</a></header>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/">{{ site.title }}</a>
+      <nav><a href="{{ site.baseurl }}/">記事一覧</a></nav>
+    </div>
+  </header>
   <main>
     <h1>プライバシーポリシー</h1>
 

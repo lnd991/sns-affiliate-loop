@@ -49,6 +49,12 @@
       {% endif %}
 
       {{ content }}
+
+      {% if page.affiliate_link %}
+      <p class="cta">
+        <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta">商品を見る(PR)</a>
+      </p>
+      {% endif %}
     </article>
 
     {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
