@@ -36,9 +36,15 @@
 
   <main>
     <article class="post">
+      <nav class="breadcrumb" aria-label="パンくず">
+        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <span aria-hidden="true">/</span>
+        <span>ギアガイド</span>
+      </nav>
       <p class="eyebrow">{{ site.title }}</p>
       <h1>{{ page.title }}</h1>
-      <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
+      {% assign minutes = content | strip_html | size | divided_by: 500 | plus: 1 %}
+      <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time><span aria-hidden="true"> · </span>{{ minutes }}分で読めます</p>
 
       {% if page.image %}
       <img class="hero-img" src="{{ page.image | relative_url }}" alt="" width="720" height="405">
@@ -69,7 +75,7 @@
     </nav>
     {% endif %}
 
-    <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
+    <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧へ戻る</a></p>
   </main>
 
   <footer class="site">

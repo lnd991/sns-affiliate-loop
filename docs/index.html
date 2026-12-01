@@ -25,6 +25,11 @@ layout: null
     <div class="hero">
       <h1>{{ site.title }}</h1>
       <p>{{ site.description }} 読み物を探して、今日から使えるギアの選び方を見つけましょう。</p>
+      <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
+        <label for="site-search-input">記事を検索</label>
+        <input id="site-search-input" name="q" type="search" placeholder="バッグ、収納、雨対策…" autocomplete="off">
+        <button type="submit">検索</button>
+      </form>
     </div>
 
     <ul class="post-list">

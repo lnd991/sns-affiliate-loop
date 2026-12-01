@@ -39,5 +39,10 @@ permalink: /privacy.html
 
     <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
   </main>
+  <footer class="site">
+    <div class="inner">
+      <p><a href="{{ site.baseurl }}/">記事一覧</a> · {{ site.title }}</p>
+    </div>
+  </footer>
 </body>
 </html>

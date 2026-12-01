@@ -1,0 +1,88 @@
+---
+layout: null
+title: 記事検索
+permalink: /search.html
+---
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>記事検索 | {{ site.title }}</title>
+  <meta name="description" content="Loop Blog の記事を検索できます">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include analytics.html %}
+</head>
+<body>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/">{{ site.title }}</a>
+      <nav><a href="{{ site.baseurl }}/privacy.html">プライバシー</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="hero search-hero">
+      <h1>記事を検索</h1>
+      <form class="site-search" id="search-form" role="search">
+        <label for="search-page-input">キーワード</label>
+        <input id="search-page-input" type="search" placeholder="バッグ、収納、雨対策…" autocomplete="off">
+        <button type="submit">検索</button>
+      </form>
+    </div>
+    <p id="search-status" class="search-status" aria-live="polite"></p>
+    <ul id="search-results" class="post-list"></ul>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p><a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a> · {{ site.title }}</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var input = document.getElementById('search-page-input');
+      var form = document.getElementById('search-form');
+      var status = document.getElementById('search-status');
+      var results = document.getElementById('search-results');
+      var params = new URLSearchParams(location.search);
+      var initialQuery = (params.get('q') || '').trim();
+      input.value = initialQuery;
+
+      fetch('{{ "/search.json" | relative_url }}')
+        .then(function (response) { return response.json(); })
+        .then(function (posts) {
+          function search() {
+            var query = input.value.trim();
+            var normalized = query.toLowerCase();
+            var matches = normalized
+              ? posts.filter(function (post) {
+                  return ((post.title || '') + ' ' + (post.content || '')).toLowerCase().indexOf(normalized) !== -1;
+                })
+              : posts;
+
+            history.replaceState(null, '', query
+              ? '{{ "/search.html" | relative_url }}?q=' + encodeURIComponent(query)
+              : '{{ "/search.html" | relative_url }}');
+
+            status.textContent = normalized
+              ? matches.length + '件の記事が見つかりました'
+              : 'すべての記事を表示しています';
+            results.innerHTML = matches.map(function (post) {
+              return '<li class="post-card"><a href="' + post.url + '">' +
+                '<div class="body"><h2>' + post.title + '</h2>' +
+                '<time>' + post.date + '</time><p class="result-excerpt">' + (post.excerpt || '') + '</p></div></a></li>';
+            }).join('');
+          }
+          form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            search();
+          });
+          input.addEventListener('input', search);
+          search();
+        })
+        .catch(function () {
+          status.textContent = '検索データを読み込めませんでした';
+        });
+    }());
+  </script>
+</body>
+</html>
