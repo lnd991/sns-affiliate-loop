@@ -569,6 +569,50 @@ article.post p { margin: 0 0 1.25em; }
   height: auto;
   border-radius: 8px;
 }
+.banner-ad,
+.banner-ad a {
+  grid-column: 1 / -1;
+  min-height: 60px;
+}
+.banner-ad a {
+  width: 100%;
+  padding: 0;
+}
+.banner-ad img {
+  width: 468px;
+  max-width: 100%;
+  height: 60px;
+  object-fit: contain;
+  border: 0;
+}
+.article-sponsor .a8-banner-wide {
+  width: 468px;
+  max-width: 100%;
+  border: 0;
+  padding: 0;
+  line-height: 0;
+  border-radius: 6px;
+}
+.article-sponsor .a8-banner-wide img {
+  width: 468px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.article-sponsor .a8-banner-square {
+  width: 300px;
+  max-width: 100%;
+  border: 0;
+  padding: 0;
+  line-height: 0;
+  border-radius: 8px;
+}
+.article-sponsor .a8-banner-square img {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
 
 .related { margin-top: 44px; border-top: 1px solid var(--line); padding-top: 26px; }
 .related h2 { font-size: 1rem; margin: 0 0 12px; color: var(--muted); font-weight: 600; }
