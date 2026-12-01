@@ -2,8 +2,8 @@
 layout: post
 title: "タクティカル系ウェアを普段着にする3つのコツ"
 date: 2026-12-01 09:00:00 +0000
-image: /assets/img/post-006.svg
 
+affiliate: true
 ---
 
 <p>タクティカル系のウェアは機能性が高いが、そのまま全身に揃えると日常では浮く。浮かないためのコツは「面積を減らす」「色を落とす」「素材を変える」の3つだ。</p>
@@ -12,3 +12,4 @@ image: /assets/img/post-006.svg
 <p>コツ3は素材。ナイロンやリップストップは光沢が出て、街中では浮きやすい。コットン混や起毛素材なら、同じデザインでも日常の質感に寄る。</p>
 <p>サイズも重要だ。タクティカル系は動きやすさ優先で丈が長く、袖が太いものが多い。普段着として着るなら、ワンサイズ下を試してシルエットを確認したい。</p>
 <p>最初の1点は「アウター」か「ボトムス」のどちらかに絞るのが現実的だ。小物から入ると、合わせる服が無くて結局着なくなる。</p>
+<p class="cta"><a href="https://rpx.a8.net/svt/ejp?a8mat=4BIGBA+F171O2+2HOM+686ZL&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26120191304_4BIGBA_F171O2_2HOM_686ZL%3Fpc%3Dhttp%253A%252F%252Fwww.rakuten.co.jp%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252F" rel="sponsored noopener" target="_blank" data-affiliate="1">商品を見る(PR)</a></p>
