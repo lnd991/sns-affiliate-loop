@@ -19,6 +19,7 @@
   - 2026-12-01 デザイン: CSS(ダークモード対応・2カラム一覧)、SVGヒーロー画像12点、JSON-LD、関連記事、パンくず代わりの戻りリンク
   - 2026-12-01 自動化: ワークフローを複数記事一括公開に対応(`--allowlist` にカンマ区切り)
   - 2026-12-01 収益化: 楽天アフィリエイト(全12記事にCTA) + DMM証券バナー(トップ)を導入。A8メディア登録完了
+  - 2026-12-01 コンテンツ追加: `iteration-016`〜`019`をレビューPASS済みとして整備し、順次公開
 - blockers:
   - アフィリエイトリンク未挿入(提携プログラム未参加)。iteration-004は一般記事として公開済み
   - Human Gate承認の記録(Issue Close)は未使用。今回はauto-publish経路で公開
@@ -32,9 +33,9 @@
   - KPI: CTR / クリック数で先行管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 12
+  - published_posts: 16
   - pageviews: 計測開始(データ蓄積中)
-  - affiliate_clicks: 計測開始(CTA12記事 + DMMバナー2点)
+  - affiliate_clicks: 計測開始(CTA16記事 + DMMバナー2点)
 - next_actions:
   - GA4リアルタイムで計測を確認し、数日分の表示回数を `metrics` に記録する
   - アフィリエイト提携(A8.net / もしも / Amazonアソシエイト)に参加する
