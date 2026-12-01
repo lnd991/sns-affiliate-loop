@@ -2,9 +2,9 @@
 
 - loop_id: sns-affiliate-content-engine
 - objective: SNSアフィリエイト経由の収益獲得
-- phase: 2
-- level: L2
-- status: draft_pending
+- phase: 3
+- level: L3
+- status: published
 - last_run: 2026-12-01
 - findings:
   - Iteration #1: アフィリエイトSNSのCVが高いコンテンツ類型とトレンド傾向を整理
@@ -12,11 +12,13 @@
   - Iteration #3: Phase 2具体ドラフトを生成しHuman Gateへ → `drafts/iteration-003-phase2-concrete-draft.md`
   - Phase 3設計: AI完全自動モード(Review PASS + allowlist + auto-publish)を実装、許可リストを `iteration-003-phase2-concrete-draft.md` に決定
   - 2026-12-01 検証: ワークフローのauto-publish発火条件バグ(`== true` → 文字列比較)・allowlist空での素通り・Issue Close時のドラフト解決を修正。publish.shにHTTPステータス検証・プレースホルダー公開防止ガードを追加
+  - 2026-12-01 実運用: 公開方式を GitHub Pages(静的/Jekyll)へ切替。auto-publish を実走し `docs/_posts/2026-12-01-iteration-004-gear-guide-draft.md` を公開(commit cf47a10)。Pagesビルド成功
+  - 公開URL: https://lnd991.github.io/sns-affiliate-loop/2026/12/01/iteration-004-gear-guide-draft/
 - blockers:
-  - リポジトリは **private**。GitHub Pages を無料プランで使うには **public 化** が必要
-  - Pages の公開設定(Source: `main` / `/docs`)が未実施
-  - `drafts/iteration-003-phase2-concrete-draft.md` はアフィリエイトリンク・ニッチが未確定のプレースホルダー。publish.shは既定で公開を拒否する
-  - Human Gate承認の記録(Issue Close)が存在しない
+  - アフィリエイトリンク未挿入(提携プログラム未参加)。iteration-004は一般記事として公開済み
+  - Human Gate承認の記録(Issue Close)は未使用。今回はauto-publish経路で公開
+  - `ANTHROPIC_API_KEY` 未登録のため `draft` ジョブ(cron/通常dispatch)は未稼働
+  - 計測(Measure)未実装: クリック計測はアクセス解析の導入が必要
 - decision:
   - 実Publish先: **GitHub Pages(静的/Jekyll)**。`docs/_posts/` へ書き出し commit & push。API・認証情報・サーバー費用は不要
 - niche / kpi:
@@ -25,7 +27,7 @@
   - KPI: CTR / クリック数で先行管理
 - metrics: {}
 - next_actions:
-  - 生成ドラフト(Iteration #3)を人間が確認→承認し、L2で公開する
-  - 承認後にPublish → Measure → Improve を実行する
-  - Phase 3(L3): AI完全自動モードを実運用する — 対象ドラフト: `iteration-003-phase2-concrete-draft.md` (AI Review PASS + allowlist)
-  - 実運用: GitHub Pages 公開設定(`main` / `docs`)後、PUBLISH_MOCK=false で `docs/_posts/` へ実Publish → 実運用(auto_publish=true + allowlist)へ
+  - Measure: アクセス解析(GA4等)を導入し、CTR/クリックを収集して `metrics` を更新する
+  - Improve: 計測結果を次記事の企画に反映する(07〜08)
+  - アフィリエイト提携に参加したら、記事に実リンクを追記して再Publishする
+  - 継続運用するなら `ANTHROPIC_API_KEY` を登録し、cronでの自動生成(auto_publish)を有効化する
