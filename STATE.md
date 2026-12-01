@@ -13,12 +13,12 @@
   - Phase 3設計: AI完全自動モード(Review PASS + allowlist + auto-publish)を実装、許可リストを `iteration-003-phase2-concrete-draft.md` に決定
   - 2026-12-01 検証: ワークフローのauto-publish発火条件バグ(`== true` → 文字列比較)・allowlist空での素通り・Issue Close時のドラフト解決を修正。publish.shにHTTPステータス検証・プレースホルダー公開防止ガードを追加
 - blockers:
-  - gitリポジトリ化は完了(.git作成済み)だが **remote未設定** → GitHub Secrets登録 / workflow_dispatch は remote push 後に可能
+  - リポジトリは **private**。GitHub Pages を無料プランで使うには **public 化** が必要
+  - Pages の公開設定(Source: `main` / `/docs`)が未実施
   - `drafts/iteration-003-phase2-concrete-draft.md` はアフィリエイトリンク・ニッチが未確定のプレースホルダー。publish.shは既定で公開を拒否する
   - Human Gate承認の記録(Issue Close)が存在しない
-  - `PUBLISH_API_URL` / `PUBLISH_API_USER` / `PUBLISH_API_TOKEN` は未登録(公開先は WordPress REST API に決定)
 - decision:
-  - 実Publish先: **WordPress REST API**(`/wp-json/wp/v2/posts`, アプリケーションパスワード + Basic認証)
+  - 実Publish先: **GitHub Pages(静的/Jekyll)**。`docs/_posts/` へ書き出し commit & push。API・認証情報・サーバー費用は不要
 - niche / kpi:
   - 公開チャネル: Blog / SEO型コンテンツ(SNS不使用 — 選択B)
   - アフィリエイト商品・ニッチ: 未確定(最終決定待ち。直近の回答: グッズ系(ハードコア/日常))
@@ -28,4 +28,4 @@
   - 生成ドラフト(Iteration #3)を人間が確認→承認し、L2で公開する
   - 承認後にPublish → Measure → Improve を実行する
   - Phase 3(L3): AI完全自動モードを実運用する — 対象ドラフト: `iteration-003-phase2-concrete-draft.md` (AI Review PASS + allowlist)
-  - 実運用: PUBLISH_API_URL / PUBLISH_API_TOKEN 等の認証情報を設定後、PUBLISH_MOCK=false でBlog/SEOコンテンツ公開API経由の実Publish → 実運用(auto_publish=true + allowlist)へ
+  - 実運用: GitHub Pages 公開設定(`main` / `docs`)後、PUBLISH_MOCK=false で `docs/_posts/` へ実Publish → 実運用(auto_publish=true + allowlist)へ

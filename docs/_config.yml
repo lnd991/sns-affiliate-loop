@@ -1,0 +1,12 @@
+title: Loop Blog
+description: ループエンジニアリングで自動運用するアフィリエイトブログ
+baseurl: "/sns-affiliate-loop"
+url: "https://lnd991.github.io"
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"

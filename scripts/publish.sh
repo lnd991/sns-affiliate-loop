@@ -23,35 +23,7 @@ fi
 
 MODE="${MODE:-human}"
 
-# Mock mode: zero-cost dry-run (ON by default until real publish API credentials are configured)
-if [ "${PUBLISH_MOCK:-true}" = "true" ]; then
-  echo "[MOCK][Publish] mode=${MODE} draft=${DRAFT} -> skipped actual publish (PUBLISH_MOCK=true)"
-  exit 0
-fi
-
-# --- Config: WordPress REST API (Blog / SEO型 — SNS不使用ルート) ----------
-PUBLISH_API_URL="${PUBLISH_API_URL:-}"
-PUBLISH_API_TOKEN="${PUBLISH_API_TOKEN:-}"   # WordPress application password
-PUBLISH_API_USER="${PUBLISH_API_USER:-}"     # WordPress login name
-
-if [ -z "${PUBLISH_API_URL}" ]; then
-  echo "Error: PUBLISH_API_URL is not set (e.g. https://example.com)." >&2
-  exit 1
-fi
-if [ -z "${PUBLISH_API_TOKEN}" ]; then
-  echo "Error: PUBLISH_API_TOKEN (application password) is not set." >&2
-  exit 1
-fi
-
-# Normalize: accept site root or full posts endpoint
-case "${PUBLISH_API_URL}" in
-  */wp-json/wp/v2/posts) ENDPOINT="${PUBLISH_API_URL}" ;;
-  */) ENDPOINT="${PUBLISH_API_URL}wp-json/wp/v2/posts" ;;
-  *)  ENDPOINT="${PUBLISH_API_URL}/wp-json/wp/v2/posts" ;;
-esac
-
-# --- Content extraction -------------------------------------------------
-# Prefer the "## Draft" section; fall back to a "本文: " line.
+# --- Extract content -----------------------------------------------------
 BODY=""
 if grep -q '^## Draft' "${DRAFT}"; then
   BODY=$(awk '/^## Draft/{f=1;next} /^## /{f=0} f' "${DRAFT}" \
@@ -69,8 +41,16 @@ fi
 TITLE=$(grep -m1 '^# ' "${DRAFT}" | sed 's/^# //') || true
 TITLE="${TITLE:-$(basename "${DRAFT}" .md)}"
 
+# Optional affiliate link line: "- アフィリエイトリンク: <url>"
+LINK=$(awk '/^## Draft/{f=1;next} /^## /{f=0} f' "${DRAFT}" \
+  | grep 'アフィリエイトリンク:' \
+  | sed -e 's/^.*アフィリエイトリンク: *//' -e 's/^`//' -e 's/`$//') || true
+if printf '%s' "${LINK}" | grep -qE 'プレースホルダー|placeholder|^$'; then
+  LINK=""
+fi
+
 # --- Safety guard: refuse to publish unresolved placeholders ------------
-if printf '%s' "${BODY}" | grep -qE '\[[^]]*(プレースホルダー|placeholder)[^]]*\]|TODO|TBD'; then
+if printf '%s' "${BODY}${LINK}" | grep -qE '\[[^]]*(プレースホルダー|placeholder)[^]]*\]|TODO|TBD'; then
   if [ "${ALLOW_PLACEHOLDER:-false}" != "true" ]; then
     echo "Error: draft still contains placeholders (affiliate link / TODO)." >&2
     echo "       Fix the draft, or set ALLOW_PLACEHOLDER=true to override." >&2
@@ -79,43 +59,51 @@ if printf '%s' "${BODY}" | grep -qE '\[[^]]*(プレースホルダー|placeholde
   echo "Warning: publishing draft with unresolved placeholders (ALLOW_PLACEHOLDER=true)." >&2
 fi
 
-# --- Build payload ------------------------------------------------------
-STATUS="${PUBLISH_STATUS:-publish}"
-if ! command -v jq >/dev/null 2>&1; then
-  echo "Error: jq is required." >&2
-  exit 1
+# --- Build post ----------------------------------------------------------
+SITE_DIR="${PUBLISH_STATIC_DIR:-docs}"
+POSTS_DIR="${SITE_DIR}/_posts"
+DATE="${PUBLISH_DATE:-$(date -u +%F)}"
+SLUG=$(basename "${DRAFT}" .md | tr '[:upper:]' '[:lower:]' | sed -e 's/[^a-z0-9]\+/-/g' -e 's/^-//' -e 's/-$//')
+POST_FILE="${POSTS_DIR}/${DATE}-${SLUG}.md"
+
+HTML=$(printf '%s\n' "${BODY}" | awk 'NF' | sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g' -e 's/^/<p>/' -e 's/$/<\/p>/')
+if [ -n "${LINK}" ]; then
+  HTML="${HTML}
+<p><a href=\"${LINK}\" rel=\"sponsored noopener\" target=\"_blank\">詳細を見る</a></p>"
 fi
 
-# Plain text -> minimal HTML paragraphs
-HTML=$(printf '%s\n' "${BODY}" | jq -Rs 'split("\n") | map(select(length>0) | "<p>" + . + "</p>") | join("")')
+SAFE_TITLE=$(printf '%s' "${TITLE}" | sed 's/"/\\"/g')
 
-PAYLOAD=$(jq -n --arg title "${TITLE}" --arg content "${HTML}" --arg status "${STATUS}" \
-  '{title: $title, content: $content, status: $status}')
-
-# --- Auth header ---------------------------------------------------------
-if [ -n "${PUBLISH_API_USER}" ]; then
-  AUTH_HEADER="Authorization: Basic $(printf '%s:%s' "${PUBLISH_API_USER}" "${PUBLISH_API_TOKEN}" | base64 | tr -d '\n')"
-else
-  AUTH_HEADER="Authorization: Bearer ${PUBLISH_API_TOKEN}"
+if [ "${PUBLISH_MOCK:-true}" = "true" ]; then
+  echo "[MOCK][Publish] mode=${MODE} draft=${DRAFT} -> would write ${POST_FILE} (PUBLISH_MOCK=true)"
+  echo "--- title: ${TITLE}"
+  echo "--- body ---"
+  printf '%s\n' "${HTML}"
+  exit 0
 fi
 
-# --- Send ----------------------------------------------------------------
-HTTP_CODE=$(curl -sS -o /tmp/publish-response.json -w '%{http_code}' \
-  -X POST "${ENDPOINT}" \
-  -H "${AUTH_HEADER}" \
-  -H "Content-Type: application/json" \
-  -d "${PAYLOAD}") || {
-    echo "Error: curl failed while calling publish API." >&2
-    exit 1
-  }
+mkdir -p "${POSTS_DIR}" "${SITE_DIR}"
+cat > "${POST_FILE}" <<EOF
+---
+layout: post
+title: "${SAFE_TITLE}"
+date: ${DATE} 09:00:00 +0000
+---
 
-echo "Publish status=${STATUS} mode=${MODE} http=${HTTP_CODE} endpoint=${ENDPOINT}"
-cat /tmp/publish-response.json
-echo
+${HTML}
+EOF
 
-case "${HTTP_CODE}" in
-  2??) echo "Publish OK." ;;
-  401|403) echo "Error: WordPress auth failed (${HTTP_CODE}). Check PUBLISH_API_USER / PUBLISH_API_TOKEN." >&2; exit 1 ;;
-  404) echo "Error: endpoint not found (404). Check PUBLISH_API_URL." >&2; exit 1 ;;
-  *)   echo "Error: publish API returned HTTP ${HTTP_CODE}." >&2; exit 1 ;;
-esac
+echo "Wrote ${POST_FILE}"
+
+# --- Commit & push (static hosting via GitHub Pages) ---------------------
+git config user.name "loop-agent"
+git config user.email "loop-agent@users.noreply.github.com"
+git add "${POST_FILE}"
+if git diff --cached --quiet; then
+  echo "No changes to publish (post already up to date)."
+  exit 0
+fi
+git commit -m "publish: ${SLUG} (${DATE})"
+git pull --rebase --autostash origin "$(git rev-parse --abbrev-ref HEAD)" >/dev/null 2>&1 || true
+git push
+echo "Publish OK. GitHub Pages will rebuild from ${SITE_DIR}/."

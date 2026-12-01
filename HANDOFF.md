@@ -14,7 +14,7 @@
 | ドラフト | `drafts/iteration-00{1,2,3}*.md` | #3が現行対象 |
 | Publish | `scripts/publish.sh` | 実装済み。Mock既定ON / 実公開は `PUBLISH_MOCK=false` |
 | ワークフロー | `.github/workflows/sns-affiliate-content-loop.yml` | 3ジョブ: `draft` / `human-gate-publish` / `auto-publish` |
-| Runbook | `README.md` 実運用手順 | 修正済み(Secrets名を実装に一致) |
+| Runbook | `README.md` 実運用手順 | 修正済み(GitHub Pages 手順) |
 
 ### 2026-12-01 に修正したバグ(重要)
 
@@ -28,33 +28,29 @@
 
 ## 2. ブロッカー(実運用を止めている実体)
 
-1. **remote が未設定**。`.git` は作成・コミット済みだが、GitHub リポジトリへの push が未了。
-   → `workflow_dispatch` も Secrets 登録も remote 確立後。
-   → 次: `git remote add origin <url>` → `git push -u origin main`。
-2. **ドラフトが公開可能な状態ではない**。`drafts/iteration-003-phase2-concrete-draft.md` は
+1. **リポジトリが private**。GitHub Pages を無料で使うには **public 化** が必要。
+2. **Pages 未設定**。Settings → Pages → Source: `main` / `/docs` の設定が必要。
+3. **ドラフトが公開可能な状態ではない**。`drafts/iteration-003-phase2-concrete-draft.md` は
    - アフィリエイトリンク: `[アフィリエイトリンクプレースホルダー]`
    - ニッチ: 「グッズ系(ハードコア/日常)」で**未確定**
    - 本文は「SNSでアフィリエイト収益を上げるには…」というメタ的な文章で、商品記事ではない
    → このまま公開するとプレースホルダー記事が公開される。`publish.sh` は既定でこれを拒否する。
-3. **Human Gate承認の記録が無い**。Issue Close による承認が存在しないため、L2の承認済み状態ではない。
-4. **Secrets 未登録**。WordPress のアプリケーションパスワードが未発行・未登録。
+4. **Human Gate承認の記録が無い**。Issue Close による承認が存在しないため、L2の承認済み状態ではない。
 
 ## 3. 次セッションの開始手順(推奨順)
 
-### Step 0 — 公開先(決定済み: WordPress REST API)
-- エンドポイント: `{site}/wp-json/wp/v2/posts`
-- 認証: アプリケーションパスワード + Basic認証(`PUBLISH_API_USER:PUBLISH_API_TOKEN`)
-- 必要Secrets: `PUBLISH_API_URL` / `PUBLISH_API_USER` / `PUBLISH_API_TOKEN`
+### Step 0 — 公開先(決定済み: GitHub Pages / 静的・無料)
+- `docs/` を Jekyll サイトとして構成済み(`_config.yml` / `_layouts/post.html` / `index.html` / `_posts/`)。
+- 公開スクリプトは `docs/_posts/YYYY-MM-DD-<slug>.md` を書き出し、commit & push する。
+- 認証情報・外部API・サーバー費用は不要。
 
 ### Step 1 — リポジトリ化(完了)
-- `.git` 作成済み、初回コミット済み、`.gitattributes` で `.sh`/`.yml` をLF固定。
+- `lnd991/sns-affiliate-loop` に push 済み(`main`)。
 
-### Step 2 — remote + Secrets登録
-```bash
-git remote add origin <repo-url>
-git push -u origin main
-```
-- GitHub CLI: `gh secret set PUBLISH_API_URL` / `gh secret set PUBLISH_API_USER` / `gh secret set PUBLISH_API_TOKEN`
+### Step 2 — Pages 有効化
+1. リポジトリを public 化(Settings → General → Danger Zone → Change visibility)
+2. Settings → Pages → Source: **Deploy from a branch** → `main` / `/docs` → Save
+3. `https://lnd991.github.io/sns-affiliate-loop/` を確認
 
 ### Step 3 — ドラフトを公開可能にする(人間 + 生成)
 - `drafts/iteration-003-phase2-concrete-draft.md` の
@@ -64,14 +60,15 @@ git push -u origin main
 - `## Review` の `判定: **PASS**` を再確認。
 
 ### Step 4 — dry-runで配線確認
-- `workflow_dispatch` を `auto_publish=false` で実行し、draft/reviewが通ること。
-- または `PUBLISH_MOCK=true` のまま `publish.sh` を手元で実行し、抽出タイトル/本文を確認。
+- `PUBLISH_MOCK=true`(既定)で `publish.sh` を実行し、生成されるタイトル/本文/出力先を確認。
+- または `workflow_dispatch(auto_publish=false)` で draft/review が通ることを確認。
 
 ### Step 5 — 実公開
 - `workflow_dispatch`:
   - `auto_publish: true`
   - `allowlist: iteration-003-phase2-concrete-draft.md`
-- 期待: gate PASS → `publish.sh` 実POST → HTTP 2xx → `Publish OK.`
+- 期待: gate PASS → `docs/_posts/` に記事生成 → commit & push → Pages が数分で反映
+- または手元で: `PUBLISH_MOCK=false bash scripts/publish.sh --draft drafts/iteration-003-phase2-concrete-draft.md`
 
 ### Step 6 — Measure → Improve
 - `prompts/04-measure.md` に従いKPI(CTR/クリック)を収集し `STATE.md` の `metrics` を更新。
@@ -88,4 +85,5 @@ git push -u origin main
 
 - Phase: 2 / L2(ドラフト) — Phase 3の自動公開機構は実装済みだが**未実行**
 - Status: `draft_pending`(承認未了・ドラフト未完成)
-- 結論: **「実運用トリガー待機」ではなく「前提4件の解消待ち」**。実運用実行には Step 0〜3 が必须先。
+- 結論: **「実運用トリガー待機」ではなく「前提3件の解消待ち」**。public化 → Pages設定 → ドラフト完成 が必要。
+- 注: `ANTHROPIC_API_KEY` 未登録のため `draft` ジョブ(cron/dispatchでの自動生成)はまだ動かない。公開だけなら不要。

@@ -33,7 +33,7 @@ SNSアフィリエイト経由で収益を得るためのループエンジニ�
 ## Phase 2(L2): 人間承認つき公開ループ(現行)
 
 - 自律範囲: Research → Brief → Draft → Review → **Human Gate(公開承認)** → Publish → Measure → Improve
-- 公開: 人間承認を経てコンテンツ公開API(Blog/SEO)で公開。(選択B: SNS不使用ルート)
+- 公開: 人間承認を経て GitHub Pages(静的 Blog/SEO)で公開。(選択B: SNS不使用ルート・無料)
 - 実装: GitHub Actionsでdraft/reviewまで実行。Publishは `scripts/publish.sh`(Content API経由)として実装済み。`PUBLISH_MOCK` 既定 `true`(dry-run)、実公開は `PUBLISH_MOCK=false`。
 - **承認フロー(実装済み)**: ドラフト生成ジョブ完了後、承認用GitHub Issueを自動作成。Issue Close(タイトル `Human Gate: Publish Approval — <draft>`)で `human-gate-publish` ジョブが発火し、承認後にPublishへ。
 
@@ -48,26 +48,23 @@ SNSアフィリエイト経由で収益を得るためのループエンジニ�
   1. AI Reviewが **PASS** であること(ドラフトの「## Review」判定)。
   2. ドラフト名が `allowlist`(許可リスト)に含まれること。
 - 許可リストの現行値(決定): `iteration-003-phase2-concrete-draft.md`(AI Review PASS)。
-- 条件を満たせば → 自動Publish(コンテンツ公開API経由, Blog/SEO) → Measure → Improve と完全自動で回る。
+- 条件を満たせば → 自動Publish(GitHub Pages, Blog/SEO) → Measure → Improve と完全自動で回る。
 - 条件を満たさない場合(FAIL / 許可リスト外)は自動Publishせず、Human Gate(Issue Close)フローに戻る。
 
-### 実運用手順(WordPress REST API)
+### 公開方式: GitHub Pages(静的・無料)
 
-前提: WordPressサイトで **アプリケーションパスワード** を発行済みであること(ユーザー → プロフィール → アプリケーションパスワード)。
+外部API・認証情報・サーバー費用は不要。`scripts/publish.sh` がドラフトを Jekyll 記事として `docs/_posts/` に書き出し、commit & push する。GitHub Pages が `docs/` から自動ビルドする。
 
-1. GitHub Secretsに以下を登録する:
-   - `PUBLISH_API_URL`: サイトURL(例 `https://example.com`)。`/wp-json/wp/v2/posts` まで含めても可。
-   - `PUBLISH_API_USER`: WordPressのログインユーザー名。
-   - `PUBLISH_API_TOKEN`: 発行したアプリケーションパスワード。
-2. ワークフローは `PUBLISH_MOCK=false` で実公開する。既定の投稿ステータスは `publish`(`PUBLISH_STATUS=draft` で下書き止め)。
-3. GitHub Actionsで `workflow_dispatch` を実行し、以下を指定する:
-   - `auto_publish`: `true`
-   - `allowlist`: `iteration-003-phase2-concrete-draft.md`
-4. `auto-publish` ジョブがAI Review PASS + allowlistを通過 → Real Publish → Measure → Improve を実行する。
-5. 失敗時(FAIL / 許可リスト外 / allowlist空)は自動公開せず、Human Gate(Issue Close)フローに戻る。
+1. リポジトリを **public** にする(無料プランで Pages を使う条件)。
+2. Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / Folder: **`/docs`** → Save。
+3. 数分後、`https://lnd991.github.io/sns-affiliate-loop/` で公開される。
+4. 記事の追加は `workflow_dispatch`(`auto_publish: true`, `allowlist: <draft>`)またはローカルで `PUBLISH_MOCK=false bash scripts/publish.sh --draft <draft>`。
+
+- 記事URL: `/YYYY/MM/DD/<slug>/`
+- 出力先の変更は `PUBLISH_STATIC_DIR`(既定 `docs`)、日付は `PUBLISH_DATE` で上書き可。
 
 ### Publishの安全装置(scripts/publish.sh)
 
-- `PUBLISH_MOCK=true`(既定)では外部通信せず終了。
+- `PUBLISH_MOCK=true`(既定)では**書き込みもcommitもしない**(内容を表示するだけ)。
 - ドラフトに `[..プレースホルダー..]` / `TODO` / `TBD` が残っている場合は**公開を拒否**(`ALLOW_PLACEHOLDER=true` で上書き)。
-- HTTP 401/403/404 は明示的にエラー終了し、原因別メッセージを出す。
+- 差分が無い場合はコミットせず正常終了(再実行しても安全)。

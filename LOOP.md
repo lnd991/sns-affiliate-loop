@@ -26,7 +26,7 @@ SNS経由でアフィリエイトリンク経由の収益を得る。
 
 - **トリガー**: GitHub Actions cron(週次) / 手動実行 / Content API
 - **自律範囲**: Research → Brief → Draft → Review → **Human Gate(公開承認)** → Publish → Measure → Improve
-- **公開**: **人間承認を経てコンテンツ公開API(Blog/SEO)で公開**。(選択B: SNS不使用ルート)
+- **公開**: **人間承認を経て GitHub Pages(静的 Blog/SEO)へ公開**。(選択B: SNS不使用ルート・無料)
 - **人間関与**: ドラフト確認・承認(ゲート)。承認後にPublishへ。
 
 ### 実装状況(2026-12 時点)
@@ -42,7 +42,7 @@ SNS経由でアフィリエイトリンク経由の収益を得る。
 2. **企画(Brief)**: 調査結果からコンテンツの方向性とアフィリエイトリンク候補を決定。
 3. **生成(Draft)**: SNS(post)ごとの投稿文ドラフトを作成。
 4. **検証(Review)**: 品質ゲート(事実確認・規約遵守・リンク妥当性)。失敗なら生成し直し。
-5. **公開(Publish)**: コンテンツ公開API(Blog/SEO)へPOST。**人間ゲート**(L3ではAI Review PASS + allowlistで自動)。
+5. **公開(Publish)**: `docs/_posts/` に記事を書き出し commit & push(GitHub Pages がビルド)。**人間ゲート**(L3ではAI Review PASS + allowlistで自動)。
 6. **計測(Measure)**: KPI収集(インプレッション / クリック / CV)。
 7. **改善(Improve)**: 分析結果を次期コンテンツの企画へフィードバック。
 

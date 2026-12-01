@@ -95,9 +95,7 @@ jobs:
       - name: Publish via Content API (Human Gate passed)
         env:
           PUBLISH_MOCK: "false"
-          PUBLISH_API_URL: ${{ secrets.PUBLISH_API_URL }}
-          PUBLISH_API_USER: ${{ secrets.PUBLISH_API_USER }}
-          PUBLISH_API_TOKEN: ${{ secrets.PUBLISH_API_TOKEN }}
+          PUBLISH_STATIC_DIR: "docs"
         run: |
           echo "Human Gate approved. Publishing draft: ${{ steps.draft.outputs.path }}"
           bash scripts/publish.sh --draft "${{ steps.draft.outputs.path }}" --mode human
@@ -142,9 +140,7 @@ jobs:
       - name: Auto publish via Content API
         env:
           PUBLISH_MOCK: "false"
-          PUBLISH_API_URL: ${{ secrets.PUBLISH_API_URL }}
-          PUBLISH_API_USER: ${{ secrets.PUBLISH_API_USER }}
-          PUBLISH_API_TOKEN: ${{ secrets.PUBLISH_API_TOKEN }}
+          PUBLISH_STATIC_DIR: "docs"
         run: |
           echo "AI gate passed. Auto publishing draft: ${{ steps.gate.outputs.path }}"
           bash scripts/publish.sh --draft "${{ steps.gate.outputs.path }}" --mode auto
