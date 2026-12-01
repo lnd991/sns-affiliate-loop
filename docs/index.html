@@ -10,25 +10,44 @@ layout: null
   <title>{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% include analytics.html %}
 </head>
 <body>
-  <header>
-    <h1>{{ site.title }}</h1>
-    <p>{{ site.description }}</p>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/">{{ site.title }}</a>
+      <nav><a href="{{ site.baseurl }}/privacy.html">プライバシー</a></nav>
+    </div>
   </header>
+
   <main>
-    <ul>
+    <div class="hero">
+      <h1>{{ site.title }}</h1>
+      <p>{{ site.description }}</p>
+    </div>
+
+    <ul class="post-list">
       {% for post in site.posts %}
-      <li>
-        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+      <li class="post-card">
+        <a href="{{ post.url | relative_url }}">
+          {% if post.image %}
+          <img class="thumb" src="{{ post.image | relative_url }}" alt="" loading="lazy" width="720" height="405">
+          {% endif %}
+          <div class="body">
+            <h2>{{ post.title }}</h2>
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+          </div>
+        </a>
       </li>
       {% endfor %}
     </ul>
   </main>
-  <footer>
-    <p><a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a></p>
+
+  <footer class="site">
+    <div class="inner">
+      <p><a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a> · {{ site.title }}</p>
+    </div>
   </footer>
 </body>
 </html>

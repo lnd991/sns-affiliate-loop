@@ -7,6 +7,8 @@
   {% assign desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 120 %}
   <meta name="description" content="{{ desc | default: site.description }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% endif %}
   {% include analytics.html %}
   <script type="application/ld+json">
   {
@@ -16,6 +18,7 @@
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
     "dateModified": {{ page.date | date_to_xmlschema | jsonify }},
     "inLanguage": "ja",
+    {% if page.image %}"image": {{ page.image | absolute_url | jsonify }},{% endif %}
     "author": { "@type": "Organization", "name": {{ site.title | jsonify }} },
     "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }} },
     "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
@@ -24,22 +27,33 @@
   </script>
 </head>
 <body>
-  <header>
-    <a href="{{ site.baseurl }}/">{{ site.title }}</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/">{{ site.title }}</a>
+      <nav><a href="{{ site.baseurl }}/privacy.html">プライバシー</a></nav>
+    </div>
   </header>
+
   <main>
-    <article>
+    <article class="post">
+      <p class="eyebrow">{{ site.title }}</p>
       <h1>{{ page.title }}</h1>
-      <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
-      {% if page.affiliate %}
-      <p><small>本記事はアフィリエイト広告(商品リンク)を含みます。</small></p>
+      <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
+
+      {% if page.image %}
+      <img class="hero-img" src="{{ page.image | relative_url }}" alt="" width="720" height="405">
       {% endif %}
+
+      {% if page.affiliate %}
+      <p class="disclosure">本記事はアフィリエイト広告(商品リンク)を含みます。</p>
+      {% endif %}
+
       {{ content }}
     </article>
 
     {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
     {% if others.size > 0 %}
-    <nav>
+    <nav class="related">
       <h2>あわせて読みたい</h2>
       <ul>
         {% for p in others limit: 3 %}
@@ -49,10 +63,13 @@
     </nav>
     {% endif %}
 
-    <p><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
+    <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
   </main>
-  <footer>
-    <p><a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a></p>
+
+  <footer class="site">
+    <div class="inner">
+      <p><a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a> · {{ site.title }}</p>
+    </div>
   </footer>
 </body>
 </html>

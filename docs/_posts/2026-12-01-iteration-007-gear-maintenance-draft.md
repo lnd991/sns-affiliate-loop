@@ -2,6 +2,7 @@
 layout: post
 title: "ギアを長く使うための手入れチェックリスト"
 date: 2026-12-01 09:00:00 +0000
+image: /assets/img/post-007.svg
 
 ---
 

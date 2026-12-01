@@ -2,6 +2,7 @@
 layout: post
 title: "ハードコア系バッグを日常で使う — 容量と重量の見極め方"
 date: 2026-12-01 09:00:00 +0000
+image: /assets/img/post-005.svg
 
 ---
 

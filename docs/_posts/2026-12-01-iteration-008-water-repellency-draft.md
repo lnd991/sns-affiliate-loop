@@ -2,6 +2,7 @@
 layout: post
 title: "撥水と防水の違い — 表記に騙されない見方"
 date: 2026-12-01 09:00:00 +0000
+image: /assets/img/post-008.svg
 
 ---
 

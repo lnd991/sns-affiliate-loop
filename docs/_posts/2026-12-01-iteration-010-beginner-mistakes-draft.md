@@ -2,6 +2,7 @@
 layout: post
 title: "初心者がやりがちな失敗5つ — 買ってから後悔するパターン"
 date: 2026-12-01 09:00:00 +0000
+image: /assets/img/post-010.svg
 
 ---
 

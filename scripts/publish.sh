@@ -49,6 +49,13 @@ if printf '%s' "${LINK}" | grep -qE 'プレースホルダー|placeholder|^$'; t
   LINK=""
 fi
 
+# Optional hero image: "- 画像: /assets/img/post-011.svg"
+IMAGE=$(grep -m1 '画像:' "${DRAFT}" | sed -e 's/^.*画像: *//') || true
+if [ -n "${IMAGE}" ] && [ ! -f "${PUBLISH_STATIC_DIR:-docs}${IMAGE}" ]; then
+  echo "Warning: image not found: ${PUBLISH_STATIC_DIR:-docs}${IMAGE} (front matter skipped)" >&2
+  IMAGE=""
+fi
+
 # --- Safety guard: refuse to publish unresolved placeholders ------------
 if printf '%s' "${BODY}${LINK}" | grep -qE '\[[^]]*(プレースホルダー|placeholder)[^]]*\]|TODO|TBD'; then
   if [ "${ALLOW_PLACEHOLDER:-false}" != "true" ]; then
@@ -85,12 +92,15 @@ fi
 mkdir -p "${POSTS_DIR}" "${SITE_DIR}"
 AFFILIATE_FLAG=""
 if [ -n "${LINK}" ]; then AFFILIATE_FLAG="affiliate: true"; fi
+IMAGE_LINE=""
+if [ -n "${IMAGE}" ]; then IMAGE_LINE="image: ${IMAGE}"; fi
 
 cat > "${POST_FILE}" <<EOF
 ---
 layout: post
 title: "${SAFE_TITLE}"
 date: ${DATE} 09:00:00 +0000
+${IMAGE_LINE}
 ${AFFILIATE_FLAG}
 ---
 

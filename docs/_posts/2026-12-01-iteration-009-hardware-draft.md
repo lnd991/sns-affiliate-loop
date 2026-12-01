@@ -2,6 +2,7 @@
 layout: post
 title: "金具の種類と耐久性 — ファスナー・バックル・Dリング"
 date: 2026-12-01 09:00:00 +0000
+image: /assets/img/post-009.svg
 
 ---
 

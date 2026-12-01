@@ -121,28 +121,44 @@ jobs:
             exit 1
           fi
           DRAFT_PATH=""
+          PATHS=""
           while IFS= read -r name; do
             name="$(printf '%s' "$name" | xargs)"
             if [ -z "$name" ]; then
               continue
             fi
-            if [ -f "drafts/${name}" ]; then DRAFT_PATH="drafts/${name}"; break; fi
+            candidate="drafts/${name}"
+            if [ ! -f "$candidate" ]; then continue; fi
+            if ! grep -q '判定: \*\*PASS\*\*' "$candidate"; then
+              echo "Warning: AI Review is not PASS for ${candidate}. Skipped."
+              continue
+            fi
+            PATHS="${PATHS}${candidate}"$'\n'
+            DRAFT_PATH="$candidate"
           done <<< "$(printf '%s\n' "${ALLOWED}" | tr ',' '\n')"
-          if [ -z "${DRAFT_PATH}" ]; then
-            echo "::error::No allowlisted draft found under drafts/. allowlist=${ALLOWED}"
+
+          if [ -z "$DRAFT_PATH" ]; then
+            echo "::error::No allowlisted draft with PASS found under drafts/. allowlist=${ALLOWED}"
             exit 1
           fi
-          if ! grep -q '判定: \*\*PASS\*\*' "${DRAFT_PATH}"; then
-            echo "::error::AI Review is not PASS for ${DRAFT_PATH}. Auto publish aborted."
-            exit 1
-          fi
-          echo "path=${DRAFT_PATH}" >> "$GITHUB_OUTPUT"
-          echo "Gate passed: ${DRAFT_PATH}"
+
+          echo "::notice::Gate passed: $(printf '%s' "$PATHS" | wc -l | xargs) draft(s)"
+          {
+            echo "paths<<EOF"
+            printf '%s' "$PATHS"
+            echo "EOF"
+            echo "path=${DRAFT_PATH}"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Auto publish via Content API
         env:
           PUBLISH_MOCK: "false"
           PUBLISH_STATIC_DIR: "docs"
         run: |
-          echo "AI gate passed. Auto publishing draft: ${{ steps.gate.outputs.path }}"
-          bash scripts/publish.sh --draft "${{ steps.gate.outputs.path }}" --mode auto
+          echo "AI gate passed. Auto publishing:"
+          printf '%s' "${{ steps.gate.outputs.paths }}"
+          while IFS= read -r draft; do
+            [ -z "$draft" ] && continue
+            echo "--- $draft"
+            bash scripts/publish.sh --draft "$draft" --mode auto
+          done <<< "${{ steps.gate.outputs.paths }}"

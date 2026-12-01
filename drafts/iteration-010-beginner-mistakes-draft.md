@@ -1,4 +1,5 @@
 # 初心者がやりがちな失敗5つ — 買ってから後悔するパターン
+- 画像: /assets/img/post-010.svg
 
 - phase: 3
 - level: L3
