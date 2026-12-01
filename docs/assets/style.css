@@ -546,6 +546,11 @@ article.post p { margin: 0 0 1.25em; }
   color: var(--muted);
   font-size: 0.72rem;
 }
+.ad-fallback {
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin: -6px 0 16px;
+}
 
 .sponsors .wide-ad {
   grid-column: span 2;
