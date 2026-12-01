@@ -55,6 +55,7 @@ layout: null
 
   <main>
     <div class="hero">
+      <p class="hero-eyebrow">PRACTICAL GEAR GUIDES</p>
       <h1>{{ site.title }}</h1>
       <p>{{ site.description }} 読み物を探して、今日から使えるギアの選び方を見つけましょう。</p>
       <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
@@ -63,6 +64,44 @@ layout: null
         <button type="submit">検索</button>
       </form>
     </div>
+
+    <section class="guide-nav" aria-label="おすすめガイド">
+      <a href="{{ '/search.html?q=' | append: '選び方' | relative_url }}">
+        <span>01</span>
+        <strong>ギアを選ぶ</strong>
+        <small>素材・サイズ・用途</small>
+      </a>
+      <a href="{{ '/search.html?q=' | append: '収納' | relative_url }}">
+        <span>02</span>
+        <strong>ギアを整える</strong>
+        <small>収納・保管・配置</small>
+      </a>
+      <a href="{{ '/search.html?q=' | append: '雨' | relative_url }}">
+        <span>03</span>
+        <strong>雨と季節を対策</strong>
+        <small>撥水・乾燥・熱対策</small>
+      </a>
+    </section>
+
+    {% assign latest = site.posts.first %}
+    {% if latest %}
+    <section class="featured" aria-labelledby="featured-title">
+      <p class="section-eyebrow">LATEST GUIDE</p>
+      <a href="{{ latest.url | relative_url }}">
+        {% if latest.image %}
+        <img src="{{ latest.image | relative_url }}" alt="" loading="eager" width="720" height="405">
+        {% else %}
+        <img src="{{ '/assets/img/seo-cover.svg' | relative_url }}" alt="" loading="eager" width="720" height="405">
+        {% endif %}
+        <div class="featured-body">
+          <time datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: "%Y-%m-%d" }}</time>
+          <h2 id="featured-title">{{ latest.title }}</h2>
+          <p>{{ latest.description | default: latest.excerpt | strip_html | truncate: 90 }}</p>
+          <span class="featured-link">記事を読む →</span>
+        </div>
+      </a>
+    </section>
+    {% endif %}
 
     <nav class="topic-filter" aria-label="記事カテゴリー">
       <button type="button" class="active" data-topic="all">すべて <span>{{ site.posts | size }}</span></button>
@@ -73,7 +112,7 @@ layout: null
     </nav>
 
     <ul class="post-list" id="topic-posts">
-      {% for post in site.posts %}
+      {% for post in site.posts offset:1 %}
       {% assign topic = "choice" %}
       {% if post.title contains "収納" or post.title contains "保管" or post.title contains "ポケット" or post.title contains "配置" %}
         {% assign topic = "storage" %}
@@ -97,7 +136,7 @@ layout: null
     </ul>
 
     <section class="sponsors">
-      <h2>おすすめサービス</h2>
+      <h2>スポンサーリンク</h2>
       <ul>
         <li>
           <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBA+F2DWVM+1WP2+6HES1" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="dmm-securities">

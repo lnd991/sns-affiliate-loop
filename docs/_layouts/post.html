@@ -105,6 +105,16 @@
         <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta">商品を見る(PR)</a>
       </p>
       {% endif %}
+
+      {% if page.affiliate %}
+      <aside class="article-sponsor" aria-label="スポンサー広告">
+        <p class="article-sponsor-label">スポンサーリンク</p>
+        <a href="https://px.a8.net/svt/ejp?a8mat=4BIGBA+F2DWVM+1WP2+61Z81" rel="sponsored noopener nofollow" target="_blank" data-affiliate="1" data-ad-name="dmm-securities-article">
+          DMM証券の口座開設サービスを見る
+        </a>
+        <small>掲載リンク経由で紹介料を得る場合があります。</small>
+      </aside>
+      {% endif %}
     </article>
 
     {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}

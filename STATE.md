@@ -24,6 +24,7 @@
   - 2026-12-01 発見性: サイト内検索、検索結果ページ、パンくず、読了時間を追加。旅行・洗浄・雨具保管・携行備品の追加記事を整備
   - 2026-12-01 サイト強化: カテゴリ絞り込み、404ページ、favicon、Webマニフェスト、OG/Twitterメタデータ、検索イベント計測を追加
   - 2026-12-01 SEO強化: WebSite・Breadcrumb・Article構造化データ、OG/Twitter画像、noindexページ、カテゴリfront matter、検索除外を整備
+  - 2026-12-01 広告: 記事末尾にスポンサーリンク枠を追加。広告名付きGA4計測と小額の免責表示を設定
   - 2026-12-01 コンテンツ拡張: 季節保管・ファスナー・重量配分・素材比較の4記事を追加
 - blockers:
   - アフィリエイトリンク未挿入(提携プログラム未参加)。iteration-004は一般記事として公開済み
@@ -38,9 +39,9 @@
   - KPI: CTR / クリック数で先行管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 24
+  - published_posts: 28
   - pageviews: 計測開始(データ蓄積中)
-  - affiliate_clicks: 計測開始(CTA24記事 + DMMバナー2点)
+  - affiliate_clicks: 計測開始(CTA28記事 + 記事内DMMリンク + トップバナー2点)
 - next_actions:
   - GA4リアルタイムで計測を確認し、数日分の表示回数を `metrics` に記録する
   - アフィリエイト提携(A8.net / もしも / Amazonアソシエイト)に参加する
