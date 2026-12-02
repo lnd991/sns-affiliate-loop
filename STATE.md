@@ -1,7 +1,8 @@
 # Loop State
 
 - loop_id: sns-affiliate-content-engine
-- objective: 持ち歩きギアのBlog / SEO記事を通じた、読者価値を優先するアフィリエイト運用
+- objective: 現在の編集設定に沿ったBlog / SEO記事を通じ、読者価値を優先して運用する
+- editorial_strategy: `docs/_data/editorial.yml` (現在の目的・テーマ・読者・範囲・カテゴリの唯一の設定元)
 - phase: 3
 - level: L3 (limited allowlist publishing; recurring generation inactive)
 - status: published
@@ -41,8 +42,8 @@
   - 実Publish先: **GitHub Pages(静的/Jekyll)**。`docs/_posts/` へ書き出し commit & push。API・認証情報・サーバー費用は不要
 - niche / kpi:
   - 公開チャネル: Blog / SEO型コンテンツ(SNS不使用 — 選択B)
-  - ニッチ: 日常の持ち歩きギア(通勤・街歩き・短期旅行)の選び方、収納、手入れ
-  - 対象商品カテゴリ: バッグ・ポーチ、雨対策、整理用品、手入れ用品、携行電源。個別商品の提携承認やリンク先は未確認のため、未確認商品を推奨商品として断定しない
+  - 編集テーマ・読者・対象カテゴリ: `docs/_data/editorial.yml` を参照
+  - 商品・広告リンク: 現在の編集テーマへの適合性と個別提携承認を確認してから使用
   - KPI: GA4の記事別広告クリックを先行指標、ネットワークの確定成果を別指標として管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)

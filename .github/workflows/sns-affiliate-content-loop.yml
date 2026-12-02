@@ -38,7 +38,8 @@ jobs:
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           prompt: |
-            Read STATE.md and prompts/01-research.md and prompts/02-draft.md.
+            Read docs/_data/editorial.yml, STATE.md, prompts/01-research.md, and prompts/02-draft.md.
+            Treat docs/_data/editorial.yml as the single source of truth for the active purpose, theme, audience, scope, exclusions, and categories. Do not infer the current theme from previous posts or history.
             Create exactly one new blog article draft in drafts/ using the required format.
             Do not modify existing drafts, STATE.md, site files, or publish anything.
             Use Glob to check existing draft names and choose the next unused iteration number.

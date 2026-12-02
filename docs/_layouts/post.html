@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+  {% assign site_description = site.data.editorial.description | default: site.description %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }} | {{ site.title }}</title>
   {% assign desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 120 %}
-  <meta name="description" content="{{ desc | default: site.description }}">
+  <meta name="description" content="{{ desc | default: site_description | escape }}">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="{{ page.title }}">
-  <meta property="og:description" content="{{ desc | default: site.description }}">
+  <meta property="og:description" content="{{ desc | default: site_description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
@@ -24,7 +25,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.title }}">
-  <meta name="twitter:description" content="{{ desc | default: site.description }}">
+  <meta name="twitter:description" content="{{ desc | default: site_description | escape }}">
   {% if page.image %}<meta name="twitter:image" content="{{ page.image | absolute_url }}">{% else %}<meta name="twitter:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">{% endif %}
   {% include analytics.html %}
   <script type="application/ld+json">
@@ -39,7 +40,7 @@
     "author": { "@type": "Organization", "name": {{ site.title | jsonify }} },
     "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }} },
     "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
-    "description": {{ desc | default: site.description | jsonify }}
+    "description": {{ desc | default: site_description | jsonify }}
   }
   </script>
   <script type="application/ld+json">
@@ -80,15 +81,15 @@
       <nav class="breadcrumb" aria-label="パンくず">
         <a href="{{ site.baseurl }}/">記事一覧</a>
         <span aria-hidden="true">/</span>
-        <span>ギアガイド</span>
+        <span>{{ site.data.editorial.article_label | default: "記事" }}</span>
       </nav>
       <p class="eyebrow">{{ site.title }}</p>
       <h1>{{ page.title }}</h1>
       {% assign minutes = content | strip_html | size | divided_by: 500 | plus: 1 %}
-      {% assign category_label = "選び方" %}
-      {% if page.category == "care" %}{% assign category_label = "手入れ・洗浄" %}
-      {% elsif page.category == "storage" %}{% assign category_label = "収納・保管" %}
-      {% elsif page.category == "carry" %}{% assign category_label = "持ち歩き・旅行" %}{% endif %}
+      {% assign category_label = page.category | replace: "-", " " %}
+      {% for category in site.data.editorial.categories %}
+        {% if page.category == category.key %}{% assign category_label = category.label %}{% break %}{% endif %}
+      {% endfor %}
       <p class="meta"><span class="category-label">{{ category_label }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time><span aria-hidden="true"> · </span>{{ minutes }}分で読めます</p>
 
       {% if page.image %}
@@ -106,35 +107,12 @@
       </aside>
       {% endif %}
 
-      {% assign article_paragraphs = content | split: '</p>' %}
-      {% if page.affiliate and article_paragraphs.size > 3 %}
-        {% assign post_number = page.path | split: '/' | last | split: '-' | slice: 4, 1 | first | plus: 0 %}
-        {% assign inline_ad_variant = post_number | modulo: 7 %}
-        {% for paragraph in article_paragraphs %}
-          {{ paragraph }}{% unless forloop.last %}</p>{% endunless %}
-          {% if forloop.index == 3 %}
-      <aside class="inline-sponsor" aria-label="スポンサー広告">
-        <span class="sponsor-kicker">SPONSORED</span>
-        {% case inline_ad_variant %}
-          {% when 0 %}{% include sponsor-unit.html variant="dx" %}
-          {% when 1 %}{% include sponsor-unit.html variant="e80" %}
-          {% when 2 %}{% include sponsor-unit.html variant="e6" %}
-          {% when 3 %}{% include sponsor-unit.html variant="eqh" %}
-          {% when 4 %}{% include sponsor-unit.html variant="el4" %}
-          {% when 5 %}{% include sponsor-unit.html variant="fhv" %}
-          {% else %}{% include sponsor-unit.html variant="fg2" %}
-        {% endcase %}
-      </aside>
-          {% endif %}
-        {% endfor %}
-      {% else %}
       {{ content }}
-      {% endif %}
 
       {% if page.affiliate_link %}
       {% unless content contains 'data-affiliate="1"' %}
       <p class="cta">
-        <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta">楽天市場を見る(PR)</a>
+        <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta">紹介先を確認する(PR)</a>
       </p>
       {% endunless %}
       {% endif %}

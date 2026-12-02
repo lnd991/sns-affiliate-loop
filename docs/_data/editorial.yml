@@ -1,0 +1,33 @@
+purpose: "現在のテーマに関する疑問を調査し、読者の判断や実践に役立つ記事を届ける"
+theme: "日常・通勤・短期旅行で使う持ち歩きギア"
+audience: "通勤・街歩き・短期旅行で荷物を持ち歩く人"
+scope:
+  - "バッグ・ポーチの選び方"
+  - "荷物の整理・収納"
+  - "雨や季節への備え"
+  - "ギアの手入れ・保管"
+exclusions:
+  - "実際に確認していない使用体験・商品評価"
+  - "根拠のない仕様・価格・在庫・ランキング・保証"
+description: "持ち歩きギアの選び方、整理、雨対策、手入れを調査に基づく実用ガイドで紹介"
+eyebrow: "PRACTICAL GEAR GUIDES"
+intro: "現在のテーマに関する記事から、必要な情報を探せます。"
+article_label: "記事"
+default_category: choice
+categories:
+  - key: choice
+    label: 選び方
+    description: 用途や条件に合う選択肢を考える
+    search_query: 選び方
+  - key: care
+    label: 手入れ・洗浄
+    description: 長く使うための手入れや確認方法
+    search_query: 手入れ
+  - key: storage
+    label: 収納・保管
+    description: 整理や保管の手順を見直す
+    search_query: 収納
+  - key: carry
+    label: 持ち歩き・旅行
+    description: 持ち運びや移動時の工夫
+    search_query: 持ち歩き

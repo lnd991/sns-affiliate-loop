@@ -1,7 +1,7 @@
 {
   "name": "Loop Blog",
   "short_name": "Loop",
-  "description": "ギア・バッグ・アウトドア用品の選び方ガイド",
+  "description": "現在のテーマに沿った調査・実用ガイド",
   "lang": "ja",
   "start_url": "/sns-affiliate-loop/",
   "scope": "/sns-affiliate-loop/",

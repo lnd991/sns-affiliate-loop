@@ -10,7 +10,7 @@
   <circle cx="995" cy="150" r="150" fill="none" stroke="#fff" stroke-width="4" opacity=".12"/>
   <g fill="#fff" opacity=".96">
     <text x="72" y="280" font-family="Helvetica,Arial,'Noto Sans JP',sans-serif" font-size="82" font-weight="700">Loop Blog</text>
-    <text x="76" y="348" font-family="Helvetica,Arial,'Noto Sans JP',sans-serif" font-size="34">ギアと暮らしを整える実用ガイド</text>
+    <text x="76" y="348" font-family="Helvetica,Arial,'Noto Sans JP',sans-serif" font-size="34">調査に基づく実用ガイド</text>
   </g>
-  <text x="76" y="552" font-family="Helvetica,Arial,'Noto Sans JP',sans-serif" font-size="22" fill="#fff" opacity=".62">選び方 / 手入れ / 収納 / 持ち歩き</text>
+  <text x="76" y="552" font-family="Helvetica,Arial,'Noto Sans JP',sans-serif" font-size="22" fill="#fff" opacity=".62">現在のテーマに役立つ情報をわかりやすく</text>
 </svg>

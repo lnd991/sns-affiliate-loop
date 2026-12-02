@@ -22,6 +22,12 @@ if [ ! -f "${DRAFT}" ]; then
 fi
 
 MODE="${MODE:-human}"
+SITE_DIR="${PUBLISH_STATIC_DIR:-docs}"
+EDITORIAL_CONFIG="${SITE_DIR}/_data/editorial.yml"
+if [ ! -f "${EDITORIAL_CONFIG}" ]; then
+  echo "Error: editorial configuration not found: ${EDITORIAL_CONFIG}" >&2
+  exit 1
+fi
 
 # --- Extract content -----------------------------------------------------
 BODY=""
@@ -57,17 +63,16 @@ DESCRIPTION=$(printf '%s' "${DESCRIPTION}" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g'
 
 CATEGORY=$(grep -m1 -E '^- カテゴリ:' "${DRAFT}" | sed -E 's/^- カテゴリ:[[:space:]]*//') || true
 if [ -z "${CATEGORY}" ]; then
-  CATEGORY="choice"
-  case "${TITLE}" in
-    *収納*|*保管*|*ポケット*|*荷造り*) CATEGORY="storage" ;;
-    *洗浄*|*手入れ*|*匂い*|*撥水*|*防水*|*ファスナー*) CATEGORY="care" ;;
-    *旅行*|*雨*|*持ち出し*|*背負い*|*通勤*|*初心者*) CATEGORY="carry" ;;
-  esac
+  CATEGORY=$(sed -n 's/^default_category:[[:space:]]*//p' "${EDITORIAL_CONFIG}" | head -n 1)
 fi
-case "${CATEGORY}" in
-  choice|care|storage|carry) ;;
-  *) echo "Error: invalid category '${CATEGORY}' (expected choice, care, storage, or carry)." >&2; exit 1 ;;
-esac
+if [[ ! "${CATEGORY}" =~ ^[a-z0-9][a-z0-9-]*$ ]]; then
+  echo "Error: invalid or missing category '${CATEGORY}'." >&2
+  exit 1
+fi
+if ! grep -Fxq -- "  - key: ${CATEGORY}" "${EDITORIAL_CONFIG}"; then
+  echo "Error: category '${CATEGORY}' is not configured in ${EDITORIAL_CONFIG}." >&2
+  exit 1
+fi
 
 # Optional affiliate link line: "- アフィリエイトリンク: <url>"
 LINK=$(grep -m1 -E '^- アフィリエイトリンク:' "${DRAFT}" \
@@ -96,8 +101,8 @@ if [ -n "${IMAGE}" ]; then
     echo "Error: image must be a local path under /assets/img/." >&2
     exit 1
   fi
-  if [ ! -f "${PUBLISH_STATIC_DIR:-docs}${IMAGE}" ]; then
-    echo "Error: image not found: ${PUBLISH_STATIC_DIR:-docs}${IMAGE}" >&2
+  if [ ! -f "${SITE_DIR}${IMAGE}" ]; then
+    echo "Error: image not found: ${SITE_DIR}${IMAGE}" >&2
     exit 1
   fi
 fi
@@ -113,7 +118,6 @@ if grep -qE '\[[^]]*(プレースホルダー|placeholder)[^]]*\]|TODO|TBD' "${D
 fi
 
 # --- Build post ----------------------------------------------------------
-SITE_DIR="${PUBLISH_STATIC_DIR:-docs}"
 POSTS_DIR="${SITE_DIR}/_posts"
 DATE="${PUBLISH_DATE:-$(date -u +%F)}"
 SLUG=$(basename "${DRAFT}" .md | tr '[:upper:]' '[:lower:]' | sed -e 's/[^a-z0-9]\+/-/g' -e 's/^-//' -e 's/-$//')

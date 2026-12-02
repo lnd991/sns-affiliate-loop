@@ -5,23 +5,24 @@ layout: null
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+  {% assign site_description = site.data.editorial.description | default: site.description %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ site.title }}</title>
-  <meta name="description" content="{{ site.description }}">
+  <meta name="description" content="{{ site_description | escape }}">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="{{ site.title }}">
-  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:description" content="{{ site_description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ site.title }}">
-  <meta name="twitter:description" content="{{ site.description }}">
+  <meta name="twitter:description" content="{{ site_description | escape }}">
   <meta name="twitter:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
@@ -35,10 +36,10 @@ layout: null
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": {{ site.title | jsonify }},
-    "alternateName": "Loop Blog ギアガイド",
+    "alternateName": "Loop Blog",
     "url": {{ '/' | absolute_url | jsonify }},
     "inLanguage": "ja",
-    "description": {{ site.description | jsonify }}
+    "description": {{ site_description | jsonify }}
   }
   </script>
 </head>
@@ -55,37 +56,29 @@ layout: null
 
   <main>
     <div class="hero">
-      <p class="hero-eyebrow">PRACTICAL GEAR GUIDES</p>
+      <p class="hero-eyebrow">{{ site.data.editorial.eyebrow | default: "PRACTICAL GUIDES" }}</p>
       <h1>{{ site.title }}</h1>
-      <p>{{ site.description }} 読み物を探して、今日から使えるギアの選び方を見つけましょう。</p>
+      <p>{{ site.data.editorial.intro | default: site_description }}</p>
       <div class="site-stats" aria-label="サイト状況">
         <div><strong>{{ site.posts | size }}</strong><span>公開記事</span></div>
-        <div><strong>4</strong><span>ガイド分類</span></div>
+        <div><strong>{{ site.data.editorial.categories | size }}</strong><span>ガイド分類</span></div>
         <div><strong>実用</strong><span>記事方針</span></div>
       </div>
       <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
         <label for="site-search-input">記事を検索</label>
-        <input id="site-search-input" name="q" type="search" placeholder="バッグ、収納、雨対策…" autocomplete="off">
+        <input id="site-search-input" name="q" type="search" placeholder="テーマや記事名を検索…" autocomplete="off">
         <button type="submit">検索</button>
       </form>
     </div>
 
     <section class="guide-nav" aria-label="おすすめガイド">
-      <a href="{{ '/search.html?q=' | append: '選び方' | relative_url }}">
-        <span>01</span>
-        <strong>ギアを選ぶ</strong>
-        <small>素材・サイズ・用途</small>
+      {% for category in site.data.editorial.categories limit:3 %}
+      <a href="{{ '/search.html' | relative_url }}?q={{ category.search_query | cgi_escape }}">
+        <span>{{ forloop.index | prepend: '0' }}</span>
+        <strong>{{ category.label }}</strong>
+        <small>{{ category.description }}</small>
       </a>
-      <a href="{{ '/search.html?q=' | append: '収納' | relative_url }}">
-        <span>02</span>
-        <strong>ギアを整える</strong>
-        <small>収納・保管・配置</small>
-      </a>
-      <a href="{{ '/search.html?q=' | append: '雨' | relative_url }}">
-        <span>03</span>
-        <strong>雨と季節を対策</strong>
-        <small>撥水・乾燥・熱対策</small>
-      </a>
+      {% endfor %}
     </section>
 
     {% assign latest = site.posts.first %}
@@ -110,20 +103,16 @@ layout: null
 
     <nav class="topic-filter" aria-label="記事カテゴリー">
       <button type="button" class="active" data-topic="all">すべて <span>{{ site.posts | size }}</span></button>
-      <button type="button" data-topic="choice">選び方</button>
-      <button type="button" data-topic="care">手入れ・洗浄</button>
-      <button type="button" data-topic="storage">収納・保管</button>
-      <button type="button" data-topic="carry">持ち歩き・旅行</button>
+      {% for category in site.data.editorial.categories %}
+      <button type="button" data-topic="{{ category.key }}">{{ category.label }}</button>
+      {% endfor %}
     </nav>
 
     {% assign ad_variant = paginator.page | modulo: 7 %}
-    {% assign sponsor_after = 6 %}
-    {% if paginator.page > 1 %}{% assign sponsor_after = 3 %}{% endif %}
     <ul class="post-list" id="topic-posts">
-      {% assign visible_posts = 0 %}
       {% for post in paginator.posts %}
       {% unless paginator.page == 1 and post.url == latest.url %}
-      {% assign topic = post.category | default: "choice" %}
+      {% assign topic = post.category | default: site.data.editorial.default_category %}
       <li class="post-card" data-topic="{{ topic }}">
         <a href="{{ post.url | relative_url }}">
           {% if post.image %}
@@ -135,10 +124,11 @@ layout: null
           </div>
         </a>
       </li>
-      {% assign visible_posts = visible_posts | plus: 1 %}
-      {% if visible_posts == sponsor_after %}
-      <li class="sponsored-card" aria-label="スポンサー広告">
-        <span class="sponsor-kicker">SPONSORED</span>
+      {% endunless %}
+      {% endfor %}
+
+      <li class="sponsored-card" aria-label="広告">
+        <span class="sponsor-kicker">広告</span>
         {% case ad_variant %}
           {% when 1 %}{% include sponsor-unit.html variant="dx" %}
           {% when 2 %}{% include sponsor-unit.html variant="e80" %}
@@ -149,9 +139,6 @@ layout: null
           {% else %}{% include sponsor-unit.html variant="fg2" %}
         {% endcase %}
       </li>
-      {% endif %}
-      {% endunless %}
-      {% endfor %}
     </ul>
 
     {% if paginator.total_pages > 1 %}
