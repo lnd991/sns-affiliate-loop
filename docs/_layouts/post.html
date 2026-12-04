@@ -23,7 +23,6 @@
   {% unless page.image %}<meta property="og:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">{% endunless %}
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.title }}">
   <meta name="twitter:description" content="{{ desc | default: site_description | escape }}">
   {% if page.image %}<meta name="twitter:image" content="{{ page.image | absolute_url }}">{% else %}<meta name="twitter:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">{% endif %}
@@ -36,6 +35,7 @@
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
     "dateModified": {{ page.date | date_to_xmlschema | jsonify }},
     "inLanguage": "ja",
+    "articleSection": {{ page.category | default: site.data.editorial.default_category | jsonify }},
     {% if page.image %}"image": {{ page.image | absolute_url | jsonify }},{% endif %}
     "author": { "@type": "Organization", "name": {{ site.title | jsonify }} },
     "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }} },
