@@ -3,7 +3,7 @@ layout: post
 title: "動画編集スクールを申し込む前に確認する5項目 — 表示・返品・解約・追加費用"
 description: "動画編集スクールの申込み前に、法律で求められる表示、返品・解約条件、教材とサポートの範囲、追加費用、実績表示の見方を確認します。"
 category: learn
-date: 2026-12-09 09:00:00 +0000
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"

@@ -3,7 +3,7 @@ layout: post
 title: "中古PCを業務に使う前に — Windows 11の要件とサポート期限を確認する"
 description: "中古PCを仕事で使う前に、Windows 10のサポート終了とWindows 11の最小要件を確認する手順を整理します。"
 category: device
-date: 2026-12-09 09:00:00 +0000
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"

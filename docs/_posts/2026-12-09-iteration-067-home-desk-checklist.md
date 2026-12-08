@@ -3,7 +3,7 @@ layout: post
 title: "在宅ワークのデスク環境を整えるチェックリスト — 厚労省ガイドラインで見る6項目"
 description: "机・椅子・ディスプレイ・照明・休憩・清掃の6項目を、厚生労働省の情報機器作業ガイドラインに沿って点検します。"
 category: desk
-date: 2026-12-09 09:00:00 +0000
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"

@@ -3,7 +3,7 @@ layout: post
 title: "在宅ワークの経費 — PC・デスク・通信費をどこまで計上できるか"
 description: "在宅ワークで使うPC・デスク・通信費の経費処理を、必要経費・家事按分・少額資産・インボイスの4点から整理します。"
 category: business
-date: 2026-12-09 09:00:00 +0000
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 
 
