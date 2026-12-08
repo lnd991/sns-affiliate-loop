@@ -3,11 +3,13 @@ set -euo pipefail
 
 DRAFT=""
 MODE="human"
+AFFILIATE_APPROVED="false"
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --draft) DRAFT="${2:-}"; shift 2 ;;
     --mode) MODE="${2:-}"; shift 2 ;;
+    --affiliate-approved) AFFILIATE_APPROVED="true"; shift ;;
     *) echo "Warning: unknown arg: $1" >&2; shift ;;
   esac
 done
@@ -82,6 +84,18 @@ if printf '%s' "${LINK}" | grep -qE 'プレースホルダー|placeholder|^$'; t
 fi
 if [ -n "${LINK}" ] && ! printf '%s' "${LINK}" | grep -qE '^https://[^[:space:]"]+$'; then
   echo "Error: affiliate link must be a single HTTPS URL." >&2
+  exit 1
+fi
+
+# Affiliate links require a recorded advertiser/product/program approval.
+# See ADS.md. Pass --affiliate-approved or ALLOW_AFFILIATE_LINK=true only after
+# the advertiser, the linked product, and the partnership approval are confirmed.
+if [ -n "${LINK}" ] \
+  && [ "${AFFILIATE_APPROVED}" != "true" ] \
+  && [ "${ALLOW_AFFILIATE_LINK:-false}" != "true" ]; then
+  echo "Error: draft contains an affiliate link but no approval was supplied." >&2
+  echo "       Confirm the advertiser, product, and program approval, record it in ADS.md," >&2
+  echo "       then pass --affiliate-approved (or ALLOW_AFFILIATE_LINK=true)." >&2
   exit 1
 fi
 

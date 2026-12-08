@@ -50,6 +50,17 @@ PUBLISH_MOCK=true bash scripts/publish.sh --draft drafts/example.md --mode human
 
 実公開は `PUBLISH_MOCK=false` を明示した場合のみ行われ、記事を生成した後にcommit・pushします。対象ドラフトは `## Article`、正しいカテゴリ、正確なPASS行を含み、プレースホルダーを残してはいけません。
 
+ドラフトに `- アフィリエイトリンク:` がある場合、広告主・対象商品・提携承認の確認が済むまで公開は拒否されます。確認後に `ADS.md` へ記録し、`--affiliate-approved`（または `ALLOW_AFFILIATE_LINK=true`）を付けて実行してください。
+
+## コンテンツ検証
+
+```bash
+node scripts/check-posts.js      # front matter、カテゴリ、画像、参考資料リンク、広告項目
+bash tests/publish_test.sh       # 公開スクリプトのPASS/カテゴリ/プレースホルダー/広告承認ガード
+```
+
+`check-posts.js` は、公開記事の参考資料URLがMarkdownリンクになっていること、確認日が入っていること、未承認の広告項目が混ざっていないことを確認します。`.github/workflows/verify.yml` が push と pull request で同じ検査を実行します。
+
 ## 計測
 
 - `affiliate_click`: サイト上の広告リンクのクリック。購入・成果ではありません。
@@ -64,3 +75,7 @@ PUBLISH_MOCK=true bash scripts/publish.sh --draft drafts/example.md --mode human
 - `HANDOFF.md`: 次回作業向けの短い引き継ぎ
 - `prompts/`: 調査・記事生成・独立レビュー・計測
 - `.github/workflows/sns-affiliate-content-loop.yml`: 生成、レビュー、Human Gate、限定公開
+- `.github/workflows/verify.yml`: 公開記事と公開スクリプトの静的検査
+- `scripts/check-posts.js`: 公開記事のfront matter・参考資料・広告項目チェック
+- `ADS.md`: A8広告素材の棚卸しと再開条件
+- `reviews/`: 独立レビューの記録

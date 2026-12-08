@@ -37,34 +37,41 @@ This is a test article with a clear checklist.
 EOF
 
 PUBLISH_MOCK=true PUBLISH_STATIC_DIR="$TMP_DIR/site" \
-  bash scripts/publish.sh --draft "$TMP_DIR/valid.md" --mode human > "$TMP_DIR/pass.out"
+  bash scripts/publish.sh --draft "$TMP_DIR/valid.md" --mode human --affiliate-approved > "$TMP_DIR/pass.out"
 grep -Fq 'category: carry' "$TMP_DIR/pass.out"
 grep -Fq 'image: /assets/img/test.svg' "$TMP_DIR/pass.out"
 grep -Fq 'affiliate_link: https://rpx.a8.net/example' "$TMP_DIR/pass.out"
 grep -Fq '## A practical section' "$TMP_DIR/pass.out"
 
+if PUBLISH_MOCK=true PUBLISH_STATIC_DIR="$TMP_DIR/site" \
+  bash scripts/publish.sh --draft "$TMP_DIR/valid.md" --mode human > "$TMP_DIR/no-approval.out" 2>&1; then
+  echo "Expected an affiliate link without approval to be rejected." >&2
+  exit 1
+fi
+grep -Fq 'no approval was supplied' "$TMP_DIR/no-approval.out"
+
 sed 's/- カテゴリ: carry/- カテゴリ: reading-notes/' "$TMP_DIR/valid.md" > "$TMP_DIR/custom-category.md"
 PUBLISH_MOCK=true PUBLISH_STATIC_DIR="$TMP_DIR/site" \
-  bash scripts/publish.sh --draft "$TMP_DIR/custom-category.md" --mode human > "$TMP_DIR/custom-category.out"
+  bash scripts/publish.sh --draft "$TMP_DIR/custom-category.md" --mode human --affiliate-approved > "$TMP_DIR/custom-category.out"
 grep -Fq 'category: reading-notes' "$TMP_DIR/custom-category.out"
 
 sed 's/- カテゴリ: carry/- カテゴリ: unknown/' "$TMP_DIR/valid.md" > "$TMP_DIR/unknown-category.md"
 if PUBLISH_MOCK=true PUBLISH_STATIC_DIR="$TMP_DIR/site" \
-  bash scripts/publish.sh --draft "$TMP_DIR/unknown-category.md" --mode human > "$TMP_DIR/unknown-category.out" 2>&1; then
+  bash scripts/publish.sh --draft "$TMP_DIR/unknown-category.md" --mode human --affiliate-approved > "$TMP_DIR/unknown-category.out" 2>&1; then
   echo "Expected an unconfigured category to be rejected." >&2
   exit 1
 fi
 
 sed 's/\*\*PASS\*\*/\*\*FAIL\*\*/' "$TMP_DIR/valid.md" > "$TMP_DIR/fail.md"
 if PUBLISH_MOCK=true PUBLISH_STATIC_DIR="$TMP_DIR/site" \
-  bash scripts/publish.sh --draft "$TMP_DIR/fail.md" --mode human > "$TMP_DIR/fail.out" 2>&1; then
+  bash scripts/publish.sh --draft "$TMP_DIR/fail.md" --mode human --affiliate-approved > "$TMP_DIR/fail.out" 2>&1; then
   echo "Expected a non-PASS review to be rejected." >&2
   exit 1
 fi
 
 sed 's/A concise summary\./TODO/' "$TMP_DIR/valid.md" > "$TMP_DIR/placeholder.md"
 if PUBLISH_MOCK=true PUBLISH_STATIC_DIR="$TMP_DIR/site" \
-  bash scripts/publish.sh --draft "$TMP_DIR/placeholder.md" --mode human > "$TMP_DIR/placeholder.out" 2>&1; then
+  bash scripts/publish.sh --draft "$TMP_DIR/placeholder.md" --mode human --affiliate-approved > "$TMP_DIR/placeholder.out" 2>&1; then
   echo "Expected a placeholder in metadata to be rejected." >&2
   exit 1
 fi
