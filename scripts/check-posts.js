@@ -72,6 +72,13 @@ for (const name of files) {
   if (!title) fail(name, 'missing title');
   if (!description) fail(name, 'missing description');
   if (!date) fail(name, 'missing date');
+  if (date) {
+    const day = (date.match(/^(\d{4}-\d{2}-\d{2})/) || [])[1];
+    const todayJst = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
+    if (day && day > todayJst) {
+      fail(name, `post date is in the future in JST and Jekyll will exclude it: ${date}`);
+    }
+  }
   if (!category) {
     fail(name, 'missing category');
   } else if (!categories.has(category)) {

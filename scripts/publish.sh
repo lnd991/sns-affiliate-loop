@@ -133,7 +133,14 @@ fi
 
 # --- Build post ----------------------------------------------------------
 POSTS_DIR="${SITE_DIR}/_posts"
-DATE="${PUBLISH_DATE:-$(date -u +%F)}"
+if [ -n "${PUBLISH_DATE:-}" ]; then
+  DATE="${PUBLISH_DATE}"
+elif date -u -d '+9 hours' +%F >/dev/null 2>&1; then
+  # JST date without relying on TZ support (Git Bash on Windows ignores TZ).
+  DATE="$(date -u -d '+9 hours' +%F)"
+else
+  DATE="$(date -u -v+9H +%F)"
+fi
 SLUG=$(basename "${DRAFT}" .md | tr '[:upper:]' '[:lower:]' | sed -e 's/[^a-z0-9]\+/-/g' -e 's/^-//' -e 's/-$//')
 POST_FILE="${POSTS_DIR}/${DATE}-${SLUG}.md"
 
@@ -169,7 +176,7 @@ layout: post
 title: "${SAFE_TITLE}"
 description: "${DESCRIPTION}"
 category: ${CATEGORY}
-date: ${DATE} 09:00:00 +0000
+date: ${DATE} 00:00:00 +0900
 ${IMAGE_LINE}
 ${AFFILIATE_FLAG}
 ${AFFILIATE_LINK_LINE}
