@@ -1,33 +1,57 @@
-purpose: "現在のテーマに関する疑問を調査し、読者の判断や実践に役立つ記事を届ける"
-theme: "日常・通勤・短期旅行で使う持ち歩きギア"
-audience: "通勤・街歩き・短期旅行で荷物を持ち歩く人"
+purpose: "在宅ワークや副業を始める人・続ける人が、環境と学びを自分で選べるようにする"
+theme: "在宅ワーク・副業のデスク環境と学び"
+audience: "在宅勤務・副業・フリーランスで仕事をする人、これから始める人"
 scope:
-  - "バッグ・ポーチの選び方"
-  - "荷物の整理・収納"
-  - "雨や季節への備え"
-  - "ギアの手入れ・保管"
+  - "デスク・椅子・収納など作業環境の選び方"
+  - "PC・周辺機器・回線の確認と選び方"
+  - "動画編集などの学習講座の選び方"
+  - "フリーランスの経費・請求・開業などの実務"
 exclusions:
   - "実際に確認していない使用体験・商品評価"
   - "根拠のない仕様・価格・在庫・ランキング・保証"
-description: "持ち歩きギアの選び方、整理、雨対策、手入れを調査に基づく実用ガイドで紹介"
-eyebrow: "PRACTICAL GEAR GUIDES"
-intro: "現在のテーマに関する記事から、必要な情報を探せます。"
+description: "在宅ワークと副業のデスク環境、PC・回線、学び、実務の準備を調査に基づく実用ガイドで紹介"
+eyebrow: "WORK FROM HOME GUIDES"
+intro: "在宅ワーク・副業のデスク環境と学びの記事を追加しています。過去の持ち歩きギア記事も引き続き読めます。"
 article_label: "記事"
-default_category: choice
+default_category: desk
 categories:
+  - key: desk
+    label: デスク環境
+    description: デスク・椅子・収納など作業場所を整える
+    search_query: デスク環境
+  - key: device
+    label: PC・機器
+    description: PCや周辺機器の選び方と購入前の確認
+    search_query: PC 選び方
+  - key: network
+    label: 回線・通信
+    description: 自宅の回線やWi-Fiを選ぶ
+    search_query: 回線 選び方
+  - key: learn
+    label: 学び・スキル
+    description: 動画編集などの学習を始める
+    search_query: 動画編集 学び方
+  - key: business
+    label: 実務・事業
+    description: 経費・請求・開業など仕事の実務
+    search_query: フリーランス 実務
   - key: choice
     label: 選び方
-    description: 用途や条件に合う選択肢を考える
+    description: 過去テーマの記事（持ち歩きギア）
     search_query: 選び方
+    legacy: true
   - key: care
     label: 手入れ・洗浄
-    description: 長く使うための手入れや確認方法
+    description: 過去テーマの記事（持ち歩きギア）
     search_query: 手入れ
+    legacy: true
   - key: storage
     label: 収納・保管
-    description: 整理や保管の手順を見直す
+    description: 過去テーマの記事（持ち歩きギア）
     search_query: 収納
+    legacy: true
   - key: carry
     label: 持ち歩き・旅行
-    description: 持ち運びや移動時の工夫
+    description: 過去テーマの記事（持ち歩きギア）
     search_query: 持ち歩き
+    legacy: true

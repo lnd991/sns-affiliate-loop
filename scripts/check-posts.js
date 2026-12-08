@@ -35,6 +35,13 @@ if (categories.size === 0) {
   process.exit(1);
 }
 
+const adsPath = path.join(root, 'ADS.md');
+const approvedAffiliateLinks = new Set(
+  fs.existsSync(adsPath)
+    ? (fs.readFileSync(adsPath, 'utf8').match(/https:\/\/[^\s`"')<>]+/g) || [])
+    : []
+);
+
 const files = fs.readdirSync(postsDir).filter((name) => name.endsWith('.md'));
 if (files.length === 0) {
   console.error('Error: no posts found.');
@@ -78,8 +85,17 @@ for (const name of files) {
     notes.push(`${name}: no image (fallback cover will be used)`);
   }
 
-  if (/^affiliate:\s*true\s*$/m.test(front) || /^affiliate_link:/m.test(front)) {
-    fail(name, 'affiliate field present without recorded ad approval (see ADS.md)');
+  const affiliate = field('affiliate');
+  const affiliateLink = field('affiliate_link');
+  if (affiliateLink) {
+    if (!approvedAffiliateLinks.has(affiliateLink)) {
+      fail(name, `affiliate_link is not recorded in ADS.md: ${affiliateLink}`);
+    }
+    if (!/アフィリエイト広告/.test(body)) {
+      fail(name, 'affiliate_link without an in-article ad disclosure');
+    }
+  } else if (affiliate === 'true') {
+    fail(name, 'affiliate: true without affiliate_link');
   }
 
   for (const marker of ['## Article', '## Review', '## Draft']) {

@@ -61,7 +61,8 @@ layout: null
       <p>{{ site.data.editorial.intro | default: site_description }}</p>
       <div class="site-stats" aria-label="サイト状況">
         <div><strong>{{ site.posts | size }}</strong><span>公開記事</span></div>
-        <div><strong>{{ site.data.editorial.categories | size }}</strong><span>ガイド分類</span></div>
+        {% assign active_categories = site.data.editorial.categories | where_exp: "category", "category.legacy != true" %}
+        <div><strong>{{ active_categories | size }}</strong><span>ガイド分類</span></div>
         <div><strong>実用</strong><span>記事方針</span></div>
       </div>
       <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
@@ -104,7 +105,9 @@ layout: null
     <nav class="topic-filter" aria-label="記事カテゴリー">
       <button type="button" class="active" data-topic="all">すべて <span>{{ site.posts | size }}</span></button>
       {% for category in site.data.editorial.categories %}
+      {% unless category.legacy %}
       <button type="button" data-topic="{{ category.key }}">{{ category.label }}</button>
+      {% endunless %}
       {% endfor %}
     </nav>
 
@@ -129,13 +132,15 @@ layout: null
       <!-- A8広告は記事一覧の外側に「広告」ラベル付きで表示する。追加・変更時は ADS.md を更新する。 -->
     </ul>
 
-    {% assign ad_variant = paginator.page | modulo: 3 %}
+    {% assign ad_variant = paginator.page | modulo: 5 %}
     <aside class="inline-sponsor" aria-label="広告">
       <span class="sponsor-kicker">広告</span>
       {% case ad_variant %}
-        {% when 0 %}{% include sponsor-unit.html variant="ex" %}
-        {% when 1 %}{% include sponsor-unit.html variant="zitto1" %}
-        {% else %}{% include sponsor-unit.html variant="zitto2" %}
+        {% when 1 %}{% include sponsor-unit.html variant="dx" %}
+        {% when 2 %}{% include sponsor-unit.html variant="fhv" %}
+        {% when 3 %}{% include sponsor-unit.html variant="fg2" %}
+        {% when 4 %}{% include sponsor-unit.html variant="el4" %}
+        {% else %}{% include sponsor-unit.html variant="ex" %}
       {% endcase %}
     </aside>
 
