@@ -56,7 +56,7 @@
   - 2026-12-09 テーマ転換: 編集テーマを「在宅ワーク・副業のデスク環境と学び」へ変更（`docs/_data/editorial.yml`）。新カテゴリは desk / device / network / learn / business、旧カテゴリ（choice / care / storage / carry）は `legacy: true` でUIから隠し、旧記事62本は残した。
   - 2026-12-09 広告の再編: トップページをテーマ適合の5件（dx/fhv/fg2/el4/ex）のローテーションへ変更。新記事4本に記事CTA（PC WRAP・オフィスコム・とくとくBB光 mini・CJ School）を設定し、レイアウトと本文の両方でPR表示。広告の掲載許可は同日サイト所有者が確認済み。
   - 2026-12-09 新規公開: 066（中古PCとWindows 11）、067（在宅デスク環境）、068（光回線）、069（動画編集スクール）、070（在宅ワークの経費）の5本を独立レビューPASS後に公開。066/068/070は初回レビューFAILの修正と再レビューを経た。公開記事は67本、sitemapは74 URL。
-  - 2026-12-09 追加公開: 071（請求書とインボイス制度）、072（テレワークの労働時間管理）、073（自宅Wi-Fiのセキュリティ）、074（動画編集に使うPCの要件確認）、075（在宅ワークの情報セキュリティ対策）、076（在宅ワークのフィッシング対策）、077（在宅ワークの椅子）の7本を、独立レビューPASS後に公開。画像SVGを先にコミットし忘れたことによるCI失敗（`image not found`）を、画像コミット後のHEADで解消。公開記事は74本、sitemapは82 URL。
+  - 2026-12-09 追加公開: 071（請求書とインボイス制度）、072（テレワークの労働時間管理）、073（自宅Wi-Fiのセキュリティ）、074（動画編集に使うPCの要件確認）、075（在宅ワークの情報セキュリティ対策）、076（在宅ワークのフィッシング対策）、077（在宅ワークの椅子）、078（在宅ワークのノートPCとデスクトップPC）の8本を、独立レビューPASS後に公開。画像SVGを先にコミットし忘れたことによるCI失敗（`image not found`）を、画像コミット後のHEADで解消。公開記事は75本、sitemapは83 URL。
   - 2026-12-09 不具合修正: 新記事の `date` がビルド時刻より未来になりJekyllが5本を除外していたため、JST 00:00へ修正。`publish.sh` の公開日をJST基準にし、`check-posts.js` に未来日付の検査を追加した。
 - blockers:
   - A8の7広告素材と楽天市場の汎用リンクはユーザー提供。掲載許可は2026-12-09にサイト所有者が確認済みだが、提携条件・成果条件の詳細はA8管理画面で未確認
@@ -76,19 +76,19 @@
   - KPI: GA4の記事別広告クリックを先行指標、ネットワークの確定成果を別指標として管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 74 (2026-12-04に62本、2026-12-09に新テーマ5本、2026-12-09に追加7本)
-  - local_source_posts: 74 (公開済み)
-  - source_checked_posts: 74 (一次資料URL・確認日を記載)
-  - reviewed_posts: 74 (独立レビューPASS)
+  - published_posts: 75 (2026-12-04に62本、2026-12-09に新テーマ5本、2026-12-09に追加8本)
+  - local_source_posts: 75 (公開済み)
+  - source_checked_posts: 75 (一次資料URL・確認日を記載)
+  - reviewed_posts: 75 (独立レビューPASS)
   - pages_build: success (2026-12-09、新記事の日付修正後に再確認)
-  - reference_links: 全74記事でMarkdownリンク化を確認、公開HTMLでアンカー表示を確認
+  - reference_links: 全75記事でMarkdownリンク化を確認、公開HTMLでアンカー表示を確認
   - site_checks: `scripts/check-posts.js` と `tests/publish_test.sh` がPASS、`verify.yml` もsuccess
   - source_urls_unique: 31 (直接200: 29 / bot保護403: 2、r.jina.aiで内容確認)
   - pageviews: 計測開始(データ蓄積中)
   - affiliate_clicks: 計測開始(記事CTA + A8広告リンク)。クリックと購入・申込み成果は別
 - next_actions:
-  - 全74記事の出典照合と独立レビューは完了し、公開対象を確定した
-  - 公開後、GitHub Pagesのビルド成功とsitemap内82 URLのHTTP 200を確認済み
+  - 全75記事の出典照合と独立レビューは完了し、公開対象を確定した
+  - 公開後、GitHub Pagesのビルド成功とsitemap内83 URLのHTTP 200を確認済み
   - 参考資料31 URL、内部リンク139件、公開テスト、GA4タグ実装の確認も完了
   - 参考資料100件のリンク化と、公開記事の静的検査・公開時広告承認ガードを追加済み。`verify.yml` はsuccess
   - 次はA8管理画面で提携条件・成果条件を確認し、未承認・掲載不可と判明した広告は `sponsor-unit.html`・記事の `affiliate_link`・`ADS.md` から外す
