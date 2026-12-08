@@ -6,7 +6,7 @@
 - phase: 3
 - level: L3 (limited allowlist publishing; recurring generation inactive)
 - status: published
-- last_run: 2026-12-04
+- last_run: 2026-12-09
 - findings:
   - Iteration #1: アフィリエイトSNSのCVが高いコンテンツ類型とトレンド傾向を整理
   - Iteration #2: 具体ドラフトを1本生成
@@ -48,6 +48,9 @@
   - 2026-12-09 公開後監査: 参考資料のユニーク31 URLを再確認し、30件は直接HTTP 200、ミズノ1件は403だがr.jina.ai経由で内容確認。sitemap内69ページの内部リンク139件はすべてHTTP 200、記事画像62件の欠落なし。`tests/publish_test.sh` はPASS。GA4タグは全69ページに出力され、`affiliate_click` / `scroll_depth` / `site_search` の実装を公開HTMLで確認
   - 2026-12-09 広告棚卸し: A8の7クリエイティブを取得し、広告主・商品・遷移先を確認して `ADS.md` に記録。持ち歩きギアと直接適合する広告はなく、個別承認も未確認のため、トップページのA8広告を一旦停止し、記事へは未割当
   - 2026-12-09 レビュー記録: 独立レビューの詳細を `reviews/2026-12-04-independent-review.md` に保存
+  - 2026-12-09 表示修正: 公開ページの参考資料URLがMarkdown自動リンクされず、ただの文字列で表示されていた。全62記事・100件のURLを `<URL>` 形式へ変換し、公開HTMLでリンク化を確認。本文の文言・主張は変更していない
+  - 2026-12-09 再発防止: `scripts/check-posts.js` を追加し、front matter・カテゴリ・画像・参考資料リンク・確認日・未承認広告項目・ドラフト混入を検査。`tests/publish_test.sh` を拡張し、`.github/workflows/verify.yml` でpush/PR時に両方を実行
+  - 2026-12-09 公開ガード: `scripts/publish.sh` は、ドラフトにアフィリエイトリンクがある場合、`--affiliate-approved` または `ALLOW_AFFILIATE_LINK=true` がない限り公開を拒否するように変更。未承認リンクの公開経路を塞いだ
 - blockers:
   - A8の7広告素材と楽天市場の汎用リンクはユーザー提供。広告主・対象商品・提携承認状態はリポジトリだけでは確認できない
   - Human Gate承認の記録(Issue Close)は未使用。今回はauto-publish経路で公開
@@ -70,7 +73,9 @@
   - local_source_posts: 62 (公開済み)
   - source_checked_posts: 62 (一次資料URL・確認日を記載)
   - reviewed_posts: 62 (独立レビューPASS)
-  - pages_build: success (2026-12-04、新規060・更新012の表示確認済み)
+  - pages_build: success (2026-12-09、参考資料リンクの修正反映後に再確認)
+  - reference_links: 100 (全62記事、公開HTMLでアンカー化を確認)
+  - site_checks: `scripts/check-posts.js` と `tests/publish_test.sh` がPASS、`verify.yml` もsuccess
   - source_urls_unique: 31 (直接200: 29 / bot保護403: 2、r.jina.aiで内容確認)
   - pageviews: 計測開始(データ蓄積中)
   - affiliate_clicks: 計測開始(記事CTA + A8広告リンク)。クリックと購入・申込み成果は別
@@ -78,8 +83,9 @@
   - 全62記事の出典照合と独立レビューは完了し、公開対象を確定した
   - 公開後、GitHub Pagesのビルド成功とsitemap内69 URLのHTTP 200を確認済み
   - 参考資料31 URL、内部リンク139件、公開テスト、GA4タグ実装の確認も完了
+  - 参考資料100件のリンク化と、公開記事の静的検査・公開時広告承認ガードを追加済み。`verify.yml` はsuccess
   - 次はA8管理画面で提携承認と成果条件を確認し、テーマに適合する広告だけを `ADS.md` と `sponsor-unit.html` に戻す
-  - 次回は本文の表示崩れと参考資料リンクの内容を抜き取り確認する
+  - 公開ページの本文表示（見出し・表・リスト）は抜き取り確認済み。残る表示確認はモバイル実機での目視
   - 商品・広告との関連が確認できない間は、記事を非広告のまま保留する
   - A8広告素材の広告主・商品名・リンク先と提携承認状態を確認し、商品に合う記事へ割り当てる
   - 楽天市場汎用リンクの遷移先・承認状態を確認し、適合する場合に限って商品別リンクへ置き換える
