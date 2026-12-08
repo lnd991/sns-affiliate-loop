@@ -108,7 +108,6 @@ layout: null
       {% endfor %}
     </nav>
 
-    {% assign ad_variant = paginator.page | modulo: 7 %}
     <ul class="post-list" id="topic-posts">
       {% for post in paginator.posts %}
       {% unless paginator.page == 1 and post.url == latest.url %}
@@ -127,18 +126,7 @@ layout: null
       {% endunless %}
       {% endfor %}
 
-      <li class="sponsored-card" aria-label="広告">
-        <span class="sponsor-kicker">広告</span>
-        {% case ad_variant %}
-          {% when 1 %}{% include sponsor-unit.html variant="dx" %}
-          {% when 2 %}{% include sponsor-unit.html variant="e80" %}
-          {% when 3 %}{% include sponsor-unit.html variant="e6" %}
-          {% when 4 %}{% include sponsor-unit.html variant="eqh" %}
-          {% when 5 %}{% include sponsor-unit.html variant="el4" %}
-          {% when 6 %}{% include sponsor-unit.html variant="fhv" %}
-          {% else %}{% include sponsor-unit.html variant="fg2" %}
-        {% endcase %}
-      </li>
+      <!-- A8広告は、広告主・商品・提携承認と記事テーマへの適合を確認できるまで停止中。再開時は ADS.md を更新する。 -->
     </ul>
 
     {% if paginator.total_pages > 1 %}
@@ -162,7 +150,6 @@ layout: null
     (function () {
       var buttons = document.querySelectorAll('.topic-filter button');
       var cards = document.querySelectorAll('#topic-posts .post-card');
-      var sponsoredCards = document.querySelectorAll('#topic-posts .sponsored-card');
       buttons.forEach(function (button) {
         button.addEventListener('click', function () {
           var topic = button.dataset.topic;
@@ -170,9 +157,6 @@ layout: null
           button.classList.add('active');
           cards.forEach(function (card) {
             card.hidden = topic !== 'all' && card.dataset.topic !== topic;
-          });
-          sponsoredCards.forEach(function (card) {
-            card.hidden = topic !== 'all';
           });
         });
       });
