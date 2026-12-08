@@ -40,7 +40,7 @@
 | 4 | eqh | CJ School | 動画編集スクール | cj-school.com | 高（動画編集の学習） | あり（記事CTA） |
 | 5 | el4 | 朱雀スタジオ | 動画教材エディター養成 | school.suzaku.or.jp | 高（動画教材の学習） | トップページのみ |
 | 6 | fhv | オフィスコム | オフィス家具 | office-com.jp | 高（デスク環境） | あり（記事CTA） |
-| 7 | fg2 | とくとくBB光 mini | 光回線 | gmobb.jp | 高（自宅回線） | あり（記事CTA） |
+| 7 | fg2 | とくとくBB光 mini | 光回線 | gmobb.jp | 高（自宅回線） | あり（記事CTA：068,082） |
 
 ## 現状と課題
 
