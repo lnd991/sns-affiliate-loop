@@ -126,8 +126,18 @@ layout: null
       {% endunless %}
       {% endfor %}
 
-      <!-- A8広告は、広告主・商品・提携承認と記事テーマへの適合を確認できるまで停止中。再開時は ADS.md を更新する。 -->
+      <!-- A8広告は記事一覧の外側に「広告」ラベル付きで表示する。追加・変更時は ADS.md を更新する。 -->
     </ul>
+
+    {% assign ad_variant = paginator.page | modulo: 3 %}
+    <aside class="inline-sponsor" aria-label="広告">
+      <span class="sponsor-kicker">広告</span>
+      {% case ad_variant %}
+        {% when 0 %}{% include sponsor-unit.html variant="ex" %}
+        {% when 1 %}{% include sponsor-unit.html variant="zitto1" %}
+        {% else %}{% include sponsor-unit.html variant="zitto2" %}
+      {% endcase %}
+    </aside>
 
     {% if paginator.total_pages > 1 %}
     <nav class="pagination" aria-label="記事ページ">
@@ -150,6 +160,7 @@ layout: null
     (function () {
       var buttons = document.querySelectorAll('.topic-filter button');
       var cards = document.querySelectorAll('#topic-posts .post-card');
+      var sponsor = document.querySelector('.inline-sponsor');
       buttons.forEach(function (button) {
         button.addEventListener('click', function () {
           var topic = button.dataset.topic;
@@ -158,6 +169,7 @@ layout: null
           cards.forEach(function (card) {
             card.hidden = topic !== 'all' && card.dataset.topic !== topic;
           });
+          if (sponsor) sponsor.hidden = topic !== 'all';
         });
       });
     }());
