@@ -49,5 +49,5 @@ image: /assets/img/post-022.svg
 
 ## 参考資料
 
-- 花王「「部屋干し」のニオイを防ぐ、お洗濯の工夫と干し方のコツ」: https://my.kao-kirei.com/kurashi-labo/laundry-cleaning/laundry/006/ (確認日: 2026-12-02)
-- The House of Japan Leather（日本皮革産業連合会）「革を長くもつためのHOW TO」: https://ho-jl.com/ja/posts/care/how-to-keep-leather (確認日: 2026-12-02)
+- 花王「「部屋干し」のニオイを防ぐ、お洗濯の工夫と干し方のコツ」: <https://my.kao-kirei.com/kurashi-labo/laundry-cleaning/laundry/006/> (確認日: 2026-12-02)
+- The House of Japan Leather（日本皮革産業連合会）「革を長くもつためのHOW TO」: <https://ho-jl.com/ja/posts/care/how-to-keep-leather> (確認日: 2026-12-02)

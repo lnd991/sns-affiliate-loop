@@ -53,5 +53,5 @@ Dリングや持ち手の金具は、本体への取り付け部分も見ます�
 
 ## 参考資料
 
-- YKK「ファスニングハンドブック」: https://lyncs.ykkfastening.com/PDF/FASTENINGHANDBOOK.pdf (確認日: 2026-12-02)
-- 消費者庁「かばん」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html (確認日: 2026-12-02)
+- YKK「ファスニングハンドブック」: <https://lyncs.ykkfastening.com/PDF/FASTENINGHANDBOOK.pdf> (確認日: 2026-12-02)
+- 消費者庁「かばん」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html> (確認日: 2026-12-02)

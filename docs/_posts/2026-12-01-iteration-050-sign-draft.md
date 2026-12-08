@@ -50,4 +50,4 @@ image: /assets/img/post-050.svg
 
 ## 参考資料
 
-- 警察庁「反射材・ライト ～薄暮・夜間はつけた光が命を守る～」: https://www.npa.go.jp/bureau/traffic/anzen/reflector.html (確認日: 2026-12-02)
+- 警察庁「反射材・ライト ～薄暮・夜間はつけた光が命を守る～」: <https://www.npa.go.jp/bureau/traffic/anzen/reflector.html> (確認日: 2026-12-02)

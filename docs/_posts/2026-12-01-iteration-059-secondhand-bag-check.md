@@ -50,4 +50,4 @@ image: /assets/img/post-059.svg
 
 ## 参考資料
 
-- 国民生活センター「購入・出品した商品が偽物？！フリマサービスのトラブルに注意！」: https://www.kokusen.go.jp/news/data/n-20250902_2.html (確認日: 2026-12-02)
+- 国民生活センター「購入・出品した商品が偽物？！フリマサービスのトラブルに注意！」: <https://www.kokusen.go.jp/news/data/n-20250902_2.html> (確認日: 2026-12-02)

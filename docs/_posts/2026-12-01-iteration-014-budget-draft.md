@@ -66,5 +66,5 @@ image: /assets/img/post-014.svg
 
 ## 参考資料
 
-- 消費者庁「かばん」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html (確認日: 2026-12-02)
-- 国民生活センター「ブランドバッグを購入したが、1日で壊れた。返品できるか」: https://www.cht.kokusen.go.jp/ja/faq/000007.html (確認日: 2026-12-02)
+- 消費者庁「かばん」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html> (確認日: 2026-12-02)
+- 国民生活センター「ブランドバッグを購入したが、1日で壊れた。返品できるか」: <https://www.cht.kokusen.go.jp/ja/faq/000007.html> (確認日: 2026-12-02)

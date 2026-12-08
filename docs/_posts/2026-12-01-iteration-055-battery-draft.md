@@ -53,7 +53,7 @@ image: /assets/img/post-055.svg
 
 ## 参考資料
 
-- 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html (確認日: 2026-12-02)
-- 消費者庁「モバイルバッテリーの事故に注意しましょう！」: https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/ (確認日: 2026-12-02)
-- 一般社団法人 電池工業会「リチウムイオン二次電池の安全で正しい使い方」: https://www.baj.or.jp/safety/rechargeble_battery/safety16.html (確認日: 2026-12-02)
-- 株式会社オウルテック「「長期保管＝放置」ではない！求められるモバイルバッテリーの適切な保管方法」(長期保管の残量は50〜80%が目安): https://www.owltech.co.jp/note/note-technology/mobilebattery-storage-methods/ (確認日: 2026-12-02)
+- 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: <https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html> (確認日: 2026-12-02)
+- 消費者庁「モバイルバッテリーの事故に注意しましょう！」: <https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/> (確認日: 2026-12-02)
+- 一般社団法人 電池工業会「リチウムイオン二次電池の安全で正しい使い方」: <https://www.baj.or.jp/safety/rechargeble_battery/safety16.html> (確認日: 2026-12-02)
+- 株式会社オウルテック「「長期保管＝放置」ではない！求められるモバイルバッテリーの適切な保管方法」(長期保管の残量は50〜80%が目安): <https://www.owltech.co.jp/note/note-technology/mobilebattery-storage-methods/> (確認日: 2026-12-02)

@@ -52,5 +52,5 @@ image: /assets/img/post-016.svg
 
 ## 参考資料
 
-- 花王「「部屋干し」のニオイを防ぐ、お洗濯の工夫と干し方のコツ」: https://my.kao-kirei.com/kurashi-labo/laundry-cleaning/laundry/006/ (確認日: 2026-12-02)
-- 消費者庁「洗濯表示(令和6年8月20日以降)」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html (確認日: 2026-12-02)
+- 花王「「部屋干し」のニオイを防ぐ、お洗濯の工夫と干し方のコツ」: <https://my.kao-kirei.com/kurashi-labo/laundry-cleaning/laundry/006/> (確認日: 2026-12-02)
+- 消費者庁「洗濯表示(令和6年8月20日以降)」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html> (確認日: 2026-12-02)

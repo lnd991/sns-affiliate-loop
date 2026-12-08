@@ -62,4 +62,4 @@ image: /assets/img/post-053.svg
 
 ## 参考資料
 
-- 消費者庁「洗濯表示(令和6年8月20日以降)」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html (確認日: 2026-12-02)
+- 消費者庁「洗濯表示(令和6年8月20日以降)」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html> (確認日: 2026-12-02)

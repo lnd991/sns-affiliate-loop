@@ -52,4 +52,4 @@ image: /assets/img/post-048.svg
 
 ## 参考資料
 
-- 消費者庁「靴」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_10.html (確認日: 2026-12-02)
+- 消費者庁「靴」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_10.html> (確認日: 2026-12-02)

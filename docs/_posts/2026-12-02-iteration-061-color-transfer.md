@@ -50,6 +50,6 @@ image: /assets/img/post-061.svg
 
 ## 参考資料
 
-- 日本皮革産業連合会「皮革用語辞典: 皮革製品の保管」(色移りを避けるため、繊維製品などと直接接触しないよう案内): https://dictionary.jlia.or.jp/sp/detail.php?id=1457 (確認日: 2026-12-02)
-- 東京都クリーニング生活衛生同業組合「洗濯後にシミができた（色移り）」(濃色と淡色を分ける理由と、クリーニング店への相談): https://www.tokyo929.or.jp/trouble_shooting/color/t.php (確認日: 2026-12-02)
-- 消費者庁「洗濯表示」(衣類の洗濯・乾燥方法を確認する際の公的な表示ガイド): https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html (確認日: 2026-12-02)
+- 日本皮革産業連合会「皮革用語辞典: 皮革製品の保管」(色移りを避けるため、繊維製品などと直接接触しないよう案内): <https://dictionary.jlia.or.jp/sp/detail.php?id=1457> (確認日: 2026-12-02)
+- 東京都クリーニング生活衛生同業組合「洗濯後にシミができた（色移り）」(濃色と淡色を分ける理由と、クリーニング店への相談): <https://www.tokyo929.or.jp/trouble_shooting/color/t.php> (確認日: 2026-12-02)
+- 消費者庁「洗濯表示」(衣類の洗濯・乾燥方法を確認する際の公的な表示ガイド): <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html> (確認日: 2026-12-02)

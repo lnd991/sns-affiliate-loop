@@ -47,4 +47,4 @@ image: /assets/img/post-056.svg
 
 ## 参考資料
 
-- 首相官邸「災害への備え 事前にできること」: https://www.kantei.go.jp/jp/headline/bousai/sonae.html (確認日: 2026-12-02)
+- 首相官邸「災害への備え 事前にできること」: <https://www.kantei.go.jp/jp/headline/bousai/sonae.html> (確認日: 2026-12-02)

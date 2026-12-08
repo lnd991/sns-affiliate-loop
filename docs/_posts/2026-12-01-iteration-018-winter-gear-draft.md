@@ -59,5 +59,5 @@ image: /assets/img/post-018.svg
 
 ## 参考資料
 
-- 日本化学繊維協会「化学繊維の種類」: https://www.jcfa.gr.jp/understanding-chemical-fibers/types-of-chemical-fibers/ (確認日: 2026-12-02)
-- 消費者庁「洗濯表示(令和6年8月20日以降)」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html (確認日: 2026-12-02)
+- 日本化学繊維協会「化学繊維の種類」: <https://www.jcfa.gr.jp/understanding-chemical-fibers/types-of-chemical-fibers/> (確認日: 2026-12-02)
+- 消費者庁「洗濯表示(令和6年8月20日以降)」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html> (確認日: 2026-12-02)

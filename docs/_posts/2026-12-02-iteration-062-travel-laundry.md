@@ -62,5 +62,5 @@ image: /assets/img/post-062.svg
 
 ## 参考資料
 
-- 消費者庁「洗濯表示」(洗濯・乾燥の上限や禁止事項を確認する公的な表示ガイド): https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html (確認日: 2026-12-02)
-- 東京都クリーニング生活衛生同業組合「洗濯後にシミができた（色移り）」(濃色と白・淡色を分けて洗う理由): https://www.tokyo929.or.jp/trouble_shooting/color/t.php (確認日: 2026-12-02)
+- 消費者庁「洗濯表示」(洗濯・乾燥の上限や禁止事項を確認する公的な表示ガイド): <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html> (確認日: 2026-12-02)
+- 東京都クリーニング生活衛生同業組合「洗濯後にシミができた（色移り）」(濃色と白・淡色を分けて洗う理由): <https://www.tokyo929.or.jp/trouble_shooting/color/t.php> (確認日: 2026-12-02)

@@ -52,5 +52,5 @@ PCの排気口の位置は機種によって異なります。取扱説明書で
 
 ## 参考資料
 
-- レノボ・ジャパン「ノートパソコンを充電しながら使うと劣化する？バッテリーを長持ちさせるコツをやさしく解説」: https://www.lenovo.com/jp/ja/articletop/pc/use-while-charging/ (確認日: 2026-12-02)
-- 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html (確認日: 2026-12-02)
+- レノボ・ジャパン「ノートパソコンを充電しながら使うと劣化する？バッテリーを長持ちさせるコツをやさしく解説」: <https://www.lenovo.com/jp/ja/articletop/pc/use-while-charging/> (確認日: 2026-12-02)
+- 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: <https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html> (確認日: 2026-12-02)

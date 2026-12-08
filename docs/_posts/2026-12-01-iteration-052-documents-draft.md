@@ -48,5 +48,5 @@ image: /assets/img/post-052.svg
 
 ## 参考資料
 
-- 個人情報保護委員会「個人情報保護法等」: https://www.ppc.go.jp/personalinfo/ (確認日: 2026-12-02)
-- 首相官邸「災害への備え 事前にできること」: https://www.kantei.go.jp/jp/headline/bousai/sonae.html (確認日: 2026-12-02)
+- 個人情報保護委員会「個人情報保護法等」: <https://www.ppc.go.jp/personalinfo/> (確認日: 2026-12-02)
+- 首相官邸「災害への備え 事前にできること」: <https://www.kantei.go.jp/jp/headline/bousai/sonae.html> (確認日: 2026-12-02)

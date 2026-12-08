@@ -61,5 +61,5 @@ image: /assets/img/post-060.svg
 
 ## 参考資料
 
-- 日本洋傘振興協議会「傘のお手入れ方法」: https://www.jupa.gr.jp/column/oteire/ (確認日: 2026-12-02)
-- 消費者庁「洗濯表示」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html (確認日: 2026-12-02)
+- 日本洋傘振興協議会「傘のお手入れ方法」: <https://www.jupa.gr.jp/column/oteire/> (確認日: 2026-12-02)
+- 消費者庁「洗濯表示」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html> (確認日: 2026-12-02)

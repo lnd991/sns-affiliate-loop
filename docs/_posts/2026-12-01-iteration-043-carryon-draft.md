@@ -64,4 +64,4 @@ image: /assets/img/post-043.svg
 
 ## 参考資料
 
-- 国土交通省「国際線の航空機客室内への液体物持込制限について」: https://www.mlit.go.jp/koku/15_bf_000006.html (確認日: 2026-12-02)
+- 国土交通省「国際線の航空機客室内への液体物持込制限について」: <https://www.mlit.go.jp/koku/15_bf_000006.html> (確認日: 2026-12-02)

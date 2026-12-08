@@ -56,4 +56,4 @@ image: /assets/img/post-025.svg
 
 ## 参考資料
 
-- YKK「ファスニングハンドブック」: https://lyncs.ykkfastening.com/PDF/FASTENINGHANDBOOK.pdf (確認日: 2026-12-02)
+- YKK「ファスニングハンドブック」: <https://lyncs.ykkfastening.com/PDF/FASTENINGHANDBOOK.pdf> (確認日: 2026-12-02)

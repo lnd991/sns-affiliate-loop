@@ -54,4 +54,4 @@ image: /assets/img/post-026.svg
 
 ## 参考資料
 
-- 厚生労働省「腰痛予防対策」: https://www.mhlw.go.jp/stf/newpage_31158.html (確認日: 2026-12-02)
+- 厚生労働省「腰痛予防対策」: <https://www.mhlw.go.jp/stf/newpage_31158.html> (確認日: 2026-12-02)

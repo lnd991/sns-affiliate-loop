@@ -53,5 +53,5 @@ image: /assets/img/post-011.svg
 
 ## 参考資料
 
-- 消費者庁「かばん」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html (確認日: 2026-12-02)
-- The House of Japan Leather（日本皮革産業連合会）「革を長くもつためのHOW TO」: https://ho-jl.com/ja/posts/care/how-to-keep-leather (確認日: 2026-12-02)
+- 消費者庁「かばん」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html> (確認日: 2026-12-02)
+- The House of Japan Leather（日本皮革産業連合会）「革を長くもつためのHOW TO」: <https://ho-jl.com/ja/posts/care/how-to-keep-leather> (確認日: 2026-12-02)

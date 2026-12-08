@@ -43,4 +43,4 @@ image: /assets/img/post-057.svg
 
 ## 参考資料
 
-- 消費者庁「かばん」: https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html (確認日: 2026-12-02)
+- 消費者庁「かばん」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html> (確認日: 2026-12-02)

@@ -46,5 +46,5 @@ image: /assets/img/post-051.svg
 
 ## 参考資料
 
-- 国土交通省「鉄道：列車内への危険品等持ち込みについて」: https://www.mlit.go.jp/tetudo/tetudo_fr1_000094.html (確認日: 2026-12-02)
-- 厚生労働省「腰痛予防対策」: https://www.mhlw.go.jp/stf/newpage_31158.html (確認日: 2026-12-02)
+- 国土交通省「鉄道：列車内への危険品等持ち込みについて」: <https://www.mlit.go.jp/tetudo/tetudo_fr1_000094.html> (確認日: 2026-12-02)
+- 厚生労働省「腰痛予防対策」: <https://www.mhlw.go.jp/stf/newpage_31158.html> (確認日: 2026-12-02)

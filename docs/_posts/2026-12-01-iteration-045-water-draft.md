@@ -62,5 +62,5 @@ image: /assets/img/post-045.svg
 
 ## 参考資料
 
-- 環境省「環境省熱中症予防情報サイト」: https://www.wbgt.env.go.jp/ (確認日: 2026-12-02)
-- 厚生労働省「熱中症関連情報」: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/nettyuu/index.html (確認日: 2026-12-02)
+- 環境省「環境省熱中症予防情報サイト」: <https://www.wbgt.env.go.jp/> (確認日: 2026-12-02)
+- 厚生労働省「熱中症関連情報」: <https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/nettyuu/index.html> (確認日: 2026-12-02)

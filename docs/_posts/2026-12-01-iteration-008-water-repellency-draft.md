@@ -52,5 +52,5 @@ image: /assets/img/post-008.svg
 
 ## 参考資料
 
-- ミズノ「【レインウエア】撥水機能と耐水の違い」: https://help.jpn.mizuno.com/hc/ja/articles/29852373753491 (確認日: 2026-12-02)
-- 株式会社トキワ「縫い目からの漏水を防ぐ！レインウェアの防水テープ（シームシーリング）について。」: https://www.tokiwa1930.co.jp/column/rainware-waterproof-sealing/ (確認日: 2026-12-02)
+- ミズノ「【レインウエア】撥水機能と耐水の違い」: <https://help.jpn.mizuno.com/hc/ja/articles/29852373753491> (確認日: 2026-12-02)
+- 株式会社トキワ「縫い目からの漏水を防ぐ！レインウェアの防水テープ（シームシーリング）について。」: <https://www.tokiwa1930.co.jp/column/rainware-waterproof-sealing/> (確認日: 2026-12-02)

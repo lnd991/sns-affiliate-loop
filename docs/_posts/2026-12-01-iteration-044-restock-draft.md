@@ -66,4 +66,4 @@ image: /assets/img/post-044.svg
 
 ## 参考資料
 
-- 消費者庁「モバイルバッテリーの事故に注意しましょう!」: https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/ (確認日: 2026-12-02)
+- 消費者庁「モバイルバッテリーの事故に注意しましょう!」: <https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/> (確認日: 2026-12-02)
