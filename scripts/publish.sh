@@ -191,6 +191,11 @@ echo "Wrote ${POST_FILE}"
 git config user.name "loop-agent"
 git config user.email "loop-agent@users.noreply.github.com"
 git add "${POST_FILE}"
+if [ -n "${IMAGE}" ] && [ -f "${SITE_DIR}${IMAGE}" ]; then
+  # Stage the hero image together with the post so the pushed commit is
+  # immediately consistent with the static check (image must exist at HEAD).
+  git add "${SITE_DIR}${IMAGE}"
+fi
 if git diff --cached --quiet; then
   echo "No changes to publish (post already up to date)."
   exit 0
