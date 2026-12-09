@@ -1,44 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
   <defs>
-    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="675">
-      <stop stop-color="#0d1420"/>
-      <stop offset="0.5" stop-color="#1a1e2e"/>
-      <stop offset="1" stop-color="#0d1420"/>
+    <linearGradient id="bg105" x1="0" y1="0" x2="1200" y2="675">
+      <stop stop-color="#1e1b4b"/>
+      <stop offset="0.5" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
     </linearGradient>
-    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#00d4aa"/>
-      <stop offset="1" stop-color="#009999"/>
+    <linearGradient id="ac105" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#c084fc"/>
     </linearGradient>
-    <linearGradient id="g3" x1="0" y1="0" x2="1200" y2="0">
-      <stop stop-color="#ff6b6b"/>
-      <stop offset="1" stop-color="#ff383c"/>
-    </linearGradient>
+    <radialGradient id="gl105" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1200" height="675" fill="url(#g1)"/>
-  <g fill="none" stroke="#fff" stroke-width="10" opacity=".8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M100 100 Q300 150 500 100 Q700 150 900 100" stroke-width="8" stroke-opacity=".4" />
-    <path d="M100 200 Q300 250 500 200 Q700 250 900 200" stroke-width="8" stroke-opacity=".3" />
-    <path d="M100 300 Q300 350 500 300 Q700 350 900 300" stroke-width="8" stroke-opacity=".3" />
-    <path d="M100 400 Q300 450 500 400 Q700 450 900 400" stroke-width="8" stroke-opacity=".3" />
-    <path d="M100 500 Q300 550 500 500 Q700 550 900 500" stroke-width="8" stroke-opacity=".4" />
-    <path d="M100 600 Q300 650 500 600 Q700 650 900 600" stroke-width="8" stroke-opacity=".5" />
-    <rect x="800" y="150" width="300" height="400" rx="15" fill="url(#g3)" />
-    <line x1="200" y1="200" x2="200" y2="500" stroke="#fff" stroke-width="3" stroke-dasharray="8 4" opacity=".5" />
-    <line x1="500" y1="200" x2="500" y2="500" stroke="#fff" stroke-width="3" stroke-dasharray="8 4" opacity=".5" />
-    <line x1="800" y1="200" x2="800" y2="500" stroke="#fff" stroke-width="3" stroke-dasharray="8 4" opacity=".5" />
-    <rect x="300" y="200" width="150" height="150" rx="10" fill="url(#g2)" />
-    <rect x="500" y="200" width="150" height="150" rx="10" fill="url(#g2)" />
-    <rect x="700" y="200" width="150" height="150" rx="10" fill="url(#g2)" />
-    <polygon points="250,400 300,450 350,400" fill="none" stroke="#fff" stroke-width="6" stroke-opacity=".6" />
-    <polygon points="900,400 950,450 1000,400" fill="none" stroke="#fff" stroke-width="6" stroke-opacity=".6" />
-    <path d="M200 350 Q300 380 400 350 Q500 380 600 350" stroke="#00d4aa" stroke-width="6" stroke-opacity=".6" />
-    <circle cx="400" cy="400" r="30" fill="#2980b9" />
-    <circle cx="600" cy="400" r="30" fill="#2980b9" />
-    <path d="M400 200 Q500 250 600 200 Q700 250 800 200" stroke="#ff6b6b" stroke-width="6" stroke-opacity=".6" />
-    <polygon points="300,250 350,300 400,250" fill="#ff6b6b" />
-    <polygon points="700,250 750,300 800,250" fill="#ff6b6b" />
-    <text x="400" y="280" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#fff" opacity=".9" text-anchor="org">ORG</text>
-    <text x="600" y="280" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#fff" opacity=".9" text-anchor="conn">CONN</text>
+  <rect width="1200" height="675" fill="url(#bg105)"/>  <circle cx="820" cy="330" r="300" fill="url(#gl105)"/>
+  <g fill="none" stroke="url(#ac105)" stroke-linecap="round">
+    <circle cx="820" cy="330" r="90" stroke-width="2" opacity="0.55"/>
+    <circle cx="820" cy="330" r="160" stroke-width="1.5" opacity="0.4" stroke-dasharray="10 8"/>
+    <circle cx="820" cy="330" r="230" stroke-width="1.5" opacity="0.3"/>
+    <circle cx="820" cy="330" r="300" stroke-width="1" opacity="0.18" stroke-dasharray="4 10"/>
   </g>
-  <text x="80" y="650" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="700" fill="#fff" opacity=".15">105</text>
+  <g fill="url(#ac105)">
+    <circle cx="820" cy="330" r="10"/>
+    <circle cx="910" cy="330" r="7" opacity="0.9"/>
+    <circle cx="707" cy="217" r="6" opacity="0.7"/>
+    <circle cx="961" cy="443" r="5" opacity="0.6"/>
+    <circle cx="607" cy="416" r="5" opacity="0.5"/>
+    <circle cx="988" cy="162" r="4" opacity="0.45"/>
+  </g>
+  <g stroke="#fff" stroke-width="1" opacity="0.18">
+    <line x1="820" y1="330" x2="910" y2="330"/>
+    <line x1="820" y1="330" x2="707" y2="217"/>
+  </g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">105</text>
+  <text x="72" y="80" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#c084fc" opacity="0.8" letter-spacing="0.4em">PC & DEVICES</text>
 </svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7f8c8d"/>
+      <stop offset="1" stop-color="#bdc3c7"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3498db"/>
+      <stop offset="1" stop-color="#2980b9"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e74c3c"/>
+      <stop offset="1" stop-color="#c0392b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g1)"/>
+  <g fill="none" stroke="#fff" stroke-width="12" opacity=".85" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="250" y="150" width="700" height="350" rx="15" />
+    <path d="M250 500h700l-50 70H300z" />
+    <path d="M350 200l80-90 100 110" />
+    <path d="M700 200h-350" />
+    <polygon points="900,150 950,250 900,350" fill="none" stroke="#fff" stroke-width="8" stroke-opacity=".6" />
+    <polygon points="250,550 300,600 350,550" fill="none" stroke="#fff" stroke-width="8" stroke-opacity=".6" />
+    <ellipse cx="500" cy="400" rx="80" ry="40" fill="url(#g2)" />
+    <ellipse cx="700" cy="400" rx="60" ry="30" fill="url(#g3)" />
+    <text x="600" y="430" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#fff" opacity=".9" text-anchor="middle">CLICK</text>
+  </g>
+  <text x="70" y="650" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="700" fill="#fff" opacity=".15">096</text>
+</svg>

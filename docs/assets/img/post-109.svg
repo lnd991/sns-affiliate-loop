@@ -1,49 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
   <defs>
-    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="675">
-      <stop stop-color="#0d1a0f"/>
-      <stop offset="0.5" stop-color="#16213e"/>
-      <stop offset="1" stop-color="#0d1a0f"/>
+    <linearGradient id="bg109" x1="0" y1="0" x2="1200" y2="675">
+      <stop stop-color="#0f172a"/>
+      <stop offset="0.5" stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#0f172a"/>
     </linearGradient>
-    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#f6e05e"/>
-      <stop offset="1" stop-color="#84fab0"/>
+    <linearGradient id="ac109" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#60a5fa"/>
     </linearGradient>
-    <linearGradient id="g3" x1="0" y1="0" x2="1200" y2="0">
-      <stop stop-color="#f97316"/>
-      <stop offset="1" stop-color="#ea580c"/>
-    </linearGradient>
+    <radialGradient id="gl109" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1200" height="675" fill="url(#g1)"/>
-  <g fill="none" stroke="#fff" stroke-width="10" opacity=".8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M100 100 Q300 150 500 100 Q700 150 900 100" stroke-width="8" stroke-opacity=".4" />
-    <path d="M100 200 Q300 250 500 200 Q700 250 900 200" stroke-width="8" stroke-opacity=".3" />
-    <path d="M100 300 Q300 350 500 300 Q700 350 900 300" stroke-width="8" stroke-opacity=".3" />
-    <path d="M100 400 Q300 450 500 400 Q700 450 900 400" stroke-width="8" stroke-opacity=".3" />
-    <path d="M100 500 Q300 550 500 500 Q700 550 900 500" stroke-width="8" stroke-opacity=".4" />
-    <path d="M100 600 Q300 650 500 600 Q700 650 900 600" stroke-width="8" stroke-opacity=".5" />
-    <rect x="800" y="150" width="300" height="400" rx="15" fill="url(#g3)" />
-    <line x1="200" y1="200" x2="200" y2="500" stroke="#fff" stroke-width="3" stroke-dasharray="8 4" opacity=".5" />
-    <line x1="500" y1="200" x2="500" y2="500" stroke="#fff" stroke-width="3" stroke-dasharray="8 4" opacity=".5" />
-    <line x1="800" y1="200" x2="800" y2="500" stroke="#fff" stroke-width="3" stroke-dasharray="8 4" opacity=".5" />
-    <ellipse cx="400" cy="300" rx="100" ry="50" fill="none" stroke="#f97316" stroke-width="8" stroke-dasharray="12 6" opacity=".7" />
-    <path d="M200 300 Q350 250 400 300 Q450 250 500 300" stroke="#f97316" stroke-width="6" stroke-opacity=".6" />
-    <path d="M700 300 Q750 250 800 300 Q850 250 900 300" stroke="#f97316" stroke-width="6" stroke-opacity=".6" />
-    <circle cx="400" cy="300" r="30" fill="#ea580c" />
-    <circle cx="800" cy="300" r="30" fill="#ea580c" />
-    <polygon points="300,250 350,300 400,250" fill="#ea580c" />
-    <polygon points="700,250 750,300 800,250" fill="#ea580c" />
-    <rect x="200" y="400" width="200" height="100" rx="10" fill="#1a1a2e" />
-    <rect x="500" y="400" width="200" height="100" rx="10" fill="#1a1a2e" />
-    <rect x="800" y="400" width="200" height="100" rx="10" fill="#1a1a2e" />
-    <text x="300" y="430" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#f97316" opacity=".9" text-anchor="tool">TOOL</text>
-    <text x="600" y="430" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#f97316" opacity=".9" text-anchor="plat">PLAT</text>
-    <text x="900" y="430" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#f97316" opacity=".9" text-anchor="use">USE</text>
-    <line x1="250" y1="450" x2="250" y2="500" stroke="#fff" stroke-width="2" />
-    <line x1="550" y1="450" x2="550" y2="500" stroke="#fff" stroke-width="2" />
-    <line x1="850" y1="450" x2="850" y2="500" stroke="#fff" stroke-width="2" />
-    <line x1="200" y1="500" x2="400" y2="500" stroke="#fff" stroke-width="2" />
-    <line x1="600" y1="500" x2="800" y2="500" stroke="#fff" stroke-width="2" />
+  <rect width="1200" height="675" fill="url(#bg109)"/>  <circle cx="780" cy="420" r="300" fill="url(#gl109)"/>
+  <g fill="none" stroke="url(#ac109)" stroke-linecap="round">
+    <path d="M710 420 A70 70 0 0 1 780 350" stroke-width="3.0" opacity="0.55"/>
+    <path d="M678 420 A102 102 0 0 1 780 318" stroke-width="2.8" opacity="0.51"/>
+    <path d="M646 420 A134 134 0 0 1 780 286" stroke-width="2.6" opacity="0.46"/>
+    <path d="M614 420 A166 166 0 0 1 780 254" stroke-width="2.4" opacity="0.42"/>
+    <path d="M582 420 A198 198 0 0 1 780 222" stroke-width="2.2" opacity="0.37"/>
+    <path d="M550 420 A230 230 0 0 1 780 190" stroke-width="2.0" opacity="0.33"/>
+    <path d="M518 420 A262 262 0 0 1 780 158" stroke-width="1.8" opacity="0.28"/>
+    <path d="M486 420 A294 294 0 0 1 780 126" stroke-width="1.6" opacity="0.24"/>
+    <path d="M454 420 A326 326 0 0 1 780 94" stroke-width="1.4" opacity="0.19"/>
   </g>
-  <text x="80" y="650" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="700" fill="#fff" opacity=".15">109</text>
+  <g fill="url(#ac109)">
+    <circle cx="780" cy="420" r="8"/>
+    <circle cx="710" cy="420" r="5" opacity="0.8"/>
+    <circle cx="780" cy="222" r="5" opacity="0.6"/>
+    <circle cx="646" cy="254" r="4" opacity="0.5"/>
+  </g>
+  <g stroke="#fff" stroke-width="1" opacity="0.15">
+    <line x1="780" y1="420" x2="550" y2="420"/>
+    <line x1="780" y1="420" x2="780" y2="190"/>
+  </g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">109</text>
+  <text x="72" y="80" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#60a5fa" opacity="0.8" letter-spacing="0.4em">DESK ENVIRONMENT</text>
 </svg>

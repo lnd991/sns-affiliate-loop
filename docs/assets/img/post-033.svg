@@ -1,6 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35505a"/><stop offset="1" stop-color="#85948a"/></linearGradient></defs>
-  <rect width="1200" height="675" fill="url(#g)"/>
-  <g fill="none" stroke="#fff" opacity=".16" stroke-width="5"><rect x="340" y="150" width="520" height="360" rx="20"/><path d="M340 270h520M340 390h520M600 150v360"/><circle cx="600" cy="150" r="55"/></g>
-  <text x="52" y="626" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="700" fill="#fff" opacity=".08">033</text>
+  <defs>
+    <linearGradient id="bg33" x1="0" y1="0" x2="1200" y2="675">
+      <stop stop-color="#0b0f19"/>
+      <stop offset="0.5" stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#0b0f19"/>
+    </linearGradient>
+    <linearGradient id="ac33" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="gl33" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg33)"/>  <circle cx="600" cy="330" r="320" fill="url(#gl33)"/>
+  <g stroke="url(#ac33)" stroke-linecap="round" fill="none">
+    <path d="M120 560 L520 160" stroke-width="3" opacity="0.55"/>
+    <path d="M220 600 L620 200" stroke-width="2" opacity="0.4"/>
+    <path d="M320 640 L720 240" stroke-width="1.5" opacity="0.3"/>
+    <path d="M480 640 L880 240" stroke-width="1.5" opacity="0.25" stroke-dasharray="12 10"/>
+    <path d="M620 640 L1020 240" stroke-width="1" opacity="0.18" stroke-dasharray="6 12"/>
+  </g>
+  <g fill="url(#ac33)">
+    <circle cx="520" cy="160" r="9"/>
+    <circle cx="720" cy="240" r="6" opacity="0.8"/>
+    <circle cx="320" cy="640" r="6" opacity="0.7"/>
+    <circle cx="880" cy="240" r="5" opacity="0.6"/>
+    <circle cx="120" cy="560" r="7" opacity="0.7"/>
+    <circle cx="1020" cy="240" r="4" opacity="0.5"/>
+  </g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">33</text>
+  <text x="72" y="80" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#60a5fa" opacity="0.8" letter-spacing="0.4em">LOOP BLOG</text>
 </svg>
