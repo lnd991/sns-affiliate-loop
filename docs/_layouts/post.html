@@ -87,7 +87,6 @@
         <span aria-hidden="true">/</span>
         <span>{{ site.data.editorial.article_label | default: "記事" }}</span>
       </nav>
-      <p class="eyebrow">{{ site.title }}</p>
       <h1>{{ page.title }}</h1>
       {% assign minutes = content | strip_html | size | divided_by: 500 | plus: 1 %}
       {% assign category_label = page.category | replace: "-", " " %}
