@@ -8,6 +8,7 @@ permalink: /privacy.html
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
   <title>プライバシーポリシー | {{ site.title }}</title>
   <meta name="description" content="Loop Blog のプライバシーポリシー">
   <meta name="robots" content="noindex,follow">
