@@ -1087,6 +1087,23 @@ footer.site .inner {
 
 footer.site p { margin: 0; }
 
+.footer-brand {
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--fg);
+  font-size: 0.9rem;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.footer-nav a {
+  text-decoration: none;
+  font-size: 0.82rem;
+}
+
 footer.site a { color: var(--muted); transition: color 0.15s ease; }
 footer.site a:hover { color: var(--accent); }
 

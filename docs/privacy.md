@@ -50,7 +50,12 @@ permalink: /privacy.html
   </main>
   <footer class="site">
     <div class="inner">
-      <p><a href="{{ site.baseurl }}/">記事一覧</a> · {{ site.title }}</p>
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
+        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+      </nav>
     </div>
   </footer>
 </body>
