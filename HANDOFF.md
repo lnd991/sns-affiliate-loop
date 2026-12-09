@@ -18,6 +18,8 @@
 
 ## 現在の運用状態
 
+**Checkpoint 2026-12-10 — 記事追加は一旦停止。** 現在の公開記事は134本。最終整理・実測・承認状態は `ADS.md` の「現在の状況」を正本とする。repo側の掲載許可・素材・割当は記録済み。**A8管理画面の個別提携承認・提携条件・成果条件・報酬・支払条件・確定成果・確定収益、GA4実績は未確認。** `https://media-console.a8.net/login` でログインした場合のみ外部確認可能。記事追加を再開する場合は、独立レビューPASS + article + SVG + sources + disclosure + `check-posts` + `tests/publish_test.sh` + rendered + CI/Pages + pushed HEADを再確認。
+
 - ワークフロー: `.github/workflows/sns-affiliate-content-loop.yml`
   - 週次または手動で記事ドラフトを1本生成
   - 別のClaude Actionで独立レビュー
