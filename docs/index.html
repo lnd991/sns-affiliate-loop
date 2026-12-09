@@ -55,7 +55,7 @@ layout: null
   </header>
 
   <main>
-    <div class="hero">
+    <div class="hero fade-in">
       <p class="hero-eyebrow">{{ site.data.editorial.eyebrow | default: "PRACTICAL GUIDES" }}</p>
       <h1>{{ site.title }}</h1>
       <p>{{ site.data.editorial.intro | default: site_description }}</p>
@@ -72,7 +72,7 @@ layout: null
       </form>
     </div>
 
-    <section class="guide-nav" aria-label="おすすめガイド">
+    <section class="guide-nav fade-in" aria-label="おすすめガイド">
       {% for category in site.data.editorial.categories limit:3 %}
       <a href="{{ '/search.html' | relative_url }}?q={{ category.search_query | cgi_escape }}">
         <span>{{ forloop.index | prepend: '0' }}</span>
@@ -84,7 +84,7 @@ layout: null
 
     {% assign latest = site.posts.first %}
     {% if paginator.page == 1 and latest %}
-    <section class="featured" aria-labelledby="featured-title">
+    <section class="featured fade-in" aria-labelledby="featured-title">
       <p class="section-eyebrow">LATEST GUIDE</p>
       <a href="{{ latest.url | relative_url }}">
         {% if latest.image %}
@@ -102,7 +102,7 @@ layout: null
     </section>
     {% endif %}
 
-    <nav class="topic-filter" aria-label="記事カテゴリー">
+    <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
       <button type="button" class="active" data-topic="all">すべて <span>{{ site.posts | size }}</span></button>
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
@@ -111,7 +111,7 @@ layout: null
       {% endfor %}
     </nav>
 
-    <ul class="post-list" id="topic-posts">
+    <ul class="post-list fade-in" id="topic-posts">
       {% for post in paginator.posts %}
       {% unless paginator.page == 1 and post.url == latest.url %}
       {% assign topic = post.category | default: site.data.editorial.default_category %}

@@ -479,7 +479,7 @@ article.post .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 28p
 .category-label {
   display: inline-block;
   margin-right: 14px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--accent);
   border-radius: 999px;
   background: var(--card);
   color: var(--accent);
@@ -505,6 +505,11 @@ article.post .hero-img {
   border-radius: var(--radius);
   margin: 0 0 34px;
   display: block;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+article.post .hero-img:hover {
+  transform: scale(1.02);
+  filter: saturate(1.15) contrast(1.05);
 }
 
 article.post p { margin: 0 0 1.5em; }
@@ -855,6 +860,23 @@ article.post .back,
 .category-network { --accent: var(--cat-network); --accent-2: #c2410c; }
 .category-learn { --accent: var(--cat-learn); --accent-2: #047857; }
 .category-business { --accent: var(--cat-business); --accent-2: #b91c1c; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeInUp 0.6s ease-out both;
+}
+.fade-in:nth-child(2) { animation-delay: 0.1s; }
+.fade-in:nth-child(3) { animation-delay: 0.2s; }
+.fade-in:nth-child(4) { animation-delay: 0.3s; }
 
 @media (max-width: 560px) {
   body { font-size: 16px; }
