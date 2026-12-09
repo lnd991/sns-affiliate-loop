@@ -148,3 +148,93 @@
 理由: 記事一覧と分離した「広告」表示であれば、読者が記事の推奨と誤認しにくい。記事内への埋め込みや商品推奨は行わない。
 
 注意: 掲載許可は2026-12-09にサイト所有者が確認済み。提携条件・成果条件の詳細は未確認のため、A8管理画面で確認できた時点で本ファイルを更新する。
+
+## 追加提供された広告素材 (2026-12-10)
+
+ユーザー（サイト所有者）から追加で提供された8クリエイティブ。クリックURL・画像URL・計測ピクセルをそのまま記録する。`sponsor-unit.html` に variant を追加済みだが、**トップページのローテーションや記事CTAには未接続**（掲載位置は未決定）。
+
+確認方法: `px.a8.net` のリダイレクトを追跡し、遷移先LPのURLとタイトルを確認。掲載許可は素材の提供元であるサイト所有者の指示による。
+
+### 12. BizAir+5G 300×250
+
+- 広告主・商品: BizAir+5G（法人向け5G対応店舗Wi-Fi） / 株式会社ビズプラス（bizplus.jp）
+- クリックURL: `https://px.a8.net/svt/ejp?a8mat=4BIND2+8KZZQQ+2BZM+355N8H`
+- 画像URL: `https://www21.a8.net/svt/bgt?aid=261210566519&wid=001&eno=01&mid=s00000010885019006000&mc=1`
+- 計測ピクセル: `https://www13.a8.net/0.gif?a8mat=4BIND2+8KZZQQ+2BZM+355N8H`
+- 遷移先: `https://mobile.bizplus.jp/bizair-wo/`
+- 遷移先タイトル: 法人向け5G対応店舗Wi-FiならBizAir+5G
+- テーマ適合: 高（自宅・店舗のネットワーク環境）
+- variant: `bizair300`
+
+### 13. BizAir+5G 728×90
+
+- クリックURL: `https://px.a8.net/svt/ejp?a8mat=4BIND2+8KZZQQ+2BZM+356XJ5`
+- 画像URL: `https://www27.a8.net/svt/bgt?aid=261210566519&wid=001&eno=01&mid=s00000010885019012000&mc=1`
+- 計測ピクセル: `https://www14.a8.net/0.gif?a8mat=4BIND2+8KZZQQ+2BZM+356XJ5`
+- 遷移先・タイトル・テーマ適合: 上記と同じ
+- variant: `bizair728`
+
+### 14. EasyFactor 300×250
+
+- 広告主・商品: EasyFactor（イージーファクター）クラウドを使ったオンラインファクタリング
+- クリックURL: `https://px.a8.net/svt/ejp?a8mat=4BIND2+AAX2NM+4EKW+HXKQP`
+- 画像URL: `https://www26.a8.net/svt/bgt?aid=261210566623&wid=001&eno=01&mid=s00000020552003012000&mc=1`
+- 計測ピクセル: `https://www19.a8.net/0.gif?a8mat=4BIND2+AAX2NM+4EKW+HXKQP`
+- 遷移先: `https://media.easyfactor.jp/`
+- 遷移先タイトル: EasyFactor（イージーファクター）|クラウドを用いたオンラインファクタリング
+- テーマ適合: 中（フリーランス・副業の資金調達。ただし金融サービスなので記事本文での推奨は慎重に）
+- variant: `easyfactor300`
+
+### 15. EasyFactor 468×60
+
+- クリックURL: `https://px.a8.net/svt/ejp?a8mat=4BIND2+AAX2NM+4EKW+HWI5T`
+- 画像URL: `https://www25.a8.net/svt/bgt?aid=261210566623&wid=001&eno=01&mid=s00000020552003007000&mc=1`
+- 計測ピクセル: `https://www19.a8.net/0.gif?a8mat=4BIND2+AAX2NM+4EKW+HWI5T`
+- 遷移先・タイトル・テーマ適合: 上記と同じ
+- variant: `easyfactor468`
+
+### 16. フレッツ光 468×60
+
+- 広告主・商品: フレッツ光（ヒカリ電話ドットコム）
+- クリックURL: `https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TOYW1`
+- 画像URL: `https://www25.a8.net/svt/bgt?aid=261210566536&wid=001&eno=01&mid=s00000007633011034000&mc=1`
+- 計測ピクセル: `https://www12.a8.net/0.gif?a8mat=4BIND2+8V4D0Y+1MWA+1TOYW1`
+- 遷移先: `https://denwa-hikari.com/flets`
+- 遷移先タイトル: 高速インターネット回線はフレッツ光｜ヒカリ電話ドットコム
+- テーマ適合: 高（自宅回線）
+- variant: `flets468`
+
+### 17. フレッツ光 728×90
+
+- クリックURL: `https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT`
+- 画像URL: `https://www28.a8.net/svt/bgt?aid=261210566536&wid=001&eno=01&mid=s00000007633011035000&mc=1`
+- 計測ピクセル: `https://www14.a8.net/0.gif?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT`
+- 遷移先・タイトル・テーマ適合: 上記と同じ
+- variant: `flets728`
+
+### 18. 藤ノ井俊樹の旬の厳選10銘柄 728×90
+
+- 広告主・商品: 藤ノ井俊樹の旬の厳選10銘柄（投資情報・株式レポート / fpo.jp）
+- クリックURL: `https://px.a8.net/svt/ejp?a8mat=4BIND2+8BH22A+ONS+TVBF5`
+- 画像URL: `https://www25.a8.net/svt/bgt?aid=261210566503&wid=001&eno=01&mid=s00000003196005017000&mc=1`
+- 計測ピクセル: `https://www11.a8.net/0.gif?a8mat=4BIND2+8BH22A+ONS+TVBF5`
+- 遷移先: `https://www.fpo.jp/the10/new-year/2026/a8.html`（`https://www.fpo.jp/the10/` からリダイレクト）
+- 遷移先タイトル: 藤ノ井俊樹の旬の厳選10銘柄［2025年新春号］（A8.net）
+- テーマ適合: 低（株式投資。副業・資産形成に触れるが、当サイトの主題ではない。金融商品なので本文での推奨は行わない）
+- variant: `fpo728`
+
+### 19. 藤ノ井俊樹の旬の厳選10銘柄 320×50
+
+- クリックURL: `https://px.a8.net/svt/ejp?a8mat=4BIND2+8BH22A+ONS+TT69D`
+- 画像URL: `https://www26.a8.net/svt/bgt?aid=261210566503&wid=001&eno=01&mid=s00000003196005007000&mc=1`
+- 計測ピクセル: `https://www11.a8.net/0.gif?a8mat=4BIND2+8BH22A+ONS+TT69D`
+- 遷移先・タイトル・テーマ適合: 上記と同じ
+- variant: `fpo320`
+
+### 掲載時の扱い (2026-12-10)
+
+- サイズのうちカード枠に収まるのは 300×250（bizair300, easyfactor300）。728×90・468×60・320×50は横幅が広く、現行の記事一覧カード幅には合わないため、掲載するなら別の位置（記事上部の全幅枠など）を検討する。
+- テーマ適合の高い bizair300（ネットワーク）と flets468/flets728（回線）は、networkカテゴリの記事内スポンサー枠やトップページのローテーションに追加できる。
+- easyfactor300 は business カテゴリ向け。金融サービスのため、記事本文で推奨する記述は追加しない。
+- fpo728/fpo320 はテーマ適合が低いため、掲載しない方針を推奨する。
+- 掲載位置を決めたら、`docs/index.html` のローテーション（現在 `paginator.page % 5`）または `post.html` のカテゴリ別 include を更新し、本ファイルに決定を追記する。
