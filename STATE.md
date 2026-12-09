@@ -76,19 +76,19 @@
   - KPI: GA4の記事別広告クリックを先行指標、ネットワークの確定成果を別指標として管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 78 (2026-12-04に62本、2026-12-09に新テーマ5本、2026-12-09に追加11本)
-  - local_source_posts: 78 (公開済み)
-  - source_checked_posts: 78 (一次資料URL・確認日を記載)
-  - reviewed_posts: 78 (独立レビューPASS)
+  - published_posts: 81 (2026-12-04に62本、2026-12-09に新テーマ5本、2026-12-09に追加13本)
+  - local_source_posts: 79 (公開済み)
+  - source_checked_posts: 79 (一次資料URL・確認日を記載)
+  - reviewed_posts: 79 (独立レビューPASS)
   - pages_build: success (2026-12-09、新記事の日付修正後に再確認)
-  - reference_links: 全78記事でMarkdownリンク化を確認、公開HTMLでアンカー表示を確認
+  - reference_links: 全79記事でMarkdownリンク化を確認、公開HTMLでアンカー表示を確認
   - site_checks: `scripts/check-posts.js` と `tests/publish_test.sh` がPASS、`verify.yml` もsuccess
   - source_urls_unique: 31 (直接200: 29 / bot保護403: 2、r.jina.aiで内容確認)
   - pageviews: 計測開始(データ蓄積中)
   - affiliate_clicks: 計測開始(記事CTA + A8広告リンク)。クリックと購入・申込み成果は別
 - next_actions:
-  - 全78記事の出典照合と独立レビューは完了し、公開対象を確定した
-  - 公開後、GitHub Pagesのビルド成功とsitemap内86 URLのHTTP 200を確認済み
+  - 全79記事の出典照合と独立レビューは完了し、公開対象を確定した
+  - 公開後、GitHub Pagesのビルド成功とsitemap内85 URLのHTTP 200を確認済み
   - 参考資料31 URL、内部リンク139件、公開テスト、GA4タグ実装の確認も完了
   - 参考資料100件のリンク化と、公開記事の静的検査・公開時広告承認ガードを追加済み。`verify.yml` はsuccess
   - 次はA8管理画面で提携条件・成果条件を確認し、未承認・掲載不可と判明した広告は `sponsor-unit.html`・記事の `affiliate_link`・`ADS.md` から外す
