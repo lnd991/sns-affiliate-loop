@@ -131,12 +131,17 @@ layout: null
       {% unless paginator.page == 1 and post.url == latest.url %}
       {% assign topic = post.category | default: site.data.editorial.default_category %}
       {% assign post_minutes = post.content | strip_html | size | divided_by: 500 | plus: 1 %}
+      {% assign topic_label = topic %}
+      {% for category in site.data.editorial.categories %}
+        {% if category.key == topic %}{% assign topic_label = category.label %}{% break %}{% endif %}
+      {% endfor %}
       <li class="post-card category-{{ topic }}" data-topic="{{ topic }}">
         <a href="{{ post.url | relative_url }}">
           {% if post.image %}
           <img class="thumb" src="{{ post.image | relative_url }}" alt="" loading="lazy" width="720" height="405">
           {% endif %}
           <div class="body">
+            <span class="card-cat">{{ topic_label }}</span>
             <h2>{{ post.title }}</h2>
             <div class="card-meta">
               <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>

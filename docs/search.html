@@ -115,7 +115,8 @@ sitemap: false
                 ? '<img class="thumb" src="' + post.image + '" alt="" loading="lazy" width="720" height="405">'
                 : '';
               return '<li class="post-card category-' + (post.category || 'desk') + '"><a href="' + post.url + '">' + thumb +
-                '<div class="body"><h2>' + highlight(post.title, query) + '</h2>' +
+                '<div class="body"><span class="card-cat">' + escapeHtml(post.category_label || post.category || '') + '</span>' +
+                '<h2>' + highlight(post.title, query) + '</h2>' +
                 '<time>' + post.date + '</time><p class="result-excerpt">' + highlight(post.excerpt, query) + '</p></div></a></li>';
             }).join('');
           }

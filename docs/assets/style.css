@@ -585,6 +585,15 @@ mark {
   font-size: 0.8rem;
   margin-top: auto;
 }
+.card-cat {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
 
 .pagination {
   display: grid;
