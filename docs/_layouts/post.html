@@ -253,6 +253,19 @@
       var printButton = document.getElementById('print-page');
       if (printButton) printButton.addEventListener('click', function () { window.print(); });
 
+      // 表をモバイルで横スクロールできるようにする
+      (function () {
+        var article = document.querySelector('article.post');
+        if (!article) return;
+        article.querySelectorAll('table').forEach(function (table) {
+          if (table.parentElement && table.parentElement.classList.contains('table-scroll')) return;
+          var wrap = document.createElement('div');
+          wrap.className = 'table-scroll';
+          table.parentNode.insertBefore(wrap, table);
+          wrap.appendChild(table);
+        });
+      }());
+
       // 目次: h2見出しから自動生成する
       (function () {
         var toc = document.getElementById('toc');
