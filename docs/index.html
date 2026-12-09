@@ -119,7 +119,8 @@ layout: null
       <button type="button" class="active" data-topic="all">すべて <span>{{ site.posts | size }}</span></button>
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
-      <button type="button" class="category-{{ category.key }}" data-topic="{{ category.key }}">{{ category.label }}</button>
+      {% assign cat_count = site.posts | where: "category", category.key | size %}
+      <button type="button" class="category-{{ category.key }}" data-topic="{{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></button>
       {% endunless %}
       {% endfor %}
     </nav>
