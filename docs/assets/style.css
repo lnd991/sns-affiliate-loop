@@ -515,24 +515,33 @@ article.post {
 
 article.post h2 {
   font-size: clamp(1.3rem, 3vw, 1.6rem);
-  line-height: 1.6;
+  line-height: 1.55;
   letter-spacing: -0.01em;
   margin: 2.8em 0 0.9em;
-  padding-top: 1.1em;
-  border-top: 1px solid var(--line);
+  padding: 1em 0 0.6em 1.2em;
+  border-left: 5px solid var(--accent);
+  border-top: 0;
+  background: color-mix(in srgb, var(--accent) 4%, var(--card));
+  border-radius: 0 10px 10px 0;
   scroll-margin-top: 100px;
 }
 article.post h3 {
   font-size: 1.15rem;
   line-height: 1.65;
+  letter-spacing: -0.005em;
   margin: 2.3em 0 0.8em;
+  padding: 0.5em 0 0.5em 1em;
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 2%, var(--card));
+  border-radius: 0 8px 8px 0;
   scroll-margin-top: 100px;
 }
 article.post h2:first-child,
 article.post h3:first-child {
   margin-top: 0;
   padding-top: 0;
-  border-top: 0;
+  border-left: 0;
+  background: transparent;
 }
 article.post ul,
 article.post ol {

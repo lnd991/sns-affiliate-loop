@@ -115,7 +115,7 @@ layout: null
       {% for post in paginator.posts %}
       {% unless paginator.page == 1 and post.url == latest.url %}
       {% assign topic = post.category | default: site.data.editorial.default_category %}
-      <li class="post-card" data-topic="{{ topic }}">
+      <li class="post-card category-{{ topic }}" data-topic="{{ topic }}">
         <a href="{{ post.url | relative_url }}">
           {% if post.image %}
           <img class="thumb" src="{{ post.image | relative_url }}" alt="" loading="lazy" width="720" height="405">
