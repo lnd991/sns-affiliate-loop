@@ -70,7 +70,7 @@ layout: null
         <div><strong>{{ site.posts | size }}</strong><span>公開記事</span></div>
         {% assign active_categories = site.data.editorial.categories | where_exp: "category", "category.legacy != true" %}
         <div><strong>{{ active_categories | size }}</strong><span>ガイド分類</span></div>
-        <div><strong>実用</strong><span>記事方針</span></div>
+        <div><strong>{% if site.posts.first %}{{ site.posts.first.date | date: "%m-%d" }}{% else %}-{% endif %}</strong><span>最終更新</span></div>
       </div>
       <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
         <label for="site-search-input">記事を検索</label>
