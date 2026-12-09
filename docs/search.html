@@ -65,6 +65,22 @@ sitemap: false
       fetch('{{ "/search.json" | relative_url }}')
         .then(function (response) { return response.json(); })
         .then(function (posts) {
+          function escapeHtml(text) {
+            return String(text)
+              .replace(/&/g, '&amp;')
+              .replace(/</g, '&lt;')
+              .replace(/>/g, '&gt;')
+              .replace(/"/g, '&quot;');
+          }
+          function highlight(text, query) {
+            var safe = escapeHtml(text || '');
+            if (!query) return safe;
+            var lower = safe.toLowerCase();
+            var needle = escapeHtml(query).toLowerCase();
+            var idx = lower.indexOf(needle);
+            if (idx === -1) return safe;
+            return safe.slice(0, idx) + '<mark>' + safe.slice(idx, idx + needle.length) + '</mark>' + safe.slice(idx + needle.length);
+          }
           function search() {
             var query = input.value.trim();
             var normalized = query.toLowerCase();
@@ -99,8 +115,8 @@ sitemap: false
                 ? '<img class="thumb" src="' + post.image + '" alt="" loading="lazy" width="720" height="405">'
                 : '';
               return '<li class="post-card category-' + (post.category || 'desk') + '"><a href="' + post.url + '">' + thumb +
-                '<div class="body"><h2>' + post.title + '</h2>' +
-                '<time>' + post.date + '</time><p class="result-excerpt">' + (post.excerpt || '') + '</p></div></a></li>';
+                '<div class="body"><h2>' + highlight(post.title, query) + '</h2>' +
+                '<time>' + post.date + '</time><p class="result-excerpt">' + highlight(post.excerpt, query) + '</p></div></a></li>';
             }).join('');
           }
           form.addEventListener('submit', function (event) {

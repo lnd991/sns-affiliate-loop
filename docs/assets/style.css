@@ -502,6 +502,12 @@ main { padding-top: 56px; padding-bottom: 80px; }
   line-height: 1.75;
   margin: 14px 0 0;
 }
+mark {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  color: var(--fg);
+  border-radius: 3px;
+  padding: 0 2px;
+}
 .empty-state {
   grid-column: 1 / -1;
   list-style: none;
