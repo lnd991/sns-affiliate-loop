@@ -489,6 +489,24 @@ article.post .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 28p
   font-size: 0.78rem;
   font-weight: 700;
 }
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.meta time {
+  font-variant-numeric: tabular-nums;
+}
+.meta-divider {
+  color: var(--line);
+  font-size: 0.85rem;
+}
+.meta-reading {
+  font-size: 0.85rem;
+}
 .breadcrumb {
   display: flex;
   gap: 10px;

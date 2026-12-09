@@ -90,7 +90,12 @@
       {% for category in site.data.editorial.categories %}
         {% if page.category == category.key %}{% assign category_label = category.label %}{% break %}{% endif %}
       {% endfor %}
-      <p class="meta"><span class="category-label">{{ category_label }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time><span aria-hidden="true"> · </span>{{ minutes }}分で読めます</p>
+      <div class="meta">
+        <span class="category-label">{{ category_label }}</span>
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+        <span class="meta-divider" aria-hidden="true">·</span>
+        <span class="meta-reading">{{ minutes }}分で読めます</span>
+      </div>
 
       {% if page.image %}
       <img class="hero-img" src="{{ page.image | relative_url }}" alt="" width="720" height="405">
