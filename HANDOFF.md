@@ -2,7 +2,7 @@
 
 - loop_id: sns-affiliate-content-engine
 - 主目的・現在のテーマ: `docs/_data/editorial.yml` を参照。テーマを切り替えるときは同ファイルの編集設定を更新する。
-- 現在の公開先: GitHub Pages / Jekyll。公開記事は133本 (2026-12-04に62本、2026-12-09に新テーマ37本、2026-12-09に追加34本)。
+- 現在の公開先: GitHub Pages / Jekyll。公開記事は134本（2026-12-10時点。`iteration-142` 追加）。
 - 今回の変更: 編集テーマを「在宅ワーク・副業のデスク環境と学び」へ転換し、新記事5本（066〜070）を独立レビューPASS後に公開。トップ広告をテーマ適合5件のローテーションへ変更し、記事4本にCTAを追加。続けて、追加4本（071請求書・インボイス、072テレワーク労働時間、073自宅Wi-Fiセキュリティ、074動画編集PC要件）を独立レビューPASS後に公開。
 
 ## デザイン刷新 (2026-12-09)
@@ -89,6 +89,7 @@
 37. 2026-12-09に追加63本（139在宅作業の回線選定とWi-Fi環境）を独立レビューPASS後に公開した。publish.shで記事とヒーロー画像を同一コミットにstagingするよう修正し、publishコミット後のCI失敗（image not found）パターンを解消した。公開記事は131本、sitemapは137 URL。
 38. 2026-12-09に追加64本（140在宅作業の学習計画とスキルアップ）を独立レビューPASS後に公開した。publish.shで記事とヒーロー画像を同一コミットにstagingするよう修正し、publishコミット後のCI失敗（image not found）パターンを解消した。公開記事は132本、sitemapは138 URL。
 39. 2026-12-09に追加65本（141在宅作業のHP制作と集客ページ）を独立レビューPASS後に公開した。publish.shで記事とヒーロー画像を同一コミットにstagingするよう修正し、publishコミット後のCI失敗（image not found）パターンを解消した。公開記事は133本、sitemapは139 URL。
+40. 2026-12-10 `iteration-142-affiliate-advertising-checklist`「アフィリエイト広告を記事に入れる前の表示・内容・提携確認」を独立レビューPASS後に公開。記事と `post-142.svg` を `9d45a0b` で同一コミット。消費者庁4出典、確認日2026-12-10、特定商品非推奨。`check-posts` 134記事・`tests/publish_test.sh`・CI・Pages・rendered ads/disclosure/source/imageを確認。公開記事は134本。
 
 ## 関連ファイル
 

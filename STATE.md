@@ -6,7 +6,7 @@
 - phase: 3
 - level: L3 (limited allowlist publishing; recurring generation inactive)
 - status: published
-- last_run: 2026-12-09
+- last_run: 2026-12-10
 - findings:
   - Iteration #1: アフィリエイトSNSのCVが高いコンテンツ類型とトレンド傾向を整理
   - Iteration #2: 具体ドラフトを1本生成
@@ -60,7 +60,8 @@
   - 2026-12-09 不具合修正: 新記事の `date` がビルド時刻より未来になりJekyllが5本を除外していたため、JST 00:00へ修正。`publish.sh` の公開日をJST基準にし、`check-posts.js` に未来日付の検査を追加した。
   - 2026-12-09 デザイン刷新: デザインギャラリー（sankoudesign.com）を参考に、白基調・大きなタイポグラフィ・カードグリッドのモダンなデザインへ全面刷新。カテゴリ別カラーテーマ（desk青/device紫/network橙/learn緑/business赤）、ヒーローSVG133点を5パターン×カテゴリ配色で一括再生成（`scripts/generate-post-svgs.js`）、CTA・スポンサー枠のカード化と広告主名表示、目次（自動生成＋スクロール追従）、前後記事ナビ、関連記事カード（同カテゴリ優先）、検索・404ページ刷新、favicon/OGカバー刷新、prefers-reduced-motion対応。フッター統一（ブランド＋ナビ＋RSS）、ページ番号付きページネーション、本文へスキップリンク、theme-color/manifestも新アイデンティティに統一。
   - 2026-12-09 広告面の改善: 記事CTAのない記事に「広告」ラベル付きの文脈スポンサー枠を1枠追加（カテゴリ別に出し分け、計測ピクセルの重複を回避）。CTAカードに広告主名（`affiliate_advertiser`）を表示し、既存65記事のfront matterへ広告主名をbackfillした。
-  - 2026-12-10 広告素材追加: ユーザー提供の8クリエイティブ（BizAir+5G 300×250/728×90、EasyFactor 300×250/468×60、フレッツ光 468×60/728×90、投資情報 728×90/320×50）を `ADS.md` に記録し、`sponsor-unit.html` に variant を追加。遷移先はHTTP追跡で確認済み。掲載位置は未決定（トップのローテーション・記事CTAには未接続）。
+  - 2026-12-10 広告素材追加: ユーザー提供の8クリエイティブ（BizAir+5G 300×250/728×90、EasyFactor 300×250/468×60、フレッツ光 468×60/728×90、投資情報 728×90/320×50）を `ADS.md` に記録し、`sponsor-unit.html` に variant を追加。遷移先はHTTP追跡で確認済み。`e27d413` でトップの7件ローテーションとカテゴリ別記事枠に配置した。
+  - 2026-12-10 新規公開: `iteration-142-affiliate-advertising-checklist`「アフィリエイト広告を記事に入れる前の表示・内容・提携確認」を独立レビューPASS後に公開。アフィリエイト広告の表示、優良誤認・有利誤認、No.1、広告主・商品・プログラム・ASP条件、出典・確認日、GA4 `affiliate_click`・購入/申込みCV・ネットワーク確定成果・A8確定収益の区別、特定商品非推奨。消費者庁4出典、確認日2026-12-10、`post-142.svg`。記事とSVGを `9d45a0b` で同一コミット公開。公開記事134本。
 - blockers:
   - A8の7広告素材と楽天市場の汎用リンクはユーザー提供。掲載許可は2026-12-09にサイト所有者が確認済みだが、提携条件・成果条件の詳細はA8管理画面で未確認
   - Human Gate承認の記録(Issue Close)は未使用。今回はauto-publish経路で公開
@@ -79,7 +80,7 @@
   - KPI: GA4の記事別広告クリックを先行指標、ネットワークの確定成果を別指標として管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 133 (2026-12-04に62本、2026-12-09に新テーマ37本、2026-12-09に追加34本)
+  - published_posts: 134 (2026-12-04に62本、2026-12-09に新テーマ37本、2026-12-09に追加34本、2026-12-10に追加1本)
   - local_source_posts: 79 (公開済み)
   - source_checked_posts: 79 (一次資料URL・確認日を記載)
   - reviewed_posts: 79 (独立レビューPASS)
