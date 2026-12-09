@@ -112,7 +112,7 @@
       {% if page.affiliate_link %}
       {% unless content contains 'data-affiliate="1"' %}
       <div class="cta-card">
-        <p class="cta-kicker">この記事の広告主 <span class="cta-pr">(PR)</span></p>
+        <p class="cta-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}この記事の広告主{% endif %} <span class="cta-pr">(PR)</span></p>
         <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta" class="cta-link">
           <span class="cta-title">紹介先を確認する</span>
           <span class="cta-arrow" aria-hidden="true">→</span>

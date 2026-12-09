@@ -79,6 +79,9 @@ fi
 # Optional affiliate link line: "- アフィリエイトリンク: <url>"
 LINK=$(grep -m1 -E '^- アフィリエイトリンク:' "${DRAFT}" \
   | sed -E -e 's/^- アフィリエイトリンク:[[:space:]]*//' -e 's/^`//' -e 's/`$//') || true
+# Optional affiliate advertiser line: "- アフィリエイト広告主: <名>"
+ADVERTISER=$(grep -m1 -E '^- アフィリエイト広告主:' "${DRAFT}" \
+  | sed -E -e 's/^- アフィリエイト広告主:[[:space:]]*//') || true
 if printf '%s' "${LINK}" | grep -qE 'プレースホルダー|placeholder|^$'; then
   LINK=""
 fi
@@ -169,6 +172,11 @@ if [ -n "${LINK}" ]; then
 fi
 IMAGE_LINE=""
 if [ -n "${IMAGE}" ]; then IMAGE_LINE="image: ${IMAGE}"; fi
+AFFILIATE_ADVERTISER_LINE=""
+if [ -n "${ADVERTISER}" ]; then
+  SAFE_ADVERTISER=$(printf '%s' "${ADVERTISER}" | sed 's/"/\\"/g')
+  AFFILIATE_ADVERTISER_LINE="affiliate_advertiser: \"${SAFE_ADVERTISER}\""
+fi
 
 cat > "${POST_FILE}" <<EOF
 ---
@@ -180,6 +188,7 @@ date: ${DATE} 00:00:00 +0900
 ${IMAGE_LINE}
 ${AFFILIATE_FLAG}
 ${AFFILIATE_LINK_LINE}
+${AFFILIATE_ADVERTISER_LINE}
 ---
 
 ${BODY}
