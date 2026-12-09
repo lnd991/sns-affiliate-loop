@@ -157,7 +157,7 @@ layout: null
       <!-- A8広告は記事一覧の外側に「広告」ラベル付きで表示する。追加・変更時は ADS.md を更新する。 -->
     </ul>
 
-    {% assign ad_variant = paginator.page | modulo: 5 %}
+    {% assign ad_variant = paginator.page | modulo: 7 %}
     <aside class="inline-sponsor" aria-label="広告">
       <span class="sponsor-kicker">広告</span>
       {% case ad_variant %}
@@ -165,7 +165,9 @@ layout: null
         {% when 2 %}{% include sponsor-unit.html variant="fhv" %}
         {% when 3 %}{% include sponsor-unit.html variant="fg2" %}
         {% when 4 %}{% include sponsor-unit.html variant="el4" %}
-        {% else %}{% include sponsor-unit.html variant="ex" %}
+        {% when 5 %}{% include sponsor-unit.html variant="ex" %}
+        {% when 6 %}{% include sponsor-unit.html variant="bizair300" %}
+        {% else %}{% include sponsor-unit.html variant="easyfactor300" %}
       {% endcase %}
     </aside>
 

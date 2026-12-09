@@ -140,7 +140,7 @@
 追加提供された素材のうち、BSP Design 300×250をトップページのローテーションに残した。468×60のBSP Designは、カード幅に合わないため未使用。
 
 - 掲載場所: 記事一覧グリッドの**外側**、ページネーションの直前。`inline-sponsor` として「広告」ラベルを表示し、記事カードと視覚的に分離する
-- ローテーション: `paginator.page % 5` で PC WRAP → オフィスコム → とくとくBB光 → 朱雀スタジオ → BSP Design の5件
+- ローテーション: `paginator.page % 5` で PC WRAP → オフィスコム → とくとくBB光 → 朱雀スタジオ → BSP Design の5件（2026-12-10に7件へ拡張。下記「掲載決定 (2026-12-10)」参照）
 - リンク属性: `rel="sponsored noopener nofollow"`、`target="_blank"`、`data-affiliate="1"`、広告名付き
 - 記事CTA: テーマ適合する4記事に `affiliate_link` を設定（前節）
 - カテゴリ絞り込み中は広告を非表示にする
@@ -237,4 +237,17 @@
 - テーマ適合の高い bizair300（ネットワーク）と flets468/flets728（回線）は、networkカテゴリの記事内スポンサー枠やトップページのローテーションに追加できる。
 - easyfactor300 は business カテゴリ向け。金融サービスのため、記事本文で推奨する記述は追加しない。
 - fpo728/fpo320 はテーマ適合が低いため、掲載しない方針を推奨する。
-- 掲載位置を決めたら、`docs/index.html` のローテーション（現在 `paginator.page % 5`）または `post.html` のカテゴリ別 include を更新し、本ファイルに決定を追記する。
+### 掲載決定 (2026-12-10)
+
+サイト所有者から「掲載位置はお任せ」との指示を受け、以下のとおり配置した。
+
+- **トップページのローテーション**: 5件 → 7件へ拡張（`paginator.page % 7`）。dx → fhv → fg2 → el4 → ex → bizair300 → easyfactor300。カード枠に収まる300×250のみ追加
+- **記事内の文脈スポンサー枠**（記事CTAのない記事）:
+  - desk → fhv（オフィスコム）
+  - device → dx（PC WRAP）
+  - network → flets728（フレッツ光 728×90。記事カラム780px幅に収まる）
+  - learn → eqh（CJ School）
+  - business → easyfactor300（EasyFactor 300×250）
+- **未使用**: bizair728・flets468・easyfactor468（横長で、上記の枠では重複または不要）、fpo728・fpo320（テーマ適合が低い）
+- fpo（投資情報）は掲載しない方針。金融・投資系の広告を記事内容と結びつける記述は行わない。
+- 変更ファイル: `docs/index.html`（ローテーション）、`docs/_layouts/post.html`（カテゴリ別include）、`docs/_includes/sponsor-unit.html`（variant）
