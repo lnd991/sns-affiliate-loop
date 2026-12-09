@@ -84,7 +84,7 @@ layout: null
 
     {% assign latest = site.posts.first %}
     {% if paginator.page == 1 and latest %}
-    <section class="featured fade-in" aria-labelledby="featured-title">
+    <section class="featured fade-in category-{{ latest.category | default: site.data.editorial.default_category }}" aria-labelledby="featured-title">
       <p class="section-eyebrow">LATEST GUIDE</p>
       <a href="{{ latest.url | relative_url }}">
         {% if latest.image %}
