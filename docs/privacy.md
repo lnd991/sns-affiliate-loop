@@ -22,7 +22,7 @@ permalink: /privacy.html
 <body>
   <header class="site">
     <div class="inner">
-      <a class="brand" href="{{ site.baseurl }}/">{{ site.title }}</a>
+      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
       <nav><a href="{{ site.baseurl }}/">記事一覧</a></nav>
     </div>
   </header>
