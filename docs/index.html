@@ -74,7 +74,7 @@ layout: null
 
     <section class="guide-nav fade-in" aria-label="おすすめガイド">
       {% for category in site.data.editorial.categories limit:3 %}
-      <a href="{{ '/search.html' | relative_url }}?q={{ category.search_query | cgi_escape }}">
+      <a class="category-{{ category.key }}" href="{{ '/search.html' | relative_url }}?q={{ category.search_query | cgi_escape }}">
         <span>{{ forloop.index | prepend: '0' }}</span>
         <strong>{{ category.label }}</strong>
         <small>{{ category.description }}</small>
@@ -106,7 +106,7 @@ layout: null
       <button type="button" class="active" data-topic="all">すべて <span>{{ site.posts | size }}</span></button>
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
-      <button type="button" data-topic="{{ category.key }}">{{ category.label }}</button>
+      <button type="button" class="category-{{ category.key }}" data-topic="{{ category.key }}">{{ category.label }}</button>
       {% endunless %}
       {% endfor %}
     </nav>
