@@ -129,6 +129,18 @@
         </a>
       </div>
       {% endunless %}
+      {% else %}
+      <aside class="inline-sponsor article-sponsor" aria-label="広告">
+        <span class="sponsor-kicker">広告</span>
+        {% case page.category %}
+          {% when "device" %}{% include sponsor-unit.html variant="dx" %}
+          {% when "network" %}{% include sponsor-unit.html variant="fg2" %}
+          {% when "learn" %}{% include sponsor-unit.html variant="eqh" %}
+          {% when "business" %}{% include sponsor-unit.html variant="ex" %}
+          {% when "desk" %}{% include sponsor-unit.html variant="fhv" %}
+          {% else %}{% include sponsor-unit.html variant="ex" %}
+        {% endcase %}
+      </aside>
       {% endif %}
 
       {% if page.previous or page.next %}

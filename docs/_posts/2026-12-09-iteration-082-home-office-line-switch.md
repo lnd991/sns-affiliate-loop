@@ -7,6 +7,7 @@ date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
 

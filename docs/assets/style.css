@@ -899,6 +899,21 @@ article.post a { overflow-wrap: anywhere; }
 .inline-sponsor .sponsor-link img { max-height: 270px; object-fit: contain; }
 .inline-sponsor[hidden] { display: none; }
 
+/* 記事内スポンサー枠: 外枠 .inline-sponsor だけを表示し、内側カードの二重枠を避ける */
+.article-sponsor { margin: 44px 0 0; }
+.inline-sponsor .sponsor-card {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  padding: 0;
+  transform: none;
+}
+.inline-sponsor .sponsor-card:hover {
+  border-color: transparent;
+  box-shadow: none;
+  transform: none;
+}
+
 .related {
   margin-top: 52px;
   border-top: 1px solid var(--line);

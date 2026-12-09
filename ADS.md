@@ -17,6 +17,22 @@
 - 記事CTAのリンク属性: レイアウト側で `rel="sponsored noopener"`、`data-affiliate="1"`
 - 掲載許可: 2026-12-09 にサイト所有者が確認済み
 
+### 記事内スポンサー枠 (2026-12-09 追加)
+
+記事CTAを持たない記��ページには、「広告」ラベル付きの `inline-sponsor` を1枠表示する（レイアウト `post.html`）。カテゴリに応じて文脈の合う広告を出し分ける:
+
+| カテゴリ | variant | 広告主 |
+| --- | --- | --- |
+| desk | fhv | オフィスコム |
+| device | dx | PC WRAP |
+| network | fg2 | とくとくBB光 mini |
+| learn | eqh | CJ School |
+| business | ex | BSP Design まるなげHP |
+
+- 1記事につき広告は1枠（記事CTAがある記事はCTAのみ、ない記事はスポンサー枠のみ）とし、計測ピクセルの重複を避ける
+- リンク属性は `rel="sponsored noopener nofollow"`、`target="_blank"`、`data-affiliate="1"`、「広告」ラベル付き
+- 記事CTAの広告主名は front matter `affiliate_advertiser` に記録し、CTAカードに表示する
+
 | variant | 広告主 | 割当記事 | クリックURL |
 | --- | --- | --- | --- |
 | dx | PC WRAP | 中古PCを業務に使う前に | `https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH` |
