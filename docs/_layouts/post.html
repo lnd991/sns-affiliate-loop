@@ -112,6 +112,11 @@
       </aside>
       {% endif %}
 
+      <nav class="toc" id="toc" aria-label="目次" hidden>
+        <p class="toc-title">目次</p>
+        <ol></ol>
+      </nav>
+
       {{ content }}
 
       {% if page.affiliate_link %}
@@ -218,6 +223,27 @@
 
       var printButton = document.getElementById('print-page');
       if (printButton) printButton.addEventListener('click', function () { window.print(); });
+
+      // 目次: h2見出しから自動生成する
+      (function () {
+        var toc = document.getElementById('toc');
+        var article = document.querySelector('article.post');
+        if (!toc || !article) return;
+        var headings = article.querySelectorAll('h2');
+        if (headings.length < 3) return;
+        var list = toc.querySelector('ol');
+        headings.forEach(function (heading, index) {
+          var id = heading.id || 'section-' + (index + 1);
+          heading.id = id;
+          var item = document.createElement('li');
+          var link = document.createElement('a');
+          link.href = '#' + id;
+          link.textContent = heading.textContent;
+          item.appendChild(link);
+          list.appendChild(item);
+        });
+        toc.hidden = false;
+      }());
     }());
   </script>
 </body>
