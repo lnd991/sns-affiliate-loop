@@ -137,7 +137,16 @@
       <h2>あわせて読みたい</h2>
       <ul>
         {% for p in others limit: 3 %}
-        <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+        <li class="related-card">
+          <a href="{{ p.url | relative_url }}">
+            {% if p.image %}
+            <img class="related-thumb" src="{{ p.image | relative_url }}" alt="" loading="lazy" width="320" height="180">
+            {% else %}
+            <img class="related-thumb" src="{{ '/assets/img/seo-cover.svg' | relative_url }}" alt="" loading="lazy" width="320" height="180">
+            {% endif %}
+            <span class="related-title">{{ p.title }}</span>
+          </a>
+        </li>
         {% endfor %}
       </ul>
     </nav>
