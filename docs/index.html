@@ -171,7 +171,17 @@ layout: null
       {% else %}
       <span class="pagination-disabled">← 前のページ</span>
       {% endif %}
-      <span class="pagination-status">{{ paginator.page }} / {{ paginator.total_pages }}</span>
+      <span class="pagination-pages">
+        {% for page_num in (1..paginator.total_pages) %}
+        {% if page_num == paginator.page %}
+        <span class="page-num current" aria-current="page">{{ page_num }}</span>
+        {% elsif page_num == 1 %}
+        <a class="page-num" href="{{ site.baseurl }}/">{{ page_num }}</a>
+        {% else %}
+        <a class="page-num" href="{{ site.baseurl }}/page{{ page_num }}/">{{ page_num }}</a>
+        {% endif %}
+        {% endfor %}
+      </span>
       {% if paginator.next_page %}
       <a class="pagination-next" href="{{ paginator.next_page_path | relative_url }}" rel="next">次のページ →</a>
       {% else %}
