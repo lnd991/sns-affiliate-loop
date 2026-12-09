@@ -80,6 +80,13 @@ sitemap: false
                 result_count: matches.length
               });
             }
+            if (matches.length === 0) {
+              results.innerHTML = '<li class="empty-state">' +
+                '<p class="empty-title">該当する記事が見つかりませんでした</p>' +
+                '<p class="empty-hint">キーワードを変えるか、トップページからカテゴリで探してみてください。</p>' +
+                '<a class="button-link" href="{{ site.baseurl }}/">記事一覧へ戻る</a></li>';
+              return;
+            }
             results.innerHTML = matches.map(function (post) {
               return '<li class="post-card"><a href="' + post.url + '">' +
                 '<div class="body"><h2>' + post.title + '</h2>' +

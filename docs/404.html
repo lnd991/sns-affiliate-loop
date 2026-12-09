@@ -23,10 +23,11 @@ sitemap: false
   </header>
   <main>
     <div class="hero not-found">
-      <p class="eyebrow">404</p>
+      <p class="not-found-code" aria-hidden="true">404</p>
+      <p class="eyebrow">PAGE NOT FOUND</p>
       <h1>ページが見つかりません</h1>
       <p>URLが変更されたか、記事が移動した可能性があります。トップページから記事を探してください。</p>
-      <p><a class="button-link" href="{{ site.baseurl }}/">記事一覧へ戻る</a></p>
+      <p><a class="button-link" href="{{ site.baseurl }}/">記事一覧へ戻る</a> <a class="button-link ghost" href="{{ '/search.html' | relative_url }}">記事を検索する</a></p>
     </div>
   </main>
   <footer class="site">
