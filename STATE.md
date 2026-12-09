@@ -76,7 +76,7 @@
   - KPI: GA4の記事別広告クリックを先行指標、ネットワークの確定成果を別指標として管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 88 (2026-12-04に62本、2026-12-09に新テーマ5本、2026-12-09に追加20本)
+  - published_posts: 89 (2026-12-04に62本、2026-12-09に新テーマ5本、2026-12-09に追加21本)
   - local_source_posts: 79 (公開済み)
   - source_checked_posts: 79 (一次資料URL・確認日を記載)
   - reviewed_posts: 79 (独立レビューPASS)
