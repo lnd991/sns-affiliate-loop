@@ -64,7 +64,7 @@
   }
   </script>
 </head>
-<body>
+<body class="category-{{ page.category | default: site.data.editorial.default_category }}">
   <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
   <header class="site">
     <div class="inner">
@@ -111,9 +111,13 @@
 
       {% if page.affiliate_link %}
       {% unless content contains 'data-affiliate="1"' %}
-      <p class="cta">
-        <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta">紹介先を確認する(PR)</a>
-      </p>
+      <div class="cta-card">
+        <p class="cta-kicker">この記事の広告主 <span class="cta-pr">(PR)</span></p>
+        <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta" class="cta-link">
+          <span class="cta-title">紹介先を確認する</span>
+          <span class="cta-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
       {% endunless %}
       {% endif %}
 
