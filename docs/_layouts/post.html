@@ -258,9 +258,10 @@
         var toc = document.getElementById('toc');
         var article = document.querySelector('article.post');
         if (!toc || !article) return;
-        var headings = article.querySelectorAll('h2');
+        var headings = Array.prototype.slice.call(article.querySelectorAll('h2'));
         if (headings.length < 3) return;
         var list = toc.querySelector('ol');
+        var links = [];
         headings.forEach(function (heading, index) {
           var id = heading.id || 'section-' + (index + 1);
           heading.id = id;
@@ -270,8 +271,22 @@
           link.textContent = heading.textContent;
           item.appendChild(link);
           list.appendChild(item);
+          links.push(link);
         });
         toc.hidden = false;
+
+        // scroll-spy: 現在読んでいる見出しをハイライトする
+        function updateActive() {
+          var current = 0;
+          headings.forEach(function (heading, index) {
+            if (heading.getBoundingClientRect().top <= 140) current = index;
+          });
+          links.forEach(function (link, index) {
+            link.classList.toggle('active', index === current);
+          });
+        }
+        window.addEventListener('scroll', updateActive, { passive: true });
+        updateActive();
       }());
     }());
   </script>
