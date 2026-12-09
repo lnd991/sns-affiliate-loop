@@ -300,6 +300,12 @@ main { padding-top: 56px; padding-bottom: 80px; }
   color: var(--fg);
   text-decoration: none;
   box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.featured > a:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: color-mix(in srgb, var(--accent) 20%, var(--line));
 }
 
 .featured img {
@@ -565,6 +571,17 @@ article.post h2 {
   background: color-mix(in srgb, var(--accent) 4%, var(--card));
   border-radius: 0 10px 10px 0;
   scroll-margin-top: 100px;
+  position: relative;
+}
+article.post h2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--accent), var(--accent-2));
+  border-radius: 0 0 0 10px;
 }
 article.post h3 {
   font-size: 1.15rem;
