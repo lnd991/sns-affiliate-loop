@@ -171,11 +171,14 @@
     </nav>
 
     {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
-    {% if others.size > 0 %}
+    {% assign same_cat = others | where: "category", page.category %}
+    {% assign other_cat = others | where_exp: "p", "p.category != page.category" %}
+    {% assign related = same_cat | concat: other_cat %}
+    {% if related.size > 0 %}
     <nav class="related">
       <h2>あわせて読みたい</h2>
       <ul>
-        {% for p in others limit: 3 %}
+        {% for p in related limit: 3 %}
         <li class="related-card">
           <a href="{{ p.url | relative_url }}">
             {% if p.image %}
