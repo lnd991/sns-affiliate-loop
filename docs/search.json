@@ -7,6 +7,8 @@ layout: null
     "title": {{ post.title | jsonify }},
     "url": {{ post.url | relative_url | jsonify }},
     "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
+    "category": {{ post.category | default: site.data.editorial.default_category | jsonify }},
+    "image": {% if post.image %}{{ post.image | relative_url | jsonify }}{% else %}null{% endif %},
     "excerpt": {{ post.excerpt | strip_html | strip_newlines | truncate: 180 | jsonify }},
     "content": {{ post.content | strip_html | strip_newlines | truncate: 700 | jsonify }}
   }{% unless forloop.last %},{% endunless %}

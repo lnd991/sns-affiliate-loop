@@ -94,7 +94,10 @@ sitemap: false
               return;
             }
             results.innerHTML = matches.map(function (post) {
-              return '<li class="post-card"><a href="' + post.url + '">' +
+              var thumb = post.image
+                ? '<img class="thumb" src="' + post.image + '" alt="" loading="lazy" width="720" height="405">'
+                : '';
+              return '<li class="post-card category-' + (post.category || 'desk') + '"><a href="' + post.url + '">' + thumb +
                 '<div class="body"><h2>' + post.title + '</h2>' +
                 '<time>' + post.date + '</time><p class="result-excerpt">' + (post.excerpt || '') + '</p></div></a></li>';
             }).join('');
