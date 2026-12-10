@@ -3,6 +3,7 @@ layout: post
 title: "オーディオブックで学ぶ工夫 — 在宅ワークの合間の聴き方とメモ"
 description: "オーディオブックで学ぶときに、聴く時間の決め方、メモの取り方、内容の確認手順を整理し、読書習慣と組み合わせる方法をまとめます。"
 category: learn
+translation_key: audiobook-learning-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true

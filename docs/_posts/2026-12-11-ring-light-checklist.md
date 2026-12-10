@@ -3,6 +3,7 @@ layout: post
 title: "リングライトの導入前確認 — 置き場所と明るさの調整方法の確認"
 description: "リングライトを導入する前に、置き場所、明るさの調整方法、対応する機器、電源の取り方、角度の調整方法、料金条件を確認する手順を整理します。"
 category: device
+translation_key: ring-light-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
 affiliate: true

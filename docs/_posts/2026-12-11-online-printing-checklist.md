@@ -3,6 +3,7 @@ layout: post
 title: "ネット印刷の発注手順 — 原稿データの準備と確認項目"
 description: "ネット印刷を発注するときに、原稿データの準備、仕上がりサイズ、部数と納期、料金条件、校正の確認手順を整理します。"
 category: business
+translation_key: online-printing-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true

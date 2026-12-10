@@ -3,6 +3,7 @@ layout: post
 title: "温湿度計の導入前確認 — 置き場所と表示の見方の確認"
 description: "温湿度計を導入する前に、置き場所、表示の見方、電池の扱い、大きさ、保管方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: thermo-hygrometer-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
 affiliate: true

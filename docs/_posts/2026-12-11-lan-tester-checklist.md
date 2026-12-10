@@ -3,6 +3,7 @@ layout: post
 title: "LANテスターの導入前確認 — 確認するケーブルと接続方法の確認"
 description: "LANテスターを導入する前に、確認するケーブルの範囲、接続する方法、置き場所、電池の扱い、保管方法、料金条件を確認する手順を整理します。"
 category: network
+translation_key: lan-tester-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "メッシュWi-Fiの導入前確認 — 置き場所と接続する機器の確認"
 description: "メッシュWi-Fiを導入する前に、置き場所、接続する機器、設置する台数、ケーブルの取り回し、電源の取り方、料金条件を確認する手順を整理します。"
 category: network
+translation_key: mesh-wifi-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
 affiliate: true
