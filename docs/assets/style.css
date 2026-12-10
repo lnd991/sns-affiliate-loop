@@ -862,6 +862,35 @@ article.post a { overflow-wrap: anywhere; }
   text-align: center;
 }
 
+.cta-strip {
+  margin: 28px 0;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.cta-strip-kicker {
+  margin: 0;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.cta-strip-link {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cta-strip-link:hover { text-decoration: underline; }
+
 .cta-kicker {
   display: block;
   font-size: 0.7rem;

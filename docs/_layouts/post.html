@@ -130,7 +130,44 @@
         <ol></ol>
       </nav>
 
-      {{ content }}
+      {% assign refs_marker = '<h2 id="参考資料"' %}
+      {% if content contains refs_marker %}
+        {% assign body_main = content | split: refs_marker | first %}
+        {% assign refs_part = content | split: refs_marker | last %}
+        {% assign refs_html = refs_marker | append: refs_part %}
+      {% else %}
+        {% assign body_main = content %}
+        {% assign refs_html = '' %}
+      {% endif %}
+      {% assign body_parts = body_main | split: '<h2' %}
+      {% assign intro_part = body_parts | first %}
+      {% capture rest_part %}{% for part in body_parts %}{% unless forloop.first %}<h2{{ part }}{% endunless %}{% endfor %}{% endcapture %}
+
+      {{ intro_part }}
+
+      {% unless page.url contains 'affiliate-advertising-checklist' %}
+      {% if intro_part != body_main %}
+      <aside class="cta-strip" aria-label="広告">
+        {% if page.affiliate_link %}
+        <p class="cta-strip-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}この記事の紹介先{% endif %} <span class="cta-pr">(PR)</span></p>
+        <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-top" class="cta-strip-link">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}の詳細を確認する{% else %}紹介先を確認する{% endif %} <span aria-hidden="true">→</span></a>
+        {% else %}
+        {% case page.category %}
+          {% when "desk" %}{% assign strip_name = 'オフィスコム' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH' %}{% assign strip_ad = 'sponsor-top-fhv' %}
+          {% when "device" %}{% assign strip_name = 'PC WRAP' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH' %}{% assign strip_ad = 'sponsor-top-dx' %}
+          {% when "network" %}{% assign strip_name = 'フレッツ光' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT' %}{% assign strip_ad = 'sponsor-top-flets728' %}
+          {% when "learn" %}{% assign strip_name = 'CJ School' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH' %}{% assign strip_ad = 'sponsor-top-eqh' %}
+          {% when "business" %}{% assign strip_name = 'EasyFactor' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIND2+AAX2NM+4EKW+HXKQP' %}{% assign strip_ad = 'sponsor-top-easyfactor300' %}
+          {% else %}{% assign strip_name = 'BSP Design まるなげHP' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP' %}{% assign strip_ad = 'sponsor-top-ex' %}
+        {% endcase %}
+        <p class="cta-strip-kicker">{{ strip_name }} <span class="cta-pr">(PR)</span></p>
+        <a href="{{ strip_href }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ strip_ad }}" class="cta-strip-link">{{ strip_name }}の詳細を確認する <span aria-hidden="true">→</span></a>
+        {% endif %}
+      </aside>
+      {% endif %}
+      {% endunless %}
+
+      {{ rest_part }}
 
       {% if page.affiliate_link %}
       {% unless content contains 'data-affiliate="1"' %}
@@ -155,6 +192,8 @@
         {% endcase %}
       </aside>
       {% endif %}
+
+      {{ refs_html }}
 
       {% if page.previous or page.next %}
       <nav class="post-nav" aria-label="前後の記事">
