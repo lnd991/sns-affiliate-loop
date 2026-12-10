@@ -1,0 +1,33 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.data.editorial.description }}。対象読者は「{{ site.data.editorial.audience }}」です。
+
+Base URL: {{ site.url }}{{ site.baseurl }}/
+
+### このサイトについて
+
+- テーマは「{{ site.data.editorial.theme }}」です。
+- 各記事には一次資料の出典リンクと確認日があり、広告を含む記事にはアフィリエイト広告の開示があります。
+- 根拠のない仕様・価格・ランキング・保証などの表現は掲載せず、特定商品の推奨はしません。
+- 運営方針は運営者情報ページにまとめています。
+
+## ガイド
+
+- [在宅ワーク環境づくりガイド](/guide.html): 目的別に主要記事をたどる案内ページ
+- [運営者情報](/about.html): サイトの運営者と編集方針
+
+{% for category in site.data.editorial.categories %}
+## {{ category.label }}
+
+{{ category.description }}
+
+{% assign cat_posts = site.posts | where: "category", category.key %}
+{% for post in cat_posts %}
+- [{{ post.title }}]({{ post.url | relative_url }}): {{ post.description | strip_html | strip_newlines }}
+{% endfor %}
+{% endfor %}

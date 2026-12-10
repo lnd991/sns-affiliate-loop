@@ -1,6 +1,21 @@
 User-agent: *
 Allow: /
+Disallow: /search.html
 
+# AI検索・エージェント用クローラー（ChatGPT検索、Perplexity、Claude、Gemini等）のアクセスを歓迎します。
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: cohere-ai
+User-agent: DuckAssistBot
+Allow: /
 Disallow: /search.html
 
 Sitemap: https://lnd991.github.io/sns-affiliate-loop/sitemap.xml
