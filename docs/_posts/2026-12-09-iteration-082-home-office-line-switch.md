@@ -68,4 +68,4 @@ affiliate_advertiser: "とくとくBB光 mini"
 ## 参考資料
 
 - 総務省「消費者のための光回線乗り換えガイド」: [ガイド](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (確認日: 2026-12-09)
-- フレッツ光事業者変更ガイド: [ページ](https://www.flets.jp/) (確認日: 2026-12-09)
+- フレッツ光公式サイト（NTT東日本）: [ページ](https://flets.com/) (確認日: 2026-12-11)
