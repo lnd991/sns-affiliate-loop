@@ -3,6 +3,7 @@ layout: post
 title: "デスク用ゴミ箱の導入前確認 — 大きさと置き場所の確認"
 description: "デスク用ゴミ箱を導入する前に、大きさ、置き場所、ごみ袋の扱い、ふたの有無、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: desk-trash-bin-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
 affiliate: true

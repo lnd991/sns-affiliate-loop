@@ -3,6 +3,7 @@ layout: post
 title: "クラウドPBXの導入前確認 — 番号と内線の確認手順"
 description: "クラウドPBXを導入する前に、利用する電話番号、内線の範囲、発着信の流れ、料金条件、解約の手順を確認する項目を整理します。"
 category: business
+translation_key: cloud-pbx-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true

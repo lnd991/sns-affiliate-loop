@@ -3,6 +3,7 @@ layout: post
 title: "動画制作の発注手順 — 目的と素材の準備、確認項目"
 description: "動画制作を発注するときに、制作の目的、必要な素材、尺と納期、料金条件、公開後の確認方法を確認する手順を整理します。"
 category: business
+translation_key: video-production-ordering-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
 affiliate: true

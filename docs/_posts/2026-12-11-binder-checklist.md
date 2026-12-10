@@ -3,6 +3,7 @@ layout: post
 title: "バインダーの導入前確認 — 綴じる書類と大きさの確認"
 description: "バインダーを導入する前に、綴じる書類の範囲、大きさ、綴じ方、保管場所、取り外し方、料金条件を確認する手順を整理します。"
 category: business
+translation_key: binder-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
 affiliate: true

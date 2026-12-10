@@ -3,6 +3,7 @@ layout: post
 title: "電卓の導入前確認 — キーの配置と表示の確認"
 description: "電卓を導入する前に、キーの配置、表示の見え方、電源の取り方、置き場所、料金条件を確認する手順を整理します。"
 category: business
+translation_key: calculator-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
 affiliate: true

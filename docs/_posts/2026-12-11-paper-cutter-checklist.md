@@ -3,6 +3,7 @@ layout: post
 title: "裁断機の導入前確認 — 切る用紙と置き場所の確認"
 description: "裁断機を導入する前に、切る用紙の範囲、置き場所、切り方、大きさ、替刃の扱い、料金条件を確認する手順を整理します。"
 category: business
+translation_key: paper-cutter-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
 affiliate: true

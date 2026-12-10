@@ -3,6 +3,7 @@ layout: post
 title: "データ入力代行の発注手順 — 業務範囲の確認と進め方"
 description: "データ入力代行を発注するときに、対象業務の範囲、入力形式の指定、確認方法、個人情報の扱い、料金条件を確認する手順を整理します。"
 category: business
+translation_key: data-entry-outsourcing-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true

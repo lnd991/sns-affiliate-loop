@@ -3,6 +3,7 @@ layout: post
 title: "開業届の提出手順 — 個人事業主の開業準備"
 description: "開業届を提出する前に、事業の内容、開業日、納税地、提出先、控えの保管など、個人事業主の開業準備の確認手順を整理します。"
 category: business
+translation_key: business-opening-notification-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true

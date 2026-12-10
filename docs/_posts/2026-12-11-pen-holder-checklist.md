@@ -3,6 +3,7 @@ layout: post
 title: "ペン立ての導入前確認 — 置く物と大きさの確認"
 description: "ペン立てを導入する前に、置く物の範囲、置き場所、大きさ、安定性、収納方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: pen-holder-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-226.svg
 affiliate: true

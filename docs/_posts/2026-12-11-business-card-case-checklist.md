@@ -3,6 +3,7 @@ layout: post
 title: "名刺ケースの導入前確認 — 入れる名刺と保管場所の確認"
 description: "名刺ケースを導入する前に、入れる名刺の範囲、大きさ、保管場所、開け閉めの方法、取り出し方、料金条件を確認する手順を整理します。"
 category: business
+translation_key: business-card-case-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
 affiliate: true

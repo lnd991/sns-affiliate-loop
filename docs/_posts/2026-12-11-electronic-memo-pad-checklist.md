@@ -3,6 +3,7 @@ layout: post
 title: "電子メモパッドの導入前確認 — 書く場所と消し方の確認"
 description: "電子メモパッドを導入する前に、書く場所、消し方、置き場所、大きさ、電池の扱い、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: electronic-memo-pad-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
 affiliate: true

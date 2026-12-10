@@ -3,6 +3,7 @@ layout: post
 title: "物流倉庫の利用前確認 — 保管と発送の進め方"
 description: "物流倉庫を利用する前に、保管する商品の種類、入出庫の流れ、最低契約期間、料金条件、個人情報の扱いを確認する手順を整理します。"
 category: business
+translation_key: logistics-warehouse-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
 affiliate: true

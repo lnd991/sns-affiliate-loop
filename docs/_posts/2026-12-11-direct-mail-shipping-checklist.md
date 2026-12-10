@@ -3,6 +3,7 @@ layout: post
 title: "DM発送代行の発注手順 — 発送物の確認と進め方"
 description: "DM発送代行を発注するときに、発送物の種類、宛先データの扱い、発送時期、数量、料金条件、個人情報の扱いを確認する手順を整理します。"
 category: business
+translation_key: direct-mail-shipping-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true

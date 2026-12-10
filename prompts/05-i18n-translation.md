@@ -1,0 +1,33 @@
+# Prompt: i18n translation (Japanese article → English edition)
+
+対象範囲: `docs/_posts/` の日本語記事200本（201本目以降の新規記事は保留・翻訳しない）。
+形式の正本テンプレート: `docs/_posts/2026-12-11-chair-mat-checklist-en.md`。
+言語レジストリと公開ルール: `I18N.md` と `docs/_data/locales.yml`。
+
+## 1本ごとの手順
+
+1. 原文（日本語.md）とテンプレート（chair-mat英語版）を読む。
+2. 英語版ファイル `docs/_posts/<原文ファイル名ベース>-en.md` を新規作成する。
+   - front matter: `layout: post`、タイトルと説明文を自然な英語に翻訳、
+     `category` は原文のまま、`translation_key: <スラッグ>`（日付プレフィックスなし）、
+     `lang: en`、`permalink: /en/2026/12/11/<スラッグ>/`、日付と画像は原文のまま。
+   - `affiliate` / `affiliate_link` / `affiliate_advertiser` は付けない。
+   - 原文に `affiliate_link` がある場合、導入文の末尾に
+     "This English edition does not carry the Japanese edition's affiliate link." を付け、
+     原文のアフィリエイト開示文は省く。ない場合は付けない。
+3. 本文は見出し・表・リスト・まとめまで完全に翻訳する。原文にない主張・価格・仕様を加えない。
+4. 内部リンク: 日本語URLへはリンクしない。英語版が存在する（または今回のバッチで作成される）
+   スラッグへのリンクは `/en/2026/12/11/<スラッグ>/` に英語アンカーでリンクする。
+   それ以外はリンクを外してプレーンテキストとして残す。
+5. 参考資料は見出しを `## References` とし、出典名を英語化、URLは原文のまま、
+   各行末尾を `(checked: YYYY-MM-DD)`（原文の日付）とする。
+6. 原文の front matter に `translation_key: <スラッグ>` を `category:` の直後へ追加する。
+   原文の他は変更しない。
+7. 他ファイルは編集しない。コミット・pushはしない（統合側がまとめて行う）。
+
+## 完了前チェック
+
+- front matter一式があり `lang: en` と正しい permalink になっている
+- `affiliate_link` がない、`TODO` / プレースホルダーがない
+- `## References` があり、全出典行にMarkdownリンクURLと checked 日付がある
+- 日本語URLへのリンクが残っていない（`](/2026/` がない）
