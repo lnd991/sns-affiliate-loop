@@ -3,6 +3,7 @@ layout: post
 title: "卓上カレンダーの導入前確認 — 置く場所と表示の確認"
 description: "卓上カレンダーを導入する前に、置き場所、表示の見え方、めくり方、大きさ、書き込みの可否、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: desk-calendar-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "キーボードトレイの導入前確認 — 取り付け場所と高さの確認"
 description: "キーボードトレイを導入する前に、取り付け場所、高さ、大きさ、安定性、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: keyboard-tray-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
 affiliate: true

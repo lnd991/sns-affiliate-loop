@@ -3,6 +3,7 @@ layout: post
 title: "電子辞書の導入前確認 — 調べる言葉と置き場所の確認"
 description: "電子辞書を導入する前に、調べる言葉の範囲、置き場所、充電の取り方、文字の大きさ、ケースの扱い、料金条件を確認する手順を整理します。"
 category: learn
+translation_key: electronic-dictionary-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
 affiliate: true

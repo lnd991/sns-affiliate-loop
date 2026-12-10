@@ -3,6 +3,7 @@ layout: post
 title: "ノートPC用ロックの導入前確認 — 接続口の位置とケーブルの確認"
 description: "ノートPC用ロックを導入する前に、接続口の位置とケーブルの長さ、取り回し、固定する場所、鍵の保管方法、料金条件を確認する手順を整理します。"
 category: device
+translation_key: laptop-lock-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-228.svg
 affiliate: true

@@ -45,7 +45,12 @@
    inquiry-form-checklist, laminator-checklist, laptop-cooling-pad-checklist, meeting-scheduling-checklist,
    microphone-arm-checklist, rental-office-meeting-checklist, rental-server-contract-checklist,
    sd-card-reader-checklist, smart-home-device-checklist, smartphone-stand-checklist,
-   switching-hub-checklist, wireless-keyboard-checklist
+   switching-hub-checklist, wireless-keyboard-checklist,
+   cup-warmer-checklist, desk-calendar-checklist, electronic-dictionary-checklist,
+   external-ssd-checklist, fixed-ip-vpn-checklist, iteration-133-home-office-invoice (12/09),
+   iteration-137-home-office-digital-detox (12/09), keyboard-tray-checklist, laptop-lock-checklist,
+   monitor-light-bar-checklist, phone-forwarding-checklist, scanner-checklist, security-key-checklist,
+   smartphone-tripod-checklist, tablet-case-checklist, tablet-stand-checklist
 5. 参考資料は見出しを `## References` とし、出典名を英語化、URLは原文のまま、
    各行末尾を `(checked: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文の front matter に `translation_key: <スラッグ>` を `category:` の直後へ追加する。

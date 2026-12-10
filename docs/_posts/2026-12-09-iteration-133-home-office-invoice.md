@@ -3,6 +3,7 @@ layout: post
 title: "副業のインボイス制度と経費 — 税務上の確認事項"
 description: "副業のインボイス制度と経費処理について、確認しておきたい実務上のポイントを整理します。"
 category: desk
+translation_key: iteration-133-home-office-invoice
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "セキュリティキーの導入前確認 — 対応するサービスと接続方法の確認"
 description: "セキュリティキーを導入する前に、対応するサービス、接続する方法、使う機器、保管場所、紛失時の確認方法、料金条件を確認する手順を整理します。"
 category: device
+translation_key: security-key-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-250.svg
 affiliate: true

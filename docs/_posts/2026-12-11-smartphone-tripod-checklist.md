@@ -3,6 +3,7 @@ layout: post
 title: "スマホ用三脚の導入前確認 — 置き方と高さの確認"
 description: "スマホ用三脚を導入する前に、置き場所、高さや角度の調整、安定性、充電ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: device
+translation_key: smartphone-tripod-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
 affiliate: true

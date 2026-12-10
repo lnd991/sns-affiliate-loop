@@ -3,6 +3,7 @@ layout: post
 title: "モニターライトバーの導入前確認 — 設置位置と明るさの調整"
 description: "モニターライトバーを導入する前に、設置位置、明るさの調整、電源の取り方、モニターとの組み合わせ、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: monitor-light-bar-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 affiliate: true

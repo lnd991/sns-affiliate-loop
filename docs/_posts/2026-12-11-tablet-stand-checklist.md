@@ -3,6 +3,7 @@ layout: post
 title: "タブレットスタンドの導入前確認 — 大きさと置き場所の確認"
 description: "タブレットスタンドを導入する前に、タブレットの大きさ、置き場所、角度調整、充電ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: tablet-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
 affiliate: true

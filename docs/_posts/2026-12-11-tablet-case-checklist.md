@@ -3,6 +3,7 @@ layout: post
 title: "タブレットケースの導入前確認 — 対応する大きさと入れ方の確認"
 description: "タブレットケースを導入する前に、対応するタブレットの大きさ、入れ方、置き場所、蓋の開閉方法、取り外し方、料金条件を確認する手順を整理します。"
 category: device
+translation_key: tablet-case-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-245.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのデジタルデトックス — 画面と休む時間のバランス"
 description: "画面に向き合う時間を見直し、休息と集中のバランスを取るための工夫を整理します。通知と作業時間の区切り方を紹介します。"
 category: desk
+translation_key: iteration-137-home-office-digital-detox
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 affiliate: true

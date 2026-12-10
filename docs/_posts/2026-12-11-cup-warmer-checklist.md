@@ -3,6 +3,7 @@ layout: post
 title: "カップウォーマーの導入前確認 — 置き場所と電源の確認"
 description: "カップウォーマーを導入する前に、置き場所、電源の取り方、対応する容器、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: cup-warmer-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
 affiliate: true

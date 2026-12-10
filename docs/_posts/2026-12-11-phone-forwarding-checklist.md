@@ -3,6 +3,7 @@ layout: post
 title: "転送電話の利用手順 — 業務電話の受け方と確認項目"
 description: "転送電話を利用するときに、転送先、受付時間、伝言の記録、個人情報の扱い、料金条件など、業務電話の受け方の確認手順を整理します。"
 category: business
+translation_key: phone-forwarding-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 affiliate: true
