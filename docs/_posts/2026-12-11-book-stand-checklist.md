@@ -3,6 +3,7 @@ layout: post
 title: "ブックスタンドの導入前確認 — 置く資料と角度の確認"
 description: "ブックスタンドを導入する前に、置く資料の大きさ、置き場所、角度調整の方法、安定性、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: book-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
 affiliate: true

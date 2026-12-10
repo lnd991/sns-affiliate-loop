@@ -3,6 +3,7 @@ layout: post
 title: "資格学習の進め方 — 学習対象の選び方と確認項目"
 description: "資格学習を始めるときに、学習対象の選び方、1週間の学習時間、教材の確認、料金条件、解約の手順を確認する項目を整理します。"
 category: learn
+translation_key: qualification-learning-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true

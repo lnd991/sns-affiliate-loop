@@ -3,6 +3,7 @@ layout: post
 title: "プリンタースタンドの導入前確認 — 置くプリンターと置き場所の確認"
 description: "プリンタースタンドを導入する前に、置くプリンターの大きさ、置き場所、組み立て方、棚の数、安定性、料金条件を確認する手順を整理します。"
 category: business
+translation_key: printer-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 affiliate: true

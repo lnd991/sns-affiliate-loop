@@ -3,6 +3,7 @@ layout: post
 title: "アプリ開発の発注手順 — 必要な機能の整理と確認項目"
 description: "アプリ開発を発注するときに、必要な機能、利用環境、データの扱い、保守の範囲、料金条件を確認する手順を整理します。"
 category: business
+translation_key: app-development-ordering-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 affiliate: true

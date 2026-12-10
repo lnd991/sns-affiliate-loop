@@ -35,7 +35,12 @@
    sound-absorption-panel-checklist, stylus-pen-checklist, tablet-checklist,
    technical-course-learning-habit, thermo-hygrometer-checklist, trackball-checklist, ups-checklist,
    usb-c-cable-checklist, usb-c-hub-checklist, video-production-ordering-checklist,
-   voice-recorder-meeting-notes-checklist, wireless-charger-checklist
+   voice-recorder-meeting-notes-checklist, wireless-charger-checklist,
+   app-development-ordering-checklist, book-light-checklist, book-stand-checklist,
+   charging-station-checklist, desk-partition-checklist, footrest-checklist,
+   graphics-tablet-checklist, keyboard-cover-checklist, pc-speaker-checklist, power-tap-checklist,
+   printer-stand-checklist, qualification-learning-habit, rental-space-checklist, usb-charger-checklist,
+   usb-memory-checklist, webcam-cover-checklist
 5. 参考資料は見出しを `## References` とし、出典名を英語化、URLは原文のまま、
    各行末尾を `(checked: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文の front matter に `translation_key: <スラッグ>` を `category:` の直後へ追加する。

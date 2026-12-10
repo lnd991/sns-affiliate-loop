@@ -3,6 +3,7 @@ layout: post
 title: "デスク用パーテーションの導入前確認 — 置き場所と大きさの確認"
 description: "デスク用パーテーションを導入する前に、置き場所、大きさ、安定性、取り付け方、収納方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: desk-partition-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
 affiliate: true

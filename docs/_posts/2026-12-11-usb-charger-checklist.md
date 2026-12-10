@@ -3,6 +3,7 @@ layout: post
 title: "USB-C充電器の導入前確認 — 充電する機器とケーブルの確認"
 description: "USB-C充電器を導入する前に、充電する機器、必要なケーブル、コンセントの位置、持ち運びのしやすさ、料金条件を確認する手順を整理します。"
 category: device
+translation_key: usb-charger-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
 affiliate: true

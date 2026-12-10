@@ -3,6 +3,7 @@ layout: post
 title: "グラフィックタブレットの導入前確認 — 対応する機器と接続方法の確認"
 description: "グラフィックタブレットを導入する前に、対応する機器、接続方法、置き場所、ペンの取り方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: device
+translation_key: graphics-tablet-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
 affiliate: true

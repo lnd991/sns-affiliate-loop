@@ -3,6 +3,7 @@ layout: post
 title: "フットレストの導入前確認 — 高さと角度の選び方"
 description: "フットレストを導入する前に、椅子の高さ、足の置き方、角度の調整、床の素材、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: footrest-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
 affiliate: true

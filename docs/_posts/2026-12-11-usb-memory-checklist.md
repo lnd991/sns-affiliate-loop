@@ -3,6 +3,7 @@ layout: post
 title: "USBメモリの導入前確認 — 接続端子と保存範囲の確認"
 description: "USBメモリを選ぶ前に、接続する端子、保存するデータの範囲、容量の目安の確認方法、保管場所、料金条件を確認する手順を整理します。"
 category: device
+translation_key: usb-memory-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
 affiliate: true

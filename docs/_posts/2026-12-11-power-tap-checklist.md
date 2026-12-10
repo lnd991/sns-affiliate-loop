@@ -3,6 +3,7 @@ layout: post
 title: "電源タップの導入前確認 — 差す機器と置き場所の確認"
 description: "電源タップを導入する前に、差す機器、置き場所、ケーブルの長さ、差し口の数、スイッチの有無、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: power-tap-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "読書用ライトの導入前確認 — 取り付け場所と明るさの確認"
 description: "読書用ライトを導入する前に、取り付け場所、明るさの調整、電源の取り方、置き場所、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: book-light-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
 affiliate: true

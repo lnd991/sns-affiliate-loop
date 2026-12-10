@@ -3,6 +3,7 @@ layout: post
 title: "ウェブカメラカバーの導入前確認 — 取り付け方と開閉の確認"
 description: "ウェブカメラカバーを導入する前に、取り付け方、開閉の方法、大きさ、カメラの位置、料金条件を確認する手順を整理します。"
 category: device
+translation_key: webcam-cover-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
 affiliate: true

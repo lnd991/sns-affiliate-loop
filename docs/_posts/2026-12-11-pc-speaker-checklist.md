@@ -3,6 +3,7 @@ layout: post
 title: "PCスピーカーの導入前確認 — 接続方法と置き場所の確認"
 description: "PCスピーカーを導入する前に、接続方法、置き場所、音量調整の方法、電源の取り方、料金条件を確認する手順を整理します。"
 category: device
+translation_key: pc-speaker-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
 affiliate: true

@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Charging station before you buy — checking devices to charge and placement"
+description: "How to check the devices to charge, placement, how power is supplied, whether simultaneous charging is needed, and pricing terms before introducing a charging station."
+category: device
+translation_key: charging-station-checklist
+lang: en
+permalink: /en/2026/12/11/charging-station-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-221.svg
+---
+
+If you charge several devices together, you may consider introducing a charging station. Before choosing one, it is important to check the devices you will charge and where it will be placed. For cable charging, also see [USB-C charger pre-installation checklist](/en/2026/12/11/usb-charger-checklist/), and for drop-on charging, also see [wireless charging pre-installation checklist](/en/2026/12/11/wireless-charger-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+
+## Before you buy: what to check
+
+Before buying, check the following points.
+
+| Item to check | What to confirm |
+| --- | --- |
+| Devices to charge | Whether the types and number of devices to charge have been decided |
+| Placement | Whether space to place it on the desk has been secured |
+| How power is supplied | Whether a way to supply power can be provided in your setup |
+| Cable routing | Whether cables will not get in the way of your work |
+| Simultaneous charging | Whether multiple devices need to be charged at the same time |
+| Pricing terms | How the price is displayed, and whether the total amount payable is clear |
+
+## After installation
+
+After introducing it, check that the devices to charge can be placed on it and that charging starts. If placement does not suit, adjust its position. If cables get in the way, reconsider cable routing.
+
+## Summary
+
+- Before buying, check the devices to charge, placement, how power is supplied, cable routing, simultaneous charging, and pricing terms
+- After installation, check that the devices to charge can be placed on it and that charging starts
+- If placement does not suit, adjust its position
+
+## References
+
+- Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)
+- Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-11)

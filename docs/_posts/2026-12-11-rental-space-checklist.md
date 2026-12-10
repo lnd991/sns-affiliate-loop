@@ -3,6 +3,7 @@ layout: post
 title: "レンタルスペースの利用前確認 — 小さな集まりの場所決め"
 description: "レンタルスペースを利用する前に、人数、利用時間、設備、料金条件、キャンセルの扱いを確認し、小さな集まりの場所を決める手順を整理します。"
 category: business
+translation_key: rental-space-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 affiliate: true
