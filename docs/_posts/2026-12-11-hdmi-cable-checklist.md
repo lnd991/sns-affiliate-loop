@@ -3,6 +3,7 @@ layout: post
 title: "HDMIケーブルの導入前確認 — 端子の種類と長さの確認"
 description: "HDMIケーブルを選ぶ前に、接続する機器、端子の種類、必要な長さ、取り回し、保管方法、料金条件を確認する手順を整理します。"
 category: device
+translation_key: hdmi-cable-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
 affiliate: true

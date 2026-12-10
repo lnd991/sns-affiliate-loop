@@ -3,6 +3,7 @@ layout: post
 title: "USB-Cハブの導入前確認 — 接続する機器と端子の確認"
 description: "USB-Cハブを導入する前に、接続する機器、必要な端子、電源の取り方、ケーブルの長さ、料金条件を確認する手順を整理します。"
 category: device
+translation_key: usb-c-hub-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
 affiliate: true

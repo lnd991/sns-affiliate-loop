@@ -3,6 +3,7 @@ layout: post
 title: "ハンディクリーナーの導入前確認 — 吸う範囲と置き場所の確認"
 description: "ハンディクリーナーを導入する前に、吸う範囲、置き場所、充電の取り方、ごみの扱い、収納方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: handheld-cleaner-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "PCマイクの導入前確認 — 置き場所と接続方法の確認"
 description: "PCマイクを導入する前に、置き場所、接続する機器、接続方法、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。"
 category: device
+translation_key: pc-microphone-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
 affiliate: true

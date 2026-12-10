@@ -3,6 +3,7 @@ layout: post
 title: "メール配信の利用前確認 — メルマガ配信の進め方と確認項目"
 description: "メール配信を利用する前に、配信先リストの入手経路と同意、配信頻度、配信停止の手続き、個人情報の扱い、料金条件を確認する手順を整理します。"
 category: business
+translation_key: mail-delivery-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
 affiliate: true

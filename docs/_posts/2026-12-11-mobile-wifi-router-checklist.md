@@ -3,6 +3,7 @@ layout: post
 title: "モバイルWi-Fiルーターの導入前確認 — 契約の内容と使う場所の確認"
 description: "モバイルWi-Fiルーターを導入する前に、契約の内容、使う場所、接続する機器、充電の方法、置き場所、料金条件を確認する手順を整理します。"
 category: network
+translation_key: mobile-wifi-router-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
 affiliate: true

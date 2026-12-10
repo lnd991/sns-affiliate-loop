@@ -3,6 +3,7 @@ layout: post
 title: "スタイラスペンの導入前確認 — 対応機器と充電の確認"
 description: "スタイラスペンを導入する前に、対応する機器、充電の取り方、保管場所、ペン先の扱い、大きさ、料金条件を確認する手順を整理します。"
 category: device
+translation_key: stylus-pen-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 affiliate: true

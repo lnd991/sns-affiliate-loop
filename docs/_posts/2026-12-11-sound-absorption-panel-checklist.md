@@ -3,6 +3,7 @@ layout: post
 title: "吸音パネルの導入前確認 — 取り付ける場所と大きさの確認"
 description: "吸音パネルを導入する前に、取り付ける場所、大きさ、取り付け方、枚数、取り外し方、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: sound-absorption-panel-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-258.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "画面保護フィルムの導入前確認 — 対応する機器と貼り方の確認"
 description: "画面保護フィルムを導入する前に、対応する機器、大きさ、貼り方、取り外し方、置き場所、料金条件を確認する手順を整理します。"
 category: device
+translation_key: screen-film-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-264.svg
 affiliate: true

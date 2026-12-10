@@ -3,6 +3,7 @@ layout: post
 title: "ポータブル電源の導入前確認 — 充電する機器と置き場所の確認"
 description: "ポータブル電源を導入する前に、充電する機器、置き場所、充電の方法、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。"
 category: device
+translation_key: portable-power-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
 affiliate: true

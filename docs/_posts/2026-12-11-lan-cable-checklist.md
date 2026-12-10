@@ -3,6 +3,7 @@ layout: post
 title: "LANケーブルの導入前確認 — 長さと配線の確認"
 description: "LANケーブルを選ぶ前に、接続する機器、必要な長さ、配線の通り道、取り回し、料金条件を確認する手順を整理します。"
 category: device
+translation_key: lan-cable-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 affiliate: true

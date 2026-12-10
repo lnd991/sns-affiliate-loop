@@ -22,6 +22,7 @@
 - **英語記事を並列翻訳で8本追加（2026-12-11）**: サブエージェント4並列で thermo-hygrometer / foot-warmer / hdmi-splitter / ring-light / lan-tester / mesh-wifi / audiobook-learning-habit / online-printing を翻訳し、英語記事は計10本・全体210本になった。全て原文と `translation_key` 相互リンク、広告なし、内部リンクは英語版がある記事のみリンクし他はプレーンテキスト化。統合検証（広告混入・日本語URLリンク・References形式・translation_key対称）OK、`node scripts/check-posts.js` PASS（210本）。
 - **英語記事第3バッチ16本を追加（2026-12-11、8並列）**: 翻訳ルールを `prompts/05-i18n-translation.md` に集約。英語26本・全体226本、全26ペア対称で問題0。範囲は既存日本語200本に固定（201本目以降は保留）。次バッチも同手順（残り174本）。
 - **英語記事第4バッチ16本を追加（2026-12-11、8並列）**: 英語42本・全体242本、全42ペア対称で問題0。残り158本。
+- **英語記事第5バッチ16本を追加（2026-12-11、8並列）**: 英語58本・全体258本、全58ペア対称で問題0。残り142本。英語版スラッグ一覧は `prompts/05-i18n-translation.md` §4。
 
 **Checkpoint 2026-12-10 — 記事追加は一旦停止。** 現在の公開記事は134本。最終整理・実測・承認状態は `ADS.md` の「現在の状況」を正本とする。repo側の掲載許可・素材・割当は記録済み。**A8の個別提携承認・成果条件・報酬・支払条件は2026-12-11にログインして確認済み（配置中9件すべて提携中、掲載URL146件提出済み）。GA4実績と購入・申込みCVの突合のみ未確認。** 記事追加を再開する場合は、独立レビューPASS + article + SVG + sources + disclosure + `check-posts` + `tests/publish_test.sh` + rendered + CI/Pages + pushed HEADを再確認。新規記事のファイル名は `iteration-NNN-` プレフィックスなしの意味ある英語スラッグとし、既存URLは変更しない。
 

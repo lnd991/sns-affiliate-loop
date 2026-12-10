@@ -3,6 +3,7 @@ layout: post
 title: "シュレッダーの導入前確認 — 裁断する書類と置き場所の確認"
 description: "シュレッダーを導入する前に、裁断する書類の範囲、置き場所、ごみの扱い、電源の取り方、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: shredder-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
 affiliate: true

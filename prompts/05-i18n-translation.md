@@ -19,6 +19,23 @@
 4. 内部リンク: 日本語URLへはリンクしない。英語版が存在する（または今回のバッチで作成される）
    スラッグへのリンクは `/en/2026/12/11/<スラッグ>/` に英語アンカーでリンクする。
    それ以外はリンクを外してプレーンテキストとして残す。
+   英語版スラッグ一覧（このリストと担当割り当て内のバッチ内スラッグへのリンク可）:
+   audiobook-learning-habit, binder-checklist, bookend-checklist, business-card-case-checklist,
+   business-opening-notification-checklist, calculator-checklist, chair-mat-checklist,
+   cloud-pbx-checklist, data-entry-outsourcing-checklist, desk-clock-checklist, desk-mat-checklist,
+   desk-mirror-checklist, desk-trash-bin-checklist, desk-tray-checklist, desk-whiteboard-checklist,
+   direct-mail-shipping-checklist, document-case-checklist, electronic-memo-pad-checklist,
+   english-app-practice-habit, external-hdd-checklist, foot-warmer-checklist, handheld-cleaner-checklist,
+   hdmi-cable-checklist, hdmi-splitter-checklist, headphone-checklist, internet-fax-usage-checklist,
+   kvm-switch-checklist, lan-cable-checklist, lan-tester-checklist, logistics-warehouse-checklist,
+   mail-delivery-checklist, mesh-wifi-checklist, mobile-wifi-router-checklist, monitor-riser-checklist,
+   numeric-keypad-checklist, online-printing-checklist, online-shop-setup-checklist, paper-cutter-checklist,
+   payroll-outsourcing-checklist, pc-microphone-checklist, pen-holder-checklist, portable-power-checklist,
+   projector-checklist, ring-light-checklist, screen-film-checklist, shredder-checklist,
+   sound-absorption-panel-checklist, stylus-pen-checklist, tablet-checklist,
+   technical-course-learning-habit, thermo-hygrometer-checklist, trackball-checklist, ups-checklist,
+   usb-c-cable-checklist, usb-c-hub-checklist, video-production-ordering-checklist,
+   voice-recorder-meeting-notes-checklist, wireless-charger-checklist
 5. 参考資料は見出しを `## References` とし、出典名を英語化、URLは原文のまま、
    各行末尾を `(checked: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文の front matter に `translation_key: <スラッグ>` を `category:` の直後へ追加する。

@@ -3,6 +3,7 @@ layout: post
 title: "置くだけ充電の導入前確認 — 置き場所と対応機器の確認"
 description: "置くだけ充電を導入する前に、対応する機器、置き場所、電源の取り方、充電中の扱い、料金条件を確認する手順を整理します。"
 category: device
+translation_key: wireless-charger-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
 affiliate: true

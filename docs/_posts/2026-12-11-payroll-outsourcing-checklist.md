@@ -3,6 +3,7 @@ layout: post
 title: "給与計算代行の発注手順 — 業務範囲の確認と進め方"
 description: "給与計算代行を発注するときに、対象業務の範囲、情報共有の方法、料金条件、契約期間、個人情報の扱いを確認する手順を整理します。"
 category: business
+translation_key: payroll-outsourcing-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true

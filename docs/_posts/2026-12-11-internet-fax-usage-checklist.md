@@ -3,6 +3,7 @@ layout: post
 title: "インターネットFAXの利用手順 — 送受信前に確認する項目"
 description: "インターネットFAXを使うときに、番号の取得、送受信の動作確認、受信データの保管、解約時の扱いを確認する手順を整理します。"
 category: business
+translation_key: internet-fax-usage-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
 affiliate: true
