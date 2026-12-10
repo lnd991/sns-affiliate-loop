@@ -1,0 +1,76 @@
+---
+layout: null
+title: Privacy Policy
+lang: en
+permalink: /en/privacy.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Privacy Policy | {{ site.title }}</title>
+  <meta name="description" content="Loop Blog Privacy Policy (English)">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Privacy Policy | {{ site.title }}">
+  <meta property="og:description" content="Loop Blog Privacy Policy (English)">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/en/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/en/' | relative_url }}">Articles</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Privacy Policy</h1>
+    </div>
+
+    <h2>Analytics and event measurement</h2>
+    <p>This site uses Google Analytics 4 (GA4) to understand usage and improve articles. GA4 may collect information about pages viewed, referral sources, and browser/device details through cookies and similar technologies. We operate the site so that information identifying individuals is not sent to GA4, but the details of collection and processing also depend on Google's service settings and policies.</p>
+    <p>We measure events such as affiliate-link clicks (<code>affiliate_click</code>), scroll depth (<code>scroll_depth</code>), and on-site search (<code>site_search</code>). These indicate on-site actions only and do not mean a purchase or signup occurred. Outcomes are confirmed separately in each affiliate network's dashboard.</p>
+    <p>You can delete or restrict cookies in your browser settings. Depending on your settings, analytics may not be recorded correctly. For details on data handling, please also check Google's privacy policy.</p>
+
+    <h2>Language preference</h2>
+    <p>To remember the language you selected in the language switcher and to avoid showing the language suggestion banner repeatedly, this site stores your choice in your browser's local storage. It is not sent to the site operator. You can clear it at any time by clearing site data in your browser.</p>
+
+    <h2>Affiliate programs</h2>
+    <p>This site may contain affiliate advertising links (such as A8.net) and advertising measurement pixels. When you open an advertising link, access information may be sent to the destination business or affiliate provider for click and outcome measurement. Please check each provider's privacy policy for their handling of information.</p>
+    <p>When a purchase or signup is made through an advertising link, this site may receive a referral fee. Articles containing advertising state this within the article. Advertising click measurement and purchase/signup outcome measurement are separate things.</p>
+
+    <h2>Third-party advertising</h2>
+    <p>This site uses the third-party advertising service "Ninja AdMax" on Japanese-language pages. The provider may use cookies to show ads tailored to your interests. If you do not wish to use cookies for advertising, you can disable cookies in your browser. Please check the provider's privacy policy for its handling of information. These units are not displayed on non-Japanese pages.</p>
+
+    <h2>Disclaimer</h2>
+    <p>We strive to ensure the accuracy of information on this site, but do not guarantee its completeness or currency. Please confirm product specifications, prices, stock, and sales terms at the linked destination. Decisions about purchases and applications are your own responsibility.</p>
+
+    <h2>Contact</h2>
+    <p>Please contact us via the repository Issues. Issues are public, so please do not post personal information such as your address or telephone number.</p>
+
+    <p class="back"><a href="{{ '/en/' | relative_url }}">← Back to article list</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Footer menu">
+        <a href="{{ '/en/' | relative_url }}">Articles</a>
+        <a href="{{ '/en/guide.html' | relative_url }}">Guide</a>
+        <a href="{{ '/en/search.html' | relative_url }}">Search articles</a>
+        <a href="{{ '/en/about.html' | relative_url }}">About</a>
+        <a href="{{ '/en/privacy.html' | relative_url }}">Privacy Policy</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+skip_to_content: 本文へスキップ
+nav_articles: 記事一覧
+nav_search: 記事検索
+nav_guide: ガイド
+nav_about: 運営者情報
+nav_privacy: プライバシー
+article_label: 記事
+summary_label: この記事の要点
+toc_label: 目次
+toc_aria: 目次
+reading_suffix: 分で読めます
+references_anchor: 参考資料
+disclosure: 本記事はアフィリエイト広告(商品リンク)を含みます。
+share_label: 記事を共有
+copy_link: リンクをコピー
+copied: コピーしました
+print: 印刷
+prev_article: 前の記事
+next_article: 次の記事
+related_title: あわせて読みたい
+back_to_list: 記事一覧へ戻る
+footer_menu_aria: フッターメニュー
+back_to_top_aria: ページ上部へ戻る
+language_suggestion: このページは日本語で表示されています。
+language_switch_label: 言語を切り替える
+categories:
+  - key: desk
+    label: デスク環境
+  - key: device
+    label: PC・機器
+  - key: network
+    label: 回線・通信
+  - key: learn
+    label: 学び・スキル
+  - key: business
+    label: 実務・事業

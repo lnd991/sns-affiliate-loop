@@ -1,0 +1,36 @@
+skip_to_content: Skip to content
+nav_articles: Articles
+nav_search: Search articles
+nav_guide: Guide
+nav_about: About
+nav_privacy: Privacy Policy
+article_label: Article
+summary_label: Key points
+toc_label: Contents
+toc_aria: Table of contents
+reading_suffix: min read
+references_anchor: references
+disclosure: This article contains affiliate advertising (product links).
+share_label: Share this article
+copy_link: Copy link
+copied: Copied
+print: Print
+prev_article: Previous article
+next_article: Next article
+related_title: Related articles
+back_to_list: Back to article list
+footer_menu_aria: Footer menu
+back_to_top_aria: Back to top
+language_suggestion: You are viewing this page in English.
+language_switch_label: Switch language
+categories:
+  - key: desk
+    label: Desk setup
+  - key: device
+    label: PC & devices
+  - key: network
+    label: Connectivity
+  - key: learn
+    label: Learning
+  - key: business
+    label: Business basics

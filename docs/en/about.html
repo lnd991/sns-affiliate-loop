@@ -1,0 +1,72 @@
+---
+layout: null
+title: About and editorial policy
+lang: en
+permalink: /en/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>About and editorial policy | {{ site.title }}</title>
+  <meta name="description" content="About Loop Blog, its editorial and verification policy, and how advertising is handled.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="About and editorial policy | {{ site.title }}">
+  <meta property="og:description" content="About Loop Blog, its editorial and verification policy, and how advertising is handled.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/en/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/en/guide.html' | relative_url }}">Guide</a><a href="{{ '/en/search.html' | relative_url }}">Search articles</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>About and editorial policy</h1>
+    </div>
+
+    <h2>About this site</h2>
+    <p>Loop Blog is a site that publishes practical, research-based guides for people who work from home or run a side business, and for those getting started: desk setup, PCs and connectivity, learning, and the practicalities of freelance work. The operator's name and address are not published. For inquiries, please use the GitHub repository Issues as described in the Privacy Policy (Issues are public, so please do not post personal information there).</p>
+
+    <h2>Editorial and verification policy</h2>
+    <ul>
+      <li>Facts are checked against primary sources such as public institutions, and each article lists its source links and the date they were checked</li>
+      <li>Unverified specifications, prices, stock, rankings and warranties, and hands-on impressions that were not actually tested, are not stated as fact</li>
+      <li>Content and advertising are kept separate and advertising is clearly labeled</li>
+      <li>When an error is found, it is corrected after checking the sources</li>
+    </ul>
+
+    <h2>Languages</h2>
+    <p>Japanese is the original language of this site and remains at the site root. English editions are published gradually, with further languages to follow in order of speaker population among the major G20 countries. See the language registry in this repository (<code>docs/_data/locales.yml</code>) for the planned order. Only languages with published content appear in the language switcher.</p>
+
+    <h2>Advertising</h2>
+    <p>This site may contain affiliate advertising links (such as A8.net) and advertising measurement pixels. Programs are listed only after checking their affiliation status, terms, and required disclosures, and listing URLs are submitted to the advertiser. Click measurement (GA4 <code>affiliate_click</code>) shows on-site actions only; it does not mean a purchase or signup occurred. Outcomes are confirmed separately in each affiliate network's dashboard. See the <a href="{{ '/en/privacy.html' | relative_url }}">Privacy Policy</a> for details. Japanese affiliate units are not shown on non-Japanese pages.</p>
+
+    <p class="back"><a href="{{ '/en/' | relative_url }}">← Back to article list</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Footer menu">
+        <a href="{{ '/en/' | relative_url }}">Articles</a>
+        <a href="{{ '/en/guide.html' | relative_url }}">Guide</a>
+        <a href="{{ '/en/search.html' | relative_url }}">Search articles</a>
+        <a href="{{ '/en/about.html' | relative_url }}">About</a>
+        <a href="{{ '/en/privacy.html' | relative_url }}">Privacy Policy</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

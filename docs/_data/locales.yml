@@ -1,0 +1,107 @@
+# Supported languages, in rollout order.
+# Order rationale (2026-12-11 decision): English first, then the major
+# G20 languages by approximate total speaker population (L1+L2).
+# `published: true` means localized pages/content exist and the language
+# may appear in the switcher and language-detection banner.
+# `published: false` entries are planned only: detection maps to them,
+# but no banner/switcher link is shown until real content exists.
+# ja is the existing default language (URLs at the site root), so it is
+# not part of the rollout queue.
+- code: ja
+  label: 日本語
+  og_locale: ja_JP
+  dir: ltr
+  published: true
+  default: true
+  reading_chars_per_minute: 500
+- code: en
+  label: English
+  og_locale: en_US
+  dir: ltr
+  published: true
+  rollout_priority: 1
+  reading_chars_per_minute: 1000
+- code: zh-CN
+  label: 简体中文
+  og_locale: zh_CN
+  dir: ltr
+  published: false
+  rollout_priority: 2
+  reading_chars_per_minute: 500
+- code: hi
+  label: हिन्दी
+  og_locale: hi_IN
+  dir: ltr
+  published: false
+  rollout_priority: 3
+  reading_chars_per_minute: 800
+- code: es
+  label: Español
+  og_locale: es_ES
+  dir: ltr
+  published: false
+  rollout_priority: 4
+  reading_chars_per_minute: 1000
+- code: ar
+  label: العربية
+  og_locale: ar_SA
+  dir: rtl
+  published: false
+  rollout_priority: 5
+  reading_chars_per_minute: 800
+- code: fr
+  label: Français
+  og_locale: fr_FR
+  dir: ltr
+  published: false
+  rollout_priority: 6
+  reading_chars_per_minute: 1000
+- code: pt-BR
+  label: Português (Brasil)
+  og_locale: pt_BR
+  dir: ltr
+  published: false
+  rollout_priority: 7
+  reading_chars_per_minute: 1000
+- code: ru
+  label: Русский
+  og_locale: ru_RU
+  dir: ltr
+  published: false
+  rollout_priority: 8
+  reading_chars_per_minute: 800
+- code: id
+  label: Bahasa Indonesia
+  og_locale: id_ID
+  dir: ltr
+  published: false
+  rollout_priority: 9
+  reading_chars_per_minute: 1000
+- code: de
+  label: Deutsch
+  og_locale: de_DE
+  dir: ltr
+  published: false
+  rollout_priority: 10
+  reading_chars_per_minute: 1000
+- code: it
+  label: Italiano
+  og_locale: it_IT
+  dir: ltr
+  published: false
+  rollout_priority: 11
+  reading_chars_per_minute: 1000
+- code: tr
+  label: Türkçe
+  og_locale: tr_TR
+  dir: ltr
+  published: false
+  rollout_priority: 12
+  reading_chars_per_minute: 1000
+- code: ko
+  label: 한국어
+  og_locale: ko_KR
+  dir: ltr
+  published: false
+  rollout_priority: 13
+  reading_chars_per_minute: 500

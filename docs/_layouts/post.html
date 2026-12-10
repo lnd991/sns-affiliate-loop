@@ -1,5 +1,10 @@
+{% assign page_lang = page.lang | default: site.lang | default: "ja" %}
+{% assign ui = site.data.ui[page_lang] | default: site.data.ui.ja %}
+{% assign page_locale = "ja_JP" %}{% assign page_dir = "ltr" %}{% assign reading_chars = 500 %}
+{% for loc in site.data.locales %}{% if loc.code == page_lang %}{% assign page_locale = loc.og_locale %}{% assign page_dir = loc.dir %}{% if loc.reading_chars_per_minute %}{% assign reading_chars = loc.reading_chars_per_minute %}{% endif %}{% endif %}{% endfor %}
+{% if page_lang == "ja" %}{% assign lang_prefix = "" %}{% else %}{% assign lang_prefix = page_lang | prepend: "/" %}{% endif %}
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="{{ page_lang }}" dir="{{ page_dir }}">
 <head>
   {% assign site_description = site.data.editorial.description | default: site.description %}
   <meta charset="utf-8">
@@ -10,7 +15,7 @@
   <meta name="description" content="{{ desc | default: site_description | escape }}">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta property="og:type" content="article">
-  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale" content="{{ page_locale }}">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="{{ page.title }}">
   <meta property="og:description" content="{{ desc | default: site_description | escape }}">
@@ -31,9 +36,20 @@
   <meta name="twitter:description" content="{{ desc | default: site_description | escape }}">
   <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <meta name="twitter:image:alt" content="{{ site.title }}">
+  {% if page.translation_key %}
+    {% assign x_default_url = page.url %}
+    {% assign counterparts = site.posts | where: "translation_key", page.translation_key %}
+    {% for cp in counterparts %}
+      {% assign cp_lang = cp.lang | default: "ja" %}
+      <link rel="alternate" hreflang="{{ cp_lang }}" href="{{ cp.url | absolute_url }}">
+      {% if cp_lang == "ja" %}{% assign x_default_url = cp.url %}{% endif %}
+    {% endfor %}
+    <link rel="alternate" hreflang="x-default" href="{{ x_default_url | absolute_url }}">
+  {% endif %}
+  {% include language-head.html %}
   {% include analytics.html %}
   {% assign cat_label = page.category | default: site.data.editorial.default_category %}
-  {% for c in site.data.editorial.categories %}
+  {% for c in ui.categories %}
     {% if c.key == page.category %}{% assign cat_label = c.label %}{% endif %}
   {% endfor %}
   <script type="application/ld+json">
@@ -43,7 +59,7 @@
     "headline": {{ page.title | jsonify }},
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
     "dateModified": {{ page.date | date_to_xmlschema | jsonify }},
-    "inLanguage": "ja-JP",
+    "inLanguage": {{ page_locale | replace: "_", "-" | jsonify }},
     "articleSection": {{ cat_label | jsonify }},
     "image": {{ '/assets/img/og-default.jpg' | absolute_url | jsonify }},
     "author": { "@type": "Organization", "name": {{ site.title | jsonify }} },
@@ -69,8 +85,8 @@
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "記事一覧",
-        "item": {{ '/' | absolute_url | jsonify }}
+        "name": {{ ui.nav_articles | jsonify }},
+        "item": {{ lang_prefix | append: "/" | absolute_url | jsonify }}
       },
       {
         "@type": "ListItem",
@@ -83,14 +99,15 @@
   </script>
 </head>
 <body class="category-{{ page.category | default: site.data.editorial.default_category }}">
-  <a class="skip-link" href="#main">本文へスキップ</a>
+  <a class="skip-link" href="#main">{{ ui.skip_to_content }}</a>
   <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
   <header class="site">
     <div class="inner">
-      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <a class="brand" href="{{ site.baseurl }}{{ lang_prefix }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
       <nav>
-        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
-        <a href="{{ site.baseurl }}/privacy.html">プライバシー</a>
+        <a href="{{ lang_prefix | append: '/search.html' | relative_url }}">{{ ui.nav_search }}</a>
+        <a href="{{ lang_prefix | append: '/privacy.html' | relative_url }}">{{ ui.nav_privacy }}</a>
+        {% for loc in site.data.locales %}{% if loc.published and loc.code != page_lang %}{% if loc.code == "ja" %}{% assign alt_href = "/" %}{% else %}{% assign alt_href = loc.code | prepend: "/" | append: "/" %}{% endif %}<a href="{{ alt_href | relative_url }}" hreflang="{{ loc.code }}" data-loop-lang="{{ loc.code }}">{{ loc.label }}</a>{% endif %}{% endfor %}
       </nav>
     </div>
   </header>
@@ -98,49 +115,52 @@
   <main id="main">
     <article class="post">
       <nav class="breadcrumb" aria-label="パンくず">
-        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ site.baseurl }}{{ lang_prefix }}/">{{ ui.nav_articles }}</a>
         <span aria-hidden="true">/</span>
-        <span>{{ site.data.editorial.article_label | default: "記事" }}</span>
+        <span>{{ ui.article_label }}</span>
       </nav>
       <h1>{{ page.title }}</h1>
-      {% assign minutes = content | strip_html | size | divided_by: 500 | plus: 1 %}
+      {% assign minutes = content | strip_html | size | divided_by: reading_chars | plus: 1 %}
       {% assign category_label = page.category | replace: "-", " " %}
-      {% for category in site.data.editorial.categories %}
+      {% for category in ui.categories %}
         {% if page.category == category.key %}{% assign category_label = category.label %}{% break %}{% endif %}
       {% endfor %}
       <div class="meta">
         <span class="category-label">{{ category_label }}</span>
         <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
         <span class="meta-divider" aria-hidden="true">·</span>
-        <span class="meta-reading">{{ minutes }}分で読めます</span>
+        <span class="meta-reading">{{ minutes }} {{ ui.reading_suffix }}</span>
       </div>
 
       {% if page.image %}
       <img class="hero-img" src="{{ page.image | relative_url }}?v=20261211" alt="" width="720" height="405" fetchpriority="high">
       {% endif %}
 
+      {% comment %}Japanese affiliate/sponsor units are Japan-only (A8/Amazon.co.jp). Non-ja articles never inherit them, even by category.{% endcomment %}
       {% assign has_ad = false %}
+      {% if page_lang == "ja" %}
       {% if page.affiliate_link %}{% assign has_ad = true %}{% endif %}
       {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
         {% unless page.url contains 'affiliate-advertising-checklist' %}{% assign has_ad = true %}{% endunless %}
       {% endif %}
+      {% endif %}
       {% if has_ad %}
-      <p class="disclosure">本記事はアフィリエイト広告(商品リンク)を含みます。</p>
+      <p class="disclosure">{{ ui.disclosure }}</p>
       {% endif %}
 
       {% if page.description %}
       <aside class="article-summary">
-        <p>この記事の要点</p>
+        <p>{{ ui.summary_label }}</p>
         <div>{{ page.description }}</div>
       </aside>
       {% endif %}
 
-      <nav class="toc" id="toc" aria-label="目次" hidden>
-        <p class="toc-title">目次</p>
+      <nav class="toc" id="toc" aria-label="{{ ui.toc_aria }}" hidden>
+        <p class="toc-title">{{ ui.toc_label }}</p>
         <ul></ul>
       </nav>
 
-      {% assign refs_marker = '<h2 id="参考資料"' %}
+      {% assign refs_marker = ui.references_anchor | prepend: '<h2 id="' %}
       {% if content contains refs_marker %}
         {% assign body_main = content | split: refs_marker | first %}
         {% assign refs_part = content | split: refs_marker | last %}
@@ -155,7 +175,7 @@
 
       {{ intro_part }}
 
-      {% unless page.url contains 'affiliate-advertising-checklist' %}
+      {% unless page_lang != "ja" or page.url contains 'affiliate-advertising-checklist' %}
       {% if intro_part != body_main %}
         {% if page.affiliate_link %}
       <aside class="cta-strip" aria-label="広告">
@@ -183,7 +203,7 @@
 
       {{ rest_part }}
 
-      {% if page.affiliate_link %}
+      {% if page_lang == "ja" %}{% if page.affiliate_link %}
       {% unless content contains 'data-affiliate="1"' %}
       <div class="cta-card">
         <p class="cta-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}この記事の広告主{% endif %} <span class="cta-pr">(PR)</span></p>
@@ -209,6 +229,7 @@
       {% endunless %}
       {% endif %}
       {% endif %}
+      {% endif %}
 
       {{ refs_html }}
 
@@ -221,18 +242,27 @@
       </aside>
       {% endif %}
 
-      {% if page.previous or page.next %}
-      <nav class="post-nav" aria-label="前後の記事">
-        {% if page.previous %}
-        <a class="post-nav-item prev" href="{{ page.previous.url | relative_url }}">
-          <span class="post-nav-label">← 前の記事</span>
-          <span class="post-nav-title">{{ page.previous.title }}</span>
+      {% comment %}Same-language list only: ja posts predate the lang field (nil = ja), other languages set lang explicitly. Newest first, so older = index+1, newer = index-1.{% endcomment %}
+      {% if page_lang == "ja" %}{% assign lang_posts = site.posts | where_exp: "p", "p.lang == nil or p.lang == 'ja'" %}{% else %}{% assign lang_posts = site.posts | where: "lang", page_lang %}{% endif %}
+      {% assign cur_idx = -1 %}
+      {% for p in lang_posts %}{% if p.url == page.url %}{% assign cur_idx = forloop.index0 %}{% break %}{% endif %}{% endfor %}
+      {% assign prev_post = nil %}{% assign next_post = nil %}
+      {% if cur_idx >= 0 %}
+        {% assign older_idx = cur_idx | plus: 1 %}{% assign prev_post = lang_posts[older_idx] %}
+        {% assign newer_idx = cur_idx | minus: 1 %}{% if newer_idx >= 0 %}{% assign next_post = lang_posts[newer_idx] %}{% endif %}
+      {% endif %}
+      {% if prev_post or next_post %}
+      <nav class="post-nav" aria-label="{{ ui.prev_article }} / {{ ui.next_article }}">
+        {% if prev_post %}
+        <a class="post-nav-item prev" href="{{ prev_post.url | relative_url }}">
+          <span class="post-nav-label">← {{ ui.prev_article }}</span>
+          <span class="post-nav-title">{{ prev_post.title }}</span>
         </a>
         {% else %}<span class="post-nav-item disabled" aria-hidden="true"></span>{% endif %}
-        {% if page.next %}
-        <a class="post-nav-item next" href="{{ page.next.url | relative_url }}">
-          <span class="post-nav-label">次の記事 →</span>
-          <span class="post-nav-title">{{ page.next.title }}</span>
+        {% if next_post %}
+        <a class="post-nav-item next" href="{{ next_post.url | relative_url }}">
+          <span class="post-nav-label">{{ ui.next_article }} →</span>
+          <span class="post-nav-title">{{ next_post.title }}</span>
         </a>
         {% endif %}
       </nav>
@@ -240,21 +270,21 @@
 
     </article>
 
-    <nav class="share-links" aria-label="この記事を共有">
-      <span>記事を共有</span>
+    <nav class="share-links" aria-label="{{ ui.share_label }}">
+      <span>{{ ui.share_label }}</span>
       <a id="share-x" href="#" rel="nofollow">X</a>
       <a id="share-line" href="#" rel="nofollow">LINE</a>
-      <button id="share-copy" type="button">リンクをコピー</button>
-      <button id="print-page" type="button">印刷</button>
+      <button id="share-copy" type="button">{{ ui.copy_link }}</button>
+      <button id="print-page" type="button">{{ ui.print }}</button>
     </nav>
 
-    {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
+    {% assign others = lang_posts | where_exp: "p", "p.url != page.url" %}
     {% assign same_cat = others | where: "category", page.category %}
     {% assign other_cat = others | where_exp: "p", "p.category != page.category" %}
     {% assign related = same_cat | concat: other_cat %}
     {% if related.size > 0 %}
     <nav class="related">
-      <h2>あわせて読みたい</h2>
+      <h2>{{ ui.related_title }}</h2>
       <ul>
         {% for p in related limit: 3 %}
         <li class="related-card">
@@ -272,23 +302,23 @@
     </nav>
     {% endif %}
 
-    <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧へ戻る</a></p>
+    <p class="back"><a href="{{ site.baseurl }}{{ lang_prefix }}/">← {{ ui.back_to_list }}</a></p>
   </main>
 
   <footer class="site">
     <div class="inner">
       <p class="footer-brand">{{ site.title }}</p>
-      <nav class="footer-nav" aria-label="フッターメニュー">
-        <a href="{{ site.baseurl }}/">記事一覧</a>
-        <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
-        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
-        <a href="{{ '/about.html' | relative_url }}">運営者情報</a>
-        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+      <nav class="footer-nav" aria-label="{{ ui.footer_menu_aria }}">
+        <a href="{{ site.baseurl }}{{ lang_prefix }}/">{{ ui.nav_articles }}</a>
+        <a href="{{ lang_prefix | append: '/guide.html' | relative_url }}">{{ ui.nav_guide }}</a>
+        <a href="{{ lang_prefix | append: '/search.html' | relative_url }}">{{ ui.nav_search }}</a>
+        <a href="{{ lang_prefix | append: '/about.html' | relative_url }}">{{ ui.nav_about }}</a>
+        <a href="{{ lang_prefix | append: '/privacy.html' | relative_url }}">{{ ui.nav_privacy }}</a>
         <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       </nav>
     </div>
   </footer>
-  <button class="back-to-top" id="back-to-top" type="button" aria-label="ページ上部へ戻る">↑</button>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="{{ ui.back_to_top_aria }}">↑</button>
   <script>
     (function () {
       var bar = document.getElementById('reading-progress-bar');
@@ -333,8 +363,8 @@
       if (copy && navigator.clipboard) {
         copy.addEventListener('click', function () {
           navigator.clipboard.writeText(location.href).then(function () {
-            copy.textContent = 'コピーしました';
-            setTimeout(function () { copy.textContent = 'リンクをコピー'; }, 1800);
+            copy.textContent = {{ ui.copied | jsonify }};
+            setTimeout(function () { copy.textContent = {{ ui.copy_link | jsonify }}; }, 1800);
           });
         });
       }

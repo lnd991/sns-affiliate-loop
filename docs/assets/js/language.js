@@ -1,0 +1,194 @@
+/* Language detection and suggestion banner for Loop Blog.
+ *
+ * GitHub Pages is static hosting, so there is no server-side
+ * Accept-Language routing. Instead we predict the visitor's preferred
+ * language from navigator.languages (browser/OS setting) plus any
+ * previously saved choice, and — only when a published localization
+ * exists for that language — show a suggestion banner. We never
+ * force-redirect: search engines and shared links must keep working.
+ */
+(function (global) {
+  'use strict';
+
+  var PRIMARY_MAP = {
+    ja: 'ja',
+    en: 'en',
+    es: 'es',
+    fr: 'fr',
+    de: 'de',
+    it: 'it',
+    hi: 'hi',
+    id: 'id',
+    in: 'id',
+    ar: 'ar',
+    ru: 'ru',
+    ko: 'ko',
+    tr: 'tr',
+    pt: 'pt-BR'
+  };
+
+  var EXACT_MAP = {
+    'pt-br': 'pt-BR',
+    'pt-pt': 'pt-PT',
+    'zh-cn': 'zh-CN',
+    'zh-sg': 'zh-CN',
+    'zh-hans': 'zh-CN',
+    'zh-tw': 'zh-TW',
+    'zh-hk': 'zh-TW',
+    'zh-mo': 'zh-TW',
+    'zh': 'zh-CN'
+  };
+
+  function normalizeCode(tag) {
+    if (!tag || typeof tag !== 'string') return '';
+    var value = tag.trim().toLowerCase();
+    if (!value) return '';
+    if (EXACT_MAP[value]) return EXACT_MAP[value];
+    var primary = value.split('-')[0].split('_')[0];
+    return PRIMARY_MAP[primary] || primary;
+  }
+
+  function detectPreferred(languages, availableCodes) {
+    var available = {};
+    (availableCodes || []).forEach(function (code) { available[code] = true; });
+    var list = languages && languages.length ? languages : [];
+    for (var i = 0; i < list.length; i++) {
+      var code = normalizeCode(list[i]);
+      if (code && available[code]) return code;
+    }
+    return '';
+  }
+
+  function chooseTarget(options) {
+    var available = options.availableCodes || [];
+    var current = options.current || '';
+    var stored = options.stored || '';
+    var target = '';
+    if (stored && available.indexOf(stored) !== -1) {
+      target = stored;
+    } else {
+      target = detectPreferred(options.languages, available);
+    }
+    if (!target || target === current) return '';
+    return target;
+  }
+
+  var MESSAGES = {
+    ja: {
+      text: 'ブラウザの言語設定「{language}」に合わせて表示を切り替えられます。',
+      switchLabel: '切り替える',
+      dismissLabel: '閉じる'
+    },
+    en: {
+      text: 'This page is available in {language} based on your browser language settings.',
+      switchLabel: 'Switch language',
+      dismissLabel: 'Dismiss'
+    }
+  };
+
+  var STORAGE_KEY = 'loop-lang';
+  var DISMISS_KEY = 'loop-lang-dismissed-until';
+  var DISMISS_DAYS = 30;
+
+  function readStorage(key) {
+    try { return global.localStorage ? global.localStorage.getItem(key) : null; }
+    catch (e) { return null; }
+  }
+
+  function writeStorage(key, value) {
+    try { if (global.localStorage) global.localStorage.setItem(key, value); }
+    catch (e) { /* private mode etc. */ }
+  }
+
+  function track(eventName, params) {
+    if (typeof global.gtag === 'function') {
+      global.gtag('event', eventName, params);
+    }
+  }
+
+  function init() {
+    var config = global.__LOOP_I18N__;
+    if (!config || !config.current) return;
+
+    document.querySelectorAll('a[data-loop-lang]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        writeStorage(STORAGE_KEY, link.getAttribute('data-loop-lang'));
+      });
+    });
+
+    var languages = global.navigator && global.navigator.languages
+      ? Array.prototype.slice.call(global.navigator.languages)
+      : [global.navigator ? global.navigator.language : ''];
+    var target = chooseTarget({
+      current: config.current,
+      stored: readStorage(STORAGE_KEY) || '',
+      languages: languages,
+      availableCodes: config.availableCodes || []
+    });
+    if (!target) return;
+
+    var dismissedUntil = parseInt(readStorage(DISMISS_KEY) || '0', 10);
+    if (dismissedUntil && Date.now() < dismissedUntil) return;
+
+    var targetUrl = (config.counterpartUrls && config.counterpartUrls[target]) || null;
+    if (!targetUrl) return;
+
+    var messages = MESSAGES[config.current] || MESSAGES.en;
+    var targetLabel = (config.labels && config.labels[target]) || target;
+    var message = messages.text.replace('{language}', targetLabel);
+
+    var banner = document.createElement('div');
+    banner.className = 'lang-banner';
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', messages.switchLabel);
+
+    var text = document.createElement('p');
+    text.textContent = message;
+
+    var switchLink = document.createElement('a');
+    switchLink.className = 'button-link';
+    switchLink.href = targetUrl;
+    switchLink.setAttribute('hreflang', target);
+    switchLink.setAttribute('data-loop-lang', target);
+    switchLink.textContent = messages.switchLabel;
+
+    var dismissButton = document.createElement('button');
+    dismissButton.type = 'button';
+    dismissButton.className = 'button-link ghost';
+    dismissButton.textContent = messages.dismissLabel;
+    dismissButton.addEventListener('click', function () {
+      var until = Date.now() + DISMISS_DAYS * 24 * 60 * 60 * 1000;
+      writeStorage(DISMISS_KEY, String(until));
+      banner.remove();
+      track('language_suggestion_dismissed', { from_lang: config.current, to_lang: target });
+    });
+
+    var actions = document.createElement('div');
+    actions.className = 'lang-banner-actions';
+    actions.appendChild(switchLink);
+    actions.appendChild(dismissButton);
+
+    banner.appendChild(text);
+    banner.appendChild(actions);
+    document.body.appendChild(banner);
+    track('language_suggestion_shown', { from_lang: config.current, to_lang: target });
+  }
+
+  var api = {
+    normalizeCode: normalizeCode,
+    detectPreferred: detectPreferred,
+    chooseTarget: chooseTarget
+  };
+
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = api;
+  }
+  global.LoopLanguage = api;
+  if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  }
+})(typeof window !== 'undefined' ? window : globalThis);

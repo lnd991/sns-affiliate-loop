@@ -1,0 +1,39 @@
+{% comment %}
+Language detection setup. Emits __LOOP_I18N__ for assets/js/language.js.
+- availableCodes/counterpartUrls only include languages with published
+  content (locales.yml `published: true`), so planned languages never
+  produce dead-end links.
+- Page counterpart: a post with the same translation_key in another
+  language; otherwise that language's home page.
+{% endcomment %}
+{% assign current_lang = page.lang | default: site.lang | default: "ja" %}
+{% assign available_codes = "" %}
+{% assign labels_json = "" %}
+{% assign homes_json = "" %}
+{% for loc in site.data.locales %}
+  {% if loc.published %}
+    {% if available_codes != "" %}{% assign available_codes = available_codes | append: "," %}{% endif %}
+    {% assign available_codes = available_codes | append: '"' | append: loc.code | append: '"' %}
+    {% capture labels_json %}{{ labels_json }}{% unless forloop.first %},{% endunless %}{{ loc.code | jsonify }}:{{ loc.label | jsonify }}{% endcapture %}
+    {% capture homes_json %}{{ homes_json }}{% unless forloop.first %},{% endunless %}{{ loc.code | jsonify }}:{% if loc.code == "ja" %}{{ "/" | relative_url | jsonify }}{% else %}{{ loc.code | prepend: "/en-placeholder" | replace: "en-placeholder", loc.code | append: "/" | relative_url | jsonify }}{% endif %}{% endcapture %}
+  {% endif %}
+{% endfor %}
+{% assign counterpart_pairs = "" %}
+{% if page.translation_key %}
+  {% assign counterparts = site.posts | where: "translation_key", page.translation_key %}
+  {% for cp in counterparts %}
+    {% assign cp_lang = cp.lang | default: "ja" %}
+    {% if cp_lang != current_lang %}
+      {% capture counterpart_pairs %}{{ counterpart_pairs }}{% unless counterpart_pairs == "" %},{% endunless %}{{ cp_lang | jsonify }}:{{ cp.url | relative_url | jsonify }}{% endcapture %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+<script>
+window.__LOOP_I18N__ = {
+  current: {{ current_lang | jsonify }},
+  availableCodes: [{{ available_codes }}],
+  labels: { {{ labels_json }} },
+  counterpartUrls: { {{ homes_json }}{% if counterpart_pairs != "" %},{{ counterpart_pairs }}{% endif %} }
+};
+</script>
+<script src="{{ '/assets/js/language.js' | relative_url }}" defer></script>

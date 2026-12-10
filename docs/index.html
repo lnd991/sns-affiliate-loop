@@ -32,7 +32,10 @@ layout: null
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
   <link rel="alternate" hreflang="ja" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
   {% include analytics.html %}
   <script type="application/ld+json">
   {
@@ -47,6 +50,7 @@ layout: null
   </script>
 </head>
 <body>
+  {% assign ja_posts = site.posts | where_exp: "p", "p.lang == nil or p.lang == 'ja'" %}
   <a class="skip-link" href="#main">本文へスキップ</a>
   <header class="site">
     <div class="inner">
@@ -54,6 +58,7 @@ layout: null
       <nav>
         <a href="{{ '/search.html' | relative_url }}">記事検索</a>
         <a href="{{ site.baseurl }}/privacy.html">プライバシー</a>
+        <a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a>
       </nav>
     </div>
   </header>
@@ -70,10 +75,10 @@ layout: null
       <h1>{{ site.title }}</h1>
       <p>{{ site.data.editorial.intro | default: site_description }}</p>
       <div class="site-stats" aria-label="サイト状況">
-        <div><strong>{{ site.posts | size }}</strong><span>公開記事</span></div>
+        <div><strong>{{ ja_posts | size }}</strong><span>公開記事</span></div>
         {% assign active_categories = site.data.editorial.categories %}
         <div><strong>{{ active_categories | size }}</strong><span>カテゴリ</span></div>
-        <div><strong>{% if site.posts.first %}{{ site.posts.first.date | date: "%m-%d" }}{% else %}-{% endif %}</strong><span>最終更新</span></div>
+        <div><strong>{% if ja_posts.first %}{{ ja_posts.first.date | date: "%m-%d" }}{% else %}-{% endif %}</strong><span>最終更新</span></div>
       </div>
       <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
         <label for="site-search-input">記事を検索</label>
@@ -92,7 +97,7 @@ layout: null
       {% endfor %}
     </section>
 
-    {% assign latest = site.posts.first %}
+    {% assign latest = ja_posts.first %}
     {% if paginator.page == 1 and latest %}
     <section class="featured fade-in category-{{ latest.category | default: site.data.editorial.default_category }}" aria-labelledby="featured-title">
       <p class="section-eyebrow">LATEST GUIDE</p>
@@ -119,10 +124,10 @@ layout: null
     {% endif %}
 
     <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
-      <a class="active" href="{{ '/search.html' | relative_url }}">すべて <span>{{ site.posts | size }}</span></a>
+      <a class="active" href="{{ '/search.html' | relative_url }}">すべて <span>{{ ja_posts | size }}</span></a>
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
-      {% assign cat_count = site.posts | where: "category", category.key | size %}
+      {% assign cat_count = ja_posts | where: "category", category.key | size %}
       <a class="category-{{ category.key }}" href="{{ '/search.html' | relative_url }}?category={{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></a>
       {% endunless %}
       {% endfor %}
@@ -130,6 +135,7 @@ layout: null
 
     <ul class="post-list fade-in" id="topic-posts">
       {% for post in paginator.posts %}
+      {% if post.lang == 'en' %}{% continue %}{% endif %}
       {% unless paginator.page == 1 and post.url == latest.url %}
       {% assign topic = post.category | default: site.data.editorial.default_category %}
       {% assign post_minutes = post.content | strip_html | size | divided_by: 500 | plus: 1 %}

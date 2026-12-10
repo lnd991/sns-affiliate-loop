@@ -22,3 +22,7 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+      # Japanese is the default language at the site root. Other
+      # languages set `lang:` explicitly and use a /<code>/ permalink.
+      # See I18N.md and docs/_data/locales.yml.
+      lang: "ja"

@@ -68,6 +68,11 @@ for (const name of files) {
   const category = field('category');
   const date = field('date');
   const image = field('image');
+  // Japanese is the default language; other languages set lang explicitly.
+  const lang = field('lang') || 'ja';
+  const refHeading = lang === 'en' ? '## References' : '## 参考資料';
+  const checkedDatePattern = lang === 'en' ? /checked:\s*\d{4}-\d{2}-\d{2}/i : /確認日:\s*\d{4}-\d{2}-\d{2}/;
+  const disclosurePattern = lang === 'en' ? /affiliate/i : /アフィリエイト広告/;
 
   if (!title) fail(name, 'missing title');
   if (!description) fail(name, 'missing description');
@@ -104,7 +109,7 @@ for (const name of files) {
     if (!approvedAffiliateLinks.has(affiliateLink)) {
       fail(name, `affiliate_link is not recorded in ADS.md: ${affiliateLink}`);
     }
-    if (!/アフィリエイト広告/.test(body)) {
+    if (!disclosurePattern.test(body)) {
       fail(name, 'affiliate_link without an in-article ad disclosure');
     }
   } else if (affiliate === 'true') {
@@ -121,9 +126,9 @@ for (const name of files) {
     fail(name, 'unresolved placeholder text');
   }
 
-  const refStart = body.indexOf('## 参考資料');
+  const refStart = body.indexOf(refHeading);
   if (refStart < 0) {
-    fail(name, 'missing "## 参考資料" section');
+    fail(name, `missing "${refHeading}" section`);
     continue;
   }
   const refEnd = body.indexOf('\n## ', refStart + 1);
@@ -143,7 +148,7 @@ for (const name of files) {
     if (!clickable) {
       fail(name, `reference URL is not a Markdown link: ${urls[0] || line.slice(0, 60)}`);
     }
-    if (!/確認日:\s*\d{4}-\d{2}-\d{2}/.test(line)) {
+    if (!checkedDatePattern.test(line)) {
       fail(name, `reference line lacks a checked date: ${urls[0] || line.slice(0, 60)}`);
     }
   }

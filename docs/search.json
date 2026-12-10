@@ -2,7 +2,8 @@
 layout: null
 ---
 [
-{% for post in site.posts %}
+{% assign ja_posts = site.posts | where_exp: "p", "p.lang == nil or p.lang == 'ja'" %}
+{% for post in ja_posts %}
 {% assign cat_label = post.category | default: site.data.editorial.default_category %}
 {% for category in site.data.editorial.categories %}{% if category.key == post.category %}{% assign cat_label = category.label %}{% break %}{% endif %}{% endfor %}
   {

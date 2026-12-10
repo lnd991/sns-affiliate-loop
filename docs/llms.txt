@@ -26,7 +26,8 @@ Base URL: {{ site.url }}{{ site.baseurl }}/
 
 {{ category.description }}
 
-{% assign cat_posts = site.posts | where: "category", category.key %}
+{% assign ja_posts = site.posts | where_exp: "p", "p.lang == nil or p.lang == 'ja'" %}
+{% assign cat_posts = ja_posts | where: "category", category.key %}
 {% for post in cat_posts %}
 - [{{ post.title }}]({{ post.url | relative_url }}): {{ post.description | strip_html | strip_newlines }}
 {% endfor %}

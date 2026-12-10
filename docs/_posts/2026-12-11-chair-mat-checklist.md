@@ -3,6 +3,7 @@ layout: post
 title: "チェアマットの導入前確認 — 大きさと床の素材の確認"
 description: "チェアマットを導入する前に、大きさ、床の素材、椅子の動き、置き場所、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: chair-mat-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
 affiliate: true
