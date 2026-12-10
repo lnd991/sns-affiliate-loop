@@ -88,6 +88,12 @@ for (const name of files) {
   if (image) {
     const imagePath = path.join(root, 'docs', image.replace(/^\//, ''));
     if (!fs.existsSync(imagePath)) fail(name, `image not found: ${image}`);
+    else if (imagePath.endsWith('.svg')) {
+      const svgText = fs.readFileSync(imagePath, 'utf8');
+      if (/&(?!(amp|lt|gt|quot|apos|#\d+);)/.test(svgText)) {
+        fail(name, `SVG contains an unescaped ampersand (invalid XML, browsers will not render it): ${image}`);
+      }
+    }
   } else {
     notes.push(`${name}: no image (fallback cover will be used)`);
   }

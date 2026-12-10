@@ -33,5 +33,5 @@
     <rect x="960" y="500" width="130" height="130" rx="16" fill="none" stroke="url(#ac87)" stroke-width="2" opacity="0.6"/>
   </g>
   <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">87</text>
-  <text x="72" y="80" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#c084fc" opacity="0.8" letter-spacing="0.4em">PC & DEVICES</text>
+  <text x="72" y="80" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#c084fc" opacity="0.8" letter-spacing="0.4em">PC &amp; DEVICES</text>
 </svg>

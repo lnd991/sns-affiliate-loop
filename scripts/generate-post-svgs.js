@@ -15,7 +15,7 @@ const dry = process.argv.includes('--dry');
 
 const palettes = {
   desk:     { bg1: '#0f172a', bg2: '#1e3a5f', bg3: '#0f172a', a1: '#3b82f6', a2: '#60a5fa', label: 'DESK ENVIRONMENT' },
-  device:   { bg1: '#1e1b4b', bg2: '#312e81', bg3: '#1e1b4b', a1: '#a855f7', a2: '#c084fc', label: 'PC & DEVICES' },
+  device:   { bg1: '#1e1b4b', bg2: '#312e81', bg3: '#1e1b4b', a1: '#a855f7', a2: '#c084fc', label: 'PC &amp; DEVICES' },
   network:  { bg1: '#1c1917', bg2: '#432817', bg3: '#1c1917', a1: '#fb923c', a2: '#fdba74', label: 'NETWORK' },
   learn:    { bg1: '#0f2e22', bg2: '#14532d', bg3: '#0f2e22', a1: '#34d399', a2: '#6ee7b7', label: 'LEARNING' },
   business: { bg1: '#2d0a0a', bg2: '#7f1d1d', bg3: '#2d0a0a', a1: '#f87171', a2: '#fca5a5', label: 'BUSINESS' },
