@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのストレス管理 — 心身の健康を保つ過ごし方"
 description: "在宅ワークでストレスをためないための、休息・運動・人とのつながりの取り方を整理します。"
 category: desk
+translation_key: iteration-124-home-office-stress
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
 affiliate: true

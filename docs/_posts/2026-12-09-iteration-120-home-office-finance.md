@@ -3,6 +3,7 @@ layout: post
 title: "副業の収支管理と資金計画 — 数字で見る事業の土台"
 description: "副業の収入と支出を把握し、資金計画を立てるときの記録項目と考え方を整理します。月ごとの収支を見直す手順を紹介します。"
 category: business
+translation_key: iteration-120-home-office-finance
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのデスク照明 — 目に優しい明るさと配置"
 description: "在宅ワークのデスク照明について、明るさ・色温度・まぶしさの避け方を整理します。画面と手元の明るさを分けて考える方法を紹介します。"
 category: device
+translation_key: iteration-089-home-office-lighting
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
 affiliate: true

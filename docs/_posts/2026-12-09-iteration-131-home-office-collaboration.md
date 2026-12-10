@@ -3,6 +3,7 @@ layout: post
 title: "リモートチームのコラボレーション — 連絡・共有・会議のルール"
 description: "リモートでのチーム協働を円滑にするための、連絡・共有・会議のルールを整理します。情報の置き場所を統一する考え方を紹介します。"
 category: desk
+translation_key: iteration-131-home-office-collaboration
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "周辺機器の整理とUSBハブの選び方 — デスクの配線を減らす"
 description: "在宅ワークで増える周辺機器とケーブルを整理し、USBハブを選ぶときに確認したい項目を整理します。"
 category: device
+translation_key: iteration-105-home-office-peripherals
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true

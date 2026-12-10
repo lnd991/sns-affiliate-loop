@@ -3,6 +3,7 @@ layout: post
 title: "オンラインミーティングの進め方 — 準備・発話・フォローアップ"
 description: "在宅ワークのオンライン会議を円滑にするために、事前準備、話し方、会議後のフォローで意識する点を整理します。"
 category: desk
+translation_key: iteration-107-home-office-communication
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
 affiliate: true

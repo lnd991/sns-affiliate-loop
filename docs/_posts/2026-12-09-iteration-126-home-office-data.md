@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのデータ管理 — 保管・共有・廃棄の整理"
 description: "在宅ワークの業務データを、保管・共有・廃棄の場面ごとに整理する方法をまとめます。保存場所と共有範囲を分ける手順を紹介します。"
 category: desk
+translation_key: iteration-126-home-office-data
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
 affiliate: true

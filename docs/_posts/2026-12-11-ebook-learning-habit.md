@@ -3,6 +3,7 @@ layout: post
 title: "電子書籍で学びを続ける工夫 — 在宅ワークの読書とメモ"
 description: "在宅ワークの合間に電子書籍で学ぶときの本の選び方、メモの残し方、無料体験の条件確認の手順を整理します。"
 category: learn
+translation_key: ebook-learning-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true

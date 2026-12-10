@@ -3,6 +3,7 @@ layout: post
 title: "副業HPのドメイン取得 — 登録と更新の確認手順"
 description: "副業や個人事業でHPを持つときに必要なドメインの取得・登録情報・更新管理の確認手順を整理します。"
 category: business
+translation_key: domain-registration-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
 affiliate: true

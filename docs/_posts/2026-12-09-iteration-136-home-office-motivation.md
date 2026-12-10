@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのモチベーション維持 — 意欲を保つ仕組み"
 description: "在宅ワークで意欲を保つために、目標設定と記録、休憩の取り方を整理します。続けやすい小さな工夫をまとめます。"
 category: desk
+translation_key: iteration-136-home-office-motivation
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
 affiliate: true

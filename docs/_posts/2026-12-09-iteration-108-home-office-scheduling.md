@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの時間管理 — 1日の組み立てと集中の確保"
 description: "在宅ワークで時間の区切りを作るために、優先順位の決め方、1日のルーチン、集中を妨げる要因の減らし方を整理します。"
 category: device
+translation_key: iteration-108-home-office-scheduling
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
 affiliate: true

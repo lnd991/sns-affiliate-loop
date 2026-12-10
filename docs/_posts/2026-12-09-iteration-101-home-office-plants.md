@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのデスクに観葉植物を置く — 選び方と手入れ"
 description: "在宅ワークの作業スペースに観葉植物を取り入れるときの、置き場所・水やり・手入れの考え方を整理します。"
 category: desk
+translation_key: iteration-101-home-office-plants
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
 affiliate: true

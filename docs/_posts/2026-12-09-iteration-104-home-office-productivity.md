@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの作業習慣 — 始め方と終わり方のルーチン"
 description: "在宅ワークで集中を保ちやすいように、作業開始前・作業中・終了後のルーチンと記録の残し方を整理します。"
 category: device
+translation_key: iteration-104-home-office-productivity
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
 affiliate: true
