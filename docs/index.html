@@ -97,7 +97,7 @@ layout: null
       <p class="section-eyebrow">LATEST GUIDE</p>
       <a href="{{ latest.url | relative_url }}">
         {% if latest.image %}
-        <img src="{{ latest.image | relative_url }}" alt="" loading="eager" width="720" height="405">
+        <img src="{{ latest.image | relative_url }}?v=20261211" alt="" loading="eager" width="720" height="405">
         {% else %}
         <img src="{{ '/assets/img/seo-cover.svg' | relative_url }}" alt="" loading="eager" width="720" height="405">
         {% endif %}
@@ -137,7 +137,7 @@ layout: null
       <li class="post-card category-{{ topic }}">
         <a href="{{ post.url | relative_url }}">
           {% if post.image %}
-          <img class="thumb" src="{{ post.image | relative_url }}" alt="" loading="lazy" width="720" height="405">
+          <img class="thumb" src="{{ post.image | relative_url }}?v=20261211" alt="" loading="lazy" width="720" height="405">
           {% endif %}
           <div class="body">
             <span class="card-cat">{{ topic_label }}</span>

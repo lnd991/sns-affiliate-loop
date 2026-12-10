@@ -111,7 +111,7 @@
       </div>
 
       {% if page.image %}
-      <img class="hero-img" src="{{ page.image | relative_url }}" alt="" width="720" height="405" fetchpriority="high">
+      <img class="hero-img" src="{{ page.image | relative_url }}?v=20261211" alt="" width="720" height="405" fetchpriority="high">
       {% endif %}
 
       {% assign has_ad = false %}
@@ -246,7 +246,7 @@
         <li class="related-card">
           <a href="{{ p.url | relative_url }}">
             {% if p.image %}
-            <img class="related-thumb" src="{{ p.image | relative_url }}" alt="" loading="lazy" width="320" height="180">
+            <img class="related-thumb" src="{{ p.image | relative_url }}?v=20261211" alt="" loading="lazy" width="320" height="180">
             {% else %}
             <img class="related-thumb" src="{{ '/assets/img/seo-cover.svg' | relative_url }}" alt="" loading="lazy" width="320" height="180">
             {% endif %}
