@@ -3,6 +3,7 @@ layout: post
 title: "スイッチングハブの導入前確認 — 接続する機器と置き場所の確認"
 description: "スイッチングハブを導入する前に、接続する機器の数、置き場所、接続方法、電源の取り方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: network
+translation_key: switching-hub-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 affiliate: true

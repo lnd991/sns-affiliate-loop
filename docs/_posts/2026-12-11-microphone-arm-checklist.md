@@ -3,6 +3,7 @@ layout: post
 title: "マイクアームの導入前確認 — 取り付け場所とマイクの案内確認"
 description: "マイクアームを導入する前に、取り付け場所、対応するマイク、取り付け方、位置の調整方法、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: device
+translation_key: microphone-arm-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
 affiliate: true

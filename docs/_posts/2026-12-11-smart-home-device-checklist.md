@@ -3,6 +3,7 @@ layout: post
 title: "スマートホーム機器の導入前確認 — 在宅ワーク環境への組み込み方"
 description: "スマートホーム機器を在宅ワーク環境に導入するときに、用途、通信方式、自動化設定、電源管理を確認する手順を整理します。"
 category: desk
+translation_key: smart-home-device-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
 affiliate: true

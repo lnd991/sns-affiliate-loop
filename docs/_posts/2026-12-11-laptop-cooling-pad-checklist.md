@@ -3,6 +3,7 @@ layout: post
 title: "ノートPC冷却台の導入前確認 — 排気口と置き場所の確認"
 description: "ノートPC冷却台を導入する前に、ノートPCの排気口の位置、電源の取り方、置き場所、安定性、料金条件を確認する手順を整理します。"
 category: device
+translation_key: laptop-cooling-pad-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
 affiliate: true

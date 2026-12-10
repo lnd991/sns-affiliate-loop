@@ -3,6 +3,7 @@ layout: post
 title: "卓上扇風機の導入前確認 — 置き場所と風向きの確認"
 description: "卓上扇風機を導入する前に、置き場所、風向きの調整、電源の取り方、ケーブルの取り回し、収納方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: desk-fan-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
 affiliate: true

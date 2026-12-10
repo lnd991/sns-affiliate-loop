@@ -3,6 +3,7 @@ layout: post
 title: "問い合わせフォームの準備 — 項目と個人情報の確認手順"
 description: "問い合わせフォームを準備するときに、入力項目、個人情報の扱い、送信後の返信対応、迷惑送信への対策、料金条件を確認する手順を整理します。"
 category: business
+translation_key: inquiry-form-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true

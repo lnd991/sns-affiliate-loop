@@ -3,6 +3,7 @@ layout: post
 title: "レンタルオフィスと貸会議室の利用前確認 — 打ち合わせ場所の決め方"
 description: "レンタルオフィスや貸会議室を利用するときに、目的、立地と設備、利用時間、契約条件、住所表記の扱いを確認する手順を整理します。"
 category: business
+translation_key: rental-office-meeting-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
 affiliate: true

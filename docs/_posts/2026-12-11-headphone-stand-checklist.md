@@ -3,6 +3,7 @@ layout: post
 title: "ヘッドホンスタンドの導入前確認 — 置き場所と大きさの確認"
 description: "ヘッドホンスタンドを導入する前に、置き場所、大きさ、安定性の案内、ケーブルの取り回し、収納方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: headphone-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 affiliate: true

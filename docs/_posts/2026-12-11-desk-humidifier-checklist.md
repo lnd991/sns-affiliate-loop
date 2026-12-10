@@ -3,6 +3,7 @@ layout: post
 title: "卓上加湿器の導入前確認 — デスク周りの置き場所と手入れ"
 description: "卓上加湿器を導入する前に、置き場所、給水方法、手入れの頻度、運転音の確認、料金条件など、デスク周りの確認項目を整理します。"
 category: desk
+translation_key: desk-humidifier-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
 affiliate: true

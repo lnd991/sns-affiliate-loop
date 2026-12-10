@@ -3,6 +3,7 @@ layout: post
 title: "スマホスタンドの導入前確認 — 置き方と充電の取り回し"
 description: "スマホスタンドを導入する前に、置き方の種類、角度の調整、充電ケーブルの取り回し、滑り止め、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: smartphone-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
 affiliate: true

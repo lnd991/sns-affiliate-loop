@@ -3,6 +3,7 @@ layout: post
 title: "ラミネーターの導入前確認 — ラミネートする書類と置き場所の確認"
 description: "ラミネーターを導入する前に、ラミネートする書類の範囲、置き場所、使い方、大きさ、フィルムの扱い、料金条件を確認する手順を整理します。"
 category: business
+translation_key: laminator-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "SDカードリーダーの導入前確認 — 読み込むカードと接続方法の確認"
 description: "SDカードリーダーを導入する前に、読み込むカードの種類、接続する機器、接続方法、置き場所、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: device
+translation_key: sd-card-reader-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-241.svg
 affiliate: true
