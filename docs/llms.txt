@@ -18,8 +18,8 @@ Base URL: {{ site.url }}{{ site.baseurl }}/
 
 ## ガイド
 
-- [在宅ワーク環境づくりガイド](/guide.html): 目的別に主要記事をたどる案内ページ
-- [運営者情報](/about.html): サイトの運営者と編集方針
+- [在宅ワーク環境づくりガイド]({{ '/guide.html' | relative_url }}): 目的別に主要記事をたどる案内ページ
+- [運営者情報]({{ '/about.html' | relative_url }}): サイトの運営者と編集方針
 
 {% for category in site.data.editorial.categories %}
 ## {{ category.label }}
