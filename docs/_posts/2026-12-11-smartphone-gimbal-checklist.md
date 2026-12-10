@@ -3,6 +3,7 @@ layout: post
 title: "スマホ用ジンバルの導入前確認 — 取り付けるスマートフォンと接続方法の確認"
 description: "スマホ用ジンバルを導入する前に、取り付けるスマートフォンの大きさ、接続方法、使い方、電池の扱い、保管方法、料金条件を確認する手順を整理します。"
 category: device
+translation_key: smartphone-gimbal-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
 affiliate: true

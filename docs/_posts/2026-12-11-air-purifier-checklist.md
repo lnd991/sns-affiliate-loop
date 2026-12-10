@@ -3,6 +3,7 @@ layout: post
 title: "小型空気清浄機の導入前確認 — 置き場所と手入れの確認"
 description: "小型空気清浄機を導入する前に、置き場所、手入れの方法、電源の取り方、フィルターの扱い、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: air-purifier-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 affiliate: true

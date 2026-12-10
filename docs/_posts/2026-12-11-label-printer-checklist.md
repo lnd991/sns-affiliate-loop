@@ -3,6 +3,7 @@ layout: post
 title: "ラベルライターの導入前確認 — 印字する物とテープの確認"
 description: "ラベルライターを導入する前に、印字する物、テープの種類、置き場所、電源の取り方、文字の大きさ、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: label-printer-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 affiliate: true

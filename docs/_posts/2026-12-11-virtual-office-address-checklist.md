@@ -3,6 +3,7 @@ layout: post
 title: "バーチャルオフィスの利用前確認 — 住所表記と郵便転送の確認手順"
 description: "バーチャルオフィスを利用する前に、住所を利用できる範囲、郵便物の転送、来客・電話対応、料金と解約の条件を確認する手順を整理します。"
 category: business
+translation_key: virtual-office-address-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
 affiliate: true

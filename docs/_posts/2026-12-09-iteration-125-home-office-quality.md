@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの品質管理 — 成果物を守る基準と確認"
 description: "在宅ワークの成果物を守るために、品質基準の決め方とチェックの手順を整理します。納品前の確認項目を一定にする方法を紹介します。"
 category: desk
+translation_key: iteration-125-home-office-quality
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "自宅NASの導入前確認 — バックアップ保存先としての検討手順"
 description: "自宅NASをバックアップ保存先として導入するときに、保存するデータの範囲、アクセス権限、別の保存先との併用を確認する手順を整理します。"
 category: device
+translation_key: home-nas-backup-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
 affiliate: true

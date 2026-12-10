@@ -3,6 +3,7 @@ layout: post
 title: "ノートPCスタンドの導入前確認 — 置き方と高さの確認"
 description: "ノートPCスタンドを導入する前に、置き方の種類、画面の高さ、放熱の確保、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: laptop-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-183.svg
 affiliate: true

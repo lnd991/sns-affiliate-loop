@@ -3,6 +3,7 @@ layout: post
 title: "ファイルスタンドの導入前確認 — 置く書類と大きさの確認"
 description: "ファイルスタンドを導入する前に、置く書類の大きさ、置き場所、安定性、仕切りの数、収納方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: file-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
 affiliate: true

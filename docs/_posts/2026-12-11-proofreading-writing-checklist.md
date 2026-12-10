@@ -3,6 +3,7 @@ layout: post
 title: "文章の推敲と校正の手順 — 仕事の文章を整える確認項目"
 description: "仕事の文章を推敲・校正するときに、表記統一、誤字の確認、根拠の照合、読み手に合わせた見直し手順を整理します。"
 category: business
+translation_key: proofreading-writing-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
 affiliate: true

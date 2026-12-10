@@ -3,6 +3,7 @@ layout: post
 title: "ワイヤレスポインターの導入前確認 — 接続方法と充電の確認"
 description: "ワイヤレスポインターを導入する前に、接続方法、充電の取り方、保管場所、ボタンの配置、大きさ、料金条件を確認する手順を整理します。"
 category: device
+translation_key: wireless-pointer-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-236.svg
 affiliate: true

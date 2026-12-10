@@ -3,6 +3,7 @@ layout: post
 title: "副業のHP制作と集客ページ — 発信拠点の作り方"
 description: "在宅の副業でHPを持つときの、目的の整理とページ構成、公開後の見直しを整理します。"
 category: business
+translation_key: iteration-141-home-office-hp
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "モバイルバッテリーの導入前確認 — 容量と端子の選び方"
 description: "モバイルバッテリーを導入する前に、容量の見方、充電に使う端子、持ち運びのしやすさ、ケーブルの要否、料金条件を確認する手順を整理します。"
 category: device
+translation_key: mobile-battery-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
 affiliate: true

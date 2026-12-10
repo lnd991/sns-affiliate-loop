@@ -3,6 +3,7 @@ layout: post
 title: "AI記事作成ツールの確認手順 — 下書きの出典確認とファクトチェック"
 description: "AI記事作成ツールで下書きを作るときに、出典の確認、数値や固有名詞の裏付け、表現の見直しを行う手順を整理します。"
 category: business
+translation_key: ai-article-writing-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "電子契約の利用前確認 — 契約業務の進め方と確認項目"
 description: "電子契約を利用する前に、相手方の合意、確認方法、文書の保管、変更や解約の手順を確認する項目を整理します。"
 category: business
+translation_key: electronic-contract-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
 affiliate: true
