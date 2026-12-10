@@ -242,8 +242,8 @@
       </aside>
       {% endif %}
 
-      {% comment %}Same-language list only: ja posts predate the lang field (nil = ja), other languages set lang explicitly. Newest first, so older = index+1, newer = index-1.{% endcomment %}
-      {% if page_lang == "ja" %}{% assign lang_posts = site.posts | where_exp: "p", "p.lang == nil or p.lang == 'ja'" %}{% else %}{% assign lang_posts = site.posts | where: "lang", page_lang %}{% endif %}
+      {% comment %}Same-language list only (ja via _config.yml defaults). where_exp conditions cannot use or/nil in Jekyll 3, so filter with where instead. Newest first, so older = index+1, newer = index-1.{% endcomment %}
+      {% assign lang_posts = site.posts | where: "lang", page_lang %}
       {% assign cur_idx = -1 %}
       {% for p in lang_posts %}{% if p.url == page.url %}{% assign cur_idx = forloop.index0 %}{% break %}{% endif %}{% endfor %}
       {% assign prev_post = nil %}{% assign next_post = nil %}
