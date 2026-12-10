@@ -70,8 +70,8 @@ layout: null
       <p>{{ site.data.editorial.intro | default: site_description }}</p>
       <div class="site-stats" aria-label="サイト状況">
         <div><strong>{{ site.posts | size }}</strong><span>公開記事</span></div>
-        {% assign active_categories = site.data.editorial.categories | where_exp: "category", "category.legacy != true" %}
-        <div><strong>{{ active_categories | size }}</strong><span>ガイド分類</span></div>
+        {% assign active_categories = site.data.editorial.categories %}
+        <div><strong>{{ active_categories | size }}</strong><span>カテゴリ</span></div>
         <div><strong>{% if site.posts.first %}{{ site.posts.first.date | date: "%m-%d" }}{% else %}-{% endif %}</strong><span>最終更新</span></div>
       </div>
       <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
@@ -120,10 +120,8 @@ layout: null
     <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
       <a class="active" href="{{ '/search.html' | relative_url }}">すべて <span>{{ site.posts | size }}</span></a>
       {% for category in site.data.editorial.categories %}
-      {% unless category.legacy %}
       {% assign cat_count = site.posts | where: "category", category.key | size %}
       <a class="category-{{ category.key }}" href="{{ '/search.html' | relative_url }}?category={{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></a>
-      {% endunless %}
       {% endfor %}
     </nav>
 

@@ -48,10 +48,8 @@ sitemap: false
     <div class="topic-filter" id="search-filters" role="group" aria-label="カテゴリーで絞り込む">
       <button type="button" class="active" data-category="all">すべて <span>{{ site.posts | size }}</span></button>
       {% for category in site.data.editorial.categories %}
-      {% unless category.legacy %}
       {% assign cat_count = site.posts | where: "category", category.key | size %}
       <button type="button" class="category-{{ category.key }}" data-category="{{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></button>
-      {% endunless %}
       {% endfor %}
     </div>
 

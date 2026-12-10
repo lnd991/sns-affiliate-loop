@@ -838,7 +838,7 @@ article.post a { overflow-wrap: anywhere; }
   text-transform: uppercase;
   color: var(--accent);
 }
-.toc ol {
+.toc ul {
   margin: 0;
   padding-left: 1.3em;
   display: grid;
@@ -908,6 +908,7 @@ article.post a { overflow-wrap: anywhere; }
 
 .cta-link {
   display: inline-block;
+  white-space: nowrap;
   background: var(--accent);
   color: var(--bg);
   text-decoration: none;
@@ -1151,7 +1152,8 @@ article.post a { overflow-wrap: anywhere; }
 .related-card a { text-decoration: none; color: inherit; display: contents; }
 .related-thumb {
   width: 100%;
-  height: 74px;
+  height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   display: block;
   background: linear-gradient(135deg, var(--accent), var(--accent-2));

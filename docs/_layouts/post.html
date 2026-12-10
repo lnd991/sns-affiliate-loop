@@ -114,7 +114,12 @@
       <img class="hero-img" src="{{ page.image | relative_url }}" alt="" width="720" height="405" fetchpriority="high">
       {% endif %}
 
-      {% if page.affiliate %}
+      {% assign has_ad = false %}
+      {% if page.affiliate_link %}{% assign has_ad = true %}{% endif %}
+      {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
+        {% unless page.url contains 'affiliate-advertising-checklist' %}{% assign has_ad = true %}{% endunless %}
+      {% endif %}
+      {% if has_ad %}
       <p class="disclosure">本記事はアフィリエイト広告(商品リンク)を含みます。</p>
       {% endif %}
 
@@ -127,7 +132,7 @@
 
       <nav class="toc" id="toc" aria-label="目次" hidden>
         <p class="toc-title">目次</p>
-        <ol></ol>
+        <ul></ul>
       </nav>
 
       {% assign refs_marker = '<h2 id="参考資料"' %}
@@ -147,10 +152,11 @@
 
       {% unless page.url contains 'affiliate-advertising-checklist' %}
       {% if intro_part != body_main %}
-      <aside class="cta-strip" aria-label="広告">
         {% if page.affiliate_link %}
+      <aside class="cta-strip" aria-label="広告">
         <p class="cta-strip-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}この記事の紹介先{% endif %} <span class="cta-pr">(PR)</span></p>
         <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-top" class="cta-strip-link">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}の詳細を確認する{% else %}紹介先を確認する{% endif %} <span aria-hidden="true">→</span></a>
+      </aside>
         {% else %}
         {% case page.category %}
           {% when "desk" %}{% assign strip_name = 'オフィスコム' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH' %}{% assign strip_ad = 'sponsor-top-fhv' %}
@@ -158,12 +164,15 @@
           {% when "network" %}{% assign strip_name = 'フレッツ光' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT' %}{% assign strip_ad = 'sponsor-top-flets728' %}
           {% when "learn" %}{% assign strip_name = 'CJ School' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH' %}{% assign strip_ad = 'sponsor-top-eqh' %}
           {% when "business" %}{% assign strip_name = 'EasyFactor' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIND2+AAX2NM+4EKW+HXKQP' %}{% assign strip_ad = 'sponsor-top-easyfactor300' %}
-          {% else %}{% assign strip_name = 'BSP Design まるなげHP' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP' %}{% assign strip_ad = 'sponsor-top-ex' %}
+          {% else %}{% assign strip_name = '' %}{% assign strip_href = '' %}{% assign strip_ad = '' %}
         {% endcase %}
+        {% if strip_name != '' %}
+      <aside class="cta-strip" aria-label="広告">
         <p class="cta-strip-kicker">{{ strip_name }} <span class="cta-pr">(PR)</span></p>
         <a href="{{ strip_href }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ strip_ad }}" class="cta-strip-link">{{ strip_name }}の詳細を確認する <span aria-hidden="true">→</span></a>
-        {% endif %}
       </aside>
+        {% endif %}
+        {% endif %}
       {% endif %}
       {% endunless %}
 
@@ -180,6 +189,8 @@
       </div>
       {% endunless %}
       {% else %}
+      {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
+      {% unless page.url contains 'affiliate-advertising-checklist' %}
       <aside class="inline-sponsor article-sponsor" aria-label="広告">
         <span class="sponsor-kicker">広告</span>
         {% case page.category %}
@@ -188,9 +199,10 @@
           {% when "learn" %}{% include sponsor-unit.html variant="eqh" %}
           {% when "business" %}{% include sponsor-unit.html variant="easyfactor300" %}
           {% when "desk" %}{% include sponsor-unit.html variant="fhv" %}
-          {% else %}{% include sponsor-unit.html variant="ex" %}
         {% endcase %}
       </aside>
+      {% endunless %}
+      {% endif %}
       {% endif %}
 
       {{ refs_html }}
@@ -334,7 +346,7 @@
         if (!toc || !article) return;
         var headings = Array.prototype.slice.call(article.querySelectorAll('h2'));
         if (headings.length < 3) return;
-        var list = toc.querySelector('ol');
+        var list = toc.querySelector('ul');
         var links = [];
         headings.forEach(function (heading, index) {
           var id = heading.id || 'section-' + (index + 1);
