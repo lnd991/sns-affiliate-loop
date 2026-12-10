@@ -31,6 +31,12 @@
   <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <meta name="twitter:image:alt" content="{{ site.title }}">
   {% include analytics.html %}
+  {% assign has_ad_head = false %}
+  {% if page.affiliate_link %}{% assign has_ad_head = true %}{% endif %}
+  {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
+    {% unless page.url contains 'affiliate-advertising-checklist' %}{% assign has_ad_head = true %}{% endunless %}
+  {% endif %}
+  {% if has_ad_head %}<script async src="https://adm.shinobi.jp/st/auto.js" data-admax-id="a1055f1486480626823e7bf9511c8d94"></script>{% endif %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
