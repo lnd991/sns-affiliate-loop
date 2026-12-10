@@ -110,7 +110,7 @@
 - 現在の正確な広告棚卸し、実測値、掲載割当、許可済み範囲、未確認項目、停止条件は `ADS.md` 冒頭。`published_posts: 134`, `affiliate_link` 付き65記事、`affiliate_advertiser` 65記事、`affiliate` 不整合なし。
 - 現在 `Verify site content` + `pages-build-deployment` PASS。最終整理前の最終 pushed HEAD `37e7f5a`; 本ファイル変更は `ADS.md` / `STATE.md` / `HANDOFF.md` の整理のみ。
 - **repo内の整理は完了。** advertiser/product/program の permission record、`ADS.md`, `sponsor-unit`, category mapping, article disclosure, source + checked date, rendered, CI/Pages, pushed HEAD, no-revenue / no-CV / no-product-recommendation checks は確認済み。
-- **外部承認は完了不能（未確認）。** A8管理画面のログインが必要。対象プログラムの提携承認、提携条件、成果条件、報酬・支払条件、必要表示、禁止表現、期限、対象者・地域、リンク・画像、改変、成果計測、GA4 `affiliate_click`, purchase/application CV, network confirmed results, confirmed revenue, period/timezone は未確認。ログイン・権限・情報が与えられた場合のみ続行。
+- **外部承認の確認は完了（2026-12-11）。** A8管理画面にログインし、現在配置中の9プログラムが全て提携中であること、成果報酬・成果条件・否認条件・再訪問期間（90日）・成果確定目安・支払条件（月末締め翌々月15日振込）を確認した。詳細は `ADS.md`「A8管理画面での確認結果」。広告掲載URL146件も2026-12-11に提出完了。**GA4実績（`affiliate_click` と購入・申込みCVの突合）は引き続き未確認。** A8の確定成果は2026-12-11時点で0件・振込予定なし・繰越0円（12月発生レポートは日次集計中の値）。
 - `git diff --check`, `node scripts/check-posts.js`, `tests/publish_test.sh`, tracked worktree checks, `git diff` scan. 既存の `docs/assets/img` etc には触れない。
 
 ## Optimization checkpoint (2026-12-11)
