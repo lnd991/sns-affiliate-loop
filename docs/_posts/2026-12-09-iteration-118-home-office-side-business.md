@@ -6,8 +6,8 @@ category: business
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
+affiliate_advertiser: "クラウディア"
 ---
 
 在宅ワークや副業で収入を得ている人も多いですが、副業を新たに始める場合、準備と環境づくりが重要です。在宅で副業を始めるための第一歩と、開業準備の基本を提案します。

@@ -5,9 +5,30 @@ description: "Web会議で声が聞き取りにくいときに、自分のマイ
 category: device
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 Web会議で「聞き取りにくい」と感じたとき、原因は自分の音声環境にある場合と、相手側や回線にある場合があります。やみくもに機器を買い替える前に、原因を4つに分けて順番に確認すると、直すべき箇所が見えてきます。ここでは、会議の前と最中にできる切り分け手順を整理します。
+
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="音声確認は自分の入力、部屋の音、回線、アプリ設定の順に行う">
+<defs><marker id="arr144" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="90" y="82" text-anchor="middle" fill="#ffffff" font-size="16">1. 自分の入力</text>
+<path d="M175 75H205" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr144)"/>
+<rect x="215" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="295" y="82" text-anchor="middle" fill="#ffffff" font-size="16">2. 部屋の音</text>
+<path d="M380 75H410" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr144)"/>
+<rect x="420" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="500" y="82" text-anchor="middle" fill="#ffffff" font-size="16">3. 回線</text>
+<path d="M585 75H615" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr144)"/>
+<rect x="625" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="705" y="82" text-anchor="middle" fill="#ffffff" font-size="16">4. アプリ設定</text>
+</svg>
+<figcaption>確認は「自分の入力」から順に行い、問題が見つかった段階でその原因に対処します。</figcaption>
+</figure>
 
 ## まず原因を4つに分ける
 
@@ -41,6 +62,8 @@ Web会議で「聞き取りにくい」と感じたとき、原因は自分の�
 - 聞き取りにくさは「自分の入力・部屋の音・回線・アプリ設定」の4つに分けて切り分ける
 - 自分の声はテスト録音で確認し、マイク位置と接続を先に直す
 - 途切れる症状は映像停止や有線接続で変化を見て、回線側の可能性を判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

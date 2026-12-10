@@ -18,7 +18,7 @@
 
 ## 現在の運用状態
 
-**Checkpoint 2026-12-10 — 記事追加は一旦停止。** 現在の公開記事は134本。最終整理・実測・承認状態は `ADS.md` の「現在の状況」を正本とする。repo側の掲載許可・素材・割当は記録済み。**A8の個別提携承認・成果条件・報酬・支払条件は2026-12-11にログインして確認済み（配置中9件すべて提携中、掲載URL146件提出済み）。GA4実績と購入・申込みCVの突合のみ未確認。** 記事追加を再開する場合は、独立レビューPASS + article + SVG + sources + disclosure + `check-posts` + `tests/publish_test.sh` + rendered + CI/Pages + pushed HEADを再確認。
+**Checkpoint 2026-12-10 — 記事追加は一旦停止。** 現在の公開記事は134本。最終整理・実測・承認状態は `ADS.md` の「現在の状況」を正本とする。repo側の掲載許可・素材・割当は記録済み。**A8の個別提携承認・成果条件・報酬・支払条件は2026-12-11にログインして確認済み（配置中9件すべて提携中、掲載URL146件提出済み）。GA4実績と購入・申込みCVの突合のみ未確認。** 記事追加を再開する場合は、独立レビューPASS + article + SVG + sources + disclosure + `check-posts` + `tests/publish_test.sh` + rendered + CI/Pages + pushed HEADを再確認。新規記事のファイル名は `iteration-NNN-` プレフィックスなしの意味ある英語スラッグとし、既存URLは変更しない。
 
 - ワークフロー: `.github/workflows/sns-affiliate-content-loop.yml`
   - 週次または手動で記事ドラフトを1本生成

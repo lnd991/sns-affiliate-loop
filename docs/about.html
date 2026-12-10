@@ -1,0 +1,67 @@
+---
+layout: null
+title: 運営者情報・編集方針
+permalink: /about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>運営者情報・編集方針 | {{ site.title }}</title>
+  <meta name="description" content="Loop Blog の運営情報と編集・検証方針、広告の取扱いについて">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="運営者情報・編集方針 | {{ site.title }}">
+  <meta property="og:description" content="Loop Blog の運営情報と編集・検証方針、広告の取扱いについて">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/guide.html' | relative_url }}">ガイド</a><a href="{{ '/search.html' | relative_url }}">記事検索</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>運営者情報・編集方針</h1>
+    </div>
+
+    <h2>サイトについて</h2>
+    <p>Loop Blog は、在宅ワークや副業で仕事をする人、これから始める人を対象に、デスク環境・PCと回線・学び・実務の準備を調査に基づく実用ガイドで紹介するサイトです。運営者の氏名・住所などの個人情報は公開していません。お問い合わせは、プライバシーポリシーに記載のとおり GitHub リポジトリの Issue からお願いします（Issue は公開されるため、個人情報を投稿しないでください）。</p>
+
+    <h2>編集・検証方針</h2>
+    <ul>
+      <li>事実関係は公的機関などの一次資料で確認し、記事末尾にリンクと確認日を明記します</li>
+      <li>確認できない仕様・価格・在庫・ランキング・保証や、実際に確認していない使用体験は断定しません</li>
+      <li>記事の内容と広告は分けて表示し、広告であることが分かるようにします</li>
+      <li>誤りが見つかった場合は、出典を確認したうえで訂正します</li>
+    </ul>
+
+    <h2>広告の取扱い</h2>
+    <p>当サイトには A8.net などのアフィリエイト広告リンクや広告計測用画像が含まれる場合があります。各プログラムの提携状態・成果条件・必要な表示を確認したうえで掲載し、広告掲載URLは広告主へ提出しています。広告リンクのクリック計測（GA4 の <code>affiliate_click</code>）はサイト上の操作を示すもので、商品の購入や申込みの成果を意味しません。成果は各アフィリエイト事業者の管理画面で別途確認されます。詳細は<a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>をご確認ください。</p>
+
+    <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
+        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
+        <a href="{{ '/about.html' | relative_url }}">運営者情報</a>
+        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
