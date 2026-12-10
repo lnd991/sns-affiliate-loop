@@ -858,7 +858,9 @@ article.post a { overflow-wrap: anywhere; }
 .admax-unit {
   margin: 36px 0;
   text-align: center;
-  min-height: 60px;
+  min-height: 90px;
+  max-width: 100%;
+  overflow-x: auto;
 }
 .article-figure svg { width: 100%; height: auto; display: block; }
 .article-figure figcaption { margin-top: 8px; color: var(--muted); font-size: 0.9rem; }
