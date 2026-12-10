@@ -1,0 +1,4 @@
+# Loop Blog ads.txt - Ninja AdMax (adm.shinobi.jp)
+# DIRECT seller declaration for this publisher account.
+# Downstream RESELLER lines are declared on the network side; buyers validate the DIRECT seller above.
+adm.shinobi.jp,233548,DIRECT
