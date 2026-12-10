@@ -3,6 +3,7 @@ layout: post
 title: "在宅の技術講座学習 — 通信講座を続ける手順と確認項目"
 description: "在宅ワークの合間に技術講座や通信講座を学ぶときに、学習期間・教材・質問方法・受講記録を確認する手順を整理します。"
 category: learn
+translation_key: technical-course-learning-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true

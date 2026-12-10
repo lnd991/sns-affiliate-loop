@@ -3,6 +3,7 @@ layout: post
 title: "卓上時計の導入前確認 — 置き場所と表示の確認"
 description: "卓上時計を導入する前に、置き場所、表示の見え方、電源の取り方、時刻合わせの方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: desk-clock-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
 affiliate: true

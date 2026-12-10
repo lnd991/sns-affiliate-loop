@@ -3,6 +3,7 @@ layout: post
 title: "UPSの導入前確認 — つなぐ機器と置き場所の確認"
 description: "UPSを導入する前に、つなぐ機器、置き場所、接続方法、充電の方法、保管方法、料金条件を確認する手順を整理します。"
 category: device
+translation_key: ups-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
 affiliate: true

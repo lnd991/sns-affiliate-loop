@@ -3,6 +3,7 @@ layout: post
 title: "モニター台の導入前確認 — 高さと置き場所の確認"
 description: "モニター台を導入する前に、高さ、置き場所、モニターの大きさ、安定性、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: monitor-riser-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
 affiliate: true

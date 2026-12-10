@@ -3,6 +3,7 @@ layout: post
 title: "デスクマットの導入前確認 — サイズと厚みの選び方"
 description: "デスクマットを導入する前に、デスクの広さ、サイズ、厚み、表面の滑り、清掃方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: desk-mat-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
 affiliate: true

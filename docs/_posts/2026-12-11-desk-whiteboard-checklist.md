@@ -3,6 +3,7 @@ layout: post
 title: "デスク用ホワイトボードの導入前確認 — 置く場所と書く道具の確認"
 description: "デスク用ホワイトボードを導入する前に、置く場所、大きさ、書く道具、消す方法、固定の方法、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: desk-whiteboard-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
 affiliate: true

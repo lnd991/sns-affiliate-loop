@@ -3,6 +3,7 @@ layout: post
 title: "KVMスイッチの導入前確認 — 接続する機器と切り替え方法の確認"
 description: "KVMスイッチを導入する前に、接続する機器、接続方法、切り替え方法、ケーブルの取り回し、置き場所、料金条件を確認する手順を整理します。"
 category: device
+translation_key: kvm-switch-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
 affiliate: true

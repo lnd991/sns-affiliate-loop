@@ -3,6 +3,7 @@ layout: post
 title: "ネットショップ開設の確認手順 — 商品販売を始める前の確認項目"
 description: "ネットショップを開設する前に、販売する商品、決済と配送の方法、料金条件、店舗の表示、個人情報の扱いを確認する手順を整理します。"
 category: business
+translation_key: online-shop-setup-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "書類ケースの導入前確認 — 入れる書類と大きさの確認"
 description: "書類ケースを導入する前に、入れる書類の範囲、大きさ、保管場所、仕切りの数、開け閉めの方法、料金条件を確認する手順を整理します。"
 category: business
+translation_key: document-case-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "英会話アプリで話す練習 — 続けるための確認手順"
 description: "英会話アプリで話す練習を続けるときに、練習時間の置き方、復習の方法、料金条件、解約の手順を確認する項目を整理します。"
 category: learn
+translation_key: english-app-practice-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
 affiliate: true

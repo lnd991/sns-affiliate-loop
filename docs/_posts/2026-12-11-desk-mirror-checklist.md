@@ -3,6 +3,7 @@ layout: post
 title: "卓上ミラーの導入前確認 — 置き場所と大きさの確認"
 description: "卓上ミラーを導入する前に、置き場所、大きさ、角度の調整、安定性、料金条件を確認する手順を整理します。"
 category: desk
+translation_key: desk-mirror-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
 affiliate: true
