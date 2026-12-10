@@ -46,6 +46,8 @@ image: /assets/img/post-052.svg
 - 定位置は背面寄りに決め、使ったら戻した
 - 月に一度、破棄する物を選んだ
 
+関連して、[PCを持ち歩くバッグの選び方](/2026/12/01/iteration-031-laptop-draft/)や[平日の持ち物を1バッグへ](/2026/12/01/iteration-053-ultraminimal-draft/)も参考にしてください。
+
 ## 参考資料
 
 - 個人情報保護委員会「個人情報保護法等」: <https://www.ppc.go.jp/personalinfo/> (確認日: 2026-12-02)

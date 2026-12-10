@@ -50,6 +50,8 @@ image: /assets/img/post-048.svg
 - つま先・かかと・甲の三か所を確認した
 - 最初の一週間は短い距離だけで様子を見た
 
+関連して、[ギアのロゴ・ワッペン](/2026/12/01/iteration-035-badge-draft/)や[ギアを長く使う](/2026/12/01/iteration-039-longlife-draft/)も参考にしてください。
+
 ## 参考資料
 
 - 消費者庁「靴」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_10.html> (確認日: 2026-12-02)

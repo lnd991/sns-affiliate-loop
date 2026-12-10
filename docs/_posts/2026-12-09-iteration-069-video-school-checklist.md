@@ -10,7 +10,6 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "CJ School"
 ---
 
-
 動画編集を学ぶ方法は、独学、書籍、オンライン講座、スクールなどさまざまです。講座は申込み後の解約や返金でトラブルになりやすいため、申込ボタンを押す前に確認する項目を決めておきます。
 
 ## 1. 法律で求められている表示
@@ -43,6 +42,8 @@ affiliate_advertiser: "CJ School"
 - 教材の量、視聴期限、サポート期間が書かれている
 - 入会金や試験料など追加費用が書かれている
 - 成果表現の根拠を確認できる
+
+関連して、[副業の情報収集と市場調査](/2026/12/09/iteration-119-home-office-research/)や[在宅ワークの情報管理と知識管理](/2026/12/09/iteration-121-home-office-knowledge/)も参考にしてください。
 
 ## まとめ
 

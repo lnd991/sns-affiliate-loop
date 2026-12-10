@@ -63,6 +63,8 @@ image: /assets/img/post-038.svg
 - 小物を座る前に取り出せる
 - 雨の日に置く場所を決めてある
 
+関連して、[屋外での水分管理](/2026/12/01/iteration-045-water-draft/)や[自転車通勤のバッグ選び](/2026/12/01/iteration-047-bike-draft/)も参考にしてください。
+
 ## 参考資料
 
 - 消費者庁「かばん」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/zakka/zakka_02.html> (確認日: 2026-12-02)

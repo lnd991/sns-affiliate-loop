@@ -46,6 +46,8 @@ image: /assets/img/post-054.svg
 
 バッグの重量は、持ち上げてみて階段や改札を想定します。重すぎる場合は、一つを家へ置く判断も必要です。
 
+関連して、[冬のバッグ操作](/2026/12/01/iteration-018-winter-gear-draft/)や[リュックの背負い方](/2026/12/01/iteration-012-carrying-draft/)も参考にしてください。
+
 ## まとめ
 
 - 30分を五つの作業へ分け、順番を固定する
@@ -57,4 +59,3 @@ image: /assets/img/post-054.svg
 ## 参考資料
 
 - 国土交通省「国際線の航空機客室内への液体物持込制限について」: <https://www.mlit.go.jp/koku/15_bf_000006.html> (確認日: 2026-12-02)
-- 消費者庁「モバイルバッテリーの事故に注意しましょう!」: <https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/> (確認日: 2026-12-02)

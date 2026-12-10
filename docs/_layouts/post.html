@@ -22,13 +22,14 @@
   {% if page.previous %}<link rel="prev" href="{{ page.previous.url | absolute_url }}">{% endif %}
   {% if page.next %}<link rel="next" href="{{ page.next.url | absolute_url }}">{% endif %}
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
-  {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% endif %}
-  {% unless page.image %}<meta property="og:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">{% endunless %}
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="{% if page.image %}675{% else %}630{% endif %}">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }}">
   <meta name="twitter:title" content="{{ page.title }}">
   <meta name="twitter:description" content="{{ desc | default: site_description | escape }}">
-  {% if page.image %}<meta name="twitter:image" content="{{ page.image | absolute_url }}">{% else %}<meta name="twitter:image" content="{{ '/assets/img/seo-cover.svg' | absolute_url }}">{% endif %}
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta name="twitter:image:alt" content="{{ site.title }}">
   {% include analytics.html %}
   <script type="application/ld+json">
   {
@@ -39,9 +40,18 @@
     "dateModified": {{ page.date | date_to_xmlschema | jsonify }},
     "inLanguage": "ja",
     "articleSection": {{ page.category | default: site.data.editorial.default_category | jsonify }},
-    {% if page.image %}"image": {{ page.image | absolute_url | jsonify }},{% endif %}
+    "image": {{ '/assets/img/og-default.jpg' | absolute_url | jsonify }},
     "author": { "@type": "Organization", "name": {{ site.title | jsonify }} },
-    "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }} },
+    "publisher": {
+      "@type": "Organization",
+      "name": {{ site.title | jsonify }},
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+        "width": 512,
+        "height": 512
+      }
+    },
     "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
     "description": {{ desc | default: site_description | jsonify }}
   }
@@ -126,7 +136,7 @@
       {% unless content contains 'data-affiliate="1"' %}
       <div class="cta-card">
         <p class="cta-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}この記事の広告主{% endif %} <span class="cta-pr">(PR)</span></p>
-        <a href="{{ page.affiliate_link }}" rel="sponsored noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta" class="cta-link">
+        <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta" class="cta-link">
           <span class="cta-title">紹介先を確認する</span>
           <span class="cta-arrow" aria-hidden="true">→</span>
         </a>

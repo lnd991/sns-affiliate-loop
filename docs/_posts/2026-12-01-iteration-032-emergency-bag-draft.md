@@ -68,6 +68,8 @@ image: /assets/img/post-032.svg
 - 月1回、10分の点検日を決めた
 - 重複・期限切れを外す習慣がある
 
+関連して、[ホテルでギアを整える](/2026/12/01/iteration-049-hotel-draft/)や[持ち歩きキット](/2026/12/01/iteration-041-kit-draft/)も参考にしてください。
+
 ## 参考資料
 
 - 首相官邸「災害への備え 事前にできること」: <https://www.kantei.go.jp/jp/headline/bousai/sonae.html> (確認日: 2026-12-02)

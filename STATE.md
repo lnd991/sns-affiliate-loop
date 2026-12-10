@@ -112,3 +112,10 @@
 - **repo内の整理は完了。** advertiser/product/program の permission record、`ADS.md`, `sponsor-unit`, category mapping, article disclosure, source + checked date, rendered, CI/Pages, pushed HEAD, no-revenue / no-CV / no-product-recommendation checks は確認済み。
 - **外部承認は完了不能（未確認）。** A8管理画面のログインが必要。対象プログラムの提携承認、提携条件、成果条件、報酬・支払条件、必要表示、禁止表現、期限、対象者・地域、リンク・画像、改変、成果計測、GA4 `affiliate_click`, purchase/application CV, network confirmed results, confirmed revenue, period/timezone は未確認。ログイン・権限・情報が与えられた場合のみ続行。
 - `git diff --check`, `node scripts/check-posts.js`, `tests/publish_test.sh`, tracked worktree checks, `git diff` scan. 既存の `docs/assets/img` etc には触れない。
+
+## Optimization checkpoint (2026-12-11)
+
+- 記事追加なし（134本のまま）。既存記事の最適化のみ: 機械翻訳調21本の書き直し、汎用引用の主題別一次資料への置換（38本）、説明文の広告混入除去（32本）と短い説明文の拡充（24本）、タイトルの重複表現の整理（29本）、見出し階層の統一、番号参照（「前の記事NNN」）の実リンク化（103件超）、内部リンクのない記事への関連リンク追加。`iteration-142` のみ本文内部リンクなし（広告確認記事のため意図的）。
+- 薄い記事10本（071, 072, 073, 074, 078, 079, 133, 134, 135, 141）に既存出典の範囲内の確認手順セクションを追加。
+- テンプレート: トップのカテゴリーは検索ページへ遷移（全134件対象）、検索はカテゴリー絞り込み対応、記事CTAに `nofollow` 追加、Article JSON-LDにpublisherロゴ、OG画像をPNG 374KB→JPEG 36KB（1200×630）に置換、manifestに512ロゴ追加、search/privacy/404にスキップリンクと `main#main`。
+- 検証: `node scripts/check-posts.js` PASS（134本）、`tests/publish_test.sh` PASS、内部リンク切れ0、タイトル・説明文の重複0、Liquidタグ均衡・検索JS構文OK。A8/GA4の外部未確認事項は従来どおり未確認（捏造・推測で補わない）。

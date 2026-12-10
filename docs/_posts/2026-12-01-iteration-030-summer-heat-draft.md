@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "夏のギア保管 — 高温・結露・汗から守る"
-description: "夏のギアは高温・結露・汗で傷みやすい。置き場所と帰宅後の手順を分けて考える。"
+description: "夏のギアは高温・結露・汗で傷みやすいため、置き場所と帰宅後の手順を分けて考えます。飲料の結露と陰干しの順序を整理します。"
 category: storage
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-030.svg
@@ -37,6 +37,8 @@ image: /assets/img/post-030.svg
 
 翌日の準備は、夜のうちに済ませます。保冷材は凍らせすぎず、バッグの中で結露しない位置へ。着替えとタオルを1枚足しておくと、汗をかいたときに荷物を守れます。
 
+関連して、[雨対策ギアの保管](/2026/12/01/iteration-022-rain-storage-draft/)や[季節ごとのギア切り替え](/2026/12/01/iteration-024-seasonal-storage-draft/)も参考にしてください。
+
 ## まとめ
 
 - 高温になる場所を3つの条件で確認する
@@ -48,5 +50,4 @@ image: /assets/img/post-030.svg
 ## 参考資料
 
 - 消費者庁「洗濯表示(令和6年8月20日以降)」: <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html> (確認日: 2026-12-02)
-- 消費者庁「モバイルバッテリーの事故に注意しましょう!」: <https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/> (確認日: 2026-12-02)
 - The House of Japan Leather（日本皮革産業連合会）「革を長くもつためのHOW TO」: <https://ho-jl.com/ja/posts/care/how-to-keep-leather> (確認日: 2026-12-02)

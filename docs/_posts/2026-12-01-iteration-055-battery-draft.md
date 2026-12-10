@@ -43,6 +43,8 @@ image: /assets/img/post-055.svg
 
 落下や強い衝撃の後は、外観に変化がなくても使用を中止し、販売店やメーカーへ相談します。膨張、変形、液漏れ、異臭がある場合は、充電も使用もせず、適切な回収方法を確認してください。自治体によって捨て方が異なります。
 
+関連して、[ギアメンテの周期](/2026/12/01/iteration-034-maintenance-draft/)や[バッグを長く使う月1メンテ。5分で回すチェック表](/2026/12/01/iteration-007-gear-maintenance-draft/)も参考にしてください。
+
 ## まとめ
 
 - 高温と直射日光を避け、置き場所を固定する
@@ -54,6 +56,5 @@ image: /assets/img/post-055.svg
 ## 参考資料
 
 - 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: <https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html> (確認日: 2026-12-02)
-- 消費者庁「モバイルバッテリーの事故に注意しましょう！」: <https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/> (確認日: 2026-12-02)
 - 一般社団法人 電池工業会「リチウムイオン二次電池の安全で正しい使い方」: <https://www.baj.or.jp/safety/rechargeble_battery/safety16.html> (確認日: 2026-12-02)
 - 株式会社オウルテック「「長期保管＝放置」ではない！求められるモバイルバッテリーの適切な保管方法」(長期保管の残量は50〜80%が目安): <https://www.owltech.co.jp/note/note-technology/mobilebattery-storage-methods/> (確認日: 2026-12-02)

@@ -51,6 +51,8 @@ image: /assets/img/post-049.svg
 - 充電器と洗面用具を、決まった順で戻した
 - 部屋を出る前に、入口から逆順で見直した
 
+関連して、[避難バッグを軽く保つ](/2026/12/01/iteration-032-emergency-bag-draft/)や[持ち歩きキット](/2026/12/01/iteration-041-kit-draft/)も参考にしてください。
+
 ## 参考資料
 
 - 花王「「部屋干し」のニオイを防ぐ、お洗濯の工夫と干し方のコツ」: <https://my.kao-kirei.com/kurashi-labo/laundry-cleaning/laundry/006/> (確認日: 2026-12-02)

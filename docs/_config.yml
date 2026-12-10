@@ -5,8 +5,8 @@ url: "https://lnd991.github.io"
 timezone: Asia/Tokyo
 lang: ja
 markdown: kramdown
-logo: "/sns-affiliate-loop/assets/img/seo-cover.svg"
-image: "/sns-affiliate-loop/assets/img/seo-cover.svg"
+logo: "/sns-affiliate-loop/assets/img/logo-512.png"
+image: "/sns-affiliate-loop/assets/img/og-default.jpg"
 permalink: /:year/:month/:day/:title/
 plugins:
   - jekyll-sitemap

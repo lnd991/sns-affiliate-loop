@@ -37,7 +37,7 @@
 
 ### `sponsor-unit.html` の利用状況
 
-- 現在配置: **dx, fhv, fg2, el4, ex, bizair300, easyfactor300, flets728, eqh**。記事CTAでも `dx`, `fhv`, `fg2`, `eqh`, `ex`, `el4` など既存A8リンクを利用。記事CTAは `rel="sponsored noopener"`, `data-affiliate="1"`, `(PR)`, `広告主`, `アフィリエイト広告`, in-article disclosure を確認。
+- 現在配置: **dx, fhv, fg2, el4, ex, bizair300, easyfactor300, flets728, eqh**。記事CTAでも `dx`, `fhv`, `fg2`, `eqh`, `ex`, `el4` など既存A8リンクを利用。記事CTAは `rel="sponsored nofollow noopener"`, `data-affiliate="1"`, `(PR)`, `広告主`, `アフィリエイト広告`, in-article disclosure を確認。
 - 未使用 variant: **e80, e6, zitto1, zitto2, bizair728, easyfactor468, flets468, fpo728, fpo320**。未使用は `広告はすべて許可済み` と `テーマ適合 + rendered + 掲載位置 + 条件確認` を分ける。
 - `fpo728`, `fpo320`, `e80`, `e6`, `zitto1`, `zitto2` はテーマ適合が低いため非掲載。金融・投資情報は記事内容と結びつける記述を追加しない。
 - `bizair728`, `easyfactor468`, `flets468`, `bizair300`, `flets728`, `easyfactor300` のサイズ・掲載可否は、別枠を設ける場合に個別確認。現行の横長バナーは現在の未使用状況を維持。
@@ -64,7 +64,7 @@
 
 - 2026-12-09時点のトップページ: `dx` → `fhv` → `fg2` → `el4` → `ex` の5件。2026-12-10に7件へ拡張。
 - 2026-12-09時点の記事CTA: テーマ適合する4記事の末尾に `affiliate_link`。現在の総数・広告主別件数は本ファイル冒頭の2026-12-10実測。レイアウト + in-article `アフィリエイト広告` 開示を確認。
-- 記事CTAのリンク属性: レイアウト側で `rel="sponsored noopener"`、`data-affiliate="1"`
+- 記事CTAのリンク属性: レイアウト側で `rel="sponsored nofollow noopener"`、`data-affiliate="1"`
 - 掲載許可: 2026-12-09 にサイト所有者が確認済み
 
 ### 記事内スポンサー枠 (2026-12-09 追加)

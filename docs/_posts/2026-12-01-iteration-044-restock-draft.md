@@ -54,6 +54,8 @@ image: /assets/img/post-044.svg
 
 補充したら、重い物から順に戻します。バッテリーは底、ケーブルはその上、テープと包帯は仕切りの内側、乾燥剤と予備袋は外側のポケットです。戻した後、バッグを縦にした状態で一度振ります。音が鳴るなら、中で動いています。
 
+関連して、[PCを持ち歩くバッグの選び方](/2026/12/01/iteration-031-laptop-draft/)や[持ち歩きキット](/2026/12/01/iteration-041-kit-draft/)も参考にしてください。
+
 ## まとめ：月末の6点チェック
 
 - ケーブルは端子と被覆を見る
@@ -66,4 +68,5 @@ image: /assets/img/post-044.svg
 
 ## 参考資料
 
-- 消費者庁「モバイルバッテリーの事故に注意しましょう!」: <https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/> (確認日: 2026-12-02)
+- NITE「事故情報」: [ページ](https://www.nite.go.jp/jiko/index.html) (確認日: 2026-12-10)
+- 消防庁: [ページ](https://www.fdma.go.jp/) (確認日: 2026-12-10)

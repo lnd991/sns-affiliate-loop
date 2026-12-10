@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "季節ごとのギア切り替え — しまう前に確認する4項目"
-description: "季節ギアをしまう前に確認する汚れ・乾燥・破損・在庫の4項目を解説します。"
+description: "季節ギアをしまう前に確認する汚れ・乾燥・破損・在庫の4項目を解説します。次に出すとき困らない状態でしまう手順を整理します。"
 category: storage
 date: 2026-12-01 09:00:00 +0000
 image: /assets/img/post-024.svg
@@ -42,6 +42,8 @@ image: /assets/img/post-024.svg
 - 中身を全部出し、在庫の数を書いた
 - 保管袋に日付と次に使う月を書いた
 - 袋を詰めすぎず、空気の通り道を残した
+
+関連して、[夏のギア保管](/2026/12/01/iteration-030-summer-heat-draft/)や[旅行の荷造り](/2026/12/01/iteration-020-travel-packing-draft/)も参考にしてください。
 
 ## 参考資料
 

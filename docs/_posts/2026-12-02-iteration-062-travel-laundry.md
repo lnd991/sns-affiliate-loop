@@ -60,6 +60,8 @@ image: /assets/img/post-062.svg
 
 旅先の洗濯は、洗うことより乾かす段取りで差がつきます。到着した日に干し場所を決めておけば、翌朝の支度が落ち着きます。
 
+関連して、[服のポケットとバッグの分担](/2026/12/01/iteration-006-wear-guide-draft/)や[リュックの背負い方](/2026/12/01/iteration-012-carrying-draft/)も参考にしてください。
+
 ## 参考資料
 
 - 消費者庁「洗濯表示」(洗濯・乾燥の上限や禁止事項を確認する公的な表示ガイド): <https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html> (確認日: 2026-12-02)

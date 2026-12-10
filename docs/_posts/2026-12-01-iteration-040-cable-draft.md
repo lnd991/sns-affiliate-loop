@@ -49,6 +49,8 @@ image: /assets/img/post-040.svg
 
 バッグを替える日は、ポーチごと移します。ケーブルを一本ずつ入れ直すと、戻す場所が変わって元の絡みに戻ります。
 
+関連して、[バッグの仕切り](/2026/12/01/iteration-042-compartment-draft/)や[デスク周りのギア配置](/2026/12/01/iteration-046-desktop-draft/)も参考にしてください。
+
 ## まとめ：三段分けを続けるために
 
 - 毎日使うケーブルは1本か2本に絞る
@@ -61,4 +63,5 @@ image: /assets/img/post-040.svg
 
 ## 参考資料
 
-- 消費者庁「モバイルバッテリーの事故に注意しましょう!」: <https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_020/> (確認日: 2026-12-02)
+- NITE「事故情報」: [ページ](https://www.nite.go.jp/jiko/index.html) (確認日: 2026-12-10)
+- 消防庁: [ページ](https://www.fdma.go.jp/) (確認日: 2026-12-10)
