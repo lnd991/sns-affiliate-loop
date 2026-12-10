@@ -204,19 +204,6 @@ layout: null
       <a class="button-link" href="{{ '/guide.html' | relative_url }}">ガイドを見る</a>
     </section>
 
-    <section class="archive-nav fade-in" aria-labelledby="archive-title">
-      <h2 id="archive-title">過去のギアアーカイブ</h2>
-      <p>テーマ転換前に公開した持ち歩きギアなどの記事を、カテゴリ別にまとめています。</p>
-      <nav class="topic-filter" aria-label="過去のギアアーカイブ">
-        {% for category in site.data.editorial.categories %}
-        {% if category.legacy %}
-        {% assign cat_count = site.posts | where: "category", category.key | size %}
-        <a class="category-{{ category.key }}" href="{{ '/search.html' | relative_url }}?category={{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></a>
-        {% endif %}
-        {% endfor %}
-      </nav>
-    </section>
-
   </main>
 
   <footer class="site">
