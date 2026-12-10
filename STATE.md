@@ -6,6 +6,7 @@
 - phase: 3
 - level: L3 (limited allowlist publishing; recurring generation inactive)
 - status: published
+- addition_pause (2026-12-11): 利用者決定により、新規記事・広告の追加は一旦区切る。以後は定期確認のみ（保留中A8プログラム30件の提携完了確認、キャンペーン期限の再確認、AdMax手動ユニットの配信内容確認）。公開170本・Amazon記事57本時点で、Amazon小物チェックリストのテーマはほぼ尽きたため。追加の再開は利用者の指示があるまで行わない。
 - last_run: 2026-12-10
 - findings:
   - Iteration #1: アフィリエイトSNSのCVが高いコンテンツ類型とトレンド傾向を整理
