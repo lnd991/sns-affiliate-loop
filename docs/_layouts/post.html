@@ -207,6 +207,15 @@
 
       {{ refs_html }}
 
+      {% if has_ad %}
+      <aside class="admax-unit" aria-label="広告">
+        <span class="sponsor-kicker">広告</span>
+        <!-- admax -->
+        <script src="https://adm.shinobi.jp/s/3abe34cba6d6e8a418910015e1b6ce47"></script>
+        <!-- admax -->
+      </aside>
+      {% endif %}
+
       {% if page.previous or page.next %}
       <nav class="post-nav" aria-label="前後の記事">
         {% if page.previous %}
