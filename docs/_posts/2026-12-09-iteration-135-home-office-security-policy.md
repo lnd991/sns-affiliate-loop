@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのセキュリティポリシー — 端末・データ・アカウントのルール"
 description: "在宅ワークのセキュリティルールを、端末・データ・アカウントの面から決める方法を整理します。"
 category: desk
+translation_key: iteration-135-home-office-security-policy
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 affiliate: true

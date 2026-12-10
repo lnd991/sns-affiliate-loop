@@ -3,6 +3,7 @@ layout: post
 title: "テレワークの労働時間管理と長時間労働の防止"
 description: "テレワークでは現認が難しいため労働時間の把握と管理が必要になる。厚生労働省のテレワークガイドラインに基づき、長時間労働を防ぐための確認事項を整理します。"
 category: business
+translation_key: iteration-072-telework-work-hours
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
 ---

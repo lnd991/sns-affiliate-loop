@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのリモートツール活用 — 目的別の選び方と定着"
 description: "在宅ワークのリモートツールを、目的別に選び定着させるための確認点を整理します。連絡・会議・共有の役割分けを紹介します。"
 category: desk
+translation_key: iteration-129-home-office-tool
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
 affiliate: true

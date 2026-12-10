@@ -3,6 +3,7 @@ layout: post
 title: "自宅Wi-Fiのセキュリティを設定する — 5つの対策ポイント"
 description: "自宅Wi-Fiでも通信内容が傍受されうるため、暗号化と管理の対策を確認する。総務省が公表する自宅Wi-Fi利用者向けガイドラインの対策を整理します。"
 category: network
+translation_key: iteration-073-home-wifi-security
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
 ---

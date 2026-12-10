@@ -3,6 +3,7 @@ layout: post
 title: "デスク作業の合間のストレッチ — 肩・首・腰をほぐす習慣"
 description: "在宅ワークで同じ姿勢が続くときに、デスクのそばでできるストレッチと軽い運動、続けるための工夫を整理します。"
 category: device
+translation_key: iteration-102-home-office-stretch
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
 affiliate: true

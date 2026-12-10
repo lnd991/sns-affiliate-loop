@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのセルフマネジメント — 自己管理と継続の仕組み"
 description: "在宅ワークで自己管理を続けるために、目標・時間・体調の整え方を整理します。無理のない振り返りの習慣を紹介します。"
 category: desk
+translation_key: iteration-130-home-office-self-management
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
 affiliate: true

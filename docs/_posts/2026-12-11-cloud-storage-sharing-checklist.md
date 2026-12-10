@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのファイル共有 — クラウドストレージ利用前の確認手順"
 description: "在宅ワークでクラウドストレージを使ってファイルを共有するときに、共有範囲・権限・バックアップ・契約終了時の扱いを確認する手順を整理します。"
 category: device
+translation_key: cloud-storage-sharing-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true

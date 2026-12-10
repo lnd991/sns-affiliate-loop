@@ -3,6 +3,7 @@ layout: post
 title: "仕事向け名刺の発注手順 — 記載情報と入稿データを確認する"
 description: "仕事向け名刺を発注するときに、記載情報・入稿データ・校正・納期を確認する手順を整理します。"
 category: business
+translation_key: business-card-ordering-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 affiliate: true

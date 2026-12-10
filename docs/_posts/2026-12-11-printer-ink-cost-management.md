@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの印刷コスト管理 — インクの選び方と確認手順"
 description: "在宅ワークでプリンターを使うときの印刷量の把握、インクの選び方、対応機種とコストの確認手順を整理します。"
 category: device
+translation_key: printer-ink-cost-management
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
 affiliate: true

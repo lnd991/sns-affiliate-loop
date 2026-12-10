@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのPCのアップデートと保守 — OS・ソフトウェアの定期更新"
 description: "在宅で業務用PCを使う場合は、OSやソフトウェアの更新を定期的に確認する必要があります。Microsoftのサポート状況と更新方針に基づき、更新の手順を整理します。"
 category: device
+translation_key: iteration-079-home-office-pc-maintenance
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true

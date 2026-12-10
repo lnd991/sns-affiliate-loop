@@ -3,6 +3,7 @@ layout: post
 title: "在宅の副業のマーケティング — 集客につながる価値の伝え方"
 description: "在宅の副業で集客を進めるための、価値の伝え方と発信の組み立て方を整理します。誰に何を伝えるかを先に決める順序を紹介します。"
 category: desk
+translation_key: iteration-128-home-office-marketing
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
 affiliate: true

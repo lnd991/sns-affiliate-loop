@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのノートPCとデスクトップPC — 用途別の選び方"
 description: "在宅で長時間作業をする場合は、ノートPCかデスクトップPCかで考える必要があります。OSの要件と作業内容に応じて選ぶポイントを整理します。"
 category: device
+translation_key: iteration-078-home-office-pc-choice
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
 affiliate: true

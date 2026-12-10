@@ -3,6 +3,7 @@ layout: post
 title: "副業でHPを開設する前に確認すること — ホームページ制作のチェックリスト"
 description: "副業や個人事業でホームページを開設・制作依頼する場合は、目的・体制・表示・個人情報の確認が必要です。消費者庁・個人情報保護委員会の公表資料を参考に、開設前の確認リストを整理します。"
 category: business
+translation_key: iteration-080-home-office-website-checklist
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
 affiliate: true

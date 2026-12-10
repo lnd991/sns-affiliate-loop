@@ -3,6 +3,7 @@ layout: post
 title: "ワークステーションの見直し — 定期的に作業環境を点検する"
 description: "在宅ワークの作業環境を定期的に点検するために、デスク・椅子・モニター・周辺機器の確認項目を整理します。"
 category: device
+translation_key: iteration-110-home-office-workstation-assessment
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true

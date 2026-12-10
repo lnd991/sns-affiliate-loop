@@ -3,6 +3,7 @@ layout: post
 title: "オンライン英会話を続ける工夫 — 在宅ワークの合間の学習手順"
 description: "在宅ワークの合間にオンライン英会話を続けるときに、受講時間帯の決め方、音声環境の確認、予習と復習の手順を整理します。"
 category: learn
+translation_key: online-english-conversation-habit
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
