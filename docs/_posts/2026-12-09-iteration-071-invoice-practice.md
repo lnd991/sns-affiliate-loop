@@ -5,6 +5,9 @@ description: "2023年10月から消費税のインボイス制度が始まり、
 category: business
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 フリーランスが請求書を発行・受領するようになると、インボイス制度への対応を確認する時期です。2023年10月1日から消費税のインボイス制度が始まりました。
@@ -49,6 +52,8 @@ image: /assets/img/post-071.svg
 - 請求書には交付先・売手・登録番号・取引日・内容・税率・税額の6項目を記載する
 - 不特定多数への販売などでは簡易インボイスで対応できる
 - 請求を伴う開業・確定申告は、国税庁の手続きページで別に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
