@@ -4,6 +4,7 @@ title: "目打ちの導入前確認 — 使う場面と先端の扱いの確認"
 description: "目打ちを導入する前に、使う場面の範囲、持ち方、先端の扱い、穴を開ける位置、保管方法、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: awl-checklist
 image: /assets/img/post-381.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%9B%AE%E6%89%93%E3%81%A1&tag=loopbg-22"
