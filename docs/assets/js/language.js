@@ -24,7 +24,8 @@
     ru: 'ru',
     ko: 'ko',
     tr: 'tr',
-    pt: 'pt-BR'
+    pt: 'pt-BR',
+    bn: 'bn'
   };
 
   var EXACT_MAP = {
@@ -118,6 +119,11 @@
       text: 'Esta página também está disponível em {language}, de acordo com as configurações de idioma do seu navegador.',
       switchLabel: 'Mudar de idioma',
       dismissLabel: 'Fechar'
+    },
+    bn: {
+      text: 'আপনার ব্রাউজারের ভাষা সেটিং অনুসারে এই পৃষ্ঠাটি {language}-এও পাওয়া যায়।',
+      switchLabel: 'ভাষা পরিবর্তন করুন',
+      dismissLabel: 'বন্ধ করুন'
     }
   };
 
