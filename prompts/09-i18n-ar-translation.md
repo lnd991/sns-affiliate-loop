@@ -1,6 +1,6 @@
 # Prompt: i18n translation (Japanese article → Arabic edition)
 
-対象範囲: `docs/_posts/` の日本語記事200本（固定範囲。201本目以降の新規記事は保留・翻訳しない）。
+対象範囲: `docs/_posts/` の日本語記事すべて（固定200本＋2026-12-11以降の新規記事を含む）。新規記事の未翻訳は `node scripts/translation-status.js --lang=<code>` で確認して追加する。
 形式の正本テンプレート: `docs/_posts/2026-12-11-chair-mat-checklist-ar.md`。
 言語レジストリと公開ルール: `I18N.md` と `docs/_data/locales.yml`。UI文字列: `docs/_data/ui/ar.yml`。
 手順書: `prompts/07-next-languages-handoff.md`。

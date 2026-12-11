@@ -4,6 +4,7 @@ title: "はかりの導入前確認 — 計る物の重さと表示の単位の�
 description: "はかりを導入する前に、計る物の重さの範囲、表示の単位、置き場所、手入れ、目盛りの読み方、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+translation_key: scale-checklist
 image: /assets/img/post-447.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=loopbg-22"

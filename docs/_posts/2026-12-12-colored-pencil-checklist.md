@@ -4,6 +4,7 @@ title: "色鉛筆の導入前確認 — 使う色数と芯の硬さの確認"
 description: "色鉛筆を導入する前に、使う色数、芯の硬さ、削り方、塗り重ね、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
+translation_key: colored-pencil-checklist
 image: /assets/img/post-444.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=loopbg-22"

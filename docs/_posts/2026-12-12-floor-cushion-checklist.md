@@ -4,6 +4,7 @@ title: "座布団の導入前確認 — 座面の硬さと大きさの確認"
 description: "座布団を導入する前に、座面の硬さ、大きさ、滑り止め、手入れ、置き場所、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+translation_key: floor-cushion-checklist
 image: /assets/img/post-446.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=loopbg-22"
