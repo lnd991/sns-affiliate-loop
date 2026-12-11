@@ -16,6 +16,9 @@ paginate_path: "/page:num/"
 analytics:
   # GA4 の測定ID (G-XXXXXXXXXX)。空の場合はタグを出力しない。
   ga4_id: "G-K4MZLQ3E15"
+adsense:
+  # AdSense のパブリッシャーID (ca-pub-XXXXXXXXXXXX)。空の場合はタグを出力しない。
+  client_id: "ca-pub-0788881207198958"
 defaults:
   - scope:
       path: ""
