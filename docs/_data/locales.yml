@@ -83,7 +83,7 @@
   label: Deutsch
   og_locale: de_DE
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 10
   reading_chars_per_minute: 1000
 - code: it

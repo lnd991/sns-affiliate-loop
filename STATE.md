@@ -274,3 +274,19 @@
 - 2026-12-12 インドネシア語第11バッチ: 8並列で16本追加（iteration-132-content-marketing / iteration-119-research / iteration-106-posture / iteration-109-communication-tools / iteration-086-monitor-arm / iteration-087-desk-organization / iteration-116-network-security / iteration-092-webcam / iteration-098-headset / iteration-100-pc-maintenance / iteration-099-blue-light / iteration-071-invoice-practice / iteration-068-internet-line / iteration-088-input-devices / iteration-081-backup / iteration-140-learning-plan）。統合検証でインドネシア語177本すべて問題0、全体2969本で `check-posts` PASS。固定範囲のインドネシア語残り23本
 - 2026-12-12 インドネシア語第12バッチ: 8並列で16本追加（iteration-091-chair / iteration-077-chair / iteration-112-ergonomics-accessories / iteration-097-privacy-filter / iteration-066-used-pc-windows11 / iteration-122-environment / iteration-075-security / iteration-139-network / iteration-076-fraud / iteration-085-cable-management / iteration-067-home-desk-checklist / iteration-115-freelance-business / iteration-113-work-life-balance / iteration-117-focus / iteration-070-expenses / iteration-083-power）。統合検証でインドネシア語193本すべて問題0、全体3021本で `check-posts` PASS。固定範囲のインドネシア語残り7本（最終バッチ）
 - 2026-12-12 インドネシア語第13バッチ（最終）: 4並列で7本追加（iteration-114 / iteration-118 / iteration-069 / iteration-082 / iteration-143 / iteration-144 / iteration-142）。統合検証でインドネシア語200本・問題0、全体3028本で `check-posts` PASS、`check-translations` 228グループ、`language_test` PASS。**固定範囲200本すべてのインドネシア語対応が完了**（201本目以降の新規日本語記事は未翻訳のまま保留）。固定200本は日本語に加えて en/zh-CN/hi/es/fr/ur/ar/bn/pt-BR/ru/id の各200本が揃っている。残りの優先言語は de/it/tr/ko ほか
+
+- 2026-12-12 ドイツ語基盤（ブランチ `de-i18n`）: de 公開化、UI/固定ページ/LTR、バナー、`check-posts` ドイツ語分岐、ルール `prompts/14-i18n-de-translation.md`、テンプレート chair-mat。固定200本を並列バッチで翻訳中。
+
+- 2026-12-12 ドイツ語第1バッチ: 8並列で16本追加、de 17本・問題0、`check-posts` PASS。残り183本。
+- 2026-12-12 ドイツ語第2バッチ: 8並列で16本追加、de 33本・問題0、`check-posts` PASS。残り167本。
+- 2026-12-12 ドイツ語第3バッチ: 8並列で16本追加、de 49本・問題0、`check-posts` PASS。残り151本。
+- 2026-12-12 ドイツ語第4バッチ: 8並列で16本追加、de 65本・問題0、`check-posts` PASS。残り135本。
+- 2026-12-12 ドイツ語第5バッチ: 8並列で16本追加、de 81本・問題0、`check-posts` PASS。残り119本。
+- 2026-12-12 ドイツ語第6バッチ: 8並列で16本追加、de 97本・問題0、`check-posts` PASS。残り103本。
+- 2026-12-12 ドイツ語第7バッチ: 8並列で16本追加、de 113本・問題0、`check-posts` PASS。残り87本。
+- 2026-12-12 ドイツ語第8バッチ: 8並列で16本追加、de 129本・問題0、`check-posts` PASS（内部リンク1件をdelink）。残り71本。
+- 2026-12-12 ドイツ語第9バッチ: 8並列で16本追加、de 145本・問題0、`check-posts` PASS。残り55本。
+- 2026-12-12 ドイツ語第10バッチ: 8並列で16本追加、de 161本・問題0、`check-posts` PASS。残り39本。
+- 2026-12-12 ドイツ語第11バッチ: 8並列で16本追加、de 177本・問題0、`check-posts` PASS。残り23本。
+- 2026-12-12 ドイツ語第12バッチ: 8並列で16本追加、de 193本・問題0、`check-posts` PASS。残り7本。
+- 2026-12-12 ドイツ語第13バッチ（最終）: 4並列で7本追加、de 200本・問題0、`check-posts` と `language_test` PASS。**固定200本すべてのドイツ語対応が完了**。
