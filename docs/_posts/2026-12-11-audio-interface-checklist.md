@@ -4,6 +4,7 @@ title: "オーディオインターフェースの導入前確認 — 入力端�
 description: "オーディオインターフェースを導入する前に、つなぐ機器、入力端子と出力端子、置き場所、電源の取り方、料金条件を確認する手順を整理します。"
 category: device
 date: 2026-12-11 00:00:00 +0900
+translation_key: audio-interface-checklist
 image: /assets/img/post-430.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9&tag=loopbg-22"

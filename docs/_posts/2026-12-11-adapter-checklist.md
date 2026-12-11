@@ -4,6 +4,7 @@ title: "変換アダプタの導入前確認 — つなぐ端子と対応する�
 description: "変換アダプタを導入する前に、つなぐ端子の種類、対応する機器、接続方法、大きさ、保管方法、料金条件を確認する手順を整理します。"
 category: device
 date: 2026-12-11 00:00:00 +0900
+translation_key: adapter-checklist
 image: /assets/img/post-278.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF&tag=loopbg-22"

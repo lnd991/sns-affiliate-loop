@@ -4,6 +4,7 @@ title: "エアダスターの導入前確認 — 吹く場所とノズルの扱�
 description: "エアダスターを導入する前に、吹く場所の範囲、ノズルの扱い、噴射の向き、保管方法、ごみの飛び散り、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: air-duster-checklist
 image: /assets/img/post-359.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%82%A2%E3%83%80%E3%82%B9%E3%82%BF%E3%83%BC&tag=loopbg-22"
