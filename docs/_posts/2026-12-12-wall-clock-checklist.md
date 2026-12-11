@@ -4,6 +4,7 @@ title: "壁掛け時計の導入前確認 — 取り付け位置と表示の確�
 description: "壁掛け時計を導入する前に、取り付け位置、表示の見え方、電池の交換、時刻合わせ、文字盤の大きさ、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+translation_key: wall-clock-checklist
 image: /assets/img/post-440.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%81%E6%8E%9B%E3%81%91%E6%99%82%E8%A8%88&tag=loopbg-22"

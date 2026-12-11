@@ -4,6 +4,7 @@ title: "砂時計の導入前確認 — 計れる時間と砂の量の見方"
 description: "砂時計を導入する前に、計れる時間、砂の量の見方、置き場所、扱い方、区切りの使い方、料金条件を確認する手順をまとめます。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
+translation_key: hourglass-checklist
 image: /assets/img/post-442.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A0%82%E6%99%82%E8%A8%88&tag=loopbg-22"

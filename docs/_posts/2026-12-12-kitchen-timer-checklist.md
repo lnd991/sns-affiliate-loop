@@ -4,6 +4,7 @@ title: "キッチンタイマーの導入前確認 — 計れる時間と操作�
 description: "キッチンタイマーを導入する前に、計れる時間の範囲、操作音の大きさ、置き場所、電池の扱い、操作のしやすさ、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+translation_key: kitchen-timer-checklist
 image: /assets/img/post-441.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
