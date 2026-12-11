@@ -4,6 +4,7 @@ title: "コピー用紙の導入前確認 — 用途と紙の厚さの確認"
 description: "コピー用紙を導入する前に、使う用途の範囲、紙の厚さの目安、印刷との相性、保管方法、置き場所、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: copy-paper-checklist
 image: /assets/img/post-372.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%94%E3%83%BC%E7%94%A8%E7%B4%99&tag=loopbg-22"

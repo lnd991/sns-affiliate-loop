@@ -4,6 +4,7 @@ title: "コルクボードの導入前確認 — 留める物と表面の手入�
 description: "コルクボードを導入する前に、留める物の範囲、画鋲の種類、置き場所、大きさ、表面の手入れ、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: cork-board-checklist
 image: /assets/img/post-339.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%AB%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"

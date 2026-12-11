@@ -4,6 +4,7 @@ title: "ガムテープの導入前確認 — 貼る面と切る方法の確認"
 description: "ガムテープを導入する前に、貼る面の範囲、テープの幅、切る方法、はがし方、保管方法、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: cloth-tape-checklist
 image: /assets/img/post-422.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AC%E3%83%A0%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"

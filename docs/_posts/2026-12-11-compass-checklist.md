@@ -4,6 +4,7 @@ title: "コンパスの導入前確認 — 描く円と置き場所の確認"
 description: "コンパスを導入する前に、描く円の範囲、置き場所、芯の扱い、半径の合わせ方、針の固定、料金条件を案内で確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: compass-checklist
 image: /assets/img/post-318.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9&tag=loopbg-22"
