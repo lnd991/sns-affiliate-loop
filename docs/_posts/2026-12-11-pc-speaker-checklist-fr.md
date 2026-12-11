@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Haut-parleurs pour PC avant l'achat — vérifiez la méthode de connexion et l'emplacement"
+description: "Avant d'installer des haut-parleurs pour PC, organisez la procédure pour vérifier la méthode de connexion, l'emplacement, le réglage du volume, l'alimentation et les conditions de prix."
+category: device
+translation_key: pc-speaker-checklist
+lang: fr
+permalink: /fr/2026/12/11/pc-speaker-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-199.svg
+---
+
+Si vous écoutez le son de votre PC avec des haut-parleurs, vous pouvez envisager d'installer des haut-parleurs pour PC. Avant de choisir, il est important de vérifier la méthode de connexion et l'emplacement. Pour la procédure de vérification du son, consultez également la vérification du son en réunion web, et pour l'utilisation d'un casque, consultez également le choix d'un casque pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+
+## Avant l'installation : points à vérifier
+
+Avant d'installer, vérifiez les points suivants.
+
+| Point à vérifier | Ce qu'il faut confirmer |
+| --- | --- |
+| Méthode de connexion | Si la méthode de connexion au PC peut être vérifiée dans les informations fournies |
+| Emplacement | Si l'emplacement pour les haut-parleurs peut être assuré sur le bureau |
+| Réglage du volume | Si la méthode de réglage du volume est claire |
+| Alimentation | Si la méthode d'alimentation peut être préparée dans votre environnement d'utilisation |
+| Gestion des câbles | Si les câbles ne gênent pas le travail |
+| Conditions de prix | Comment le prix est affiché, et si le montant total à payer est clair |
+
+## Après l'installation
+
+Après l'installation, vérifiez que le son du PC est émis et que le volume peut être réglé. Si l'emplacement ne convient pas, ajustez la position. Si les câbles sont gênants, revoyez leur gestion.
+
+## Résumé
+
+- Avant l'installation, vérifiez la méthode de connexion, l'emplacement, le réglage du volume, l'alimentation, la gestion des câbles et les conditions de prix
+- Après l'installation, vérifiez que le son du PC est émis et que le volume peut être réglé
+- Si l'emplacement ne convient pas, ajustez la position
+
+## Références
+
+- Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)
+- Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour promouvoir une mise en place appropriée du télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (vérifié le 2026-12-11)
