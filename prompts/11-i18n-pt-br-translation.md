@@ -61,6 +61,13 @@
     payroll-outsourcing-checklist, power-tap-checklist,
     desk-humidifier-checklist, microphone-arm-checklist,
     wireless-pointer-checklist, technical-course-learning-habit
+ 第6バッチ（2026-12-11日付のスラッグ）:
+    desk-calendar-checklist, sd-card-reader-checklist, laptop-lock-checklist,
+    tablet-stand-checklist, security-key-checklist, tablet-case-checklist,
+    rental-space-checklist, qualification-learning-habit, desk-fan-checklist,
+    rental-office-meeting-checklist, monitor-light-bar-checklist,
+    app-development-ordering-checklist, air-purifier-checklist,
+    internet-fax-usage-checklist, external-ssd-checklist, smartphone-tripod-checklist
    （次バッチを追記する）
 5. 参考資料は見出しを `## Referências` とし、出典名をポルトガル語化、URLは原文のまま、
    各行末尾を `(verificado em: YYYY-MM-DD)`（原文の日付）とする。
