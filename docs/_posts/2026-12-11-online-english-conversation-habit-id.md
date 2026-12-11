@@ -1,0 +1,45 @@
+---
+layout: post
+title: "Cara agar tetap melanjutkan percakapan bahasa Inggris daring — prosedur belajar di sela-sela kerja dari rumah"
+description: "Prosedur untuk menentukan waktu belajar, memeriksa lingkungan audio, serta mempersiapkan dan meninjau saat melanjutkan percakapan bahasa Inggris daring di sela-sela kerja dari rumah."
+category: learn
+translation_key: online-english-conversation-habit
+lang: id
+permalink: /id/2026/12/11/online-english-conversation-habit/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-152.svg
+---
+
+Saat melanjutkan percakapan bahasa Inggris daring di sela-sela kerja dari rumah, jika Anda menentukan waktu belajar dan prosedur persiapannya, Anda akan lebih mudah melanjutkan belajar tanpa mengganggu alur pekerjaan. Di sini, kami merangkum item yang perlu diperiksa sebelum, selama, dan setelah belajar. Untuk menyusun waktu belajar, silakan merujuk juga ke rencana belajar untuk kerja dari rumah, dan untuk kebiasaan membaca dan mencatat, silakan lihat juga cara melanjutkan belajar dengan buku elektronik. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+
+## Yang ditentukan sebelum belajar
+
+Pertama, tentukan item berikut.
+
+| Item pemeriksaan | Yang perlu ditentukan |
+| --- | --- |
+| Tujuan | Apakah hal yang ingin dicapai melalui belajar (berbicara dalam rapat, menjelaskan materi, dll.) sudah jelas |
+| Waktu | Apakah dapat belajar tanpa memaksakan diri pada waktu jeda kerja yang sesuai |
+| Lingkungan | Apakah tempat yang tenang dan lingkungan komunikasi yang stabil dapat dipastikan |
+| Perangkat | Apakah mikrofon dan speaker (atau headset) sudah diperiksa berfungsi |
+
+Untuk prosedur pemeriksaan audio, silakan merujuk juga ke pemeriksaan audio rapat web.
+
+## Pemeriksaan selama belajar
+
+Selama belajar, periksa volume agar dapat mendengar ucapan lawan bicara dan posisi mikrofon, dan jika tidak dapat mendengar, minta diulang saat itu juga. Ungkapan yang tidak dipahami dicatat agar dapat diperiksa nanti.
+
+## Tinjauan setelah belajar
+
+Setelah belajar, periksa ungkapan yang dicatat dan tentukan ungkapan yang akan digunakan sampai sesi berikutnya. Jika catatan belajar disimpan bersama rencana belajar, akan lebih mudah untuk melanjutkan. Saat melanjutkan belajar di sela-sela pekerjaan, silakan merujuk juga ke materi Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang tentang cara kerja dari rumah.
+
+## Ringkasan
+
+- Tentukan sebelumnya tujuan, waktu belajar, lingkungan, dan perangkat, serta periksa fungsi audio sebelum belajar
+- Selama belajar, periksa kondisi pendengaran dan berbicara, lalu catat ungkapan yang tidak dipahami
+- Setelah belajar, tinjau ungkapan yang dicatat dan tentukan ungkapan yang akan digunakan pada sesi berikutnya
+
+## Referensi
+
+- Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Informasi terkait kerja jarak jauh»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (diperiksa: 2026-12-11)
+- Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi, dll.»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)
