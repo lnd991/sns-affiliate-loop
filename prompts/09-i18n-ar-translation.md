@@ -37,6 +37,13 @@
     desk-mirror-checklist, trackball-checklist, usb-c-cable-checklist,
     monitor-riser-checklist, screen-film-checklist, kvm-switch-checklist,
     mobile-wifi-router-checklist, handheld-cleaner-checklist, sound-absorption-panel-checklist
+ 第3バッチ（2026-12-11日付のスラッグ）:
+    desk-partition-checklist, document-case-checklist, shredder-checklist,
+    keyboard-cover-checklist, pc-speaker-checklist, desk-mat-checklist,
+    headphone-checklist, desk-clock-checklist, audiobook-learning-habit,
+    portable-power-checklist, webcam-cover-checklist, lan-tester-checklist,
+    graphics-tablet-checklist, business-opening-notification-checklist,
+    wireless-charger-checklist, pc-microphone-checklist
 5. 参考資料は見出しを `## المراجع` とし、出典名をアラビア語化、URLは原文のまま、
    各行末尾を `(تاريخ التحقق: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
