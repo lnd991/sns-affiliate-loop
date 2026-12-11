@@ -105,3 +105,24 @@
   published: false
   rollout_priority: 13
   reading_chars_per_minute: 500
+- code: ur
+  label: اردو
+  og_locale: ur_PK
+  dir: rtl
+  published: true
+  rollout_priority: 14
+  reading_chars_per_minute: 800
+- code: bn
+  label: বাংলা
+  og_locale: bn_BD
+  dir: ltr
+  published: false
+  rollout_priority: 15
+  reading_chars_per_minute: 800
+- code: am
+  label: አማርኛ
+  og_locale: am_ET
+  dir: ltr
+  published: false
+  rollout_priority: 16
+  reading_chars_per_minute: 800

@@ -1,0 +1,72 @@
+---
+layout: null
+title: گھر پر کام کرنے کی جگہ قائم کرنے کا رہنما
+lang: ur
+permalink: /ur/guide.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>گھر پر کام کرنے کی جگہ قائم کرنے کا رہنما | {{ site.title }}</title>
+  <meta name="description" content="موضوع کے لحاظ سے منظم، گھر پر کام کرنے کی جگہ قائم کرنے پر اردو رہنما۔">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ur_PK">
+  <meta property="og:title" content="گھر پر کام کرنے کی جگہ قائم کرنے کا رہنما | {{ site.title }}">
+  <meta property="og:description" content="موضوع کے لحاظ سے منظم، گھر پر کام کرنے کی جگہ قائم کرنے پر اردو رہنما۔">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">مواد پر جائیں</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/ur/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/ur/search.html' | relative_url }}">مضامین تلاش کریں</a><a href="{{ '/ur/privacy.html' | relative_url }}">پرائیویسی پالیسی</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a><a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a><a href="{{ '/hi/' | relative_url }}" hreflang="hi" data-loop-lang="hi">हिन्दी</a><a href="{{ '/es/' | relative_url }}" hreflang="es" data-loop-lang="es">Español</a><a href="{{ '/fr/' | relative_url }}" hreflang="fr" data-loop-lang="fr">Français</a><a href="{{ '/ar/' | relative_url }}" hreflang="ar" data-loop-lang="ar">العربية</a></nav>
+    </div>
+  </header>
+  {% assign ur_posts = site.posts | where: "lang", "ur" %}
+  <main id="main">
+    <div class="hero">
+      <h1>گھر پر کام کرنے کی جگہ قائم کرنے کا رہنما</h1>
+      <p>اردو مضامین موضوع کے لحاظ سے جمع کیے گئے ہیں۔ اضافی تراجم جیسے جیسے شائع ہوں گے یہاں ظاہر ہوں گے: اردو نسخے موجودہ جاپانی مضامین سے بتدریج شائع کیے جا رہے ہیں، اور اس سلسلے میں زبان بولنے والوں کی تعداد کے لحاظ سے ترتیب جاری رہے گی۔</p>
+    </div>
+
+    {% for category in site.data.ui.ur.categories %}
+      {% assign cat_posts = ur_posts | where: "category", category.key %}
+      {% if cat_posts.size > 0 %}
+    <h2>{{ category.label }}</h2>
+    <ul>
+      {% for post in cat_posts %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %} — {{ post.description }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+      {% endif %}
+    {% endfor %}
+
+    <p class="back"><a href="{{ '/ur/' | relative_url }}">مضامین کی فہرست پر واپس جائیں</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="فوٹر مینیو">
+        <a href="{{ '/ur/' | relative_url }}">مضامین</a>
+        <a href="{{ '/ur/guide.html' | relative_url }}">رہنما</a>
+        <a href="{{ '/ur/search.html' | relative_url }}">مضامین تلاش کریں</a>
+        <a href="{{ '/ur/about.html' | relative_url }}">بارے میں</a>
+        <a href="{{ '/ur/privacy.html' | relative_url }}">پرائیویسی پالیسی</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
