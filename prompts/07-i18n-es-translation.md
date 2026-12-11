@@ -106,6 +106,15 @@
     iteration-099-home-office-blue-light (12/09), iteration-087-home-office-desk-organization (12/09),
     iteration-106-home-office-posture (12/09), iteration-109-home-office-communication-tools (12/09),
     iteration-088-home-office-input-devices (12/09), iteration-068-home-internet-line (12/09)
+ 第12バッチ（すべて2026-12-09日付の iteration-*）:
+    iteration-116-home-office-network-security, iteration-097-home-office-privacy-filter,
+    iteration-123-home-office-productivity, iteration-112-home-office-ergonomics-accessories,
+    iteration-067-home-desk-checklist, iteration-081-home-office-backup,
+    iteration-119-home-office-research, iteration-085-home-office-cable-management,
+    iteration-140-home-office-learning-plan, iteration-113-home-office-work-life-balance,
+    iteration-139-home-office-network, iteration-066-used-pc-windows11,
+    iteration-115-home-office-freelance-business, iteration-083-home-office-power,
+    iteration-114-home-office-learning, iteration-122-home-office-environment
 5. 参考資料は見出しを `## Referencias` とし、出典名をスペイン語化、URLは原文のまま、
    各行末尾を `(verificado: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
