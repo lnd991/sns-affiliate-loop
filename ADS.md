@@ -6,8 +6,8 @@
 
 ### 実測した掲載状況
 
-- `docs/_posts`: **332本**（2026-12-11に旧ギア系62本を削除。カテゴリは主軸5種のみ。英語版は含めない）。現在の主カテゴリは desk / device / network / learn / business。
-- `affiliate_link` 付き記事: **326本**（2026-12-11自動追加で+261: 弥生+2、e☆イヤホン+1、Rakpo+1、インク革命+1、MillenVPN+1、ココナラ+1、名刺通販ドットコム+1、レアジョブ英会話+1、シンレンタルサーバー+1、XServerドライブ+1、JTEX+1、秒速FAX Plus+1、Plaud+1、UGREEN NAS+1、Audible+1、SwitchBot+1、Value AI Writer+1、文賢+1、Regus+1、KANBEI SIGN+1、bookrun+1、Karigoバーチャルオフィス+1、Toones+1、める配くん+1、おちゃのこネット+1、インターリンク専用VPN+1、弥生のかんたん開業届+1、formrun+1、EMEAO!+1、LanCul+1、EMEAO!データ入力+1、EMEAO!アプリ開発+1、一括.jp物流倉庫+1、一括.jpDM発送+1、インスタベース+1、いろぷり+1、Amazon+219、オンスク.JP+1、一括.jp映像・動画+1、ナイセンクラウド+1、差し替えを含む）。すべて `affiliate: true`, `affiliate_advertiser`, in-article `アフィリエイト広告` 開示あり。`affiliate_link` 未付与・`affiliate` 不整合・広告主未記録なし。`affiliate_link` がない記事には、条件付きのスポンサー枠を1枠表示。
+- `docs/_posts`: **336本**（2026-12-11に旧ギア系62本を削除。カテゴリは主軸5種のみ。英語版は含めない）。現在の主カテゴリは desk / device / network / learn / business。
+- `affiliate_link` 付き記事: **330本**（2026-12-11自動追加で+265: 弥生+2、e☆イヤホン+1、Rakpo+1、インク革命+1、MillenVPN+1、ココナラ+1、名刺通販ドットコム+1、レアジョブ英会話+1、シンレンタルサーバー+1、XServerドライブ+1、JTEX+1、秒速FAX Plus+1、Plaud+1、UGREEN NAS+1、Audible+1、SwitchBot+1、Value AI Writer+1、文賢+1、Regus+1、KANBEI SIGN+1、bookrun+1、Karigoバーチャルオフィス+1、Toones+1、める配くん+1、おちゃのこネット+1、インターリンク専用VPN+1、弥生のかんたん開業届+1、formrun+1、EMEAO!+1、LanCul+1、EMEAO!データ入力+1、EMEAO!アプリ開発+1、一括.jp物流倉庫+1、一括.jpDM発送+1、インスタベース+1、いろぷり+1、Amazon+223、オンスク.JP+1、一括.jp映像・動画+1、ナイセンクラウド+1、差し替えを含む）。すべて `affiliate: true`, `affiliate_advertiser`, in-article `アフィリエイト広告` 開示あり。`affiliate_link` 未付与・`affiliate` 不整合・広告主未記録なし。`affiliate_link` がない記事には、条件付きのスポンサー枠を1枠表示。
 - 広告主別の `affiliate_link` 記事数（`affiliate_advertiser` 実測）:
   - BSP Design まるなげHP: **24**（2026-12-11に弥生2本・クラウディア1本へ差し替え）
   - PC WRAP: **24**（2026-12-11にヘッドセット記事1本をe☆イヤホンへ差し替え）
