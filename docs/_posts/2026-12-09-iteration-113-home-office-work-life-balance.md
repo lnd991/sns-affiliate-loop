@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのワークライフバランス — 仕事と家族の時間を分ける"
 description: "在宅ワークで仕事とプライベートの境界を作り、家族と過ごす時間を確保するための区切り方を整理します。"
 category: desk
+translation_key: iteration-113-home-office-work-life-balance
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
 affiliate: true

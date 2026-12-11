@@ -3,6 +3,7 @@ layout: post
 title: "自宅の光回線を申し込む前に確認する4点 — 提供エリア・総額・工事・実速度"
 description: "在宅ワーク用の光回線を選ぶ前に、提供エリア、プロバイダ込みの費用、開通工事、速度表示の前提を確認する手順をまとめます。"
 category: network
+translation_key: iteration-068-home-internet-line
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-068.svg
 affiliate: true

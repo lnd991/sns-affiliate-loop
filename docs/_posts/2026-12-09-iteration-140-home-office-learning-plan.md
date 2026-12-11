@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの学習計画 — スキルアップを続ける組み立て"
 description: "在宅ワークと副業の合間にスキルを伸ばすための、学習計画の立て方と見直し方を整理します。"
 category: learn
+translation_key: iteration-140-home-office-learning-plan
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのネットワークセキュリティ — VPNと自宅回線の守り方"
 description: "自宅のネットワークを守るための、ルーター設定・VPN・端末管理の確認点を整理します。"
 category: network
+translation_key: iteration-116-home-office-network-security
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
 affiliate: true

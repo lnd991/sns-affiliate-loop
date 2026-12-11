@@ -3,6 +3,7 @@ layout: post
 title: "デスクの高さと座る姿勢 — 肩・腰・手首の負担を減らす調整"
 description: "在宅ワークのデスクで、椅子の高さ・デスクの高さ・モニターの位置・手首の置き方を調整する手順を整理します。"
 category: device
+translation_key: iteration-106-home-office-posture
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
 affiliate: true

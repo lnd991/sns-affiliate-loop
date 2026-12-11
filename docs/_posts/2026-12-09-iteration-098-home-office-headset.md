@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのヘッドセット選び — オンライン会議の音声を整える"
 description: "在宅ワークのオンライン会議で聞き取りやすい音声にするための、ヘッドセットの選び方と設定の確認点を整理します。"
 category: device
+translation_key: iteration-098-home-office-headset
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
 affiliate: true

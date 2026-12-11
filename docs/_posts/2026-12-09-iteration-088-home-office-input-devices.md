@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのマウスとキーボード — 手首と肩の負担を抑える選び方"
 description: "在宅ワークで長時間使うマウスとキーボードを、手首の角度と肩の負担を踏まえて選ぶポイントを整理します。"
 category: device
+translation_key: iteration-088-home-office-input-devices
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
 affiliate: true

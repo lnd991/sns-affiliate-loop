@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのケーブル整理 — 机の上と足元を安全に保つコツ"
 description: "在宅ワークで増えがちなPC・モニター・周辺機器のケーブルを、絡まりとほこりを防ぎながら整理する方法を整理します。"
 category: network
+translation_key: iteration-085-home-office-cable-management
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
 affiliate: true

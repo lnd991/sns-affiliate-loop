@@ -3,6 +3,7 @@ layout: post
 title: "エルゴノミクスアクセサリー — 何から揃えるかを決める"
 description: "在宅ワークの作業環境を整えるときに、キーボード・マウス・モニターアーム・チェア周りの道具をどの順に検討するかを整理します。"
 category: device
+translation_key: iteration-112-home-office-ergonomics-accessories
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
 affiliate: true

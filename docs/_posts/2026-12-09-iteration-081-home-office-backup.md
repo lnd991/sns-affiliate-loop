@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのPCバックアップと復旧 — データを守り、急なトラブルに備える"
 description: "在宅ワークで使用するPCのデータを守るため、バックアップとシステム復旧の手順を整理します。Microsoftのバックアップ機能と復旧ツールに基づき、初期設定からトラブル時の対応までを解説します。"
 category: device
+translation_key: iteration-081-home-office-backup
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
 affiliate: true

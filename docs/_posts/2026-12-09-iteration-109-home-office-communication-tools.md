@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのコミュニケーションツール — 目的別の選び方"
 description: "在宅ワークで使うビデオ会議・チャット・プロジェクト管理ツールを、目的とチームの規模に合わせて選ぶ際の確認点を整理します。"
 category: desk
+translation_key: iteration-109-home-office-communication-tools
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
 affiliate: true

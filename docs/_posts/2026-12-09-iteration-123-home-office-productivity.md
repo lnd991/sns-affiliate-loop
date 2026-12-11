@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの生産性と品質 — 成果を出す作業の設計"
 description: "在宅ワークで成果を出すために、作業の設計と品質の確認をどう組み合わせるかを整理します。"
 category: desk
+translation_key: iteration-123-home-office-productivity
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
 affiliate: true

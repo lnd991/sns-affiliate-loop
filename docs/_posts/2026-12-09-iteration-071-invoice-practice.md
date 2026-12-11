@@ -3,6 +3,7 @@ layout: post
 title: "請求書とインボイス制度 — フリーランスの実務チェックリスト"
 description: "2023年10月から消費税のインボイス制度が始まり、仕入税額控除を使う場合は請求書の保存が条件になります。請求書に必要な記載事項と保存方法を整理します。"
 category: business
+translation_key: iteration-071-invoice-practice
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
 affiliate: true

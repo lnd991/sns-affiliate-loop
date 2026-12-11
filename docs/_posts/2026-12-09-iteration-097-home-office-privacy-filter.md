@@ -3,6 +3,7 @@ layout: post
 title: "モニタプライバシーフィルター — 画面のぞき見を防ぐ選び方"
 description: "在宅ワークで画面ののぞき見が気になるときに、モニタプライバシーフィルターの選び方と画面ロックなど他の対策を整理します。"
 category: device
+translation_key: iteration-097-home-office-privacy-filter
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
 affiliate: true
