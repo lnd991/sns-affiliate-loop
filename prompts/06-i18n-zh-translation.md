@@ -96,6 +96,15 @@
     iteration-127-home-office-client (12/09), iteration-074-video-edit-pc (12/09),
     iteration-086-home-office-monitor-arm (12/09), iteration-075-home-office-security (12/09),
     iteration-134-home-office-invoicing (12/09), iteration-093-home-office-wrist-rest (12/09)
+ 第11バッチ（iteration-* は12/09、freelance-work-ordering / vpn-for-remote-work は12/11）:
+    iteration-077-home-office-chair (12/09), iteration-076-home-office-fraud (12/09),
+    freelance-work-ordering-checklist, iteration-100-home-office-pc-maintenance (12/09),
+    iteration-132-home-office-content-marketing (12/09), iteration-092-home-office-webcam (12/09),
+    vpn-for-remote-work-checklist, iteration-091-home-office-chair (12/09),
+    iteration-098-home-office-headset (12/09), iteration-071-invoice-practice (12/09),
+    iteration-099-home-office-blue-light (12/09), iteration-087-home-office-desk-organization (12/09),
+    iteration-106-home-office-posture (12/09), iteration-109-home-office-communication-tools (12/09),
+    iteration-088-home-office-input-devices (12/09), iteration-068-home-internet-line (12/09)
 5. 参考資料は見出しを `## 参考资料` とし、出典名を簡体字中国語化、URLは原文のまま、
    各行末尾を `(确认日期: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
