@@ -25,7 +25,8 @@
     ko: 'ko',
     tr: 'tr',
     pt: 'pt-BR',
-    bn: 'bn'
+    bn: 'bn',
+    am: 'am'
   };
 
   var EXACT_MAP = {
@@ -124,6 +125,11 @@
       text: 'আপনার ব্রাউজারের ভাষা সেটিং অনুসারে এই পৃষ্ঠাটি {language}-এও পাওয়া যায়।',
       switchLabel: 'ভাষা পরিবর্তন করুন',
       dismissLabel: 'বন্ধ করুন'
+    },
+    am: {
+      text: 'በአሳሽዎ የቋንቋ ቅንብር መሠረት ይህ ገጽ በ{language}ም ይገኛል።',
+      switchLabel: 'ቋንቋ ይቀይሩ',
+      dismissLabel: 'ዝጋ'
     }
   };
 

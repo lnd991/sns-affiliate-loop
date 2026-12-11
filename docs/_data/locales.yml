@@ -123,6 +123,6 @@
   label: አማርኛ
   og_locale: am_ET
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 16
   reading_chars_per_minute: 800

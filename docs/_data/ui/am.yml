@@ -1,0 +1,36 @@
+skip_to_content: ወደ ይዘት ይሂዱ
+nav_articles: የጽሑፎች ዝርዝር
+nav_search: ጽሑፎችን ይፈልጉ
+nav_guide: መመሪያ
+nav_about: ስለ እኛ
+nav_privacy: የግላዊነት መመሪያ
+article_label: ጽሑፍ
+summary_label: የዚህ ጽሑፍ ዋና ነጥቦች
+toc_label: ማውጫ
+toc_aria: ማውጫ
+reading_suffix: ደቂቃ ንባብ
+references_anchor: ምንጮች
+disclosure: ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
+share_label: ይህን ጽሑፍ ያጋሩ
+copy_link: አገናኙን ይቅዱ
+copied: ተቀድቷል
+print: ያትሙ
+prev_article: ያለፈው ጽሑፍ
+next_article: ቀጣዩ ጽሑፍ
+related_title: ተዛማጅ ጽሑፎች
+back_to_list: ወደ ጽሑፎች ዝርዝር ይመለሱ
+footer_menu_aria: የግርጌ ምናሌ
+back_to_top_aria: ወደ ላይ ይመለሱ
+language_suggestion: ይህ ገጽ በአማርኛ እየታየ ነው።
+language_switch_label: ቋንቋ ይቀይሩ
+categories:
+  - key: desk
+    label: የዴስክ አካባቢ
+  - key: device
+    label: ኮምፒውተርና መሣሪያዎች
+  - key: network
+    label: ኔትወርክና ግንኙነት
+  - key: learn
+    label: መማርና ክህሎቶች
+  - key: business
+    label: ንግድና ተግባራዊ ጉዳዮች
