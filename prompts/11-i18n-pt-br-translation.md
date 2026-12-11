@@ -25,7 +25,14 @@
    それ以外はリンクを外してプレーンテキストとして残す。
    ポルトガル語版スラッグ一覧（このリストと担当割り当て内のバッチ内スラッグへのリンク可）:
    chair-mat-checklist
-   （バッチごとに追記する）
+ 第1バッチ（2026-12-11日付のスラッグ）:
+    bookend-checklist, paper-cutter-checklist, desk-tray-checklist,
+    business-card-case-checklist, online-printing-checklist, ring-light-checklist,
+    electronic-memo-pad-checklist, calculator-checklist, pen-holder-checklist,
+    thermo-hygrometer-checklist, hdmi-splitter-checklist,
+    video-production-ordering-checklist, binder-checklist,
+    desk-whiteboard-checklist, ups-checklist, tablet-checklist
+   （次バッチを追記する）
 5. 参考資料は見出しを `## Referências` とし、出典名をポルトガル語化、URLは原文のまま、
    各行末尾を `(verificado em: YYYY-MM-DD)`（原文の日付）とする。
    注意: 本文の他のh2見出しを `Referências...` で始めない（参考資料見出しと前方一致して
