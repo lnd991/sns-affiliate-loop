@@ -4,6 +4,7 @@ title: "クリップボードの導入前確認 — 留める書類と大きさ�
 description: "クリップボードを導入する前に、留める書類の範囲、大きさ、留め方、保管場所、取り外し方、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: clipboard-checklist
 image: /assets/img/post-275.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"

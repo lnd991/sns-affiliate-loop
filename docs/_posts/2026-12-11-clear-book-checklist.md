@@ -4,6 +4,7 @@ title: "クリアブックの導入前確認 — 入れる書類とポケット�
 description: "クリアブックを導入する前に、入れる書類の範囲、ポケット数、1ポケットの厚み、表紙の硬さ、置き場所、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: clear-book-checklist
 image: /assets/img/post-333.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%96%E3%83%83%E3%82%AF&tag=loopbg-22"

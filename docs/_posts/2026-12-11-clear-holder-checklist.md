@@ -4,6 +4,7 @@ title: "クリアホルダーの導入前確認 — 書類の厚みと持ち歩�
 description: "クリアホルダーを導入する前に、入れる書類の厚み、表紙の硬さ、留め具の有無、取り出す向き、持ち歩き方、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: clear-holder-checklist
 image: /assets/img/post-329.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC&tag=loopbg-22"
