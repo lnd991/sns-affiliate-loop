@@ -119,6 +119,16 @@
     iteration-099-home-office-blue-light, iteration-071-invoice-practice,
     iteration-068-home-internet-line, iteration-088-home-office-input-devices,
     iteration-081-home-office-backup, iteration-140-home-office-learning-plan
+  第12バッチ（すべて2026-12-09日付の iteration-*）:
+    iteration-091-home-office-chair, iteration-077-home-office-chair,
+    iteration-112-home-office-ergonomics-accessories,
+    iteration-097-home-office-privacy-filter, iteration-066-used-pc-windows11,
+    iteration-122-home-office-environment, iteration-075-home-office-security,
+    iteration-139-home-office-network, iteration-076-home-office-fraud,
+    iteration-085-home-office-cable-management, iteration-067-home-desk-checklist,
+    iteration-115-home-office-freelance-business,
+    iteration-113-home-office-work-life-balance, iteration-117-home-office-focus,
+    iteration-070-home-office-expenses, iteration-083-home-office-power
    （次バッチを追記する）
 5. 参考資料は見出しを `## Referensi` とし、出典名をインドネシア語化、URLは原文のまま、
    各行末尾を `(diperiksa: YYYY-MM-DD)`（原文の日付）とする。
