@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Sebelum membeli penyangga buku — periksa ukuran buku dan tempat meletakkannya"
+description: "Langkah memeriksa ukuran buku yang akan ditata, tempat meletakkan, stabilitas, cara pemasangan, dan ketentuan harga sebelum membeli penyangga buku."
+category: desk
+translation_key: bookend-checklist
+lang: id
+permalink: /id/2026/12/11/bookend-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-235.svg
+---
+
+Saat menata ulang buku di rak buku atau di atas meja, Anda mungkin mempertimbangkan untuk menggunakan penyangga buku. Sebelum memilih, penting untuk memeriksa ukuran buku yang akan ditata dan tempat meletakkannya. Anda juga dapat merujuk pada panduan pemeriksaan sebelum menggunakan dudukan buku dan panduan pemeriksaan sebelum menggunakan dudukan berkas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+
+## Hal yang perlu diperiksa sebelum membeli
+
+Sebelum membeli, periksa hal-hal berikut.
+
+| Hal yang diperiksa | Yang perlu dipastikan |
+| --- | --- |
+| Ukuran buku yang ditata | Apakah ukuran buku yang akan ditata dijelaskan dalam panduan |
+| Tempat meletakkan | Apakah tempat untuk menata buku sudah tersedia |
+| Stabilitas | Apakah cara menatanya membuat buku tidak mudah jatuh |
+| Cara pemasangan | Apakah langkah pemasangan dapat diperiksa dalam panduan |
+| Cara menyimpan | Apakah ukurannya memungkinkan untuk disimpan saat tidak digunakan |
+| Ketentuan harga | Apakah jumlah total yang harus dibayar dijelaskan dalam panduan |
+
+## Setelah dipasang
+
+Setelah memasangnya, periksa apakah buku miring saat ditata. Jika miring, tinjau kembali cara menata buku dan posisi pemasangannya.
+
+## Ringkasan
+
+- Sebelum memasang, periksa ukuran buku yang akan ditata, tempat meletakkan, stabilitas, cara pemasangan, cara menyimpan, dan ketentuan harga
+- Setelah memasang, periksa apakah buku miring saat ditata
+- Jika miring, tinjau kembali cara menata buku dan posisi pemasangan
+
+## Referensi
+
+- Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)
+- Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)
