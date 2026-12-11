@@ -4,6 +4,7 @@ title: "ボールペン替え芯の導入前確認 — 本体との適合と交�
 description: "ボールペン替え芯を導入する前に、替える芯の範囲、本体との適合、芯の長さ、交換手順、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: ballpoint-refill-checklist
 image: /assets/img/post-388.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%9A%E3%83%B3%E6%9B%BF%E3%81%88%E8%8A%AF&tag=loopbg-22"

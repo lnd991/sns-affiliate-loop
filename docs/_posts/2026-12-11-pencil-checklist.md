@@ -4,6 +4,7 @@ title: "鉛筆の導入前確認 — 書く内容と置き場所の確認"
 description: "鉛筆を導入する前に、書く内容の範囲、置き場所、削り方、大きさ、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: pencil-checklist
 image: /assets/img/post-298.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%89%9B%E7%AD%86&tag=loopbg-22"
