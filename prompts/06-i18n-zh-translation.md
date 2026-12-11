@@ -28,6 +28,12 @@
     thermo-hygrometer-checklist, business-card-case-checklist, calculator-checklist,
     desk-tray-checklist, foot-warmer-checklist, binder-checklist, hdmi-splitter-checklist,
     pen-holder-checklist, data-entry-outsourcing-checklist
+ 第2バッチ（2026-12-11日付のスラッグ、`zh-cn`に追加）:
+    electronic-memo-pad-checklist, ring-light-checklist, tablet-checklist,
+    logistics-warehouse-checklist, audiobook-learning-habit, numeric-keypad-checklist,
+    ups-checklist, document-case-checklist, projector-checklist, desk-trash-bin-checklist,
+    kvm-switch-checklist, business-opening-notification-checklist, usb-c-cable-checklist,
+    headphone-checklist, trackball-checklist, desk-mirror-checklist
 5. 参考資料は見出しを `## 参考资料` とし、出典名を簡体字中国語化、URLは原文のまま、
    各行末尾を `(确认日期: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
