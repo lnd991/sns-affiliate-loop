@@ -4,6 +4,7 @@ title: "セロハンテープの導入前確認 — 貼る物と貼る面の確�
 description: "セロハンテープを導入する前に、テープの幅、貼る面の範囲、粘着面の扱い、切り方、置き場所、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: cellophane-tape-checklist
 image: /assets/img/post-312.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BB%E3%83%AD%E3%83%8F%E3%83%B3%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"
