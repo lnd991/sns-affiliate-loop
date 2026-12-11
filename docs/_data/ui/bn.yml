@@ -1,0 +1,36 @@
+skip_to_content: বিষয়বস্তুতে যান
+nav_articles: নিবন্ধের তালিকা
+nav_search: নিবন্ধ খুঁজুন
+nav_guide: গাইড
+nav_about: আমাদের সম্পর্কে
+nav_privacy: গোপনীয়তা নীতি
+article_label: নিবন্ধ
+summary_label: এই নিবন্ধের মূল বিষয়গুলো
+toc_label: বিষয়সূচি
+toc_aria: বিষয়সূচি
+reading_suffix: মিনিটে পড়ুন
+references_anchor: সূত্র
+disclosure: এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।
+share_label: এই নিবন্ধটি শেয়ার করুন
+copy_link: লিংক কপি করুন
+copied: কপি হয়েছে
+print: প্রিন্ট করুন
+prev_article: আগের নিবন্ধ
+next_article: পরের নিবন্ধ
+related_title: সংশ্লিষ্ট নিবন্ধ
+back_to_list: নিবন্ধের তালিকায় ফিরে যান
+footer_menu_aria: ফুটার মেনু
+back_to_top_aria: উপরে ফিরে যান
+language_suggestion: এই পৃষ্ঠাটি বাংলায় দেখানো হচ্ছে।
+language_switch_label: ভাষা পরিবর্তন করুন
+categories:
+  - key: desk
+    label: ডেস্কের পরিবেশ
+  - key: device
+    label: কম্পিউটার ও ডিভাইস
+  - key: network
+    label: নেটওয়ার্ক ও সংযোগ
+  - key: learn
+    label: শেখা ও দক্ষতা
+  - key: business
+    label: ব্যবসা ও ব্যবহারিক বিষয়

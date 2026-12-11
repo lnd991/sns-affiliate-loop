@@ -116,7 +116,7 @@
   label: বাংলা
   og_locale: bn_BD
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 15
   reading_chars_per_minute: 800
 - code: am
