@@ -64,6 +64,13 @@
     keyboard-tray-checklist, tablet-case-checklist, external-ssd-checklist,
     meeting-scheduling-checklist, desk-calendar-checklist, scanner-checklist,
     cup-warmer-checklist
+ 第7バッチ（`fr`に追加。iteration-133とiteration-137は2026-12-09日付）:
+    laptop-lock-checklist, security-key-checklist, electronic-dictionary-checklist,
+    smartphone-tripod-checklist, phone-forwarding-checklist, tablet-stand-checklist,
+    fixed-ip-vpn-checklist, air-purifier-checklist, monitor-light-bar-checklist,
+    iteration-133-home-office-invoice (12/09), wireless-pointer-checklist,
+    laptop-stand-checklist, proofreading-writing-checklist, mobile-battery-checklist,
+    label-printer-checklist, iteration-137-home-office-digital-detox (12/09)
 5. 参考資料は見出しを `## Références` とし、出典名をフランス語化、URLは原文のまま、
    各行末尾を `(vérifié le YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
