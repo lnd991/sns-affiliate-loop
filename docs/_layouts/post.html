@@ -235,7 +235,12 @@
 
       {{ refs_html }}
 
-      {% if has_ad %}{% include adsense-unit.html %}{% endif %}
+      {% comment %}表示広告は日本語版のアフィリエイト枠とは独立。日本語版は従来どおり広告対象記事のみ、非日本語版は設定で有効化する（日本語アフィリエイトの開示文は出さない）。{% endcomment %}
+      {% assign show_adsense = false %}
+      {% if page_lang == "ja" and has_ad %}{% assign show_adsense = true %}{% endif %}
+      {% if page_lang != "ja" and site.adsense.non_ja %}{% assign show_adsense = true %}{% endif %}
+      {% if page.url contains 'affiliate-advertising-checklist' %}{% assign show_adsense = false %}{% endif %}
+      {% if show_adsense %}{% include adsense-unit.html %}{% endif %}
 
       {% comment %}Same-language list only (ja via _config.yml defaults). where_exp conditions cannot use or/nil in Jekyll 3, so filter with where instead. Newest first, so older = index+1, newer = index-1.{% endcomment %}
       {% assign lang_posts = site.posts | where: "lang", page_lang %}

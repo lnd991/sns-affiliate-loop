@@ -1,6 +1,7 @@
+{% assign ad_label = ui.ad_label | default: "広告" %}
 {% if site.adsense.client_id and site.adsense.client_id != "" and site.adsense.article_slot and site.adsense.article_slot != "" %}
-<aside class="adsense-unit" aria-label="広告">
-  <span class="sponsor-kicker">広告</span>
+<aside class="adsense-unit" aria-label="{{ ad_label }}">
+  <span class="sponsor-kicker">{{ ad_label }}</span>
   <ins class="adsbygoogle"
        style="display:block"
        data-ad-client="{{ site.adsense.client_id }}"
