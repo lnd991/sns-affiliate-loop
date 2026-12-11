@@ -69,6 +69,15 @@
     iteration-133-home-office-invoice (12/09), wireless-pointer-checklist,
     laptop-stand-checklist, proofreading-writing-checklist, mobile-battery-checklist,
     label-printer-checklist, iteration-137-home-office-digital-detox (12/09)
+ 第8バッチ（日付は各スラッグの原文日付。iteration-* は 12/09、その他は 12/11）:
+    iteration-121-home-office-knowledge (12/09), electronic-contract-checklist,
+    portable-monitor-checklist, file-stand-checklist, ai-article-writing-checklist,
+    iteration-141-home-office-hp (12/09), smartphone-gimbal-checklist,
+    home-nas-backup-checklist, virtual-office-address-checklist,
+    iteration-125-home-office-quality (12/09), cloud-storage-sharing-checklist,
+    online-english-conversation-habit, iteration-073-home-wifi-security (12/09),
+    iteration-072-telework-work-hours (12/09), iteration-128-home-office-marketing (12/09),
+    business-new-year-card-printing
 5. 参考資料は見出しを `## 参考资料` とし、出典名を簡体字中国語化、URLは原文のまま、
    各行末尾を `(确认日期: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
