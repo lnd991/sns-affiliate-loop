@@ -115,6 +115,11 @@
     iteration-139-home-office-network, iteration-066-used-pc-windows11,
     iteration-115-home-office-freelance-business, iteration-083-home-office-power,
     iteration-114-home-office-learning, iteration-122-home-office-environment
+ 第13バッチ（最終8本。iteration-070/117/082/069/118 は12/09、iteration-143/144 は12/11、iteration-142 は12/10）:
+    iteration-070-home-office-expenses (12/09), iteration-143-work-start-check (12/11),
+    iteration-117-home-office-focus (12/09), iteration-082-home-office-line-switch (12/09),
+    iteration-069-video-school-checklist (12/09), iteration-118-home-office-side-business (12/09),
+    iteration-144-web-meeting-audio-check (12/11), iteration-142-affiliate-advertising-checklist (12/10)
 5. 参考資料は見出しを `## Referencias` とし、出典名をスペイン語化、URLは原文のまま、
    各行末尾を `(verificado: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
