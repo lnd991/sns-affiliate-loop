@@ -88,6 +88,11 @@
       text: '此页面有{language}版本，您可以根据浏览器语言设置切换查看。',
       switchLabel: '切换语言',
       dismissLabel: '关闭'
+    },
+    es: {
+      text: 'Esta página está disponible en {language} según la configuración de idioma de su navegador.',
+      switchLabel: 'Cambiar idioma',
+      dismissLabel: 'Cerrar'
     }
   };
 

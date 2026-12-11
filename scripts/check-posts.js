@@ -70,9 +70,9 @@ for (const name of files) {
   const image = field('image');
   // Japanese is the default language; other languages set lang explicitly.
   const lang = field('lang') || 'ja';
-  const refHeading = lang === 'en' ? '## References' : lang === 'zh-CN' ? '## 参考资料' : '## 参考資料';
-  const checkedDatePattern = lang === 'en' ? /checked:\s*\d{4}-\d{2}-\d{2}/i : lang === 'zh-CN' ? /确认日期:\s*\d{4}-\d{2}-\d{2}/ : /確認日:\s*\d{4}-\d{2}-\d{2}/;
-  const disclosurePattern = lang === 'en' ? /affiliate/i : lang === 'zh-CN' ? /联盟/ : /アフィリエイト広告/;
+  const refHeading = lang === 'en' ? '## References' : lang === 'zh-CN' ? '## 参考资料' : lang === 'es' ? '## Referencias' : '## 参考資料';
+  const checkedDatePattern = lang === 'en' ? /checked:\s*\d{4}-\d{2}-\d{2}/i : lang === 'zh-CN' ? /确认日期:\s*\d{4}-\d{2}-\d{2}/ : lang === 'es' ? /verificado:\s*\d{4}-\d{2}-\d{2}/i : /確認日:\s*\d{4}-\d{2}-\d{2}/;
+  const disclosurePattern = lang === 'en' ? /affiliate/i : lang === 'zh-CN' ? /联盟/ : lang === 'es' ? /afili/i : /アフィリエイト広告/;
 
   if (!title) fail(name, 'missing title');
   if (!description) fail(name, 'missing description');

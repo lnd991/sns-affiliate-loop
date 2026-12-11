@@ -1,0 +1,49 @@
+# Prompt: i18n translation (Japanese article → Spanish edition)
+
+対象範囲: `docs/_posts/` の日本語記事200本（固定範囲。201本目以降の新規記事は保留・翻訳しない）。
+形式の正本テンプレート: `docs/_posts/2026-12-11-chair-mat-checklist-es.md`。
+言語レジストリと公開ルール: `I18N.md` と `docs/_data/locales.yml`。UI文字列: `docs/_data/ui/es.yml`。
+
+## 1本ごとの手順
+
+1. 原文（日本語.md）とテンプレート（chair-matスペイン語版）を読む。
+2. スペイン語版ファイル `docs/_posts/<原文ファイル名ベース>-es.md` を新規作成する。
+   - front matter: `layout: post`、タイトルと説明文を自然なスペイン語に翻訳、
+     `category` は原文のまま、`translation_key: <スラッグ>`（日付プレフィックスなし）、
+     `lang: es`、`permalink: /es/<原文の日付YYYY/MM/DD>/<スラッグ>/`、日付と画像は原文のまま。
+   - `affiliate` / `affiliate_link` / `affiliate_advertiser` は付けない。
+   - 原文に `affiliate_link` がある場合、導入文の末尾に
+     "Esta edición en español no incluye el enlace de afiliación de la edición japonesa." を付け、
+     原文のアフィリエイト開示文は省く。ない場合は付けない。
+3. 本文は見出し・表・リスト・まとめまで完全に翻訳する（スペイン語）。原文にない主張・価格・仕様を加えない。
+   日本固有の制度・機関・税制等は、一般化せず原文のままスペイン語で忠実に訳す
+   （例: Agencia del Consumidor de Japón、Ministerio de Salud, Trabajo y Bienestar de Japón、Agencia Tributaria Nacional）。
+4. 内部リンク: 日本語URLへはリンクしない。スペイン語版が存在する（または今回のバッチで作成される）
+   スラッグへのリンクは `/es/<そのスラッグの原文日付YYYY/MM/DD>/<スラッグ>/` にスペイン語アンカーでリンクする。
+   それ以外はリンクを外してプレーンテキストとして残す。
+   スペイン語版スラッグ一覧（このリストと担当割り当て内のバッチ内スラッグへのリンク可）:
+   chair-mat-checklist
+ 第1バッチ（2026-12-11日付のスラッグ、`es`に追加）:
+    online-printing-checklist, cloud-pbx-checklist, bookend-checklist, paper-cutter-checklist,
+    video-production-ordering-checklist, direct-mail-shipping-checklist,
+    thermo-hygrometer-checklist, business-card-case-checklist, calculator-checklist,
+    desk-tray-checklist, foot-warmer-checklist, binder-checklist, hdmi-splitter-checklist,
+    pen-holder-checklist, data-entry-outsourcing-checklist
+ 第2バッチ（2026-12-11日付のスラッグ、`es`に追加）:
+    electronic-memo-pad-checklist, ring-light-checklist, tablet-checklist,
+    logistics-warehouse-checklist, audiobook-learning-habit, numeric-keypad-checklist,
+    ups-checklist, document-case-checklist, projector-checklist, desk-trash-bin-checklist,
+    kvm-switch-checklist, business-opening-notification-checklist, usb-c-cable-checklist,
+    headphone-checklist, trackball-checklist, desk-mirror-checklist
+5. 参考資料は見出しを `## Referencias` とし、出典名をスペイン語化、URLは原文のまま、
+   各行末尾を `(verificado: YYYY-MM-DD)`（原文の日付）とする。
+6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
+7. 他ファイルは編集しない。コミット・pushはしない（統合側がまとめて行う）。
+
+## 完了前チェック
+
+- front matter一式があり `lang: es` と正しい permalink `/es/...` になっている
+- `affiliate_link` がない、`TODO` / プレースホルダーがない
+- `## Referencias` があり、全出典行にMarkdownリンクURLと verificado 日付がある
+- 日本語URLへのリンクが残っていない（`](/2026/` がない）
+- 本文に日本語URLへのリンクや日本語のアンカーが残っていない

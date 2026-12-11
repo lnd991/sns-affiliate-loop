@@ -1,0 +1,72 @@
+---
+layout: null
+title: Acerca del sitio y política editorial
+lang: es
+permalink: /es/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Acerca del sitio y política editorial | {{ site.title }}</title>
+  <meta name="description" content="Acerca de Loop Blog, su política editorial y de verificación, y cómo se gestiona la publicidad.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Acerca del sitio y política editorial | {{ site.title }}">
+  <meta property="og:description" content="Acerca de Loop Blog, su política editorial y de verificación, y cómo se gestiona la publicidad.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/es/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/es/guide.html' | relative_url }}">Guía</a><a href="{{ '/es/search.html' | relative_url }}">Buscar artículos</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a><a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Acerca del sitio y política editorial</h1>
+    </div>
+
+    <h2>Acerca de este sitio</h2>
+    <p>Loop Blog es un sitio que publica guías prácticas basadas en investigación para quienes trabajan desde casa o tienen un proyecto secundario, y para quienes están empezando: configuración del escritorio, PC y conectividad, aprendizaje y los aspectos prácticos del trabajo autónomo. El nombre y la dirección del operador no se publican. Para consultas, utiliza los Issues del repositorio de GitHub como se describe en la Política de privacidad (los Issues son públicos, así que no publiques información personal ahí).</p>
+
+    <h2>Política editorial y de verificación</h2>
+    <ul>
+      <li>Los datos se contrastan con fuentes primarias, como instituciones públicas, y cada artículo enumera sus enlaces a las fuentes y la fecha en que se verificaron</li>
+      <li>Las especificaciones, precios, existencias, clasificaciones y garantías no verificados, así como las impresiones prácticas que no se han probado realmente, no se afirman como hechos</li>
+      <li>El contenido y la publicidad se mantienen separados y la publicidad se identifica claramente</li>
+      <li>Cuando se detecta un error, se corrige tras comprobar las fuentes</li>
+    </ul>
+
+    <h2>Idiomas</h2>
+    <p>El japonés es el idioma original de este sitio y se mantiene en la raíz del sitio. Las ediciones en español se publican gradualmente, a partir de los artículos japoneses existentes, y los demás idiomas les seguirán en orden de población hablante entre los principales países del G20. Consulta el registro de idiomas de este repositorio (<code>docs/_data/locales.yml</code>) para ver el orden previsto. Solo aparecen en el selector de idioma los idiomas con contenido publicado.</p>
+
+    <h2>Publicidad</h2>
+    <p>Este sitio puede contener enlaces publicitarios de afiliación (como A8.net) y píxeles de medición publicitaria. Los programas solo se enumeran tras comprobar su estado de afiliación, sus condiciones y las divulgaciones requeridas, y las URL enumeradas se envían al anunciante. La medición de clics (GA4 <code>affiliate_click</code>) muestra solo las acciones dentro del sitio; no significa que se haya realizado una compra o un registro. Los resultados se confirman por separado en el panel de cada red de afiliados. Consulta la <a href="{{ '/es/privacy.html' | relative_url }}">Política de privacidad</a> para más detalles. Las unidades de afiliación japonesas no se muestran en las páginas que no son en japonés.</p>
+
+    <p class="back"><a href="{{ '/es/' | relative_url }}">← Volver a la lista de artículos</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menú del pie de página">
+        <a href="{{ '/es/' | relative_url }}">Artículos</a>
+        <a href="{{ '/es/guide.html' | relative_url }}">Guía</a>
+        <a href="{{ '/es/search.html' | relative_url }}">Buscar artículos</a>
+        <a href="{{ '/es/about.html' | relative_url }}">Acerca de</a>
+        <a href="{{ '/es/privacy.html' | relative_url }}">Política de privacidad</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
