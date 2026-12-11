@@ -128,7 +128,11 @@
     iteration-115-home-office-freelance-business,
     iteration-113-home-office-work-life-balance, iteration-117-home-office-focus,
     iteration-070-home-office-expenses, iteration-083-home-office-power
-   （次バッチを追記する）
+ 第13バッチ（最終7本。iteration-114/118/069/082 は12/09、iteration-143/144 は12/11、iteration-142 は12/10）:
+    iteration-114-home-office-learning (12/09), iteration-118-home-office-side-business (12/09),
+    iteration-069-video-school-checklist (12/09), iteration-082-home-office-line-switch (12/09),
+    iteration-143-work-start-check (12/11), iteration-144-web-meeting-audio-check (12/11),
+    iteration-142-affiliate-advertising-checklist (12/10)
 5. 参考資料は見出しを `## Источники` とし、出典名をロシア語化、URLは原文のまま、
    各行末尾を `(проверено: YYYY-MM-DD)`（原文の日付）とする。
    注意: 本文の他のh2見出しを `Источники...` で始めない（参考資料見出しと前方一致して
