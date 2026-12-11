@@ -113,6 +113,11 @@
       text: 'یہ صفحہ آپ کی براؤزر زبان کی ترتیبات کی بنیاد پر {language} میں بھی دستیاب ہے۔',
       switchLabel: 'زبان تبدیل کریں',
       dismissLabel: 'بند کریں'
+    },
+    'pt-BR': {
+      text: 'Esta página também está disponível em {language}, de acordo com as configurações de idioma do seu navegador.',
+      switchLabel: 'Mudar de idioma',
+      dismissLabel: 'Fechar'
     }
   };
 

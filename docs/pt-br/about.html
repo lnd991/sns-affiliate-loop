@@ -1,0 +1,72 @@
+---
+layout: null
+title: Sobre e política editorial
+lang: pt-BR
+permalink: /pt-br/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="pt-BR" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Sobre e política editorial | {{ site.title }}</title>
+  <meta name="description" content="Sobre o Loop Blog, sua política editorial e de verificação, e como a publicidade é tratada.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Sobre e política editorial | {{ site.title }}">
+  <meta property="og:description" content="Sobre o Loop Blog, sua política editorial e de verificação, e como a publicidade é tratada.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/pt-br/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/pt-br/guide.html' | relative_url }}">Guia</a><a href="{{ '/pt-br/search.html' | relative_url }}">Pesquisar artigos</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a><a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a><a href="{{ '/hi/' | relative_url }}" hreflang="hi" data-loop-lang="hi">हिन्दी</a><a href="{{ '/es/' | relative_url }}" hreflang="es" data-loop-lang="es">Español</a><a href="{{ '/ar/' | relative_url }}" hreflang="ar" data-loop-lang="ar">العربية</a><a href="{{ '/fr/' | relative_url }}" hreflang="fr" data-loop-lang="fr">Français</a><a href="{{ '/ur/' | relative_url }}" hreflang="ur" data-loop-lang="ur">اردو</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Sobre e política editorial</h1>
+    </div>
+
+    <h2>Sobre este site</h2>
+    <p>O Loop Blog é um site que publica guias práticos baseados em pesquisa para quem trabalha em casa ou tem um negócio paralelo, e para quem está começando: montagem da mesa, computadores e conectividade, aprendizado e o dia a dia do trabalho autônomo. O nome e o endereço do operador não são publicados. Para contato, use as Issues do repositório no GitHub conforme descrito na Política de Privacidade (as Issues são públicas, então não publique informações pessoais nelas).</p>
+
+    <h2>Política editorial e de verificação</h2>
+    <ul>
+      <li>Os fatos são conferidos com fontes primárias, como instituições públicas, e cada artigo lista os links das fontes e a data em que foram verificadas</li>
+      <li>Especificações, preços, estoque, rankings e garantias não verificados, bem como impressões práticas que não foram realmente testadas, não são apresentados como fato</li>
+      <li>O conteúdo e a publicidade são mantidos separados, e a publicidade é claramente identificada</li>
+      <li>Quando um erro é encontrado, ele é corrigido após a conferência das fontes</li>
+    </ul>
+
+    <h2>Idiomas</h2>
+    <p>O japonês é o idioma original deste site e permanece na raiz. As edições em português são publicadas aos poucos, e outros idiomas virão na ordem de população falante entre os principais países do G20. Consulte o registro de idiomas neste repositório (<code>docs/_data/locales.yml</code>) para a ordem planejada. Apenas idiomas com conteúdo publicado aparecem no seletor de idiomas.</p>
+
+    <h2>Publicidade</h2>
+    <p>Este site pode conter links de publicidade de afiliados (como A8.net) e pixels de medição de anúncios. Os programas só são listados após a verificação de sua situação de afiliação, termos e divulgações exigidas, e as URLs de listagem são enviadas ao anunciante. A medição de cliques (GA4 <code>affiliate_click</code>) mostra apenas ações dentro do site; não significa que uma compra ou cadastro tenha ocorrido. Os resultados são confirmados separadamente no painel de cada rede de afiliados. Consulte a <a href="{{ '/pt-br/privacy.html' | relative_url }}">Política de Privacidade</a> para mais detalhes. Unidades de afiliados japonesas não são exibidas em páginas não japonesas.</p>
+
+    <p class="back"><a href="{{ '/pt-br/' | relative_url }}">← Voltar à lista de artigos</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menu do rodapé">
+        <a href="{{ '/pt-br/' | relative_url }}">Artigos</a>
+        <a href="{{ '/pt-br/guide.html' | relative_url }}">Guia</a>
+        <a href="{{ '/pt-br/search.html' | relative_url }}">Pesquisar artigos</a>
+        <a href="{{ '/pt-br/about.html' | relative_url }}">Sobre</a>
+        <a href="{{ '/pt-br/privacy.html' | relative_url }}">Política de privacidade</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

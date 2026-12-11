@@ -60,7 +60,7 @@
   label: Português (Brasil)
   og_locale: pt_BR
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 7
   reading_chars_per_minute: 1000
 - code: ru
