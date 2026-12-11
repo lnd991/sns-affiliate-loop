@@ -120,6 +120,7 @@
     iteration-117-home-office-focus (12/09), iteration-082-home-office-line-switch (12/09),
     iteration-069-video-school-checklist (12/09), iteration-118-home-office-side-business (12/09),
     iteration-144-web-meeting-audio-check (12/11), iteration-142-affiliate-advertising-checklist (12/10)
+ （全200本完了）
 5. 参考資料は見出しを `## Referencias` とし、出典名をスペイン語化、URLは原文のまま、
    各行末尾を `(verificado: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
