@@ -1,0 +1,72 @@
+---
+layout: null
+title: О сайте и редакционная политика
+lang: ru
+permalink: /ru/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>О сайте и редакционная политика | {{ site.title }}</title>
+  <meta name="description" content="О Loop Blog, редакционной политике и проверке фактов, а также о том, как размещается реклама.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="О сайте и редакционная политика | {{ site.title }}">
+  <meta property="og:description" content="О Loop Blog, редакционной политике и проверке фактов, а также о том, как размещается реклама.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/ru/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/ru/guide.html' | relative_url }}">Руководство</a><a href="{{ '/ru/search.html' | relative_url }}">Поиск статей</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a><a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a><a href="{{ '/hi/' | relative_url }}" hreflang="hi" data-loop-lang="hi">हिन्दी</a><a href="{{ '/es/' | relative_url }}" hreflang="es" data-loop-lang="es">Español</a><a href="{{ '/ar/' | relative_url }}" hreflang="ar" data-loop-lang="ar">العربية</a><a href="{{ '/fr/' | relative_url }}" hreflang="fr" data-loop-lang="fr">Français</a><a href="{{ '/pt-br/' | relative_url }}" hreflang="pt-BR" data-loop-lang="pt-BR">Português</a><a href="{{ '/ur/' | relative_url }}" hreflang="ur" data-loop-lang="ur">اردو</a><a href="{{ '/bn/' | relative_url }}" hreflang="bn" data-loop-lang="bn">বাংলা</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>О сайте и редакционная политика</h1>
+    </div>
+
+    <h2>Об этом сайте</h2>
+    <p>Loop Blog публикует практические руководства, основанные на исследовании, для тех, кто работает из дома или ведёт дело на стороне, и для начинающих: организация стола, компьютеры и связь, обучение и практическая сторона самостоятельной работы. Имя и адрес оператора не публикуются. Для связи используйте Issues репозитория на GitHub, как описано в Политике конфиденциальности (Issues публичны, поэтому не публикуйте там личные данные).</p>
+
+    <h2>Редакционная политика и проверка</h2>
+    <ul>
+      <li>Факты сверяются с первичными источниками, например с государственными учреждениями, и каждая статья содержит ссылки на источники и дату их проверки</li>
+      <li>Непроверенные характеристики, цены, наличие, рейтинги и гарантии, а также практические впечатления, которые не были действительно проверены, не выдаются за факт</li>
+      <li>Контент и реклама разделены, а реклама явно обозначена</li>
+      <li>При обнаружении ошибки она исправляется после сверки с источниками</li>
+    </ul>
+
+    <h2>Языки</h2>
+    <p>Японский — исходный язык этого сайта, и он остаётся в корне. Русские издания публикуются постепенно, за ними последуют другие языки в порядке численности носителей среди основных стран G20. Запланированный порядок см. в реестре языков в этом репозитории (<code>docs/_data/locales.yml</code>). В переключателе языков отображаются только языки с опубликованным содержимым.</p>
+
+    <h2>Реклама</h2>
+    <p>На этом сайте могут быть партнёрские рекламные ссылки (например, A8.net) и пиксели измерения рекламы. Программы размещаются только после проверки их партнёрского статуса, условий и требуемых раскрытий, а URL размещения передаются рекламодателю. Измерение кликов (GA4 <code>affiliate_click</code>) показывает только действия на сайте; оно не означает, что покупка или регистрация состоялись. Результаты подтверждаются отдельно в панели каждой партнёрской сети. Подробности см. в <a href="{{ '/ru/privacy.html' | relative_url }}">Политике конфиденциальности</a>. Японские партнёрские блоки не показываются на неяпонских страницах.</p>
+
+    <p class="back"><a href="{{ '/ru/' | relative_url }}">← Назад к списку статей</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Меню в подвале">
+        <a href="{{ '/ru/' | relative_url }}">Статьи</a>
+        <a href="{{ '/ru/guide.html' | relative_url }}">Руководство</a>
+        <a href="{{ '/ru/search.html' | relative_url }}">Поиск статей</a>
+        <a href="{{ '/ru/about.html' | relative_url }}">О сайте</a>
+        <a href="{{ '/ru/privacy.html' | relative_url }}">Политика конфиденциальности</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

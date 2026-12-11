@@ -67,7 +67,7 @@
   label: Русский
   og_locale: ru_RU
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 8
   reading_chars_per_minute: 800
 - code: id

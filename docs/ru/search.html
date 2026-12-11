@@ -1,0 +1,231 @@
+---
+layout: null
+title: Поиск статей
+lang: ru
+permalink: /ru/search.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Поиск статей | {{ site.title }}</title>
+  <meta name="description" content="Поиск статей Loop Blog на русском по ключевому слову и категории">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Поиск статей | {{ site.title }}">
+  <meta property="og:description" content="Поиск статей Loop Blog на русском по ключевому слову и категории">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/ru/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/ru/privacy.html' | relative_url }}">Политика конфиденциальности</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a><a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a><a href="{{ '/hi/' | relative_url }}" hreflang="hi" data-loop-lang="hi">हिन्दी</a><a href="{{ '/es/' | relative_url }}" hreflang="es" data-loop-lang="es">Español</a><a href="{{ '/ar/' | relative_url }}" hreflang="ar" data-loop-lang="ar">العربية</a><a href="{{ '/fr/' | relative_url }}" hreflang="fr" data-loop-lang="fr">Français</a><a href="{{ '/pt-br/' | relative_url }}" hreflang="pt-BR" data-loop-lang="pt-BR">Português</a><a href="{{ '/ur/' | relative_url }}" hreflang="ur" data-loop-lang="ur">اردو</a><a href="{{ '/bn/' | relative_url }}" hreflang="bn" data-loop-lang="bn">বাংলা</a></nav>
+    </div>
+  </header>
+  {% assign ru_posts = site.posts | where: "lang", "ru" %}
+  <main id="main">
+    <div class="hero search-hero">
+      <h1>Поиск статей</h1>
+      <form class="site-search" id="search-form" role="search">
+        <label for="search-page-input">Ключевое слово</label>
+        <input id="search-page-input" name="q" type="search" placeholder="Ищите по теме или заголовку…" autocomplete="off">
+        <button type="submit">Искать</button>
+      </form>
+    </div>
+
+    <div class="topic-filter" id="search-filters" role="group" aria-label="Фильтр по категории">
+      <button type="button" class="active" data-category="all">Все <span>{{ ru_posts | size }}</span></button>
+      {% for category in site.data.ui.ru.categories %}
+      {% assign cat_count = ru_posts | where: "category", category.key | size %}
+      {% if cat_count > 0 %}
+      <button type="button" class="category-{{ category.key }}" data-category="{{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></button>
+      {% endif %}
+      {% endfor %}
+    </div>
+
+    <p id="search-status" class="search-status" aria-live="polite"></p>
+    <ul id="search-results" class="post-list"></ul>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Меню в подвале">
+        <a href="{{ '/ru/' | relative_url }}">Статьи</a>
+        <a href="{{ '/ru/guide.html' | relative_url }}">Руководство</a>
+        <a href="{{ '/ru/search.html' | relative_url }}">Поиск статей</a>
+        <a href="{{ '/ru/about.html' | relative_url }}">О сайте</a>
+        <a href="{{ '/ru/privacy.html' | relative_url }}">Политика конфиденциальности</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var input = document.getElementById('search-page-input');
+      var form = document.getElementById('search-form');
+      var status = document.getElementById('search-status');
+      var results = document.getElementById('search-results');
+      var filters = document.getElementById('search-filters');
+      var buttons = filters ? filters.querySelectorAll('button') : [];
+      var params = new URLSearchParams(location.search);
+      var activeCategory = normalizeCategory(params.get('category') || 'all');
+      var allPosts = [];
+      var loaded = false;
+      var searchTimer = null;
+
+      function normalizeCategory(value) {
+        var valid = false;
+        buttons.forEach(function (button) {
+          if (button.dataset.category === value) valid = true;
+        });
+        return valid ? value : 'all';
+      }
+
+      function labelFor(key) {
+        var match = null;
+        buttons.forEach(function (button) {
+          if (button.dataset.category === key) match = button;
+        });
+        if (!match) return '';
+        var clone = match.cloneNode(true);
+        var span = clone.querySelector('span');
+        if (span) span.remove();
+        return clone.textContent.trim();
+      }
+
+      function syncButtons() {
+        buttons.forEach(function (button) {
+          button.classList.toggle('active', button.dataset.category === activeCategory);
+          button.setAttribute('aria-pressed', button.dataset.category === activeCategory ? 'true' : 'false');
+        });
+      }
+
+      function buildUrl(query) {
+        var search = new URLSearchParams();
+        if (query) search.set('q', query);
+        if (activeCategory && activeCategory !== 'all') search.set('category', activeCategory);
+        var suffix = search.toString();
+        return '{{ "/ru/search.html" | relative_url }}' + (suffix ? '?' + suffix : '');
+      }
+
+      function escapeHtml(text) {
+        return String(text)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function highlight(text, query) {
+        var safe = escapeHtml(text || '');
+        if (!query) return safe;
+        var lower = safe.toLowerCase();
+        var needle = escapeHtml(query).toLowerCase();
+        var idx = lower.indexOf(needle);
+        if (idx === -1) return safe;
+        return safe.slice(0, idx) + '<mark>' + safe.slice(idx, idx + needle.length) + '</mark>' + safe.slice(idx + needle.length);
+      }
+
+      function render() {
+        if (!loaded) return;
+        var query = input.value.trim();
+        var normalized = query.toLowerCase();
+        var tokens = normalized.split(/\s+/).filter(Boolean);
+        var category = activeCategory;
+        var matches = allPosts.filter(function (post) {
+          if (category !== 'all' && post.category !== category) return false;
+          if (!tokens.length) return true;
+          var haystack = ((post.title || '') + ' ' + (post.excerpt || '') + ' ' + (post.content || '')).toLowerCase();
+          return tokens.every(function (token) { return haystack.indexOf(token) !== -1; });
+        });
+
+        history.replaceState(null, '', buildUrl(query));
+        syncButtons();
+
+        var scope = category === 'all' ? '' : labelFor(category);
+        if (normalized) {
+          status.textContent = (scope ? scope + ' — ' : '') + matches.length + ' ст. по запросу «' + query + '»';
+        } else if (scope) {
+          status.textContent = 'Показано ' + matches.length + ' ст. в категории ' + scope;
+        } else {
+          status.textContent = 'Показаны все ' + matches.length + ' ст.';
+        }
+
+        if (normalized && typeof gtag === 'function') {
+          window.clearTimeout(searchTimer);
+          searchTimer = window.setTimeout(function () {
+            gtag('event', 'site_search', {
+              search_term: query,
+              category: category,
+              result_count: matches.length
+            });
+          }, 800);
+        }
+
+        if (matches.length === 0) {
+          results.innerHTML = '<li class="empty-state">' +
+            '<p class="empty-title">Статьи не найдены</p>' +
+            '<p class="empty-hint">Попробуйте другие ключевые слова или снимите фильтр категории.</p>' +
+            '<a class="button-link" href="{{ "/ru/" | relative_url }}">Назад к списку статей</a></li>';
+          return;
+        }
+
+        results.innerHTML = matches.map(function (post) {
+          var thumb = post.image
+            ? '<img class="thumb" src="' + post.image + '" alt="" loading="lazy" width="720" height="405">'
+            : '';
+          return '<li class="post-card category-' + (post.category || 'desk') + '"><a href="' + post.url + '">' + thumb +
+            '<div class="body"><span class="card-cat">' + escapeHtml(post.category_label || post.category || '') + '</span>' +
+            '<h2>' + highlight(post.title, query) + '</h2>' +
+            '<time>' + post.date + '</time><p class="result-excerpt">' + highlight(post.excerpt, query) + '</p></div></a></li>';
+        }).join('');
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        render();
+      });
+      input.addEventListener('input', render);
+      buttons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          activeCategory = button.dataset.category;
+          render();
+        });
+      });
+      window.addEventListener('popstate', function () {
+        var current = new URLSearchParams(location.search);
+        activeCategory = normalizeCategory(current.get('category') || 'all');
+        input.value = (current.get('q') || '').trim();
+        render();
+      });
+
+      input.value = (params.get('q') || '').trim();
+      syncButtons();
+
+      fetch('{{ "/ru/search.json" | relative_url }}')
+        .then(function (response) { return response.json(); })
+        .then(function (posts) {
+          allPosts = posts;
+          loaded = true;
+          render();
+        })
+        .catch(function () {
+          status.textContent = 'Не удалось загрузить данные поиска.';
+        });
+    }());
+  </script>
+</body>
+</html>

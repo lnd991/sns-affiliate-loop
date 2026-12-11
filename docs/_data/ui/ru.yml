@@ -1,0 +1,36 @@
+skip_to_content: Перейти к содержимому
+nav_articles: Список статей
+nav_search: Поиск статей
+nav_guide: Руководство
+nav_about: О сайте
+nav_privacy: Политика конфиденциальности
+article_label: Статья
+summary_label: Главное в этой статье
+toc_label: Содержание
+toc_aria: Содержание
+reading_suffix: мин чтения
+references_anchor: Источники
+disclosure: В этой статье есть партнёрская реклама (ссылки на товары).
+share_label: Поделиться статьёй
+copy_link: Скопировать ссылку
+copied: Скопировано
+print: Печать
+prev_article: Предыдущая статья
+next_article: Следующая статья
+related_title: Похожие статьи
+back_to_list: Назад к списку статей
+footer_menu_aria: Меню в подвале
+back_to_top_aria: Наверх
+language_suggestion: Страница отображается на русском языке.
+language_switch_label: Сменить язык
+categories:
+  - key: desk
+    label: Рабочее место
+  - key: device
+    label: Компьютер и устройства
+  - key: network
+    label: Сеть и связь
+  - key: learn
+    label: Обучение и навыки
+  - key: business
+    label: Дело и рабочие процедуры
