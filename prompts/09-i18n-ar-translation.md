@@ -44,6 +44,12 @@
     portable-power-checklist, webcam-cover-checklist, lan-tester-checklist,
     graphics-tablet-checklist, business-opening-notification-checklist,
     wireless-charger-checklist, pc-microphone-checklist
+ 第4バッチ（2026-12-11日付のスラッグ）:
+    footrest-checklist, lan-cable-checklist, usb-c-hub-checklist, stylus-pen-checklist,
+    book-stand-checklist, wireless-keyboard-checklist, hdmi-cable-checklist,
+    printer-stand-checklist, charging-station-checklist, mesh-wifi-checklist,
+    smartphone-stand-checklist, external-hdd-checklist, english-app-practice-habit,
+    usb-charger-checklist, keyboard-tray-checklist, cable-holder-checklist
 5. 参考資料は見出しを `## المراجع` とし、出典名をアラビア語化、URLは原文のまま、
    各行末尾を `(تاريخ التحقق: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
