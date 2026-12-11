@@ -46,7 +46,7 @@
   label: العربية
   og_locale: ar_SA
   dir: rtl
-  published: false
+  published: true
   rollout_priority: 5
   reading_chars_per_minute: 800
 - code: fr

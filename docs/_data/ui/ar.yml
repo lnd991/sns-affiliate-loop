@@ -1,0 +1,36 @@
+skip_to_content: تجاوز إلى المحتوى
+nav_articles: قائمة المقالات
+nav_search: البحث في المقالات
+nav_guide: الدليل
+nav_about: حول الموقع
+nav_privacy: سياسة الخصوصية
+article_label: مقال
+summary_label: النقاط الرئيسية في هذا المقال
+toc_label: جدول المحتويات
+toc_aria: جدول المحتويات
+reading_suffix: دقائق للقراءة
+references_anchor: المراجع
+disclosure: تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
+share_label: شارك هذه المقالة
+copy_link: نسخ الرابط
+copied: تم النسخ
+print: طباعة
+prev_article: المقال السابق
+next_article: المقال التالي
+related_title: مقالات ذات صلة
+back_to_list: العودة إلى قائمة المقالات
+footer_menu_aria: قائمة التذييل
+back_to_top_aria: العودة إلى الأعلى
+language_suggestion: تُعرض هذه الصفحة بالعربية.
+language_switch_label: تبديل اللغة
+categories:
+  - key: desk
+    label: بيئة المكتب
+  - key: device
+    label: الحاسوب والأجهزة
+  - key: network
+    label: الشبكة والاتصال
+  - key: learn
+    label: التعلم والمهارات
+  - key: business
+    label: الأعمال والإجراءات العملية

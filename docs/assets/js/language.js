@@ -103,6 +103,11 @@
       text: 'Esta página está disponible en {language} según la configuración de idioma de su navegador.',
       switchLabel: 'Cambiar idioma',
       dismissLabel: 'Cerrar'
+    },
+    ar: {
+      text: 'هذه الصفحة متاحة أيضًا بـ{language} وفقًا لإعدادات لغة المتصفح.',
+      switchLabel: 'تبديل اللغة',
+      dismissLabel: 'إغلاق'
     }
   };
 

@@ -1,0 +1,72 @@
+---
+layout: null
+title: حول الموقع والسياسة التحريرية
+lang: ar
+permalink: /ar/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>حول الموقع والسياسة التحريرية | {{ site.title }}</title>
+  <meta name="description" content="حول Loop Blog وسياسته التحريرية والتحقق منه وكيفية التعامل مع الإعلانات.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:title" content="حول الموقع والسياسة التحريرية | {{ site.title }}">
+  <meta property="og:description" content="حول Loop Blog وسياسته التحريرية والتحقق منه وكيفية التعامل مع الإعلانات.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/ar/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/ar/guide.html' | relative_url }}">الدليل</a><a href="{{ '/ar/search.html' | relative_url }}">البحث في المقالات</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a><a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a><a href="{{ '/hi/' | relative_url }}" hreflang="hi" data-loop-lang="hi">हिन्दी</a><a href="{{ '/es/' | relative_url }}" hreflang="es" data-loop-lang="es">Español</a><a href="{{ '/fr/' | relative_url }}" hreflang="fr" data-loop-lang="fr">Français</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>حول الموقع والسياسة التحريرية</h1>
+    </div>
+
+    <h2>حول هذا الموقع</h2>
+    <p>Loop Blog موقع ينشر أدلة عملية مبنية على البحث لمن يعملون من المنزل أو لديهم مشروع جانبي، ولمن بدأوا للتو: تجهيز المكتب والحاسوب والاتصال والتعلم والجوانب العملية للعمل الحر. لا تُنشر أسماء المشغّل وعنوانه. وللاستفسار، استخدم Issues في مستودع GitHub كما هو موضح في سياسة الخصوصية (الـIssues عامة، فلا تنشر فيها معلومات شخصية).</p>
+
+    <h2>السياسة التحريرية والتحقق</h2>
+    <ul>
+      <li>تُقارَن البيانات مع مصادر أساسية مثل المؤسسات العامة، ويسرد كل مقال روابط مصادره وتاريخ التحقق منها</li>
+      <li>لا تُقدَّم المواصفات والأسعار والمخزون والتصنيفات والضمانات غير المتحقق منها، ولا الانطباعات العملية غير المجرّبة فعليًا، على أنها حقائق</li>
+      <li>يُبقى المحتوى والإعلانات منفصلين بينما تُحدَّد الإعلانات بوضوح</li>
+      <li>عند اكتشاف خطأ، يُصحَّح بعد التحقق من المصادر</li>
+    </ul>
+
+    <h2>اللغات</h2>
+    <p>اليابانية هي لغة هذا الموقع الأصلية وتوجد في جذر الموقع. تُنشر الطبعات العربية تدريجيًا انطلاقًا من المقالات اليابانية الحالية، وستتبعها اللغات الأخرى بترتيب عدد المتحدثين بها بين دول مجموعة العشرين الكبرى. راجع سجل اللغات في هذا المستودع (<code>docs/_data/locales.yml</code>) للاطلاع على الترتيب المخطط. لا تظهر في محوّل اللغة إلا اللغات ذات المحتوى المنشور.</p>
+
+    <h2>الإعلانات</h2>
+    <p>قد يحتوي هذا الموقع على روابط إعلانية تابعة (مثل A8.net) وبكسلات قياس إعلانية. لا تُدرَج البرامج إلا بعد التحقق من حالة الانتماء وشروطها والإفصاحات المطلوبة، وتُرسَل عناوين URL المدرجة إلى المعلن. يُظهر قياس النقرات (GA4 <code>affiliate_click</code>) الإجراءات داخل الموقع فقط؛ ولا يعني تحقيق عملية شراء أو تسجيل. وتُؤكَّد النتائج بشكل منفصل في لوحة كل شبكة تابعة. راجع <a href="{{ '/ar/privacy.html' | relative_url }}">سياسة الخصوصية</a> لمزيد من التفاصيل. لا تظهر وحدات الإعلانات التابعة اليابانية في الصفحات غير اليابانية.</p>
+
+    <p class="back"><a href="{{ '/ar/' | relative_url }}">العودة إلى قائمة المقالات</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="قائمة التذييل">
+        <a href="{{ '/ar/' | relative_url }}">المقالات</a>
+        <a href="{{ '/ar/guide.html' | relative_url }}">الدليل</a>
+        <a href="{{ '/ar/search.html' | relative_url }}">البحث في المقالات</a>
+        <a href="{{ '/ar/about.html' | relative_url }}">حول</a>
+        <a href="{{ '/ar/privacy.html' | relative_url }}">سياسة الخصوصية</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
