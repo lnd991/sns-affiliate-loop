@@ -4,6 +4,7 @@ title: "本棚の導入前確認 — 置く本と置き場所の確認"
 description: "本棚を導入する前に、置く本の範囲、置き場所、大きさ、棚の数、組み立て方、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: bookshelf-checklist
 image: /assets/img/post-283.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%AC%E6%A3%9A&tag=loopbg-22"

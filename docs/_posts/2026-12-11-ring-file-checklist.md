@@ -4,6 +4,7 @@ title: "リングファイルの導入前確認 — リング径と穴あけの�
 description: "リングファイルを導入する前に、綴じる書類の範囲、リング径、穴あけの位置、表紙の硬さ、置き場所、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: ring-file-checklist
 image: /assets/img/post-347.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"

@@ -4,6 +4,7 @@ title: "クリアファイルの導入前確認 — 入れる書類と取り出�
 description: "クリアファイルを導入する前に、入れる書類の大きさ、ポケットの数、見出しの付け方、取り出し方、置き場所、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: clear-file-checklist
 image: /assets/img/post-319.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"

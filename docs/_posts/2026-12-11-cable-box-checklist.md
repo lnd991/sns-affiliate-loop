@@ -4,6 +4,7 @@ title: "ケーブルボックスの導入前確認 — 入れるケーブルと�
 description: "ケーブルボックスを導入する前に、入れるケーブルの範囲、置き場所、大きさ、取り出し方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: cable-box-checklist
 image: /assets/img/post-287.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9&tag=loopbg-22"
