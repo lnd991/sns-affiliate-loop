@@ -1,0 +1,13 @@
+{% comment %}
+Home-page hreflang set. One alternate per published language so every home
+page lists the same complete, reciprocal set (see docs/_data/locales.yml).
+x-default points at the Japanese root, which is the default edition.
+{% endcomment %}
+{% for loc in site.data.locales %}
+{% if loc.published %}
+{% assign loc_path = "/" %}
+{% unless loc.code == "ja" %}{% assign loc_path = loc.code | downcase | prepend: "/" | append: "/" %}{% endunless %}
+<link rel="alternate" hreflang="{{ loc.code }}" href="{{ loc_path | absolute_url }}">
+{% endif %}
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">

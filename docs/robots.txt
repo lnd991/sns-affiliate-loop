@@ -1,6 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /search.html
+Disallow: /*/search.html
+Disallow: /search.json
+Disallow: /*/search.json
 
 # AI検索・回答取得用クローラー（検索インデックス作成と質問時のページ取得）は歓迎します。
 User-agent: OAI-SearchBot
@@ -14,6 +17,9 @@ User-agent: Meta-ExternalFetcher
 User-agent: DuckAssistBot
 Allow: /
 Disallow: /search.html
+Disallow: /*/search.html
+Disallow: /search.json
+Disallow: /*/search.json
 
 # モデル学習（トレーニング）用途のクローラーは拒否します。
 # Google-Extended の拒否はGoogle検索（AI Overviews含む）への掲載には影響しません（Google公式ドキュメント準拠）。
