@@ -4,6 +4,7 @@ title: "イヤホンの導入前確認 — 装着のしやすさと保管の確�
 description: "イヤホンを導入する前に、装着のしやすさ、ケーブルか無線か、イヤーピースの大きさ、マイクの有無、保管方法、料金条件を確認する手順を整理します。"
 category: device
 date: 2026-12-11 00:00:00 +0900
+translation_key: earphone-checklist
 image: /assets/img/post-420.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3&tag=loopbg-22"

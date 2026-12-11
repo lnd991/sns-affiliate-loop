@@ -4,6 +4,7 @@ title: "画用紙の導入前確認 — 描く内容と紙の厚さの確認"
 description: "画用紙を導入する前に、描く内容の範囲と紙の厚さ、紙の大きさ、使う画材、乾燥と保存方法、料金条件を順に確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: drawing-paper-checklist
 image: /assets/img/post-374.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%94%BB%E7%94%A8%E7%B4%99&tag=loopbg-22"

@@ -4,6 +4,7 @@ title: "ドキュメントファイルの導入前確認 — 留め具と取り�
 description: "ドキュメントファイルを導入する前に、入れる書類の範囲、留め具の種類、表紙の素材、書類の取り出し方、置き場所、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: document-file-checklist
 image: /assets/img/post-345.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"

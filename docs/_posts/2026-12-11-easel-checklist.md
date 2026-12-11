@@ -4,6 +4,7 @@ title: "イーゼルの導入前確認 — 載せる物と設置場所の確認"
 description: "イーゼルを導入する前に、載せる物の範囲、設置場所、角度、高さ、耐える重さの目安、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: easel-checklist
 image: /assets/img/post-341.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%BC%E3%82%BC%E3%83%AB&tag=loopbg-22"
