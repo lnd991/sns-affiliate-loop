@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Verifiche prima di introdurre una plastificatrice: documenti da plastificare e luogo di collocazione"
+description: "Prima di introdurre una plastificatrice, riassumiamo i passi per verificare l'ambito dei documenti da plastificare, il luogo di collocazione, l'uso, le dimensioni, la gestione delle pellicole e le condizioni di prezzo."
+category: business
+translation_key: laminator-checklist
+lang: it
+permalink: /it/2026/12/11/laminator-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-265.svg
+---
+
+Quando si desidera rivestire i documenti con una pellicola, può capitare di valutare l'introduzione di una plastificatrice. Prima della scelta è importante verificare l'ambito dei documenti da plastificare e il luogo di collocazione. Per la conservazione dei documenti consulta anche i [controlli prima di introdurre una custodia per documenti](/it/2026/12/11/document-case-checklist/), e per la preparazione dei biglietti da visita di lavoro la procedura per ordinare biglietti da visita di lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+
+## Voci da verificare prima dell'introduzione
+
+Prima di introdurla, verifica le seguenti voci.
+
+| Voce da verificare | Cosa controllare |
+| --- | --- |
+| Ambito dei documenti da plastificare | Le dimensioni dei documenti da plastificare sono chiare nelle istruzioni? |
+| Luogo di collocazione | È stato assicurato lo spazio dove collocare la plastificatrice? |
+| Uso | Sono chiare le procedure d'uso? |
+| Dimensioni | Le dimensioni entrano nel luogo di collocazione, secondo le istruzioni? |
+| Gestione delle pellicole | È chiaro nelle istruzioni come trattare le pellicole? |
+| Condizioni di prezzo | Sono chiari il metodo di indicazione del prezzo e l'importo totale effettivamente da pagare? |
+
+## Verifiche dopo l'introduzione
+
+Dopo averla introdotta, plastifica un documento e verifica che la procedura d'uso proceda e che lo strumento entri nel luogo di collocazione. Se la procedura non è chiara, rivedi il metodo d'uso. Se il luogo di collocazione non è adatto, regola la posizione.
+
+## Riepilogo
+
+- Prima dell'introduzione verificare l'ambito dei documenti, il luogo di collocazione, l'uso, le dimensioni, la gestione delle pellicole e le condizioni di prezzo
+- Dopo l'introduzione plastificare un documento e verificare che la procedura proceda e che entri nel luogo di collocazione
+- Se la procedura non è chiara, rivedere il metodo d'uso
+
+## Fonti
+
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sulle rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)
