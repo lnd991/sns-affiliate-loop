@@ -264,3 +264,6 @@
 - 2026-12-12 インドネシア語第1バッチ: 8並列で16本追加（bookend / paper-cutter / desk-tray / business-card-case / online-printing / ring-light / electronic-memo-pad / calculator / pen-holder / thermo-hygrometer / hdmi-splitter / video-production-ordering / binder / desk-whiteboard / ups / tablet）。統合検証でインドネシア語17本すべて問題0、全体2737本で `check-posts` PASS。固定範囲のインドネシア語残り183本
 
 - 2026-12-12 ドイツ語基盤（ブランチ `de-i18n`）: de 公開化、UI/固定ページ/LTR、バナー、`check-posts` ドイツ語分岐、ルール `prompts/14-i18n-de-translation.md`、テンプレート chair-mat。固定200本を並列バッチで翻訳中。
+
+- 2026-12-12 ドイツ語第1バッチ: 8並列で16本追加、de 17本・問題0、`check-posts` PASS。残り183本。
+- 2026-12-12 ドイツ語第2バッチ: 8並列で16本追加、de 33本・問題0、`check-posts` PASS。残り167本。

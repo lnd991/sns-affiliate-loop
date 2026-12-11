@@ -235,3 +235,6 @@
 - **インドネシア語第1バッチ16本を追加（2026-12-12、8並列）**: インドネシア語17本・問題0、全体2737本で `check-posts` PASS。固定範囲のインドネシア語残り183本。
 
 - **ドイツ語（de）の基盤を整備（2026-12-12、専用ブランチ `de-i18n`）**: de を公開言語化（UI `ui/de.yml`、見出しアンカー `Quellen`）、`/de/` ページ群（index/search/guide/about/privacy/search.json、LTR）、切替は ja/en/zh-CN/hi/es/fr/ar/ur/bn/am/id、検出バナー文言、`check-posts` のドイツ語分岐（`## Quellen` / `geprüft am:` / `/Affiliate|Werbelink/i`）。翻訳ルールは `prompts/14-i18n-de-translation.md`、テンプレートは `docs/_posts/2026-12-11-chair-mat-checklist-de.md`。固定範囲200本を16本ずつ並列バッチで進める。
+
+- **ドイツ語第1バッチ16本を追加（2026-12-12、8並列）**: ドイツ語17本・問題0、全2754本で `check-posts` PASS。固定範囲のドイツ語残り183本。
+- **ドイツ語第2バッチ16本を追加（2026-12-12、8並列）**: ドイツ語33本・問題0、全2770本で `check-posts` PASS。固定範囲のドイツ語残り167本。
