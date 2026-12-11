@@ -4,6 +4,7 @@ title: "グルースティックの導入前確認 — 貼る物と置き場所�
 description: "グルースティックを導入する前に、貼る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: glue-stick-checklist
 image: /assets/img/post-292.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF&tag=loopbg-22"

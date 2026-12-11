@@ -4,6 +4,7 @@ title: "方眼紙の導入前確認 — 目の間隔と書く内容の確認"
 description: "方眼紙を導入する前に、目の間隔と紙の大きさ、書く内容の範囲、使う筆記具、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: graph-paper-checklist
 image: /assets/img/post-373.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%96%B9%E7%9C%BC%E7%B4%99&tag=loopbg-22"

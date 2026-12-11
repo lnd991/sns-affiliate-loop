@@ -4,6 +4,7 @@ title: "カッティングマットの導入前確認 — 目盛りと大きさ�
 description: "カッティングマットを導入する前に、切る物の範囲、大きさ、目盛りの使い方、下敷きの厚み、保管方法、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: cutting-mat-checklist
 image: /assets/img/post-369.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%83%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%9E%E3%83%83%E3%83%88&tag=loopbg-22"

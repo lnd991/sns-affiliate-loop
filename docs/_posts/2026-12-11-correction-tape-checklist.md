@@ -4,6 +4,7 @@ title: "修正テープの導入前確認 — テープの幅とヘッドの扱�
 description: "修正テープを導入する前に、直す範囲、テープの幅、ヘッドの扱い、押さえ方、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: correction-tape-checklist
 image: /assets/img/post-384.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BF%AE%E6%AD%A3%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"
