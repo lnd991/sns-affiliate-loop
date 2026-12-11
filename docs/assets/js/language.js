@@ -93,6 +93,11 @@
       text: 'Cette page est également disponible en {language} selon les paramètres de langue de votre navigateur.',
       switchLabel: 'Changer de langue',
       dismissLabel: 'Fermer'
+    },
+    hi: {
+      text: 'यह पृष्ठ आपकी ब्राउज़र भाषा सेटिंग के आधार पर {language} में भी उपलब्ध है।',
+      switchLabel: 'भाषा बदलें',
+      dismissLabel: 'बंद करें'
     }
   };
 

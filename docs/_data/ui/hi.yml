@@ -1,0 +1,36 @@
+skip_to_content: सामग्री पर जाएँ
+nav_articles: लेख सूची
+nav_search: लेख खोजें
+nav_guide: गाइड
+nav_about: हमारे बारे में
+nav_privacy: गोपनीयता नीति
+article_label: लेख
+summary_label: मुख्य बिंदु
+toc_label: विषय सूची
+toc_aria: विषय सूची
+reading_suffix: मिनट में पढ़ें
+references_anchor: संदर्भ
+disclosure: इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।
+share_label: यह लेख साझा करें
+copy_link: लिंक कॉपी करें
+copied: कॉपी किया गया
+print: प्रिंट करें
+prev_article: पिछला लेख
+next_article: अगला लेख
+related_title: संबंधित लेख
+back_to_list: लेख सूची पर वापस जाएँ
+footer_menu_aria: फ़ूटर मेनू
+back_to_top_aria: ऊपर वापस जाएँ
+language_suggestion: यह पृष्ठ हिंदी में दिखाया जा रहा है।
+language_switch_label: भाषा बदलें
+categories:
+  - key: desk
+    label: डेस्क व्यवस्था
+  - key: device
+    label: PC और उपकरण
+  - key: network
+    label: नेटवर्क और कनेक्टिविटी
+  - key: learn
+    label: सीखना और कौशल
+  - key: business
+    label: कारोबार की बुनियादी जानकारी

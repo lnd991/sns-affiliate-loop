@@ -70,9 +70,9 @@ for (const name of files) {
   const image = field('image');
   // Japanese is the default language; other languages set lang explicitly.
   const lang = field('lang') || 'ja';
-  const refHeading = lang === 'en' ? '## References' : lang === 'zh-CN' ? '## 参考资料' : lang === 'fr' ? '## Références' : '## 参考資料';
-  const checkedDatePattern = lang === 'en' ? /checked:\s*\d{4}-\d{2}-\d{2}/i : lang === 'zh-CN' ? /确认日期:\s*\d{4}-\d{2}-\d{2}/ : lang === 'fr' ? /vérifié le\s*:?\s*\d{4}-\d{2}-\d{2}/i : /確認日:\s*\d{4}-\d{2}-\d{2}/;
-  const disclosurePattern = lang === 'en' ? /affiliate/i : lang === 'zh-CN' ? /联盟/ : lang === 'fr' ? /affiliation/i : /アフィリエイト広告/;
+  const refHeading = lang === 'en' ? '## References' : lang === 'zh-CN' ? '## 参考资料' : lang === 'fr' ? '## Références' : lang === 'hi' ? '## संदर्भ' : '## 参考資料';
+  const checkedDatePattern = lang === 'en' ? /checked:\s*\d{4}-\d{2}-\d{2}/i : lang === 'zh-CN' ? /确认日期:\s*\d{4}-\d{2}-\d{2}/ : lang === 'fr' ? /vérifié le\s*:?\s*\d{4}-\d{2}-\d{2}/i : lang === 'hi' ? /जाँच तिथि:\s*\d{4}-\d{2}-\d{2}/ : /確認日:\s*\d{4}-\d{2}-\d{2}/;
+  const disclosurePattern = lang === 'en' ? /affiliate/i : lang === 'zh-CN' ? /联盟/ : lang === 'fr' ? /affiliation/i : lang === 'hi' ? /एफिलिएट/ : /アフィリエイト広告/;
 
   if (!title) fail(name, 'missing title');
   if (!description) fail(name, 'missing description');
