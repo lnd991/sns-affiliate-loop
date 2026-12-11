@@ -76,7 +76,7 @@
   label: Bahasa Indonesia
   og_locale: id_ID
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 9
   reading_chars_per_minute: 1000
 - code: de

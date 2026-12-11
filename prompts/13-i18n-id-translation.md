@@ -1,0 +1,42 @@
+# Prompt: i18n translation (Japanese article → Indonesian edition)
+
+対象範囲: `docs/_posts/` の日本語記事200本（固定範囲。201本目以降の新規記事は保留・翻訳しない）。
+形式の正本テンプレート: `docs/_posts/2026-12-11-chair-mat-checklist-id.md`。
+言語レジストリと公開ルール: `I18N.md` と `docs/_data/locales.yml`。UI文字列: `docs/_data/ui/id.yml`。
+手順書: `prompts/07-next-languages-handoff.md`。
+
+## 1本ごとの手順
+
+1. 原文（日本語.md）とテンプレート（chair-matインドネシア語版）を読む。
+2. インドネシア語版ファイル `docs/_posts/<原文ファイル名ベース>-id.md` を新規作成する。
+   - front matter: `layout: post`、タイトルと説明文を自然なインドネシア語に翻訳、
+     `category` は原文のまま、`translation_key: <スラッグ>`（日付プレフィックスなし）、
+     `lang: id`、`permalink: /id/<原文の日付YYYY/MM/DD>/<スラッグ>/`、日付と画像は原文のまま。
+   - `affiliate` / `affiliate_link` / `affiliate_advertiser` は付けない。
+   - 原文に `affiliate_link` がある場合、導入文の末尾に
+     "Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang."
+     を付け、原文のアフィリエイト開示文は省く。ない場合は付けない。
+3. 本文は見出し・表・リスト・まとめまで完全に翻訳する。原文にない主張・価格・仕様を加えない。
+   日本固有の制度・機関・税制等は、一般化せず原文のままインドネシア語で忠実に訳す
+   （例: Badan Urusan Konsumen Jepang、Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang）。
+   数値・単位・日付は原文どおり西暦数字で保持する。
+4. 内部リンク: 日本語URLへはリンクしない。インドネシア語版が存在する（または今回のバッチで作成される）
+   スラッグへのリンクは `/id/<そのスラッグの原文日付YYYY/MM/DD>/<スラッグ>/` にインドネシア語アンカーでリンクする。
+   それ以外はリンクを外してプレーンテキストとして残す。
+   インドネシア語版スラッグ一覧（このリストと担当割り当て内のバッチ内スラッグへのリンク可）:
+   chair-mat-checklist
+   （次バッチを追記する）
+5. 参考資料は見出しを `## Referensi` とし、出典名をインドネシア語化、URLは原文のまま、
+   各行末尾を `(diperiksa: YYYY-MM-DD)`（原文の日付）とする。
+   注意: 本文の他のh2見出しを `Referensi...` で始めない（参考資料見出しと前方一致して
+   検証ツールが誤検出する）。
+6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
+7. 他ファイルは編集しない。コミット・pushはしない（統合側がまとめて行う）。
+
+## 完了前チェック
+
+- front matter一式があり `lang: id` と正しい permalink（`/id/...`）になっている
+- `affiliate_link` がない、`TODO` / プレースホルダーがない
+- `## Referensi` があり、全出典行にMarkdownリンクURLとdiperiksa日付がある
+- 日本語URLへのリンクが残っていない（`](/2026/` がない）
+- 日本語文字が残っていない

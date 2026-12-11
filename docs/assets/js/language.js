@@ -135,6 +135,11 @@
       text: 'በአሳሽዎ የቋንቋ ቅንብር መሠረት ይህ ገጽ በ{language}ም ይገኛል።',
       switchLabel: 'ቋንቋ ይቀይሩ',
       dismissLabel: 'ዝጋ'
+    },
+    id: {
+      text: 'Halaman ini tersedia dalam {language} sesuai pengaturan bahasa peramban Anda.',
+      switchLabel: 'Ganti bahasa',
+      dismissLabel: 'Tutup'
     }
   };
 

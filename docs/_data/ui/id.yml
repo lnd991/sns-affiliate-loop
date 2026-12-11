@@ -1,0 +1,36 @@
+skip_to_content: Lewati ke konten
+nav_articles: Daftar artikel
+nav_search: Cari artikel
+nav_guide: Panduan
+nav_about: Tentang situs
+nav_privacy: Kebijakan privasi
+article_label: Artikel
+summary_label: Poin utama artikel ini
+toc_label: Daftar isi
+toc_aria: Daftar isi
+reading_suffix: menit baca
+references_anchor: Referensi
+disclosure: Artikel ini berisi iklan afiliasi (tautan produk).
+share_label: Bagikan artikel
+copy_link: Salin tautan
+copied: Tersalin
+print: Cetak
+prev_article: Artikel sebelumnya
+next_article: Artikel berikutnya
+related_title: Artikel terkait
+back_to_list: Kembali ke daftar artikel
+footer_menu_aria: Menu footer
+back_to_top_aria: Kembali ke atas
+language_suggestion: Halaman ini ditampilkan dalam bahasa Indonesia.
+language_switch_label: Ganti bahasa
+categories:
+  - key: desk
+    label: Meja kerja
+  - key: device
+    label: PC & perangkat
+  - key: network
+    label: Jaringan & komunikasi
+  - key: learn
+    label: Belajar & keterampilan
+  - key: business
+    label: Praktik kerja & usaha
