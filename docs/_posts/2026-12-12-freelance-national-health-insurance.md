@@ -69,12 +69,12 @@ date: 2026-12-12 00:00:00 +0900
 
 ## 参考資料
 
-- 厚生労働省「国民健康保険制度」: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/koukikourei/index_00002.html (確認日: 2026-12-12)
-- 厚生労働省「国民健康保険の加入・脱退について」: https://www.mhlw.go.jp/stf/newpage_21539.html (確認日: 2026-12-12)
-- 厚生労働省「国民健康保険の保険料・保険税について」: https://www.mhlw.go.jp/stf/newpage_21517.html (確認日: 2026-12-12)
-- 厚生労働省「マイナンバーカードの健康保険証利用（マイナ保険証）について」: https://www.mhlw.go.jp/stf/newpage_08277.html (確認日: 2026-12-12)
-- 横浜市「手続きに必要なもの（こんなときは忘れず届出を）」: https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/todokede/process.html (確認日: 2026-12-12)
-- 横浜市「保険料について」: https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/hokenryo/04hokenryounituite.html (確認日: 2026-12-12)
-- 横浜市「届出・手続き・お問い合わせ」: https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/todokede/index.html (確認日: 2026-12-12)
-- 日本年金機構「会社を退職したときの国民年金の手続き」: https://www.nenkin.go.jp/service/kokunen/kanyu/20140710-03.html (確認日: 2026-12-12)
-- e-Gov法令検索「所得税法（昭和四十年法律第三十三号）」: https://laws.e-gov.go.jp/law/340AC0000000033 (確認日: 2026-12-12)
+- 厚生労働省「国民健康保険制度」: <https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/koukikourei/index_00002.html> (確認日: 2026-12-12)
+- 厚生労働省「国民健康保険の加入・脱退について」: <https://www.mhlw.go.jp/stf/newpage_21539.html> (確認日: 2026-12-12)
+- 厚生労働省「国民健康保険の保険料・保険税について」: <https://www.mhlw.go.jp/stf/newpage_21517.html> (確認日: 2026-12-12)
+- 厚生労働省「マイナンバーカードの健康保険証利用（マイナ保険証）について」: <https://www.mhlw.go.jp/stf/newpage_08277.html> (確認日: 2026-12-12)
+- 横浜市「手続きに必要なもの（こんなときは忘れず届出を）」: <https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/todokede/process.html> (確認日: 2026-12-12)
+- 横浜市「保険料について」: <https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/hokenryo/04hokenryounituite.html> (確認日: 2026-12-12)
+- 横浜市「届出・手続き・お問い合わせ」: <https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/todokede/index.html> (確認日: 2026-12-12)
+- 日本年金機構「会社を退職したときの国民年金の手続き」: <https://www.nenkin.go.jp/service/kokunen/kanyu/20140710-03.html> (確認日: 2026-12-12)
+- e-Gov法令検索「所得税法（昭和四十年法律第三十三号）」: <https://laws.e-gov.go.jp/law/340AC0000000033> (確認日: 2026-12-12)

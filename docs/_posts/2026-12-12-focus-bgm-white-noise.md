@@ -65,10 +65,10 @@ date: 2026-12-12 00:00:00 +0900
 
 ## 参考資料
 
-- 世界保健機関（WHO）「Deafness and hearing loss: Safe listening」: https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening (確認日: 2026-12-12)
-- 米国国立労働安全衛生研究所（NIOSH）「Noise-Induced Hearing Loss」: https://www.cdc.gov/niosh/noise/about/noise.html (確認日: 2026-12-12)
-- 米国労働安全衛生局（OSHA）「Occupational Noise Exposure」: https://www.osha.gov/noise (確認日: 2026-12-12)
-- Vasilev MR ほか「Auditory Distraction During Reading: A Bayesian Meta-Analysis of a Continuing Controversy」: https://pmc.ncbi.nlm.nih.gov/articles/PMC6139986/ (確認日: 2026-12-12)
-- Souza AS, Leal Barbosa LC「Should We Turn off the Music? Music with Lyrics Interferes with Cognitive Tasks」: https://pmc.ncbi.nlm.nih.gov/articles/PMC10162369/ (確認日: 2026-12-12)
-- Sun Y ほか「Impact of background music on reading comprehension: influence of lyrics language and study habits」: https://pmc.ncbi.nlm.nih.gov/articles/PMC11027201/ (確認日: 2026-12-12)
-- Nigg JT ほか「Systematic Review and Meta-Analysis: Do White Noise and Pink Noise Help With Attention in Attention-Deficit/Hyperactivity Disorder?」: https://pmc.ncbi.nlm.nih.gov/articles/PMC11283987/ (確認日: 2026-12-12)
+- 世界保健機関（WHO）「Deafness and hearing loss: Safe listening」: <https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening> (確認日: 2026-12-12)
+- 米国国立労働安全衛生研究所（NIOSH）「Noise-Induced Hearing Loss」: <https://www.cdc.gov/niosh/noise/about/noise.html> (確認日: 2026-12-12)
+- 米国労働安全衛生局（OSHA）「Occupational Noise Exposure」: <https://www.osha.gov/noise> (確認日: 2026-12-12)
+- Vasilev MR ほか「Auditory Distraction During Reading: A Bayesian Meta-Analysis of a Continuing Controversy」: <https://pmc.ncbi.nlm.nih.gov/articles/PMC6139986/> (確認日: 2026-12-12)
+- Souza AS, Leal Barbosa LC「Should We Turn off the Music? Music with Lyrics Interferes with Cognitive Tasks」: <https://pmc.ncbi.nlm.nih.gov/articles/PMC10162369/> (確認日: 2026-12-12)
+- Sun Y ほか「Impact of background music on reading comprehension: influence of lyrics language and study habits」: <https://pmc.ncbi.nlm.nih.gov/articles/PMC11027201/> (確認日: 2026-12-12)
+- Nigg JT ほか「Systematic Review and Meta-Analysis: Do White Noise and Pink Noise Help With Attention in Attention-Deficit/Hyperactivity Disorder?」: <https://pmc.ncbi.nlm.nih.gov/articles/PMC11283987/> (確認日: 2026-12-12)

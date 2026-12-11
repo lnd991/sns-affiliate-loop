@@ -60,6 +60,6 @@ date: 2026-12-12 00:00:00 +0900
 
 ## 参考資料
 
-- 東京都主税局「個人住民税」: https://www.tax.metro.tokyo.lg.jp/kazei/life/kojin_ju (確認日: 2026-12-12)
-- 東京都主税局「個人住民税の特別徴収推進ステーション」: https://www.tax.metro.tokyo.lg.jp/kazei/life/kojin_ju/tokubetsu (確認日: 2026-12-12)
-- 総務省「個人住民税」: https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_03.html (確認日: 2026-12-12)
+- 東京都主税局「個人住民税」: <https://www.tax.metro.tokyo.lg.jp/kazei/life/kojin_ju> (確認日: 2026-12-12)
+- 東京都主税局「個人住民税の特別徴収推進ステーション」: <https://www.tax.metro.tokyo.lg.jp/kazei/life/kojin_ju/tokubetsu> (確認日: 2026-12-12)
+- 総務省「個人住民税」: <https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_03.html> (確認日: 2026-12-12)

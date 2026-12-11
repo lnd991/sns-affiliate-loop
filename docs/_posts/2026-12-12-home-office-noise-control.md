@@ -57,7 +57,7 @@ date: 2026-12-12 00:00:00 +0900
 
 ## 参考資料
 
-- 環境省「騒音に係る環境基準について」: https://www.env.go.jp/kijun/oto1.html (確認日: 2026-12-12)
-- 東京都環境局「生活騒音」: https://www.kankyo.metro.tokyo.lg.jp/noise/noise_vibration/daily_life_noises (確認日: 2026-12-12)
-- 東京都環境局「日常生活の騒音・振動の規制」: https://www.kankyo.metro.tokyo.lg.jp/noise/noise_vibration/rules/300200a20220907112602077/ (確認日: 2026-12-12)
-- 消費者庁「景品表示法」: https://www.caa.go.jp/policies/policy/representation/fair_labeling/ (確認日: 2026-12-12)
+- 環境省「騒音に係る環境基準について」: <https://www.env.go.jp/kijun/oto1.html> (確認日: 2026-12-12)
+- 東京都環境局「生活騒音」: <https://www.kankyo.metro.tokyo.lg.jp/noise/noise_vibration/daily_life_noises> (確認日: 2026-12-12)
+- 東京都環境局「日常生活の騒音・振動の規制」: <https://www.kankyo.metro.tokyo.lg.jp/noise/noise_vibration/rules/300200a20220907112602077/> (確認日: 2026-12-12)
+- 消費者庁「景品表示法」: <https://www.caa.go.jp/policies/policy/representation/fair_labeling/> (確認日: 2026-12-12)
