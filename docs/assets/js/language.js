@@ -98,6 +98,11 @@
       text: 'यह पृष्ठ आपकी ब्राउज़र भाषा सेटिंग के आधार पर {language} में भी उपलब्ध है।',
       switchLabel: 'भाषा बदलें',
       dismissLabel: 'बंद करें'
+    },
+    es: {
+      text: 'Esta página está disponible en {language} según la configuración de idioma de su navegador.',
+      switchLabel: 'Cambiar idioma',
+      dismissLabel: 'Cerrar'
     }
   };
 

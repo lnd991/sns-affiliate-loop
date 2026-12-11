@@ -1,0 +1,36 @@
+skip_to_content: Saltar al contenido
+nav_articles: Artículos
+nav_search: Buscar artículos
+nav_guide: Guía
+nav_about: Acerca de
+nav_privacy: Política de privacidad
+article_label: Artículo
+summary_label: Puntos clave
+toc_label: Contenido
+toc_aria: Tabla de contenidos
+reading_suffix: min de lectura
+references_anchor: referencias
+disclosure: Este artículo contiene publicidad de afiliación (enlaces a productos).
+share_label: Compartir este artículo
+copy_link: Copiar enlace
+copied: Copiado
+print: Imprimir
+prev_article: Artículo anterior
+next_article: Artículo siguiente
+related_title: Artículos relacionados
+back_to_list: Volver a la lista de artículos
+footer_menu_aria: Menú del pie de página
+back_to_top_aria: Volver arriba
+language_suggestion: Esta página se muestra en español.
+language_switch_label: Cambiar idioma
+categories:
+  - key: desk
+    label: Entorno de escritorio
+  - key: device
+    label: PC y dispositivos
+  - key: network
+    label: Conectividad
+  - key: learn
+    label: Aprendizaje
+  - key: business
+    label: Negocios básicos
