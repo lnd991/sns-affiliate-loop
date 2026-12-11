@@ -53,7 +53,7 @@
   label: Français
   og_locale: fr_FR
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 6
   reading_chars_per_minute: 1000
 - code: pt-BR

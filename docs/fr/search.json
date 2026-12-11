@@ -1,0 +1,22 @@
+---
+layout: null
+lang: fr
+sitemap: false
+---
+[
+{% assign fr_posts = site.posts | where: "lang", "fr" %}
+{% for post in fr_posts %}
+{% assign cat_label = post.category | default: site.data.editorial.default_category %}
+{% for category in site.data.ui.fr.categories %}{% if category.key == post.category %}{% assign cat_label = category.label %}{% break %}{% endif %}{% endfor %}
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
+    "category": {{ post.category | default: site.data.editorial.default_category | jsonify }},
+    "category_label": {{ cat_label | jsonify }},
+    "image": {% if post.image %}{{ post.image | relative_url | append: '?v=20261211' | jsonify }}{% else %}null{% endif %},
+    "excerpt": {{ post.excerpt | strip_html | strip_newlines | truncate: 180 | jsonify }},
+    "content": {{ post.content | strip_html | strip_newlines | truncate: 2000 | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]

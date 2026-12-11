@@ -1,0 +1,36 @@
+skip_to_content: Aller au contenu principal
+nav_articles: Liste des articles
+nav_search: Rechercher un article
+nav_guide: Guide
+nav_about: À propos
+nav_privacy: Politique de confidentialité
+article_label: Article
+summary_label: Points clés
+toc_label: Sommaire
+toc_aria: Sommaire
+reading_suffix: min de lecture
+references_anchor: Références
+disclosure: Cet article contient de la publicité d'affiliation (liens produits).
+share_label: Partager cet article
+copy_link: Copier le lien
+copied: Copié
+print: Imprimer
+prev_article: Article précédent
+next_article: Article suivant
+related_title: Articles associés
+back_to_list: Retour à la liste des articles
+footer_menu_aria: Menu du pied de page
+back_to_top_aria: Retour en haut de page
+language_suggestion: Cette page s'affiche en français.
+language_switch_label: Changer de langue
+categories:
+  - key: desk
+    label: Bureau et installation
+  - key: device
+    label: PC et appareils
+  - key: network
+    label: Connectivité
+  - key: learn
+    label: Apprentissage
+  - key: business
+    label: Bases du travail indépendant
