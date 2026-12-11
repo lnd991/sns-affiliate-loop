@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Antes de comprar o carregador por indução — confirme o local e os aparelhos compatíveis"
+description: "Passos para confirmar aparelhos compatíveis, local de instalação, alimentação, manuseio durante o carregamento e condições de preço antes de adotar o carregamento por indução."
+category: device
+translation_key: wireless-charger-checklist
+lang: pt-BR
+permalink: /pt-br/2026/12/11/wireless-charger-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-193.svg
+---
+
+Se você quer preparar um ambiente em que basta apoiar o smartphone para carregá-lo, é importante confirmar os aparelhos compatíveis e o local de instalação. Antes de adotar, confirme os aparelhos que serão carregados e como a alimentação será ligada. Para carregamento por cabo, veja também o guia de verificação antes de comprar um carregador USB-C; para carregamento fora de casa, consulte o guia antes de comprar um power bank. Esta edição em português não inclui o link de afiliado da edição japonesa.
+
+## Itens a confirmar antes da compra
+
+Antes de adotar, confirme os itens a seguir.
+
+| Item a confirmar | O que confirmar |
+| --- | --- |
+| Aparelhos compatíveis | O aparelho a carregar é compatível com carregamento por indução |
+| Local de instalação | Há espaço para apoiá-lo sobre a mesa |
+| Alimentação | O método de alimentação pode ser preparado no ambiente de uso |
+| Uso de capa | É possível apoiar o aparelho com a capa, conforme indicado nas instruções |
+| Carregamento simultâneo | É necessário apoiar vários aparelhos ao mesmo tempo |
+| Condições de preço | Como o preço é exibido e se o valor total a pagar está claro |
+
+## Após a instalação
+
+Depois de adotar, confirme se o carregamento começa com o aparelho apoiado. Se o local não for adequado, ajuste a posição. Se mantiver a capa, siga o que dizem as instruções.
+
+## Resumo
+
+- Antes de adotar, confirme aparelhos compatíveis, local de instalação, alimentação, uso de capa, carregamento simultâneo e condições de preço
+- Depois de adotar, confirme se o carregamento começa com o aparelho apoiado
+- Se o local não for adequado, ajuste a posição
+
+## Referências
+
+- Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)
+- Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a promoção da introdução e execução adequadas do trabalho remoto»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado em: 2026-12-11)
