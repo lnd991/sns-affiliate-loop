@@ -1,0 +1,36 @@
+skip_to_content: مواد پر جائیں
+nav_articles: مضامین کی فہرست
+nav_search: مضامین تلاش کریں
+nav_guide: رہنما
+nav_about: ویب سائٹ کے بارے میں
+nav_privacy: پرائیویسی پالیسی
+article_label: مضمون
+summary_label: اس مضمون کے اہم نکات
+toc_label: مشمولات کی فہرست
+toc_aria: مشمولات کی فہرست
+reading_suffix: منٹ مطالعہ
+references_anchor: حوالہ جات
+disclosure: اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔
+share_label: اس مضمون کو شیئر کریں
+copy_link: لنک کاپی کریں
+copied: کاپی ہو گیا
+print: پرنٹ کریں
+prev_article: پچھلا مضمون
+next_article: اگلا مضمون
+related_title: متعلقہ مضامین
+back_to_list: مضامین کی فہرست پر واپس جائیں
+footer_menu_aria: فوٹر مینیو
+back_to_top_aria: اوپر واپس جائیں
+language_suggestion: یہ صفحہ اردو میں دکھایا جا رہا ہے۔
+language_switch_label: زبان تبدیل کریں
+categories:
+  - key: desk
+    label: ڈیسک کا ماحول
+  - key: device
+    label: کمپیوٹر اور آلات
+  - key: network
+    label: نیٹ ورک اور رابطہ
+  - key: learn
+    label: سیکھنا اور مہارتیں
+  - key: business
+    label: کاروبار اور عملی امور
