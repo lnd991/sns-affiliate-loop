@@ -4,6 +4,7 @@ title: "蛍光ペンの導入前確認 — 印を付ける範囲と置き場所�
 description: "蛍光ペンを導入する前に、印を付ける範囲、色の使い方、置き場所、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: highlighter-checklist
 image: /assets/img/post-294.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%9B%8D%E5%85%89%E3%83%9A%E3%83%B3&tag=loopbg-22"

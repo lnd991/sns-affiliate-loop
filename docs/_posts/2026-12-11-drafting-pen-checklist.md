@@ -4,6 +4,7 @@ title: "製図ペンの導入前確認 — 線の太さとインクの補充"
 description: "製図ペンを導入する前に、必要な線の太さの範囲、インクの種類と補充の方法、先端の扱い、乾燥のしやすさ、料金条件を順に確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: drafting-pen-checklist
 image: /assets/img/post-439.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%A3%BD%E5%9B%B3%E3%83%9A%E3%83%B3&tag=loopbg-22"
