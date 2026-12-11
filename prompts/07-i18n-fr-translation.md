@@ -43,6 +43,13 @@
     pc-microphone-checklist, stylus-pen-checklist, usb-c-hub-checklist,
     voice-recorder-meeting-notes-checklist, wireless-charger-checklist,
     mail-delivery-checklist, shredder-checklist
+ 第4バッチ（2026-12-11日付のスラッグ、`fr`に追加）:
+    sound-absorption-panel-checklist, hdmi-cable-checklist, portable-power-checklist,
+    lan-cable-checklist, payroll-outsourcing-checklist, footrest-checklist,
+    pc-speaker-checklist, usb-charger-checklist, external-hdd-checklist,
+    mobile-wifi-router-checklist, internet-fax-usage-checklist, book-stand-checklist,
+    handheld-cleaner-checklist, mesh-wifi-checklist, rental-space-checklist,
+    usb-memory-checklist
 5. 参考資料は見出しを `## Références` とし、出典名をフランス語化、URLは原文のまま、
    各行末尾を `(vérifié le YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
