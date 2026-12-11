@@ -1,0 +1,36 @@
+skip_to_content: Vai al contenuto
+nav_articles: Elenco articoli
+nav_search: Cerca articoli
+nav_guide: Guide
+nav_about: Informazioni sul sito
+nav_privacy: Privacy
+article_label: Articolo
+summary_label: Punti chiave di questo articolo
+toc_label: Indice
+toc_aria: Indice
+reading_suffix: min di lettura
+references_anchor: Fonti
+disclosure: Questo articolo contiene pubblicità affiliata (link ai prodotti).
+share_label: Condividi l'articolo
+copy_link: Copia link
+copied: Copiato
+print: Stampa
+prev_article: Articolo precedente
+next_article: Articolo successivo
+related_title: Potrebbe interessarti anche
+back_to_list: Torna all'elenco articoli
+footer_menu_aria: Menu del piè di pagina
+back_to_top_aria: Torna in alto
+language_suggestion: Questa pagina è visualizzata in italiano.
+language_switch_label: Cambia lingua
+categories:
+  - key: desk
+    label: Postazione di lavoro
+  - key: device
+    label: PC e dispositivi
+  - key: network
+    label: Rete e comunicazione
+  - key: learn
+    label: Apprendimento e competenze
+  - key: business
+    label: Pratica professionale e attività
