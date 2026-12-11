@@ -80,7 +80,7 @@ layout: null
         <div><strong>{{ active_categories | size }}</strong><span>カテゴリ</span></div>
         <div><strong>{% if ja_posts.first %}{{ ja_posts.first.date | date: "%m-%d" }}{% else %}-{% endif %}</strong><span>最終更新</span></div>
       </div>
-      <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
+      <form class="site-search home-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
         <label for="site-search-input">記事を検索</label>
         <input id="site-search-input" name="q" type="search" placeholder="テーマや記事名を検索…" autocomplete="off">
         <button type="submit">検索</button>
@@ -187,8 +187,18 @@ layout: null
       <span class="pagination-disabled">← 前のページ</span>
       {% endif %}
       <span class="pagination-pages">
-        {% for page_num in (1..paginator.total_pages) %}
-        {% if page_num == paginator.page %}
+        {% assign total_pages = paginator.total_pages %}
+        {% assign current_page = paginator.page %}
+        {% assign window_start = current_page | minus: 2 %}
+        {% if window_start < 1 %}{% assign window_start = 1 %}{% endif %}
+        {% assign window_end = current_page | plus: 2 %}
+        {% if window_end > total_pages %}{% assign window_end = total_pages %}{% endif %}
+        {% if window_start > 1 %}
+        <a class="page-num" href="{{ site.baseurl }}/">1</a>
+        {% if window_start > 2 %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
+        {% endif %}
+        {% for page_num in (window_start..window_end) %}
+        {% if page_num == current_page %}
         <span class="page-num current" aria-current="page">{{ page_num }}</span>
         {% elsif page_num == 1 %}
         <a class="page-num" href="{{ site.baseurl }}/">{{ page_num }}</a>
@@ -196,6 +206,11 @@ layout: null
         <a class="page-num" href="{{ site.baseurl }}/page{{ page_num }}/">{{ page_num }}</a>
         {% endif %}
         {% endfor %}
+        {% if window_end < total_pages %}
+        {% assign last_page_gap_check = total_pages | minus: 1 %}
+        {% if window_end < last_page_gap_check %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
+        <a class="page-num" href="{{ site.baseurl }}/page{{ total_pages }}/">{{ total_pages }}</a>
+        {% endif %}
       </span>
       {% if paginator.next_page %}
       <a class="pagination-next" href="{{ paginator.next_page_path | relative_url }}" rel="next">次のページ →</a>

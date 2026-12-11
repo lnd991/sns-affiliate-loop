@@ -459,6 +459,25 @@ main { padding-top: 56px; padding-bottom: 80px; }
 }
 .site-search button:hover { opacity: 0.9; }
 
+/* トップページの検索欄は控えめなサイズにする */
+.home-search {
+  max-width: 520px;
+  gap: 8px;
+  margin-top: 22px;
+}
+.home-search label { font-size: 0.72rem; }
+.home-search input {
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 0.88rem;
+}
+.home-search button {
+  border-radius: 10px;
+  height: 44px;
+  padding: 0 18px;
+  font-size: 0.88rem;
+}
+
 .topic-filter {
   display: flex;
   flex-wrap: wrap;
@@ -657,6 +676,13 @@ mark {
   transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
 }
 a.page-num:hover { border-color: var(--accent); color: var(--accent); }
+.pagination .page-ellipsis {
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--muted);
+  padding: 9px 4px;
+  min-width: 0;
+}
 .page-num.current {
   border-color: var(--accent);
   background: var(--accent);
@@ -1319,6 +1345,7 @@ article.post .back,
   .share-links { flex-wrap: wrap; }
   .site-search { grid-template-columns: 1fr; }
   .site-search button { min-height: 50px; }
+  .home-search button { min-height: 44px; }
   .site-stats { grid-template-columns: repeat(3, 1fr); }
 }
 
