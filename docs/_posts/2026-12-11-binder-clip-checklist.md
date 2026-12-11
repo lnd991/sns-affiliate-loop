@@ -4,6 +4,7 @@ title: "ダブルクリップの導入前確認 — まとめる書類と置き�
 description: "ダブルクリップを導入する前に、まとめる書類の範囲、置き場所、使い方、大きさ、取り外し方、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: binder-clip-checklist
 image: /assets/img/post-307.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%80%E3%83%96%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97&tag=loopbg-22"

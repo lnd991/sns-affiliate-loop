@@ -4,6 +4,7 @@ title: "ブックカバーの導入前確認 — 包む本と付け外しの確�
 description: "ブックカバーを導入する前に、包む本の範囲、大きさ、付け外し、紙の質、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: book-cover-checklist
 image: /assets/img/post-416.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%83%E3%82%AF%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
