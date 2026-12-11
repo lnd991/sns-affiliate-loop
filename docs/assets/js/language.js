@@ -164,24 +164,90 @@
   }
 
   function completeSwitcher(config) {
-    var existing = document.querySelectorAll('a[data-loop-lang]');
-    if (!existing.length) return;
-    var nav = existing[0].closest ? existing[0].closest('nav') : null;
-    if (!nav) return;
-    var present = {};
-    nav.querySelectorAll('a[data-loop-lang]').forEach(function (link) {
-      present[link.getAttribute('data-loop-lang')] = true;
+    document.querySelectorAll('nav').forEach(function (nav) {
+      var existing = nav.querySelectorAll('a[data-loop-lang]');
+      if (!existing.length) return;
+      var present = {};
+      existing.forEach(function (link) {
+        present[link.getAttribute('data-loop-lang')] = true;
+      });
+      (config.availableCodes || []).forEach(function (code) {
+        if (code === config.current || present[code]) return;
+        var href = (config.counterpartUrls || {})[code];
+        if (!href) return;
+        var link = document.createElement('a');
+        link.href = href;
+        link.setAttribute('hreflang', code);
+        link.setAttribute('data-loop-lang', code);
+        link.textContent = (config.labels && config.labels[code]) || code;
+        nav.appendChild(link);
+      });
     });
-    (config.availableCodes || []).forEach(function (code) {
-      if (code === config.current || present[code]) return;
-      var href = (config.counterpartUrls || {})[code];
-      if (!href) return;
-      var link = document.createElement('a');
-      link.href = href;
-      link.setAttribute('hreflang', code);
-      link.setAttribute('data-loop-lang', code);
-      link.textContent = (config.labels && config.labels[code]) || code;
-      nav.appendChild(link);
+  }
+
+  /* Turn the flat row of language links into a compact dropdown list.
+   * The links stay in the DOM (and work without this script), but are
+   * moved into a disclosure menu toggled by a button showing the
+   * current language. */
+  function collapseSwitcher(config) {
+    document.querySelectorAll('nav').forEach(function (nav) {
+      var links = nav.querySelectorAll('a[data-loop-lang]');
+      if (!links.length) return;
+
+      var wrapper = document.createElement('div');
+      wrapper.className = 'lang-switch';
+
+      var toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'lang-switch-toggle';
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-controls', 'lang-switch-menu');
+      var label = document.createElement('span');
+      label.className = 'lang-switch-label';
+      label.textContent = (config.labels && config.labels[config.current]) || config.current || 'Language';
+      var caret = document.createElement('span');
+      caret.className = 'lang-switch-caret';
+      caret.setAttribute('aria-hidden', 'true');
+      caret.textContent = '\u25BE';
+      toggle.appendChild(label);
+      toggle.appendChild(caret);
+
+      var menu = document.createElement('ul');
+      menu.className = 'lang-switch-menu';
+      menu.id = 'lang-switch-menu';
+      menu.hidden = true;
+
+      wrapper.appendChild(toggle);
+      wrapper.appendChild(menu);
+      nav.insertBefore(wrapper, links[0]);
+
+      links.forEach(function (link) {
+        var item = document.createElement('li');
+        item.appendChild(link);
+        menu.appendChild(item);
+      });
+
+      function setOpen(open) {
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        menu.hidden = !open;
+      }
+
+      toggle.addEventListener('click', function (event) {
+        event.stopPropagation();
+        setOpen(menu.hidden);
+      });
+      document.addEventListener('click', function (event) {
+        if (!wrapper.contains(event.target)) setOpen(false);
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !menu.hidden) {
+          setOpen(false);
+          toggle.focus();
+        }
+      });
+      menu.addEventListener('click', function (event) {
+        if (event.target.closest && event.target.closest('a')) setOpen(false);
+      });
     });
   }
 
@@ -190,6 +256,7 @@
     if (!config || !config.current) return;
 
     completeSwitcher(config);
+    collapseSwitcher(config);
 
     document.querySelectorAll('a[data-loop-lang]').forEach(function (link) {
       link.addEventListener('click', function () {
