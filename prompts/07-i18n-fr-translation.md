@@ -89,6 +89,15 @@
     iteration-110-home-office-workstation-assessment (12/09), iteration-136-home-office-motivation (12/09),
     iteration-101-home-office-plants (12/09), domain-registration-checklist,
     iteration-131-home-office-collaboration (12/09), iteration-108-home-office-scheduling (12/09)
+ 第10バッチ（`fr`に追加。iteration-*は2026-12-09日付）:
+    iteration-103-home-office-drawer-organization (12/09), ebook-learning-habit,
+    iteration-089-home-office-lighting (12/09), iteration-120-home-office-finance (12/09),
+    iteration-090-standing-desk-converter (12/09), iteration-105-home-office-peripherals (12/09),
+    iteration-138-home-office-device-maintenance (12/09), iteration-124-home-office-stress (12/09),
+    iteration-107-home-office-communication (12/09), iteration-104-home-office-productivity (12/09),
+    iteration-127-home-office-client (12/09), iteration-074-video-edit-pc (12/09),
+    iteration-086-home-office-monitor-arm (12/09), iteration-075-home-office-security (12/09),
+    iteration-134-home-office-invoicing (12/09), iteration-093-home-office-wrist-rest (12/09)
 5. 参考資料は見出しを `## Références` とし、出典名をフランス語化、URLは原文のまま、
    各行末尾を `(vérifié le YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
