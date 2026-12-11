@@ -25,6 +25,18 @@
    それ以外はリンクを外してプレーンテキストとして残す。
    アラビア語版スラッグ一覧（このリストと担当割り当て内のバッチ内スラッグへのリンク可）:
    chair-mat-checklist
+ 第1バッチ（2026-12-11日付のスラッグ、`ar`に追加）:
+    online-printing-checklist, cloud-pbx-checklist, bookend-checklist, paper-cutter-checklist,
+    video-production-ordering-checklist, direct-mail-shipping-checklist,
+    thermo-hygrometer-checklist, business-card-case-checklist, calculator-checklist,
+    desk-tray-checklist, foot-warmer-checklist, binder-checklist, hdmi-splitter-checklist,
+    pen-holder-checklist, data-entry-outsourcing-checklist, electronic-memo-pad-checklist
+ 第2バッチ（2026-12-11日付のスラッグ）:
+    ring-light-checklist, desk-whiteboard-checklist, ups-checklist, tablet-checklist,
+    desk-trash-bin-checklist, numeric-keypad-checklist, projector-checklist,
+    desk-mirror-checklist, trackball-checklist, usb-c-cable-checklist,
+    monitor-riser-checklist, screen-film-checklist, kvm-switch-checklist,
+    mobile-wifi-router-checklist, handheld-cleaner-checklist, sound-absorption-panel-checklist
 5. 参考資料は見出しを `## المراجع` とし、出典名をアラビア語化、URLは原文のまま、
    各行末尾を `(تاريخ التحقق: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
