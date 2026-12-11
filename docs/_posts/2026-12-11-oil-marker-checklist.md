@@ -4,6 +4,7 @@ title: "油性マーカーの導入前確認 — 印を付ける物と置き場�
 description: "油性マーカーを導入する前に、印を付ける物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: oil-marker-checklist
 image: /assets/img/post-314.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B2%B9%E6%80%A7%E3%83%9E%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
