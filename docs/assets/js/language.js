@@ -25,7 +25,8 @@
     ko: 'ko',
     tr: 'tr',
     pt: 'pt-BR',
-    bn: 'bn'
+    bn: 'bn',
+    am: 'am'
   };
 
   var EXACT_MAP = {
@@ -129,6 +130,11 @@
       text: 'Эта страница также доступна на языке {language} в соответствии с настройками языка браузера.',
       switchLabel: 'Сменить язык',
       dismissLabel: 'Закрыть'
+    },
+    am: {
+      text: 'በአሳሽዎ የቋንቋ ቅንብር መሠረት ይህ ገጽ በ{language}ም ይገኛል።',
+      switchLabel: 'ቋንቋ ይቀይሩ',
+      dismissLabel: 'ዝጋ'
     }
   };
 
