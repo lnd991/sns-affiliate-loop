@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの情報セキュリティ対策 — 身につける最低限の対策"
 description: "在宅で仕事をする場合、家庭内の端末や通信を業務に使うため、情報セキュリティ対策を確認する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す最低限の対策を整理します。"
 category: network
+translation_key: iteration-075-home-office-security
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
 ---

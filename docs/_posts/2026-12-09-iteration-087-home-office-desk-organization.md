@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのデスク整理 — 机の上を保つ収納と配置"
 description: "在宅ワークのデスク上に広がるPC・文具・資料を、使用頻度で分けて収納する方法を整理します。"
 category: device
+translation_key: iteration-087-home-office-desk-organization
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのVPN利用 — 接続前に確認する手順"
 description: "在宅ワークでVPNを利用するときの接続先や認証情報の確認、公衆Wi-Fi利用時の注意、速度と安定性の見方を整理します。"
 category: network
+translation_key: vpn-for-remote-work-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-149.svg
 affiliate: true

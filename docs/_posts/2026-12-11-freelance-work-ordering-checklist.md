@@ -3,6 +3,7 @@ layout: post
 title: "仕事を外注するときの確認手順 — 要件・納期・修正条件を整える"
 description: "Webサイト制作やライティングなどを外注するときに、発注前に整理する要件・納期・修正条件・連絡方法の確認手順をまとめます。"
 category: business
+translation_key: freelance-work-ordering-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
 affiliate: true

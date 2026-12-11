@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのクライアント対応 — 信頼を保つ連絡と記録"
 description: "在宅ワークのクライアント対応で、信頼を保つための連絡・確認・記録の進め方を整理します。"
 category: desk
+translation_key: iteration-127-home-office-client
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true

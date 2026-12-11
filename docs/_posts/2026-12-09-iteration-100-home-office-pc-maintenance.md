@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理"
 description: "在宅ワークで使うPCの調子を保つために、清掃、熱対策、ソフトウェア更新の確認項目を整理します。"
 category: device
+translation_key: iteration-100-home-office-pc-maintenance
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
 affiliate: true

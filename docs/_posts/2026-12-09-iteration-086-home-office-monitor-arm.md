@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのモニターアームとデスク周りエルゴノミクス — 視覚的快適性と作業効率の向上"
 description: "在宅ワークのモニターアームの選び方と、画面の高さ・距離を調整して首と肩の負担を減らす考え方を整理します。"
 category: device
+translation_key: iteration-086-home-office-monitor-arm
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
 affiliate: true

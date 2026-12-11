@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの眼の疲れ — ブルーライトカットと画面の見方"
 description: "在宅ワークで画面を見続ける時間が長くなるときに、ブルーライトカットメガネの選び方と眼を休める習慣を整理します。"
 category: device
+translation_key: iteration-099-home-office-blue-light
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
 affiliate: true

@@ -72,7 +72,15 @@
    iteration-110-home-office-workstation-assessment (12/09), iteration-128-home-office-marketing (12/09),
    iteration-129-home-office-tool (12/09), iteration-130-home-office-self-management (12/09),
    iteration-135-home-office-security-policy (12/09), online-english-conversation-habit,
-   printer-ink-cost-management
+   printer-ink-cost-management,
+   freelance-work-ordering-checklist, iteration-074-video-edit-pc (12/09),
+   iteration-075-home-office-security (12/09), iteration-076-home-office-fraud (12/09),
+   iteration-077-home-office-chair (12/09), iteration-086-home-office-monitor-arm (12/09),
+   iteration-087-home-office-desk-organization (12/09), iteration-091-home-office-chair (12/09),
+   iteration-092-home-office-webcam (12/09), iteration-093-home-office-wrist-rest (12/09),
+   iteration-099-home-office-blue-light (12/09), iteration-100-home-office-pc-maintenance (12/09),
+   iteration-127-home-office-client (12/09), iteration-132-home-office-content-marketing (12/09),
+   iteration-134-home-office-invoicing (12/09), vpn-for-remote-work-checklist
 5. 参考資料は見出しを `## References` とし、出典名を英語化、URLは原文のまま、
    各行末尾を `(checked: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文の front matter に `translation_key: <スラッグ>` を `category:` の直後へ追加する。

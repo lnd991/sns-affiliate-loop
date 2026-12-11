@@ -3,6 +3,7 @@ layout: post
 title: "在宅の副業のコンテンツマーケティング — 情報発信の組み立て"
 description: "在宅の副業で情報発信を続けるための、テーマの決め方と発信の手順を整理します。無理のない更新計画の立て方を紹介します。"
 category: desk
+translation_key: iteration-132-home-office-content-marketing
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
 affiliate: true

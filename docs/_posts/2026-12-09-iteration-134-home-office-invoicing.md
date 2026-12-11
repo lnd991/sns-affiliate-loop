@@ -3,6 +3,7 @@ layout: post
 title: "副業の請求書と支払い管理 — 入金までを安定させる"
 description: "副業の請求書発行から入金確認まで、回収を安定させるための手順を整理します。期日の管理と未入金時の連絡の流れを紹介します。"
 category: desk
+translation_key: iteration-134-home-office-invoicing
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 affiliate: true

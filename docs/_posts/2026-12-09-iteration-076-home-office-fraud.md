@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのフィッシング対策 — 身をつけるための最低限の対策"
 description: "在宅で仕事をする場合、メールやWebサイトを装ったフィッシング詐欺の手口に対応する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す対策を整理します。"
 category: network
+translation_key: iteration-076-home-office-fraud
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
 ---

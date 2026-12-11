@@ -3,6 +3,7 @@ layout: post
 title: "動画編集に使うPCの要件確認 — 公式システム要件から判断する"
 description: "動画編集に使うPCは、編集ソフトの公式システム要件とOSのサポート状況を確認してから選ぶ必要があります。要件を確認する手順を整理します。"
 category: device
+translation_key: iteration-074-video-edit-pc
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
 affiliate: true

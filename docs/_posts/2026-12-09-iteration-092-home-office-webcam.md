@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークのウェブカメラとビデオ通話環境 — 画質と音質で好印象を"
 description: "在宅ワークのビデオ通話で見え方と聞こえ方を整える、ウェブカメラと照明・音声の確認点を整理します。"
 category: device
+translation_key: iteration-092-home-office-webcam
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
 affiliate: true

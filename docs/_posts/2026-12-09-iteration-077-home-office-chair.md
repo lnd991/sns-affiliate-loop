@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの椅子 — デスク環境の安全策"
 description: "在宅ワークで長時間座る場合は、椅子の選び方と設定が健康に影響します。厚生労働省の情報機器作業ガイドラインに基づき、椅子をどう選び、どう設定するかを整理します。"
 category: desk
+translation_key: iteration-077-home-office-chair
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "デスクマットとリストレスト — 手首を支える道具の選び方"
 description: "在宅ワークの長時間タイピングで手首に負担をかけないための、デスクマットとリストレストの選び方を整理します。"
 category: device
+translation_key: iteration-093-home-office-wrist-rest
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
 affiliate: true
