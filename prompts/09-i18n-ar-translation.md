@@ -81,8 +81,23 @@
     iteration-078-home-office-pc-choice (12/09), iteration-126-home-office-data (12/09),
     iteration-130-home-office-self-management (12/09),
     iteration-136-home-office-motivation (12/09)
+ 第9バッチ（iteration-* は12/09、他は12/11）:
+    cloud-storage-sharing-checklist, iteration-079-home-office-pc-maintenance (12/09),
+    iteration-131-home-office-collaboration (12/09),
+    iteration-135-home-office-security-policy (12/09), iteration-074-video-edit-pc (12/09),
+    iteration-110-home-office-workstation-assessment (12/09),
+    iteration-102-home-office-stretch (12/09), iteration-073-home-wifi-security (12/09),
+    iteration-138-home-office-device-maintenance (12/09),
+    business-card-ordering-checklist, business-new-year-card-printing,
+    iteration-120-home-office-finance (12/09), printer-ink-cost-management,
+    iteration-080-home-office-website-checklist (12/09),
+    iteration-101-home-office-plants (12/09),
+    iteration-103-home-office-drawer-organization (12/09)
 5. 参考資料は見出しを `## المراجع` とし、出典名をアラビア語化、URLは原文のまま、
    各行末尾を `(تاريخ التحقق: YYYY-MM-DD)`（原文の日付）とする。
+   注意: 本文の他のh2見出しを `المراجع...` で始めない（例: `## المراجعة بعد الحصة` は
+   参考資料見出し `## المراجع` と前方一致して検証ツールが誤検出する。`## ما بعد الحصة: مراجعة التعلّم`
+   のように言い換える）。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
 7. 他ファイルは編集しない。コミット・pushはしない（統合側がまとめて行う）。
 
