@@ -15,7 +15,7 @@ Language detection setup. Emits __LOOP_I18N__ for assets/js/language.js.
     {% if available_codes != "" %}{% assign available_codes = available_codes | append: "," %}{% endif %}
     {% assign available_codes = available_codes | append: '"' | append: loc.code | append: '"' %}
     {% capture labels_json %}{{ labels_json }}{% unless forloop.first %},{% endunless %}{{ loc.code | jsonify }}:{{ loc.label | jsonify }}{% endcapture %}
-    {% capture homes_json %}{{ homes_json }}{% unless forloop.first %},{% endunless %}{{ loc.code | jsonify }}:{% if loc.code == "ja" %}{{ "/" | relative_url | jsonify }}{% else %}{{ loc.code | prepend: "/en-placeholder" | replace: "en-placeholder", loc.code | append: "/" | relative_url | jsonify }}{% endif %}{% endcapture %}
+    {% capture homes_json %}{{ homes_json }}{% unless forloop.first %},{% endunless %}{{ loc.code | jsonify }}:{% if loc.code == "ja" %}{{ "/" | relative_url | jsonify }}{% else %}{{ loc.code | prepend: "/" | append: "/" | relative_url | jsonify }}{% endif %}{% endcapture %}
   {% endif %}
 {% endfor %}
 {% assign counterpart_pairs = "" %}
