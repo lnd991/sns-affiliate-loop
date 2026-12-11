@@ -1,0 +1,43 @@
+---
+layout: post
+title: "Gestión de datos en el teletrabajo — organización del almacenamiento, el uso compartido y la eliminación"
+description: "Resumimos cómo organizar los datos laborales del teletrabajo según la situación: almacenamiento, uso compartido y eliminación. Presentamos el procedimiento para separar el lugar de guarda y el alcance del uso compartido."
+category: desk
+translation_key: iteration-126-home-office-data
+lang: es
+permalink: /es/2026/12/09/iteration-126-home-office-data/
+date: 2026-12-09 00:00:00 +0900
+image: /assets/img/post-126.svg
+---
+
+En el trabajo desde casa, incluido el trabajo secundario desde casa, los datos laborales tienden a aumentar. La gestión sistemática de los datos permite mantener la eficiencia y la calidad del trabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+
+## Principios básicos de la gestión de datos
+
+- **Clasificación de los datos**: clasifique los datos según su tipo y uso, como datos laborales, datos de aprendizaje y datos creativos.
+- **Guardado y organización**: guarde los datos en un lugar adecuado y manténgalos en un estado que permita buscarlos. Unifique las reglas de nombres de archivo y etiquetas.
+- **Copia de seguridad**: realice copias de seguridad periódicas de los datos importantes para protegerlos (véase también la seguridad de red en el teletrabajo).
+
+## Gestión de datos en el trabajo desde casa
+
+- **Registro de los datos laborales**: registre los conocimientos y resultados obtenidos en el trabajo y acumúlelos como conocimiento (véase también la [gestión de la información y del conocimiento en el teletrabajo](/es/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Gestión de datos de clientes y proyectos**: gestione sistemáticamente la información relativa a clientes y proyectos para garantizar el cumplimiento normativo y la eficiencia del trabajo.
+- **Gestión de datos financieros**: gestione el aspecto financiero de los datos laborales e integre la contabilización de gastos (véase también el registro de gastos y los trámites de facturación de los autónomos) y la gestión de fondos (véase también la gestión de ingresos y gastos y la planificación financiera en el trabajo secundario).
+
+## Integración de datos y trabajo
+
+- **Datos y diseño del trabajo**: integre la gestión de datos y el diseño del trabajo (véase también la productividad y la calidad en el teletrabajo) para aprovechar al máximo los datos.
+- **Entorno y datos**: integre el entorno en casa (véase también el diseño integral del entorno de trabajo en el teletrabajo) y la gestión de datos para aumentar la eficiencia en el trabajo con los datos.
+
+## Resumen
+
+- Clasificar, guardar y organizar los datos
+- Realizar copias de seguridad y acumular los datos como conocimiento
+- Registrar los datos laborales y gestionar los datos financieros
+- Integrar el diseño del trabajo y la gestión de datos
+- Integrar el entorno, los datos y el trabajo
+
+## Referencias
+
+- Comisión de Protección de la Información Personal de Japón: [Página](https://www.ppc.go.jp/) (verificado: 2026-12-10)
+- Agencia de Promoción de las Tecnologías de la Información (IPA) de Japón «Guía de medidas de seguridad de la información para pequeñas y medianas empresas»: [Página](https://www.ipa.go.jp/security/guide/sme/about.html) (verificado: 2026-12-10)

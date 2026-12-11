@@ -39,7 +39,7 @@
   label: Español
   og_locale: es_ES
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 4
   reading_chars_per_minute: 1000
 - code: ar
