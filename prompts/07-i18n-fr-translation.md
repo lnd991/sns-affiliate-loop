@@ -80,6 +80,15 @@
     online-english-conversation-habit, iteration-073-home-wifi-security (12/09),
     iteration-072-telework-work-hours (12/09), iteration-128-home-office-marketing (12/09),
     business-new-year-card-printing
+ 第9バッチ（`fr`に追加。iteration-*は2026-12-09日付）:
+    iteration-135-home-office-security-policy (12/09), business-card-ordering-checklist,
+    iteration-129-home-office-tool (12/09), iteration-078-home-office-pc-choice (12/09),
+    iteration-079-home-office-pc-maintenance (12/09), printer-ink-cost-management,
+    iteration-130-home-office-self-management (12/09), iteration-080-home-office-website-checklist (12/09),
+    iteration-102-home-office-stretch (12/09), iteration-126-home-office-data (12/09),
+    iteration-110-home-office-workstation-assessment (12/09), iteration-136-home-office-motivation (12/09),
+    iteration-101-home-office-plants (12/09), domain-registration-checklist,
+    iteration-131-home-office-collaboration (12/09), iteration-108-home-office-scheduling (12/09)
 5. 参考資料は見出しを `## Références` とし、出典名をフランス語化、URLは原文のまま、
    各行末尾を `(vérifié le YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
