@@ -4,6 +4,7 @@ title: "パンチの導入前確認 — 穴の位置とごみの扱いの確認"
 description: "パンチを導入する前に、穴を開ける書類の範囲、穴の位置、一度に開ける枚数、ごみの扱い、置き場所、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: hole-punch-checklist
 image: /assets/img/post-376.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%B3%E3%83%81&tag=loopbg-22"

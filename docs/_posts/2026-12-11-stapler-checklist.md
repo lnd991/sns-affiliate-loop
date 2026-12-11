@@ -4,6 +4,7 @@ title: "ホッチキスの導入前確認 — とめる書類と置き場所の�
 description: "ホッチキスを導入する前に、とめる書類の範囲、置き場所、針の入れ方、大きさ、使い方、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: stapler-checklist
 image: /assets/img/post-288.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"

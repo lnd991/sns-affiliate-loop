@@ -4,6 +4,7 @@ title: "クリップケースの導入前確認 — 入れるクリップと置�
 description: "クリップケースを導入する前に、入れるクリップの範囲、置き場所、取り出し方、大きさ、開け閉めの方法、料金条件を案内で確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: clip-case-checklist
 image: /assets/img/post-301.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
