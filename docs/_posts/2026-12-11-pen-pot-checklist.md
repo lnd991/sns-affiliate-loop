@@ -4,6 +4,7 @@ title: "ペンポットの導入前確認 — 入れる筆記用具と置き場�
 description: "ペンポットを導入する前に、入れる筆記用具の範囲、置き場所、深さ、大きさ、倒れにくさの確認方法、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: pen-pot-checklist
 image: /assets/img/post-325.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9A%E3%83%B3%E3%83%9D%E3%83%83%E3%83%88&tag=loopbg-22"
