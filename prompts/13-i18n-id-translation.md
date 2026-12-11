@@ -53,6 +53,14 @@
     charging-station-checklist, mesh-wifi-checklist, smartphone-stand-checklist,
     external-hdd-checklist, english-app-practice-habit, usb-charger-checklist,
     keyboard-tray-checklist, cable-holder-checklist
+  第5バッチ（すべて2026-12-11日付）:
+    laptop-cooling-pad-checklist, headphone-stand-checklist,
+    logistics-warehouse-checklist, laminator-checklist, switching-hub-checklist,
+    book-light-checklist, voice-recorder-meeting-notes-checklist,
+    usb-memory-checklist, cup-warmer-checklist, laptop-stand-checklist,
+    payroll-outsourcing-checklist, power-tap-checklist, desk-humidifier-checklist,
+    microphone-arm-checklist, wireless-pointer-checklist,
+    technical-course-learning-habit
    （次バッチを追記する）
 5. 参考資料は見出しを `## Referensi` とし、出典名をインドネシア語化、URLは原文のまま、
    各行末尾を `(diperiksa: YYYY-MM-DD)`（原文の日付）とする。
