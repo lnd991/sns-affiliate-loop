@@ -2,7 +2,7 @@
 {% assign ui = site.data.ui[page_lang] | default: site.data.ui.ja %}
 {% assign page_locale = "ja_JP" %}{% assign page_dir = "ltr" %}{% assign reading_chars = 500 %}
 {% for loc in site.data.locales %}{% if loc.code == page_lang %}{% assign page_locale = loc.og_locale %}{% assign page_dir = loc.dir %}{% if loc.reading_chars_per_minute %}{% assign reading_chars = loc.reading_chars_per_minute %}{% endif %}{% endif %}{% endfor %}
-{% if page_lang == "ja" %}{% assign lang_prefix = "" %}{% else %}{% assign lang_prefix = page_lang | prepend: "/" %}{% endif %}
+{% if page_lang == "ja" %}{% assign lang_prefix = "" %}{% else %}{% assign lang_prefix = page_lang | downcase | prepend: "/" %}{% endif %}
 <!DOCTYPE html>
 <html lang="{{ page_lang }}" dir="{{ page_dir }}">
 <head>
@@ -107,7 +107,7 @@
       <nav>
         <a href="{{ lang_prefix | append: '/search.html' | relative_url }}">{{ ui.nav_search }}</a>
         <a href="{{ lang_prefix | append: '/privacy.html' | relative_url }}">{{ ui.nav_privacy }}</a>
-        {% for loc in site.data.locales %}{% if loc.published and loc.code != page_lang %}{% if loc.code == "ja" %}{% assign alt_href = "/" %}{% else %}{% assign alt_href = loc.code | prepend: "/" | append: "/" %}{% endif %}<a href="{{ alt_href | relative_url }}" hreflang="{{ loc.code }}" data-loop-lang="{{ loc.code }}">{{ loc.label }}</a>{% endif %}{% endfor %}
+        {% for loc in site.data.locales %}{% if loc.published and loc.code != page_lang %}{% if loc.code == "ja" %}{% assign alt_href = "/" %}{% else %}{% assign alt_href = loc.code | downcase | prepend: "/" | append: "/" %}{% endif %}<a href="{{ alt_href | relative_url }}" hreflang="{{ loc.code }}" data-loop-lang="{{ loc.code }}">{{ loc.label }}</a>{% endif %}{% endfor %}
       </nav>
     </div>
   </header>

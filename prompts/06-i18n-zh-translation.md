@@ -1,0 +1,42 @@
+# Prompt: i18n translation (Japanese article → Simplified Chinese edition)
+
+対象範囲: `docs/_posts/` の日本語記事200本（固定範囲。201本目以降の新規記事は保留・翻訳しない）。
+形式の正本テンプレート: `docs/_posts/2026-12-11-chair-mat-checklist-zh.md`。
+言語レジストリと公開ルール: `I18N.md` と `docs/_data/locales.yml`。UI文字列: `docs/_data/ui/zh-CN.yml`。
+
+## 1本ごとの手順
+
+1. 原文（日本語.md）とテンプレート（chair-mat中国語版）を読む。
+2. 中国語版ファイル `docs/_posts/<原文ファイル名ベース>-zh.md` を新規作成する。
+   - front matter: `layout: post`、タイトルと説明文を自然な簡体字中国語に翻訳、
+     `category` は原文のまま、`translation_key: <スラッグ>`（日付プレフィックスなし）、
+     `lang: zh-CN`、`permalink: /zh-cn/<原文の日付YYYY/MM/DD>/<スラッグ>/`、日付と画像は原文のまま。
+   - `affiliate` / `affiliate_link` / `affiliate_advertiser` は付けない。
+   - 原文に `affiliate_link` がある場合、導入文の末尾に
+     "本中文版不包含日文版的联盟广告链接。" を付け、
+     原文のアフィリエイト開示文は省く。ない場合は付けない。
+3. 本文は見出し・表・リスト・まとめまで完全に翻訳する（簡体字）。原文にない主張・価格・仕様を加えない。
+   日本固有の制度・機関・税制等は、一般化せず原文のまま中国語で忠実に訳す（例: 日本消费者厅、日本厚生劳动省、国税厅）。
+4. 内部リンク: 日本語URLへはリンクしない。中国語版が存在する（または今回のバッチで作成される）
+   スラッグへのリンクは `/zh-cn/<そのスラッグの原文日付YYYY/MM/DD>/<スラッグ>/` に中国語アンカーでリンクする。
+   それ以外はリンクを外してプレーンテキストとして残す。
+   中国語版スラッグ一覧（このリストと担当割り当て内のバッチ内スラッグへのリンク可）:
+   chair-mat-checklist
+ 第1バッチ（2026-12-11日付のスラッグ、`zh-cn`に追加）:
+    online-printing-checklist, cloud-pbx-checklist, bookend-checklist, paper-cutter-checklist,
+    video-production-ordering-checklist, direct-mail-shipping-checklist,
+    thermo-hygrometer-checklist, business-card-case-checklist, calculator-checklist,
+    desk-tray-checklist, foot-warmer-checklist, binder-checklist, hdmi-splitter-checklist,
+    pen-holder-checklist, data-entry-outsourcing-checklist
+5. 参考資料は見出しを `## 参考资料` とし、出典名を簡体字中国語化、URLは原文のまま、
+   各行末尾を `(确认日期: YYYY-MM-DD)`（原文の日付）とする。
+6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
+7. 他ファイルは編集しない。コミット・pushはしない（統合側がまとめて行う）。
+
+## 完了前チェック
+
+- front matter一式があり `lang: zh-CN` と正しい permalink（小文字 `/zh-cn/`）になっている
+- `affiliate_link` がない、`TODO` / プレースホルダーがない
+- `## 参考资料` があり、全出典行にMarkdownリンクURLと确认日期日付がある
+- 日本語URLへのリンクが残っていない（`](/2026/` がない）
+- 本文に日本語URLへのリンクや日本語のアンカーが残っていない

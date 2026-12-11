@@ -1,0 +1,36 @@
+skip_to_content: 跳转到正文内容
+nav_articles: 文章列表
+nav_search: 搜索文章
+nav_guide: 指南
+nav_about: 关于我们
+nav_privacy: 隐私政策
+article_label: 文章
+summary_label: 要点总结
+toc_label: 目录
+toc_aria: 目录
+reading_suffix: 分钟阅读
+references_anchor: 参考资料
+disclosure: 本文章包含联盟广告（产品链接）。
+share_label: 分享本文
+copy_link: 复制链接
+copied: 已复制
+print: 打印
+prev_article: 上一篇文章
+next_article: 下一篇文章
+related_title: 相关文章
+back_to_list: 返回文章列表
+footer_menu_aria: 页脚菜单
+back_to_top_aria: 返回顶部
+language_suggestion: 本页面以简体中文显示。
+language_switch_label: 切换语言
+categories:
+  - key: desk
+    label: 桌面环境
+  - key: device
+    label: PC 与设备
+  - key: network
+    label: 网络连接
+  - key: learn
+    label: 学习与技能
+  - key: business
+    label: 业务实务

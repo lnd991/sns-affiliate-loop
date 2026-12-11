@@ -1,0 +1,76 @@
+---
+layout: null
+title: 隐私政策
+lang: zh-CN
+permalink: /zh-cn/privacy.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>隐私政策 | {{ site.title }}</title>
+  <meta name="description" content="Loop Blog 隐私政策（简体中文）">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="隐私政策 | {{ site.title }}">
+  <meta property="og:description" content="Loop Blog 隐私政策（简体中文）">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文内容</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/zh-cn/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/zh-cn/' | relative_url }}">文章列表</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>隐私政策</h1>
+    </div>
+
+    <h2>分析与事件测量</h2>
+    <p>本站使用 Google Analytics 4（GA4）了解使用情况并改进文章。GA4 可能通过 Cookie 和类似技术收集您查看的页面、引荐来源以及浏览器/设备详情等信息。本站的运营方式确保不会向 GA4 发送可识别个人身份的信息，但具体的收集与处理方式还会受到 Google 服务设置和政策的影响。</p>
+    <p>我们测量联盟链接点击（<code>affiliate_click</code>）、滚动深度（<code>scroll_depth</code>）和站内搜索（<code>site_search</code>）等事件。这些仅表示站内行为，并不表示已发生购买或注册。结果请在各联盟网络的后台另行确认。</p>
+    <p>您可以在浏览器设置中删除或限制 Cookie。根据您的设置，分析数据可能无法正确记录。关于数据处理详情，也请一并参看 Google 的隐私政策。</p>
+
+    <h2>语言偏好</h2>
+    <p>为了记住您在语言切换器中所选的语言，并避免重复显示语言建议横幅，本站会将您的选择存储在浏览器的本地存储中。这些信息不会发送给站点运营者。您随时可以通过清除浏览器中的站点数据来将其清除。</p>
+
+    <h2>联盟计划</h2>
+    <p>本站可能包含联盟广告链接（如 A8.net）和广告测量像素。当您打开广告链接时，访问信息可能会被发送到目标商家或联盟提供方，用于点击和结果测量。关于其对信息的处理方式，请参看各提供方的隐私政策。</p>
+    <p>当您通过广告链接完成购买或注册时，本站可能会收到推荐费。包含广告的文章会在文内对此作出说明。广告点击测量与购买/注册结果测量是两件不同的事情。</p>
+
+    <h2>第三方广告</h2>
+    <p>本站在日语页面上使用第三方广告服务“Ninja AdMax”。提供方可能会使用 Cookie 显示与您兴趣相符的广告。如果您不希望将 Cookie 用于广告，可以在浏览器中禁用 Cookie。关于提供方对信息的处理方式，请参看其隐私政策。这些广告单元不会在非日语页面上显示。</p>
+
+    <h2>免责声明</h2>
+    <p>我们努力确保本站信息的准确性，但不保证其完整性或时效性。请在所链接的目标页面确认产品规格、价格、库存和销售条款。购买和申请的决定由您自行负责。</p>
+
+    <h2>联系方式</h2>
+    <p>请通过仓库的 Issues 与我们联系。Issues 是公开的，请勿发布您的地址或电话号码等个人信息。</p>
+
+    <p class="back"><a href="{{ '/zh-cn/' | relative_url }}">← 返回文章列表</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="页脚菜单">
+        <a href="{{ '/zh-cn/' | relative_url }}">文章列表</a>
+        <a href="{{ '/zh-cn/guide.html' | relative_url }}">指南</a>
+        <a href="{{ '/zh-cn/search.html' | relative_url }}">搜索文章</a>
+        <a href="{{ '/zh-cn/about.html' | relative_url }}">关于我们</a>
+        <a href="{{ '/zh-cn/privacy.html' | relative_url }}">隐私政策</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

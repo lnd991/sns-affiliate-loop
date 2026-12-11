@@ -135,7 +135,7 @@ layout: null
 
     <ul class="post-list fade-in" id="topic-posts">
       {% for post in paginator.posts %}
-      {% if post.lang == 'en' %}{% continue %}{% endif %}
+      {% if post.lang != 'ja' %}{% continue %}{% endif %}
       {% unless paginator.page == 1 and post.url == latest.url %}
       {% assign topic = post.category | default: site.data.editorial.default_category %}
       {% assign post_minutes = post.content | strip_html | size | divided_by: 500 | plus: 1 %}

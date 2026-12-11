@@ -83,6 +83,11 @@
       text: 'This page is available in {language} based on your browser language settings.',
       switchLabel: 'Switch language',
       dismissLabel: 'Dismiss'
+    },
+    'zh-CN': {
+      text: '此页面有{language}版本，您可以根据浏览器语言设置切换查看。',
+      switchLabel: '切换语言',
+      dismissLabel: '关闭'
     }
   };
 

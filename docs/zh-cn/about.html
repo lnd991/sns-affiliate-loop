@@ -1,0 +1,72 @@
+---
+layout: null
+title: 关于与编辑方针
+lang: zh-CN
+permalink: /zh-cn/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>关于与编辑方针 | {{ site.title }}</title>
+  <meta name="description" content="关于 Loop Blog、其编辑与核查方针，以及广告处理方式的说明。">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="关于与编辑方针 | {{ site.title }}">
+  <meta property="og:description" content="关于 Loop Blog、其编辑与核查方针，以及广告处理方式的说明。">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文内容</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/zh-cn/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/zh-cn/guide.html' | relative_url }}">指南</a><a href="{{ '/zh-cn/search.html' | relative_url }}">搜索文章</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>关于与编辑方针</h1>
+    </div>
+
+    <h2>关于本站</h2>
+    <p>Loop Blog 是一个面向在家工作或开展副业的人群以及刚起步者的网站，发布基于调研的实用指南，内容涵盖桌面环境搭建、PC 与连接、学习，以及自由职业的实际事务。运营者的姓名和地址不予公布。如需咨询，请按照隐私政策所述，通过 GitHub 仓库的 Issues 联系我们（Issues 是公开的，请勿在其中发布个人信息）。</p>
+
+    <h2>编辑与核查方针</h2>
+    <ul>
+      <li>事实依据公共机构等一手来源进行核查，每篇文章均列出其来源链接和核查日期</li>
+      <li>未经核实的规格、价格、库存、排名和保修信息，以及并未实际测试的亲身体验，均不会作为事实陈述</li>
+      <li>内容与广告相互分离，广告带有明确标识</li>
+      <li>发现错误时，将在核实来源后予以更正</li>
+    </ul>
+
+    <h2>语言</h2>
+    <p>日语是本站的原始语言，位于站点根目录。简体中文版将从现有的日语文章开始，逐步发布，后续其他语言将按主要 G20 国家的使用人口顺序依次推出。计划顺序见本仓库的语言注册表（<code>docs/_data/locales.yml</code>）。只有已有发布内容的语言才会出现在语言切换器中。</p>
+
+    <h2>广告</h2>
+    <p>本站可能包含联盟广告链接（如 A8.net）和广告测量像素。仅在确认其加盟状态、条款和必要的披露要求后才会列出相关计划，列出的网址会提交给广告主。点击测量（GA4 <code>affiliate_click</code>）仅显示站内行为，并不表示已发生购买或注册。结果请在各联盟网络的后台另行确认。详情请参看<a href="{{ '/zh-cn/privacy.html' | relative_url }}">隐私政策</a>。非日语页面不显示日语联盟广告单元。</p>
+
+    <p class="back"><a href="{{ '/zh-cn/' | relative_url }}">← 返回文章列表</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="页脚菜单">
+        <a href="{{ '/zh-cn/' | relative_url }}">文章列表</a>
+        <a href="{{ '/zh-cn/guide.html' | relative_url }}">指南</a>
+        <a href="{{ '/zh-cn/search.html' | relative_url }}">搜索文章</a>
+        <a href="{{ '/zh-cn/about.html' | relative_url }}">关于我们</a>
+        <a href="{{ '/zh-cn/privacy.html' | relative_url }}">隐私政策</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
