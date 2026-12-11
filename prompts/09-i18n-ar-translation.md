@@ -71,6 +71,16 @@
     inquiry-form-checklist, iteration-133-home-office-invoice (12/09),
     proofreading-writing-checklist, fixed-ip-vpn-checklist, phone-forwarding-checklist,
     file-stand-checklist, rental-server-contract-checklist
+ 第8バッチ（iteration-* は12/09、他は12/11）:
+    iteration-137-home-office-digital-detox (12/09), smartphone-gimbal-checklist,
+    ai-article-writing-checklist, iteration-125-home-office-quality (12/09),
+    iteration-121-home-office-knowledge (12/09), electronic-contract-checklist,
+    iteration-141-home-office-hp (12/09), iteration-128-home-office-marketing (12/09),
+    home-nas-backup-checklist, online-english-conversation-habit,
+    virtual-office-address-checklist, iteration-129-home-office-tool (12/09),
+    iteration-078-home-office-pc-choice (12/09), iteration-126-home-office-data (12/09),
+    iteration-130-home-office-self-management (12/09),
+    iteration-136-home-office-motivation (12/09)
 5. 参考資料は見出しを `## المراجع` とし、出典名をアラビア語化、URLは原文のまま、
    各行末尾を `(تاريخ التحقق: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
