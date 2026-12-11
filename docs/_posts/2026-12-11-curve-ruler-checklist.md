@@ -4,6 +4,7 @@ title: "曲線定規の導入前確認 — 当て方と手入れの確認"
 description: "曲線定規を導入する前に、描く曲線の範囲、当てる順番、曲線の種類、素材のしなり、手入れ、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: curve-ruler-checklist
 image: /assets/img/post-437.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9B%B2%E7%B7%9A%E5%AE%9A%E8%A6%8F&tag=loopbg-22"

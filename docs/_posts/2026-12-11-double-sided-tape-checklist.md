@@ -4,6 +4,7 @@ title: "両面テープの導入前確認 — 貼る物と置き場所の確認"
 description: "両面テープを導入する前に、貼る物の範囲、置き場所、切り方、大きさ、使用後の扱い、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: double-sided-tape-checklist
 image: /assets/img/post-308.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%A1%E9%9D%A2%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"

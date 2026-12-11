@@ -4,6 +4,7 @@ title: "修正液の導入前確認 — 塗り方と乾かし方の確認"
 description: "修正液を導入する前に、直す範囲、塗り方、乾かし方、筆の手入れ、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: correction-fluid-checklist
 image: /assets/img/post-385.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BF%AE%E6%AD%A3%E6%B6%B2&tag=loopbg-22"

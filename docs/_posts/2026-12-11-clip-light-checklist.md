@@ -4,6 +4,7 @@ title: "クリップライトの導入前確認 — 挟む場所と照らす範�
 description: "クリップライトを導入する前に、挟む場所、照らす範囲、角度、明るさの調整、電源の取り方、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: clip-light-checklist
 image: /assets/img/post-361.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
