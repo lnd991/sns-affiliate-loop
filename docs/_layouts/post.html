@@ -235,14 +235,7 @@
 
       {{ refs_html }}
 
-      {% if has_ad %}
-      <aside class="admax-unit" aria-label="広告">
-        <span class="sponsor-kicker">広告</span>
-        <!-- admax -->
-        <script src="https://adm.shinobi.jp/s/4c8575e68cb61bc5e0690bd379bbc4dc"></script>
-        <!-- admax -->
-      </aside>
-      {% endif %}
+      {% if has_ad %}{% include adsense-unit.html %}{% endif %}
 
       {% comment %}Same-language list only (ja via _config.yml defaults). where_exp conditions cannot use or/nil in Jekyll 3, so filter with where instead. Newest first, so older = index+1, newer = index-1.{% endcomment %}
       {% assign lang_posts = site.posts | where: "lang", page_lang %}

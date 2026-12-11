@@ -19,6 +19,9 @@ analytics:
 adsense:
   # AdSense のパブリッシャーID (ca-pub-XXXXXXXXXXXX)。空の場合はタグを出力しない。
   client_id: "ca-pub-0788881207198958"
+  # 記事下の手動広告ユニットのスロットID (data-ad-slot)。空の場合はユニットを出力しない。
+  # AdSense「Loop Blog 記事下レスポンシブ」（レスポンシブ・2026-12-12作成）。
+  article_slot: "9483629309"
 defaults:
   - scope:
       path: ""
