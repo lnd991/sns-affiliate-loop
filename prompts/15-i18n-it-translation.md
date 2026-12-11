@@ -69,6 +69,13 @@
      app-development-ordering-checklist, air-purifier-checklist,
      internet-fax-usage-checklist, external-ssd-checklist,
      smartphone-tripod-checklist
+   第7バッチ（iteration-133 は12/09、他は12/11）:
+     online-shop-setup-checklist, scanner-checklist, smart-home-device-checklist,
+     electronic-dictionary-checklist, mobile-battery-checklist, mail-delivery-checklist,
+     portable-monitor-checklist, label-printer-checklist, meeting-scheduling-checklist,
+     inquiry-form-checklist, iteration-133-home-office-invoice (12/09),
+     proofreading-writing-checklist, fixed-ip-vpn-checklist, phone-forwarding-checklist,
+     file-stand-checklist, rental-server-contract-checklist
    （次バッチを追記する）
 5. 参考資料は見出しを `## Fonti` とし、出典名をイタリア語化、URLは原文のまま、
    各行末尾を `(verificato: YYYY-MM-DD)`（原文の日付）とする。
