@@ -4,6 +4,7 @@ title: "ケーブルタイの導入前確認 — まとめるケーブルと置�
 description: "ケーブルタイを導入する前に、まとめるケーブルの範囲、長さの選び方、置き場所、締め方、切り方、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: cable-tie-checklist
 image: /assets/img/post-315.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%BF%E3%82%A4&tag=loopbg-22"
