@@ -4,6 +4,7 @@ title: "鉛筆キャップの導入前確認 — 大きさと留まり具合の�
 description: "鉛筆キャップを導入する前に、付ける鉛筆の範囲、大きさ、留まり具合、色の使い分け、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: pencil-cap-checklist
 image: /assets/img/post-390.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%89%9B%E7%AD%86%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97&tag=loopbg-22"

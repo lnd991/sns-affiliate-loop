@@ -4,6 +4,7 @@ title: "消しゴムの導入前確認 — 直す内容と置き場所の確認"
 description: "消しゴムを導入する前に、直す内容の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: eraser-checklist
 image: /assets/img/post-297.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B6%88%E3%81%97%E3%82%B4%E3%83%A0&tag=loopbg-22"
