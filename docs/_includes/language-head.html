@@ -37,3 +37,40 @@ window.__LOOP_I18N__ = {
 };
 </script>
 <script src="{{ '/assets/js/language.js' | relative_url }}" defer></script>
+{% comment %}
+Static-page hreflang set. Post pages (post.html) and home pages
+(hreflang-home.html) emit their own alternates; 404 has no translations.
+Counterparts are derived by swapping the language prefix in the URL.
+{% endcomment %}
+{% assign is_static_page = false %}
+{% if page.url contains ".html" %}
+  {% unless page.url contains "404" %}
+    {% unless page.collection == "posts" %}
+      {% assign is_static_page = true %}
+    {% endunless %}
+  {% endunless %}
+{% endif %}
+{% if is_static_page %}
+  {% assign static_path = page.url %}
+  {% assign first_seg = page.url | remove_first: "/" | split: "/" | first %}
+  {% for loc in site.data.locales %}
+    {% if loc.code != "ja" %}
+      {% assign loc_lower = loc.code | downcase %}
+      {% if first_seg == loc_lower %}
+        {% assign seg_prefix = "/" | append: first_seg | append: "/" %}
+        {% assign static_path = page.url | replace_first: seg_prefix, "/" %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% for loc in site.data.locales %}
+    {% if loc.published %}
+      {% assign loc_lower = loc.code | downcase %}
+      {% if loc.code == "ja" %}
+  <link rel="alternate" hreflang="{{ loc.hreflang | default: loc.code }}" href="{{ static_path | absolute_url }}">
+      {% else %}
+  <link rel="alternate" hreflang="{{ loc.hreflang | default: loc.code }}" href="{{ static_path | prepend: loc_lower | prepend: '/' | absolute_url }}">
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ static_path | absolute_url }}">
+{% endif %}

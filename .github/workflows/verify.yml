@@ -32,5 +32,11 @@ jobs:
       - name: Check published posts
         run: node scripts/check-posts.js
 
+      - name: Check translation groups
+        run: node scripts/check-translations.js
+
+      - name: Test language helpers
+        run: node tests/language_test.js
+
       - name: Test publish script
         run: bash tests/publish_test.sh

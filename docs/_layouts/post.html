@@ -41,7 +41,9 @@
     {% assign counterparts = site.posts | where: "translation_key", page.translation_key %}
     {% for cp in counterparts %}
       {% assign cp_lang = cp.lang | default: "ja" %}
-      <link rel="alternate" hreflang="{{ cp_lang }}" href="{{ cp.url | absolute_url }}">
+      {% assign cp_hreflang = cp_lang %}
+      {% for loc in site.data.locales %}{% if loc.code == cp_lang and loc.hreflang %}{% assign cp_hreflang = loc.hreflang %}{% endif %}{% endfor %}
+      <link rel="alternate" hreflang="{{ cp_hreflang }}" href="{{ cp.url | absolute_url }}">
       {% if cp_lang == "ja" %}{% assign x_default_url = cp.url %}{% endif %}
     {% endfor %}
     <link rel="alternate" hreflang="x-default" href="{{ x_default_url | absolute_url }}">

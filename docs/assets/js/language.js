@@ -158,9 +158,33 @@
     }
   }
 
+  function completeSwitcher(config) {
+    var existing = document.querySelectorAll('a[data-loop-lang]');
+    if (!existing.length) return;
+    var nav = existing[0].closest ? existing[0].closest('nav') : null;
+    if (!nav) return;
+    var present = {};
+    nav.querySelectorAll('a[data-loop-lang]').forEach(function (link) {
+      present[link.getAttribute('data-loop-lang')] = true;
+    });
+    (config.availableCodes || []).forEach(function (code) {
+      if (code === config.current || present[code]) return;
+      var href = (config.counterpartUrls || {})[code];
+      if (!href) return;
+      var link = document.createElement('a');
+      link.href = href;
+      link.setAttribute('hreflang', code);
+      link.setAttribute('data-loop-lang', code);
+      link.textContent = (config.labels && config.labels[code]) || code;
+      nav.appendChild(link);
+    });
+  }
+
   function init() {
     var config = global.__LOOP_I18N__;
     if (!config || !config.current) return;
+
+    completeSwitcher(config);
 
     document.querySelectorAll('a[data-loop-lang]').forEach(function (link) {
       link.addEventListener('click', function () {
