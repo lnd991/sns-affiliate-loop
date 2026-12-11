@@ -57,6 +57,13 @@
     cable-holder-checklist, desk-fan-checklist, inquiry-form-checklist,
     qualification-learning-habit, wireless-keyboard-checklist,
     laptop-cooling-pad-checklist, switching-hub-checklist
+ 第6バッチ（2026-12-11日付のスラッグ、`hi`に追加）:
+    desk-humidifier-checklist, smartphone-stand-checklist, app-development-ordering-checklist,
+    rental-server-contract-checklist, rental-office-meeting-checklist, microphone-arm-checklist,
+    sd-card-reader-checklist, smart-home-device-checklist, headphone-stand-checklist,
+    keyboard-tray-checklist, tablet-case-checklist, external-ssd-checklist,
+    meeting-scheduling-checklist, desk-calendar-checklist, scanner-checklist,
+    cup-warmer-checklist
 5. 参考資料は見出しを `## संदर्भ` とし、出典名をヒンディー語化、URLは原文のまま、
    各行末尾を `(जाँच तिथि: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
