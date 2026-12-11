@@ -264,3 +264,4 @@
 - **イタリア語（it）基盤を整備（2026-12-12、専用ブランチ `it-i18n`）**: it を公開言語化（UI `ui/it.yml`、見出しアンカー `Fonti`）、`/it/` ページ群（index/search/guide/about/privacy/search.json、LTR）、切替は ja/en/zh-CN/hi/es/de/ar/fr/pt-BR/ru/ur/bn/am/id、検出バナー文言、`check-posts` のイタリア語分岐（`## Fonti` / `verificato il:` / `/affiliazione|affiliate/i`）。翻訳ルールは `prompts/15-i18n-it-translation.md`、テンプレートは `docs/_posts/2026-12-11-chair-mat-checklist-it.md`。固定範囲200本を16本ずつ並列バッチで進める。
 - **イタリア語第1バッチ16本を追加（2026-12-12、8並列）**: イタリア語17本・問題0、全3317本で `check-posts` PASS。固定範囲のイタリア語残り183本。
 - **イタリア語第2バッチ16本を追加（2026-12-12、8並列）**: イタリア語33本・問題0、全3333本で `check-posts` PASS。固定範囲のイタリア語残り167本。
+- **イタリア語第3バッチ16本を追加（2026-12-12、8並列）**: イタリア語49本・問題0、全3349本で `check-posts` PASS。固定範囲のイタリア語残り151本。
