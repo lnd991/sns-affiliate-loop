@@ -39,6 +39,13 @@
     screen-film-checklist, kvm-switch-checklist, mobile-wifi-router-checklist,
     handheld-cleaner-checklist, sound-absorption-panel-checklist,
     desk-partition-checklist, document-case-checklist
+  第3バッチ（すべて2026-12-11日付）:
+    shredder-checklist, keyboard-cover-checklist, pc-speaker-checklist,
+    desk-mat-checklist, headphone-checklist, desk-clock-checklist,
+    audiobook-learning-habit, portable-power-checklist, webcam-cover-checklist,
+    lan-tester-checklist, graphics-tablet-checklist,
+    business-opening-notification-checklist, wireless-charger-checklist,
+    pc-microphone-checklist, direct-mail-shipping-checklist, footrest-checklist
    （次バッチを追記する）
 5. 参考資料は見出しを `## Referensi` とし、出典名をインドネシア語化、URLは原文のまま、
    各行末尾を `(diperiksa: YYYY-MM-DD)`（原文の日付）とする。
