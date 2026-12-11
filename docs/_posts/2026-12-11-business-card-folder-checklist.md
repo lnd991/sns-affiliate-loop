@@ -4,6 +4,7 @@ title: "名刺フォルダーの導入前確認 — ポケットの段数と保�
 description: "名刺フォルダーを導入する前に、名刺のサイズ対応、ポケットの段数、見開きの向き、保管場所、名刺を足す順番、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: business-card-folder-checklist
 image: /assets/img/post-324.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%90%8D%E5%88%BA%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC&tag=loopbg-22"
