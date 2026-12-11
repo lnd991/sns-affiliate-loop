@@ -1,0 +1,49 @@
+# Prompt: i18n translation (Japanese article → Hindi edition)
+
+対象範囲: `docs/_posts/` の日本語記事200本（固定範囲。201本目以降の新規記事は保留・翻訳しない）。
+形式の正本テンプレート: `docs/_posts/2026-12-11-chair-mat-checklist-hi.md`。
+言語レジストリと公開ルール: `I18N.md` と `docs/_data/locales.yml`。UI文字列: `docs/_data/ui/hi.yml`。
+手順書: `prompts/07-next-languages-handoff.md`。
+
+## 1本ごとの手順
+
+1. 原文（日本語.md）とテンプレート（chair-matヒンディー語版）を読む。
+2. ヒンディー語版ファイル `docs/_posts/<原文ファイル名ベース>-hi.md` を新規作成する。
+   - front matter: `layout: post`、タイトルと説明文を自然なヒンディー語（デーヴァナーガリー文字）に翻訳、
+     `category` は原文のまま、`translation_key: <スラッグ>`（日付プレフィックスなし）、
+     `lang: hi`、`permalink: /hi/<原文の日付YYYY/MM/DD>/<スラッグ>/`、日付と画像は原文のまま。
+   - `affiliate` / `affiliate_link` / `affiliate_advertiser` は付けない。
+   - 原文に `affiliate_link` がある場合、導入文の末尾に
+     "इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।" を付け、
+     原文のアフィリエイト開示文は省く。ない場合は付けない。
+3. 本文は見出し・表・リスト・まとめまで完全に翻訳する。原文にない主張・価格・仕様を加えない。
+   日本固有の制度・機関・税制等は、一般化せず原文のままヒンディー語で忠実に訳す
+   （例: जापान उपभोक्ता मामलों की एजेंसी、日本 स्वास्थ्य, श्रम और कल्याण मंत्रालय）。
+4. 内部リンク: 日本語URLへはリンクしない。ヒンディー語版が存在する（または今回のバッチで作成される）
+   スラッグへのリンクは `/hi/<そのスラッグの原文日付YYYY/MM/DD>/<スラッグ>/` にヒンディー語アンカーでリンクする。
+   それ以外はリンクを外してプレーンテキストとして残す。
+   ヒンディー語版スラッグ一覧（このリストと担当割り当て内のバッチ内スラッグへのリンク可）:
+   chair-mat-checklist
+ 第1バッチ（2026-12-11日付のスラッグ、`hi`に追加）:
+    online-printing-checklist, cloud-pbx-checklist, bookend-checklist, paper-cutter-checklist,
+    video-production-ordering-checklist, direct-mail-shipping-checklist,
+    thermo-hygrometer-checklist, business-card-case-checklist, calculator-checklist,
+    desk-tray-checklist, foot-warmer-checklist, binder-checklist, hdmi-splitter-checklist,
+    pen-holder-checklist, data-entry-outsourcing-checklist
+ 第2バッチ（2026-12-11日付のスラッグ、`hi`に追加）:
+    electronic-memo-pad-checklist, ring-light-checklist, tablet-checklist,
+    logistics-warehouse-checklist, audiobook-learning-habit, numeric-keypad-checklist,
+    ups-checklist, document-case-checklist, projector-checklist, desk-trash-bin-checklist,
+    kvm-switch-checklist, business-opening-notification-checklist, usb-c-cable-checklist,
+    headphone-checklist, trackball-checklist, desk-mirror-checklist
+5. 参考資料は見出しを `## संदर्भ` とし、出典名をヒンディー語化、URLは原文のまま、
+   各行末尾を `(जाँच तिथि: YYYY-MM-DD)`（原文の日付）とする。
+6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
+7. 他ファイルは編集しない。コミット・pushはしない（統合側がまとめて行う）。
+
+## 完了前チェック
+
+- front matter一式があり `lang: hi` と正しい permalink（`/hi/...`）になっている
+- `affiliate_link` がない、`TODO` / プレースホルダーがない
+- `## संदर्भ` があり、全出典行にMarkdownリンクURLとजाँच तिथि日付がある
+- 日本語URLへのリンクが残っていない（`](/2026/` がない）
