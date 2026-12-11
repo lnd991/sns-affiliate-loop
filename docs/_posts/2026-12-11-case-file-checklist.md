@@ -4,6 +4,7 @@ title: "ケースファイルの導入前確認 — 留め具と中身のずれ�
 description: "ケースファイルを導入する前に、留め具の種類、中仕切りの有無、表紙の透明性、書類の保護、置き場所、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: case-file-checklist
 image: /assets/img/post-337.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
