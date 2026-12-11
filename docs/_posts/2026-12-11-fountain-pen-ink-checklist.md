@@ -4,6 +4,7 @@ title: "万年筆インクの導入前確認 — 補充方法と保管の確認"
 description: "万年筆インクを導入する前に、使うインクの範囲、ボトルからの補充方法、色の見本、ペンの洗い方、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: fountain-pen-ink-checklist
 image: /assets/img/post-389.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%87%E5%B9%B4%E7%AD%86%E3%82%A4%E3%83%B3%E3%82%AF&tag=loopbg-22"

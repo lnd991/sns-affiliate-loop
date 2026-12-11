@@ -4,6 +4,7 @@ title: "ペンケースの導入前確認 — 入れる筆記用具と置き場�
 description: "ペンケースを導入する前に、入れる筆記用具の範囲、置き場所、大きさ、開け閉めの方法、持ち運び方、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: pen-case-checklist
 image: /assets/img/post-281.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9A%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"

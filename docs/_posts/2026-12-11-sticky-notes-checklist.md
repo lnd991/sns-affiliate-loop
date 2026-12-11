@@ -4,6 +4,7 @@ title: "付箋の導入前確認 — 貼る場所と大きさの確認"
 description: "付箋を導入する前に、貼る場所、大きさ、使い方、枚数、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: sticky-notes-checklist
 image: /assets/img/post-285.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
