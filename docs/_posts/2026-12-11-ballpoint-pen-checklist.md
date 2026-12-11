@@ -4,6 +4,7 @@ title: "ボールペンの導入前確認 — 書く内容と置き場所の確�
 description: "ボールペンを導入する前に、書く内容の範囲、置き場所、替え方、大きさ、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: ballpoint-pen-checklist
 image: /assets/img/post-295.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%9A%E3%83%B3&tag=loopbg-22"
