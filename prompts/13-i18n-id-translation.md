@@ -46,6 +46,13 @@
     lan-tester-checklist, graphics-tablet-checklist,
     business-opening-notification-checklist, wireless-charger-checklist,
     pc-microphone-checklist, direct-mail-shipping-checklist, footrest-checklist
+  第4バッチ（すべて2026-12-11日付）:
+    lan-cable-checklist, usb-c-hub-checklist, stylus-pen-checklist,
+    book-stand-checklist, wireless-keyboard-checklist, hdmi-cable-checklist,
+    printer-stand-checklist, data-entry-outsourcing-checklist,
+    charging-station-checklist, mesh-wifi-checklist, smartphone-stand-checklist,
+    external-hdd-checklist, english-app-practice-habit, usb-charger-checklist,
+    keyboard-tray-checklist, cable-holder-checklist
    （次バッチを追記する）
 5. 参考資料は見出しを `## Referensi` とし、出典名をインドネシア語化、URLは原文のまま、
    各行末尾を `(diperiksa: YYYY-MM-DD)`（原文の日付）とする。

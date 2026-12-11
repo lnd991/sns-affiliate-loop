@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Memeriksa sebelum memakai stasiun pengisian daya — periksa perangkat yang diisi daya dan tempat meletakkannya"
+description: "Langkah memeriksa perangkat yang diisi daya, tempat meletakkan, cara mengambil daya, kebutuhan pengisian daya bersamaan, dan ketentuan harga sebelum memakai stasiun pengisian daya."
+category: device
+translation_key: charging-station-checklist
+lang: id
+permalink: /id/2026/12/11/charging-station-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-221.svg
+---
+
+Saat mengisi daya beberapa perangkat sekaligus, Anda mungkin mempertimbangkan stasiun pengisian daya. Sebelum memilih, penting memeriksa perangkat yang akan diisi daya dan tempat meletakkannya. Untuk pengisian daya lewat kabel, lihat juga panduan memeriksa sebelum memakai pengisi daya USB-C; untuk pengisian daya tanpa kabel, lihat juga [panduan memeriksa sebelum memakai pengisian daya nirkabel](/id/2026/12/11/wireless-charger-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+
+## Hal yang perlu diperiksa sebelum memakai
+
+Sebelum memasang, periksa hal-hal berikut.
+
+| Hal yang diperiksa | Yang perlu dipastikan |
+| --- | --- |
+| Perangkat yang diisi daya | Apakah jenis dan jumlah perangkat yang diisi daya sudah jelas |
+| Tempat meletakkan | Apakah tempat meletakkannya di atas meja sudah tersedia |
+| Cara mengambil daya | Apakah cara mengambil daya bisa disiapkan di lingkungan penggunaan Anda |
+| Penataan kabel | Apakah kabel tidak mengganggu pekerjaan |
+| Pengisian bersamaan | Apakah perlu mengisi daya beberapa perangkat sekaligus |
+| Ketentuan harga | Apakah cara penampilan harga dan jumlah akhir yang dibayar jelas |
+
+## Pemeriksaan setelah digunakan
+
+Setelah dipasang, periksa apakah perangkat yang diisi daya bisa diletakkan dan apakah pengisian daya dimulai. Jika tempatnya tidak cocok, sesuaikan posisinya. Jika kabel mengganggu, tinjau kembali penataannya.
+
+## Ringkasan
+
+- Sebelum memasang, periksa perangkat yang diisi daya, tempat meletakkan, cara mengambil daya, penataan kabel, pengisian bersamaan, dan ketentuan harga
+- Setelah memasang, periksa apakah perangkat bisa diletakkan dan pengisian daya dimulai
+- Jika tempatnya tidak cocok, sesuaikan posisinya
+
+## Referensi
+
+- Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)
+- Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)
