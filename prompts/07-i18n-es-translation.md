@@ -35,6 +35,13 @@
     ups-checklist, document-case-checklist, projector-checklist, desk-trash-bin-checklist,
     kvm-switch-checklist, business-opening-notification-checklist, usb-c-cable-checklist,
     headphone-checklist, trackball-checklist, desk-mirror-checklist
+ 第3バッチ（2026-12-11日付のスラッグ、`es`に追加）:
+    desk-whiteboard-checklist, monitor-riser-checklist, desk-mat-checklist,
+    desk-clock-checklist, technical-course-learning-habit, lan-tester-checklist,
+    online-shop-setup-checklist, screen-film-checklist, english-app-practice-habit,
+    pc-microphone-checklist, stylus-pen-checklist, usb-c-hub-checklist,
+    voice-recorder-meeting-notes-checklist, wireless-charger-checklist,
+    mail-delivery-checklist, shredder-checklist
 5. 参考資料は見出しを `## Referencias` とし、出典名をスペイン語化、URLは原文のまま、
    各行末尾を `(verificado: YYYY-MM-DD)`（原文の日付）とする。
 6. 原文（日本語版）は編集しない。`translation_key` は英語フェーズで全200本に付与済み。
