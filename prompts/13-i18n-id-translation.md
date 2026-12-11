@@ -99,6 +99,17 @@
     iteration-080-home-office-website-checklist (12/09),
     iteration-101-home-office-plants (12/09),
     iteration-103-home-office-drawer-organization (12/09)
+  第10バッチ（iteration-* は12/09、他は12/11）:
+    iteration-124-home-office-stress (12/09), iteration-108-home-office-scheduling (12/09),
+    ebook-learning-habit, iteration-072-telework-work-hours (12/09),
+    iteration-127-home-office-client (12/09), iteration-105-home-office-peripherals (12/09),
+    domain-registration-checklist, iteration-123-home-office-productivity (12/09),
+    iteration-104-home-office-productivity (12/09),
+    iteration-107-home-office-communication (12/09),
+    iteration-090-standing-desk-converter (12/09), iteration-089-home-office-lighting (12/09),
+    freelance-work-ordering-checklist, vpn-for-remote-work-checklist,
+    iteration-093-home-office-wrist-rest (12/09),
+    iteration-134-home-office-invoicing (12/09)
    （次バッチを追記する）
 5. 参考資料は見出しを `## Referensi` とし、出典名をインドネシア語化、URLは原文のまま、
    各行末尾を `(diperiksa: YYYY-MM-DD)`（原文の日付）とする。
