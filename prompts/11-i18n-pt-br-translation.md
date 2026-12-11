@@ -32,6 +32,13 @@
     thermo-hygrometer-checklist, hdmi-splitter-checklist,
     video-production-ordering-checklist, binder-checklist,
     desk-whiteboard-checklist, ups-checklist, tablet-checklist
+ 第2バッチ（2026-12-11日付のスラッグ）:
+    desk-trash-bin-checklist, numeric-keypad-checklist, cloud-pbx-checklist,
+    projector-checklist, desk-mirror-checklist, foot-warmer-checklist,
+    trackball-checklist, usb-c-cable-checklist, monitor-riser-checklist,
+    screen-film-checklist, kvm-switch-checklist, mobile-wifi-router-checklist,
+    handheld-cleaner-checklist, sound-absorption-panel-checklist,
+    desk-partition-checklist, document-case-checklist
    （次バッチを追記する）
 5. 参考資料は見出しを `## Referências` とし、出典名をポルトガル語化、URLは原文のまま、
    各行末尾を `(verificado em: YYYY-MM-DD)`（原文の日付）とする。
