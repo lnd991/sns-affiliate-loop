@@ -109,6 +109,15 @@
     freelance-work-ordering-checklist, vpn-for-remote-work-checklist,
     iteration-093-home-office-wrist-rest (12/09),
     iteration-134-home-office-invoicing (12/09)
+ 第11バッチ（すべて2026-12-09日付の iteration-*）:
+    iteration-132-home-office-content-marketing, iteration-119-home-office-research,
+    iteration-106-home-office-posture, iteration-109-home-office-communication-tools,
+    iteration-086-home-office-monitor-arm, iteration-087-home-office-desk-organization,
+    iteration-116-home-office-network-security, iteration-092-home-office-webcam,
+    iteration-098-home-office-headset, iteration-100-home-office-pc-maintenance,
+    iteration-099-home-office-blue-light, iteration-071-invoice-practice,
+    iteration-068-home-internet-line, iteration-088-home-office-input-devices,
+    iteration-081-home-office-backup, iteration-140-home-office-learning-plan
    （次バッチを追記する）
 5. 参考資料は見出しを `## Источники` とし、出典名をロシア語化、URLは原文のまま、
    各行末尾を `(проверено: YYYY-MM-DD)`（原文の日付）とする。
