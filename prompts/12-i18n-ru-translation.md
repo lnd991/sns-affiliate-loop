@@ -86,6 +86,18 @@
     iteration-078-home-office-pc-choice (12/09), iteration-126-home-office-data (12/09),
     iteration-130-home-office-self-management (12/09),
     iteration-136-home-office-motivation (12/09)
+ 第9バッチ（iteration-* は12/09、他は12/11）:
+    cloud-storage-sharing-checklist, iteration-079-home-office-pc-maintenance (12/09),
+    iteration-131-home-office-collaboration (12/09),
+    iteration-135-home-office-security-policy (12/09), iteration-074-video-edit-pc (12/09),
+    iteration-110-home-office-workstation-assessment (12/09),
+    iteration-102-home-office-stretch (12/09), iteration-073-home-wifi-security (12/09),
+    iteration-138-home-office-device-maintenance (12/09),
+    business-card-ordering-checklist, business-new-year-card-printing,
+    iteration-120-home-office-finance (12/09), printer-ink-cost-management,
+    iteration-080-home-office-website-checklist (12/09),
+    iteration-101-home-office-plants (12/09),
+    iteration-103-home-office-drawer-organization (12/09)
    （次バッチを追記する）
 5. 参考資料は見出しを `## Источники` とし、出典名をロシア語化、URLは原文のまま、
    各行末尾を `(проверено: YYYY-MM-DD)`（原文の日付）とする。
