@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Panneau de séparation pour bureau avant l'installation — vérifiez l'emplacement et la taille"
+description: "Avant d'installer un panneau de séparation pour bureau, vérifiez l'emplacement, la taille, la stabilité, la méthode de fixation, le rangement et les conditions de prix."
+category: desk
+translation_key: desk-partition-checklist
+lang: fr
+permalink: /fr/2026/12/11/desk-partition-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-233.svg
+---
+
+Lorsque vous souhaitez délimiter l'espace autour de votre bureau, vous pouvez envisager l'installation d'un panneau de séparation pour bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour la façon de délimiter votre environnement de travail, consultez aussi « La concentration en télétravail » et, pour la disposition sur le bureau, « L'organisation du bureau en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+
+## Avant l'installation : points à vérifier
+
+Avant d'installer, vérifiez les points suivants.
+
+| Point à vérifier | Ce qu'il faut confirmer |
+| --- | --- |
+| Emplacement | Si l'emplacement pour placer le panneau de séparation sur le bureau est assuré |
+| Taille | Si la taille convient à l'espace du bureau et si elle est indiquée dans les informations du produit |
+| Stabilité | Si la façon de le placer rend le panneau difficile à renverser |
+| Méthode de fixation | Si la méthode de fixation est indiquée |
+| Rangement | Si le panneau est d'une taille qui permet de le ranger lorsqu'il n'est pas utilisé |
+| Conditions de prix | Comment le prix est affiché, et si le montant total à payer est clair |
+
+## Après l'installation
+
+Après l'installation, vérifiez s'il tient dans l'emplacement prévu et s'il est difficile à renverser. S'il gêne, ajustez son emplacement. S'il est difficile à fixer, reconsidérez la façon de le placer.
+
+## Résumé
+
+- Avant l'installation, vérifiez l'emplacement, la taille, la stabilité, la méthode de fixation, le rangement et les conditions de prix
+- Après l'installation, vérifiez s'il tient dans l'emplacement prévu et s'il est difficile à renverser
+- S'il gêne, ajustez son emplacement
+
+## Références
+
+- Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)
+- Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour promouvoir une mise en place appropriée du télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (vérifié le 2026-12-11)
