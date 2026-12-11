@@ -278,6 +278,7 @@
 - 2026-12-12 ドイツ語基盤（ブランチ `de-i18n`）: de 公開化、UI/固定ページ/LTR、バナー、`check-posts` ドイツ語分岐、ルール `prompts/14-i18n-de-translation.md`、テンプレート chair-mat。固定200本を並列バッチで翻訳中。
 
 - 2026-12-12 ドイツ語第1バッチ: 8並列で16本追加、de 17本・問題0、`check-posts` PASS。残り183本。
+- 2026-12-12 イタリア語基盤（ブランチ `it-i18n`）: it 公開化、UI `docs/_data/ui/it.yml`、`/it/` 固定ページ群（index/search/guide/about/privacy/search.json、LTR）、検出バナー、`check-posts` イタリア語分岐（`## Fonti` / `verificato il:` / `/affiliazione|affiliate/i`）。翻訳ルールは `prompts/15-i18n-it-translation.md`、テンプレートは `docs/_posts/2026-12-11-chair-mat-checklist-it.md`。固定200本を16本ずつ並列バッチで進める。
 - 2026-12-12 ドイツ語第2バッチ: 8並列で16本追加、de 33本・問題0、`check-posts` PASS。残り167本。
 - 2026-12-12 ドイツ語第3バッチ: 8並列で16本追加、de 49本・問題0、`check-posts` PASS。残り151本。
 - 2026-12-12 ドイツ語第4バッチ: 8並列で16本追加、de 65本・問題0、`check-posts` PASS。残り135本。

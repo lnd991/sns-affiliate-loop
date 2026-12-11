@@ -145,6 +145,11 @@
       text: 'Diese Seite ist laut Ihren Browsereinstellungen auch auf {language} verfügbar.',
       switchLabel: 'Sprache wechseln',
       dismissLabel: 'Schließen'
+    },
+    it: {
+      text: 'Questa pagina è disponibile anche in {language} in base alle impostazioni della lingua del browser.',
+      switchLabel: 'Cambia lingua',
+      dismissLabel: 'Chiudi'
     }
   };
 

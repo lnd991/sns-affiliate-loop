@@ -1,0 +1,72 @@
+---
+layout: null
+title: Guide per allestire il lavoro da casa
+lang: it
+permalink: /it/guide.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Guide per allestire il lavoro da casa | {{ site.title }}</title>
+  <meta name="description" content="Guida in italiano per allestire il lavoro da casa, raggruppata per argomento.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Guide per allestire il lavoro da casa | {{ site.title }}">
+  <meta property="og:description" content="Guida in italiano per allestire il lavoro da casa, raggruppata per argomento.">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/it/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/it/search.html' | relative_url }}">Cerca articoli</a><a href="{{ '/it/privacy.html' | relative_url }}">Informativa sulla privacy</a><a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a><a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a><a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a><a href="{{ '/hi/' | relative_url }}" hreflang="hi" data-loop-lang="hi">हिन्दी</a><a href="{{ '/es/' | relative_url }}" hreflang="es" data-loop-lang="es">Español</a><a href="{{ '/de/' | relative_url }}" hreflang="de" data-loop-lang="de">Deutsch</a><a href="{{ '/ar/' | relative_url }}" hreflang="ar" data-loop-lang="ar">العربية</a><a href="{{ '/fr/' | relative_url }}" hreflang="fr" data-loop-lang="fr">Français</a><a href="{{ '/pt-br/' | relative_url }}" hreflang="pt-BR" data-loop-lang="pt-BR">Português</a><a href="{{ '/ru/' | relative_url }}" hreflang="ru" data-loop-lang="ru">Русский</a><a href="{{ '/ur/' | relative_url }}" hreflang="ur" data-loop-lang="ur">اردو</a><a href="{{ '/bn/' | relative_url }}" hreflang="bn" data-loop-lang="bn">বাংলা</a><a href="{{ '/am/' | relative_url }}" hreflang="am" data-loop-lang="am">አማርኛ</a><a href="{{ '/id/' | relative_url }}" hreflang="id" data-loop-lang="id">Bahasa Indonesia</a></nav>
+    </div>
+  </header>
+  {% assign it_posts = site.posts | where: "lang", "it" %}
+  <main id="main">
+    <div class="hero">
+      <h1>Guide per allestire il lavoro da casa</h1>
+      <p>Gli articoli italiani, raggruppati per argomento. Le nuove traduzioni compaiono qui man mano che vengono pubblicate; si parte dagli articoli giapponesi già disponibili e si segue l'ordine per numero di parlanti.</p>
+    </div>
+
+    {% for category in site.data.ui.it.categories %}
+      {% assign cat_posts = it_posts | where: "category", category.key %}
+      {% if cat_posts.size > 0 %}
+    <h2>{{ category.label }}</h2>
+    <ul>
+      {% for post in cat_posts %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %} – {{ post.description }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+      {% endif %}
+    {% endfor %}
+
+    <p class="back"><a href="{{ '/it/' | relative_url }}">Torna all'elenco degli articoli</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menu del piè di pagina">
+        <a href="{{ '/it/' | relative_url }}">Articoli</a>
+        <a href="{{ '/it/guide.html' | relative_url }}">Guide</a>
+        <a href="{{ '/it/search.html' | relative_url }}">Cerca articoli</a>
+        <a href="{{ '/it/about.html' | relative_url }}">Informazioni sul sito</a>
+        <a href="{{ '/it/privacy.html' | relative_url }}">Informativa sulla privacy</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
