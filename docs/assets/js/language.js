@@ -140,6 +140,11 @@
       text: 'Halaman ini tersedia dalam {language} sesuai pengaturan bahasa peramban Anda.',
       switchLabel: 'Ganti bahasa',
       dismissLabel: 'Tutup'
+    },
+    de: {
+      text: 'Diese Seite ist laut Ihren Browsereinstellungen auch auf {language} verfügbar.',
+      switchLabel: 'Sprache wechseln',
+      dismissLabel: 'Schließen'
     }
   };
 

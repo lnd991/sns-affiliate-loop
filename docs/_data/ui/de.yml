@@ -1,0 +1,36 @@
+skip_to_content: Zum Inhalt springen
+nav_articles: Artikelliste
+nav_search: Artikel suchen
+nav_guide: Ratgeber
+nav_about: Über die Website
+nav_privacy: Datenschutzerklärung
+article_label: Artikel
+summary_label: Die wichtigsten Punkte dieses Artikels
+toc_label: Inhaltsverzeichnis
+toc_aria: Inhaltsverzeichnis
+reading_suffix: Min. Lesezeit
+references_anchor: Quellen
+disclosure: Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+share_label: Diesen Artikel teilen
+copy_link: Link kopieren
+copied: Kopiert
+print: Drucken
+prev_article: Vorheriger Artikel
+next_article: Nächster Artikel
+related_title: Ähnliche Artikel
+back_to_list: Zurück zur Artikelliste
+footer_menu_aria: Fußzeilenmenü
+back_to_top_aria: Nach oben
+language_suggestion: Diese Seite wird auf Deutsch angezeigt.
+language_switch_label: Sprache wechseln
+categories:
+  - key: desk
+    label: Arbeitsplatz & Schreibtisch
+  - key: device
+    label: PC & Geräte
+  - key: network
+    label: Netzwerk & Kommunikation
+  - key: learn
+    label: Lernen & Fähigkeiten
+  - key: business
+    label: Selbstständigkeit & Praxis
