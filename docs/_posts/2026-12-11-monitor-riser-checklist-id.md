@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Pemeriksaan sebelum memakai penopang monitor — periksa tinggi dan tempat meletakkan"
+description: "Langkah memeriksa tinggi, tempat meletakkan, ukuran monitor, kestabilan, dan ketentuan harga sebelum memakai penopang monitor."
+category: desk
+translation_key: monitor-riser-checklist
+lang: id
+permalink: /id/2026/12/11/monitor-riser-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-213.svg
+---
+
+Saat menyesuaikan tinggi tempat meletakkan monitor, Anda mungkin mempertimbangkan memakai penopang monitor. Sebelum memilih, penting untuk memeriksa tinggi dan tempat meletakkan. Untuk tata letak di sekitar layar, lihat juga ergonomi monitor dan sekitar meja untuk kerja dari rumah; untuk cara meletakkan laptop, lihat juga pemeriksaan sebelum memasang penopang laptop. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+
+## Item pemeriksaan sebelum pemasangan
+
+Sebelum memasang, periksa item berikut.
+
+| Item pemeriksaan | Yang perlu dipastikan |
+| --- | --- |
+| Tinggi | Apakah cara menyesuaikan tinggi layar sudah jelas |
+| Tempat meletakkan | Apakah ruang untuk meletakkan penopang monitor di atas meja sudah tersedia |
+| Ukuran monitor | Apakah ukuran dan berat monitor yang akan diletakkan sudah diketahui |
+| Kestabilan | Apakah penempatannya tidak goyang saat monitor diletakkan |
+| Penyimpanan di bawah | Apakah perlu meletakkan barang di bawah penopang monitor |
+| Ketentuan harga | Apakah cara penampilan harga dan jumlah akhir yang dibayar sudah jelas |
+
+## Pemeriksaan setelah pemasangan
+
+Setelah dipasang, letakkan monitor dan periksa tinggi layar serta kestabilannya. Jika goyang, sesuaikan tempat meletakkannya. Jika tingginya tidak cocok, tinjau kembali cara meletakkannya.
+
+## Ringkasan
+
+- Sebelum dipasang, periksa tinggi, tempat meletakkan, ukuran monitor, kestabilan, penyimpanan di bawah, dan ketentuan harga
+- Setelah dipasang, letakkan monitor dan periksa tinggi layar serta kestabilannya
+- Jika goyang, sesuaikan tempat meletakkannya
+
+## Referensi
+
+- Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)
+- Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)

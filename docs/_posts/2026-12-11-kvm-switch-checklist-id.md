@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Pemeriksaan sebelum memasang sakelar KVM — periksa perangkat yang dihubungkan dan cara beralih"
+description: "Langkah memeriksa perangkat yang dihubungkan, cara menghubungkan, cara beralih, penataan kabel, tempat meletakkan, dan ketentuan harga sebelum memasang sakelar KVM."
+category: device
+translation_key: kvm-switch-checklist
+lang: id
+permalink: /id/2026/12/11/kvm-switch-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-248.svg
+---
+
+Saat mempertimbangkan pemasangan sakelar KVM, penting untuk memeriksa perangkat yang akan dihubungkan dan cara beralih sebelum memilih. Untuk cara menghubungkan periferal, lihat juga panduan USB-C hub; untuk cara menghubungkan ke layar, lihat juga panduan kabel HDMI. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+
+## Hal yang perlu diperiksa sebelum pemasangan
+
+Sebelum memasang, periksa hal-hal berikut.
+
+| Hal yang diperiksa | Yang perlu dipastikan |
+| --- | --- |
+| Perangkat yang dihubungkan | Apakah jenis dan jumlah perangkat yang dihubungkan sudah jelas |
+| Cara menghubungkan | Apakah urutan menghubungkan dan tempat mencolokkan sudah diperiksa di panduan |
+| Cara beralih | Apakah cara mengoperasikan peralihan sudah jelas di panduan |
+| Penataan kabel | Apakah tempat menyatukan kabel dan cara melewatkannya sudah jelas |
+| Tempat meletakkan | Apakah luas tempat pemasangan sudah jelas |
+| Ketentuan harga | Apakah cara penampilan harga dan jumlah total yang dibayar sudah jelas di panduan |
+
+## Pemeriksaan setelah pemasangan
+
+Setelah dipasang, pastikan perangkat yang dihubungkan tampil dan operasi peralihan dapat dilakukan. Jika tidak tampil, tinjau kembali urutan menghubungkan. Jika sulit beralih, sesuaikan tempat mengoperasikannya.
+
+## Ringkasan
+
+- Sebelum memasang, periksa perangkat yang dihubungkan, cara menghubungkan, cara beralih, penataan kabel, tempat meletakkan, dan ketentuan harga
+- Setelah dipasang, pastikan perangkat tampil dan operasi dapat dilakukan
+- Jika tidak tampil, sesuaikan urutan menghubungkan dan tempat mengoperasikannya
+
+## Referensi
+
+- Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)
+- Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)
