@@ -3,6 +3,7 @@ layout: post
 title: "Web会議の音声チェック — 聞き取りにくさを切り分ける手順"
 description: "Web会議で声が聞き取りにくいときに、自分のマイク・部屋の音・回線・アプリ設定の順で切り分ける確認手順を整理します。"
 category: device
+translation_key: iteration-144-web-meeting-audio-check
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
 affiliate: true

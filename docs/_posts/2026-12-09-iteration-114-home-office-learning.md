@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークと副業の学習習慣 — 学びを続ける時間の作り方"
 description: "在宅ワークと副業を続けながら学習を習慣にするための、時間の確保と続け方の工夫を整理します。"
 category: learn
+translation_key: iteration-114-home-office-learning
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true

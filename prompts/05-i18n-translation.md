@@ -63,6 +63,13 @@
    iteration-105-home-office-peripherals (12/09), iteration-107-home-office-communication (12/09),
    iteration-108-home-office-scheduling (12/09), iteration-120-home-office-finance (12/09),
    iteration-124-home-office-stress (12/09), iteration-126-home-office-data (12/09),
+   iteration-066-used-pc-windows11 (12/09), iteration-069-video-school-checklist (12/09),
+   iteration-070-home-office-expenses (12/09), iteration-082-home-office-line-switch (12/09),
+   iteration-083-home-office-power (12/09), iteration-114-home-office-learning (12/09),
+   iteration-115-home-office-freelance-business (12/09), iteration-117-home-office-focus (12/09),
+   iteration-118-home-office-side-business (12/09), iteration-122-home-office-environment (12/09),
+   iteration-139-home-office-network (12/09), iteration-142-affiliate-advertising-checklist (12/10),
+   iteration-143-work-start-check (12/11), iteration-144-web-meeting-audio-check (12/11)
    iteration-131-home-office-collaboration (12/09), iteration-136-home-office-motivation (12/09),
    iteration-138-home-office-device-maintenance (12/09),
    business-card-ordering-checklist, business-new-year-card-printing, cloud-storage-sharing-checklist,

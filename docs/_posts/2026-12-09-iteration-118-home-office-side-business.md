@@ -3,6 +3,7 @@ layout: post
 title: "在宅で副業を始める — 開業準備と最初の一歩"
 description: "在宅で副業を始めるときの、目的の整理、届出、仕事の選び方と進め方を整理します。本業との時間配分の決め方もあわせて紹介します。"
 category: business
+translation_key: iteration-118-home-office-side-business
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true

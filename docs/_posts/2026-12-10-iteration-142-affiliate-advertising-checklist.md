@@ -3,6 +3,7 @@ layout: post
 title: "アフィリエイト広告を記事に入れる前の表示・内容・提携確認"
 description: "副業・在宅ワークの情報発信でアフィリエイト広告を使うとき、広告表示、事実と推奨の分離、提携条件、出典と確認日を整理する。特定商品は推奨しない。"
 category: business
+translation_key: iteration-142-affiliate-advertising-checklist
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
 ---

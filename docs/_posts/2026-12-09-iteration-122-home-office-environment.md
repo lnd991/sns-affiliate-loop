@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの作業環境の総合設計 — 集中と創造を両立する場所"
 description: "在宅ワークの作業場所を、集中と休憩の両立を軸に設計する考え方を整理します。仕事の区切りを作る配置の工夫を紹介します。"
 category: desk
+translation_key: iteration-122-home-office-environment
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
 affiliate: true

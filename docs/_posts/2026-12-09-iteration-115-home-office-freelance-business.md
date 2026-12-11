@@ -3,6 +3,7 @@ layout: post
 title: "フリーランスの経費計上と請求手続き — 収入を守る実務"
 description: "フリーランスとして経費を記録し、請求手続きを進めるときの実務上の確認点を整理します。"
 category: business
+translation_key: iteration-115-home-office-freelance-business
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
 affiliate: true

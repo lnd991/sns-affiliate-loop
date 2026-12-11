@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの電源とコンセント — 安全に作業を続けるための配線と機器選び"
 description: "在宅ワークで使用するPCやモニタ、周辺機器の電源とコンセントの選び方、安全な配線のポイントを整理します。電気安全ガイドラインと実際の配線実務に基づき、火災リスクや機器トラブルを防ぐためのチェックリストを提示します。"
 category: network
+translation_key: iteration-083-home-office-power
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true

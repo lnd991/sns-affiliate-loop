@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの集中力 — マルチタスクを避ける環境づくり"
 description: "在宅ワークで集中を保つために、マルチタスクを避け、環境と作業の区切りを整える方法を整理します。"
 category: desk
+translation_key: iteration-117-home-office-focus
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
 affiliate: true

@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの光回線乗り換えと事務手続き — 事業者変更のチェックリスト"
 description: "在宅ワークの通信品質を維持・向上させるため、光回線の乗り換え時の事務手続きと確認すべきポイントを整理します。総務省・事業者公式サイトの情報に基づき、手順と注意点をまとめます。"
 category: network
+translation_key: iteration-082-home-office-line-switch
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
 affiliate: true

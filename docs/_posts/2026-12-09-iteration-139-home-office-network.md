@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの回線選定とWi-Fi — 安定と安全を両立する"
 description: "在宅ワークの回線選定とWi-Fi環境について、安定性とセキュリティの確認点を整理します。"
 category: network
+translation_key: iteration-139-home-office-network
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
 affiliate: true

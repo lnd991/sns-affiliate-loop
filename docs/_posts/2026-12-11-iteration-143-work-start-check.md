@@ -3,6 +3,7 @@ layout: post
 title: "在宅ワークの始業前チェック — 5分で確認する電源・通信・資料"
 description: "在宅ワークの始業前に5分で確認したい電源・充電、通信、入力機器、資料と姿勢を、順番に点検する手順を整理します。"
 category: desk
+translation_key: iteration-143-work-start-check
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
 ---
