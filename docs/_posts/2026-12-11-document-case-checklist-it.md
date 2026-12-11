@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifica prima di introdurre una custodia per documenti — documenti da inserire e dimensioni"
-description: "Procedura per verificare l'ambito dei documenti da inserire, le dimensioni, il luogo di conservazione, il numero di divisori, il modo di aprire e chiudere e le condizioni di prezzo prima di introdurre una custodia per documenti."
+title: "Verifiche prima di introdurre una custodia portadocumenti — documenti da inserire e dimensioni"
+description: "Riassumiamo i passi per verificare l'ambito dei documenti da inserire, le dimensioni, il luogo di conservazione, il numero di divisori, il modo di aprire e chiudere e le condizioni di prezzo prima di introdurre una custodia portadocumenti."
 category: business
 translation_key: document-case-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
 ---
 
-Quando si vogliono conservare insieme i documenti, si può considerare l'introduzione di una custodia per documenti. Prima di scegliere, è importante verificare l'ambito dei documenti da inserire e le dimensioni. Per la conservazione verticale dei documenti vedi anche la verifica prima di introdurre un porta-file; per la gestione dei documenti non necessari vedi anche la verifica prima di introdurre un distruggidocumenti. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si vogliono raccogliere e conservare insieme i documenti, può capitare di valutare l'introduzione di una custodia portadocumenti. Prima di sceglierla è importante verificare l'ambito dei documenti da inserire e le dimensioni. Per la conservazione verticale dei documenti consulta anche le verifiche prima dell'acquisto di un portadocumenti verticale, e per il trattamento dei documenti inutili le verifiche prima dell'acquisto di un distruggidocumenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Voci da verificare prima dell'introduzione
 
-Prima di introdurla, verifica i seguenti punti.
+Prima di introdurla, verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Ambito dei documenti da inserire | Sono decisi i tipi e la quantità di documenti da inserire? |
-| Dimensioni | Le dimensioni sono sufficienti a contenere i documenti, come indicato nelle istruzioni? |
-| Luogo di conservazione | È garantito il luogo in cui conservare la custodia? |
-| Numero di divisori | Il numero di divisori è verificabile nelle istruzioni? |
+| Ambito dei documenti da inserire | Sono definiti il tipo e la quantità di documenti da inserire? |
+| Dimensioni | Le dimensioni sono sufficienti a contenere i documenti e si capiscono dalle indicazioni? |
+| Luogo di conservazione | È garantito lo spazio dove conservare la custodia? |
+| Numero di divisori | Il numero di divisori si può verificare dalle indicazioni? |
 | Modo di aprire e chiudere | Il modo di aprire e chiudere è chiaro? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione
 
-Dopo averla introdotta, inserisci i documenti e verifica che si possa aprire e chiudere e che entri nel luogo di conservazione. Se non entrano, rivedi l'ambito dei documenti da inserire. Se il luogo di conservazione non è adatto, regola la posizione.
+Dopo averla introdotta, inserisci i documenti e verifica che si apra e si chiuda e che entri nel luogo di conservazione. Se non entrano, rivedi l'ambito dei documenti da inserire. Se il luogo di conservazione non è adatto, regola la posizione.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare l'ambito dei documenti, le dimensioni, il luogo di conservazione, il numero di divisori, il modo di aprire e chiudere e le condizioni di prezzo
-- Dopo l'introduzione inserire i documenti e verificare che si possa aprire e chiudere e che entri nel luogo di conservazione
+- Prima di introdurla verificare l'ambito dei documenti, le dimensioni, il luogo di conservazione, il numero di divisori, il modo di aprire e chiudere e le condizioni di prezzo
+- Dopo l'introduzione inserire i documenti e verificare che si apra e si chiuda e che entri nel luogo di conservazione
 - Se non entrano, rivedere l'ambito dei documenti da inserire
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

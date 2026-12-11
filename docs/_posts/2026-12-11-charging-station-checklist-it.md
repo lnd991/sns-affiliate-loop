@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifica preliminare per la stazione di ricarica — dispositivi da ricaricare e luogo di collocazione"
-description: "Procedura per verificare, prima di introdurre una stazione di ricarica, i dispositivi da ricaricare, il luogo di collocazione, l'alimentazione, la necessità di ricarica simultanea e le condizioni di prezzo."
+title: "Controlli prima di introdurre una stazione di ricarica — verificare i dispositivi da ricaricare e il luogo di collocazione"
+description: "Riassumiamo i passi per verificare dispositivi da ricaricare, luogo di collocazione, alimentazione, necessità di ricarica simultanea e condizioni di prezzo prima di introdurre una stazione di ricarica."
 category: device
 translation_key: charging-station-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
 ---
 
-Quando si ricaricano più dispositivi insieme, si può considerare l'uso di una stazione di ricarica. Prima di scegliere è importante verificare i dispositivi da ricaricare e il luogo di collocazione. Per la ricarica via cavo vedi anche la verifica preliminare per l'acquisto del caricatore USB-C; per la ricarica a induzione vedi anche la [verifica preliminare per il caricatore wireless](/it/2026/12/11/wireless-charger-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si ricaricano più dispositivi insieme, può essere utile valutare l'introduzione di una stazione di ricarica. Prima della scelta è importante verificare i dispositivi da ricaricare e il luogo di collocazione. Per la ricarica tramite cavo consulta anche i controlli prima di introdurre un caricabatterie USB-C, e per la ricarica a induzione i controlli prima di introdurre un caricabatterie a induzione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'introduzione
 
-Prima di introdurla, verifica i seguenti punti.
+Prima di introdurre la stazione di ricarica verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Dispositivi da ricaricare | Sono stati stabiliti il tipo e il numero di dispositivi da ricaricare? |
-| Luogo di collocazione | È stato individuato uno spazio sulla scrivania dove collocarla? |
-| Alimentazione | Il metodo di presa di corrente è disponibile nell'ambiente in cui la utilizzi? |
+| Dispositivi da ricaricare | Sono stati stabiliti i tipi e il numero dei dispositivi da ricaricare? |
+| Luogo di collocazione | È stato assicurato uno spazio sulla scrivania per collocarla? |
+| Alimentazione | Il metodo per prendere l'alimentazione è disponibile nell'ambiente di utilizzo? |
 | Gestione dei cavi | I cavi non ostacolano il lavoro? |
 | Ricarica simultanea | È necessario ricaricare più dispositivi contemporaneamente? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il modo di indicare il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione
 
-Dopo averla introdotta, verifica che i dispositivi da ricaricare possano essere appoggiati e che la ricarica inizi. Se il luogo di collocazione non è adatto, regolane la posizione. Se i cavi sono d'ingombro, rivedi la loro gestione.
+Una volta introdotta, verifica che i dispositivi da ricaricare possano essere appoggiati e che la ricarica inizi. Se il luogo di collocazione non è adatto, regola la posizione. Se i cavi sono d'intralcio, rivedi la loro gestione.
 
 ## Riepilogo
 
 - Prima dell'introduzione verificare dispositivi da ricaricare, luogo di collocazione, alimentazione, gestione dei cavi, ricarica simultanea e condizioni di prezzo
 - Dopo l'introduzione verificare che i dispositivi da ricaricare possano essere appoggiati e che la ricarica inizi
-- Se il luogo di collocazione non è adatto, regolarne la posizione
+- Se il luogo di collocazione non è adatto, regolare la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

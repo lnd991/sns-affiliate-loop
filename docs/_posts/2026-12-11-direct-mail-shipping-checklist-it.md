@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Procedura per ordinare un servizio di spedizione di direct mail — verifica del materiale da inviare e come procedere"
-description: "Procedura per verificare tipo di invio, gestione dei dati dei destinatari, periodo di spedizione, quantità, condizioni di prezzo e trattamento dei dati personali quando si ordina un servizio di spedizione di direct mail."
+title: "Procedura per ordinare un servizio di spedizione di direct mail — verifica dei materiali e come procedere"
+description: "Riassumiamo i passi per verificare il tipo di materiale da spedire, il trattamento dei dati dei destinatari, i tempi di spedizione, la quantità, le condizioni di prezzo e la gestione dei dati personali quando si ordina un servizio di spedizione di direct mail."
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 ---
 
-Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di ordinare è importante decidere il tipo di materiale da inviare, come gestire i dati dei destinatari e il periodo di spedizione. Per le comunicazioni via e-mail si può consultare anche la verifica prima dell'uso dell'invio e-mail, e per la conservazione e la spedizione dei prodotti la verifica prima dell'uso del magazzino logistico. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche i controlli prima dell'utilizzo della consegna e-mail, e per la conservazione e la spedizione dei prodotti i controlli prima dell'utilizzo di un magazzino logistico. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'ordine
+## Voci da verificare prima dell'ordine
 
-Prima di ordinare, verifica i seguenti punti.
+Prima di effettuare l'ordine, verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Tipo di materiale da inviare | Sono decisi il tipo e la quantità di lettere di accompagnamento e simili da inviare? |
-| Dati dei destinatari | Sono decisi il formato dei dati dei destinatari e il modo in cui consegnarli? |
-| Periodo di spedizione | Si conoscono il periodo di spedizione e la data prevista di consegna? |
-| Ambito del lavoro | È chiaro l'ambito delle operazioni affidate, come l'inserimento in busta e l'applicazione delle etichette? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo da pagare? |
-| Trattamento dei dati personali | Sono chiari il luogo di conservazione dei dati dei destinatari e l'ambito di utilizzo? |
+| Tipo di materiale da spedire | Sono decisi il tipo e la quantità di lettere di accompagnamento e simili da inviare? |
+| Dati dei destinatari | Sono decisi il formato dei dati dei destinatari e il metodo per consegnarli? |
+| Tempi di spedizione | Si conoscono il periodo di spedizione e la consegna prevista al destinatario? |
+| Ambito del lavoro | È chiaro l'ambito delle operazioni richieste, come l'inserimento in busta o l'applicazione delle etichette? |
+| Condizioni di prezzo | Si conoscono il metodo di indicazione del prezzo e l'importo totale effettivamente da pagare? |
+| Trattamento dei dati personali | Si conoscono il luogo di conservazione e l'ambito di utilizzo dei dati dei destinatari? |
 
-## Dopo l'ordine
+## Verifica dopo l'ordine
 
-Una volta avviato l'incarico, verifica che la quantità del materiale da inviare e i dati dei destinatari corrispondano a quanto indicato. Se il periodo di spedizione non si adatta al flusso di lavoro, rivedilo. Condividi i dati dei destinatari solo nella misura necessaria per il lavoro e rivedi il trattamento dei dati quando non servono più.
+Una volta iniziato l'incarico, verifica che la quantità di materiale da spedire e i dati dei destinatari corrispondano a quanto indicato. Se i tempi di spedizione non si adattano al flusso di lavoro, rivedi il periodo. Condividi i dati dei destinatari solo nella misura necessaria al lavoro e rivedi il trattamento dei dati diventati non più necessari.
 
 ## Riepilogo
 
-- Prima dell'ordine verificare tipo di materiale da inviare, dati dei destinatari, periodo di spedizione, ambito del lavoro, condizioni di prezzo e trattamento dei dati personali
-- Verificare che la quantità del materiale da inviare e i dati dei destinatari corrispondano a quanto indicato
-- Condividere i dati dei destinatari solo nella misura necessaria per il lavoro e rivedere il trattamento dei dati quando non servono più
+- Prima dell'ordine verificare tipo di materiale da spedire, dati dei destinatari, tempi di spedizione, ambito del lavoro, condizioni di prezzo e trattamento dei dati personali
+- Verificare che la quantità di materiale da spedire e i dati dei destinatari corrispondano a quanto indicato
+- Condividere i dati dei destinatari solo nella misura necessaria al lavoro e rivedere il trattamento dei dati non più necessari
 
 ## Fonti
 
-- Commissione per la protezione delle informazioni personali del Giappone (PPC), «Legge sulla protezione delle informazioni personali e norme correlate»: [Pagina](https://www.ppc.go.jp/personalinfo/) (verificato: 2026-12-11)
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e norme correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
+- Commissione giapponese per la protezione delle informazioni personali (Personal Information Protection Commission) «Legge sulla protezione delle informazioni personali ecc.»: [Pagina](https://www.ppc.go.jp/personalinfo/) (verificato il: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sui premi e sulle rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

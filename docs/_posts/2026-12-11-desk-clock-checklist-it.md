@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre l'orologio da tavolo — posizione e visibilità del display"
-description: "Procedura per verificare, prima di introdurre un orologio da tavolo, la posizione, la visibilità del display, l'alimentazione, la regolazione dell'ora e le condizioni di prezzo."
+title: "Controlli prima di acquistare un orologio da tavolo — verificare la posizione e la leggibilità del display"
+description: "Riassumiamo i passi per verificare posizione, leggibilità del display, alimentazione, regolazione dell'ora, stabilità e condizioni di prezzo prima di acquistare un orologio da tavolo."
 category: desk
 translation_key: desk-clock-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
 ---
 
-Quando si controlla l'ora sulla scrivania, si può considerare l'introduzione di un orologio da tavolo. Prima di sceglierlo è importante verificare la posizione e la visibilità del display. Per la disposizione sulla scrivania si può consultare anche l'organizzazione della scrivania per il lavoro da casa, e per il luogo dove mettere le note la [verifica prima di introdurre la lavagna bianca da scrivania](/it/2026/12/11/desk-whiteboard-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se controlli l'ora sulla scrivania, può essere utile valutare l'acquisto di un orologio da tavolo. Prima della scelta è importante verificare la posizione e la leggibilità del display. Per la disposizione sulla scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per dove mettere i memo anche i controlli prima dell'acquisto di una lavagna bianca da scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Posizione | È stato assicurato uno spazio sulla scrivania dove mettere l'orologio? |
-| Visibilità del display | La dimensione è tale da vedere l'ora dalla posizione seduta? È stato verificato nelle istruzioni? |
-| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente di utilizzo? |
-| Regolazione dell'ora | Il metodo per regolare l'ora è chiaro? |
-| Stabilità | La disposizione scelta evita che cada quando viene appoggiato? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Posizione | Hai spazio per appoggiare l'orologio sulla scrivania? |
+| Leggibilità del display | La dimensione permette di leggere l'ora dalla posizione seduta? L'hai verificato nelle istruzioni? |
+| Alimentazione | Il metodo di alimentazione è disponibile nel tuo ambiente d'uso? |
+| Regolazione dell'ora | È chiaro come regolare l'ora? |
+| Stabilità | L'appoggio è stabile e difficile da ribaltare? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averlo introdotto, verifica che l'ora sia visibile dalla posizione seduta e che l'ora sia corretta. Se è difficile da vedere, regola la posizione. Se tende a cadere, rivedi il modo in cui è appoggiato.
+Dopo l'acquisto controlla che l'ora sia leggibile dalla posizione seduta e che sia corretta. Se è difficile da leggere, regola la posizione. Se si ribalta facilmente, rivedi come l'hai appoggiato.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare posizione, visibilità del display, alimentazione, regolazione dell'ora, stabilità e condizioni di prezzo
-- Dopo l'introduzione verificare che l'ora sia visibile dalla posizione seduta e che l'ora sia corretta
-- Se è difficile da vedere, regolare la posizione
+- Prima dell'acquisto verificare posizione, leggibilità del display, alimentazione, regolazione dell'ora, stabilità e condizioni di prezzo
+- Dopo l'acquisto controllare che l'ora sia leggibile dalla posizione seduta e che sia corretta
+- Se è difficile da leggere, regolare la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

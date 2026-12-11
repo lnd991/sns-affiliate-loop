@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifica prima dell'acquisto di una ciabatta elettrica multiuso — i dispositivi da collegare e il luogo di installazione"
-description: "Procedura per verificare i dispositivi da collegare, il luogo di installazione, la lunghezza del cavo, il numero di prese, la presenza di interruttore e le condizioni di prezzo prima di introdurre una ciabatta elettrica multiuso."
+title: "Verifiche prima di introdurre una ciabatta elettrica (presa multipla) — controllo dei dispositivi da collegare e del luogo di collocazione"
+description: "Riassumiamo i passaggi per verificare dispositivi da collegare, luogo di collocazione, lunghezza del cavo, numero di prese, presenza di interruttore e condizioni economiche prima di introdurre una ciabatta elettrica (presa multipla)."
 category: desk
 translation_key: power-tap-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
 ---
 
-Quando si usa una ciabatta elettrica multiuso intorno alla scrivania, è importante verificare prima i dispositivi da collegare e il luogo di installazione, e poi scegliere. Se si organizzano in anticipo il tipo e il numero di dispositivi da collegare e lo spazio disponibile nel luogo di installazione, la scelta diventa più semplice. Per un quadro generale del cablaggio consulta anche la guida all'alimentazione elettrica e alle prese per il lavoro da casa; per un'altra soluzione di alimentazione consulta anche la verifica prima dell'acquisto di una stazione di alimentazione portatile. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si usa una ciabatta elettrica (presa multipla) attorno alla scrivania, è importante verificare prima i dispositivi da collegare e il luogo di collocazione, e poi scegliere. Organizzare tipi e numero dei dispositivi da collegare e lo spazio disponibile nel luogo di collocazione rende più facile la scelta. Per il concetto generale del cablaggio consulta anche alimentazione e prese elettriche per il lavoro da casa, e per un altro tema legato all'alimentazione le [verifiche prima di introdurre un alimentatore portatile](/it/2026/12/11/portable-power-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Voci da verificare prima dell'introduzione
 
-Prima di procedere all'acquisto, verifica i seguenti punti.
+Prima di introdurre la ciabatta elettrica, verifica le seguenti voci.
 
-| Elemento da verificare | Cosa verificare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Dispositivi da collegare | Sono chiari il tipo e il numero dei dispositivi che si prevede di collegare? |
-| Luogo di installazione | Sono chiari il luogo previsto e lo spazio disponibile intorno? |
-| Lunghezza del cavo | La documentazione indica la lunghezza dalla presa elettrica al luogo di installazione? |
-| Numero di prese | È chiaro il numero di prese necessarie rispetto ai dispositivi che si prevede di collegare? |
-| Presenza di interruttore | La documentazione indica se è presente un interruttore e come si aziona? |
-| Condizioni di prezzo | La documentazione indica le modalità di indicazione del prezzo e l'importo totale da pagare? |
+| Dispositivi da collegare | Sono chiari tipi e numero dei dispositivi che si intende collegare? |
+| Luogo di collocazione | Sono chiari il luogo in cui collocarla e lo spazio circostante? |
+| Lunghezza del cavo | La lunghezza dalla presa a muro al luogo di collocazione è indicata nelle istruzioni? |
+| Numero di prese | È chiaro il numero di prese necessarie rispetto ai dispositivi che si intende collegare? |
+| Presenza di interruttore | Sono chiari la presenza dell'interruttore e come si aziona secondo le istruzioni? |
+| Condizioni economiche | Sono chiari le modalità di indicazione del prezzo e l'importo totale da pagare secondo le istruzioni? |
 
-## Verifiche dopo l'acquisto
+## Verifica dopo l'introduzione
 
-Dopo l'acquisto, collega effettivamente i dispositivi e verifica che la ciabatta trovi posto nel luogo di installazione. Se è difficile posizionarla, regola la posizione; se il cavo non ha margine sufficiente, rivedi la disposizione.
+Una volta introdotta, collega effettivamente i dispositivi e verifica che entrino nel luogo di collocazione. Se è difficile posizionarla, regola il luogo; se non c'è margine per il cavo, rivedi la disposizione.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare i dispositivi da collegare, il luogo di installazione, la lunghezza del cavo, il numero di prese, la presenza di interruttore e le condizioni di prezzo
-- Dopo l'acquisto collegare effettivamente i dispositivi e verificare che la ciabatta trovi posto nel luogo di installazione
-- Se è difficile posizionarla, regolare la posizione; se il cavo non ha margine sufficiente, rivedere la disposizione
+- Prima dell'introduzione verificare dispositivi da collegare, luogo di collocazione, lunghezza del cavo, numero di prese, presenza di interruttore e condizioni economiche
+- Dopo l'introduzione collegare effettivamente i dispositivi e verificare che entrino nel luogo di collocazione
+- Se è difficile posizionarla regolare il luogo, e se non c'è margine per il cavo rivedere la disposizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

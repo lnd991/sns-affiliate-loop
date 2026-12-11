@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Procedura di presentazione della comunicazione di apertura dell'attività — preparazione per il titolare di ditta individuale"
-description: "Procedura per verificare, prima di presentare la comunicazione di apertura dell'attività, il contenuto dell'attività, la data di apertura, il domicilio fiscale, l'ufficio di presentazione e la conservazione della copia, nella preparazione dell'avvio come titolare di ditta individuale."
+title: "Come presentare la dichiarazione di apertura d'impresa — preparazione per i lavoratori autonomi"
+description: "Riassumiamo i passi per verificare il contenuto dell'attività, la data di inizio, il domicilio fiscale, l'ufficio competente e la conservazione delle copie prima di presentare la dichiarazione di apertura d'impresa."
 category: business
 translation_key: business-opening-notification-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 ---
 
-Quando si inizia a lavorare come titolare di ditta individuale, è necessario preparare le comunicazioni relative all'apertura dell'attività. Prima di presentare, verificare le voci da indicare, l'ufficio a cui presentare e il metodo di conservazione della copia rende la procedura più agevole. Per come iniziare un lavoro secondario da casa e per l'organizzazione delle fatture, possono essere utili anche le guide «Iniziare un lavoro secondario da casa» e «Contabilizzazione delle spese e procedure di fatturazione per i liberi professionisti». Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se inizi a lavorare come lavoratore autonomo, devi preparare le comunicazioni legate all'apertura dell'attività. Prima di presentarle, verificare le voci da compilare, l'ufficio competente e come conservare le copie rende più semplice procedere. Per iniziare un'attività secondaria da casa consulta anche come iniziare un'attività secondaria da casa, e per l'organizzazione di fatture e spese l'articolo su come registrare le spese e gestire le fatture da freelance. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima della presentazione
+## Punti da verificare prima della presentazione
 
-Prima di presentare, verifica i seguenti punti.
+Prima di presentare verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Contenuto dell'attività | È possibile indicare il contenuto dell'attività svolta in modo adeguato al lavoro? |
-| Data di apertura | È stata decisa la data in cui inizia l'attività? |
-| Domicilio fiscale | È stato deciso l'indirizzo da indicare come domicilio fiscale? |
-| Nome commerciale | È stata decisa la denominazione da usare quando si utilizza un nome commerciale? |
-| Ufficio di presentazione | Sono chiari lo sportello a cui presentare e il metodo di presentazione? |
-| Conservazione della copia | È stato deciso il luogo in cui conservare la copia restituita dopo la presentazione? |
+| Contenuto dell'attività | Puoi descrivere il contenuto dell'attività in modo adeguato al lavoro svolto? |
+| Data di inizio | Hai deciso la data in cui inizi l'attività? |
+| Domicilio fiscale | Hai deciso l'indirizzo da indicare come domicilio fiscale? |
+| Nome commerciale | Se usi un nome commerciale, hai deciso come scriverlo? |
+| Ufficio competente | Sai a quale sportello presentarla e con quale modalità? |
+| Conservazione delle copie | Hai deciso dove conservare la copia che ti viene restituita dopo la presentazione? |
 
 ## Verifica dopo la presentazione
 
-Terminata la presentazione, conserva la copia e organizzala insieme ai registri relativi all'attività. Se cambiano le voci indicate, come l'indirizzo o il nome commerciale, verifica se sono necessarie le relative procedure. Per le valutazioni individuali di natura fiscale, procedi verificando in base al contenuto delle operazioni.
+Terminata la presentazione, conserva la copia e organizzala insieme ai documenti relativi all'attività. Se cambiano le voci indicate, come l'indirizzo o il nome commerciale, verifica se è necessaria una comunicazione. Per le valutazioni fiscali specifiche, procedi verificando caso per caso in base al contenuto delle operazioni.
 
 ## Riepilogo
 
-- Prima della presentazione verificare il contenuto dell'attività, la data di apertura, il domicilio fiscale, il nome commerciale, l'ufficio di presentazione e la conservazione della copia
-- Dopo la presentazione conservare la copia e organizzarla insieme ai registri dell'attività
-- Se cambia il contenuto indicato, verificare se sono necessarie le relative procedure
+- Prima della presentazione verificare il contenuto dell'attività, la data di inizio, il domicilio fiscale, il nome commerciale, l'ufficio competente e la conservazione delle copie
+- Dopo la presentazione conservare la copia e organizzarla insieme ai documenti dell'attività
+- Se cambiano le voci indicate, verificare se è necessaria una comunicazione
 
 ## Fonti
 
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Lavoro secondario e doppio impiego»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificato: 2026-12-11)
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Attività secondaria e contemporanea»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificato il: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un cavo USB-C — come scegliere lunghezza e connettore"
-description: "Procedura per verificare dispositivi da utilizzare, lunghezza necessaria, orientamento del connettore, disposizione del cavo e condizioni di prezzo prima di scegliere un cavo USB-C."
+title: "Controlli prima di acquistare un cavo USB-C — come scegliere lunghezza e connettore"
+description: "Riassumiamo i passi per verificare i dispositivi da usare, la lunghezza necessaria, l'orientamento del connettore, la disposizione del cavo e le condizioni di prezzo prima di scegliere un cavo USB-C."
 category: device
 translation_key: usb-c-cable-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
 ---
 
-Per la connessione e la ricarica dei dispositivi, la lunghezza e l'orientamento del connettore di un cavo USB-C influenzano l'usabilità. Prima della scelta è importante verificare la distanza tra il dispositivo da utilizzare e la posizione in cui si trova. Per la verifica dell'ambiente di connessione sono utili anche il controllo prima di introdurre un hub USB-C e il controllo prima di introdurre un caricabatterie USB-C. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Per collegare e caricare i dispositivi, la lunghezza e l'orientamento del connettore di un cavo USB-C influiscono sulla praticità d'uso. Prima di scegliere è importante verificare la distanza tra i dispositivi da usare e la posizione. Per l'ambiente di connessione consulta anche i controlli prima dell'acquisto di un hub USB-C, e per il caricatore i controlli prima dell'acquisto di un caricatore USB-C. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurlo, verificare i seguenti elementi.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa verificare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Dispositivi da utilizzare | Sono chiari il dispositivo da collegare e la posizione del connettore? |
-| Lunghezza necessaria | La lunghezza è adatta alla distanza tra dispositivo e punto di connessione? |
-| Orientamento del connettore | L'orientamento del connettore è adatto alla porta del dispositivo? |
+| Dispositivi da usare | Sono chiari i dispositivi da collegare e la posizione del connettore? |
+| Lunghezza necessaria | La lunghezza è adatta alla distanza tra il dispositivo e il punto di connessione? |
+| Orientamento del connettore | L'orientamento del connettore corrisponde alla porta del dispositivo? |
 | Disposizione del cavo | La disposizione del cavo non ostacola lo spazio di lavoro? |
-| Metodo di conservazione | La lunghezza consente di riporlo quando non è in uso? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Metodo di conservazione | La lunghezza consente di riporlo quando non viene usato? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averlo introdotto, verificare che i dispositivi collegati funzionino e che la lunghezza del cavo sia sufficiente. Se la lunghezza non è adatta, rivedere la disposizione. Il cavo in eccesso va raccolto in un punto che non intralci il lavoro.
+Dopo l'acquisto verifica che i dispositivi collegati funzionino e che la lunghezza del cavo sia sufficiente. Se la lunghezza non è adatta, rivedi la posizione. Riunisci il cavo in eccesso in un punto che non ostacoli il lavoro.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare dispositivi da utilizzare, lunghezza necessaria, orientamento del connettore, disposizione del cavo, metodo di conservazione e condizioni di prezzo
-- Dopo l'introduzione verificare che i dispositivi collegati funzionino e che la lunghezza del cavo sia sufficiente
-- Se la lunghezza non è adatta, rivedere la disposizione
+- Prima dell'acquisto verificare dispositivi da usare, lunghezza necessaria, orientamento del connettore, disposizione del cavo, metodo di conservazione e condizioni di prezzo
+- Dopo l'acquisto verificare che i dispositivi collegati funzionino e che la lunghezza del cavo sia sufficiente
+- Se la lunghezza non è adatta, rivedere la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre un vassoio da scrivania — verificare gli oggetti da appoggiare e le dimensioni"
-description: "Procedura per verificare l'ambito degli oggetti da appoggiare, il posto, le dimensioni, la stabilità, il metodo di riporre e le condizioni di prezzo prima di introdurre un vassoio da scrivania."
+title: "Controlli prima di introdurre un vassoio da scrivania — verificare cosa appoggiare e le dimensioni"
+description: "Riassumiamo i passi per verificare l'ambito degli oggetti da appoggiare, la posizione, le dimensioni, la stabilità, il metodo di riposizione e le condizioni di prezzo prima di introdurre un vassoio da scrivania."
 category: desk
 translation_key: desk-tray-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
 ---
 
-Quando si raccolgono piccoli oggetti sulla scrivania, si può considerare l'introduzione di un vassoio da scrivania. Prima di scegliere è importante verificare l'ambito degli oggetti da appoggiare e il posto in cui metterlo. Per la disposizione sulla scrivania si può fare riferimento anche all'organizzazione della scrivania per il lavoro da casa, e per riporre gli strumenti di scrittura alla verifica preliminare del portapenne. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se vuoi raccogliere i piccoli oggetti sulla scrivania, può valere la pena valutare l'introduzione di un vassoio da scrivania. Prima di scegliere è importante verificare l'ambito degli oggetti da appoggiare e il punto in cui collocarlo. Per la disposizione sulla scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per riporre gli strumenti di scrittura i [controlli prima dell'acquisto di un portapenne](/it/2026/12/11/pen-holder-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Voci da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurlo verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Ambito degli oggetti da appoggiare | Sono stati decisi i tipi di piccoli oggetti da appoggiare? |
-| Posto | È stato assicurato lo spazio sulla scrivania dove mettere il vassoio? |
-| Dimensioni | Le dimensioni entrano nello spazio previsto? |
-| Stabilità | Il modo di appoggiarlo è tale da non farlo spostare? |
-| Metodo di riporre | Le dimensioni permettono di riporlo quando non si usa? |
-| Condizioni di prezzo | Sono chiari il modo di indicare il prezzo e l'importo totale effettivo? |
+| Ambito degli oggetti da appoggiare | I tipi di piccoli oggetti da appoggiare sono già decisi? |
+| Posizione | Hai assicurato lo spazio sulla scrivania dove mettere il vassoio? |
+| Dimensioni | Le dimensioni entrano nello spazio a disposizione? |
+| Stabilità | La disposizione scelta evita che il vassoio si sposti quando lo appoggi? |
+| Metodo di riposizione | Le dimensioni permettono di riporlo quando non lo usi? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, appoggia i piccoli oggetti e verifica se è facile estrarli. Se si sposta, regola il posto. Se è difficile metterli e toglierli, rivedi l'ambito degli oggetti da appoggiare.
+Una volta introdotto, appoggia i piccoli oggetti e verifica se è facile prenderli. Se si sposta, regola la posizione. Se è difficile accedervi, rivedi l'ambito degli oggetti da appoggiare.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare l'ambito degli oggetti da appoggiare, il posto, le dimensioni, la stabilità, il metodo di riporre e le condizioni di prezzo
-- Dopo l'introduzione appoggiare i piccoli oggetti e verificare se è facile estrarli
-- Se si sposta, regolare il posto
+- Prima di introdurlo verificare l'ambito degli oggetti da appoggiare, la posizione, le dimensioni, la stabilità, il metodo di riposizione e le condizioni di prezzo
+- Dopo l'introduzione appoggiare i piccoli oggetti e verificare se è facile prenderli
+- Se si sposta, regolare la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

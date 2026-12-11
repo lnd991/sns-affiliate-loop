@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifica prima di installare un supporto per tablet — dimensioni e posizione"
-description: "Procedura per verificare, prima di installare un supporto per tablet, le dimensioni del tablet, la posizione, la regolazione dell'angolo, il passaggio del cavo di ricarica e le condizioni di prezzo."
+title: "Controlli prima di installare un supporto per tablet — verifica di dimensioni e posizione"
+description: "Riassumiamo i passi per verificare le dimensioni del tablet, la posizione, la regolazione dell'angolazione, la gestione del cavo di ricarica e le condizioni di prezzo prima di installare un supporto per tablet."
 category: desk
 translation_key: tablet-stand-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
 ---
 
-Quando si usa un tablet per lavorare o guardare contenuti, si può considerare l'installazione di un supporto per tablet. Prima di scegliere è importante verificare le dimensioni del tablet e la posizione. Per come collocare i dispositivi piccoli vedi anche la [verifica prima di installare un supporto per smartphone](/it/2026/12/11/smartphone-stand-checklist/); per i documenti vedi anche la [verifica prima di installare un supporto per libri](/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si appoggia un tablet per lavorare o guardare contenuti, può capitare di valutare l'installazione di un supporto per tablet. Prima della scelta è importante controllare le dimensioni del tablet e la posizione. Per il posizionamento dei dispositivi piccoli consulta anche i controlli prima di installare un supporto per smartphone, e per l'appoggio dei documenti i controlli prima di installare un supporto per libri. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'installazione
+## Punti da verificare prima dell'installazione
 
 Prima di installare, verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Dimensione del tablet | Sono chiare le dimensioni e lo spessore del tablet da collocare? |
-| Posizione | È stato assicurato sulla scrivania lo spazio per collocare il supporto per tablet? |
-| Regolazione dell'angolo | Esiste un modo per regolare l'angolo dello schermo, ed è stato verificato nelle istruzioni? |
-| Stabilità | La collocazione è tale da non far cadere facilmente il tablet quando è appoggiato? |
-| Passaggio del cavo di ricarica | È possibile collocare il tablet con il cavo di ricarica inserito? |
-| Condizioni di prezzo | Sono chiari il modo di indicare il prezzo e l'importo totale effettivo da pagare? |
+| Dimensioni del tablet | Sono chiare le dimensioni e lo spessore del tablet da appoggiare? |
+| Posizione | È garantito uno spazio sulla scrivania dove collocare il supporto per tablet? |
+| Regolazione dell'angolazione | Esiste un metodo per regolare l'angolazione dello schermo, e l'hai verificato nelle istruzioni? |
+| Stabilità | La disposizione è tale da non far cadere facilmente il tablet quando è appoggiato? |
+| Gestione della ricarica | È possibile appoggiare il tablet con il cavo di ricarica inserito? |
+| Condizioni di prezzo | Sono chiari il modo di indicare il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'installazione
 
-Dopo l'installazione, colloca il tablet e verifica l'angolo e la stabilità. Se tende a cadere, regola la posizione. Se il cavo di ricarica dà fastidio, rivedi il passaggio del cavo.
+Dopo l'installazione, appoggia il tablet e controlla l'angolazione e la stabilità. Se tende a cadere, regola la posizione. Se il cavo di ricarica è d'intralcio, rivedi la gestione del cavo.
 
 ## Riepilogo
 
-- Prima dell'installazione verificare la dimensione del tablet, la posizione, la regolazione dell'angolo, la stabilità, il passaggio del cavo di ricarica e le condizioni di prezzo
-- Dopo l'installazione collocare il tablet e verificare l'angolo e la stabilità
+- Prima dell'installazione verificare le dimensioni del tablet, la posizione, la regolazione dell'angolazione, la stabilità, la gestione della ricarica e le condizioni di prezzo
+- Dopo l'installazione appoggiare il tablet e controllare l'angolazione e la stabilità
 - Se tende a cadere, regolare la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre gli altoparlanti per PC — verificare collegamento e posizione"
-description: "Procedura per verificare metodo di collegamento, posizione, regolazione del volume, alimentazione e condizioni di prezzo prima di introdurre altoparlanti per PC."
+title: "Controlli prima di acquistare casse per PC — verificare il collegamento e la posizione"
+description: "Riassumiamo i passi per verificare il metodo di collegamento, la posizione, la regolazione del volume, l'alimentazione e le condizioni di prezzo prima di acquistare casse per PC."
 category: device
 translation_key: pc-speaker-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
 ---
 
-Quando si ascolta l'audio del PC tramite altoparlanti, si può considerare l'acquisto di altoparlanti per PC. Prima di scegliere, è importante verificare il metodo di collegamento e la posizione. Per la procedura di verifica dell'audio vedi anche la guida al controllo audio delle riunioni web; per la gestione delle cuffie vedi anche la guida alla scelta delle cuffie per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se si vuole ascoltare l'audio del PC dalle casse, può essere utile valutare l'acquisto di casse per PC. Prima della scelta è importante verificare il metodo di collegamento e la posizione. Per la procedura di verifica dell'audio consulta anche il controllo audio per le riunioni online, e per la gestione degli headset la scelta dell'headset per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurli, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Metodo di collegamento | Il metodo di collegamento al PC è verificabile nelle indicazioni? |
-| Posizione | È possibile ricavare sulla scrivania lo spazio dove collocare gli altoparlanti? |
+| Metodo di collegamento | Il metodo per collegare le casse al PC è indicato nelle istruzioni? |
+| Posizione | C'è spazio sulla scrivania per collocare le casse? |
 | Regolazione del volume | È chiaro come regolare il volume? |
-| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente in cui li utilizzi? |
+| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente in cui le userai? |
 | Disposizione dei cavi | I cavi non ostacolano il lavoro? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averli introdotti, verifica che l'audio del PC esca e che sia possibile regolare il volume. Se la posizione non è adatta, regolala. Se i cavi sono d'intralcio, rivedi la loro disposizione.
+Dopo l'acquisto controlla che il PC emetta audio e che sia possibile regolare il volume. Se la posizione non è adatta, sposta le casse. Se i cavi sono d'intralcio, rivedi come li hai disposti.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare metodo di collegamento, posizione, regolazione del volume, alimentazione, disposizione dei cavi e condizioni di prezzo
-- Dopo l'introduzione verificare che l'audio del PC esca e che sia possibile regolare il volume
-- Se la posizione non è adatta, regolarla
+- Prima dell'acquisto verificare metodo di collegamento, posizione, regolazione del volume, alimentazione, disposizione dei cavi e condizioni di prezzo
+- Dopo l'acquisto controllare che il PC emetta audio e che sia possibile regolare il volume
+- Se la posizione non è adatta, spostare le casse
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

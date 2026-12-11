@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre il tappetino da scrivania — come scegliere dimensioni e spessore"
-description: "Procedura per verificare spazio della scrivania, dimensioni, spessore, scorrevolezza della superficie, metodo di pulizia e condizioni di prezzo prima di introdurre un tappetino da scrivania."
+title: "Controlli prima di acquistare un tappetino da scrivania — come scegliere dimensioni e spessore"
+description: "Riassumiamo i passi per verificare lo spazio della scrivania, le dimensioni, lo spessore, la scorrevolezza della superficie, il metodo di pulizia e le condizioni di prezzo prima di acquistare un tappetino da scrivania."
 category: desk
 translation_key: desk-mat-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
 ---
 
-Quando si organizza il piano di lavoro della scrivania, si può considerare l'uso di un tappetino da scrivania. Prima di posarlo, è importante verificare lo spazio della scrivania, le dimensioni e lo spessore del tappetino. Per l'ordine intorno alla scrivania vedi anche la guida all'umidificatore da scrivania; per rivedere il posizionamento vedi anche la guida al supporto per notebook. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se si vuole sistemare il piano di lavoro della scrivania, può essere utile valutare un tappetino da scrivania. Prima di posarlo è importante verificare lo spazio della scrivania, le dimensioni e lo spessore del tappetino. Per l'organizzazione della zona scrivania consulta anche i controlli prima dell'acquisto di un umidificatore da scrivania, e per rivedere la disposizione i controlli prima dell'acquisto di un supporto per laptop. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
 | Spazio della scrivania | L'area su cui posare il tappetino rientra nello spazio della scrivania? |
-| Dimensioni | Le dimensioni necessarie sono definite in base all'area di collocazione? |
-| Spessore | Lo spessore adatto al lavoro è stato verificato nelle indicazioni del prodotto? |
-| Scorrevolezza della superficie | La superficie è adatta ai movimenti del mouse e delle mani, secondo le indicazioni? |
+| Dimensioni | Le dimensioni necessarie sono definite in base all'area di utilizzo? |
+| Spessore | Lo spessore adatto al lavoro è indicato nelle istruzioni? |
+| Scorrevolezza della superficie | La superficie è adatta al movimento del mouse e delle mani secondo le istruzioni? |
 | Metodo di pulizia | La pulizia quotidiana è fattibile tra un'attività e l'altra? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averlo introdotto, verifica che il tappetino non si sposti e che il lavoro sia agevole. Se le dimensioni non sono adatte, rivedi l'area di collocazione. Se la frequenza della pulizia non è compatibile con il lavoro, adegua il metodo di pulizia.
+Dopo l'acquisto controlla che il tappetino non si sposti e che il lavoro sia più agevole. Se le dimensioni non sono adatte, rivedi l'area di posizionamento. Se la frequenza di pulizia non è compatibile con le attività, adatta il metodo di pulizia.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare spazio della scrivania, dimensioni, spessore, scorrevolezza della superficie, metodo di pulizia e condizioni di prezzo
-- Dopo l'introduzione verificare che il tappetino non si sposti e che il lavoro sia agevole
-- Se le dimensioni non sono adatte, rivedere l'area di collocazione
+- Prima dell'acquisto verificare spazio della scrivania, dimensioni, spessore, scorrevolezza della superficie, metodo di pulizia e condizioni di prezzo
+- Dopo l'acquisto controllare che il tappetino non si sposti e che il lavoro sia più agevole
+- Se le dimensioni non sono adatte, rivedere l'area di posizionamento
 
 ## Fonti
 
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

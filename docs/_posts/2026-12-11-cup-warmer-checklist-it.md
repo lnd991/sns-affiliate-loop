@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre lo scaldatazza: verificare posizione e alimentazione"
-description: "Procedura per verificare posizione, alimentazione, tazze compatibili, gestione dei cavi e condizioni di prezzo prima di introdurre uno scaldatazza."
+title: "Controlli prima di acquistare uno scaldabevande: posizione e alimentazione"
+description: "Riassumiamo i passi per verificare posizione, alimentazione, contenitori compatibili, gestione del cavo e condizioni di prezzo prima di acquistare uno scaldabevande."
 category: desk
 translation_key: cup-warmer-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
 ---
 
-Se si tiene una bevanda sulla scrivania, si può valutare l'introduzione di uno scaldatazza. Prima di sceglierlo è importante verificare la posizione e come collegarlo all'alimentazione. Per le apparecchiature intorno alla scrivania si veda anche la guida all'umidificatore da scrivania; per la disposizione sulla scrivania si veda anche l'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se si desidera tenere una bevanda sulla scrivania, può essere utile valutare l'acquisto di uno scaldabevande. Prima di scegliere è importante verificare la posizione e il modo di alimentazione. Per i dispositivi intorno alla scrivania consulta anche i controlli prima dell'acquisto di un umidificatore da scrivania, e per la disposizione sulla scrivania anche l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Voci da verificare prima dell'acquisto
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima dell'acquisto verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Posizione | È stato assicurato lo spazio sulla scrivania dove mettere lo scaldatazza? |
-| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente in cui lo si usa? |
-| Tazze compatibili | La dimensione della tazza da appoggiare è compatibile? Si capisce dalle indicazioni? |
-| Gestione dei cavi | Il cavo non ostacola il lavoro? |
-| Riponibilità | È abbastanza piccolo da essere riposto quando non lo si usa? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Posizione | È garantito lo spazio sulla scrivania dove collocare lo scaldabevande? |
+| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente di utilizzo? |
+| Contenitori compatibili | Le dimensioni della tazza da appoggiare sono adatte? Lo si capisce dalle indicazioni? |
+| Gestione del cavo | Il cavo non ostacola il lavoro? |
+| Modalità di conservazione | Le dimensioni permettono di riporlo quando non è in uso? |
+| Condizioni di prezzo | Sono chiari il metodo di indicazione del prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averlo introdotto, verifica se è possibile appoggiare la tazza e se il cavo non ostacola. Se la posizione non è adatta, regolala. Se la tazza non è compatibile, rivedi il contenitore da appoggiare.
+Dopo l'acquisto controlla che la tazza possa essere appoggiata e che il cavo non ostacoli il lavoro. Se la posizione non è adatta, regolala. Se la tazza non è compatibile, rivedi il contenitore da usare.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare posizione, alimentazione, tazze compatibili, gestione dei cavi, riponibilità e condizioni di prezzo
-- Dopo l'introduzione verificare se è possibile appoggiare la tazza e se il cavo non ostacola
+- Prima dell'acquisto verificare posizione, alimentazione, contenitori compatibili, gestione del cavo, modalità di conservazione e condizioni di prezzo
+- Dopo l'acquisto controllare che la tazza possa essere appoggiata e che il cavo non ostacoli il lavoro
 - Se la posizione non è adatta, regolarla
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

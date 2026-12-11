@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare un tester LAN — verificare i cavi da controllare e il metodo di connessione"
-description: "Procedura per verificare l'ambito dei cavi da controllare, il metodo di connessione, la collocazione, la gestione delle batterie, la conservazione e le condizioni di prezzo prima di acquistare un tester LAN."
+title: "Controlli prima di introdurre un tester LAN — cavi da verificare e metodo di connessione"
+description: "Riassumiamo i passi per verificare l'ambito dei cavi da controllare, il metodo di connessione, il luogo di appoggio, la gestione delle batterie, la conservazione e le condizioni di prezzo prima di introdurre un tester LAN."
 category: network
 translation_key: lan-tester-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
 ---
 
-Quando si verifica il collegamento dei cavi LAN, si può considerare l'uso di un tester LAN. Prima di scegliere è importante verificare l'ambito dei cavi da controllare e il metodo di connessione. Per la preparazione dei cavi vedi anche la guida ai cavi LAN; per l'organizzazione dei collegamenti vedi anche la guida allo switch Ethernet. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si verifica la connessione di un cavo LAN, può essere utile valutare l'introduzione di un tester LAN. Prima della scelta è importante controllare l'ambito dei cavi da verificare e il metodo di connessione. Per la preparazione dei cavi consulta anche i controlli prima dell'acquisto di un cavo LAN, e per l'organizzazione delle connessioni i controlli prima dell'acquisto di uno switch di rete. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'introduzione
 
-Prima di acquistare, verifica i seguenti punti.
+Prima di introdurlo verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Ambito dei cavi da controllare | È chiaro dalle indicazioni quali tipi di cavi si possono controllare? |
+| Ambito dei cavi da verificare | La guida indica i tipi di cavo che si possono controllare? |
 | Metodo di connessione | È chiaro come collegare il tester? |
-| Collocazione | È disponibile uno spazio dove appoggiare il tester? |
-| Gestione delle batterie | È chiaro dalle indicazioni come trattare le batterie? |
+| Luogo di appoggio | Hai uno spazio dove mettere il tester? |
+| Gestione delle batterie | La guida spiega come trattare le batterie? |
 | Conservazione | È chiaro come conservarlo? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'acquisto
+## Verifica dopo l'introduzione
 
-Dopo averlo acquistato, collegalo al cavo e verifica che la procedura di controllo proceda. Se non è possibile eseguire il controllo, rivedi il metodo di connessione. Se la collocazione non è adatta, regola il luogo di conservazione.
+Dopo averlo introdotto, collegalo al cavo e controlla che la procedura di verifica proceda. Se non riesce a verificare, rivedi il metodo di connessione. Se il luogo di appoggio non è adatto, regola il posto dove conservarlo.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare ambito dei cavi, metodo di connessione, collocazione, gestione delle batterie, conservazione e condizioni di prezzo
-- Dopo l'acquisto collegarlo al cavo e verificare che la procedura di controllo proceda
-- Se non è possibile eseguire il controllo, rivedere il metodo di connessione
+- Prima dell'introduzione verificare l'ambito dei cavi, il metodo di connessione, il luogo di appoggio, la gestione delle batterie, la conservazione e le condizioni di prezzo
+- Dopo l'introduzione collegarlo al cavo e controllare che la procedura di verifica proceda
+- Se non riesce a verificare, rivedere il metodo di connessione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

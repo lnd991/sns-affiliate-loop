@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Ordine di sviluppo di un'applicazione — organizzazione delle funzioni necessarie ed elementi da verificare"
-description: "Procedura per verificare funzioni necessarie, ambiente di utilizzo, gestione dei dati, ambito della manutenzione e condizioni di prezzo quando si ordina lo sviluppo di un'applicazione."
+title: "Procedura per ordinare lo sviluppo di un'app — organizzare le funzioni necessarie e i punti da verificare"
+description: "Riassumiamo i passi per verificare funzioni necessarie, ambiente di utilizzo, gestione dei dati, ambito della manutenzione e condizioni di prezzo quando si ordina lo sviluppo di un'app."
 category: business
 translation_key: app-development-ordering-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 ---
 
-Come mezzo di comunicazione per un'attività secondaria o un'impresa, può capitare di commissionare a terzi lo sviluppo di un'applicazione. Prima di effettuare l'ordine, è importante organizzare le funzioni necessarie, l'ambiente di utilizzo e l'ambito della manutenzione. Per come procedere in generale con l'esternalizzazione vedi anche la guida alle verifiche per l'ordine di lavoro in outsourcing; per il contratto del server vedi anche la guida alle verifiche prima del contratto di un server di hosting per il sito di un'attività secondaria. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Come strumento di comunicazione per un lavoro secondario o un'attività, può capitare di commissionare lo sviluppo di un'app a un soggetto esterno. Prima di ordinarlo, è importante organizzare le funzioni necessarie, l'ambiente di utilizzo e l'ambito della manutenzione. Per l'approccio generale all'esternalizzazione consulta anche la procedura di verifica quando si esternalizza un lavoro, e per il contratto del server la verifica prima del contratto di un server in affitto per il sito del lavoro secondario. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'ordine
+## Punti da verificare prima dell'ordine
 
-Prima di effettuare l'ordine, verifica i seguenti punti.
+Prima di ordinare, verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Funzioni necessarie | Sono state distinte le funzioni necessarie all'applicazione da quelle non necessarie? |
-| Ambiente di utilizzo | Sono stati definiti l'ambiente degli utenti e la gamma di dispositivi supportati? |
-| Gestione dei dati | Sono stati definiti i tipi di informazioni da conservare e il luogo di archiviazione? |
-| Indicazioni sullo schermo | Sono pronti i testi di guida per gli utenti e le informazioni da visualizzare? |
+| Funzioni necessarie | Sono distinte le funzioni necessarie all'app e quelle superflue? |
+| Ambiente di utilizzo | Sono definiti l'ambiente delle persone che la usano e la gamma di dispositivi supportati? |
+| Gestione dei dati | Sono definiti i tipi di informazioni da conservare e il luogo di archiviazione? |
+| Indicazioni a schermo | Sono pronti i testi di guida per gli utenti e le informazioni da mostrare? |
 | Ambito della manutenzione | Sono chiari l'ambito della manutenzione dopo la pubblicazione e il metodo di contatto? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'ordine
 
-Una volta avviato lo sviluppo, verifica che le funzioni necessarie siano realizzate secondo le specifiche. Se sorgono aggiunte o modifiche di funzioni, verifica ambito e condizioni di prezzo prima della richiesta. Rivedi anche il flusso di gestione delle richieste degli utenti dopo la pubblicazione.
+Una volta iniziato lo sviluppo, verifica che le funzioni necessarie siano disponibili come da specifiche. Se emergono aggiunte o modifiche di funzioni, verifica ambito e condizioni di prezzo prima di farne richiesta. Rivedi anche il flusso di gestione delle richieste dopo la pubblicazione.
 
 ## Riepilogo
 
-- Prima dell'ordine verificare funzioni necessarie, ambiente di utilizzo, gestione dei dati, indicazioni sullo schermo, ambito della manutenzione e condizioni di prezzo
+- Prima dell'ordine verificare funzioni necessarie, ambiente di utilizzo, gestione dei dati, indicazioni a schermo, ambito della manutenzione e condizioni di prezzo
 - Per aggiunte o modifiche di funzioni, verificare ambito e condizioni di prezzo prima della richiesta
-- Rivedere anche il flusso di gestione delle richieste degli utenti dopo la pubblicazione
+- Rivedere anche il flusso di gestione delle richieste dopo la pubblicazione
 
 ## Fonti
 
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

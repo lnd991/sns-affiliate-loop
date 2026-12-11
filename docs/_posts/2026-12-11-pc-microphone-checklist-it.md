@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Microfono per PC: verifiche prima dell'acquisto — dove posizionarlo e come collegarlo"
-description: "Procedura per verificare luogo di apposizione, dispositivi da collegare, metodo di connessione, gestione dei cavi, conservazione e condizioni di prezzo prima di introdurre un microfono per PC."
+title: "Verifiche prima di introdurre un microfono per PC — controllare la posizione e il metodo di connessione"
+description: "Riassumiamo i passi per verificare posizione, dispositivi da collegare, metodo di connessione, gestione del cavo, conservazione e condizioni di prezzo prima di introdurre un microfono per PC."
 category: device
 translation_key: pc-microphone-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
 ---
 
-Quando lo si usa per videoconferenze o chiamate, può capitare di valutare l'introduzione di un microfono per PC. Prima di scegliere, è importante verificare il luogo di apposizione e il metodo di connessione. Per provare l'audio si può consultare anche la guida al controllo audio delle videoconferenze; per i dispositivi da usare insieme, la guida alle cuffie. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se lo usi per riunioni web o chiamate, può capitare di valutare l'introduzione di un microfono per PC. Prima della scelta è importante verificare la posizione e il metodo di connessione. Per provare l'audio consulta anche il controllo audio per riunioni web, e per i dispositivi da abbinare le [verifiche prima di introdurre le cuffie](/it/2026/12/11/headphone-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurlo verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Luogo di apposizione | Lo spazio per appoggiarlo sulla scrivania è stato verificato nelle istruzioni? |
-| Dispositivi da collegare | Le combinazioni compatibili con i dispositivi in uso sono indicate nelle istruzioni? |
-| Metodo di connessione | Il tipo di connettore e la procedura di collegamento sono stati verificati nelle istruzioni? |
-| Gestione dei cavi | La lunghezza del cavo e il posto per il cablaggio sono stati verificati nelle istruzioni? |
-| Conservazione | Il posto e il modo di riporlo quando non lo si usa sono stati verificati nelle istruzioni? |
-| Condizioni di prezzo | La modalità di indicazione del prezzo e l'importo totale da pagare sono stati verificati nelle istruzioni? |
+| Posizione | Hai verificato nelle istruzioni lo spazio per appoggiarlo sulla scrivania? |
+| Dispositivi da collegare | Le istruzioni spiegano la combinazione di collegamento con i dispositivi che usi? |
+| Metodo di connessione | Hai verificato nelle istruzioni il tipo di connettore e la procedura di collegamento? |
+| Gestione del cavo | Hai verificato nelle istruzioni la lunghezza del cavo e dove sistemare il cablaggio? |
+| Conservazione | Hai verificato nelle istruzioni dove riporlo e come conservarlo quando non lo usi? |
+| Condizioni di prezzo | Hai verificato nelle istruzioni come è indicato il prezzo e l'importo totale da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, appoggialo nel luogo scelto e verifica che si colleghi ai dispositivi. Se il cavo è d'intralcio, regola il posto del cablaggio. Quando hai finito, riponilo nel luogo di conservazione.
+Dopo averlo introdotto, mettilo nella posizione scelta e verifica che si colleghi ai dispositivi. Se il cavo dà fastidio, regola la sistemazione del cablaggio. Quando hai finito, riponilo nel luogo di conservazione.
 
 ## Riepilogo
 
-- Prima di introdurlo, verificare luogo di apposizione, dispositivi da collegare, metodo di connessione, gestione dei cavi, conservazione e condizioni di prezzo
-- Dopo l'introduzione, verificare che luogo di apposizione e metodo di connessione seguano la procedura
-- Se il cavo è d'intralcio, regolare il posto del cablaggio
+- Prima di introdurlo verificare posizione, dispositivi da collegare, metodo di connessione, gestione del cavo, conservazione e condizioni di prezzo
+- Dopo averlo introdotto verificare che posizione e metodo di connessione seguano la procedura
+- Se il cavo dà fastidio, regolare la sistemazione del cablaggio
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

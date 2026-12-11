@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Tastierino numerico: verifiche prima dell'acquisto — disposizione dei tasti e connessione"
-description: "Procedura per verificare disposizione dei tasti, metodo di connessione, posizionamento, alimentazione e condizioni di prezzo prima di acquistare un tastierino numerico."
+title: "Controlli prima di acquistare un tastierino numerico — verificare disposizione dei tasti e connessione"
+description: "Riassumiamo i passi per verificare disposizione dei tasti, metodo di connessione, posizione, alimentazione e condizioni di prezzo prima di acquistare un tastierino numerico."
 category: device
 translation_key: numeric-keypad-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
 ---
 
-Quando si inseriscono molti dati numerici, si può valutare l'acquisto di un tastierino numerico. Prima della scelta è importante verificare la disposizione dei tasti e il metodo di connessione. Per il controllo degli importi vedi anche [la guida alla calcolatrice](/it/2026/12/11/calculator-checklist/); per la scelta dei dispositivi di input vedi anche la guida a mouse e tastiera per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si inseriscono molti numeri, può capitare di valutare l'acquisto di un tastierino numerico. Prima di scegliere è importante verificare la disposizione dei tasti e il metodo di connessione. Per il controllo degli importi consulta anche i [controlli prima dell'acquisto di una calcolatrice](/it/2026/12/11/calculator-checklist/), e per la scelta dei dispositivi di input il mouse e la tastiera per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'acquisto
 
-Prima di procedere, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Disposizione dei tasti | È chiara la posizione dei tasti numerici e dei tasti di calcolo? |
-| Metodo di connessione | Il metodo di connessione al PC è verificabile nelle indicazioni? |
-| Posizionamento | C'è spazio sulla scrivania per collocare il tastierino? |
-| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente di utilizzo? |
-| Gestione del cavo | Il cavo non ostacola il lavoro? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Disposizione dei tasti | La posizione dei tasti numerici e dei tasti di calcolo è chiara? |
+| Metodo di connessione | Il metodo di connessione al PC è verificabile nelle istruzioni? |
+| Posizione | Hai lo spazio per collocare il tastierino sulla scrivania? |
+| Alimentazione | Il metodo di alimentazione è disponibile nel tuo ambiente d'uso? |
+| Gestione del cavo | Il cavo non intralcia il lavoro? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Dopo il posizionamento
+## Verifica dopo l'acquisto
 
-Dopo averlo collocato, inserisci effettivamente dei numeri e verifica i tasti e la connessione. Se qualche tasto è scomodo, regola il posizionamento. Se il cavo dà fastidio, rivedine la disposizione.
+Dopo averlo introdotto, inserisci davvero dei numeri e controlla i tasti e la connessione. Se qualche tasto è scomodo, regola la posizione. Se il cavo è d'intralcio, rivedi come lo hai fatto passare.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare disposizione dei tasti, metodo di connessione, posizionamento, alimentazione, gestione del cavo e condizioni di prezzo
-- Dopo il posizionamento inserire effettivamente dei numeri e verificare i tasti e la connessione
-- Se il cavo dà fastidio, rivederne la disposizione
+- Prima dell'acquisto verificare disposizione dei tasti, metodo di connessione, posizione, alimentazione, gestione del cavo e condizioni di prezzo
+- Dopo l'acquisto inserire davvero dei numeri e controllare i tasti e la connessione
+- Se il cavo è d'intralcio, rivedere come lo si è fatto passare
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

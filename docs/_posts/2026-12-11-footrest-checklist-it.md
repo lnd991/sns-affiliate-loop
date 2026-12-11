@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifica prima dell'introduzione di un poggiapiedi — come scegliere altezza e angolazione"
-description: "Procedura per verificare altezza della sedia, appoggio dei piedi, regolazione dell'angolazione, materiale del pavimento e condizioni di prezzo prima di introdurre un poggiapiedi."
+title: "Controlli prima di introdurre un poggiapiedi — come scegliere altezza e angolo"
+description: "Riassumiamo i passi per verificare altezza della sedia, appoggio dei piedi, regolazione dell'angolo, materiale del pavimento e condizioni di prezzo prima di introdurre un poggiapiedi."
 category: desk
 translation_key: footrest-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
 ---
 
-Quando si lavora a lungo alla scrivania, si può valutare l'introduzione di un poggiapiedi per sistemare l'appoggio dei piedi. Prima di posizionarlo è importante verificare l'altezza della sedia, come appoggiare i piedi e come regolare l'angolazione. Per la scelta della sedia si può consultare anche la guida alla sedia per il lavoro da casa, e per rivedere la postura la guida alla postura per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si lavora a lungo alla scrivania, può capitare di valutare l'introduzione di un poggiapiedi per sistemare l'appoggio dei piedi. Prima di posizionarlo è importante verificare l'altezza della sedia, come appoggiare i piedi e come regolare l'angolo. Per la scelta della sedia consulta anche la sedia per il lavoro da casa, e per rivedere la postura la postura per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Voci da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurlo, verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
 | Altezza della sedia | Si conosce l'altezza a cui appoggiare i piedi in base all'altezza della sedia? |
-| Appoggio dei piedi | La superficie su cui appoggiare i piedi è sufficiente per l'uso? |
-| Regolazione dell'angolazione | Hai verificato nelle istruzioni se l'angolazione è regolabile? |
-| Materiale del pavimento | Hai verificato nelle istruzioni se è antiscivolo sul materiale del pavimento? |
-| Posizionamento | È stato assicurato lo spazio per posizionarlo sotto la scrivania? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo da pagare? |
+| Appoggio dei piedi | La superficie su cui appoggiare i piedi è sufficiente per l'utilizzo? |
+| Regolazione dell'angolo | Si è verificato, nelle istruzioni, se l'angolo è regolabile? |
+| Materiale del pavimento | Si è verificato nelle istruzioni se è antiscivolo sul materiale del pavimento? |
+| Posizione | È garantito lo spazio per posizionarlo sotto la scrivania? |
+| Condizioni di prezzo | Si conoscono il metodo di indicazione del prezzo e l'importo totale effettivamente da pagare? |
 
-## Dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, verifica la facilità di lavoro con i piedi appoggiati. Se altezza o angolazione non sono adatte, rivedi anche l'altezza della sedia. Se scivola a seconda del materiale del pavimento, regola la posizione.
+Dopo averlo introdotto, verifica la facilità di lavoro con i piedi appoggiati. Se altezza o angolo non sono adatti, rivedi anche l'altezza della sedia. Se scivola a seconda del materiale del pavimento, regola la posizione.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare altezza della sedia, appoggio dei piedi, regolazione dell'angolazione, materiale del pavimento, posizionamento e condizioni di prezzo
+- Prima dell'introduzione verificare altezza della sedia, appoggio dei piedi, regolazione dell'angolo, materiale del pavimento, posizione e condizioni di prezzo
 - Dopo l'introduzione verificare la facilità di lavoro con i piedi appoggiati
-- Se altezza o angolazione non sono adatte, rivedere anche l'altezza della sedia
+- Se altezza o angolo non sono adatti, rivedere anche l'altezza della sedia
 
 ## Fonti
 
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sui premi e sulle rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

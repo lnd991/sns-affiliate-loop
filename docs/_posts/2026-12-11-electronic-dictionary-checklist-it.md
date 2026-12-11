@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifiche prima di acquistare un dizionario elettronico — parole da cercare e luogo di collocazione"
-description: "Procedura per verificare, prima di acquistare un dizionario elettronico, l'ambito delle parole da cercare, il luogo di collocazione, il metodo di ricarica, la dimensione dei caratteri, la gestione della custodia e le condizioni di prezzo."
+title: "Verifiche prima di acquistare un dizionario elettronico — parole da cercare e posto in cui tenerlo"
+description: "Riassumiamo i passi per verificare, prima di introdurre un dizionario elettronico, l'ambito delle parole da cercare, il posto in cui tenerlo, come ricaricarlo, la dimensione dei caratteri, la gestione della custodia e le condizioni di prezzo."
 category: learn
 translation_key: electronic-dictionary-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
 ---
 
-Quando si cercano parole per lo studio o per il lavoro, può capitare di considerare l'acquisto di un dizionario elettronico. Prima di scegliere, è importante verificare l'ambito delle parole da cercare e il luogo in cui collocarlo. Per come procedere nello studio, consulta anche la guida alle abitudini di studio per il lavoro da casa e il lavoro secondario; per preparare l'ambiente in cui collocarlo, consulta anche la [verifica prima di introdurre un leggio per libri](/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si cercano parole per lo studio o il lavoro, può capitare di valutare l'introduzione di un dizionario elettronico. Prima di scegliere è importante verificare l'ambito delle parole da cercare e il posto in cui tenerlo. Per come procedere nello studio puoi consultare anche l'articolo sulle abitudini di studio per il lavoro da casa e il lavoro secondario, e per preparare l'ambiente in cui appoggiarlo i [controlli prima dell'acquisto di un supporto per libri](/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Voci da verificare prima dell'acquisto
+## Punti da verificare prima dell'acquisto
 
-Prima di acquistare, verifica le voci seguenti.
+Prima di acquistarlo verifica i seguenti punti.
 
-| Voce da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Ambito delle parole da cercare | I tipi e l'ambito delle parole da cercare sono chiari nella documentazione? |
-| Luogo di collocazione | È possibile ricavare uno spazio sulla scrivania? |
-| Metodo di ricarica | Il metodo di ricarica e il luogo in cui ricaricare sono chiari nella documentazione? |
-| Dimensione dei caratteri | La documentazione indica una dimensione dei caratteri leggibile dalla posizione in cui si è seduti? |
+| Ambito delle parole da cercare | Tipo e ambito delle parole da cercare sono chiari nella documentazione? |
+| Posto in cui tenerlo | È possibile ricavare uno spazio sulla scrivania in cui collocarlo? |
+| Come ricaricarlo | Sono chiari nella documentazione il metodo di ricarica e il luogo in cui ricaricarlo? |
+| Dimensione dei caratteri | La documentazione indica una dimensione dei caratteri leggibile dalla posizione in cui ci si siede? |
 | Gestione della custodia | Se lo si porta con sé, la documentazione spiega come gestire la custodia? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo da pagare? |
+| Condizioni di prezzo | Sono chiari il modo in cui viene indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'acquisto
+## Verifica dopo l'acquisto
 
-Dopo l'acquisto, verifica se è facile cercare parole dalla posizione in cui è collocato e se i caratteri sono leggibili. Se è scomodo cercare, regola la posizione; se il metodo di ricarica è scomodo, rivedi il luogo.
+Una volta acquistato, controlla se dalla posizione in cui l'hai collocato è facile eseguire l'operazione di ricerca delle parole e se i caratteri sono leggibili. Se la ricerca è scomoda, regola la posizione; se il modo di ricaricarlo è poco pratico, rivedi il luogo.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare ambito delle parole da cercare, luogo di collocazione, metodo di ricarica, dimensione dei caratteri, gestione della custodia e condizioni di prezzo
-- Dopo l'acquisto verificare se è facile cercare parole dalla posizione in cui è collocato e se i caratteri sono leggibili
-- Se è scomodo cercare, regolare la posizione; se il metodo di ricarica è scomodo, rivedere il luogo
+- Prima dell'acquisto verificare ambito delle parole da cercare, posto in cui tenerlo, come ricaricarlo, dimensione dei caratteri, gestione della custodia e condizioni di prezzo
+- Dopo l'acquisto controllare se dalla posizione in cui è collocato è facile cercare le parole e se i caratteri sono leggibili
+- Se la ricerca è scomoda, regolare la posizione; se il modo di ricaricarlo è poco pratico, rivedere il luogo
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

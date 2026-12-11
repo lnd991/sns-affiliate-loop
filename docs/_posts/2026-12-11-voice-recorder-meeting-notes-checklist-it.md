@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Note e registrazioni delle riunioni web — procedura di verifica prima di usare un registratore vocale"
-description: "Procedura per organizzare la verifica prima della registrazione, il luogo di conservazione e il controllo dei risultati della trascrizione quando si usa un registratore vocale o simili per appunti e registrazioni delle riunioni web."
+title: "Note e registrazioni delle riunioni online — controlli prima di usare un registratore vocale"
+description: "Riassumiamo i controlli prima della registrazione, il luogo di archiviazione e la procedura di verifica dei risultati della trascrizione quando si usa un registratore vocale per note e registrazioni delle riunioni online."
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
 ---
 
-Quando si registra il contenuto di una riunione web, decidere in anticipo come prendere appunti e come gestire le registrazioni rende più facile controllare i contenuti in seguito. Per la procedura di verifica dell'audio vedi anche la guida al controllo audio delle riunioni web. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si registra il contenuto di una riunione online, decidere in anticipo come prendere appunti e come gestire le registrazioni facilita la verifica successiva dei contenuti. Per la procedura di verifica dell'audio consulta anche il controllo dell'audio delle riunioni online. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'uso
+## Punti da verificare prima dell'uso
 
-Prima di usarlo, verifica i seguenti punti.
+Prima dell'uso si verificano i seguenti punti.
 
-| Elemento da verificare | Cosa verificare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Verifica della registrazione | Se, quando si registra, lo si è chiesto in anticipo ai partecipanti e se il consenso viene raccolto in una forma adeguata |
-| Scopo della registrazione | È chiaro per quale motivo si conserva la registrazione (verifica delle decisioni, tracciamento, ecc.)? |
-| Luogo di conservazione | Sono stabiliti la destinazione di salvataggio dei dati registrati e le persone che possono accedervi? |
-| Procedura di organizzazione | È stabilita la procedura per estrarre dalla registrazione le decisioni e i responsabili? |
-| Verifica della trascrizione | Se si usa la trascrizione, esiste una procedura per cui una persona ne verifica il risultato? |
-| Momento della cancellazione | Sono stabiliti il momento e il metodo per cancellare le registrazioni non più necessarie? |
+| Registrazione | Se si registra, è stato chiesto in anticipo ai partecipanti e c'è una forma di consenso? |
+| Scopo della registrazione | È chiaro per quale scopo si conserva la registrazione (verifica delle decisioni, tracciamento ecc.)? |
+| Luogo di archiviazione | Sono decisi la destinazione dei dati registrati e chi può accedervi? |
+| Procedura di organizzazione | È definita la procedura per estrarre decisioni e responsabili dalla registrazione? |
+| Verifica della trascrizione | Se si usa la trascrizione, esiste una procedura per la verifica umana del risultato? |
+| Momento della cancellazione | Sono decisi il momento e il metodo di cancellazione delle registrazioni non più necessarie? |
 
 ## Verifica dopo la riunione
 
-Al termine della riunione, estrai dalla registrazione le decisioni, i responsabili e le scadenze, e condividili. Il risultato della trascrizione va usato solo dopo aver verificato che non ci siano errori nei nomi propri o nei valori numerici. Per come procedere in team vedi anche la guida alla collaborazione di team nel lavoro da casa.
+Al termine della riunione, estrarre dalla registrazione decisioni, responsabili e scadenze e condividerli. I risultati della trascrizione si usano solo dopo aver verificato che non ci siano errori in nomi propri o valori numerici. Per come procedere in team consulta anche la collaborazione di team nel lavoro da casa.
 
 ## Riepilogo
 
-- Se si registra, chiedere in anticipo ai partecipanti e stabilire lo scopo della registrazione e il luogo di conservazione
-- Dopo la riunione, estrarre e condividere decisioni, responsabili e scadenze, e verificare che non ci siano errori nella registrazione
-- Cancellare le registrazioni non necessarie al momento stabilito e non ampliare l'ambito di conservazione
+- Se si registra, chiedere in anticipo ai partecipanti e decidere scopo e luogo di archiviazione della registrazione
+- Dopo la riunione estrarre decisioni, responsabili e scadenze, condividerli e verificare che la registrazione non contenga errori
+- Cancellare le registrazioni non necessarie nel momento stabilito e non ampliare l'ambito di conservazione
 
 ## Fonti
 
-- Commissione per la protezione delle informazioni personali del Giappone (PPC): [Pagina](https://www.ppc.go.jp/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Commissione giapponese per la protezione dei dati personali (Personal Information Protection Commission): [Pagina](https://www.ppc.go.jp/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

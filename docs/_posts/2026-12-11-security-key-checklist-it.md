@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre una chiave di sicurezza — verificare i servizi compatibili e il metodo di connessione"
-description: "Procedura per verificare, prima di introdurre una chiave di sicurezza, i servizi compatibili, il metodo di connessione, i dispositivi da usare, il luogo di custodia, la procedura in caso di smarrimento e le condizioni di prezzo."
+title: "Controlli prima di introdurre una chiave di sicurezza — servizi compatibili e modalità di connessione"
+description: "Riassumiamo i passi per verificare servizi compatibili, modalità di connessione, dispositivi da usare, luogo di conservazione, come procedere in caso di smarrimento e condizioni di prezzo prima di introdurre una chiave di sicurezza."
 category: device
 translation_key: security-key-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-250.svg
 ---
 
-Quando si aggiunge un altro metodo di verifica al momento dell'accesso, si può prendere in considerazione l'introduzione di una chiave di sicurezza. Prima di sceglierla è importante verificare i servizi compatibili e il metodo di connessione. Per la protezione dei dispositivi si può consultare anche la verifica prima di introdurre un lucchetto per notebook; per il controllo dello schermo vedi anche la [guida alla copertura per webcam](/it/2026/12/11/webcam-cover-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se vuoi aggiungere un ulteriore metodo di verifica al momento dell'accesso, può valere la pena considerare l'introduzione di una chiave di sicurezza. Prima della scelta è importante controllare i servizi compatibili e le modalità di connessione. Per la protezione dei dispositivi consulta anche i controlli prima di acquistare un blocco per notebook, e per la protezione della fotocamera i controlli prima di acquistare una copertura per webcam. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Verifiche prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurre, verificare i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Voce da verificare | Cosa verificare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Servizi compatibili | I servizi compatibili sono indicati nella documentazione? |
-| Metodo di connessione | Il metodo di connessione è indicato nella documentazione? |
-| Dispositivi da usare | È chiaro il tipo di dispositivo da usare? |
-| Luogo di custodia | È deciso dove custodire la chiave? |
-| Procedura in caso di smarrimento | La procedura in caso di smarrimento è indicata nella documentazione? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Servizi compatibili | I servizi compatibili sono indicati nelle istruzioni? |
+| Modalità di connessione | La modalità di connessione è indicata nelle istruzioni? |
+| Dispositivi da usare | Hai deciso il tipo di dispositivo da usare? |
+| Luogo di conservazione | Hai deciso dove conservare la chiave? |
+| Come procedere in caso di smarrimento | Le istruzioni spiegano come procedere in caso di smarrimento? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo l'introduzione, collegarsi al servizio e verificare che la procedura di conferma avanzi. Se non è possibile collegarsi, rivedere i servizi compatibili e il metodo di connessione. Se il luogo di custodia non è adatto, regolarlo.
+Dopo l'acquisto collega la chiave al servizio e controlla che la procedura di verifica prosegua. Se non riesci a connetterti, rivedi i servizi compatibili e le modalità di connessione. Se il luogo di conservazione non è adatto, regolalo.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare servizi compatibili, metodo di connessione, dispositivi da usare, luogo di custodia, procedura in caso di smarrimento e condizioni di prezzo
-- Dopo l'introduzione collegarsi al servizio e verificare che la procedura di conferma avanzi
-- Se non è possibile collegarsi, rivedere i servizi compatibili e il metodo di connessione
+- Prima dell'acquisto verificare servizi compatibili, modalità di connessione, dispositivi da usare, luogo di conservazione, come procedere in caso di smarrimento e condizioni di prezzo
+- Dopo l'acquisto collegare la chiave al servizio e controllare che la procedura di verifica prosegua
+- Se non riesci a connetterti, rivedere i servizi compatibili e le modalità di connessione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

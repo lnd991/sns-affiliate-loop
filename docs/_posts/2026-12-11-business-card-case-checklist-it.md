@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre un portabiglietti da visita — verificare i biglietti da inserire e il luogo di conservazione"
-description: "Procedura per verificare l'ambito dei biglietti da visita da inserire, le dimensioni, il luogo di conservazione, il modo di aprire e chiudere, il modo di estrarre e le condizioni di prezzo prima di introdurre un portabiglietti da visita."
+title: "Controlli prima di introdurre un portabiglietti da visita — verificare i biglietti da inserire e il luogo di conservazione"
+description: "Riassumiamo i passi per verificare l'ambito dei biglietti da inserire, le dimensioni, il luogo di conservazione, il modo di apertura e chiusura, il modo di estrazione e le condizioni di prezzo prima di introdurre un portabiglietti da visita."
 category: business
 translation_key: business-card-case-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
 ---
 
-Prima di scegliere un portabiglietti da visita è importante verificare i biglietti da inserire e il luogo di conservazione. Per l'ordine dei biglietti da visita si può fare riferimento anche alla procedura per ordinare biglietti da visita per il lavoro, e per la conservazione dei documenti alla verifica preliminare della custodia per documenti. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Prima di scegliere un portabiglietti da visita è importante verificare quali biglietti inserire e dove conservarli. Per l'ordine dei biglietti da visita consulta anche la procedura per ordinare biglietti da visita professionali, e per la conservazione dei documenti i controlli prima di introdurre una custodia per documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Voci da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurlo verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Ambito dei biglietti da inserire | L'ambito dei biglietti da inserire è chiaro nelle indicazioni? |
-| Dimensioni | La capienza adatta alle dimensioni dei biglietti da inserire è chiara nelle indicazioni? |
-| Luogo di conservazione | È stato assicurato il posto dove conservarlo? |
-| Modo di aprire e chiudere | Il modo di aprire e chiudere è chiaro nelle indicazioni? |
-| Modo di estrarre | È chiaro come estrarre i biglietti quando servono? |
-| Condizioni di prezzo | Il modo di indicare il prezzo e l'importo totale effettivo sono chiari nelle indicazioni? |
+| Ambito dei biglietti da inserire | Le indicazioni chiariscono quali biglietti si possono inserire? |
+| Dimensioni | Le indicazioni chiariscono lo spazio disponibile rispetto alle dimensioni dei biglietti da inserire? |
+| Luogo di conservazione | Hai assicurato un posto dove conservarlo? |
+| Modo di apertura e chiusura | Le indicazioni spiegano come aprirlo e chiuderlo? |
+| Modo di estrazione | È chiaro come estrarre i biglietti quando servono? |
+| Condizioni di prezzo | Le indicazioni chiariscono come è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, verifica che i biglietti da visita entrino e che il portabiglietti entri nel luogo di conservazione. Se è difficile aprire, chiudere o estrarre, rivedi l'ordine di inserimento e il modo di disporli.
+Una volta introdotto, verifica che i biglietti entrino e che il portabiglietti trovi posto nel luogo di conservazione. Se è difficile aprirlo, chiuderlo o estrarre i biglietti, rivedi l'ordine di inserimento e la disposizione.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare l'ambito dei biglietti da inserire, le dimensioni, il luogo di conservazione, il modo di aprire e chiudere, il modo di estrarre e le condizioni di prezzo
-- Dopo l'introduzione verificare che i biglietti entrino e che il portabiglietti entri nel luogo di conservazione
-- Se è difficile aprire, chiudere o estrarre, rivedere l'ordine di inserimento e il modo di disporli
+- Prima di introdurlo verificare l'ambito dei biglietti da inserire, le dimensioni, il luogo di conservazione, il modo di apertura e chiusura, il modo di estrazione e le condizioni di prezzo
+- Dopo l'introduzione verificare che i biglietti entrino e che trovi posto nel luogo di conservazione
+- Se è difficile aprirlo, chiuderlo o estrarre i biglietti, rivedere l'ordine di inserimento e la disposizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

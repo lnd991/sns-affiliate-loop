@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di installare il fermacavi — cavi da fissare e posizione"
-description: "Procedura per verificare l'ambito dei cavi da fissare, la posizione di fissaggio, il metodo di montaggio, il numero di cavi, come rimuoverli e le condizioni di prezzo prima di installare un fermacavi."
+title: "Controlli prima di acquistare un portacavi — verificare i cavi da fissare e le posizioni"
+description: "Riassumiamo i passi per verificare l'ambito dei cavi da fissare, le posizioni di fissaggio, il metodo di montaggio, il numero di cavi, come rimuoverli e le condizioni di prezzo prima di acquistare un portacavi."
 category: desk
 translation_key: cable-holder-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
 ---
 
-Quando i cavi si accumulano sulla scrivania, si può considerare l'uso di un fermacavi. Prima di sceglierlo è importante verificare l'ambito dei cavi da fissare e la posizione. Per l'organizzazione della ricarica vedi anche la verifica preliminare della stazione di ricarica; per scegliere i cavi vedi anche la [verifica preliminare del cavo USB-C](/it/2026/12/11/usb-c-cable-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se i cavi si accumulano disordinati sulla scrivania, può essere utile valutare un portacavi. Prima della scelta è importante controllare l'ambito dei cavi da fissare e le posizioni. Per l'organizzazione intorno alla ricarica consulta anche i [controlli prima di acquistare una stazione di ricarica](/it/2026/12/11/charging-station-checklist/), e per la scelta dei cavi i [controlli prima di acquistare un cavo USB-C](/it/2026/12/11/usb-c-cable-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'installazione
+## Punti da verificare prima dell'acquisto
 
-Prima di installare, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Cavi da fissare | Sono stati stabiliti il tipo e il numero di cavi da fissare? |
-| Posizione di fissaggio | È disponibile lo spazio in cui fissare il fermacavi? |
-| Metodo di montaggio | È chiaro come si monta? |
-| Numero di cavi | Il numero di cavi fissabili è indicato nelle istruzioni del prodotto? |
-| Come rimuoverli | È chiaro come si rimuovono? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Cavi da fissare | Sono decisi il tipo e il numero di cavi da fissare? |
+| Posizione di fissaggio | C'è spazio per fissare il portacavi? |
+| Metodo di montaggio | È chiaro come montarlo? |
+| Numero di cavi | Il numero di cavi fissabili è indicato nelle istruzioni? |
+| Come rimuoverlo | È chiaro come rimuoverlo? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Dopo l'installazione
+## Verifica dopo l'acquisto
 
-Dopo averlo installato, fissa i cavi e verifica che non si spostino e che si possano rimuovere. Se si spostano, regola la posizione di fissaggio. Se il numero non è adeguato, rivedi l'ambito dei cavi da fissare.
+Dopo l'acquisto fissa i cavi e controlla che non si spostino e che sia possibile rimuoverli. Se si spostano, regola la posizione di fissaggio. Se il numero non è adatto, rivedi l'ambito dei cavi da fissare.
 
 ## Riepilogo
 
-- Prima dell'installazione verificare l'ambito dei cavi, la posizione di fissaggio, il metodo di montaggio, il numero di cavi, come rimuoverli e le condizioni di prezzo
-- Dopo l'installazione fissare i cavi e verificare che non si spostino e che si possano rimuovere
+- Prima dell'acquisto verificare l'ambito dei cavi, la posizione di fissaggio, il metodo di montaggio, il numero di cavi, come rimuoverli e le condizioni di prezzo
+- Dopo l'acquisto fissare i cavi e controllare che non si spostino e che sia possibile rimuoverli
 - Se si spostano, regolare la posizione di fissaggio
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre lo specchio da tavolo — verifica della posizione e delle dimensioni"
-description: "Procedura per verificare posizione, dimensioni, regolazione dell'angolo, stabilità e condizioni di prezzo prima di introdurre uno specchio da tavolo."
+title: "Controlli prima di acquistare uno specchio da tavolo — collocazione e dimensioni"
+description: "Riassumiamo i passi per verificare collocazione, dimensioni, regolazione dell'angolo, stabilità e condizioni di prezzo prima di acquistare uno specchio da tavolo."
 category: desk
 translation_key: desk-mirror-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
 ---
 
-Quando si controlla il proprio aspetto prima di una chiamata, si può considerare l'introduzione di uno specchio da tavolo. Prima di sceglierlo è importante verificare la posizione e le dimensioni. Per i controlli intorno alla fotocamera vedi anche la guida alla webcam per il lavoro da casa; per la disposizione sulla scrivania vedi anche la guida all'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si vuole controllare il proprio aspetto prima di una chiamata, si può valutare l'acquisto di uno specchio da tavolo. Prima di sceglierlo è importante verificare dove collocarlo e le sue dimensioni. Per i controlli intorno alla fotocamera consulta anche l'articolo sulla webcam per il lavoro da casa, e per l'organizzazione della scrivania l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Posizione | C'è spazio sufficiente per appoggiare lo specchio sulla scrivania? |
-| Dimensioni | Le dimensioni permettono di vedere l'area che si vuole controllare, come indicato nelle istruzioni? |
-| Regolazione dell'angolo | Esiste un modo per regolare l'angolo ed è stato verificato nelle istruzioni? |
-| Stabilità | È appoggiato in modo da non ribaltarsi facilmente? |
-| Metodo di riporre | Ha dimensioni tali da poter essere riposto quando non lo si usa? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Collocazione | C'è posto sulla scrivania dove appoggiare lo specchio? |
+| Dimensioni | Le dimensioni permettono di vedere l'area che vuoi controllare, come indicato nelle istruzioni? |
+| Regolazione dell'angolo | Esiste un modo per regolare l'angolo, verificato nelle istruzioni? |
+| Stabilità | La base è tale da rendere difficile che cada quando lo appoggi? |
+| Modo di riporlo | Ha dimensioni tali da poter essere riposto quando non lo usi? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averlo introdotto, verifica se è visibile dalla posizione in cui sei seduto e se l'angolo è regolabile. Se è difficile da vedere, regola la posizione. Se tende a ribaltarsi, rivedi il modo in cui è appoggiato.
+Dopo averlo collocato, verifica se lo vedi dalla posizione in cui sei seduto e se puoi regolare l'angolo. Se lo vedi male, regola la collocazione. Se tende a cadere, rivedi il modo in cui lo appoggi.
 
 ## Riepilogo
 
-- Prima di introdurlo verificare posizione, dimensioni, regolazione dell'angolo, stabilità, metodo di riporre e condizioni di prezzo
-- Dopo averlo introdotto verificare che sia visibile dalla posizione seduta e che l'angolo sia regolabile
-- Se è difficile da vedere, regolare la posizione
+- Prima dell'acquisto verificare collocazione, dimensioni, regolazione dell'angolo, stabilità, modo di riporlo e condizioni di prezzo
+- Dopo l'acquisto controllare se lo vedi dalla posizione in cui sei seduto e se puoi regolare l'angolo
+- Se lo vedi male, regolare la collocazione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

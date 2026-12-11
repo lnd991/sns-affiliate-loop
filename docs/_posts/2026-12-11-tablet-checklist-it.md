@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre un tablet — verificare dimensioni e connessioni"
-description: "Procedura per verificare dimensioni, modalità di connessione, luogo di collocamento, ricarica e condizioni di prezzo prima di introdurre un tablet."
+title: "Controlli prima di introdurre un tablet — verificare dimensioni e connessioni"
+description: "Riassumiamo i passi per verificare dimensioni, metodo di connessione, posizione, modalità di ricarica, gestione della custodia e condizioni di prezzo prima di introdurre un tablet."
 category: device
 translation_key: tablet-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
 ---
 
-Quando si consultano contenuti o si inseriscono dati con un tablet, se ne può valutare l'introduzione. Prima di sceglierlo è importante verificare dimensioni e modalità di connessione. Per come posizionarlo vedi anche la verifica preliminare all'acquisto di un supporto per tablet; per il posizionamento di dispositivi più piccoli vedi anche la verifica preliminare all'acquisto di un supporto per smartphone. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se si usa un tablet per consultare contenuti o inserire dati, se ne può valutare l'introduzione. Prima della scelta è importante verificare dimensioni e metodo di connessione. Per il posizionamento consulta anche i controlli prima di introdurre un supporto per tablet, e per come collocare dispositivi più piccoli i controlli prima di introdurre un supporto per smartphone. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Voci da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurre il tablet verifica le voci seguenti.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Dimensioni | Sono chiare le dimensioni dello schermo e il peso quando lo si tiene in mano? |
-| Modalità di connessione | È possibile verificare nelle istruzioni come collegare i dispositivi periferici? |
-| Luogo di collocamento | È possibile assicurare uno spazio sulla scrivania? |
+| Dimensioni | Sono chiari la dimensione dello schermo e il peso quando lo si tiene? |
+| Metodo di connessione | Il metodo di connessione con i dispositivi periferici è verificabile nelle istruzioni? |
+| Posizione | È possibile assicurare uno spazio sulla scrivania in cui collocarlo? |
 | Modalità di ricarica | È possibile predisporre la ricarica nell'ambiente di utilizzo? |
-| Gestione della custodia | È stato deciso se applicare o meno una custodia? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Gestione della custodia | È stato deciso se applicare una custodia? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, verifica che i dispositivi da collegare funzionino e che sia utilizzabile nel luogo di collocamento. Se il luogo non è adatto, regola la posizione. Se il cavo di ricarica è d'intralcio, rivedi il modo di farlo passare.
+Dopo l'introduzione verifica che i dispositivi da collegare funzionino e che il tablet sia utilizzabile nella posizione scelta. Se la posizione non è adatta, regola il collocamento. Se il cavo di ricarica è d'intralcio, rivedi il passaggio dei cavi.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare dimensioni, modalità di connessione, luogo di collocamento, ricarica, gestione della custodia e condizioni di prezzo
-- Dopo l'introduzione verificare che i dispositivi da collegare funzionino e che il tablet sia utilizzabile nel luogo di collocamento
-- Se il luogo non è adatto, regolare la posizione
+- Prima dell'introduzione verificare dimensioni, metodo di connessione, posizione, modalità di ricarica, gestione della custodia e condizioni di prezzo
+- Dopo l'introduzione verificare che i dispositivi da collegare funzionino e che il tablet sia utilizzabile nella posizione scelta
+- Se la posizione non è adatta, regolare il collocamento
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

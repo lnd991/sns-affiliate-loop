@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre un treppiede per smartphone — verifica di come appoggiarlo e dell'altezza"
-description: "Procedura per verificare luogo di appoggio, regolazione di altezza e angolo, stabilità, disposizione del cavo di ricarica e condizioni di prezzo prima di introdurre un treppiede per smartphone."
+title: "Controlli prima di introdurre un treppiede per smartphone — posizionamento e altezza"
+description: "Riassumiamo i passi per verificare il luogo di appoggio, la regolazione di altezza e angolazione, la stabilità, la disposizione del cavo di ricarica e le condizioni di prezzo prima di introdurre un treppiede per smartphone."
 category: device
 translation_key: smartphone-tripod-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
 ---
 
-Per fotografare o registrare video, si può valutare l'introduzione di un treppiede per smartphone. Prima di sceglierlo è importante verificare come appoggiarlo e la regolazione dell'altezza. Per l'appoggio sulla scrivania vedi anche la guida ai [controlli prima di introdurre un supporto per smartphone](/it/2026/12/11/smartphone-stand-checklist/), e per l'ambiente di ripresa la guida alla webcam per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Per fotografare o registrare video può capitare di valutare l'introduzione di un treppiede per smartphone. Prima della scelta è importante verificare il posizionamento e la regolazione dell'altezza. Per l'appoggio sulla scrivania consulta anche i [controlli prima di introdurre un supporto per smartphone](/it/2026/12/11/smartphone-stand-checklist/), e per l'ambiente di ripresa la webcam per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima dell'introduzione verifica i seguenti punti.
 
-| Elemento da verificare | Cosa verificare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Luogo di appoggio | Si riesce ad assicurare lo spazio dove installare il treppiede nel punto desiderato? |
+| Luogo di appoggio | Si riesce ad assicurare un posto dove installare il treppiede nel luogo desiderato? |
 | Regolazione dell'altezza | È chiaro se si può regolare all'altezza necessaria? |
-| Regolazione dell'angolo | È chiaro se si può regolare l'angolo verticale e orizzontale? |
-| Stabilità | È chiaro se si può installare stabilmente quando si aprono le gambe? |
+| Regolazione dell'angolazione | È chiaro se si possono regolare le angolazioni verticale e orizzontale? |
+| Stabilità | È chiaro se si riesce a installarlo in modo stabile quando si aprono le gambe? |
 | Disposizione del cavo di ricarica | La disposizione permette di usarlo con il cavo di ricarica collegato? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, verifica se riesci a installarlo nel punto desiderato e a regolarlo all'altezza e all'angolo necessari. Se oscilla, regola il luogo di appoggio o l'apertura delle gambe. Se la disposizione del cavo di ricarica è d'intralcio, rivedi la posizione del cablaggio.
+Dopo l'introduzione verifica se riesci a installarlo nel luogo desiderato e a regolarlo all'altezza e all'angolazione necessarie. Se oscilla, regola il luogo di appoggio o l'apertura delle gambe. Se il cavo di ricarica dà fastidio, rivedi la posizione del cablaggio.
 
 ## Riepilogo
 
-- Prima di introdurlo verificare luogo di appoggio, regolazione dell'altezza, regolazione dell'angolo, stabilità, disposizione del cavo di ricarica e condizioni di prezzo
-- Dopo l'introduzione verificare se si riesce a installarlo nel punto desiderato e a regolarlo all'altezza e all'angolo necessari
+- Prima dell'introduzione verificare luogo di appoggio, regolazione dell'altezza, regolazione dell'angolazione, stabilità, disposizione del cavo di ricarica e condizioni di prezzo
+- Dopo l'introduzione verificare se si riesce a installarlo nel luogo desiderato e a regolarlo all'altezza e all'angolazione necessarie
 - Se oscilla, regolare il luogo di appoggio o l'apertura delle gambe
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare una memo pad elettronica — verificare dove scrivere e come cancellare"
-description: "Procedura per verificare dove scrivere, come cancellare, dove appoggiarla, le dimensioni, la gestione della batteria e le condizioni di prezzo prima di introdurre una memo pad elettronica."
+title: "Controlli prima di introdurre un blocco note elettronico — verificare dove scrivere e come cancellare"
+description: "Riassumiamo i passi per verificare dove scrivere, come cancellare, dove posizionare, le dimensioni, la gestione della batteria e le condizioni di prezzo prima di introdurre un blocco note elettronico."
 category: desk
 translation_key: electronic-memo-pad-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
 ---
 
-Quando si considera l'introduzione di una memo pad elettronica, è importante verificare prima della scelta dove si scrive e come si cancella. Per come scrivere sulla scrivania, consulta anche la verifica preliminare della lavagna bianca da scrivania; per il lavoro su schermi grandi, la verifica preliminare del tablet. Verificare anche il luogo di appoggio e le dimensioni facilita la scelta. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se stai valutando l'introduzione di un blocco note elettronico, è importante verificare prima della scelta dove scrivere e come cancellare. Per scrivere sulla scrivania consulta anche i controlli prima di introdurre una lavagna bianca da scrivania, e per lavorare su uno schermo più grande i controlli prima di acquistare un tablet. Verificare anche il luogo di appoggio e le dimensioni facilita la scelta. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Voci da verificare prima dell'introduzione
 
-Prima di introdurla, verifica i seguenti punti.
+Prima dell'introduzione verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
 | Dove scrivere | L'area di scrittura è chiara nelle istruzioni? |
 | Come cancellare | La procedura di cancellazione è chiara nelle istruzioni? |
-| Luogo di appoggio | È disponibile uno spazio dove appoggiarla? |
-| Dimensioni | Le istruzioni indicano dimensioni compatibili con lo spazio previsto? |
+| Posizione | È disponibile uno spazio dove appoggiarlo? |
+| Dimensioni | Le istruzioni indicano dimensioni adatte al luogo previsto? |
 | Gestione della batteria | Le istruzioni spiegano come inserire e sostituire la batteria? |
-| Condizioni di prezzo | Le istruzioni chiariscono come è indicato il prezzo e l'importo totale da pagare? |
+| Condizioni di prezzo | Le istruzioni spiegano come viene indicato il prezzo e l'importo totale da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averla introdotta, verifica che si possa appoggiare nel punto in cui si scrive e controlla come si cancella. Se la procedura non è chiara, rileggi le istruzioni e rivedi la posizione.
+Dopo l'introduzione verifica che si possa appoggiare nel luogo di scrittura e controlla come cancellare. Se la procedura non è chiara, rileggi le istruzioni e rivedi il modo in cui lo hai posizionato.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare dove scrivere, come cancellare, il luogo di appoggio, le dimensioni, la gestione della batteria e le condizioni di prezzo
-- Dopo l'introduzione verificare che si possa appoggiare nel punto in cui si scrive e come si cancella
-- Se la procedura non è chiara, rileggere le istruzioni e rivedere la posizione
+- Prima dell'introduzione verificare dove scrivere, come cancellare, la posizione, le dimensioni, la gestione della batteria e le condizioni di prezzo
+- Dopo l'introduzione verificare che si possa appoggiare nel luogo di scrittura e come cancellare
+- Se la procedura non è chiara, rileggere le istruzioni e rivedere il posizionamento
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

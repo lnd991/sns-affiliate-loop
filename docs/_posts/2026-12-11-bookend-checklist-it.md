@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare un fermalibri — verificare dimensioni dei libri e posizione"
-description: "Procedura per verificare dimensioni dei libri da disporre, posizione, stabilità, modalità di installazione e condizioni di prezzo prima di acquistare un fermalibri."
+title: "Controlli prima di acquistare un reggilibri — verificare dimensioni dei libri e posizione"
+description: "Riassumiamo i passi per verificare dimensioni dei libri da disporre, posizione, stabilità, metodo di installazione e condizioni di prezzo prima di acquistare un reggilibri."
 category: desk
 translation_key: bookend-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
 ---
 
-Quando si riordinano i libri su una libreria o sulla scrivania, si può considerare l'uso di un fermalibri. Prima di scegliere è importante verificare dimensioni dei libri e posizione. Per ulteriori indicazioni, vedi anche la guida al supporto per libri e la guida al supporto per raccoglitori. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si riordinano i libri su uno scaffale o sulla scrivania, si può valutare l'acquisto di un reggilibri. Prima di scegliere è importante verificare le dimensioni dei libri da disporre e la posizione. Consulta anche i controlli prima dell'acquisto di un supporto per libri e i controlli prima dell'acquisto di un supporto per documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Voci da verificare prima dell'acquisto
 
-Prima di acquistare, verifica i seguenti punti.
+Prima dell'acquisto verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Dimensioni dei libri | Le dimensioni dei libri da disporre sono indicate nelle istruzioni? |
-| Posizione | È disponibile uno spazio sufficiente per allineare i libri? |
-| Stabilità | La disposizione evita che i libri cadano? |
-| Modalità di installazione | Le procedure di installazione sono indicate nelle istruzioni? |
-| Modalità di riporre | Le dimensioni permettono di riporlo quando non è in uso? |
-| Condizioni di prezzo | L'importo totale effettivo da pagare è indicato chiaramente? |
+| Dimensioni dei libri | Le dimensioni dei libri da disporre sono indicate nella guida? |
+| Posizione | È garantito lo spazio per disporre i libri? |
+| Stabilità | I libri sono disposti in modo da non ribaltarsi facilmente? |
+| Metodo di installazione | La procedura di installazione è consultabile nella guida? |
+| Metodo di conservazione | È di dimensioni tali da poter essere riposto quando non lo si usa? |
+| Condizioni di prezzo | L'importo totale effettivamente da pagare è indicato nella guida? |
 
-## Dopo l'installazione
+## Verifica dopo l'acquisto
 
-Dopo averlo installato, verifica che i libri non siano inclinati una volta disposti. Se si inclinano, rivedi il modo in cui disponi i libri e la posizione di installazione.
+Dopo l'acquisto verifica se i libri, una volta disposti, non siano inclinati. Se si inclinano, rivedi il modo di disporre i libri e la posizione di installazione.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare dimensioni dei libri, posizione, stabilità, modalità di installazione, modalità di riporre e condizioni di prezzo
-- Dopo l'installazione verificare che i libri non si inclinino una volta disposti
-- Se si inclinano, rivedere il modo in cui si dispongono i libri e la posizione di installazione
+- Prima dell'acquisto verificare le dimensioni dei libri da disporre, la posizione, la stabilità, il metodo di installazione, il metodo di conservazione e le condizioni di prezzo
+- Dopo l'acquisto verificare se i libri, una volta disposti, non siano inclinati
+- Se si inclinano, rivedere il modo di disporre i libri e la posizione di installazione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

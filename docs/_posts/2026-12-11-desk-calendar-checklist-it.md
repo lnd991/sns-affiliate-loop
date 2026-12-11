@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare il calendario da scrivania — verificare posizione e leggibilità"
-description: "Procedura per verificare posizione, leggibilità del display, modalità di sfogliamento, dimensioni, possibilità di scrivere e condizioni di prezzo prima di acquistare un calendario da scrivania."
+title: "Controlli prima di acquistare un calendario da scrivania — dove metterlo e come si legge"
+description: "Riassumiamo i passi per verificare, prima di acquistare un calendario da scrivania, il posto in cui metterlo, la leggibilità della visualizzazione, il modo di sfogliare le pagine, le dimensioni, la possibilità di scriverci sopra e le condizioni di prezzo."
 category: desk
 translation_key: desk-calendar-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
 ---
 
-Quando si vuole controllare la data alla scrivania, si può considerare l'acquisto di un calendario da scrivania. Prima di scegliere è importante verificare la posizione e la dimensione del display. Per il dispositivo che mostra l'ora vedi anche la verifica prima dell'acquisto dell'orologio da scrivania; per l'ordine attorno alla scrivania vedi anche l'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se vuoi controllare la data alla scrivania, può capitare di valutare l'acquisto di un calendario da scrivania. Prima di scegliere è importante verificare dove metterlo e quanto grande è la visualizzazione. Per i dispositivi che mostrano l'ora consulta anche i controlli prima dell'acquisto di un orologio da scrivania, e per l'ordine intorno alla scrivania l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'acquisto
 
-Prima di acquistare, verifica i seguenti punti.
+Prima di acquistarlo verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Posizione | C'è spazio sufficiente per posizionarlo sulla scrivania? |
-| Leggibilità del display | La data e il testo si leggono dalla posizione in cui ci si siede? |
-| Modalità di sfogliamento | È possibile capire dalle indicazioni come si sfoglia la data? |
-| Dimensioni | Le dimensioni sono adatte allo spazio della scrivania e sono chiare nelle indicazioni? |
-| Possibilità di scrivere | È possibile annotare gli impegni e lo si capisce dalle indicazioni? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Posto in cui metterlo | C'è spazio sufficiente per appoggiarlo sulla scrivania? |
+| Leggibilità della visualizzazione | Dalla posizione in cui ti siedi riesci a leggere date e caratteri? |
+| Modo di sfogliare | Il modo di girare le pagine è spiegato nelle istruzioni? |
+| Dimensioni | Le istruzioni indicano le dimensioni adatte allo spazio della scrivania? |
+| Possibilità di scriverci sopra | Le istruzioni indicano se puoi annotare gli impegni? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
 
-Dopo averlo acquistato, verifica che la data e il testo siano leggibili dalla posizione in cui l'hai messo e che sfogliare la data sia semplice. Se è difficile da leggere, regolane la posizione; se è scomodo sfogliarlo in quella direzione, rivedine l'orientamento.
+Dopo l'acquisto controlla che, dal posto in cui lo hai messo, riesci a leggere date e caratteri e che girare le pagine sia semplice. Se si legge con difficoltà, regola la posizione; se il verso di sfoglio è scomodo, rivedi l'orientamento.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare posizione, leggibilità del display, modalità di sfogliamento, dimensioni, possibilità di scrivere e condizioni di prezzo
-- Dopo l'acquisto verificare che data e testo siano leggibili dalla posizione scelta e che sfogliare sia semplice
-- Se è difficile da leggere, regolare la posizione; se è scomodo sfogliarlo, rivedere l'orientamento
+- Prima dell'acquisto verificare posto, leggibilità, modo di sfogliare, dimensioni, possibilità di scriverci sopra e condizioni di prezzo
+- Dopo l'acquisto controllare che dal posto scelto si leggano date e caratteri e che lo sfoglio sia semplice
+- Se si legge con difficoltà regolare la posizione; se il verso di sfoglio è scomodo rivedere l'orientamento
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

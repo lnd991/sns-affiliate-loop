@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre un puntatore wireless — verificare connessione e ricarica"
-description: "Procedura per verificare metodo di connessione, ricarica, luogo di conservazione, disposizione dei pulsanti, dimensioni e condizioni di prezzo prima di introdurre un puntatore wireless."
+title: "Controlli prima di introdurre un puntatore wireless — metodo di connessione e ricarica"
+description: "Riassumiamo la procedura per verificare metodo di connessione, ricarica, luogo di conservazione, disposizione dei pulsanti, dimensioni e condizioni di prezzo prima di introdurre un puntatore wireless."
 category: device
 translation_key: wireless-pointer-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-236.svg
 ---
 
-Se durante il lavoro il puntatore si disconnette o la carica si esaurisce, il lavoro tende a fermarsi. Prima di scegliere è importante verificare il metodo di connessione e come si ricarica. Per i controlli relativi alle riunioni web vedi anche il controllo audio per le riunioni web; per le impostazioni della fotocamera vedi anche la webcam per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se durante il lavoro la connessione del puntatore si interrompe o la carica si esaurisce, è facile che l'attività si fermi. Prima di scegliere, è importante verificare il metodo di connessione e come si ricarica. Per i controlli relativi alle web conference consulta anche il controllo audio per web conference, e per le impostazioni della fotocamera la webcam per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'introduzione
 
 Prima di introdurlo, verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Metodo di connessione | La guida spiega come collegarsi ai dispositivi utilizzati? |
-| Ricarica | La guida spiega il metodo di ricarica e cosa serve? |
-| Luogo di conservazione | È disponibile uno spazio dove appoggiarlo quando non lo si usa? |
-| Disposizione dei pulsanti | La guida spiega dove si trovano i pulsanti usati più spesso? |
-| Dimensioni | La guida indica una dimensione adatta alla mano? |
-| Condizioni di prezzo | La guida chiarisce come viene indicato il prezzo e l'importo totale effettivamente pagato? |
+| Metodo di connessione | È chiaro nelle istruzioni come collegarsi ai dispositivi che usi? |
+| Ricarica | Sono chiari nelle istruzioni il metodo di ricarica e ciò che serve? |
+| Luogo di conservazione | Hai uno spazio dove riporlo quando non lo usi? |
+| Disposizione dei pulsanti | È chiaro nelle istruzioni dove si trovano i pulsanti che usi di più? |
+| Dimensioni | Le dimensioni adatte alla tua mano sono indicate? |
+| Condizioni di prezzo | Sono chiari nelle istruzioni il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, verifica se riesce a collegarsi ai dispositivi utilizzati e come si ricarica. Se è scomodo da usare, regola il luogo in cui lo appoggi o come lo impugni. Se i pulsanti sono difficili da premere, ricontrolla la disposizione.
+Dopo averlo introdotto, verifica se riesci a collegarlo ai dispositivi che usi e come si ricarica. Se è difficile da usare, regola il luogo dove lo appoggi e come lo tieni. Se i pulsanti sono difficili da premere, ricontrolla la disposizione.
 
 ## Riepilogo
 
 - Prima di introdurlo verificare metodo di connessione, ricarica, luogo di conservazione, disposizione dei pulsanti, dimensioni e condizioni di prezzo
-- Dopo averlo introdotto verificare se si collega ai dispositivi utilizzati e come si ricarica
-- Se è scomodo da usare, regolare il luogo in cui lo appoggi o come lo impugni
+- Dopo averlo introdotto verificare se si collega ai dispositivi che usi e come si ricarica
+- Se è difficile da usare, regolare il luogo dove lo appoggi e come lo tieni
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

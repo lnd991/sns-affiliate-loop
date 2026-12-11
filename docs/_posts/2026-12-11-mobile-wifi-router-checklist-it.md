@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre un router Wi-Fi mobile — verifica del contenuto del contratto e dei luoghi di utilizzo"
-description: "Procedura per verificare contenuto del contratto, luoghi di utilizzo, dispositivi da collegare, metodo di ricarica, posizionamento e condizioni di prezzo prima di introdurre un router Wi-Fi mobile."
+title: "Verifiche prima di introdurre un router Wi-Fi mobile — contenuto del contratto e luoghi d'uso"
+description: "Riassumiamo i passi per verificare contenuto del contratto, luoghi d'uso, dispositivi da collegare, metodo di ricarica, posizione e condizioni di prezzo prima di introdurre un router Wi-Fi mobile."
 category: network
 translation_key: mobile-wifi-router-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
 ---
 
-Quando è necessaria una connessione internet fuori casa o in movimento, si può valutare l'introduzione di un router Wi-Fi mobile. Prima della scelta è importante verificare il contenuto del contratto e i luoghi di utilizzo. Per la ricarica dei dispositivi da portare con sé vedi anche la verifica preliminare all'introduzione di un power bank; per la verifica dei dispositivi dotati di schermo vedi anche la [verifica preliminare all'introduzione di un tablet](/it/2026/12/11/tablet-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se hai bisogno di una connessione a Internet in movimento o fuori casa, può capitare di valutare l'introduzione di un router Wi-Fi mobile. Prima della scelta è importante verificare il contenuto del contratto e i luoghi d'uso. Per la ricarica dei dispositivi da portare con te consulta anche la verifica prima di introdurre una batteria portatile, mentre per i dispositivi dotati di schermo la [verifica prima di introdurre un tablet](/it/2026/12/11/tablet-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Voci da verificare prima dell'introduzione
+## Elementi da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica le seguenti voci.
+Prima di introdurlo, verifica i seguenti punti.
 
-| Voce da verificare | Cosa controllare |
+| Elemento da verificare | Cosa controllare |
 | --- | --- |
-| Contenuto del contratto | Dalla documentazione si capisce cosa è incluso nel contratto? |
-| Luoghi di utilizzo | Sono stati verificati nella documentazione i luoghi di utilizzo principali? |
-| Dispositivi da collegare | Dalla documentazione si conosce il tipo di dispositivi da collegare? |
-| Metodo di ricarica | Dalla documentazione si conosce il metodo di ricarica? |
-| Posizionamento | Si conosce dove metterlo quando lo si porta con sé? |
-| Condizioni di prezzo | Dalla documentazione si capiscono il modo di indicare il prezzo e l'importo totale da pagare? |
+| Contenuto del contratto | Il contenuto incluso nel contratto è chiaro nelle istruzioni? |
+| Luoghi d'uso | Hai verificato nelle istruzioni i luoghi in cui lo userai principalmente? |
+| Dispositivi da collegare | I tipi di dispositivi da collegare sono chiari nelle istruzioni? |
+| Metodo di ricarica | Il metodo di ricarica è chiaro nelle istruzioni? |
+| Posizione | È chiaro dove appoggiarlo quando lo trasporti? |
+| Condizioni di prezzo | Sono chiari il modo di indicare il prezzo e l'importo totale da pagare? |
 
 ## Verifica dopo l'introduzione
 
-Dopo l'introduzione, verifica se nei luoghi di utilizzo i dispositivi da collegare si connettono e controlla il metodo di ricarica. Se il posizionamento è problematico, rivedi il metodo di conservazione.
+Dopo l'introduzione, controlla che nei luoghi d'uso i dispositivi da collegare si connettano e verifica il metodo di ricarica. Se hai difficoltà a trovare una posizione, rivedi il metodo di conservazione.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare contenuto del contratto, luoghi di utilizzo, dispositivi da collegare, metodo di ricarica, posizionamento e condizioni di prezzo
-- Dopo l'introduzione verificare nei luoghi di utilizzo se i dispositivi si connettono e controllare il metodo di ricarica
-- Se il posizionamento è problematico, rivedere il metodo di conservazione
+- Prima dell'introduzione verificare il contenuto del contratto, i luoghi d'uso, i dispositivi da collegare, il metodo di ricarica, la posizione e le condizioni di prezzo
+- Dopo l'introduzione controllare che nei luoghi d'uso i dispositivi si connettano e verificare il metodo di ricarica
+- Se hai difficoltà a trovare una posizione, rivedere il metodo di conservazione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

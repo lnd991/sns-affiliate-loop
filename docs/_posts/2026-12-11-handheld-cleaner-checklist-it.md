@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare un aspiratore portatile — verificare area di aspirazione e collocazione"
-description: "Procedura per verificare area di aspirazione, collocazione, modalità di ricarica, gestione dei rifiuti, metodo di conservazione e condizioni di prezzo prima di acquistare un aspiratore portatile."
+title: "Controlli prima di acquistare un aspirabriciole portatile — verificare l'area di aspirazione e la posizione"
+description: "Riassumiamo i passi per verificare area di aspirazione, posizione, ricarica, gestione dei rifiuti, conservazione e condizioni di prezzo prima di acquistare un aspirabriciole portatile."
 category: desk
 translation_key: handheld-cleaner-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
 ---
 
-Quando si vogliono togliere i piccoli rifiuti caduti intorno alla scrivania, si può considerare l'acquisto di un aspiratore portatile. Prima di sceglierlo è importante verificare l'area di aspirazione e la collocazione. Per l'organizzazione dell'area intorno alla scrivania consultare anche la guida all'organizzazione della scrivania per il lavoro da casa; per la gestione delle carte consultare anche la verifica prima di acquistare un distruggidocumenti. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si devono raccogliere i piccoli residui caduti intorno alla scrivania, può essere utile valutare un aspirabriciole portatile. Prima della scelta è importante controllare l'area di aspirazione e la posizione. Per l'organizzazione della scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per la gestione della carta i controlli prima di acquistare un distruggidocumenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Voci da verificare prima dell'acquisto
+## Punti da verificare prima dell'acquisto
 
-Prima di acquistarlo, verificare le voci seguenti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Voce da verificare | Cosa verificare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Area di aspirazione | Il luogo da pulire è chiaro dalle indicazioni? |
-| Collocazione | I candidati per il posto in cui metterlo sono chiari dalle indicazioni? |
-| Modalità di ricarica | La modalità di ricarica è verificabile dalle indicazioni? |
-| Gestione dei rifiuti | Il modo per estrarre i rifiuti è chiaro dalle indicazioni? |
-| Metodo di conservazione | Come riporlo durante la conservazione è chiaro dalle indicazioni? |
-| Condizioni di prezzo | La modalità di indicazione del prezzo e l'importo totale effettivo sono chiari dalle indicazioni? |
+| Area di aspirazione | Le zone da pulire sono chiare dalle istruzioni? |
+| Posizione | I possibili posti in cui collocarlo sono chiari dalle istruzioni? |
+| Ricarica | Il metodo di ricarica è verificabile dalle istruzioni? |
+| Gestione dei rifiuti | Il modo per estrarre i rifiuti è chiaro dalle istruzioni? |
+| Conservazione | Il modo di riporlo è chiaro dalle istruzioni? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
 
-Dopo averlo acquistato, verificare se si riesce effettivamente ad aspirare nel luogo da pulire. Se è difficile estrarlo, regolare la collocazione e rivedere anche la posizione in cui riporlo.
+Dopo l'acquisto verifica se riesce davvero ad aspirare le zone da pulire. Se è difficile da estrarre, regola la posizione in cui lo tieni e rivedi anche dove lo conservi.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare area di aspirazione, collocazione, modalità di ricarica, gestione dei rifiuti, metodo di conservazione e condizioni di prezzo
-- Dopo l'acquisto verificare se si riesce effettivamente ad aspirare nel luogo da pulire
-- Se è difficile estrarlo, regolare la collocazione e rivedere la posizione in cui riporlo
+- Prima dell'acquisto verificare area di aspirazione, posizione, ricarica, gestione dei rifiuti, conservazione e condizioni di prezzo
+- Dopo l'acquisto verificare se riesce davvero ad aspirare le zone da pulire
+- Se è difficile da estrarre, regolare la posizione e rivedere la posizione di conservazione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

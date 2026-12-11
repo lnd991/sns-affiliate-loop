@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre una lavagna bianca da scrivania — verificare lo spazio e gli strumenti di scrittura"
-description: "Procedura per verificare lo spazio di collocazione, le dimensioni, gli strumenti di scrittura, come cancellare, il metodo di fissaggio e le condizioni di prezzo prima di introdurre una lavagna bianca da scrivania."
+title: "Controlli prima di introdurre una lavagna bianca da scrivania — dove posizionarla e strumenti di scrittura"
+description: "Riassumiamo i passi per verificare, prima di introdurre una lavagna bianca da scrivania, il luogo di posizionamento, il formato, gli strumenti di scrittura, il metodo di cancellazione, il metodo di fissaggio e le condizioni di prezzo."
 category: desk
 translation_key: desk-whiteboard-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
 ---
 
-Quando si organizzano appunti o impegni sulla scrivania, si può considerare l'introduzione di una lavagna bianca da scrivania. Prima di sceglierla è importante verificare lo spazio in cui collocarla e gli strumenti di scrittura. Per la disposizione sulla scrivania si veda anche l'organizzazione della scrivania per il lavoro da casa; per organizzare l'ambiente di scrittura si veda anche la verifica preliminare alla scelta di un reggilibro. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si organizzano appunti e impegni sulla scrivania, può capitare di valutare l'introduzione di una lavagna bianca da scrivania. Prima della scelta è importante verificare dove posizionarla e con quali strumenti scrivere. Per la disposizione sulla scrivania consulta anche l'organizzazione della scrivania per il lavoro da casa, e per l'organizzazione dell'ambiente di scrittura i controlli prima dell'acquisto di un leggio. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurla, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Spazio di collocazione | È garantito uno spazio sulla scrivania? |
-| Dimensioni | Le dimensioni sono adatte allo spazio disponibile? |
-| Strumenti di scrittura | È stato possibile verificare nelle istruzioni il tipo di strumenti di scrittura? |
-| Come cancellare | È stato possibile verificare nelle istruzioni come cancellare? |
+| Luogo di posizionamento | È stato assicurato uno spazio dove posizionarla sulla scrivania? |
+| Formato | Il formato è adatto allo spazio disponibile? |
+| Strumenti di scrittura | È stato possibile verificare nelle istruzioni i tipi di strumenti di scrittura? |
+| Metodo di cancellazione | È stato possibile verificare nelle istruzioni il metodo di cancellazione? |
 | Metodo di fissaggio | È stato possibile verificare nelle istruzioni il metodo di fissaggio? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averla introdotta, verifica che entri nello spazio disponibile e che sia in una posizione comoda per scrivere. Se intralcia, regola lo spazio di collocazione. Se è difficile scrivere, rivedi l'angolazione.
+Una volta introdotta, verifica che entri nello spazio di posizionamento e che sia in una posizione comoda per scrivere. Se dà fastidio, regola la posizione. Se è scomoda da usare per scrivere, rivedi l'angolazione.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare lo spazio, le dimensioni, gli strumenti di scrittura, come cancellare, il metodo di fissaggio e le condizioni di prezzo
-- Dopo l'introduzione verificare che entri nello spazio disponibile e che sia in una posizione comoda per scrivere
-- Se intralcia, regolare lo spazio di collocazione
+- Prima dell'acquisto verificare il luogo di posizionamento, il formato, gli strumenti di scrittura, il metodo di cancellazione, il metodo di fissaggio e le condizioni di prezzo
+- Dopo l'acquisto controllare che entri nello spazio di posizionamento e che sia in una posizione comoda per scrivere
+- Se dà fastidio, regolare la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

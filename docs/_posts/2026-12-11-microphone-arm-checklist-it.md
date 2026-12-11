@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre il braccio per microfono — punto di montaggio e verifica delle indicazioni del microfono"
-description: "Prima di introdurre un braccio per microfono, questa procedura organizza i controlli su punto di montaggio, microfono compatibile, modalità di montaggio, regolazione della posizione, gestione dei cavi e condizioni di prezzo."
+title: "Controlli prima di introdurre un braccio per microfono — punto di installazione e verifica delle indicazioni del microfono"
+description: "Riassumiamo la procedura per verificare, prima di introdurre un braccio per microfono, il punto di installazione, i microfoni compatibili, il metodo di montaggio, la regolazione della posizione, la gestione dei cavi e le condizioni di prezzo."
 category: device
 translation_key: microphone-arm-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
 ---
 
-Quando si appoggia il microfono sulla scrivania, si può considerare l'introduzione di un braccio per microfono. Prima di sceglierlo è importante verificare il punto di montaggio e il microfono compatibile. Per la verifica del microfono stesso vedi anche la [guida al microfono per PC](/it/2026/12/11/pc-microphone-checklist/); per la verifica complessiva dell'audio vedi anche il controllo audio per le riunioni web. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se appoggi il microfono sulla scrivania, può capitare di valutare l'introduzione di un braccio per microfono. Prima della scelta è importante verificare il punto di installazione e i microfoni compatibili. Per i controlli sul microfono stesso consulta anche i [controlli prima dell'acquisto di un microfono per PC](/it/2026/12/11/pc-microphone-checklist/), e per la verifica complessiva dell'audio l'articolo sul controllo audio per le riunioni web. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurlo verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Punto di montaggio | È assicurato lo spazio in cui montare il braccio? |
-| Microfono compatibile | Si capisce dalle indicazioni quale microfono è compatibile? |
-| Modalità di montaggio | È chiara la modalità di montaggio? |
-| Metodo di regolazione della posizione | È chiaro il metodo per regolare la posizione? |
-| Gestione dei cavi | È chiaro il metodo per far passare i cavi? |
-| Condizioni di prezzo | Sono chiari il metodo di indicazione del prezzo e l'importo totale effettivo? |
+| Punto di installazione | È garantito lo spazio in cui fissare il braccio? |
+| Microfoni compatibili | Nelle indicazioni si capisce quali microfoni sono compatibili? |
+| Metodo di montaggio | È chiaro come si monta? |
+| Regolazione della posizione | È chiaro come regolare la posizione? |
+| Gestione dei cavi | È chiaro come far passare i cavi? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, monta il microfono e verifica che la posizione sia adeguata e che i cavi possano essere gestiti. Se è difficile da montare, rivedi la modalità di montaggio. Se la posizione non è adeguata, ricontrolla il metodo di regolazione.
+Dopo averlo introdotto monta il microfono e controlla che la posizione sia corretta e che i cavi possano essere fatti passare. Se il montaggio è difficile, rivedi il metodo di montaggio. Se la posizione non è corretta, ricontrolla il metodo di regolazione.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare punto di montaggio, microfono compatibile, modalità di montaggio, metodo di regolazione della posizione, gestione dei cavi e condizioni di prezzo
-- Dopo l'introduzione montare il microfono e verificare che la posizione sia adeguata e che i cavi possano essere gestiti
-- Se è difficile da montare, rivedere la modalità di montaggio
+- Prima di introdurlo verificare punto di installazione, microfoni compatibili, metodo di montaggio, regolazione della posizione, gestione dei cavi e condizioni di prezzo
+- Dopo l'introduzione montare il microfono e controllare che la posizione sia corretta e che i cavi possano essere fatti passare
+- Se il montaggio è difficile, rivedere il metodo di montaggio
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

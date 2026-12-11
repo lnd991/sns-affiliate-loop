@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Imparare con gli audiolibri: come ascoltare e prendere appunti durante il lavoro da casa"
-description: "Come organizzare i tempi di ascolto, la presa di appunti e la verifica dei contenuti quando si impara con gli audiolibri, e come combinarli con l'abitudine alla lettura."
+title: "Imparare con gli audiolibri — come ascoltare e prendere appunti tra un impegno e l'altro del lavoro da casa"
+description: "Riassumiamo come organizzare i contenuti da ascoltare, come prendere appunti, come verificare i contenuti e come combinare l'ascolto con l'abitudine alla lettura quando si impara con gli audiolibri."
 category: learn
 translation_key: audiobook-learning-habit
 lang: it
@@ -10,31 +10,31 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 ---
 
-L'audiolibro è un modo per ascoltare il contenuto di un libro durante gli spostamenti o tra un'attività e l'altra. Per non fermarti al solo ascolto, stabilire in anticipo i tempi di ascolto e come prendere appunti ti aiuta a mettere in pratica i contenuti nel lavoro. Per le abitudini di lettura su carta o ebook vedi anche Come continuare a imparare con gli ebook, e per il piano di studio il Piano di apprendimento per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Gli audiolibri sono un modo per ascoltare il contenuto di un libro durante gli spostamenti o tra un impegno e l'altro. Per non limitarsi ad ascoltare e basta, decidere in anticipo il tempo da dedicare all'ascolto e come prendere appunti aiuta a mettere più facilmente in pratica i contenuti nel lavoro. Per l'abitudine alla lettura su carta o in digitale puoi consultare anche Come continuare a imparare con gli e-book, e per il piano di studio anche Il piano di apprendimento per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Voci da verificare prima dell'ascolto
+## Punti da verificare prima dell'ascolto
 
-Prima di iniziare ad ascoltare, verifica le seguenti voci.
+Prima di iniziare l'ascolto, verifica i seguenti punti.
 
-| Voce da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
 | Obiettivo | Sono chiari il motivo per cui scegli il libro da ascoltare e ciò che vuoi ottenere? |
-| Fascia oraria | È decisa la fascia in cui puoi ascoltare con concentrazione, ad esempio spostamenti o pausa? |
+| Fascia oraria | È decisa la fascia oraria in cui riesci ad ascoltare con concentrazione, ad esempio spostamenti o pause? |
 | Ambiente di riproduzione | Sono garantiti un ambiente in cui l'audio si sente bene, la carica del dispositivo e la connessione? |
-| Metodo di appunti | È deciso come annotare i punti interessanti (blocco note, app di annotazione, ecc.)? |
-| Condizioni di prezzo | Coincidono il prezzo mostrato dal piano e quanto effettivamente si paga? |
+| Metodo per gli appunti | È deciso come registrare i punti interessanti (blocco note, app di registrazione e simili)? |
+| Condizioni di prezzo | Non ci sono differenze tra il prezzo indicato del piano e l'importo effettivamente addebitato? |
 
 ## Verifica dopo l'ascolto
 
-Una volta terminato l'ascolto, rileggi gli appunti e individua una frase o una procedura utile per il lavoro. Se serve verificare il contenuto o citarlo, controlla il punto corrispondente nel libro originale.
+Terminato l'ascolto, rivedi i punti annotati e scegli una formulazione o una procedura utile per il lavoro. Se servono una verifica accurata o delle citazioni, controlla il punto corrispondente sul libro originale.
 
 ## Riepilogo
 
-- Prima di ascoltare verificare obiettivo, fascia oraria, ambiente di riproduzione, metodo di appunti e condizioni di prezzo
-- Dopo l'ascolto rileggere gli appunti e scegliere un elemento utile per il lavoro
-- Per i contenuti che richiedono una verifica precisa controllare il punto corrispondente nel libro originale
+- Prima dell'ascolto verificare obiettivo, fascia oraria, ambiente di riproduzione, metodo per gli appunti e condizioni di prezzo
+- Dopo l'ascolto rivedere gli appunti e scegliere un elemento utile per il lavoro
+- Per i contenuti che richiedono una verifica accurata, controllare il punto corrispondente sul libro originale
 
 ## Fonti
 
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Informazioni sul telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (verificato: 2026-12-11)
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Informazioni sul telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (verificato il: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

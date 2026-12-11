@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifica prima di introdurre una chiavetta USB — controllo del connettore e dell'ambito di conservazione"
-description: "Procedura per verificare il connettore da collegare, l'ambito dei dati da conservare, come stimare la capacità, il luogo di custodia e le condizioni di prezzo prima di scegliere una chiavetta USB."
+title: "Controlli prima di usare una memoria USB — verifica del connettore e dell'ambito di archiviazione"
+description: "Riassumiamo la procedura per verificare, prima di scegliere una memoria USB, il connettore da utilizzare, l'ambito dei dati da salvare, come controllare la capacità indicativa, il luogo di archiviazione e le condizioni di prezzo."
 category: device
 translation_key: usb-memory-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
 ---
 
-Quando si usa una chiavetta USB per trasferire o conservare dati, è importante verificare in anticipo il tipo di connettore da collegare e l'ambito dei dati da conservare. Per la verifica della destinazione di salvataggio vedi anche la guida alla verifica prima di introdurre un SSD esterno, e per la procedura di backup la guida a backup e ripristino del PC. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si usa una memoria USB per trasferire o salvare dati, è importante verificare in anticipo il tipo di connettore e l'ambito dei dati da salvare. Per la verifica della destinazione di salvataggio consulta anche i controlli prima di usare un SSD esterno, e per la procedura di backup l'articolo su backup e ripristino del PC. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'uso
 
-Prima di introdurla, verifica i seguenti punti.
+Prima dell'uso si verificano i seguenti punti.
 
-| Elemento da verificare | Cosa verificare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Connettore da collegare | Si conoscono il tipo e la posizione del connettore del dispositivo da collegare? |
-| Dati da conservare | Sono chiari l'ambito dei dati da conservare e la loro dimensione approssimativa? |
-| Stima della capacità | Si è verificato, nelle informazioni fornite, che la capacità sia sufficiente per i dati da conservare? |
-| Luogo di custodia | È stabilito il luogo in cui custodirla quando non la si usa? |
-| Ambito di utilizzo | È stabilito quali dati inserire e con quale ambito? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo da pagare? |
+| Connettore da utilizzare | Sono noti il tipo e la posizione del connettore del dispositivo da collegare? |
+| Dati da salvare | Sono noti l'ambito e la dimensione approssimativa dei dati da salvare? |
+| Capacità indicativa | È stata verificata nelle indicazioni una capacità sufficiente per i dati da salvare? |
+| Luogo di archiviazione | È deciso dove conservarla quando non la si usa? |
+| Ambito di utilizzo | È deciso quali dati inserire? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'uso
 
-Dopo averla introdotta, verifica che funzioni sul dispositivo da collegare e che i dati da conservare vi entrino. Se la capacità non basta, rivedi l'ambito dei dati da conservare. Se il luogo di custodia non è stabilito, decidi dove riporla.
+Dopo averla introdotta, verificare che funzioni sul dispositivo da collegare e che i dati da salvare vi entrino. Se la capacità non basta, rivedere l'ambito dei dati da salvare. Se il luogo di archiviazione non è deciso, stabilire un posto dove riporla.
 
 ## Riepilogo
 
-- Prima di introdurla verificare il connettore da collegare, l'ambito dei dati da conservare, la stima della capacità, il luogo di custodia, l'ambito di utilizzo e le condizioni di prezzo
-- Dopo l'introduzione verificare che funzioni sul dispositivo da collegare e che i dati da conservare vi entrino
-- Se la capacità non basta, rivedere l'ambito dei dati da conservare
+- Prima dell'uso verificare connettore, ambito dei dati da salvare, capacità indicativa, luogo di archiviazione, ambito di utilizzo e condizioni di prezzo
+- Dopo l'uso verificare che funzioni sul dispositivo da collegare e che i dati da salvare vi entrino
+- Se la capacità non basta, rivedere l'ambito dei dati da salvare
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

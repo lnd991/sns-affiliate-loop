@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifiche prima di introdurre una stampante per etichette — cosa stampare e tipo di nastro"
-description: "Procedura per verificare cosa stampare, tipi di nastro, posizionamento, alimentazione, dimensione dei caratteri e condizioni di prezzo prima di introdurre una stampante per etichette."
+title: "Controlli prima di acquistare una stampante per etichette — verificare cosa stampare e il nastro"
+description: "Riassumiamo i passi per verificare oggetti da stampare, tipi di nastro, posizione, alimentazione, dimensione dei caratteri e condizioni di prezzo prima di acquistare una stampante per etichette."
 category: desk
 translation_key: label-printer-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 ---
 
-Quando si vogliono creare etichette per organizzare, si può considerare l'introduzione di una stampante per etichette. Prima di scegliere è importante verificare cosa si stampa e il tipo di nastro. Per l'ordine della postazione vedi anche il testo sull'organizzazione della scrivania per il lavoro da casa; per organizzare le carte vedi anche la [guida al distruggidocumenti](/it/2026/12/11/shredder-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se vuoi creare etichette per organizzare, può essere utile valutare una stampante per etichette. Prima della scelta è importante controllare cosa stampare e il tipo di nastro. Per l'organizzazione della scrivania consulta anche l'articolo su come organizzare la scrivania per il lavoro da casa, e per l'organizzazione delle carte i controlli prima di acquistare un distruggidocumenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurla, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Cosa stampare | Sono chiari dimensioni e materiale di ciò che si stampa? |
-| Tipo di nastro | I tipi di nastro utilizzabili sono stati verificati nelle istruzioni? |
-| Posizionamento | È chiaro se si può ricavare uno spazio sulla scrivania? |
-| Alimentazione | È chiaro se il metodo di alimentazione è disponibile nell'ambiente di utilizzo? |
-| Dimensione dei caratteri | La dimensione dei caratteri da stampare è stata verificata nelle istruzioni? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Oggetti da stampare | Sono chiari dimensione e materiale degli oggetti da stampare? |
+| Tipo di nastro | Hai verificato nelle istruzioni i tipi di nastro utilizzabili? |
+| Posizione | È chiaro se c'è spazio per collocarla sulla scrivania? |
+| Alimentazione | È chiaro se il metodo di alimentazione è disponibile nel tuo ambiente? |
+| Dimensione dei caratteri | Hai verificato nelle istruzioni la dimensione dei caratteri stampabili? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Una volta introdotta, verifica che si possa applicare a ciò che si stampa e che si possa stampare con la dimensione di carattere necessaria. Se il luogo di applicazione o il contenuto della stampa non sono adatti, rivedi il tipo di nastro o il contenuto da stampare. Se il posizionamento ostacola il lavoro, rivedi la posizione.
+Dopo l'acquisto verifica che l'etichetta aderisca agli oggetti e che sia possibile stampare alla dimensione di caratteri necessaria. Se il luogo di applicazione o il contenuto stampato non sono adatti, rivedi il tipo di nastro e il contenuto. Se la posizione ostacola il lavoro, rivedi dove la collochi.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare cosa stampare, tipo di nastro, posizionamento, alimentazione, dimensione dei caratteri e condizioni di prezzo
-- Dopo l'introduzione verificare che si possa applicare a ciò che si stampa e che si possa stampare con la dimensione di carattere necessaria
-- Se il luogo di applicazione o il contenuto della stampa non sono adatti, rivedere il tipo di nastro o il contenuto da stampare
+- Prima dell'acquisto verificare oggetti da stampare, tipo di nastro, posizione, alimentazione, dimensione dei caratteri e condizioni di prezzo
+- Dopo l'acquisto verificare che l'etichetta aderisca e che si possa stampare alla dimensione necessaria
+- Se il luogo di applicazione o il contenuto non sono adatti, rivedere il tipo di nastro e il contenuto
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

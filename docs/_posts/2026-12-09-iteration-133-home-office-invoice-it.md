@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Sistema Invoice e spese nel lavoro secondario — punti da verificare ai fini fiscali"
-description: "Punti pratici da verificare sulla gestione del sistema Invoice e delle spese nel lavoro secondario."
+title: "Il sistema delle fatture (invoice) per il lavoro secondario e le spese — punti da verificare ai fini fiscali"
+description: "Riassumiamo i punti pratici da verificare sulla gestione del sistema delle fatture e delle spese nel lavoro secondario."
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: it
@@ -10,42 +10,42 @@ date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 ---
 
-Nel lavoro svolto da casa, sia in telelavoro sia in attività secondarie, sono importanti il sistema delle fatture qualificate (Invoice) e il trattamento delle spese. Ecco i punti da verificare ai fini fiscali. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Nel lavoro da casa e nel lavoro secondario, è importante il trattamento del sistema delle fatture (invoice) e delle spese. Proponiamo i punti da verificare ai fini fiscali. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Nozioni di base sul sistema Invoice
+## Le basi del sistema delle fatture
 
-- **Panoramica del sistema Invoice**: verificare la registrazione come emittente di fatture qualificate e l'emissione delle fatture qualificate.
-- **Rapporto con le spese**: comprendere il rapporto tra spese e sistema Invoice e gestirlo in modo adeguato.
-- **Valutazione dell'operatore**: verificare la propria posizione come ditta individuale e stabilire se la registrazione è necessaria.
+- **Panoramica del sistema delle fatture**: verifichiamo la registrazione come emittente di fatture qualificate e l'emissione delle fatture qualificate.
+- **Rapporto con le spese**: comprendere il rapporto tra spese e sistema delle fatture e gestirlo in modo adeguato.
+- **Decisione dell'operatore**: verificare la propria posizione come lavoratore autonomo e valutare se la registrazione sia necessaria.
 
 ## Trattamento delle spese
 
-- **Registrazione delle spese**: registrare con precisione le spese e procedere al trattamento fiscale (vedi anche Contabilizzazione delle spese e procedure di fatturazione per i liberi professionisti).
-- **Piano finanziario e spese**: integrare il piano finanziario (vedi anche Gestione delle entrate e uscite e piano finanziario per il lavoro secondario) con le spese e gestire la liquidità.
+- **Registrazione delle spese**: registrare con precisione le spese ed effettuare il trattamento fiscale (vedi anche «Contabilizzazione delle spese e procedure di fatturazione per i freelance»).
+- **Piano finanziario e spese**: integrare il piano finanziario (vedi anche «Gestione delle entrate e delle uscite e piano finanziario per il lavoro secondario») con le spese e gestire la liquidità.
 
-## Lavoro da casa e sistema Invoice
+## Lavoro da casa e sistema delle fatture
 
-- **Spese per il lavoro da casa**: registrare e verificare adeguatamente le spese sostenute per il lavoro da casa.
-- **Collaborazione con esperti fiscali**: collaborare con professionisti come il commercialista per verificare l'adeguamento al sistema Invoice.
+- **Spese del lavoro da casa**: registrare e verificare adeguatamente le spese sostenute nel lavoro da casa.
+- **Collaborazione con esperti fiscali**: collaborare con professionisti come i commercialisti e verificare l'adeguamento al sistema delle fatture.
 
 ## Come procedere
 
-Per adeguarsi al sistema, verificare separatamente i requisiti dei clienti e la propria posizione.
+Per adeguarsi al sistema, si verificano separatamente i requisiti dei clienti e la propria posizione.
 
 1. Verificare se i principali clienti richiedono l'emissione di fatture qualificate
-2. Stabilire se la registrazione è necessaria in base al contenuto e alla dimensione delle operazioni trattate
-3. In caso di registrazione, preparare gli adempimenti lato emittente, come l'indicazione del numero di registrazione in fattura
+2. Valutare se la registrazione sia necessaria in base al contenuto e alla dimensione delle transazioni trattate
+3. In caso di registrazione, preparare l'adempimento da parte dell'emittente, come l'indicazione del numero di registrazione nelle fatture
 4. Anche per le fatture ricevute, verificare l'ambito dei documenti da conservare
-5. In caso di dubbi, consultare un esperto come il commercialista prima di decidere
+5. In caso di dubbi, decidere dopo aver consultato un professionista come un commercialista
 
 ## Riepilogo
 
-- Verificare la panoramica del sistema Invoice e adeguarsi in modo appropriato
-- Registrare con precisione le spese e procedere al trattamento fiscale
+- Verificare la panoramica del sistema delle fatture e adeguarsi in modo appropriato
+- Registrare con precisione le spese ed effettuare il trattamento fiscale
 - Integrare piano finanziario e spese
-- Collaborare con esperti fiscali per verificare l'adeguamento
+- Collaborare con esperti fiscali e verificare l'adeguamento
 
 ## Fonti
 
-- Ricerca normativa e-Gov, «Legge sull'imposta sui consumi»: [Pagina](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (verificato: 2026-12-10)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Attività secondarie e doppio impiego»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificato: 2026-12-10)
+- Ricerca normativa e-Gov «Legge sull'imposta sui consumi»: [Pagina](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (verificato il: 2026-12-10)
+- Ministero giapponese della salute, del lavoro e del welfare «Lavoro secondario e doppio impiego»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificato il: 2026-12-10)

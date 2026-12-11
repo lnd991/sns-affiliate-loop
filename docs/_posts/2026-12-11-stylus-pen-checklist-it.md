@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre la penna stylus: dispositivi compatibili e ricarica"
-description: "Procedura per verificare dispositivo compatibile, modalità di ricarica, luogo di conservazione, cura della punta, dimensioni e condizioni di prezzo prima di introdurre una penna stylus."
+title: "Controlli prima di acquistare una penna stylus — verificare i dispositivi compatibili e la ricarica"
+description: "Riassumiamo i passi per verificare dispositivi compatibili, modalità di ricarica, luogo di custodia, gestione della punta, dimensioni e condizioni di prezzo prima di acquistare una penna stylus."
 category: device
 translation_key: stylus-pen-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 ---
 
-Quando si prendono appunti o si lavora su un tablet, si può considerare l'introduzione di una penna stylus. Prima di sceglierla è importante verificare le indicazioni sui dispositivi compatibili e le modalità di ricarica. Per la preparazione del tablet vedi anche la [verifica prima di introdurre il tablet](/it/2026/12/11/tablet-checklist/); per l'organizzazione dello spazio di appoggio vedi anche la [verifica prima di introdurre il supporto per libri](/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se usi un tablet per prendere appunti o lavorare, può capitare di valutare l'acquisto di una penna stylus. Prima della scelta è importante controllare le indicazioni sui dispositivi compatibili e le modalità di ricarica. Per la preparazione del tablet consulta anche i [controlli prima dell'acquisto di un tablet](/it/2026/12/11/tablet-checklist/), e per la disposizione sul posto di lavoro l'articolo sui [controlli prima di acquistare un supporto per libri](/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurla, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Dispositivo compatibile | È stato verificato nelle indicazioni relative al dispositivo utilizzato? |
+| Dispositivi compatibili | Hai verificato nelle indicazioni relative al dispositivo che userai? |
 | Modalità di ricarica | Sono chiare le modalità di ricarica e il momento in cui ricaricare? |
-| Luogo di conservazione | È stato assicurato un posto dove riporla quando non si usa? |
-| Cura della punta | Sono chiare la procedura di sostituzione della punta e come trattarla? |
-| Dimensioni | Sono chiare le dimensioni facili da tenere e usare? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Luogo di custodia | Hai assicurato un posto dove riporre la penna quando non la usi? |
+| Gestione della punta | Sono chiare la procedura di sostituzione della punta e le modalità di utilizzo? |
+| Dimensioni | Sono chiare le dimensioni facili da impugnare e usare? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averla introdotta, verifica che funzioni con il dispositivo utilizzato e controlla lo stato di ricarica. Se non funziona, rivedi le indicazioni del dispositivo compatibile. Se non si ricarica, ricontrolla le modalità di ricarica.
+Dopo l'acquisto controlla che la penna funzioni con il dispositivo che usi e lo stato di ricarica. Se non funziona, rileggi le indicazioni sul dispositivo compatibile. Se non si ricarica, ricontrolla le modalità di ricarica.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare dispositivo compatibile, modalità di ricarica, luogo di conservazione, cura della punta, dimensioni e condizioni di prezzo
-- Dopo l'introduzione verificare che funzioni con il dispositivo utilizzato e lo stato di ricarica
+- Prima dell'acquisto verificare dispositivi compatibili, modalità di ricarica, luogo di custodia, gestione della punta, dimensioni e condizioni di prezzo
+- Dopo l'acquisto controllare che la penna funzioni con il dispositivo usato e lo stato di ricarica
 - Se non funziona o non si ricarica, rivedere le indicazioni e le modalità di ricarica
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre uno splitter HDMI — verificare i dispositivi da collegare e le uscite"
-description: "Procedura per verificare, prima di introdurre uno splitter HDMI, i dispositivi da collegare, il numero di uscite, il metodo di collegamento, la gestione dei cavi, il posizionamento e le condizioni di prezzo."
+title: "Controlli prima di introdurre un distributore HDMI — verificare i dispositivi da collegare e le uscite"
+description: "Riassumiamo i passi per verificare i dispositivi da collegare, il numero di uscite, il metodo di connessione, la gestione dei cavi, la posizione e le condizioni di prezzo prima di introdurre un distributore HDMI."
 category: device
 translation_key: hdmi-splitter-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
 ---
 
-Quando si desidera aumentare i dispositivi che inviano il segnale allo schermo, si può considerare l'introduzione di uno splitter HDMI. Prima di scegliere è importante verificare in anticipo i dispositivi da collegare e il numero di uscite. Per la preparazione dei cavi vedi anche la verifica preliminare all'introduzione di un cavo HDMI; per il modo di commutare i dispositivi vedi anche la verifica preliminare all'introduzione di uno switch KVM. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se si vogliono aumentare i dispositivi che inviano il segnale allo schermo, può capitare di valutare l'introduzione di un distributore HDMI. Prima della scelta è importante verificare in anticipo i dispositivi da collegare e il numero di uscite. Per la preparazione dei cavi fai riferimento anche ai controlli prima dell'acquisto di un cavo HDMI, e per il metodo di commutazione dei dispositivi ai controlli prima dell'acquisto di uno switch KVM. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurre il dispositivo verifica i seguenti punti.
 
-| Elemento da verificare | Cosa verificare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Dispositivi da collegare | L'elenco dei dispositivi da collegare è indicato nelle istruzioni? |
-| Numero di uscite | Il numero di uscite è indicato nelle istruzioni? |
-| Metodo di collegamento | La procedura di collegamento è spiegata nelle istruzioni? |
-| Gestione dei cavi | È possibile preparare cavi di lunghezza sufficiente per una gestione senza sforzi? |
-| Posizionamento | È disponibile uno spazio dove collocare l'apparecchio? |
-| Condizioni di prezzo | Sono chiari nelle istruzioni il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
+| Dispositivi da collegare | Hai verificato l'elenco dei dispositivi da collegare nella documentazione? |
+| Numero di uscite | Il numero di uscite è chiaro nella documentazione? |
+| Metodo di connessione | La procedura di connessione è spiegata nella documentazione? |
+| Gestione dei cavi | Puoi preparare cavi di lunghezza sufficiente per una gestione senza sforzi? |
+| Posizione | Hai uno spazio dove collocare il corpo del dispositivo? |
+| Condizioni di prezzo | Il metodo di indicazione del prezzo e l'importo totale effettivamente da pagare sono chiari nella documentazione? |
 
 ## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, verifica che i dispositivi da collegare si connettano e che l'immagine compaia sulle uscite. Se l'immagine non compare, rivedi il metodo di collegamento e la gestione dei cavi.
+Dopo l'introduzione verifica che i dispositivi collegati si connettano e che il segnale compaia sullo schermo dell'uscita. Se non compare, rivedi il metodo di connessione e la gestione dei cavi.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare i dispositivi da collegare, il numero di uscite, il metodo di collegamento, la gestione dei cavi, il posizionamento e le condizioni di prezzo
-- Dopo l'introduzione verificare il collegamento e la visualizzazione dell'immagine
-- Se l'immagine non compare, rivedere il metodo di collegamento e la gestione dei cavi
+- Prima dell'introduzione verificare i dispositivi da collegare, il numero di uscite, il metodo di connessione, la gestione dei cavi, la posizione e le condizioni di prezzo
+- Dopo l'introduzione verificare la connessione e come appare il segnale sullo schermo
+- Se non compare, rivedere il metodo di connessione e la gestione dei cavi
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

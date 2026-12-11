@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre un distruggidocumenti — verificare i documenti da tagliare e il luogo di collocazione"
-description: "Procedura per verificare, prima di introdurre un distruggidocumenti, l'ambito dei documenti da tagliare, il luogo di collocazione, la gestione degli scarti, l'alimentazione elettrica e le condizioni di prezzo."
+title: "Controlli prima di introdurre un distruggidocumenti — documenti da triturare e posizione"
+description: "Riassumiamo i passi per verificare l'ambito dei documenti da triturare, la posizione, la gestione dei rifiuti, l'alimentazione e le condizioni di prezzo prima di introdurre un distruggidocumenti."
 category: desk
 translation_key: shredder-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
 ---
 
-Quando si gestiscono in casa documenti non più necessari, si può considerare l'introduzione di un distruggidocumenti. Prima di scegliere è importante verificare l'ambito dei documenti da tagliare e il luogo di collocazione. Per la gestione delle informazioni vedi anche la guida alla sicurezza informatica per il lavoro da casa; per la disposizione sulla scrivania vedi anche la guida all'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si gestiscono in casa documenti non più necessari, può capitare di valutare l'introduzione di un distruggidocumenti. Prima della scelta è importante verificare l'ambito dei documenti da triturare e la posizione. Per la gestione delle informazioni consulta anche la sicurezza informatica per il lavoro da casa, e per la disposizione sulla scrivania anche l'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'introduzione
 
-Prima di introdurre l'apparecchio, verifica i seguenti punti.
+Prima di introdurlo, verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Documenti da tagliare | Si conoscono il tipo e le dimensioni dei documenti da tagliare? |
-| Luogo di collocazione | È stato assicurato lo spazio per collocare il distruggidocumenti? |
-| Gestione degli scarti | È stato deciso come smaltire gli scarti dopo il taglio? |
-| Alimentazione elettrica | Il modo di alimentare l'apparecchio è disponibile nell'ambiente in cui lo si usa? |
-| Uso continuo | Si conosce la quantità che si può tagliare in una volta? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Documenti da triturare | Si conoscono il tipo e la dimensione dei documenti da triturare? |
+| Posizione | È stato ricavato uno spazio dove collocare il distruggidocumenti? |
+| Gestione dei rifiuti | È stato deciso il metodo per smaltire i rifiuti dopo la triturazione? |
+| Alimentazione | Il metodo di alimentazione può essere predisposto nell'ambiente di utilizzo? |
+| Uso continuo | Si conosce la quantità tritata in una sola volta? |
+| Condizioni di prezzo | Sono chiari il metodo di indicazione del prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione
 
-Dopo l'introduzione, verifica se i documenti si possono effettivamente tagliare. Se il luogo di collocazione non è adatto, regolane la posizione. Se gli scarti si accumulano facilmente, rivedi la frequenza di smaltimento.
+Una volta introdotto, verifica se riesci effettivamente a triturare i documenti. Se la posizione non è adatta, regolala. Se i rifiuti si accumulano facilmente, rivedi la frequenza di smaltimento.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare i documenti da tagliare, il luogo di collocazione, la gestione degli scarti, l'alimentazione elettrica, l'uso continuo e le condizioni di prezzo
-- Dopo l'introduzione verificare se i documenti si possono effettivamente tagliare
-- Se gli scarti si accumulano facilmente, rivedere la frequenza di smaltimento
+- Prima dell'introduzione verificare i documenti da triturare, la posizione, la gestione dei rifiuti, l'alimentazione, l'uso continuo e le condizioni di prezzo
+- Dopo l'introduzione verificare se riesci effettivamente a triturare i documenti
+- Se i rifiuti si accumulano facilmente, rivedere la frequenza di smaltimento
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

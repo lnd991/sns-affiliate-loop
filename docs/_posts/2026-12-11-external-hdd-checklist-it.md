@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare un HDD esterno — dati da salvare e metodo di connessione"
-description: "Procedura per verificare l'ambito dei dati da salvare, il metodo di connessione, il luogo di installazione, la gestione dei cavi, la modalità di conservazione e le condizioni di prezzo prima di acquistare un HDD esterno."
+title: "Controlli prima di introdurre un HDD esterno — dati da salvare e metodo di connessione"
+description: "Riassumiamo i passi per verificare l'ambito dei dati da salvare, il metodo di connessione, il luogo di installazione, la gestione dei cavi, le modalità di conservazione e le condizioni di prezzo prima di introdurre un HDD esterno."
 category: device
 translation_key: external-hdd-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
 ---
 
-Quando si salvano dati come foto e documenti, può capitare di valutare l'acquisto di un HDD esterno. Prima di sceglierlo è importante verificare l'ambito dei dati da salvare e il metodo di connessione. Per confrontare le memorie esterne vedi anche la guida alla verifica preliminare dell'SSD esterno; per gestire i dati all'interno del computer vedi anche il backup del PC per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si salvano foto, documenti e altri dati, può capitare di valutare l'introduzione di un HDD esterno. Prima della scelta è importante verificare l'ambito dei dati da salvare e il metodo di connessione. Per il confronto tra supporti di archiviazione esterni consulta anche i controlli prima dell'acquisto di un SSD esterno, e per la gestione dei dati all'interno del PC l'articolo sul backup del PC per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Elementi da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurlo, verifica i seguenti elementi.
 
-| Elemento da verificare | Cosa controllare |
+| Elemento da verificare | Cosa verificare |
 | --- | --- |
-| Ambito dei dati da salvare | Le istruzioni chiariscono tipi e ambito dei dati da salvare? |
-| Metodo di connessione | Le istruzioni permettono di verificare come collegarlo al computer? |
-| Luogo di installazione | C'è spazio per installarlo? |
-| Gestione dei cavi | È possibile disporre i cavi senza sforzarli? |
-| Modalità di conservazione | C'è un posto dove conservarlo quando non si usa? |
-| Condizioni di prezzo | Le istruzioni chiariscono la modalità di indicazione del prezzo e l'importo totale da pagare? |
+| Ambito dei dati da salvare | Sono chiari nelle istruzioni i tipi e l'ambito dei dati da salvare? |
+| Metodo di connessione | È possibile verificare nelle istruzioni il metodo di connessione al PC? |
+| Luogo di installazione | È possibile assicurarsi lo spazio per l'installazione? |
+| Gestione dei cavi | È possibile far passare i cavi senza sforzi? |
+| Modalità di conservazione | C'è un luogo dove conservarlo quando non lo si usa? |
+| Condizioni di prezzo | Sono chiare nelle istruzioni le modalità di indicazione del prezzo e l'importo totale da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, verifica che si colleghi correttamente secondo il metodo di connessione. Se non entra nel luogo di installazione, regola la posizione. Se i cavi sono difficili da disporre, rivedi l'orientamento del cablaggio.
+Dopo averlo introdotto, verifica se riesci a collegarlo correttamente secondo il metodo di connessione. Se non entra nel luogo di installazione, regola la posizione. Se i cavi sono difficili da far passare, rivedi l'orientamento del cablaggio.
 
 ## Riepilogo
 
-- Prima di introdurlo verificare ambito dei dati da salvare, metodo di connessione, luogo di installazione, gestione dei cavi, modalità di conservazione e condizioni di prezzo
-- Dopo l'introduzione verificare che si colleghi correttamente
-- Se non entra o i cavi sono difficili da disporre, regolare posizione e cablaggio
+- Prima dell'introduzione verificare l'ambito dei dati da salvare, il metodo di connessione, il luogo di installazione, la gestione dei cavi, le modalità di conservazione e le condizioni di prezzo
+- Dopo l'introduzione verificare se è possibile collegarlo correttamente
+- Se non entra o i cavi sono difficili da gestire, regolare il luogo di installazione e il cablaggio
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

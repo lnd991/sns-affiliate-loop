@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare una calcolatrice — verificare la disposizione dei tasti e la visibilità del display"
-description: "Procedura per verificare la disposizione dei tasti, la visibilità del display, l'alimentazione, il luogo di appoggio e le condizioni di prezzo prima di introdurre una calcolatrice."
+title: "Controlli prima di introdurre una calcolatrice — verificare la disposizione dei tasti e la visibilità del display"
+description: "Riassumiamo i passi per verificare la disposizione dei tasti, la visibilità del display, l'alimentazione, la posizione, il numero di cifre e le condizioni di prezzo prima di introdurre una calcolatrice."
 category: business
 translation_key: calculator-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
 ---
 
-Nel lavoro di verifica degli importi si può usare una calcolatrice. Prima della scelta è importante verificare la disposizione dei tasti e la visibilità del display. Per le verifiche sui documenti, consulta anche Fatture e sistema Invoice; per la disposizione sulla scrivania, Organizzare la scrivania per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Per verificare importi può capitare di usare una calcolatrice. Prima della scelta è importante controllare la disposizione dei tasti e la visibilità del display. Per i controlli sui documenti consulta anche Fatture e sistema invoice, e per l'organizzazione sulla scrivania anche Organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Voci da verificare prima dell'introduzione
 
-Prima di introdurla, verifica i seguenti punti.
+Prima dell'introduzione verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Disposizione dei tasti | La posizione dei tasti più usati è chiara? È stata verificata nelle istruzioni? |
-| Visibilità del display | La dimensione dei numeri sul display è leggibile? È stata verificata nelle istruzioni? |
-| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente di utilizzo? |
-| Luogo di appoggio | C'è spazio sulla scrivania per appoggiare la calcolatrice? |
-| Numero di cifre | Il numero di cifre degli importi da verificare è sufficiente? |
-| Condizioni di prezzo | Sono chiari come è indicato il prezzo e l'importo totale effettivo? |
+| Disposizione dei tasti | La posizione dei tasti usati più spesso è chiara nelle istruzioni? |
+| Visibilità del display | Le cifre sono visibili e di dimensioni leggibili, come indicato nelle istruzioni? |
+| Alimentazione | Il modo di alimentare l'apparecchio è disponibile nell'ambiente di utilizzo? |
+| Posizione | È disponibile uno spazio sulla scrivania dove appoggiarla? |
+| Numero di cifre | È chiaro quante cifre può mostrare l'importo da verificare? |
+| Condizioni di prezzo | Sono chiari il modo in cui viene indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averla introdotta, calcola effettivamente degli importi e verifica i tasti e il display. Se qualche tasto è difficile da premere, regola il luogo di appoggio. Se il display è difficile da leggere, rivedi l'angolazione.
+Dopo l'introduzione calcola un importo reale e verifica i tasti e il display. Se qualche tasto è scomodo, regola la posizione. Se il display è difficile da leggere, rivedi l'angolazione.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare la disposizione dei tasti, la visibilità del display, l'alimentazione, il luogo di appoggio, il numero di cifre e le condizioni di prezzo
-- Dopo l'introduzione calcolare effettivamente degli importi e verificare i tasti e il display
+- Prima dell'introduzione verificare la disposizione dei tasti, la visibilità del display, l'alimentazione, la posizione, il numero di cifre e le condizioni di prezzo
+- Dopo l'introduzione calcolare un importo reale e verificare i tasti e il display
 - Se il display è difficile da leggere, rivedere l'angolazione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

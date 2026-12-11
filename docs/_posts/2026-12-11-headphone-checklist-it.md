@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre le cuffie — come indossarle e compatibilità con i dispositivi"
-description: "Procedura per verificare, prima di introdurre le cuffie, come indossarle, i dispositivi compatibili, il metodo di connessione, la gestione dei cavi, la conservazione e le condizioni di prezzo."
+title: "Controlli prima di acquistare cuffie — verificare il metodo di indossamento e i dispositivi compatibili"
+description: "Riassumiamo i passi per verificare il metodo di indossamento, i dispositivi compatibili, la connessione, la gestione dei cavi, la conservazione e le condizioni di prezzo prima di acquistare cuffie."
 category: device
 translation_key: headphone-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
 ---
 
-Quando si ascolta l'audio durante videoconferenze o per riprodurre musica, si può considerare l'introduzione di cuffie. Prima di sceglierle è importante verificare come indossarle e i dispositivi compatibili. Per il luogo in cui riporle si può consultare anche la verifica prima di introdurre il supporto per cuffie, e per come emettere il suono la verifica prima di introdurre gli altoparlanti per PC. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se ascolti audio durante riunioni web o la riproduzione di musica, può essere utile valutare l'acquisto di cuffie. Prima della scelta è importante verificare il metodo di indossamento e i dispositivi compatibili. Per il luogo dove appoggiarle consulta anche i controlli prima dell'acquisto di un supporto per cuffie, e per come riprodurre il suono anche i controlli prima dell'acquisto di casse per PC. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurle, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Come indossarle | Il metodo per indossarle è chiaro nelle istruzioni? |
-| Dispositivi compatibili | I tipi di dispositivi compatibili sono chiari nelle istruzioni? |
-| Metodo di connessione | Il metodo di connessione è chiaro nelle istruzioni? |
-| Gestione dei cavi | La disposizione dei cavi è chiara quando si usano i cavi? |
-| Conservazione | Il metodo di conservazione è chiaro? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Metodo di indossamento | Le istruzioni spiegano come indossarle? |
+| Dispositivi compatibili | Le istruzioni indicano i tipi di dispositivi compatibili? |
+| Connessione | Le istruzioni spiegano come collegarle? |
+| Gestione dei cavi | Se si usa un cavo, è chiaro come farlo passare? |
+| Conservazione | È chiaro come conservarle? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averle introdotte, collegale al dispositivo e verifica che il suono si senta e che sia possibile indossarle. Se non è possibile collegarle, rivedi i dispositivi compatibili e il metodo di connessione. Se il luogo di conservazione non è adatto, regola il luogo in cui riporle.
+Dopo l'acquisto collegale al dispositivo e controlla che il suono si senta e che si possano indossare. Se non riesci a collegarle, rivedi i dispositivi compatibili e il metodo di connessione. Se il luogo di conservazione non è adatto, regola la posizione.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare come indossarle, i dispositivi compatibili, il metodo di connessione, la gestione dei cavi, la conservazione e le condizioni di prezzo
-- Dopo l'introduzione collegarle al dispositivo e verificare che il suono si senta e che sia possibile indossarle
-- Se non è possibile collegarle, rivedere i dispositivi compatibili e il metodo di connessione
+- Prima dell'acquisto verificare metodo di indossamento, dispositivi compatibili, connessione, gestione dei cavi, conservazione e condizioni di prezzo
+- Dopo l'acquisto collegarle al dispositivo e controllare che il suono si senta e che si possano indossare
+- Se non riesci a collegarle, rivedere i dispositivi compatibili e il metodo di connessione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

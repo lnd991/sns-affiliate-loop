@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre un raccoglitore ad anelli — verificare i documenti da rilegare e le dimensioni"
-description: "Procedura per verificare l'ambito dei documenti da rilegare, le dimensioni, il metodo di rilegatura, il luogo di conservazione, come rimuovere i documenti e le condizioni di prezzo prima di introdurre un raccoglitore ad anelli."
+title: "Controlli prima di introdurre un raccoglitore ad anelli — documenti da rilegare e formato"
+description: "Riassumiamo i passi per verificare, prima di introdurre un raccoglitore, l'intervallo di documenti da rilegare, il formato, il metodo di rilegatura, il luogo di conservazione, il modo di rimozione e le condizioni di prezzo."
 category: business
 translation_key: binder-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
 ---
 
-Quando si rilegano e conservano documenti, si può considerare l'introduzione di un raccoglitore ad anelli. Prima di sceglierlo è importante verificare l'ambito e le dimensioni dei documenti da rilegare. Per la conservazione dei documenti si veda anche la verifica preliminare alla scelta di una custodia per documenti; per la sistemazione verticale dei documenti si veda anche la verifica preliminare alla scelta di un reggifascicoli. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si rilegano e conservano documenti, può capitare di valutare l'introduzione di un raccoglitore. Prima della scelta è importante verificare l'intervallo e il formato dei documenti da rilegare. Per la conservazione dei documenti consulta anche i controlli prima dell'acquisto di un portadocumenti, e per la sistemazione verticale dei documenti i controlli prima dell'acquisto di un reggifaldoni. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Ambito dei documenti da rilegare | Sono stabiliti il tipo e la quantità di documenti da rilegare? |
-| Dimensioni | Le dimensioni sono adatte ai documenti, come indicato nelle istruzioni? |
-| Metodo di rilegatura | È chiaro come rilegare? |
-| Luogo di conservazione | È garantito uno spazio per conservare il raccoglitore? |
-| Come rimuovere i documenti | È chiaro come estrarre i documenti? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Intervallo dei documenti da rilegare | Sono definiti il tipo e la quantità dei documenti da rilegare? |
+| Formato | Il formato è adatto a contenere i documenti, ed è chiaro dalle istruzioni? |
+| Metodo di rilegatura | È chiaro il metodo di rilegatura? |
+| Luogo di conservazione | È stato assicurato un luogo dove conservare il raccoglitore? |
+| Modo di rimozione | È chiaro come rimuovere i documenti? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averlo introdotto, rilega i documenti e verifica che si possa aprire e chiudere e che entri nel luogo di conservazione. Se non entra, rivedi l'ambito dei documenti da rilegare. Se è difficile da aprire e chiudere, ricontrolla il metodo di rilegatura.
+Una volta introdotto, rilega i documenti e verifica che il raccoglitore si apra e chiuda e che entri nel luogo di conservazione. Se non entra, rivedi l'intervallo dei documenti da rilegare. Se è difficile aprirlo e chiuderlo, ricontrolla il metodo di rilegatura.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare l'ambito dei documenti, le dimensioni, il metodo di rilegatura, il luogo di conservazione, come rimuovere i documenti e le condizioni di prezzo
-- Dopo l'introduzione rilegare i documenti e verificare che si possano aprire e chiudere e che entrino nel luogo di conservazione
-- Se non entrano, rivedere l'ambito dei documenti da rilegare
+- Prima dell'acquisto verificare l'intervallo dei documenti, il formato, il metodo di rilegatura, il luogo di conservazione, il modo di rimozione e le condizioni di prezzo
+- Dopo l'acquisto rilegare i documenti e controllare che si apra e chiuda e che entri nel luogo di conservazione
+- Se non entra, rivedere l'intervallo dei documenti da rilegare
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

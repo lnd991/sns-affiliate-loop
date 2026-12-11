@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare il lettore di schede SD — verificare le schede da leggere e il collegamento"
-description: "Procedura per verificare tipo di scheda da leggere, dispositivo da collegare, modalità di collegamento, posizione, gestione del cavo e condizioni di prezzo prima di acquistare un lettore di schede SD."
+title: "Controlli prima di acquistare un lettore di schede SD — verificare le schede da leggere e il metodo di connessione"
+description: "Riassumiamo i passi per verificare, prima di acquistare un lettore di schede SD, il tipo di schede da leggere, i dispositivi a cui collegarlo, il metodo di connessione, dove metterlo, la gestione dei cavi e le condizioni di prezzo."
 category: device
 translation_key: sd-card-reader-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-241.svg
 ---
 
-Quando si vogliono importare foto o dati da una scheda SD su un dispositivo, si può considerare l'acquisto di un lettore di schede SD. Prima di scegliere è importante verificare il tipo di scheda da leggere e la modalità di collegamento. Per la preparazione della destinazione di salvataggio vedi anche la verifica prima dell'acquisto dell'SSD esterno; per la verifica del dispositivo da collegare vedi anche la verifica prima dell'acquisto del tablet. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se devi importare in un dispositivo le foto o i dati contenuti in una scheda SD, può capitare di valutare l'acquisto di un lettore di schede SD. Prima di scegliere è importante verificare il tipo di schede da leggere e il metodo di connessione. Per preparare il luogo di archiviazione consulta anche i controlli prima dell'acquisto di un SSD esterno, e per verificare i dispositivi a cui collegarti l'articolo sui controlli prima dell'acquisto di un tablet. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'acquisto
 
-Prima di acquistare, verifica i seguenti punti.
+Prima di acquistarlo verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Tipo di scheda da leggere | Il tipo di scheda da leggere è chiaro nelle indicazioni? |
-| Dispositivo da collegare | È stato deciso il tipo di dispositivo a cui collegarlo? |
-| Modalità di collegamento | È chiaro dalle indicazioni come collegarlo? |
-| Posizione | È stato assicurato lo spazio per posizionarlo sulla scrivania? |
-| Gestione del cavo | Se si usa un cavo, è chiaro come gestirlo? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Tipo di schede da leggere | Le istruzioni indicano i tipi di scheda che puoi leggere? |
+| Dispositivi a cui collegarlo | Hai chiaro il tipo di dispositivi a cui collegarlo? |
+| Metodo di connessione | Le istruzioni spiegano come collegarlo? |
+| Posto in cui metterlo | Hai spazio per appoggiarlo sulla scrivania? |
+| Gestione dei cavi | Se usi un cavo, hai capito come farlo passare? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
 
-Dopo averlo acquistato, verifica che la scheda si legga e che il dispositivo si colleghi. Se non si legge, rivedi il tipo di scheda e la modalità di collegamento. Se la posizione non è adatta, regola il punto in cui lo metti.
+Dopo l'acquisto controlla che riesca a leggere le schede e a collegarsi. Se non riesce a leggere, rivedi il tipo di scheda e il metodo di connessione. Se il posto non va bene, regola dove lo metti.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare tipo di scheda, dispositivo da collegare, modalità di collegamento, posizione, gestione del cavo e condizioni di prezzo
-- Dopo l'acquisto verificare che la scheda si legga e che il dispositivo si colleghi
-- Se non si legge, rivedere il tipo di scheda e la modalità di collegamento
+- Prima dell'acquisto verificare tipo di schede, dispositivi, metodo di connessione, posto, gestione dei cavi e condizioni di prezzo
+- Dopo l'acquisto controllare che riesca a leggere le schede e a collegarsi
+- Se non riesce a leggere, rivedere il tipo di scheda e il metodo di connessione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

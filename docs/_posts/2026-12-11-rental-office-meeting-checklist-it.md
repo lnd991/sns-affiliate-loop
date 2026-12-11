@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifica prima dell'uso di ufficio in affitto e sala riunioni a noleggio — come scegliere il luogo di incontro"
-description: "Procedura per verificare scopo, posizione e strutture, orari di utilizzo, condizioni contrattuali e gestione dell'indirizzo quando si utilizza un ufficio in affitto o una sala riunioni a noleggio."
+title: "Controlli prima dell'utilizzo di uffici in affitto e sale riunioni a noleggio — come scegliere il luogo dell'incontro"
+description: "Riassumiamo i passi per verificare scopo, posizione e strutture, orari di utilizzo, condizioni contrattuali e gestione dell'indirizzo quando si utilizzano uffici in affitto o sale riunioni a noleggio."
 category: business
 translation_key: rental-office-meeting-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
 ---
 
-Per gli incontri con i clienti o per il lavoro di concentrazione, si può usare un ufficio in affitto o una sala riunioni a noleggio. Verificare in anticipo l'uso e le condizioni di utilizzo prima di prenotare aiuta a prevenire problemi il giorno dell'utilizzo. Per come gestire i clienti vedi anche la guida alla gestione dei clienti nel lavoro da casa; per l'organizzazione delle registrazioni vedi anche la guida alla contabilizzazione delle spese e alle procedure di fatturazione per i liberi professionisti. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Per gli incontri con i clienti o come luogo per il lavoro di concentrazione, può capitare di utilizzare uffici in affitto o sale riunioni a noleggio. Se prima di prenotare si verificano lo scopo d'uso e le condizioni di utilizzo, si possono prevenire problemi il giorno dell'utilizzo. Per come procedere nella gestione dei clienti consulta anche la gestione dei clienti nel lavoro da casa, e per l'organizzazione dei documenti anche la contabilizzazione delle spese e le procedure di fatturazione per i liberi professionisti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'utilizzo
+## Voci da verificare prima dell'utilizzo
 
-Prima di prenotare, verifica i seguenti punti.
+Prima di prenotare, verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Scopo | È chiaro lo scopo di utilizzo, come incontri, lavoro o ricevimento di visitatori? |
-| Posizione | È un luogo facile da raggiungere per i partecipanti? È possibile indicare il punto di ritrovo? |
-| Strutture | Sono disponibili la metratura della sala, l'ambiente di comunicazione e le attrezzature necessarie per la condivisione dello schermo? |
-| Orari di utilizzo | Sono chiari gli orari disponibili e la scadenza per la prenotazione? |
-| Condizioni di prezzo | Sono chiari il metodo di indicazione del prezzo (tariffa oraria o mensile) e l'importo totale effettivo? |
-| Gestione dell'indirizzo | Hai verificato con l'operatore la possibilità e le condizioni per usare l'indirizzo in indicazioni o biglietti da visita? |
+| Scopo | Sono chiari gli scopi d'uso, come incontri, lavoro e ricevimento di visitatori? |
+| Posizione | È un luogo facile da raggiungere per i partecipanti? È possibile indicare un punto di ritrovo? |
+| Strutture | Sono disponibili la metratura della sala riunioni, l'ambiente di comunicazione e le attrezzature necessarie per la condivisione dello schermo? |
+| Orari di utilizzo | Sono chiare le fasce orarie disponibili e il termine ultimo per la prenotazione? |
+| Condizioni di prezzo | Sono chiari il metodo di indicazione del prezzo (tariffa oraria o mensile) e l'importo totale effettivamente da pagare? |
+| Gestione dell'indirizzo | Se si intende usare l'indirizzo per indicazioni o biglietti da visita, si è verificato con l'operatore se è possibile e a quali condizioni? |
 
-## Verifiche dopo l'utilizzo
+## Verifica dopo l'utilizzo
 
-Terminato l'utilizzo, verifica lo stato delle strutture e gli orari utilizzati e conserva un registro. Se usi l'indirizzo, fornisci indicazioni entro l'ambito indicato dall'operatore.
+Quando l'utilizzo è terminato, verifica lo stato delle strutture e l'orario di utilizzo e conserva una registrazione. Se si utilizza l'indirizzo, fornisci indicazioni entro il limite indicato dall'operatore.
 
 ## Riepilogo
 
 - Prima dell'utilizzo verificare scopo, posizione, strutture, orari di utilizzo, condizioni di prezzo e gestione dell'indirizzo
-- Per la possibilità di usare l'indirizzo, verificare le condizioni dell'operatore e non fornire indicazioni oltre l'ambito consentito
-- Dopo l'utilizzo verificare le strutture e gli orari e conservare un registro
+- Per l'utilizzabilità dell'indirizzo verificare le condizioni dell'operatore e non fornire indicazioni oltre il limite
+- Dopo l'utilizzo verificare strutture e orari di utilizzo e conservare una registrazione
 
 ## Fonti
 
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

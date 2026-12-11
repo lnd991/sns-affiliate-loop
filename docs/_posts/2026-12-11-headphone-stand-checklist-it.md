@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre il supporto per cuffie — verificare il luogo di appoggio e le dimensioni"
-description: "Procedura per verificare il luogo di appoggio, le dimensioni, le indicazioni sulla stabilità, la gestione dei cavi, il metodo di riposizione e le condizioni di prezzo prima di introdurre un supporto per cuffie."
+title: "Controlli prima di adottare un supporto per cuffie — verificare posizione e dimensioni"
+description: "Riassumiamo i passi per verificare posizione, dimensioni, indicazioni sulla stabilità, gestione dei cavi, modalità di riporlo e condizioni di prezzo prima di adottare un supporto per cuffie."
 category: desk
 translation_key: headphone-stand-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 ---
 
-Quando si usano le cuffie alla scrivania, si può considerare l'uso di un supporto per cuffie. Prima di sceglierlo è importante verificare il luogo di appoggio e le dimensioni. Per come trattare le cuffie vedi anche la guida alla scelta dell'headset per il lavoro da casa; per i dispositivi intorno alla scrivania vedi anche la [guida agli altoparlanti per PC](/it/2026/12/11/pc-speaker-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se usi le cuffie alla scrivania, può valere la pena valutare un supporto per cuffie. Prima di sceglierlo è importante controllare dove metterlo e le dimensioni. Per la gestione delle cuffie consulta anche la scelta dell'auricolare per il lavoro da casa, e per i dispositivi intorno alla scrivania i controlli prima dell'acquisto di diffusori per PC. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'adozione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di adottarlo verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Luogo di appoggio | C'è spazio sufficiente per appoggiarlo sulla scrivania? |
-| Dimensioni | Le dimensioni sono adatte alla scrivania? Si possono verificare nelle indicazioni sulle misure? |
-| Stabilità | La stabilità quando è appoggiato si può verificare nelle indicazioni? |
+| Posizione | Hai lo spazio per appoggiarlo sulla scrivania? |
+| Dimensioni | Le dimensioni sono adatte alla scrivania e verificabili nelle indicazioni sulle misure? |
+| Stabilità | La stabilità una volta appoggiato è verificabile nelle indicazioni? |
 | Gestione dei cavi | Si capisce se il cavo ostacola il lavoro? |
-| Metodo di riposizione | Si può riporre quando non lo si usa? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Modalità di riporlo | Puoi riporlo quando non lo usi? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'adozione
 
-Dopo l'introduzione, verifica che si possa appoggiare nel luogo previsto e che il cavo non sia d'intralcio. Se le dimensioni non sono adatte, rivedi la posizione di appoggio. Se non c'è spazio per riporlo, regola il luogo di appoggio.
+Dopo averlo adottato, controlla che stia nel posto scelto e che il cavo non dia fastidio. Se le dimensioni non sono adatte, rivedi la posizione. Se non c'è spazio per riporlo, regola la posizione.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare il luogo di appoggio, le dimensioni, le indicazioni sulla stabilità, la gestione dei cavi, il metodo di riposizione e le condizioni di prezzo
-- Dopo l'introduzione verificare che si possa appoggiare nel luogo previsto e che il cavo non sia d'intralcio
-- Se le dimensioni non sono adatte, rivedere la posizione di appoggio
+- Prima di adottarlo verificare posizione, dimensioni, indicazioni sulla stabilità, gestione dei cavi, modalità di riporlo e condizioni di prezzo
+- Dopo l'adozione controllare che stia nel posto scelto e che il cavo non dia fastidio
+- Se le dimensioni non sono adatte, rivedere la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

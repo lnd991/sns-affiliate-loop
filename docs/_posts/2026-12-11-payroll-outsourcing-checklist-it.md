@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "La procedura per affidare all'esterno il calcolo delle retribuzioni — verificare l'ambito delle attività e come procedere"
-description: "Procedura per verificare l'ambito delle attività affidate, le modalità di condivisione delle informazioni, le condizioni di prezzo, la durata del contratto e il trattamento dei dati personali quando si affida all'esterno il calcolo delle retribuzioni."
+title: "Procedura per affidare il calcolo delle buste paga — verifica dell'ambito di attività e come procedere"
+description: "Riassumiamo i passaggi per verificare ambito delle attività, modalità di condivisione delle informazioni, condizioni economiche, durata del contratto e trattamento dei dati personali quando si affida all'esterno il calcolo delle buste paga."
 category: business
 translation_key: payroll-outsourcing-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 ---
 
-Quando si assumono dipendenti, il volume di lavoro per il calcolo delle retribuzioni può aumentare. Se si decide di affidarlo all'esterno, è importante verificare in anticipo l'ambito delle attività affidate e le modalità di condivisione delle informazioni. Per la preparazione all'apertura dell'attività consulta anche [la procedura per la presentazione dell'avviso di apertura dell'attività](/it/2026/12/11/business-opening-notification-checklist/); per l'organizzazione delle spese consulta anche la guida alla contabilizzazione delle spese e alle procedure di fatturazione per i liberi professionisti. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si assumono dipendenti, il volume di lavoro per il calcolo delle buste paga può aumentare. Se si affida l'attività all'esterno, è importante verificare in anticipo l'ambito delle attività da affidare e le modalità di condivisione delle informazioni. Per la preparazione all'apertura consulta anche la [procedura per la presentazione della dichiarazione di apertura d'impresa](/it/2026/12/11/business-opening-notification-checklist/), e per l'organizzazione delle spese la contabilizzazione delle spese e procedura di fatturazione per i liberi professionisti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'ordine
+## Voci da verificare prima dell'ordine
 
-Prima di effettuare l'ordine, verifica i seguenti punti.
+Prima di effettuare l'ordine, verifica le seguenti voci.
 
-| Elemento da verificare | Cosa verificare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Ambito delle attività | Nell'ambito del calcolo delle retribuzioni, è chiaro quali attività vengono affidate? |
-| Modalità di condivisione delle informazioni | Sono definite le modalità e i tempi per trasmettere i dati dei dipendenti e le informazioni sulle ore di lavoro? |
-| Trattamento dei dati personali | Sono chiari il luogo di conservazione dei dati personali e l'ambito del loro utilizzo? |
-| Condizioni di prezzo | Sono chiari le modalità di indicazione del prezzo e l'importo totale effettivamente pagato? |
+| Ambito delle attività | All'interno del calcolo delle buste paga, è chiaro l'ambito delle attività da affidare? |
+| Modalità di condivisione delle informazioni | Sono stabilite le modalità e i tempi per trasmettere i dati dei dipendenti e le informazioni sulle presenze? |
+| Trattamento dei dati personali | Sono chiari il luogo di conservazione dei dati personali e l'ambito di utilizzo? |
+| Condizioni economiche | Sono chiari le modalità di indicazione del prezzo e l'importo totale effettivamente da pagare? |
 | Durata del contratto | Sono chiari la durata minima del contratto e la procedura di disdetta? |
-| Flusso di verifica | Sono chiare le modalità di verifica dei risultati del calcolo e le modalità di richiesta di correzioni? |
+| Flusso di verifica | Sono chiari il metodo di verifica dei risultati del calcolo e la modalità di richiesta delle correzioni? |
 
-## Verifiche dopo l'ordine
+## Verifica dopo l'ordine
 
-Una volta iniziata la collaborazione, verifica che il passaggio delle informazioni sia adeguato al flusso di lavoro. Se l'ambito delle attività cambia, verifica ambito e condizioni di prezzo prima di effettuare la richiesta. Tratta i dati personali solo nella misura necessaria all'attività e rivedi come vengono gestite le informazioni che non sono più necessarie.
+Una volta iniziato l'incarico, verifica se il passaggio delle informazioni è adeguato al flusso di lavoro. Se l'ambito delle attività da affidare cambia, verifica ambito e condizioni economiche prima di effettuare la richiesta. Tratta i dati personali nella misura necessaria all'attività e rivedi il trattamento delle informazioni divenute non necessarie.
 
 ## Riepilogo
 
-- Prima dell'ordine verificare l'ambito delle attività, le modalità di condivisione delle informazioni, il trattamento dei dati personali, le condizioni di prezzo, la durata del contratto e il flusso di verifica
-- Se l'ambito delle attività cambia, verificare ambito e condizioni di prezzo prima dell'ordine
-- Trattare i dati personali solo nella misura necessaria all'attività e rivedere il trattamento delle informazioni che non sono più necessarie
+- Prima dell'ordine verificare ambito delle attività, modalità di condivisione delle informazioni, trattamento dei dati personali, condizioni economiche, durata del contratto e flusso di verifica
+- Se l'ambito delle attività cambia, verificare ambito e condizioni economiche prima di effettuare la richiesta
+- Trattare i dati personali nella misura necessaria all'attività e rivedere il trattamento delle informazioni divenute non necessarie
 
 ## Fonti
 
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Doppio lavoro e lavoro parallelo»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificato: 2026-12-11)
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Lavoro secondario e doppio impiego»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificato il: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

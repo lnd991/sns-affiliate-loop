@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre lo scaldapiedi — verifica della posizione e dell'alimentazione"
-description: "Procedura per verificare posizione, presa di alimentazione, indicazioni sui tempi d'uso, disposizione del cavo e condizioni di prezzo prima di introdurre uno scaldapiedi."
+title: "Controlli prima di acquistare uno scaldapiedi — collocazione e alimentazione"
+description: "Riassumiamo i passi per verificare collocazione, presa di corrente, tempo d'uso indicato, gestione del cavo e condizioni di prezzo prima di acquistare uno scaldapiedi."
 category: desk
 translation_key: foot-warmer-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
 ---
 
-Quando si lavora alla scrivania nella stagione fredda, si può considerare l'introduzione di uno scaldapiedi. Prima di sceglierlo è importante verificare la posizione e come collegarlo all'alimentazione. Per come appoggiare i piedi vedi anche la verifica prima di introdurre il poggiapiedi; per le apparecchiature intorno alla scrivania vedi anche la verifica prima di introdurre l'umidificatore da tavolo. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si lavora alla scrivania nella stagione fredda, si può valutare l'acquisto di uno scaldapiedi. Prima di sceglierlo è importante verificare dove collocarlo e come alimentarlo. Per la posizione dei piedi consulta anche i controlli prima dell'acquisto di un poggiapiedi, e per le apparecchiature intorno alla scrivania i controlli prima dell'acquisto di un umidificatore da tavolo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Posizione | C'è spazio sufficiente per collocarlo sotto la sedia o ai piedi? |
-| Presa di alimentazione | Il metodo di alimentazione è disponibile nell'ambiente in cui lo si usa? |
-| Tempo d'uso | L'indicazione del tempo d'uso per ogni sessione è verificabile nelle istruzioni? |
-| Disposizione del cavo | Il cavo di alimentazione non ostacola il movimento della sedia? |
-| Metodo di riporre | Ha dimensioni tali da poter essere riposto quando non lo si usa? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Collocazione | C'è posto sotto la sedia o vicino ai piedi? |
+| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente in cui lo usi? |
+| Tempo d'uso | Il tempo d'uso indicativo per singola sessione è riportato nelle istruzioni? |
+| Gestione del cavo | Il cavo di alimentazione non ostacola il movimento della sedia? |
+| Modo di riporlo | Ha dimensioni tali da poter essere riposto quando non lo usi? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Dopo averlo introdotto, verifica se riesci a collocarlo ai piedi e se il cavo non dà fastidio. Se la posizione non è adatta, regolala. Se non c'è un posto per riporlo, rivedi la posizione.
+Dopo averlo collocato, verifica se riesci a tenerlo ai piedi e se il cavo non dà fastidio. Se la collocazione non è adatta, regola la posizione. Se non c'è spazio per riporlo, rivedi la collocazione.
 
 ## Riepilogo
 
-- Prima di introdurlo verificare posizione, presa di alimentazione, indicazioni sui tempi d'uso, disposizione del cavo, metodo di riporre e condizioni di prezzo
-- Dopo averlo introdotto verificare di poterlo collocare ai piedi e che il cavo non dia fastidio
-- Se la posizione non è adatta, regolarla
+- Prima dell'acquisto verificare collocazione, alimentazione, tempo d'uso indicato, gestione del cavo, modo di riporlo e condizioni di prezzo
+- Dopo l'acquisto controllare se riesci a tenerlo ai piedi e se il cavo non dà fastidio
+- Se la collocazione non è adatta, regolare la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

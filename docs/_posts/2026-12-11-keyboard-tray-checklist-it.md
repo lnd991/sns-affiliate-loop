@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di installare il vassoio per tastiera — verificare posizione di montaggio e altezza"
-description: "Procedura per verificare posizione di montaggio, altezza, dimensioni, stabilità, gestione dei cavi e condizioni di prezzo prima di installare un vassoio per tastiera."
+title: "Controlli prima di acquistare un vassoio per tastiera — verificare posizione di montaggio e altezza"
+description: "Riassumiamo i passi per verificare posizione di montaggio, altezza, dimensioni, stabilità, gestione dei cavi e condizioni di prezzo prima di acquistare un vassoio per tastiera."
 category: desk
 translation_key: keyboard-tray-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
 ---
 
-Quando si posiziona la tastiera sotto la scrivania, si può considerare l'uso di un vassoio per tastiera. Prima di sceglierlo è importante verificare la posizione di montaggio e l'altezza. Per scegliere i dispositivi di input vedi anche la guida a mouse e tastiera per il lavoro da casa; per verificare l'ambiente della scrivania vedi anche la checklist per organizzare l'ambiente di lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se si desidera posizionare la tastiera sotto la scrivania, può essere utile valutare un vassoio per tastiera. Prima della scelta è importante controllare la posizione di montaggio e l'altezza. Per la scelta dei dispositivi di input consulta anche l'articolo su mouse e tastiera per il lavoro da casa, e per verificare l'ambiente della scrivania la checklist per organizzare l'ambiente di lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'installazione
+## Punti da verificare prima dell'acquisto
 
-Prima di installare, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Posizione di montaggio | È disponibile uno spazio sotto la scrivania per il montaggio? |
+| Posizione di montaggio | C'è spazio per montarlo sotto la scrivania? |
 | Altezza | È chiaro come regolare l'altezza su cui appoggiare la tastiera? |
-| Dimensioni | Le dimensioni sono adatte alla tastiera da appoggiare, secondo le indicazioni del prodotto? |
-| Stabilità | Il vassoio resta stabile quando si appoggia la tastiera? |
+| Dimensioni | Le dimensioni sono adatte alla tastiera, come indicato nelle istruzioni? |
+| Stabilità | Il vassoio non oscilla quando ci si appoggia la tastiera? |
 | Gestione dei cavi | I cavi non ostacolano il lavoro? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Dopo l'installazione
+## Verifica dopo l'acquisto
 
-Dopo averlo installato, appoggia la tastiera e verifica altezza e stabilità. Se il vassoio oscilla, regola la posizione di montaggio. Se l'altezza non è adatta, rivedi il modo in cui è posizionato.
+Dopo l'acquisto appoggia la tastiera e controlla altezza e stabilità. Se oscilla, regola la posizione di montaggio. Se l'altezza non è adatta, rivedi come hai posizionato la tastiera.
 
 ## Riepilogo
 
-- Prima dell'installazione verificare posizione di montaggio, altezza, dimensioni, stabilità, gestione dei cavi e condizioni di prezzo
-- Dopo l'installazione appoggiare la tastiera e verificare altezza e stabilità
-- Se il vassoio oscilla, regolare la posizione di montaggio
+- Prima dell'acquisto verificare posizione di montaggio, altezza, dimensioni, stabilità, gestione dei cavi e condizioni di prezzo
+- Dopo l'acquisto appoggiare la tastiera e controllare altezza e stabilità
+- Se oscilla, regolare la posizione di montaggio
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

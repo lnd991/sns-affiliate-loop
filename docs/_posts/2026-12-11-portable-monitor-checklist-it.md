@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifiche prima di introdurre un monitor portatile — metodo di connessione e posizionamento"
-description: "Procedura per verificare metodo di connessione, posizionamento, alimentazione, gestione dei cavi, orientamento dello schermo e condizioni di prezzo prima di introdurre un monitor portatile."
+title: "Controlli prima di acquistare un monitor portatile — verificare collegamento e posizione"
+description: "Riassumiamo i passi per verificare metodo di collegamento, posizione, alimentazione, gestione dei cavi, orientamento dello schermo e condizioni di prezzo prima di acquistare un monitor portatile."
 category: device
 translation_key: portable-monitor-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-201.svg
 ---
 
-Quando si vuole ampliare di lato lo schermo del notebook per lavorare, si può considerare l'introduzione di un monitor portatile. Prima di scegliere è importante verificare il metodo di connessione e il posizionamento. Per come appoggiare il notebook vedi anche la [guida al supporto per notebook](/it/2026/12/11/laptop-stand-checklist/); per la disposizione attorno allo schermo vedi anche il testo su braccio monitor ed ergonomia della postazione per il lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se vuoi ampliare di lato lo schermo del laptop per lavorare, può essere utile valutare un monitor portatile. Prima della scelta è importante controllare il metodo di collegamento e la posizione. Per il posizionamento del laptop consulta anche i controlli prima di acquistare un supporto per laptop, e per la disposizione intorno allo schermo l'articolo su braccio monitor e ergonomia della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'acquisto
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Metodo di connessione | Il metodo per collegarsi al PC è verificabile nelle istruzioni? |
-| Posizionamento | C'è spazio sulla scrivania per posizionarlo accanto al notebook? |
-| Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente di utilizzo? |
-| Gestione dei cavi | Il cavo di connessione non ostacola il lavoro? |
+| Metodo di collegamento | Il metodo per collegare il PC è descritto nelle istruzioni? |
+| Posizione | C'è spazio sulla scrivania per collocarlo accanto al laptop? |
+| Alimentazione | Il metodo di alimentazione è disponibile nel tuo ambiente di utilizzo? |
+| Gestione dei cavi | Il cavo di collegamento non ostacola il lavoro? |
 | Orientamento dello schermo | È chiaro come cambiare l'orientamento di visualizzazione? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'acquisto
 
-Una volta introdotto, verifica che lo schermo si visualizzi e che la lunghezza del cavo di connessione sia sufficiente. Se il posizionamento non è adatto, regola la posizione. Se il cavo è d'intralcio, rivedi la disposizione.
+Dopo l'acquisto verifica che lo schermo si accenda e che il cavo di collegamento sia abbastanza lungo. Se la posizione non è adatta, regolala. Se il cavo è d'intralcio, rivedi la gestione dei cavi.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare metodo di connessione, posizionamento, alimentazione, gestione dei cavi, orientamento dello schermo e condizioni di prezzo
-- Dopo l'introduzione verificare che lo schermo si visualizzi e che il cavo sia abbastanza lungo
-- Se il posizionamento non è adatto, regolare la posizione
+- Prima dell'acquisto verificare metodo di collegamento, posizione, alimentazione, gestione dei cavi, orientamento dello schermo e condizioni di prezzo
+- Dopo l'acquisto verificare che lo schermo si accenda e che il cavo sia abbastanza lungo
+- Se la posizione non è adatta, regolare la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

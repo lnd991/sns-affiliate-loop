@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di introdurre lo switching hub — verificare i dispositivi da collegare e il luogo di installazione"
-description: "Procedura per verificare, prima di introdurre uno switching hub, il numero di dispositivi da collegare, il luogo di installazione, il metodo di collegamento, l'alimentazione, la gestione dei cavi e le condizioni di prezzo."
+title: "Controlli prima di installare uno switch di rete (hub) — verificare i dispositivi da collegare e la posizione"
+description: "Riassumiamo i passi per verificare il numero di dispositivi da collegare, la posizione, il metodo di connessione, l'alimentazione, la gestione dei cavi e le condizioni di prezzo prima di installare uno switch di rete (hub)."
 category: network
 translation_key: switching-hub-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 ---
 
-Quando aumentano i dispositivi collegati in LAN cablata, si può valutare l'introduzione di uno switching hub. Prima di scegliere è importante verificare il numero di dispositivi da collegare e il luogo di installazione. Per la preparazione dei cavi vedi anche la [verifica prima di introdurre i cavi LAN](/it/2026/12/11/lan-cable-checklist/), per l'organizzazione dei collegamenti vedi anche la [verifica prima di introdurre l'hub USB-C](/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando aumentano i dispositivi collegati in LAN via cavo, si può valutare l'installazione di uno switch di rete (hub). Prima della scelta è importante verificare il numero di dispositivi da collegare e la posizione. Per la preparazione dei cavi consulta anche i [controlli prima dell'acquisto di un cavo LAN](/it/2026/12/11/lan-cable-checklist/), e per l'organizzazione dei collegamenti i [controlli prima dell'acquisto di un hub USB-C](/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Voci da verificare prima dell'introduzione
+## Punti da verificare prima dell'installazione
 
-Prima di introdurlo, verifica le seguenti voci.
+Prima di installare, verifica i seguenti punti.
 
-| Voce da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Numero di dispositivi da collegare | Sono decisi il numero e il tipo di dispositivi da collegare? |
-| Luogo di installazione | È garantito lo spazio per collocare l'hub? |
-| Metodo di collegamento | Il metodo per collegare i dispositivi è chiaro nelle indicazioni? |
-| Alimentazione | È chiaro come prendere l'alimentazione? |
+| Numero di dispositivi da collegare | Sono stabiliti il numero e il tipo di dispositivi da collegare? |
+| Posizione | È garantito lo spazio in cui collocare l'hub? |
+| Metodo di connessione | Le istruzioni spiegano come collegare i dispositivi? |
+| Alimentazione | È chiaro come alimentare il dispositivo? |
 | Gestione dei cavi | È garantito lo spazio per far passare i cavi? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il metodo di indicazione del prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifica dopo l'introduzione
+## Verifica dopo l'installazione
 
-Dopo averlo introdotto, collega i dispositivi e verifica se si connettono e se entrano nel luogo di installazione. Se non si connettono, rivedi il metodo di collegamento. Se i cavi sono d'ostacolo, regola la disposizione dei cavi.
+Dopo l'installazione, collega i dispositivi e verifica che si connettano e che lo switch entri nello spazio previsto. Se non si connettono, rivedi il metodo di connessione. Se i cavi sono d'intralcio, regola la disposizione dei cavi.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare il numero di dispositivi da collegare, il luogo di installazione, il metodo di collegamento, l'alimentazione, la gestione dei cavi e le condizioni di prezzo
-- Dopo l'introduzione collegare i dispositivi e verificare se si connettono e se entrano nel luogo di installazione
-- Se non si connettono, rivedere il metodo di collegamento
+- Prima dell'installazione verificare il numero di dispositivi da collegare, la posizione, il metodo di connessione, l'alimentazione, la gestione dei cavi e le condizioni di prezzo
+- Dopo l'installazione collegare i dispositivi e verificare che si connettano e che entrino nello spazio previsto
+- Se non si connettono, rivedere il metodo di connessione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

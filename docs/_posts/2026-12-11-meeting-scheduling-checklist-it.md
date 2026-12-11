@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Come pianificare una riunione — proporre date candidate e cosa verificare"
-description: "Nel lavoro da casa, come organizzare la pianificazione di una riunione: proporre date e orari candidati, durata e margini prima e dopo, termine per le risposte e procedura di comunicazione in caso di modifica."
+title: "Come pianificare una riunione — come proporre date candidate e cosa verificare"
+description: "Riassumiamo come proporre date e orari candidati, durata e margini prima e dopo, scadenza per le risposte e modalità di comunicazione in caso di modifiche quando si pianifica una riunione di lavoro da casa."
 category: business
 translation_key: meeting-scheduling-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
 ---
 
-Nel lavoro da casa, la pianificazione di una riunione con clienti o altre parti interessate può richiedere tempo. Stabilendo in anticipo come proporre le date candidate e la procedura di verifica, si possono ridurre gli scambi di messaggi. Per organizzare la giornata consulta anche la guida alla gestione del tempo nel lavoro da casa; per la registrazione delle interazioni con i clienti, la guida alla gestione dei clienti nel lavoro da casa. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si lavora da casa, la pianificazione di riunioni con clienti e altre persone coinvolte può richiedere tempo. Se si stabiliscono in anticipo come proporre le date candidate e la procedura di verifica, è possibile ridurre il numero di scambi di messaggi. Per l'organizzazione della giornata consulta anche la gestione del tempo per il lavoro da casa, e per la registrazione delle interazioni con i clienti la gestione dei clienti per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima di proporre le date
+## Punti da verificare prima di proporre le date candidate
 
 Prima di proporre date e orari candidati, verifica i seguenti punti.
 
-| Elemento da verificare | Cosa verificare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
 | Scopo e durata | Lo scopo della riunione e la durata prevista sono comunicati ai partecipanti? |
-| Date e orari candidati | Sono state proposte più date e orari candidati con inizio e fine chiari? |
-| Margine prima e dopo | È stato lasciato un margine per non sovrapporsi agli impegni precedenti e successivi? |
-| Termine per le risposte | È indicato chiaramente il termine entro cui rispondere alle proposte? |
-| Ambito di condivisione | È stato comunicato ai partecipanti quali informazioni saranno visibili nel calendario? |
-| Modifica e annullamento | È stato stabilito come comunicare in caso di modifica o annullamento di data e orario? |
+| Date candidate | Riesci a proporre più date e orari candidati, con inizio e fine chiari? |
+| Margini prima e dopo | Hai assicurato margini sufficienti per non sovrapporti agli impegni precedenti e successivi? |
+| Scadenza per le risposte | È indicata una scadenza entro cui rispondere alle proposte? |
+| Ambito di condivisione | L'ambito delle informazioni visibili nel calendario è stato comunicato ai partecipanti? |
+| Modifiche e annullamenti | È stato deciso come comunicare in caso di modifica dell'orario o di annullamento? |
 
 ## Come procedere nella pianificazione
 
-Per prima cosa comunica lo scopo e la durata della riunione e proponi le date e gli orari candidati. Indica il termine per le risposte e invia ai partecipanti la conferma definitiva della data stabilita. Se è necessaria una modifica, comunica il prima possibile e proponi nuove date candidate. Le informazioni visibili nel calendario vanno limitate a quanto necessario per il lavoro.
+Per prima cosa comunica lo scopo della riunione e la durata, poi proponi le date e gli orari candidati. Indica una scadenza per le risposte e, una volta scelta la data, invia una conferma definitiva ai partecipanti. Se occorre una modifica, comunicalo il prima possibile e proponi nuove date candidate. Le informazioni visibili nel calendario vanno limitate a quanto è necessario per il lavoro.
 
 ## Riepilogo
 
-- Prima di proporre, verificare scopo e durata, date candidate, margine prima e dopo, termine per le risposte, ambito di condivisione e comunicazione delle modifiche
-- Indicare il termine per le risposte e confermare ai partecipanti la data stabilita
-- In caso di modifica o annullamento, comunicare per tempo e proporre nuove date candidate
+- Prima di proporre, verificare scopo e durata, date candidate, margini prima e dopo, scadenza per le risposte, ambito di condivisione e comunicazioni di modifica
+- Indicare una scadenza per le risposte e inviare conferma definitiva della data ai partecipanti
+- In caso di modifica o annullamento, comunicare il prima possibile e proporre nuove date candidate
 
 ## Fonti
 
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
-- Commissione per la protezione delle informazioni personali del Giappone (PPC), «Legge sulla protezione delle informazioni personali e disposizioni correlate»: [Pagina](https://www.ppc.go.jp/personalinfo/) (verificato: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la promozione dell'introduzione e dell'attuazione adeguata del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)
+- Commissione giapponese per la protezione dei dati personali «Legge sulla protezione dei dati personali ecc.»: [Pagina](https://www.ppc.go.jp/personalinfo/) (verificato il: 2026-12-11)

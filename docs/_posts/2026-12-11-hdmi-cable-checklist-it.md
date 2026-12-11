@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare un cavo HDMI — verificare il tipo di connettore e la lunghezza"
-description: "Procedura per verificare dispositivi da collegare, tipo di connettore, lunghezza necessaria, posa del cavo, metodo di conservazione e condizioni di prezzo prima di scegliere un cavo HDMI."
+title: "Controlli prima di introdurre un cavo HDMI — verificare tipo di connettore e lunghezza"
+description: "Riassumiamo i passi per verificare dispositivo da collegare, tipo di connettore, lunghezza necessaria, instradamento, metodo di conservazione e condizioni di prezzo prima di scegliere un cavo HDMI."
 category: device
 translation_key: hdmi-cable-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
 ---
 
-Quando si collegano un dispositivo e un display, il tipo di connettore e la lunghezza del cavo HDMI influenzano l'usabilità. Prima di scegliere è importante verificare la distanza tra il dispositivo da collegare e la posizione. Per altri cavi vedi anche la guida al [cavo USB-C](/it/2026/12/11/usb-c-cable-checklist/); per verificare l'ambiente di connessione vedi anche la guida all'hub USB-C. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando colleghi un dispositivo a un display, il tipo di connettore e la lunghezza del cavo HDMI influiscono sull'usabilità. Prima della scelta è importante verificare la distanza tra il dispositivo da collegare e la posizione. Per gli altri cavi consulta anche i controlli prima dell'acquisto di un cavo USB-C, e per l'ambiente di connessione i controlli prima dell'acquisto di un hub USB-C. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'acquisto
 
-Prima di acquistare, verifica i seguenti punti.
+Prima dell'acquisto verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Dispositivi da collegare | Sono chiari i dispositivi da collegare e la posizione dei connettori? |
-| Tipo di connettore | Il tipo è compatibile con il connettore del dispositivo, secondo le istruzioni? |
-| Lunghezza necessaria | La lunghezza è adeguata alla distanza tra dispositivo e destinazione? |
-| Posa del cavo | La posa del cavo non ostacola la posizione? |
-| Metodo di conservazione | La lunghezza è adatta a riporlo quando non lo usi? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Dispositivo da collegare | Sono chiari il dispositivo da collegare e la posizione del connettore? |
+| Tipo di connettore | Hai verificato nelle istruzioni che il tipo sia compatibile con il connettore del dispositivo? |
+| Lunghezza necessaria | È chiara la lunghezza adatta alla distanza tra il dispositivo e la destinazione? |
+| Instradamento | Il passaggio del cavo non ostacola la posizione? |
+| Metodo di conservazione | La lunghezza permette di riporlo quando non serve? |
+| Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
 
-Una volta acquistato, verifica che i dispositivi collegati e lo schermo funzionino e che la lunghezza del cavo sia sufficiente. Se la lunghezza non è adeguata, rivedi la posizione. Il cavo in eccesso va raccolto in un punto che non ostacoli il lavoro.
+Dopo l'acquisto controlla che il dispositivo collegato e lo schermo funzionino e che la lunghezza del cavo sia sufficiente. Se la lunghezza non è adatta, rivedi la posizione. Il cavo in eccesso va raccolto in un punto che non ostacoli il lavoro.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare dispositivi da collegare, tipo di connettore, lunghezza necessaria, posa del cavo, metodo di conservazione e condizioni di prezzo
-- Dopo l'acquisto verificare che i dispositivi collegati e lo schermo funzionino e che la lunghezza del cavo sia sufficiente
-- Se la lunghezza non è adeguata, rivedere la posizione
+- Prima dell'acquisto verificare dispositivo da collegare, tipo di connettore, lunghezza necessaria, instradamento, metodo di conservazione e condizioni di prezzo
+- Dopo l'acquisto controllare che il dispositivo collegato e lo schermo funzionino e che la lunghezza del cavo sia sufficiente
+- Se la lunghezza non è adatta, rivedere la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

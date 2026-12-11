@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Verifica preliminare all'introduzione di un proiettore — controllo del luogo di installazione e del metodo di connessione"
-description: "Procedura per verificare, prima di introdurre un proiettore, il luogo di installazione, i dispositivi da collegare, il metodo di connessione, la dimensione dello schermo, come prendere l'alimentazione e le condizioni di prezzo."
+title: "Controlli prima di introdurre un proiettore — verifica del luogo di installazione e del metodo di collegamento"
+description: "Prima di introdurre un proiettore, riassumiamo la procedura per verificare luogo di installazione, dispositivi da collegare, metodo di collegamento, dimensione dello schermo, presa di corrente e condizioni di prezzo."
 category: device
 translation_key: projector-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
 ---
 
-Quando si considera l'introduzione di un proiettore, è importante verificare prima della scelta il luogo di installazione e il metodo di connessione. Per la preparazione dello schermo, consulta anche la verifica preliminare al monitor portatile; per la preparazione dei collegamenti, consulta anche la verifica preliminare al cavo HDMI. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si valuta l'introduzione di un proiettore, è importante verificare luogo di installazione e metodo di collegamento prima della scelta. Per la preparazione intorno allo schermo consulta anche i controlli prima dell'acquisto di un monitor portatile, e per la preparazione dei collegamenti i controlli prima dell'acquisto di un cavo HDMI. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'introduzione
+## Punti da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurre il proiettore verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Luogo di installazione | È garantito uno spazio dove collocare il proiettore? |
-| Dispositivi da collegare | Le istruzioni chiariscono il tipo di dispositivi da collegare? |
-| Metodo di connessione | Le istruzioni chiariscono come collegare i dispositivi tra loro? |
-| Dimensione dello schermo | È chiara la dimensione dello schermo proiettabile dal luogo di installazione? |
-| Come prendere l'alimentazione | Le istruzioni chiariscono dove prendere l'alimentazione? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Luogo di installazione | È possibile assicurarsi uno spazio dove collocare il proiettore? |
+| Dispositivi da collegare | Il tipo di dispositivo da collegare è chiaro nelle istruzioni? |
+| Metodo di collegamento | Il modo di collegare i dispositivi tra loro è chiaro nelle istruzioni? |
+| Dimensione dello schermo | È possibile capire la dimensione dello schermo proiettabile dal luogo di installazione? |
+| Presa di corrente | Il punto in cui collegare la presa di corrente è chiaro nelle istruzioni? |
+| Condizioni di prezzo | Sono chiari il modo di indicare il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione
 
-Una volta introdotto, verifica il luogo di installazione, il metodo di connessione e come prendere l'alimentazione. Se l'immagine non è adeguata, regola il luogo di installazione. Se devi ricollegare, verifica la procedura di connessione nelle istruzioni.
+Dopo l'introduzione, verifica luogo di installazione, metodo di collegamento e presa di corrente. Se la resa dell'immagine non è adeguata, regola il luogo di installazione. Se devi ricollegare, controlla la procedura di collegamento nelle istruzioni.
 
 ## Riepilogo
 
-- Prima dell'introduzione verificare il luogo di installazione, i dispositivi da collegare, il metodo di connessione, la dimensione dello schermo, come prendere l'alimentazione e le condizioni di prezzo
-- Dopo l'introduzione verificare il luogo di installazione, il metodo di connessione e come prendere l'alimentazione
-- Se non è adeguato, rivedere il luogo di installazione o la procedura di connessione
+- Prima dell'introduzione verificare luogo di installazione, dispositivi da collegare, metodo di collegamento, dimensione dello schermo, presa di corrente e condizioni di prezzo
+- Dopo l'introduzione verificare luogo di installazione, metodo di collegamento e presa di corrente
+- Se qualcosa non è adeguato, rivedere il luogo di installazione o la procedura di collegamento
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Caricatore wireless: verifiche prima dell'acquisto — dove posizionarlo e quali dispositivi sono compatibili"
-description: "Procedura per verificare dispositivi compatibili, luogo di apposizione, alimentazione, uso durante la ricarica e condizioni di prezzo prima di introdurre un caricatore wireless."
+title: "Verifiche prima di introdurre la ricarica a induzione — controllare la posizione e i dispositivi compatibili"
+description: "Riassumiamo i passi per verificare dispositivi compatibili, posizione, alimentazione, gestione durante la ricarica e condizioni di prezzo prima di introdurre la ricarica a induzione."
 category: device
 translation_key: wireless-charger-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
 ---
 
-Quando si vuole predisporre un ambiente in cui basta appoggiare lo smartphone per ricaricarlo, è importante verificare i dispositivi compatibili e il luogo di apposizione. Prima di introdurlo, conviene controllare quali dispositivi ricaricare e come prendere l'alimentazione. Per la ricarica via cavo si può consultare anche la guida al caricabatterie USB-C; per la ricarica fuori casa, la guida alla batteria portatile. Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Se vuoi preparare un ambiente in cui lo smartphone si ricarica semplicemente appoggiandolo, è importante verificare i dispositivi compatibili e la posizione. Prima di introdurre la ricarica, controlla i dispositivi da ricaricare e come collegare l'alimentazione. Per la ricarica via cavo consulta anche le verifiche prima di introdurre un caricabatterie USB-C, e per la ricarica in mobilità le verifiche prima di introdurre un power bank. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Punti da verificare prima dell'introduzione
 
-Prima di introdurlo, verifica i seguenti punti.
+Prima di introdurla verifica i seguenti punti.
 
-| Elemento da verificare | Cosa controllare |
+| Punto da verificare | Cosa controllare |
 | --- | --- |
-| Dispositivi compatibili | Il dispositivo da ricaricare è compatibile con la ricarica wireless? |
-| Luogo di apposizione | È disponibile uno spazio sulla scrivania dove appoggiarlo? |
+| Dispositivi compatibili | Il dispositivo da ricaricare è compatibile con la ricarica a induzione? |
+| Posizione | È stato assicurato uno spazio dove appoggiarlo sulla scrivania? |
 | Alimentazione | Il metodo di alimentazione è disponibile nell'ambiente di utilizzo? |
-| Gestione della custodia | Si può appoggiare il dispositivo con la custodia montata? È stato verificato nelle istruzioni? |
+| Gestione della custodia | Si può appoggiare con la custodia del dispositivo montata? Lo hai verificato nelle istruzioni? |
 | Ricarica simultanea | È necessario appoggiare più dispositivi contemporaneamente? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Verifiche dopo l'introduzione
+## Verifica dopo l'introduzione
 
-Dopo averlo introdotto, verifica che la ricarica inizi con il dispositivo appoggiato. Se il luogo di apposizione non è adatto, regola la posizione. Se lo usi con la custodia montata, segui quanto indicato nelle istruzioni.
+Dopo averla introdotta, verifica che la ricarica inizi con il dispositivo appoggiato. Se la posizione non è adatta, regolala. Se appoggi il dispositivo con la custodia, segui quanto indicato nelle istruzioni.
 
 ## Riepilogo
 
-- Prima di introdurlo, verificare dispositivi compatibili, luogo di apposizione, alimentazione, gestione della custodia, ricarica simultanea e condizioni di prezzo
-- Dopo l'introduzione, verificare che la ricarica inizi con il dispositivo appoggiato
-- Se il luogo di apposizione non è adatto, regolare la posizione
+- Prima di introdurla verificare dispositivi compatibili, posizione, alimentazione, gestione della custodia, ricarica simultanea e condizioni di prezzo
+- Dopo averla introdotta verificare che la ricarica inizi con il dispositivo appoggiato
+- Se la posizione non è adatta, regolarla
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Prima di acquistare un rialzo per monitor — verificare altezza e posizionamento"
-description: "Procedura per verificare altezza, posizionamento, dimensioni del monitor, stabilità e condizioni di prezzo prima di acquistare un rialzo per monitor."
+title: "Verifiche prima di introdurre un rialzo per monitor — controllare altezza e posizione"
+description: "Riassumiamo i passi per verificare altezza, posizione, dimensioni del monitor, stabilità e condizioni di prezzo prima di introdurre un rialzo per monitor."
 category: desk
 translation_key: monitor-riser-checklist
 lang: it
@@ -10,32 +10,32 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
 ---
 
-Quando si regola l'altezza a cui appoggiare il monitor, si può considerare l'uso di un rialzo per monitor. Prima di sceglierlo è importante verificare altezza e posizionamento. Per la disposizione attorno allo schermo, consulta anche «Braccio per monitor e ergonomia della scrivania per il lavoro da casa»; per come appoggiare il notebook, consulta anche «Verifica prima di introdurre un supporto per notebook». Questa edizione italiana non include il link affiliato dell'edizione giapponese.
+Quando si regola l'altezza a cui appoggiare il monitor, si può valutare l'introduzione di un rialzo per monitor. Prima della scelta è importante verificare altezza e posizione. Per la disposizione intorno allo schermo consulta anche l'articolo su braccio per monitor ed ergonomia della scrivania per il lavoro da casa, e per come appoggiare il notebook l'articolo sulle verifiche prima di introdurre un supporto per notebook. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
-## Elementi da verificare prima dell'acquisto
+## Voci da verificare prima dell'introduzione
 
-Prima di acquistare, verifica i seguenti punti.
+Prima di introdurlo, verifica le seguenti voci.
 
-| Elemento da verificare | Cosa controllare |
+| Voce da verificare | Cosa controllare |
 | --- | --- |
-| Altezza | È chiaro come regolare l'altezza dello schermo? |
-| Posizionamento | È garantito lo spazio dove appoggiare il rialzo sulla scrivania? |
-| Dimensioni del monitor | Sono note le dimensioni e il peso del monitor da appoggiare? |
-| Stabilità | L'appoggio resta stabile quando il monitor è sopra il rialzo? |
-| Spazio sotto | È necessario riporre oggetti sotto il rialzo? |
-| Condizioni di prezzo | Sono chiari la modalità di indicazione del prezzo e l'importo totale effettivo? |
+| Altezza | Si conosce il metodo per regolare l'altezza dello schermo? |
+| Posizione | È garantito lo spazio per collocare il rialzo sulla scrivania? |
+| Dimensioni del monitor | Si conoscono dimensioni e peso del monitor da appoggiare? |
+| Stabilità | La collocazione è tale da non oscillare quando si appoggia il monitor? |
+| Spazio di riordino sotto | C'è necessità di riporre oggetti sotto il rialzo? |
+| Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
-## Dopo il posizionamento
+## Verifiche dopo l'introduzione
 
-Dopo averlo introdotto, appoggia il monitor e verifica l'altezza dello schermo e la stabilità. Se oscilla, regola il posizionamento. Se l'altezza non è adatta, rivedi il modo in cui è appoggiato.
+Dopo averlo introdotto, appoggia il monitor e verifica l'altezza dello schermo e la stabilità. Se oscilla, regola la posizione. Se l'altezza non è adatta, rivedi la collocazione.
 
 ## Riepilogo
 
-- Prima dell'acquisto verificare altezza, posizionamento, dimensioni del monitor, stabilità, spazio sotto e condizioni di prezzo
-- Dopo l'introduzione appoggiare il monitor e verificare l'altezza dello schermo e la stabilità
-- Se oscilla, regolare il posizionamento
+- Prima dell'introduzione verificare altezza, posizione, dimensioni del monitor, stabilità, spazio di riordino sotto e condizioni di prezzo
+- Dopo l'introduzione appoggiare il monitor e verificare altezza dello schermo e stabilità
+- Se oscilla, regolare la posizione
 
 ## Fonti
 
-- Agenzia per i consumatori del Giappone (CAA), «Legge sui premi e sulle rappresentazioni ingannevoli e disposizioni correlate»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato: 2026-12-11)
-- Ministero della salute, del lavoro e del welfare del Giappone (MHLW), «Linee guida per la corretta introduzione e attuazione del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato: 2026-12-11)
+- Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
+- Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)
