@@ -1,0 +1,50 @@
+---
+layout: post
+title: "Yang perlu diperiksa sebelum membuka situs web untuk usaha sampingan - daftar periksa pembuatan situs web"
+description: "Saat membuka atau meminta pembuatan situs web untuk usaha sampingan atau usaha perorangan, perlu memeriksa tujuan, struktur, tampilan, dan data pribadi. Dengan mengacu pada materi publikasi Badan Urusan Konsumen Jepang dan Komisi Perlindungan Data Pribadi, kami merangkum daftar periksa sebelum pembukaan."
+category: business
+translation_key: iteration-080-home-office-website-checklist
+lang: id
+permalink: /id/2026/12/09/iteration-080-home-office-website-checklist/
+date: 2026-12-09 00:00:00 +0900
+image: /assets/img/post-080.svg
+---
+
+Saat membuka situs web untuk usaha sampingan atau usaha perorangan, selain soal desain, merumuskan lebih dulu untuk apa, untuk siapa, dan apa yang ingin disampaikan dapat mengurangi pekerjaan yang tertunda dalam pembuatan dan pengoperasian. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+
+## Tujuan dan struktur
+
+- Tujuan: apakah diarahkan untuk menarik pelanggan, memperkenalkan, menjual, atau dihubungi
+- Sasaran: untuk siapa informasi, produk, atau layanan tersebut
+- Struktur: apakah ada beranda, informasi pelaku usaha, produk dan layanan, kontak, dan kebijakan privasi
+
+## Tampilan dan transaksi
+
+Jika menjual produk atau layanan, sesuai bentuk transaksi, periksa apakah diperlukan keterangan berdasarkan Undang-Undang Transaksi Komersial Tertentu dan sebagainya. Badan Urusan Konsumen Jepang menyatakan bahwa Undang-Undang Transaksi Komersial Tertentu menargetkan bentuk transaksi tertentu yang mudah menimbulkan masalah konsumen, seperti penjualan langsung, penjualan melalui surat, dan transaksi berantai multi-level, dengan tujuan menata transaksi secara tepat.
+
+Informasi pelaku usaha, syarat penjualan, kontak, dan sebagainya dicatat secara akurat setelah melakukan verifikasi fakta, dan diperbarui jika ada perubahan di kemudian hari.
+
+## Data pribadi
+
+Jika memperoleh data pribadi melalui formulir kontak atau pendaftaran anggota, periksa informasi yang diperoleh, tujuan penggunaan, cara penyimpanan, saluran kontak, dan isi kebijakan privasi. Komisi Perlindungan Data Pribadi Jepang mempublikasikan hukum, pedoman, dan sebagainya terkait Undang-Undang Perlindungan Data Pribadi.
+
+## Permintaan pembuatan dan pemeriksaan
+
+Jika meminta pihak lain membuat situs, periksa lebih dulu hasil kerja (jumlah halaman, jumlah tambahan dan perbaikan, format penyerahan), jadwal, biaya, cakupan pemeliharaan, tanggung jawab pengoperasian, serta penyiapan dan biaya domain dan server.
+
+## Pengoperasian
+
+Sebelum publikasi, periksa kontak, tautan rusak, tampilan yang berantakan, dan tampilan di smartphone; setelah publikasi, tetapkan pembaruan informasi dan pemeliharaannya. Jika membuat sendiri pun, periksa keterangan hak dan izin penggunaan, dan jangan menyalin teks, gambar, atau materi tanpa izin.
+
+Terkait hal ini, lihat juga panduan praktik invoice dan sistem invoice serta [panduan pembuatan HP untuk usaha sampingan dan halaman menarik pelanggan](/id/2026/12/09/iteration-141-home-office-hp/).
+
+## Ringkasan
+
+- Tentukan lebih dulu tujuan, sasaran, dan struktur
+- Periksa akurasi informasi pelaku usaha dan syarat penjualan, serta persyaratan tampilan
+- Periksa perolehan data pribadi dan kebijakan privasi, pemeliharaan, serta keterangan hak dan izin penggunaan
+
+## Referensi
+
+- Badan Urusan Konsumen Jepang, "Undang-Undang Transaksi Komersial Tertentu": [Halaman](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (diperiksa: 2026-12-09)
+- Komisi Perlindungan Data Pribadi Jepang, "Undang-Undang Perlindungan Data Pribadi dan sebagainya": [Halaman](https://www.ppc.go.jp/personalinfo/) (diperiksa: 2026-12-09)
