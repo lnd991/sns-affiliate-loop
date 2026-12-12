@@ -4,6 +4,7 @@ title: "はさみの導入前確認 — 切る物と置き場所の確認"
 description: "はさみを導入する前に、切る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: scissors-checklist
 image: /assets/img/post-291.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%95%E3%81%BF&tag=loopbg-22"

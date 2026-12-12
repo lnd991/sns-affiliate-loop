@@ -4,6 +4,7 @@ title: "マスキングテープの導入前確認 — 貼る場所と大きさ�
 description: "マスキングテープを導入する前に、貼る場所の範囲、大きさ、はがし方、使い方、保管方法、料金条件を案内で確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: masking-tape-checklist
 image: /assets/img/post-290.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B9%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"

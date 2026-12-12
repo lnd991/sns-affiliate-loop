@@ -4,6 +4,7 @@ title: "ゼムクリップの導入前確認 — まとめる書類と置き場�
 description: "ゼムクリップを導入する前に、形状の種類、付ける書類の枚数、差し込む向き、外すときの曲げ方、絡まりの扱い、保管方法を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: paper-clip-checklist
 image: /assets/img/post-311.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BC%E3%83%A0%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97&tag=loopbg-22"

@@ -4,6 +4,7 @@ title: "分度器の導入前確認 — 目盛りの読み方と中心の合わ�
 description: "分度器を導入する前に、測る角度の範囲と目盛りの単位、中心の合わせ方、大きさ、透明性、料金条件を実際の図で確かめる手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: protractor-checklist
 image: /assets/img/post-378.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%88%86%E5%BA%A6%E5%99%A8&tag=loopbg-22"
