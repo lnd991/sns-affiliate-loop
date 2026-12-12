@@ -4,6 +4,7 @@ title: "プリンターの導入前確認 — 置き場所と接続方法の確�
 description: "プリンターを導入する前に、置き場所、接続方法、用紙の種類、大きさ、電源の取り方、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: printer-checklist
 image: /assets/img/post-273.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"

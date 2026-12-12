@@ -4,6 +4,7 @@ title: "定規の導入前確認 — 測る物と置き場所の確認"
 description: "定規を導入する前に、測る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: ruler-checklist
 image: /assets/img/post-296.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%9A%E8%A6%8F&tag=loopbg-22"

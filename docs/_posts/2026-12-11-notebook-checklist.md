@@ -4,6 +4,7 @@ title: "ノートの導入前確認 — 書く内容と大きさの確認"
 description: "ノートを導入する前に、書く内容の範囲、大きさ、綴じ方、置き場所、持ち運び方、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: notebook-checklist
 image: /assets/img/post-279.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"

@@ -4,6 +4,7 @@ title: "三角定規の導入前確認 — 直角の当て方と目盛りの確�
 description: "三角定規を導入する前に、引く線の角度、直角の当て方、目盛りの読み方、2枚の組み合わせ、保管方法、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: triangle-ruler-checklist
 image: /assets/img/post-436.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
