@@ -4,6 +4,7 @@ title: "在宅ワークのスマートフォン安全設定チェックリスト
 description: "仕事にも使うスマートフォンの画面ロック、OS更新、アプリ権限、紛失時の備え、公衆Wi-Fiの扱いを、一つずつ確認する手順にまとめました。"
 category: device
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-474.svg
 
 
 

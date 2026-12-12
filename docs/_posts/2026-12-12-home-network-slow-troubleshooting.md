@@ -4,6 +4,7 @@ title: "在宅ワークで回線が遅いときの切り分け手順"
 description: "在宅ワーク中に回線が遅いと感じたとき、計測のしかた、有線と無線の比較、ルーターの再起動、接続台数、設置場所の順に確認し、原因の候補を絞り込む手順をまとめます。"
 category: network
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-463.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4BZL9U+3SPO+3MZKSY"
 affiliate_advertiser: "SoftBank Air"
