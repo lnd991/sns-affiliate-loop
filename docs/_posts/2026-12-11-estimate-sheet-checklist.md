@@ -4,6 +4,7 @@ title: "見積書の導入前確認 — 書く項目と有効期限の確認"
 description: "見積書の様式を整える前に、書く項目の範囲、金額の内訳、有効期限、宛先、送付方法、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: estimate-sheet-checklist
 image: /assets/img/post-403.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%A6%8B%E7%A9%8D%E6%9B%B8&tag=loopbg-22"

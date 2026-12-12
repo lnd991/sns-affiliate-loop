@@ -4,6 +4,7 @@ title: "封筒の導入前確認 — 入れる書類と大きさの確認"
 description: "封筒を導入する前に、入れる書類の範囲、大きさ、糊しろ、窓の有無、書き方、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: envelope-checklist
 image: /assets/img/post-366.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%B0%81%E7%AD%92&tag=loopbg-22"

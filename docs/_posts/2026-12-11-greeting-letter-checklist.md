@@ -4,6 +4,7 @@ title: "挨拶状の導入前確認 — 書く内容と出す時期の確認"
 description: "挨拶状を出す前に、書く内容の範囲、宛名、出す時期、印刷、送付方法、料金条件を確かめ、送付前には日付と宛名を読み返す手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: greeting-letter-checklist
 image: /assets/img/post-413.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8C%A8%E6%8B%B6%E7%8A%B6&tag=loopbg-22"

@@ -4,6 +4,7 @@ title: "経費精算書の導入前確認 — 領収書の貼り方と合計の�
 description: "経費精算書を書く前に、記入する項目の範囲、領収書の貼り方、日付の扱い、合計の確認、提出方法、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: expense-sheet-checklist
 image: /assets/img/post-433.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%B5%8C%E8%B2%BB%E7%B2%BE%E7%AE%97%E6%9B%B8&tag=loopbg-22"
