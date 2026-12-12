@@ -4,6 +4,7 @@ title: "書類トレーの導入前確認 — 置く書類と段数の確認"
 description: "書類トレーを導入する前に、置く書類の範囲、段数、1段の深さ、滑り止め、置き場所、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: document-tray-checklist
 image: /assets/img/post-338.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9B%B8%E9%A1%9E%E3%83%88%E3%83%AC%E3%83%BC&tag=loopbg-22"
