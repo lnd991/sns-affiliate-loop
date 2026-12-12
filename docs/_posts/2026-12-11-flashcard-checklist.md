@@ -4,6 +4,7 @@ title: "単語カードの導入前確認 — 書く内容ととじ方の確認"
 description: "単語カードを導入する前に、書く内容の範囲、枚数、とじ方、表裏の使い分け、置き場所、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: flashcard-checklist
 image: /assets/img/post-331.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"

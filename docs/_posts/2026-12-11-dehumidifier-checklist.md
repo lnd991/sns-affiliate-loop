@@ -4,6 +4,7 @@ title: "除湿機の導入前確認 — 置き場所とタンクの扱いの確�
 description: "除湿機を導入する前に、置き場所、タンクの扱い、運転方法、電源の取り方、保管方法、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: dehumidifier-checklist
 image: /assets/img/post-271.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%99%A4%E6%B9%BF%E6%A9%9F&tag=loopbg-22"

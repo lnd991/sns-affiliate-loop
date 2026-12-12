@@ -4,6 +4,7 @@ title: "暗記カードの導入前確認 — 覚える範囲と保管方法の�
 description: "暗記カードを導入する前に、覚える範囲、大きさ、使い方、保管方法、持ち運び方、料金条件を確認する手順を整理します。"
 category: learn
 date: 2026-12-11 00:00:00 +0900
+translation_key: flash-card-checklist
 image: /assets/img/post-274.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9A%97%E8%A8%98%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"

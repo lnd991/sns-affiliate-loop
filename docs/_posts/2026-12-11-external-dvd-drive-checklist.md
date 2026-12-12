@@ -4,6 +4,7 @@ title: "外付けDVDドライブの導入前確認 — 読み込むディスク�
 description: "外付けDVDドライブを導入する前に、読み込むディスクの種類、接続する機器、接続方法、置き場所、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: device
 date: 2026-12-11 00:00:00 +0900
+translation_key: external-dvd-drive-checklist
 image: /assets/img/post-280.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91DVD%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96&tag=loopbg-22"
