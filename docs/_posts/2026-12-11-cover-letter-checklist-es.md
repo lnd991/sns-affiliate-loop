@@ -1,0 +1,41 @@
+---
+layout: post
+title: "Antes de preparar una carta de presentación: comprobar adjuntos y destinatario"
+description: "Pasos para comprobar el alcance de los puntos a redactar, el destinatario, los documentos adjuntos, la forma de escribir la fecha, el método de envío y las condiciones de precio antes de escribir una carta de presentación."
+category: business
+translation_key: cover-letter-checklist
+lang: es
+permalink: /es/2026/12/11/cover-letter-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-412.svg
+---
+
+Cuando se envían documentos, una carta de presentación permite ver de un vistazo qué se ha enviado. Si primero confirma que el destinatario y los adjuntos coinciden, puede reducir las confusiones después del envío. Para la forma de envolver los documentos, consulte la comprobación previa del sobre; para organizar los documentos antes de enviarlos, la [comprobación previa del archivador transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+
+## Puntos a comprobar antes de prepararla
+
+Antes de escribir, compruebe los siguientes puntos.
+
+| Punto a comprobar | Qué confirmar |
+| --- | --- |
+| Alcance de los puntos a redactar | Si están completos la fecha, el destinatario, el remitente y los documentos adjuntos |
+| Confirmación del destinatario | Si el nombre de la empresa y de la persona de contacto son correctos |
+| Confirmación de los adjuntos | Si el número y los nombres de los documentos coinciden con la lista |
+| Forma de escribir la fecha | Si está decidido si se escribe la fecha de envío |
+| Método de envío | Si está decidido si se envía por correo postal o en mano |
+| Condiciones de precio | Si se conocen los costes del papel y del envío |
+
+## Comprobaciones antes de enviar
+
+Una vez terminada, cuente los documentos adjuntos y compárelos con la lista. Lea en voz alta la dirección y el nombre del destinatario junto con el sobre. Si es urgente, añada el motivo en una frase breve antes de enviarla.
+
+## Resumen
+
+- Antes de escribir, compruebe el alcance de los puntos, el destinatario, los adjuntos, la fecha, el método de envío y el coste
+- Antes de enviar, compare el número de adjuntos y el destinatario con el sobre
+- Si es urgente, añada el motivo en una frase breve
+
+## Referencias
+
+- Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)
+- Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para promover la introducción y aplicación adecuadas del teletrabajo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado: 2026-12-11)
