@@ -4,6 +4,7 @@ title: "引き出し収納の導入前確認 — 入れる小物と置き場所�
 description: "引き出し収納を導入する前に、入れる小物の範囲、置き場所、大きさ、仕切りの数、取り出し方、料金条件を確認する手順を整理します。"
 category: desk
 date: 2026-12-11 00:00:00 +0900
+translation_key: drawer-organizer-checklist
 image: /assets/img/post-300.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97%E5%8F%8E%E7%B4%8D&tag=loopbg-22"

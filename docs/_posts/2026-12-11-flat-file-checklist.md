@@ -4,6 +4,7 @@ title: "フラットファイルの導入前確認 — 綴じる書類ととじ�
 description: "フラットファイルを導入する前に、綴じる書類の範囲、とじ具、表紙の硬さ、背の幅、置き場所、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: flat-file-checklist
 image: /assets/img/post-334.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"

@@ -4,6 +4,7 @@ title: "吊り下げファイルの導入前確認 — タブの位置と引き�
 description: "吊り下げファイルを導入する前に、入れる書類の範囲、タブの位置、引き出しの内寸、レールの有無、取り出し方、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: hanging-file-checklist
 image: /assets/img/post-343.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%90%8A%E3%82%8A%E4%B8%8B%E3%81%92%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
