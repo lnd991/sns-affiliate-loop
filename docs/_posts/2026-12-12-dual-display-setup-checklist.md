@@ -51,9 +51,9 @@ translation_key: dual-display-setup-checklist
 
 ## 参考資料
 
-- https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows (確認日: 2026-12-12)
-- https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows (確認日: 2026-12-12)
-- https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows (確認日: 2026-12-12)
-- https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows (確認日: 2026-12-12)
-- https://support.apple.com/guide/mac-help/connect-an-external-display-mchl7c7ebe08/mac (確認日: 2026-12-12)
-- https://support.apple.com/guide/mac-help/extend-mirror-mac-desktop-multiple-displays-mchlb5f905a1/mac (確認日: 2026-12-12)
+- [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows) (確認日: 2026-12-12)
+- [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (確認日: 2026-12-12)
+- [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows) (確認日: 2026-12-12)
+- [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows) (確認日: 2026-12-12)
+- [ページ](https://support.apple.com/guide/mac-help/connect-an-external-display-mchl7c7ebe08/mac) (確認日: 2026-12-12)
+- [ページ](https://support.apple.com/guide/mac-help/extend-mirror-mac-desktop-multiple-displays-mchlb5f905a1/mac) (確認日: 2026-12-12)
