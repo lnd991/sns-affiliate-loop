@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="実務・事業のイメージ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c16"/>
+      <stop offset="0.5" stop-color="#2b1014"/>
+      <stop offset="1" stop-color="#060810"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#f87171" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#f87171" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f87171"/>
+      <stop offset="1" stop-color="#fecaca"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <circle cx="870" cy="330" r="380" fill="url(#glow)"/>
+
+  <g stroke="#ffffff" opacity=".10" fill="none">
+    <path d="M56 96 V56 H96"/>
+    <path d="M1104 56 H1144 V96"/>
+    <path d="M56 579 V619 H96"/>
+    <path d="M1104 619 H1144 V579"/>
+  </g>
+
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="88" y="250" fill="#fecaca" font-size="16" letter-spacing="5" opacity=".9">BUSINESS</text>
+    <rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac)"/>
+    <text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">実務・事業</text>
+    <text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">仕事を回す</text>
+  </g>
+  <text x="76" y="628" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="900" fill="#ffffff" opacity=".06">896</text>
+
+  <line x1="560" y1="150" x2="560" y2="525" stroke="#ffffff" opacity=".07"/>
+
+  
+  <g fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="790" y="250" width="190" height="240" rx="12" opacity=".35" transform="rotate(-7 885 370)"/>
+    <rect x="812" y="270" width="190" height="240" rx="12"/>
+    <path d="M847 315 H967 M847 345 H947 M847 375 H907" opacity=".55" stroke-width="2"/>
+    <path d="M850 470 V440 M890 470 V408 M930 470 V424 M970 470 V392" stroke-width="12" opacity=".85"/>
+    <path d="M840 478 H985" opacity=".5"/>
+    <circle cx="1040" cy="470" r="42"/>
+    <path d="M1020 470 H1060 M1040 450 V490" opacity=".5"/>
+    <path d="M1010 300 L1070 240 M1070 240 H1040 M1070 240 V270" opacity=".7"/>
+  </g>
+</svg>
