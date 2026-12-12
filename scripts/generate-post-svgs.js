@@ -180,10 +180,10 @@ function hero(num, category) {
   </g>
 
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
-    <text x="88" y="250" fill="${c.a2}" font-size="16" letter-spacing="5" opacity=".9">${c.en}</text>
+    <text x="88" y="250" fill="${c.a2}" font-size="16" letter-spacing="5" opacity=".9">${c.en.replace(/&/g, '&amp;')}</text>
     <rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac)"/>
-    <text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">${c.ja}</text>
-    <text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">${c.tagline}</text>
+    <text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">${c.ja.replace(/&/g, '&amp;')}</text>
+    <text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">${c.tagline.replace(/&/g, '&amp;')}</text>
   </g>
   <text x="76" y="628" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="900" fill="#ffffff" opacity=".06">${num}</text>
 
