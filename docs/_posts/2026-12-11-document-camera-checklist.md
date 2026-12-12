@@ -4,6 +4,7 @@ title: "ドキュメントカメラの導入前確認 — 置き場所と接続�
 description: "ドキュメントカメラを導入する前に、置き場所、接続する機器、接続方法、使い方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: device
 date: 2026-12-11 00:00:00 +0900
+translation_key: document-camera-checklist
 image: /assets/img/post-272.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"

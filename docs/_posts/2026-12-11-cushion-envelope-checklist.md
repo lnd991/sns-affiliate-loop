@@ -4,6 +4,7 @@ title: "クッション封筒の導入前確認 — 入れる物と封の仕方�
 description: "クッション封筒を導入する前に、入れる物の範囲と大きさ、緩衝材の厚み、封の仕方、宛名の書き方、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: cushion-envelope-checklist
 image: /assets/img/post-367.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E5%B0%81%E7%AD%92&tag=loopbg-22"
