@@ -105,31 +105,21 @@ layout: null
     </nav>
 
     <ul class="post-list fade-in" id="topic-posts">
+      {% if paginator.page == 1 or paginator.page == nil %}
+      {% comment %}トップは各カテゴリの最新記事を1件ずつ表示する。{% endcomment %}
+      {% for category in site.data.editorial.categories %}
+      {% unless category.legacy %}
+      {% assign category_posts = ja_posts | where: "category", category.key %}
+      {% if category_posts.first %}{% include post-card.html post=category_posts.first %}{% endif %}
+      {% endunless %}
+      {% endfor %}
+      {% else %}
+      {% comment %}2ページ目以降は日本語記事のアーカイブを表示する。{% endcomment %}
       {% for post in paginator.posts %}
       {% if post.lang != 'ja' %}{% continue %}{% endif %}
-      {% assign topic = post.category | default: site.data.editorial.default_category %}
-      {% assign post_minutes = post.content | strip_html | size | divided_by: 500 | plus: 1 %}
-      {% assign topic_label = topic %}
-      {% for category in site.data.editorial.categories %}
-        {% if category.key == topic %}{% assign topic_label = category.label %}{% break %}{% endif %}
+      {% include post-card.html post=post %}
       {% endfor %}
-      <li class="post-card category-{{ topic }}">
-        <a href="{{ post.url | relative_url }}">
-          {% if post.image %}
-          <img class="thumb" src="{{ post.image | relative_url }}?v=20261211" alt="" loading="lazy" width="720" height="405">
-          {% endif %}
-          <div class="body">
-            <span class="card-cat">{{ topic_label }}</span>
-            <h2>{{ post.title }}</h2>
-            <div class="card-meta">
-              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
-              <span aria-hidden="true">·</span>
-              <span>{{ post_minutes }}分</span>
-            </div>
-          </div>
-        </a>
-      </li>
-      {% endfor %}
+      {% endif %}
 
       <!-- A8広告は記事一覧の外側に「広告」ラベル付きで表示する。追加・変更時は ADS.md を更新する。 -->
     </ul>

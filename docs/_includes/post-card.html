@@ -1,0 +1,23 @@
+{% assign card_post = include.post %}
+{% assign card_topic = card_post.category | default: site.data.editorial.default_category %}
+{% assign card_minutes = card_post.content | strip_html | size | divided_by: 500 | plus: 1 %}
+{% assign card_topic_label = card_topic %}
+{% for card_category in site.data.editorial.categories %}
+  {% if card_category.key == card_topic %}{% assign card_topic_label = card_category.label %}{% break %}{% endif %}
+{% endfor %}
+<li class="post-card category-{{ card_topic }}">
+  <a href="{{ card_post.url | relative_url }}">
+    {% if card_post.image %}
+    <img class="thumb" src="{{ card_post.image | relative_url }}?v=20261211" alt="" loading="lazy" width="720" height="405">
+    {% endif %}
+    <div class="body">
+      <span class="card-cat">{{ card_topic_label }}</span>
+      <h2>{{ card_post.title }}</h2>
+      <div class="card-meta">
+        <time datetime="{{ card_post.date | date_to_xmlschema }}">{{ card_post.date | date: "%Y-%m-%d" }}</time>
+        <span aria-hidden="true">·</span>
+        <span>{{ card_minutes }}分</span>
+      </div>
+    </div>
+  </a>
+</li>
