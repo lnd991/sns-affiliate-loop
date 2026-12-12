@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
 ---
 
-Si vous laissez une boisson sur votre bureau, vous pouvez envisager d'adopter un chauffe-tasse. Avant de choisir, il est important de vérifier l'emplacement et le mode d'alimentation. Pour les appareils autour du bureau, consultez aussi [les vérifications avant l'adoption d'un humidificateur de bureau](/fr/2026/12/11/desk-humidifier-checklist/) ; pour la disposition sur le bureau, consultez aussi l'organisation du bureau pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous laissez une boisson sur votre bureau, vous pouvez envisager d'adopter un chauffe-tasse. Avant de choisir, il est important de vérifier l'emplacement et le mode d'alimentation. Pour les appareils autour du bureau, consultez aussi [les vérifications avant l'adoption d'un humidificateur de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-humidifier-checklist/) ; pour la disposition sur le bureau, consultez aussi l'organisation du bureau pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'adoption : points à vérifier
 

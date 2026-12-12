@@ -26,7 +26,7 @@ En conservant le contenu lu selon les trois points suivants, vous pourrez l'util
 | Application au travail | Dans quelle scène de votre propre travail cela peut s'appliquer |
 | À vérifier ensuite | Les points que le livre seul n'a pas permis de clarifier |
 
-Regroupez les notes par livre en un seul endroit et rapprochez-les de votre suivi d'apprentissage. L'organisation des connaissances est également traitée dans [l'article sur la gestion de l'information et des connaissances en télétravail](/fr/2026/12/09/iteration-121-home-office-knowledge/).
+Regroupez les notes par livre en un seul endroit et rapprochez-les de votre suivi d'apprentissage. L'organisation des connaissances est également traitée dans [l'article sur la gestion de l'information et des connaissances en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Vérifications pour un abonnement
 

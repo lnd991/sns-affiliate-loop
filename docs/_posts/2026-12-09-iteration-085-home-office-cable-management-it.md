@@ -46,7 +46,7 @@ Se si decide la posizione di installazione prima dell'acquisto, si riducono gli 
 - Non ostruire le prese d'aria delle apparecchiature che producono calore
 - Pulire periodicamente la polvere e verificare che la guaina non sia danneggiata e che non ci sia surriscaldamento
 
-Se si percepisce qualcosa di anomalo nel cablaggio, senza smontarlo da soli, valutare la sostituzione dell'apparecchiatura o della ciabatta. A proposito, consulta anche [l'organizzazione delle periferiche](/it/2026/12/09/iteration-105-home-office-peripherals/) e [la verifica di alimentazione e prese](/it/2026/12/09/iteration-083-home-office-power/).
+Se si percepisce qualcosa di anomalo nel cablaggio, senza smontarlo da soli, valutare la sostituzione dell'apparecchiatura o della ciabatta. A proposito, consulta anche [l'organizzazione delle periferiche](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/) e [la verifica di alimentazione e prese](/sns-affiliate-loop/it/2026/12/09/iteration-083-home-office-power/).
 
 ## Riepilogo
 

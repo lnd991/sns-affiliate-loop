@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
 ---
 
-When joining things together, you may consider double-sided tape. Before choosing, it is important to check the area of the object you will stick and where you will keep it. For a method of sticking and marking, see Masking tape before you buy; for a method of applying and sticking, see [Glue stick before you buy](/en/2026/12/11/glue-stick-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When joining things together, you may consider double-sided tape. Before choosing, it is important to check the area of the object you will stick and where you will keep it. For a method of sticking and marking, see Masking tape before you buy; for a method of applying and sticking, see [Glue stick before you buy](/sns-affiliate-loop/en/2026/12/11/glue-stick-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

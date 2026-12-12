@@ -35,7 +35,7 @@ image: /assets/img/post-081.svg
 3. **فائل ہسٹری سے بحالی**
    - «ترتیبات» → «اپ ڈیٹ اور سیکیورٹی» → «بیک اپ» → «فائل ہسٹری» سے «ذاتی فائلیں بحال کریں» پر کلک کریں، پھر محفوظ کرنے کی جگہ سے مطلوبہ فائلیں منتخب کر کے بحال کریں۔
 
-متعلقہ طور پر، [گھر سے کام کے کمپیوٹر کی اپ ڈیٹ اور دیکھ بھال](/ur/2026/12/09/iteration-079-home-office-pc-maintenance/) اور [ڈیسک کی دراز کی ترتیب](/ur/2026/12/09/iteration-103-home-office-drawer-organization/) بھی دیکھیں۔
+متعلقہ طور پر، [گھر سے کام کے کمپیوٹر کی اپ ڈیٹ اور دیکھ بھال](/sns-affiliate-loop/ur/2026/12/09/iteration-079-home-office-pc-maintenance/) اور [ڈیسک کی دراز کی ترتیب](/sns-affiliate-loop/ur/2026/12/09/iteration-103-home-office-drawer-organization/) بھی دیکھیں۔
 
 ## خلاصہ
 

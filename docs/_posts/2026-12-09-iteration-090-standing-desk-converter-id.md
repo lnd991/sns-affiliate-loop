@@ -35,7 +35,7 @@ Konverter standing desk adalah alat yang diletakkan di atas meja yang sudah ada 
 - Di lantai yang licin, pastikan perangkat tidak bergeser
 - Jika merasa pusing atau nyeri, segera duduk dan beristirahat
 
-Efek bekerja berdiri berbeda pada setiap orang. Sesuaikan dengan kondisi tubuh Anda; tidak masalah untuk memperbanyak waktu duduk. Terkait hal ini, lihat juga ketinggian meja dan postur tubuh serta [panduan peregangan](/id/2026/12/09/iteration-102-home-office-stretch/).
+Efek bekerja berdiri berbeda pada setiap orang. Sesuaikan dengan kondisi tubuh Anda; tidak masalah untuk memperbanyak waktu duduk. Terkait hal ini, lihat juga ketinggian meja dan postur tubuh serta [panduan peregangan](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Pemeriksaan sebelum digunakan
 

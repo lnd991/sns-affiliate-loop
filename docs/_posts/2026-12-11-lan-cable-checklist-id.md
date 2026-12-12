@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 ---
 
-Saat menghubungkan perangkat dengan kabel, panjang kabel LAN dan jalur kabel memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk pemeriksaan seputar koneksi internet, lihat panduan pemilihan koneksi dan Wi-Fi untuk kerja dari rumah; untuk kabel lain, lihat juga [pemeriksaan sebelum memasang kabel USB-C](/id/2026/12/11/usb-c-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghubungkan perangkat dengan kabel, panjang kabel LAN dan jalur kabel memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk pemeriksaan seputar koneksi internet, lihat panduan pemilihan koneksi dan Wi-Fi untuk kerja dari rumah; untuk kabel lain, lihat juga [pemeriksaan sebelum memasang kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memasang
 

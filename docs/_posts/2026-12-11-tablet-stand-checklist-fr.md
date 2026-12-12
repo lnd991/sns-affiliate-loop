@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
 ---
 
-Si vous posez une tablette pour travailler ou regarder du contenu, vous pouvez envisager d'acheter un support pour tablette. Avant de choisir, il est important de vérifier la taille de la tablette et l'emplacement. Pour l'emplacement des petits appareils, reportez-vous aussi à [points à vérifier avant l'achat d'un support pour smartphone](/fr/2026/12/11/smartphone-stand-checklist/), et pour l'emplacement des documents, à [points à vérifier avant l'achat d'un porte-documents](/fr/2026/12/11/book-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous posez une tablette pour travailler ou regarder du contenu, vous pouvez envisager d'acheter un support pour tablette. Avant de choisir, il est important de vérifier la taille de la tablette et l'emplacement. Pour l'emplacement des petits appareils, reportez-vous aussi à [points à vérifier avant l'achat d'un support pour smartphone](/sns-affiliate-loop/fr/2026/12/11/smartphone-stand-checklist/), et pour l'emplacement des documents, à [points à vérifier avant l'achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

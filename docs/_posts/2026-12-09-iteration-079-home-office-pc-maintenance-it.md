@@ -33,7 +33,7 @@ Per ridurre l'impatto sul lavoro, si procede nel seguente ordine.
 3. Preparare in anticipo mezzi di ripristino come un'unità di ripristino, in caso di problemi
 4. Se si usa un OS prossimo alla fine del supporto, verificare prima i requisiti della destinazione di migrazione
 
-A questo proposito, consulta anche Backup e ripristino del PC per il lavoro da casa e la [verifica dei requisiti del PC per il montaggio video](/it/2026/12/09/iteration-074-video-edit-pc/).
+A questo proposito, consulta anche Backup e ripristino del PC per il lavoro da casa e la [verifica dei requisiti del PC per il montaggio video](/sns-affiliate-loop/it/2026/12/09/iteration-074-video-edit-pc/).
 
 ## Riepilogo
 

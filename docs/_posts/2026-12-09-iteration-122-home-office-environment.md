@@ -15,15 +15,15 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 ## 環境設計の基本原則
 
-- **機能の分離**: 集中作業、クリエイティブ作業、管理作業など、機能ごとに環境を分けることを検討します。一つの場所に混在させると、切り替えコストが高まります（[在宅ワークの集中力](/2026/12/09/iteration-117-home-office-focus/)も参照）。
-- **場所の確保**: 休憩や創造のための場所を確保し、集中と創造の切り替えをスムーズにします（[在宅ワークのワークライフバランス](/2026/12/09/iteration-113-home-office-work-life-balance/)も参照）。
+- **機能の分離**: 集中作業、クリエイティブ作業、管理作業など、機能ごとに環境を分けることを検討します。一つの場所に混在させると、切り替えコストが高まります（[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)も参照）。
+- **場所の確保**: 休憩や創造のための場所を確保し、集中と創造の切り替えをスムーズにします（[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)も参照）。
 - **空間的調整**: 必要な面積、照明、騒音対策など、作業内容に応じた空間的調整を行います。
 
 ## 集中環境の設計
 
-- **デスクの最小化**: 集中作業用のデスクを最小化し、必要なものだけを配置します（[周辺機器の整理とUSBハブの選び方](/2026/12/09/iteration-105-home-office-peripherals/)、[エルゴノミクスアクセサリー](/2026/12/09/iteration-112-home-office-ergonomics-accessories/)も参照）。
-- **通知の分離**: 集中時間帯の通知を遮断する仕組みを整えます（[在宅ワークの集中力](/2026/12/09/iteration-117-home-office-focus/)も参照）。
-- **視覚的な分離**: 集中作業と創造作業で視覚的な環境を分けることを検討します（[在宅ワークのワークライフバランス](/2026/12/09/iteration-113-home-office-work-life-balance/)も参照）。
+- **デスクの最小化**: 集中作業用のデスクを最小化し、必要なものだけを配置します（[周辺機器の整理とUSBハブの選び方](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、[エルゴノミクスアクセサリー](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)も参照）。
+- **通知の分離**: 集中時間帯の通知を遮断する仕組みを整えます（[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)も参照）。
+- **視覚的な分離**: 集中作業と創造作業で視覚的な環境を分けることを検討します（[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)も参照）。
 
 ## 創造環境の設計
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 ## 管理環境の設計
 
 - **管理・デジタル作業**: 管理業務用の環境を確保し、集中環境との切り替えをスムーズにします。
-- **記録と情報管理**: 管理業務で扱う情報や知識を体系的に管理します（[在宅ワークの情報管理と知識管理](/2026/12/09/iteration-121-home-office-knowledge/)も参照）。
+- **記録と情報管理**: 管理業務で扱う情報や知識を体系的に管理します（[在宅ワークの情報管理と知識管理](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)も参照）。
 
 ## 総合設計の実践
 

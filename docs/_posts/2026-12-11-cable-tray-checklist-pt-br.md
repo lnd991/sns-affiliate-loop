@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
 ---
 
-Se quiser organizar os cabos embaixo da mesa, decidir antes onde e como fixar a bandeja facilita a escolha. Confirme o método de fixação atrás do tampo e a espessura e o número de cabos a passar e, depois, compare os tamanhos. Para guardar o que fica ao redor da mesa, consulte também a [confirmação antes de introduzir a caixa de cabos](/pt-br/2026/12/11/cable-box-checklist/); para agrupar os cabos, consulte também a [confirmação antes de introduzir a abraçadeira](/pt-br/2026/12/11/cable-tie-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Se quiser organizar os cabos embaixo da mesa, decidir antes onde e como fixar a bandeja facilita a escolha. Confirme o método de fixação atrás do tampo e a espessura e o número de cabos a passar e, depois, compare os tamanhos. Para guardar o que fica ao redor da mesa, consulte também a [confirmação antes de introduzir a caixa de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-box-checklist/); para agrupar os cabos, consulte também a [confirmação antes de introduzir a abraçadeira](/sns-affiliate-loop/pt-br/2026/12/11/cable-tie-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

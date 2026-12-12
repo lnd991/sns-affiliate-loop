@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 ---
 
-Quando você for instalar uma barra de luz na parte superior do monitor, é importante confirmar antes a posição de instalação e o ajuste do brilho. Antes de instalar, verifique a compatibilidade com o monitor e a forma de obter energia. Para a disposição geral da iluminação, consulte também o guia de iluminação para trabalho em casa; para o ambiente dos pés, veja também o [guia de apoio para os pés](/pt-br/2026/12/11/footrest-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você for instalar uma barra de luz na parte superior do monitor, é importante confirmar antes a posição de instalação e o ajuste do brilho. Antes de instalar, verifique a compatibilidade com o monitor e a forma de obter energia. Para a disposição geral da iluminação, consulte também o guia de iluminação para trabalho em casa; para o ambiente dos pés, veja também o [guia de apoio para os pés](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da instalação
 

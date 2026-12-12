@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%93%E4%B8%8A%E6%89%87%E9%A2%
 affiliate_advertiser: "Amazon"
 ---
 
-暑い時期にデスクで作業する場合、卓上扇風機の導入を検討することがあります。選ぶ前に、置き場所と風向きの確認をしておくことが大切です。デスク周りの機器は[卓上加湿器の導入前確認](/2026/12/11/desk-humidifier-checklist/)、足元の機器は[足温器の導入前確認](/2026/12/11/foot-warmer-checklist/)も参考にしてください。
+暑い時期にデスクで作業する場合、卓上扇風機の導入を検討することがあります。選ぶ前に、置き場所と風向きの確認をしておくことが大切です。デスク周りの機器は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)、足元の機器は[足温器の導入前確認](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -37,7 +37,7 @@ Il filtro è efficace contro lo sguardo da posti lontani, ma ha limiti se qualcu
 - Alzare troppo la luminosità dello schermo rende più facile guardarlo di nascosto
 - Lo spessore del filtro può rendere difficile chiudere il portatile
 
-Per la disposizione dello schermo e l'illuminazione, consulta anche [l'articolo sull'illuminazione della scrivania](/it/2026/12/09/iteration-089-home-office-lighting/); per le misure sulla rete, [l'articolo sulla sicurezza Wi-Fi](/it/2026/12/09/iteration-073-home-wifi-security/).
+Per la disposizione dello schermo e l'illuminazione, consulta anche [l'articolo sull'illuminazione della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-089-home-office-lighting/); per le misure sulla rete, [l'articolo sulla sicurezza Wi-Fi](/sns-affiliate-loop/it/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Riepilogo
 

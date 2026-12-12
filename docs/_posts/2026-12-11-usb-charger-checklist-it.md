@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
 ---
 
-Per caricare smartphone e tablet si può valutare l'introduzione di un caricabatterie USB-C. Prima della scelta è importante verificare i device da caricare, i cavi necessari e la posizione della presa. Per la ricarica in mobilità consulta anche i controlli prima di introdurre un power bank, e per l'ambiente di connessione i [controlli prima di introdurre un hub USB-C](/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Per caricare smartphone e tablet si può valutare l'introduzione di un caricabatterie USB-C. Prima della scelta è importante verificare i device da caricare, i cavi necessari e la posizione della presa. Per la ricarica in mobilità consulta anche i controlli prima di introdurre un power bank, e per l'ambiente di connessione i [controlli prima di introdurre un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Elementi da verificare prima dell'introduzione
 

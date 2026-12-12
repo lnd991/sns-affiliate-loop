@@ -26,7 +26,7 @@ Si anota lo leído en los tres puntos siguientes, podrá aprovecharlo después.
 | Cómo aplicarlo al trabajo | En qué escena de su propio trabajo puede utilizarlo |
 | Qué comprobar a continuación | Los puntos que no pudo conocer solo con el contenido del libro |
 
-Reúna las notas de cada libro en un solo lugar y relacione el registro de aprendizaje con ellas. La organización del conocimiento también se trata en [la gestión de la información y del conocimiento en el teletrabajo](/es/2026/12/09/iteration-121-home-office-knowledge/).
+Reúna las notas de cada libro en un solo lugar y relacione el registro de aprendizaje con ellas. La organización del conocimiento también se trata en [la gestión de la información y del conocimiento en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Comprobaciones al usar una suscripción
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 ---
 
-Si vous visez une qualification, il est important de décider d'abord quelle qualification viser et comment organiser le temps consacré à l'étude. Avant de vous inscrire, vérifiez le sujet d'étude, les conditions de prix et la procédure de résiliation. Pour les cours techniques à domicile, consultez [l'apprentissage par cours technique à domicile](/fr/2026/12/11/technical-course-learning-habit/), et pour l'élaboration d'un plan d'étude, consultez également le plan d'apprentissage pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous visez une qualification, il est important de décider d'abord quelle qualification viser et comment organiser le temps consacré à l'étude. Avant de vous inscrire, vérifiez le sujet d'étude, les conditions de prix et la procédure de résiliation. Pour les cours techniques à domicile, consultez [l'apprentissage par cours technique à domicile](/sns-affiliate-loop/fr/2026/12/11/technical-course-learning-habit/), et pour l'élaboration d'un plan d'étude, consultez également le plan d'apprentissage pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant de commencer
 

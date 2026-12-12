@@ -26,7 +26,7 @@ Keeping what you read in the following three items makes it usable later.
 | How to apply it to your work | In which part of your own work you could use it |
 | What to check next | Points the book alone did not explain |
 
-Keep notes for each book in one place, and link them to your learning record. How to organize knowledge is also covered in [working from home information and knowledge management](/en/2026/12/09/iteration-121-home-office-knowledge/).
+Keep notes for each book in one place, and link them to your learning record. How to organize knowledge is also covered in [working from home information and knowledge management](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Checking subscription terms
 

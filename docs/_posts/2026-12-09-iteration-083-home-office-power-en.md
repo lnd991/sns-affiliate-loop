@@ -35,7 +35,7 @@ This article sets out how to choose power and outlets for a PC, monitor, printer
 - **If a breaker trips**: Unplug all equipment from the outlets, reset the breaker once, then reconnect the equipment one at a time while checking the load.
 - **Smell or deformation at an outlet**: Unplug the equipment immediately and ask a licensed electrician to inspect it. Repairing it yourself is dangerous.
 
-For related reading, see also [Switching your home internet line and handling the paperwork](/en/2026/12/09/iteration-082-home-office-line-switch/) and [Cable organization for home-office work](/en/2026/12/09/iteration-085-home-office-cable-management/).
+For related reading, see also [Switching your home internet line and handling the paperwork](/sns-affiliate-loop/en/2026/12/09/iteration-082-home-office-line-switch/) and [Cable organization for home-office work](/sns-affiliate-loop/en/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Summary
 

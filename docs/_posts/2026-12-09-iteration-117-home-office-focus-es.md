@@ -14,13 +14,13 @@ La transición al teletrabajo ha eliminado la contención de la concentración q
 
 ## Creación de un entorno para concentrarse
 
-- **Minimizar el escritorio**: colocar en el escritorio solo lo que se usa al mismo tiempo y guardar el resto (véase también [Organización de periféricos y cómo elegir un concentrador USB](/es/2026/12/09/iteration-105-home-office-peripherals/), [Accesorios ergonómicos](/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Cuanto menos haya sobre el escritorio, menos probable es que el entorno distraiga la atención.
+- **Minimizar el escritorio**: colocar en el escritorio solo lo que se usa al mismo tiempo y guardar el resto (véase también [Organización de periféricos y cómo elegir un concentrador USB](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/), [Accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Cuanto menos haya sobre el escritorio, menos probable es que el entorno distraiga la atención.
 - **Separación de las notificaciones**: durante el horario de concentración, bloquear temporalmente las notificaciones y reservar el tiempo dedicado al trabajo concentrado. Ordenar el tipo y la frecuencia de las notificaciones.
-- **Separación visual**: separar visualmente el entorno de trabajo del entorno privado facilita pasar a la concentración (véase también [El equilibrio entre trabajo y vida personal en el teletrabajo](/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Separación visual**: separar visualmente el entorno de trabajo del entorno privado facilita pasar a la concentración (véase también [El equilibrio entre trabajo y vida personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Hábitos de concentración
 
-- **Técnica Pomodoro**: aumentar la concentración con un ciclo de 25 minutos de trabajo + 5 minutos de descanso (véase también [Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/)). Permite cambiar la concentración en unidades cortas.
+- **Técnica Pomodoro**: aumentar la concentración con un ciclo de 25 minutos de trabajo + 5 minutos de descanso (véase también [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)). Permite cambiar la concentración en unidades cortas.
 - **Inmersión en una sola tarea**: dejar la multitarea y reservar tiempo para concentrarse en una única tarea. Evita la pérdida de atención provocada por el cambio constante de tareas.
 - **Establecer un tiempo de concentración periódico**: bloquear cada día un tiempo utilizable para concentrarse y reservarlo como cita. Un tiempo de concentración continuo acompañado de una sensación de logro es importante.
 - **Comprobación del entorno para concentrarse**: antes de concentrarse, comprobar el entorno (iluminación, ruido, notificaciones) y organizarlo para que no obstaculice la concentración.
@@ -28,12 +28,12 @@ La transición al teletrabajo ha eliminado la contención de la concentración q
 ## Práctica para evitar la multitarea
 
 - **Priorización de tareas**: avanzar separando las fases, desde la generación de ideas hasta la ejecución, para favorecer una concentración profunda.
-- **Compartir el tiempo de concentración**: compartir el horario de concentración con la familia o la pareja y cumplir el acuerdo de no interrumpir el trabajo durante ese tiempo (véase también [El equilibrio entre trabajo y vida personal en el teletrabajo](/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Compartir el tiempo de concentración**: compartir el horario de concentración con la familia o la pareja y cumplir el acuerdo de no interrumpir el trabajo durante ese tiempo (véase también [El equilibrio entre trabajo y vida personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Configuración de un compañero de uno mismo**: aprovechar el autocontrol para entrar en el «modo de concentración» durante una sesión de concentración (auriculares, indicación de estado, etc.).
 
 ## Recuperación después de la concentración
 
-- **Descanso profundo**: tras una concentración prolongada, tomar descansos adecuados y hacer ejercicio ([Estiramientos durante el trabajo en el escritorio](/es/2026/12/09/iteration-102-home-office-stretch/)) para restablecer la concentración.
+- **Descanso profundo**: tras una concentración prolongada, tomar descansos adecuados y hacer ejercicio ([Estiramientos durante el trabajo en el escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-102-home-office-stretch/)) para restablecer la concentración.
 - **Reflexión**: reflexionar sobre el efecto de la sesión de concentración y utilizarlo para mejorar la capacidad de concentración.
 
 ## Resumen

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-228.svg
 ---
 
-Al decidir dónde colocar el ordenador portátil, puede plantearse instalar un candado para ordenador portátil. Antes de elegirlo, es importante comprobar la ubicación del puerto de conexión y la longitud del cable. Consulte también información sobre seguridad en el teletrabajo y las [comprobaciones antes de instalar un soporte para ordenador portátil](/es/2026/12/11/laptop-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al decidir dónde colocar el ordenador portátil, puede plantearse instalar un candado para ordenador portátil. Antes de elegirlo, es importante comprobar la ubicación del puerto de conexión y la longitud del cable. Consulte también información sobre seguridad en el teletrabajo y las [comprobaciones antes de instalar un soporte para ordenador portátil](/sns-affiliate-loop/es/2026/12/11/laptop-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

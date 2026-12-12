@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
 ---
 
-Para marcar documentos y herramientas, a veces se considera comprar un rotulador permanente. Antes de elegirlo, conviene comprobar el alcance de los objetos a marcar y el lugar donde se guardará. Para comprobaciones relacionadas, consulte también [Antes de comprar un subrayador](/es/2026/12/11/highlighter-checklist/) y [Antes de comprar un bolígrafo](/es/2026/12/11/ballpoint-pen-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Para marcar documentos y herramientas, a veces se considera comprar un rotulador permanente. Antes de elegirlo, conviene comprobar el alcance de los objetos a marcar y el lugar donde se guardará. Para comprobaciones relacionadas, consulte también [Antes de comprar un subrayador](/sns-affiliate-loop/es/2026/12/11/highlighter-checklist/) y [Antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de comprarlo
 

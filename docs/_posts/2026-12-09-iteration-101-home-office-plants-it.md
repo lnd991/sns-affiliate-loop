@@ -36,7 +36,7 @@ Avere del verde sulla scrivania aiuta a cambiare idea quando si distoglie lo sgu
 
 ## Non aspettarsi troppo
 
-Si dice talvolta che le piante da interno abbiano un effetto depurativo dell'aria, ma la qualità dell'aria indoor dipende molto dalla ventilazione e non migliora solo grazie alle piante. Si dà priorità alla ventilazione periodica e alla gestione di umidità e temperatura. Per rivedere l'intero ambiente della scrivania consulta anche l'articolo sull'organizzazione della scrivania, e per come fare le pause [l'articolo sugli allungamenti](/it/2026/12/09/iteration-102-home-office-stretch/).
+Si dice talvolta che le piante da interno abbiano un effetto depurativo dell'aria, ma la qualità dell'aria indoor dipende molto dalla ventilazione e non migliora solo grazie alle piante. Si dà priorità alla ventilazione periodica e alla gestione di umidità e temperatura. Per rivedere l'intero ambiente della scrivania consulta anche l'articolo sull'organizzazione della scrivania, e per come fare le pause [l'articolo sugli allungamenti](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Riepilogo
 

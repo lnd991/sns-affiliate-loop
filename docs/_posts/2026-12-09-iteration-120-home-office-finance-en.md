@@ -20,7 +20,7 @@ If you earn income from working from home or a side job, income and expense mana
 
 ## Funding plans
 
-- **Estimating initial investment**: Plan a steady reserve for the initial investment needed to start your side job (equipment, setting up your environment, and so on) (see also [Organizing peripherals and choosing a USB hub](/en/2026/12/09/iteration-105-home-office-peripherals/) and Ergonomic accessories).
+- **Estimating initial investment**: Plan a steady reserve for the initial investment needed to start your side job (equipment, setting up your environment, and so on) (see also [Organizing peripherals and choosing a USB hub](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/) and Ergonomic accessories).
 - **Carrying funds forward**: Plan how to carry your side-job earnings forward as funds (side-job investment, living expenses, and savings).
 - **Saving and expense management**: Manage your side-job expenses and reduce unnecessary spending.
 

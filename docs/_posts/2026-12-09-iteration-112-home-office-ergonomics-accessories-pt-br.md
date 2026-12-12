@@ -27,7 +27,7 @@ Há sobrecargas que se resolvem com esses 4 ajustes. Os utensílios são escolhi
 - **Mouse**: confirme se ele se encaixa no tamanho da sua mão e na sua forma de segurar. O trackball é uma opção para quem quer reduzir a área de movimento do braço.
 - **Apoio de pulso**: use-o apenas para apoiar o pulso, sem pressionar com força.
 
-Os detalhes de como escolher estão no [artigo sobre mouse e teclado](/pt-br/2026/12/09/iteration-088-home-office-input-devices/) e no [artigo sobre apoio de pulso](/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/).
+Os detalhes de como escolher estão no [artigo sobre mouse e teclado](/sns-affiliate-loop/pt-br/2026/12/09/iteration-088-home-office-input-devices/) e no [artigo sobre apoio de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Monitor e área da mesa
 

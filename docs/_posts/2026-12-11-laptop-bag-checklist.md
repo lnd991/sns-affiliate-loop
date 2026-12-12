@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-持ち運ぶノートPCに合わせてバッグを選ぶときは、まず本体が収まる大きさと、肩掛け・手提げのどちらで運ぶのかを先に決めておきます。大きさの確認は[ノートPCの導入前確認](/2026/12/11/laptop-checklist/)で、持ち運び先での置き方は[ノートPCスタンドの導入前確認](/2026/12/11/laptop-stand-checklist/)と合わせて読むと、必要な条件を絞りやすくなります。
+持ち運ぶノートPCに合わせてバッグを選ぶときは、まず本体が収まる大きさと、肩掛け・手提げのどちらで運ぶのかを先に決めておきます。大きさの確認は[ノートPCの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-checklist/)で、持ち運び先での置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)と合わせて読むと、必要な条件を絞りやすくなります。
 
 ## 導入前の確認項目
 

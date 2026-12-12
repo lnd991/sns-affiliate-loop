@@ -40,7 +40,7 @@ Avant de commencer le travail, vérifiez la luminosité du plan de travail et de
 
 Dans ces directives, lorsque le travail utilisant constamment un écran et un clavier est effectué pendant au moins 4 heures par jour, par exemple, un examen médical lié au travail sur appareils informatiques par l'employeur est requis. Si votre mode de travail entre dans ce cas, vérifiez auprès de votre employeur ou de votre donneur d'ordre. Si une douleur aux yeux ou aux épaules persiste, ne décidez pas vous-même et consultez un établissement médical.
 
-À titre complémentaire, consultez aussi [la chaise en télétravail](/fr/2026/12/09/iteration-077-home-office-chair/) et la concentration en télétravail.
+À titre complémentaire, consultez aussi [la chaise en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-077-home-office-chair/) et la concentration en télétravail.
 
 ## Résumé
 

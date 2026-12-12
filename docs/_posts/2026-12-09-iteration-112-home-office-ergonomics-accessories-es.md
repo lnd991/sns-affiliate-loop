@@ -27,7 +27,7 @@ Hay cargas que se resuelven con estos cuatro ajustes. Los utensilios se eligen f
 - **Ratón**: Compruebe si se adapta al tamaño de la mano y a la forma de agarrarlo. El trackball es una opción cuando quiere reducir el rango de movimiento del brazo.
 - **Reposamuñecas**: Úselo solo en la medida necesaria para apoyar la muñeca y no presione con fuerza.
 
-Los detalles sobre cómo elegirlos se tratan en [el artículo sobre el ratón y el teclado](/es/2026/12/09/iteration-088-home-office-input-devices/) y [el artículo sobre el reposamuñecas](/es/2026/12/09/iteration-093-home-office-wrist-rest/).
+Los detalles sobre cómo elegirlos se tratan en [el artículo sobre el ratón y el teclado](/sns-affiliate-loop/es/2026/12/09/iteration-088-home-office-input-devices/) y [el artículo sobre el reposamuñecas](/sns-affiliate-loop/es/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Monitor y entorno del escritorio
 

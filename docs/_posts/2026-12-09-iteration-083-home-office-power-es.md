@@ -35,7 +35,7 @@ Se resumen cómo elegir la electricidad y los enchufes para el PC, el monitor y 
 - **Si se desconecta el interruptor**: desconecte todos los equipos que puedan ser la causa del enchufe, reinícielo una vez y, a continuación, vaya conectando los equipos uno a uno comprobando la carga.
 - **Olor o deformación en el enchufe**: desconecte inmediatamente los equipos del enchufe y solicite una revisión a un electricista cualificado. La autorreparación es peligrosa.
 
-Relacionado con esto, consulte también el cambio de línea de fibra óptica para el teletrabajo y los trámites administrativos y [la organización de cables en el teletrabajo](/es/2026/12/09/iteration-085-home-office-cable-management/).
+Relacionado con esto, consulte también el cambio de línea de fibra óptica para el teletrabajo y los trámites administrativos y [la organización de cables en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Resumen
 

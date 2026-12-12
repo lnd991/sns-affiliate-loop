@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-書類を印刷する場合、プリンターの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。置き場所の準備は[プリンタースタンドの導入前確認](/2026/12/11/printer-stand-checklist/)、紙まわりの作業は[ラミネーターの導入前確認](/2026/12/11/laminator-checklist/)も参考にしてください。
+書類を印刷する場合、プリンターの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。置き場所の準備は[プリンタースタンドの導入前確認](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/)、紙まわりの作業は[ラミネーターの導入前確認](/sns-affiliate-loop/2026/12/11/laminator-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -14,15 +14,15 @@ In remote work and side work, balancing focus and creativity in a single place s
 
 ## Basic principles of environment design
 
-- **Separating functions**: Consider separating your environment by function — focused work, creative work, management work, and so on. Mixing them in one place raises switching costs (see also [focus in remote work](/en/2026/12/09/iteration-117-home-office-focus/)).
-- **Securing a place**: Secure a place for rest and creativity to make switching between focus and creativity smooth (see also [work-life balance in remote work](/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Separating functions**: Consider separating your environment by function — focused work, creative work, management work, and so on. Mixing them in one place raises switching costs (see also [focus in remote work](/sns-affiliate-loop/en/2026/12/09/iteration-117-home-office-focus/)).
+- **Securing a place**: Secure a place for rest and creativity to make switching between focus and creativity smooth (see also [work-life balance in remote work](/sns-affiliate-loop/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Spatial adjustment**: Make spatial adjustments according to the work you do, such as the area you need, lighting, and noise reduction.
 
 ## Designing a focused-work environment
 
-- **Minimizing the desk**: Minimize your desk for focused work and place only what you need (see also [organizing peripherals and choosing a USB hub](/en/2026/12/09/iteration-105-home-office-peripherals/) and [ergonomics accessories](/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
-- **Separating notifications**: Set up a mechanism to block notifications during focused work time (see also [focus in remote work](/en/2026/12/09/iteration-117-home-office-focus/)).
-- **Visual separation**: Consider separating the visual environment for focused work and creative work (see also [work-life balance in remote work](/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Minimizing the desk**: Minimize your desk for focused work and place only what you need (see also [organizing peripherals and choosing a USB hub](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/) and [ergonomics accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Separating notifications**: Set up a mechanism to block notifications during focused work time (see also [focus in remote work](/sns-affiliate-loop/en/2026/12/09/iteration-117-home-office-focus/)).
+- **Visual separation**: Consider separating the visual environment for focused work and creative work (see also [work-life balance in remote work](/sns-affiliate-loop/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Designing a creative environment
 
@@ -33,7 +33,7 @@ In remote work and side work, balancing focus and creativity in a single place s
 ## Designing a management environment
 
 - **Management and digital work**: Secure an environment for management work and make switching from the focused-work environment smooth.
-- **Recording and information management**: Manage the information and knowledge you handle in management work systematically (see also [information and knowledge management in remote work](/en/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Recording and information management**: Manage the information and knowledge you handle in management work systematically (see also [information and knowledge management in remote work](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/)).
 
 ## Putting an overall design into practice
 

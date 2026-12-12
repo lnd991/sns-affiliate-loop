@@ -34,7 +34,7 @@ MicrosoftはWindows 10のサポートを2025年10月14日に終了し、通常�
 3. 問題が起きた場合に備えて、修復ドライブなど復旧手段を用意しておく
 4. サポート終了が近いOSを使っている場合は、移行先の要件を先に確認する
 
-関連して、[在宅ワークのPCバックアップと復旧](/2026/12/09/iteration-081-home-office-backup/)や[動画編集に使うPCの要件確認](/2026/12/09/iteration-074-video-edit-pc/)も参考にしてください。
+関連して、[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)や[動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)も参考にしてください。
 
 ## まとめ
 

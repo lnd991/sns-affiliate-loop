@@ -20,7 +20,7 @@ Bei Heimarbeit, auch im Nebenjob, wachsen die Arbeitsdaten schnell an. Eine syst
 
 ## Datenverwaltung bei der Heimarbeit
 
-- **Arbeitsdaten festhalten**: Erkenntnisse und Ergebnisse aus der Arbeit festhalten und als Wissen aufbauen (siehe auch [Informations- und Wissensmanagement bei der Heimarbeit](/de/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Arbeitsdaten festhalten**: Erkenntnisse und Ergebnisse aus der Arbeit festhalten und als Wissen aufbauen (siehe auch [Informations- und Wissensmanagement bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Kunden- und Projektdaten verwalten**: Informationen zu Kunden und Projekten systematisch verwalten, um Rechtskonformität und Arbeitseffizienz zu sichern.
 - **Finanzdaten verwalten**: Die finanzielle Seite der Arbeitsdaten verwalten und die Erfassung von Ausgaben (siehe auch den Artikel zur Ausgabenerfassung und Rechnungsstellung für Freelancer) mit der Mittelverwaltung (siehe auch den Artikel zur Einnahmen- und Ausgabenverwaltung und Finanzplanung im Nebenjob) verbinden.
 

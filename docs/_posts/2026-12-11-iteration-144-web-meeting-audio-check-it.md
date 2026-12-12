@@ -43,7 +43,7 @@ Le cause dell'ascolto difficoltoso si possono dividere principalmente in 4 grupp
 
 ## Controllare il proprio audio
 
-Per prima cosa verificare che la propria voce sia acquisita correttamente. Con la funzione di test audio o di registrazione dell'app per riunioni, registrare brevemente la propria voce e riascoltarla. Verificare se il misuratore del volume reagisce e se la voce non si interrompe. Per il microfono, il volume cambia molto in base alla distanza e all'orientamento rispetto alla bocca. Con cuffie o microfoni vicini alla bocca, come il microfono a clip, a volte basta spostare un po' la posizione per migliorare. Per la scelta delle apparecchiature si può consultare anche [l'articolo sulle cuffie](/it/2026/12/09/iteration-098-home-office-headset/), ma prima si controllano posizione e collegamento delle apparecchiature attuali.
+Per prima cosa verificare che la propria voce sia acquisita correttamente. Con la funzione di test audio o di registrazione dell'app per riunioni, registrare brevemente la propria voce e riascoltarla. Verificare se il misuratore del volume reagisce e se la voce non si interrompe. Per il microfono, il volume cambia molto in base alla distanza e all'orientamento rispetto alla bocca. Con cuffie o microfoni vicini alla bocca, come il microfono a clip, a volte basta spostare un po' la posizione per migliorare. Per la scelta delle apparecchiature si può consultare anche [l'articolo sulle cuffie](/sns-affiliate-loop/it/2026/12/09/iteration-098-home-office-headset/), ma prima si controllano posizione e collegamento delle apparecchiature attuali.
 
 ## Rivedere il suono della stanza
 
@@ -51,11 +51,11 @@ Se dà fastidio l'eco della voce, anche l'ambiente della stanza influisce. In un
 
 ## Separare connessione e collegamento
 
-Per sintomi come voce che si interrompe o arriva in ritardo, si considera la possibilità che la causa sia la connessione. Disattivando il video e lasciando solo l'audio, si può verificare se il carico della linea influisce. Con il collegamento senza fili influiscono anche la distanza dal router e la presenza di ostacoli. Per riunioni importanti, se possibile, passare al collegamento via cavo è un'opzione. Anche [l'articolo sulla webcam](/it/2026/12/09/iteration-092-home-office-webcam/) tratta il controllo dei dispositivi connessi, ma nei problemi audio si parte separando input e connessione.
+Per sintomi come voce che si interrompe o arriva in ritardo, si considera la possibilità che la causa sia la connessione. Disattivando il video e lasciando solo l'audio, si può verificare se il carico della linea influisce. Con il collegamento senza fili influiscono anche la distanza dal router e la presenza di ostacoli. Per riunioni importanti, se possibile, passare al collegamento via cavo è un'opzione. Anche [l'articolo sulla webcam](/sns-affiliate-loop/it/2026/12/09/iteration-092-home-office-webcam/) tratta il controllo dei dispositivi connessi, ma nei problemi audio si parte separando input e connessione.
 
 ## Un controllo da 30 secondi prima della riunione
 
-Subito prima della riunione si controllano solo questi 3 punti: che il microfono non sia rimasto in muto, che la destinazione di cuffie o auricolari sia selezionata correttamente e che non sia impostato qualcosa che faccia entrare suoni indesiderati come le notifiche. I problemi audio derivano più spesso da una selezione errata o dal muto dimenticato che da un guasto, quindi a volte questo controllo è sufficiente a evitarli. Per una panoramica degli strumenti di riunione consulta anche [l'articolo sugli strumenti di comunicazione](/it/2026/12/09/iteration-109-home-office-communication-tools/).
+Subito prima della riunione si controllano solo questi 3 punti: che il microfono non sia rimasto in muto, che la destinazione di cuffie o auricolari sia selezionata correttamente e che non sia impostato qualcosa che faccia entrare suoni indesiderati come le notifiche. I problemi audio derivano più spesso da una selezione errata o dal muto dimenticato che da un guasto, quindi a volte questo controllo è sufficiente a evitarli. Per una panoramica degli strumenti di riunione consulta anche [l'articolo sugli strumenti di comunicazione](/sns-affiliate-loop/it/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Riepilogo
 

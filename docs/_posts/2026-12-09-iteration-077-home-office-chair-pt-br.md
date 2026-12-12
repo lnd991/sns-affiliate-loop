@@ -44,7 +44,7 @@ Antes de trocar, verifique se a cadeira atual serve para trabalhos longos. A tab
 
 Se os ajustes resolverem, revise primeiro a configuração. Se ainda assim a carga na lombar e nos ombros continuar, distribua a carga com pausas e mudanças de postura, e considere a troca.
 
-Relacionado, consulte também a lista de verificação para organizar o ambiente de trabalho em casa e [colocar plantas na mesa de trabalho em casa](/pt-br/2026/12/09/iteration-101-home-office-plants/).
+Relacionado, consulte também a lista de verificação para organizar o ambiente de trabalho em casa e [colocar plantas na mesa de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-101-home-office-plants/).
 
 ## Resumo
 

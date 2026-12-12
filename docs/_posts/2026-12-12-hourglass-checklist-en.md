@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
 ---
 
-When deciding how many minutes each focus interval should be, using the time it takes an hourglass's sand to run out as a guide lets you see the remaining time through the falling sand rather than a number. An hourglass uses no battery and makes no sound, and flipping it repeats the same length, so a single one on your desk becomes a signal for your intervals. For tuning your work environment, see [digital detox for working from home](/en/2026/12/09/iteration-137-home-office-digital-detox/); for planning your day, see [time management for working from home](/en/2026/12/09/iteration-108-home-office-scheduling/). This English edition does not carry the Japanese edition's affiliate link.
+When deciding how many minutes each focus interval should be, using the time it takes an hourglass's sand to run out as a guide lets you see the remaining time through the falling sand rather than a number. An hourglass uses no battery and makes no sound, and flipping it repeats the same length, so a single one on your desk becomes a signal for your intervals. For tuning your work environment, see [digital detox for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-137-home-office-digital-detox/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

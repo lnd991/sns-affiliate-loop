@@ -36,7 +36,7 @@ affiliate_advertiser: "PC WRAP"
 3. **ファイル履歴からの復旧**
    - 「設定」→「更新とセキュリティ」→「バックアップ」→「ファイル履歴」から、「個人のファイルを復元」をクリックし、保存先から必要なファイルを選択して復元します。
 
-関連して、[在宅ワークのPCのアップデートと保守](/2026/12/09/iteration-079-home-office-pc-maintenance/)や[デスクの引き出し整理](/2026/12/09/iteration-103-home-office-drawer-organization/)も参考にしてください。
+関連して、[在宅ワークのPCのアップデートと保守](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)や[デスクの引き出し整理](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)も参考にしてください。
 
 ## まとめ
 

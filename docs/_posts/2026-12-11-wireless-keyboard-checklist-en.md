@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
 ---
 
-If you do not want to route a keyboard cable, you may consider a wireless keyboard. Before choosing one, check how it connects and where to place it. For adjusting placement, see also the keyboard tray pre-purchase check, and for protecting the keyboard, see also the [keyboard cover pre-purchase check](/en/2026/12/11/keyboard-cover-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you do not want to route a keyboard cable, you may consider a wireless keyboard. Before choosing one, check how it connects and where to place it. For adjusting placement, see also the keyboard tray pre-purchase check, and for protecting the keyboard, see also the [keyboard cover pre-purchase check](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

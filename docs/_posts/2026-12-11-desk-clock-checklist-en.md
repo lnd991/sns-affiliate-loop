@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
 ---
 
-If you want to check the time at your desk, you may consider bringing in a desk clock. Before choosing one, it is important to check where it will go and how well the display can be seen. For desk arrangement when working from home, see home office desk organization, and for where to place notes, see [checking a desk whiteboard before you buy](/en/2026/12/11/desk-whiteboard-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you want to check the time at your desk, you may consider bringing in a desk clock. Before choosing one, it is important to check where it will go and how well the display can be seen. For desk arrangement when working from home, see home office desk organization, and for where to place notes, see [checking a desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

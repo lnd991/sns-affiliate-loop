@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
 ---
 
-Si va a dejar una bebida sobre el escritorio, puede plantearse instalar un calentador de tazas. Antes de elegirlo, es importante comprobar el lugar de colocación y cómo obtener alimentación. Para los equipos alrededor del escritorio, consulte también [Comprobaciones antes de instalar un humidificador de escritorio](/es/2026/12/11/desk-humidifier-checklist/); para la disposición sobre el escritorio, consulte también Organización del escritorio para el trabajo en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si va a dejar una bebida sobre el escritorio, puede plantearse instalar un calentador de tazas. Antes de elegirlo, es importante comprobar el lugar de colocación y cómo obtener alimentación. Para los equipos alrededor del escritorio, consulte también [Comprobaciones antes de instalar un humidificador de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-humidifier-checklist/); para la disposición sobre el escritorio, consulte también Organización del escritorio para el trabajo en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

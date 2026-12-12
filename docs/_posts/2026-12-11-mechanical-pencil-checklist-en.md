@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
 ---
 
-When writing fine characters or diagrams, you may consider a mechanical pencil. Before choosing one, it is important to check the supported lead thickness and how much lead a knock advances. For ordinary pencils, see [Pencil before you buy](/en/2026/12/11/pencil-checklist/); for preparing a place to write, see Notebook before you buy. This English edition does not carry the Japanese edition's affiliate link.
+When writing fine characters or diagrams, you may consider a mechanical pencil. Before choosing one, it is important to check the supported lead thickness and how much lead a knock advances. For ordinary pencils, see [Pencil before you buy](/sns-affiliate-loop/en/2026/12/11/pencil-checklist/); for preparing a place to write, see Notebook before you buy. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

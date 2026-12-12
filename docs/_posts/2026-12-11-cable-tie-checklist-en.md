@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
 ---
 
-When bundling cables behind the desk, you may consider introducing cable ties. Before choosing, it is important to check the range of cables you will bundle and how to choose the length. For how to fix cables, see the [cable holder check before buying](/en/2026/12/11/cable-holder-checklist/); for storing cables, the [cable box check before buying](/en/2026/12/11/cable-box-checklist/) is also helpful. This English edition does not carry the Japanese edition's affiliate link.
+When bundling cables behind the desk, you may consider introducing cable ties. Before choosing, it is important to check the range of cables you will bundle and how to choose the length. For how to fix cables, see the [cable holder check before buying](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); for storing cables, the [cable box check before buying](/sns-affiliate-loop/en/2026/12/11/cable-box-checklist/) is also helpful. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

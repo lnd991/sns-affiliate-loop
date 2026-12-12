@@ -35,7 +35,7 @@ Prima di restringere i candidati, si verifica nel seguente ordine.
 3. In base al tipo di lavoro, valutare se è necessario potenziare rispetto ai requisiti minimi
 4. Per un PC usato, oltre alla compatibilità, verificare prima dell'acquisto garanzia e condizioni di reso
 
-In argomento, consulta anche [Aggiornamento e manutenzione del PC per il lavoro da casa](/it/2026/12/09/iteration-079-home-office-pc-maintenance/) e prima di usare un PC usato per il lavoro.
+In argomento, consulta anche [Aggiornamento e manutenzione del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-079-home-office-pc-maintenance/) e prima di usare un PC usato per il lavoro.
 
 ## Riepilogo
 

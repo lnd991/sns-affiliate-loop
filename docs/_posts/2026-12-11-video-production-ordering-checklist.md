@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
 affiliate_advertiser: "一括.jp"
 ---
 
-事業の案内や説明に動画を使う場合、制作を外部へ依頼することがあります。発注する前に、目的と必要な素材、尺と納期を決めておくことが大切です。外注全般の進め方は[仕事を外注するときの確認手順](/2026/12/11/freelance-work-ordering-checklist/)、発信の企画は[コンテンツマーケティングの進め方](/2026/12/09/iteration-132-home-office-content-marketing/)も参考にしてください。
+事業の案内や説明に動画を使う場合、制作を外部へ依頼することがあります。発注する前に、目的と必要な素材、尺と納期を決めておくことが大切です。外注全般の進め方は[仕事を外注するときの確認手順](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/)、発信の企画は[コンテンツマーケティングの進め方](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)も参考にしてください。
 
 ## 発注前の確認項目
 

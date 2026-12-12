@@ -35,7 +35,7 @@ Bevor Sie die Kandidaten eingrenzen, prüfen Sie in dieser Reihenfolge:
 3. Je nach Arbeit abschätzen, ob eine Aufrüstung über die Mindestanforderungen hinaus nötig ist
 4. Bei einem gebrauchten PC vor dem Kauf neben der Kompatibilität auch Garantie und Rückgabebedingungen prüfen
 
-Beziehen Sie auch [Aktualisierung und Wartung des PCs für die Heimarbeit](/de/2026/12/09/iteration-079-home-office-pc-maintenance/) und die Hinweise vor der beruflichen Nutzung eines gebrauchten PCs ein.
+Beziehen Sie auch [Aktualisierung und Wartung des PCs für die Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-079-home-office-pc-maintenance/) und die Hinweise vor der beruflichen Nutzung eines gebrauchten PCs ein.
 
 ## Zusammenfassung
 

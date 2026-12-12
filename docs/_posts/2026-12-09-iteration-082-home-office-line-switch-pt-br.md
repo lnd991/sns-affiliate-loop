@@ -54,7 +54,7 @@ Organizamos os trâmites administrativos e os pontos a confirmar ao trocar de fi
 - **Esquecimento de transferir as configurações**: sem conseguir levar as configurações do roteador (nome e senha da Wi-Fi) para o novo provedor, você acaba refazendo a configuração inicial. Anote as configurações atuais do roteador com antecedência, por captura de tela ou por escrito.
 - **Falha de conexão por mudança de endereço IP**: se usava IP fixo, VPN ou sistemas internos podem ficar sem conexão. Causa: falta de aviso sobre a mudança de IP ou configuração inadequada. Após concluir o procedimento de mudança de operadora, faça sempre o teste de conexão.
 
-Relacionado a isso, consulte também [energia elétrica e tomadas no home office](/pt-br/2026/12/09/iteration-083-home-office-power/) e [medidas de segurança da informação no home office](/pt-br/2026/12/09/iteration-075-home-office-security/).
+Relacionado a isso, consulte também [energia elétrica e tomadas no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/) e [medidas de segurança da informação no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-075-home-office-security/).
 
 ## Resumo
 

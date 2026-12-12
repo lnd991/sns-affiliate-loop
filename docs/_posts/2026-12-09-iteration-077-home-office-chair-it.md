@@ -44,7 +44,7 @@ Prima di sostituirla, verificare se la sedia attuale è utilizzabile per il lavo
 
 Se la regolazione basta, rivedere prima le impostazioni. Se mal di schiena e carico sulle spalle persistono, distribuire il carico con pause e cambi di postura e considerare la sostituzione.
 
-Come riferimento, consulta anche la [checklist per organizzare l'ambiente della scrivania per il lavoro da casa](/it/2026/12/09/iteration-067-home-desk-checklist/) e l'articolo sulle [piante da interno sulla scrivania del lavoro da casa](/it/2026/12/09/iteration-101-home-office-plants/).
+Come riferimento, consulta anche la [checklist per organizzare l'ambiente della scrivania per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-067-home-desk-checklist/) e l'articolo sulle [piante da interno sulla scrivania del lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-101-home-office-plants/).
 
 ## Riepilogo
 

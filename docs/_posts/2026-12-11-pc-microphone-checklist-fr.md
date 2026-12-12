@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
 ---
 
-Lors d'une réunion en ligne ou d'un appel, vous pouvez envisager d'adopter un microphone pour PC. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour tester le son, reportez-vous à la vérification audio pour les réunions en ligne, et pour les appareils à utiliser ensemble, à [Casque avant l'achat](/fr/2026/12/11/headphone-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lors d'une réunion en ligne ou d'un appel, vous pouvez envisager d'adopter un microphone pour PC. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour tester le son, reportez-vous à la vérification audio pour les réunions en ligne, et pour les appareils à utiliser ensemble, à [Casque avant l'achat](/sns-affiliate-loop/fr/2026/12/11/headphone-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

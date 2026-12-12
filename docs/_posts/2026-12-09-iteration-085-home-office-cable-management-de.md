@@ -46,7 +46,7 @@ Wenn Sie die Montageposition zuerst festlegen und dann kaufen, vermeiden Sie Gr�
 - Lüftungsöffnungen wärmeerzeugender Geräte nicht blockieren
 - Regelmäßig Staub abwischen und auf Beschädigungen der Isolierung oder Erwärmung prüfen
 
-Bei Auffälligkeiten an der Verkabelung zerlegen Sie nichts selbst, sondern erwägen Sie den Austausch von Gerät oder Steckdosenleiste. Lesen Sie dazu auch [Peripheriegeräte ordnen](/de/2026/12/09/iteration-105-home-office-peripherals/) und [Stromversorgung und Steckdosen prüfen](/de/2026/12/09/iteration-083-home-office-power/).
+Bei Auffälligkeiten an der Verkabelung zerlegen Sie nichts selbst, sondern erwägen Sie den Austausch von Gerät oder Steckdosenleiste. Lesen Sie dazu auch [Peripheriegeräte ordnen](/sns-affiliate-loop/de/2026/12/09/iteration-105-home-office-peripherals/) und [Stromversorgung und Steckdosen prüfen](/sns-affiliate-loop/de/2026/12/09/iteration-083-home-office-power/).
 
 ## Zusammenfassung
 

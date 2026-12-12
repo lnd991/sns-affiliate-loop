@@ -27,7 +27,7 @@ image: /assets/img/post-112.svg
 - **鼠标**：确认是否适合手的大小和握法。如果想减少手臂移动的范围，轨迹球是一个选项。
 - **腕托**：以支撑手腕的程度使用，不要用力压。
 
-选择方法的详情在[鼠标与键盘的文章](/zh-cn/2026/12/09/iteration-088-home-office-input-devices/)、[腕托的文章](/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)中讲解。
+选择方法的详情在[鼠标与键盘的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-088-home-office-input-devices/)、[腕托的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)中讲解。
 
 ## 显示器与桌面周围
 

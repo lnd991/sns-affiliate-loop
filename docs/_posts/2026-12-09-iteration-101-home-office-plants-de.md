@@ -36,7 +36,7 @@ Grün auf dem Schreibtisch erleichtert den Wechsel der Stimmung, wenn Sie den Bl
 
 ## Keine übertriebenen Erwartungen
 
-Zimmerpflanzen wird manchmal eine luftreinigende Wirkung zugeschrieben, doch die Raumluftqualität hängt stark vom Lüften ab und lässt sich nicht allein durch Pflanzen verbessern. Priorisieren Sie regelmäßiges Lüften sowie die Kontrolle von Luftfeuchtigkeit und Temperatur. Für die Überprüfung der gesamten Schreibtischumgebung lesen Sie auch den Artikel über die Schreibtischorganisation, und für Pausen den [Artikel über Stretching](/de/2026/12/09/iteration-102-home-office-stretch/).
+Zimmerpflanzen wird manchmal eine luftreinigende Wirkung zugeschrieben, doch die Raumluftqualität hängt stark vom Lüften ab und lässt sich nicht allein durch Pflanzen verbessern. Priorisieren Sie regelmäßiges Lüften sowie die Kontrolle von Luftfeuchtigkeit und Temperatur. Für die Überprüfung der gesamten Schreibtischumgebung lesen Sie auch den Artikel über die Schreibtischorganisation, und für Pausen den [Artikel über Stretching](/sns-affiliate-loop/de/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Zusammenfassung
 

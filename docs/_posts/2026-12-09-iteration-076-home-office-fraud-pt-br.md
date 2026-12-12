@@ -41,7 +41,7 @@ Os pontos de verificação por tipo de golpe são os seguintes.
 | Golpe de suporte técnico | Contato que se passa por canal de suporte | Se o meio de contato é oficial; não confie no número exibido na tela |
 | Golpe de um clique | Cobrança que se passa por tarifa de uso etc. | Se a cobrança corresponde à situação do contrato; confirme na página oficial da sua conta |
 
-Como complemento, consulte também Segurança da informação no trabalho em casa e [Configurar a segurança do Wi-Fi doméstico](/pt-br/2026/12/09/iteration-073-home-wifi-security/).
+Como complemento, consulte também Segurança da informação no trabalho em casa e [Configurar a segurança do Wi-Fi doméstico](/sns-affiliate-loop/pt-br/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Resumo
 

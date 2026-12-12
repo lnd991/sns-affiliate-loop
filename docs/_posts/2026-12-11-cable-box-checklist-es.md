@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-287.svg
 ---
 
-Cuando ordena los cables alrededor del escritorio, a veces se considera la posibilidad de introducir una caja de cables. Antes de elegirla, es importante confirmar el alcance de los cables que se guardarán y el lugar donde se colocará. Para el método de fijar cables, consulte también la [comprobación antes de introducir un organizador de cables](/es/2026/12/11/cable-holder-checklist/); para la toma de corriente, la [comprobación antes de introducir una regleta](/es/2026/12/11/power-tap-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando ordena los cables alrededor del escritorio, a veces se considera la posibilidad de introducir una caja de cables. Antes de elegirla, es importante confirmar el alcance de los cables que se guardarán y el lugar donde se colocará. Para el método de fijar cables, consulte también la [comprobación antes de introducir un organizador de cables](/sns-affiliate-loop/es/2026/12/11/cable-holder-checklist/); para la toma de corriente, la [comprobación antes de introducir una regleta](/sns-affiliate-loop/es/2026/12/11/power-tap-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirla
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
 ---
 
-When you want to carry handouts around as they are, a clear holder keeps the documents from falling apart. Because it holds several sheets together, the thickness and whether it has a fastener affect how easy it is to use. For separating sheets one at a time, the [clear file check before buying](/en/2026/12/11/clear-file-checklist/) is also helpful; for carrying documents without bulk, the [document case check before buying](/en/2026/12/11/document-case-checklist/) is worth a look. This English edition does not carry the Japanese edition's affiliate link.
+When you want to carry handouts around as they are, a clear holder keeps the documents from falling apart. Because it holds several sheets together, the thickness and whether it has a fastener affect how easy it is to use. For separating sheets one at a time, the [clear file check before buying](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/) is also helpful; for carrying documents without bulk, the [document case check before buying](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/) is worth a look. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

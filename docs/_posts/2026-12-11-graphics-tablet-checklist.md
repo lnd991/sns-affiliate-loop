@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B0%E3%83%A9%E3%83%95%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-絵を描く作業や文字入力の作業でタブレットを使う場合、まず対応する機器と接続方法を確認しておくことが大切です。使う機器に合わせて選ぶ前に、[タブレットの導入前確認](/2026/12/11/tablet-checklist/)と[スタイラスペンの導入前確認](/2026/12/11/stylus-pen-checklist/)も合わせて確認してください。
+絵を描く作業や文字入力の作業でタブレットを使う場合、まず対応する機器と接続方法を確認しておくことが大切です。使う機器に合わせて選ぶ前に、[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)と[スタイラスペンの導入前確認](/sns-affiliate-loop/2026/12/11/stylus-pen-checklist/)も合わせて確認してください。
 
 ## 導入前の確認項目
 

@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E8%AD%B0%E4%BA%8B%E9%8C%B2&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-会議が終わったあと、決まったことを言葉に残しておくと、後から確認しやすくなります。議事録は、決定事項と次にやることが読み取れるかで役に立つかどうかが変わります。会議の準備は[ノートの導入前確認](/2026/12/11/notebook-checklist/)、書いた記録の整理は[インデックスの導入前確認](/2026/12/11/index-tab-checklist/)も参考にしてください。
+会議が終わったあと、決まったことを言葉に残しておくと、後から確認しやすくなります。議事録は、決定事項と次にやることが読み取れるかで役に立つかどうかが変わります。会議の準備は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、書いた記録の整理は[インデックスの導入前確認](/sns-affiliate-loop/2026/12/11/index-tab-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

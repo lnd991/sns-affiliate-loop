@@ -15,13 +15,13 @@ Beaucoup de personnes tirent un revenu du travail à domicile ou d'une activité
 ## Préparation avant de commencer l'activité secondaire
 
 - **L'objectif et la cible de l'activité secondaire** : précisez l'objectif de l'activité secondaire (augmentation du revenu, expérience, acquisition de compétences, etc.) et fixez un montant cible.
-- **La vérification des compétences et des ressources** : envisagez une orientation pour l'activité secondaire tirant parti de vos compétences actuelles, et vérifiez le matériel nécessaire ([l'organisation des périphériques et le choix d'un hub USB](/fr/2026/12/09/iteration-105-home-office-peripherals/), [les accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/) également) ainsi que le traitement des frais ([l'enregistrement des frais et les démarches de facturation pour les indépendants](/fr/2026/12/09/iteration-115-home-office-freelance-business/) également).
+- **La vérification des compétences et des ressources** : envisagez une orientation pour l'activité secondaire tirant parti de vos compétences actuelles, et vérifiez le matériel nécessaire ([l'organisation des périphériques et le choix d'un hub USB](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/), [les accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/) également) ainsi que le traitement des frais ([l'enregistrement des frais et les démarches de facturation pour les indépendants](/sns-affiliate-loop/fr/2026/12/09/iteration-115-home-office-freelance-business/) également).
 - **La vérification juridique et fiscale** : au moment de commencer l'activité secondaire, vérifiez le traitement fiscal selon le type de revenu (revenu d'entreprise ou revenu divers). Vérifiez auprès d'un spécialiste si une ouverture ou des déclarations sont nécessaires.
 
 ## L'aménagement de l'environnement à domicile
 
-- **L'espace de travail** : assurez-vous un espace de travail pour l'activité secondaire et définissez clairement la frontière avec l'activité principale ([l'équilibre entre vie professionnelle et vie privée au travail à domicile](/fr/2026/12/09/iteration-113-home-office-work-life-balance/) également). Aménagez un environnement propice à la concentration ([la concentration au travail à domicile](/fr/2026/12/09/iteration-117-home-office-focus/) également).
-- **Le bureau et le matériel** : préparez le matériel nécessaire à l'activité secondaire ([l'organisation des périphériques et le choix d'un hub USB](/fr/2026/12/09/iteration-105-home-office-peripherals/), [les accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/) également) et aménagez un environnement permettant de les distinguer entre l'activité principale et l'activité secondaire.
+- **L'espace de travail** : assurez-vous un espace de travail pour l'activité secondaire et définissez clairement la frontière avec l'activité principale ([l'équilibre entre vie professionnelle et vie privée au travail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-113-home-office-work-life-balance/) également). Aménagez un environnement propice à la concentration ([la concentration au travail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-117-home-office-focus/) également).
+- **Le bureau et le matériel** : préparez le matériel nécessaire à l'activité secondaire ([l'organisation des périphériques et le choix d'un hub USB](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/), [les accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/) également) et aménagez un environnement permettant de les distinguer entre l'activité principale et l'activité secondaire.
 - **La gestion du temps** : planifiez de manière méthodique la répartition du temps entre l'activité principale et l'activité secondaire, et réservez des blocs de temps pour l'activité secondaire.
 
 ## Comment commencer l'activité secondaire
@@ -32,15 +32,15 @@ Beaucoup de personnes tirent un revenu du travail à domicile ou d'une activité
 
 ## La pérennisation et le développement de l'activité secondaire
 
-- **La gestion des revenus** : gérez de manière appropriée les revenus et les frais de l'activité secondaire ([l'enregistrement des frais et les démarches de facturation pour les indépendants](/fr/2026/12/09/iteration-115-home-office-freelance-business/) également), et effectuez le traitement fiscal.
+- **La gestion des revenus** : gérez de manière appropriée les revenus et les frais de l'activité secondaire ([l'enregistrement des frais et les démarches de facturation pour les indépendants](/sns-affiliate-loop/fr/2026/12/09/iteration-115-home-office-freelance-business/) également), et effectuez le traitement fiscal.
 - **L'envisagement de l'extension** : une fois que le volume de commandes ou le savoir-faire se sont accumulés, envisagez les options de développement telles que l'extension ou la constitution d'une équipe.
-- **L'équilibre entre l'activité secondaire et l'activité principale** : si la charge de l'activité secondaire devient importante, repensez à la répartition du temps et à la répartition des revenus ([l'équilibre entre vie professionnelle et vie privée au travail à domicile](/fr/2026/12/09/iteration-113-home-office-work-life-balance/) également).
+- **L'équilibre entre l'activité secondaire et l'activité principale** : si la charge de l'activité secondaire devient importante, repensez à la répartition du temps et à la répartition des revenus ([l'équilibre entre vie professionnelle et vie privée au travail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-113-home-office-work-life-balance/) également).
 
 ## Résumé
 
 - Précisez l'objectif et la cible de l'activité secondaire, et établissez un plan dès la phase de préparation
-- Aménagez l'environnement à domicile ([les accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [la concentration au travail à domicile](/fr/2026/12/09/iteration-117-home-office-focus/) également) pour l'activité secondaire et l'activité principale
-- Soyez rigoureux dans la gestion du temps et la gestion des frais ([l'enregistrement des frais et les démarches de facturation pour les indépendants](/fr/2026/12/09/iteration-115-home-office-freelance-business/) également)
+- Aménagez l'environnement à domicile ([les accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [la concentration au travail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-117-home-office-focus/) également) pour l'activité secondaire et l'activité principale
+- Soyez rigoureux dans la gestion du temps et la gestion des frais ([l'enregistrement des frais et les démarches de facturation pour les indépendants](/sns-affiliate-loop/fr/2026/12/09/iteration-115-home-office-freelance-business/) également)
 - Commencez par de petites réalisations, et augmentez progressivement l'ampleur
 - Maintenez l'équilibre entre l'activité secondaire et l'activité principale pour la pérenniser
 

@@ -31,7 +31,7 @@ En las videollamadas de teletrabajo, cómo se ve el rostro y la claridad del aud
 - **Uso de una luz anular**: montar una luz anular alrededor de la cámara web permite iluminar todo el rostro con una cantidad de luz uniforme. Si dispone de función de ajuste del brillo, es posible ajustarla según la hora del día.
 - **Brillo del fondo**: oscurecer el fondo respecto al rostro hace que este destaque y sea más fácil de transmitir a la otra persona. Ajustarlo con iluminación indirecta o cortinas.
 
-Consulte también [Cómo elegir unos auriculares con micrófono para el teletrabajo](/es/2026/12/09/iteration-098-home-office-headset/) y [Selección y mantenimiento de dispositivos para el teletrabajo](/es/2026/12/09/iteration-138-home-office-device-maintenance/).
+Consulte también [Cómo elegir unos auriculares con micrófono para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-098-home-office-headset/) y [Selección y mantenimiento de dispositivos para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-138-home-office-device-maintenance/).
 
 ## Resumen
 

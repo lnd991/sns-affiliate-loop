@@ -37,7 +37,7 @@ El filtro es eficaz frente a las miradas desde un asiento alejado, pero tiene l�
 - Si aumenta demasiado el brillo de la pantalla, será más fácil que la miren
 - El grosor del filtro puede impedir cerrar el portátil
 
-En cuanto a la disposición de la pantalla y la iluminación, consulte el [artículo sobre iluminación del escritorio](/es/2026/12/09/iteration-089-home-office-lighting/) y, para las medidas relacionadas con la red, el [artículo sobre seguridad Wi-Fi](/es/2026/12/09/iteration-073-home-wifi-security/).
+En cuanto a la disposición de la pantalla y la iluminación, consulte el [artículo sobre iluminación del escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-089-home-office-lighting/) y, para las medidas relacionadas con la red, el [artículo sobre seguridad Wi-Fi](/sns-affiliate-loop/es/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Resumen
 

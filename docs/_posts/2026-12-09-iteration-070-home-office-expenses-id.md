@@ -38,7 +38,7 @@ Sistem invoice dimulai pada 1 Oktober 2023. Untuk mendapat pengurangan pajak mas
 
 Simpan kwitansi atau faktur, tanggal pembelian, pemakaian, dan dasar proporsi sebagai satu kesatuan. Perlengkapan murah yang dibeli tunai pun dicatat agar dapat dijelaskan sebagai untuk pekerjaan. Catat pada bulan pembelian, bukan dirapikan sekaligus sebelum pelaporan pajak tahunan.
 
-Terkait hal ini, Anda juga dapat merujuk pada penjelasan tentang faktur dan sistem invoice serta [pengelolaan waktu kerja dan pencegahan kerja berlebihan saat kerja jarak jauh](/id/2026/12/09/iteration-072-telework-work-hours/).
+Terkait hal ini, Anda juga dapat merujuk pada penjelasan tentang faktur dan sistem invoice serta [pengelolaan waktu kerja dan pencegahan kerja berlebihan saat kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-072-telework-work-hours/).
 
 ## Ringkasan
 

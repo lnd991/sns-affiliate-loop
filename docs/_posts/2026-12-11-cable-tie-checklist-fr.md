@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
 ---
 
-Pour regrouper les câbles derrière le bureau, on envisage parfois d'utiliser des serre-câbles. Avant de choisir, il est important de vérifier les câbles à regrouper et la façon de choisir la longueur. Pour fixer les câbles, consultez aussi la [vérification avant achat d'un support de câbles](/fr/2026/12/11/cable-holder-checklist/), et pour le rangement des câbles, la [vérification avant achat d'un boîtier de câbles](/fr/2026/12/11/cable-box-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour regrouper les câbles derrière le bureau, on envisage parfois d'utiliser des serre-câbles. Avant de choisir, il est important de vérifier les câbles à regrouper et la façon de choisir la longueur. Pour fixer les câbles, consultez aussi la [vérification avant achat d'un support de câbles](/sns-affiliate-loop/fr/2026/12/11/cable-holder-checklist/), et pour le rangement des câbles, la [vérification avant achat d'un boîtier de câbles](/sns-affiliate-loop/fr/2026/12/11/cable-box-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

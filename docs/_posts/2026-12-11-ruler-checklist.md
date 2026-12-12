@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-物を測るとき、定規の導入を検討することがあります。選ぶ前に、測る物の範囲と置き場所を確認しておくことが大切です。関連する確認は[裁断機の導入前確認](/2026/12/11/paper-cutter-checklist/)や[ノートの導入前確認](/2026/12/11/notebook-checklist/)も参考にしてください。
+物を測るとき、定規の導入を検討することがあります。選ぶ前に、測る物の範囲と置き場所を確認しておくことが大切です。関連する確認は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)や[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

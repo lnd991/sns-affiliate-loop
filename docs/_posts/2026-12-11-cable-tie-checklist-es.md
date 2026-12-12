@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
 ---
 
-Al agrupar los cables detrás del escritorio, a veces se plantea introducir bridas para cables. Antes de elegirlas, es importante comprobar el alcance de los cables que se agruparán y cómo elegir la longitud. Para el método de fijar cables, consulte también la [comprobación antes de introducir un organizador de cables](/es/2026/12/11/cable-holder-checklist/); para guardar cables, la [comprobación antes de introducir una caja de cables](/es/2026/12/11/cable-box-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al agrupar los cables detrás del escritorio, a veces se plantea introducir bridas para cables. Antes de elegirlas, es importante comprobar el alcance de los cables que se agruparán y cómo elegir la longitud. Para el método de fijar cables, consulte también la [comprobación antes de introducir un organizador de cables](/sns-affiliate-loop/es/2026/12/11/cable-holder-checklist/); para guardar cables, la [comprobación antes de introducir una caja de cables](/sns-affiliate-loop/es/2026/12/11/cable-box-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirlas
 

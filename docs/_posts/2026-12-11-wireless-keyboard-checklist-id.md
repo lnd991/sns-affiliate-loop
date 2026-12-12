@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
 ---
 
-Jika Anda tidak ingin menata kabel keyboard, Anda mungkin mempertimbangkan penggunaan keyboard nirkabel. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyesuaian posisi, lihat juga pemeriksaan sebelum memakai baki keyboard; untuk melindungi keyboard, lihat juga [pemeriksaan sebelum memakai pelindung keyboard](/id/2026/12/11/keyboard-cover-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda tidak ingin menata kabel keyboard, Anda mungkin mempertimbangkan penggunaan keyboard nirkabel. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyesuaian posisi, lihat juga pemeriksaan sebelum memakai baki keyboard; untuk melindungi keyboard, lihat juga [pemeriksaan sebelum memakai pelindung keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-cover-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memakai
 

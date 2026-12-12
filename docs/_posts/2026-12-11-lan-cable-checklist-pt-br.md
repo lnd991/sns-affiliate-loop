@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 ---
 
-Ao conectar dispositivos com fio, o comprimento do cabo LAN e a passagem do cabeamento afetam a facilidade de uso. Antes de escolher, é importante confirmar a distância entre os dispositivos a conectar e o local de instalação. Para conferir a conexão de internet, veja também o guia de escolha de conexão e Wi-Fi para trabalho em casa; para outros cabos, consulte também a [verificação antes de instalar o cabo USB-C](/pt-br/2026/12/11/usb-c-cable-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao conectar dispositivos com fio, o comprimento do cabo LAN e a passagem do cabeamento afetam a facilidade de uso. Antes de escolher, é importante confirmar a distância entre os dispositivos a conectar e o local de instalação. Para conferir a conexão de internet, veja também o guia de escolha de conexão e Wi-Fi para trabalho em casa; para outros cabos, consulte também a [verificação antes de instalar o cabo USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-cable-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da instalação
 

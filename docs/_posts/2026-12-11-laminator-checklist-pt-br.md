@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
 ---
 
-Quando você for envolver documentos em filme, pode considerar a aquisição de uma plastificadora. Antes de escolher, é importante confirmar o escopo dos documentos a plastificar e o local de instalação. Para o armazenamento de documentos, consulte também a [verificação antes de adquirir um porta-documentos](/pt-br/2026/12/11/document-case-checklist/); para a preparação de cartões de visita profissionais, consulte também o procedimento de pedido de cartões de visita profissionais. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você for envolver documentos em filme, pode considerar a aquisição de uma plastificadora. Antes de escolher, é importante confirmar o escopo dos documentos a plastificar e o local de instalação. Para o armazenamento de documentos, consulte também a [verificação antes de adquirir um porta-documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/); para a preparação de cartões de visita profissionais, consulte também o procedimento de pedido de cartões de visita profissionais. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da aquisição
 

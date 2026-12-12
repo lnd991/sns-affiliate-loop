@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
 ---
 
-Ao escrever letras pequenas ou desenhos, pode-se considerar a compra de uma lapiseira. Antes de escolher, é importante confirmar a espessura de grafite compatível e a quantidade que avança por clique. Para o lápis comum, veja também o [guia do lápis](/pt-br/2026/12/11/pencil-checklist/); para preparar o local de escrita, o guia do caderno. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao escrever letras pequenas ou desenhos, pode-se considerar a compra de uma lapiseira. Antes de escolher, é importante confirmar a espessura de grafite compatível e a quantidade que avança por clique. Para o lápis comum, veja também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para preparar o local de escrita, o guia do caderno. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

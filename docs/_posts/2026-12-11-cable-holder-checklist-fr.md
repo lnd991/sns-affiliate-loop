@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
 ---
 
-Lorsque les câbles s'éparpillent sur votre bureau, vous pouvez envisager l'installation d'un support de câbles. Avant de choisir, il est important de vérifier les câbles à fixer et l'emplacement. Pour la disposition autour de la recharge, consultez aussi [Vérifications avant l'installation d'une station de recharge](/fr/2026/12/11/charging-station-checklist/), et pour le choix des câbles, [Vérifications avant l'installation d'un câble USB-C](/fr/2026/12/11/usb-c-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque les câbles s'éparpillent sur votre bureau, vous pouvez envisager l'installation d'un support de câbles. Avant de choisir, il est important de vérifier les câbles à fixer et l'emplacement. Pour la disposition autour de la recharge, consultez aussi [Vérifications avant l'installation d'une station de recharge](/sns-affiliate-loop/fr/2026/12/11/charging-station-checklist/), et pour le choix des câbles, [Vérifications avant l'installation d'un câble USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

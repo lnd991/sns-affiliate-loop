@@ -43,7 +43,7 @@ No cancele la línea actual hasta que la activación y la comprobación de la co
 - Las condiciones de cancelación de la línea actual
 - La norma LAN del PC que se va a utilizar
 
-Como referencia, consulte también el texto sobre el cambio de una línea de fibra óptica en el teletrabajo y los trámites administrativos y [la seguridad de la información en el teletrabajo](/es/2026/12/09/iteration-075-home-office-security/).
+Como referencia, consulte también el texto sobre el cambio de una línea de fibra óptica en el teletrabajo y los trámites administrativos y [la seguridad de la información en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-075-home-office-security/).
 
 ## Resumen
 

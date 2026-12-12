@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
 ---
 
-Dust that has collected in the gaps of a keyboard or in vents can be hard to remove by wiping alone. With an air duster, deciding where you will spray and which way the nozzle points before you use it makes the dust less likely to scatter around. For keyboard care, see [keyboard cover before you buy](/en/2026/12/11/keyboard-cover-checklist/); for cleaning around your desk, a monitor cleaner before-you-buy check is also helpful. This English edition does not carry the Japanese edition's affiliate link.
+Dust that has collected in the gaps of a keyboard or in vents can be hard to remove by wiping alone. With an air duster, deciding where you will spray and which way the nozzle points before you use it makes the dust less likely to scatter around. For keyboard care, see [keyboard cover before you buy](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/); for cleaning around your desk, a monitor cleaner before-you-buy check is also helpful. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-長時間の座り作業では、座面の高さがわずかに違うだけで腰や膝の感じ方が変わります。座布団を一枚足すと座面が上がるので、デスクとの高さの組み合わせを先に見ておきたいところです。足元を整えるなら[フットレストの導入前確認](/2026/12/11/footrest-checklist/)、手元の支えは[デスクマットとリストレスト](/2026/12/09/iteration-093-home-office-wrist-rest/)もあわせて参考にしてください。
+長時間の座り作業では、座面の高さがわずかに違うだけで腰や膝の感じ方が変わります。座布団を一枚足すと座面が上がるので、デスクとの高さの組み合わせを先に見ておきたいところです。足元を整えるなら[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、手元の支えは[デスクマットとリストレスト](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)もあわせて参考にしてください。
 
 ## 導入前の確認項目
 

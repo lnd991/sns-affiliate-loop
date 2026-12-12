@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
 affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-副業ホームページを開設するときは、ドメインの取得とあわせて、設置先となるレンタルサーバーの契約条件を確認しておきます。ホームページ自体の確認事項は[副業でHPを開設する前に確認すること](/2026/12/09/iteration-080-home-office-website-checklist/)、ドメイン取得の手順は[副業HPのドメイン取得](/2026/12/11/domain-registration-checklist/)にまとめています。
+副業ホームページを開設するときは、ドメインの取得とあわせて、設置先となるレンタルサーバーの契約条件を確認しておきます。ホームページ自体の確認事項は[副業でHPを開設する前に確認すること](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)、ドメイン取得の手順は[副業HPのドメイン取得](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)にまとめています。
 
 ## 契約前の確認項目
 

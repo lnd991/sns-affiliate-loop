@@ -37,7 +37,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 ## 過度な期待をしない
 
-観葉植物に空気の浄化効果があるといわれることがありますが、室内の空気質は換気の影響が大きく、植物だけで改善するものではありません。定期的な換気と、湿度・温度の管理を優先します。デスク環境全体の見直しは[デスク整理の記事](/2026/12/09/iteration-087-home-office-desk-organization/)、休憩の取り方は[ストレッチの記事](/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
+観葉植物に空気の浄化効果があるといわれることがありますが、室内の空気質は換気の影響が大きく、植物だけで改善するものではありません。定期的な換気と、湿度・温度の管理を優先します。デスク環境全体の見直しは[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、休憩の取り方は[ストレッチの記事](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
 
 ## まとめ
 

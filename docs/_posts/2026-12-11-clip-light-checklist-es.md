@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
 ---
 
-Cuando quiere iluminar solo un libro o la zona de sus manos, la lámpara de pinza se puede usar sin ocupar espacio. Resulta más fácil de usar si comprueba de antemano el grosor del lugar donde la va a sujetar y si la zona iluminada es la adecuada. Para la iluminación de todo el escritorio, consulte también las comprobaciones antes de comprar una lámpara de escritorio; para la iluminación alrededor de la pantalla, [Comprobaciones antes de comprar una barra de luz para monitor](/es/2026/12/11/monitor-light-bar-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando quiere iluminar solo un libro o la zona de sus manos, la lámpara de pinza se puede usar sin ocupar espacio. Resulta más fácil de usar si comprueba de antemano el grosor del lugar donde la va a sujetar y si la zona iluminada es la adecuada. Para la iluminación de todo el escritorio, consulte también las comprobaciones antes de comprar una lámpara de escritorio; para la iluminación alrededor de la pantalla, [Comprobaciones antes de comprar una barra de luz para monitor](/sns-affiliate-loop/es/2026/12/11/monitor-light-bar-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de la compra
 

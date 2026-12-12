@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 ---
 
-When the number of devices connected by wired LAN grows, you may consider introducing a switching hub. Before choosing one, it is important to check the number of devices to connect and where it will be placed. For cable preparation, see [LAN cable before you buy](/en/2026/12/11/lan-cable-checklist/), and for organizing connections, see [USB-C hub before you buy](/en/2026/12/11/usb-c-hub-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When the number of devices connected by wired LAN grows, you may consider introducing a switching hub. Before choosing one, it is important to check the number of devices to connect and where it will be placed. For cable preparation, see [LAN cable before you buy](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/), and for organizing connections, see [USB-C hub before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
 ---
 
-Antes de comprar una interfaz de audio, anote primero qué va a conectar. Suponga que los micrófonos y los instrumentos van a las entradas y los altavoces y auriculares a las salidas, y compruebe si el número y la forma de los conectores son suficientes; así le resultará más fácil elegir. Para lo básico sobre entradas también puede consultar [Antes de comprar un micrófono para PC](/es/2026/12/11/pc-microphone-checklist/), y para comprobar el sonido junto al oído, Antes de comprar unos auriculares. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Antes de comprar una interfaz de audio, anote primero qué va a conectar. Suponga que los micrófonos y los instrumentos van a las entradas y los altavoces y auriculares a las salidas, y compruebe si el número y la forma de los conectores son suficientes; así le resultará más fácil elegir. Para lo básico sobre entradas también puede consultar [Antes de comprar un micrófono para PC](/sns-affiliate-loop/es/2026/12/11/pc-microphone-checklist/), y para comprobar el sonido junto al oído, Antes de comprar unos auriculares. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la compra
 

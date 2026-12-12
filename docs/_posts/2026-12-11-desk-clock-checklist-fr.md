@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
 ---
 
-Si vous souhaitez vérifier l'heure sur votre bureau, vous pouvez envisager l'installation d'une horloge de bureau. Avant de choisir, il est important de vérifier l'emplacement et la lisibilité de l'affichage. Pour l'agencement sur le bureau, consultez également l'organisation du bureau en télétravail à domicile ; pour l'emplacement des notes, consultez la [vérification avant l'installation d'un tableau blanc de bureau](/fr/2026/12/11/desk-whiteboard-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez vérifier l'heure sur votre bureau, vous pouvez envisager l'installation d'une horloge de bureau. Avant de choisir, il est important de vérifier l'emplacement et la lisibilité de l'affichage. Pour l'agencement sur le bureau, consultez également l'organisation du bureau en télétravail à domicile ; pour l'emplacement des notes, consultez la [vérification avant l'installation d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

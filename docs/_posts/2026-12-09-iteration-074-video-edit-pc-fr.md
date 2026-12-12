@@ -35,7 +35,7 @@ Avant de restreindre les candidats, vérifiez dans l'ordre suivant.
 3. Estimez, selon le contenu du travail, si un renforcement par rapport aux exigences minimales est nécessaire
 4. S'il s'agit d'un PC d'occasion, vérifiez avant l'achat, en plus de la compatibilité, les conditions de garantie et de retour
 
-À ce sujet, consultez aussi [Mise à jour et maintenance du PC en télétravail](/fr/2026/12/09/iteration-079-home-office-pc-maintenance/) et « Avant d'utiliser un PC d'occasion pour le travail ».
+À ce sujet, consultez aussi [Mise à jour et maintenance du PC en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-079-home-office-pc-maintenance/) et « Avant d'utiliser un PC d'occasion pour le travail ».
 
 ## Résumé
 

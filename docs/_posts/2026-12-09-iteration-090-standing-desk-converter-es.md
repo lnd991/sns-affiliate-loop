@@ -35,7 +35,7 @@ El convertidor para escritorio de pie es un dispositivo que se coloca sobre un e
 - En suelos resbaladizos, procure que el dispositivo no se desplace.
 - Si siente mareos o dolor, siéntese y descanse inmediatamente.
 
-Los efectos del trabajo de pie varían según la persona. En función de su estado físico, no hay problema en pasar más tiempo sentado. Como complemento, consulte también los artículos sobre la altura del escritorio y la postura y sobre [estiramientos](/es/2026/12/09/iteration-102-home-office-stretch/).
+Los efectos del trabajo de pie varían según la persona. En función de su estado físico, no hay problema en pasar más tiempo sentado. Como complemento, consulte también los artículos sobre la altura del escritorio y la postura y sobre [estiramientos](/sns-affiliate-loop/es/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Comprobaciones antes de su introducción
 

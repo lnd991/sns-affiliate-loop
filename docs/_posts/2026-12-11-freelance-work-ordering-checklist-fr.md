@@ -14,7 +14,7 @@ Lorsque vous confiez la création de sites Web, le design, la rédaction ou la p
 
 ## Vérifier les prémisses de l'externalisation
 
-Commencez par clarifier l'objectif du travail à commander et le résultat attendu. Pour la création ou l'amélioration d'un site Web, consultez aussi [Points à vérifier avant de créer le site Web de son activité secondaire](/fr/2026/12/09/iteration-141-home-office-hp/) ; pour la planification du contenu diffusé, consultez aussi [Comment mener un marketing de contenu](/fr/2026/12/09/iteration-132-home-office-content-marketing/). La manière de procéder pour recevoir du travail en activité secondaire est traitée dans Points à vérifier avant de commencer une activité secondaire.
+Commencez par clarifier l'objectif du travail à commander et le résultat attendu. Pour la création ou l'amélioration d'un site Web, consultez aussi [Points à vérifier avant de créer le site Web de son activité secondaire](/sns-affiliate-loop/fr/2026/12/09/iteration-141-home-office-hp/) ; pour la planification du contenu diffusé, consultez aussi [Comment mener un marketing de contenu](/sns-affiliate-loop/fr/2026/12/09/iteration-132-home-office-content-marketing/). La manière de procéder pour recevoir du travail en activité secondaire est traitée dans Points à vérifier avant de commencer une activité secondaire.
 
 ## Points à organiser avant la commande
 

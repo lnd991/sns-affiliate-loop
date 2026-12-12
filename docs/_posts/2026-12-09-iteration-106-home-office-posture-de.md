@@ -33,7 +33,7 @@ Im Sitzen ist eine Höhe ideal, bei der die Ellbogen nahezu im rechten Winkel st
 - Halten Sie einen gut lesbaren Abstand zwischen Augen und Bildschirm. Die Leitlinie des Japanischen Ministeriums für Gesundheit, Arbeit und Soziales nennt als Richtwert mindestens 40 cm.
 - Die Oberkante des Bildschirms sollte auf Augenhöhe oder etwas darunter liegen.
 - Stellen Sie den Bildschirm frontal auf und schauen Sie nicht längere Zeit schräg darauf.
-- Ein Monitorarm erleichtert das Einstellen von Höhe und Abstand. Lesen Sie auch den [Artikel über den Monitorarm](/de/2026/12/09/iteration-086-home-office-monitor-arm/).
+- Ein Monitorarm erleichtert das Einstellen von Höhe und Abstand. Lesen Sie auch den [Artikel über den Monitorarm](/sns-affiliate-loop/de/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Handgelenke und Schultern
 
@@ -42,11 +42,11 @@ Im Sitzen ist eine Höhe ideal, bei der die Ellbogen nahezu im rechten Winkel st
 - Das Handgelenk nicht fest auf die Handgelenkstütze drücken
 - Die Maus direkt neben das Keyboard legen und mit offener Schulter bedienen
 
-Wie Sie eine Handgelenkstütze auswählen, behandelt der [Artikel über die Handgelenkstütze](/de/2026/12/09/iteration-093-home-office-wrist-rest/); Eingabegeräte behandelt der [Artikel über Maus und Keyboard](/de/2026/12/09/iteration-088-home-office-input-devices/).
+Wie Sie eine Handgelenkstütze auswählen, behandelt der [Artikel über die Handgelenkstütze](/sns-affiliate-loop/de/2026/12/09/iteration-093-home-office-wrist-rest/); Eingabegeräte behandelt der [Artikel über Maus und Keyboard](/sns-affiliate-loop/de/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Gewohnheiten für Haltungswechsel
 
-Wie gut Sie auch einstellen: Bei derselben Haltung über längere Zeit sammelt sich Belastung an. Stehen Sie etwa einmal pro Stunde auf und bewegen Sie Schultern und Nacken. Zu Stretchübungen lesen Sie auch den [Artikel über Stretching](/de/2026/12/09/iteration-102-home-office-stretch/).
+Wie gut Sie auch einstellen: Bei derselben Haltung über längere Zeit sammelt sich Belastung an. Stehen Sie etwa einmal pro Stunde auf und bewegen Sie Schultern und Nacken. Zu Stretchübungen lesen Sie auch den [Artikel über Stretching](/sns-affiliate-loop/de/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Zusammenfassung
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 ---
 
-Jika perangkat yang terhubung melalui LAN kabel bertambah, Anda mungkin mempertimbangkan memasang hub switch. Sebelum memilih, penting untuk memeriksa jumlah perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk persiapan kabel, lihat juga [pemeriksaan sebelum memasang kabel LAN](/id/2026/12/11/lan-cable-checklist/), dan untuk menata sekitar sambungan, lihat juga [pemeriksaan sebelum memasang hub USB-C](/id/2026/12/11/usb-c-hub-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika perangkat yang terhubung melalui LAN kabel bertambah, Anda mungkin mempertimbangkan memasang hub switch. Sebelum memilih, penting untuk memeriksa jumlah perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk persiapan kabel, lihat juga [pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/), dan untuk menata sekitar sambungan, lihat juga [pemeriksaan sebelum memasang hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

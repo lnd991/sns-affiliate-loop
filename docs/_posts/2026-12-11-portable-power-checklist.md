@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-停電時や外出先で機器を充電する場合、ポータブル電源の導入を検討することがあります。選ぶ前に、充電する機器と置き場所を確認しておくことが大切です。電源まわりの整え方は[在宅ワークの電源とコンセント](/2026/12/09/iteration-083-home-office-power/)、携帯用の選択肢は[モバイルバッテリーの導入前確認](/2026/12/11/mobile-battery-checklist/)も参考にしてください。
+停電時や外出先で機器を充電する場合、ポータブル電源の導入を検討することがあります。選ぶ前に、充電する機器と置き場所を確認しておくことが大切です。電源まわりの整え方は[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、携帯用の選択肢は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

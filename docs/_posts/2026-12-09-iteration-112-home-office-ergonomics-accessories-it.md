@@ -27,7 +27,7 @@ Questi quattro punti risolvono già parte del carico. Gli strumenti si scelgono 
 - **Mouse**: verificare che si adatti alla dimensione della mano e al modo in cui la si impugna. Il trackball è un'opzione se si vuole ridurre l'ampiezza dei movimenti del braccio.
 - **Poggiapolsi**: usarlo solo quanto basta a sostenere il polso, senza premere con forza.
 
-I dettagli sulla scelta sono trattati ne [l'articolo su mouse e tastiera](/it/2026/12/09/iteration-088-home-office-input-devices/) e ne [l'articolo sul poggiapolsi](/it/2026/12/09/iteration-093-home-office-wrist-rest/).
+I dettagli sulla scelta sono trattati ne [l'articolo su mouse e tastiera](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/) e ne [l'articolo sul poggiapolsi](/sns-affiliate-loop/it/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Monitor e area della scrivania
 

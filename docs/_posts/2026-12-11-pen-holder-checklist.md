@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9A%E3%83%B3%E7%AB%8B%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-筆記用具をデスク上でまとめる場合、ペン立ての導入を検討することがあります。選ぶ前に、置く物の範囲と置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/2026/12/09/iteration-087-home-office-desk-organization/)、書類の収納は[ファイルスタンドの導入前確認](/2026/12/11/file-stand-checklist/)も参考にしてください。
+筆記用具をデスク上でまとめる場合、ペン立ての導入を検討することがあります。選ぶ前に、置く物の範囲と置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、書類の収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

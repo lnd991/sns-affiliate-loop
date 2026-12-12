@@ -20,9 +20,9 @@ Terus mempelajari keterampilan baru melalui kerja jarak jauh atau usaha sampinga
 
 ## Merancang kebiasaan belajar
 
-- **Menyediakan waktu belajar secara rutin**: Sediakan waktu untuk belajar pada jam tetap setiap hari atau setiap minggu. Dalam kerja jarak jauh, tata lingkungan yang mendukung konsentrasi di meja kerja (lihat juga [aksesori ergonomis](/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) dan blok waktu khusus untuk belajar.
+- **Menyediakan waktu belajar secara rutin**: Sediakan waktu untuk belajar pada jam tetap setiap hari atau setiap minggu. Dalam kerja jarak jauh, tata lingkungan yang mendukung konsentrasi di meja kerja (lihat juga [aksesori ergonomis](/sns-affiliate-loop/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) dan blok waktu khusus untuk belajar.
 - **Mulai dari kebiasaan kecil**: Mulai dari jumlah yang mudah, seperti 15 menit sehari, lalu kumpulkan menjadi kebiasaan yang dapat dipertahankan. Penting untuk menjaga kebiasaan tanpa bergantung pada motivasi.
-- **Menata lingkungan belajar**: Sediakan ruang dan alat khusus belajar (lihat juga [aksesori ergonomis](/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) dan pertahankan lingkungan yang memungkinkan belajar dengan fokus.
+- **Menata lingkungan belajar**: Sediakan ruang dan alat khusus belajar (lihat juga [aksesori ergonomis](/sns-affiliate-loop/id/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) dan pertahankan lingkungan yang memungkinkan belajar dengan fokus.
 - **Refleksi dan pencatatan**: Catat isi dan kemajuan belajar, lalu tinjau secara berkala. Ini efektif sebagai mekanisme pembentukan kebiasaan.
 
 ## Metode belajar yang efektif

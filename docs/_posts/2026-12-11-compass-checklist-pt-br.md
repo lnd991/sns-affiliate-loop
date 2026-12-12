@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
 ---
 
-Ao desenhar círculos, pode-se considerar introduzir um compasso. Antes de escolher, é importante confirmar o tamanho do círculo que se quer desenhar e onde ele será usado. Para confirmações relacionadas, consulte também a confirmação antes de introduzir a régua e a [confirmação antes de introduzir a lapiseira](/pt-br/2026/12/11/mechanical-pencil-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao desenhar círculos, pode-se considerar introduzir um compasso. Antes de escolher, é importante confirmar o tamanho do círculo que se quer desenhar e onde ele será usado. Para confirmações relacionadas, consulte também a confirmação antes de introduzir a régua e a [confirmação antes de introduzir a lapiseira](/sns-affiliate-loop/pt-br/2026/12/11/mechanical-pencil-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

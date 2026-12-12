@@ -54,7 +54,7 @@ Um die Verbindungsqualität bei der Heimarbeit zu erhalten und zu verbessern, fa
 - **Vergessene Übernahme der Einstellungen**: Die Routereinstellungen (WLAN-Name und Passwort) lassen sich nicht auf den neuen Anbieter übertragen, und die Einrichtung muss von Grund auf neu erfolgen. Notieren Sie die aktuellen Routereinstellungen vorab per Screenshot oder Notiz.
 - **Verbindungsprobleme durch geänderte IP-Adresse**: Wurde eine feste IP genutzt, können VPN oder Firmensysteme nicht mehr verbinden. Ursache sind fehlende Mitteilung der IP-Änderung oder fehlerhafte Einstellungen. Führen Sie nach Abschluss des Anbieterwechsels unbedingt einen Verbindungstest durch.
 
-Lesen Sie dazu auch die Artikel zu [Stromversorgung und Steckdosen bei der Heimarbeit](/de/2026/12/09/iteration-083-home-office-power/) und zu [Informationssicherheit bei der Heimarbeit](/de/2026/12/09/iteration-075-home-office-security/).
+Lesen Sie dazu auch die Artikel zu [Stromversorgung und Steckdosen bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-083-home-office-power/) und zu [Informationssicherheit bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-075-home-office-security/).
 
 ## Zusammenfassung
 

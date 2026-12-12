@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-有線LANで接続する機器が増えた場合、スイッチングハブの導入を検討することがあります。選ぶ前に、接続する機器の数と置き場所を確認しておくことが大切です。ケーブルの準備は[LANケーブルの導入前確認](/2026/12/11/lan-cable-checklist/)、接続まわりの整理は[USB-Cハブの導入前確認](/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
+有線LANで接続する機器が増えた場合、スイッチングハブの導入を検討することがあります。選ぶ前に、接続する機器の数と置き場所を確認しておくことが大切です。ケーブルの準備は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)、接続まわりの整理は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

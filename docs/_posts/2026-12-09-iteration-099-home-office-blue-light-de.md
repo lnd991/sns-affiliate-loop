@@ -35,7 +35,7 @@ Blaulichtfilter verhindern nicht mit Sicherheit eine Augenüberanstrengung. Verl
 - Den Winkel der Schreibtischlampe so wählen, dass das Licht nicht direkt auf den Bildschirm fällt
 - Den Raum nicht zu stark abdunkeln, um den Helligkeitsunterschied zum Bildschirm klein zu halten
 
-Zur Beleuchtung lesen Sie auch den [Artikel über die Schreibtischbeleuchtung](/de/2026/12/09/iteration-089-home-office-lighting/), zu Haltung und Bildschirmhöhe den Artikel über [Schreibtischhöhe und Haltung](/de/2026/12/09/iteration-106-home-office-posture/).
+Zur Beleuchtung lesen Sie auch den [Artikel über die Schreibtischbeleuchtung](/sns-affiliate-loop/de/2026/12/09/iteration-089-home-office-lighting/), zu Haltung und Bildschirmhöhe den Artikel über [Schreibtischhöhe und Haltung](/sns-affiliate-loop/de/2026/12/09/iteration-106-home-office-posture/).
 
 ## Zu beachten
 

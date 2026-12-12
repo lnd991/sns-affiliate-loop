@@ -20,7 +20,7 @@ Nel lavoro da casa, compreso quello svolto per attività secondarie, il mantenim
 
 ## Mantenere la motivazione nel lavoro da casa
 
-- **Revisione periodica**: fare periodicamente il punto e percepire la propria crescita (vedi anche la [gestione di sé nel lavoro da casa](/it/2026/12/09/iteration-130-home-office-self-management/)).
+- **Revisione periodica**: fare periodicamente il punto e percepire la propria crescita (vedi anche la [gestione di sé nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-130-home-office-self-management/)).
 - **Legame con i colleghi**: connettersi con comunità online e con altri colleghi per ridurre il senso di solitudine (vedi anche la collaborazione nei team remoti).
 - **Apprendimento e crescita**: imparare nuove competenze e percepire la propria crescita (vedi anche l'abitudine di studio nel lavoro da casa e nelle attività secondarie).
 

@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-441.svg
 ---
 
-When you decide the boundaries between work and rest, having one timing tool on hand makes it easier to switch. If you check a kitchen timer's timing range and alarm volume beforehand, it will work in more places. For a device to check the time constantly, see [desk clock before you buy](/en/2026/12/11/desk-clock-checklist/); for structuring your intervals, see [time management for working from home](/en/2026/12/09/iteration-108-home-office-scheduling/). This English edition does not carry the Japanese edition's affiliate link.
+When you decide the boundaries between work and rest, having one timing tool on hand makes it easier to switch. If you check a kitchen timer's timing range and alarm volume beforehand, it will work in more places. For a device to check the time constantly, see [desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/); for structuring your intervals, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

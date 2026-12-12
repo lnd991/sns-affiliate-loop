@@ -42,11 +42,11 @@ Saat duduk di kursi, patokannya adalah ketinggian di mana siku hampir membentuk 
 - Jangan menekan pergelangan tangan terlalu kuat ke sandaran pergelangan
 - Letakkan mouse tepat di samping keyboard dan operasikan dengan bahu tetap terbuka
 
-Cara memilih sandaran pergelangan dibahas di [artikel sandaran pergelangan](/id/2026/12/09/iteration-093-home-office-wrist-rest/), sedangkan perangkat input dibahas di artikel mouse dan keyboard.
+Cara memilih sandaran pergelangan dibahas di [artikel sandaran pergelangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/), sedangkan perangkat input dibahas di artikel mouse dan keyboard.
 
 ## Kebiasaan mengubah postur
 
-Berapa pun penyesuaiannya, jika posisi yang sama dilanjutkan, bebannya menumpuk. Berdirilah setiap satu jam dan gerakkan bahu serta leher. Untuk isi peregangan, lihat juga [artikel peregangan](/id/2026/12/09/iteration-102-home-office-stretch/).
+Berapa pun penyesuaiannya, jika posisi yang sama dilanjutkan, bebannya menumpuk. Berdirilah setiap satu jam dan gerakkan bahu serta leher. Untuk isi peregangan, lihat juga [artikel peregangan](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Ringkasan
 

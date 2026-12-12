@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-ページを平らに開いて書きたいとき、リングノートが使いやすくなります。リングの位置と紙の大きさが合っているかで、書き心地が変わります。ノートの選び方は[ノートの導入前確認](/2026/12/11/notebook-checklist/)、差し替えられるノートは[ルーズリーフの導入前確認](/2026/12/11/loose-leaf-checklist/)も参考にしてください。
+ページを平らに開いて書きたいとき、リングノートが使いやすくなります。リングの位置と紙の大きさが合っているかで、書き心地が変わります。ノートの選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、差し替えられるノートは[ルーズリーフの導入前確認](/sns-affiliate-loop/2026/12/11/loose-leaf-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

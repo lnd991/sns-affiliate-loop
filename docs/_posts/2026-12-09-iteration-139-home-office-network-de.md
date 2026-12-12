@@ -15,7 +15,7 @@ Im Homeoffice führt eine Störung der Leitung direkt zu einem Arbeitsausfall. D
 ## Kriterien für die Leitungsauswahl
 
 - **Geschwindigkeit und Stabilität**: Sorgen Sie für die für Videokonferenzen und Dateiübertragungen nötige Geschwindigkeit und legen Sie Wert auf eine stabile Verbindung.
-- **Anbieterwechsel**: Ist Ihre aktuelle Leitung instabil, erwägen Sie einen Anbieterwechsel oder einen Tarifwechsel (siehe auch [Vier Punkte, die Sie vor der Beauftragung eines Glasfaseranschlusses für zu Hause prüfen sollten](/de/2026/12/09/iteration-068-home-internet-line/) und Umstieg auf einen Glasfaseranschluss im Homeoffice und Formalitäten).
+- **Anbieterwechsel**: Ist Ihre aktuelle Leitung instabil, erwägen Sie einen Anbieterwechsel oder einen Tarifwechsel (siehe auch [Vier Punkte, die Sie vor der Beauftragung eines Glasfaseranschlusses für zu Hause prüfen sollten](/sns-affiliate-loop/de/2026/12/09/iteration-068-home-internet-line/) und Umstieg auf einen Glasfaseranschluss im Homeoffice und Formalitäten).
 - **Kabelgebunden oder drahtlos**: Nutzen Sie für wichtige Arbeiten LAN per Kabel und für mobile Geräte WLAN.
 
 ## Einrichtung der WLAN-Umgebung
@@ -28,7 +28,7 @@ Im Homeoffice führt eine Störung der Leitung direkt zu einem Arbeitsausfall. D
 
 - **WLAN-Passwort**: Setzen Sie ein starkes Passwort und ändern Sie es regelmäßig.
 - **Gastnetzwerk**: Richten Sie für Geräte von Gästen ein separates Gastnetzwerk ein.
-- **Firmware-Aktualisierung**: Halten Sie die Router-Firmware aktuell und beheben Sie Schwachstellen (siehe auch [Netzwerksicherheit im Homeoffice](/de/2026/12/09/iteration-116-home-office-network-security/)).
+- **Firmware-Aktualisierung**: Halten Sie die Router-Firmware aktuell und beheben Sie Schwachstellen (siehe auch [Netzwerksicherheit im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Eingrenzung nach Symptomen
 

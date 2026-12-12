@@ -43,7 +43,7 @@ Em expressões como «dá para ganhar dinheiro» ou «com certeza vai conseguir 
 - Taxa de adesão, exame e outros custos adicionais estão escritos
 - É possível confirmar a base das expressões de resultado
 
-Relacionado a isso, consulte também [coleta de informações e pesquisa de mercado para trabalho extra](/pt-br/2026/12/09/iteration-119-home-office-research/) e [gestão da informação e do conhecimento no teletrabalho](/pt-br/2026/12/09/iteration-121-home-office-knowledge/).
+Relacionado a isso, consulte também [coleta de informações e pesquisa de mercado para trabalho extra](/sns-affiliate-loop/pt-br/2026/12/09/iteration-119-home-office-research/) e [gestão da informação e do conhecimento no teletrabalho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Resumo
 

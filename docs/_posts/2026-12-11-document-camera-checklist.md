@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%89%E3%82%AD%E3%83%A5%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-書類や物を画面に写す場合、ドキュメントカメラの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。接続する機器の選び方は[在宅ワークのウェブカメラ](/2026/12/09/iteration-092-home-office-webcam/)、書類を読み取る準備は[スキャナーの導入前確認](/2026/12/11/scanner-checklist/)も参考にしてください。
+書類や物を画面に写す場合、ドキュメントカメラの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。接続する機器の選び方は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、書類を読み取る準備は[スキャナーの導入前確認](/sns-affiliate-loop/2026/12/11/scanner-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

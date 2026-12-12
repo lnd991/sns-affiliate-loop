@@ -46,7 +46,7 @@ Controllare le misure seguendo l'ordine delle cinque aree seguenti aiuta a non t
 
 Verificare anche la presenza di un software di sicurezza e, se non è installato, valutarne l'installazione. Il controllo non va fatto una volta sola: è buona abitudine ripeterlo quando si cambiano dispositivi o software.
 
-Per approfondire, consulta anche la [protezione dal phishing nel lavoro da casa](/it/2026/12/09/iteration-076-home-office-fraud/) e la [configurazione della sicurezza del Wi-Fi di casa](/it/2026/12/09/iteration-073-home-wifi-security/).
+Per approfondire, consulta anche la [protezione dal phishing nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-076-home-office-fraud/) e la [configurazione della sicurezza del Wi-Fi di casa](/sns-affiliate-loop/it/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Riepilogo
 

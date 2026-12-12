@@ -20,14 +20,14 @@ When working from home, including as a side job, staying motivated and keeping g
 
 ## Staying motivated when working from home
 
-- **Regular reflection**: Reflect regularly to feel your own growth (see also [Self-management for working from home](/en/2026/12/09/iteration-130-home-office-self-management/)).
-- **Connection with others**: Connect with online communities and peers to reduce feelings of isolation (see also [Remote team collaboration](/en/2026/12/09/iteration-131-home-office-collaboration/)).
+- **Regular reflection**: Reflect regularly to feel your own growth (see also [Self-management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-130-home-office-self-management/)).
+- **Connection with others**: Connect with online communities and peers to reduce feelings of isolation (see also [Remote team collaboration](/sns-affiliate-loop/en/2026/12/09/iteration-131-home-office-collaboration/)).
 - **Learning and growth**: Learn new skills and feel your own growth (see also Learning habits for working from home and side jobs).
 
 ## Home environment and staying motivated
 
 - **Home environment and motivation**: Integrate your home environment (see also Comprehensive design of the working environment at home) with staying motivated to secure a comfortable working environment.
-- **Stress management and motivation**: Integrate stress management (see also [Stress management for working from home](/en/2026/12/09/iteration-124-home-office-stress/)) with staying motivated to balance physical and mental health with productivity.
+- **Stress management and motivation**: Integrate stress management (see also [Stress management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-124-home-office-stress/)) with staying motivated to balance physical and mental health with productivity.
 
 ## Summary
 

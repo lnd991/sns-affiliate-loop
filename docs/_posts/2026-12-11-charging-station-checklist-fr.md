@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
 ---
 
-Lorsque vous chargez plusieurs appareils ensemble, vous pouvez envisager d'installer une station de charge. Avant de choisir, il est important de vérifier les appareils à charger et l'emplacement. Pour la charge par câble, consultez également [Vérification d'un chargeur USB avant l'achat](/fr/2026/12/11/usb-charger-checklist/), et pour la charge sans câble, consultez également [Vérification d'un chargeur sans fil avant l'achat](/fr/2026/12/11/wireless-charger-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous chargez plusieurs appareils ensemble, vous pouvez envisager d'installer une station de charge. Avant de choisir, il est important de vérifier les appareils à charger et l'emplacement. Pour la charge par câble, consultez également [Vérification d'un chargeur USB avant l'achat](/sns-affiliate-loop/fr/2026/12/11/usb-charger-checklist/), et pour la charge sans câble, consultez également [Vérification d'un chargeur sans fil avant l'achat](/sns-affiliate-loop/fr/2026/12/11/wireless-charger-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
 ---
 
-Lorsque vous connectez un ordinateur ou un périphérique, vous pouvez envisager l'achat d'un adaptateur de conversion. Avant de choisir, il est important de vérifier le type de connecteur à relier et les appareils compatibles. Pour les aspects liés à la connexion, consultez aussi la [vérification avant achat d'un hub USB-C](/fr/2026/12/11/usb-c-hub-checklist/), et pour la connexion vidéo, la [vérification avant achat d'un câble HDMI](/fr/2026/12/11/hdmi-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous connectez un ordinateur ou un périphérique, vous pouvez envisager l'achat d'un adaptateur de conversion. Avant de choisir, il est important de vérifier le type de connecteur à relier et les appareils compatibles. Pour les aspects liés à la connexion, consultez aussi la [vérification avant achat d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/), et pour la connexion vidéo, la [vérification avant achat d'un câble HDMI](/sns-affiliate-loop/fr/2026/12/11/hdmi-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

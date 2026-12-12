@@ -15,7 +15,7 @@ En el trabajo desde casa, los problemas de la línea se traducen directamente en
 ## Criterios de selección de la línea
 
 - **Velocidad y estabilidad**: asegure la velocidad necesaria para las videoconferencias y la transferencia de archivos, y dé prioridad a la estabilidad de la conexión.
-- **Cambio de operador o migración**: si la línea actual es inestable, considere un cambio de operador o una migración ([Consulte los 4 puntos antes de solicitar una línea óptica para el hogar](/es/2026/12/09/iteration-068-home-internet-line/), consulte también el cambio de línea óptica para el trabajo desde casa y los trámites administrativos).
+- **Cambio de operador o migración**: si la línea actual es inestable, considere un cambio de operador o una migración ([Consulte los 4 puntos antes de solicitar una línea óptica para el hogar](/sns-affiliate-loop/es/2026/12/09/iteration-068-home-internet-line/), consulte también el cambio de línea óptica para el trabajo desde casa y los trámites administrativos).
 - **Uso diferenciado de cable e inalámbrico**: utilice LAN por cable para los trabajos importantes y Wi-Fi para los dispositivos móviles.
 
 ## Preparación del entorno Wi-Fi
@@ -28,7 +28,7 @@ En el trabajo desde casa, los problemas de la línea se traducen directamente en
 
 - **Contraseña del Wi-Fi**: establezca una contraseña sólida y cámbiela periódicamente.
 - **Red de invitados**: separe una red de invitados para los dispositivos de las visitas.
-- **Actualización del firmware**: mantenga actualizado el firmware del router y tome medidas contra vulnerabilidades ([Consulte la seguridad de redes para el trabajo desde casa](/es/2026/12/09/iteration-116-home-office-network-security/)).
+- **Actualización del firmware**: mantenga actualizado el firmware del router y tome medidas contra vulnerabilidades ([Consulte la seguridad de redes para el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Aislar la causa según los síntomas
 

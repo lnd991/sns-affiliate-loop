@@ -38,7 +38,7 @@ Il sistema della fattura elettronica (invoice) è iniziato il 1º ottobre 2023. 
 
 Si conservano insieme ricevute e fatture, la data di acquisto, la destinazione d'uso e la base della ripartizione. Anche per i beni di modesto valore acquistati in contanti si annota quanto serve a dimostrare l'uso per l'attività. Non si riordina tutto insieme prima della dichiarazione dei redditi, ma si registra nel mese dell'acquisto.
 
-Correlati: consulta anche [Fatture e sistema Invoice giapponese](/it/2026/12/09/iteration-071-invoice-practice/) e [Gestione dell'orario di lavoro nel telelavoro e prevenzione del lavoro straordinario prolungato](/it/2026/12/09/iteration-072-telework-work-hours/).
+Correlati: consulta anche [Fatture e sistema Invoice giapponese](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/) e [Gestione dell'orario di lavoro nel telelavoro e prevenzione del lavoro straordinario prolungato](/sns-affiliate-loop/it/2026/12/09/iteration-072-telework-work-hours/).
 
 ## Riepilogo
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
 ---
 
-Ao transportar documentos separados, pode-se considerar a introdução de uma pasta transparente. Antes de escolher, é importante confirmar o tamanho dos documentos a inserir e o número de bolsos. Para métodos de encadernar documentos, consulte também o [fichário](/pt-br/2026/12/11/binder-checklist/); para guardar documentos em pé, consulte também o [suporte para arquivos](/pt-br/2026/12/11/file-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao transportar documentos separados, pode-se considerar a introdução de uma pasta transparente. Antes de escolher, é importante confirmar o tamanho dos documentos a inserir e o número de bolsos. Para métodos de encadernar documentos, consulte também o [fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/); para guardar documentos em pé, consulte também o [suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AB%E3%83%BC%E3%82%BA%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-ノートを差し替えながら使うと、順番の入れ替えや書き直しがしやすくなります。ルーズリーフは穴の間隔がとじ具と合っているかで、めくり心地が変わります。ノート全体の選び方は[ノートの導入前確認](/2026/12/11/notebook-checklist/)、書き込み用のペンは[ボールペンの導入前確認](/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
+ノートを差し替えながら使うと、順番の入れ替えや書き直しがしやすくなります。ルーズリーフは穴の間隔がとじ具と合っているかで、めくり心地が変わります。ノート全体の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、書き込み用のペンは[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

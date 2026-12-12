@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%99%A4%E6%B9%BF%E6%A9%9F&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-室内の湿度を下げる場合、除湿機の導入を検討することがあります。選ぶ前に、置き場所とタンクの扱いを確認しておくことが大切です。湿度を上げる家電は[卓上加湿器の導入前確認](/2026/12/11/desk-humidifier-checklist/)、空気まわりの家電は[小型空気清浄機の導入前確認](/2026/12/11/air-purifier-checklist/)も参考にしてください。
+室内の湿度を下げる場合、除湿機の導入を検討することがあります。選ぶ前に、置き場所とタンクの扱いを確認しておくことが大切です。湿度を上げる家電は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)、空気まわりの家電は[小型空気清浄機の導入前確認](/sns-affiliate-loop/2026/12/11/air-purifier-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

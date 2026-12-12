@@ -36,7 +36,7 @@ image: /assets/img/post-078.svg
 3. 无论哪种，都要确认是否满足操作系统的支持情况和运行要求
 4. 确认保修和退货条件后再决定购买
 
-相关内容请参阅[在家办公电脑的更新与维护](/zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/)和“在家办公的鼠标与键盘”。
+相关内容请参阅[在家办公电脑的更新与维护](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/)和“在家办公的鼠标与键盘”。
 
 ## 总结
 

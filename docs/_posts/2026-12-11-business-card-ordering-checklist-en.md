@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 ---
 
-If business cards contain errors in the printed information or deficiencies in the print-ready data, they will need to be remade. Deciding what to check before ordering makes proofing and delivery-date management easier. The ordering procedure for printed items is also covered in [Steps for checking business New Year card printing](/en/2026/12/11/business-new-year-card-printing/). This English edition does not carry the Japanese edition's affiliate link.
+If business cards contain errors in the printed information or deficiencies in the print-ready data, they will need to be remade. Deciding what to check before ordering makes proofing and delivery-date management easier. The ordering procedure for printed items is also covered in [Steps for checking business New Year card printing](/sns-affiliate-loop/en/2026/12/11/business-new-year-card-printing/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Items to check before ordering
 

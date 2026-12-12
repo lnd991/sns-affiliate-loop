@@ -20,7 +20,7 @@ Si vous tirez des recettes d'un télétravail et d'une activité secondaire, la 
 
 ## Planification financière
 
-- **Estimation de l'investissement initial** : Planifiez soigneusement l'investissement initial nécessaire pour démarrer l'activité secondaire (équipement, aménagement de l'environnement, etc.) (voir aussi [Organisation des périphériques et choix d'un hub USB](/fr/2026/12/09/iteration-105-home-office-peripherals/) et « Accessoires ergonomiques »).
+- **Estimation de l'investissement initial** : Planifiez soigneusement l'investissement initial nécessaire pour démarrer l'activité secondaire (équipement, aménagement de l'environnement, etc.) (voir aussi [Organisation des périphériques et choix d'un hub USB](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/) et « Accessoires ergonomiques »).
 - **Report des fonds** : Planifiez comment reporter les recettes de l'activité secondaire vers les fonds (investissement dans l'activité secondaire, frais de subsistance, épargne).
 - **Économies et gestion des dépenses** : Gérez les dépenses de l'activité secondaire et réduisez les dépenses inutiles.
 

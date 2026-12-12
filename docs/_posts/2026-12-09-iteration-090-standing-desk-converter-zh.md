@@ -35,7 +35,7 @@ image: /assets/img/post-090.svg
 - 在容易打滑的地面上，确保器具不会移动
 - 感到头晕或疼痛时，立即坐下休息
 
-站立办公的效果因人而异。根据身体状况，多坐一段时间也没有问题。此外，请参考桌面高度与姿势和[拉伸](/zh-cn/2026/12/09/iteration-102-home-office-stretch/)。
+站立办公的效果因人而异。根据身体状况，多坐一段时间也没有问题。此外，请参考桌面高度与姿势和[拉伸](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-102-home-office-stretch/)。
 
 ## 引入前的检查
 

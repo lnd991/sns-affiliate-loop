@@ -37,7 +37,7 @@ O filtro é eficaz contra olhares de lugares distantes, mas tem limites quando a
 - Se o brilho da tela estiver muito alto, é mais fácil ser visto por olhares alheios
 - A espessura do filtro pode dificultar fechar o notebook
 
-Sobre a posição da tela e a iluminação, consulte também o [artigo sobre iluminação de mesa](/pt-br/2026/12/09/iteration-089-home-office-lighting/); sobre medidas de rede, o [artigo sobre segurança de Wi-Fi](/pt-br/2026/12/09/iteration-073-home-wifi-security/).
+Sobre a posição da tela e a iluminação, consulte também o [artigo sobre iluminação de mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-089-home-office-lighting/); sobre medidas de rede, o [artigo sobre segurança de Wi-Fi](/sns-affiliate-loop/pt-br/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Resumo
 

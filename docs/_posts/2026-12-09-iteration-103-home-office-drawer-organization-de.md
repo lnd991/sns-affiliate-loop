@@ -43,7 +43,7 @@ Messen Sie die Größe der Dinge, bevor Sie Aufbewahrungsmittel kaufen. Werden d
 - Alle drei Monate den Inhalt durchsehen und Unnötiges entsorgen
 - Vor dem Kauf von Neuem einen Platz dafür festlegen
 
-Für die Ordnung des gesamten Schreibtischs lesen Sie auch den Artikel über die Schreibtischorganisation, und für den Umgang mit Dokumenten den [Artikel über Dokumentenverwaltung](/de/2026/12/09/iteration-126-home-office-data/).
+Für die Ordnung des gesamten Schreibtischs lesen Sie auch den Artikel über die Schreibtischorganisation, und für den Umgang mit Dokumenten den [Artikel über Dokumentenverwaltung](/sns-affiliate-loop/de/2026/12/09/iteration-126-home-office-data/).
 
 ## Zusammenfassung
 

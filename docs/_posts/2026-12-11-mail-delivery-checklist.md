@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
 affiliate_advertiser: "める配くん"
 ---
 
-在宅ワークや副業の発信では、読者や顧客への案内をメールで届ける場合があります。メール配信を利用する前に、配信先リストの入手経路と同意の取り方、配信停止の手続きを確認しておくことが大切です。発信の企画は[コンテンツマーケティングの進め方](/2026/12/09/iteration-132-home-office-content-marketing/)、顧客対応の記録は[在宅ワークのクライアント対応](/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
+在宅ワークや副業の発信では、読者や顧客への案内をメールで届ける場合があります。メール配信を利用する前に、配信先リストの入手経路と同意の取り方、配信停止の手続きを確認しておくことが大切です。発信の企画は[コンテンツマーケティングの進め方](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 
 ## 利用前の確認項目
 

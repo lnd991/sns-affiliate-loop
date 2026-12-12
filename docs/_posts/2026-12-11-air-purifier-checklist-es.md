@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 ---
 
-Si está pensando en instalar un purificador de aire pequeño en la zona de su escritorio, es importante comprobar la ubicación y el método de mantenimiento antes de elegirlo. Como comprobaciones relacionadas, consulte también la [comprobación previa a la instalación de un humidificador de escritorio](/es/2026/12/11/desk-humidifier-checklist/) y la organización del escritorio en el trabajo desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si está pensando en instalar un purificador de aire pequeño en la zona de su escritorio, es importante comprobar la ubicación y el método de mantenimiento antes de elegirlo. Como comprobaciones relacionadas, consulte también la [comprobación previa a la instalación de un humidificador de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-humidifier-checklist/) y la organización del escritorio en el trabajo desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

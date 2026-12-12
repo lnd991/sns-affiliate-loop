@@ -27,7 +27,7 @@ Sebelum terhubung, periksa hal-hal berikut.
 | Koneksi otomatis | Apakah pengaturan sudah membuat VPN aktif otomatis saat terhubung ke Wi-Fi |
 | Kecepatan komunikasi | Apakah tidak mengganggu rapat atau transfer file saat VPN terhubung dan saat terputus |
 
-Saat menggunakan Wi-Fi publik, pastikan titik akses yang akan dihubungi adalah yang benar, dan gunakan juga komunikasi HTTPS. Untuk pengaturan Wi-Fi itu sendiri, lihat juga [Mengatur keamanan Wi-Fi rumah](/id/2026/12/09/iteration-073-home-wifi-security/).
+Saat menggunakan Wi-Fi publik, pastikan titik akses yang akan dihubungi adalah yang benar, dan gunakan juga komunikasi HTTPS. Untuk pengaturan Wi-Fi itu sendiri, lihat juga [Mengatur keamanan Wi-Fi rumah](/sns-affiliate-loop/id/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Memisahkan masalah saat terjadi gangguan
 

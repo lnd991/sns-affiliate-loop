@@ -15,13 +15,13 @@ Molte persone guadagnano lavorando da casa o svolgendo attività secondarie, ma 
 ## Preparazione prima di iniziare l'attività secondaria
 
 - **Scopo e obiettivi dell'attività secondaria**: chiarire lo scopo (aumentare il reddito, fare esperienza, acquisire competenze, ecc.) e fissare un obiettivo economico.
-- **Verifica di competenze e risorse**: valutare l'orientamento dell'attività secondaria sfruttando le competenze attuali, e verificare le attrezzature necessarie (vedi anche [Organizzare le periferiche e come scegliere un hub USB](/it/2026/12/09/iteration-105-home-office-peripherals/), [Accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) e la gestione delle spese (vedi anche [Contabilizzazione delle spese e fatturazione per i liberi professionisti](/it/2026/12/09/iteration-115-home-office-freelance-business/)).
+- **Verifica di competenze e risorse**: valutare l'orientamento dell'attività secondaria sfruttando le competenze attuali, e verificare le attrezzature necessarie (vedi anche [Organizzare le periferiche e come scegliere un hub USB](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/), [Accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) e la gestione delle spese (vedi anche [Contabilizzazione delle spese e fatturazione per i liberi professionisti](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Verifiche legali e fiscali**: all'avvio dell'attività secondaria, verificare il trattamento fiscale in base al tipo di reddito (reddito d'impresa o reddito diverso). Per l'eventuale necessità di apertura e comunicazione, consultare un professionista.
 
 ## Preparare l'ambiente di lavoro da casa
 
-- **Spazio di lavoro**: assicurarsi uno spazio dedicato all'attività secondaria e chiarire il confine con il lavoro principale (vedi anche [Equilibrio tra lavoro e vita privata nel lavoro da casa](/it/2026/12/09/iteration-113-home-office-work-life-balance/)). Preparare un ambiente che favorisca la concentrazione (vedi anche [Concentrazione nel lavoro da casa](/it/2026/12/09/iteration-117-home-office-focus/)).
-- **Scrivania e attrezzature**: procurarsi le attrezzature necessarie (vedi anche [Organizzare le periferiche e come scegliere un hub USB](/it/2026/12/09/iteration-105-home-office-peripherals/), [Accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) e predisporre un ambiente che permetta di distinguere l'uso tra lavoro principale e attività secondaria.
+- **Spazio di lavoro**: assicurarsi uno spazio dedicato all'attività secondaria e chiarire il confine con il lavoro principale (vedi anche [Equilibrio tra lavoro e vita privata nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-113-home-office-work-life-balance/)). Preparare un ambiente che favorisca la concentrazione (vedi anche [Concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/)).
+- **Scrivania e attrezzature**: procurarsi le attrezzature necessarie (vedi anche [Organizzare le periferiche e come scegliere un hub USB](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/), [Accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) e predisporre un ambiente che permetta di distinguere l'uso tra lavoro principale e attività secondaria.
 - **Gestione del tempo**: distribuire in modo pianificato il tempo tra lavoro principale e attività secondaria e riservare blocchi di tempo per quest'ultima.
 
 ## Come iniziare l'attività secondaria
@@ -32,15 +32,15 @@ Molte persone guadagnano lavorando da casa o svolgendo attività secondarie, ma 
 
 ## Continuare e sviluppare l'attività secondaria
 
-- **Gestione dei ricavi**: gestire adeguatamente ricavi e spese (vedi anche [Contabilizzazione delle spese e fatturazione per i liberi professionisti](/it/2026/12/09/iteration-115-home-office-freelance-business/)) e svolgere gli adempimenti fiscali.
+- **Gestione dei ricavi**: gestire adeguatamente ricavi e spese (vedi anche [Contabilizzazione delle spese e fatturazione per i liberi professionisti](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/)) e svolgere gli adempimenti fiscali.
 - **Valutare la scalabilità**: quando aumentano gli ordini e il know-how, valutare opzioni di sviluppo come l'ampliamento del business o la formazione di un team.
-- **Equilibrio tra attività secondaria e lavoro principale**: se il carico dell'attività secondaria diventa eccessivo, rivedere la distribuzione del tempo e dei ricavi (vedi anche [Equilibrio tra lavoro e vita privata nel lavoro da casa](/it/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Equilibrio tra attività secondaria e lavoro principale**: se il carico dell'attività secondaria diventa eccessivo, rivedere la distribuzione del tempo e dei ricavi (vedi anche [Equilibrio tra lavoro e vita privata nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Riepilogo
 
 - Chiarire scopo e obiettivi dell'attività secondaria e pianificare nella fase di preparazione
-- Preparare l'ambiente di lavoro da casa (vedi anche [Accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [Concentrazione nel lavoro da casa](/it/2026/12/09/iteration-117-home-office-focus/)) per l'attività secondaria e il lavoro principale
-- Fare attenzione alla gestione del tempo e delle spese (vedi anche [Contabilizzazione delle spese e fatturazione per i liberi professionisti](/it/2026/12/09/iteration-115-home-office-freelance-business/))
+- Preparare l'ambiente di lavoro da casa (vedi anche [Accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [Concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/)) per l'attività secondaria e il lavoro principale
+- Fare attenzione alla gestione del tempo e delle spese (vedi anche [Contabilizzazione delle spese e fatturazione per i liberi professionisti](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/))
 - Iniziare da piccoli risultati e ampliare gradualmente la scala
 - Mantenere l'equilibrio tra attività secondaria e lavoro principale e renderla sostenibile
 

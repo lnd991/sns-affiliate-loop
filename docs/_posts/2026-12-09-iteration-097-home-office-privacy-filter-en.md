@@ -37,7 +37,7 @@ A filter is effective against glances from a seat away from the screen, but it h
 - Raising the screen brightness too much makes the screen easier to see from the side
 - The filter's thickness can make some laptop PCs hard to close
 
-For screen placement and lighting, please also refer to the [desk lighting article](/en/2026/12/09/iteration-089-home-office-lighting/), and for network measures, the [Wi-Fi security article](/en/2026/12/09/iteration-073-home-wifi-security/).
+For screen placement and lighting, please also refer to the [desk lighting article](/sns-affiliate-loop/en/2026/12/09/iteration-089-home-office-lighting/), and for network measures, the [Wi-Fi security article](/sns-affiliate-loop/en/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Summary
 

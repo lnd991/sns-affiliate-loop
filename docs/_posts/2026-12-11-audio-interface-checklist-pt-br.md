@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
 ---
 
-Antes de comprar uma interface de áudio, primeiro anote o que será conectado. Partindo da ideia de que microfone e instrumentos vão às entradas, e caixas de som e fones de ouvido às saídas, confirmar se a quantidade e o formato dos conectores são suficientes facilita a escolha. Para o básico sobre entrada, veja também a [verificação antes da compra do microfone de PC](/pt-br/2026/12/11/pc-microphone-checklist/); para verificar perto dos ouvidos, a verificação antes da compra do fone de ouvido. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Antes de comprar uma interface de áudio, primeiro anote o que será conectado. Partindo da ideia de que microfone e instrumentos vão às entradas, e caixas de som e fones de ouvido às saídas, confirmar se a quantidade e o formato dos conectores são suficientes facilita a escolha. Para o básico sobre entrada, veja também a [verificação antes da compra do microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para verificar perto dos ouvidos, a verificação antes da compra do fone de ouvido. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

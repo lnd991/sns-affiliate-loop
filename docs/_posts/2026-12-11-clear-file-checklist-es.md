@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
 ---
 
-Cuando separa documentos para llevarlos consigo, a veces se considera la posibilidad de introducir una funda transparente. Antes de elegirla, es importante confirmar el tamaño de los documentos que se guardarán y el número de bolsillos. Para el método de archivar documentos, consulte también la [comprobación antes de introducir un archivador](/es/2026/12/11/binder-checklist/); para guardar documentos de pie, la [comprobación antes de introducir un soporte de archivos](/es/2026/12/11/file-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando separa documentos para llevarlos consigo, a veces se considera la posibilidad de introducir una funda transparente. Antes de elegirla, es importante confirmar el tamaño de los documentos que se guardarán y el número de bolsillos. Para el método de archivar documentos, consulte también la [comprobación antes de introducir un archivador](/sns-affiliate-loop/es/2026/12/11/binder-checklist/); para guardar documentos de pie, la [comprobación antes de introducir un soporte de archivos](/sns-affiliate-loop/es/2026/12/11/file-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirla
 

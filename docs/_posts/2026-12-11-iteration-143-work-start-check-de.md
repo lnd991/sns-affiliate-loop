@@ -26,7 +26,7 @@ Die Prüfung erfolgt jedes Mal in derselben Reihenfolge über die folgenden 5 Pu
 
 ## Strom und Aufladen prüfen
 
-Zunächst prüfen wir den Strombereich. Beim Laptop schauen wir nicht nur auf den Akkustand, sondern auch, ob das Ladekabel sicher angeschlossen ist. Beim Desktop-PC und Monitor achten wir nicht nur darauf, ob ein Bild erscheint, sondern auch, ob ein Kabel an Tischbein oder Schublade hängen bleibt. Bei Geräten, die warm werden, prüfen wir zusätzlich, ob vor den Lufteinlässen etwas abgelegt ist. Die Prüfung rund um den Strom wird auch im Artikel über die [Prüfung von Stromversorgung und Steckdosen](/de/2026/12/09/iteration-083-home-office-power/) behandelt.
+Zunächst prüfen wir den Strombereich. Beim Laptop schauen wir nicht nur auf den Akkustand, sondern auch, ob das Ladekabel sicher angeschlossen ist. Beim Desktop-PC und Monitor achten wir nicht nur darauf, ob ein Bild erscheint, sondern auch, ob ein Kabel an Tischbein oder Schublade hängen bleibt. Bei Geräten, die warm werden, prüfen wir zusätzlich, ob vor den Lufteinlässen etwas abgelegt ist. Die Prüfung rund um den Strom wird auch im Artikel über die [Prüfung von Stromversorgung und Steckdosen](/sns-affiliate-loop/de/2026/12/09/iteration-083-home-office-power/) behandelt.
 
 ## Verbindung und Werkzeuge prüfen
 
@@ -34,11 +34,11 @@ Als Nächstes die Verbindung. Wir prüfen nicht nur, ob eine Verbindung besteht,
 
 ## Unterlagen und Arbeitsplatz vorbereiten
 
-Wir prüfen auch, ob die benötigten Unterlagen sofort zu öffnen sind. Bei Dateien in freigegebenen Ordnern oder in der Cloud verringert sich die Suchzeit, wenn wir eine einheitliche Art des Öffnens festlegen, sodass sie sich über Datum oder Projektnamen statt über Eigennamen finden lassen. Auf dem Schreibtisch bleibt nur, was heute gebraucht wird; die Reste des Vortags werden aufgeräumt. Bildschirmposition, Stuhlhöhe und Raumlicht stellen wir zu Arbeitsbeginn einmalig ein. Zusammen mit den Ideen zur Anordnung aus dem Artikel über die [Schreibtischorganisation](/de/2026/12/09/iteration-087-home-office-desk-organization/) wird die Vorbereitung jeden Morgen stabiler.
+Wir prüfen auch, ob die benötigten Unterlagen sofort zu öffnen sind. Bei Dateien in freigegebenen Ordnern oder in der Cloud verringert sich die Suchzeit, wenn wir eine einheitliche Art des Öffnens festlegen, sodass sie sich über Datum oder Projektnamen statt über Eigennamen finden lassen. Auf dem Schreibtisch bleibt nur, was heute gebraucht wird; die Reste des Vortags werden aufgeräumt. Bildschirmposition, Stuhlhöhe und Raumlicht stellen wir zu Arbeitsbeginn einmalig ein. Zusammen mit den Ideen zur Anordnung aus dem Artikel über die [Schreibtischorganisation](/sns-affiliate-loop/de/2026/12/09/iteration-087-home-office-desk-organization/) wird die Vorbereitung jeden Morgen stabiler.
 
 ## Wie sich der Check durchhalten lässt
 
-Die Prüfpunkte werden an einem gut sichtbaren Ort befestigt, etwa auf einem Notizzettel oder einem Haftzettel neben dem Bildschirm. Werden es mehr Punkte, teilen wir sie in solche, die täglich zu sehen sind, und solche, die einmal pro Woche genügen. So lässt sich zum Beispiel die Software-Aktualisierung auf eine wöchentliche Prüfung verschieben, während nur die grundlegende Prüfung von Strom und Verbindung als täglicher Punkt bleibt. Bei einem Punkt mit Störung notieren wir noch am selben Tag kurz Ursache und Gegenmaßnahme; das erleichtert die Eingrenzung, wenn derselbe Fehler erneut auftritt. Auch die [Checkliste zur Schreibtischumgebung](/de/2026/12/09/iteration-067-home-desk-checklist/) lässt sich als Prüfung beim Einrichten ergänzend nutzen.
+Die Prüfpunkte werden an einem gut sichtbaren Ort befestigt, etwa auf einem Notizzettel oder einem Haftzettel neben dem Bildschirm. Werden es mehr Punkte, teilen wir sie in solche, die täglich zu sehen sind, und solche, die einmal pro Woche genügen. So lässt sich zum Beispiel die Software-Aktualisierung auf eine wöchentliche Prüfung verschieben, während nur die grundlegende Prüfung von Strom und Verbindung als täglicher Punkt bleibt. Bei einem Punkt mit Störung notieren wir noch am selben Tag kurz Ursache und Gegenmaßnahme; das erleichtert die Eingrenzung, wenn derselbe Fehler erneut auftritt. Auch die [Checkliste zur Schreibtischumgebung](/sns-affiliate-loop/de/2026/12/09/iteration-067-home-desk-checklist/) lässt sich als Prüfung beim Einrichten ergänzend nutzen.
 
 ## Zusammenfassung
 

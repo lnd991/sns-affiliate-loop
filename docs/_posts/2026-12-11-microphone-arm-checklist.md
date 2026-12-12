@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-マイクをデスクの上に置く場合、マイクアームの導入を検討することがあります。選ぶ前に、取り付け場所と対応するマイクを確認しておくことが大切です。マイク本体の確認は[PCマイクの導入前確認](/2026/12/11/pc-microphone-checklist/)、音声全体の確認は[Web会議の音声チェック](/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+マイクをデスクの上に置く場合、マイクアームの導入を検討することがあります。選ぶ前に、取り付け場所と対応するマイクを確認しておくことが大切です。マイク本体の確認は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、音声全体の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
 ## 導入前の確認項目
 

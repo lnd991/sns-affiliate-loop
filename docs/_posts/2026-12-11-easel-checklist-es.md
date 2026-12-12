@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-341.svg
 ---
 
-Cuando quiera mostrar documentos en posición vertical, un caballete le evita tener que sostenerlos con la mano. Que el tamaño de lo que va a colocar y la amplitud del lugar de instalación coincidan es el punto clave al elegir. Para leer de pie, consulte también [Antes de comprar un atril](/es/2026/12/11/book-stand-checklist/); para ideas de exposición, el soporte para tarjetas de nombre. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando quiera mostrar documentos en posición vertical, un caballete le evita tener que sostenerlos con la mano. Que el tamaño de lo que va a colocar y la amplitud del lugar de instalación coincidan es el punto clave al elegir. Para leer de pie, consulte también [Antes de comprar un atril](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/); para ideas de exposición, el soporte para tarjetas de nombre. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la compra
 

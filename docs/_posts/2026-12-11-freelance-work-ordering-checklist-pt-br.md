@@ -14,7 +14,7 @@ Quando você terceiriza a criação de sites, design, redação, produção de v
 
 ## Confirmar as premissas da terceirização
 
-Primeiro, deixe claros o objetivo e o entregável do trabalho a ser solicitado. Sobre a criação e a melhoria de sites, consulte também [o que confirmar antes de criar um site para renda extra](/pt-br/2026/12/09/iteration-141-home-office-hp/); sobre o planejamento do conteúdo a publicar, «Como conduzir o marketing de conteúdo» também pode servir de referência. A forma de proceder de quem recebe trabalhos como renda extra é tratada em «Como começar um trabalho paralelo».
+Primeiro, deixe claros o objetivo e o entregável do trabalho a ser solicitado. Sobre a criação e a melhoria de sites, consulte também [o que confirmar antes de criar um site para renda extra](/sns-affiliate-loop/pt-br/2026/12/09/iteration-141-home-office-hp/); sobre o planejamento do conteúdo a publicar, «Como conduzir o marketing de conteúdo» também pode servir de referência. A forma de proceder de quem recebe trabalhos como renda extra é tratada em «Como começar um trabalho paralelo».
 
 ## Itens a organizar antes da solicitação
 

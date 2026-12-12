@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%B1%A5%E6%AD%B4%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-応募の書類をそろえるとき、履歴書の項目が抜けていると提出後に気づくことになります。書く項目と写真の扱いを先に決めておくと、書き直しを減らせます。職歴を詳しく書く書類は[職務経歴書の導入前確認](/2026/12/11/work-history-checklist/)、応募書類の保管は[クリアファイルの導入前確認](/2026/12/11/clear-file-checklist/)も参考にしてください。
+応募の書類をそろえるとき、履歴書の項目が抜けていると提出後に気づくことになります。書く項目と写真の扱いを先に決めておくと、書き直しを減らせます。職歴を詳しく書く書類は[職務経歴書の導入前確認](/sns-affiliate-loop/2026/12/11/work-history-checklist/)、応募書類の保管は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

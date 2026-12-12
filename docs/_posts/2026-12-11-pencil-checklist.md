@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%89%9B%E7%AD%86&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-下書きやメモを書く場合、鉛筆の導入を検討することがあります。選ぶ前に、書く内容の範囲と置き場所を確認しておくことが大切です。書く場所の準備は[ノートの導入前確認](/2026/12/11/notebook-checklist/)、印を付ける道具は[蛍光ペンの導入前確認](/2026/12/11/highlighter-checklist/)も参考にしてください。
+下書きやメモを書く場合、鉛筆の導入を検討することがあります。選ぶ前に、書く内容の範囲と置き場所を確認しておくことが大切です。書く場所の準備は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、印を付ける道具は[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

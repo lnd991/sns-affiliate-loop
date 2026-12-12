@@ -43,7 +43,7 @@ Per espressioni come «si può guadagnare» o «si ottengono sicuramente incaric
 - Sono indicati costi aggiuntivi come quota di iscrizione e tassa d'esame
 - È possibile verificare la base delle dichiarazioni sui risultati
 
-Correlati: puoi consultare anche [Raccolta di informazioni e ricerca di mercato sul lavoro secondario](/it/2026/12/09/iteration-119-home-office-research/) e [Gestione delle informazioni e delle conoscenze per il lavoro da casa](/it/2026/12/09/iteration-121-home-office-knowledge/).
+Correlati: puoi consultare anche [Raccolta di informazioni e ricerca di mercato sul lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-119-home-office-research/) e [Gestione delle informazioni e delle conoscenze per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Riepilogo
 

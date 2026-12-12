@@ -35,7 +35,7 @@ image: /assets/img/post-081.svg
 3. **ከፋይል ታሪክ መመለስ**
    - «ማዋቀሪያዎች» → «ማሻሻያና ደኅንነት» → «ምትኬ» → «የፋይል ታሪክ» በመሆን «የግል ፋይሎችን መልስ» የሚለውን ይጫኑ፣ ከማስቀመጫ ቦታው አስፈላጊ ፋይሎችን መርጠው ይመልሱ።
 
-በተያያዥ ሁኔታ፣ [የቤት ውስጥ ሥራ ፒሲ ማሻሻያና ጥገና](/am/2026/12/09/iteration-079-home-office-pc-maintenance/) እና [የዴስክ መሳቢያ ማደራጀት](/am/2026/12/09/iteration-103-home-office-drawer-organization/) የሚሉትንም ይመልከቱ።
+በተያያዥ ሁኔታ፣ [የቤት ውስጥ ሥራ ፒሲ ማሻሻያና ጥገና](/sns-affiliate-loop/am/2026/12/09/iteration-079-home-office-pc-maintenance/) እና [የዴስክ መሳቢያ ማደራጀት](/sns-affiliate-loop/am/2026/12/09/iteration-103-home-office-drawer-organization/) የሚሉትንም ይመልከቱ።
 
 ## ማጠቃለያ
 

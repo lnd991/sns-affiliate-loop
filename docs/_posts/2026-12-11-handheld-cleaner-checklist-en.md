@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
 ---
 
-When clearing up small debris that has fallen around your desk, you may consider introducing a handheld cleaner. Before choosing one, it is important to check the cleaning range and placement. For organizing around your desk, also refer to home-office desk organization, and for managing paper documents, see also [shredder before you buy](/en/2026/12/11/shredder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When clearing up small debris that has fallen around your desk, you may consider introducing a handheld cleaner. Before choosing one, it is important to check the cleaning range and placement. For organizing around your desk, also refer to home-office desk organization, and for managing paper documents, see also [shredder before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

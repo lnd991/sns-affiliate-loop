@@ -21,13 +21,13 @@ En el trabajo en casa y en las actividades paralelas realizadas desde casa, la c
 ## Práctica de la colaboración a distancia
 
 - **Reuniones periódicas**: celebrar reuniones en línea periódicas y compartir el progreso y los problemas (véase también Cómo llevar a cabo reuniones en línea).
-- **Compartir archivos y documentos**: unificar el almacenamiento en la nube y la gestión de documentos para facilitar el intercambio de archivos (véase también [Gestión de datos en el teletrabajo](/es/2026/12/09/iteration-126-home-office-data/)).
-- **Gestión de tareas**: utilizar herramientas de gestión de proyectos y de tareas para visualizar las tareas y los plazos (véase también [Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Compartir archivos y documentos**: unificar el almacenamiento en la nube y la gestión de documentos para facilitar el intercambio de archivos (véase también [Gestión de datos en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/)).
+- **Gestión de tareas**: utilizar herramientas de gestión de proyectos y de tareas para visualizar las tareas y los plazos (véase también [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integración del entorno doméstico y la colaboración en equipo
 
 - **Entorno doméstico y colaboración**: integrar el entorno en casa (véase también Diseño integral del entorno de trabajo en casa) con la colaboración en equipo para apoyar el trabajo conjunto.
-- **Gestión del tiempo y colaboración**: integrar la gestión del tiempo (véase también [Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/)) con la colaboración para lograr una colaboración eficiente.
+- **Gestión del tiempo y colaboración**: integrar la gestión del tiempo (véase también [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)) con la colaboración para lograr una colaboración eficiente.
 
 ## Resumen
 

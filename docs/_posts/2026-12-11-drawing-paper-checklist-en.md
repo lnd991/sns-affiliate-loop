@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
 ---
 
-The thickness of drawing paper you need depends on what you'll draw and which art materials you'll use, so deciding what you'll draw first makes it easier to choose. Paper thickness also affects layering color and how you use an eraser, so it is reassuring to do a test drawing before deciding how much you need. For how paper shows through or how to trace, see also the tracing paper buying guide; for color-coding and marking, see also the [highlighter buying guide](/en/2026/12/11/highlighter-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+The thickness of drawing paper you need depends on what you'll draw and which art materials you'll use, so deciding what you'll draw first makes it easier to choose. Paper thickness also affects layering color and how you use an eraser, so it is reassuring to do a test drawing before deciding how much you need. For how paper shows through or how to trace, see also the tracing paper buying guide; for color-coding and marking, see also the [highlighter buying guide](/sns-affiliate-loop/en/2026/12/11/highlighter-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

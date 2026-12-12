@@ -20,9 +20,9 @@ Continuer à acquérir de nouvelles compétences en télétravail ou dans une ac
 
 ## Concevoir une habitude d'apprentissage
 
-- **Réservation d'un temps d'apprentissage régulier** : consacrez un temps fixe, chaque jour et chaque semaine, à l'apprentissage. En télétravail, aménagez un environnement propice à la concentration au bureau ([accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), voir aussi) tout en réservant des blocs de temps pour l'apprentissage.
+- **Réservation d'un temps d'apprentissage régulier** : consacrez un temps fixe, chaque jour et chaque semaine, à l'apprentissage. En télétravail, aménagez un environnement propice à la concentration au bureau ([accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), voir aussi) tout en réservant des blocs de temps pour l'apprentissage.
 - **Commencer par de petites habitudes** : commencez par une quantité facile à tenir, par exemple 15 minutes par jour, puis construisez une habitude durable. Il est important de la maintenir comme une habitude, sans dépendre de la motivation.
-- **Aménagement de l'environnement d'apprentissage** : aménagez un espace et des outils dédiés à l'apprentissage ([accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), voir aussi) et maintenez un environnement propice à une étude concentrée.
+- **Aménagement de l'environnement d'apprentissage** : aménagez un espace et des outils dédiés à l'apprentissage ([accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), voir aussi) et maintenez un environnement propice à une étude concentrée.
 - **Retour et enregistrement** : enregistrez le contenu et les progrès de votre apprentissage, et faites régulièrement le point. C'est efficace comme mécanisme d'ancrage de l'habitude.
 
 ## Méthodes d'apprentissage efficaces

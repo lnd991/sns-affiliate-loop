@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
 ---
 
-When you put a sharpened pencil into a pencil case, the lead can break or get dirty. How well a pencil cap stays on depends on whether it matches the thickness of the pencil. For choosing a pencil, see [Pencil before you buy](/en/2026/12/11/pencil-checklist/); for a sharpening tool, see [Pencil sharpener before you buy](/en/2026/12/11/pencil-sharpener-checklist/) as well. This English edition does not carry the Japanese edition's affiliate link.
+When you put a sharpened pencil into a pencil case, the lead can break or get dirty. How well a pencil cap stays on depends on whether it matches the thickness of the pencil. For choosing a pencil, see [Pencil before you buy](/sns-affiliate-loop/en/2026/12/11/pencil-checklist/); for a sharpening tool, see [Pencil sharpener before you buy](/sns-affiliate-loop/en/2026/12/11/pencil-sharpener-checklist/) as well. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

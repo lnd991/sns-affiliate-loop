@@ -41,7 +41,7 @@ Die Prüfpunkte je Masche sind folgende.
 | Support-Betrug | Kontakt im Namen eines Supportcenters | Ist der Kontaktweg offiziell; nicht blind der auf dem Bildschirm angezeigten Nummer vertrauen |
 | One-Click-Betrug | Rechnung im Namen einer Nutzungsgebühr o. Ä. | Ob Rechnungsinhalt und Vertragsstatus übereinstimmen, im offiziellen Mitgliedsbereich prüfen |
 
-Lesen Sie dazu auch [Informationssicherheitsmaßnahmen bei der Heimarbeit](/de/2026/12/09/iteration-075-home-office-security/) und [Sicherheit im heimischen WLAN einrichten](/de/2026/12/09/iteration-073-home-wifi-security/).
+Lesen Sie dazu auch [Informationssicherheitsmaßnahmen bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-075-home-office-security/) und [Sicherheit im heimischen WLAN einrichten](/sns-affiliate-loop/de/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Zusammenfassung
 

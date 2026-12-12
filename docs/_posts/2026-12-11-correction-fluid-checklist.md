@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BF%AE%E6%AD%A3%E6%B6%B2&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-書き間違えた字を塗って消すとき、修正液は細い範囲にも向いています。塗り方と乾かし方を先に決めておくと、上から書き直すときににじみにくくなります。テープで直す方法は[修正テープの導入前確認](/2026/12/11/correction-tape-checklist/)、書く道具は[ボールペンの導入前確認](/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
+書き間違えた字を塗って消すとき、修正液は細い範囲にも向いています。塗り方と乾かし方を先に決めておくと、上から書き直すときににじみにくくなります。テープで直す方法は[修正テープの導入前確認](/sns-affiliate-loop/2026/12/11/correction-tape-checklist/)、書く道具は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

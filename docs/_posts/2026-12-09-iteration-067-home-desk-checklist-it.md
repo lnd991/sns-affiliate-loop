@@ -40,7 +40,7 @@ Prima di iniziare, verificare la luminosità del piano di lavoro e del display, 
 
 Le linee guida prevedono una visita medica per il lavoro con apparecchiature informatiche a cura del datore di lavoro quando, ad esempio, si usa il display o la tastiera per almeno 4 ore al giorno. Se rientri in questa forma di lavoro, verifica con il datore di lavoro o con il committente. Se continuano dolori a occhi o spalle, consulta una struttura sanitaria senza decidere da solo.
 
-Correlato: consulta anche [sedia per il lavoro da casa](/it/2026/12/09/iteration-077-home-office-chair/) e [concentrazione nel lavoro da casa](/it/2026/12/09/iteration-117-home-office-focus/).
+Correlato: consulta anche [sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/) e [concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/).
 
 ## Riepilogo
 

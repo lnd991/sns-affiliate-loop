@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
 ---
 
-Before you buy an audio interface, first write out what you will connect. Assuming that microphones and instruments go into input jacks and that speakers and headphones go into output jacks, checking whether you have enough jacks in the right shapes makes the choice easier. For microphone basics, see [PC microphone before you buy](/en/2026/12/11/pc-microphone-checklist/); for checking at your ears, an earphone before-you-buy check is also helpful. This English edition does not carry the Japanese edition's affiliate link.
+Before you buy an audio interface, first write out what you will connect. Assuming that microphones and instruments go into input jacks and that speakers and headphones go into output jacks, checking whether you have enough jacks in the right shapes makes the choice easier. For microphone basics, see [PC microphone before you buy](/sns-affiliate-loop/en/2026/12/11/pc-microphone-checklist/); for checking at your ears, an earphone before-you-buy check is also helpful. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

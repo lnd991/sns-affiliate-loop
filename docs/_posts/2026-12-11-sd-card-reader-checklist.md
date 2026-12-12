@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=SD%E3%82%AB%E3%83%BC%E3%83%89%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-SDカードの中の写真やデータを機器に取り込む場合、SDカードリーダーの導入を検討することがあります。選ぶ前に、読み込むカードの種類と接続方法を確認しておくことが大切です。保存先の準備は[外付けSSDの導入前確認](/2026/12/11/external-ssd-checklist/)、接続する機器の確認は[タブレットの導入前確認](/2026/12/11/tablet-checklist/)も参考にしてください。
+SDカードの中の写真やデータを機器に取り込む場合、SDカードリーダーの導入を検討することがあります。選ぶ前に、読み込むカードの種類と接続方法を確認しておくことが大切です。保存先の準備は[外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)、接続する機器の確認は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

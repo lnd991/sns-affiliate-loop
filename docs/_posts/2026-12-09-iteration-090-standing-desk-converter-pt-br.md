@@ -35,7 +35,7 @@ O conversor de mesa para trabalho em pé é um equipamento que se coloca sobre a
 - Em pisos escorregadios, evite que o equipamento se mova
 - Se sentir tontura ou dor, sente-se e descanse imediatamente
 
-Os efeitos do trabalho em pé variam de pessoa para pessoa. Conforme sua condição de saúde, não há problema em aumentar o tempo sentado. Para mais informações, consulte também o texto sobre altura da mesa e postura e o guia de [Alongamentos](/pt-br/2026/12/09/iteration-102-home-office-stretch/).
+Os efeitos do trabalho em pé variam de pessoa para pessoa. Conforme sua condição de saúde, não há problema em aumentar o tempo sentado. Para mais informações, consulte também o texto sobre altura da mesa e postura e o guia de [Alongamentos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Verificação antes de adotar
 

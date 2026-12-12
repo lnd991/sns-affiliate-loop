@@ -20,8 +20,8 @@ image: /assets/img/post-130.svg
 
 ## 居家作业中的自我管理
 
-- **时间区块**：将作业时间分块，明确区分专注时间和休息时间（也请参照[居家工作的时间管理](/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）。
-- **任务可视化**：用待办事项清单或看板等方式将任务可视化，掌握进度（也请参照[居家工作的数据管理](/zh-cn/2026/12/09/iteration-126-home-office-data/)）。
+- **时间区块**：将作业时间分块，明确区分专注时间和休息时间（也请参照[居家工作的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）。
+- **任务可视化**：用待办事项清单或看板等方式将任务可视化，掌握进度（也请参照[居家工作的数据管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-126-home-office-data/)）。
 - **回顾与改善**：定期进行回顾，找出自我管理的改善点。
 
 ## 居家环境与自我管理的结合

@@ -44,7 +44,7 @@ Im Homeoffice erledigen Tools die Kommunikation, Besprechungen, den Dateiaustaus
 - Bei vertraulichen Informationen prüfen Sie Speicherort und Zugriffsrechte.
 - Zu viele Tools bedeuten mehr Orte zum Nachschauen und damit mehr Aufwand.
 
-Wie Sie Besprechungen abhalten, behandelt der [Artikel über Online-Meetings](/de/2026/12/09/iteration-107-home-office-communication/); zur Audio-Umgebung lesen Sie auch den [Artikel über das Headset](/de/2026/12/09/iteration-098-home-office-headset/).
+Wie Sie Besprechungen abhalten, behandelt der [Artikel über Online-Meetings](/sns-affiliate-loop/de/2026/12/09/iteration-107-home-office-communication/); zur Audio-Umgebung lesen Sie auch den [Artikel über das Headset](/sns-affiliate-loop/de/2026/12/09/iteration-098-home-office-headset/).
 
 ## Zusammenfassung
 

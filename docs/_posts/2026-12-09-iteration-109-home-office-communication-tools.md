@@ -45,7 +45,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 機密情報を扱う場合は、保存場所とアクセス権限を確認します。
 - ツールを増やしすぎると、確認する場所が増えて負担になります。
 
-会議の進め方は[オンラインミーティングの記事](/2026/12/09/iteration-107-home-office-communication/)、音声環境は[ヘッドセットの記事](/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
+会議の進め方は[オンラインミーティングの記事](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/)、音声環境は[ヘッドセットの記事](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
 
 ## まとめ
 

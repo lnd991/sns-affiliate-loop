@@ -35,7 +35,7 @@ Nous organisons comment choisir l'alimentation électrique et les prises pour le
 - **Si le disjoncteur disjoncte** : débranchez tous les appareils à l'origine du problème de la prise, réenclenchez le disjoncteur une fois, puis rebranchez les appareils un à un en vérifiant la charge.
 - **Odeur ou déformation de la prise** : débranchez immédiatement l'appareil de la prise et demandez une inspection à un électricien agréé. Une réparation par soi-même est dangereuse.
 
-À titre connexe, consultez aussi le changement de ligne de fibre optique en télétravail et les démarches administratives ainsi que [l'organisation des câbles en télétravail](/fr/2026/12/09/iteration-085-home-office-cable-management/).
+À titre connexe, consultez aussi le changement de ligne de fibre optique en télétravail et les démarches administratives ainsi que [l'organisation des câbles en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Résumé
 

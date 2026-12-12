@@ -28,7 +28,7 @@ affiliate_advertiser: "MillenVPN"
 | 自動接続 | Wi-Fiに接続したときに自動でVPNが有効になる設定になっているか |
 | 通信速度 | VPN接続時と切断時で、会議やファイル転送に支障がないか |
 
-公衆Wi-Fiを利用するときは、接続するアクセスポイントが正しいものかを確認し、HTTPS通信を併用します。Wi-Fi自体の設定は[自宅Wi-Fiのセキュリティを設定する](/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+公衆Wi-Fiを利用するときは、接続するアクセスポイントが正しいものかを確認し、HTTPS通信を併用します。Wi-Fi自体の設定は[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
 
 ## トラブル時の切り分け
 
@@ -39,7 +39,7 @@ affiliate_advertiser: "MillenVPN"
 3. 回線を変えて（自宅回線と携帯回線など）症状が変わるか確認する
 4. 会議など重要な作業では、接続の安定を優先し、必要に応じて有線接続や自宅からの作業に切り替える
 
-ネットワーク全体の対策は[在宅ワークのネットワークセキュリティ](/2026/12/09/iteration-116-home-office-network-security/)、最低限の対策は[在宅ワークの情報セキュリティ対策](/2026/12/09/iteration-075-home-office-security/)も参考にしてください。
+ネットワーク全体の対策は[在宅ワークのネットワークセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/)、最低限の対策は[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)も参考にしてください。
 
 ## まとめ
 

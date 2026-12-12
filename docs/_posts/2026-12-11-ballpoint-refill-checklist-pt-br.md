@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
 ---
 
-Quando a tinta fica fraca de tanto escrever, há a opção de trocar só a carga, sem trocar o corpo. Se a carga encaixa bem depende de o modelo do corpo e o comprimento da carga combinarem. Para escolher o corpo, consulte também o [guia da caneta esferográfica](/pt-br/2026/12/11/ballpoint-pen-checklist/); para reabastecer a tinta, o guia da tinta de caneta-tinteiro. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando a tinta fica fraca de tanto escrever, há a opção de trocar só a carga, sem trocar o corpo. Se a carga encaixa bem depende de o modelo do corpo e o comprimento da carga combinarem. Para escolher o corpo, consulte também o [guia da caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/); para reabastecer a tinta, o guia da tinta de caneta-tinteiro. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

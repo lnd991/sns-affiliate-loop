@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 ---
 
-Wenn Sie im Homeoffice konzentriert arbeiten, kann die Beantwortung geschäftlicher Anrufe zu kurz kommen. Bei der Nutzung einer Rufumleitung können Sie Lücken in der telefonischen Erreichbarkeit vermeiden, indem Sie Umleitungsziel, Annahmezeiten und die Art der Notizaufzeichnung vorab festlegen. Zur Kundenkommunikation im Homeoffice lesen Sie auch den Artikel zur Kundenbetreuung im Homeoffice, und zur Terminabstimmung das [Vorgehen bei der Terminabstimmung](/de/2026/12/11/meeting-scheduling-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie im Homeoffice konzentriert arbeiten, kann die Beantwortung geschäftlicher Anrufe zu kurz kommen. Bei der Nutzung einer Rufumleitung können Sie Lücken in der telefonischen Erreichbarkeit vermeiden, indem Sie Umleitungsziel, Annahmezeiten und die Art der Notizaufzeichnung vorab festlegen. Zur Kundenkommunikation im Homeoffice lesen Sie auch den Artikel zur Kundenbetreuung im Homeoffice, und zur Terminabstimmung das [Vorgehen bei der Terminabstimmung](/sns-affiliate-loop/de/2026/12/11/meeting-scheduling-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Nutzung
 

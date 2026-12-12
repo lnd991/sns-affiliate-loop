@@ -43,7 +43,7 @@ image: /assets/img/post-069.svg
 - የመግቢያ ክፍያና የምርመራ ክፍያ የመሳሰሉ ተጨማሪ ወጪዎች ተጽፈዋል
 - የውጤት አባባሎች መሠረት ማረጋገጥ ይቻላል
 
-በተያያዘም [የጎን ሥራ መረጃ መሰብሰብና የገበያ ጥናት](/am/2026/12/09/iteration-119-home-office-research/) እና [የቤት ሥራ መረጃና ዕውቀት አስተዳደር](/am/2026/12/09/iteration-121-home-office-knowledge/) ንም ይመልከቱ።
+በተያያዘም [የጎን ሥራ መረጃ መሰብሰብና የገበያ ጥናት](/sns-affiliate-loop/am/2026/12/09/iteration-119-home-office-research/) እና [የቤት ሥራ መረጃና ዕውቀት አስተዳደር](/sns-affiliate-loop/am/2026/12/09/iteration-121-home-office-knowledge/) ንም ይመልከቱ።
 
 ## ማጠቃለያ
 

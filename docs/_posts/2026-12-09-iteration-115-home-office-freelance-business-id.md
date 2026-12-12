@@ -14,7 +14,7 @@ Bagi freelancer yang memperoleh penghasilan dari bekerja dari rumah atau pekerja
 
 ## Dasar pencatatan biaya
 
-- **Memahami biaya**: Pahami pengeluaran yang terkait usaha, seperti meja, kursi, PC, periferal, monitor, lampu, buku, dan perangkat lunak yang digunakan untuk bekerja dari rumah. Penting untuk memeriksa dari sudut pandang «apakah bisa dijadikan biaya» sebelum membeli (lihat juga aksesori ergonomis serta [cara merapikan periferal dan memilih USB hub](/id/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Memahami biaya**: Pahami pengeluaran yang terkait usaha, seperti meja, kursi, PC, periferal, monitor, lampu, buku, dan perangkat lunak yang digunakan untuk bekerja dari rumah. Penting untuk memeriksa dari sudut pandang «apakah bisa dijadikan biaya» sebelum membeli (lihat juga aksesori ergonomis serta [cara merapikan periferal dan memilih USB hub](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Menyimpan struk**: Untuk pengeluaran terkait pekerjaan, rapikan dan simpan struk serta catatan pembayaran. Pengeluaran tanpa struk bisa sulit diakui sebagai biaya.
 - **Mengklasifikasikan biaya**: Kelompokkan ke kategori biaya perpajakan seperti biaya cetakan, biaya perjalanan, biaya komunikasi, dan biaya perlengkapan habis pakai. Pertimbangkan juga penggunaan perangkat lunak akuntansi atau spreadsheet.
 
@@ -22,7 +22,7 @@ Bagi freelancer yang memperoleh penghasilan dari bekerja dari rumah atau pekerja
 
 - **Pengeluaran untuk lingkungan meja kerja**: Pastikan apakah PC, monitor, kursi, meja, dan aksesori (lihat juga aksesori ergonomis) yang dibeli untuk bekerja dari rumah digunakan untuk usaha, lalu tentukan apakah dapat dicatat sebagai biaya.
 - **Pembelian peralatan rumah tangga dan furnitur**: Apakah pengeluaran untuk perbaikan pekerjaan menjadi biaya usaha ditentukan oleh proporsi penggunaan pribadi dan usaha. Terkadang diperlukan perhitungan proporsional (alokasi).
-- **Biaya komunikasi**: Catat bagian penggunaan usaha dari lingkungan komunikasi yang mahal (lihat juga [4 hal yang perlu dipastikan sebelum berlangganan internet optik di rumah](/id/2026/12/09/iteration-068-home-internet-line/)), saluran internet, dan komunikasi seluler.
+- **Biaya komunikasi**: Catat bagian penggunaan usaha dari lingkungan komunikasi yang mahal (lihat juga [4 hal yang perlu dipastikan sebelum berlangganan internet optik di rumah](/sns-affiliate-loop/id/2026/12/09/iteration-068-home-internet-line/)), saluran internet, dan komunikasi seluler.
 
 ## Praktik prosedur penagihan
 

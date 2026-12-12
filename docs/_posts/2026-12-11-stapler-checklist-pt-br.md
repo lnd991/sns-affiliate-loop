@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
 ---
 
-Ao juntar e grampear documentos, pode-se considerar a introdução de um grampeador. Antes de escolher, é importante confirmar o escopo dos documentos a grampear e o local de armazenamento. Para o modo de encadernar documentos, consulte também a [confirmação antes de introduzir o fichário](/pt-br/2026/12/11/binder-checklist/); para o modo de alinhar documentos, a [confirmação antes de introduzir a guilhotina de papel](/pt-br/2026/12/11/paper-cutter-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao juntar e grampear documentos, pode-se considerar a introdução de um grampeador. Antes de escolher, é importante confirmar o escopo dos documentos a grampear e o local de armazenamento. Para o modo de encadernar documentos, consulte também a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/); para o modo de alinhar documentos, a [confirmação antes de introduzir a guilhotina de papel](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

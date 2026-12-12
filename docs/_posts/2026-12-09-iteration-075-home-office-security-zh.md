@@ -46,7 +46,7 @@ image: /assets/img/post-075.svg
 
 同时还要确认是否有安全对策软件，未导入时应考虑导入。检查不要做一次就结束，应养成在更换设备或软件时重新确认的习惯。
 
-另外，请参阅“居家办公的网络钓鱼对策”和[设置家庭Wi-Fi安全](/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
+另外，请参阅“居家办公的网络钓鱼对策”和[设置家庭Wi-Fi安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
 
 ## 总结
 

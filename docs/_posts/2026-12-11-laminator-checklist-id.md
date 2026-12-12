@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
 ---
 
-Jika Anda ingin membungkus dokumen dengan film, Anda mungkin mempertimbangkan membeli laminator. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dilaminasi dan tempat meletakkannya. Untuk penyimpanan dokumen, lihat [konfirmasi sebelum membeli kotak dokumen](/id/2026/12/11/document-case-checklist/); untuk persiapan kartu nama untuk pekerjaan, lihat juga prosedur pemesanan kartu nama untuk pekerjaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda ingin membungkus dokumen dengan film, Anda mungkin mempertimbangkan membeli laminator. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dilaminasi dan tempat meletakkannya. Untuk penyimpanan dokumen, lihat [konfirmasi sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk persiapan kartu nama untuk pekerjaan, lihat juga prosedur pemesanan kartu nama untuk pekerjaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum membeli
 

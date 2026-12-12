@@ -35,7 +35,7 @@ On ne peut pas affirmer que le filtrage de la lumière bleue prévient la fatigu
 - Choisir un angle tel que la lumière de la lampe de bureau ne se reflète pas directement sur l'écran
 - Ne pas assombrir excessivement la pièce, et réduire l'écart de luminosité avec l'écran
 
-Pour l'éclairage, consultez l'[article sur l'éclairage de bureau](/fr/2026/12/09/iteration-089-home-office-lighting/) ; pour la posture et la hauteur de l'écran, consultez aussi [la hauteur du bureau et la posture](/fr/2026/12/09/iteration-106-home-office-posture/).
+Pour l'éclairage, consultez l'[article sur l'éclairage de bureau](/sns-affiliate-loop/fr/2026/12/09/iteration-089-home-office-lighting/) ; pour la posture et la hauteur de l'écran, consultez aussi [la hauteur du bureau et la posture](/sns-affiliate-loop/fr/2026/12/09/iteration-106-home-office-posture/).
 
 ## Points d'attention
 

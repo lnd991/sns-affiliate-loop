@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-プロジェクターの導入を検討する場合、選ぶ前に置き場所と接続方法を確認しておくことが大切です。画面まわりの準備は[モバイルディスプレイの導入前確認](/2026/12/11/portable-monitor-checklist/)、接続まわりの準備は[HDMIケーブルの導入前確認](/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
+プロジェクターの導入を検討する場合、選ぶ前に置き場所と接続方法を確認しておくことが大切です。画面まわりの準備は[モバイルディスプレイの導入前確認](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/)、接続まわりの準備は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

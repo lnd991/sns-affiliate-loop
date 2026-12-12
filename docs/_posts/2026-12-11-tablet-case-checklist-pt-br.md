@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-245.svg
 ---
 
-Ao guardar o tablet dentro de uma capa, você pode considerar a adoção de uma capa para tablet. Antes de escolher, é importante confirmar o tamanho do tablet compatível e a forma de encaixe. Para escolher o tablet, veja também a [verificação antes de comprar um tablet](/pt-br/2026/12/11/tablet-checklist/); para confirmar como apoiá-lo, veja também a verificação antes de usar um suporte para tablet. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao guardar o tablet dentro de uma capa, você pode considerar a adoção de uma capa para tablet. Antes de escolher, é importante confirmar o tamanho do tablet compatível e a forma de encaixe. Para escolher o tablet, veja também a [verificação antes de comprar um tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/); para confirmar como apoiá-lo, veja também a verificação antes de usar um suporte para tablet. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da adoção
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9B%B2%E7%B7%9A%E5%AE%9A%E8%A6%
 affiliate_advertiser: "Amazon"
 ---
 
-地図やグラフのように、直線では描けない曲線を手で描く場面があります。曲線定規は、当てる位置を決めてから線を引くことで、つなぎ目がなめらかになります。直線を引く道具は[定規の導入前確認](/2026/12/11/ruler-checklist/)、角度を確かめる道具は[三角定規の導入前確認](/2026/12/11/triangle-ruler-checklist/)も参考にしてください。
+地図やグラフのように、直線では描けない曲線を手で描く場面があります。曲線定規は、当てる位置を決めてから線を引くことで、つなぎ目がなめらかになります。直線を引く道具は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)、角度を確かめる道具は[三角定規の導入前確認](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

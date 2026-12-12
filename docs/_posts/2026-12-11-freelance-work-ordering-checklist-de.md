@@ -14,7 +14,7 @@ Wenn Sie Website-Erstellung, Design, Texte, Videoproduktion und Ähnliches ausla
 
 ## Voraussetzungen der Vergabe prüfen
 
-Zuerst machen Sie Zweck und Ergebnis der zu vergebenden Arbeit klar. Für Erstellung und Verbesserung einer Website lesen Sie auch die [Checks, bevor Sie eine Website für das Nebengeschäft erstellen](/de/2026/12/09/iteration-141-home-office-hp/), und zur Planung der Inhalte den Artikel über die Vorgehensweise beim Content-Marketing. Wie man als Auftragnehmer im Nebengeschäft vorgeht, behandelt der Artikel über den Einstieg ins Nebengeschäft.
+Zuerst machen Sie Zweck und Ergebnis der zu vergebenden Arbeit klar. Für Erstellung und Verbesserung einer Website lesen Sie auch die [Checks, bevor Sie eine Website für das Nebengeschäft erstellen](/sns-affiliate-loop/de/2026/12/09/iteration-141-home-office-hp/), und zur Planung der Inhalte den Artikel über die Vorgehensweise beim Content-Marketing. Wie man als Auftragnehmer im Nebengeschäft vorgeht, behandelt der Artikel über den Einstieg ins Nebengeschäft.
 
 ## Punkte, die vor der Vergabe geordnet werden
 

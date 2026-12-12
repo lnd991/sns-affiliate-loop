@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
 ---
 
-Lorsqu'on veut repérer où l'on en est dans un livre, on envisage parfois l'adoption d'un marque-page. Avant de choisir, il est important de vérifier l'étendue des livres à marquer et l'emplacement. Pour la préparation de l'endroit où écrire, consultez aussi la vérification avant adoption d'un carnet, et pour la façon de lire un livre posé debout, [la vérification avant adoption d'un support de livre](/fr/2026/12/11/book-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on veut repérer où l'on en est dans un livre, on envisage parfois l'adoption d'un marque-page. Avant de choisir, il est important de vérifier l'étendue des livres à marquer et l'emplacement. Pour la préparation de l'endroit où écrire, consultez aussi la vérification avant adoption d'un carnet, et pour la façon de lire un livre posé debout, [la vérification avant adoption d'un support de livre](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'adoption
 

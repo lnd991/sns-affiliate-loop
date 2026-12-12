@@ -26,14 +26,14 @@ Avec l'installation du télétravail, la frontière entre travail et vie privée
 
 ## Garantir les pauses et le temps privé
 
-- **Pauses assurées** : Prenez l'habitude de quitter le bureau pendant le déjeuner, les courtes pauses et à la fin du travail. Combinez le rangement du bureau (voir aussi [Rangement des tiroirs du bureau](/fr/2026/12/09/iteration-103-home-office-drawer-organization/)) et la garantie des temps de pause.
+- **Pauses assurées** : Prenez l'habitude de quitter le bureau pendant le déjeuner, les courtes pauses et à la fin du travail. Combinez le rangement du bureau (voir aussi [Rangement des tiroirs du bureau](/sns-affiliate-loop/fr/2026/12/09/iteration-103-home-office-drawer-organization/)) et la garantie des temps de pause.
 - **Communication asynchrone** : Selon la situation avec votre famille ou votre équipe, distinguez la communication synchrone et la communication asynchrone pour ne pas gêner le travail.
 - **Temps pour les loisirs et l'amélioration de soi** : Réservez du temps pour des loisirs, de l'exercice et votre amélioration personnelle en dehors du travail afin d'améliorer la qualité de vie. Dormez et reposez-vous suffisamment, et alternez clairement travail et repos.
 
 ## Concilier activité secondaire et emploi principal
 
 - **Budgetisation du temps** : Si vous avez à la fois un emploi principal et une activité secondaire, estimez à l'avance le budget de temps et établissez une routine de bascule.
-- **Limitation des horaires de l'activité secondaire** : Limitez-la aux jours de congé et aux moments libres pour qu'elle n'empiète pas sur les horaires de votre emploi principal. Envisagez aussi de séparer l'environnement de travail (voir aussi [Accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) entre l'activité secondaire et l'emploi principal.
+- **Limitation des horaires de l'activité secondaire** : Limitez-la aux jours de congé et aux moments libres pour qu'elle n'empiète pas sur les horaires de votre emploi principal. Envisagez aussi de séparer l'environnement de travail (voir aussi [Accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) entre l'activité secondaire et l'emploi principal.
 - **Moments de révision** : Revoyez régulièrement la répartition du temps entre travail, activité secondaire et vie privée, et ajustez-la si la charge est déséquilibrée.
 
 ## Résumé

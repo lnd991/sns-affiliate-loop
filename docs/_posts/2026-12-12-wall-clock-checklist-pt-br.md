@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
 ---
 
-O relógio de parede permite saber as horas apenas levantando o olhar enquanto trabalha, por isso é indicado para quem quer liberar espaço sobre a mesa. Porém, se a altura e a direção da instalação não forem definidas, a luz pode refletir e dificultar a leitura. Para consultar as horas de perto, veja também o [guia do relógio de mesa](/pt-br/2026/12/11/desk-clock-checklist/); para organizar o dia, veja o [guia de gestão do tempo no trabalho em casa](/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+O relógio de parede permite saber as horas apenas levantando o olhar enquanto trabalha, por isso é indicado para quem quer liberar espaço sobre a mesa. Porém, se a altura e a direção da instalação não forem definidas, a luz pode refletir e dificultar a leitura. Para consultar as horas de perto, veja também o [guia do relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para organizar o dia, veja o [guia de gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da instalação
 

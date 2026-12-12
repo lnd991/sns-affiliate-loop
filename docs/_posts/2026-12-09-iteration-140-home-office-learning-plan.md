@@ -17,7 +17,7 @@ affiliate_advertiser: "CJ School"
 
 - **目標設定**: 何を学びたいか、いつまでに達成したいかを具体的に決めます。
 - **優先順位付け**: 在宅作業に直結するスキルから優先的に学びます。
-- **時間配分**: 毎週の学習時間を確保し、無理のない計画を立てます（[在宅ワークの時間管理](/2026/12/09/iteration-108-home-office-scheduling/)も参照）。
+- **時間配分**: 毎週の学習時間を確保し、無理のない計画を立てます（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参照）。
 
 ## スキルアップの方法
 
@@ -27,9 +27,9 @@ affiliate_advertiser: "CJ School"
 
 ## 学習環境の整備
 
-- **集中できる場所**: 学習専用のスペースを確保し、集中できる環境を整えます（[在宅ワークの作業環境の総合設計](/2026/12/09/iteration-122-home-office-environment/)も参照）。
-- **デバイスとツール**: 学習に必要なデバイスとソフトウェアを準備します（[在宅ワークのデバイス選定と手入れ](/2026/12/09/iteration-138-home-office-device-maintenance/)も参照）。
-- **記録と振り返り**: 学習内容を記録・整理し、後から振り返れるようにします（[在宅ワークの情報管理と知識管理](/2026/12/09/iteration-121-home-office-knowledge/)、[在宅ワークのデータ管理](/2026/12/09/iteration-126-home-office-data/)も参照）。
+- **集中できる場所**: 学習専用のスペースを確保し、集中できる環境を整えます（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参照）。
+- **デバイスとツール**: 学習に必要なデバイスとソフトウェアを準備します（[在宅ワークのデバイス選定と手入れ](/sns-affiliate-loop/2026/12/09/iteration-138-home-office-device-maintenance/)も参照）。
+- **記録と振り返り**: 学習内容を記録・整理し、後から振り返れるようにします（[在宅ワークの情報管理と知識管理](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)、[在宅ワークのデータ管理](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)も参照）。
 
 ## 週次で見直す学習の記録
 

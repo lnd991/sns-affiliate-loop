@@ -16,7 +16,7 @@ Para adquirir novas habilidades enquanto se continua o trabalho remoto ou a rend
 
 - **Definição de metas**: decida de forma concreta o que quer aprender e até quando quer alcançar.
 - **Priorização**: aprenda primeiro as habilidades diretamente ligadas ao trabalho remoto.
-- **Distribuição do tempo**: garanta o tempo de estudo semanal e monte um plano viável (veja também a [gestão do tempo no trabalho remoto](/pt-br/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Distribuição do tempo**: garanta o tempo de estudo semanal e monte um plano viável (veja também a [gestão do tempo no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Como se qualificar
 
@@ -27,8 +27,8 @@ Para adquirir novas habilidades enquanto se continua o trabalho remoto ou a rend
 ## Preparação do ambiente de estudo
 
 - **Um lugar para se concentrar**: garanta um espaço dedicado ao estudo e prepare um ambiente de concentração (veja também o planejamento geral do ambiente de trabalho em casa).
-- **Dispositivos e ferramentas**: prepare os dispositivos e softwares necessários para o estudo (veja também a [seleção e manutenção de dispositivos no trabalho remoto](/pt-br/2026/12/09/iteration-138-home-office-device-maintenance/)).
-- **Registro e revisão**: registre e organize o conteúdo estudado para poder revisá-lo depois (veja também a [gestão da informação e do conhecimento no trabalho remoto](/pt-br/2026/12/09/iteration-121-home-office-knowledge/) e a [gestão de dados no trabalho remoto](/pt-br/2026/12/09/iteration-126-home-office-data/)).
+- **Dispositivos e ferramentas**: prepare os dispositivos e softwares necessários para o estudo (veja também a [seleção e manutenção de dispositivos no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-138-home-office-device-maintenance/)).
+- **Registro e revisão**: registre e organize o conteúdo estudado para poder revisá-lo depois (veja também a [gestão da informação e do conhecimento no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-121-home-office-knowledge/) e a [gestão de dados no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/)).
 
 ## Registro de estudos revisado semanalmente
 

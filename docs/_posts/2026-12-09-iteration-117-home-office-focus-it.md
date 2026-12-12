@@ -14,13 +14,13 @@ Con il passaggio al lavoro da casa è venuta meno la limitazione della concentra
 
 ## Creare un ambiente per la concentrazione
 
-- **Scrivania minimale**: tenere sulla scrivania solo ciò che si usa nello stesso momento e riporre il resto (vedi anche [organizzazione delle periferiche e scelta dell'hub USB](/it/2026/12/09/iteration-105-home-office-peripherals/) e [accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Meno oggetti ci sono sulla scrivania, meno l'attenzione tende a disperdersi.
+- **Scrivania minimale**: tenere sulla scrivania solo ciò che si usa nello stesso momento e riporre il resto (vedi anche [organizzazione delle periferiche e scelta dell'hub USB](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/) e [accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Meno oggetti ci sono sulla scrivania, meno l'attenzione tende a disperdersi.
 - **Separare le notifiche**: nelle ore di concentrazione bloccare temporaneamente le notifiche e garantire il tempo da dedicare al lavoro concentrato. Sistemare tipi e frequenza delle notifiche.
-- **Separazione visiva**: separare visivamente l'ambiente di lavoro da quello privato rende più fluido il passaggio alla concentrazione (vedi anche [equilibrio tra lavoro e vita privata nel lavoro da casa](/it/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Separazione visiva**: separare visivamente l'ambiente di lavoro da quello privato rende più fluido il passaggio alla concentrazione (vedi anche [equilibrio tra lavoro e vita privata nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Abitudini per la concentrazione
 
-- **Tecnica del pomodoro**: il ciclo di 25 minuti di lavoro più 5 minuti di pausa aumenta la concentrazione (vedi anche [gestione del tempo nel lavoro da casa](/it/2026/12/09/iteration-108-home-office-scheduling/)). Permette di cambiare ritmo di concentrazione in unità brevi.
+- **Tecnica del pomodoro**: il ciclo di 25 minuti di lavoro più 5 minuti di pausa aumenta la concentrazione (vedi anche [gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)). Permette di cambiare ritmo di concentrazione in unità brevi.
 - **Immersione in un solo compito**: smettere di fare multitasking e ritagliare il tempo per concentrarsi su un solo compito. Si evita il calo di attenzione dovuto al cambio di attività.
 - **Fissare momenti regolari di concentrazione**: ogni giorno bloccare il tempo dedicabile alla concentrazione e garantirlo come impegno in agenda. È importante una concentrazione continua accompagnata dal senso di soddisfazione.
 - **Controllo dell'ambiente prima di concentrarsi**: prima di iniziare verificare l'ambiente (illuminazione, rumore, notifiche) e sistemare ciò che può ostacolare la concentrazione.
@@ -28,12 +28,12 @@ Con il passaggio al lavoro da casa è venuta meno la limitazione della concentra
 ## Pratiche per evitare il multitasking
 
 - **Dare priorità ai compiti**: procedere per fasi, dall'ideazione all'esecuzione, favorisce una concentrazione profonda.
-- **Condividere le ore di concentrazione**: condividere le ore di concentrazione con la famiglia o il partner e rispettare l'accordo di non interrompere il lavoro in quella fascia (vedi anche [equilibrio tra lavoro e vita privata nel lavoro da casa](/it/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Condividere le ore di concentrazione**: condividere le ore di concentrazione con la famiglia o il partner e rispettare l'accordo di non interrompere il lavoro in quella fascia (vedi anche [equilibrio tra lavoro e vita privata nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Impostare un promemoria di sé stessi**: durante la sessione di concentrazione sfruttare l'autocontrollo che porta in «modalità concentrazione» (cartello, indicazione di stato, ecc.).
 
 ## Recupero dopo la concentrazione
 
-- **Riposo profondo**: dopo una lunga concentrazione prendere una pausa adeguata e muoversi (vedi anche [stretching durante le pause del lavoro alla scrivania](/it/2026/12/09/iteration-102-home-office-stretch/)), azzerando la concentrazione.
+- **Riposo profondo**: dopo una lunga concentrazione prendere una pausa adeguata e muoversi (vedi anche [stretching durante le pause del lavoro alla scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/)), azzerando la concentrazione.
 - **Revisione**: rivedere l'effetto della sessione di concentrazione e usarlo per migliorare la concentrazione.
 
 ## Riepilogo

@@ -26,7 +26,7 @@ Do the check by going through the following five items in the same order every t
 
 ## Checking power and charging
 
-First, check around the power supply. For a laptop, besides checking the remaining battery, make sure the charging cable is firmly connected. For a desktop PC or monitor, besides checking that the display comes on, look for cables caught on desk legs or drawers. For equipment that runs hot, also check that nothing is placed around the air intake. Power-side checks are also covered in [checking power and outlets](/en/2026/12/09/iteration-083-home-office-power/).
+First, check around the power supply. For a laptop, besides checking the remaining battery, make sure the charging cable is firmly connected. For a desktop PC or monitor, besides checking that the display comes on, look for cables caught on desk legs or drawers. For equipment that runs hot, also check that nothing is placed around the air intake. Power-side checks are also covered in [checking power and outlets](/sns-affiliate-loop/en/2026/12/09/iteration-083-home-office-power/).
 
 ## Checking communications and tools
 
@@ -34,11 +34,11 @@ Next, communications. Besides checking that you are connected, confirm that your
 
 ## Preparing materials and the workspace
 
-Check that the materials you will use are ready to open immediately. For shared folders and cloud files, deciding on one way to open them — so you can search by date or project name rather than by proper nouns — reduces searching time. On the desk, keep only what you will use today and clear away what is left over from the previous day. Adjust the screen position, chair height, and room lighting once at the start of work. Combined with the layout ideas covered in [the desk organization article](/en/2026/12/09/iteration-087-home-office-desk-organization/), your morning preparation becomes stable.
+Check that the materials you will use are ready to open immediately. For shared folders and cloud files, deciding on one way to open them — so you can search by date or project name rather than by proper nouns — reduces searching time. On the desk, keep only what you will use today and clear away what is left over from the previous day. Adjust the screen position, chair height, and room lighting once at the start of work. Combined with the layout ideas covered in [the desk organization article](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/), your morning preparation becomes stable.
 
 ## Tips for keeping the check going
 
-Fix the checklist items somewhere visible, such as a paper memo or a sticky note beside the screen. As the list grows, split it into items to check every day and items that weekly checks are enough for. For example, move software updates to a once-a-week check rather than a daily one, and keep only the basic power and communications checks as daily items. If an item is abnormal, briefly note the cause and response the same day, so that troubleshooting is faster if the same problem recurs. [The desk environment checklist](/en/2026/12/09/iteration-067-home-desk-checklist/) can also be used together as a check at setup time.
+Fix the checklist items somewhere visible, such as a paper memo or a sticky note beside the screen. As the list grows, split it into items to check every day and items that weekly checks are enough for. For example, move software updates to a once-a-week check rather than a daily one, and keep only the basic power and communications checks as daily items. If an item is abnormal, briefly note the cause and response the same day, so that troubleshooting is faster if the same problem recurs. [The desk environment checklist](/sns-affiliate-loop/en/2026/12/09/iteration-067-home-desk-checklist/) can also be used together as a check at setup time.
 
 ## Summary
 

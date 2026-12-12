@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B4%E3%83%A0%E5%8D%B0&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-書類に同じ印を繰り返し押すとき、ゴム印があると手間が減ります。台の持ち方とインクの補充がしやすいかで、押しやすさが変わります。印を押す土台は[押印マットの導入前確認](/2026/12/11/seal-mat-checklist/)、インクの扱いは[印泥の導入前確認](/2026/12/11/seal-ink-checklist/)も参考にしてください。
+書類に同じ印を繰り返し押すとき、ゴム印があると手間が減ります。台の持ち方とインクの補充がしやすいかで、押しやすさが変わります。印を押す土台は[押印マットの導入前確認](/sns-affiliate-loop/2026/12/11/seal-mat-checklist/)、インクの扱いは[印泥の導入前確認](/sns-affiliate-loop/2026/12/11/seal-ink-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

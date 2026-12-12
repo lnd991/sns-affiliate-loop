@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
 ---
 
-Lorsque vous rangez des documents debout à côté du bureau, vous pouvez envisager une boîte de rangement pour documents. Avant de choisir, il est important de vérifier l'étendue des documents à dresser et la profondeur de la boîte. Pour la façon de séparer les documents, consultez aussi la vérification avant achat d'une chemise transparente, et pour la façon de lire les documents debout, la [vérification avant achat d'un porte-documents](/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous rangez des documents debout à côté du bureau, vous pouvez envisager une boîte de rangement pour documents. Avant de choisir, il est important de vérifier l'étendue des documents à dresser et la profondeur de la boîte. Pour la façon de séparer les documents, consultez aussi la vérification avant achat d'une chemise transparente, et pour la façon de lire les documents debout, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

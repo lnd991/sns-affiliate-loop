@@ -36,7 +36,7 @@ Lors des réunions en ligne en télétravail, la façon dont votre voix est tran
 
 ## Test avant la réunion
 
-Juste avant la réunion, vérifiez votre voix avec la fonction d'enregistrement ou un appel test. Si elle est difficile à entendre, revoyez dans l'ordre la distance avec le microphone, le volume d'entrée et les réglages de suppression du bruit. Pour l'organisation des périphériques, reportez-vous à [l'article sur les périphériques](/fr/2026/12/09/iteration-105-home-office-peripherals/), et pour le déroulement des réunions, à [l'article sur les réunions en ligne](/fr/2026/12/09/iteration-107-home-office-communication/).
+Juste avant la réunion, vérifiez votre voix avec la fonction d'enregistrement ou un appel test. Si elle est difficile à entendre, revoyez dans l'ordre la distance avec le microphone, le volume d'entrée et les réglages de suppression du bruit. Pour l'organisation des périphériques, reportez-vous à [l'article sur les périphériques](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/), et pour le déroulement des réunions, à [l'article sur les réunions en ligne](/sns-affiliate-loop/fr/2026/12/09/iteration-107-home-office-communication/).
 
 ## Résumé
 

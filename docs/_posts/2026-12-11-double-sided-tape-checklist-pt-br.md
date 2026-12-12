@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
 ---
 
-Ao colar objetos, pode-se considerar a adoção da fita dupla-face. Antes de escolher, é importante confirmar a área do que será colado e o local de armazenamento. Para o método de colar e marcar, consulte também a verificação antes de adotar a fita crepe; para o método de aplicar e colar, consulte também a [verificação antes de adotar o bastão de cola](/pt-br/2026/12/11/glue-stick-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao colar objetos, pode-se considerar a adoção da fita dupla-face. Antes de escolher, é importante confirmar a área do que será colado e o local de armazenamento. Para o método de colar e marcar, consulte também a verificação antes de adotar a fita crepe; para o método de aplicar e colar, consulte também a [verificação antes de adotar o bastão de cola](/sns-affiliate-loop/pt-br/2026/12/11/glue-stick-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

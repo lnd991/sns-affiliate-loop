@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
 ---
 
-Si tiene mucho trabajo de introducción de números, puede valorar introducir un teclado numérico. Antes de elegirlo, es importante comprobar la disposición de las teclas y el método de conexión. Para la comprobación del importe, consulte también [Comprobaciones antes de introducir una calculadora](/es/2026/12/11/calculator-checklist/), y para elegir dispositivos de entrada, consulte también Ratón y teclado para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si tiene mucho trabajo de introducción de números, puede valorar introducir un teclado numérico. Antes de elegirlo, es importante comprobar la disposición de las teclas y el método de conexión. Para la comprobación del importe, consulte también [Comprobaciones antes de introducir una calculadora](/sns-affiliate-loop/es/2026/12/11/calculator-checklist/), y para elegir dispositivos de entrada, consulte también Ratón y teclado para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la introducción
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
 ---
 
-Lorsqu'il s'agit de coller des objets entre eux, on peut envisager l'achat d'un ruban adhésif double face. Avant de choisir, il est important de vérifier la surface des objets à coller et l'emplacement. Pour la méthode du collage avec repère, voyez aussi la vérification avant l'achat d'un ruban de masquage ; pour la méthode par application de colle, [Bâton de colle avant l'achat](/fr/2026/12/11/glue-stick-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'il s'agit de coller des objets entre eux, on peut envisager l'achat d'un ruban adhésif double face. Avant de choisir, il est important de vérifier la surface des objets à coller et l'emplacement. Pour la méthode du collage avec repère, voyez aussi la vérification avant l'achat d'un ruban de masquage ; pour la méthode par application de colle, [Bâton de colle avant l'achat](/sns-affiliate-loop/fr/2026/12/11/glue-stick-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

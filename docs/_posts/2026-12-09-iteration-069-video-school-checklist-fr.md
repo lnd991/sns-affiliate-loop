@@ -43,7 +43,7 @@ Pour des expressions comme « vous pouvez gagner de l'argent » ou « vous obtie
 - Les frais supplémentaires tels que les frais d'admission et les frais d'examen sont indiqués
 - Le fondement des expressions relatives aux résultats peut être confirmé
 
-À titre de référence, consultez aussi [la collecte d'informations et l'étude de marché pour une activité secondaire](/fr/2026/12/09/iteration-119-home-office-research/) et [la gestion des informations et des connaissances pour le travail à domicile](/fr/2026/12/09/iteration-121-home-office-knowledge/).
+À titre de référence, consultez aussi [la collecte d'informations et l'étude de marché pour une activité secondaire](/sns-affiliate-loop/fr/2026/12/09/iteration-119-home-office-research/) et [la gestion des informations et des connaissances pour le travail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Résumé
 

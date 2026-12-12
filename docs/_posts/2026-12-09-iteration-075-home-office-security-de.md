@@ -46,7 +46,7 @@ Auf Geräten, mit denen Sie zu Hause arbeiten, sind aktuelle Software und Malwar
 
 Prüfen Sie auch, ob Sicherheitssoftware vorhanden ist, und erwägen Sie deren Einsatz, falls nicht. Die Überprüfung sollte nicht einmalig bleiben: Machen Sie es zur Gewohnheit, sie erneut durchzuführen, sobald Sie Geräte oder Software ändern.
 
-Verwandt finden Sie auch die [Maßnahmen gegen Phishing im Homeoffice](/de/2026/12/09/iteration-076-home-office-fraud/) und die [Absicherung des heimischen WLAN](/de/2026/12/09/iteration-073-home-wifi-security/) lesenswert.
+Verwandt finden Sie auch die [Maßnahmen gegen Phishing im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-076-home-office-fraud/) und die [Absicherung des heimischen WLAN](/sns-affiliate-loop/de/2026/12/09/iteration-073-home-wifi-security/) lesenswert.
 
 ## Zusammenfassung
 

@@ -44,7 +44,7 @@ affiliate_advertiser: "CJ School"
 - 入会金や試験料など追加費用が書かれている
 - 成果表現の根拠を確認できる
 
-関連して、[副業の情報収集と市場調査](/2026/12/09/iteration-119-home-office-research/)や[在宅ワークの情報管理と知識管理](/2026/12/09/iteration-121-home-office-knowledge/)も参考にしてください。
+関連して、[副業の情報収集と市場調査](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/)や[在宅ワークの情報管理と知識管理](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)も参考にしてください。
 
 ## まとめ
 

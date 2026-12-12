@@ -36,7 +36,7 @@ Si encarga la creación, compruebe de antemano los entregables (número de pági
 
 Antes de la publicación, compruebe los datos de contacto, los enlaces rotos, el desajuste de la presentación y la visualización en teléfonos inteligentes y, tras la publicación, decida la actualización de la información y el mantenimiento. Incluso si crea el sitio usted mismo, compruebe las indicaciones de derechos y los permisos de uso, y no reproduzca textos, imágenes ni materiales sin autorización.
 
-Como referencia relacionada, consulte también Facturas y el sistema de factura electrónica y [Creación de página web para actividades secundarias y páginas de captación de clientes](/es/2026/12/09/iteration-141-home-office-hp/).
+Como referencia relacionada, consulte también Facturas y el sistema de factura electrónica y [Creación de página web para actividades secundarias y páginas de captación de clientes](/sns-affiliate-loop/es/2026/12/09/iteration-141-home-office-hp/).
 
 ## Resumen
 

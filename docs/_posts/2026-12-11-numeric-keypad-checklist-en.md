@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
 ---
 
-If you do a lot of numeric data entry, you may consider adding a numeric keypad. Before choosing one, it is important to check the key layout and connection method. For checking the price, see also the [calculator pre-purchase check](/en/2026/12/11/calculator-checklist/); for choosing input devices, see also the work-from-home mouse and keyboard. This English edition does not carry the Japanese edition's affiliate link.
+If you do a lot of numeric data entry, you may consider adding a numeric keypad. Before choosing one, it is important to check the key layout and connection method. For checking the price, see also the [calculator pre-purchase check](/sns-affiliate-loop/en/2026/12/11/calculator-checklist/); for choosing input devices, see also the work-from-home mouse and keyboard. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

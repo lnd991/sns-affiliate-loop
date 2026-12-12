@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
 ---
 
-Saat mengecek tanggal di meja kerja, Anda mungkin mempertimbangkan untuk memakai kalender meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukuran tampilannya. Untuk perangkat pengecek waktu, lihat juga [panduan jam meja](/id/2026/12/11/desk-clock-checklist/); untuk merapikan area sekitar meja, panduan merapikan meja kerja dari rumah juga bisa menjadi acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengecek tanggal di meja kerja, Anda mungkin mempertimbangkan untuk memakai kalender meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukuran tampilannya. Untuk perangkat pengecek waktu, lihat juga [panduan jam meja](/sns-affiliate-loop/id/2026/12/11/desk-clock-checklist/); untuk merapikan area sekitar meja, panduan merapikan meja kerja dari rumah juga bisa menjadi acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Item yang diperiksa sebelum memakai
 

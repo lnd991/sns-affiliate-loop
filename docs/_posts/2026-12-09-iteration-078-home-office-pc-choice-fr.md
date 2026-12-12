@@ -36,7 +36,7 @@ Avant de choisir un modèle, écrivez la nature du travail.
 3. Dans les deux cas, vérifiez si l'état du support du système d'exploitation et ses exigences de fonctionnement sont satisfaits
 4. Vérifiez les conditions de garantie et de retour avant de décider d'acheter
 
-À cet égard, veuillez également consulter [Mises à jour et maintenance du PC pour le télétravail](/fr/2026/12/09/iteration-079-home-office-pc-maintenance/) et Souris et clavier pour le télétravail.
+À cet égard, veuillez également consulter [Mises à jour et maintenance du PC pour le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-079-home-office-pc-maintenance/) et Souris et clavier pour le télétravail.
 
 ## Résumé
 

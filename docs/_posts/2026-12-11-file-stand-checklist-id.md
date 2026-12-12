@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
 ---
 
-Saat menata dokumen secara berdiri di meja, Anda mungkin mempertimbangkan memakai standar berkas. Sebelum memilih, penting untuk memeriksa ukuran dokumen yang akan diletakkan dan tempat meletakkannya. Untuk penataan area meja, lihat juga panduan penataan meja kerja dari rumah; untuk perangkat yang dibaca berdiri, lihat juga [pemeriksaan sebelum memakai standar buku](/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menata dokumen secara berdiri di meja, Anda mungkin mempertimbangkan memakai standar berkas. Sebelum memilih, penting untuk memeriksa ukuran dokumen yang akan diletakkan dan tempat meletakkannya. Untuk penataan area meja, lihat juga panduan penataan meja kerja dari rumah; untuk perangkat yang dibaca berdiri, lihat juga [pemeriksaan sebelum memakai standar buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memakai
 

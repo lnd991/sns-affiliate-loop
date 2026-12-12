@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-443.svg
 ---
 
-It is hard to know how long a single task or study block took until it is over. A stopwatch times exactly from start to stop and also records laps for each segment, so you can look back later at the gap between estimate and actual. If you want to use the time you measure to build habits, reading this together with [learning habits for working from home and side work](/en/2026/12/09/iteration-114-home-office-learning/) and [time management for working from home](/en/2026/12/09/iteration-108-home-office-scheduling/) makes it easier to decide what to do with the records. This English edition does not carry the Japanese edition's affiliate link.
+It is hard to know how long a single task or study block took until it is over. A stopwatch times exactly from start to stop and also records laps for each segment, so you can look back later at the gap between estimate and actual. If you want to use the time you measure to build habits, reading this together with [learning habits for working from home and side work](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/) and [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/) makes it easier to decide what to do with the records. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

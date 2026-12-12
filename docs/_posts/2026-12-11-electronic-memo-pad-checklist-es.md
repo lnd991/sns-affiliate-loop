@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
 ---
 
-Si está pensando en instalar una pizarra electrónica de notas, es importante comprobar el lugar para escribir y la forma de borrar antes de elegirla. Para escribir en el escritorio, consulte también las comprobaciones antes de instalar una pizarra blanca para escritorio; para trabajar en una pantalla grande, consulte las [comprobaciones antes de instalar una tableta](/es/2026/12/11/tablet-checklist/). Comprobar también la ubicación y el tamaño le facilitará la elección. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si está pensando en instalar una pizarra electrónica de notas, es importante comprobar el lugar para escribir y la forma de borrar antes de elegirla. Para escribir en el escritorio, consulte también las comprobaciones antes de instalar una pizarra blanca para escritorio; para trabajar en una pantalla grande, consulte las [comprobaciones antes de instalar una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/). Comprobar también la ubicación y el tamaño le facilitará la elección. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

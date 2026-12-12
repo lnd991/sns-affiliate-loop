@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
 ---
 
-Lorsqu'on veut protéger la couverture d'un livre qu'on transporte, une couverture de livre permet de limiter les dommages. La facilité de mise en place dépend de l'adéquation entre la taille du livre à couvrir et les dimensions de la couverture. Pour la façon de lire un livre posé debout, consultez aussi [la vérification avant adoption d'un support de livre](/fr/2026/12/11/book-stand-checklist/), et pour la façon de marquer l'endroit de lecture, [la vérification avant adoption d'un marqueur de page](/fr/2026/12/11/page-marker-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on veut protéger la couverture d'un livre qu'on transporte, une couverture de livre permet de limiter les dommages. La facilité de mise en place dépend de l'adéquation entre la taille du livre à couvrir et les dimensions de la couverture. Pour la façon de lire un livre posé debout, consultez aussi [la vérification avant adoption d'un support de livre](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/), et pour la façon de marquer l'endroit de lecture, [la vérification avant adoption d'un marqueur de page](/sns-affiliate-loop/fr/2026/12/11/page-marker-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'adoption
 

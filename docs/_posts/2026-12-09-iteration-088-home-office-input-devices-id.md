@@ -37,7 +37,7 @@ Keyboard terbelah atau bentuk ergonomis terkadang perlu waktu untuk terbiasa. Ja
 - Sandaran pergelangan cukup menopang agar pergelangan tidak menggantung, jangan ditekan terlalu kuat.
 - Letakkan mouse tepat di samping keyboard, di posisi yang memungkinkan Anda mengoperasikannya dengan bahu tetap terbuka.
 
-Cara memilih sandaran pergelangan dibahas di [artikel sandaran pergelangan](/id/2026/12/09/iteration-093-home-office-wrist-rest/), sedangkan tinggi meja dan postur dibahas lebih rinci di artikel tentang postur.
+Cara memilih sandaran pergelangan dibahas di [artikel sandaran pergelangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/), sedangkan tinggi meja dan postur dibahas lebih rinci di artikel tentang postur.
 
 ## Meninjau ulang pengaturan
 

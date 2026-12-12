@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-デスク周りのごみをまとめる場合、デスク用ゴミ箱の導入を検討することがあります。選ぶ前に、大きさと置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/2026/12/09/iteration-087-home-office-desk-organization/)、紙類の扱いは[シュレッダーの導入前確認](/2026/12/11/shredder-checklist/)も参考にしてください。
+デスク周りのごみをまとめる場合、デスク用ゴミ箱の導入を検討することがあります。選ぶ前に、大きさと置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、紙類の扱いは[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

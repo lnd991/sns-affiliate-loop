@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 ---
 
-Wenn Sie am Schreibtisch die Anschaffung eines kleinen Luftreinigers erwägen, ist es wichtig, vor der Auswahl den Aufstellort und die Pflege zu prüfen. Als ergänzende Checks dienen die [Checks vor der Anschaffung eines Tisch-Luftbefeuchters](/de/2026/12/11/desk-humidifier-checklist/) sowie die Hinweise zur Schreibtischorganisation für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie am Schreibtisch die Anschaffung eines kleinen Luftreinigers erwägen, ist es wichtig, vor der Auswahl den Aufstellort und die Pflege zu prüfen. Als ergänzende Checks dienen die [Checks vor der Anschaffung eines Tisch-Luftbefeuchters](/sns-affiliate-loop/de/2026/12/11/desk-humidifier-checklist/) sowie die Hinweise zur Schreibtischorganisation für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

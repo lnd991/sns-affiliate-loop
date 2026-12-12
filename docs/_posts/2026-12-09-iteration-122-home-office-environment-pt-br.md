@@ -20,7 +20,7 @@ No trabalho em casa e nos trabalhos paralelos, buscar conciliar concentração e
 
 ## Design do ambiente de concentração
 
-- **Minimizar a mesa**: minimize a mesa para trabalho de concentração e deixe apenas o necessário (veja também [organização de periféricos e como escolher um hub USB](/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e acessórios de ergonomia).
+- **Minimizar a mesa**: minimize a mesa para trabalho de concentração e deixe apenas o necessário (veja também [organização de periféricos e como escolher um hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e acessórios de ergonomia).
 - **Separação de notificações**: prepare um mecanismo para bloquear notificações durante os períodos de concentração (veja também concentração no trabalho em casa).
 - **Separação visual**: considere separar o ambiente visual entre trabalho de concentração e trabalho criativo (veja também equilíbrio entre vida pessoal e trabalho no home office).
 
@@ -33,7 +33,7 @@ No trabalho em casa e nos trabalhos paralelos, buscar conciliar concentração e
 ## Design do ambiente de administração
 
 - **Trabalho administrativo e digital**: garanta um ambiente para tarefas administrativas e torne suave a troca com o ambiente de concentração.
-- **Registro e gestão da informação**: gerencie de forma sistemática as informações e o conhecimento tratados nas tarefas administrativas (veja também [gestão da informação e do conhecimento no home office](/pt-br/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Registro e gestão da informação**: gerencie de forma sistemática as informações e o conhecimento tratados nas tarefas administrativas (veja também [gestão da informação e do conhecimento no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-121-home-office-knowledge/)).
 
 ## Prática do design integrado
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
 ---
 
-Wenn Sie als Nebentätigkeit Produkte verkaufen, erfordert die Eröffnung eines Online-Shops nicht nur die Produktregistrierung, sondern auch Vorbereitungen für Zahlung, Versand und die Bearbeitung von Anfragen. Wenn Sie die Prüfpunkte vor der Eröffnung vorab ordnen, lassen sich Probleme nach dem Verkaufsstart vermeiden. Für die Domain-Registrierung lesen Sie die Anleitung zur Domain-Registrierung für die Nebenverdienst-Website, für den Serververtrag die [Prüfschritte vor dem Abschluss eines Miet-Serververtrags für die Nebenverdienst-Website](/de/2026/12/11/rental-server-contract-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie als Nebentätigkeit Produkte verkaufen, erfordert die Eröffnung eines Online-Shops nicht nur die Produktregistrierung, sondern auch Vorbereitungen für Zahlung, Versand und die Bearbeitung von Anfragen. Wenn Sie die Prüfpunkte vor der Eröffnung vorab ordnen, lassen sich Probleme nach dem Verkaufsstart vermeiden. Für die Domain-Registrierung lesen Sie die Anleitung zur Domain-Registrierung für die Nebenverdienst-Website, für den Serververtrag die [Prüfschritte vor dem Abschluss eines Miet-Serververtrags für die Nebenverdienst-Website](/sns-affiliate-loop/de/2026/12/11/rental-server-contract-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Eröffnung
 

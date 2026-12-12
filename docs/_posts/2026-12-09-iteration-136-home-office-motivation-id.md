@@ -20,7 +20,7 @@ Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun pekerjaan samping
 
 ## Menjaga motivasi dalam bekerja dari rumah
 
-- **Refleksi berkala**: Melakukan refleksi secara berkala dan merasakan pertumbuhan (lihat juga [manajemen diri bekerja dari rumah](/id/2026/12/09/iteration-130-home-office-self-management/)).
+- **Refleksi berkala**: Melakukan refleksi secara berkala dan merasakan pertumbuhan (lihat juga [manajemen diri bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-130-home-office-self-management/)).
 - **Koneksi dengan rekan**: Terhubung dengan komunitas online atau rekan untuk mengurangi rasa kesepian (lihat juga kolaborasi tim jarak jauh).
 - **Belajar dan berkembang**: Mempelajari keterampilan baru dan merasakan pertumbuhan (lihat juga kebiasaan belajar bekerja dari rumah dan pekerjaan sampingan).
 

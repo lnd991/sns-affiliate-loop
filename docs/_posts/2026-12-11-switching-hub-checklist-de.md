@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 ---
 
-Wenn die Zahl der Geräte zunimmt, die Sie per kabelgebundenem LAN anschließen, kann die Anschaffung eines Switching Hubs infrage kommen. Vor der Auswahl ist es wichtig, die Zahl der anzuschließenden Geräte und den Aufstellort zu prüfen. Zur Vorbereitung der Kabel lesen Sie auch die [Checks vor der Anschaffung eines LAN-Kabels](/de/2026/12/11/lan-cable-checklist/), und zur Ordnung der Anschlüsse die [Checks vor der Anschaffung eines USB-C-Hubs](/de/2026/12/11/usb-c-hub-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn die Zahl der Geräte zunimmt, die Sie per kabelgebundenem LAN anschließen, kann die Anschaffung eines Switching Hubs infrage kommen. Vor der Auswahl ist es wichtig, die Zahl der anzuschließenden Geräte und den Aufstellort zu prüfen. Zur Vorbereitung der Kabel lesen Sie auch die [Checks vor der Anschaffung eines LAN-Kabels](/sns-affiliate-loop/de/2026/12/11/lan-cable-checklist/), und zur Ordnung der Anschlüsse die [Checks vor der Anschaffung eines USB-C-Hubs](/sns-affiliate-loop/de/2026/12/11/usb-c-hub-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

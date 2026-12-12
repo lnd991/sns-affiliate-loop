@@ -38,7 +38,7 @@ Le système de factures qualifiées a commencé le 1er octobre 2023. Pour béné
 
 Conservez ensemble les reçus et les factures, la date d'achat, l'usage et le fondement de la répartition. Pour les équipements de faible valeur achetés en espèces aussi, enregistrez-les de façon à pouvoir expliquer leur usage professionnel. N'attendez pas de tout organiser avant la déclaration définitive : enregistrez-les le mois de l'achat.
 
-À titre complémentaire, consultez aussi [les factures et le système de factures qualifiées](/fr/2026/12/09/iteration-071-invoice-practice/) et [la gestion du temps de travail en télétravail et la prévention des longues heures de travail](/fr/2026/12/09/iteration-072-telework-work-hours/).
+À titre complémentaire, consultez aussi [les factures et le système de factures qualifiées](/sns-affiliate-loop/fr/2026/12/09/iteration-071-invoice-practice/) et [la gestion du temps de travail en télétravail et la prévention des longues heures de travail](/sns-affiliate-loop/fr/2026/12/09/iteration-072-telework-work-hours/).
 
 ## Résumé
 

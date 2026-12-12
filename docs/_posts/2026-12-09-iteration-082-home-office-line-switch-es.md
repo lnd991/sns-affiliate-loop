@@ -54,7 +54,7 @@ Para mantener y mejorar la calidad de la comunicación en el teletrabajo, se ord
 - **Olvido de la transferencia de la configuración**: no se transfiere la configuración del router (nombre y contraseña de la red Wi-Fi) al nuevo proveedor y hay que repetir la configuración inicial. Apuntar de antemano la configuración actual del router mediante una captura de pantalla o una nota.
 - **Problemas de conexión por el cambio de dirección IP**: si se utilizaba una IP fija, la VPN y los sistemas internos dejan de poder conectarse. La causa es no haber avisado del cambio de IP o una configuración deficiente. Tras completar los trámites de cambio de operador, realizar siempre una prueba de conexión.
 
-Consúltese también [Alimentación eléctrica y enchufes en el teletrabajo](/es/2026/12/09/iteration-083-home-office-power/) y [Medidas de seguridad de la información en el teletrabajo](/es/2026/12/09/iteration-075-home-office-security/).
+Consúltese también [Alimentación eléctrica y enchufes en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-083-home-office-power/) y [Medidas de seguridad de la información en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-075-home-office-security/).
 
 ## Resumen
 

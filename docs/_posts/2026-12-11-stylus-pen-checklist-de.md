@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 ---
 
-Wenn Sie auf einem Tablet Notizen machen oder arbeiten, kann die Anschaffung eines Stylus-Stifts infrage kommen. Vor der Auswahl ist es wichtig, die Hinweise zu kompatiblen Geräten und das Laden zu prüfen. Zur Vorbereitung des Tablets lesen Sie auch die [Checks vor der Anschaffung eines Tablets](/de/2026/12/11/tablet-checklist/), und zur Platzierung des Ablageorts die [Checks vor der Anschaffung eines Buchständers](/de/2026/12/11/book-stand-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie auf einem Tablet Notizen machen oder arbeiten, kann die Anschaffung eines Stylus-Stifts infrage kommen. Vor der Auswahl ist es wichtig, die Hinweise zu kompatiblen Geräten und das Laden zu prüfen. Zur Vorbereitung des Tablets lesen Sie auch die [Checks vor der Anschaffung eines Tablets](/sns-affiliate-loop/de/2026/12/11/tablet-checklist/), und zur Platzierung des Ablageorts die [Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

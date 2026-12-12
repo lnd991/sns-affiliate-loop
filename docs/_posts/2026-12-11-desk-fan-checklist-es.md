@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
 ---
 
-Cuando trabaja en el escritorio en la época calurosa, puede plantearse incorporar un ventilador de escritorio. Antes de elegirlo, es importante comprobar la ubicación y la dirección del viento. Consulte también la comprobación previa a la instalación de un humidificador de escritorio para los equipos alrededor del escritorio, y la [comprobación previa a la instalación de un calentador de pies](/es/2026/12/11/foot-warmer-checklist/) para los equipos a la altura de los pies. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando trabaja en el escritorio en la época calurosa, puede plantearse incorporar un ventilador de escritorio. Antes de elegirlo, es importante comprobar la ubicación y la dirección del viento. Consulte también la comprobación previa a la instalación de un humidificador de escritorio para los equipos alrededor del escritorio, y la [comprobación previa a la instalación de un calentador de pies](/sns-affiliate-loop/es/2026/12/11/foot-warmer-checklist/) para los equipos a la altura de los pies. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

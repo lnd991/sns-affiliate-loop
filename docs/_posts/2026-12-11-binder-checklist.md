@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%90%E3%82%A4%E3%83%B3%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-書類を綴じて保管する場合、バインダーの導入を検討することがあります。選ぶ前に、綴じる書類の範囲と大きさを確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/2026/12/11/document-case-checklist/)、書類を立てる収納は[ファイルスタンドの導入前確認](/2026/12/11/file-stand-checklist/)も参考にしてください。
+書類を綴じて保管する場合、バインダーの導入を検討することがあります。選ぶ前に、綴じる書類の範囲と大きさを確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)、書類を立てる収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -43,7 +43,7 @@ Untuk ungkapan seperti «bisa menghasilkan uang» atau «pasti mendapat pekerjaa
 - Biaya tambahan seperti biaya pendaftaran dan biaya ujian tertulis
 - Dasar klaim hasil dapat dikonfirmasi
 
-Terkait hal ini, silakan lihat juga [Pengumpulan informasi dan riset pasar untuk pekerjaan sampingan](/id/2026/12/09/iteration-119-home-office-research/) dan [Manajemen informasi dan pengetahuan saat bekerja dari rumah](/id/2026/12/09/iteration-121-home-office-knowledge/).
+Terkait hal ini, silakan lihat juga [Pengumpulan informasi dan riset pasar untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-119-home-office-research/) dan [Manajemen informasi dan pengetahuan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Ringkasan
 

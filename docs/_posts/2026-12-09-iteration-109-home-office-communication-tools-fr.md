@@ -44,7 +44,7 @@ En télétravail, les échanges, les réunions, le partage de fichiers et le sui
 - Si des informations confidentielles sont traitées, vérifiez le lieu de conservation et les droits d'accès.
 - Multiplier les outils augmente les endroits à vérifier et devient une charge.
 
-Pour le déroulement des réunions, voir [l'article sur les réunions en ligne](/fr/2026/12/09/iteration-107-home-office-communication/), et pour l'environnement sonore, [l'article sur le casque](/fr/2026/12/09/iteration-098-home-office-headset/).
+Pour le déroulement des réunions, voir [l'article sur les réunions en ligne](/sns-affiliate-loop/fr/2026/12/09/iteration-107-home-office-communication/), et pour l'environnement sonore, [l'article sur le casque](/sns-affiliate-loop/fr/2026/12/09/iteration-098-home-office-headset/).
 
 ## Résumé
 

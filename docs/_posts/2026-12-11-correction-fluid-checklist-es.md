@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
 ---
 
-Cuando quiere tapar y borrar una letra escrita por error, el corrector líquido también sirve para zonas finas. Si decide de antemano cómo aplicarlo y cómo secarlo, es menos probable que se corra al escribir encima. Para corregir con cinta, consulte también [Comprobaciones antes de comprar cinta correctora](/es/2026/12/11/correction-tape-checklist/); para los instrumentos de escritura, [Comprobaciones antes de comprar un bolígrafo](/es/2026/12/11/ballpoint-pen-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando quiere tapar y borrar una letra escrita por error, el corrector líquido también sirve para zonas finas. Si decide de antemano cómo aplicarlo y cómo secarlo, es menos probable que se corra al escribir encima. Para corregir con cinta, consulte también [Comprobaciones antes de comprar cinta correctora](/sns-affiliate-loop/es/2026/12/11/correction-tape-checklist/); para los instrumentos de escritura, [Comprobaciones antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de la compra
 

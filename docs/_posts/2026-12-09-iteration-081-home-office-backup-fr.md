@@ -35,7 +35,7 @@ Pour protéger les données du PC utilisé en télétravail, nous organisons les
 3. **Restauration depuis l'historique des fichiers**
    - Depuis « Paramètres » → « Mise à jour et sécurité » → « Sauvegarde » → « Historique des fichiers », cliquez sur « Restaurer les fichiers personnels », sélectionnez les fichiers nécessaires depuis la destination d'enregistrement et restaurez-les.
 
-À titre complémentaire, consultez aussi [la mise à jour et la maintenance du PC en télétravail](/fr/2026/12/09/iteration-079-home-office-pc-maintenance/) et [l'organisation des tiroirs du bureau](/fr/2026/12/09/iteration-103-home-office-drawer-organization/).
+À titre complémentaire, consultez aussi [la mise à jour et la maintenance du PC en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-079-home-office-pc-maintenance/) et [l'organisation des tiroirs du bureau](/sns-affiliate-loop/fr/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Résumé
 

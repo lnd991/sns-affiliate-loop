@@ -20,9 +20,9 @@ Continuare ad apprendere nuove competenze lavorando da casa o svolgendo attivit�
 
 ## Progettare l'abitudine di apprendimento
 
-- **Garantire tempo di studio regolare**: riservare tempo allo studio in orari fissi, ogni giorno o ogni settimana. Nel lavoro da casa, preparare un ambiente che favorisca la concentrazione alla scrivania (vedi anche [Accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) e dedicare blocchi di tempo allo studio.
+- **Garantire tempo di studio regolare**: riservare tempo allo studio in orari fissi, ogni giorno o ogni settimana. Nel lavoro da casa, preparare un ambiente che favorisca la concentrazione alla scrivania (vedi anche [Accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) e dedicare blocchi di tempo allo studio.
 - **Partire da piccole abitudini**: iniziare da una quantità facile da sostenere, come 15 minuti al giorno, e accumulare un'abitudine sostenibile nel tempo. È importante mantenerla come abitudine, senza dipendere dalla motivazione.
-- **Preparare l'ambiente di studio**: predisporre uno spazio e degli strumenti dedicati allo studio (vedi anche [Accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) e mantenere un ambiente in cui si possa studiare con concentrazione.
+- **Preparare l'ambiente di studio**: predisporre uno spazio e degli strumenti dedicati allo studio (vedi anche [Accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) e mantenere un ambiente in cui si possa studiare con concentrazione.
 - **Riflessione e registrazione**: annotare i contenuti e i progressi e riflettere periodicamente. È efficace come meccanismo di consolidamento dell'abitudine.
 
 ## Metodi di apprendimento efficaci

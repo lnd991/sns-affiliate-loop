@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 ---
 
-Si quiere asegurar un lugar para colocar la impresora, puede plantearse instalar un soporte para impresora. Antes de elegirlo, es importante comprobar el tamaño de la impresora que colocará y el lugar de colocación. Para el tratamiento de los documentos innecesarios, consulte también las [comprobaciones antes de instalar una destructora de documentos](/es/2026/12/11/shredder-checklist/), y para el almacenamiento de documentos, consulte también las [comprobaciones antes de introducir una carpeta portadocumentos](/es/2026/12/11/document-case-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere asegurar un lugar para colocar la impresora, puede plantearse instalar un soporte para impresora. Antes de elegirlo, es importante comprobar el tamaño de la impresora que colocará y el lugar de colocación. Para el tratamiento de los documentos innecesarios, consulte también las [comprobaciones antes de instalar una destructora de documentos](/sns-affiliate-loop/es/2026/12/11/shredder-checklist/), y para el almacenamiento de documentos, consulte también las [comprobaciones antes de introducir una carpeta portadocumentos](/sns-affiliate-loop/es/2026/12/11/document-case-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

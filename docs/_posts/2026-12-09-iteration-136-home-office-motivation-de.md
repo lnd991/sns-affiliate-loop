@@ -20,7 +20,7 @@ Bei der Heimarbeit im Homeoffice oder im Nebenjob entscheiden der Erhalt der Mot
 
 ## Motivation bei der Heimarbeit
 
-- **Regelmäßige Rückschau**: Regelmäßig Rückschau halten und das eigene Wachstum spüren (siehe auch [Selbstmanagement im Homeoffice](/de/2026/12/09/iteration-130-home-office-self-management/)).
+- **Regelmäßige Rückschau**: Regelmäßig Rückschau halten und das eigene Wachstum spüren (siehe auch [Selbstmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-130-home-office-self-management/)).
 - **Verbindung zu Gleichgesinnten**: Mit Online-Communities und anderen Menschen in Kontakt bleiben und das Gefühl von Einsamkeit verringern (siehe auch Zusammenarbeit im Remote-Team).
 - **Lernen und Wachstum**: Neue Fähigkeiten erlernen und Wachstum erfahren (siehe auch Lerngewohnheiten für Homeoffice und Nebenjob).
 

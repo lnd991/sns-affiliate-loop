@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 ---
 
-Se miri a ottenere una certificazione, è importante decidere prima quale certificazione scegliere come obiettivo e come distribuire il tempo da dedicare allo studio. Prima di iscriverti, verifica l'oggetto di studio, le condizioni di prezzo e la procedura di disdetta. Per i corsi di tipo tecnico consulta anche lo [studio di corsi tecnici da casa](/it/2026/12/11/technical-course-learning-habit/), e per costruire un piano di studio il piano di studio per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se miri a ottenere una certificazione, è importante decidere prima quale certificazione scegliere come obiettivo e come distribuire il tempo da dedicare allo studio. Prima di iscriverti, verifica l'oggetto di studio, le condizioni di prezzo e la procedura di disdetta. Per i corsi di tipo tecnico consulta anche lo [studio di corsi tecnici da casa](/sns-affiliate-loop/it/2026/12/11/technical-course-learning-habit/), e per costruire un piano di studio il piano di studio per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Voci da verificare prima di iniziare
 

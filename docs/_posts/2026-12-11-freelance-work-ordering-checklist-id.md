@@ -14,7 +14,7 @@ Saat memesan pembuatan situs web, desain, penulisan, produksi video, dan sebagai
 
 ## Memeriksa prasyarat pemesanan
 
-Pertama, perjelas tujuan dan hasil kerja dari pekerjaan yang akan dipesan. Untuk pembuatan dan perbaikan halaman web, lihat juga [Hal yang perlu diperiksa sebelum membuat HP untuk pekerjaan sampingan](/id/2026/12/09/iteration-141-home-office-hp/), dan untuk perencanaan konten yang disebarkan, silakan lihat juga panduan pemasaran konten. Cara kerja bagi pihak yang menerima pekerjaan sebagai pekerjaan sampingan dibahas di panduan memulai pekerjaan sampingan.
+Pertama, perjelas tujuan dan hasil kerja dari pekerjaan yang akan dipesan. Untuk pembuatan dan perbaikan halaman web, lihat juga [Hal yang perlu diperiksa sebelum membuat HP untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-141-home-office-hp/), dan untuk perencanaan konten yang disebarkan, silakan lihat juga panduan pemasaran konten. Cara kerja bagi pihak yang menerima pekerjaan sebagai pekerjaan sampingan dibahas di panduan memulai pekerjaan sampingan.
 
 ## Hal yang dirapikan sebelum memesan
 

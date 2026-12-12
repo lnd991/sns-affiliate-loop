@@ -27,7 +27,7 @@ Al atender a clientes desde casa, los registros de la comunicación y las confir
 ## Integración de la atención al cliente con el entorno de teletrabajo
 
 - **Entorno de teletrabajo y atención**: se integra el entorno de teletrabajo (véase también Diseño integral del entorno de trabajo para el teletrabajo) con la atención al cliente y se construye una relación de confianza.
-- **Gestión del tiempo y atención**: se integra la gestión del tiempo ([Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/)) con la atención al cliente y se busca el equilibrio.
+- **Gestión del tiempo y atención**: se integra la gestión del tiempo ([Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)) con la atención al cliente y se busca el equilibrio.
 
 ## Tabla de registro de comunicaciones
 

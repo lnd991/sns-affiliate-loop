@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-ノートPCをデスクで使う場合、置き方によって画面の位置が変わります。スタンドを導入する前に、置き方の種類と高さ、放熱の確保を確認しておくことが大切です。照明の配置は[在宅ワークの照明](/2026/12/09/iteration-089-home-office-lighting/)、作業環境全体の組み立ては[在宅ワークの作業環境の総合設計](/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+ノートPCをデスクで使う場合、置き方によって画面の位置が変わります。スタンドを導入する前に、置き方の種類と高さ、放熱の確保を確認しておくことが大切です。照明の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、作業環境全体の組み立ては[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 
 ## 導入前の確認項目
 

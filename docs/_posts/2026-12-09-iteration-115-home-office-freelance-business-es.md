@@ -14,15 +14,15 @@ Para los autónomos que obtienen ingresos trabajando desde casa o como actividad
 
 ## Fundamentos de la contabilización de gastos
 
-- **Identificación de los gastos**: identifique los gastos relacionados con la actividad, como el escritorio, la silla, el PC, los periféricos, el monitor, la iluminación, los libros y el software utilizados en el teletrabajo. Es importante adoptar el punto de vista de comprobar antes de la compra si puede utilizarse como gasto (consulte también [accesorios ergonómicos](/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/) y [cómo organizar los periféricos y elegir un concentrador USB](/es/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Identificación de los gastos**: identifique los gastos relacionados con la actividad, como el escritorio, la silla, el PC, los periféricos, el monitor, la iluminación, los libros y el software utilizados en el teletrabajo. Es importante adoptar el punto de vista de comprobar antes de la compra si puede utilizarse como gasto (consulte también [accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/) y [cómo organizar los periféricos y elegir un concentrador USB](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Conservación de los recibos**: en el caso de los gastos relacionados con el trabajo, organice y conserve los recibos y los registros de pago. Los gastos sin recibo pueden resultar difíciles de contabilizar como gastos.
 - **Clasificación de los gastos**: organice los gastos en categorías fiscales, como gastos de fungibles, gastos de viaje, gastos de comunicación y gastos en consumibles. Considere también el uso de software de contabilidad o de hojas de cálculo.
 
 ## Gestión de gastos en el teletrabajo
 
-- **Gastos del entorno de escritorio**: compruebe si el PC, el monitor, la silla, el escritorio y los accesorios adquiridos para el teletrabajo son de uso empresarial (consulte también [accesorios ergonómicos](/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) y determine si pueden contabilizarse como gastos.
+- **Gastos del entorno de escritorio**: compruebe si el PC, el monitor, la silla, el escritorio y los accesorios adquiridos para el teletrabajo son de uso empresarial (consulte también [accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) y determine si pueden contabilizarse como gastos.
 - **Compra de electrodomésticos y muebles**: si un gasto destinado a mejorar el trabajo se convierte en gasto empresarial se determina según la proporción de uso personal y de uso empresarial. Puede exigirse un cálculo de prorrateo.
-- **Gastos de comunicación**: contabilice la parte de uso empresarial del entorno de comunicación de importe elevado (consulte también [qué comprobar antes de contratar una conexión de fibra óptica en casa](/es/2026/12/09/iteration-068-home-internet-line/)), de la conexión a Internet y de la comunicación móvil.
+- **Gastos de comunicación**: contabilice la parte de uso empresarial del entorno de comunicación de importe elevado (consulte también [qué comprobar antes de contratar una conexión de fibra óptica en casa](/sns-affiliate-loop/es/2026/12/09/iteration-068-home-internet-line/)), de la conexión a Internet y de la comunicación móvil.
 
 ## Práctica de los procedimientos de facturación
 

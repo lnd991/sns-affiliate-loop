@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 ---
 
-Saat membuat catatan atau mengerjakan sesuatu dengan tablet, Anda mungkin mempertimbangkan untuk memakai stylus pen. Sebelum memilih, penting untuk memeriksa panduan perangkat yang kompatibel dan cara pengisian dayanya. Untuk persiapan tablet, lihat juga [panduan sebelum memakai tablet](/id/2026/12/11/tablet-checklist/); untuk penempatan barang, lihat juga [panduan sebelum memakai book stand](/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membuat catatan atau mengerjakan sesuatu dengan tablet, Anda mungkin mempertimbangkan untuk memakai stylus pen. Sebelum memilih, penting untuk memeriksa panduan perangkat yang kompatibel dan cara pengisian dayanya. Untuk persiapan tablet, lihat juga [panduan sebelum memakai tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/); untuk penempatan barang, lihat juga [panduan sebelum memakai book stand](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memakai
 

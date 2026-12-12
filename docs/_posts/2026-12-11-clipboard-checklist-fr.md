@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
 ---
 
-Pour manipuler des documents en les fixant, on peut envisager l'adoption d'une planchette à pince. Avant de choisir, il est important de vérifier l'étendue des documents à fixer et leur taille. Pour le rangement des documents, consultez aussi la [vérification avant achat d'un porte-documents](/fr/2026/12/11/document-case-checklist/), et pour la façon de relier les documents, la [vérification avant achat d'un classeur](/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour manipuler des documents en les fixant, on peut envisager l'adoption d'une planchette à pince. Avant de choisir, il est important de vérifier l'étendue des documents à fixer et leur taille. Pour le rangement des documents, consultez aussi la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/), et pour la façon de relier les documents, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

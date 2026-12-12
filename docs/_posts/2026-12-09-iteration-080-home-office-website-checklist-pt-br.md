@@ -36,7 +36,7 @@ Se você contratar a produção, confirme com antecedência os entregáveis (nú
 
 Antes de publicar, verifique contato, links quebrados, problemas de exibição e exibição em smartphones; depois de publicar, defina a atualização das informações e a manutenção. Mesmo ao produzir por conta própria, verifique a indicação de direitos e as permissões de uso e não reproduza textos, imagens ou materiais sem autorização.
 
-Relacionado a isso, consulte também prática de faturas e o sistema de invoice e [produção de site para trabalho paralelo e páginas de captação de clientes](/pt-br/2026/12/09/iteration-141-home-office-hp/).
+Relacionado a isso, consulte também prática de faturas e o sistema de invoice e [produção de site para trabalho paralelo e páginas de captação de clientes](/sns-affiliate-loop/pt-br/2026/12/09/iteration-141-home-office-hp/).
 
 ## Resumo
 

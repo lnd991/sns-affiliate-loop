@@ -35,7 +35,7 @@ image: /assets/img/post-108.svg
 - 使用耳机或头戴式耳麦，降低周围的声音
 - 出现打扰时，先记录到备忘录中，在分界时再处理
 
-桌面整理请参考桌面整理的文章，休息的取法请参考[伸展运动的文章](/zh-cn/2026/12/09/iteration-102-home-office-stretch/)。
+桌面整理请参考桌面整理的文章，休息的取法请参考[伸展运动的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-102-home-office-stretch/)。
 
 ## 记录和回顾
 

@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AC%E3%82%BF%E3%83%BC%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-郵便物を開封する作業を見直す場合、レターオープナーの導入を検討することがあります。選ぶ前に、開ける郵便物と置き場所を確認しておくことが大切です。関連する確認は[裁断機の導入前確認](/2026/12/11/paper-cutter-checklist/)や[シュレッダーの導入前確認](/2026/12/11/shredder-checklist/)も参考にしてください。
+郵便物を開封する作業を見直す場合、レターオープナーの導入を検討することがあります。選ぶ前に、開ける郵便物と置き場所を確認しておくことが大切です。関連する確認は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)や[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

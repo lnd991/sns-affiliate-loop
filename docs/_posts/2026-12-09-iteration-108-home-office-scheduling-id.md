@@ -35,7 +35,7 @@ Sebagai cara membagi waktu, ada metode seperti bekerja 25 menit lalu beristiraha
 - Kurangi suara di sekitar dengan earphone atau headset
 - Jika ada gangguan, catat dulu dan tangani pada batas waktu berikutnya
 
-Untuk merapikan meja, lihat juga artikel merapikan meja; untuk cara beristirahat, lihat juga [artikel peregangan](/id/2026/12/09/iteration-102-home-office-stretch/).
+Untuk merapikan meja, lihat juga artikel merapikan meja; untuk cara beristirahat, lihat juga [artikel peregangan](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Mencatat dan meninjau ulang
 

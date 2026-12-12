@@ -16,7 +16,7 @@ Untuk menguasai keterampilan baru sambil menjalani kerja dari rumah atau kerja s
 
 - **Menetapkan tujuan**: tentukan secara konkret apa yang ingin dipelajari dan kapan ingin dicapai.
 - **Menentukan prioritas**: pelajari lebih dulu keterampilan yang langsung berkaitan dengan pekerjaan dari rumah.
-- **Membagi waktu**: amankan waktu belajar setiap minggu dan susun rencana yang tidak berlebihan (lihat juga [Manajemen waktu untuk kerja dari rumah](/id/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Membagi waktu**: amankan waktu belajar setiap minggu dan susun rencana yang tidak berlebihan (lihat juga [Manajemen waktu untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Cara meningkatkan keterampilan
 
@@ -27,8 +27,8 @@ Untuk menguasai keterampilan baru sambil menjalani kerja dari rumah atau kerja s
 ## Menyiapkan lingkungan belajar
 
 - **Tempat yang fokus**: siapkan ruang khusus belajar dan lingkungan yang bisa membuat fokus (lihat juga Desain menyeluruh lingkungan kerja dari rumah).
-- **Perangkat dan alat**: siapkan perangkat dan perangkat lunak yang diperlukan untuk belajar (lihat juga [Pemilihan dan perawatan perangkat kerja dari rumah](/id/2026/12/09/iteration-138-home-office-device-maintenance/)).
-- **Catatan dan tinjauan**: catat dan rapikan isi belajar agar bisa ditinjau kemudian (lihat juga [Pengelolaan informasi dan pengetahuan kerja dari rumah](/id/2026/12/09/iteration-121-home-office-knowledge/) dan [Pengelolaan data kerja dari rumah](/id/2026/12/09/iteration-126-home-office-data/)).
+- **Perangkat dan alat**: siapkan perangkat dan perangkat lunak yang diperlukan untuk belajar (lihat juga [Pemilihan dan perawatan perangkat kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-138-home-office-device-maintenance/)).
+- **Catatan dan tinjauan**: catat dan rapikan isi belajar agar bisa ditinjau kemudian (lihat juga [Pengelolaan informasi dan pengetahuan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-121-home-office-knowledge/) dan [Pengelolaan data kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/)).
 
 ## Catatan belajar yang ditinjau setiap minggu
 

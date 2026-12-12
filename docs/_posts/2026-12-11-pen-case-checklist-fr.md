@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
 ---
 
-Lorsque vous regroupez vos instruments d'écriture, vous pouvez envisager une trousse à stylos. Avant de choisir, il est important de vérifier l'étendue des instruments à ranger et l'emplacement. Pour le rangement debout, consultez aussi la [vérification avant achat d'un porte-stylos](/fr/2026/12/11/pen-holder-checklist/), et pour l'emplacement des petits objets, la [vérification avant achat d'un plateau de bureau](/fr/2026/12/11/desk-tray-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous regroupez vos instruments d'écriture, vous pouvez envisager une trousse à stylos. Avant de choisir, il est important de vérifier l'étendue des instruments à ranger et l'emplacement. Pour le rangement debout, consultez aussi la [vérification avant achat d'un porte-stylos](/sns-affiliate-loop/fr/2026/12/11/pen-holder-checklist/), et pour l'emplacement des petits objets, la [vérification avant achat d'un plateau de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-tray-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

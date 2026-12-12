@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B6%88%E3%81%97%E3%82%B4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-字や線を直すとき、消しゴムの導入を検討することがあります。選ぶ前に、直す内容の範囲と置き場所を確認しておくことが大切です。関連する確認は[ノートの導入前確認](/2026/12/11/notebook-checklist/)や[蛍光ペンの導入前確認](/2026/12/11/highlighter-checklist/)も参考にしてください。
+字や線を直すとき、消しゴムの導入を検討することがあります。選ぶ前に、直す内容の範囲と置き場所を確認しておくことが大切です。関連する確認は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)や[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

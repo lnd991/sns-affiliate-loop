@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
 ---
 
-Cuando decida de cuántos minutos hacer cada bloque de concentración, si toma como referencia el tiempo que tarda en caer toda la arena del reloj de arena, podrá ver el tiempo restante no en números, sino por cómo disminuye la arena. El reloj de arena no usa pila ni sonido, y al darle la vuelta repite la misma duración, así que basta con tener uno sobre el escritorio como señal de corte. Para preparar el entorno de trabajo, puede ver también [Desintoxicación digital en el trabajo desde casa](/es/2026/12/09/iteration-137-home-office-digital-detox/) y, para organizar el día, [Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando decida de cuántos minutos hacer cada bloque de concentración, si toma como referencia el tiempo que tarda en caer toda la arena del reloj de arena, podrá ver el tiempo restante no en números, sino por cómo disminuye la arena. El reloj de arena no usa pila ni sonido, y al darle la vuelta repite la misma duración, así que basta con tener uno sobre el escritorio como señal de corte. Para preparar el entorno de trabajo, puede ver también [Desintoxicación digital en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-137-home-office-digital-detox/) y, para organizar el día, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes del uso
 

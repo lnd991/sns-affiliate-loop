@@ -44,7 +44,7 @@ En el teletrabajo, la comunicación, las reuniones, el uso compartido de archivo
 - Si se trata información confidencial, compruebe el lugar de almacenamiento y los permisos de acceso.
 - Si se añaden demasiadas herramientas, aumenta el número de lugares que hay que consultar y se convierte en una carga.
 
-Consulte también [el artículo sobre reuniones en línea](/es/2026/12/09/iteration-107-home-office-communication/) para la conducción de reuniones, y [el artículo sobre auriculares con micrófono](/es/2026/12/09/iteration-098-home-office-headset/) para el entorno sonoro.
+Consulte también [el artículo sobre reuniones en línea](/sns-affiliate-loop/es/2026/12/09/iteration-107-home-office-communication/) para la conducción de reuniones, y [el artículo sobre auriculares con micrófono](/sns-affiliate-loop/es/2026/12/09/iteration-098-home-office-headset/) para el entorno sonoro.
 
 ## Resumen
 

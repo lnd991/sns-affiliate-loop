@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
 ---
 
-Si vous utilisez une tablette pour dessiner ou saisir du texte, il est important de vérifier d'abord les appareils compatibles et le mode de connexion. Avant de choisir selon l'appareil que vous utiliserez, consultez aussi la [vérification avant l'adoption d'une tablette](/fr/2026/12/11/tablet-checklist/) et la [vérification avant l'adoption d'un stylet](/fr/2026/12/11/stylus-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous utilisez une tablette pour dessiner ou saisir du texte, il est important de vérifier d'abord les appareils compatibles et le mode de connexion. Avant de choisir selon l'appareil que vous utiliserez, consultez aussi la [vérification avant l'adoption d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/) et la [vérification avant l'adoption d'un stylet](/sns-affiliate-loop/fr/2026/12/11/stylus-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'adoption : points à vérifier
 

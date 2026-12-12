@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-345.svg
 ---
 
-Reunir os documentos em um só volume e organizá-los na estante facilita encontrá-los quando necessário. Em uma pasta de documentos, a facilidade do dia a dia para guardar e retirar folhas depende de o tipo de mecanismo de fixação combinar com a forma de retirar os documentos. Quando a quantidade de documentos a guardar estiver definida, confirme antes o procedimento de abrir e fechar o mecanismo e a orientação de inserir e retirar as folhas. Para verificações relacionadas, consulte também a verificação antes de comprar uma pasta plana e o [guia antes de comprar uma pasta tipo estojo](/pt-br/2026/12/11/case-file-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Reunir os documentos em um só volume e organizá-los na estante facilita encontrá-los quando necessário. Em uma pasta de documentos, a facilidade do dia a dia para guardar e retirar folhas depende de o tipo de mecanismo de fixação combinar com a forma de retirar os documentos. Quando a quantidade de documentos a guardar estiver definida, confirme antes o procedimento de abrir e fechar o mecanismo e a orientação de inserir e retirar as folhas. Para verificações relacionadas, consulte também a verificação antes de comprar uma pasta plana e o [guia antes de comprar uma pasta tipo estojo](/sns-affiliate-loop/pt-br/2026/12/11/case-file-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

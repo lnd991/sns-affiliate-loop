@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
 ---
 
-Cuando se quiere saber en qué punto de un libro se dejó la lectura, a veces se considera introducir un marcapáginas. Antes de elegirlo, es importante confirmar el alcance de los libros donde se colocará y el lugar de guardado. Para preparar el lugar donde se escribe, consulte también la comprobación antes de introducir un cuaderno, y para saber cómo leer un libro colocado de pie, la [comprobación antes de introducir un soporte para libros](/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se quiere saber en qué punto de un libro se dejó la lectura, a veces se considera introducir un marcapáginas. Antes de elegirlo, es importante confirmar el alcance de los libros donde se colocará y el lugar de guardado. Para preparar el lugar donde se escribe, consulte también la comprobación antes de introducir un cuaderno, y para saber cómo leer un libro colocado de pie, la [comprobación antes de introducir un soporte para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirlo
 

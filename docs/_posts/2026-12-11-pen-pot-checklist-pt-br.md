@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
 ---
 
-Se você usa materiais de escrita em pé na mesa, o porta-canetas tipo copo (pen pot) pode ser uma opção. Antes de comprar, confirme o escopo dos materiais que pretende colocar e o local de colocação. Para guardar os mesmos materiais e levá-los junto, veja a [confirmação antes de comprar um estojo de canetas](/pt-br/2026/12/11/pen-case-checklist/); para apenas apoiar pouco, veja a [confirmação antes de comprar o porta-canetas](/pt-br/2026/12/11/pen-holder-checklist/), pois o uso é diferente. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Se você usa materiais de escrita em pé na mesa, o porta-canetas tipo copo (pen pot) pode ser uma opção. Antes de comprar, confirme o escopo dos materiais que pretende colocar e o local de colocação. Para guardar os mesmos materiais e levá-los junto, veja a [confirmação antes de comprar um estojo de canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-case-checklist/); para apenas apoiar pouco, veja a [confirmação antes de comprar o porta-canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-holder-checklist/), pois o uso é diferente. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

@@ -44,7 +44,7 @@ Sebelum membeli kursi baru, periksa apakah kursi sekarang bisa dipakai untuk pek
 
 Jika bisa diatasi dengan penyetelan, tinjau dulu setelannya. Jika beban pada pinggang dan bahu masih berlanjut, sebar bebannya dengan istirahat dan mengubah posisi, lalu jadikan pertimbangan untuk membeli kursi baru.
 
-Sebagai tambahan, Anda juga dapat merujuk pada daftar periksa untuk menata lingkungan meja kerja dari rumah dan [artikel tentang menaruh tanaman hias di meja kerja dari rumah](/id/2026/12/09/iteration-101-home-office-plants/).
+Sebagai tambahan, Anda juga dapat merujuk pada daftar periksa untuk menata lingkungan meja kerja dari rumah dan [artikel tentang menaruh tanaman hias di meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-101-home-office-plants/).
 
 ## Ringkasan
 

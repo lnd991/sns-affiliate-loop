@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9B%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-キーボードをデスクの下側に置く場合、キーボードトレイの導入を検討することがあります。選ぶ前に、取り付け場所と高さを確認しておくことが大切です。入力機器の選び方は[在宅ワークのマウスとキーボード](/2026/12/09/iteration-088-home-office-input-devices/)、デスク環境の確認は[在宅ワークのデスク環境を整えるチェックリスト](/2026/12/09/iteration-067-home-desk-checklist/)も参考にしてください。
+キーボードをデスクの下側に置く場合、キーボードトレイの導入を検討することがあります。選ぶ前に、取り付け場所と高さを確認しておくことが大切です。入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)、デスク環境の確認は[在宅ワークのデスク環境を整えるチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

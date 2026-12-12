@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-印を押すときに、スタンプ台の導入を検討することがあります。選ぶ前に、使う印の範囲と置き場所を確認しておくことが大切です。関連する確認は[ホッチキスの導入前確認](/2026/12/11/stapler-checklist/)や[バインダーの導入前確認](/2026/12/11/binder-checklist/)も参考にしてください。
+印を押すときに、スタンプ台の導入を検討することがあります。選ぶ前に、使う印の範囲と置き場所を確認しておくことが大切です。関連する確認は[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)や[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

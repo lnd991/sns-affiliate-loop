@@ -14,15 +14,15 @@ For freelancers earning income from working from home or a side business, expens
 
 ## The basics of recording expenses
 
-- **Keeping track of expenses**: Identify business-related spending used when working from home, such as a desk, chair, PC, peripherals, monitor, lighting, books, and software. Checking whether something can be treated as a business expense before buying is an important perspective (see also [Ergonomics accessories](/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/) and [Organising peripherals and choosing a USB hub](/en/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Keeping track of expenses**: Identify business-related spending used when working from home, such as a desk, chair, PC, peripherals, monitor, lighting, books, and software. Checking whether something can be treated as a business expense before buying is an important perspective (see also [Ergonomics accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/) and [Organising peripherals and choosing a USB hub](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Keeping receipts**: For business-related spending, organise and keep receipts and payment records. Spending without a receipt may be difficult to record as a business expense.
 - **Classifying expenses**: Sort spending into tax expense categories such as tooling costs, travel expenses, communications costs, and consumables. Consider using accounting software or a spreadsheet.
 
 ## Managing spending when working from home
 
-- **Desk-environment spending**: Check whether a PC, monitor, chair, desk, and accessories (see also [Ergonomics accessories](/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) bought for working from home is for business use, and judge whether it can be recorded as a business expense.
+- **Desk-environment spending**: Check whether a PC, monitor, chair, desk, and accessories (see also [Ergonomics accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) bought for working from home is for business use, and judge whether it can be recorded as a business expense.
 - **Buying appliances and furniture**: Whether spending to improve how you work counts as a business expense is judged by the split between personal and business use. Pro-rata calculation may be required.
-- **Communications costs**: Record the business-use share of expensive communications setups (see also [Four things to check before ordering a home fibre line](/en/2026/12/09/iteration-068-home-internet-line/)), internet lines, and mobile communications.
+- **Communications costs**: Record the business-use share of expensive communications setups (see also [Four things to check before ordering a home fibre line](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/)), internet lines, and mobile communications.
 
 ## Practical invoicing procedures
 

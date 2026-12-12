@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8A%BC%E3%81%97%E3%83%94%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-紙やカードを留めるときに、押しピンの導入を検討することがあります。選ぶ前に、留める物と置き場所を確認しておくことが大切です。関連する確認は[デスク用ホワイトボードの導入前確認](/2026/12/11/desk-whiteboard-checklist/)や[付箋の導入前確認](/2026/12/11/sticky-notes-checklist/)も参考にしてください。
+紙やカードを留めるときに、押しピンの導入を検討することがあります。選ぶ前に、留める物と置き場所を確認しておくことが大切です。関連する確認は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)や[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

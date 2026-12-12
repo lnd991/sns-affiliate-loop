@@ -27,7 +27,7 @@ Ada juga beban yang sudah teratasi dengan empat hal ini. Pilih alat untuk masala
 - **Mouse**: Periksa apakah cocok dengan ukuran tangan dan cara menggenggam. Trackball adalah pilihan bila ingin mengurangi rentang gerakan lengan.
 - **Wrist rest**: Gunakan sekadar untuk menopang pergelangan tangan, dan jangan menekannya terlalu kuat.
 
-Detail cara memilihnya dibahas di [artikel mouse dan keyboard](/id/2026/12/09/iteration-088-home-office-input-devices/) dan [artikel wrist rest](/id/2026/12/09/iteration-093-home-office-wrist-rest/).
+Detail cara memilihnya dibahas di [artikel mouse dan keyboard](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/) dan [artikel wrist rest](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Monitor dan area meja
 

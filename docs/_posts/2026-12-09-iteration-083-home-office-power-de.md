@@ -35,7 +35,7 @@ Wir ordnen, wie man Stromversorgung und Steckdosen für PC, Monitor, Drucker und
 - **Wenn der Schutzschalter auslöst**: Alle betroffenen Geräte von der Steckdose trennen, einmal zurücksetzen und dann Gerät für Gerät anschließen, dabei die Last prüfen.
 - **Geruch oder Verformung an der Steckdose**: Sofort das Gerät von der Steckdose trennen und eine Elektrofachkraft mit der Prüfung beauftragen. Selbstreparatur ist gefährlich.
 
-In diesem Zusammenhang lesen Sie auch den Beitrag über den Wechsel des Glasfaseranschlusses und die anfallenden Formalitäten bei der Heimarbeit sowie [Kabelordnung bei der Heimarbeit](/de/2026/12/09/iteration-085-home-office-cable-management/).
+In diesem Zusammenhang lesen Sie auch den Beitrag über den Wechsel des Glasfaseranschlusses und die anfallenden Formalitäten bei der Heimarbeit sowie [Kabelordnung bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Zusammenfassung
 

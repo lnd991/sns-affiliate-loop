@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%83%83%E3%82%B7%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-自宅や職場で通信環境を見直す場合、メッシュWi-Fiの導入を検討することがあります。選ぶ前に、置き場所と接続する機器を確認しておくことが大切です。周辺機器のつなぎ方は[スイッチングハブの導入前確認](/2026/12/11/switching-hub-checklist/)、外出先での通信手段は[モバイルWi-Fiルーターの導入前確認](/2026/12/11/mobile-wifi-router-checklist/)も参考にしてください。
+自宅や職場で通信環境を見直す場合、メッシュWi-Fiの導入を検討することがあります。選ぶ前に、置き場所と接続する機器を確認しておくことが大切です。周辺機器のつなぎ方は[スイッチングハブの導入前確認](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)、外出先での通信手段は[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -20,7 +20,7 @@ Ketika transaksi pekerjaan sampingan bertambah, pencocokan antara penerbitan fak
 
 ## Cara mengelola pembayaran
 
-- **Jadwal pembayaran**: Kelola jadwal pembayaran dan rencanakan arus kas (lihat juga [pengelolaan pemasukan-pengeluaran dan rencana keuangan untuk pekerjaan sampingan](/id/2026/12/09/iteration-120-home-office-finance/)).
+- **Jadwal pembayaran**: Kelola jadwal pembayaran dan rencanakan arus kas (lihat juga [pengelolaan pemasukan-pengeluaran dan rencana keuangan untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-120-home-office-finance/)).
 - **Pilihan metode pembayaran**: Pilih metode pembayaran dengan mempertimbangkan biaya dan waktu.
 - **Konfirmasi dana masuk**: Konfirmasi dana masuk dan selesaikan tagihan belum tertagih lebih awal.
 

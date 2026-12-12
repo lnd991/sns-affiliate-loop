@@ -37,7 +37,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 公開前に、連絡先、リンク切れ、表示崩れ、スマートフォン表示を確認し、公開後は情報の更新と保守を決めておきます。自分で制作する場合も、権利表示と使用権限を確認し、権限のない文章・画像・素材を転載しません。
 
-関連して、[請求書とインボイス制度](/2026/12/09/iteration-071-invoice-practice/)や[副業のHP制作と集客ページ](/2026/12/09/iteration-141-home-office-hp/)も参考にしてください。
+関連して、[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)や[副業のHP制作と集客ページ](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)も参考にしてください。
 
 ## まとめ
 

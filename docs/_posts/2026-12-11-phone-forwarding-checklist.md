@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
 affiliate_advertiser: "Toones"
 ---
 
-在宅ワークで作業に集中していると、業務電話の応答が後回しになる場合があります。転送電話を利用する場合は、転送先や受付時間、伝言の記録方法を先に決めておくと、電話対応の漏れを防ぐことができます。顧客対応の進め方は[在宅ワークのクライアント対応](/2026/12/09/iteration-127-home-office-client/)、日程の調整は[日程調整の進め方](/2026/12/11/meeting-scheduling-checklist/)も参考にしてください。
+在宅ワークで作業に集中していると、業務電話の応答が後回しになる場合があります。転送電話を利用する場合は、転送先や受付時間、伝言の記録方法を先に決めておくと、電話対応の漏れを防ぐことができます。顧客対応の進め方は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)、日程の調整は[日程調整の進め方](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/)も参考にしてください。
 
 ## 利用前の確認項目
 

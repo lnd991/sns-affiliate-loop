@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
 ---
 
-When you paint over a mistyped character to erase it, correction fluid also works on narrow areas. Deciding how to apply and dry it beforehand makes it less likely to bleed when you write over it. For correcting with tape, see [Correction tape before you buy](/en/2026/12/11/correction-tape-checklist/); for writing tools, see [Ballpoint pen before you buy](/en/2026/12/11/ballpoint-pen-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you paint over a mistyped character to erase it, correction fluid also works on narrow areas. Deciding how to apply and dry it beforehand makes it less likely to bleed when you write over it. For correcting with tape, see [Correction tape before you buy](/sns-affiliate-loop/en/2026/12/11/correction-tape-checklist/); for writing tools, see [Ballpoint pen before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-pen-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9A%97%E8%A8%98%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-学習に暗記カードの導入を検討する場合、選ぶ前に覚える範囲と保管方法を確認しておくことが大切です。覚える範囲に合わせて、大きさや持ち運び方もあわせて確認してください。調べ方としては[電子辞書の導入前確認](/2026/12/11/electronic-dictionary-checklist/)や[デスク用ホワイトボードの導入前確認](/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
+学習に暗記カードの導入を検討する場合、選ぶ前に覚える範囲と保管方法を確認しておくことが大切です。覚える範囲に合わせて、大きさや持ち運び方もあわせて確認してください。調べ方としては[電子辞書の導入前確認](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)や[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

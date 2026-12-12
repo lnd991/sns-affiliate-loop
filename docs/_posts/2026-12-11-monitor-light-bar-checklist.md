@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-モニターの上に取り付けるライトバーを導入する場合、設置位置と明るさの調整を確認しておくことが大切です。取り付ける前に、モニターとの組み合わせと電源の取り方を確認しておきます。照明全体の配置は[在宅ワークの照明](/2026/12/09/iteration-089-home-office-lighting/)、足元の環境は[フットレストの導入前確認](/2026/12/11/footrest-checklist/)も参考にしてください。
+モニターの上に取り付けるライトバーを導入する場合、設置位置と明るさの調整を確認しておくことが大切です。取り付ける前に、モニターとの組み合わせと電源の取り方を確認しておきます。照明全体の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、足元の環境は[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -35,7 +35,7 @@ image: /assets/img/post-099.svg
 - የዴስክ መብራቱ ብርሃን በቀጥታ ስክሪኑ ላይ እንዳይንጸባረቅ አንግሉን ያድርጉ
 - ክፍሉን ከመጠን በላይ አያጨልሙ፣ በስክሪኑና በአካባቢው መካከል ያለውን የብርሃን ልዩነት ይቀንሱ
 
-የመብራት አስተሳሰብ ለማየት [የዴስክ መብራት ጽሑፍ](/am/2026/12/09/iteration-089-home-office-lighting/)፣ አቀማመጥና የስክሪን ቁመትን [የዴስክ ቁመትና አቀማመጥ](/am/2026/12/09/iteration-106-home-office-posture/)ም ይመልከቱ።
+የመብራት አስተሳሰብ ለማየት [የዴስክ መብራት ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-089-home-office-lighting/)፣ አቀማመጥና የስክሪን ቁመትን [የዴስክ ቁመትና አቀማመጥ](/sns-affiliate-loop/am/2026/12/09/iteration-106-home-office-posture/)ም ይመልከቱ።
 
 ## ትኩረት የሚሹ ነጥቦች
 

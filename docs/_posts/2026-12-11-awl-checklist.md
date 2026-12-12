@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%9B%AE%E6%89%93%E3%81%A1&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-紙に小さな穴を開けたり、折り目を付けたりするとき、目打ちが使えます。先端の細さと持ち方のバランスが合っているかで、狙った位置に当てやすさが変わります。穴を開ける道具は[パンチの導入前確認](/2026/12/11/hole-punch-checklist/)、切る道具は[カッターナイフの導入前確認](/2026/12/11/utility-knife-checklist/)も参考にしてください。
+紙に小さな穴を開けたり、折り目を付けたりするとき、目打ちが使えます。先端の細さと持ち方のバランスが合っているかで、狙った位置に当てやすさが変わります。穴を開ける道具は[パンチの導入前確認](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/)、切る道具は[カッターナイフの導入前確認](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

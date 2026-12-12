@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
 ---
 
-When the ink runs faint as you keep writing, there is a way to replace only the refill without changing the body. Whether a refill fits properly depends on matching the body's model and the refill length. For choosing a body, see [Ballpoint pen before you buy](/en/2026/12/11/ballpoint-pen-checklist/); for refilling ink, see Fountain pen ink before you buy. This English edition does not carry the Japanese edition's affiliate link.
+When the ink runs faint as you keep writing, there is a way to replace only the refill without changing the body. Whether a refill fits properly depends on matching the body's model and the refill length. For choosing a body, see [Ballpoint pen before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-pen-checklist/); for refilling ink, see Fountain pen ink before you buy. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

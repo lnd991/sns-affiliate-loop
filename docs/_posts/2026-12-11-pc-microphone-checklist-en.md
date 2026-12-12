@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
 ---
 
-If you use it for web meetings or calls, you may consider introducing a PC microphone. Before choosing one, it is important to check the placement and connection method. For how to test audio, see Web meeting audio check, and for equipment used together, also refer to [headphone checklist](/en/2026/12/11/headphone-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you use it for web meetings or calls, you may consider introducing a PC microphone. Before choosing one, it is important to check the placement and connection method. For how to test audio, see Web meeting audio check, and for equipment used together, also refer to [headphone checklist](/sns-affiliate-loop/en/2026/12/11/headphone-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

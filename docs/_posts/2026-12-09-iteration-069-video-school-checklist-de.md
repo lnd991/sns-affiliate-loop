@@ -43,7 +43,7 @@ Bei Formulierungen wie „Sie können Geld verdienen“ oder „Sie bekommen gar
 - Zusatzkosten wie Aufnahmegebühr und Prüfungsgebühren sind angegeben
 - Die Grundlage von Erfolgsaussagen ist nachprüfbar
 
-Lesen Sie dazu auch die Artikel zu [Informationssammlung und Marktforschung für Nebentätigkeiten](/de/2026/12/09/iteration-119-home-office-research/) und zu [Informations- und Wissensmanagement bei der Heimarbeit](/de/2026/12/09/iteration-121-home-office-knowledge/).
+Lesen Sie dazu auch die Artikel zu [Informationssammlung und Marktforschung für Nebentätigkeiten](/sns-affiliate-loop/de/2026/12/09/iteration-119-home-office-research/) und zu [Informations- und Wissensmanagement bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Zusammenfassung
 

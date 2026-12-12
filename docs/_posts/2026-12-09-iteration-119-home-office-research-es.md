@@ -26,14 +26,14 @@ Al empezar a trabajar desde casa o una actividad secundaria, la recopilación de
 
 ## Integración de la investigación y el aprendizaje
 
-- **Ciclo de aprendizaje e investigación**: Refleje en sus temas de aprendizaje los problemas y necesidades obtenidos de la investigación, y aprenda las habilidades necesarias (véase también [Hábito de aprendizaje para el trabajo desde casa y las actividades secundarias](/es/2026/12/09/iteration-114-home-office-learning/)).
+- **Ciclo de aprendizaje e investigación**: Refleje en sus temas de aprendizaje los problemas y necesidades obtenidos de la investigación, y aprenda las habilidades necesarias (véase también [Hábito de aprendizaje para el trabajo desde casa y las actividades secundarias](/sns-affiliate-loop/es/2026/12/09/iteration-114-home-office-learning/)).
 - **Práctica y retroalimentación**: A partir de la investigación y el plan, realice una pequeña práctica (prueba), obtenga retroalimentación y actualice el plan (véase también empezar una actividad secundaria en casa).
 - **Investigación continua**: Realice una recopilación de información y una investigación continuas en función de los cambios del mercado y de las necesidades.
 
 ## Relación entre el entorno en casa y la investigación
 
 - **Entorno para la investigación**: Prepare un entorno de concentración (véase también la concentración en el teletrabajo en casa) y asegure un entorno en el que pueda concentrarse en la investigación y el aprendizaje.
-- **Gestión del tiempo**: Reserve tiempo de forma planificada para la investigación y el aprendizaje, y busque la compatibilidad con el empleo principal y la actividad secundaria (véase también [Equilibrio entre la vida laboral y personal en el teletrabajo](/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Gestión del tiempo**: Reserve tiempo de forma planificada para la investigación y el aprendizaje, y busque la compatibilidad con el empleo principal y la actividad secundaria (véase también [Equilibrio entre la vida laboral y personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Resumen
 
@@ -41,7 +41,7 @@ Al empezar a trabajar desde casa o una actividad secundaria, la recopilación de
 - Fije el objetivo de la investigación, identifique las fuentes de información y organice los datos
 - Refleje los resultados de la investigación en sus temas de aprendizaje y actualice el plan con la práctica y la retroalimentación
 - Responda a los cambios del mercado con una investigación y un aprendizaje continuos
-- Ejecute combinando el entorno en casa (véase [Accesorios ergonómicos](/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/), la concentración en el teletrabajo en casa) y la gestión del tiempo ([Equilibrio entre la vida laboral y personal en el teletrabajo](/es/2026/12/09/iteration-113-home-office-work-life-balance/), empezar una actividad secundaria en casa)
+- Ejecute combinando el entorno en casa (véase [Accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/), la concentración en el teletrabajo en casa) y la gestión del tiempo ([Equilibrio entre la vida laboral y personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/), empezar una actividad secundaria en casa)
 
 ## Referencias
 

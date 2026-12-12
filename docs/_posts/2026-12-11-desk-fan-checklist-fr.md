@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
 ---
 
-Si vous travaillez à votre bureau pendant une période chaude, vous pouvez envisager d'installer un ventilateur de bureau. Avant de choisir, il est important de vérifier l'emplacement et l'orientation du flux d'air. Pour les appareils autour du bureau, consultez également la vérification avant l'achat d'un humidificateur de bureau, et pour les appareils situés à vos pieds, la [vérification avant l'achat d'un chauffe-pieds](/fr/2026/12/11/foot-warmer-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous travaillez à votre bureau pendant une période chaude, vous pouvez envisager d'installer un ventilateur de bureau. Avant de choisir, il est important de vérifier l'emplacement et l'orientation du flux d'air. Pour les appareils autour du bureau, consultez également la vérification avant l'achat d'un humidificateur de bureau, et pour les appareils situés à vos pieds, la [vérification avant l'achat d'un chauffe-pieds](/sns-affiliate-loop/fr/2026/12/11/foot-warmer-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'installation
 

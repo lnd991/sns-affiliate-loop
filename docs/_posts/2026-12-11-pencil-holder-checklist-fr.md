@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
 ---
 
-Le porte-crayon est un outil dans lequel on insère un crayon devenu court pour l'utiliser en compensant la longueur. Avant de l'utiliser, vérifier si le diamètre et la longueur des crayons à insérer correspondent, et si sa prise en main convient, permet de réduire le jeu en cours d'utilisation. Pour le choix du crayon lui-même, consultez aussi la [vérification avant achat d'un crayon](/fr/2026/12/11/pencil-checklist/), et pour l'outil qui protège la mine, la [vérification avant achat d'un capuchon de crayon](/fr/2026/12/11/pencil-cap-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Le porte-crayon est un outil dans lequel on insère un crayon devenu court pour l'utiliser en compensant la longueur. Avant de l'utiliser, vérifier si le diamètre et la longueur des crayons à insérer correspondent, et si sa prise en main convient, permet de réduire le jeu en cours d'utilisation. Pour le choix du crayon lui-même, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour l'outil qui protège la mine, la [vérification avant achat d'un capuchon de crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-cap-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

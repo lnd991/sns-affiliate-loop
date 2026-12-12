@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 ---
 
-Ao usar fones de ouvido na mesa, você pode considerar adotar um suporte para fones de ouvido. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para o manuseio dos fones, consulte também o guia de escolha de headset para trabalho em casa; para equipamentos ao redor da mesa, consulte também [o guia de caixa de som para PC](/pt-br/2026/12/11/pc-speaker-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao usar fones de ouvido na mesa, você pode considerar adotar um suporte para fones de ouvido. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para o manuseio dos fones, consulte também o guia de escolha de headset para trabalho em casa; para equipamentos ao redor da mesa, consulte também [o guia de caixa de som para PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-speaker-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da adoção
 

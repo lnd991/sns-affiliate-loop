@@ -20,14 +20,14 @@ Bei der Informationsverbreitung im Nebenerwerb trägt es eher zur Ausdauer bei, 
 
 ## Methoden der Inhaltsveröffentlichung
 
-- **Blog und Artikel**: Veröffentlichen Sie nützliche Informationen als Blogbeiträge oder Artikel und gewinnen Sie Leser (siehe auch [Marketing im Homeoffice-Nebenerwerb](/de/2026/12/09/iteration-128-home-office-marketing/)).
+- **Blog und Artikel**: Veröffentlichen Sie nützliche Informationen als Blogbeiträge oder Artikel und gewinnen Sie Leser (siehe auch [Marketing im Homeoffice-Nebenerwerb](/sns-affiliate-loop/de/2026/12/09/iteration-128-home-office-marketing/)).
 - **Social Media**: Nutzen Sie soziale Netzwerke, um Informationen zu verbreiten und Fans oder Kunden zu gewinnen.
 - **E-Mail-Newsletter**: Halten Sie mit einem E-Mail-Newsletter die Beziehung zu bestehenden und potenziellen Kunden.
 
 ## Homeoffice-Umgebung und Content-Marketing verbinden
 
 - **Homeoffice-Umgebung und Informationsverbreitung**: Verbinden Sie die Homeoffice-Umgebung (siehe auch Gesamtdesign der Arbeitsumgebung für Homeoffice) mit Content-Marketing und unterstützen Sie so die Informationsverbreitung.
-- **Zeitmanagement und Informationsverbreitung**: Verbinden Sie Zeitmanagement (siehe auch [Zeitmanagement für Homeoffice](/de/2026/12/09/iteration-108-home-office-scheduling/)) mit der Informationsverbreitung und verwirklichen Sie eine nachhaltige Publikationstätigkeit.
+- **Zeitmanagement und Informationsverbreitung**: Verbinden Sie Zeitmanagement (siehe auch [Zeitmanagement für Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-108-home-office-scheduling/)) mit der Informationsverbreitung und verwirklichen Sie eine nachhaltige Publikationstätigkeit.
 
 ## Themen und Aktualisierung zusammenstellen
 

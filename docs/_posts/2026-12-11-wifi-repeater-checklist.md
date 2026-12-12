@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8&t
 affiliate_advertiser: "Amazon"
 ---
 
-自宅や職場で無線通信の範囲を見直す場合、Wi-Fi中継器の導入を検討することがあります。選ぶ前に、置き場所と接続する機器を確認しておくことが大切です。あわせて[メッシュWi-Fiの導入前確認](/2026/12/11/mesh-wifi-checklist/)と[モバイルWi-Fiルーターの導入前確認](/2026/12/11/mobile-wifi-router-checklist/)も参考にしてください。
+自宅や職場で無線通信の範囲を見直す場合、Wi-Fi中継器の導入を検討することがあります。選ぶ前に、置き場所と接続する機器を確認しておくことが大切です。あわせて[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)と[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

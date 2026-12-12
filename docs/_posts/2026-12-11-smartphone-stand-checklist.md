@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Web会議や撮影でスマートフォンを使う場合、スタンドの導入を検討することがあります。置く前に、置き方の種類と充電ケーブルの取り回しを確認しておくことが大切です。カメラの選び方は[在宅ワークのWebカメラ](/2026/12/09/iteration-092-home-office-webcam/)、音声の確認は[Web会議の音声チェック](/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+Web会議や撮影でスマートフォンを使う場合、スタンドの導入を検討することがあります。置く前に、置き方の種類と充電ケーブルの取り回しを確認しておくことが大切です。カメラの選び方は[在宅ワークのWebカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、音声の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
 ## 導入前の確認項目
 

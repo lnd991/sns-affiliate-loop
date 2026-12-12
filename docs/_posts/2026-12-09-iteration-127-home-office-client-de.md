@@ -27,7 +27,7 @@ Wenn Sie Kunden von zu Hause betreuen, bleiben Absprachen und Bestätigungen oft
 ## Integration der Kundenbetreuung in das Homeoffice-Umfeld
 
 - **Homeoffice-Umfeld und Betreuung**: Das Homeoffice-Umfeld (siehe auch die Gesamtplanung der Arbeitsumgebung im Homeoffice) und die Kundenbetreuung zusammenführen und eine Vertrauensbeziehung aufbauen.
-- **Zeitmanagement und Betreuung**: Zeitmanagement ([Zeitmanagement im Homeoffice](/de/2026/12/09/iteration-108-home-office-scheduling/)) und Kundenbetreuung zusammenführen und in Balance bringen.
+- **Zeitmanagement und Betreuung**: Zeitmanagement ([Zeitmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-108-home-office-scheduling/)) und Kundenbetreuung zusammenführen und in Balance bringen.
 
 ## Tabelle zur Dokumentation der Kommunikation
 

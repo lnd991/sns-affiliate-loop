@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-287.svg
 ---
 
-Ao organizar os cabos ao redor da mesa, pode-se considerar a introdução de uma caixa de cabos. Antes de escolher, é importante confirmar o escopo dos cabos a inserir e o local de instalação. Para métodos de fixar cabos, consulte também o [organizador de cabos](/pt-br/2026/12/11/cable-holder-checklist/); para como obter energia, consulte também o [filtro de linha](/pt-br/2026/12/11/power-tap-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao organizar os cabos ao redor da mesa, pode-se considerar a introdução de uma caixa de cabos. Antes de escolher, é importante confirmar o escopo dos cabos a inserir e o local de instalação. Para métodos de fixar cabos, consulte também o [organizador de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-holder-checklist/); para como obter energia, consulte também o [filtro de linha](/sns-affiliate-loop/pt-br/2026/12/11/power-tap-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

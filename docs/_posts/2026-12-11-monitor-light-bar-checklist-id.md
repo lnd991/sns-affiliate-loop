@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 ---
 
-Saat mempertimbangkan memasang bilah lampu di atas monitor, penting untuk memeriksa posisi pemasangan dan pengaturan kecerahan terlebih dahulu. Sebelum memasang, periksa kesesuaian dengan monitor dan cara menyambungkan sumber daya. Untuk tata letak pencahayaan secara keseluruhan, lihat tata letak pencahayaan kerja dari rumah; untuk lingkungan di sekitar kaki, lihat juga [panduan pijakan kaki](/id/2026/12/11/footrest-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mempertimbangkan memasang bilah lampu di atas monitor, penting untuk memeriksa posisi pemasangan dan pengaturan kecerahan terlebih dahulu. Sebelum memasang, periksa kesesuaian dengan monitor dan cara menyambungkan sumber daya. Untuk tata letak pencahayaan secara keseluruhan, lihat tata letak pencahayaan kerja dari rumah; untuk lingkungan di sekitar kaki, lihat juga [panduan pijakan kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memasang
 

@@ -29,13 +29,13 @@ En el teletrabajo, los límites entre el inicio y el fin de la jornada tienden a
 ## Después de terminar el trabajo
 
 - **Revisar los avances**: anote lo que ha terminado, lo que queda y lo que pasará al día siguiente.
-- **Dejar el escritorio como estaba**: devuelva a su lugar original el material de escritorio y los materiales utilizados. El uso de los cajones se trata en el [artículo sobre la organización de cajones](/es/2026/12/09/iteration-103-home-office-drawer-organization/).
+- **Dejar el escritorio como estaba**: devuelva a su lugar original el material de escritorio y los materiales utilizados. El uso de los cajones se trata en el [artículo sobre la organización de cajones](/sns-affiliate-loop/es/2026/12/09/iteration-103-home-office-drawer-organization/).
 - **Decidir la primera tarea del día siguiente**: si decide de antemano por dónde empezará a continuación, le resultará más fácil ponerse en marcha a la mañana siguiente.
 - **Desconectar del modo de trabajo**: cree un cambio entre el trabajo y la vida cotidiana con un estiramiento ligero o un paseo.
 
 ## Registro y revisión
 
-Si registra de forma sencilla el tiempo de trabajo y su contenido, podrá ver sus tendencias. Puede hacerlo con una aplicación o a mano. Cada semana, compruebe la diferencia entre lo previsto y lo realizado, la frecuencia de las interrupciones y las franjas horarias en las que pudo concentrarse, y ajuste cómo organizará la semana siguiente. Consulte también el [artículo sobre programación](/es/2026/12/09/iteration-108-home-office-scheduling/) para la idea de gestión del tiempo.
+Si registra de forma sencilla el tiempo de trabajo y su contenido, podrá ver sus tendencias. Puede hacerlo con una aplicación o a mano. Cada semana, compruebe la diferencia entre lo previsto y lo realizado, la frecuencia de las interrupciones y las franjas horarias en las que pudo concentrarse, y ajuste cómo organizará la semana siguiente. Consulte también el [artículo sobre programación](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/) para la idea de gestión del tiempo.
 
 ## Resumen
 

@@ -33,7 +33,7 @@ Como referencia, cuando está sentado en la silla, la altura en la que los codos
 - Mantenga una distancia cómoda para la vista entre los ojos y la pantalla. Según la guía del Ministerio de Salud, Trabajo y Bienestar de Japón, se recomienda como referencia una distancia de 40 cm o más.
 - Sitúe el borde superior de la pantalla a la altura de la mirada o ligeramente por debajo.
 - Coloque la pantalla frente a usted y evite mirarla en diagonal durante largos periodos.
-- Con un brazo para monitor, resulta más fácil ajustar la altura y la distancia. Consulte también [el artículo sobre brazos para monitor](/es/2026/12/09/iteration-086-home-office-monitor-arm/).
+- Con un brazo para monitor, resulta más fácil ajustar la altura y la distancia. Consulte también [el artículo sobre brazos para monitor](/sns-affiliate-loop/es/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Muñecas y hombros
 
@@ -42,11 +42,11 @@ Como referencia, cuando está sentado en la silla, la altura en la que los codos
 - No presione las muñecas con fuerza contra el reposamuñecas
 - Coloque el ratón justo al lado del teclado y úselo con los hombros abiertos
 
-La elección del reposamuñecas se trata en [el artículo sobre reposamuñecas](/es/2026/12/09/iteration-093-home-office-wrist-rest/), y los dispositivos de entrada, en [el artículo sobre ratones y teclados](/es/2026/12/09/iteration-088-home-office-input-devices/).
+La elección del reposamuñecas se trata en [el artículo sobre reposamuñecas](/sns-affiliate-loop/es/2026/12/09/iteration-093-home-office-wrist-rest/), y los dispositivos de entrada, en [el artículo sobre ratones y teclados](/sns-affiliate-loop/es/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Hábito de cambiar de postura
 
-Por mucho que ajuste el puesto, si mantiene la misma postura, la carga se acumula. Levántese una vez cada hora y mueva los hombros y el cuello. Consulte también [el artículo sobre estiramientos](/es/2026/12/09/iteration-102-home-office-stretch/) para ver ejercicios de estiramiento.
+Por mucho que ajuste el puesto, si mantiene la misma postura, la carga se acumula. Levántese una vez cada hora y mueva los hombros y el cuello. Consulte también [el artículo sobre estiramientos](/sns-affiliate-loop/es/2026/12/09/iteration-102-home-office-stretch/) para ver ejercicios de estiramiento.
 
 ## Resumen
 

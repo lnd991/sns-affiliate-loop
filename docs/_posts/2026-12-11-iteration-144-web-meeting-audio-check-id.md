@@ -43,7 +43,7 @@ Penyebab sulit didengar terutama dapat dibagi menjadi empat berikut. Jika suara 
 
 ## Memeriksa suara sendiri
 
-Pertama, periksa apakah suara Anda masuk dengan benar. Rekam suara Anda sebentar lalu putar kembali dengan fitur uji suara atau perekaman di aplikasi rapat. Periksa apakah meter volume bereaksi dan apakah suara terputus. Volume mikrofon sangat berubah tergantung jarak dan arah terhadap mulut. Untuk perangkat yang dekat mulut seperti headset atau mikrofon clip-on, mengubah posisinya sedikit saja bisa memperbaiki. Untuk cara memilih perangkat itu sendiri, [artikel headset](/id/2026/12/09/iteration-098-home-office-headset/) juga bisa menjadi acuan, tetapi pertama periksa posisi dan sambungan perangkat yang ada sekarang.
+Pertama, periksa apakah suara Anda masuk dengan benar. Rekam suara Anda sebentar lalu putar kembali dengan fitur uji suara atau perekaman di aplikasi rapat. Periksa apakah meter volume bereaksi dan apakah suara terputus. Volume mikrofon sangat berubah tergantung jarak dan arah terhadap mulut. Untuk perangkat yang dekat mulut seperti headset atau mikrofon clip-on, mengubah posisinya sedikit saja bisa memperbaiki. Untuk cara memilih perangkat itu sendiri, [artikel headset](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/) juga bisa menjadi acuan, tetapi pertama periksa posisi dan sambungan perangkat yang ada sekarang.
 
 ## Meninjau suara ruangan
 
@@ -51,11 +51,11 @@ Jika gema suara mengganggu, lingkungan ruangan juga berpengaruh. Di ruangan tena
 
 ## Menelusuri koneksi dan sambungan
 
-Untuk gejala suara terputus atau terlambat diterima, kemungkinan penyebab di sisi koneksi juga perlu dipertimbangkan. Apakah menjadi stabil atau tidak saat video dihentikan dan hanya suara yang tersisa dapat dipakai untuk memeriksa pengaruh beban koneksi. Untuk koneksi nirkabel, jarak ke router dan ada tidaknya penghalang juga berpengaruh. Dalam rapat penting, beralih ke koneksi kabel juga menjadi pilihan jika memungkinkan. Pemeriksaan perangkat koneksi juga disentuh di [artikel webcam](/id/2026/12/09/iteration-092-home-office-webcam/), tetapi untuk masalah suara, pertama pisahkan input dan koneksi.
+Untuk gejala suara terputus atau terlambat diterima, kemungkinan penyebab di sisi koneksi juga perlu dipertimbangkan. Apakah menjadi stabil atau tidak saat video dihentikan dan hanya suara yang tersisa dapat dipakai untuk memeriksa pengaruh beban koneksi. Untuk koneksi nirkabel, jarak ke router dan ada tidaknya penghalang juga berpengaruh. Dalam rapat penting, beralih ke koneksi kabel juga menjadi pilihan jika memungkinkan. Pemeriksaan perangkat koneksi juga disentuh di [artikel webcam](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/), tetapi untuk masalah suara, pertama pisahkan input dan koneksi.
 
 ## Pemeriksaan 30 detik sebelum rapat
 
-Tepat sebelum rapat, periksa hanya tiga hal berikut. Apakah mikrofon masih mute, apakah tujuan sambungan earphone atau headset sudah dipilih dengan benar, dan apakah pengaturannya tidak memasukkan suara yang tidak perlu seperti nada notifikasi. Masalah suara lebih sering terjadi karena salah pilih atau lupa unmute daripada kerusakan perangkat, sehingga pemeriksaan ini saja kadang cukup mencegahnya. Untuk gambaran umum alat rapat, [artikel alat komunikasi](/id/2026/12/09/iteration-109-home-office-communication-tools/) juga bisa menjadi acuan.
+Tepat sebelum rapat, periksa hanya tiga hal berikut. Apakah mikrofon masih mute, apakah tujuan sambungan earphone atau headset sudah dipilih dengan benar, dan apakah pengaturannya tidak memasukkan suara yang tidak perlu seperti nada notifikasi. Masalah suara lebih sering terjadi karena salah pilih atau lupa unmute daripada kerusakan perangkat, sehingga pemeriksaan ini saja kadang cukup mencegahnya. Untuk gambaran umum alat rapat, [artikel alat komunikasi](/sns-affiliate-loop/id/2026/12/09/iteration-109-home-office-communication-tools/) juga bisa menjadi acuan.
 
 ## Ringkasan
 

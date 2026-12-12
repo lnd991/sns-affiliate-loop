@@ -36,7 +36,7 @@ Auf dem Schreibtisch bleibt nur, was für die aktuelle Aufgabe nötig ist. Ände
 - **Fächerboxen**: Kleinteile wie Büroklammern und Kabel sortieren.
 - **Etiketten**: Beschriften, damit der Inhalt erkennbar ist, und die Suchzeit verkürzen.
 
-Kaufen Sie Aufbewahrungsutensilien nicht vorab, sondern messen Sie zuerst die Größe der Dinge, die verstaut werden sollen. So vermeiden Sie unnötigen Zuwachs. Die Organisation von Schubladen wird im [Artikel zur Schubladenorganisation](/de/2026/12/09/iteration-103-home-office-drawer-organization/), die von Peripheriegeräten im [Artikel zu Peripheriegeräten](/de/2026/12/09/iteration-105-home-office-peripherals/) ausführlicher behandelt.
+Kaufen Sie Aufbewahrungsutensilien nicht vorab, sondern messen Sie zuerst die Größe der Dinge, die verstaut werden sollen. So vermeiden Sie unnötigen Zuwachs. Die Organisation von Schubladen wird im [Artikel zur Schubladenorganisation](/sns-affiliate-loop/de/2026/12/09/iteration-103-home-office-drawer-organization/), die von Peripheriegeräten im [Artikel zu Peripheriegeräten](/sns-affiliate-loop/de/2026/12/09/iteration-105-home-office-peripherals/) ausführlicher behandelt.
 
 ## Ordnung erhalten
 

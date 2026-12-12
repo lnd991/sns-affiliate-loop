@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
 ---
 
-Quando você decide quantos minutos terá cada bloco de concentração, usar como referência o tempo até a areia da ampulheta cair por completo permite acompanhar o tempo restante não por números, mas pela quantidade de areia. A ampulheta não usa bateria nem som, e virá-la repete o mesmo intervalo; basta uma na mesa para servir de sinal de pausa. Para organizar o ambiente de trabalho, veja também o [guia de detox digital no trabalho em casa](/pt-br/2026/12/09/iteration-137-home-office-digital-detox/); para montar o dia, veja o [guia de gestão do tempo no trabalho em casa](/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você decide quantos minutos terá cada bloco de concentração, usar como referência o tempo até a areia da ampulheta cair por completo permite acompanhar o tempo restante não por números, mas pela quantidade de areia. A ampulheta não usa bateria nem som, e virá-la repete o mesmo intervalo; basta uma na mesa para servir de sinal de pausa. Para organizar o ambiente de trabalho, veja também o [guia de detox digital no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-137-home-office-digital-detox/); para montar o dia, veja o [guia de gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da aquisição
 

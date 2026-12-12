@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 ---
 
-Wenn Sie Mitarbeitende beschäftigen, kann der Aufwand für die Lohnabrechnung steigen. Bei einer Vergabe an Externe ist es wichtig, vorher den Umfang der Leistungen und die Art der Informationsweitergabe zu prüfen. Zur Vorbereitung der Gründung lesen Sie auch die [Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer](/de/2026/12/11/business-opening-notification-checklist/), und zur Ordnung der Ausgaben den Artikel über Kostenverbuchung und Rechnungsstellung als Freelancer. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Mitarbeitende beschäftigen, kann der Aufwand für die Lohnabrechnung steigen. Bei einer Vergabe an Externe ist es wichtig, vorher den Umfang der Leistungen und die Art der Informationsweitergabe zu prüfen. Zur Vorbereitung der Gründung lesen Sie auch die [Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer](/sns-affiliate-loop/de/2026/12/11/business-opening-notification-checklist/), und zur Ordnung der Ausgaben den Artikel über Kostenverbuchung und Rechnungsstellung als Freelancer. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Beauftragung
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
 ---
 
-Al guardar en el estuche un lápiz afilado, la mina puede romperse o ensuciarse. En un capuchón de lápiz, la sujeción varía según si coincide con el grosor del lápiz. Para elegir el lápiz, consulte también [Antes de comprar un lápiz](/es/2026/12/11/pencil-checklist/); para la herramienta de afilar, [Antes de comprar un sacapuntas](/es/2026/12/11/pencil-sharpener-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al guardar en el estuche un lápiz afilado, la mina puede romperse o ensuciarse. En un capuchón de lápiz, la sujeción varía según si coincide con el grosor del lápiz. Para elegir el lápiz, consulte también [Antes de comprar un lápiz](/sns-affiliate-loop/es/2026/12/11/pencil-checklist/); para la herramienta de afilar, [Antes de comprar un sacapuntas](/sns-affiliate-loop/es/2026/12/11/pencil-sharpener-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de comprarlo
 

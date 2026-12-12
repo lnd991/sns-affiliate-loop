@@ -20,7 +20,7 @@ Ao trabalhar em casa, aumentam as situações em que você mesmo cuida da gestã
 
 ## Segurança no trabalho em casa
 
-- **Proteção de dados**: proteja adequadamente os dados tratados no trabalho em casa e evite vazamentos (consulte também [Gestão de dados no trabalho em casa](/pt-br/2026/12/09/iteration-126-home-office-data/)).
+- **Proteção de dados**: proteja adequadamente os dados tratados no trabalho em casa e evite vazamentos (consulte também [Gestão de dados no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/)).
 - **Segurança de rede**: garanta a segurança de rede (consulte também «Segurança de rede no trabalho em casa») e realize comunicações seguras.
 - **Segurança de dispositivos**: garanta a segurança dos dispositivos usados, com antivírus e atualizações.
 

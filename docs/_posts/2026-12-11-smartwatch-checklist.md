@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-腕で時間や通知を確認できると、作業中に画面を切り替える回数が減ります。スマートウォッチは、画面の大きさと充電方法が生活に合っているかで使い続けやすさが変わります。デスク上の時計は[卓上時計の導入前確認](/2026/12/11/desk-clock-checklist/)、作業環境の見直しは[在宅ワークの姿勢](/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+腕で時間や通知を確認できると、作業中に画面を切り替える回数が減ります。スマートウォッチは、画面の大きさと充電方法が生活に合っているかで使い続けやすさが変わります。デスク上の時計は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、作業環境の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
 ## 導入前の確認項目
 

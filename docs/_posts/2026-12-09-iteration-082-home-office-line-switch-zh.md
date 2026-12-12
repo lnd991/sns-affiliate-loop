@@ -54,7 +54,7 @@ image: /assets/img/post-082.svg
 - **设置承接遗忘**：无法把路由器设置（Wi-Fi 名称与密码）承接到新提供商，不得不从初始设置重新做起。事前请通过屏幕截图或记录的方式，留存当前路由器的设置。
 - **IP 地址变更导致的连接故障**：如果曾使用固定 IP，VPN 或公司内部系统将无法连接。原因是 IP 变更的通知遗漏或设置不完善。运营商变更手续完成后，务必进行连接测试。
 
-另外，请参考[居家工作的电源与插座](/zh-cn/2026/12/09/iteration-083-home-office-power/)和[居家办公的信息安全对策](/zh-cn/2026/12/09/iteration-075-home-office-security/)。
+另外，请参考[居家工作的电源与插座](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-083-home-office-power/)和[居家办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)。
 
 ## 总结
 

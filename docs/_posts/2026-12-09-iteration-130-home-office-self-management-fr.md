@@ -20,8 +20,8 @@ Dans le travail à domicile, notamment en activité complémentaire, l'autogesti
 
 ## Autogestion dans le travail à domicile
 
-- **Blocs de temps** : bloquer les heures de travail et distinguer clairement les temps de concentration et les pauses (voir aussi [Gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/)).
-- **Visualisation des tâches** : visualiser les tâches à l'aide d'une liste de tâches ou d'un tableau kanban, etc., et suivre les progrès (voir aussi [Gestion des données en télétravail](/fr/2026/12/09/iteration-126-home-office-data/)).
+- **Blocs de temps** : bloquer les heures de travail et distinguer clairement les temps de concentration et les pauses (voir aussi [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Visualisation des tâches** : visualiser les tâches à l'aide d'une liste de tâches ou d'un tableau kanban, etc., et suivre les progrès (voir aussi [Gestion des données en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-126-home-office-data/)).
 - **Bilan et amélioration** : effectuer régulièrement un bilan et identifier les points à améliorer dans l'autogestion.
 
 ## Intégration de l'environnement à domicile et de l'autogestion

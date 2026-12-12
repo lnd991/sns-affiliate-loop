@@ -54,7 +54,7 @@ Pour maintenir et améliorer la qualité de communication en télétravail, nous
 - **Oubli du transfert des réglages** : vous ne pouvez pas transférer les réglages du routeur (nom Wi-Fi, mot de passe) au nouveau fournisseur et vous devez recommencer depuis la configuration initiale. À l'avance, notez les réglages actuels du routeur par capture d'écran ou par mémo.
 - **Problèmes de connexion dus au changement d'adresse IP** : si vous utilisiez une IP fixe, le VPN et les systèmes internes deviennent inaccessibles. La cause est un oubli d'avis de changement d'IP ou des réglages défectueux. Une fois la procédure de changement d'opérateur terminée, effectuez toujours un test de connexion.
 
-À ce sujet, consultez aussi [L'alimentation électrique en télétravail](/fr/2026/12/09/iteration-083-home-office-power/) et [Les mesures de sécurité de l'information en télétravail](/fr/2026/12/09/iteration-075-home-office-security/).
+À ce sujet, consultez aussi [L'alimentation électrique en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-083-home-office-power/) et [Les mesures de sécurité de l'information en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-075-home-office-security/).
 
 ## Résumé
 

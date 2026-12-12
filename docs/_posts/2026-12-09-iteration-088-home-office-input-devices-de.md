@@ -37,7 +37,7 @@ Bei geteilten und ergonomischen Tastaturen kann die Eingewöhnung dauern. Wechse
 - Die Handballenauflage stützt so, dass das Handgelenk nicht schwebt, ohne stark darauf zu drücken.
 - Stellen Sie die Maus direkt neben die Tastatur, sodass Sie mit offener Schulter bedienen können.
 
-Zur Auswahl der Handballenauflage lesen Sie den [Artikel über die Handballenauflage](/de/2026/12/09/iteration-093-home-office-wrist-rest/), zu Tischhöhe und Haltung den [Artikel zur Haltung](/de/2026/12/09/iteration-106-home-office-posture/).
+Zur Auswahl der Handballenauflage lesen Sie den [Artikel über die Handballenauflage](/sns-affiliate-loop/de/2026/12/09/iteration-093-home-office-wrist-rest/), zu Tischhöhe und Haltung den [Artikel zur Haltung](/sns-affiliate-loop/de/2026/12/09/iteration-106-home-office-posture/).
 
 ## Einstellungen überprüfen
 

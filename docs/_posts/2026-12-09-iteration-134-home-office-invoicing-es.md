@@ -20,7 +20,7 @@ Cuando aumentan las transacciones en un trabajo secundario, la correspondencia e
 
 ## Método de gestión de pagos
 
-- **Calendario de pagos**: se gestiona el calendario de pagos y se planifica la financiación (véase también [Gestión de ingresos y gastos y planificación financiera en un trabajo secundario](/es/2026/12/09/iteration-120-home-office-finance/)).
+- **Calendario de pagos**: se gestiona el calendario de pagos y se planifica la financiación (véase también [Gestión de ingresos y gastos y planificación financiera en un trabajo secundario](/sns-affiliate-loop/es/2026/12/09/iteration-120-home-office-finance/)).
 - **Elección del método de pago**: se elige el método de pago teniendo en cuenta las comisiones y los plazos.
 - **Confirmación del ingreso**: se confirma el ingreso y se resuelve pronto cualquier importe no cobrado.
 

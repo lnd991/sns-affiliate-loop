@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-ノートや書類に書く場合、ボールペンの導入を検討することがあります。選ぶ前に、書く内容の範囲と置き場所を確認しておくことが大切です。書く場所の準備は[ノートの導入前確認](/2026/12/11/notebook-checklist/)、筆記用具の収納は[ペンケースの導入前確認](/2026/12/11/pen-case-checklist/)も参考にしてください。
+ノートや書類に書く場合、ボールペンの導入を検討することがあります。選ぶ前に、書く内容の範囲と置き場所を確認しておくことが大切です。書く場所の準備は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、筆記用具の収納は[ペンケースの導入前確認](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

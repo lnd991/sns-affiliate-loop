@@ -20,7 +20,7 @@ Dans le télétravail et les activités secondaires, pour concilier productivit�
 
 ## Amélioration de la productivité
 
-- **Environnement propice à la concentration** : aménagez un environnement de concentration et réalisez une concentration profonde (voir aussi Concentration en télétravail, [Conception globale de l'environnement de travail en télétravail](/fr/2026/12/09/iteration-122-home-office-environment/)).
+- **Environnement propice à la concentration** : aménagez un environnement de concentration et réalisez une concentration profonde (voir aussi Concentration en télétravail, [Conception globale de l'environnement de travail en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-122-home-office-environment/)).
 - **Gestion du temps** : utilisez la technique Pomodoro et le time blocking pour améliorer la productivité (voir aussi Gestion du temps en télétravail).
 - **Suppression des tâches inutiles** : supprimez les réunions, vérifications et démarches inutiles, et consacrez du temps aux tâches essentielles.
 
@@ -32,7 +32,7 @@ Dans le télétravail et les activités secondaires, pour concilier productivit�
 
 ## Intégration avec l'environnement à domicile
 
-- **Environnement et conception du travail** : intégrez l'environnement à domicile ([Conception globale de l'environnement de travail en télétravail](/fr/2026/12/09/iteration-122-home-office-environment/)) et la conception du travail pour concilier productivité et qualité.
+- **Environnement et conception du travail** : intégrez l'environnement à domicile ([Conception globale de l'environnement de travail en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-122-home-office-environment/)) et la conception du travail pour concilier productivité et qualité.
 - **Information et connaissances** : gérez les connaissances acquises dans le travail (Gestion de l'information et des connaissances en télétravail) pour les réutiliser et les améliorer.
 
 ## Résumé

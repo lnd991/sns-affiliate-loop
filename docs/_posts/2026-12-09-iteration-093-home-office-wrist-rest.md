@@ -45,7 +45,7 @@ affiliate_advertiser: "PC WRAP"
 - デスクマットの上でマウスが滑りすぎる場合は、マウスパッドを併用する
 - 定期的にカバーを洗い、ほこりを拭き取る
 
-関連して、[マウスとキーボードの選び方](/2026/12/09/iteration-088-home-office-input-devices/)や[デスク高さと姿勢](/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+関連して、[マウスとキーボードの選び方](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)や[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
 ## まとめ
 

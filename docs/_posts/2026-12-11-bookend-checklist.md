@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%83%E3%82%AF%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-本棚やデスク上で本を並べ直すとき、ブックエンドの導入を検討することがあります。選ぶ前に、置く本の大きさと置き場所を確認しておくことが大切です。あわせて、[ブックスタンドの導入前確認](/2026/12/11/book-stand-checklist/)や[ファイルスタンドの導入前確認](/2026/12/11/file-stand-checklist/)も参考にしてください。
+本棚やデスク上で本を並べ直すとき、ブックエンドの導入を検討することがあります。選ぶ前に、置く本の大きさと置き場所を確認しておくことが大切です。あわせて、[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)や[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

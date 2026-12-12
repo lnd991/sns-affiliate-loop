@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
 ---
 
-放置平板进行工作或观看时，可能会考虑导入平板支架。在选择之前，确认平板的大小和放置位置很重要。小型设备的放置方式可参考[智能手机支架导入前确认](/zh-cn/2026/12/11/smartphone-stand-checklist/)，资料的放置方式可参考[书立导入前确认](/zh-cn/2026/12/11/book-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
+放置平板进行工作或观看时，可能会考虑导入平板支架。在选择之前，确认平板的大小和放置位置很重要。小型设备的放置方式可参考[智能手机支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/)，资料的放置方式可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前确认项目
 

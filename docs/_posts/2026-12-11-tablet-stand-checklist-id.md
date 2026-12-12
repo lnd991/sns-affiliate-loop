@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
 ---
 
-Saat meletakkan tablet untuk bekerja atau menonton, Anda mungkin mempertimbangkan memasang penyangga tablet. Sebelum memilih, penting untuk memeriksa ukuran tablet dan tempat meletakkannya. Untuk cara meletakkan perangkat kecil, lihat juga [panduan sebelum memasang penyangga ponsel](/id/2026/12/11/smartphone-stand-checklist/); untuk cara meletakkan dokumen, lihat [panduan sebelum memasang penyangga buku](/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat meletakkan tablet untuk bekerja atau menonton, Anda mungkin mempertimbangkan memasang penyangga tablet. Sebelum memilih, penting untuk memeriksa ukuran tablet dan tempat meletakkannya. Untuk cara meletakkan perangkat kecil, lihat juga [panduan sebelum memasang penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/); untuk cara meletakkan dokumen, lihat [panduan sebelum memasang penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memasang
 

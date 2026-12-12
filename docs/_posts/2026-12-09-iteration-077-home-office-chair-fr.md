@@ -44,7 +44,7 @@ Avant de la remplacer, vérifiez si votre chaise actuelle convient à un travail
 
 Si le réglage suffit, revoyez d'abord les réglages. Si la charge sur les lombes ou les épaules persiste malgré tout, répartissez-la grâce aux pauses et aux changements de posture, et envisagez un remplacement.
 
-À titre complémentaire, consultez aussi la liste de contrôle pour aménager l'environnement de bureau en télétravail et [Plantes d'intérieur sur un bureau en télétravail](/fr/2026/12/09/iteration-101-home-office-plants/).
+À titre complémentaire, consultez aussi la liste de contrôle pour aménager l'environnement de bureau en télétravail et [Plantes d'intérieur sur un bureau en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-101-home-office-plants/).
 
 ## Résumé
 

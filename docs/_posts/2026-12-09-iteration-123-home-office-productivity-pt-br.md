@@ -15,7 +15,7 @@ No home office e no trabalho paralelo, para conciliar produtividade e qualidade,
 ## Fundamentos da estruturação do trabalho
 
 - **Definição clara de metas**: deixe clara a meta de cada tarefa e defina o que significa o resultado. Metas vagas levam à queda de produtividade e de qualidade.
-- **Planejamento realista**: faça um planejamento realista, considerando tempo e recursos. Planos excessivos levam à queda de qualidade e ao esgotamento (veja também gestão do tempo no home office e [gestão da informação e do conhecimento no home office](/pt-br/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Planejamento realista**: faça um planejamento realista, considerando tempo e recursos. Planos excessivos levam à queda de qualidade e ao esgotamento (veja também gestão do tempo no home office e [gestão da informação e do conhecimento no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Priorização**: priorize as tarefas importantes e gerencie adequadamente as tarefas urgentes e não importantes.
 
 ## Aumento da produtividade
@@ -33,7 +33,7 @@ No home office e no trabalho paralelo, para conciliar produtividade e qualidade,
 ## Integração com o ambiente de home office
 
 - **Ambiente e estruturação do trabalho**: integre o ambiente de home office (veja também o design geral do ambiente de trabalho no home office) com a estruturação do trabalho, conciliando produtividade e qualidade.
-- **Informação e conhecimento**: gerencie o conhecimento adquirido no trabalho como informação (veja também [gestão da informação e do conhecimento no home office](/pt-br/2026/12/09/iteration-121-home-office-knowledge/)) e conecte-o à reutilização e à melhoria.
+- **Informação e conhecimento**: gerencie o conhecimento adquirido no trabalho como informação (veja também [gestão da informação e do conhecimento no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-121-home-office-knowledge/)) e conecte-o à reutilização e à melhoria.
 
 ## Resumo
 

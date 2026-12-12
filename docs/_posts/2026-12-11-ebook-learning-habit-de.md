@@ -26,7 +26,7 @@ Das Gelesene lässt sich später nutzen, wenn Sie es in den folgenden drei Punkt
 | Übertragung auf die Arbeit | In welcher Situation Ihrer Arbeit es sich einsetzen lässt |
 | Als Nächstes zu prüfen | Punkte, die sich aus dem Buch allein nicht klären ließen |
 
-Notizen fassen Sie pro Buch an einer Stelle zusammen und ordnen sie dem Lernprotokoll zu. Wie Sie Wissen strukturieren, behandeln wir auch im Artikel über [Informations- und Wissensmanagement bei der Heimarbeit](/de/2026/12/09/iteration-121-home-office-knowledge/).
+Notizen fassen Sie pro Buch an einer Stelle zusammen und ordnen sie dem Lernprotokoll zu. Wie Sie Wissen strukturieren, behandeln wir auch im Artikel über [Informations- und Wissensmanagement bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Prüfung bei Abonnementnutzung
 

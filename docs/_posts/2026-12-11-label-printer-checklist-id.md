@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 ---
 
-Saat membuat label untuk merapikan, Anda mungkin mempertimbangkan memasang label printer. Sebelum memilih, penting untuk memeriksa benda yang akan dicetak dan jenis pita. Untuk merapikan sekitar meja, lihat juga panduan merapikan meja kerja dari rumah; untuk merapikan dokumen kertas, lihat juga [panduan mesin penghancur kertas](/id/2026/12/11/shredder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membuat label untuk merapikan, Anda mungkin mempertimbangkan memasang label printer. Sebelum memilih, penting untuk memeriksa benda yang akan dicetak dan jenis pita. Untuk merapikan sekitar meja, lihat juga panduan merapikan meja kerja dari rumah; untuk merapikan dokumen kertas, lihat juga [panduan mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memasang
 

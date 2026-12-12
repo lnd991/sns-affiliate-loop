@@ -14,13 +14,13 @@ Le passage au télétravail a fait disparaître la contrainte de concentration q
 
 ## Aménager l'environnement pour la concentration
 
-- **Réduire le bureau au minimum** : ne gardez sur le bureau que ce que vous utilisez simultanément et rangez le reste (voir aussi [Organisation des périphériques et choix d'un hub USB](/fr/2026/12/09/iteration-105-home-office-peripherals/) et [Accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Moins il y a d'objets sur le bureau, moins l'environnement risque de disperser votre attention.
+- **Réduire le bureau au minimum** : ne gardez sur le bureau que ce que vous utilisez simultanément et rangez le reste (voir aussi [Organisation des périphériques et choix d'un hub USB](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/) et [Accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Moins il y a d'objets sur le bureau, moins l'environnement risque de disperser votre attention.
 - **Séparer les notifications** : pendant les périodes de concentration, coupez temporairement les notifications pour vous réserver du temps de travail concentré. Organisez les types et la fréquence des notifications.
-- **Séparer visuellement les espaces** : séparer visuellement l'environnement de travail et l'environnement privé facilite le passage à la concentration (voir aussi [L'équilibre travail-vie personnelle en télétravail](/fr/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Séparer visuellement les espaces** : séparer visuellement l'environnement de travail et l'environnement privé facilite le passage à la concentration (voir aussi [L'équilibre travail-vie personnelle en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Habitudes de concentration
 
-- **Technique Pomodoro** : améliorez votre concentration grâce à un cycle de 25 minutes de travail + 5 minutes de pause (voir aussi [La gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/)). Vous pouvez alterner la concentration par courtes unités.
+- **Technique Pomodoro** : améliorez votre concentration grâce à un cycle de 25 minutes de travail + 5 minutes de pause (voir aussi [La gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)). Vous pouvez alterner la concentration par courtes unités.
 - **Se consacrer à une seule tâche** : arrêtez le multitâche et prévoyez un temps pour vous concentrer sur une seule tâche. Cela évite la baisse d'attention provoquée par les changements de tâche.
 - **Fixer régulièrement des périodes de concentration** : bloquez chaque jour un temps dédié à la concentration et réservez-le dans votre agenda. Un temps de concentration continu, avec un sentiment d'accomplissement, est important.
 - **Vérifier l'environnement avant de se concentrer** : avant de vous concentrer, vérifiez l'environnement (éclairage, bruit, notifications) et ajustez-le pour qu'il ne gêne pas votre concentration.
@@ -28,12 +28,12 @@ Le passage au télétravail a fait disparaître la contrainte de concentration q
 ## Mettre en pratique la prévention du multitâche
 
 - **Prioriser les tâches** : en avançant par phases, de la génération d'idées à l'exécution, vous favorisez une concentration profonde.
-- **Partager les périodes de concentration** : partagez vos périodes de concentration avec votre famille ou votre partenaire et respectez l'accord de ne pas interrompre le travail pendant ces périodes (voir aussi [L'équilibre travail-vie personnelle en télétravail](/fr/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Partager les périodes de concentration** : partagez vos périodes de concentration avec votre famille ou votre partenaire et respectez l'accord de ne pas interrompre le travail pendant ces périodes (voir aussi [L'équilibre travail-vie personnelle en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Configuration de l'auto-accompagnement** : utilisez l'autocontrôle (casque, affichage du statut, etc.) qui vous fait entrer en « mode concentration » pendant une session de concentration.
 
 ## Récupération après la concentration
 
-- **Repos profond** : après une longue concentration, prenez des pauses et faites de l'exercice appropriés (voir aussi [Les étirements entre deux sessions de travail au bureau](/fr/2026/12/09/iteration-102-home-office-stretch/)) pour réinitialiser votre concentration.
+- **Repos profond** : après une longue concentration, prenez des pauses et faites de l'exercice appropriés (voir aussi [Les étirements entre deux sessions de travail au bureau](/sns-affiliate-loop/fr/2026/12/09/iteration-102-home-office-stretch/)) pour réinitialiser votre concentration.
 - **Retour d'expérience** : passez en revue l'effet de votre session de concentration et utilisez-le pour améliorer votre concentration.
 
 ## Résumé

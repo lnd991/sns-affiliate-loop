@@ -46,7 +46,7 @@ Revisar las medidas en el orden de las siguientes 5 áreas ayuda a evitar omisio
 
 Compruebe también si dispone de software de seguridad y, si no lo tiene instalado, considere la posibilidad de instalarlo. No dé por terminada la revisión con una sola comprobación: adquiera el hábito de volver a comprobarla cuando cambie un equipo o un software.
 
-Consulte también, en relación con este tema, las medidas contra el phishing en el teletrabajo y el artículo sobre cómo configurar la seguridad del Wi-Fi doméstico: [Cómo configurar la seguridad del Wi-Fi de casa](/es/2026/12/09/iteration-073-home-wifi-security/).
+Consulte también, en relación con este tema, las medidas contra el phishing en el teletrabajo y el artículo sobre cómo configurar la seguridad del Wi-Fi doméstico: [Cómo configurar la seguridad del Wi-Fi de casa](/sns-affiliate-loop/es/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Resumen
 

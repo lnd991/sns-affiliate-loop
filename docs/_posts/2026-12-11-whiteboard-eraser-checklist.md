@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-ボードに書いた文字を消しても薄く残ると、次の書き込みが見づらくなります。イレイサーは、消す面の素材と持ち手の形が合っているかで使い勝手が変わります。ボードの準備は[デスク用ホワイトボードの導入前確認](/2026/12/11/desk-whiteboard-checklist/)、書く道具は[ホワイトボードマーカーの導入前確認](/2026/12/11/whiteboard-marker-checklist/)も参考にしてください。
+ボードに書いた文字を消しても薄く残ると、次の書き込みが見づらくなります。イレイサーは、消す面の素材と持ち手の形が合っているかで使い勝手が変わります。ボードの準備は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)、書く道具は[ホワイトボードマーカーの導入前確認](/sns-affiliate-loop/2026/12/11/whiteboard-marker-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

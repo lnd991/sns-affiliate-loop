@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 ---
 
-Si vous prenez des notes ou travaillez sur une tablette, vous pouvez envisager d'adopter un stylet. Avant de choisir, il est important de vérifier les informations concernant les appareils compatibles et le mode de recharge. Pour préparer la tablette, consultez aussi la [vérification avant l'adoption d'une tablette](/fr/2026/12/11/tablet-checklist/) ; pour l'aménagement de l'emplacement, consultez également la vérification avant l'adoption d'un support à livres. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous prenez des notes ou travaillez sur une tablette, vous pouvez envisager d'adopter un stylet. Avant de choisir, il est important de vérifier les informations concernant les appareils compatibles et le mode de recharge. Pour préparer la tablette, consultez aussi la [vérification avant l'adoption d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/) ; pour l'aménagement de l'emplacement, consultez également la vérification avant l'adoption d'un support à livres. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'adoption : points à vérifier
 

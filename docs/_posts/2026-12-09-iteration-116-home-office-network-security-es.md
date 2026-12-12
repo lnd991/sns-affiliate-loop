@@ -33,7 +33,7 @@ Con la consolidación del teletrabajo, el entorno de red doméstico se convierte
 
 ## Revisión de la red doméstica
 
-- **Revisión de la conexión**: considere reforzar la conexión según el volumen de trabajo (consulte también [4 puntos que debe comprobar antes de contratar la fibra óptica doméstica](/es/2026/12/09/iteration-068-home-internet-line/)). Garantice un ancho de banda suficiente y estabilidad.
+- **Revisión de la conexión**: considere reforzar la conexión según el volumen de trabajo (consulte también [4 puntos que debe comprobar antes de contratar la fibra óptica doméstica](/sns-affiliate-loop/es/2026/12/09/iteration-068-home-internet-line/)). Garantice un ancho de banda suficiente y estabilidad.
 - **Entorno móvil**: utilice dispositivos móviles y teléfonos inteligentes para aumentar la flexibilidad del entorno de red.
 - **Revisión periódica**: revise periódicamente la configuración de red y las medidas de seguridad para hacer frente a nuevas amenazas.
 
@@ -43,7 +43,7 @@ Con la consolidación del teletrabajo, el entorno de red doméstico se convierte
 - Separe la red de invitados y actualice el firmware
 - Utilice una VPN para cifrar los datos laborales y garantizar el acceso remoto
 - Refuerce la protección de datos con copias de seguridad periódicas y gestión de accesos
-- Utilice la conexión (consulte también [4 puntos que debe comprobar antes de contratar la fibra óptica doméstica](/es/2026/12/09/iteration-068-home-internet-line/)) y el entorno móvil para mantener una red doméstica segura para el teletrabajo
+- Utilice la conexión (consulte también [4 puntos que debe comprobar antes de contratar la fibra óptica doméstica](/sns-affiliate-loop/es/2026/12/09/iteration-068-home-internet-line/)) y el entorno móvil para mantener una red doméstica segura para el teletrabajo
 
 ## Referencias
 

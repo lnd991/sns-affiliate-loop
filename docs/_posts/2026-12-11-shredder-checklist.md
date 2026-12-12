@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-不要になった書類を自宅で扱う場合、シュレッダーの導入を検討することがあります。選ぶ前に、裁断する書類の範囲と置き場所を確認しておくことが大切です。情報の扱いは[在宅ワークの情報セキュリティ対策](/2026/12/09/iteration-075-home-office-security/)、デスク上の配置は[在宅ワークのデスク整理](/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
+不要になった書類を自宅で扱う場合、シュレッダーの導入を検討することがあります。選ぶ前に、裁断する書類の範囲と置き場所を確認しておくことが大切です。情報の扱いは[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
 
 ## 導入前の確認項目
 

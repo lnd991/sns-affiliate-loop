@@ -26,7 +26,7 @@ Il controllo si esegue ogni volta con gli stessi 5 punti nello stesso ordine. Se
 
 ## Controllo di alimentazione e ricarica
 
-Prima di tutto si controlla l'alimentazione. Per il portatile non basta guardare la batteria: verificare che il cavo di ricarica sia inserito saldamente. Per il PC desktop e il monitor non basta che l'immagine compaia: controllare anche che i cavi non siano impigliati nelle gambe della scrivania o nei cassetti. Per le apparecchiature che scaldano, verificare anche che non ci siano oggetti attorno alle prese d'aria. Il controllo dell'alimentazione è trattato anche in [Verifica di alimentazione e prese elettriche](/it/2026/12/09/iteration-083-home-office-power/).
+Prima di tutto si controlla l'alimentazione. Per il portatile non basta guardare la batteria: verificare che il cavo di ricarica sia inserito saldamente. Per il PC desktop e il monitor non basta che l'immagine compaia: controllare anche che i cavi non siano impigliati nelle gambe della scrivania o nei cassetti. Per le apparecchiature che scaldano, verificare anche che non ci siano oggetti attorno alle prese d'aria. Il controllo dell'alimentazione è trattato anche in [Verifica di alimentazione e prese elettriche](/sns-affiliate-loop/it/2026/12/09/iteration-083-home-office-power/).
 
 ## Controllo di connessione e strumenti
 
@@ -34,11 +34,11 @@ Poi la connessione. Non basta che sia attiva: verificare che i principali strume
 
 ## Preparazione dei materiali e dello spazio di lavoro
 
-Verificare anche che i materiali da usare siano apribili subito. Per i file nelle cartelle condivise o nel cloud, stabilire un unico modo di aprirli, ricercandoli per data o per nome del progetto invece che per nomi propri, riduce il tempo di ricerca. Sulla scrivania lasciare solo ciò che serve oggi e sistemare il resto del giorno prima. La posizione dello schermo, l'altezza della sedia e la luce della stanza si regolano una sola volta all'inizio. Combinate con gli accorgimenti di disposizione trattati nell'articolo sull'organizzazione della scrivania, [Organizzazione della scrivania per il lavoro da casa](/it/2026/12/09/iteration-087-home-office-desk-organization/), la preparazione mattutina diventa più stabile.
+Verificare anche che i materiali da usare siano apribili subito. Per i file nelle cartelle condivise o nel cloud, stabilire un unico modo di aprirli, ricercandoli per data o per nome del progetto invece che per nomi propri, riduce il tempo di ricerca. Sulla scrivania lasciare solo ciò che serve oggi e sistemare il resto del giorno prima. La posizione dello schermo, l'altezza della sedia e la luce della stanza si regolano una sola volta all'inizio. Combinate con gli accorgimenti di disposizione trattati nell'articolo sull'organizzazione della scrivania, [Organizzazione della scrivania per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-087-home-office-desk-organization/), la preparazione mattutina diventa più stabile.
 
 ## Come mantenere il controllo nel tempo
 
-I punti di controllo si tengono in un posto ben visibile, ad esempio un foglio di carta o un foglietto accanto allo schermo. Quando i punti aumentano, si dividono in quelli da vedere ogni giorno e quelli sufficienti una volta a settimana. Per esempio gli aggiornamenti del software si spostano a un controllo settimanale, lasciando quotidiani solo i controlli di base di alimentazione e connessione. Per i punti in cui c'è stata un'anomalia, annotare entro la giornata la causa e la soluzione rende più rapida l'identificazione se lo stesso problema si ripresenta. Anche [la lista di controllo dell'ambiente di lavoro](/it/2026/12/09/iteration-067-home-desk-checklist/) può essere utile come verifica al momento della configurazione.
+I punti di controllo si tengono in un posto ben visibile, ad esempio un foglio di carta o un foglietto accanto allo schermo. Quando i punti aumentano, si dividono in quelli da vedere ogni giorno e quelli sufficienti una volta a settimana. Per esempio gli aggiornamenti del software si spostano a un controllo settimanale, lasciando quotidiani solo i controlli di base di alimentazione e connessione. Per i punti in cui c'è stata un'anomalia, annotare entro la giornata la causa e la soluzione rende più rapida l'identificazione se lo stesso problema si ripresenta. Anche [la lista di controllo dell'ambiente di lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-067-home-desk-checklist/) può essere utile come verifica al momento della configurazione.
 
 ## Riepilogo
 

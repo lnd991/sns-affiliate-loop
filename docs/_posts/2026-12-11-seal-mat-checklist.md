@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8A%BC%E5%8D%B0%E3%83%9E%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-書類に印を押すとき、机が硬いと印影がかすれやすくなります。押印マットは、押す書類の大きさとマットの厚みが合っているかで押しやすさが変わります。印の押し方は[スタンプ台の導入前確認](/2026/12/11/stamp-pad-checklist/)、印の保管は[印鑑ケースの導入前確認](/2026/12/11/seal-case-checklist/)も参考にしてください。
+書類に印を押すとき、机が硬いと印影がかすれやすくなります。押印マットは、押す書類の大きさとマットの厚みが合っているかで押しやすさが変わります。印の押し方は[スタンプ台の導入前確認](/sns-affiliate-loop/2026/12/11/stamp-pad-checklist/)、印の保管は[印鑑ケースの導入前確認](/sns-affiliate-loop/2026/12/11/seal-case-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

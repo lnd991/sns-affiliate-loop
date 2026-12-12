@@ -16,7 +16,7 @@ Um neben Homeoffice und Nebentätigkeit neue Fähigkeiten zu erlernen, braucht e
 
 - **Ziele setzen**: Konkret festlegen, was Sie lernen wollen und bis wann Sie es erreichen möchten.
 - **Prioritäten setzen**: Zuerst Fähigkeiten lernen, die direkt mit der Arbeit im Homeoffice zusammenhängen.
-- **Zeit einteilen**: Jede Woche Lernzeit sichern und einen Plan aufstellen, der nicht überfordert (siehe auch [Zeitmanagement bei der Arbeit von zu Hause](/de/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Zeit einteilen**: Jede Woche Lernzeit sichern und einen Plan aufstellen, der nicht überfordert (siehe auch [Zeitmanagement bei der Arbeit von zu Hause](/sns-affiliate-loop/de/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Methoden zur Weiterbildung
 
@@ -27,8 +27,8 @@ Um neben Homeoffice und Nebentätigkeit neue Fähigkeiten zu erlernen, braucht e
 ## Die Lernumgebung einrichten
 
 - **Ein Ort zum Konzentrieren**: Einen eigenen Lernplatz sichern und eine Umgebung schaffen, in der Sie sich konzentrieren können (siehe auch Gesamtgestaltung der Arbeitsumgebung im Homeoffice).
-- **Geräte und Werkzeuge**: Die für das Lernen nötigen Geräte und Software bereitstellen (siehe auch [Geräteauswahl und Pflege für die Heimarbeit](/de/2026/12/09/iteration-138-home-office-device-maintenance/)).
-- **Dokumentieren und überprüfen**: Lerninhalte aufschreiben und ordnen, damit Sie später darauf zurückgreifen können (siehe auch [Informations- und Wissensmanagement im Homeoffice](/de/2026/12/09/iteration-121-home-office-knowledge/), [Datenverwaltung bei der Heimarbeit](/de/2026/12/09/iteration-126-home-office-data/)).
+- **Geräte und Werkzeuge**: Die für das Lernen nötigen Geräte und Software bereitstellen (siehe auch [Geräteauswahl und Pflege für die Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-138-home-office-device-maintenance/)).
+- **Dokumentieren und überprüfen**: Lerninhalte aufschreiben und ordnen, damit Sie später darauf zurückgreifen können (siehe auch [Informations- und Wissensmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-121-home-office-knowledge/), [Datenverwaltung bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-126-home-office-data/)).
 
 ## Wöchentliche Überprüfung des Lerntagebuchs
 

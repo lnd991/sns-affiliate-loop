@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-スマートフォンを置くだけで充電できる環境を整える場合、対応する機器と置き場所の確認が大切です。導入する前に、充電する機器と電源の取り方を確認しておきます。ケーブル充電は[USB-C充電器の導入前確認](/2026/12/11/usb-charger-checklist/)、外出用の充電は[モバイルバッテリーの導入前確認](/2026/12/11/mobile-battery-checklist/)も参考にしてください。
+スマートフォンを置くだけで充電できる環境を整える場合、対応する機器と置き場所の確認が大切です。導入する前に、充電する機器と電源の取り方を確認しておきます。ケーブル充電は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)、外出用の充電は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

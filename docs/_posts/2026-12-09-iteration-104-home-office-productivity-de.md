@@ -29,13 +29,13 @@ Im Homeoffice verschwimmen leicht die Grenzen zwischen Arbeitsbeginn und Feierab
 ## Nach Arbeitsende
 
 - **Den Fortschritt zurückblicken**: Aufschreiben, was erledigt ist, was offen bleibt und was auf den nächsten Tag verschoben wird.
-- **Den Schreibtisch zurückräumen**: Benutztes Büromaterial und Unterlagen an ihren Platz zurücklegen. Die Nutzung der Schubladen behandeln wir im [Artikel zur Schubladenorganisation](/de/2026/12/09/iteration-103-home-office-drawer-organization/).
+- **Den Schreibtisch zurückräumen**: Benutztes Büromaterial und Unterlagen an ihren Platz zurücklegen. Die Nutzung der Schubladen behandeln wir im [Artikel zur Schubladenorganisation](/sns-affiliate-loop/de/2026/12/09/iteration-103-home-office-drawer-organization/).
 - **Die erste Aufgabe für den nächsten Tag festlegen**: Wenn Sie eine Sache bestimmen, mit der Sie beginnen, kommen Sie am nächsten Morgen schneller in Gang.
 - **Den Arbeitsmodus beenden**: Mit leichter Dehnung oder einem Spaziergang den Übergang zwischen Arbeit und Alltag schaffen.
 
 ## Aufzeichnung und Überprüfung
 
-Wenn Sie Arbeitszeit und Inhalte einfach aufschreiben, erkennen Sie Ihre eigenen Tendenzen. Ob per App oder handschriftlich, bleibt Ihnen überlassen. Prüfen Sie wöchentlich die Differenz zwischen Plan und Ist, die Häufigkeit von Unterbrechungen und die Zeitfenster, in denen Sie sich konzentrieren konnten, und passen Sie die Einteilung der nächsten Woche an. Zum Zeitmanagement finden Sie auch im [Artikel zur Terminplanung](/de/2026/12/09/iteration-108-home-office-scheduling/) weitere Hinweise.
+Wenn Sie Arbeitszeit und Inhalte einfach aufschreiben, erkennen Sie Ihre eigenen Tendenzen. Ob per App oder handschriftlich, bleibt Ihnen überlassen. Prüfen Sie wöchentlich die Differenz zwischen Plan und Ist, die Häufigkeit von Unterbrechungen und die Zeitfenster, in denen Sie sich konzentrieren konnten, und passen Sie die Einteilung der nächsten Woche an. Zum Zeitmanagement finden Sie auch im [Artikel zur Terminplanung](/sns-affiliate-loop/de/2026/12/09/iteration-108-home-office-scheduling/) weitere Hinweise.
 
 ## Zusammenfassung
 

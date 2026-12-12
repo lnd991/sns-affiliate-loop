@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%B1%E5%A0%B1&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-一週間の仕事を振り返ると、次週に何を優先するかが見えてきます。週報は、数字の集め方が決まっているかで、書く時間の長さが変わります。毎日の記録は[日報の導入前確認](/2026/12/11/daily-report-checklist/)、まとめた記録の共有は[報告書の導入前確認](/2026/12/11/report-checklist/)も参考にしてください。
+一週間の仕事を振り返ると、次週に何を優先するかが見えてきます。週報は、数字の集め方が決まっているかで、書く時間の長さが変わります。毎日の記録は[日報の導入前確認](/sns-affiliate-loop/2026/12/11/daily-report-checklist/)、まとめた記録の共有は[報告書の導入前確認](/sns-affiliate-loop/2026/12/11/report-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-パソコンや周辺機器を接続する場合、変換アダプタの導入を検討することがあります。選ぶ前に、つなぐ端子の種類と対応する機器を確認しておくことが大切です。接続まわりの確認は[USB-Cハブの導入前確認](/2026/12/11/usb-c-hub-checklist/)、映像接続は[HDMIケーブルの導入前確認](/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
+パソコンや周辺機器を接続する場合、変換アダプタの導入を検討することがあります。選ぶ前に、つなぐ端子の種類と対応する機器を確認しておくことが大切です。接続まわりの確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、映像接続は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -37,7 +37,7 @@ image: /assets/img/post-097.svg
 - የማያ ገጹን ብርሃን ከመጠን በላይ ማሳደግ ስርቆትን ያቀላል
 - በማጣሪያው ውፍረት ላፕቶፑ ለመዝጋት ሊከብድ ይችላል
 
-ስለ ማያ ገጽ አቀማመጥና መብራት [የዴስክ መብራት ጽሑፍ](/am/2026/12/09/iteration-089-home-office-lighting/)ን፣ ስለ ኔትወርክ ደኅንነት እርምጃዎች [የWi-Fi ደኅንነት ጽሑፍ](/am/2026/12/09/iteration-073-home-wifi-security/)ንም ያጣብቁ።
+ስለ ማያ ገጽ አቀማመጥና መብራት [የዴስክ መብራት ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-089-home-office-lighting/)ን፣ ስለ ኔትወርክ ደኅንነት እርምጃዎች [የWi-Fi ደኅንነት ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-073-home-wifi-security/)ንም ያጣብቁ።
 
 ## ማጠቃለያ
 

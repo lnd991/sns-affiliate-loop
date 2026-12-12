@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
 ---
 
-Si vous envisagez d'introduire un trépied pour smartphone pour la prise de vue ou l'enregistrement, il est important de vérifier avant de choisir la façon de le poser et le réglage de la hauteur. Pour la pose sur le bureau, consultez également [les vérifications avant l'achat d'un support pour smartphone](/fr/2026/12/11/smartphone-stand-checklist/), et pour l'environnement de prise de vue, consultez également la webcam du poste de télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envisagez d'introduire un trépied pour smartphone pour la prise de vue ou l'enregistrement, il est important de vérifier avant de choisir la façon de le poser et le réglage de la hauteur. Pour la pose sur le bureau, consultez également [les vérifications avant l'achat d'un support pour smartphone](/sns-affiliate-loop/fr/2026/12/11/smartphone-stand-checklist/), et pour l'environnement de prise de vue, consultez également la webcam du poste de télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

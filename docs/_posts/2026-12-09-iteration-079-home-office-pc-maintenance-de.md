@@ -33,7 +33,7 @@ Um die Auswirkungen auf die Arbeit gering zu halten, gehen Sie in dieser Reihenf
 3. Für den Fall von Problemen einen Weg zur Wiederherstellung, etwa einen Reparaturdatenträger, bereithalten
 4. Bei einem OS, dessen Support bald endet, zuerst die Anforderungen des Zielsystems prüfen
 
-Verwandt dazu lesen Sie auch PC-Backup und Wiederherstellung im Homeoffice sowie [Anforderungsprüfung für den PC zur Videobearbeitung](/de/2026/12/09/iteration-074-video-edit-pc/).
+Verwandt dazu lesen Sie auch PC-Backup und Wiederherstellung im Homeoffice sowie [Anforderungsprüfung für den PC zur Videobearbeitung](/sns-affiliate-loop/de/2026/12/09/iteration-074-video-edit-pc/).
 
 ## Zusammenfassung
 

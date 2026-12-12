@@ -46,7 +46,7 @@ Si decide el lugar de instalación antes de comprar, reducirá las diferencias d
 - No obstruya las salidas de aire de los equipos que generan calor
 - Limpie el polvo con regularidad y compruebe que no haya daños en el aislamiento ni calentamiento
 
-Si nota alguna anomalía en el cableado, no lo desmonte usted mismo y considere sustituir el equipo o la regleta eléctrica. Consulte también [Organización de periféricos](/es/2026/12/09/iteration-105-home-office-peripherals/) y [Comprobación de la alimentación eléctrica y las tomas de corriente](/es/2026/12/09/iteration-083-home-office-power/).
+Si nota alguna anomalía en el cableado, no lo desmonte usted mismo y considere sustituir el equipo o la regleta eléctrica. Consulte también [Organización de periféricos](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/) y [Comprobación de la alimentación eléctrica y las tomas de corriente](/sns-affiliate-loop/es/2026/12/09/iteration-083-home-office-power/).
 
 ## Resumen
 

@@ -36,7 +36,7 @@ Si hay verde en el escritorio, es más fácil cambiar de ánimo al apartar la vi
 
 ## No tener expectativas excesivas
 
-A veces se dice que las plantas de interior tienen un efecto de purificación del aire, pero la calidad del aire interior depende en gran medida de la ventilación y no mejora solo con las plantas. Priorice la ventilación periódica y el control de la humedad y la temperatura. Para revisar el entorno del escritorio en su conjunto, consulte el artículo sobre organización del escritorio, y para saber cómo tomar descansos, consulte también [el artículo sobre estiramientos](/es/2026/12/09/iteration-102-home-office-stretch/).
+A veces se dice que las plantas de interior tienen un efecto de purificación del aire, pero la calidad del aire interior depende en gran medida de la ventilación y no mejora solo con las plantas. Priorice la ventilación periódica y el control de la humedad y la temperatura. Para revisar el entorno del escritorio en su conjunto, consulte el artículo sobre organización del escritorio, y para saber cómo tomar descansos, consulte también [el artículo sobre estiramientos](/sns-affiliate-loop/es/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Resumen
 

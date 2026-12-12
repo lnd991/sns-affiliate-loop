@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-モニターを置く高さを調整する場合、モニター台の導入を検討することがあります。選ぶ前に、高さと置き場所を確認しておくことが大切です。画面まわりの配置は[在宅ワークのモニターアームとデスク周りエルゴノミクス](/2026/12/09/iteration-086-home-office-monitor-arm/)、ノートPCの置き方は[ノートPCスタンドの導入前確認](/2026/12/11/laptop-stand-checklist/)も参考にしてください。
+モニターを置く高さを調整する場合、モニター台の導入を検討することがあります。選ぶ前に、高さと置き場所を確認しておくことが大切です。画面まわりの配置は[在宅ワークのモニターアームとデスク周りエルゴノミクス](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)、ノートPCの置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

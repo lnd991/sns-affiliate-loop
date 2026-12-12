@@ -15,13 +15,13 @@ When working from home or doing side work, designing the work itself is importan
 ## The basics of work design
 
 - **Clear goal setting**: Set a clear goal for each piece of work and define clearly what the result should be. Vague goals lead to lower productivity and quality.
-- **Realistic planning**: Make a realistic plan that takes time and resources into account. Overambitious plans lead to lower quality and burnout (see also [Time management for working from home](/en/2026/12/09/iteration-108-home-office-scheduling/) and [Information and knowledge management for working from home](/en/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Realistic planning**: Make a realistic plan that takes time and resources into account. Overambitious plans lead to lower quality and burnout (see also [Time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/) and [Information and knowledge management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Prioritisation**: Prioritise important work, and manage work that is neither urgent nor important appropriately.
 
 ## Improving productivity
 
 - **An environment for concentration**: Set up an environment for concentration and achieve deep focus (see also concentration when working from home and comprehensive design of a home working environment).
-- **Time management**: Use techniques such as the Pomodoro technique and time blocking to raise productivity (see also [Time management for working from home](/en/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Time management**: Use techniques such as the Pomodoro technique and time blocking to raise productivity (see also [Time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Eliminating unnecessary work**: Eliminate unnecessary meetings, checks, and procedures, and spend time on essential work.
 
 ## Ensuring quality
@@ -33,7 +33,7 @@ When working from home or doing side work, designing the work itself is importan
 ## Integrating with your home environment
 
 - **Environment and work design**: Integrate your home environment (see also comprehensive design of a home working environment) with your work design to balance productivity and quality.
-- **Information and knowledge**: Manage the knowledge gained through work as information (see also [Information and knowledge management for working from home](/en/2026/12/09/iteration-121-home-office-knowledge/)) and use it for reuse and improvement.
+- **Information and knowledge**: Manage the knowledge gained through work as information (see also [Information and knowledge management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/)) and use it for reuse and improvement.
 
 ## Summary
 

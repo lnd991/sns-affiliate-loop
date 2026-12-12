@@ -36,7 +36,7 @@ Jika meminta pihak lain membuat situs, periksa lebih dulu hasil kerja (jumlah ha
 
 Sebelum publikasi, periksa kontak, tautan rusak, tampilan yang berantakan, dan tampilan di smartphone; setelah publikasi, tetapkan pembaruan informasi dan pemeliharaannya. Jika membuat sendiri pun, periksa keterangan hak dan izin penggunaan, dan jangan menyalin teks, gambar, atau materi tanpa izin.
 
-Terkait hal ini, lihat juga panduan praktik invoice dan sistem invoice serta [panduan pembuatan HP untuk usaha sampingan dan halaman menarik pelanggan](/id/2026/12/09/iteration-141-home-office-hp/).
+Terkait hal ini, lihat juga panduan praktik invoice dan sistem invoice serta [panduan pembuatan HP untuk usaha sampingan dan halaman menarik pelanggan](/sns-affiliate-loop/id/2026/12/09/iteration-141-home-office-hp/).
 
 ## Ringkasan
 

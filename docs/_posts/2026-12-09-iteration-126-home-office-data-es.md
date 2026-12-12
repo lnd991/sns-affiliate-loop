@@ -20,7 +20,7 @@ En el trabajo desde casa, incluido el trabajo secundario desde casa, los datos l
 
 ## Gestión de datos en el trabajo desde casa
 
-- **Registro de los datos laborales**: registre los conocimientos y resultados obtenidos en el trabajo y acumúlelos como conocimiento (véase también la [gestión de la información y del conocimiento en el teletrabajo](/es/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Registro de los datos laborales**: registre los conocimientos y resultados obtenidos en el trabajo y acumúlelos como conocimiento (véase también la [gestión de la información y del conocimiento en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Gestión de datos de clientes y proyectos**: gestione sistemáticamente la información relativa a clientes y proyectos para garantizar el cumplimiento normativo y la eficiencia del trabajo.
 - **Gestión de datos financieros**: gestione el aspecto financiero de los datos laborales e integre la contabilización de gastos (véase también el registro de gastos y los trámites de facturación de los autónomos) y la gestión de fondos (véase también la gestión de ingresos y gastos y la planificación financiera en el trabajo secundario).
 

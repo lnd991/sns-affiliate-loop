@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
 ---
 
-Quando si cercano parole per lo studio o il lavoro, può capitare di valutare l'introduzione di un dizionario elettronico. Prima di scegliere è importante verificare l'ambito delle parole da cercare e il posto in cui tenerlo. Per come procedere nello studio puoi consultare anche l'articolo sulle abitudini di studio per il lavoro da casa e il lavoro secondario, e per preparare l'ambiente in cui appoggiarlo i [controlli prima dell'acquisto di un supporto per libri](/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si cercano parole per lo studio o il lavoro, può capitare di valutare l'introduzione di un dizionario elettronico. Prima di scegliere è importante verificare l'ambito delle parole da cercare e il posto in cui tenerlo. Per come procedere nello studio puoi consultare anche l'articolo sulle abitudini di studio per il lavoro da casa e il lavoro secondario, e per preparare l'ambiente in cui appoggiarlo i [controlli prima dell'acquisto di un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Punti da verificare prima dell'acquisto
 

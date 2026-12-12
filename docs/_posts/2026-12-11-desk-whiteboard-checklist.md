@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-デスク上でメモや予定を整理する場合、デスク用ホワイトボードの導入を検討することがあります。選ぶ前に、置く場所と書く道具を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/2026/12/09/iteration-087-home-office-desk-organization/)、書く環境の整理は[ブックスタンドの導入前確認](/2026/12/11/book-stand-checklist/)も参考にしてください。
+デスク上でメモや予定を整理する場合、デスク用ホワイトボードの導入を検討することがあります。選ぶ前に、置く場所と書く道具を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、書く環境の整理は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

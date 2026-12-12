@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
 ---
 
-Lorsque vous recouvrez une lettre mal écrite pour l'effacer, le correcteur liquide convient aussi aux zones fines. Si vous décidez à l'avance de la façon d'appliquer et de laisser sécher, il est moins probable que l'encre bave lorsque vous réécrivez par-dessus. Pour corriger avec une bande, consultez aussi [Ruban correcteur avant l'achat](/fr/2026/12/11/correction-tape-checklist/) ; pour l'outil d'écriture, [Stylo à bille avant l'achat](/fr/2026/12/11/ballpoint-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous recouvrez une lettre mal écrite pour l'effacer, le correcteur liquide convient aussi aux zones fines. Si vous décidez à l'avance de la façon d'appliquer et de laisser sécher, il est moins probable que l'encre bave lorsque vous réécrivez par-dessus. Pour corriger avec une bande, consultez aussi [Ruban correcteur avant l'achat](/sns-affiliate-loop/fr/2026/12/11/correction-tape-checklist/) ; pour l'outil d'écriture, [Stylo à bille avant l'achat](/sns-affiliate-loop/fr/2026/12/11/ballpoint-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

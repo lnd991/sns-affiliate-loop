@@ -20,7 +20,7 @@ Lorsque les transactions augmentent dans le cadre d'une activité complémentair
 
 ## Méthodes de gestion des paiements
 
-- **Calendrier de paiement**: Gérer le calendrier de paiement et planifier la trésorerie (voir aussi [Gestion des recettes, des dépenses et plan de financement pour une activité complémentaire](/fr/2026/12/09/iteration-120-home-office-finance/)).
+- **Calendrier de paiement**: Gérer le calendrier de paiement et planifier la trésorerie (voir aussi [Gestion des recettes, des dépenses et plan de financement pour une activité complémentaire](/sns-affiliate-loop/fr/2026/12/09/iteration-120-home-office-finance/)).
 - **Choix du moyen de paiement**: Choisir le moyen de paiement en tenant compte des frais et des délais.
 - **Confirmation de l'encaissement**: Confirmer l'encaissement et résorber rapidement les créances impayées.
 

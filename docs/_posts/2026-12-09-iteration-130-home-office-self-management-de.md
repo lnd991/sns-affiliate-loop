@@ -21,7 +21,7 @@ Bei der Heimarbeit im Homeoffice oder im Nebenjob entscheiden Selbstmanagement u
 ## Selbstmanagement bei der Heimarbeit
 
 - **Zeitblöcke**: Arbeitszeit in Blöcke einteilen und Konzentrations- und Pausenzeiten klar trennen (siehe auch Zeitmanagement im Homeoffice).
-- **Aufgaben sichtbar machen**: Aufgaben über To-do-Listen oder Kanban-Boards sichtbar machen und den Fortschritt erfassen (siehe auch [Datenverwaltung im Homeoffice](/de/2026/12/09/iteration-126-home-office-data/)).
+- **Aufgaben sichtbar machen**: Aufgaben über To-do-Listen oder Kanban-Boards sichtbar machen und den Fortschritt erfassen (siehe auch [Datenverwaltung im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-126-home-office-data/)).
 - **Rückschau und Verbesserung**: Regelmäßig Rückschau halten und Verbesserungspunkte im Selbstmanagement identifizieren.
 
 ## Integration von Homeoffice-Umgebung und Selbstmanagement

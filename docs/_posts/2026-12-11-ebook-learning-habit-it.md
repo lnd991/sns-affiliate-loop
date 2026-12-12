@@ -26,7 +26,7 @@ Ciò che si legge si può riutilizzare in seguito se lo si annota in questi tre 
 | Come applicarlo al lavoro | In quale situazione del proprio lavoro può servire |
 | Cosa verificare la prossima volta | Ciò che non era chiaro solo dal contenuto del libro |
 
-Le note si raccolgono in un unico posto per libro e si collegano al registro dello studio. Come organizzare le conoscenze è trattato anche in [gestione delle informazioni e delle conoscenze nel lavoro da casa](/it/2026/12/09/iteration-121-home-office-knowledge/).
+Le note si raccolgono in un unico posto per libro e si collegano al registro dello studio. Come organizzare le conoscenze è trattato anche in [gestione delle informazioni e delle conoscenze nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Verifiche quando si usa un abbonamento
 

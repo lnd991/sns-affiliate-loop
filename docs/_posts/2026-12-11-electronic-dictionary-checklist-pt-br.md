@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
 ---
 
-Ao pesquisar palavras para estudo ou trabalho, pode-se considerar a compra de um dicionário eletrônico. Antes de escolher, é importante confirmar o escopo das palavras a pesquisar e o local de uso. Para saber como conduzir os estudos, consulte também o guia de hábitos de estudo para trabalho em casa e atividades paralelas; para preparar o ambiente de uso, consulte também a [verificação antes de comprar um suporte para livros](/pt-br/2026/12/11/book-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao pesquisar palavras para estudo ou trabalho, pode-se considerar a compra de um dicionário eletrônico. Antes de escolher, é importante confirmar o escopo das palavras a pesquisar e o local de uso. Para saber como conduzir os estudos, consulte também o guia de hábitos de estudo para trabalho em casa e atividades paralelas; para preparar o ambiente de uso, consulte também a [verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

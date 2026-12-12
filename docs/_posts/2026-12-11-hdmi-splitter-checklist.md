@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E5%88%86%E9%85%8D%E5%99%A8&ta
 affiliate_advertiser: "Amazon"
 ---
 
-画面に出力する機器を増やす場合、HDMI分配器の導入を検討することがあります。選ぶ前に、接続する機器と出力先の数を先に確認しておくことが大切です。ケーブルの用意は[HDMIケーブルの導入前確認](/2026/12/11/hdmi-cable-checklist/)、機器の切り替え方法は[KVMスイッチの導入前確認](/2026/12/11/kvm-switch-checklist/)も参考にしてください。
+画面に出力する機器を増やす場合、HDMI分配器の導入を検討することがあります。選ぶ前に、接続する機器と出力先の数を先に確認しておくことが大切です。ケーブルの用意は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)、機器の切り替え方法は[KVMスイッチの導入前確認](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -26,7 +26,7 @@ A verificação segue os 5 itens a seguir, sempre na mesma ordem. Se houver algu
 
 ## Conferir energia e carga
 
-Primeiro, verifique a parte de energia. No notebook, além do nível da bateria, confirme se o cabo de carga está bem conectado. No desktop e no monitor, além de verificar se a imagem aparece, veja se algum cabo está preso no pé da mesa ou em gavetas. Para aparelhos que esquentam, confira também se não há objetos em volta das entradas de ar. A inspeção da parte elétrica também é tratada em [verificação de energia e tomadas](/pt-br/2026/12/09/iteration-083-home-office-power/).
+Primeiro, verifique a parte de energia. No notebook, além do nível da bateria, confirme se o cabo de carga está bem conectado. No desktop e no monitor, além de verificar se a imagem aparece, veja se algum cabo está preso no pé da mesa ou em gavetas. Para aparelhos que esquentam, confira também se não há objetos em volta das entradas de ar. A inspeção da parte elétrica também é tratada em [verificação de energia e tomadas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/).
 
 ## Conferir conexão e ferramentas
 
@@ -34,11 +34,11 @@ Em seguida, a conexão. Além de estar conectado, confirme se as principais ferr
 
 ## Preparar materiais e o local de trabalho
 
-Verifique também se os materiais de trabalho abrem rapidamente. Para arquivos em pastas compartilhadas ou na nuvem, se você padronizar uma única forma de encontrá-los, por data ou nome do projeto em vez de termos específicos, o tempo de busca diminui. Na mesa, deixe apenas o que vai usar hoje e organize o que sobrou do dia anterior. A posição da tela, a altura da cadeira e a luz do ambiente se ajustam uma única vez no início. Combinado com as ideias de organização tratadas no [artigo sobre organização da mesa](/pt-br/2026/12/09/iteration-087-home-office-desk-organization/), a preparação de cada manhã fica mais estável.
+Verifique também se os materiais de trabalho abrem rapidamente. Para arquivos em pastas compartilhadas ou na nuvem, se você padronizar uma única forma de encontrá-los, por data ou nome do projeto em vez de termos específicos, o tempo de busca diminui. Na mesa, deixe apenas o que vai usar hoje e organize o que sobrou do dia anterior. A posição da tela, a altura da cadeira e a luz do ambiente se ajustam uma única vez no início. Combinado com as ideias de organização tratadas no [artigo sobre organização da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/), a preparação de cada manhã fica mais estável.
 
 ## Como manter a rotina de checagem
 
-Fixe os itens de verificação em um lugar bem visível, como uma anotação em papel ou um post-it ao lado da tela. Quando os itens aumentarem, separe o que é para ver todo dia do que basta ver uma vez por semana. Por exemplo, deixe as atualizações de software para a checagem semanal e mantenha na rotina diária apenas a verificação básica de energia e conexão. Se anotar brevemente, no mesmo dia, a causa e a solução de um item que deu problema, o diagnóstico fica mais rápido quando a mesma falha se repetir. A [lista de verificação do ambiente de mesa](/pt-br/2026/12/09/iteration-067-home-desk-checklist/) também pode ser usada junto, como inspeção na hora de configurar.
+Fixe os itens de verificação em um lugar bem visível, como uma anotação em papel ou um post-it ao lado da tela. Quando os itens aumentarem, separe o que é para ver todo dia do que basta ver uma vez por semana. Por exemplo, deixe as atualizações de software para a checagem semanal e mantenha na rotina diária apenas a verificação básica de energia e conexão. Se anotar brevemente, no mesmo dia, a causa e a solução de um item que deu problema, o diagnóstico fica mais rápido quando a mesma falha se repetir. A [lista de verificação do ambiente de mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-067-home-desk-checklist/) também pode ser usada junto, como inspeção na hora de configurar.
 
 ## Resumo
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Web会議や音楽の再生で音を聞く場合、ヘッドホンの導入を検討することがあります。選ぶ前に、装着方法と対応する機器を確認しておくことが大切です。置き場所の確認は[ヘッドホンスタンドの導入前確認](/2026/12/11/headphone-stand-checklist/)、音の出し方は[PCスピーカーの導入前確認](/2026/12/11/pc-speaker-checklist/)も参考にしてください。
+Web会議や音楽の再生で音を聞く場合、ヘッドホンの導入を検討することがあります。選ぶ前に、装着方法と対応する機器を確認しておくことが大切です。置き場所の確認は[ヘッドホンスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/)、音の出し方は[PCスピーカーの導入前確認](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -21,7 +21,7 @@ Bei der Heimarbeit im Homeoffice und im Nebenjob ist die Remote-Zusammenarbeit m
 ## Praxis der Remote-Zusammenarbeit
 
 - **Regelmäßige Meetings**: Regelmäßige Online-Meetings abhalten und Fortschritt sowie Herausforderungen teilen (siehe auch Vorgehen bei Online-Meetings).
-- **Datei- und Dokumentenaustausch**: Cloud-Speicher und Dokumentenverwaltung bündeln, damit der Dateiaustausch reibungslos läuft (siehe auch [Datenverwaltung bei der Heimarbeit](/de/2026/12/09/iteration-126-home-office-data/)).
+- **Datei- und Dokumentenaustausch**: Cloud-Speicher und Dokumentenverwaltung bündeln, damit der Dateiaustausch reibungslos läuft (siehe auch [Datenverwaltung bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-126-home-office-data/)).
 - **Aufgabenmanagement**: Projekt- und Aufgabenmanagement-Tools nutzen und Aufgaben sowie Fristen sichtbar machen (siehe auch Zeitmanagement bei der Heimarbeit).
 
 ## Integration von Heimumgebung und Teamzusammenarbeit

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
 ---
 
-Saat membutuhkan koneksi internet di luar ruangan atau saat bepergian, Anda mungkin mempertimbangkan pemasangan router Wi-Fi seluler. Sebelum memilih, penting untuk memeriksa isi kontrak dan tempat penggunaan. Untuk mengisi daya perangkat yang dibawa, lihat juga panduan power bank; untuk memeriksa perangkat berlayar, lihat juga [panduan tablet](/id/2026/12/11/tablet-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membutuhkan koneksi internet di luar ruangan atau saat bepergian, Anda mungkin mempertimbangkan pemasangan router Wi-Fi seluler. Sebelum memilih, penting untuk memeriksa isi kontrak dan tempat penggunaan. Untuk mengisi daya perangkat yang dibawa, lihat juga panduan power bank; untuk memeriksa perangkat berlayar, lihat juga [panduan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

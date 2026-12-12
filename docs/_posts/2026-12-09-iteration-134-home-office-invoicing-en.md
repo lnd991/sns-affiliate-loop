@@ -20,7 +20,7 @@ As side-work transactions increase, matching invoices to receipts tends to be pu
 
 ## How to manage payments
 
-- **Payment schedule**: Manage the payment schedule and plan cash flow (see also [Side-work income, expenses, and cash planning](/en/2026/12/09/iteration-120-home-office-finance/)).
+- **Payment schedule**: Manage the payment schedule and plan cash flow (see also [Side-work income, expenses, and cash planning](/sns-affiliate-loop/en/2026/12/09/iteration-120-home-office-finance/)).
 - **Choosing a payment method**: Choose a payment method, taking fees and timing into account.
 - **Confirming receipt**: Confirm receipt and resolve unpaid amounts early.
 

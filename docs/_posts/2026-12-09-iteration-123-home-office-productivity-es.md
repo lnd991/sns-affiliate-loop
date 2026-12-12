@@ -15,13 +15,13 @@ En el teletrabajo y los trabajos secundarios, para combinar la productividad y l
 ## Lo básico del diseño del trabajo
 
 - **Definición clara de objetivos**: Defina con claridad el objetivo de cada tarea y lo que se considera un resultado. Un objetivo ambiguo reduce la productividad y la calidad.
-- **Planificación realista**: Elabore un plan realista teniendo en cuenta el tiempo y los recursos. Un plan excesivo reduce la calidad y provoca agotamiento (véase también [la gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/) y [la gestión de la información y el conocimiento en el teletrabajo](/es/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Planificación realista**: Elabore un plan realista teniendo en cuenta el tiempo y los recursos. Un plan excesivo reduce la calidad y provoca agotamiento (véase también [la gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/) y [la gestión de la información y el conocimiento en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Priorización**: Priorice el trabajo importante y gestione adecuadamente el trabajo que no es urgente ni importante.
 
 ## Mejora de la productividad
 
-- **Entorno para concentrarse**: Prepare un entorno de concentración para lograr una concentración profunda (véase también el artículo sobre la concentración en el teletrabajo y [el diseño integral del entorno de trabajo en casa](/es/2026/12/09/iteration-122-home-office-environment/)).
-- **Gestión del tiempo**: Utilice técnicas como Pomodoro o la asignación por bloques de tiempo para aumentar la productividad (véase también [la gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Entorno para concentrarse**: Prepare un entorno de concentración para lograr una concentración profunda (véase también el artículo sobre la concentración en el teletrabajo y [el diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)).
+- **Gestión del tiempo**: Utilice técnicas como Pomodoro o la asignación por bloques de tiempo para aumentar la productividad (véase también [la gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Eliminación del trabajo innecesario**: Elimine reuniones, comprobaciones y trámites innecesarios, y dedique el tiempo al trabajo esencial.
 
 ## Garantía de la calidad
@@ -32,8 +32,8 @@ En el teletrabajo y los trabajos secundarios, para combinar la productividad y l
 
 ## Integración con el entorno en casa
 
-- **Entorno y diseño del trabajo**: Integre el entorno en casa (véase también [el diseño integral del entorno de trabajo en casa](/es/2026/12/09/iteration-122-home-office-environment/)) con el diseño del trabajo para combinar la productividad y la calidad.
-- **Información y conocimiento**: Gestione la información (véase también [la gestión de la información y el conocimiento en el teletrabajo](/es/2026/12/09/iteration-121-home-office-knowledge/)) sobre el conocimiento obtenido en el trabajo para reutilizarlo y mejorarlo.
+- **Entorno y diseño del trabajo**: Integre el entorno en casa (véase también [el diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) con el diseño del trabajo para combinar la productividad y la calidad.
+- **Información y conocimiento**: Gestione la información (véase también [la gestión de la información y el conocimiento en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-121-home-office-knowledge/)) sobre el conocimiento obtenido en el trabajo para reutilizarlo y mejorarlo.
 
 ## Resumen
 

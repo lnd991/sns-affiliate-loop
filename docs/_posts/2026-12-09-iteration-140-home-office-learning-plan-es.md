@@ -16,7 +16,7 @@ Para adquirir nuevas habilidades mientras se continúa con el teletrabajo o un t
 
 - **Fijar el objetivo**: decidir de forma concreta qué se quiere aprender y hasta cuándo se quiere lograrlo.
 - **Establecer prioridades**: aprender prioritariamente las habilidades directamente relacionadas con el trabajo desde casa.
-- **Repartir el tiempo**: asegurar el tiempo semanal de aprendizaje y elaborar un plan sin forzar (véase también [la gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Repartir el tiempo**: asegurar el tiempo semanal de aprendizaje y elaborar un plan sin forzar (véase también [la gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Métodos para mejorar las habilidades
 
@@ -26,9 +26,9 @@ Para adquirir nuevas habilidades mientras se continúa con el teletrabajo o un t
 
 ## Preparar el entorno de aprendizaje
 
-- **Un lugar para concentrarse**: asegurar un espacio dedicado al aprendizaje y preparar un entorno que facilite la concentración (véase también [el diseño integral del entorno de trabajo en el teletrabajo](/es/2026/12/09/iteration-122-home-office-environment/)).
-- **Dispositivos y herramientas**: preparar los dispositivos y el software necesarios para aprender (véase también [la selección y el cuidado de los dispositivos para el teletrabajo](/es/2026/12/09/iteration-138-home-office-device-maintenance/)).
-- **Registro y reflexión**: registrar y organizar el contenido aprendido para poder revisarlo después (véanse también [la gestión de la información y el conocimiento en el teletrabajo](/es/2026/12/09/iteration-121-home-office-knowledge/) y [la gestión de datos en el teletrabajo](/es/2026/12/09/iteration-126-home-office-data/)).
+- **Un lugar para concentrarse**: asegurar un espacio dedicado al aprendizaje y preparar un entorno que facilite la concentración (véase también [el diseño integral del entorno de trabajo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)).
+- **Dispositivos y herramientas**: preparar los dispositivos y el software necesarios para aprender (véase también [la selección y el cuidado de los dispositivos para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-138-home-office-device-maintenance/)).
+- **Registro y reflexión**: registrar y organizar el contenido aprendido para poder revisarlo después (véanse también [la gestión de la información y el conocimiento en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-121-home-office-knowledge/) y [la gestión de datos en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/)).
 
 ## Registro del aprendizaje con revisión semanal
 

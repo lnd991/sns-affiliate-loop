@@ -15,7 +15,7 @@ En télétravail, un dysfonctionnement de la ligne Internet mène directement à
 ## Critères de sélection de la ligne Internet
 
 - **Vitesse et stabilité** : assurer la vitesse nécessaire aux vidéoconférences et aux transferts de fichiers, en privilégiant la stabilité de la connexion.
-- **Changement d'opérateur ou de ligne** : si la ligne actuelle est instable, envisager un changement d'opérateur ou de ligne ([4 points à vérifier avant de souscrire à une ligne fibre à domicile](/fr/2026/12/09/iteration-068-home-internet-line/) ; voir aussi le passage à une ligne fibre pour le télétravail et les démarches administratives).
+- **Changement d'opérateur ou de ligne** : si la ligne actuelle est instable, envisager un changement d'opérateur ou de ligne ([4 points à vérifier avant de souscrire à une ligne fibre à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-068-home-internet-line/) ; voir aussi le passage à une ligne fibre pour le télétravail et les démarches administratives).
 - **Usage distinct du filaire et du sans-fil** : utiliser le LAN filaire pour les tâches importantes et le Wi-Fi pour les appareils mobiles.
 
 ## Aménagement de l'environnement Wi-Fi
@@ -28,7 +28,7 @@ En télétravail, un dysfonctionnement de la ligne Internet mène directement à
 
 - **Mot de passe Wi-Fi** : définir un mot de passe robuste et le changer régulièrement.
 - **Réseau invité** : séparer un réseau invité pour les appareils des visiteurs.
-- **Mise à jour du firmware** : maintenir le firmware du routeur à jour et se prémunir contre les vulnérabilités ([Sécurité réseau pour le télétravail](/fr/2026/12/09/iteration-116-home-office-network-security/) ; voir aussi).
+- **Mise à jour du firmware** : maintenir le firmware du routeur à jour et se prémunir contre les vulnérabilités ([Sécurité réseau pour le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-116-home-office-network-security/) ; voir aussi).
 
 ## Diagnostiquer selon les symptômes
 

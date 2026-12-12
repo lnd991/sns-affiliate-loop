@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 ---
 
-Saat bertujuan memperoleh kualifikasi, penting untuk memutuskan lebih dulu kualifikasi mana yang menjadi sasaran dan bagaimana mengalokasikan waktu untuk melanjutkan belajar. Sebelum mendaftar, periksa sasaran belajar, ketentuan biaya, dan prosedur pembatalan. Untuk kursus bidang teknik, lihat juga [belajar kursus teknik di rumah](/id/2026/12/11/technical-course-learning-habit/); untuk menyusun rencana belajar, rencana belajar kerja dari rumah juga dapat dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bertujuan memperoleh kualifikasi, penting untuk memutuskan lebih dulu kualifikasi mana yang menjadi sasaran dan bagaimana mengalokasikan waktu untuk melanjutkan belajar. Sebelum mendaftar, periksa sasaran belajar, ketentuan biaya, dan prosedur pembatalan. Untuk kursus bidang teknik, lihat juga [belajar kursus teknik di rumah](/sns-affiliate-loop/id/2026/12/11/technical-course-learning-habit/); untuk menyusun rencana belajar, rencana belajar kerja dari rumah juga dapat dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Item pemeriksaan sebelum memulai
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%B3%E3%82%AD%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-数字の入力作業が多い場合、テンキーの導入を検討することがあります。選ぶ前に、キーの配置と接続方法を確認しておくことが大切です。金額の確認は[電卓の導入前確認](/2026/12/11/calculator-checklist/)、入力機器の選び方は[在宅ワークのマウスとキーボード](/2026/12/09/iteration-088-home-office-input-devices/)も参考にしてください。
+数字の入力作業が多い場合、テンキーの導入を検討することがあります。選ぶ前に、キーの配置と接続方法を確認しておくことが大切です。金額の確認は[電卓の導入前確認](/sns-affiliate-loop/2026/12/11/calculator-checklist/)、入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)も参考にしてください。
 
 ## 導入前の確認項目
 

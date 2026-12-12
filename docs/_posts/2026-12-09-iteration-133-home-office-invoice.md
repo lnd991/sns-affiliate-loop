@@ -21,8 +21,8 @@ affiliate_advertiser: "弥生シリーズ"
 
 ## 経費の取り扱い
 
-- **経費の記録**: 経費を正確に記録し、税務上の処理を行います（[フリーランスの経費計上と請求手続き](/2026/12/09/iteration-115-home-office-freelance-business/)も参照）。
-- **資金計画と経費**: 資金計画（[副業の収支管理と資金計画](/2026/12/09/iteration-120-home-office-finance/)も参照）と経費を統合し、資金繰りを管理します。
+- **経費の記録**: 経費を正確に記録し、税務上の処理を行います（[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参照）。
+- **資金計画と経費**: 資金計画（[副業の収支管理と資金計画](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)も参照）と経費を統合し、資金繰りを管理します。
 
 ## 在宅作業とインボイス制度
 

@@ -43,7 +43,7 @@ Beli alat penyimpanan setelah mengukur ukuran barang yang akan disimpan. Jika me
 - Setiap tiga bulan, tinjau isinya dan buang barang yang tidak perlu
 - Sebelum membeli barang baru, tentukan tempat menyimpannya
 
-Untuk menata seluruh meja, lihat juga artikel penataan meja; untuk menangani dokumen, lihat juga [artikel pengelolaan dokumen](/id/2026/12/09/iteration-126-home-office-data/).
+Untuk menata seluruh meja, lihat juga artikel penataan meja; untuk menangani dokumen, lihat juga [artikel pengelolaan dokumen](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/).
 
 ## Ringkasan
 

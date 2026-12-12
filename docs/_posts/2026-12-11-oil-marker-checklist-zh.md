@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
 ---
 
-为了在文件和工具上做标记，可能会考虑导入油性马克笔。选择之前，先确认标记对象的范围和放置位置很重要。相关的确认也可以参考[荧光笔的导入前确认](/zh-cn/2026/12/11/highlighter-checklist/)和[圆珠笔的导入前确认](/zh-cn/2026/12/11/ballpoint-pen-checklist/)。本中文版不包含日文版的联盟广告链接。
+为了在文件和工具上做标记，可能会考虑导入油性马克笔。选择之前，先确认标记对象的范围和放置位置很重要。相关的确认也可以参考[荧光笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)和[圆珠笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 

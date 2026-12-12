@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
 ---
 
-Al llevar documentos, hay situaciones en las que se quiere elegir algo que se cierre para que el contenido no se desparrame. En un archivador de carpeta, la facilidad de uso depende de si coinciden el tipo de cierre y la presencia de separadores internos. Para agrupar documentos finos, consulte la comprobación antes de introducir una funda transparente; para guardar muchos, consulte también la [comprobación antes de introducir una caja para documentos](/es/2026/12/11/document-case-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al llevar documentos, hay situaciones en las que se quiere elegir algo que se cierre para que el contenido no se desparrame. En un archivador de carpeta, la facilidad de uso depende de si coinciden el tipo de cierre y la presencia de separadores internos. Para agrupar documentos finos, consulte la comprobación antes de introducir una funda transparente; para guardar muchos, consulte también la [comprobación antes de introducir una caja para documentos](/sns-affiliate-loop/es/2026/12/11/document-case-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirlo
 

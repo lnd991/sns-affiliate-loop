@@ -35,7 +35,7 @@ Per proteggere i dati del PC usato nel lavoro da casa, organizziamo le procedure
 3. **Ripristino dalla cronologia file**
    - Da «Impostazioni» → «Aggiornamento e sicurezza» → «Backup» → «Cronologia file», fai clic su «Ripristina file personali», seleziona i file necessari dalla destinazione e ripristinali.
 
-Correlati: consulta anche [Aggiornamento e manutenzione del PC per il lavoro da casa](/it/2026/12/09/iteration-079-home-office-pc-maintenance/) e [Organizzazione dei cassetti della scrivania](/it/2026/12/09/iteration-103-home-office-drawer-organization/).
+Correlati: consulta anche [Aggiornamento e manutenzione del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-079-home-office-pc-maintenance/) e [Organizzazione dei cassetti della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Riepilogo
 

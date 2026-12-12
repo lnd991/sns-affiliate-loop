@@ -51,7 +51,7 @@ Même si Windows 11 fonctionne, il peut manquer de marge pour le montage vidéo 
 
 Réglez également la gestion des mots de passe et le chiffrement du disque avant de manipuler des données professionnelles. Pour les conditions de garantie et de retour, conserver des photos et des notes avant de commencer le réglage initial facilite les vérifications ultérieures.
 
-À titre associé, consultez aussi [les exigences à vérifier pour un PC dédié au montage vidéo](/fr/2026/12/09/iteration-074-video-edit-pc/) et [la mise à jour et l'entretien du PC pour le télétravail](/fr/2026/12/09/iteration-079-home-office-pc-maintenance/).
+À titre associé, consultez aussi [les exigences à vérifier pour un PC dédié au montage vidéo](/sns-affiliate-loop/fr/2026/12/09/iteration-074-video-edit-pc/) et [la mise à jour et l'entretien du PC pour le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Résumé
 

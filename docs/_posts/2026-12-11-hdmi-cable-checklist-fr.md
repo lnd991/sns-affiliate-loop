@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
 ---
 
-Lorsque vous connectez un appareil et un écran, le type de connecteur et la longueur d'un câble HDMI influent sur la facilité d'utilisation. Avant de choisir, il est important de vérifier les appareils à connecter et la distance jusqu'à l'emplacement. Pour les autres câbles, consultez également [Vérification d'un câble USB-C avant l'achat](/fr/2026/12/11/usb-c-cable-checklist/), et pour la vérification de l'environnement de connexion, consultez également [Vérification d'un hub USB-C avant l'achat](/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous connectez un appareil et un écran, le type de connecteur et la longueur d'un câble HDMI influent sur la facilité d'utilisation. Avant de choisir, il est important de vérifier les appareils à connecter et la distance jusqu'à l'emplacement. Pour les autres câbles, consultez également [Vérification d'un câble USB-C avant l'achat](/sns-affiliate-loop/fr/2026/12/11/usb-c-cable-checklist/), et pour la vérification de l'environnement de connexion, consultez également [Vérification d'un hub USB-C avant l'achat](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

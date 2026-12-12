@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 ---
 
-Quando aumentano i dispositivi collegati in LAN via cavo, si può valutare l'installazione di uno switch di rete (hub). Prima della scelta è importante verificare il numero di dispositivi da collegare e la posizione. Per la preparazione dei cavi consulta anche i [controlli prima dell'acquisto di un cavo LAN](/it/2026/12/11/lan-cable-checklist/), e per l'organizzazione dei collegamenti i [controlli prima dell'acquisto di un hub USB-C](/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando aumentano i dispositivi collegati in LAN via cavo, si può valutare l'installazione di uno switch di rete (hub). Prima della scelta è importante verificare il numero di dispositivi da collegare e la posizione. Per la preparazione dei cavi consulta anche i [controlli prima dell'acquisto di un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/), e per l'organizzazione dei collegamenti i [controlli prima dell'acquisto di un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Punti da verificare prima dell'installazione
 

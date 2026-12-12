@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-228.svg
 ---
 
-Wenn Sie den Standort Ihres Notebooks festlegen, kann die Anschaffung eines Notebook-Schlosses infrage kommen. Vor der Auswahl ist es wichtig, die Position des Anschlusses und die Kabellänge zu prüfen. Als Ergänzung können Sie den Artikel über Informationssicherheitsmaßnahmen für Heimarbeit sowie [die Checks vor der Anschaffung eines Notebook-Ständers](/de/2026/12/11/laptop-stand-checklist/) lesen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie den Standort Ihres Notebooks festlegen, kann die Anschaffung eines Notebook-Schlosses infrage kommen. Vor der Auswahl ist es wichtig, die Position des Anschlusses und die Kabellänge zu prüfen. Als Ergänzung können Sie den Artikel über Informationssicherheitsmaßnahmen für Heimarbeit sowie [die Checks vor der Anschaffung eines Notebook-Ständers](/sns-affiliate-loop/de/2026/12/11/laptop-stand-checklist/) lesen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-245.svg
 ---
 
-Si vous rangez votre tablette dans un étui, vous pouvez envisager d'adopter un étui pour tablette. Avant de choisir, il est important de vérifier la taille de tablette compatible et le mode d'insertion. Pour le choix de la tablette, consultez également [la vérification avant l'achat d'une tablette](/fr/2026/12/11/tablet-checklist/), et pour vérifier comment la poser, la vérification avant l'achat d'un support pour tablette. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous rangez votre tablette dans un étui, vous pouvez envisager d'adopter un étui pour tablette. Avant de choisir, il est important de vérifier la taille de tablette compatible et le mode d'insertion. Pour le choix de la tablette, consultez également [la vérification avant l'achat d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/), et pour vérifier comment la poser, la vérification avant l'achat d'un support pour tablette. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

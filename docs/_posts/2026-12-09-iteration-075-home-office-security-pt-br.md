@@ -46,7 +46,7 @@ As medidas são mais difíceis de esquecer quando verificadas na ordem das cinco
 
 Também verificamos a presença de software de segurança; se não houver, consideramos instalá-lo. A verificação não deve terminar uma vez só: criamos o hábito de refazer a checagem sempre que trocarmos equipamentos ou softwares.
 
-Em relação a isso, consulte também «Medidas contra phishing no trabalho remoto» e [como configurar a segurança do Wi-Fi de casa](/pt-br/2026/12/09/iteration-073-home-wifi-security/).
+Em relação a isso, consulte também «Medidas contra phishing no trabalho remoto» e [como configurar a segurança do Wi-Fi de casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Resumo
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
 ---
 
-Lorsqu'on regroupe des documents dans une boîte et qu'on les range sur une étagère, cela prend moins de place qu'à plat. Pour une boîte-classeur, la facilité d'utilisation dépend de l'adéquation entre les dimensions une fois montée et l'emplacement. Pour la façon de ranger debout, consultez aussi la vérification avant adoption d'une boîte de classement, et pour la façon de relier des documents, [la vérification avant adoption d'un classeur](/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on regroupe des documents dans une boîte et qu'on les range sur une étagère, cela prend moins de place qu'à plat. Pour une boîte-classeur, la facilité d'utilisation dépend de l'adéquation entre les dimensions une fois montée et l'emplacement. Pour la façon de ranger debout, consultez aussi la vérification avant adoption d'une boîte de classement, et pour la façon de relier des documents, [la vérification avant adoption d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'adoption
 

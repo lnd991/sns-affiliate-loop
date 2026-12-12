@@ -33,7 +33,7 @@ Da seduti, l'altezza indicativa è quella in cui i gomiti formano un angolo quas
 - Tenere una distanza comoda tra occhi e schermo. Nelle linee guida del Ministero giapponese della salute, del lavoro e del welfare si indica come riferimento una distanza di almeno 40 cm.
 - Fare in modo che il bordo superiore dello schermo sia all'altezza dello sguardo o leggermente al di sotto.
 - Collocare lo schermo di fronte e evitare di guardarlo a lungo di lato.
-- Con un braccio per monitor è più facile regolare altezza e distanza. Consulta anche [l'articolo sul braccio per monitor](/it/2026/12/09/iteration-086-home-office-monitor-arm/).
+- Con un braccio per monitor è più facile regolare altezza e distanza. Consulta anche [l'articolo sul braccio per monitor](/sns-affiliate-loop/it/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Polsi e spalle
 
@@ -42,11 +42,11 @@ Da seduti, l'altezza indicativa è quella in cui i gomiti formano un angolo quas
 - Non premere con forza i polsi sul poggiapolsi
 - Collocare il mouse subito accanto alla tastiera e usarlo mantenendo le spalle aperte
 
-La scelta del poggiapolsi è trattata nell'[articolo sul poggiapolsi](/it/2026/12/09/iteration-093-home-office-wrist-rest/), mentre i dispositivi di input nell'[articolo su mouse e tastiera](/it/2026/12/09/iteration-088-home-office-input-devices/).
+La scelta del poggiapolsi è trattata nell'[articolo sul poggiapolsi](/sns-affiliate-loop/it/2026/12/09/iteration-093-home-office-wrist-rest/), mentre i dispositivi di input nell'[articolo su mouse e tastiera](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Abitudini per cambiare postura
 
-Per quanto si regoli tutto, mantenere la stessa postura a lungo accumula carico. Una volta ogni ora ci si alza e si muovono spalle e collo. Anche per i contenuti di stretching consulta [l'articolo sullo stretching](/it/2026/12/09/iteration-102-home-office-stretch/).
+Per quanto si regoli tutto, mantenere la stessa postura a lungo accumula carico. Una volta ogni ora ci si alza e si muovono spalle e collo. Anche per i contenuti di stretching consulta [l'articolo sullo stretching](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Riepilogo
 

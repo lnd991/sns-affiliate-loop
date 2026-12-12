@@ -45,7 +45,7 @@ affiliate_advertiser: "オフィスコム"
 
 調整で対応できる場合は、まず設定を見直します。それでも腰や肩の負担が続く場合は、休憩と姿勢の変更で負担を分散し、買い替えの検討対象にします。
 
-関連して、[在宅ワークのデスク環境を整えるチェックリスト](/2026/12/09/iteration-067-home-desk-checklist/)や[在宅ワークのデスクに観葉植物を置く](/2026/12/09/iteration-101-home-office-plants/)も参考にしてください。
+関連して、[在宅ワークのデスク環境を整えるチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)や[在宅ワークのデスクに観葉植物を置く](/sns-affiliate-loop/2026/12/09/iteration-101-home-office-plants/)も参考にしてください。
 
 ## まとめ
 

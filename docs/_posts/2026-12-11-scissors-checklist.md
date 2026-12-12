@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%95%E3%81%BF&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-紙やテープを切る場合、はさみの導入を検討することがあります。選ぶ前に、切る物の範囲と置き場所を確認しておくことが大切です。まとめて切る方法は[裁断機の導入前確認](/2026/12/11/paper-cutter-checklist/)、テープを切る方法は[テープカッターの導入前確認](/2026/12/11/tape-dispenser-checklist/)も参考にしてください。
+紙やテープを切る場合、はさみの導入を検討することがあります。選ぶ前に、切る物の範囲と置き場所を確認しておくことが大切です。まとめて切る方法は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)、テープを切る方法は[テープカッターの導入前確認](/sns-affiliate-loop/2026/12/11/tape-dispenser-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

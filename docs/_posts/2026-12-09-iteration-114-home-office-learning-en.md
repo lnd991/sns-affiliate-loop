@@ -20,9 +20,9 @@ Continuing to learn new skills in remote work and side work is a source of growt
 
 ## Designing a learning habit
 
-- **Securing regular study time**: Reserve time for learning at fixed times each day and week. In remote work, set up a desk environment for concentration (see also [ergonomics accessories](/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) and block out time for learning.
+- **Securing regular study time**: Reserve time for learning at fixed times each day and week. In remote work, set up a desk environment for concentration (see also [ergonomics accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) and block out time for learning.
 - **Starting with a small habit**: Start with an amount that is easy to begin with, such as 15 minutes a day, and build it into a sustainable habit. It is important to keep it going as a habit rather than relying on motivation.
-- **Preparing a learning environment**: Arrange a dedicated space and tools for learning (see also [ergonomics accessories](/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) and maintain an environment where you can concentrate on learning.
+- **Preparing a learning environment**: Arrange a dedicated space and tools for learning (see also [ergonomics accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) and maintain an environment where you can concentrate on learning.
 - **Reviewing and recording**: Record what you learn and your progress, and review them regularly. This is effective as a habit-forming mechanism.
 
 ## Effective learning methods

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8D%93&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-金額の確認作業では、電卓を使うことがあります。選ぶ前に、キーの配置と表示の見え方を確認しておくことが大切です。書類まわりの確認は[請求書とインボイス制度](/2026/12/09/iteration-071-invoice-practice/)、デスク上の配置は[在宅ワークのデスク整理](/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
+金額の確認作業では、電卓を使うことがあります。選ぶ前に、キーの配置と表示の見え方を確認しておくことが大切です。書類まわりの確認は[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
 
 ## 導入前の確認項目
 

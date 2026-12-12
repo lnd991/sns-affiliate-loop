@@ -20,8 +20,8 @@ En el trabajo desde casa y en los trabajos secundarios realizados desde casa, el
 
 ## Mantenimiento de la motivación en el trabajo desde casa
 
-- **Reflexión periódica**: reflexionar periódicamente y sentir el crecimiento (véase también [la autogestión en el trabajo desde casa](/es/2026/12/09/iteration-130-home-office-self-management/)).
-- **Conexión con compañeros**: conectar con comunidades en línea o con compañeros y reducir la sensación de soledad (véase también [la colaboración en equipos remotos](/es/2026/12/09/iteration-131-home-office-collaboration/)).
+- **Reflexión periódica**: reflexionar periódicamente y sentir el crecimiento (véase también [la autogestión en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-130-home-office-self-management/)).
+- **Conexión con compañeros**: conectar con comunidades en línea o con compañeros y reducir la sensación de soledad (véase también [la colaboración en equipos remotos](/sns-affiliate-loop/es/2026/12/09/iteration-131-home-office-collaboration/)).
 - **Aprendizaje y crecimiento**: aprender nuevas habilidades y sentir el crecimiento (véase también el hábito de aprendizaje del trabajo desde casa y los trabajos secundarios).
 
 ## Entorno de trabajo en casa y mantenimiento de la motivación

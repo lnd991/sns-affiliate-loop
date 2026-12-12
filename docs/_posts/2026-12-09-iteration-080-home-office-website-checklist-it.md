@@ -36,7 +36,7 @@ Se si affida la realizzazione a un professionista, si verificano in anticipo i r
 
 Prima della pubblicazione si verificano i contatti, i link interrotti, gli errori di visualizzazione e la resa sugli smartphone; dopo la pubblicazione si decidono aggiornamento e manutenzione delle informazioni. Anche quando si realizza il sito da soli, si verificano le indicazioni sui diritti e i permessi d'uso, e non si riproducono testi, immagini o materiali senza autorizzazione.
 
-A questo proposito, puoi consultare anche gli articoli su fatture e sistema invoice e sulla [realizzazione del sito per il lavoro secondario e le pagine di acquisizione clienti](/it/2026/12/09/iteration-141-home-office-hp/).
+A questo proposito, puoi consultare anche gli articoli su fatture e sistema invoice e sulla [realizzazione del sito per il lavoro secondario e le pagine di acquisizione clienti](/sns-affiliate-loop/it/2026/12/09/iteration-141-home-office-hp/).
 
 ## Riepilogo
 

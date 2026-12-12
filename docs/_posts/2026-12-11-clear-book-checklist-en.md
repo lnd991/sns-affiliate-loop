@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
 ---
 
-A clear book lets you keep documents separated while binding multiple pockets into one volume, so it is handy when you carry around a lot of documents. If you confirm before buying that the range of documents and the number of pockets match, you will not have to swap them out later. For how to separate documents one sheet at a time, the [clear file check before buying](/en/2026/12/11/clear-file-checklist/) is also helpful; for storing documents upright, the [file box check before buying](/en/2026/12/11/file-box-checklist/) is worth a look. This English edition does not carry the Japanese edition's affiliate link.
+A clear book lets you keep documents separated while binding multiple pockets into one volume, so it is handy when you carry around a lot of documents. If you confirm before buying that the range of documents and the number of pockets match, you will not have to swap them out later. For how to separate documents one sheet at a time, the [clear file check before buying](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/) is also helpful; for storing documents upright, the [file box check before buying](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) is worth a look. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

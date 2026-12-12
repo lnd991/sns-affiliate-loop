@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 ---
 
-If you use headphones at your desk, you may consider a headphone stand. Before choosing one, check its placement and size. For handling headphones, see the article on choosing a headset for working from home, and for equipment around your desk, see [the PC speaker checklist](/en/2026/12/11/pc-speaker-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you use headphones at your desk, you may consider a headphone stand. Before choosing one, check its placement and size. For handling headphones, see the article on choosing a headset for working from home, and for equipment around your desk, see [the PC speaker checklist](/sns-affiliate-loop/en/2026/12/11/pc-speaker-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Items to check before you buy
 

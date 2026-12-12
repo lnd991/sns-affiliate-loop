@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
 ---
 
-Si vous consultez souvent des documents en les gardant ouverts, le format relié par anneaux vous conviendra. Pour un classeur à anneaux, la facilité de feuilletage dépend de l'adéquation entre le diamètre des anneaux, la position de la perforation et vos documents. Avant de perforer, consultez aussi la vérification avant achat d'un fichier de documents, et pour la méthode de classement, la [vérification avant achat d'un classeur](/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous consultez souvent des documents en les gardant ouverts, le format relié par anneaux vous conviendra. Pour un classeur à anneaux, la facilité de feuilletage dépend de l'adéquation entre le diamètre des anneaux, la position de la perforation et vos documents. Avant de perforer, consultez aussi la vérification avant achat d'un fichier de documents, et pour la méthode de classement, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

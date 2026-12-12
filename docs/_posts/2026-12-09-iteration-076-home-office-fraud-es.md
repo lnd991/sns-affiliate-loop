@@ -41,7 +41,7 @@ Los puntos de comprobación según la técnica son los siguientes.
 | Fraude de soporte | Contactos que suplantan a una ventanilla de soporte | Si el medio de contacto es el oficial, y no creer tal cual el número que aparece en pantalla |
 | Fraude de un solo clic | Facturas que suplantan cargos por uso, etc. | Si el contenido de la factura coincide con la situación del contrato, y comprobarlo en la página personal oficial |
 
-En relación con esto, consulte también [las medidas de seguridad de la información en el teletrabajo](/es/2026/12/09/iteration-075-home-office-security/) y [configurar la seguridad del Wi-Fi en casa](/es/2026/12/09/iteration-073-home-wifi-security/).
+En relación con esto, consulte también [las medidas de seguridad de la información en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-075-home-office-security/) y [configurar la seguridad del Wi-Fi en casa](/sns-affiliate-loop/es/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Resumen
 

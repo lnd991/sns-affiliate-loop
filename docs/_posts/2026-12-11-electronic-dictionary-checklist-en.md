@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
 ---
 
-When looking up words for learning or work, you may consider buying an electronic dictionary. Before choosing one, it is important to check the range of words you look up and where you will place it. For how to proceed with learning, see Telework and side-work learning habits, and for how to set up the environment where you place things, see also the [book stand checklist](/en/2026/12/11/book-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When looking up words for learning or work, you may consider buying an electronic dictionary. Before choosing one, it is important to check the range of words you look up and where you will place it. For how to proceed with learning, see Telework and side-work learning habits, and for how to set up the environment where you place things, see also the [book stand checklist](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
 ---
 
-Saat menggunakan colokan listrik di sekitar meja, penting untuk memastikan dulu perangkat yang akan dicolokkan dan tempat meletakkannya sebelum memilih. Jika Anda sudah merapikan jenis dan jumlah perangkat yang akan dicolokkan serta ruang yang tersedia di tempat meletakkannya, akan lebih mudah memilihnya. Untuk gambaran keseluruhan pengkabelan, lihat juga sumber daya listrik dan stopkontak untuk kerja dari rumah; untuk urusan listrik lainnya, lihat juga [pemeriksaan sebelum menggunakan pembangkit listrik portabel](/id/2026/12/11/portable-power-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggunakan colokan listrik di sekitar meja, penting untuk memastikan dulu perangkat yang akan dicolokkan dan tempat meletakkannya sebelum memilih. Jika Anda sudah merapikan jenis dan jumlah perangkat yang akan dicolokkan serta ruang yang tersedia di tempat meletakkannya, akan lebih mudah memilihnya. Untuk gambaran keseluruhan pengkabelan, lihat juga sumber daya listrik dan stopkontak untuk kerja dari rumah; untuk urusan listrik lainnya, lihat juga [pemeriksaan sebelum menggunakan pembangkit listrik portabel](/sns-affiliate-loop/id/2026/12/11/portable-power-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum digunakan
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-デスクでヘッドホンを使う場合、ヘッドホンスタンドの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。ヘッドホンの扱いは[在宅ワークのヘッドセット選び](/2026/12/09/iteration-098-home-office-headset/)、デスク周りの機器は[PCスピーカーの導入前確認](/2026/12/11/pc-speaker-checklist/)も参考にしてください。
+デスクでヘッドホンを使う場合、ヘッドホンスタンドの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。ヘッドホンの扱いは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、デスク周りの機器は[PCスピーカーの導入前確認](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

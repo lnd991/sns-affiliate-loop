@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
 ---
 
-Jika banyak pekerjaan memasukkan angka, Anda mungkin mempertimbangkan memakai keypad angka. Sebelum memilih, penting untuk memeriksa tata letak tombol dan cara koneksinya. Untuk memeriksa jumlah uang, lihat juga [panduan sebelum memakai kalkulator](/id/2026/12/11/calculator-checklist/); untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja di rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika banyak pekerjaan memasukkan angka, Anda mungkin mempertimbangkan memakai keypad angka. Sebelum memilih, penting untuk memeriksa tata letak tombol dan cara koneksinya. Untuk memeriksa jumlah uang, lihat juga [panduan sebelum memakai kalkulator](/sns-affiliate-loop/id/2026/12/11/calculator-checklist/); untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja di rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memakai
 

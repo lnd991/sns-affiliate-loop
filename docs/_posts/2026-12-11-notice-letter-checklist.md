@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A1%88%E5%86%85%E7%8A%B6&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-集まりや手続きの案内を送るとき、日時と返信先が分かりやすいかで、受け取る人の動きが変わります。案内状は、書く内容の順番を決めておくと抜けが少なくなります。お礼の文は[お礼状の導入前確認](/2026/12/11/thank-you-letter-checklist/)、送付の文は[送付状の導入前確認](/2026/12/11/cover-letter-checklist/)も参考にしてください。
+集まりや手続きの案内を送るとき、日時と返信先が分かりやすいかで、受け取る人の動きが変わります。案内状は、書く内容の順番を決めておくと抜けが少なくなります。お礼の文は[お礼状の導入前確認](/sns-affiliate-loop/2026/12/11/thank-you-letter-checklist/)、送付の文は[送付状の導入前確認](/sns-affiliate-loop/2026/12/11/cover-letter-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E8%A3%81%E6%96%AD%E6%A9%9F&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-用紙をそろえて切る場合、裁断機の導入を検討することがあります。選ぶ前に、切る用紙の範囲と置き場所を確認しておくことが大切です。不要な書類の扱いは[シュレッダーの導入前確認](/2026/12/11/shredder-checklist/)、書類の保管は[書類ケースの導入前確認](/2026/12/11/document-case-checklist/)も参考にしてください。
+用紙をそろえて切る場合、裁断機の導入を検討することがあります。選ぶ前に、切る用紙の範囲と置き場所を確認しておくことが大切です。不要な書類の扱いは[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)、書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

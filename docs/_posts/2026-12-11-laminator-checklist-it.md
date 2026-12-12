@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
 ---
 
-Quando si desidera rivestire i documenti con una pellicola, può capitare di valutare l'introduzione di una plastificatrice. Prima della scelta è importante verificare l'ambito dei documenti da plastificare e il luogo di collocazione. Per la conservazione dei documenti consulta anche i [controlli prima di introdurre una custodia per documenti](/it/2026/12/11/document-case-checklist/), e per la preparazione dei biglietti da visita di lavoro la procedura per ordinare biglietti da visita di lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si desidera rivestire i documenti con una pellicola, può capitare di valutare l'introduzione di una plastificatrice. Prima della scelta è importante verificare l'ambito dei documenti da plastificare e il luogo di collocazione. Per la conservazione dei documenti consulta anche i [controlli prima di introdurre una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/), e per la preparazione dei biglietti da visita di lavoro la procedura per ordinare biglietti da visita di lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Voci da verificare prima dell'introduzione
 

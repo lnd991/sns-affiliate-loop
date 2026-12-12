@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-441.svg
 ---
 
-Al decidir los cortes entre trabajo y descanso, tener a mano un aparato que mida el tiempo facilita el cambio. Con un temporizador de cocina, si comprueba de antemano cuánto tiempo puede medir y el volumen del aviso, podrá usarlo en cualquier lugar. Para consultar la hora en todo momento, puede ver también [Antes de instalar un reloj de escritorio](/es/2026/12/11/desk-clock-checklist/) y, para organizar los cortes, [Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al decidir los cortes entre trabajo y descanso, tener a mano un aparato que mida el tiempo facilita el cambio. Con un temporizador de cocina, si comprueba de antemano cuánto tiempo puede medir y el volumen del aviso, podrá usarlo en cualquier lugar. Para consultar la hora en todo momento, puede ver también [Antes de instalar un reloj de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-clock-checklist/) y, para organizar los cortes, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes del uso
 

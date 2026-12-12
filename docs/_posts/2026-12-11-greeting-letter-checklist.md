@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8C%A8%E6%8B%B6%E7%8A%B6&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-挨拶状は、季節の言葉と相手への敬意を短い文面にまとめて送る書類です。書き始める前に、何を書くかと、いつ出すかを決めておくと、文面と時期がかみ合います。文面の組み立ては[お礼状の導入前確認](/2026/12/11/thank-you-letter-checklist/)、案内の要素は[案内状の導入前確認](/2026/12/11/notice-letter-checklist/)も参考にしてください。
+挨拶状は、季節の言葉と相手への敬意を短い文面にまとめて送る書類です。書き始める前に、何を書くかと、いつ出すかを決めておくと、文面と時期がかみ合います。文面の組み立ては[お礼状の導入前確認](/sns-affiliate-loop/2026/12/11/thank-you-letter-checklist/)、案内の要素は[案内状の導入前確認](/sns-affiliate-loop/2026/12/11/notice-letter-checklist/)も参考にしてください。
 
 ## 作成前の確認項目
 

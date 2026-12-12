@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
 ---
 
-Quando os cabos ficam espalhados sobre a mesa, você pode considerar a introdução de um organizador de cabos. Antes de escolher, é importante confirmar o escopo dos cabos a fixar e o local. Para o posicionamento ao redor do carregamento, veja também a checklist de estação de carregamento; para a escolha de cabos, veja também a [checklist do cabo USB-C](/pt-br/2026/12/11/usb-c-cable-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando os cabos ficam espalhados sobre a mesa, você pode considerar a introdução de um organizador de cabos. Antes de escolher, é importante confirmar o escopo dos cabos a fixar e o local. Para o posicionamento ao redor do carregamento, veja também a checklist de estação de carregamento; para a escolha de cabos, veja também a [checklist do cabo USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-cable-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

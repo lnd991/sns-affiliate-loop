@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
 ---
 
-Si coloca una tableta para trabajar o ver contenidos, puede plantearse introducir un soporte para tableta. Antes de elegirlo, es importante comprobar el tamaño de la tableta y el lugar de colocación. Sobre cómo colocar dispositivos pequeños, consulte también [las comprobaciones antes de introducir un soporte para smartphone](/es/2026/12/11/smartphone-stand-checklist/) y, sobre cómo colocar documentos, [las comprobaciones antes de introducir un atril para libros](/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si coloca una tableta para trabajar o ver contenidos, puede plantearse introducir un soporte para tableta. Antes de elegirlo, es importante comprobar el tamaño de la tableta y el lugar de colocación. Sobre cómo colocar dispositivos pequeños, consulte también [las comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/) y, sobre cómo colocar documentos, [las comprobaciones antes de introducir un atril para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de su introducción
 

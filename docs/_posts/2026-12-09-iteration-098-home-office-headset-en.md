@@ -36,7 +36,7 @@ In online meetings when working from home, whether your voice is easy to hear af
 
 ## Test before the meeting
 
-Just before the meeting, check your voice using a recording feature or a test call. If it is hard to hear, review the distance to the microphone, the input volume, and the noise suppression settings, in that order. For organizing peripherals, see the [peripherals article](/en/2026/12/09/iteration-105-home-office-peripherals/), and for how to run meetings, see the [online meeting article](/en/2026/12/09/iteration-107-home-office-communication/).
+Just before the meeting, check your voice using a recording feature or a test call. If it is hard to hear, review the distance to the microphone, the input volume, and the noise suppression settings, in that order. For organizing peripherals, see the [peripherals article](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/), and for how to run meetings, see the [online meeting article](/sns-affiliate-loop/en/2026/12/09/iteration-107-home-office-communication/).
 
 ## Summary
 

@@ -43,7 +43,7 @@ Gli accessori di conservazione si acquistano dopo aver misurato le dimensioni di
 - Ogni tre mesi rivedere il contenuto e smaltire ciò che non serve
 - Prima di comprare qualcosa di nuovo, decidere dove riporlo
 
-Per organizzare l'intera scrivania consulta anche l'articolo sull'organizzazione della scrivania, e per gestire i documenti [l'articolo sulla gestione dei documenti](/it/2026/12/09/iteration-126-home-office-data/).
+Per organizzare l'intera scrivania consulta anche l'articolo sull'organizzazione della scrivania, e per gestire i documenti [l'articolo sulla gestione dei documenti](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/).
 
 ## Riepilogo
 

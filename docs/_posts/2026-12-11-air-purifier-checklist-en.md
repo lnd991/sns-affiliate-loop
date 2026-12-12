@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 ---
 
-If you are considering a small air purifier around your desk, it is important to check where it will be placed and how it is maintained before choosing one. As related checks, please also refer to the [desk humidifier before-you-buy checklist](/en/2026/12/11/desk-humidifier-checklist/) and home-office desk organization. This English edition does not carry the Japanese edition's affiliate link.
+If you are considering a small air purifier around your desk, it is important to check where it will be placed and how it is maintained before choosing one. As related checks, please also refer to the [desk humidifier before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/) and home-office desk organization. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

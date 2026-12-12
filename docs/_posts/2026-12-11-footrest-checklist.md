@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%83%E3%83%88%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-デスクで長時間作業する場合、足の置き場所を整えるためにフットレストの導入を検討することがあります。置く前に、椅子の高さと足の置き方、角度の調整方法を確認しておくことが大切です。椅子の選び方は[在宅ワークの椅子](/2026/12/09/iteration-077-home-office-chair/)、姿勢の見直しは[在宅ワークの姿勢](/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+デスクで長時間作業する場合、足の置き場所を整えるためにフットレストの導入を検討することがあります。置く前に、椅子の高さと足の置き方、角度の調整方法を確認しておくことが大切です。椅子の選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、姿勢の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
 ## 導入前の確認項目
 

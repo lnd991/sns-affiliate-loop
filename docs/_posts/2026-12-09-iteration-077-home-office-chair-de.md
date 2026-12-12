@@ -44,7 +44,7 @@ Bevor Sie einen neuen kaufen, prüfen Sie, ob Ihr jetziger Stuhl für lange Arbe
 
 Wenn sich etwas durch Einstellen lösen lässt, überarbeiten Sie zuerst die Einstellungen. Wenn die Belastung von Rücken und Schultern dennoch anhält, verteilen Sie sie mit Pausen und Haltungswechseln und erwägen Sie einen Neukauf.
 
-Verwandt lesen Sie auch die [Checkliste zum Einrichten des Homeoffice-Schreibtischplatzes](/de/2026/12/09/iteration-067-home-desk-checklist/) und den Beitrag zu [Zimmerpflanzen am Schreibtisch im Homeoffice](/de/2026/12/09/iteration-101-home-office-plants/).
+Verwandt lesen Sie auch die [Checkliste zum Einrichten des Homeoffice-Schreibtischplatzes](/sns-affiliate-loop/de/2026/12/09/iteration-067-home-desk-checklist/) und den Beitrag zu [Zimmerpflanzen am Schreibtisch im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-101-home-office-plants/).
 
 ## Zusammenfassung
 

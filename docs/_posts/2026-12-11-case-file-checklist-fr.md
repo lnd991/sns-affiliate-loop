@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
 ---
 
-Quand on transporte des documents, on cherche parfois une pochette qui se ferme pour que le contenu ne se disperse pas. Pour une pochette-classeur, la facilité d'usage dépend de l'adéquation entre le type de fermeture et la présence d'intercalaires. Pour regrouper des documents fins, consultez aussi la vérification avant achat d'une chemise transparente, et pour en conserver beaucoup, la [vérification avant achat d'une mallette pour documents](/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Quand on transporte des documents, on cherche parfois une pochette qui se ferme pour que le contenu ne se disperse pas. Pour une pochette-classeur, la facilité d'usage dépend de l'adéquation entre le type de fermeture et la présence d'intercalaires. Pour regrouper des documents fins, consultez aussi la vérification avant achat d'une chemise transparente, et pour en conserver beaucoup, la [vérification avant achat d'une mallette pour documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

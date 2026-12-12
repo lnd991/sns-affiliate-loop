@@ -51,7 +51,7 @@ Nach der Lieferung wenden Sie zuerst Windows Update an und erstellen ein Wiederh
 
 Passwortverwaltung und Festplattenverschlüsselung richten Sie ebenfalls ein, bevor Sie mit Arbeitsdaten umgehen. Bedingungen zu Garantie und Rückgabe lassen sich später leichter prüfen, wenn Sie vor der Ersteinrichtung Fotos und Notizen anfertigen.
 
-Verwandt lesen Sie auch [Anforderungen an einen PC für die Videobearbeitung](/de/2026/12/09/iteration-074-video-edit-pc/) und [Updates und Wartung des PCs im Homeoffice](/de/2026/12/09/iteration-079-home-office-pc-maintenance/).
+Verwandt lesen Sie auch [Anforderungen an einen PC für die Videobearbeitung](/sns-affiliate-loop/de/2026/12/09/iteration-074-video-edit-pc/) und [Updates und Wartung des PCs im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Zusammenfassung
 

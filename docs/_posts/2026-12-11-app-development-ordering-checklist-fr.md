@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 ---
 
-Vous pouvez faire appel à un prestataire externe pour développer une application comme moyen de présenter une activité secondaire ou une entreprise. Avant de commander, il est important d'organiser les fonctions nécessaires, l'environnement d'utilisation et la portée de la maintenance. Pour la démarche générale de sous-traitance, reportez-vous à la procédure de vérification avant de confier un travail à un prestataire externe, et pour le contrat de serveur, aux [points à vérifier avant de souscrire un serveur de location pour un site d'activité secondaire](/fr/2026/12/11/rental-server-contract-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Vous pouvez faire appel à un prestataire externe pour développer une application comme moyen de présenter une activité secondaire ou une entreprise. Avant de commander, il est important d'organiser les fonctions nécessaires, l'environnement d'utilisation et la portée de la maintenance. Pour la démarche générale de sous-traitance, reportez-vous à la procédure de vérification avant de confier un travail à un prestataire externe, et pour le contrat de serveur, aux [points à vérifier avant de souscrire un serveur de location pour un site d'activité secondaire](/sns-affiliate-loop/fr/2026/12/11/rental-server-contract-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant de commander
 

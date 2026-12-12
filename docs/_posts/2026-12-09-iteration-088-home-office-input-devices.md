@@ -38,7 +38,7 @@ affiliate_advertiser: "PC WRAP"
 - リストレストは手首が浮かない程度に支え、強く押しつけないようにします。
 - マウスはキーボードのすぐ横に置き、肩を開いたまま操作できる位置にします。
 
-リストレストの選び方は[リストレストの記事](/2026/12/09/iteration-093-home-office-wrist-rest/)、デスクの高さと姿勢は[姿勢の記事](/2026/12/09/iteration-106-home-office-posture/)で詳しく扱っています。
+リストレストの選び方は[リストレストの記事](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)、デスクの高さと姿勢は[姿勢の記事](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)で詳しく扱っています。
 
 ## 設定を見直す
 

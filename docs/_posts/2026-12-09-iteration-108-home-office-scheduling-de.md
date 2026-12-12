@@ -35,7 +35,7 @@ Als Methoden zur Zeiteinteilung gibt es etwa 25 Minuten Arbeit und 5 Minuten Pau
 - Mit Ohrhörern oder Headset Umgebungsgeräusche dämpfen
 - Bei Unterbrechungen zunächst notieren und an einem Abschnitt erledigen
 
-Zur Ordnung auf dem Schreibtisch lesen Sie den Artikel zur Schreibtischorganisation, zur Pausengestaltung den Artikel über [Dehnen](/de/2026/12/09/iteration-102-home-office-stretch/).
+Zur Ordnung auf dem Schreibtisch lesen Sie den Artikel zur Schreibtischorganisation, zur Pausengestaltung den Artikel über [Dehnen](/sns-affiliate-loop/de/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Festhalten und überprüfen
 

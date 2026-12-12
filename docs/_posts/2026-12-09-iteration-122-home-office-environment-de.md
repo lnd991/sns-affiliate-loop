@@ -14,15 +14,15 @@ Im Homeoffice und in der Selbstständigkeit zeigt die Absicht, Konzentration und
 
 ## Grundprinzipien der Umgebungsgestaltung
 
-- **Funktionstrennung**: Erwägen Sie, das Umfeld nach Funktionen wie konzentrierte Arbeit, kreative Arbeit und Verwaltungsarbeit zu trennen. Werden sie an einem Ort vermischt, steigen die Wechselkosten (siehe auch [Konzentration im Homeoffice](/de/2026/12/09/iteration-117-home-office-focus/)).
-- **Platz sichern**: Sichern Sie Plätze für Pausen und Kreativität, damit der Wechsel zwischen Konzentration und Kreativität reibungslos gelingt (siehe auch [Work-Life-Balance im Homeoffice](/de/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Funktionstrennung**: Erwägen Sie, das Umfeld nach Funktionen wie konzentrierte Arbeit, kreative Arbeit und Verwaltungsarbeit zu trennen. Werden sie an einem Ort vermischt, steigen die Wechselkosten (siehe auch [Konzentration im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-117-home-office-focus/)).
+- **Platz sichern**: Sichern Sie Plätze für Pausen und Kreativität, damit der Wechsel zwischen Konzentration und Kreativität reibungslos gelingt (siehe auch [Work-Life-Balance im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Räumliche Anpassung**: Passen Sie Fläche, Beleuchtung, Lärmschutz usw. je nach Aufgabe räumlich an.
 
 ## Gestaltung der konzentrierten Umgebung
 
-- **Schreibtisch minimieren**: Minimieren Sie den Schreibtisch für konzentrierte Arbeit und stellen Sie nur Nötiges darauf (siehe auch [Peripherie ordnen und USB-Hub auswählen](/de/2026/12/09/iteration-105-home-office-peripherals/) und [Ergonomie-Zubehör](/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
-- **Benachrichtigungen trennen**: Richten Sie Mechanismen ein, die Benachrichtigungen in Konzentrationsphasen blockieren (siehe auch [Konzentration im Homeoffice](/de/2026/12/09/iteration-117-home-office-focus/)).
-- **Visuelle Trennung**: Erwägen Sie, die visuelle Umgebung für konzentrierte und kreative Arbeit zu trennen (siehe auch [Work-Life-Balance im Homeoffice](/de/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Schreibtisch minimieren**: Minimieren Sie den Schreibtisch für konzentrierte Arbeit und stellen Sie nur Nötiges darauf (siehe auch [Peripherie ordnen und USB-Hub auswählen](/sns-affiliate-loop/de/2026/12/09/iteration-105-home-office-peripherals/) und [Ergonomie-Zubehör](/sns-affiliate-loop/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Benachrichtigungen trennen**: Richten Sie Mechanismen ein, die Benachrichtigungen in Konzentrationsphasen blockieren (siehe auch [Konzentration im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-117-home-office-focus/)).
+- **Visuelle Trennung**: Erwägen Sie, die visuelle Umgebung für konzentrierte und kreative Arbeit zu trennen (siehe auch [Work-Life-Balance im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Gestaltung der kreativen Umgebung
 
@@ -33,7 +33,7 @@ Im Homeoffice und in der Selbstständigkeit zeigt die Absicht, Konzentration und
 ## Gestaltung der Verwaltungsumgebung
 
 - **Verwaltung und digitale Arbeit**: Sichern Sie ein Umfeld für Verwaltungsaufgaben und ermöglichen Sie einen reibungslosen Wechsel zur konzentrierten Umgebung.
-- **Dokumentation und Informationsmanagement**: Verwalten Sie Informationen und Wissen aus Verwaltungsaufgaben systematisch (siehe auch [Informations- und Wissensmanagement im Homeoffice](/de/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Dokumentation und Informationsmanagement**: Verwalten Sie Informationen und Wissen aus Verwaltungsaufgaben systematisch (siehe auch [Informations- und Wissensmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-121-home-office-knowledge/)).
 
 ## Praxis des Gesamtdesigns
 

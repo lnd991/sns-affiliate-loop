@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-デスクの作業面を整える場合、デスクマットの導入を検討することがあります。置く前に、デスクの広さとマットのサイズ、厚みの確認をしておくことが大切です。デスク周りの整理は[卓上加湿器の導入前確認](/2026/12/11/desk-humidifier-checklist/)、置き方の見直しは[ノートPCスタンドの導入前確認](/2026/12/11/laptop-stand-checklist/)も参考にしてください。
+デスクの作業面を整える場合、デスクマットの導入を検討することがあります。置く前に、デスクの広さとマットのサイズ、厚みの確認をしておくことが大切です。デスク周りの整理は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)、置き方の見直しは[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

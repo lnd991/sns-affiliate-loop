@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 ---
 
-When sending invitation letters and similar items in bulk, you may outsource the shipping work. Before placing an order, it is important to decide the type of mail pieces, how address data will be handled, and the shipping timing. For invitations by email, see the checks before using mail delivery, and for storing and shipping products, see [the checks before using a logistics warehouse](/en/2026/12/11/logistics-warehouse-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When sending invitation letters and similar items in bulk, you may outsource the shipping work. Before placing an order, it is important to decide the type of mail pieces, how address data will be handled, and the shipping timing. For invitations by email, see the checks before using mail delivery, and for storing and shipping products, see [the checks before using a logistics warehouse](/sns-affiliate-loop/en/2026/12/11/logistics-warehouse-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before ordering: what to check
 

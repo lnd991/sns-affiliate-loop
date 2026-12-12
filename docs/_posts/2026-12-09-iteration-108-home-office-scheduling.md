@@ -36,7 +36,7 @@ affiliate_advertiser: "PC WRAP"
 - イヤホンやヘッドセットで、周囲の音を抑える
 - 割り込みが入ったら、いったんメモに残して区切りで対応する
 
-デスクの整理は[デスク整理の記事](/2026/12/09/iteration-087-home-office-desk-organization/)、休憩の取り方は[ストレッチの記事](/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
+デスクの整理は[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、休憩の取り方は[ストレッチの記事](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
 
 ## 記録して見直す
 

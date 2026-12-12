@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
 ---
 
-Si vous ne voulez pas gérer le câble de votre clavier, vous pouvez envisager d'adopter un clavier sans fil. Avant de choisir, il est important de vérifier la méthode de connexion et l'emplacement. Pour l'ajustement de la disposition, consultez les vérifications avant l'adoption d'un plateau de clavier, et pour la protection du clavier, consultez également [les vérifications avant l'adoption d'une housse de clavier](/fr/2026/12/11/keyboard-cover-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous ne voulez pas gérer le câble de votre clavier, vous pouvez envisager d'adopter un clavier sans fil. Avant de choisir, il est important de vérifier la méthode de connexion et l'emplacement. Pour l'ajustement de la disposition, consultez les vérifications avant l'adoption d'un plateau de clavier, et pour la protection du clavier, consultez également [les vérifications avant l'adoption d'une housse de clavier](/sns-affiliate-loop/fr/2026/12/11/keyboard-cover-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'adoption
 

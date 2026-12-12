@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D9HNXU+4FL0+BWVTE"
 affiliate_advertiser: "LanCul"
 ---
 
-英会話アプリは、仕事の合間に短い時間で話す練習を行う場合に使われます。続けるためには、練習する時間帯と復習の方法を決めておくことが大切です。レッスンを受ける形の学習は[オンライン英会話を続ける工夫](/2026/12/11/online-english-conversation-habit/)、聴く学習は[オーディオブックで学ぶ工夫](/2026/12/11/audiobook-learning-habit/)も参考にしてください。
+英会話アプリは、仕事の合間に短い時間で話す練習を行う場合に使われます。続けるためには、練習する時間帯と復習の方法を決めておくことが大切です。レッスンを受ける形の学習は[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、聴く学習は[オーディオブックで学ぶ工夫](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/)も参考にしてください。
 
 ## 始める前の確認項目
 

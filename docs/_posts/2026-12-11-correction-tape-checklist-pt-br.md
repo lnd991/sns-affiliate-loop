@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
 ---
 
-Ao apagar letras escritas por engano, a fita corretiva tem como característica permitir corrigir sem secar. Se a largura da fita e a extensão a corrigir combinam, fica mais difícil ultrapassar. Para o método de corrigir com tinta, veja também o guia do corretivo líquido; para o instrumento de escrita, veja também [o guia da caneta esferográfica](/pt-br/2026/12/11/ballpoint-pen-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao apagar letras escritas por engano, a fita corretiva tem como característica permitir corrigir sem secar. Se a largura da fita e a extensão a corrigir combinam, fica mais difícil ultrapassar. Para o método de corrigir com tinta, veja também o guia do corretivo líquido; para o instrumento de escrita, veja também [o guia da caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

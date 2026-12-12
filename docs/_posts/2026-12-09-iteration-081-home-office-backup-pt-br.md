@@ -35,7 +35,7 @@ Para proteger os dados do PC usado no trabalho remoto, organizamos os procedimen
 3. **Recuperar pelo Histórico de Arquivos**
    - Em «Configurações» → «Atualização e Segurança» → «Backup» → «Histórico de Arquivos», clique em «Restaurar arquivos pessoais», selecione os arquivos necessários no local de armazenamento e restaure.
 
-Relacionado a isso, consulte também os guias de [atualização e manutenção do PC no trabalho remoto](/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/) e de [organização das gavetas da mesa](/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/).
+Relacionado a isso, consulte também os guias de [atualização e manutenção do PC no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/) e de [organização das gavetas da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Resumo
 

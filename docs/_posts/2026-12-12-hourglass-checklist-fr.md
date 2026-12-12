@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
 ---
 
-Pour décider combien de minutes doit durer une séquence de concentration, la durée que met le sable à s'écouler donne un repère : vous suivez le temps restant non pas en chiffres, mais à la façon dont le sable diminue. Le sablier n'utilise ni pile ni son, et il suffit de le retourner pour répéter la même durée : posé sur le bureau, il devient un signal de séquence. Pour aménager votre environnement de travail, consultez aussi [Détox numérique en télétravail](/fr/2026/12/09/iteration-137-home-office-digital-detox/), et pour organiser votre journée, [Gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour décider combien de minutes doit durer une séquence de concentration, la durée que met le sable à s'écouler donne un repère : vous suivez le temps restant non pas en chiffres, mais à la façon dont le sable diminue. Le sablier n'utilise ni pile ni son, et il suffit de le retourner pour répéter la même durée : posé sur le bureau, il devient un signal de séquence. Pour aménager votre environnement de travail, consultez aussi [Détox numérique en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-137-home-office-digital-detox/), et pour organiser votre journée, [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

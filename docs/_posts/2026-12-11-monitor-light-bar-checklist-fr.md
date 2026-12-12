@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 ---
 
-Si vous installez une barre lumineuse à fixer sur le dessus d'un moniteur, il est important de vérifier la position d'installation et le réglage de la luminosité. Avant la fixation, vérifiez la combinaison avec le moniteur et la façon de l'alimenter. Pour la disposition générale de l'éclairage, reportez-vous également à l'éclairage pour le télétravail à domicile, et pour l'environnement au niveau des pieds, à [Vérifications avant l'installation d'un repose-pieds](/fr/2026/12/11/footrest-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous installez une barre lumineuse à fixer sur le dessus d'un moniteur, il est important de vérifier la position d'installation et le réglage de la luminosité. Avant la fixation, vérifiez la combinaison avec le moniteur et la façon de l'alimenter. Pour la disposition générale de l'éclairage, reportez-vous également à l'éclairage pour le télétravail à domicile, et pour l'environnement au niveau des pieds, à [Vérifications avant l'installation d'un repose-pieds](/sns-affiliate-loop/fr/2026/12/11/footrest-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'installation
 

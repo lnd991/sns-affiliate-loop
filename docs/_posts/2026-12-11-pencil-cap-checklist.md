@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%89%9B%E7%AD%86%E3%82%AD%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-削った鉛筆を筆箱に入れるとき、芯が折れたり汚れたりすることがあります。鉛筆キャップは、鉛筆の太さと合っているかで留まり具合が変わります。鉛筆の選び方は[鉛筆の導入前確認](/2026/12/11/pencil-checklist/)、削る道具は[鉛筆削りの導入前確認](/2026/12/11/pencil-sharpener-checklist/)も参考にしてください。
+削った鉛筆を筆箱に入れるとき、芯が折れたり汚れたりすることがあります。鉛筆キャップは、鉛筆の太さと合っているかで留まり具合が変わります。鉛筆の選び方は[鉛筆の導入前確認](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、削る道具は[鉛筆削りの導入前確認](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

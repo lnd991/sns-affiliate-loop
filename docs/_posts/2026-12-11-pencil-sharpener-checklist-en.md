@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
 ---
 
-If you sharpen pencils often, checking what you will sharpen and where you will put it before choosing one makes the work easier to carry on. For handling the lead and body of a pencil, see [Pencil before you buy](/en/2026/12/11/pencil-checklist/); for a tool to erase mistakes, see [Eraser before you buy](/en/2026/12/11/eraser-checklist/) as well. Also look at whether it is a place where shavings are likely to fall. This English edition does not carry the Japanese edition's affiliate link.
+If you sharpen pencils often, checking what you will sharpen and where you will put it before choosing one makes the work easier to carry on. For handling the lead and body of a pencil, see [Pencil before you buy](/sns-affiliate-loop/en/2026/12/11/pencil-checklist/); for a tool to erase mistakes, see [Eraser before you buy](/sns-affiliate-loop/en/2026/12/11/eraser-checklist/) as well. Also look at whether it is a place where shavings are likely to fall. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

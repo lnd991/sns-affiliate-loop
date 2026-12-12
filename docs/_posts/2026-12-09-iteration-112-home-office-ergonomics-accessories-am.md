@@ -27,7 +27,7 @@ image: /assets/img/post-112.svg
 - **መዳፊት**: ከእጅዎ መጠንና ከያዙበት መንገድ ጋር ይስማማ አለመስማማቱን ያረጋግጡ። ትራክቦል ክንድ የሚንቀሳቀስበትን ክልል ማሳነስ ሲፈልጉ አማራጭ ነው።
 - **የእጅ መደገፊያ**: አንጓዎን በሚደግፍ መጠን ብቻ ይጠቀሙበት፣ በጣም አይጫኑት።
 
-የመምረጫ ዝርዝሩ በ[የመዳፊትና የቁልፍ ሰሌዳ ጽሑፍ](/am/2026/12/09/iteration-088-home-office-input-devices/)ና በ[የእጅ መደገፊያ ጽሑፍ](/am/2026/12/09/iteration-093-home-office-wrist-rest/) ተካቷል።
+የመምረጫ ዝርዝሩ በ[የመዳፊትና የቁልፍ ሰሌዳ ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-088-home-office-input-devices/)ና በ[የእጅ መደገፊያ ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-093-home-office-wrist-rest/) ተካቷል።
 
 ## ማሳያና የዴስክ ዙሪያ
 

@@ -44,7 +44,7 @@ Vor dem Ausstellen und vor dem Aufbewahren prüfen Sie in dieser Reihenfolge.
 4. Eine Kopie der ausgestellten Rechnung aufbewahren und auch erhaltene Rechnungen mit aufbewahren
 5. Ob der Abzug möglich ist und ob Sonderregelungen gelten, je nach Transaktionsform anhand der Informationen der Japanischen Nationalen Steuerbehörde prüfen
 
-Verwandt dazu lesen Sie auch [Was vor dem Aufbau einer Website im Nebenberuf zu prüfen ist](/de/2026/12/09/iteration-080-home-office-website-checklist/) und Kostenabrechnung und Rechnungsverfahren für Freelancer.
+Verwandt dazu lesen Sie auch [Was vor dem Aufbau einer Website im Nebenberuf zu prüfen ist](/sns-affiliate-loop/de/2026/12/09/iteration-080-home-office-website-checklist/) und Kostenabrechnung und Rechnungsverfahren für Freelancer.
 
 ## Zusammenfassung
 

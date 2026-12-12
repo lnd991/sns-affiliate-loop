@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
 ---
 
-You may consider a smartphone tripod for taking photos or recording video. Before choosing one, it is important to check how it is placed and how its height is adjusted. For placement on a desk, see [Smartphone stand before you buy](/en/2026/12/11/smartphone-stand-checklist/), and for the filming environment, see Telework webcam. This English edition does not carry the Japanese edition's affiliate link.
+You may consider a smartphone tripod for taking photos or recording video. Before choosing one, it is important to check how it is placed and how its height is adjusted. For placement on a desk, see [Smartphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/), and for the filming environment, see Telework webcam. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

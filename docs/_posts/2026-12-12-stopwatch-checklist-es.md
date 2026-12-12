@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-443.svg
 ---
 
-Cuánto tiempo lleva una tarea o un bloque de estudio suele ser difícil de saber hasta que termina. Con un cronómetro puede medir tal cual desde que empieza hasta que lo detiene y, además, guardar parciales por intervalo, de modo que después puede comparar la estimación con lo real. Si quiere aprovechar el tiempo medido para crear hábitos, le resultará más fácil decidir qué hacer con los registros si lo lee junto con [Hábito de aprendizaje en el teletrabajo y los trabajos secundarios](/es/2026/12/09/iteration-114-home-office-learning/) y [Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuánto tiempo lleva una tarea o un bloque de estudio suele ser difícil de saber hasta que termina. Con un cronómetro puede medir tal cual desde que empieza hasta que lo detiene y, además, guardar parciales por intervalo, de modo que después puede comparar la estimación con lo real. Si quiere aprovechar el tiempo medido para crear hábitos, le resultará más fácil decidir qué hacer con los registros si lo lee junto con [Hábito de aprendizaje en el teletrabajo y los trabajos secundarios](/sns-affiliate-loop/es/2026/12/09/iteration-114-home-office-learning/) y [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la compra
 

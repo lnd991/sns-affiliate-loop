@@ -26,7 +26,7 @@ Anotar o que você leu nos três itens a seguir permite usar o conteúdo depois.
 | Como aplicar ao trabalho | Em qual situação da sua rotina pode ser usado |
 | O que verificar em seguida | Pontos que o livro sozinho não esclareceu |
 
-Reúna as anotações de cada livro em um único lugar e associe-as ao registro do aprendizado. A forma de organizar o conhecimento também é tratada em [gestão da informação e do conhecimento no trabalho em casa](/pt-br/2026/12/09/iteration-121-home-office-knowledge/).
+Reúna as anotações de cada livro em um único lugar e associe-as ao registro do aprendizado. A forma de organizar o conhecimento também é tratada em [gestão da informação e do conhecimento no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Verificações ao usar assinaturas
 

@@ -31,7 +31,7 @@ JP domain names are registered through designated registrars. The scope of publi
 
 ## Managing renewal and preventing expiry
 
-A domain is not finished once you obtain it. If the renewal deadline passes, it may become unusable, so keep track of the deadline. Even if you set automatic renewal, periodically check that your payment method has not expired and that your registration information has not changed. If you are considering a transfer, check in advance that your current registration information and contact details are up to date, and whether procedures such as locking are required. For preparing the website itself, see [what to check before opening a website for side work](/en/2026/12/09/iteration-080-home-office-website-checklist/), and for how production proceeds, see also [creating a side-job website and a visitor-attraction page](/en/2026/12/09/iteration-141-home-office-hp/).
+A domain is not finished once you obtain it. If the renewal deadline passes, it may become unusable, so keep track of the deadline. Even if you set automatic renewal, periodically check that your payment method has not expired and that your registration information has not changed. If you are considering a transfer, check in advance that your current registration information and contact details are up to date, and whether procedures such as locking are required. For preparing the website itself, see [what to check before opening a website for side work](/sns-affiliate-loop/en/2026/12/09/iteration-080-home-office-website-checklist/), and for how production proceeds, see also [creating a side-job website and a visitor-attraction page](/sns-affiliate-loop/en/2026/12/09/iteration-141-home-office-hp/).
 
 ## Summary
 

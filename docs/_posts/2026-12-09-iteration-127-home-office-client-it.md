@@ -27,7 +27,7 @@ Quando si gestiscono i clienti da casa, le registrazioni delle comunicazioni e d
 ## Integrazione con l'ambiente di lavoro da casa
 
 - **Ambiente e gestione**: integrare l'ambiente di lavoro da casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) con la gestione dei clienti e costruire un rapporto di fiducia.
-- **Gestione del tempo**: integrare la [gestione del tempo nel lavoro da casa](/it/2026/12/09/iteration-108-home-office-scheduling/) con la gestione dei clienti e trovare un equilibrio.
+- **Gestione del tempo**: integrare la [gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/) con la gestione dei clienti e trovare un equilibrio.
 
 ## Tabella delle comunicazioni
 

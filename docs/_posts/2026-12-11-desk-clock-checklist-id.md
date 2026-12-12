@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
 ---
 
-Saat ingin melihat waktu di atas meja, Anda mungkin mempertimbangkan membeli jam meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan keterbacaan tampilannya. Untuk penataan di atas meja, lihat juga merapikan meja kerja dari rumah; untuk tempat meletakkan catatan, lihat juga [pemeriksaan sebelum membeli papan tulis putih untuk meja](/id/2026/12/11/desk-whiteboard-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat ingin melihat waktu di atas meja, Anda mungkin mempertimbangkan membeli jam meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan keterbacaan tampilannya. Untuk penataan di atas meja, lihat juga merapikan meja kerja dari rumah; untuk tempat meletakkan catatan, lihat juga [pemeriksaan sebelum membeli papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum membeli
 

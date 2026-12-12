@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 ---
 
-Si va a instalar una barra de luz sobre el monitor, es importante comprobar la posición de instalación y el ajuste del brillo. Antes de instalarla, compruebe la compatibilidad con el monitor y cómo obtener la alimentación eléctrica. Como referencia sobre la disposición general de la iluminación, consulte también la iluminación para el teletrabajo en casa y, sobre el entorno a la altura de los pies, la [comprobación antes de instalar un reposapiés](/es/2026/12/11/footrest-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si va a instalar una barra de luz sobre el monitor, es importante comprobar la posición de instalación y el ajuste del brillo. Antes de instalarla, compruebe la compatibilidad con el monitor y cómo obtener la alimentación eléctrica. Como referencia sobre la disposición general de la iluminación, consulte también la iluminación para el teletrabajo en casa y, sobre el entorno a la altura de los pies, la [comprobación antes de instalar un reposapiés](/sns-affiliate-loop/es/2026/12/11/footrest-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

@@ -37,7 +37,7 @@ affiliate_advertiser: "PC WRAP"
 - 電源ケーブルとデータケーブルをできるだけ離す
 - 余ったケーブルは、ゆるめに束ねて固定する
 
-配線の詳細は[ケーブル整理の記事](/2026/12/09/iteration-085-home-office-cable-management/)、電源まわりの確認は[電源とコンセントの記事](/2026/12/09/iteration-083-home-office-power/)も参考にしてください。
+配線の詳細は[ケーブル整理の記事](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)、電源まわりの確認は[電源とコンセントの記事](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)も参考にしてください。
 
 ## まとめ
 

@@ -26,14 +26,14 @@ Con la consolidación del teletrabajo, los límites entre el trabajo y la vida p
 
 ## Asegurar los descansos y el tiempo privado
 
-- **Asegurar los descansos**: establecer el hábito de alejarse del escritorio en la pausa del mediodía, en los descansos cortos y al terminar la jornada. Hacerlo junto con la organización del escritorio (véase también [la organización de los cajones del escritorio](/es/2026/12/09/iteration-103-home-office-drawer-organization/)) y asegurar los tiempos de descanso como un conjunto.
+- **Asegurar los descansos**: establecer el hábito de alejarse del escritorio en la pausa del mediodía, en los descansos cortos y al terminar la jornada. Hacerlo junto con la organización del escritorio (véase también [la organización de los cajones del escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-103-home-office-drawer-organization/)) y asegurar los tiempos de descanso como un conjunto.
 - **Comunicación asíncrona**: con la familia o el equipo, usar según la situación la comunicación síncrona y la asíncrona para no obstaculizar el trabajo.
 - **Tiempo para aficiones y autoformación**: asegurar tiempo fuera del trabajo para aficiones, ejercicio y autoformación, y mejorar la calidad de vida. Tomar también suficiente sueño y descanso, y alternar el trabajo y el descanso con claridad.
 
 ## Compatibilizar el trabajo secundario con el trabajo principal
 
 - **Presupuestar el tiempo**: cuando hay trabajo principal y trabajo secundario, estimar de antemano el presupuesto de tiempo y establecer una rutina de cambio.
-- **Limitar el horario del trabajo secundario**: limitarlo a los días festivos y al tiempo libre, para que el trabajo secundario no invada el horario del trabajo principal. Considerar también separar el entorno de trabajo (véase también [los accesorios ergonómicos](/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) entre el trabajo secundario y el trabajo principal.
+- **Limitar el horario del trabajo secundario**: limitarlo a los días festivos y al tiempo libre, para que el trabajo secundario no invada el horario del trabajo principal. Considerar también separar el entorno de trabajo (véase también [los accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) entre el trabajo secundario y el trabajo principal.
 - **Oportunidades de revisión**: revisar periódicamente el reparto de tiempo entre el trabajo, el trabajo secundario y la vida privada, y ajustar si la carga se desequilibra.
 
 ## Resumen

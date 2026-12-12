@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
 ---
 
-Cuando, tras seguir escribiendo, la tinta se vuelve más clara, hay la opción de cambiar solo la recarga sin cambiar el cuerpo. En las recargas, que encajen bien depende de si coinciden el modelo del cuerpo y la longitud de la recarga. Para elegir el cuerpo puede consultar [Antes de comprar un bolígrafo](/es/2026/12/11/ballpoint-pen-checklist/), y para recargar tinta, Antes de comprar tinta de pluma estilográfica. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando, tras seguir escribiendo, la tinta se vuelve más clara, hay la opción de cambiar solo la recarga sin cambiar el cuerpo. En las recargas, que encajen bien depende de si coinciden el modelo del cuerpo y la longitud de la recarga. Para elegir el cuerpo puede consultar [Antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/), y para recargar tinta, Antes de comprar tinta de pluma estilográfica. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de comprarla
 

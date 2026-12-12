@@ -44,7 +44,7 @@ Avant l'émission et avant la conservation, vérifiez dans l'ordre suivant.
 4. Conservez une copie de la facture émise et conservez également les factures reçues
 5. Pour l'acceptation de la déduction et l'application des régimes spéciaux, vérifiez selon la forme de la transaction les informations de l'Agence nationale des impôts du Japon
 
-À titre de référence également, [Points à vérifier avant d'ouvrir un site web pour une activité secondaire](/fr/2026/12/09/iteration-080-home-office-website-checklist/) et la comptabilisation des frais et les procédures de facturation pour les freelances peuvent être utiles.
+À titre de référence également, [Points à vérifier avant d'ouvrir un site web pour une activité secondaire](/sns-affiliate-loop/fr/2026/12/09/iteration-080-home-office-website-checklist/) et la comptabilisation des frais et les procédures de facturation pour les freelances peuvent être utiles.
 
 ## Résumé
 

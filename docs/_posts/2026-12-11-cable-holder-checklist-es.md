@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
 ---
 
-Si los cables se desordenan sobre su escritorio, puede plantearse instalar un soporte para cables. Antes de elegirlo, compruebe el alcance de los cables a fijar y la ubicación. Consulte también [las comprobaciones antes de instalar una estación de carga](/es/2026/12/11/charging-station-checklist/) y [las comprobaciones antes de instalar un cable USB-C](/es/2026/12/11/usb-c-cable-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si los cables se desordenan sobre su escritorio, puede plantearse instalar un soporte para cables. Antes de elegirlo, compruebe el alcance de los cables a fijar y la ubicación. Consulte también [las comprobaciones antes de instalar una estación de carga](/sns-affiliate-loop/es/2026/12/11/charging-station-checklist/) y [las comprobaciones antes de instalar un cable USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-cable-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

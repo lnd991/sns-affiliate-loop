@@ -14,7 +14,7 @@ When outsourcing website production, design, writing, video production, and simi
 
 ## Confirm the premise of the outsourcing
 
-First, clarify the purpose of the work you are ordering and the deliverables. For website production and improvement, see [What to check before making a website for a side business](/en/2026/12/09/iteration-141-home-office-hp/), and for planning content to publish, see [How to proceed with content marketing](/en/2026/12/09/iteration-132-home-office-content-marketing/) as well. How to proceed on the side that receives work as a side business is covered in How to start a side business.
+First, clarify the purpose of the work you are ordering and the deliverables. For website production and improvement, see [What to check before making a website for a side business](/sns-affiliate-loop/en/2026/12/09/iteration-141-home-office-hp/), and for planning content to publish, see [How to proceed with content marketing](/sns-affiliate-loop/en/2026/12/09/iteration-132-home-office-content-marketing/) as well. How to proceed on the side that receives work as a side business is covered in How to start a side business.
 
 ## Items to organize before ordering
 

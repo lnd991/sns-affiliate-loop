@@ -45,7 +45,7 @@ affiliate_advertiser: "弥生シリーズ"
 4. 発行した請求書の写しを保存し、受け取った請求書もあわせて保管する
 5. 控除の可否や特例の適用は、取引の形態ごとに国税庁の情報で確認する
 
-関連して、[副業でHPを開設する前に確認すること](/2026/12/09/iteration-080-home-office-website-checklist/)や[フリーランスの経費計上と請求手続き](/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
+関連して、[副業でHPを開設する前に確認すること](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)や[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
 
 ## まとめ
 

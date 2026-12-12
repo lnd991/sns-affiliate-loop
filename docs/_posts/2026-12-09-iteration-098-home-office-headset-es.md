@@ -36,7 +36,7 @@ En las reuniones en línea del teletrabajo, la claridad de la voz cambia la form
 
 ## Prueba antes de la reunión
 
-Justo antes de la reunión, compruebe su voz con la función de grabación o con una llamada de prueba. Si resulta difícil de oír, revise en orden la distancia al micrófono, el volumen de entrada y la configuración de supresión de ruido. Para organizar los dispositivos periféricos, consulte también el [artículo sobre dispositivos periféricos](/es/2026/12/09/iteration-105-home-office-peripherals/) y, sobre cómo dirigir la reunión, el [artículo sobre reuniones en línea](/es/2026/12/09/iteration-107-home-office-communication/).
+Justo antes de la reunión, compruebe su voz con la función de grabación o con una llamada de prueba. Si resulta difícil de oír, revise en orden la distancia al micrófono, el volumen de entrada y la configuración de supresión de ruido. Para organizar los dispositivos periféricos, consulte también el [artículo sobre dispositivos periféricos](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/) y, sobre cómo dirigir la reunión, el [artículo sobre reuniones en línea](/sns-affiliate-loop/es/2026/12/09/iteration-107-home-office-communication/).
 
 ## Resumen
 

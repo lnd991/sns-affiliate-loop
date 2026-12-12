@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
 ---
 
-Al reunir documentos en una caja y guardarlos en un estante, se ocupa menos espacio que dejándolos planos. En el archivador de caja, la facilidad de uso cambia según si las dimensiones una vez montado encajan en el lugar donde se colocará. Para saber cómo guardar de pie, consulte también la comprobación antes de introducir una caja de archivo, y para saber cómo encuadernar documentos, la [comprobación antes de introducir un archivador de anillas](/es/2026/12/11/binder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al reunir documentos en una caja y guardarlos en un estante, se ocupa menos espacio que dejándolos planos. En el archivador de caja, la facilidad de uso cambia según si las dimensiones una vez montado encajan en el lugar donde se colocará. Para saber cómo guardar de pie, consulte también la comprobación antes de introducir una caja de archivo, y para saber cómo encuadernar documentos, la [comprobación antes de introducir un archivador de anillas](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirlo
 

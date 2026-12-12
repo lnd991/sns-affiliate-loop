@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
 ---
 
-Wenn Sie Ihr Smartphone zum Filmen oder Streamen nutzen, kann die Anschaffung eines Smartphone-Gimbals infrage kommen. Vor der Auswahl ist es wichtig, die Größe des zu befestigenden Smartphones und die Verbindungsart zu prüfen. Zum Filmen mit fester Position lesen Sie die [Checks vor der Anschaffung eines Smartphone-Stativs](/de/2026/12/11/smartphone-tripod-checklist/), und zum Aufbau mit dem Computer auch den Artikel zur Webcam für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Ihr Smartphone zum Filmen oder Streamen nutzen, kann die Anschaffung eines Smartphone-Gimbals infrage kommen. Vor der Auswahl ist es wichtig, die Größe des zu befestigenden Smartphones und die Verbindungsart zu prüfen. Zum Filmen mit fester Position lesen Sie die [Checks vor der Anschaffung eines Smartphone-Stativs](/sns-affiliate-loop/de/2026/12/11/smartphone-tripod-checklist/), und zum Aufbau mit dem Computer auch den Artikel zur Webcam für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -54,7 +54,7 @@ To maintain and improve communication quality when working from home, this artic
 - **Forgetting to carry over settings**: You cannot carry over your router settings (Wi-Fi name and password) to the new provider and have to start again from the initial setup. In advance, record your current router settings by screen capture or memo.
 - **Connection problems due to an IP address change**: If you were using a fixed IP, your VPN or internal systems may become unable to connect. This is caused by missing notifications of the IP change or incorrect settings. Be sure to run a connection test after completing the provider-change procedures.
 
-For related reading, please also see [Power and outlets when working from home](/en/2026/12/09/iteration-083-home-office-power/) and [Information security measures when working from home](/en/2026/12/09/iteration-075-home-office-security/).
+For related reading, please also see [Power and outlets when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-083-home-office-power/) and [Information security measures when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/).
 
 ## Summary
 

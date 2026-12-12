@@ -25,7 +25,7 @@ Usando il PC ogni giorno nel lavoro da casa, la polvere si accumula, la fuoriusc
 - **Spazio libero**: riordinare i file temporanei e le app non usate. Se lo spazio libero è estremamente ridotto, possono sorgere problemi con gli aggiornamenti e il lavoro.
 - **Applicazioni all'avvio**: nel Task Manager verificare le app avviate automaticamente e disattivare quelle non necessarie.
 - **Antivirus**: mantenere aggiornate le definizioni e eseguire scansioni periodiche. Durante la scansione il sistema può rallentare.
-- **Backup**: salvare i file importanti su un'unità esterna o nel cloud. Per il backup consulta anche [l'articolo sul backup](/it/2026/12/09/iteration-081-home-office-backup/).
+- **Backup**: salvare i file importanti su un'unità esterna o nel cloud. Per il backup consulta anche [l'articolo sul backup](/sns-affiliate-loop/it/2026/12/09/iteration-081-home-office-backup/).
 
 ## Attenzione a calore e alimentazione
 

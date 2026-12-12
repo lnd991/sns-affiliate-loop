@@ -20,7 +20,7 @@ Nella pubblicazione di contenuti per il lavoro secondario, più della quantità 
 
 ## Metodi di pubblicazione dei contenuti
 
-- **Blog e articoli**: pubblicare informazioni utili come blog e articoli per acquisire lettori (vedi anche [marketing del lavoro secondario da casa](/it/2026/12/09/iteration-128-home-office-marketing/)).
+- **Blog e articoli**: pubblicare informazioni utili come blog e articoli per acquisire lettori (vedi anche [marketing del lavoro secondario da casa](/sns-affiliate-loop/it/2026/12/09/iteration-128-home-office-marketing/)).
 - **Pubblicazione sui social**: usare i social per diffondere informazioni e acquisire fan e clienti.
 - **Newsletter via e-mail**: mantenere il rapporto con i clienti esistenti e i potenziali clienti tramite newsletter.
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 ---
 
-Si vous employez du personnel, le volume de travail lié au calcul de la paie peut augmenter. Si vous envisagez de confier cette tâche à un prestataire externe, il est important de vérifier au préalable l'étendue des tâches concernées et la méthode de partage des informations. Pour la préparation de l'ouverture d'une activité, consultez également [Procédure de dépôt de la notification d'ouverture d'entreprise](/fr/2026/12/11/business-opening-notification-checklist/) et, pour l'organisation des dépenses, Freelance : comptabilisation des dépenses et procédures de facturation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous employez du personnel, le volume de travail lié au calcul de la paie peut augmenter. Si vous envisagez de confier cette tâche à un prestataire externe, il est important de vérifier au préalable l'étendue des tâches concernées et la méthode de partage des informations. Pour la préparation de l'ouverture d'une activité, consultez également [Procédure de dépôt de la notification d'ouverture d'entreprise](/sns-affiliate-loop/fr/2026/12/11/business-opening-notification-checklist/) et, pour l'organisation des dépenses, Freelance : comptabilisation des dépenses et procédures de facturation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant la commande : points à vérifier
 

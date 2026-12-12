@@ -27,7 +27,7 @@ Avant de vous connecter, vérifiez les points suivants.
 | Connexion automatique | Si le réglage active automatiquement le VPN lorsque vous vous connectez au Wi-Fi |
 | Vitesse de communication | Si, avec et sans connexion VPN, les réunions et les transferts de fichiers ne sont pas perturbés |
 
-Lorsque vous utilisez un Wi-Fi public, vérifiez que le point d'accès auquel vous vous connectez est bien le bon et utilisez également une communication HTTPS. Pour les paramètres du Wi-Fi lui-même, vous pouvez aussi consulter [Configurer la sécurité du Wi-Fi à domicile](/fr/2026/12/09/iteration-073-home-wifi-security/).
+Lorsque vous utilisez un Wi-Fi public, vérifiez que le point d'accès auquel vous vous connectez est bien le bon et utilisez également une communication HTTPS. Pour les paramètres du Wi-Fi lui-même, vous pouvez aussi consulter [Configurer la sécurité du Wi-Fi à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Diagnostic en cas de problème
 
@@ -38,7 +38,7 @@ En cas de symptômes tels qu'une impossibilité de se connecter, un ralentisseme
 3. Changez de ligne (ligne à domicile et ligne mobile, par exemple) et vérifiez si les symptômes changent
 4. Pour un travail important, tel qu'une réunion, donnez la priorité à la stabilité de la connexion et, si nécessaire, passez à une connexion filaire ou au travail depuis le domicile
 
-Pour les mesures portant sur l'ensemble du réseau, vous pouvez aussi consulter Sécurité réseau pour le télétravail, et pour les mesures minimales, [Mesures de sécurité de l'information pour le télétravail](/fr/2026/12/09/iteration-075-home-office-security/).
+Pour les mesures portant sur l'ensemble du réseau, vous pouvez aussi consulter Sécurité réseau pour le télétravail, et pour les mesures minimales, [Mesures de sécurité de l'information pour le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-075-home-office-security/).
 
 ## Résumé
 

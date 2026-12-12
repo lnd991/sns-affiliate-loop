@@ -25,7 +25,7 @@ Prima di iniziare a usarli, verifica i seguenti elementi.
 | Backup | È definita la divisione dei ruoli tra i file sul cloud e il backup sul dispositivo? |
 | Gestione a fine contratto | In caso di chiusura del contratto, sono chiare le procedure per esportare o eliminare i dati? |
 
-Per il backup sul dispositivo consulta anche Backup e ripristino del PC per il lavoro da casa, mentre per la gestione complessiva dei dati vedi anche la [gestione dei dati per il lavoro da casa](/it/2026/12/09/iteration-126-home-office-data/).
+Per il backup sul dispositivo consulta anche Backup e ripristino del PC per il lavoro da casa, mentre per la gestione complessiva dei dati vedi anche la [gestione dei dati per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/).
 
 ## Controlli durante l'operatività
 

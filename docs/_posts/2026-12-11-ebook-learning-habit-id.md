@@ -26,7 +26,7 @@ Isi yang dibaca akan lebih mudah dipakai nanti jika disimpan dalam tiga item ber
 | Cara menerapkannya pada pekerjaan | Pada situasi kerja yang mana hal itu bisa dipakai |
 | Hal yang perlu diperiksa berikutnya | Poin yang belum jelas hanya dari isi buku |
 
-Catatan dikumpulkan di satu tempat untuk setiap buku, lalu dihubungkan dengan catatan belajar. Cara menata pengetahuan juga dibahas dalam [manajemen informasi dan pengetahuan saat bekerja dari rumah](/id/2026/12/09/iteration-121-home-office-knowledge/).
+Catatan dikumpulkan di satu tempat untuk setiap buku, lalu dihubungkan dengan catatan belajar. Cara menata pengetahuan juga dibahas dalam [manajemen informasi dan pengetahuan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Pemeriksaan saat menggunakan langganan
 

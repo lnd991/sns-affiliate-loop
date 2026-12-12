@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
 ---
 
-Si vous utilisez vos instruments d'écriture debout sur le bureau, un pot à stylos est une option à envisager. Avant l'achat, vérifiez l'étendue des instruments à ranger et l'emplacement. Même pour ranger les mêmes instruments, si vous les emportez ensemble, consultez la [vérification avant achat d'une trousse à stylos](/fr/2026/12/11/pen-case-checklist/) ; si vous les posez simplement peu profondément, la [vérification avant achat d'un porte-stylos](/fr/2026/12/11/pen-holder-checklist/). Les usages diffèrent. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous utilisez vos instruments d'écriture debout sur le bureau, un pot à stylos est une option à envisager. Avant l'achat, vérifiez l'étendue des instruments à ranger et l'emplacement. Même pour ranger les mêmes instruments, si vous les emportez ensemble, consultez la [vérification avant achat d'une trousse à stylos](/sns-affiliate-loop/fr/2026/12/11/pen-case-checklist/) ; si vous les posez simplement peu profondément, la [vérification avant achat d'un porte-stylos](/sns-affiliate-loop/fr/2026/12/11/pen-holder-checklist/). Les usages diffèrent. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

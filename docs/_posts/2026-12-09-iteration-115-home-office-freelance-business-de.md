@@ -14,15 +14,15 @@ Für Freelancer, die mit Heimarbeit oder als Nebentätigkeit Einkommen erzielen,
 
 ## Grundlagen des Ausgabenabzugs
 
-- **Ausgaben erfassen**: Erfassen Sie Betriebsausgaben für Schreibtisch, Stuhl, PC, Peripheriegeräte, Monitor, Beleuchtung, Bücher, Software und Ähnliches, die Sie bei der Heimarbeit nutzen. Wichtig ist der Blick, ob Sie eine Anschaffung vor dem Kauf als Ausgabe geltend machen können (siehe auch [Ergonomie-Zubehör](/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/) und [Ordnung der Peripheriegeräte und Auswahl eines USB-Hubs](/de/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Ausgaben erfassen**: Erfassen Sie Betriebsausgaben für Schreibtisch, Stuhl, PC, Peripheriegeräte, Monitor, Beleuchtung, Bücher, Software und Ähnliches, die Sie bei der Heimarbeit nutzen. Wichtig ist der Blick, ob Sie eine Anschaffung vor dem Kauf als Ausgabe geltend machen können (siehe auch [Ergonomie-Zubehör](/sns-affiliate-loop/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/) und [Ordnung der Peripheriegeräte und Auswahl eines USB-Hubs](/sns-affiliate-loop/de/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Belege aufbewahren**: Ordnen und bewahren Sie für betriebliche Ausgaben Quittungen und Zahlungsbelege auf. Ausgaben ohne Beleg lassen sich oft nur schwer als Betriebsausgaben geltend machen.
 - **Ausgaben klassifizieren**: Ordnen Sie sie in steuerliche Ausgabenkategorien wie Werkzeugkosten, Reisekosten, Kommunikationskosten und Verbrauchsmaterial. Die Nutzung einer Buchhaltungssoftware oder einer Tabellenkalkulation kann ebenfalls sinnvoll sein.
 
 ## Ausgabenverwaltung bei Heimarbeit
 
-- **Ausgaben für den Arbeitsplatz**: Prüfen Sie, ob PC, Monitor, Stuhl, Schreibtisch und Zubehör (siehe auch [Ergonomie-Zubehör](/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)), die Sie für die Heimarbeit gekauft haben, betrieblich genutzt werden, und beurteilen Sie, ob Sie sie als Ausgabe geltend machen können.
+- **Ausgaben für den Arbeitsplatz**: Prüfen Sie, ob PC, Monitor, Stuhl, Schreibtisch und Zubehör (siehe auch [Ergonomie-Zubehör](/sns-affiliate-loop/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)), die Sie für die Heimarbeit gekauft haben, betrieblich genutzt werden, und beurteilen Sie, ob Sie sie als Ausgabe geltend machen können.
 - **Kauf von Haushaltsgeräten und Möbeln**: Ob Ausgaben zur Verbesserung der Arbeit zu Betriebsausgaben werden, entscheidet sich nach dem Anteil privater und betrieblicher Nutzung. Unter Umständen ist eine anteilige Berechnung erforderlich.
-- **Kommunikationskosten**: Setzen Sie den betrieblichen Anteil einer kostenintensiven Kommunikationsumgebung (siehe auch [die 4 Punkte, die Sie vor der Bestellung eines Glasfaseranschlusses zu Hause prüfen sollten](/de/2026/12/09/iteration-068-home-internet-line/)), des Internetanschlusses und der mobilen Kommunikation an.
+- **Kommunikationskosten**: Setzen Sie den betrieblichen Anteil einer kostenintensiven Kommunikationsumgebung (siehe auch [die 4 Punkte, die Sie vor der Bestellung eines Glasfaseranschlusses zu Hause prüfen sollten](/sns-affiliate-loop/de/2026/12/09/iteration-068-home-internet-line/)), des Internetanschlusses und der mobilen Kommunikation an.
 
 ## Praxis der Rechnungsstellung
 

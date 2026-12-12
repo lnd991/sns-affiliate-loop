@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-紙に書いて整理する場合、ノートの導入を検討することがあります。選ぶ前に、書く内容の範囲と大きさを確認しておくことが大切です。電子機器で書く方法は[電子メモパッドの導入前確認](/2026/12/11/electronic-memo-pad-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/2026/12/11/binder-checklist/)も参考にしてください。
+紙に書いて整理する場合、ノートの導入を検討することがあります。選ぶ前に、書く内容の範囲と大きさを確認しておくことが大切です。電子機器で書く方法は[電子メモパッドの導入前確認](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

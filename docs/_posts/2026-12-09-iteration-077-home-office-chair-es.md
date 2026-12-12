@@ -44,7 +44,7 @@ Antes de sustituirla, compruebe si la silla actual puede utilizarse para el trab
 
 Si puede resolverse con ajustes, revise primero la configuración. Si aun así continúan la carga en la cintura y los hombros, distribuya la carga con descansos y cambios de postura, y considere la sustitución.
 
-En relación con esto, consulte también la lista de comprobación para organizar el entorno de escritorio en el teletrabajo y [poner plantas de interior en el escritorio de teletrabajo](/es/2026/12/09/iteration-101-home-office-plants/).
+En relación con esto, consulte también la lista de comprobación para organizar el entorno de escritorio en el teletrabajo y [poner plantas de interior en el escritorio de teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-101-home-office-plants/).
 
 ## Resumen
 

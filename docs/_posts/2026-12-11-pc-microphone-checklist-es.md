@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
 ---
 
-Cuando se utiliza en reuniones web o llamadas, puede plantearse la introducción de un micrófono para PC. Antes de elegirlo, es importante comprobar la ubicación y el método de conexión. Como referencia, también puede consultar la comprobación de audio para reuniones web y, para el equipo que se utiliza junto con él, la [Comprobación antes de introducir unos auriculares](/es/2026/12/11/headphone-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se utiliza en reuniones web o llamadas, puede plantearse la introducción de un micrófono para PC. Antes de elegirlo, es importante comprobar la ubicación y el método de conexión. Como referencia, también puede consultar la comprobación de audio para reuniones web y, para el equipo que se utiliza junto con él, la [Comprobación antes de introducir unos auriculares](/sns-affiliate-loop/es/2026/12/11/headphone-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la introducción
 

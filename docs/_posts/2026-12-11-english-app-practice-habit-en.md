@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
 ---
 
-An English conversation app is used when you want to practice speaking for a short time between work tasks. To keep going, it is important to decide when you will practice and how you will review. For lesson-style learning, see tips for keeping up online English conversation, and for learning by listening, see [tips for learning with audiobooks](/en/2026/12/11/audiobook-learning-habit/). This English edition does not carry the Japanese edition's affiliate link.
+An English conversation app is used when you want to practice speaking for a short time between work tasks. To keep going, it is important to decide when you will practice and how you will review. For lesson-style learning, see tips for keeping up online English conversation, and for learning by listening, see [tips for learning with audiobooks](/sns-affiliate-loop/en/2026/12/11/audiobook-learning-habit/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you start: what to check
 

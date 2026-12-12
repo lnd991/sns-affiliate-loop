@@ -36,7 +36,7 @@ affiliate_advertiser: "PC WRAP"
 - 滑りやすい床では、器具が動かないようにする
 - めまいや痛みを感じたときは、すぐに座って休む
 
-立位作業の効果には個人差があります。体調に合わせて、座る時間を多めにしても問題ありません。関連して、[デスク高さと姿勢](/2026/12/09/iteration-106-home-office-posture/)や[ストレッチ](/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
+立位作業の効果には個人差があります。体調に合わせて、座る時間を多めにしても問題ありません。関連して、[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)や[ストレッチ](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
 
 ## 導入前のチェック
 

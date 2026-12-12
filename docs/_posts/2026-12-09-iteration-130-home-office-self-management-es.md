@@ -20,8 +20,8 @@ En el trabajo desde casa como teletrabajo o actividad secundaria, la autogestió
 
 ## Autogestión en el trabajo desde casa
 
-- **Bloqueo de tiempo**: bloquear el tiempo de trabajo y separar claramente el tiempo de concentración del tiempo de descanso (véase también [Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/)).
-- **Visualización de tareas**: visualizar las tareas con una lista de tareas pendientes o un tablero kanban, etc., para seguir el progreso (véase también [Gestión de datos en el teletrabajo](/es/2026/12/09/iteration-126-home-office-data/)).
+- **Bloqueo de tiempo**: bloquear el tiempo de trabajo y separar claramente el tiempo de concentración del tiempo de descanso (véase también [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Visualización de tareas**: visualizar las tareas con una lista de tareas pendientes o un tablero kanban, etc., para seguir el progreso (véase también [Gestión de datos en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/)).
 - **Revisión y mejora**: revisar periódicamente para identificar puntos de mejora en la autogestión.
 
 ## Integración del entorno doméstico y la autogestión

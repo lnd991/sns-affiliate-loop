@@ -43,7 +43,7 @@ Die Ursachen für schwer verständlichen Ton lassen sich hauptsächlich in die f
 
 ## Die eigene Stimme prüfen
 
-Zunächst prüfen wir, ob die eigene Stimme korrekt eingegeben wird. Mit der Audiotest- oder Aufnahmefunktion der Konferenz-App nehmen wir die eigene Stimme kurz auf und spielen sie ab. Wir prüfen, ob der Pegelanzeiger reagiert und ob die Stimme nicht aussetzt. Beim Mikrofon ändert sich die Lautstärke stark je nach Abstand und Ausrichtung zum Mund. Bei Geräten nahe am Mund wie Headset oder Ansteckmikrofon kann schon eine kleine Positionsänderung Besserung bringen. Zur Geräteauswahl an sich ist auch der [Artikel über Headsets](/de/2026/12/09/iteration-098-home-office-headset/) hilfreich, doch zunächst prüfen wir Position und Anschluss des vorhandenen Geräts.
+Zunächst prüfen wir, ob die eigene Stimme korrekt eingegeben wird. Mit der Audiotest- oder Aufnahmefunktion der Konferenz-App nehmen wir die eigene Stimme kurz auf und spielen sie ab. Wir prüfen, ob der Pegelanzeiger reagiert und ob die Stimme nicht aussetzt. Beim Mikrofon ändert sich die Lautstärke stark je nach Abstand und Ausrichtung zum Mund. Bei Geräten nahe am Mund wie Headset oder Ansteckmikrofon kann schon eine kleine Positionsänderung Besserung bringen. Zur Geräteauswahl an sich ist auch der [Artikel über Headsets](/sns-affiliate-loop/de/2026/12/09/iteration-098-home-office-headset/) hilfreich, doch zunächst prüfen wir Position und Anschluss des vorhandenen Geräts.
 
 ## Raumgeräusche überdenken
 
@@ -51,11 +51,11 @@ Wenn der Nachhall der Stimme stört, spielt auch die Raumumgebung eine Rolle. In
 
 ## Verbindung und Anschluss eingrenzen
 
-Bei Symptomen wie aussetzender oder verzögerter Stimme bedenken wir auch die Möglichkeit einer Ursache auf der Verbindungsseite. Ob das Stoppen des Bildes und die Beschränkung auf Audio für Stabilität sorgt, zeigt den Einfluss der Verbindungslast. Bei kabelloser Verbindung wirken auch Entfernung zum Router und Hindernisse. In wichtigen Konferenzen ist der Wechsel auf eine kabelgebundene Verbindung eine Option, wenn möglich. Die Prüfung der angeschlossenen Geräte wird auch im [Artikel über Webcams](/de/2026/12/09/iteration-092-home-office-webcam/) behandelt, doch bei Audioproblemen trennen wir zunächst Eingabe und Verbindung.
+Bei Symptomen wie aussetzender oder verzögerter Stimme bedenken wir auch die Möglichkeit einer Ursache auf der Verbindungsseite. Ob das Stoppen des Bildes und die Beschränkung auf Audio für Stabilität sorgt, zeigt den Einfluss der Verbindungslast. Bei kabelloser Verbindung wirken auch Entfernung zum Router und Hindernisse. In wichtigen Konferenzen ist der Wechsel auf eine kabelgebundene Verbindung eine Option, wenn möglich. Die Prüfung der angeschlossenen Geräte wird auch im [Artikel über Webcams](/sns-affiliate-loop/de/2026/12/09/iteration-092-home-office-webcam/) behandelt, doch bei Audioproblemen trennen wir zunächst Eingabe und Verbindung.
 
 ## Eine Prüfung in 30 Sekunden vor der Konferenz
 
-Kurz vor der Konferenz prüfen wir nur die folgenden 3 Punkte. Ob das Mikrofon noch stummgeschaltet ist, ob das Verbindungsziel von Ohrhörer oder Headset richtig ausgewählt ist und ob Einstellungen vorliegen, die keine unnötigen Töne wie Benachrichtigungen einfließen lassen. Audioprobleme entstehen häufiger durch eine falsche Auswahl oder ein vergessenes Stummschalten als durch einen Gerätedefekt, sodass diese Prüfung sie manchmal schon verhindert. Einen Überblick über Konferenzwerkzeuge bietet auch der [Artikel über Kommunikationswerkzeuge](/de/2026/12/09/iteration-109-home-office-communication-tools/).
+Kurz vor der Konferenz prüfen wir nur die folgenden 3 Punkte. Ob das Mikrofon noch stummgeschaltet ist, ob das Verbindungsziel von Ohrhörer oder Headset richtig ausgewählt ist und ob Einstellungen vorliegen, die keine unnötigen Töne wie Benachrichtigungen einfließen lassen. Audioprobleme entstehen häufiger durch eine falsche Auswahl oder ein vergessenes Stummschalten als durch einen Gerätedefekt, sodass diese Prüfung sie manchmal schon verhindert. Einen Überblick über Konferenzwerkzeuge bietet auch der [Artikel über Kommunikationswerkzeuge](/sns-affiliate-loop/de/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Zusammenfassung
 

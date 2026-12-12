@@ -20,7 +20,7 @@ Quando le transazioni del lavoro secondario aumentano, l'abbinamento tra emissio
 
 ## Metodi di gestione dei pagamenti
 
-- **Calendario dei pagamenti**: gestisci il calendario dei pagamenti e pianifica la liquidità (vedi anche [Gestione delle entrate e delle uscite e piano finanziario per il lavoro secondario](/it/2026/12/09/iteration-120-home-office-finance/)).
+- **Calendario dei pagamenti**: gestisci il calendario dei pagamenti e pianifica la liquidità (vedi anche [Gestione delle entrate e delle uscite e piano finanziario per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-120-home-office-finance/)).
 - **Scelta dello strumento di pagamento**: scegli lo strumento di pagamento considerando commissioni e tempistiche.
 - **Conferma dell'incasso**: conferma l'incasso e risolvi per tempo i crediti non riscossi.
 

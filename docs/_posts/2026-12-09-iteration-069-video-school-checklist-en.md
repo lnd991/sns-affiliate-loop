@@ -43,7 +43,7 @@ For expressions such as "you can earn money" or "you will definitely get work," 
 - Additional fees such as enrollment and examination fees are stated
 - The basis for any outcome claim can be confirmed
 
-See also [Gathering information and researching the market for a side job](/en/2026/12/09/iteration-119-home-office-research/) and [Managing information and knowledge when working from home](/en/2026/12/09/iteration-121-home-office-knowledge/).
+See also [Gathering information and researching the market for a side job](/sns-affiliate-loop/en/2026/12/09/iteration-119-home-office-research/) and [Managing information and knowledge when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Summary
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-小物をデスク上にまとめる場合、デスク用トレーの導入を検討することがあります。選ぶ前に、置く物の範囲と置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/2026/12/09/iteration-087-home-office-desk-organization/)、筆記用具の収納は[ペン立ての導入前確認](/2026/12/11/pen-holder-checklist/)も参考にしてください。
+小物をデスク上にまとめる場合、デスク用トレーの導入を検討することがあります。選ぶ前に、置く物の範囲と置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、筆記用具の収納は[ペン立ての導入前確認](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
 ---
 
-When erasing a mistyped character, correction tape lets you fix it without waiting for anything to dry. Whether the tape width matches the area you're correcting makes a difference in how cleanly it stays within the lines. For correcting with ink, see also the correction fluid before-you-buy checklist, and for writing tools, the [ballpoint pen before-you-buy checklist](/en/2026/12/11/ballpoint-pen-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When erasing a mistyped character, correction tape lets you fix it without waiting for anything to dry. Whether the tape width matches the area you're correcting makes a difference in how cleanly it stays within the lines. For correcting with ink, see also the correction fluid before-you-buy checklist, and for writing tools, the [ballpoint pen before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/ballpoint-pen-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

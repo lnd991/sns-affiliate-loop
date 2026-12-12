@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-ノートPCの端子が少ない場合、USB-Cハブで接続先を増やすことを検討します。導入する前に、接続する機器と必要な端子、電源の取り方を確認しておくことが大切です。置き方の見直しは[ノートPCスタンドの導入前確認](/2026/12/11/laptop-stand-checklist/)、周辺機器全体の確認は[在宅ワークの周辺機器](/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+ノートPCの端子が少ない場合、USB-Cハブで接続先を増やすことを検討します。導入する前に、接続する機器と必要な端子、電源の取り方を確認しておくことが大切です。置き方の見直しは[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、周辺機器全体の確認は[在宅ワークの周辺機器](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
 ## 導入前の確認項目
 

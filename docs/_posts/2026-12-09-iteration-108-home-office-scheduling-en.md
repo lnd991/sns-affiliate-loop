@@ -35,7 +35,7 @@ For dividing up your time, options include working for 25 minutes and resting fo
 - Use earphones or a headset to dampen surrounding sounds
 - If someone interrupts you, note it down for now and deal with it at a boundary
 
-For desk organization, see the article on desk organization, and for how to take breaks, see the [stretching article](/en/2026/12/09/iteration-102-home-office-stretch/).
+For desk organization, see the article on desk organization, and for how to take breaks, see the [stretching article](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Recording and reviewing
 

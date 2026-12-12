@@ -25,7 +25,7 @@ Wenn Sie den PC bei der Heimarbeit täglich nutzen, sammelt sich Staub an, die A
 - **Freier Speicher**: Räumen Sie temporäre Dateien und ungenutzte Apps auf. Ist der freie Speicher extrem knapp, kann das Updates und Arbeit beeinträchtigen.
 - **Autostart-Apps**: Prüfen Sie im Task-Manager die automatisch startenden Apps und deaktivieren Sie unnötige.
 - **Virenschutz**: Halten Sie die Signaturen aktuell und führen Sie regelmäßig einen Scan durch. Während des Scans kann das Gerät langsamer werden.
-- **Backup**: Speichern Sie wichtige Dateien auf einem externen Laufwerk oder in der Cloud. Zum Backup lesen Sie auch den [Artikel über Backups](/de/2026/12/09/iteration-081-home-office-backup/).
+- **Backup**: Speichern Sie wichtige Dateien auf einem externen Laufwerk oder in der Cloud. Zum Backup lesen Sie auch den [Artikel über Backups](/sns-affiliate-loop/de/2026/12/09/iteration-081-home-office-backup/).
 
 ## Hinweise zu Wärme und Stromversorgung
 

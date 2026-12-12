@@ -37,7 +37,7 @@ Le filtre est efficace contre les regards depuis un siège éloigné, mais il a 
 - Augmenter excessivement la luminosité de l'écran facilite les regards indiscrets
 - L'épaisseur du filtre peut empêcher la fermeture complète d'un ordinateur portable
 
-Pour la disposition de l'écran et l'éclairage, consultez [l'article sur l'éclairage de bureau](/fr/2026/12/09/iteration-089-home-office-lighting/) et, pour les mesures au niveau du réseau, [l'article sur la sécurité Wi-Fi](/fr/2026/12/09/iteration-073-home-wifi-security/).
+Pour la disposition de l'écran et l'éclairage, consultez [l'article sur l'éclairage de bureau](/sns-affiliate-loop/fr/2026/12/09/iteration-089-home-office-lighting/) et, pour les mesures au niveau du réseau, [l'article sur la sécurité Wi-Fi](/sns-affiliate-loop/fr/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Résumé
 

@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-443.svg
 ---
 
-Le temps réellement consacré à une tâche ou à un bloc d'apprentissage est difficile à évaluer avant d'avoir terminé. Avec un chronomètre, vous mesurez tel quel l'intervalle entre le départ et l'arrêt, et vous pouvez enregistrer des temps intermédiaires par section : vous pourrez ensuite comparer l'estimation et le réalisé. Pour mettre à profit le temps mesuré dans vos habitudes, lisez aussi [Habitudes d'apprentissage pour le télétravail et les activités secondaires](/fr/2026/12/09/iteration-114-home-office-learning/) et [Gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/) : vous définirez plus facilement l'usage de vos relevés. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Le temps réellement consacré à une tâche ou à un bloc d'apprentissage est difficile à évaluer avant d'avoir terminé. Avec un chronomètre, vous mesurez tel quel l'intervalle entre le départ et l'arrêt, et vous pouvez enregistrer des temps intermédiaires par section : vous pourrez ensuite comparer l'estimation et le réalisé. Pour mettre à profit le temps mesuré dans vos habitudes, lisez aussi [Habitudes d'apprentissage pour le télétravail et les activités secondaires](/sns-affiliate-loop/fr/2026/12/09/iteration-114-home-office-learning/) et [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/) : vous définirez plus facilement l'usage de vos relevés. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

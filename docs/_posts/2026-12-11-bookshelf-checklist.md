@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%AC%E6%A3%9A&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-本をまとめて置く場合、本棚の導入を検討することがあります。選ぶ前に、置く本の範囲と置き場所を確認しておくことが大切です。本を立てる道具は[ブックエンドの導入前確認](/2026/12/11/bookend-checklist/)、書類を立てる収納は[ファイルスタンドの導入前確認](/2026/12/11/file-stand-checklist/)も参考にしてください。
+本をまとめて置く場合、本棚の導入を検討することがあります。選ぶ前に、置く本の範囲と置き場所を確認しておくことが大切です。本を立てる道具は[ブックエンドの導入前確認](/sns-affiliate-loop/2026/12/11/bookend-checklist/)、書類を立てる収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

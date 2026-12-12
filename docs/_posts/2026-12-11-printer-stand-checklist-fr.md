@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 ---
 
-Si vous souhaitez assurer un emplacement pour placer l'imprimante, vous pouvez envisager l'installation d'un support d'imprimante. Avant de choisir, il est important de vérifier la taille de l'imprimante à placer et l'emplacement. Pour le traitement des documents inutiles, consultez également [les vérifications avant l'achat d'un destructeur de documents](/fr/2026/12/11/shredder-checklist/), et pour le rangement des documents, [les vérifications avant l'achat d'un porte-documents](/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez assurer un emplacement pour placer l'imprimante, vous pouvez envisager l'installation d'un support d'imprimante. Avant de choisir, il est important de vérifier la taille de l'imprimante à placer et l'emplacement. Pour le traitement des documents inutiles, consultez également [les vérifications avant l'achat d'un destructeur de documents](/sns-affiliate-loop/fr/2026/12/11/shredder-checklist/), et pour le rangement des documents, [les vérifications avant l'achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

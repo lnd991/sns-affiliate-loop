@@ -21,7 +21,7 @@ Dalam bekerja dari rumah, baik untuk pekerjaan kantor maupun pekerjaan sampingan
 ## Praktik kolaborasi jarak jauh
 
 - **Rapat berkala**: Adakan rapat online berkala untuk membagikan kemajuan dan kendala (lihat juga cara menjalankan rapat online).
-- **Berbagi file dan dokumen**: Satukan penyimpanan cloud dan pengelolaan dokumen agar berbagi file lancar (lihat juga [pengelolaan data kerja dari rumah](/id/2026/12/09/iteration-126-home-office-data/)).
+- **Berbagi file dan dokumen**: Satukan penyimpanan cloud dan pengelolaan dokumen agar berbagi file lancar (lihat juga [pengelolaan data kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/)).
 - **Manajemen tugas**: Manfaatkan alat manajemen proyek dan manajemen tugas untuk memvisualisasikan tugas dan tenggat (lihat juga manajemen waktu kerja dari rumah).
 
 ## Integrasi lingkungan kerja dari rumah dengan kolaborasi tim

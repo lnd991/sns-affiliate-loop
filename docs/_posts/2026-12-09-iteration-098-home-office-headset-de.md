@@ -36,7 +36,7 @@ Bei Online-Meetings in der Heimarbeit entscheidet die Verständlichkeit der Stim
 
 ## Test vor dem Meeting
 
-Unmittelbar vor dem Meeting prüfen Sie Ihre Stimme mit der Aufnahmefunktion oder einem Testanruf. Ist die Stimme schlecht zu hören, gehen Sie der Reihe nach Abstand zum Mikrofon, Eingangslautstärke und Rauschunterdrückung durch. Zum Ordnen der Peripheriegeräte lesen Sie auch den [Artikel über Peripheriegeräte](/de/2026/12/09/iteration-105-home-office-peripherals/), zur Gesprächsführung den [Artikel über Online-Meetings](/de/2026/12/09/iteration-107-home-office-communication/).
+Unmittelbar vor dem Meeting prüfen Sie Ihre Stimme mit der Aufnahmefunktion oder einem Testanruf. Ist die Stimme schlecht zu hören, gehen Sie der Reihe nach Abstand zum Mikrofon, Eingangslautstärke und Rauschunterdrückung durch. Zum Ordnen der Peripheriegeräte lesen Sie auch den [Artikel über Peripheriegeräte](/sns-affiliate-loop/de/2026/12/09/iteration-105-home-office-peripherals/), zur Gesprächsführung den [Artikel über Online-Meetings](/sns-affiliate-loop/de/2026/12/09/iteration-107-home-office-communication/).
 
 ## Zusammenfassung
 

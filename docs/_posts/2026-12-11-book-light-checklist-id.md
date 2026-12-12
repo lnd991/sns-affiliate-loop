@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
 ---
 
-Jika Anda mempertimbangkan memasang lampu baca, penting untuk memeriksa tempat pemasangan dan pengaturan kecerahan sebelum memilih. Sesuaikan dengan posisi meletakkan buku, dan lihat juga [pemeriksaan sebelum memasang penyangga buku](/id/2026/12/11/book-stand-checklist/). Untuk cara memikirkan pencahayaan seluruh meja, lihat juga panduan pencahayaan meja kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda mempertimbangkan memasang lampu baca, penting untuk memeriksa tempat pemasangan dan pengaturan kecerahan sebelum memilih. Sesuaikan dengan posisi meletakkan buku, dan lihat juga [pemeriksaan sebelum memasang penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Untuk cara memikirkan pencahayaan seluruh meja, lihat juga panduan pencahayaan meja kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

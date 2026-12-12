@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%AB%E3%82%AF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-メモや予定表を壁に貼り出しておくと、目に入る回数が増えます。コルクボードは、留める物の重さと画鋲の種類が合っているかで使い心地が変わります。押しピンの選び方は[押しピンの導入前確認](/2026/12/11/push-pin-checklist/)、貼るメモの工夫は[付箋の導入前確認](/2026/12/11/sticky-notes-checklist/)も参考にしてください。
+メモや予定表を壁に貼り出しておくと、目に入る回数が増えます。コルクボードは、留める物の重さと画鋲の種類が合っているかで使い心地が変わります。押しピンの選び方は[押しピンの導入前確認](/sns-affiliate-loop/2026/12/11/push-pin-checklist/)、貼るメモの工夫は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

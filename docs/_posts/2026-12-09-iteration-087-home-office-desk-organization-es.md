@@ -36,7 +36,7 @@ Sobre el escritorio, deje solo lo necesario para la tarea actual. Cuando cambie 
 - **Estuches con compartimentos**: sirven para clasificar objetos pequeños como clips y cables.
 - **Etiquetas**: pegarlas para saber qué hay dentro permite reducir el tiempo de búsqueda.
 
-En lugar de comprar primero los utensilios de almacenamiento, mida el tamaño de lo que va a guardar y elija después; así evita acumular cosas innecesarias. La organización de cajones se trata en detalle en el [artículo sobre la organización de cajones](/es/2026/12/09/iteration-103-home-office-drawer-organization/) y la organización de periféricos en el [artículo sobre periféricos](/es/2026/12/09/iteration-105-home-office-peripherals/).
+En lugar de comprar primero los utensilios de almacenamiento, mida el tamaño de lo que va a guardar y elija después; así evita acumular cosas innecesarias. La organización de cajones se trata en detalle en el [artículo sobre la organización de cajones](/sns-affiliate-loop/es/2026/12/09/iteration-103-home-office-drawer-organization/) y la organización de periféricos en el [artículo sobre periféricos](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Mantener el orden
 

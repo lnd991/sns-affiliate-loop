@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 ---
 
-If you need space to place a printer, you may consider a printer stand. Before choosing one, it is important to check the size of the printer you will place on it and where it will go. For handling unwanted documents, see [Shredder before you buy](/en/2026/12/11/shredder-checklist/); for storing documents, see [Document case before you buy](/en/2026/12/11/document-case-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you need space to place a printer, you may consider a printer stand. Before choosing one, it is important to check the size of the printer you will place on it and where it will go. For handling unwanted documents, see [Shredder before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/); for storing documents, see [Document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

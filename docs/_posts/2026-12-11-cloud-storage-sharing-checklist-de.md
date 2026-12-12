@@ -25,7 +25,7 @@ Prüfen Sie vor dem Start die folgenden Punkte.
 | Backup | Ist die Aufgabenverteilung zwischen Dateien in der Cloud und dem Backup auf dem Gerät geklärt? |
 | Umgang bei Vertragsende | Sind die Schritte zum Herausholen oder Löschen von Daten bei Vertragsende bekannt? |
 
-Zum Backup auf dem Gerät lesen Sie auch PC-Backup und Wiederherstellung im Homeoffice, und zur Verwaltung aller Daten siehe [Datenverwaltung im Homeoffice](/de/2026/12/09/iteration-126-home-office-data/).
+Zum Backup auf dem Gerät lesen Sie auch PC-Backup und Wiederherstellung im Homeoffice, und zur Verwaltung aller Daten siehe [Datenverwaltung im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-126-home-office-data/).
 
 ## Prüfung im laufenden Betrieb
 

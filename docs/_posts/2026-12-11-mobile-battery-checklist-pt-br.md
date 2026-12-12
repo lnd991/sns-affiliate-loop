@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
 ---
 
-Ao usar o smartphone ou o tablet fora de casa, você pode considerar a compra de um power bank. Antes de escolher, é importante confirmar como ler a capacidade, os conectores usados no carregamento e a facilidade de transporte. Para verificar o ambiente de conexão, veja também o [guia do hub USB-C](/pt-br/2026/12/11/usb-c-hub-checklist/); para rever onde apoiar o aparelho, veja também o [guia do suporte para smartphone](/pt-br/2026/12/11/smartphone-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao usar o smartphone ou o tablet fora de casa, você pode considerar a compra de um power bank. Antes de escolher, é importante confirmar como ler a capacidade, os conectores usados no carregamento e a facilidade de transporte. Para verificar o ambiente de conexão, veja também o [guia do hub USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-hub-checklist/); para rever onde apoiar o aparelho, veja também o [guia do suporte para smartphone](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

@@ -43,7 +43,7 @@ image: /assets/img/post-069.svg
 - 写明了入会费与考试费等额外费用
 - 可以确认成果说法的根据
 
-此外，也请参考[副业的信息收集与市场调查](/zh-cn/2026/12/09/iteration-119-home-office-research/)和[在家工作的信息管理与知识管理](/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)。
+此外，也请参考[副业的信息收集与市场调查](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-119-home-office-research/)和[在家工作的信息管理与知识管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)。
 
 ## 总结
 

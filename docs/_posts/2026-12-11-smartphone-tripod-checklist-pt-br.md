@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
 ---
 
-Para fotografia ou gravação de vídeo, você pode considerar a instalação de um tripé para smartphone. Antes de escolher, é importante confirmar a forma de posicionamento e o ajuste de altura. Para a posição sobre a mesa, consulte também o guia de [verificação antes de comprar um suporte para smartphone](/pt-br/2026/12/11/smartphone-stand-checklist/); para o ambiente de gravação, consulte também o guia de webcam para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para fotografia ou gravação de vídeo, você pode considerar a instalação de um tripé para smartphone. Antes de escolher, é importante confirmar a forma de posicionamento e o ajuste de altura. Para a posição sobre a mesa, consulte também o guia de [verificação antes de comprar um suporte para smartphone](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-stand-checklist/); para o ambiente de gravação, consulte também o guia de webcam para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da instalação
 

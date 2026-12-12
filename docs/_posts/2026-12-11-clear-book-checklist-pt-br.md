@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
 ---
 
-O livro de bolsos transparente mantém vários documentos separados em um único volume com múltiplos bolsos, por isso é uma ferramenta prática quando se carrega muitos documentos. Se você confirmar antes de comprar se o escopo dos documentos a inserir corresponde ao número de bolsos, evita ter de trocar tudo depois. Para separar os documentos folha por folha, consulte também a [confirmação antes de introduzir a pasta transparente](/pt-br/2026/12/11/clear-file-checklist/); para guardar os documentos em pé, consulte também a [confirmação antes de introduzir a caixa de arquivos](/pt-br/2026/12/11/file-box-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+O livro de bolsos transparente mantém vários documentos separados em um único volume com múltiplos bolsos, por isso é uma ferramenta prática quando se carrega muitos documentos. Se você confirmar antes de comprar se o escopo dos documentos a inserir corresponde ao número de bolsos, evita ter de trocar tudo depois. Para separar os documentos folha por folha, consulte também a [confirmação antes de introduzir a pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/); para guardar os documentos em pé, consulte também a [confirmação antes de introduzir a caixa de arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

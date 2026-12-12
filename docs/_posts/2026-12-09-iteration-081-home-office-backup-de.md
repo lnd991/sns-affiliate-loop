@@ -35,7 +35,7 @@ Um die Daten des PCs zu schützen, den Sie im Homeoffice nutzen, fassen wir hier
 3. **Wiederherstellung aus dem Dateiversionsverlauf**
    - Unter „Einstellungen“ → „Update und Sicherheit“ → „Sicherung“ → „Dateiversionsverlauf“ auf „Eigene Dateien wiederherstellen“ klicken, die nötigen Dateien am Speicherort auswählen und wiederherstellen.
 
-Verwandt dazu lesen Sie auch [Updates und Wartung des PCs im Homeoffice](/de/2026/12/09/iteration-079-home-office-pc-maintenance/) und [Schreibtischschubladen organisieren](/de/2026/12/09/iteration-103-home-office-drawer-organization/).
+Verwandt dazu lesen Sie auch [Updates und Wartung des PCs im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-079-home-office-pc-maintenance/) und [Schreibtischschubladen organisieren](/sns-affiliate-loop/de/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Zusammenfassung
 

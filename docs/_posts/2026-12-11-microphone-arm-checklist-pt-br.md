@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
 ---
 
-Ao colocar o microfone sobre a mesa, é comum considerar a instalação de um braço de microfone. Antes de escolher, é importante confirmar o local de fixação e os microfones compatíveis. Para verificar o próprio microfone, consulte também a [verificação antes de instalar o microfone de PC](/pt-br/2026/12/11/pc-microphone-checklist/); para verificar o áudio como um todo, consulte também a verificação de áudio para reuniões online. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao colocar o microfone sobre a mesa, é comum considerar a instalação de um braço de microfone. Antes de escolher, é importante confirmar o local de fixação e os microfones compatíveis. Para verificar o próprio microfone, consulte também a [verificação antes de instalar o microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para verificar o áudio como um todo, consulte também a verificação de áudio para reuniões online. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da instalação
 

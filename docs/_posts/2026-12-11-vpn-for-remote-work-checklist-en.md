@@ -27,7 +27,7 @@ Before connecting, check the following items.
 | Automatic connection | Whether your settings enable the VPN automatically when you connect to Wi-Fi |
 | Communication speed | Whether, with the VPN connected and disconnected, meetings and file transfers are unaffected |
 
-When using public Wi-Fi, confirm that the access point you connect to is the correct one, and also use HTTPS communications. For Wi-Fi settings themselves, see also [Configuring home Wi-Fi security](/en/2026/12/09/iteration-073-home-wifi-security/).
+When using public Wi-Fi, confirm that the access point you connect to is the correct one, and also use HTTPS communications. For Wi-Fi settings themselves, see also [Configuring home Wi-Fi security](/sns-affiliate-loop/en/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Narrowing down problems when trouble occurs
 
@@ -38,7 +38,7 @@ For symptoms such as being unable to connect, becoming slow, or being disconnect
 3. Change the line (for example, between your home line and mobile line) and check whether the symptoms change
 4. For important work such as meetings, prioritize connection stability and switch to a wired connection or working from home if necessary
 
-For network-wide measures, see also network security for remote work, and for minimum measures, see also [Information security measures for remote work](/en/2026/12/09/iteration-075-home-office-security/).
+For network-wide measures, see also network security for remote work, and for minimum measures, see also [Information security measures for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/).
 
 ## Summary
 

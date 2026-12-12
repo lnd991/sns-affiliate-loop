@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
 ---
 
-Se lo usi per riunioni web o chiamate, può capitare di valutare l'introduzione di un microfono per PC. Prima della scelta è importante verificare la posizione e il metodo di connessione. Per provare l'audio consulta anche il controllo audio per riunioni web, e per i dispositivi da abbinare le [verifiche prima di introdurre le cuffie](/it/2026/12/11/headphone-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se lo usi per riunioni web o chiamate, può capitare di valutare l'introduzione di un microfono per PC. Prima della scelta è importante verificare la posizione e il metodo di connessione. Per provare l'audio consulta anche il controllo audio per riunioni web, e per i dispositivi da abbinare le [verifiche prima di introdurre le cuffie](/sns-affiliate-loop/it/2026/12/11/headphone-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Punti da verificare prima dell'introduzione
 

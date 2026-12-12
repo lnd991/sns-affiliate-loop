@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%97%A5%E5%A0%B1&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-一日の終わりに短く記録を残すと、翌朝の段取りが決めやすくなります。日報は、どの時点で何を書き、何を持ち越すかを決めておくと長続きします。週単位でまとめる方法は[週報の導入前確認](/2026/12/11/weekly-report-checklist/)、会議の記録は[議事録の導入前確認](/2026/12/11/minutes-checklist/)も参考にしてください。
+一日の終わりに短く記録を残すと、翌朝の段取りが決めやすくなります。日報は、どの時点で何を書き、何を持ち越すかを決めておくと長続きします。週単位でまとめる方法は[週報の導入前確認](/sns-affiliate-loop/2026/12/11/weekly-report-checklist/)、会議の記録は[議事録の導入前確認](/sns-affiliate-loop/2026/12/11/minutes-checklist/)も参考にしてください。
 
 ## 終業前に確かめる項目
 

@@ -44,7 +44,7 @@ Saat bekerja dari rumah, komunikasi, rapat, berbagi file, dan pengelolaan kemaju
 - Jika menangani informasi rahasia, periksa tempat penyimpanan dan hak akses.
 - Jika alat terlalu banyak, tempat yang perlu diperiksa bertambah dan menjadi beban.
 
-Cara menjalankan rapat dibahas di [artikel rapat online](/id/2026/12/09/iteration-107-home-office-communication/), sedangkan lingkungan suara dibahas di artikel headset.
+Cara menjalankan rapat dibahas di [artikel rapat online](/sns-affiliate-loop/id/2026/12/09/iteration-107-home-office-communication/), sedangkan lingkungan suara dibahas di artikel headset.
 
 ## Ringkasan
 

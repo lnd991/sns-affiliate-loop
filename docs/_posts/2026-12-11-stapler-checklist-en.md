@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
 ---
 
-When fastening documents together, you may consider a stapler. Before choosing, it is important to check the scope of documents to fasten and where you will keep it. For a way to bind documents, see the [binder check before buying](/en/2026/12/11/binder-checklist/), and for a way to trim documents, see the [paper cutter check before buying](/en/2026/12/11/paper-cutter-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When fastening documents together, you may consider a stapler. Before choosing, it is important to check the scope of documents to fasten and where you will keep it. For a way to bind documents, see the [binder check before buying](/sns-affiliate-loop/en/2026/12/11/binder-checklist/), and for a way to trim documents, see the [paper cutter check before buying](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

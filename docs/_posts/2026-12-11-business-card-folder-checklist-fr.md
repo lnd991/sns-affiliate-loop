@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
 ---
 
-Les cartes de visite reçues de vos partenaires méritent d'être classées pour être retrouvées plus tard. Lors du choix d'un porte-cartes, outre la taille des cartes et le nombre de rangées, décider à l'avance de l'ordre d'insertion facilite les choses. Pour sortir une carte rapidement, consultez aussi la [vérification avant achat d'un étui à cartes de visite](/fr/2026/12/11/business-card-case-checklist/), et pour conserver les documents ensemble, la [vérification avant achat d'un fichier de documents](/fr/2026/12/11/clear-file-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Les cartes de visite reçues de vos partenaires méritent d'être classées pour être retrouvées plus tard. Lors du choix d'un porte-cartes, outre la taille des cartes et le nombre de rangées, décider à l'avance de l'ordre d'insertion facilite les choses. Pour sortir une carte rapidement, consultez aussi la [vérification avant achat d'un étui à cartes de visite](/sns-affiliate-loop/fr/2026/12/11/business-card-case-checklist/), et pour conserver les documents ensemble, la [vérification avant achat d'un fichier de documents](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

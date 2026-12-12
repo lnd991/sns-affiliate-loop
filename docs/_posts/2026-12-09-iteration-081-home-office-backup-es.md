@@ -35,7 +35,7 @@ Para proteger los datos del PC utilizado en el teletrabajo, se ordenan los proce
 3. **Recuperación desde el Historial de archivos**
    - En «Configuración» → «Actualización y seguridad» → «Copia de seguridad» → «Historial de archivos», haga clic en «Restaurar archivos personales», seleccione los archivos necesarios desde el destino guardado y restáurelos.
 
-También puede consultar [la actualización y el mantenimiento del PC para el teletrabajo](/es/2026/12/09/iteration-079-home-office-pc-maintenance/) y [la organización de los cajones del escritorio](/es/2026/12/09/iteration-103-home-office-drawer-organization/).
+También puede consultar [la actualización y el mantenimiento del PC para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-079-home-office-pc-maintenance/) y [la organización de los cajones del escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Resumen
 

@@ -26,7 +26,7 @@ Dans le travail à domicile, y compris en télétravail et en activité secondai
 
 ## Coordination avec les périphériques
 
-- **Moniteur et périphériques** : organiser le bras de moniteur, le clavier, la souris et les autres périphériques qui influent directement sur l'efficacité du travail (voir aussi [Bras de moniteur en télétravail et ergonomie autour du bureau](/fr/2026/12/09/iteration-086-home-office-monitor-arm/), [Organisation des périphériques et choix d'un hub USB](/fr/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Moniteur et périphériques** : organiser le bras de moniteur, le clavier, la souris et les autres périphériques qui influent directement sur l'efficacité du travail (voir aussi [Bras de moniteur en télétravail et ergonomie autour du bureau](/sns-affiliate-loop/fr/2026/12/09/iteration-086-home-office-monitor-arm/), [Organisation des périphériques et choix d'un hub USB](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Gestion des câbles** : organiser les câbles en veillant à ne pas les débrancher ou les endommager accidentellement (voir aussi « Organisation des câbles en télétravail »).
 - **Gestion de l'alimentation** : appliquer rigoureusement la gestion de l'alimentation, par exemple en éteignant les appareils inutiles.
 

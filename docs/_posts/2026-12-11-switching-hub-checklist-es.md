@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 ---
 
-Si ha aumentado el número de equipos conectados por LAN por cable, puede plantearse introducir un conmutador de red. Antes de elegirlo, es importante comprobar el número de equipos que conectar y el lugar de colocación. Para preparar los cables, consulte también [Comprobaciones antes de instalar un cable LAN](/es/2026/12/11/lan-cable-checklist/) y, para organizar las conexiones, [Comprobaciones antes de instalar un concentrador USB-C](/es/2026/12/11/usb-c-hub-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si ha aumentado el número de equipos conectados por LAN por cable, puede plantearse introducir un conmutador de red. Antes de elegirlo, es importante comprobar el número de equipos que conectar y el lugar de colocación. Para preparar los cables, consulte también [Comprobaciones antes de instalar un cable LAN](/sns-affiliate-loop/es/2026/12/11/lan-cable-checklist/) y, para organizar las conexiones, [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

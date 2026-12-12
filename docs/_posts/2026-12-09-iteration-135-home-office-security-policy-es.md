@@ -20,7 +20,7 @@ Al trabajar desde casa aumentan las ocasiones en las que uno mismo debe encargar
 
 ## Seguridad en el trabajo desde casa
 
-- **Protección de datos**: se protegen adecuadamente los datos tratados en el trabajo desde casa y se evitan las fugas (véase también [gestión de datos en el teletrabajo](/es/2026/12/09/iteration-126-home-office-data/)).
+- **Protección de datos**: se protegen adecuadamente los datos tratados en el trabajo desde casa y se evitan las fugas (véase también [gestión de datos en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/)).
 - **Seguridad de red**: se garantiza la seguridad de la red (véase también la seguridad de red en el teletrabajo) y se realiza una comunicación segura.
 - **Seguridad de dispositivos**: se garantiza la seguridad de los dispositivos utilizados y se aplican medidas antivirus y actualizaciones.
 

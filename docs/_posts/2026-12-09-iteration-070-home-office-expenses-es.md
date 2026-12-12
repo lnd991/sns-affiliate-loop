@@ -38,7 +38,7 @@ El sistema de factura comenzó el 1 de octubre de 2023. Para aplicar la deducci�
 
 Los recibos y facturas, la fecha de compra, el uso y el fundamento del prorrateo se conservan en conjunto. Los bienes de pequeño importe comprados en efectivo también se registran de manera que puedan explicarse como de uso laboral. En lugar de ordenarlos de una vez antes de la declaración de la renta, se registran en el mes de la compra.
 
-Como referencia, véanse también [facturas y sistema de factura](/es/2026/12/09/iteration-071-invoice-practice/) y [gestión del tiempo de trabajo en el teletrabajo y prevención del trabajo prolongado](/es/2026/12/09/iteration-072-telework-work-hours/).
+Como referencia, véanse también [facturas y sistema de factura](/sns-affiliate-loop/es/2026/12/09/iteration-071-invoice-practice/) y [gestión del tiempo de trabajo en el teletrabajo y prevención del trabajo prolongado](/sns-affiliate-loop/es/2026/12/09/iteration-072-telework-work-hours/).
 
 ## Resumen
 

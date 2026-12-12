@@ -25,7 +25,7 @@ Antes de começar a usar, confirme os itens a seguir.
 | Backup | Se estão definidos os papéis entre os arquivos na nuvem e o backup no dispositivo |
 | Tratamento ao encerrar o contrato | Se está claro o procedimento para retirar ou excluir os dados quando o contrato for encerrado |
 
-Para o backup no dispositivo, consulte também o guia de backup e recuperação do PC no home office; para a gestão de todos os dados, consulte também [o guia de gestão de dados no home office](/pt-br/2026/12/09/iteration-126-home-office-data/).
+Para o backup no dispositivo, consulte também o guia de backup e recuperação do PC no home office; para a gestão de todos os dados, consulte também [o guia de gestão de dados no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/).
 
 ## Verificação durante a operação
 

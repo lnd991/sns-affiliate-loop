@@ -31,7 +31,7 @@ Durante le videoconferenze del lavoro da casa, come appare il viso e la chiarezz
 - **Uso del ring light**: montando un ring light attorno alla webcam si illumina tutto il viso con una luce uniforme. Se è presente la regolazione della luminosità, è possibile adattarla alla fascia oraria.
 - **Luminosità dello sfondo**: rendendo lo sfondo più scuro del viso, il viso risalta e si trasmette meglio all'interlocutore. Si regola con luci indirette o tende.
 
-A questo proposito, puoi consultare anche [come scegliere un headset per il lavoro da casa](/it/2026/12/09/iteration-098-home-office-headset/) e [scelta e manutenzione dei dispositivi per il lavoro da casa](/it/2026/12/09/iteration-138-home-office-device-maintenance/).
+A questo proposito, puoi consultare anche [come scegliere un headset per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-098-home-office-headset/) e [scelta e manutenzione dei dispositivi per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-138-home-office-device-maintenance/).
 
 ## Riepilogo
 

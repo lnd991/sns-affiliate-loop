@@ -14,13 +14,13 @@ Moving to working from home has removed the physical environmental restraints on
 
 ## Creating an environment for focus
 
-- **Minimizing your desk**: Place only what you use at the same time on your desk and store everything else (see also [Organizing peripherals and choosing a USB hub](/en/2026/12/09/iteration-105-home-office-peripherals/) and [Ergonomics accessories](/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). The fewer things on your desk, the less likely your attention will become unfocused.
+- **Minimizing your desk**: Place only what you use at the same time on your desk and store everything else (see also [Organizing peripherals and choosing a USB hub](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/) and [Ergonomics accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). The fewer things on your desk, the less likely your attention will become unfocused.
 - **Separating notifications**: During focus periods, temporarily block notifications and secure time for focused work. Organize the types and frequency of notifications.
-- **Visual separation**: Visually separating your work and private environments makes it easier to switch into focus (see also [Work-life balance when working from home](/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Visual separation**: Visually separating your work and private environments makes it easier to switch into focus (see also [Work-life balance when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Focus habits
 
-- **Pomodoro Technique**: Increase focus with a cycle of 25 minutes of work + 5 minutes of rest (see also [Time management when working from home](/en/2026/12/09/iteration-108-home-office-scheduling/)). You can switch focus in short units.
+- **Pomodoro Technique**: Increase focus with a cycle of 25 minutes of work + 5 minutes of rest (see also [Time management when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)). You can switch focus in short units.
 - **Immersing yourself in one task**: Stop multitasking and set aside time to focus on a single task. This prevents the decline in attention caused by switching between tasks.
 - **Setting regular focus time**: Block out time for focus every day and reserve it as a commitment in your schedule. Continuous focused time with a sense of accomplishment is important.
 - **Checking your environment for focus**: Before focusing, check your environment (lighting, noise, notifications) and arrange it so that nothing interferes with focus.
@@ -28,12 +28,12 @@ Moving to working from home has removed the physical environmental restraints on
 ## Putting multitasking prevention into practice
 
 - **Prioritizing tasks**: Separate the phases from brainstorming ideas to execution to support deep focus.
-- **Sharing focus time**: Share your focus periods with family or your partner and thoroughly keep the agreement not to interrupt work during that time (see also [Work-life balance when working from home](/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Sharing focus time**: Share your focus periods with family or your partner and thoroughly keep the agreement not to interrupt work during that time (see also [Work-life balance when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Setting up a self-companion**: Use self-control (for example, headphones and status displays) that puts you in "focus mode" during focus sessions.
 
 ## Recovery after focus
 
-- **Deep rest**: After long periods of focus, take appropriate breaks and exercise (see also [Stretching between desk work sessions](/en/2026/12/09/iteration-102-home-office-stretch/)) to reset your focus.
+- **Deep rest**: After long periods of focus, take appropriate breaks and exercise (see also [Stretching between desk work sessions](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/)) to reset your focus.
 - **Reflection**: Look back on the effect of your focus sessions and use that to improve your concentration.
 
 ## Summary

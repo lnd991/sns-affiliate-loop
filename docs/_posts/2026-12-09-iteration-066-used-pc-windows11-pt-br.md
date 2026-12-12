@@ -51,7 +51,7 @@ Quando chegar, primeiro aplique o Windows Update e crie a unidade de recuperaç�
 
 Também faça a gestão de senhas e a configuração de criptografia de disco antes de lidar com dados de trabalho. Se tirar fotos e guardar registros das condições de garantia e devolução antes de começar a configuração inicial, fica mais fácil verificar depois.
 
-Relacionado a isso, consulte também [a verificação de requisitos de PC para edição de vídeo](/pt-br/2026/12/09/iteration-074-video-edit-pc/) e [a atualização e manutenção do PC para trabalho em casa](/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/).
+Relacionado a isso, consulte também [a verificação de requisitos de PC para edição de vídeo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-074-video-edit-pc/) e [a atualização e manutenção do PC para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Resumo
 

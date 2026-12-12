@@ -20,9 +20,9 @@ Wer im Homeoffice oder im Nebenjob immer wieder neue Fähigkeiten lernt, schöpf
 
 ## Die Lerngewohnheit gestalten
 
-- **Regelmäßige Lernzeit sichern**: Reservieren Sie feste tägliche oder wöchentliche Zeiten für das Lernen. Richten Sie im Homeoffice eine konzentrierte Umgebung am Schreibtisch ein (siehe auch [Ergonomie-Zubehör](/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) und blocken Sie Zeit zum Lernen.
+- **Regelmäßige Lernzeit sichern**: Reservieren Sie feste tägliche oder wöchentliche Zeiten für das Lernen. Richten Sie im Homeoffice eine konzentrierte Umgebung am Schreibtisch ein (siehe auch [Ergonomie-Zubehör](/sns-affiliate-loop/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) und blocken Sie Zeit zum Lernen.
 - **Mit kleinen Gewohnheiten beginnen**: Starten Sie mit einem leicht umsetzbaren Umfang, etwa 15 Minuten pro Tag, und bauen Sie daraus eine dauerhafte Gewohnheit auf. Wichtig ist, nicht von der Motivation abhängig zu sein, sondern es als Gewohnheit aufrechtzuerhalten.
-- **Lernumgebung einrichten**: Schaffen Sie einen eigenen Lernplatz und die nötigen Hilfsmittel (siehe auch [Ergonomie-Zubehör](/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) und halten Sie eine Umgebung, in der Sie konzentriert lernen können.
+- **Lernumgebung einrichten**: Schaffen Sie einen eigenen Lernplatz und die nötigen Hilfsmittel (siehe auch [Ergonomie-Zubehör](/sns-affiliate-loop/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) und halten Sie eine Umgebung, in der Sie konzentriert lernen können.
 - **Rückblick und Aufzeichnung**: Notieren Sie Lerninhalte und Fortschritt und blicken Sie regelmäßig zurück. Das wirkt als Mechanismus für die Gewohnheitsbildung.
 
 ## Wirksame Lernmethoden

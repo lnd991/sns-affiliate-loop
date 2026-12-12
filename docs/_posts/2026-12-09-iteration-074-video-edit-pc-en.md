@@ -35,7 +35,7 @@ Before narrowing down your candidates, check the following in order:
 3. Estimate, according to the work involved, whether you need to go beyond the minimum requirements
 4. For a used PC, confirm the warranty and return terms, as well as compatibility, before buying
 
-See also [Home-office PC updates and maintenance](/en/2026/12/09/iteration-079-home-office-pc-maintenance/) and Before using a used PC for work.
+See also [Home-office PC updates and maintenance](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/) and Before using a used PC for work.
 
 ## Summary
 

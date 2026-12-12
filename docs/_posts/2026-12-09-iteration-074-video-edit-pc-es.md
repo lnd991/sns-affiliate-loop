@@ -35,7 +35,7 @@ Antes de reducir las opciones, se comprueba en el siguiente orden.
 3. Se estima si es necesario aumentar las especificaciones a partir de los requisitos mínimos, según el contenido del trabajo
 4. En el caso de un PC usado, antes de la compra se comprueban, además de la compatibilidad, las condiciones de garantía y devolución
 
-Como referencia relacionada, consulte también [Actualización y mantenimiento del PC para el teletrabajo](/es/2026/12/09/iteration-079-home-office-pc-maintenance/) y Antes de usar un PC usado para el trabajo.
+Como referencia relacionada, consulte también [Actualización y mantenimiento del PC para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-079-home-office-pc-maintenance/) y Antes de usar un PC usado para el trabajo.
 
 ## Resumen
 

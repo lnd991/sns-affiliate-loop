@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-モニター下のすき間に小物をまとめると、天板の手前を広く使えます。まずは、入れたい小物の高さと、モニター下端から天板までの高さを測っておきます。高さの考え方は[モニター台の導入前確認](/2026/12/11/monitor-riser-checklist/)、手前の整理は[デスク用トレーの導入前確認](/2026/12/11/desk-tray-checklist/)も参考にしてください。
+モニター下のすき間に小物をまとめると、天板の手前を広く使えます。まずは、入れたい小物の高さと、モニター下端から天板までの高さを測っておきます。高さの考え方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、手前の整理は[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

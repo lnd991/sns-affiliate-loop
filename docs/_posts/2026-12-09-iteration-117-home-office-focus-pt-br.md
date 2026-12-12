@@ -14,13 +14,13 @@ Com a migração para o trabalho em casa, deixou de existir a contenção da con
 
 ## Criar um ambiente para a concentração
 
-- **Minimizar a mesa**: deixe na mesa apenas o que for usar ao mesmo tempo e guarde o resto (veja também [Organização de periféricos e escolha de hub USB](/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e acessórios de ergonomia). Quanto menos coisas sobre a mesa, menos a atenção se torna dispersa.
+- **Minimizar a mesa**: deixe na mesa apenas o que for usar ao mesmo tempo e guarde o resto (veja também [Organização de periféricos e escolha de hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e acessórios de ergonomia). Quanto menos coisas sobre a mesa, menos a atenção se torna dispersa.
 - **Separar as notificações**: nos períodos de concentração, bloqueie temporariamente as notificações e garanta tempo para o trabalho focado. Organize os tipos e a frequência das notificações.
-- **Separação visual**: separar visualmente o ambiente de trabalho do pessoal torna a transição para a concentração mais suave (veja também [Equilíbrio entre vida profissional e pessoal no trabalho em casa](/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Separação visual**: separar visualmente o ambiente de trabalho do pessoal torna a transição para a concentração mais suave (veja também [Equilíbrio entre vida profissional e pessoal no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Hábitos de concentração
 
-- **Técnica Pomodoro**: o ciclo de 25 minutos de trabalho + 5 minutos de pausa aumenta a concentração (veja também [Gestão do tempo no trabalho em casa](/pt-br/2026/12/09/iteration-108-home-office-scheduling/)). É possível alternar a concentração em unidades curtas.
+- **Técnica Pomodoro**: o ciclo de 25 minutos de trabalho + 5 minutos de pausa aumenta a concentração (veja também [Gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)). É possível alternar a concentração em unidades curtas.
 - **Dedicação a uma tarefa**: abandone a multitarefa e reserve tempo para se concentrar em uma tarefa. Isso evita a queda de atenção causada pela troca de tarefas.
 - **Definir horários regulares de concentração**: todos os dias, bloqueie o tempo que pode usar para se concentrar e garanta-o na agenda. É importante uma concentração contínua com sensação de realização.
 - **Verificação do ambiente para a concentração**: antes de se concentrar, confira o ambiente (iluminação, ruído, notificações) e ajuste o que atrapalha.
@@ -28,12 +28,12 @@ Com a migração para o trabalho em casa, deixou de existir a contenção da con
 ## Práticas para evitar a multitarefa
 
 - **Priorização das tarefas**: avançar em fases separadas, da geração de ideias à execução, apoia a concentração profunda.
-- **Compartilhar o tempo de concentração**: compartilhe os períodos de concentração com a família ou o parceiro e mantenha o acordo de não interromper o trabalho nesse tempo (veja também [Equilíbrio entre vida profissional e pessoal no trabalho em casa](/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Compartilhar o tempo de concentração**: compartilhe os períodos de concentração com a família ou o parceiro e mantenha o acordo de não interromper o trabalho nesse tempo (veja também [Equilíbrio entre vida profissional e pessoal no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Configuração do «self-companion»**: durante as sessões de concentração, use o autocontrole para entrar no «modo de concentração» (fones de ouvido, exibição de status etc.).
 
 ## Recuperação após a concentração
 
-- **Descanso profundo**: após longos períodos de concentração, faça pausas e exercícios adequados (veja também [Alongamento nas pausas do trabalho na mesa](/pt-br/2026/12/09/iteration-102-home-office-stretch/)) e reinicie a concentração.
+- **Descanso profundo**: após longos períodos de concentração, faça pausas e exercícios adequados (veja também [Alongamento nas pausas do trabalho na mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-102-home-office-stretch/)) e reinicie a concentração.
 - **Revisão**: reveja o efeito das sessões de concentração e use isso para melhorar a concentração.
 
 ## Resumo

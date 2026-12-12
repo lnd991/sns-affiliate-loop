@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B2%B9%E6%80%A7%E3%83%9E%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-書類や道具に印を付けるために、油性マーカーの導入を検討することがあります。選ぶ前に、印を付ける物の範囲と置き場所を確認しておくことが大切です。関連する確認は[蛍光ペンの導入前確認](/2026/12/11/highlighter-checklist/)や[ボールペンの導入前確認](/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
+書類や道具に印を付けるために、油性マーカーの導入を検討することがあります。選ぶ前に、印を付ける物の範囲と置き場所を確認しておくことが大切です。関連する確認は[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)や[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

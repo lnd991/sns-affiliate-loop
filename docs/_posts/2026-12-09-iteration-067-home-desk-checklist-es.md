@@ -40,7 +40,7 @@ Antes de empezar a trabajar, revise la luminosidad de la superficie de trabajo y
 
 La guía indica que, por ejemplo, cuando se utiliza constantemente una pantalla o un teclado durante 4 horas o más al día, se requiere que el empleador realice un examen de salud sobre el trabajo con equipos informáticos. Si su forma de trabajar entra en ese caso, confírmelo con su empleador o con quien le contrata. Si el dolor en los ojos o en los hombros persiste, consulte a una institución médica en lugar de decidirlo por su cuenta.
 
-También puede consultar [la silla para el teletrabajo](/es/2026/12/09/iteration-077-home-office-chair/) y la concentración en el teletrabajo.
+También puede consultar [la silla para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-077-home-office-chair/) y la concentración en el teletrabajo.
 
 ## Resumen
 

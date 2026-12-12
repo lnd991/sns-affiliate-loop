@@ -20,9 +20,9 @@ Continuar aprendendo novas habilidades no trabalho remoto e nas atividades paral
 
 ## Desenho do hábito de aprendizado
 
-- **Garantir tempo regular de estudo**: Reserve tempo diário ou semanal fixo para o aprendizado. No trabalho remoto, organize um ambiente de concentração na mesa ([acessórios ergonômicos](/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) também) e bloqueie períodos dedicados ao estudo.
+- **Garantir tempo regular de estudo**: Reserve tempo diário ou semanal fixo para o aprendizado. No trabalho remoto, organize um ambiente de concentração na mesa ([acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) também) e bloqueie períodos dedicados ao estudo.
 - **Começar por um hábito pequeno**: Comece por um volume fácil de iniciar, como 15 minutos por dia, e acumule em um hábito sustentável. É importante manter como hábito, sem depender da motivação.
-- **Preparar o ambiente de aprendizado**: Prepare um espaço e ferramentas dedicados ao estudo ([acessórios ergonômicos](/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) também) e mantenha um ambiente em que se possa aprender com concentração.
+- **Preparar o ambiente de aprendizado**: Prepare um espaço e ferramentas dedicados ao estudo ([acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) também) e mantenha um ambiente em que se possa aprender com concentração.
 - **Revisão e registro**: Registre o conteúdo aprendido e o progresso, e revise periodicamente. Isso é eficaz como mecanismo de criação de hábito.
 
 ## Métodos eficazes de aprendizado

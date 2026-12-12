@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
 ---
 
-When standing documents upright to store them beside your desk, you may consider a file box. Before choosing, it is important to check the scope of documents to stand and the depth of the box. For a way to separate documents, see the clear file check before buying, and for a way to stand documents and read them, see the [file stand check before buying](/en/2026/12/11/file-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When standing documents upright to store them beside your desk, you may consider a file box. Before choosing, it is important to check the scope of documents to stand and the depth of the box. For a way to separate documents, see the clear file check before buying, and for a way to stand documents and read them, see the [file stand check before buying](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

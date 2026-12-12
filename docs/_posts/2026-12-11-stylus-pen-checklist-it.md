@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 ---
 
-Se usi un tablet per prendere appunti o lavorare, può capitare di valutare l'acquisto di una penna stylus. Prima della scelta è importante controllare le indicazioni sui dispositivi compatibili e le modalità di ricarica. Per la preparazione del tablet consulta anche i [controlli prima dell'acquisto di un tablet](/it/2026/12/11/tablet-checklist/), e per la disposizione sul posto di lavoro l'articolo sui [controlli prima di acquistare un supporto per libri](/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se usi un tablet per prendere appunti o lavorare, può capitare di valutare l'acquisto di una penna stylus. Prima della scelta è importante controllare le indicazioni sui dispositivi compatibili e le modalità di ricarica. Per la preparazione del tablet consulta anche i [controlli prima dell'acquisto di un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/), e per la disposizione sul posto di lavoro l'articolo sui [controlli prima di acquistare un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Punti da verificare prima dell'acquisto
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
 ---
 
-If cables become scattered on your desk, you may consider introducing a cable holder. Before choosing one, it is important to check the range of cables to secure and the location. For charging-related placement, see [Charging station before you buy](/en/2026/12/11/charging-station-checklist/), and for choosing cables, see [USB-C cable before you buy](/en/2026/12/11/usb-c-cable-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If cables become scattered on your desk, you may consider introducing a cable holder. Before choosing one, it is important to check the range of cables to secure and the location. For charging-related placement, see [Charging station before you buy](/sns-affiliate-loop/en/2026/12/11/charging-station-checklist/), and for choosing cables, see [USB-C cable before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

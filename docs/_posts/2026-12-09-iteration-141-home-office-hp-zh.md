@@ -49,4 +49,4 @@ image: /assets/img/post-141.svg
 ## 参考资料
 
 - 日本消费者厅“景品表示法”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-10)
-- 日本厚生劳动省“副业・兼业”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (确认日期: 2026-12-10)
+- 日本厚生劳动省“副业、兼业”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (确认日期: 2026-12-10)

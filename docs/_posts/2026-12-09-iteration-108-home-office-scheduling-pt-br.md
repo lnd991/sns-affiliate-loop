@@ -35,7 +35,7 @@ Como formas de dividir o tempo, há, por exemplo, trabalhar 25 minutos e descans
 - Reduzir o som ao redor com fones de ouvido ou headset
 - Quando houver uma interrupção, anotar e tratar no próximo intervalo
 
-Para organizar a mesa, consulte também o artigo sobre organização da mesa; para as pausas, consulte também o artigo sobre [alongamentos](/pt-br/2026/12/09/iteration-102-home-office-stretch/).
+Para organizar a mesa, consulte também o artigo sobre organização da mesa; para as pausas, consulte também o artigo sobre [alongamentos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Registrar e revisar
 

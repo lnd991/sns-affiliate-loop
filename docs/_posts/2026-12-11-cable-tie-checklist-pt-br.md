@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
 ---
 
-Ao agrupar os cabos atrás da mesa, pode-se considerar a introdução de abraçadeiras. Antes de escolher, é importante confirmar o escopo dos cabos a agrupar e como escolher o comprimento. Para saber como fixar os cabos, consulte também a [confirmação antes de introduzir o organizador de cabos](/pt-br/2026/12/11/cable-holder-checklist/); para guardar os cabos, consulte também a [confirmação antes de introduzir a caixa de cabos](/pt-br/2026/12/11/cable-box-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao agrupar os cabos atrás da mesa, pode-se considerar a introdução de abraçadeiras. Antes de escolher, é importante confirmar o escopo dos cabos a agrupar e como escolher o comprimento. Para saber como fixar os cabos, consulte também a [confirmação antes de introduzir o organizador de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-holder-checklist/); para guardar os cabos, consulte também a [confirmação antes de introduzir a caixa de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-box-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

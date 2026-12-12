@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-345.svg
 ---
 
-Keeping documents together in one file and lining them up on a shelf makes them easier to find when you need them. With a document file, how easy it is to take documents in and out day to day depends on whether the fastener type and the way you remove documents suit you. Once you know how many documents you'll store, check beforehand the steps for opening and closing the fastener and the direction for inserting and removing documents. Related checks are also collected in the flat file buying guide and the [case file buying guide](/en/2026/12/11/case-file-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+Keeping documents together in one file and lining them up on a shelf makes them easier to find when you need them. With a document file, how easy it is to take documents in and out day to day depends on whether the fastener type and the way you remove documents suit you. Once you know how many documents you'll store, check beforehand the steps for opening and closing the fastener and the direction for inserting and removing documents. Related checks are also collected in the flat file buying guide and the [case file buying guide](/sns-affiliate-loop/en/2026/12/11/case-file-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

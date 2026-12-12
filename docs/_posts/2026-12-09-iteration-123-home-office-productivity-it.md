@@ -15,13 +15,13 @@ Nel lavoro da casa e nell'attività secondaria, per conciliare produttività e q
 ## Basi della progettazione del lavoro
 
 - **Definizione di obiettivi chiari**: rendere chiaro l'obiettivo di ogni attività e definire con precisione il risultato. Obiettivi ambigui portano a cali di produttività e qualità.
-- **Pianificazione realistica**: fare piani realistici considerando tempo e risorse. Piani troppo ambiziosi portano a cali di qualità e a esaurimento (vedi anche la [gestione del tempo nel lavoro da casa](/it/2026/12/09/iteration-108-home-office-scheduling/) e la [gestione delle informazioni e della conoscenza nel lavoro da casa](/it/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Pianificazione realistica**: fare piani realistici considerando tempo e risorse. Piani troppo ambiziosi portano a cali di qualità e a esaurimento (vedi anche la [gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/) e la [gestione delle informazioni e della conoscenza nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Definizione delle priorità**: dare priorità alle attività importanti e gestire adeguatamente quelle urgenti ma non importanti.
 
 ## Migliorare la produttività
 
 - **Ambiente per la concentrazione**: preparare un ambiente di concentrazione e raggiungere una concentrazione profonda (vedi anche la concentrazione nel lavoro da casa e la progettazione complessiva dell'ambiente di lavoro da casa).
-- **Gestione del tempo**: usare la tecnica del pomodoro e il time blocking per aumentare la produttività (vedi anche la [gestione del tempo nel lavoro da casa](/it/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Gestione del tempo**: usare la tecnica del pomodoro e il time blocking per aumentare la produttività (vedi anche la [gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Eliminare le attività inutili**: eliminare riunioni, conferme e pratiche inutili e dedicare tempo alle attività essenziali.
 
 ## Garantire la qualità
@@ -33,7 +33,7 @@ Nel lavoro da casa e nell'attività secondaria, per conciliare produttività e q
 ## Integrazione con l'ambiente di lavoro da casa
 
 - **Ambiente e progettazione del lavoro**: integrare l'ambiente di casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) e la progettazione del lavoro per conciliare produttività e qualità.
-- **Informazioni e conoscenza**: gestire le conoscenze ottenute dal lavoro (vedi anche la [gestione delle informazioni e della conoscenza nel lavoro da casa](/it/2026/12/09/iteration-121-home-office-knowledge/)) e collegarle a riutilizzo e miglioramento.
+- **Informazioni e conoscenza**: gestire le conoscenze ottenute dal lavoro (vedi anche la [gestione delle informazioni e della conoscenza nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-121-home-office-knowledge/)) e collegarle a riutilizzo e miglioramento.
 
 ## Riepilogo
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
 ---
 
-Se usi una tavoletta per disegnare o per inserire testo, è importante verificare in anticipo i dispositivi compatibili e il metodo di connessione. Prima di scegliere in base ai dispositivi che usi, controlla anche i [controlli prima di acquistare un tablet](/it/2026/12/11/tablet-checklist/) e i controlli prima di acquistare una penna stilo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se usi una tavoletta per disegnare o per inserire testo, è importante verificare in anticipo i dispositivi compatibili e il metodo di connessione. Prima di scegliere in base ai dispositivi che usi, controlla anche i [controlli prima di acquistare un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/) e i controlli prima di acquistare una penna stilo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Punti da verificare prima dell'acquisto
 

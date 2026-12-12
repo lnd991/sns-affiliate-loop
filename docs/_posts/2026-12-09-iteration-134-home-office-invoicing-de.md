@@ -20,7 +20,7 @@ Wenn die Geschäfte in einer Nebentätigkeit zunehmen, geraten die Zuordnung von
 
 ## Methoden der Zahlungsverwaltung
 
-- **Zahlungsplan**: Verwalten Sie den Zahlungsplan und planen Sie die Liquidität (siehe auch den Artikel über [Einnahmen-Ausgaben-Verwaltung und Finanzplanung bei Nebentätigkeit](/de/2026/12/09/iteration-120-home-office-finance/)).
+- **Zahlungsplan**: Verwalten Sie den Zahlungsplan und planen Sie die Liquidität (siehe auch den Artikel über [Einnahmen-Ausgaben-Verwaltung und Finanzplanung bei Nebentätigkeit](/sns-affiliate-loop/de/2026/12/09/iteration-120-home-office-finance/)).
 - **Wahl des Zahlungsmittels**: Wählen Sie das Zahlungsmittel und berücksichtigen Sie Gebühren und Zeitpunkt.
 - **Zahlungsbestätigung**: Bestätigen Sie Zahlungseingänge und klären Sie offene Posten frühzeitig.
 

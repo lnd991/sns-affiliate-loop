@@ -36,7 +36,7 @@ Nelle riunioni online del lavoro da casa, il modo in cui il messaggio arriva cam
 
 ## Test prima della riunione
 
-Subito prima della riunione, verificare la voce con la funzione di registrazione o con una chiamata di prova. Se è difficile da ascoltare, rivedere in ordine la distanza dal microfono, il volume di input e le impostazioni di soppressione del rumore. Per l'organizzazione delle periferiche consulta anche [l'articolo sulle periferiche](/it/2026/12/09/iteration-105-home-office-peripherals/), e per come condurre la riunione [l'articolo sulle riunioni online](/it/2026/12/09/iteration-107-home-office-communication/).
+Subito prima della riunione, verificare la voce con la funzione di registrazione o con una chiamata di prova. Se è difficile da ascoltare, rivedere in ordine la distanza dal microfono, il volume di input e le impostazioni di soppressione del rumore. Per l'organizzazione delle periferiche consulta anche [l'articolo sulle periferiche](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/), e per come condurre la riunione [l'articolo sulle riunioni online](/sns-affiliate-loop/it/2026/12/09/iteration-107-home-office-communication/).
 
 ## Riepilogo
 

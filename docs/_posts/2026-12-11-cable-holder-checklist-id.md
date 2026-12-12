@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
 ---
 
-Jika kabel berserakan di atas meja, Anda mungkin mempertimbangkan penggunaan penahan kabel. Sebelum memilih, penting untuk memeriksa cakupan kabel yang akan diikat dan lokasinya. Untuk penataan di sekitar pengisian daya, lihat juga pemeriksaan sebelum memakai stasiun pengisian daya; untuk memilih kabel, lihat juga [Pemeriksaan sebelum memakai kabel USB-C](/id/2026/12/11/usb-c-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika kabel berserakan di atas meja, Anda mungkin mempertimbangkan penggunaan penahan kabel. Sebelum memilih, penting untuk memeriksa cakupan kabel yang akan diikat dan lokasinya. Untuk penataan di sekitar pengisian daya, lihat juga pemeriksaan sebelum memakai stasiun pengisian daya; untuk memilih kabel, lihat juga [Pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memasang
 

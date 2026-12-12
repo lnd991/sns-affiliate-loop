@@ -16,7 +16,7 @@ Per acquisire nuove competenze continuando il lavoro da casa e le attività seco
 
 - **Definizione degli obiettivi**: decidere concretamente cosa si vuole imparare e entro quando.
 - **Definizione delle priorità**: imparare per primi le competenze direttamente collegate al lavoro da casa.
-- **Distribuzione del tempo**: assicurare il tempo di studio settimanale e creare un piano sostenibile (vedi anche [Gestione del tempo per il lavoro da casa](/it/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Distribuzione del tempo**: assicurare il tempo di studio settimanale e creare un piano sostenibile (vedi anche [Gestione del tempo per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Metodi per migliorare le competenze
 
@@ -27,8 +27,8 @@ Per acquisire nuove competenze continuando il lavoro da casa e le attività seco
 ## Preparare l'ambiente di apprendimento
 
 - **Un luogo in cui concentrarsi**: assicurare uno spazio dedicato allo studio e un ambiente che favorisca la concentrazione (vedi anche la progettazione complessiva dell'ambiente di lavoro per il lavoro da casa).
-- **Dispositivi e strumenti**: preparare i dispositivi e il software necessari per lo studio (vedi anche [Scelta e cura dei dispositivi per il lavoro da casa](/it/2026/12/09/iteration-138-home-office-device-maintenance/)).
-- **Registrazione e riflessione**: registrare e organizzare i contenuti studiati per poterli rivedere in seguito (vedi anche [Gestione delle informazioni e della conoscenza per il lavoro da casa](/it/2026/12/09/iteration-121-home-office-knowledge/) e [Gestione dei dati per il lavoro da casa](/it/2026/12/09/iteration-126-home-office-data/)).
+- **Dispositivi e strumenti**: preparare i dispositivi e il software necessari per lo studio (vedi anche [Scelta e cura dei dispositivi per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-138-home-office-device-maintenance/)).
+- **Registrazione e riflessione**: registrare e organizzare i contenuti studiati per poterli rivedere in seguito (vedi anche [Gestione delle informazioni e della conoscenza per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-121-home-office-knowledge/) e [Gestione dei dati per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/)).
 
 ## Registro di apprendimento da rivedere ogni settimana
 

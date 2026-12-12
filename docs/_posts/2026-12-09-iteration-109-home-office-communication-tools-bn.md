@@ -44,7 +44,7 @@ image: /assets/img/post-109.svg
 - গোপনীয় তথ্য নিয়ে কাজ করলে সংরক্ষণের স্থান ও প্রবেশাধিকার যাচাই করুন।
 - টুল বেশি বাড়ালে যাচাই করার জায়গা বেড়ে বোঝা হয়।
 
-সভা পরিচালনার পদ্ধতি [অনলাইন মিটিংয়ের নিবন্ধ](/bn/2026/12/09/iteration-107-home-office-communication/), অডিও পরিবেশের জন্য [হেডসেটের নিবন্ধ](/bn/2026/12/09/iteration-098-home-office-headset/)ও দেখুন।
+সভা পরিচালনার পদ্ধতি [অনলাইন মিটিংয়ের নিবন্ধ](/sns-affiliate-loop/bn/2026/12/09/iteration-107-home-office-communication/), অডিও পরিবেশের জন্য [হেডসেটের নিবন্ধ](/sns-affiliate-loop/bn/2026/12/09/iteration-098-home-office-headset/)ও দেখুন।
 
 ## সারসংক্ষেপ
 

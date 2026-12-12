@@ -21,13 +21,13 @@ Dans le travail à domicile, y compris dans le cadre d'une activité secondaire,
 ## Pratique de la collaboration à distance
 
 - **Des réunions régulières** : tenir régulièrement des réunions en ligne et partager l'avancement et les sujets en cours (voir aussi Comment mener une réunion en ligne).
-- **Le partage de fichiers et de documents** : unifier le stockage en cloud et la gestion documentaire pour fluidifier le partage de fichiers (voir aussi [Gestion des données en télétravail](/fr/2026/12/09/iteration-126-home-office-data/)).
-- **La gestion des tâches** : utiliser des outils de gestion de projet ou de tâches pour rendre les tâches et les délais visibles (voir aussi [Gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Le partage de fichiers et de documents** : unifier le stockage en cloud et la gestion documentaire pour fluidifier le partage de fichiers (voir aussi [Gestion des données en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-126-home-office-data/)).
+- **La gestion des tâches** : utiliser des outils de gestion de projet ou de tâches pour rendre les tâches et les délais visibles (voir aussi [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Intégration de l'environnement à domicile et de la collaboration en équipe
 
 - **Environnement à domicile et collaboration** : intégrer l'environnement à domicile (voir aussi Conception globale de l'environnement de travail à domicile) et la collaboration en équipe pour soutenir le travail collaboratif.
-- **Gestion du temps et collaboration** : intégrer la gestion du temps (voir aussi [Gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/)) et la collaboration pour réaliser une collaboration efficace.
+- **Gestion du temps et collaboration** : intégrer la gestion du temps (voir aussi [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)) et la collaboration pour réaliser une collaboration efficace.
 
 ## Résumé
 

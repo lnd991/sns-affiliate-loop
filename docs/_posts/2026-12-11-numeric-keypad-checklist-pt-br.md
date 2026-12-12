@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
 ---
 
-Quando há muito trabalho de entrada de números, você pode considerar a introdução de um teclado numérico. Antes de escolher, é importante confirmar a disposição das teclas e o método de conexão. Para a conferência de valores, veja também a [verificação antes de introduzir uma calculadora](/pt-br/2026/12/11/calculator-checklist/); para a escolha de dispositivos de entrada, veja também mouse e teclado para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando há muito trabalho de entrada de números, você pode considerar a introdução de um teclado numérico. Antes de escolher, é importante confirmar a disposição das teclas e o método de conexão. Para a conferência de valores, veja também a [verificação antes de introduzir uma calculadora](/sns-affiliate-loop/pt-br/2026/12/11/calculator-checklist/); para a escolha de dispositivos de entrada, veja também mouse e teclado para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

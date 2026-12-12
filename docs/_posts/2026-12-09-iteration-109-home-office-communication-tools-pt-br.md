@@ -44,7 +44,7 @@ No trabalho em casa, contato, reuniões, compartilhamento de arquivos e gestão 
 - Ao lidar com informações confidenciais, confirme o local de armazenamento e as permissões de acesso.
 - Ter ferramentas demais aumenta os lugares a verificar e vira um fardo.
 
-Para saber como conduzir reuniões, consulte também o [artigo sobre reuniões online](/pt-br/2026/12/09/iteration-107-home-office-communication/); para o ambiente de áudio, o artigo sobre headset.
+Para saber como conduzir reuniões, consulte também o [artigo sobre reuniões online](/sns-affiliate-loop/pt-br/2026/12/09/iteration-107-home-office-communication/); para o ambiente de áudio, o artigo sobre headset.
 
 ## Resumo
 

@@ -46,7 +46,7 @@ Memeriksa langkah pencegahan dalam urutan lima area berikut akan mengurangi kemu
 
 Periksa juga apakah perangkat lunak keamanan sudah terpasang, dan pertimbangkan pemasangannya jika belum ada. Jangan berhenti setelah satu kali pemeriksaan; biasakan memeriksa ulang setiap kali perangkat atau perangkat lunak diganti.
 
-Terkait hal ini, pencegahan phishing saat bekerja dari rumah dan [mengatur keamanan Wi-Fi rumah](/id/2026/12/09/iteration-073-home-wifi-security/) juga bisa dijadikan rujukan.
+Terkait hal ini, pencegahan phishing saat bekerja dari rumah dan [mengatur keamanan Wi-Fi rumah](/sns-affiliate-loop/id/2026/12/09/iteration-073-home-wifi-security/) juga bisa dijadikan rujukan.
 
 ## Ringkasan
 

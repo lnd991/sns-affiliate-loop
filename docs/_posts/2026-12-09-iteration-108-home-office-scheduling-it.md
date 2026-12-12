@@ -35,7 +35,7 @@ Tra i metodi per scandire il tempo ci sono, ad esempio, lavorare 25 minuti e rip
 - Attenuare i rumori intorno con auricolari o cuffie con microfono
 - Quando arriva un'interruzione, annotarla intanto su un foglio e gestirla a un punto di pausa
 
-Per l'ordine della scrivania consulta anche l'articolo sull'organizzazione della scrivania, e per come prendere le pause [l'articolo sullo stretching](/it/2026/12/09/iteration-102-home-office-stretch/).
+Per l'ordine della scrivania consulta anche l'articolo sull'organizzazione della scrivania, e per come prendere le pause [l'articolo sullo stretching](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Annotare e rivedere
 

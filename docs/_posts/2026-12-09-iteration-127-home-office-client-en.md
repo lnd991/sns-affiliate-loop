@@ -27,7 +27,7 @@ When handling clients from home, records of contact and confirmation tend to rem
 ## Integrating client handling with the home environment
 
 - **Home environment and handling**: Integrate your home environment (see also the overall design of the working environment for remote work) with client communication to build a relationship of trust.
-- **Time management and handling**: Integrate time management (see also [time management for remote work](/en/2026/12/09/iteration-108-home-office-scheduling/)) with client handling to keep a balance.
+- **Time management and handling**: Integrate time management (see also [time management for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) with client handling to keep a balance.
 
 ## A record table for contact
 

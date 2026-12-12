@@ -41,7 +41,7 @@ Les points de vérification selon la technique sont les suivants.
 | Fraude au support technique | Contact usurpant l'identité d'un support technique | Le moyen de contact est-il officiel ? Ne croyez pas aveuglément le numéro affiché à l'écran |
 | Fraude en un clic | Facturation usurpant l'identité de frais d'utilisation, etc. | Vérifiez sur votre page personnelle officielle si le contenu facturé correspond à votre situation contractuelle |
 
-À titre complémentaire, consultez aussi [Mesures de sécurité de l'information pour le télétravail](/fr/2026/12/09/iteration-075-home-office-security/) et [configurer la sécurité du Wi-Fi à domicile](/fr/2026/12/09/iteration-073-home-wifi-security/).
+À titre complémentaire, consultez aussi [Mesures de sécurité de l'information pour le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-075-home-office-security/) et [configurer la sécurité du Wi-Fi à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Résumé
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
 ---
 
-Saat menggunakan ponsel cerdas atau tablet di luar rumah, Anda mungkin mempertimbangkan memakai power bank. Sebelum memilih, penting untuk memeriksa cara membaca kapasitas, terminal yang dipakai untuk mengisi daya, dan kemudahan membawanya. Untuk memeriksa lingkungan koneksi, lihat juga [Pemeriksaan sebelum memakai hub USB-C](/id/2026/12/11/usb-c-hub-checklist/); untuk meninjau cara meletakkan perangkat, lihat juga [Pemeriksaan sebelum memakai penyangga ponsel](/id/2026/12/11/smartphone-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggunakan ponsel cerdas atau tablet di luar rumah, Anda mungkin mempertimbangkan memakai power bank. Sebelum memilih, penting untuk memeriksa cara membaca kapasitas, terminal yang dipakai untuk mengisi daya, dan kemudahan membawanya. Untuk memeriksa lingkungan koneksi, lihat juga [Pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk meninjau cara meletakkan perangkat, lihat juga [Pemeriksaan sebelum memakai penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memakai
 

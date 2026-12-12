@@ -43,7 +43,7 @@ Les difficultés à entendre proviennent principalement des quatre causes suivan
 
 ## Vérifiez votre propre audio
 
-Commencez par vérifier que votre voix est correctement captée. Utilisez la fonction de test audio de l'application de réunion ou une fonction d'enregistrement pour enregistrer brièvement votre voix et la réécouter. Vérifiez si le compteur de volume réagit et si votre voix se coupe. Avec un microphone, le volume varie fortement selon la distance à la bouche et l'orientation. Pour un casque ou un microphone-cravate proche de la bouche, déplacer légèrement sa position peut suffire à améliorer le son. Le choix de l'équipement lui-même est également abordé dans l'[article sur le casque](/fr/2026/12/09/iteration-098-home-office-headset/), mais vérifiez d'abord la position et la connexion de l'équipement dont vous disposez déjà.
+Commencez par vérifier que votre voix est correctement captée. Utilisez la fonction de test audio de l'application de réunion ou une fonction d'enregistrement pour enregistrer brièvement votre voix et la réécouter. Vérifiez si le compteur de volume réagit et si votre voix se coupe. Avec un microphone, le volume varie fortement selon la distance à la bouche et l'orientation. Pour un casque ou un microphone-cravate proche de la bouche, déplacer légèrement sa position peut suffire à améliorer le son. Le choix de l'équipement lui-même est également abordé dans l'[article sur le casque](/sns-affiliate-loop/fr/2026/12/09/iteration-098-home-office-headset/), mais vérifiez d'abord la position et la connexion de l'équipement dont vous disposez déjà.
 
 ## Examinez le son de la pièce
 
@@ -51,11 +51,11 @@ Si l'écho de la voix vous gêne, l'environnement de la pièce joue aussi un rô
 
 ## Isoler la connexion et le branchement
 
-Pour des symptômes tels qu'une voix qui se coupe ou arrive en retard, envisagez aussi le côté de la connexion. Arrêter la vidéo et ne garder que l'audio permet de voir, selon que le son se stabilise, si la charge de la connexion est en cause. Avec une connexion sans fil, la distance au routeur et la présence d'obstacles jouent également. Pour une réunion importante, passer à une connexion filaire lorsque c'est possible est aussi une option. La vérification des appareils de connexion est également abordée dans l'[article sur la webcam](/fr/2026/12/09/iteration-092-home-office-webcam/), mais pour un problème audio, pensez d'abord à séparer l'entrée et la connexion.
+Pour des symptômes tels qu'une voix qui se coupe ou arrive en retard, envisagez aussi le côté de la connexion. Arrêter la vidéo et ne garder que l'audio permet de voir, selon que le son se stabilise, si la charge de la connexion est en cause. Avec une connexion sans fil, la distance au routeur et la présence d'obstacles jouent également. Pour une réunion importante, passer à une connexion filaire lorsque c'est possible est aussi une option. La vérification des appareils de connexion est également abordée dans l'[article sur la webcam](/sns-affiliate-loop/fr/2026/12/09/iteration-092-home-office-webcam/), mais pour un problème audio, pensez d'abord à séparer l'entrée et la connexion.
 
 ## Une vérification en 30 secondes avant la réunion
 
-Juste avant la réunion, vérifiez seulement ces trois points : que votre microphone n'est pas resté en sourdine, que les écouteurs ou le casque sont branchés sur le bon appareil, et que les sons inutiles tels que les sons de notification ne sont pas réglés pour passer. Les problèmes audio proviennent souvent d'un mauvais choix d'appareil ou d'un oubli de réactiver le son plutôt que d'une panne d'équipement, de sorte que cette seule vérification suffit parfois à les éviter. Pour une vue d'ensemble des outils de réunion, consultez aussi l'[article sur les outils de communication](/fr/2026/12/09/iteration-109-home-office-communication-tools/).
+Juste avant la réunion, vérifiez seulement ces trois points : que votre microphone n'est pas resté en sourdine, que les écouteurs ou le casque sont branchés sur le bon appareil, et que les sons inutiles tels que les sons de notification ne sont pas réglés pour passer. Les problèmes audio proviennent souvent d'un mauvais choix d'appareil ou d'un oubli de réactiver le son plutôt que d'une panne d'équipement, de sorte que cette seule vérification suffit parfois à les éviter. Pour une vue d'ensemble des outils de réunion, consultez aussi l'[article sur les outils de communication](/sns-affiliate-loop/fr/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Résumé
 

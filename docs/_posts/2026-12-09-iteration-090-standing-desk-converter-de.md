@@ -35,7 +35,7 @@ Ein Steh-Schreibtisch-Konverter ist ein Gerät, das Sie auf den vorhandenen Schr
 - Sorgen Sie auf rutschigen Böden dafür, dass das Gerät nicht verrutscht
 - Wenn Sie Schwindel oder Schmerzen verspüren, setzen Sie sich sofort hin und ruhen Sie sich aus
 
-Die Wirkung von Arbeit im Stehen ist individuell unterschiedlich. Sie können die Sitzzeit je nach Verfassung auch großzügiger gestalten. Ergänzend sind auch die Hinweise zu Schreibtischhöhe und Haltung sowie zum Dehnen hilfreich – zum Dehnen lesen Sie den Artikel [Dehnen zwischen den Deskarbeiten](/de/2026/12/09/iteration-102-home-office-stretch/).
+Die Wirkung von Arbeit im Stehen ist individuell unterschiedlich. Sie können die Sitzzeit je nach Verfassung auch großzügiger gestalten. Ergänzend sind auch die Hinweise zu Schreibtischhöhe und Haltung sowie zum Dehnen hilfreich – zum Dehnen lesen Sie den Artikel [Dehnen zwischen den Deskarbeiten](/sns-affiliate-loop/de/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Checks vor der Einführung
 

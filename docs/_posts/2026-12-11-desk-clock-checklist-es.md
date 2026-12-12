@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
 ---
 
-Si quiere consultar la hora desde el escritorio, puede plantearse instalar un reloj de escritorio. Antes de elegirlo, es importante comprobar la ubicación y la visibilidad de la hora. Para la disposición sobre el escritorio, consulte también «Organización del escritorio para el teletrabajo» y, para el lugar donde colocar las notas, [Comprobaciones antes de instalar una pizarra de escritorio](/es/2026/12/11/desk-whiteboard-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere consultar la hora desde el escritorio, puede plantearse instalar un reloj de escritorio. Antes de elegirlo, es importante comprobar la ubicación y la visibilidad de la hora. Para la disposición sobre el escritorio, consulte también «Organización del escritorio para el teletrabajo» y, para el lugar donde colocar las notas, [Comprobaciones antes de instalar una pizarra de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

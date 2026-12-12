@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
 affiliate_advertiser: "ナイセンクラウド"
 ---
 
-業務電話の番号を、場所を問わず利用できる仕組みとしてクラウドPBXが使われます。導入する前に、利用する番号と内線の範囲、発着信の流れを確認しておくことが大切です。電話の受け方は[転送電話の利用手順](/2026/12/11/phone-forwarding-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
+業務電話の番号を、場所を問わず利用できる仕組みとしてクラウドPBXが使われます。導入する前に、利用する番号と内線の範囲、発着信の流れを確認しておくことが大切です。電話の受け方は[転送電話の利用手順](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 
 ## 導入前の確認項目
 

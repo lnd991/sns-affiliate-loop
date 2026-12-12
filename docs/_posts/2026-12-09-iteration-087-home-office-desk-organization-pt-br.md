@@ -36,7 +36,7 @@ Sobre a mesa, deixe apenas o que é necessário para a tarefa atual. Quando a ta
 - **Estojos divisórios**: separam itens miúdos, como clipes e cabos.
 - **Etiquetas**: identificar o conteúdo reduz o tempo de busca.
 
-Em vez de comprar organizadores antes, meça o tamanho do que será guardado e depois escolha: assim você evita acumular itens desnecessários. A organização de gavetas é tratada em detalhe no [artigo sobre organização de gavetas](/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/), e a organização dos periféricos, no [artigo sobre periféricos](/pt-br/2026/12/09/iteration-105-home-office-peripherals/).
+Em vez de comprar organizadores antes, meça o tamanho do que será guardado e depois escolha: assim você evita acumular itens desnecessários. A organização de gavetas é tratada em detalhe no [artigo sobre organização de gavetas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/), e a organização dos periféricos, no [artigo sobre periféricos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Manter a organização
 

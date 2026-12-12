@@ -40,7 +40,7 @@ Prüfen Sie vor Arbeitsbeginn die Helligkeit von Arbeitsfläche und Display sowi
 
 Laut Leitlinie ist eine arbeitsmedizinische Untersuchung für die Arbeit mit Informationsgeräten durch den Arbeitgeber erforderlich, wenn Sie beispielsweise täglich mindestens vier Stunden durchgehend mit Display und Tastatur arbeiten. Trifft das auf Sie zu, fragen Sie bei Ihrem Arbeitgeber oder Auftraggeber nach. Halten Schmerzen an Augen oder Schultern an, wenden Sie sich an eine medizinische Einrichtung, statt selbst zu entscheiden.
 
-Verwandt dazu lesen Sie auch die Checks zum [Stuhl für die Arbeit von zu Hause](/de/2026/12/09/iteration-077-home-office-chair/) und den Artikel zur [Konzentration bei der Arbeit von zu Hause](/de/2026/12/09/iteration-117-home-office-focus/).
+Verwandt dazu lesen Sie auch die Checks zum [Stuhl für die Arbeit von zu Hause](/sns-affiliate-loop/de/2026/12/09/iteration-077-home-office-chair/) und den Artikel zur [Konzentration bei der Arbeit von zu Hause](/sns-affiliate-loop/de/2026/12/09/iteration-117-home-office-focus/).
 
 ## Zusammenfassung
 

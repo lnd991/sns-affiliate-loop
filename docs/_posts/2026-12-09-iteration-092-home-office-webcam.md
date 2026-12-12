@@ -32,7 +32,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - **リングライトの活用**: ウェブカメラ周りにリングライトを取り付けると、均一な光量で顔全体を照らせます。明るさ調整機能があると、時間帯に合わせた調整が可能です。
 - **背景の明るさ**: 顔よりも背景を暗めにすると、顔が浮き立ち相手に伝わりやすくなります。間接照明やカーテンで調整します。
 
-関連して、[在宅ワークのヘッドセット選び](/2026/12/09/iteration-098-home-office-headset/)や[在宅ワークのデバイス選定と手入れ](/2026/12/09/iteration-138-home-office-device-maintenance/)も参考にしてください。
+関連して、[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)や[在宅ワークのデバイス選定と手入れ](/sns-affiliate-loop/2026/12/09/iteration-138-home-office-device-maintenance/)も参考にしてください。
 
 ## まとめ
 

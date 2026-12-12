@@ -36,7 +36,7 @@ Sulla scrivania lasciare solo ciò che serve all'attività in corso. Quando l'at
 - **Contenitori divisori**: separano oggetti piccoli come clip e cavi.
 - **Etichette**: indicando il contenuto si riduce il tempo di ricerca.
 
-Anziché acquistare prima gli accessori, misurare le dimensioni degli oggetti da riporre e poi sceglierli, così si evitano acquisti superflui. Per l'organizzazione dei cassetti si veda [l'articolo sulla gestione dei cassetti](/it/2026/12/09/iteration-103-home-office-drawer-organization/), e per quella delle periferiche [l'articolo sulle periferiche](/it/2026/12/09/iteration-105-home-office-peripherals/).
+Anziché acquistare prima gli accessori, misurare le dimensioni degli oggetti da riporre e poi sceglierli, così si evitano acquisti superflui. Per l'organizzazione dei cassetti si veda [l'articolo sulla gestione dei cassetti](/sns-affiliate-loop/it/2026/12/09/iteration-103-home-office-drawer-organization/), e per quella delle periferiche [l'articolo sulle periferiche](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Mantenere l'ordine
 

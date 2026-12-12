@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BF%AE%E6%AD%A3%E3%83%86%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-書き間違えた字を消すとき、修正テープは乾かさずに直せるのが特徴です。テープの幅と直す範囲が合っているかで、はみ出しにくさが変わります。インクで直す方法は[修正液の導入前確認](/2026/12/11/correction-fluid-checklist/)、書く道具は[ボールペンの導入前確認](/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
+書き間違えた字を消すとき、修正テープは乾かさずに直せるのが特徴です。テープの幅と直す範囲が合っているかで、はみ出しにくさが変わります。インクで直す方法は[修正液の導入前確認](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/)、書く道具は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

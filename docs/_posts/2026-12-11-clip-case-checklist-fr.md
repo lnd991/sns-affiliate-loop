@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-301.svg
 ---
 
-Lorsque vous regroupez vos trombones, vous pouvez envisager un boîtier à trombones. Avant de choisir, il est important de vérifier l'étendue des trombones à ranger et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'une trousse à stylos](/fr/2026/12/11/pen-case-checklist/) et la [vérification avant achat d'un plateau de bureau](/fr/2026/12/11/desk-tray-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous regroupez vos trombones, vous pouvez envisager un boîtier à trombones. Avant de choisir, il est important de vérifier l'étendue des trombones à ranger et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'une trousse à stylos](/sns-affiliate-loop/fr/2026/12/11/pen-case-checklist/) et la [vérification avant achat d'un plateau de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-tray-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

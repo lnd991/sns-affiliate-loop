@@ -55,7 +55,7 @@ affiliate_advertiser: "とくとくBB光 mini"
 - **設定の引き継ぎ忘れ**: ルーターの設定（Wi-Fi名・パスワード）を新プロバイダに引き継げず、初期設定からやり直す羽目になる。事前に現在のルーター設定を画面 capture またはメモで控えておく。
 - **IPアドレス変更による接続不具合**: 固定IPを利用していた場合、VPNや社内システムが接続できなくなる。IP変更の連絡漏れや設定不備が原因。事業者変更の手続き完了後に、必ず接続テストを行う。
 
-関連して、[在宅ワークの電源とコンセント](/2026/12/09/iteration-083-home-office-power/)や[在宅ワークの情報セキュリティ対策](/2026/12/09/iteration-075-home-office-security/)も参考にしてください。
+関連して、[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)や[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)も参考にしてください。
 
 ## まとめ
 

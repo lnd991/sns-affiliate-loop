@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
 ---
 
-Si vous avez besoin d'une connexion Internet en déplacement ou pendant vos trajets, vous pouvez envisager l'installation d'un routeur Wi-Fi mobile. Avant de choisir, il est important de vérifier le contenu du contrat et le lieu d'utilisation. Pour la recharge des appareils transportés, reportez-vous également à la vérification avant l'installation d'une batterie de secours mobile, et pour les appareils munis d'un écran, à la [vérification avant l'installation d'une tablette](/fr/2026/12/11/tablet-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous avez besoin d'une connexion Internet en déplacement ou pendant vos trajets, vous pouvez envisager l'installation d'un routeur Wi-Fi mobile. Avant de choisir, il est important de vérifier le contenu du contrat et le lieu d'utilisation. Pour la recharge des appareils transportés, reportez-vous également à la vérification avant l'installation d'une batterie de secours mobile, et pour les appareils munis d'un écran, à la [vérification avant l'installation d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

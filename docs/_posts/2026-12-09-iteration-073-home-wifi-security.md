@@ -40,7 +40,7 @@ image: /assets/img/post-073.svg
 
 公衆Wi-Fiを使うときは、アクセスポイントとHTTPS通信の確認を優先し、ファイル共有機能の解除も見直します。
 
-関連して、[在宅ワークの情報セキュリティ対策](/2026/12/09/iteration-075-home-office-security/)や[在宅ワークのフィッシング対策](/2026/12/09/iteration-076-home-office-fraud/)も参考にしてください。
+関連して、[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)や[在宅ワークのフィッシング対策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/)も参考にしてください。
 
 ## まとめ
 

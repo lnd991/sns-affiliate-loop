@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%AD%90%E8%BE%9E%E6%9B%
 affiliate_advertiser: "Amazon"
 ---
 
-学習や仕事で言葉を調べる場合、電子辞書の導入を検討することがあります。選ぶ前に、調べる言葉の範囲と置き場所を確認しておくことが大切です。学習の進め方は[在宅ワークと副業の学習習慣](/2026/12/09/iteration-114-home-office-learning/)、置く環境の整え方は[ブックスタンドの導入前確認](/2026/12/11/book-stand-checklist/)も参考にしてください。
+学習や仕事で言葉を調べる場合、電子辞書の導入を検討することがあります。選ぶ前に、調べる言葉の範囲と置き場所を確認しておくことが大切です。学習の進め方は[在宅ワークと副業の学習習慣](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、置く環境の整え方は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

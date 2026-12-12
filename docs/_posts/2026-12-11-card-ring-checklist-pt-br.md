@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
 ---
 
-Ao agrupar cartões para levar com você, uma opção é reuni-los num anel. Antes de comprar, confira se o diâmetro do anel combina com o tamanho dos furos dos cartões que deseja agrupar. Para guardar clipes e objetos pequenos, consulte também a [confirmação antes de introduzir o estojo de clipes](/pt-br/2026/12/11/clip-case-checklist/); para prender maços de papel, a [confirmação antes de introduzir o clipe de encadernação](/pt-br/2026/12/11/binder-clip-checklist/) mostra um modo diferente de agrupar. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao agrupar cartões para levar com você, uma opção é reuni-los num anel. Antes de comprar, confira se o diâmetro do anel combina com o tamanho dos furos dos cartões que deseja agrupar. Para guardar clipes e objetos pequenos, consulte também a [confirmação antes de introduzir o estojo de clipes](/sns-affiliate-loop/pt-br/2026/12/11/clip-case-checklist/); para prender maços de papel, a [confirmação antes de introduzir o clipe de encadernação](/sns-affiliate-loop/pt-br/2026/12/11/binder-clip-checklist/) mostra um modo diferente de agrupar. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

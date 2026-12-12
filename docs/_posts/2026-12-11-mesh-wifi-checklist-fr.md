@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
 ---
 
-Si vous souhaitez revoir votre environnement de communication à domicile ou au travail, vous pouvez envisager l'installation d'un réseau Wi-Fi maillé. Avant de choisir, il est important de vérifier l'emplacement et les appareils à connecter. Pour le raccordement des périphériques, consultez les points à vérifier avant d'installer un commutateur réseau, et pour le moyen de communication en déplacement, consultez aussi les [points à vérifier avant d'installer un routeur Wi-Fi mobile](/fr/2026/12/11/mobile-wifi-router-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez revoir votre environnement de communication à domicile ou au travail, vous pouvez envisager l'installation d'un réseau Wi-Fi maillé. Avant de choisir, il est important de vérifier l'emplacement et les appareils à connecter. Pour le raccordement des périphériques, consultez les points à vérifier avant d'installer un commutateur réseau, et pour le moyen de communication en déplacement, consultez aussi les [points à vérifier avant d'installer un routeur Wi-Fi mobile](/sns-affiliate-loop/fr/2026/12/11/mobile-wifi-router-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

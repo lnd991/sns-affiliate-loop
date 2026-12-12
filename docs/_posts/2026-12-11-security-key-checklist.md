@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-ログイン時に別の確認方法を加える場合、セキュリティキーの導入を検討することがあります。選ぶ前に、対応するサービスと接続する方法を確認しておくことが大切です。機器の保護は[ノートPC用ロックの導入前確認](/2026/12/11/laptop-lock-checklist/)、画面の確認は[ウェブカメラカバーの導入前確認](/2026/12/11/webcam-cover-checklist/)も参考にしてください。
+ログイン時に別の確認方法を加える場合、セキュリティキーの導入を検討することがあります。選ぶ前に、対応するサービスと接続する方法を確認しておくことが大切です。機器の保護は[ノートPC用ロックの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/)、画面の確認は[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%83%A2%E3%82%B9%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-メモスタンドの導入を検討するときは、選ぶ前に、立てるメモの範囲と置き場所を確認しておきます。関連する確認は[付箋の導入前確認](/2026/12/11/sticky-notes-checklist/)や[デスク用ホワイトボードの導入前確認](/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
+メモスタンドの導入を検討するときは、選ぶ前に、立てるメモの範囲と置き場所を確認しておきます。関連する確認は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)や[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

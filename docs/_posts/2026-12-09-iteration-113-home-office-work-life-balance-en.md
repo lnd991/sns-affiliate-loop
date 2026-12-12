@@ -26,14 +26,14 @@ As home-based work becomes established, the boundary between work and private li
 
 ## Making sure breaks and private time are protected
 
-- **Making breaks certain**: Establish the habit of leaving your desk at lunch, during short breaks, and when you finish work. Do this together with tidying your desk (see also [Desk drawer organization](/en/2026/12/09/iteration-103-home-office-drawer-organization/)) and protecting break time.
+- **Making breaks certain**: Establish the habit of leaving your desk at lunch, during short breaks, and when you finish work. Do this together with tidying your desk (see also [Desk drawer organization](/sns-affiliate-loop/en/2026/12/09/iteration-103-home-office-drawer-organization/)) and protecting break time.
 - **Asynchronous communication**: With family and your team, use synchronous and asynchronous communication as the situation requires, so that communication does not interfere with work.
 - **Time for hobbies and self-development**: Secure time outside work for hobbies, exercise, and self-development to improve your quality of life. Get enough sleep and rest too, and keep a clear rhythm between work and rest.
 
 ## Balancing a side job with your main job
 
 - **Budgeting time**: If you have both a main job and a side job, estimate a time budget in advance and establish a switching routine.
-- **Limiting side-job hours**: Keep side work to days off and free time, so it does not eat into your main-job hours. Also consider separating your work environment (see also [Ergonomic accessories](/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) between your side job and your main job.
+- **Limiting side-job hours**: Keep side work to days off and free time, so it does not eat into your main-job hours. Also consider separating your work environment (see also [Ergonomic accessories](/sns-affiliate-loop/en/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) between your side job and your main job.
 - **Opportunities to review**: Periodically review how you divide time between work, a side job, and private life, and adjust if the load is becoming unbalanced.
 
 ## Summary

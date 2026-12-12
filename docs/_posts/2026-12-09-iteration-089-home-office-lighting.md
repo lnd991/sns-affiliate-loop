@@ -42,7 +42,7 @@ affiliate_advertiser: "PC WRAP"
 
 照明を整えても、長時間の連続作業は疲れにつながります。20分ごとに20秒程度、遠くを見る休憩を入れると、目の緊張を切り替えやすくなります。まばたきが減らないように意識することも大切です。目の疲れや痛みが続く場合は、照明だけで判断せず、医療機関に相談します。
 
-関連して、[ブルーライトと眼のケア](/2026/12/09/iteration-099-home-office-blue-light/)や[デスク高さと姿勢](/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+関連して、[ブルーライトと眼のケア](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/)や[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
 ## まとめ
 

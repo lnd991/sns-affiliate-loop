@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
 ---
 
-If you are considering introducing an electronic memo pad, it is important to check where you write and how to erase before choosing one. For writing on your desk, see Desk whiteboard pre-purchase check; for working on a large screen, see also [Tablet pre-purchase check](/en/2026/12/11/tablet-checklist/). Checking placement and size together will make it easier to choose. This English edition does not carry the Japanese edition's affiliate link.
+If you are considering introducing an electronic memo pad, it is important to check where you write and how to erase before choosing one. For writing on your desk, see Desk whiteboard pre-purchase check; for working on a large screen, see also [Tablet pre-purchase check](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/). Checking placement and size together will make it easier to choose. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

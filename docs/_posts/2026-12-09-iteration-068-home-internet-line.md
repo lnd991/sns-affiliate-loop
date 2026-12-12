@@ -44,7 +44,7 @@ NTT東日本の申込ページでは、利用する住所で提供可能かを�
 - 現在の回線の解約条件
 - 使用するPCのLAN規格
 
-関連して、[在宅ワークの光回線乗り換えと事務手続き](/2026/12/09/iteration-082-home-office-line-switch/)や[在宅ワークの情報セキュリティ対策](/2026/12/09/iteration-075-home-office-security/)も参考にしてください。
+関連して、[在宅ワークの光回線乗り換えと事務手続き](/sns-affiliate-loop/2026/12/09/iteration-082-home-office-line-switch/)や[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)も参考にしてください。
 
 ## まとめ
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 ---
 
-Wenn Sie Etiketten erstellen und Dinge damit organisieren möchten, kann die Anschaffung eines Labeldruckers infrage kommen. Vor der Auswahl ist es wichtig, die zu bedruckenden Materialien und die Bandarten zu prüfen. Zur Organisation rund um den Schreibtisch lesen Sie auch den Artikel über die Schreibtischorganisation bei der Arbeit von zu Hause, zur Ordnung von Papierkram auch die [Checks vor der Anschaffung eines Aktenvernichters](/de/2026/12/11/shredder-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Etiketten erstellen und Dinge damit organisieren möchten, kann die Anschaffung eines Labeldruckers infrage kommen. Vor der Auswahl ist es wichtig, die zu bedruckenden Materialien und die Bandarten zu prüfen. Zur Organisation rund um den Schreibtisch lesen Sie auch den Artikel über die Schreibtischorganisation bei der Arbeit von zu Hause, zur Ordnung von Papierkram auch die [Checks vor der Anschaffung eines Aktenvernichters](/sns-affiliate-loop/de/2026/12/11/shredder-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

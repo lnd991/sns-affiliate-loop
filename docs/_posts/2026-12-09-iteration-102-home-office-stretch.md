@@ -40,7 +40,7 @@ affiliate_advertiser: "PC WRAP"
 - めまいやふらつきを感じたら、座って休む
 - 症状が続く場合は、自己判断せず医療機関に相談する
 
-長時間の座位そのものを見直す場合は、[スタンディングデスクコンバーター](/2026/12/09/iteration-090-standing-desk-converter/)や[デスク高さと姿勢](/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+長時間の座位そのものを見直す場合は、[スタンディングデスクコンバーター](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)や[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
 ## まとめ
 

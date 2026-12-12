@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
 ---
 
-Per un piccolo incontro o una riunione può capitare di usare uno spazio in affitto. Prima di prenotare, verificare il numero di persone, gli orari e le attrezzature rende più semplice prepararsi il giorno stesso. Per l'uso di una sala riunioni consulta anche le verifiche prima di usare un [ufficio in affitto e una sala riunioni](/it/2026/12/11/rental-office-meeting-checklist/), e per i preparativi legati all'indirizzo le verifiche prima di usare un ufficio virtuale. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Per un piccolo incontro o una riunione può capitare di usare uno spazio in affitto. Prima di prenotare, verificare il numero di persone, gli orari e le attrezzature rende più semplice prepararsi il giorno stesso. Per l'uso di una sala riunioni consulta anche le verifiche prima di usare un [ufficio in affitto e una sala riunioni](/sns-affiliate-loop/it/2026/12/11/rental-office-meeting-checklist/), e per i preparativi legati all'indirizzo le verifiche prima di usare un ufficio virtuale. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Voci da verificare prima dell'uso
 

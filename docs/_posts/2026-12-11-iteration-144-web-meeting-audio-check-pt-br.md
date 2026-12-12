@@ -43,7 +43,7 @@ Quando você sente que está «difícil de ouvir» em uma reunião online, a cau
 
 ## Confira a sua voz
 
-Primeiro, confirme se a sua voz está sendo captada corretamente. Grave um trecho curto da sua voz com a função de teste de áudio ou de gravação do aplicativo de reunião e reproduza. Veja se o medidor de volume reage e se a voz não falha. No microfone, o volume muda muito conforme a distância e a direção em relação à boca. Em aparelhos próximos da boca, como headset ou microfone de lapela, às vezes basta mudar um pouco a posição para melhorar. Para a escolha do equipamento em si, o [artigo sobre headsets](/pt-br/2026/12/09/iteration-098-home-office-headset/) também ajuda, mas primeiro confira a posição e a conexão do aparelho que você já tem.
+Primeiro, confirme se a sua voz está sendo captada corretamente. Grave um trecho curto da sua voz com a função de teste de áudio ou de gravação do aplicativo de reunião e reproduza. Veja se o medidor de volume reage e se a voz não falha. No microfone, o volume muda muito conforme a distância e a direção em relação à boca. Em aparelhos próximos da boca, como headset ou microfone de lapela, às vezes basta mudar um pouco a posição para melhorar. Para a escolha do equipamento em si, o [artigo sobre headsets](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/) também ajuda, mas primeiro confira a posição e a conexão do aparelho que você já tem.
 
 ## Revise o som da sala
 
@@ -51,11 +51,11 @@ Se o eco da voz incomoda, o ambiente da sala também influencia. Em salas fechad
 
 ## Isolar a conexão e o link
 
-Para sintomas como voz que falha ou chega atrasada, considere também a possibilidade de ser a conexão. Desligar o vídeo e usar só o áudio ajuda a ver, pela estabilidade, o efeito da carga na conexão. Em conexão sem fio, a distância até o roteador e a presença de obstáculos também influenciam. Em reuniões importantes, trocar para conexão cabeada, quando possível, também é uma opção. A verificação dos equipamentos conectados é comentada no [artigo sobre webcams](/pt-br/2026/12/09/iteration-092-home-office-webcam/), mas em problemas de áudio pense primeiro em separar entrada e conexão.
+Para sintomas como voz que falha ou chega atrasada, considere também a possibilidade de ser a conexão. Desligar o vídeo e usar só o áudio ajuda a ver, pela estabilidade, o efeito da carga na conexão. Em conexão sem fio, a distância até o roteador e a presença de obstáculos também influenciam. Em reuniões importantes, trocar para conexão cabeada, quando possível, também é uma opção. A verificação dos equipamentos conectados é comentada no [artigo sobre webcams](/sns-affiliate-loop/pt-br/2026/12/09/iteration-092-home-office-webcam/), mas em problemas de áudio pense primeiro em separar entrada e conexão.
 
 ## Uma checagem de 30 segundos antes da reunião
 
-Pouco antes da reunião, verifique apenas estes três pontos: se o microfone não ficou mudo, se o destino de conexão dos fones ou do headset está selecionado corretamente e se os ajustes não deixam entrar sons indesejados, como notificações. Problemas de áudio costumam vir mais de escolha errada ou esquecimento do mudo do que de defeito no equipamento, então essa checagem às vezes já resolve. Para uma visão geral das ferramentas de reunião, consulte também o [artigo sobre ferramentas de comunicação](/pt-br/2026/12/09/iteration-109-home-office-communication-tools/).
+Pouco antes da reunião, verifique apenas estes três pontos: se o microfone não ficou mudo, se o destino de conexão dos fones ou do headset está selecionado corretamente e se os ajustes não deixam entrar sons indesejados, como notificações. Problemas de áudio costumam vir mais de escolha errada ou esquecimento do mudo do que de defeito no equipamento, então essa checagem às vezes já resolve. Para uma visão geral das ferramentas de reunião, consulte também o [artigo sobre ferramentas de comunicação](/sns-affiliate-loop/pt-br/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Resumo
 

@@ -35,7 +35,7 @@ Non si può affermare con certezza che il filtro per la luce blu prevenga l'affa
 - Orientare la lampada da scrivania in modo che la luce non si rifletta direttamente sullo schermo
 - Non oscurare troppo la stanza, per ridurre il contrasto tra luce e schermo
 
-Per il ragionamento sull'illuminazione consulta anche l'[articolo sull'illuminazione della scrivania](/it/2026/12/09/iteration-089-home-office-lighting/); per la postura e l'altezza dello schermo vedi anche [altezza della scrivania e postura](/it/2026/12/09/iteration-106-home-office-posture/).
+Per il ragionamento sull'illuminazione consulta anche l'[articolo sull'illuminazione della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-089-home-office-lighting/); per la postura e l'altezza dello schermo vedi anche [altezza della scrivania e postura](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/).
 
 ## Punti di attenzione
 

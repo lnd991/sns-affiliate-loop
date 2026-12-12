@@ -27,7 +27,7 @@ Antes de conectar, confirme os itens a seguir.
 | Conexão automática | A configuração está definida para ativar a VPN automaticamente ao conectar ao Wi-Fi |
 | Velocidade de comunicação | Com a VPN conectada e desconectada, não há prejuízo a reuniões ou transferência de arquivos |
 
-Ao usar Wi-Fi público, confirme se o ponto de acesso é o correto e utilize também a comunicação HTTPS. Sobre as configurações do próprio Wi-Fi, consulte também [Configurar a segurança do Wi-Fi doméstico](/pt-br/2026/12/09/iteration-073-home-wifi-security/).
+Ao usar Wi-Fi público, confirme se o ponto de acesso é o correto e utilize também a comunicação HTTPS. Sobre as configurações do próprio Wi-Fi, consulte também [Configurar a segurança do Wi-Fi doméstico](/sns-affiliate-loop/pt-br/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Isolamento em caso de problema
 

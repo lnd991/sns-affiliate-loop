@@ -36,7 +36,7 @@ image: /assets/img/post-087.svg
 - **小分类收纳盒**：对回形针和线缆等细小物品进行分类。
 - **标签**：贴上能看清内容物的标签，可以减少寻找时间。
 
-不要先买收纳工具，而是量好要收纳物品的尺寸再挑选，这样不会增加多余物品。抽屉的整理在[抽屉整理的文章](/zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/)中详细介绍，外围设备的整理在[外围设备的文章](/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)中详细介绍。
+不要先买收纳工具，而是量好要收纳物品的尺寸再挑选，这样不会增加多余物品。抽屉的整理在[抽屉整理的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/)中详细介绍，外围设备的整理在[外围设备的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)中详细介绍。
 
 ## 维持整理状态
 

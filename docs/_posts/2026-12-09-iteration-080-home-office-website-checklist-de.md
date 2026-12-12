@@ -36,7 +36,7 @@ Wenn Sie die Erstellung beauftragen, klären Sie vorab die Lieferergebnisse (Sei
 
 Vor der Veröffentlichung prüfen Sie Kontaktdaten, defekte Links, Darstellungsfehler und die Darstellung auf dem Smartphone; nach der Veröffentlichung legen Sie Aktualisierung und Wartung der Informationen fest. Auch wenn Sie selbst erstellen, prüfen Sie Rechtehinweise und Nutzungsbefugnisse und übernehmen keine Texte, Bilder oder Materialien ohne Berechtigung.
 
-Im Zusammenhang damit lesen Sie auch den Artikel zu Rechnungen und dem Rechnungssystem sowie den Artikel zur [HP-Erstellung im Nebenberuf und zu Kundenakquise-Seiten](/de/2026/12/09/iteration-141-home-office-hp/).
+Im Zusammenhang damit lesen Sie auch den Artikel zu Rechnungen und dem Rechnungssystem sowie den Artikel zur [HP-Erstellung im Nebenberuf und zu Kundenakquise-Seiten](/sns-affiliate-loop/de/2026/12/09/iteration-141-home-office-hp/).
 
 ## Zusammenfassung
 

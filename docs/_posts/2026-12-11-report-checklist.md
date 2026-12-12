@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-調べた結果を短くまとめて伝えるとき、報告書の構成が決まっていると読み手が迷いません。結論を先に置くか、根拠を後に置くかを先に決めておくと書きやすくなります。会議の記録は[議事録の導入前確認](/2026/12/11/minutes-checklist/)、提案の形は[提案書の導入前確認](/2026/12/11/proposal-checklist/)も参考にしてください。
+調べた結果を短くまとめて伝えるとき、報告書の構成が決まっていると読み手が迷いません。結論を先に置くか、根拠を後に置くかを先に決めておくと書きやすくなります。会議の記録は[議事録の導入前確認](/sns-affiliate-loop/2026/12/11/minutes-checklist/)、提案の形は[提案書の導入前確認](/sns-affiliate-loop/2026/12/11/proposal-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

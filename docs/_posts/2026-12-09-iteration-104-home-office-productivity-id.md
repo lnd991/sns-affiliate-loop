@@ -29,7 +29,7 @@ Saat bekerja dari rumah, batas antara mulainya dan selesainya kerja sering menja
 ## Setelah selesai bekerja
 
 - **Tinjau kemajuan**: tuliskan apa yang selesai, apa yang tersisa, dan apa yang ditunda ke hari berikutnya.
-- **Kembalikan meja**: letakkan alat tulis dan dokumen yang dipakai kembali ke tempatnya. Cara menggunakan laci dibahas di [artikel tentang merapikan laci](/id/2026/12/09/iteration-103-home-office-drawer-organization/).
+- **Kembalikan meja**: letakkan alat tulis dan dokumen yang dipakai kembali ke tempatnya. Cara menggunakan laci dibahas di [artikel tentang merapikan laci](/sns-affiliate-loop/id/2026/12/09/iteration-103-home-office-drawer-organization/).
 - **Tentukan pekerjaan pertama besok**: dengan menentukan satu hal untuk dimulai, keesokan paginya Anda bisa lebih cepat mulai.
 - **Matikan mode kerja**: lakukan peregangan ringan atau jalan kaki untuk membuat batas antara kerja dan kehidupan.
 

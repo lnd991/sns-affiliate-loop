@@ -20,14 +20,14 @@ Na produção de conteúdo de um trabalho paralelo, mais do que o volume publica
 
 ## Formas de publicar conteúdo
 
-- **Blog e artigos**: publicar informação útil em blogs e artigos para atrair leitores (veja também [marketing para trabalhos paralelos em casa](/pt-br/2026/12/09/iteration-128-home-office-marketing/)).
+- **Blog e artigos**: publicar informação útil em blogs e artigos para atrair leitores (veja também [marketing para trabalhos paralelos em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-128-home-office-marketing/)).
 - **Redes sociais**: usar as redes sociais para disseminar informação e conquistar fãs e clientes.
 - **Newsletter por e-mail**: manter o relacionamento com clientes atuais e potenciais por meio de uma newsletter.
 
 ## Integração do ambiente de casa com o marketing de conteúdo
 
 - **Ambiente de casa e produção de conteúdo**: integrar o ambiente de trabalho em casa (veja também o planejamento geral do ambiente de trabalho remoto) com o marketing de conteúdo para apoiar a produção.
-- **Gestão de tempo e produção de conteúdo**: integrar a gestão de tempo (veja também [gestão de tempo para trabalhar em casa](/pt-br/2026/12/09/iteration-108-home-office-scheduling/)) com a produção de conteúdo para tornar a atividade sustentável.
+- **Gestão de tempo e produção de conteúdo**: integrar a gestão de tempo (veja também [gestão de tempo para trabalhar em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)) com a produção de conteúdo para tornar a atividade sustentável.
 
 ## Estruturando temas e atualizações
 

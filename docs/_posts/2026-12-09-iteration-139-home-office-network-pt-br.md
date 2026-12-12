@@ -15,7 +15,7 @@ No trabalho remoto, um problema na conexão leva diretamente à interrupção do
 ## Critérios para escolher a conexão
 
 - **Velocidade e estabilidade**: Garanta a velocidade necessária para videochamadas e transferência de arquivos e dê prioridade à estabilidade da conexão.
-- **Troca ou mudança de operadora**: Se a conexão atual é instável, considere mudar de plano ou de operadora (veja também [4 pontos para verificar antes de contratar fibra óptica em casa](/pt-br/2026/12/09/iteration-068-home-internet-line/) e «Troca de fibra óptica e procedimentos administrativos no trabalho remoto»).
+- **Troca ou mudança de operadora**: Se a conexão atual é instável, considere mudar de plano ou de operadora (veja também [4 pontos para verificar antes de contratar fibra óptica em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/) e «Troca de fibra óptica e procedimentos administrativos no trabalho remoto»).
 - **Uso de cabo e wireless**: Use LAN com cabo para tarefas importantes e Wi-Fi para dispositivos móveis.
 
 ## Preparação do ambiente Wi-Fi
@@ -28,7 +28,7 @@ No trabalho remoto, um problema na conexão leva diretamente à interrupção do
 
 - **Senha do Wi-Fi**: Defina uma senha forte e altere-a periodicamente.
 - **Rede de convidados**: Separe uma rede de convidados para dispositivos de visitantes.
-- **Atualização do firmware**: Mantenha o firmware do roteador atualizado e trate as vulnerabilidades (veja também [Segurança de rede no trabalho remoto](/pt-br/2026/12/09/iteration-116-home-office-network-security/)).
+- **Atualização do firmware**: Mantenha o firmware do roteador atualizado e trate as vulnerabilidades (veja também [Segurança de rede no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Triagem por sintoma
 

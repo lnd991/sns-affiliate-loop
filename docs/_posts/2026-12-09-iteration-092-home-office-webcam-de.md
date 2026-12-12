@@ -31,7 +31,7 @@ Bei Videokonferenzen in der Heimarbeit beeinflussen die Darstellung des Gesichts
 - **Ringlicht nutzen**: Ein Ringlicht um die Webcam beleuchtet mit gleichmäßiger Lichtmenge das ganze Gesicht. Eine Helligkeitsregelung erlaubt die Anpassung an die Tageszeit.
 - **Helligkeit des Hintergrunds**: Ist der Hintergrund dunkler als das Gesicht, tritt das Gesicht hervor und ist für das Gegenüber besser erkennbar. Regulieren Sie dies mit indirektem Licht oder Vorhängen.
 
-Ergänzend sind auch Artikel zur [Auswahl eines Headsets für die Heimarbeit](/de/2026/12/09/iteration-098-home-office-headset/) und zur [Auswahl und Pflege von Geräten für die Heimarbeit](/de/2026/12/09/iteration-138-home-office-device-maintenance/) hilfreich.
+Ergänzend sind auch Artikel zur [Auswahl eines Headsets für die Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-098-home-office-headset/) und zur [Auswahl und Pflege von Geräten für die Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-138-home-office-device-maintenance/) hilfreich.
 
 ## Zusammenfassung
 

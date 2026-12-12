@@ -31,7 +31,7 @@ Nas videochamadas do trabalho em casa, a forma como o rosto aparece e a clareza 
 - **Uso de ring light**: Ao instalar uma ring light ao redor da webcam, é possível iluminar todo o rosto com luz uniforme. Com a função de ajuste de brilho, é possível ajustar conforme o horário.
 - **Brilho do fundo**: Deixar o fundo mais escuro do que o rosto faz o rosto se destacar e facilita a compreensão pelo interlocutor. Ajuste com iluminação indireta ou cortinas.
 
-Relacionado a isso, consulte também a escolha de headset para trabalho em casa e a [seleção e o cuidado de dispositivos para trabalho em casa](/pt-br/2026/12/09/iteration-138-home-office-device-maintenance/).
+Relacionado a isso, consulte também a escolha de headset para trabalho em casa e a [seleção e o cuidado de dispositivos para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-138-home-office-device-maintenance/).
 
 ## Resumo
 

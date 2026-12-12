@@ -29,7 +29,7 @@ Lavorare seduti a lungo da casa può causare mal di schiena, rigidità alle spal
 ## Combinazione con l'ambiente della scrivania
 
 - **Altezza della scrivania**: verificare che l'intervallo di regolazione della sedia corrisponda all'altezza della scrivania. Se si valuta l'uso combinato con una scrivania regolabile in altezza, verificare che il movimento del meccanismo di sollevamento sia fluido.
-- **Gestione dei cavi**: per evitare che le rotelle della sedia si impiglino nei cavi, fissare i cavi con il metodo trattato nell'[articolo sulla gestione dei cavi](/it/2026/12/09/iteration-085-home-office-cable-management/).
+- **Gestione dei cavi**: per evitare che le rotelle della sedia si impiglino nei cavi, fissare i cavi con il metodo trattato nell'[articolo sulla gestione dei cavi](/sns-affiliate-loop/it/2026/12/09/iteration-085-home-office-cable-management/).
 - **Spazio tra braccioli e scrivania**: verificare se con la larghezza dei braccioli e la profondità della scrivania si assicura spazio di lavoro sufficiente.
 
 ## Riepilogo

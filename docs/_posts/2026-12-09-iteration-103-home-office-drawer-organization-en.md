@@ -43,7 +43,7 @@ Measure the size of what you will store before buying storage tools. If you buy 
 - Review the contents once every three months and dispose of anything you no longer need
 - Decide where something will go before buying something new
 
-For organizing your desk as a whole, see the article on desk organization, and for handling documents, see [the article on document management](/en/2026/12/09/iteration-126-home-office-data/).
+For organizing your desk as a whole, see the article on desk organization, and for handling documents, see [the article on document management](/sns-affiliate-loop/en/2026/12/09/iteration-126-home-office-data/).
 
 ## Summary
 

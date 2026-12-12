@@ -20,14 +20,14 @@ When working from home, including as a side job, remote collaboration with team 
 
 ## Putting remote collaboration into practice
 
-- **Regular meetings**: Hold regular online meetings to share progress and issues (see also [How to run online meetings](/en/2026/12/09/iteration-107-home-office-communication/)).
-- **Sharing files and documents**: Centralize cloud storage and document management to make file sharing smooth (see also [Data management when working from home](/en/2026/12/09/iteration-126-home-office-data/)).
-- **Task management**: Use project management and task management tools to make tasks and deadlines visible (see also [Time management when working from home](/en/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Regular meetings**: Hold regular online meetings to share progress and issues (see also [How to run online meetings](/sns-affiliate-loop/en/2026/12/09/iteration-107-home-office-communication/)).
+- **Sharing files and documents**: Centralize cloud storage and document management to make file sharing smooth (see also [Data management when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-126-home-office-data/)).
+- **Task management**: Use project management and task management tools to make tasks and deadlines visible (see also [Time management when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integrating your home environment with team collaboration
 
 - **Home environment and collaboration**: Integrate your home environment (see also Comprehensive design of the work environment when working from home) with team collaboration to support working together.
-- **Time management and collaboration**: Integrate time management (see also [Time management when working from home](/en/2026/12/09/iteration-108-home-office-scheduling/)) with collaboration to enable efficient collaboration.
+- **Time management and collaboration**: Integrate time management (see also [Time management when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) with collaboration to enable efficient collaboration.
 
 ## Summary
 

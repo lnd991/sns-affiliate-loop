@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B9%E3%82%AD%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-メモや書類を仮に留める場合、マスキングテープの導入を検討することがあります。選ぶ前に、貼る場所と大きさを確認しておくことが大切です。関連する確認は[付箋の導入前確認](/2026/12/11/sticky-notes-checklist/)や[ノートの導入前確認](/2026/12/11/notebook-checklist/)も参考にしてください。
+メモや書類を仮に留める場合、マスキングテープの導入を検討することがあります。選ぶ前に、貼る場所と大きさを確認しておくことが大切です。関連する確認は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)や[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

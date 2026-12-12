@@ -38,7 +38,7 @@ Das Rechnungssystem (Invoice-System) gilt seit dem 1. Oktober 2023. Um den Vorst
 
 Quittungen und Rechnungen, Kaufdatum, Verwendungszweck und die Grundlage der Aufteilung bewahrt man als Paket auf. Auch geringwertige, bar bezahlte Ausrüstung wird so dokumentiert, dass sie als betrieblich genutzt erklärt werden kann. Statt alles erst vor der abschließenden Steuererklärung zu ordnen, wird im Monat des Kaufs dokumentiert.
 
-In diesem Zusammenhang lesen Sie auch [Rechnungen und das Invoice-System](/de/2026/12/09/iteration-071-invoice-practice/) und [Arbeitszeitmanagement und Vermeidung von Überstunden bei Telearbeit](/de/2026/12/09/iteration-072-telework-work-hours/).
+In diesem Zusammenhang lesen Sie auch [Rechnungen und das Invoice-System](/sns-affiliate-loop/de/2026/12/09/iteration-071-invoice-practice/) und [Arbeitszeitmanagement und Vermeidung von Überstunden bei Telearbeit](/sns-affiliate-loop/de/2026/12/09/iteration-072-telework-work-hours/).
 
 ## Zusammenfassung
 

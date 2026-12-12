@@ -44,7 +44,7 @@ Before replacing your chair, check whether your current chair can be used for lo
 
 If adjustment can deal with the problem, review the setup first. If strain on your lower back or shoulders continues, spread the load with breaks and changes of posture, and consider the chair for replacement.
 
-See also the checklist for setting up a home-office desk environment and [Placing a houseplant on your home-office desk](/en/2026/12/09/iteration-101-home-office-plants/).
+See also the checklist for setting up a home-office desk environment and [Placing a houseplant on your home-office desk](/sns-affiliate-loop/en/2026/12/09/iteration-101-home-office-plants/).
 
 ## Summary
 

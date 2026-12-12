@@ -26,7 +26,7 @@ Dengan semakin meluasnya kerja dari rumah, batas antara pekerjaan dan kehidupan 
 
 ## Memastikan waktu istirahat dan waktu pribadi
 
-- **Memastikan waktu istirahat**: Bangun kebiasaan meninggalkan meja pada istirahat siang, istirahat singkat, dan akhir jam kerja. Lakukan sekaligus penataan meja (lihat juga [penataan laci meja](/id/2026/12/09/iteration-103-home-office-drawer-organization/)) dan memastikan waktu istirahat.
+- **Memastikan waktu istirahat**: Bangun kebiasaan meninggalkan meja pada istirahat siang, istirahat singkat, dan akhir jam kerja. Lakukan sekaligus penataan meja (lihat juga [penataan laci meja](/sns-affiliate-loop/id/2026/12/09/iteration-103-home-office-drawer-organization/)) dan memastikan waktu istirahat.
 - **Komunikasi asinkron**: Sesuai keadaan, bedakan penggunaan komunikasi sinkron dan asinkron dengan keluarga atau tim agar tidak mengganggu pekerjaan.
 - **Waktu untuk hobi dan pengembangan diri**: Pastikan waktu untuk hobi, olahraga, dan pengembangan diri di luar pekerjaan untuk meningkatkan kualitas hidup. Cukupi juga tidur dan istirahat agar ada perbedaan jelas antara bekerja dan beristirahat.
 

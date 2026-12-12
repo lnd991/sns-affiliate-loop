@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B%E7%94%
 affiliate_advertiser: "Amazon"
 ---
 
-撮影や配信でスマートフォンを使う場合、スマホ用ジンバルの導入を検討することがあります。選ぶ前に、取り付けるスマートフォンの大きさと接続方法を確認しておくことが大切です。固定して撮影する方法は[スマホ用三脚の導入前確認](/2026/12/11/smartphone-tripod-checklist/)、パソコンを使った撮影環境は[在宅ワークのウェブカメラ](/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
+撮影や配信でスマートフォンを使う場合、スマホ用ジンバルの導入を検討することがあります。選ぶ前に、取り付けるスマートフォンの大きさと接続方法を確認しておくことが大切です。固定して撮影する方法は[スマホ用三脚の導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-tripod-checklist/)、パソコンを使った撮影環境は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
 
 ## 導入前の確認項目
 

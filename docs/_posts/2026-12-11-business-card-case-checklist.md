@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%90%8D%E5%88%BA%E3%82%B1%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-名刺ケースを選ぶ前に、入れる名刺と保管場所を確認しておくことが大切です。名刺の発注については[仕事向け名刺の発注手順](/2026/12/11/business-card-ordering-checklist/)、書類の保管については[書類ケースの導入前確認](/2026/12/11/document-case-checklist/)も参考にしてください。
+名刺ケースを選ぶ前に、入れる名刺と保管場所を確認しておくことが大切です。名刺の発注については[仕事向け名刺の発注手順](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)、書類の保管については[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

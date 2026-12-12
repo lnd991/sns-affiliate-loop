@@ -20,7 +20,7 @@ Saat bekerja dari rumah, semakin banyak situasi di mana Anda sendiri yang mengel
 
 ## Keamanan dalam bekerja dari rumah
 
-- **Perlindungan data**: Lindungi dengan tepat data yang ditangani saat bekerja dari rumah, dan cegah kebocoran (lihat juga [pengelolaan data kerja dari rumah](/id/2026/12/09/iteration-126-home-office-data/)).
+- **Perlindungan data**: Lindungi dengan tepat data yang ditangani saat bekerja dari rumah, dan cegah kebocoran (lihat juga [pengelolaan data kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/)).
 - **Keamanan jaringan**: Pastikan keamanan jaringan (lihat juga keamanan jaringan kerja dari rumah) dan lakukan komunikasi yang aman.
 - **Keamanan perangkat**: Pastikan keamanan perangkat yang digunakan, serta lakukan perlindungan antivirus dan pembaruan.
 

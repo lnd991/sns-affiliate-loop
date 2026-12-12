@@ -41,7 +41,7 @@ The points to check for each tactic are as follows.
 | Support scam | Contact impersonating a support desk | Whether the means of contact is official; do not take the number shown on the screen at face value |
 | One-click scam | A bill impersonating usage charges or similar | Whether the billing details match your contract status; check on your official account page |
 
-See also [Information security measures for working from home](/en/2026/12/09/iteration-075-home-office-security/) and [Setting up security for your home Wi-Fi](/en/2026/12/09/iteration-073-home-wifi-security/).
+See also [Information security measures for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/) and [Setting up security for your home Wi-Fi](/sns-affiliate-loop/en/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Summary
 

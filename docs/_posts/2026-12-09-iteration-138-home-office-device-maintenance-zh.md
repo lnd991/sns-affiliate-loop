@@ -26,7 +26,7 @@ image: /assets/img/post-138.svg
 
 ## 与外围设备的配合
 
-- **显示器和外围设备**：整理显示器支架、键盘、鼠标等直接关系到作业效率的外围设备（参见[远程办公的显示器支架与桌面周围人机工学](/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)、[外围设备的整理与 USB 集线器的选购方法](/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)）。
+- **显示器和外围设备**：整理显示器支架、键盘、鼠标等直接关系到作业效率的外围设备（参见[远程办公的显示器支架与桌面周围人机工学](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)、[外围设备的整理与 USB 集线器的选购方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)）。
 - **线缆管理**：整理线缆，注意不要误拔或损伤线缆（参见“远程办公的线缆整理”）。
 - **电源管理**：关闭不必要的设备电源等，彻底进行电源管理。
 

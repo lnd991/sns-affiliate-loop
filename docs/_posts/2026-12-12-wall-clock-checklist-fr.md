@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
 ---
 
-Une horloge murale permet de connaître l'heure en levant simplement les yeux pendant le travail, ce qui convient à ceux qui veulent garder le bureau dégagé. Toutefois, si vous ne décidez pas à l'avance de la hauteur et de l'orientation, la lumière peut se refléter et rendre la lecture difficile. Pour un outil qui donne l'heure à portée de main, consultez aussi [Horloge de bureau avant l'achat](/fr/2026/12/11/desk-clock-checklist/), et pour organiser votre journée, [Gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Une horloge murale permet de connaître l'heure en levant simplement les yeux pendant le travail, ce qui convient à ceux qui veulent garder le bureau dégagé. Toutefois, si vous ne décidez pas à l'avance de la hauteur et de l'orientation, la lumière peut se refléter et rendre la lecture difficile. Pour un outil qui donne l'heure à portée de main, consultez aussi [Horloge de bureau avant l'achat](/sns-affiliate-loop/fr/2026/12/11/desk-clock-checklist/), et pour organiser votre journée, [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

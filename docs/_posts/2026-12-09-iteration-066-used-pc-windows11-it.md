@@ -51,7 +51,7 @@ All'arrivo, applicare prima Windows Update e creare un drive di ripristino. Prim
 
 Anche la gestione delle password e la crittografia del disco vanno impostate prima di trattare dati di lavoro. Per le condizioni di garanzia e reso, se si conservano foto e annotazioni prima di iniziare la configurazione iniziale è più facile verificarle in seguito.
 
-Correlati: consulta anche [Requisiti del PC per il montaggio video](/it/2026/12/09/iteration-074-video-edit-pc/) e [Aggiornamento e manutenzione del PC per il lavoro da casa](/it/2026/12/09/iteration-079-home-office-pc-maintenance/).
+Correlati: consulta anche [Requisiti del PC per il montaggio video](/sns-affiliate-loop/it/2026/12/09/iteration-074-video-edit-pc/) e [Aggiornamento e manutenzione del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Riepilogo
 

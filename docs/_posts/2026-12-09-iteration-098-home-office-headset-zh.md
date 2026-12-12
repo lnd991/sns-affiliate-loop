@@ -36,7 +36,7 @@ image: /assets/img/post-098.svg
 
 ## 会议前的测试
 
-在会议开始前，请用录音功能或测试通话确认声音。如果听起来不清楚，请依次重新确认与麦克风的距离、输入音量和降噪功能的设置。外围设备的整理请参考[外围设备文章](/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)，会议的推进方式请参考[线上会议文章](/zh-cn/2026/12/09/iteration-107-home-office-communication/)。
+在会议开始前，请用录音功能或测试通话确认声音。如果听起来不清楚，请依次重新确认与麦克风的距离、输入音量和降噪功能的设置。外围设备的整理请参考[外围设备文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)，会议的推进方式请参考[线上会议文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-107-home-office-communication/)。
 
 ## 总结
 

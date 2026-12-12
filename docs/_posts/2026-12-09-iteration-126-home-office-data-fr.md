@@ -20,7 +20,7 @@ Dans le travail à domicile, y compris en télétravail et en activité secondai
 
 ## Gestion des données dans le travail à domicile
 
-- **Enregistrement des données professionnelles** : enregistrer les connaissances et les résultats obtenus dans le travail et les accumuler en tant que connaissances (voir aussi [la gestion des informations et des connaissances en télétravail](/fr/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Enregistrement des données professionnelles** : enregistrer les connaissances et les résultats obtenus dans le travail et les accumuler en tant que connaissances (voir aussi [la gestion des informations et des connaissances en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Gestion des données des clients et des projets** : gérer systématiquement les informations relatives aux clients et aux projets, afin d'assurer la conformité légale et l'efficacité du travail.
 - **Gestion des données financières** : gérer l'aspect financier des données professionnelles et intégrer la comptabilisation des frais (la comptabilisation des frais et les procédures de facturation pour les indépendants) et la gestion des fonds (la gestion des recettes et des dépenses et le plan de financement pour une activité secondaire).
 

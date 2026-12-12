@@ -44,7 +44,7 @@ Sebelum menerbitkan dan menyimpan, periksa dengan urutan berikut.
 4. Simpan salinan faktur yang diterbitkan, dan arsipkan juga faktur yang diterima
 5. Untuk bisa tidaknya pengurangan dan penerapan ketentuan khusus, periksa informasi dari Badan Pajak Nasional Jepang sesuai bentuk transaksinya
 
-Terkait hal ini, silakan lihat juga [hal yang perlu diperiksa sebelum membuat situs web untuk pekerjaan sampingan](/id/2026/12/09/iteration-080-home-office-website-checklist/) dan pencatatan biaya serta prosedur penagihan untuk pekerja lepas.
+Terkait hal ini, silakan lihat juga [hal yang perlu diperiksa sebelum membuat situs web untuk pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-080-home-office-website-checklist/) dan pencatatan biaya serta prosedur penagihan untuk pekerja lepas.
 
 ## Ringkasan
 

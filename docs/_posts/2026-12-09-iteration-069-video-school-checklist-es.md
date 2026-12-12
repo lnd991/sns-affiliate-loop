@@ -43,7 +43,7 @@ Con expresiones como «se puede ganar dinero» o «seguro que se consiguen encar
 - Figuran los gastos adicionales, como la cuota de admisión o la tasa de examen
 - Puede comprobarse el fundamento de las expresiones sobre resultados
 
-Relacionado con esto, consulte también [recopilación de información y estudio de mercado para trabajos secundarios](/es/2026/12/09/iteration-119-home-office-research/) y [gestión de la información y del conocimiento en el teletrabajo](/es/2026/12/09/iteration-121-home-office-knowledge/).
+Relacionado con esto, consulte también [recopilación de información y estudio de mercado para trabajos secundarios](/sns-affiliate-loop/es/2026/12/09/iteration-119-home-office-research/) y [gestión de la información y del conocimiento en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Resumen
 

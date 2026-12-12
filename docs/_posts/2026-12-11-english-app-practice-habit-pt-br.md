@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
 ---
 
-Os aplicativos de conversação em inglês são usados para praticar a fala em intervalos curtos durante o trabalho. Para continuar, é importante definir o horário de prática e o método de revisão. Para aprender no formato de aulas, veja também o artigo sobre como continuar a conversação online em inglês; para aprender ouvindo, veja também [Como continuar aprendendo com audiolivros](/pt-br/2026/12/11/audiobook-learning-habit/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Os aplicativos de conversação em inglês são usados para praticar a fala em intervalos curtos durante o trabalho. Para continuar, é importante definir o horário de prática e o método de revisão. Para aprender no formato de aulas, veja também o artigo sobre como continuar a conversação online em inglês; para aprender ouvindo, veja também [Como continuar aprendendo com audiolivros](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes de começar
 

@@ -20,7 +20,7 @@ Cuando obtiene ingresos con el teletrabajo y un trabajo secundario, la gestión 
 
 ## Planificación de fondos
 
-- **Estimación de la inversión inicial**: asegúrese de forma planificada de la inversión inicial necesaria para iniciar el trabajo secundario (equipamiento, acondicionamiento del entorno, etc.). Consulte también [Organización de periféricos y elección de un concentrador USB](/es/2026/12/09/iteration-105-home-office-peripherals/) y «Accesorios ergonómicos».
+- **Estimación de la inversión inicial**: asegúrese de forma planificada de la inversión inicial necesaria para iniciar el trabajo secundario (equipamiento, acondicionamiento del entorno, etc.). Consulte también [Organización de periféricos y elección de un concentrador USB](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/) y «Accesorios ergonómicos».
 - **Traspaso de fondos**: planifique cómo traspasar los ingresos del trabajo secundario a los fondos (inversión en el trabajo secundario, gastos de vida y ahorro).
 - **Ahorro y gestión de gastos**: gestione los gastos del trabajo secundario y reduzca los gastos innecesarios.
 

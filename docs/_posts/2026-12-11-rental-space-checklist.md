@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
 affiliate_advertiser: "インスタベース"
 ---
 
-小さな集まりや打ち合わせの場所として、レンタルスペースを利用する場合があります。予約する前に、人数や利用時間、設備を確認しておくと、当日の準備が進めやすくなります。会議室の利用は[レンタルオフィスと貸会議室の利用前確認](/2026/12/11/rental-office-meeting-checklist/)、住所まわりの準備は[バーチャルオフィスの利用前確認](/2026/12/11/virtual-office-address-checklist/)も参考にしてください。
+小さな集まりや打ち合わせの場所として、レンタルスペースを利用する場合があります。予約する前に、人数や利用時間、設備を確認しておくと、当日の準備が進めやすくなります。会議室の利用は[レンタルオフィスと貸会議室の利用前確認](/sns-affiliate-loop/2026/12/11/rental-office-meeting-checklist/)、住所まわりの準備は[バーチャルオフィスの利用前確認](/sns-affiliate-loop/2026/12/11/virtual-office-address-checklist/)も参考にしてください。
 
 ## 利用前の確認項目
 

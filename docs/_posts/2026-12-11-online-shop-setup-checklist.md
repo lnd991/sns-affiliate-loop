@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
 affiliate_advertiser: "おちゃのこネット"
 ---
 
-副業で商品を販売する場合、ネットショップの開設には商品登録だけでなく、決済、配送、問い合わせ対応の準備も必要です。開設する前に確認項目を整理しておくと、販売開始後のトラブルを防ぐことができます。ドメインの取得は[副業HPのドメイン取得手順](/2026/12/11/domain-registration-checklist/)、サーバーの契約は[副業HPのレンタルサーバー契約前の確認手順](/2026/12/11/rental-server-contract-checklist/)も参考にしてください。
+副業で商品を販売する場合、ネットショップの開設には商品登録だけでなく、決済、配送、問い合わせ対応の準備も必要です。開設する前に確認項目を整理しておくと、販売開始後のトラブルを防ぐことができます。ドメインの取得は[副業HPのドメイン取得手順](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)、サーバーの契約は[副業HPのレンタルサーバー契約前の確認手順](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)も参考にしてください。
 
 ## 開設前の確認項目
 

@@ -15,7 +15,7 @@ Saat bekerja dari rumah, gangguan saluran internet langsung berujung pada berhen
 ## Dasar pemilihan saluran internet
 
 - **Kecepatan dan stabilitas**: Pastikan kecepatan yang diperlukan untuk rapat video dan transfer berkas, dan utamakan stabilitas koneksi.
-- **Ganti penyedia atau pindah layanan**: Jika saluran saat ini tidak stabil, pertimbangkan ganti penyedia atau pindah layanan (lihat juga [4 hal yang perlu dicek sebelum berlangganan internet serat optik di rumah](/id/2026/12/09/iteration-068-home-internet-line/) dan perpindahan saluran optik serta prosedur administrasi untuk bekerja dari rumah).
+- **Ganti penyedia atau pindah layanan**: Jika saluran saat ini tidak stabil, pertimbangkan ganti penyedia atau pindah layanan (lihat juga [4 hal yang perlu dicek sebelum berlangganan internet serat optik di rumah](/sns-affiliate-loop/id/2026/12/09/iteration-068-home-internet-line/) dan perpindahan saluran optik serta prosedur administrasi untuk bekerja dari rumah).
 - **Memilah kabel dan nirkabel**: Gunakan LAN kabel untuk pekerjaan penting, dan Wi-Fi untuk perangkat mobile.
 
 ## Menyiapkan lingkungan Wi-Fi
@@ -28,7 +28,7 @@ Saat bekerja dari rumah, gangguan saluran internet langsung berujung pada berhen
 
 - **Kata sandi Wi-Fi**: Tetapkan kata sandi yang kuat, dan ubah secara berkala.
 - **Jaringan tamu**: Pisahkan jaringan tamu untuk perangkat para tamu.
-- **Pembaruan firmware**: Jaga firmware router tetap terbaru dan tangani kerentanan (lihat juga [keamanan jaringan kerja dari rumah](/id/2026/12/09/iteration-116-home-office-network-security/)).
+- **Pembaruan firmware**: Jaga firmware router tetap terbaru dan tangani kerentanan (lihat juga [keamanan jaringan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Memilah penyebab menurut gejala
 

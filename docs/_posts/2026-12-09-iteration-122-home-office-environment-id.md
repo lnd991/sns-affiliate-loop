@@ -20,7 +20,7 @@ Saat bekerja dari rumah atau menjalankan sampingan, mencapai keseimbangan antara
 
 ## Mendesain lingkungan untuk fokus
 
-- **Meminimalkan meja**: Minimalkan meja untuk pekerjaan fokus dan letakkan hanya yang diperlukan (lihat juga [merapikan periferal dan memilih hub USB](/id/2026/12/09/iteration-105-home-office-peripherals/) dan aksesori ergonomis).
+- **Meminimalkan meja**: Minimalkan meja untuk pekerjaan fokus dan letakkan hanya yang diperlukan (lihat juga [merapikan periferal dan memilih hub USB](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/) dan aksesori ergonomis).
 - **Memisahkan notifikasi**: Siapkan mekanisme untuk memblokir notifikasi selama waktu fokus (lihat juga konsentrasi saat bekerja dari rumah).
 - **Pemisahan visual**: Pertimbangkan untuk memisahkan lingkungan secara visual antara pekerjaan fokus dan pekerjaan kreatif (lihat juga keseimbangan kerja dan hidup saat bekerja dari rumah).
 
@@ -33,7 +33,7 @@ Saat bekerja dari rumah atau menjalankan sampingan, mencapai keseimbangan antara
 ## Mendesain lingkungan untuk pekerjaan administratif
 
 - **Pekerjaan administratif dan digital**: Sediakan lingkungan untuk pekerjaan administratif agar peralihan dengan lingkungan fokus menjadi lancar.
-- **Pencatatan dan pengelolaan informasi**: Kelola informasi dan pengetahuan yang ditangani dalam pekerjaan administratif secara sistematis (lihat juga [pengelolaan informasi dan pengetahuan saat bekerja dari rumah](/id/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Pencatatan dan pengelolaan informasi**: Kelola informasi dan pengetahuan yang ditangani dalam pekerjaan administratif secara sistematis (lihat juga [pengelolaan informasi dan pengetahuan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-121-home-office-knowledge/)).
 
 ## Praktik desain menyeluruh
 

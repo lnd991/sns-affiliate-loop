@@ -37,7 +37,7 @@ Le tastiere divise o di forma ergonomica possono richiedere tempo per abituarsi.
 - Il poggiapolsi sostiene il polso senza farlo sollevare, senza premere con forza.
 - Si posiziona il mouse subito accanto alla tastiera, in una posizione che permetta di operare con le spalle aperte.
 
-La scelta del poggiapolsi è trattata in dettaglio nell'[articolo sul poggiapolsi](/it/2026/12/09/iteration-093-home-office-wrist-rest/), mentre altezza della scrivania e postura nell'[articolo sulla postura](/it/2026/12/09/iteration-106-home-office-posture/).
+La scelta del poggiapolsi è trattata in dettaglio nell'[articolo sul poggiapolsi](/sns-affiliate-loop/it/2026/12/09/iteration-093-home-office-wrist-rest/), mentre altezza della scrivania e postura nell'[articolo sulla postura](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/).
 
 ## Rivedere le impostazioni
 

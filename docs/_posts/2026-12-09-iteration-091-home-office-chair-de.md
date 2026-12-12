@@ -29,7 +29,7 @@ Langes Sitzen bei der Arbeit im Homeoffice kann Rückenschmerzen, Nacken- und Sc
 ## Zusammenspiel mit der Schreibtischumgebung
 
 - **Schreibtischhöhe**: Prüfen Sie, ob der Verstellbereich des Stuhls zur Höhe des Schreibtischs passt. Wenn Sie die Nutzung mit einem Stehschreibtisch erwägen, prüfen Sie, ob der Höhenmechanismus reibungslos in beide Richtungen läuft.
-- **Kabelmanagement**: Damit die Rollen des Stuhls nicht in Kabeln hängen bleiben, befestigen Sie die Kabel nach der Methode aus dem Artikel zur Kabelorganisation ([Kabelorganisation im Homeoffice](/de/2026/12/09/iteration-085-home-office-cable-management/)).
+- **Kabelmanagement**: Damit die Rollen des Stuhls nicht in Kabeln hängen bleiben, befestigen Sie die Kabel nach der Methode aus dem Artikel zur Kabelorganisation ([Kabelorganisation im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-085-home-office-cable-management/)).
 - **Abstand zwischen Armlehnen und Schreibtisch**: Prüfen Sie, ob Breite der Armlehnen und Tiefe des Schreibtischs ausreichend Arbeitsfläche freilassen.
 
 ## Zusammenfassung

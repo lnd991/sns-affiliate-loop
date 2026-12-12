@@ -15,14 +15,14 @@ En el teletrabajo y el trabajo secundario, tratar de lograr al mismo tiempo conc
 ## Principios básicos del diseño del entorno
 
 - **Separación de funciones**: Considere separar el entorno según la función, como el trabajo de concentración, el trabajo creativo y el trabajo de gestión. Si se mezclan en un único lugar, aumenta el coste de cambiar entre funciones (véase también concentración en el teletrabajo).
-- **Asegurar un lugar**: Asegure un lugar para el descanso y la creación, y facilite el cambio entre concentración y creación (véase también [equilibrio entre trabajo y vida personal en el teletrabajo](/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Asegurar un lugar**: Asegure un lugar para el descanso y la creación, y facilite el cambio entre concentración y creación (véase también [equilibrio entre trabajo y vida personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Ajuste espacial**: Realice ajustes espaciales acordes con el contenido del trabajo, como la superficie necesaria, la iluminación y las medidas contra el ruido.
 
 ## Diseño del entorno de concentración
 
-- **Reducción del escritorio al mínimo**: Reduzca al mínimo el escritorio para el trabajo concentrado y coloque solo lo necesario (véanse también [organización de periféricos y cómo elegir un concentrador USB](/es/2026/12/09/iteration-105-home-office-peripherals/) y [accesorios ergonómicos](/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Reducción del escritorio al mínimo**: Reduzca al mínimo el escritorio para el trabajo concentrado y coloque solo lo necesario (véanse también [organización de periféricos y cómo elegir un concentrador USB](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/) y [accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Separación de notificaciones**: Prepare mecanismos para bloquear las notificaciones durante el horario de concentración (véase también concentración en el teletrabajo).
-- **Separación visual**: Considere separar el entorno visual entre el trabajo concentrado y el trabajo creativo (véase también [equilibrio entre trabajo y vida personal en el teletrabajo](/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Separación visual**: Considere separar el entorno visual entre el trabajo concentrado y el trabajo creativo (véase también [equilibrio entre trabajo y vida personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Diseño del entorno creativo
 
@@ -33,7 +33,7 @@ En el teletrabajo y el trabajo secundario, tratar de lograr al mismo tiempo conc
 ## Diseño del entorno de gestión
 
 - **Trabajo de gestión y digital**: Asegure un entorno para las tareas de gestión y facilite el cambio desde el entorno de concentración.
-- **Registro y gestión de la información**: Gestione sistemáticamente la información y el conocimiento tratados en las tareas de gestión (véase también [gestión de la información y gestión del conocimiento en el teletrabajo](/es/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Registro y gestión de la información**: Gestione sistemáticamente la información y el conocimiento tratados en las tareas de gestión (véase también [gestión de la información y gestión del conocimiento en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-121-home-office-knowledge/)).
 
 ## Práctica del diseño integral
 

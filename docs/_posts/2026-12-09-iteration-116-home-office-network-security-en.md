@@ -33,7 +33,7 @@ As working from home becomes established, your home network environment becomes 
 
 ## Reviewing your home network
 
-- **Reviewing your connection**: Consider strengthening your connection in line with your workload (see also [four points to check before ordering a home fibre connection](/en/2026/12/09/iteration-068-home-internet-line/)). Securing sufficient bandwidth and stability is important.
+- **Reviewing your connection**: Consider strengthening your connection in line with your workload (see also [four points to check before ordering a home fibre connection](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/)). Securing sufficient bandwidth and stability is important.
 - **Mobile environment**: Use mobile devices and smartphones to increase the flexibility of your network environment.
 - **Regular reviews**: Review your network configuration and security measures regularly to respond to new threats.
 
@@ -43,7 +43,7 @@ As working from home becomes established, your home network environment becomes 
 - Separate a guest network and keep firmware up to date
 - Use a VPN to encrypt business data and secure remote access
 - Strengthen data protection with regular backups and access management
-- Maintain a secure home-working network by using your connection (see also [four points to check before ordering a home fibre connection](/en/2026/12/09/iteration-068-home-internet-line/)) and a mobile environment
+- Maintain a secure home-working network by using your connection (see also [four points to check before ordering a home fibre connection](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/)) and a mobile environment
 
 ## References
 

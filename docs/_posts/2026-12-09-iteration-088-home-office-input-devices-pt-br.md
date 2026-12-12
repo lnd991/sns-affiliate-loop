@@ -37,7 +37,7 @@ Teclados divididos ou de formato ergonômico podem exigir tempo até você se ac
 - O apoio de pulso deve sustentar de modo que o pulso não fique levantado, sem pressionar com força.
 - Coloque o mouse logo ao lado do teclado, numa posição em que você possa operar com os ombros abertos.
 
-Para saber como escolher o apoio de pulso, veja [o artigo sobre apoio de pulso](/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); a altura da mesa e a postura são tratadas em detalhe no artigo sobre postura.
+Para saber como escolher o apoio de pulso, veja [o artigo sobre apoio de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); a altura da mesa e a postura são tratadas em detalhe no artigo sobre postura.
 
 ## Revisar as configurações
 

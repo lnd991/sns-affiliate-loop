@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
 ---
 
-Las tarjetas de visita que recibe de clientes y socios conviene organizarlas para poder encontrarlas después. Al elegir una carpeta de tarjetas de visita, además de comprobar si caben las tarjetas y si hay suficientes niveles, decidir de antemano el orden en que se añadirán evita dudas. Para saber cómo sacar las tarjetas de inmediato, consulte también la [comprobación antes de introducir un estuche para tarjetas de visita](/es/2026/12/11/business-card-case-checklist/); para guardar documentos junto con ellas, la [comprobación antes de introducir una funda transparente](/es/2026/12/11/clear-file-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Las tarjetas de visita que recibe de clientes y socios conviene organizarlas para poder encontrarlas después. Al elegir una carpeta de tarjetas de visita, además de comprobar si caben las tarjetas y si hay suficientes niveles, decidir de antemano el orden en que se añadirán evita dudas. Para saber cómo sacar las tarjetas de inmediato, consulte también la [comprobación antes de introducir un estuche para tarjetas de visita](/sns-affiliate-loop/es/2026/12/11/business-card-case-checklist/); para guardar documentos junto con ellas, la [comprobación antes de introducir una funda transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirla
 

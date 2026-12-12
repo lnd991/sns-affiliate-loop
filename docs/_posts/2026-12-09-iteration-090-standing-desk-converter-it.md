@@ -35,7 +35,7 @@ Il convertitore per scrivania standing è un dispositivo che si appoggia sulla s
 - Sui pavimenti scivolosi, evitare che il dispositivo si sposti
 - Se si avvertono capogiri o dolore, sedersi e riposare subito
 
-Gli effetti del lavoro in piedi variano da persona a persona. In base alle proprie condizioni, non c'è problema a dedicare più tempo alla posizione seduta. Per approfondire, consulta anche i contenuti su altezza della scrivania e postura e sullo [stretching](/it/2026/12/09/iteration-102-home-office-stretch/).
+Gli effetti del lavoro in piedi variano da persona a persona. In base alle proprie condizioni, non c'è problema a dedicare più tempo alla posizione seduta. Per approfondire, consulta anche i contenuti su altezza della scrivania e postura e sullo [stretching](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Controlli prima dell'uso
 

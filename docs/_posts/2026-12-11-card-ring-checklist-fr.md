@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
 ---
 
-Pour emporter un lot de cartes, les enfiler sur un anneau à cartes est une solution possible pour les regrouper. Avant l'achat, vérifiez si la taille des trous des cartes à regrouper correspond au diamètre de l'anneau. Pour ranger des trombones ou de petits objets, voyez la [vérification avant achat d'un boîtier à trombones](/fr/2026/12/11/clip-case-checklist/), et pour serrer des liasses de papier, la [vérification avant adoption d'une pince double](/fr/2026/12/11/binder-clip-checklist/) : la méthode de regroupement diffère. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour emporter un lot de cartes, les enfiler sur un anneau à cartes est une solution possible pour les regrouper. Avant l'achat, vérifiez si la taille des trous des cartes à regrouper correspond au diamètre de l'anneau. Pour ranger des trombones ou de petits objets, voyez la [vérification avant achat d'un boîtier à trombones](/sns-affiliate-loop/fr/2026/12/11/clip-case-checklist/), et pour serrer des liasses de papier, la [vérification avant adoption d'une pince double](/sns-affiliate-loop/fr/2026/12/11/binder-clip-checklist/) : la méthode de regroupement diffère. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

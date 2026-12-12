@@ -38,7 +38,7 @@ The invoice system began on 1 October 2023. To claim an input tax credit, keepin
 
 Keep receipts, invoices, the purchase date, the purpose, and the basis for apportionment together. For low-value equipment bought with cash, keep records so that its business use can be explained. Rather than sorting everything out before filing the tax return, record it in the month of purchase.
 
-See also [Invoices and the invoice system](/en/2026/12/09/iteration-071-invoice-practice/) and [Managing telework working hours and preventing long hours](/en/2026/12/09/iteration-072-telework-work-hours/).
+See also [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/) and [Managing telework working hours and preventing long hours](/sns-affiliate-loop/en/2026/12/09/iteration-072-telework-work-hours/).
 
 ## Summary
 

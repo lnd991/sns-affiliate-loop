@@ -37,7 +37,7 @@ image: /assets/img/post-088.svg
 - የእጅ መደገፊያ የእጅ አንጓ እንዳይንጠለጠል በሚያስችል መጠን ይደግፍ፤ በኃይል አይጫን።
 - መዳፊቱን ከፊደል ሰሌዳው ጎን ያስቀምጡ፤ ትከሻዎ ክፍት ሆኖ ማስኬድ በሚችሉበት ቦታ።
 
-የእጅ መደገፊያ ምርጫ በ[የእጅ መደገፊያ ጽሑፍ](/am/2026/12/09/iteration-093-home-office-wrist-rest/)፣ የዴስክ ከፍታና አቀማመጥ ደግሞ በ[አቀማመጥ ጽሑፍ](/am/2026/12/09/iteration-106-home-office-posture/) በዝርዝር ተብራርቷል።
+የእጅ መደገፊያ ምርጫ በ[የእጅ መደገፊያ ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-093-home-office-wrist-rest/)፣ የዴስክ ከፍታና አቀማመጥ ደግሞ በ[አቀማመጥ ጽሑፍ](/sns-affiliate-loop/am/2026/12/09/iteration-106-home-office-posture/) በዝርዝር ተብራርቷል።
 
 ## ቅንብሮችን እንደገና ይመልከቱ
 

@@ -35,7 +35,7 @@ Riassumiamo come scegliere alimentazione e prese per PC, monitor, stampanti e al
 - **Se scatta l'interruttore**: scollegare tutte le apparecchiature che potrebbero essere la causa, resettare una volta e poi ricollegare le apparecchiature una per una verificando il carico.
 - **Odore o deformazione dalla presa**: scollegare subito l'apparecchiatura dalla presa e chiedere un controllo a un elettricista. La riparazione fai-da-te è pericolosa.
 
-Correlati: consulta anche il cambio dell'operatore per la linea in fibra nel lavoro da casa e le relative pratiche amministrative, oltre alla [gestione dei cavi per il lavoro da casa](/it/2026/12/09/iteration-085-home-office-cable-management/).
+Correlati: consulta anche il cambio dell'operatore per la linea in fibra nel lavoro da casa e le relative pratiche amministrative, oltre alla [gestione dei cavi per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Riepilogo
 

@@ -16,13 +16,13 @@ affiliate_advertiser: "BSP Design まるなげHP"
 ## 作業設計の基本
 
 - **明確なゴール設定**: 各作業のゴールを明確にし、成果の定義を明確にします。曖昧なゴールは生産性と品質の低下につながります。
-- **現実的な計画**: 時間とリソースを考慮した現実的な計画を立てます。過大な計画は品質低下や燃え尽きにつながります（[在宅ワークの時間管理](/2026/12/09/iteration-108-home-office-scheduling/)、[在宅ワークの情報管理と知識管理](/2026/12/09/iteration-121-home-office-knowledge/)も参照）。
+- **現実的な計画**: 時間とリソースを考慮した現実的な計画を立てます。過大な計画は品質低下や燃え尽きにつながります（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)、[在宅ワークの情報管理と知識管理](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)も参照）。
 - **優先順位付け**: 重要な作業を優先し、緊急・重要でない作業を適切に管理します。
 
 ## 生産性の向上
 
-- **集中のための環境**: 集中環境を整え、深い集中を実現します（[在宅ワークの集中力](/2026/12/09/iteration-117-home-office-focus/)、[在宅ワークの作業環境の総合設計](/2026/12/09/iteration-122-home-office-environment/)も参照）。
-- **時間管理**: ポモドーロ・テクニックや時間ブロックを活用し、生産性を高めます（[在宅ワークの時間管理](/2026/12/09/iteration-108-home-office-scheduling/)も参照）。
+- **集中のための環境**: 集中環境を整え、深い集中を実現します（[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参照）。
+- **時間管理**: ポモドーロ・テクニックや時間ブロックを活用し、生産性を高めます（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参照）。
 - **不要な作業の排除**: 不要な会議、確認、手続きを排除し、本質的な作業に時間を割きます。
 
 ## 品質の確保
@@ -33,8 +33,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 ## 在宅環境との統合
 
-- **環境と作業設計**: 在宅環境（[在宅ワークの作業環境の総合設計](/2026/12/09/iteration-122-home-office-environment/)も参照）と作業設計を統合し、生産性と品質を両立させます。
-- **情報と知識**: 作業で得た知識を情報管理（[在宅ワークの情報管理と知識管理](/2026/12/09/iteration-121-home-office-knowledge/)も参照）し、再利用・改善につなげます。
+- **環境と作業設計**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参照）と作業設計を統合し、生産性と品質を両立させます。
+- **情報と知識**: 作業で得た知識を情報管理（[在宅ワークの情報管理と知識管理](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)も参照）し、再利用・改善につなげます。
 
 ## まとめ
 

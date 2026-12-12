@@ -15,13 +15,13 @@ Muitas pessoas obtêm renda com trabalho remoto e atividades paralelas, mas, ao 
 ## Preparação antes de começar o trabalho paralelo
 
 - **Propósito e meta do trabalho paralelo**: Esclareça o propósito do trabalho paralelo (aumento de renda, experiência, aquisição de habilidades etc.) e defina uma meta de valor.
-- **Confirmação de habilidades e recursos**: Considere a direção do trabalho paralelo aproveitando as habilidades atuais, e confirme os equipamentos necessários ([Organização de periféricos e como escolher um hub USB](/pt-br/2026/12/09/iteration-105-home-office-peripherals/), [acessórios ergonômicos](/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) também) e o tratamento das despesas ([Registro de despesas e procedimentos de cobrança para freelancers](/pt-br/2026/12/09/iteration-115-home-office-freelance-business/) também).
+- **Confirmação de habilidades e recursos**: Considere a direção do trabalho paralelo aproveitando as habilidades atuais, e confirme os equipamentos necessários ([Organização de periféricos e como escolher um hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/), [acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) também) e o tratamento das despesas ([Registro de despesas e procedimentos de cobrança para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/) também).
 - **Confirmação jurídica e fiscal**: Ao começar o trabalho paralelo, confirme o tratamento fiscal conforme o tipo de renda (renda de negócio ou renda miscelânea). Verifique com um especialista a necessidade de abertura de negócio e de notificações.
 
 ## Organização do ambiente de trabalho em casa
 
-- **Espaço de trabalho**: Garanta um espaço para o trabalho paralelo e deixe clara a fronteira com o trabalho principal ([Equilíbrio entre vida pessoal e profissional no trabalho remoto](/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/) também). Prepare o ambiente de concentração ([Concentração no trabalho remoto](/pt-br/2026/12/09/iteration-117-home-office-focus/) também).
-- **Mesa e equipamentos**: Prepare os equipamentos necessários ao trabalho paralelo ([Organização de periféricos e como escolher um hub USB](/pt-br/2026/12/09/iteration-105-home-office-peripherals/), [acessórios ergonômicos](/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) também) e organize um ambiente que possa ser usado de forma separada entre trabalho principal e paralelo.
+- **Espaço de trabalho**: Garanta um espaço para o trabalho paralelo e deixe clara a fronteira com o trabalho principal ([Equilíbrio entre vida pessoal e profissional no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/) também). Prepare o ambiente de concentração ([Concentração no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/) também).
+- **Mesa e equipamentos**: Prepare os equipamentos necessários ao trabalho paralelo ([Organização de periféricos e como escolher um hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/), [acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) também) e organize um ambiente que possa ser usado de forma separada entre trabalho principal e paralelo.
 - **Gestão do tempo**: Distribua o tempo entre trabalho principal e paralelo de forma planejada e reserve blocos de tempo para o trabalho paralelo.
 
 ## Como começar o trabalho paralelo
@@ -32,15 +32,15 @@ Muitas pessoas obtêm renda com trabalho remoto e atividades paralelas, mas, ao 
 
 ## Sustentação e desenvolvimento do trabalho paralelo
 
-- **Gestão de receitas**: Gerencie adequadamente as receitas e despesas do trabalho paralelo ([Registro de despesas e procedimentos de cobrança para freelancers](/pt-br/2026/12/09/iteration-115-home-office-freelance-business/) também) e faça o tratamento fiscal.
+- **Gestão de receitas**: Gerencie adequadamente as receitas e despesas do trabalho paralelo ([Registro de despesas e procedimentos de cobrança para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/) também) e faça o tratamento fiscal.
 - **Considerar a escala**: Quando o volume de pedidos e o know-how se acumularem, considere opções de desenvolvimento, como ampliar a escala ou formar uma equipe.
-- **Equilíbrio entre trabalho paralelo e principal**: Se a carga do trabalho paralelo aumentar, revise a distribuição de tempo e de receita ([Equilíbrio entre vida pessoal e profissional no trabalho remoto](/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/) também).
+- **Equilíbrio entre trabalho paralelo e principal**: Se a carga do trabalho paralelo aumentar, revise a distribuição de tempo e de receita ([Equilíbrio entre vida pessoal e profissional no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/) também).
 
 ## Resumo
 
 - Esclareça o propósito e a meta do trabalho paralelo e planeje na etapa de preparação
-- Organize o ambiente em casa ([acessórios ergonômicos](/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [Concentração no trabalho remoto](/pt-br/2026/12/09/iteration-117-home-office-focus/) também) para trabalho paralelo e principal
-- Aprofunde a gestão de tempo e de despesas ([Registro de despesas e procedimentos de cobrança para freelancers](/pt-br/2026/12/09/iteration-115-home-office-freelance-business/) também)
+- Organize o ambiente em casa ([acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [Concentração no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/) também) para trabalho paralelo e principal
+- Aprofunde a gestão de tempo e de despesas ([Registro de despesas e procedimentos de cobrança para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/) também)
 - Comece por pequenos resultados e amplie a escala por etapas
 - Mantenha a sustentabilidade equilibrando trabalho paralelo e principal
 

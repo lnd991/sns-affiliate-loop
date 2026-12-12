@@ -47,7 +47,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 熱を持つ機器の排気口をふさがない
 - 定期的にほこりを拭き、被覆の傷みや発熱がないか確認する
 
-配線に異常を感じた場合は、自分で分解せず、機器や電源タップの交換を検討します。関連して、[周辺機器の整理](/2026/12/09/iteration-105-home-office-peripherals/)や[電源とコンセントの確認](/2026/12/09/iteration-083-home-office-power/)も参考にしてください。
+配線に異常を感じた場合は、自分で分解せず、機器や電源タップの交換を検討します。関連して、[周辺機器の整理](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)や[電源とコンセントの確認](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)も参考にしてください。
 
 ## まとめ
 

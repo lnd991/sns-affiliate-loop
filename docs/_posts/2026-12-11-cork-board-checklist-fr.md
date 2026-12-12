@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
 ---
 
-Afficher des notes ou un planning au mur augmente le nombre de fois où on les voit. Pour un tableau en liège, la concordance entre le poids des objets fixés et le type de punaises change le confort d'utilisation. Pour le choix des punaises, consultez aussi la vérification avant achat de punaises, et pour l'astuce des notes affichées, la [vérification avant achat de notes adhésives](/fr/2026/12/11/sticky-notes-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Afficher des notes ou un planning au mur augmente le nombre de fois où on les voit. Pour un tableau en liège, la concordance entre le poids des objets fixés et le type de punaises change le confort d'utilisation. Pour le choix des punaises, consultez aussi la vérification avant achat de punaises, et pour l'astuce des notes affichées, la [vérification avant achat de notes adhésives](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

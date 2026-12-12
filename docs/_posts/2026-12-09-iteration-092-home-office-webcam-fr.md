@@ -31,7 +31,7 @@ Lors d'une visioconférence en télétravail, la façon dont votre visage appara
 - **Utilisation d'un anneau lumineux** : un anneau lumineux autour de la webcam éclaire l'ensemble du visage avec une lumière uniforme. Un réglage de la luminosité permet d'adapter l'éclairage à l'heure de la journée.
 - **Luminosité de l'arrière-plan** : si l'arrière-plan est plus sombre que votre visage, celui-ci ressort davantage et se transmet plus facilement à votre interlocuteur. Ajustez-la avec un éclairage indirect ou des rideaux.
 
-Voir aussi [le choix d'un casque pour le télétravail à domicile](/fr/2026/12/09/iteration-098-home-office-headset/) et [le choix et l'entretien des appareils pour le télétravail à domicile](/fr/2026/12/09/iteration-138-home-office-device-maintenance/).
+Voir aussi [le choix d'un casque pour le télétravail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-098-home-office-headset/) et [le choix et l'entretien des appareils pour le télétravail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-138-home-office-device-maintenance/).
 
 ## Résumé
 

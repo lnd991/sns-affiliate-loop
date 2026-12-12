@@ -36,7 +36,7 @@ Antes de elegir un modelo, escriba el tipo de trabajo.
 3. En cualquier caso, compruebe si cumple la situación de soporte del sistema operativo y sus requisitos de funcionamiento
 4. Compruebe las condiciones de garantía y devolución antes de decidir la compra
 
-En relación con esto, le invitamos a consultar también [La actualización y el mantenimiento del ordenador para el teletrabajo](/es/2026/12/09/iteration-079-home-office-pc-maintenance/) y Los dispositivos de entrada, como el ratón y el teclado, para el teletrabajo.
+En relación con esto, le invitamos a consultar también [La actualización y el mantenimiento del ordenador para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-079-home-office-pc-maintenance/) y Los dispositivos de entrada, como el ratón y el teclado, para el teletrabajo.
 
 ## Resumen
 

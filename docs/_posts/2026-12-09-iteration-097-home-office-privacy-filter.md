@@ -38,7 +38,7 @@ affiliate_advertiser: "PC WRAP"
 - 画面の明るさを上げすぎると、のぞき見されやすくなる
 - フィルターの厚みでノートPCが閉じにくくなる場合がある
 
-画面の配置や照明については[デスク照明の記事](/2026/12/09/iteration-089-home-office-lighting/)、ネットワーク面の対策は[Wi-Fiセキュリティの記事](/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+画面の配置や照明については[デスク照明の記事](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、ネットワーク面の対策は[Wi-Fiセキュリティの記事](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
 
 ## まとめ
 

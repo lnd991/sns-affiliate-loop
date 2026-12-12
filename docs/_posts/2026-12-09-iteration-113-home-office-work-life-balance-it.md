@@ -26,14 +26,14 @@ Con il diffondersi del lavoro da casa, il confine tra lavoro e vita privata tend
 
 ## Garantire pause e tempo privato
 
-- **Rendere certi i tempi di pausa**: stabilire l'abitudine di allontanarsi dalla scrivania durante la pausa pranzo, nelle pause brevi e alla fine del turno. Si abbina la sistemazione della scrivania (vedi anche [organizzazione dei cassetti della scrivania](/it/2026/12/09/iteration-103-home-office-drawer-organization/)) alla garanzia del tempo di pausa.
+- **Rendere certi i tempi di pausa**: stabilire l'abitudine di allontanarsi dalla scrivania durante la pausa pranzo, nelle pause brevi e alla fine del turno. Si abbina la sistemazione della scrivania (vedi anche [organizzazione dei cassetti della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-103-home-office-drawer-organization/)) alla garanzia del tempo di pausa.
 - **Comunicazione asincrona**: con la famiglia e il team, usare in modo appropriato la comunicazione sincrona e quella asincrona a seconda della situazione, senza ostacolare il lavoro.
 - **Tempo per hobby e formazione**: garantire tempo per hobby, movimento e formazione al di fuori del lavoro, migliorando la qualità della vita. Prendere anche sonno e riposo sufficienti, alternando nettamente lavoro e riposo.
 
 ## Conciliare secondo lavoro e lavoro principale
 
 - **Pianificare il tempo**: se ci sono sia il lavoro principale sia un secondo lavoro, stimare in anticipo il tempo e stabilire una routine di passaggio da uno all'altro.
-- **Limitare le ore del secondo lavoro**: limitarle ai giorni festivi e al tempo libero, perché non invadano l'orario del lavoro principale. Si può anche valutare di separare l'ambiente di lavoro (vedi anche [accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) tra secondo lavoro e lavoro principale.
+- **Limitare le ore del secondo lavoro**: limitarle ai giorni festivi e al tempo libero, perché non invadano l'orario del lavoro principale. Si può anche valutare di separare l'ambiente di lavoro (vedi anche [accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) tra secondo lavoro e lavoro principale.
 - **Momenti di revisione**: rivedere periodicamente la distribuzione del tempo tra lavoro, secondo lavoro e vita privata, e correggere se il carico è sbilanciato.
 
 ## Riepilogo

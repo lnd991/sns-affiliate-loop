@@ -27,7 +27,7 @@ Lorsqu'on assure la relation client depuis son domicile, les échanges et les co
 ## Intégration de la relation client à l'environnement de travail à domicile
 
 - **Environnement à domicile et relation** : intégrez l'environnement à domicile (voir aussi « Conception globale de l'environnement de travail en télétravail ») et la relation client pour construire une relation de confiance.
-- **Gestion du temps et relation** : intégrez la gestion du temps (voir aussi [Gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/)) et la relation client pour trouver un équilibre.
+- **Gestion du temps et relation** : intégrez la gestion du temps (voir aussi [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)) et la relation client pour trouver un équilibre.
 
 ## Tableau d'enregistrement des communications
 

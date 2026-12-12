@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
 ---
 
-Ao colocar o tablet para trabalhar ou assistir, pode-se considerar a introdução de um suporte para tablet. Antes de escolher, é importante confirmar o tamanho do tablet e o local de colocação. Para a colocação de aparelhos pequenos, consulte também o [guia do suporte para smartphone](/pt-br/2026/12/11/smartphone-stand-checklist/); para a colocação de materiais, o [guia do suporte para livros](/pt-br/2026/12/11/book-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao colocar o tablet para trabalhar ou assistir, pode-se considerar a introdução de um suporte para tablet. Antes de escolher, é importante confirmar o tamanho do tablet e o local de colocação. Para a colocação de aparelhos pequenos, consulte também o [guia do suporte para smartphone](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-stand-checklist/); para a colocação de materiais, o [guia do suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

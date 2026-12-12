@@ -43,7 +43,7 @@ Ne résiliez pas la ligne actuelle tant que l'ouverture de la nouvelle ligne et 
 - Conditions de résiliation de la ligne actuelle
 - Norme LAN du PC utilisé
 
-À titre de référence, consultez aussi le changement de ligne de fibre optique en télétravail et les démarches administratives ainsi que [les mesures de sécurité de l'information en télétravail](/fr/2026/12/09/iteration-075-home-office-security/).
+À titre de référence, consultez aussi le changement de ligne de fibre optique en télétravail et les démarches administratives ainsi que [les mesures de sécurité de l'information en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-075-home-office-security/).
 
 ## Résumé
 

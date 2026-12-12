@@ -36,7 +36,7 @@ affiliate_advertiser: "PC WRAP"
 - デスクライトの光が画面に直接映り込まない角度にする
 - 部屋を暗くしすぎず、画面との明暗差を小さくする
 
-照明の考え方は[デスク照明の記事](/2026/12/09/iteration-089-home-office-lighting/)、姿勢と画面の高さは[デスク高さと姿勢](/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+照明の考え方は[デスク照明の記事](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、姿勢と画面の高さは[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
 ## 注意したい点
 

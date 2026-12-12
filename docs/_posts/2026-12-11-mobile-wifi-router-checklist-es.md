@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
 ---
 
-Si necesita conexión a Internet cuando está fuera o en movimiento, puede plantearse adquirir un router Wi-Fi móvil. Antes de elegirlo, es importante comprobar el contenido del contrato y el lugar de uso. Para cargar los dispositivos que lleva consigo, consulte también Comprobaciones antes de adquirir una batería móvil; para comprobar los dispositivos con pantalla, [Comprobaciones antes de adquirir una tableta](/es/2026/12/11/tablet-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si necesita conexión a Internet cuando está fuera o en movimiento, puede plantearse adquirir un router Wi-Fi móvil. Antes de elegirlo, es importante comprobar el contenido del contrato y el lugar de uso. Para cargar los dispositivos que lleva consigo, consulte también Comprobaciones antes de adquirir una batería móvil; para comprobar los dispositivos con pantalla, [Comprobaciones antes de adquirir una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos que comprobar antes de la introducción
 

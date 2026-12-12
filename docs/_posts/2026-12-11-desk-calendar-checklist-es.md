@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
 ---
 
-Si quiere consultar la fecha en el escritorio, puede plantearse instalar un calendario de escritorio. Antes de elegirlo, es importante comprobar la ubicación y el tamaño de la presentación. Para el equipo que muestra la hora, consulte [Comprobaciones antes de instalar un reloj de escritorio](/es/2026/12/11/desk-clock-checklist/), y para la organización alrededor del escritorio, véase también la organización del escritorio para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere consultar la fecha en el escritorio, puede plantearse instalar un calendario de escritorio. Antes de elegirlo, es importante comprobar la ubicación y el tamaño de la presentación. Para el equipo que muestra la hora, consulte [Comprobaciones antes de instalar un reloj de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-clock-checklist/), y para la organización alrededor del escritorio, véase también la organización del escritorio para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

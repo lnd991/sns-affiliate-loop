@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
 ---
 
-Lorsque l'encre devient pâle à force d'écrire, il est possible de ne remplacer que la recharge sans changer le corps. Le fait que la recharge s'insère correctement dépend de la correspondance entre le modèle du corps et la longueur de la recharge. Pour choisir le corps, consultez aussi la [vérification avant achat d'un stylo à bille](/fr/2026/12/11/ballpoint-pen-checklist/), et pour le réapprovisionnement en encre, la vérification avant achat d'encre de stylo plume. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque l'encre devient pâle à force d'écrire, il est possible de ne remplacer que la recharge sans changer le corps. Le fait que la recharge s'insère correctement dépend de la correspondance entre le modèle du corps et la longueur de la recharge. Pour choisir le corps, consultez aussi la [vérification avant achat d'un stylo à bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-pen-checklist/), et pour le réapprovisionnement en encre, la vérification avant achat d'encre de stylo plume. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

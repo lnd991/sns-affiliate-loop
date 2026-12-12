@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
 ---
 
-Cuando se llevan tarjetas agrupadas, una opción es pasarlas por un anillo para tarjetas y unirlas. Antes de comprar, conviene comprobar si el tamaño del orificio de las tarjetas que quiere agrupar coincide con el diámetro del anillo. Si va a guardar clips o artículos pequeños, consulte la [comprobación antes de introducir un estuche para clips](/es/2026/12/11/clip-case-checklist/); si va a sujetar un fajo de papel, la [comprobación antes de introducir un clip de carpeta](/es/2026/12/11/binder-clip-checklist/), ya que la forma de agrupar es distinta. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se llevan tarjetas agrupadas, una opción es pasarlas por un anillo para tarjetas y unirlas. Antes de comprar, conviene comprobar si el tamaño del orificio de las tarjetas que quiere agrupar coincide con el diámetro del anillo. Si va a guardar clips o artículos pequeños, consulte la [comprobación antes de introducir un estuche para clips](/sns-affiliate-loop/es/2026/12/11/clip-case-checklist/); si va a sujetar un fajo de papel, la [comprobación antes de introducir un clip de carpeta](/sns-affiliate-loop/es/2026/12/11/binder-clip-checklist/), ya que la forma de agrupar es distinta. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirlos
 

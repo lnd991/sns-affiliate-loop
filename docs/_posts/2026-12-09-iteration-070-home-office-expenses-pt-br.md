@@ -38,7 +38,7 @@ O sistema de nota fiscal (invoice) começou em 1º de outubro de 2023. Em princ�
 
 Guarde em conjunto recibos e notas fiscais, data de compra, finalidade de uso e base do rateio. Mesmo equipamentos baratos comprados em dinheiro devem ser registrados de modo que se possa explicar que são para uso profissional. Em vez de organizar tudo antes da declaração de imposto de renda, registre no mês da compra.
 
-Relacionado a isso, consulte também [Faturas e o sistema de nota fiscal (invoice)](/pt-br/2026/12/09/iteration-071-invoice-practice/) e [Gestão do horário de trabalho no teletrabalho e prevenção de jornadas longas](/pt-br/2026/12/09/iteration-072-telework-work-hours/).
+Relacionado a isso, consulte também [Faturas e o sistema de nota fiscal (invoice)](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/) e [Gestão do horário de trabalho no teletrabalho e prevenção de jornadas longas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-072-telework-work-hours/).
 
 ## Resumo
 

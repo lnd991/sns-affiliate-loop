@@ -14,13 +14,13 @@ Dengan peralihan ke kerja dari rumah, tidak ada lagi penekan konsentrasi dari li
 
 ## Menciptakan lingkungan untuk berkonsentrasi
 
-- **Meminimalkan isi meja**: Letakkan hanya barang yang digunakan pada saat yang sama di meja, dan simpan sisanya (lihat juga [penataan periferal dan cara memilih hub USB](/id/2026/12/09/iteration-105-home-office-peripherals/) dan aksesori ergonomis). Semakin sedikit barang di atas meja, semakin lingkungan tidak membuat perhatian menjadi sembarangan.
+- **Meminimalkan isi meja**: Letakkan hanya barang yang digunakan pada saat yang sama di meja, dan simpan sisanya (lihat juga [penataan periferal dan cara memilih hub USB](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/) dan aksesori ergonomis). Semakin sedikit barang di atas meja, semakin lingkungan tidak membuat perhatian menjadi sembarangan.
 - **Memisahkan notifikasi**: Pada rentang waktu fokus, blokir notifikasi untuk sementara dan pastikan waktu yang dikhususkan untuk pekerjaan fokus. Tata jenis dan frekuensi notifikasi.
-- **Pemisahan secara visual**: Dengan memisahkan lingkungan kerja dan lingkungan pribadi secara visual, peralihan ke fokus menjadi lancar (lihat juga [keseimbangan kerja dan kehidupan pribadi saat bekerja dari rumah](/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Pemisahan secara visual**: Dengan memisahkan lingkungan kerja dan lingkungan pribadi secara visual, peralihan ke fokus menjadi lancar (lihat juga [keseimbangan kerja dan kehidupan pribadi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Kebiasaan untuk berkonsentrasi
 
-- **Teknik Pomodoro**: Siklus kerja 25 menit + istirahat 5 menit meningkatkan konsentrasi (lihat juga [manajemen waktu saat bekerja dari rumah](/id/2026/12/09/iteration-108-home-office-scheduling/)). Anda dapat beralih konsentrasi dalam satuan pendek.
+- **Teknik Pomodoro**: Siklus kerja 25 menit + istirahat 5 menit meningkatkan konsentrasi (lihat juga [manajemen waktu saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)). Anda dapat beralih konsentrasi dalam satuan pendek.
 - **Tenggelam dalam satu tugas**: Berhenti multitugas dan sediakan waktu untuk berkonsentrasi pada satu tugas. Ini mencegah menurunnya perhatian akibat perpindahan tugas.
 - **Menetapkan waktu fokus secara rutin**: Setiap hari, blokir waktu yang dapat digunakan untuk fokus dan pastikan sebagai jadwal. Waktu fokus yang berkelanjutan disertai rasa pencapaian itu penting.
 - **Pemeriksaan lingkungan untuk berkonsentrasi**: Sebelum berkonsentrasi, periksa lingkungan (pencahayaan, kebisingan, notifikasi) dan pastikan tidak ada yang mengganggu konsentrasi.
@@ -28,12 +28,12 @@ Dengan peralihan ke kerja dari rumah, tidak ada lagi penekan konsentrasi dari li
 ## Praktik mencegah multitugas
 
 - **Memprioritaskan tugas**: Dengan membagi fase dari penggalian ide hingga pelaksanaan dan menjalankannya, konsentrasi yang mendalam didukung.
-- **Berbagi waktu fokus**: Bagikan rentang waktu fokus dengan keluarga atau pasangan, dan tegakkan kesepakatan untuk tidak mengganggu pekerjaan pada waktu itu (lihat juga [keseimbangan kerja dan kehidupan pribadi saat bekerja dari rumah](/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Berbagi waktu fokus**: Bagikan rentang waktu fokus dengan keluarga atau pasangan, dan tegakkan kesepakatan untuk tidak mengganggu pekerjaan pada waktu itu (lihat juga [keseimbangan kerja dan kehidupan pribadi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Menyiapkan pendamping diri**: Manfaatkan kendali diri untuk masuk ke "mode fokus" selama sesi fokus (headphone, tampilan status, dan sebagainya).
 
 ## Pemulihan setelah berkonsentrasi
 
-- **Istirahat yang dalam**: Setelah berkonsentrasi lama, ambil istirahat dan olahraga yang tepat (lihat juga [peregangan di sela kerja meja](/id/2026/12/09/iteration-102-home-office-stretch/)) untuk mengatur ulang konsentrasi.
+- **Istirahat yang dalam**: Setelah berkonsentrasi lama, ambil istirahat dan olahraga yang tepat (lihat juga [peregangan di sela kerja meja](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/)) untuk mengatur ulang konsentrasi.
 - **Refleksi**: Tinjau efektivitas sesi fokus dan manfaatkan untuk meningkatkan konsentrasi.
 
 ## Ringkasan

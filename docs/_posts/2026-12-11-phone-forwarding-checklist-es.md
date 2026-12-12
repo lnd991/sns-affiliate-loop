@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 ---
 
-Cuando se concentra en el trabajo en casa, puede que la respuesta a las llamadas laborales quede relegada. Si utiliza la desviación de llamadas, definir de antemano el destino de desviación, el horario de atención y el método de registro de mensajes puede evitar que se pase por alto alguna llamada. Consulte también la atención a clientes en el teletrabajo y, para ajustar el horario, [cómo programar reuniones](/es/2026/12/11/meeting-scheduling-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se concentra en el trabajo en casa, puede que la respuesta a las llamadas laborales quede relegada. Si utiliza la desviación de llamadas, definir de antemano el destino de desviación, el horario de atención y el método de registro de mensajes puede evitar que se pase por alto alguna llamada. Consulte también la atención a clientes en el teletrabajo y, para ajustar el horario, [cómo programar reuniones](/sns-affiliate-loop/es/2026/12/11/meeting-scheduling-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de su uso
 

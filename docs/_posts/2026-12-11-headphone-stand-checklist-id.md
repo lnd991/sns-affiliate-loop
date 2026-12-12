@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 ---
 
-Saat memakai headphone di meja, Anda mungkin mempertimbangkan penyangga headphone. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk menangani headphone, lihat juga panduan memilih headset untuk kerja dari rumah; untuk perangkat di sekitar meja, lihat panduan [speaker PC](/id/2026/12/11/pc-speaker-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memakai headphone di meja, Anda mungkin mempertimbangkan penyangga headphone. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk menangani headphone, lihat juga panduan memilih headset untuk kerja dari rumah; untuk perangkat di sekitar meja, lihat panduan [speaker PC](/sns-affiliate-loop/id/2026/12/11/pc-speaker-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memakai
 

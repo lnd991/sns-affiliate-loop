@@ -44,7 +44,7 @@ Nel lavoro da casa, contatti, riunioni, condivisione dei file e gestione dei pro
 - Se si trattano informazioni riservate, verificare il luogo di archiviazione e i permessi di accesso.
 - Aumentare troppo gli strumenti accresce i luoghi da controllare e diventa un onere.
 
-Per lo svolgimento delle riunioni consulta anche l'[articolo sulla riunione online](/it/2026/12/09/iteration-107-home-office-communication/), e per l'ambiente audio l'[articolo sull'headset](/it/2026/12/09/iteration-098-home-office-headset/).
+Per lo svolgimento delle riunioni consulta anche l'[articolo sulla riunione online](/sns-affiliate-loop/it/2026/12/09/iteration-107-home-office-communication/), e per l'ambiente audio l'[articolo sull'headset](/sns-affiliate-loop/it/2026/12/09/iteration-098-home-office-headset/).
 
 ## Riepilogo
 

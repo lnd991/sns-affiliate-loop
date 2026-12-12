@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 ---
 
-Lorsque vous utilisez un casque sur votre bureau, vous pouvez envisager l'installation d'un support de casque. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour la manipulation du casque, reportez-vous au choix du casque pour le télétravail, et pour les équipements autour du bureau, aux [points à vérifier avant l'achat d'enceintes pour PC](/fr/2026/12/11/pc-speaker-checklist/) également. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous utilisez un casque sur votre bureau, vous pouvez envisager l'installation d'un support de casque. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour la manipulation du casque, reportez-vous au choix du casque pour le télétravail, et pour les équipements autour du bureau, aux [points à vérifier avant l'achat d'enceintes pour PC](/sns-affiliate-loop/fr/2026/12/11/pc-speaker-checklist/) également. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

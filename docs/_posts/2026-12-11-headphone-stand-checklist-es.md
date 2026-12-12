@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 ---
 
-Si usa auriculares en el escritorio, puede plantearse instalar un soporte para auriculares. Antes de elegirlo, es importante comprobar la ubicación y el tamaño. Para el uso de auriculares, consulte la elección de auriculares para el teletrabajo; para los equipos alrededor del escritorio, también puede consultar [Comprobaciones antes de comprar un altavoz para PC](/es/2026/12/11/pc-speaker-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si usa auriculares en el escritorio, puede plantearse instalar un soporte para auriculares. Antes de elegirlo, es importante comprobar la ubicación y el tamaño. Para el uso de auriculares, consulte la elección de auriculares para el teletrabajo; para los equipos alrededor del escritorio, también puede consultar [Comprobaciones antes de comprar un altavoz para PC](/sns-affiliate-loop/es/2026/12/11/pc-speaker-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la compra
 

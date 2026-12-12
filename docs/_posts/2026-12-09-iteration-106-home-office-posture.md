@@ -34,7 +34,7 @@ affiliate_advertiser: "PC WRAP"
 - 目から画面まで、見やすい距離を取る。厚生労働省のガイドラインでは40cm以上が目安とされています。
 - 画面の上端が視線の高さ、またはやや下になるようにする。
 - 画面は正面に置き、長時間斜めから見ないようにする。
-- モニターアームを使うと、高さと距離を調整しやすくなります。[モニターアームの記事](/2026/12/09/iteration-086-home-office-monitor-arm/)も参考にしてください。
+- モニターアームを使うと、高さと距離を調整しやすくなります。[モニターアームの記事](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)も参考にしてください。
 
 ## 手首と肩
 
@@ -43,11 +43,11 @@ affiliate_advertiser: "PC WRAP"
 - リストレストに手首を強く押しつけない
 - マウスはキーボードのすぐ横に置き、肩を開いたまま操作する
 
-リストレストの選び方は[リストレストの記事](/2026/12/09/iteration-093-home-office-wrist-rest/)、入力機器は[マウスとキーボードの記事](/2026/12/09/iteration-088-home-office-input-devices/)で扱っています。
+リストレストの選び方は[リストレストの記事](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)、入力機器は[マウスとキーボードの記事](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)で扱っています。
 
 ## 姿勢を変える習慣
 
-どんなに調整しても、同じ姿勢を続ければ負担はたまります。1時間に一度は立ち上がり、肩と首を動かします。ストレッチの内容は[ストレッチの記事](/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
+どんなに調整しても、同じ姿勢を続ければ負担はたまります。1時間に一度は立ち上がり、肩と首を動かします。ストレッチの内容は[ストレッチの記事](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
 
 ## まとめ
 

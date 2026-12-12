@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-紙を貼り合わせる場合、グルースティックの導入を検討することがあります。選ぶ前に、貼る物の範囲と置き場所を確認しておくことが大切です。貼って印を付ける方法は[マスキングテープの導入前確認](/2026/12/11/masking-tape-checklist/)、貼り付けるメモの方法は[付箋の導入前確認](/2026/12/11/sticky-notes-checklist/)も参考にしてください。
+紙を貼り合わせる場合、グルースティックの導入を検討することがあります。選ぶ前に、貼る物の範囲と置き場所を確認しておくことが大切です。貼って印を付ける方法は[マスキングテープの導入前確認](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)、貼り付けるメモの方法は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&t
 affiliate_advertiser: "Amazon"
 ---
 
-スマートフォンやタブレットを充電する場合、USB-C充電器の導入を検討することがあります。選ぶ前に、充電する機器と必要なケーブル、コンセントの位置を確認しておくことが大切です。外出用の充電は[モバイルバッテリーの導入前確認](/2026/12/11/mobile-battery-checklist/)、接続環境の確認は[USB-Cハブの導入前確認](/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
+スマートフォンやタブレットを充電する場合、USB-C充電器の導入を検討することがあります。選ぶ前に、充電する機器と必要なケーブル、コンセントの位置を確認しておくことが大切です。外出用の充電は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)、接続環境の確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

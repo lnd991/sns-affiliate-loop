@@ -25,7 +25,7 @@ Sebelum mulai digunakan, periksa hal-hal berikut.
 | Cadangan | Apakah pembagian peran antara file di cloud dan cadangan di perangkat sudah ditentukan |
 | Penanganan saat kontrak berakhir | Apakah prosedur membawa keluar atau menghapus data saat kontrak berakhir sudah dipahami |
 
-Untuk cadangan di sisi perangkat, lihat juga panduan cadangan dan pemulihan PC saat bekerja dari rumah, dan untuk pengelolaan seluruh data, lihat juga [Pengelolaan data saat bekerja dari rumah](/id/2026/12/09/iteration-126-home-office-data/).
+Untuk cadangan di sisi perangkat, lihat juga panduan cadangan dan pemulihan PC saat bekerja dari rumah, dan untuk pengelolaan seluruh data, lihat juga [Pengelolaan data saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/).
 
 ## Pemeriksaan saat operasional
 

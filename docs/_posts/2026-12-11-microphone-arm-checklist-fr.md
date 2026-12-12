@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
 ---
 
-Si vous placez un microphone sur le bureau, vous pouvez envisager l'installation d'un bras de microphone. Avant de choisir, il est important de vérifier l'emplacement de fixation et le microphone compatible. Pour vérifier le microphone lui-même, consultez également [Vérifications avant l'installation d'un microphone pour PC](/fr/2026/12/11/pc-microphone-checklist/), et pour vérifier l'ensemble du son, « Vérification audio d'une réunion en ligne ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous placez un microphone sur le bureau, vous pouvez envisager l'installation d'un bras de microphone. Avant de choisir, il est important de vérifier l'emplacement de fixation et le microphone compatible. Pour vérifier le microphone lui-même, consultez également [Vérifications avant l'installation d'un microphone pour PC](/sns-affiliate-loop/fr/2026/12/11/pc-microphone-checklist/), et pour vérifier l'ensemble du son, « Vérification audio d'une réunion en ligne ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

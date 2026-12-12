@@ -33,7 +33,7 @@ image: /assets/img/post-106.svg
 - 与眼睛到屏幕之间保持易于观看的距离。日本厚生劳动省的指南将40厘米以上作为标准。
 - 使屏幕上端位于视线高度，或略低于视线高度。
 - 将屏幕放在正面，避免长时间从斜侧观看。
-- 使用显示器支架时，更容易调整高度和距离。也请参考[显示器支架的文章](/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)。
+- 使用显示器支架时，更容易调整高度和距离。也请参考[显示器支架的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)。
 
 ## 手腕与肩部
 
@@ -42,11 +42,11 @@ image: /assets/img/post-106.svg
 - 不要用力将手腕压在腕托上
 - 将鼠标放在键盘正旁边，保持肩膀打开的状态进行操作
 
-腕托的选择方法在[腕托的文章](/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)中介绍，输入设备在[鼠标和键盘的文章](/zh-cn/2026/12/09/iteration-088-home-office-input-devices/)中介绍。
+腕托的选择方法在[腕托的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)中介绍，输入设备在[鼠标和键盘的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-088-home-office-input-devices/)中介绍。
 
 ## 改变姿势的习惯
 
-无论如何调整，持续保持同一姿势都会累积负担。每隔一小时起身一次，活动肩膀和颈部。拉伸的具体内容也请参考[拉伸的文章](/zh-cn/2026/12/09/iteration-102-home-office-stretch/)。
+无论如何调整，持续保持同一姿势都会累积负担。每隔一小时起身一次，活动肩膀和颈部。拉伸的具体内容也请参考[拉伸的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-102-home-office-stretch/)。
 
 ## 总结
 

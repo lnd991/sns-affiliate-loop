@@ -20,14 +20,14 @@ La difusión de información para una actividad secundaria continúa más fácil
 
 ## Métodos de difusión de contenido
 
-- **Blog y artículos**: difundir información útil en forma de blog o artículos para atraer lectores (consulte también [Marketing para una actividad secundaria desde casa](/es/2026/12/09/iteration-128-home-office-marketing/)).
+- **Blog y artículos**: difundir información útil en forma de blog o artículos para atraer lectores (consulte también [Marketing para una actividad secundaria desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-128-home-office-marketing/)).
 - **Difusión en redes sociales**: usar las redes sociales para difundir información y atraer seguidores y clientes.
 - **Boletín por correo electrónico**: mantener la relación con clientes actuales y potenciales mediante un boletín por correo electrónico.
 
 ## Integración del entorno de trabajo en casa con el marketing de contenido
 
 - **Entorno de trabajo en casa y difusión de información**: integrar el entorno de trabajo en casa (consulte también Diseño integral del entorno de trabajo en casa) con el marketing de contenido para apoyar la difusión de información.
-- **Gestión del tiempo y difusión de información**: integrar la gestión del tiempo (consulte también [Gestión del tiempo en el teletrabajo](/es/2026/12/09/iteration-108-home-office-scheduling/)) con la difusión de información para lograr una actividad de difusión sostenible.
+- **Gestión del tiempo y difusión de información**: integrar la gestión del tiempo (consulte también [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)) con la difusión de información para lograr una actividad de difusión sostenible.
 
 ## Estructuración de temas y actualización
 

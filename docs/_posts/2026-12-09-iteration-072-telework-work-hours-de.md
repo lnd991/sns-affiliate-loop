@@ -35,7 +35,7 @@ Wenn Sie vor der Einführung in dieser Reihenfolge entscheiden, bleibt die Umset
 3. Festlegen, wie auf anhaltende Arbeit an Ruhetagen, Nachtarbeit oder Arbeit außerhalb der festgelegten Zeit hingewiesen wird
 4. Mechanismen zur Vermeidung von Überstunden wie das Intervall zwischen Arbeitstagen und Obergrenzen für Mehrarbeit mit einrichten
 
-Im Zusammenhang damit lesen Sie auch den Artikel über Ausgaben bei der Heimarbeit und den Artikel über [die Punkte, die vor der Eröffnung einer Website im Nebenberuf zu prüfen sind](/de/2026/12/09/iteration-080-home-office-website-checklist/).
+Im Zusammenhang damit lesen Sie auch den Artikel über Ausgaben bei der Heimarbeit und den Artikel über [die Punkte, die vor der Eröffnung einer Website im Nebenberuf zu prüfen sind](/sns-affiliate-loop/de/2026/12/09/iteration-080-home-office-website-checklist/).
 
 ## Zusammenfassung
 

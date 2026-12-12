@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=KVM%E3%82%B9%E3%82%A4%E3%83%83%E3%
 affiliate_advertiser: "Amazon"
 ---
 
-KVMスイッチの導入を検討する場合、選ぶ前に接続する機器と切り替え方法を確認しておくことが大切です。周辺機器のつなぎ方は[USB-Cハブの導入前確認](/2026/12/11/usb-c-hub-checklist/)、画面へのつなぎ方は[HDMIケーブルの導入前確認](/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
+KVMスイッチの導入を検討する場合、選ぶ前に接続する機器と切り替え方法を確認しておくことが大切です。周辺機器のつなぎ方は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、画面へのつなぎ方は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

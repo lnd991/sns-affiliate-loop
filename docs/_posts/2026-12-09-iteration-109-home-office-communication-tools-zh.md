@@ -44,7 +44,7 @@ image: /assets/img/post-109.svg
 - 处理机密信息时，请确认保存场所和访问权限。
 - 工具增加过多，会使需要确认的场所增多而成为负担。
 
-会议的推进方法请参考[线上会议的文章](/zh-cn/2026/12/09/iteration-107-home-office-communication/)，音频环境请参考[耳机的文章](/zh-cn/2026/12/09/iteration-098-home-office-headset/)。
+会议的推进方法请参考[线上会议的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-107-home-office-communication/)，音频环境请参考[耳机的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-098-home-office-headset/)。
 
 ## 总结
 

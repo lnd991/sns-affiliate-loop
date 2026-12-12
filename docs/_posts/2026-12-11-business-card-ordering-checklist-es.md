@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 ---
 
-Si hay errores en la información indicada en las tarjetas de visita para el trabajo o deficiencias en los datos de entrega, será necesario rehacerlas. Si decide de antemano los puntos que comprobará antes de encargarlas, será más fácil gestionar la corrección de pruebas y el plazo de entrega. El procedimiento para encargar impresos también se trata en el [procedimiento de comprobación para la impresión de tarjetas de Año Nuevo para el trabajo](/es/2026/12/11/business-new-year-card-printing/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si hay errores en la información indicada en las tarjetas de visita para el trabajo o deficiencias en los datos de entrega, será necesario rehacerlas. Si decide de antemano los puntos que comprobará antes de encargarlas, será más fácil gestionar la corrección de pruebas y el plazo de entrega. El procedimiento para encargar impresos también se trata en el [procedimiento de comprobación para la impresión de tarjetas de Año Nuevo para el trabajo](/sns-affiliate-loop/es/2026/12/11/business-new-year-card-printing/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos que comprobar antes de encargar
 
@@ -25,7 +25,7 @@ Antes de encargarlas, compruebe los siguientes puntos.
 | Número de ejemplares y plazo de entrega | Que sea el número de ejemplares necesario y que el plazo se haya calculado a partir de la fecha prevista de comienzo de uso |
 | Formato de entrega | Que haya comprobado el formato de datos y el método de entrega que especifica la empresa de impresión |
 
-Si unifica la grafía del dominio y los datos de contacto con lo tratado en la [obtención de dominios para la página web del trabajo secundario](/es/2026/12/11/domain-registration-checklist/), podrá lograr una información coherente.
+Si unifica la grafía del dominio y los datos de contacto con lo tratado en la [obtención de dominios para la página web del trabajo secundario](/sns-affiliate-loop/es/2026/12/11/domain-registration-checklist/), podrá lograr una información coherente.
 
 ## Comprobación de los datos de entrega
 

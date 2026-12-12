@@ -33,7 +33,7 @@ Avec l'installation durable du télétravail, l'environnement réseau à domicil
 
 ## Réexamen du réseau à domicile
 
-- **Réexamen de la connexion** : envisagez de renforcer la connexion en fonction du volume de travail ([4 points à vérifier avant de souscrire à une ligne de fibre optique à domicile](/fr/2026/12/09/iteration-068-home-internet-line/), également à consulter). Assurez un débit suffisant et une stabilité suffisante.
+- **Réexamen de la connexion** : envisagez de renforcer la connexion en fonction du volume de travail ([4 points à vérifier avant de souscrire à une ligne de fibre optique à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-068-home-internet-line/), également à consulter). Assurez un débit suffisant et une stabilité suffisante.
 - **Environnement mobile** : utilisez des appareils mobiles et des smartphones pour augmenter la flexibilité de votre environnement réseau.
 - **Réexamen régulier** : révisez régulièrement la configuration du réseau et les mesures de sécurité pour faire face aux nouvelles menaces.
 
@@ -43,7 +43,7 @@ Avec l'installation durable du télétravail, l'environnement réseau à domicil
 - Séparez le réseau invité et mettez le firmware à jour
 - Utilisez un VPN pour assurer le chiffrement des données professionnelles et l'accès à distance
 - Renforcez la protection des données par des sauvegardes régulières et une gestion des accès
-- Utilisez la connexion ([4 points à vérifier avant de souscrire à une ligne de fibre optique à domicile](/fr/2026/12/09/iteration-068-home-internet-line/), également à consulter) et l'environnement mobile pour maintenir un réseau de télétravail sûr
+- Utilisez la connexion ([4 points à vérifier avant de souscrire à une ligne de fibre optique à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-068-home-internet-line/), également à consulter) et l'environnement mobile pour maintenir un réseau de télétravail sûr
 
 ## Références
 

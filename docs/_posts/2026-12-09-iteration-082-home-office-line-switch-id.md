@@ -54,7 +54,7 @@ Untuk menjaga dan meningkatkan kualitas komunikasi saat bekerja dari rumah, kami
 - **Lupa memindahkan pengaturan**: Pengaturan router (nama Wi-Fi, kata sandi) tidak dapat dipindahkan ke penyedia baru sehingga harus memulai dari awal. Catat pengaturan router saat ini lewat tangkapan layar atau memo sebelumnya.
 - **Gangguan koneksi akibat perubahan alamat IP**: Jika menggunakan IP tetap, VPN atau sistem internal perusahaan bisa tidak dapat tersambung. Penyebabnya adalah kelalaian memberi tahu perubahan IP atau pengaturan yang tidak lengkap. Setelah prosedur perubahan penyedia selesai, pastikan melakukan uji koneksi.
 
-Terkait hal ini, silakan lihat juga [Sumber daya listrik dan stopkontak saat bekerja dari rumah](/id/2026/12/09/iteration-083-home-office-power/) dan [Langkah keamanan informasi saat bekerja dari rumah](/id/2026/12/09/iteration-075-home-office-security/).
+Terkait hal ini, silakan lihat juga [Sumber daya listrik dan stopkontak saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/) dan [Langkah keamanan informasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-075-home-office-security/).
 
 ## Ringkasan
 

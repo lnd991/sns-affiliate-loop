@@ -27,7 +27,7 @@ Some strain can be resolved with these four adjustments. Choose tools for proble
 - **Mouse**: Check whether it fits your hand size and grip. A trackball is an option if you want to reduce the range over which you move your arm.
 - **Wrist rest**: Use it only enough to support your wrists, and do not press down hard on it.
 
-Details on how to choose are covered in the [article on mouse and keyboard](/en/2026/12/09/iteration-088-home-office-input-devices/) and the [article on wrist rests](/en/2026/12/09/iteration-093-home-office-wrist-rest/).
+Details on how to choose are covered in the [article on mouse and keyboard](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/) and the [article on wrist rests](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Monitors and the area around your desk
 

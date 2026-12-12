@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
 affiliate_advertiser: "Regus"
 ---
 
-顧客との打ち合わせや集中作業の場所として、レンタルオフィスや貸会議室を利用する場合があります。申し込む前に、用途と利用条件を確認しておくと、利用当日のトラブルを防ぐことができます。顧客対応の進め方は[在宅ワークの顧客対応](/2026/12/09/iteration-127-home-office-client/)、記録の整理は[フリーランスの経費計上と請求手続き](/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
+顧客との打ち合わせや集中作業の場所として、レンタルオフィスや貸会議室を利用する場合があります。申し込む前に、用途と利用条件を確認しておくと、利用当日のトラブルを防ぐことができます。顧客対応の進め方は[在宅ワークの顧客対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)、記録の整理は[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
 
 ## 利用前の確認項目
 

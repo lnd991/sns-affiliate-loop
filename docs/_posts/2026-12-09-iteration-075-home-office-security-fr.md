@@ -46,7 +46,7 @@ Pour éviter les oublis, vérifiez les mesures dans l'ordre des cinq domaines su
 
 Vérifiez également la présence d'un logiciel de sécurité et, si vous n'en avez pas installé, envisagez de le faire. Ne considérez pas la vérification comme terminée après une seule fois : prenez l'habitude de la refaire lorsque vous modifiez un équipement ou un logiciel.
 
-À titre complémentaire, consultez aussi l'article sur les mesures contre le phishing en télétravail et [configurer la sécurité du Wi-Fi à domicile](/fr/2026/12/09/iteration-073-home-wifi-security/).
+À titre complémentaire, consultez aussi l'article sur les mesures contre le phishing en télétravail et [configurer la sécurité du Wi-Fi à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Résumé
 

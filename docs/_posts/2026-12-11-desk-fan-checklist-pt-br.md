@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
 ---
 
-Ao trabalhar na mesa em dias quentes, pode-se considerar a compra de um ventilador de mesa. Antes de escolher, é importante confirmar o local de instalação e a direção do vento. Para equipamentos ao redor da mesa, veja também o [guia antes de introduzir o umidificador de mesa](/pt-br/2026/12/11/desk-humidifier-checklist/); para equipamentos para os pés, veja o [guia antes de introduzir o aquecedor de pés](/pt-br/2026/12/11/foot-warmer-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao trabalhar na mesa em dias quentes, pode-se considerar a compra de um ventilador de mesa. Antes de escolher, é importante confirmar o local de instalação e a direção do vento. Para equipamentos ao redor da mesa, veja também o [guia antes de introduzir o umidificador de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/); para equipamentos para os pés, veja o [guia antes de introduzir o aquecedor de pés](/sns-affiliate-loop/pt-br/2026/12/11/foot-warmer-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

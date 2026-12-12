@@ -54,7 +54,7 @@ Per mantenere o migliorare la qualità delle comunicazioni nel lavoro da casa, r
 - **Dimenticanza del trasferimento delle impostazioni**: le impostazioni del router (nome Wi-Fi e password) non vengono trasferite al nuovo provider e si deve ripartire dalla configurazione iniziale. Annota in anticipo le impostazioni attuali del router con una cattura schermo o un promemoria.
 - **Malfunzionamento della connessione per il cambio di indirizzo IP**: se si usava un IP fisso, VPN e sistemi aziendali possono non connettersi. La causa è la mancata comunicazione del cambio IP o una configurazione errata. Dopo il completamento del cambio operatore esegui sempre un test di connessione.
 
-Correlati: puoi consultare anche [Alimentazione e prese elettriche per il lavoro da casa](/it/2026/12/09/iteration-083-home-office-power/) e [Misure di sicurezza informatica per il lavoro da casa](/it/2026/12/09/iteration-075-home-office-security/).
+Correlati: puoi consultare anche [Alimentazione e prese elettriche per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-083-home-office-power/) e [Misure di sicurezza informatica per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-075-home-office-security/).
 
 ## Riepilogo
 

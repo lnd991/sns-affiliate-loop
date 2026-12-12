@@ -36,7 +36,7 @@ Di atas meja, sisakan hanya barang yang diperlukan untuk pekerjaan saat ini. Ket
 - **Kotak sekat**: Memisahkan barang kecil seperti klip dan kabel.
 - **Label**: Menempelkan keterangan isi mengurangi waktu mencari.
 
-Daripada membeli alat penyimpanan lebih dulu, ukur dulu ukuran barang yang akan disimpan lalu pilih, agar tidak menambah barang yang tidak perlu. Penataan laci dibahas lebih rinci di [artikel pengelolaan laci](/id/2026/12/09/iteration-103-home-office-drawer-organization/), dan penataan periferal di [artikel periferal](/id/2026/12/09/iteration-105-home-office-peripherals/).
+Daripada membeli alat penyimpanan lebih dulu, ukur dulu ukuran barang yang akan disimpan lalu pilih, agar tidak menambah barang yang tidak perlu. Penataan laci dibahas lebih rinci di [artikel pengelolaan laci](/sns-affiliate-loop/id/2026/12/09/iteration-103-home-office-drawer-organization/), dan penataan periferal di [artikel periferal](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Mempertahankan kerapian
 

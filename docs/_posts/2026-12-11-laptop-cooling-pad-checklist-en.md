@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
 ---
 
-If you use a laptop for long periods, you may consider a cooling pad. Before choosing one, check the position of the laptop's exhaust vents and where to place it. For checking height and placement, see also the laptop stand pre-purchase check, and for the base under the placement, see also the [desk mat pre-purchase check](/en/2026/12/11/desk-mat-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you use a laptop for long periods, you may consider a cooling pad. Before choosing one, check the position of the laptop's exhaust vents and where to place it. For checking height and placement, see also the laptop stand pre-purchase check, and for the base under the placement, see also the [desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

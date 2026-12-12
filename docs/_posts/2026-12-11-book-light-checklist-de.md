@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
 ---
 
-Wenn Sie die Anschaffung einer Leselampe erwägen, ist es wichtig, vor der Auswahl den Befestigungsort und die Helligkeitsregelung zu prüfen. Passend zur Position des Buchs lesen Sie auch die [Checks vor der Anschaffung eines Buchständers](/de/2026/12/11/book-stand-checklist/), und zur Beleuchtung des gesamten Schreibtischs den Artikel über die Schreibtischbeleuchtung für die Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie die Anschaffung einer Leselampe erwägen, ist es wichtig, vor der Auswahl den Befestigungsort und die Helligkeitsregelung zu prüfen. Passend zur Position des Buchs lesen Sie auch die [Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/), und zur Beleuchtung des gesamten Schreibtischs den Artikel über die Schreibtischbeleuchtung für die Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

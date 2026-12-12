@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
 ---
 
-Lorsque vous adoptez des notes autocollantes, il est important de vérifier la zone de collage et la taille avant de choisir. En réfléchissant en même temps au nombre nécessaire et au mode de conservation en fonction de la zone et de la taille, l'usage sera plus facile après l'achat. Consultez aussi la [vérification avant achat d'un tableau blanc de bureau](/fr/2026/12/11/desk-whiteboard-checklist/) et la vérification avant achat d'un carnet. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous adoptez des notes autocollantes, il est important de vérifier la zone de collage et la taille avant de choisir. En réfléchissant en même temps au nombre nécessaire et au mode de conservation en fonction de la zone et de la taille, l'usage sera plus facile après l'achat. Consultez aussi la [vérification avant achat d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/) et la vérification avant achat d'un carnet. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

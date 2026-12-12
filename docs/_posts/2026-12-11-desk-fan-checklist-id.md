@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
 ---
 
-Saat bekerja di meja pada musim panas, Anda mungkin mempertimbangkan menggunakan kipas angin meja. Sebelum memilih, penting untuk memeriksa lokasi penempatan dan arah angin. Untuk perangkat di sekitar meja, lihat juga [pemeriksaan sebelum memakai pelembap udara meja](/id/2026/12/11/desk-humidifier-checklist/); untuk perangkat di bawah kaki, lihat juga [pemeriksaan sebelum memakai penghangat kaki](/id/2026/12/11/foot-warmer-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja di meja pada musim panas, Anda mungkin mempertimbangkan menggunakan kipas angin meja. Sebelum memilih, penting untuk memeriksa lokasi penempatan dan arah angin. Untuk perangkat di sekitar meja, lihat juga [pemeriksaan sebelum memakai pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/); untuk perangkat di bawah kaki, lihat juga [pemeriksaan sebelum memakai penghangat kaki](/sns-affiliate-loop/id/2026/12/11/foot-warmer-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Item yang diperiksa sebelum memakai
 

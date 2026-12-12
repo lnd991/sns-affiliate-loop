@@ -35,7 +35,7 @@ Não é possível afirmar com certeza que o corte de luz azul previne a fadiga o
 - Posicionar a luz da luminária de mesa em um ângulo que não reflita diretamente na tela
 - Não deixar o quarto escuro demais, reduzindo o contraste entre o ambiente e a tela
 
-Para o raciocínio sobre iluminação, consulte também o [artigo sobre iluminação de mesa](/pt-br/2026/12/09/iteration-089-home-office-lighting/); para postura e altura da tela, consulte também Altura da mesa e postura.
+Para o raciocínio sobre iluminação, consulte também o [artigo sobre iluminação de mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-089-home-office-lighting/); para postura e altura da tela, consulte também Altura da mesa e postura.
 
 ## Pontos de atenção
 

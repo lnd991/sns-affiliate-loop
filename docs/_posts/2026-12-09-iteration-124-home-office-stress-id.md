@@ -20,7 +20,7 @@ Bekerja dari rumah, baik untuk pekerjaan utama maupun sampingan, bisa memiliki f
 
 ## Meningkatkan kesejahteraan
 
-- **Istirahat dan pemulihan**: Setelah bekerja lama, lakukan istirahat dan pemulihan yang tepat (lihat juga [peregangan di sela kerja di meja](/id/2026/12/09/iteration-102-home-office-stretch/)).
+- **Istirahat dan pemulihan**: Setelah bekerja lama, lakukan istirahat dan pemulihan yang tepat (lihat juga [peregangan di sela kerja di meja](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/)).
 - **Olahraga dan ritme**: Jaga kesehatan fisik dan mental melalui olahraga teratur dan aktivitas fisik.
 - **Mindfulness**: Terapkan teknik seperti mindfulness dan meditasi untuk mengelola stres.
 

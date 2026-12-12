@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
 ---
 
-Lorsque vous choisissez une encre de stylo-plume, il est rassurant de vérifier d'abord l'étendue des encres que vous utiliserez et la façon de recharger depuis le flacon. Définissez également la procédure de lavage de la plume et le mode de conservation. Pour la logique des recharges, consultez aussi la [vérification avant achat d'une recharge de stylo-bille](/fr/2026/12/11/ballpoint-refill-checklist/), et pour la méthode de recharge d'encre, la vérification avant achat d'encre de tampon. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous choisissez une encre de stylo-plume, il est rassurant de vérifier d'abord l'étendue des encres que vous utiliserez et la façon de recharger depuis le flacon. Définissez également la procédure de lavage de la plume et le mode de conservation. Pour la logique des recharges, consultez aussi la [vérification avant achat d'une recharge de stylo-bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-refill-checklist/), et pour la méthode de recharge d'encre, la vérification avant achat d'encre de tampon. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

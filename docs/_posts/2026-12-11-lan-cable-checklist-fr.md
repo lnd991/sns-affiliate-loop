@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 ---
 
-Lorsque vous connectez des appareils en réseau filaire, la longueur du câble LAN et son passage influent sur la facilité d'utilisation. Avant de choisir, il est important de vérifier les appareils à connecter et la distance jusqu'à leur emplacement. Pour vérifier la connexion, reportez-vous à la sélection de la ligne et au Wi-Fi au télétravail, et pour les autres câbles, aux [points à vérifier avant l'achat d'un câble USB-C](/fr/2026/12/11/usb-c-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous connectez des appareils en réseau filaire, la longueur du câble LAN et son passage influent sur la facilité d'utilisation. Avant de choisir, il est important de vérifier les appareils à connecter et la distance jusqu'à leur emplacement. Pour vérifier la connexion, reportez-vous à la sélection de la ligne et au Wi-Fi au télétravail, et pour les autres câbles, aux [points à vérifier avant l'achat d'un câble USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

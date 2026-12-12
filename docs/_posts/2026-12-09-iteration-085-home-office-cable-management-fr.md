@@ -46,7 +46,7 @@ Définir l'emplacement de fixation avant l'achat permet de réduire les erreurs 
 - Ne pas obstruer les bouches d'aération des équipements qui chauffent
 - Essuyer régulièrement la poussière et vérifier l'absence de dommages à la gaine et d'échauffement
 
-Si vous remarquez une anomalie dans le câblage, ne démontez pas vous-même et envisagez de remplacer l'équipement ou la multiprise. À ce sujet, consultez aussi [l'organisation des périphériques](/fr/2026/12/09/iteration-105-home-office-peripherals/) et [la vérification de l'alimentation et des prises](/fr/2026/12/09/iteration-083-home-office-power/).
+Si vous remarquez une anomalie dans le câblage, ne démontez pas vous-même et envisagez de remplacer l'équipement ou la multiprise. À ce sujet, consultez aussi [l'organisation des périphériques](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/) et [la vérification de l'alimentation et des prises](/sns-affiliate-loop/fr/2026/12/09/iteration-083-home-office-power/).
 
 ## Résumé
 

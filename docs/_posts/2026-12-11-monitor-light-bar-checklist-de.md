@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 ---
 
-Wenn Sie eine Lichtleiste über dem Monitor anbringen möchten, ist es wichtig, Montageposition und Helligkeitseinstellung vorab zu prüfen. Vor der Montage prüfen Sie die Kombination mit dem Monitor und die Stromversorgung. Zur gesamten Beleuchtungsplanung lesen Sie auch den Artikel über Beleuchtung im Homeoffice, und zur Umgebung unter dem Schreibtisch die [Checks vor der Anschaffung einer Fußstütze](/de/2026/12/11/footrest-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie eine Lichtleiste über dem Monitor anbringen möchten, ist es wichtig, Montageposition und Helligkeitseinstellung vorab zu prüfen. Vor der Montage prüfen Sie die Kombination mit dem Monitor und die Stromversorgung. Zur gesamten Beleuchtungsplanung lesen Sie auch den Artikel über Beleuchtung im Homeoffice, und zur Umgebung unter dem Schreibtisch die [Checks vor der Anschaffung einer Fußstütze](/sns-affiliate-loop/de/2026/12/11/footrest-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

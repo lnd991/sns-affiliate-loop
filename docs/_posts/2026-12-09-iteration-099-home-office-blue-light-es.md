@@ -35,7 +35,7 @@ Que las gafas filtren la luz azul no significa que se pueda afirmar que previene
 - Colocar la luz del escritorio en un ángulo que no se refleje directamente en la pantalla
 - No oscurecer demasiado la habitación, para reducir el contraste entre la pantalla y el entorno
 
-Consulte también el [artículo sobre la iluminación del escritorio](/es/2026/12/09/iteration-089-home-office-lighting/) para el enfoque sobre iluminación, y la [altura del escritorio y la postura](/es/2026/12/09/iteration-106-home-office-posture/) para la postura y la altura de la pantalla.
+Consulte también el [artículo sobre la iluminación del escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-089-home-office-lighting/) para el enfoque sobre iluminación, y la [altura del escritorio y la postura](/sns-affiliate-loop/es/2026/12/09/iteration-106-home-office-posture/) para la postura y la altura de la pantalla.
 
 ## Puntos a tener en cuenta
 

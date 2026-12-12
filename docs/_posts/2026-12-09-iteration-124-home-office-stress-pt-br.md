@@ -20,7 +20,7 @@ No trabalho em casa, seja no home office ou no trabalho remoto de um segundo emp
 
 ## Melhoria do bem-estar
 
-- **Descanso e recuperação**: após longos períodos de trabalho, faça descanso e recuperação adequados (veja também [alongamentos nas pausas do trabalho de escritório](/pt-br/2026/12/09/iteration-102-home-office-stretch/)).
+- **Descanso e recuperação**: após longos períodos de trabalho, faça descanso e recuperação adequados (veja também [alongamentos nas pausas do trabalho de escritório](/sns-affiliate-loop/pt-br/2026/12/09/iteration-102-home-office-stretch/)).
 - **Exercício e ritmo**: mantenha a saúde física e mental com exercícios e atividade física regulares.
 - **Mindfulness**: incorpore técnicas como mindfulness e meditação para gerenciar o estresse.
 

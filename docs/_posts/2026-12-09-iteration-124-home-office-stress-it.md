@@ -20,7 +20,7 @@ Nel lavoro da casa e nel lavoro secondario svolto da casa, i fattori di stress p
 
 ## Migliorare il benessere
 
-- **Riposo e recupero**: dopo un lavoro prolungato, concedersi un riposo e un recupero adeguati (vedi anche [lo stretching durante il lavoro alla scrivania](/it/2026/12/09/iteration-102-home-office-stretch/)).
+- **Riposo e recupero**: dopo un lavoro prolungato, concedersi un riposo e un recupero adeguati (vedi anche [lo stretching durante il lavoro alla scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-102-home-office-stretch/)).
 - **Movimento e ritmo**: mantenere la salute fisica e mentale attraverso movimento e attività fisica regolari.
 - **Mindfulness**: gestire lo stress introducendo tecniche come la mindfulness e la meditazione.
 
@@ -32,7 +32,7 @@ Nel lavoro da casa e nel lavoro secondario svolto da casa, i fattori di stress p
 ## Integrare ambiente domestico e gestione dello stress
 
 - **Ambiente e stress**: integrare l'ambiente domestico (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) e la gestione dello stress, garantendo un ambiente che riduca lo stress.
-- **Lavoro e benessere**: integrare l'organizzazione del lavoro (vedi anche [produttività e qualità nel lavoro da casa](/it/2026/12/09/iteration-123-home-office-productivity/)) e il benessere, bilanciando produttività e salute.
+- **Lavoro e benessere**: integrare l'organizzazione del lavoro (vedi anche [produttività e qualità nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-123-home-office-productivity/)) e il benessere, bilanciando produttività e salute.
 
 ## Riepilogo
 

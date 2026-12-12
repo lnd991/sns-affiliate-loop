@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-書類を電子データとして扱う場合、スキャナーの導入を検討することがあります。選ぶ前に、接続方法と置き場所の確認をしておくことが大切です。扱うデータの保存については[PCバックアップと復旧](/2026/12/09/iteration-081-home-office-backup/)、接続まわりの機器については[USB-Cハブの導入前確認](/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
+書類を電子データとして扱う場合、スキャナーの導入を検討することがあります。選ぶ前に、接続方法と置き場所の確認をしておくことが大切です。扱うデータの保存については[PCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)、接続まわりの機器については[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

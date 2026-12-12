@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
 ---
 
-Si vous souhaitez organiser des documents à la verticale sur votre bureau, vous pouvez envisager un porte-documents. Avant de choisir, il est important de vérifier la taille des documents à placer et l'emplacement. Pour l'organisation autour du bureau, Organisation du bureau dans le travail à domicile ; pour les appareils à lire à la verticale, [Vérifications avant l'achat d'un support pour livre](/fr/2026/12/11/book-stand-checklist/) peuvent aussi servir de référence. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez organiser des documents à la verticale sur votre bureau, vous pouvez envisager un porte-documents. Avant de choisir, il est important de vérifier la taille des documents à placer et l'emplacement. Pour l'organisation autour du bureau, Organisation du bureau dans le travail à domicile ; pour les appareils à lire à la verticale, [Vérifications avant l'achat d'un support pour livre](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/) peuvent aussi servir de référence. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

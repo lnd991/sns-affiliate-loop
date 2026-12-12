@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
 ---
 
-Quando se expõe na parede bilhetes e quadros de horário, aumenta o número de vezes que os olhos passam por eles. No quadro de cortiça, a sensação de uso muda conforme a compatibilidade entre o peso do que será fixado e o tipo de tachinha. Para a escolha da tachinha, consulte também a confirmação antes de introduzir o pino de pressão, e para ideias de bilhetes, a [confirmação antes de introduzir o post-it](/pt-br/2026/12/11/sticky-notes-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando se expõe na parede bilhetes e quadros de horário, aumenta o número de vezes que os olhos passam por eles. No quadro de cortiça, a sensação de uso muda conforme a compatibilidade entre o peso do que será fixado e o tipo de tachinha. Para a escolha da tachinha, consulte também a confirmação antes de introduzir o pino de pressão, e para ideias de bilhetes, a [confirmação antes de introduzir o post-it](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

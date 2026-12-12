@@ -35,7 +35,7 @@ Tidak bisa dipastikan bahwa blue light cut mencegah kelelahan mata. Jangan terla
 - Atur sudut agar cahaya lampu meja tidak memantul langsung ke layar
 - Jangan terlalu menggelapkan ruangan; kecilkan perbedaan terang antara layar dan ruangan
 
-Untuk gagasan tentang pencahayaan, silakan lihat juga [artikel pencahayaan meja](/id/2026/12/09/iteration-089-home-office-lighting/); untuk postur dan tinggi layar, silakan lihat juga tinggi meja dan postur.
+Untuk gagasan tentang pencahayaan, silakan lihat juga [artikel pencahayaan meja](/sns-affiliate-loop/id/2026/12/09/iteration-089-home-office-lighting/); untuk postur dan tinggi layar, silakan lihat juga tinggi meja dan postur.
 
 ## Hal yang perlu diperhatikan
 

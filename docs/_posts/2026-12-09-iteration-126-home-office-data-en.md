@@ -20,9 +20,9 @@ When working from home, including as a side job, business data tends to accumula
 
 ## Data management when working from home
 
-- **Recording business data**: Record knowledge and results gained from your work and accumulate them as knowledge (see also [Information and knowledge management for working from home](/en/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Recording business data**: Record knowledge and results gained from your work and accumulate them as knowledge (see also [Information and knowledge management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Managing client and project data**: Manage information about clients and projects systematically to ensure legal compliance and work efficiency.
-- **Managing financial data**: Manage the financial side of business data, integrating expense recording (see also Freelance expense recording and invoicing procedures) and fund management (see also [Income and expense management and financial planning for side jobs](/en/2026/12/09/iteration-120-home-office-finance/)).
+- **Managing financial data**: Manage the financial side of business data, integrating expense recording (see also Freelance expense recording and invoicing procedures) and fund management (see also [Income and expense management and financial planning for side jobs](/sns-affiliate-loop/en/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Integrating data and work
 

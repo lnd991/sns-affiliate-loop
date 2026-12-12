@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
 ---
 
-Lorsqu'on reste assis longtemps, une légère différence de hauteur d'assise suffit à changer la sensation au niveau du dos ou des genoux. Ajouter un coussin surélève l'assise, il vaut donc mieux vérifier d'abord la combinaison de hauteur avec le bureau. Pour ajuster le repose-pieds, consultez aussi [Repose-pieds avant l'achat](/fr/2026/12/11/footrest-checklist/), et pour le soutien des mains, [Tapis de bureau et repose-poignet](/fr/2026/12/09/iteration-093-home-office-wrist-rest/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on reste assis longtemps, une légère différence de hauteur d'assise suffit à changer la sensation au niveau du dos ou des genoux. Ajouter un coussin surélève l'assise, il vaut donc mieux vérifier d'abord la combinaison de hauteur avec le bureau. Pour ajuster le repose-pieds, consultez aussi [Repose-pieds avant l'achat](/sns-affiliate-loop/fr/2026/12/11/footrest-checklist/), et pour le soutien des mains, [Tapis de bureau et repose-poignet](/sns-affiliate-loop/fr/2026/12/09/iteration-093-home-office-wrist-rest/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

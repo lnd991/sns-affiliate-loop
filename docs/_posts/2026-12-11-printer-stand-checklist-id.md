@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 ---
 
-Saat menyiapkan tempat untuk meletakkan printer, Anda mungkin mempertimbangkan untuk memasang stand printer. Sebelum memilih, penting untuk memastikan ukuran printer yang akan diletakkan dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, lihat juga [pemeriksaan sebelum memasang mesin penghancur kertas](/id/2026/12/11/shredder-checklist/), dan untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum memasang kotak dokumen](/id/2026/12/11/document-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyiapkan tempat untuk meletakkan printer, Anda mungkin mempertimbangkan untuk memasang stand printer. Sebelum memilih, penting untuk memastikan ukuran printer yang akan diletakkan dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, lihat juga [pemeriksaan sebelum memasang mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/), dan untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum memasang kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-作業中にポインターの接続が切れたり、充電が足りなくなったりすると作業が止まりやすくなります。選ぶ前に、接続方法と充電の取り方を確認しておくことが大切です。Web会議まわりの確認は[Web会議の音声チェック](/2026/12/11/iteration-144-web-meeting-audio-check/)、カメラの設定は[在宅ワークのウェブカメラ](/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
+作業中にポインターの接続が切れたり、充電が足りなくなったりすると作業が止まりやすくなります。選ぶ前に、接続方法と充電の取り方を確認しておくことが大切です。Web会議まわりの確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、カメラの設定は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
 
 ## 導入前の確認項目
 

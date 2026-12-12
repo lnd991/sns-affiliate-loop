@@ -15,14 +15,14 @@ En télétravail ou en activité secondaire, chercher à concilier concentration
 ## Principes de base de la conception de l'environnement
 
 - **Séparation des fonctions** : envisagez de séparer l'environnement selon les fonctions — travail concentré, travail créatif, travail de gestion, etc. Si tout se mélange dans un même lieu, le coût de bascule augmente (concentration en télétravail, voir aussi).
-- **Aménagement d'un lieu** : réservez un lieu pour le repos et la création afin de faciliter la bascule entre concentration et créativité ([équilibre entre vie professionnelle et vie privée en télétravail](/fr/2026/12/09/iteration-113-home-office-work-life-balance/), voir aussi).
+- **Aménagement d'un lieu** : réservez un lieu pour le repos et la création afin de faciliter la bascule entre concentration et créativité ([équilibre entre vie professionnelle et vie privée en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-113-home-office-work-life-balance/), voir aussi).
 - **Ajustement spatial** : effectuez les ajustements spatiaux adaptés au contenu du travail — surface nécessaire, éclairage, mesures anti-bruit, etc.
 
 ## Conception d'un environnement de concentration
 
-- **Bureau minimal** : réduisez au minimum le bureau destiné au travail concentré et n'y placez que le nécessaire ([organisation des périphériques et choix d'un hub USB](/fr/2026/12/09/iteration-105-home-office-peripherals/), [accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), voir aussi).
+- **Bureau minimal** : réduisez au minimum le bureau destiné au travail concentré et n'y placez que le nécessaire ([organisation des périphériques et choix d'un hub USB](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/), [accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), voir aussi).
 - **Séparation des notifications** : mettez en place un mécanisme qui bloque les notifications pendant les plages de concentration (concentration en télétravail, voir aussi).
-- **Séparation visuelle** : envisagez de séparer visuellement l'environnement entre le travail concentré et le travail créatif ([équilibre entre vie professionnelle et vie privée en télétravail](/fr/2026/12/09/iteration-113-home-office-work-life-balance/), voir aussi).
+- **Séparation visuelle** : envisagez de séparer visuellement l'environnement entre le travail concentré et le travail créatif ([équilibre entre vie professionnelle et vie privée en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-113-home-office-work-life-balance/), voir aussi).
 
 ## Conception d'un environnement créatif
 
@@ -33,7 +33,7 @@ En télétravail ou en activité secondaire, chercher à concilier concentration
 ## Conception d'un environnement de gestion
 
 - **Travail de gestion et travail numérique** : réservez un environnement destiné aux tâches de gestion et facilitez la bascule avec l'environnement de concentration.
-- **Enregistrement et gestion de l'information** : gérez systématiquement les informations et connaissances traitées dans les tâches de gestion ([gestion de l'information et des connaissances en télétravail](/fr/2026/12/09/iteration-121-home-office-knowledge/), voir aussi).
+- **Enregistrement et gestion de l'information** : gérez systématiquement les informations et connaissances traitées dans les tâches de gestion ([gestion de l'information et des connaissances en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-121-home-office-knowledge/), voir aussi).
 
 ## Mise en pratique de la conception globale
 

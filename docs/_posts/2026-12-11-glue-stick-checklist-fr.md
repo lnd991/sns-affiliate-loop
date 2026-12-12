@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-292.svg
 ---
 
-Lorsque vous assemblez des feuilles de papier, vous pouvez envisager un bâton de colle. Avant de choisir, il est important de vérifier l'étendue de ce que vous collez et l'emplacement. Pour coller et marquer, consultez aussi la vérification avant l'achat d'un ruban de masquage ; pour les notes à coller, consultez aussi [la vérification avant l'achat de notes adhésives](/fr/2026/12/11/sticky-notes-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous assemblez des feuilles de papier, vous pouvez envisager un bâton de colle. Avant de choisir, il est important de vérifier l'étendue de ce que vous collez et l'emplacement. Pour coller et marquer, consultez aussi la vérification avant l'achat d'un ruban de masquage ; pour les notes à coller, consultez aussi [la vérification avant l'achat de notes adhésives](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

@@ -43,7 +43,7 @@ Do not cancel your current line until the new line has been activated and the co
 - The cancellation conditions for your current line
 - The LAN standard of the PC you will use
 
-For related reading, please also refer to switching your home fiber-optic line and completing the administrative procedures when working from home, and [information security measures for working from home](/en/2026/12/09/iteration-075-home-office-security/).
+For related reading, please also refer to switching your home fiber-optic line and completing the administrative procedures when working from home, and [information security measures for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/).
 
 ## Summary
 

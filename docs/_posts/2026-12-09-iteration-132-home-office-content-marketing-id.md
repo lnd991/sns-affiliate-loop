@@ -20,14 +20,14 @@ Penyampaian informasi untuk pekerjaan sampingan lebih mudah dilanjutkan jika And
 
 ## Cara menyampaikan konten
 
-- **Blog dan artikel**: Menyampaikan informasi yang berguna sebagai blog atau artikel untuk menarik pembaca (lihat juga [Pemasaran untuk pekerjaan sampingan dari rumah](/id/2026/12/09/iteration-128-home-office-marketing/)).
+- **Blog dan artikel**: Menyampaikan informasi yang berguna sebagai blog atau artikel untuk menarik pembaca (lihat juga [Pemasaran untuk pekerjaan sampingan dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-128-home-office-marketing/)).
 - **Media sosial**: Memanfaatkan media sosial untuk menyebarkan informasi dan mendapatkan penggemar atau pelanggan.
 - **Buletin email**: Menjaga hubungan dengan pelanggan yang sudah ada dan calon pelanggan melalui buletin email.
 
 ## Memadukan lingkungan kerja di rumah dengan pemasaran konten
 
 - **Lingkungan kerja di rumah dan penyampaian informasi**: Memadukan lingkungan kerja di rumah (lihat juga perancangan menyeluruh lingkungan kerja jarak jauh) dengan pemasaran konten untuk mendukung penyampaian informasi.
-- **Manajemen waktu dan penyampaian informasi**: Memadukan manajemen waktu (lihat juga [manajemen waktu kerja jarak jauh](/id/2026/12/09/iteration-108-home-office-scheduling/)) dengan penyampaian informasi untuk mewujudkan kegiatan penyampaian yang berkelanjutan.
+- **Manajemen waktu dan penyampaian informasi**: Memadukan manajemen waktu (lihat juga [manajemen waktu kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)) dengan penyampaian informasi untuk mewujudkan kegiatan penyampaian yang berkelanjutan.
 
 ## Menyusun tema dan pembaruan
 

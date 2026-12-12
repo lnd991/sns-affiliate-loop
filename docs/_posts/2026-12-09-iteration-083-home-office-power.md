@@ -36,7 +36,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - **ブレーカーが落ちた場合**: 原因となる機器をすべてコンセントから抜き、一度リセットしてから、一つずつ機器を接続しながら負荷を確認します。
 - **コンセントからの匂いや変形**: すぐにコンセントから機器を抜き、電気工事士に点検を依頼します。自己修理は危険です。
 
-関連して、[在宅ワークの光回線乗り換えと事務手続き](/2026/12/09/iteration-082-home-office-line-switch/)や[在宅ワークのケーブル整理](/2026/12/09/iteration-085-home-office-cable-management/)も参考にしてください。
+関連して、[在宅ワークの光回線乗り換えと事務手続き](/sns-affiliate-loop/2026/12/09/iteration-082-home-office-line-switch/)や[在宅ワークのケーブル整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)も参考にしてください。
 
 ## まとめ
 

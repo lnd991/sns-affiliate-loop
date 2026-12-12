@@ -20,9 +20,9 @@ Seguir aprendiendo nuevas habilidades en el teletrabajo o en un trabajo secundar
 
 ## Diseño del hábito de aprendizaje
 
-- **Reserva de tiempo de aprendizaje periódico**: Reserve tiempo para el aprendizaje en un horario fijo diario y semanal. En el teletrabajo, prepare el entorno para concentrarse en el escritorio (véase también [accesorios ergonómicos](/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) y bloquee tiempo para el aprendizaje.
+- **Reserva de tiempo de aprendizaje periódico**: Reserve tiempo para el aprendizaje en un horario fijo diario y semanal. En el teletrabajo, prepare el entorno para concentrarse en el escritorio (véase también [accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) y bloquee tiempo para el aprendizaje.
 - **Empezar con hábitos pequeños**: Empiece con una cantidad fácil, como 15 minutos al día, y acumúlela hasta formar un hábito sostenible. Es importante mantenerlo como hábito sin depender de la motivación.
-- **Preparación del entorno de aprendizaje**: Prepare un espacio y herramientas dedicados al aprendizaje (véase también [accesorios ergonómicos](/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) y mantenga un entorno en el que pueda aprender concentrado.
+- **Preparación del entorno de aprendizaje**: Prepare un espacio y herramientas dedicados al aprendizaje (véase también [accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) y mantenga un entorno en el que pueda aprender concentrado.
 - **Revisión y registro**: Registre el contenido y el progreso del aprendizaje y revíselo periódicamente. Es eficaz como mecanismo para formar el hábito.
 
 ## Métodos de aprendizaje eficaces

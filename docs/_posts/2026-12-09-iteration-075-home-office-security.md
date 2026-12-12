@@ -44,7 +44,7 @@ image: /assets/img/post-075.svg
 
 セキュリティ対策ソフトの有無もあわせて確認し、導入していない場合は導入を検討します。点検は一度で終わりにせず、機器やソフトウェアを変更したタイミングで再確認する習慣にします。
 
-関連して、[在宅ワークのフィッシング対策](/2026/12/09/iteration-076-home-office-fraud/)や[自宅Wi-Fiのセキュリティを設定する](/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+関連して、[在宅ワークのフィッシング対策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/)や[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
 
 ## まとめ
 

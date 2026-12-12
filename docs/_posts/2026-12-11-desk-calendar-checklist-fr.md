@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
 ---
 
-Lorsque vous vérifiez la date sur votre bureau, vous pouvez envisager l'installation d'un calendrier de bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille de l'affichage. Pour les appareils permettant de vérifier l'heure, consultez la [vérification avant l'installation d'une horloge de bureau](/fr/2026/12/11/desk-clock-checklist/) ; pour l'organisation autour du bureau, consultez également l'organisation du bureau en télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous vérifiez la date sur votre bureau, vous pouvez envisager l'installation d'un calendrier de bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille de l'affichage. Pour les appareils permettant de vérifier l'heure, consultez la [vérification avant l'installation d'une horloge de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-clock-checklist/) ; pour l'organisation autour du bureau, consultez également l'organisation du bureau en télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

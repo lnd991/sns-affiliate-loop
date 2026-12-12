@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%B3%E3%83%91%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-円を描くとき、コンパスの導入を検討することがあります。選ぶ前に、描きたい円の大きさと、どこで使うかを確認しておくことが大切です。関連する確認は[定規の導入前確認](/2026/12/11/ruler-checklist/)や[シャープペンシルの導入前確認](/2026/12/11/mechanical-pencil-checklist/)も参考にしてください。
+円を描くとき、コンパスの導入を検討することがあります。選ぶ前に、描きたい円の大きさと、どこで使うかを確認しておくことが大切です。関連する確認は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)や[シャープペンシルの導入前確認](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

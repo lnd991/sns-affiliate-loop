@@ -42,11 +42,11 @@ Sentado na cadeira, a referência é a altura em que os cotovelos ficam em ângu
 - Não pressione o pulso com força contra o descanso
 - Coloque o mouse ao lado do teclado e opere com os ombros abertos
 
-A escolha do descanso de pulso é tratada no [artigo sobre descanso de pulso](/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); os dispositivos de entrada, no artigo sobre mouse e teclado.
+A escolha do descanso de pulso é tratada no [artigo sobre descanso de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); os dispositivos de entrada, no artigo sobre mouse e teclado.
 
 ## Hábitos para mudar a postura
 
-Por mais que você ajuste tudo, manter a mesma postura acumula carga. Levante-se uma vez por hora e movimente ombros e pescoço. Consulte também o [artigo sobre alongamento](/pt-br/2026/12/09/iteration-102-home-office-stretch/) para saber o conteúdo dos alongamentos.
+Por mais que você ajuste tudo, manter a mesma postura acumula carga. Levante-se uma vez por hora e movimente ombros e pescoço. Consulte também o [artigo sobre alongamento](/sns-affiliate-loop/pt-br/2026/12/09/iteration-102-home-office-stretch/) para saber o conteúdo dos alongamentos.
 
 ## Resumo
 

@@ -37,7 +37,7 @@ affiliate_advertiser: "PC WRAP"
 - **小分けケース**: クリップやケーブルなどの細かいものを仕分けます。
 - **ラベル**: 中身が分かるように貼ると、探す時間を減らせます。
 
-収納道具を先に買うのではなく、しまうもののサイズを測ってから選ぶと、余計なものを増やさずに済みます。引き出しの整理は[引き出し管理の記事](/2026/12/09/iteration-103-home-office-drawer-organization/)、周辺機器の整理は[周辺機器の記事](/2026/12/09/iteration-105-home-office-peripherals/)で詳しく扱っています。
+収納道具を先に買うのではなく、しまうもののサイズを測ってから選ぶと、余計なものを増やさずに済みます。引き出しの整理は[引き出し管理の記事](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)、周辺機器の整理は[周辺機器の記事](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)で詳しく扱っています。
 
 ## 整理を維持する
 

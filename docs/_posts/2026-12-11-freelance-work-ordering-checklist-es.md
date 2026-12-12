@@ -14,7 +14,7 @@ Al externalizar la creación de sitios web, el diseño, la redacción, la produc
 
 ## Comprobar los requisitos previos de la externalización
 
-En primer lugar, aclare el objetivo del trabajo que va a encargar y el entregable. Para la creación o la mejora de un sitio web, consulte también [Qué comprobar antes de crear el sitio web de su actividad secundaria](/es/2026/12/09/iteration-141-home-office-hp/) y, para planificar el contenido que va a difundir, [Cómo desarrollar el marketing de contenidos](/es/2026/12/09/iteration-132-home-office-content-marketing/). Cómo proceder cuando usted es quien recibe el trabajo como actividad secundaria se trata en Cómo empezar una actividad secundaria.
+En primer lugar, aclare el objetivo del trabajo que va a encargar y el entregable. Para la creación o la mejora de un sitio web, consulte también [Qué comprobar antes de crear el sitio web de su actividad secundaria](/sns-affiliate-loop/es/2026/12/09/iteration-141-home-office-hp/) y, para planificar el contenido que va a difundir, [Cómo desarrollar el marketing de contenidos](/sns-affiliate-loop/es/2026/12/09/iteration-132-home-office-content-marketing/). Cómo proceder cuando usted es quien recibe el trabajo como actividad secundaria se trata en Cómo empezar una actividad secundaria.
 
 ## Puntos que conviene organizar antes del encargo
 

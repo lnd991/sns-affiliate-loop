@@ -35,7 +35,7 @@ Como métodos para delimitar el tiempo, hay opciones como trabajar 25 minutos y 
 - Usar auriculares o un casco con micrófono para reducir los sonidos del entorno
 - Si surge una interrupción, anotarla una vez en una nota y atenderla en el momento de pausa
 
-Para organizar el escritorio, véase el artículo sobre la organización del escritorio, y para la forma de tomar descansos, véase el [artículo sobre los estiramientos](/es/2026/12/09/iteration-102-home-office-stretch/).
+Para organizar el escritorio, véase el artículo sobre la organización del escritorio, y para la forma de tomar descansos, véase el [artículo sobre los estiramientos](/sns-affiliate-loop/es/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Registrar y revisar
 

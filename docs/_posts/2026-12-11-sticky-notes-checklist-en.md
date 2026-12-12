@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
 ---
 
-When bringing in sticky notes, it is important to check where you will stick them and what size before choosing. If you also think ahead about the number you need and how you will store them, matching the place and size, they will be easier to use after you get them. For related ideas, see [Desk whiteboard before you buy](/en/2026/12/11/desk-whiteboard-checklist/) and Notebook before you buy as well. This English edition does not carry the Japanese edition's affiliate link.
+When bringing in sticky notes, it is important to check where you will stick them and what size before choosing. If you also think ahead about the number you need and how you will store them, matching the place and size, they will be easier to use after you get them. For related ideas, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/) and Notebook before you buy as well. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

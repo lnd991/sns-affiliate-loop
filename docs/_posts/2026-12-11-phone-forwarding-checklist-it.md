@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 ---
 
-Quando ci si concentra sul lavoro da remoto, può capitare di rimandare la risposta alle telefonate di lavoro. Se si usa la deviazione di chiamata, decidere in anticipo la destinazione, gli orari di ricezione e il metodo di registrazione dei messaggi aiuta a evitare risposte mancate. Per come procedere nella gestione dei clienti consulta anche la gestione dei clienti nel lavoro da remoto, e per l'organizzazione degli appuntamenti i [passaggi per l'organizzazione degli appuntamenti](/it/2026/12/11/meeting-scheduling-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando ci si concentra sul lavoro da remoto, può capitare di rimandare la risposta alle telefonate di lavoro. Se si usa la deviazione di chiamata, decidere in anticipo la destinazione, gli orari di ricezione e il metodo di registrazione dei messaggi aiuta a evitare risposte mancate. Per come procedere nella gestione dei clienti consulta anche la gestione dei clienti nel lavoro da remoto, e per l'organizzazione degli appuntamenti i [passaggi per l'organizzazione degli appuntamenti](/sns-affiliate-loop/it/2026/12/11/meeting-scheduling-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Voci da verificare prima dell'uso
 

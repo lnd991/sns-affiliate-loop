@@ -33,7 +33,7 @@ Con il diffondersi del lavoro da casa, l'ambiente di rete domestico diventa la b
 
 ## Revisione della rete domestica
 
-- **Revisione della linea**: valutare di potenziare la linea in base al volume di lavoro (vedi anche [i 4 punti da verificare prima di richiedere una linea in fibra a casa](/it/2026/12/09/iteration-068-home-internet-line/)). Assicurare banda sufficiente e stabilità.
+- **Revisione della linea**: valutare di potenziare la linea in base al volume di lavoro (vedi anche [i 4 punti da verificare prima di richiedere una linea in fibra a casa](/sns-affiliate-loop/it/2026/12/09/iteration-068-home-internet-line/)). Assicurare banda sufficiente e stabilità.
 - **Ambiente mobile**: utilizzare dispositivi mobili e smartphone tecnologici per rendere più flessibile l'ambiente di rete.
 - **Revisione periodica**: rivedere periodicamente la configurazione di rete e le misure di sicurezza per rispondere alle nuove minacce.
 
@@ -43,7 +43,7 @@ Con il diffondersi del lavoro da casa, l'ambiente di rete domestico diventa la b
 - Separare la rete ospiti e aggiornare il firmware
 - Usare la VPN per garantire crittografia dei dati di lavoro e accesso remoto
 - Rafforzare la protezione dei dati con backup regolari e gestione degli accessi
-- Sfruttare linea (vedi anche [i 4 punti da verificare prima di richiedere una linea in fibra a casa](/it/2026/12/09/iteration-068-home-internet-line/)) e ambiente mobile per mantenere una rete domestica sicura
+- Sfruttare linea (vedi anche [i 4 punti da verificare prima di richiedere una linea in fibra a casa](/sns-affiliate-loop/it/2026/12/09/iteration-068-home-internet-line/)) e ambiente mobile per mantenere una rete domestica sicura
 
 ## Fonti
 

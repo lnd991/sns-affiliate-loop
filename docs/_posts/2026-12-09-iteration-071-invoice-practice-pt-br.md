@@ -44,7 +44,7 @@ Antes de emitir e antes de guardar, confira na ordem a seguir.
 4. Guardar uma cópia da fatura emitida e armazenar também as faturas recebidas
 5. Confirmar a possibilidade de dedução e a aplicação de regimes especiais nas informações da Agência Nacional de Impostos do Japão, conforme o tipo de transação
 
-Relacionado a isso, consulte também [o que confirmar antes de abrir um site como atividade secundária](/pt-br/2026/12/09/iteration-080-home-office-website-checklist/) e Contabilização de despesas e procedimentos de cobrança para freelancers.
+Relacionado a isso, consulte também [o que confirmar antes de abrir um site como atividade secundária](/sns-affiliate-loop/pt-br/2026/12/09/iteration-080-home-office-website-checklist/) e Contabilização de despesas e procedimentos de cobrança para freelancers.
 
 ## Resumo
 

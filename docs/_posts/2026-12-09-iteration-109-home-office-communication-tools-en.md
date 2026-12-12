@@ -44,7 +44,7 @@ When working from home, you use tools for contact, meetings, file sharing, and p
 - If you handle confidential information, check the storage location and access permissions.
 - Adding too many tools increases the number of places you have to check, and becomes a burden.
 
-For how to run meetings, see the [online meeting article](/en/2026/12/09/iteration-107-home-office-communication/), and for the audio environment, see the [headset article](/en/2026/12/09/iteration-098-home-office-headset/).
+For how to run meetings, see the [online meeting article](/sns-affiliate-loop/en/2026/12/09/iteration-107-home-office-communication/), and for the audio environment, see the [headset article](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/).
 
 ## Summary
 

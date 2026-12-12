@@ -38,7 +38,7 @@ PC、办公桌和椅子适用哪种处理方式，取决于取得价额、取得
 
 请将收据或请求书、购买日期、用途和分摊依据成套保存。用现金购买的小额备品也要记录到能够说明其为业务用途。不要等到确定申报之前再一次性整理，而应在购买的月份就记录下来。
 
-另外，请参考[请求书与发票制度](/zh-cn/2026/12/09/iteration-071-invoice-practice/)和[远程办公的工时管理与防止长时间劳动](/zh-cn/2026/12/09/iteration-072-telework-work-hours/)。
+另外，请参考[请求书与发票制度](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-071-invoice-practice/)和[远程办公的工时管理与防止长时间劳动](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-072-telework-work-hours/)。
 
 ## 总结
 

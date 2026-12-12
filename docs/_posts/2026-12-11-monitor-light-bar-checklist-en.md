@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 ---
 
-If you are considering a light bar mounted on top of your monitor, it is important to check the placement and brightness adjustment in advance. Before mounting it, check compatibility with your monitor and how to supply power. For the overall lighting layout, see home-office lighting, and for the environment around your feet, also see [footrest before you buy](/en/2026/12/11/footrest-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you are considering a light bar mounted on top of your monitor, it is important to check the placement and brightness adjustment in advance. Before mounting it, check compatibility with your monitor and how to supply power. For the overall lighting layout, see home-office lighting, and for the environment around your feet, also see [footrest before you buy](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

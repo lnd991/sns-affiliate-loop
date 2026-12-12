@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91DVD%E3%
 affiliate_advertiser: "Amazon"
 ---
 
-外付けDVDドライブの導入を検討する場合、読み込むディスクの種類と接続方法を事前に確認しておくことが大切です。接続まわりの準備は[USBメモリの導入前確認](/2026/12/11/usb-memory-checklist/)、読み込みまわりの整理は[SDカードリーダーの導入前確認](/2026/12/11/sd-card-reader-checklist/)も参考にしてください。
+外付けDVDドライブの導入を検討する場合、読み込むディスクの種類と接続方法を事前に確認しておくことが大切です。接続まわりの準備は[USBメモリの導入前確認](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/)、読み込みまわりの整理は[SDカードリーダーの導入前確認](/sns-affiliate-loop/2026/12/11/sd-card-reader-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

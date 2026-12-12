@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
 ---
 
-如果要为多台设备集中充电，有时可以考虑导入充电站。在选择之前，确认要充电的设备和摆放位置很重要。线缆充电请参考[USB-C 充电器导入前确认](/zh-cn/2026/12/11/usb-charger-checklist/)，放置式充电请参考[放置式充电导入前确认](/zh-cn/2026/12/11/wireless-charger-checklist/)。本中文版不包含日文版的联盟广告链接。
+如果要为多台设备集中充电，有时可以考虑导入充电站。在选择之前，确认要充电的设备和摆放位置很重要。线缆充电请参考[USB-C 充电器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-charger-checklist/)，放置式充电请参考[放置式充电导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-charger-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 

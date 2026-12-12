@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
 ---
 
-Ao furar documentos para arquivá-los em um fichário, há situações em que se fazem furos. Com o perfurador, a qualidade dos furos depende de a posição dos furos e a quantidade de folhas por vez combinarem com os documentos. Para o instrumento de arquivar, consulte também a confirmação antes de introduzir o fichário de anéis; para o modo de juntar documentos perfurados, a [confirmação antes de introduzir o fichário](/pt-br/2026/12/11/binder-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao furar documentos para arquivá-los em um fichário, há situações em que se fazem furos. Com o perfurador, a qualidade dos furos depende de a posição dos furos e a quantidade de folhas por vez combinarem com os documentos. Para o instrumento de arquivar, consulte também a confirmação antes de introduzir o fichário de anéis; para o modo de juntar documentos perfurados, a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

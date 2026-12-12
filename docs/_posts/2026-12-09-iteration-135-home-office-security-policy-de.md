@@ -20,7 +20,7 @@ Wer von zu Hause aus arbeitet, übernimmt häufiger selbst die Verwaltung von Ge
 
 ## Sicherheit bei der Heimarbeit
 
-- **Datenschutz**: Die bei der Heimarbeit behandelten Daten angemessen schützen und Offenlegung verhindern (siehe auch [Datenverwaltung bei der Heimarbeit](/de/2026/12/09/iteration-126-home-office-data/)).
+- **Datenschutz**: Die bei der Heimarbeit behandelten Daten angemessen schützen und Offenlegung verhindern (siehe auch [Datenverwaltung bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-126-home-office-data/)).
 - **Netzwerksicherheit**: Netzwerksicherheit (siehe auch Netzwerksicherheit bei der Heimarbeit) sicherstellen und sicher kommunizieren.
 - **Gerätesicherheit**: Die Sicherheit der verwendeten Geräte sicherstellen sowie Virenschutz und Updates durchführen.
 

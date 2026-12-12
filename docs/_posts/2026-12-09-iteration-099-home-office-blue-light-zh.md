@@ -35,7 +35,7 @@ image: /assets/img/post-099.svg
 - 将台灯的光调整到不会直接反射到屏幕上的角度
 - 房间不要过暗，减小与屏幕的明暗差
 
-照明的思路请参考[桌面照明的文章](/zh-cn/2026/12/09/iteration-089-home-office-lighting/)，姿势和屏幕高度请参考[桌面高度与姿势](/zh-cn/2026/12/09/iteration-106-home-office-posture/)。
+照明的思路请参考[桌面照明的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-089-home-office-lighting/)，姿势和屏幕高度请参考[桌面高度与姿势](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-106-home-office-posture/)。
 
 ## 需要注意的事项
 

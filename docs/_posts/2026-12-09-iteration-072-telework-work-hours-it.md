@@ -35,7 +35,7 @@ Prima dell'introduzione, se si decide nel seguente ordine, la gestione è meno s
 3. Definire il metodo di segnalazione quando proseguono lavoro nei giorni festivi, lavoro notturno o lavoro oltre l'orario prestabilito
 4. Predisporre insieme meccanismi per prevenire il lavoro straordinario prolungato, come l'intervallo tra turni e il limite massimo di lavoro straordinario
 
-Correlati: fai riferimento anche a spese per il lavoro da casa e a [cosa verificare prima di aprire un sito web con un secondo lavoro](/it/2026/12/09/iteration-080-home-office-website-checklist/).
+Correlati: fai riferimento anche a spese per il lavoro da casa e a [cosa verificare prima di aprire un sito web con un secondo lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/).
 
 ## Riepilogo
 

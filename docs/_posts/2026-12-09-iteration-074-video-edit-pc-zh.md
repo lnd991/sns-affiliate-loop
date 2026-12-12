@@ -35,7 +35,7 @@ image: /assets/img/post-074.svg
 3. 根据作业内容，估算是否需要从最低要求起进行增强
 4. 二手 PC 的情况下，在确认兼容性的同时，于购买前确认保修与退货条件
 
-另外，也请参考[居家办公 PC 的更新与维护](/zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/)以及使用二手 PC 于业务之前应确认的事项。
+另外，也请参考[居家办公 PC 的更新与维护](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/)以及使用二手 PC 于业务之前应确认的事项。
 
 ## 总结
 

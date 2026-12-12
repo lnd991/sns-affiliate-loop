@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%83%9F%E3%83%8D%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-書類をフィルムで包む場合、ラミネーターの導入を検討することがあります。選ぶ前に、ラミネートする書類の範囲と置き場所を確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/2026/12/11/document-case-checklist/)、仕事向けの名刺の準備は[仕事向け名刺の発注手順](/2026/12/11/business-card-ordering-checklist/)も参考にしてください。
+書類をフィルムで包む場合、ラミネーターの導入を検討することがあります。選ぶ前に、ラミネートする書類の範囲と置き場所を確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)、仕事向けの名刺の準備は[仕事向け名刺の発注手順](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

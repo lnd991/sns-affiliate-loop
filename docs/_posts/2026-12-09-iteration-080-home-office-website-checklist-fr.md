@@ -36,7 +36,7 @@ Si vous confiez la création à un prestataire, vérifiez à l'avance les livrab
 
 Avant la publication, vérifiez les coordonnées, les liens brisés, l'affichage et l'affichage sur smartphone, et décidez à l'avance de la mise à jour des informations et de la maintenance après la publication. Même si vous créez le site vous-même, vérifiez les mentions de droits et les autorisations d'utilisation, et ne reproduisez pas de textes, d'images ou de documents sans autorisation.
 
-À titre de référence également, Factures et système de factures qualifiées ou [Création d'un site web pour une activité complémentaire et page d'attraction de clients](/fr/2026/12/09/iteration-141-home-office-hp/) peuvent être utiles.
+À titre de référence également, Factures et système de factures qualifiées ou [Création d'un site web pour une activité complémentaire et page d'attraction de clients](/sns-affiliate-loop/fr/2026/12/09/iteration-141-home-office-hp/) peuvent être utiles.
 
 ## Résumé
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
 ---
 
-Lorsque vous chargez un smartphone ou une tablette, vous pouvez envisager d'installer un chargeur USB-C. Avant de choisir, il est important de vérifier les appareils à charger, le câble nécessaire et l'emplacement de la prise. Pour la charge en déplacement, consultez également la vérification d'une batterie externe avant l'achat, et pour la vérification de l'environnement de connexion, consultez également [Vérification d'un hub USB-C avant l'achat](/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous chargez un smartphone ou une tablette, vous pouvez envisager d'installer un chargeur USB-C. Avant de choisir, il est important de vérifier les appareils à charger, le câble nécessaire et l'emplacement de la prise. Pour la charge en déplacement, consultez également la vérification d'une batterie externe avant l'achat, et pour la vérification de l'environnement de connexion, consultez également [Vérification d'un hub USB-C avant l'achat](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

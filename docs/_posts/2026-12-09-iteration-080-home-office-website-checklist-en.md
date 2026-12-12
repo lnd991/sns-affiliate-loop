@@ -36,7 +36,7 @@ If you commission production, confirm in advance the deliverables (number of pag
 
 Before publication, check contact details, broken links, display problems, and smartphone display, and after publication decide how information will be updated and maintained. Even if you produce the site yourself, check rights notices and usage rights, and do not reprint text, images, or materials for which you do not have permission.
 
-Relatedly, please also refer to Invoices and the invoice system and [creating a website for a side job and customer-acquisition pages](/en/2026/12/09/iteration-141-home-office-hp/).
+Relatedly, please also refer to Invoices and the invoice system and [creating a website for a side job and customer-acquisition pages](/sns-affiliate-loop/en/2026/12/09/iteration-141-home-office-hp/).
 
 ## Summary
 

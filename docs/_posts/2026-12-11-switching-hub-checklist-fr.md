@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 ---
 
-Si le nombre d'appareils connectés en réseau local filaire augmente, vous pouvez envisager d'installer un switch de réseau. Avant de choisir, il est important de vérifier le nombre d'appareils à connecter et l'emplacement. Pour la préparation des câbles, reportez-vous aussi à la [vérification avant l'installation d'un câble LAN](/fr/2026/12/11/lan-cable-checklist/), et pour l'organisation des connexions, à la [vérification avant l'installation d'un hub USB-C](/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si le nombre d'appareils connectés en réseau local filaire augmente, vous pouvez envisager d'installer un switch de réseau. Avant de choisir, il est important de vérifier le nombre d'appareils à connecter et l'emplacement. Pour la préparation des câbles, reportez-vous aussi à la [vérification avant l'installation d'un câble LAN](/sns-affiliate-loop/fr/2026/12/11/lan-cable-checklist/), et pour l'organisation des connexions, à la [vérification avant l'installation d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'installation
 

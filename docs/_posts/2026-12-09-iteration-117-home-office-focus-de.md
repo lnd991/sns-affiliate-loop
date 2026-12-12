@@ -14,13 +14,13 @@ Mit dem Wechsel ins Homeoffice fällt die Dämpfung der Konzentration durch die 
 
 ## Eine Umgebung für die Konzentration schaffen
 
-- **Schreibtisch minimieren**: Stellen Sie nur Dinge, die Sie gleichzeitig benutzen, auf den Schreibtisch und verstauen Sie alles andere (siehe auch [Peripheriegeräte ordnen und USB-Hub auswählen](/de/2026/12/09/iteration-105-home-office-peripherals/) und [Ergonomie-Zubehör](/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Je weniger auf dem Schreibtisch liegt, desto weniger wird die Aufmerksamkeit zerstreut.
+- **Schreibtisch minimieren**: Stellen Sie nur Dinge, die Sie gleichzeitig benutzen, auf den Schreibtisch und verstauen Sie alles andere (siehe auch [Peripheriegeräte ordnen und USB-Hub auswählen](/sns-affiliate-loop/de/2026/12/09/iteration-105-home-office-peripherals/) und [Ergonomie-Zubehör](/sns-affiliate-loop/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Je weniger auf dem Schreibtisch liegt, desto weniger wird die Aufmerksamkeit zerstreut.
 - **Benachrichtigungen trennen**: Sperren Sie in Konzentrationszeiten Benachrichtigungen vorübergehend und sichern Sie Zeit für konzentrierte Arbeit. Ordnen Sie Art und Häufigkeit der Benachrichtigungen.
-- **Visuelle Trennung**: Wenn Sie Arbeits- und Privatumgebung visuell trennen, gelingt der Wechsel in die Konzentration leichter (siehe auch [Work-Life-Balance im Homeoffice](/de/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Visuelle Trennung**: Wenn Sie Arbeits- und Privatumgebung visuell trennen, gelingt der Wechsel in die Konzentration leichter (siehe auch [Work-Life-Balance im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Gewohnheiten für die Konzentration
 
-- **Pomodoro-Technik**: Mit dem Zyklus aus 25 Minuten Arbeit und 5 Minuten Pause steigern Sie die Konzentration (siehe auch [Zeitmanagement im Homeoffice](/de/2026/12/09/iteration-108-home-office-scheduling/)). In kurzen Einheiten lässt sich die Konzentration neu ausrichten.
+- **Pomodoro-Technik**: Mit dem Zyklus aus 25 Minuten Arbeit und 5 Minuten Pause steigern Sie die Konzentration (siehe auch [Zeitmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-108-home-office-scheduling/)). In kurzen Einheiten lässt sich die Konzentration neu ausrichten.
 - **Sich einer Aufgabe widmen**: Hören Sie mit Multitasking auf und planen Sie Zeit für eine einzige Aufgabe. So vermeiden Sie nachlassende Aufmerksamkeit durch Aufgabenwechsel.
 - **Regelmäßige Konzentrationszeiten festlegen**: Blocken Sie jeden Tag Zeit für Konzentration und sichern Sie sie als Termin. Entscheidend ist eine beständige Konzentration mit Erfolgserlebnis.
 - **Umgebung vor der Konzentration prüfen**: Prüfen Sie vor der Konzentration die Umgebung (Beleuchtung, Lärm, Benachrichtigungen) und richten Sie sie so ein, dass nichts stört.
@@ -28,12 +28,12 @@ Mit dem Wechsel ins Homeoffice fällt die Dämpfung der Konzentration durch die 
 ## Multitasking in der Praxis vermeiden
 
 - **Aufgaben priorisieren**: Wenn Sie von der Ideensammlung bis zur Umsetzung in Phasen vorgehen, unterstützt das die tiefe Konzentration.
-- **Konzentrationszeiten teilen**: Teilen Sie Konzentrationszeiten mit Familie oder Partner und halten Sie die Abmachung ein, in dieser Zeit nicht zu unterbrechen (siehe auch [Work-Life-Balance im Homeoffice](/de/2026/12/09/iteration-113-home-office-work-life-balance/)).
+- **Konzentrationszeiten teilen**: Teilen Sie Konzentrationszeiten mit Familie oder Partner und halten Sie die Abmachung ein, in dieser Zeit nicht zu unterbrechen (siehe auch [Work-Life-Balance im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Selbststeuerung einrichten**: Nutzen Sie in Konzentrationssitzungen Selbstkontrolle für einen „Konzentrationsmodus“ (Kopfhörer, Statusanzeige usw.).
 
 ## Erholung nach der Konzentration
 
-- **Tiefe Erholung**: Nach langer Konzentration gönnen Sie sich passende Pausen und Bewegung (siehe auch [Dehnen zwischen Schreibtischarbeit](/de/2026/12/09/iteration-102-home-office-stretch/)) und setzen die Konzentration zurück.
+- **Tiefe Erholung**: Nach langer Konzentration gönnen Sie sich passende Pausen und Bewegung (siehe auch [Dehnen zwischen Schreibtischarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-102-home-office-stretch/)) und setzen die Konzentration zurück.
 - **Rückblick**: Überprüfen Sie die Wirkung der Konzentrationssitzungen und nutzen Sie sie zur Verbesserung der Konzentrationsfähigkeit.
 
 ## Zusammenfassung

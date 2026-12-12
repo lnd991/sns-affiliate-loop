@@ -37,7 +37,7 @@ Split keyboards and ergonomic shapes can take time to get used to. Rather than s
 - Use a wrist rest only enough to support your wrists so they do not float, without pressing down hard on it.
 - Place the mouse immediately beside the keyboard, in a position where you can operate it with your shoulders opened.
 
-For how to choose a wrist rest, see [the wrist rest article](/en/2026/12/09/iteration-093-home-office-wrist-rest/); for desk height and posture, see [the posture article](/en/2026/12/09/iteration-106-home-office-posture/).
+For how to choose a wrist rest, see [the wrist rest article](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/); for desk height and posture, see [the posture article](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## Reviewing your settings
 

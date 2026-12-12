@@ -36,7 +36,7 @@ Ne laissez sur le bureau que ce qui est nécessaire au travail en cours. Lorsque
 - **Boîtes à compartiments** : trient les petits objets comme les trombones et les câbles.
 - **Étiquettes** : apposées de manière à identifier le contenu, elles réduisent le temps de recherche.
 
-Plutôt que d'acheter d'abord les accessoires de rangement, mesurez la taille de ce que vous voulez ranger avant de choisir ; vous éviterez ainsi d'augmenter les objets superflus. Pour le rangement des tiroirs, consultez l'[article sur la gestion des tiroirs](/fr/2026/12/09/iteration-103-home-office-drawer-organization/) ; pour le rangement des périphériques, consultez l'[article sur les périphériques](/fr/2026/12/09/iteration-105-home-office-peripherals/).
+Plutôt que d'acheter d'abord les accessoires de rangement, mesurez la taille de ce que vous voulez ranger avant de choisir ; vous éviterez ainsi d'augmenter les objets superflus. Pour le rangement des tiroirs, consultez l'[article sur la gestion des tiroirs](/sns-affiliate-loop/fr/2026/12/09/iteration-103-home-office-drawer-organization/) ; pour le rangement des périphériques, consultez l'[article sur les périphériques](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Maintenir l'organisation
 

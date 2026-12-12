@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
 ---
 
-Wenn Sie mehrere Geräte gebündelt laden möchten, kann eine Ladestation infrage kommen. Vor der Auswahl ist es wichtig, die zu ladenden Geräte und den Aufstellort zu prüfen. Zum Laden per Kabel lesen Sie auch die [Checks vor der Anschaffung eines USB-C-Ladegeräts](/de/2026/12/11/usb-charger-checklist/), und zum reinen Auflegenladen die [Checks vor der Anschaffung eines kabellosen Ladegeräts](/de/2026/12/11/wireless-charger-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie mehrere Geräte gebündelt laden möchten, kann eine Ladestation infrage kommen. Vor der Auswahl ist es wichtig, die zu ladenden Geräte und den Aufstellort zu prüfen. Zum Laden per Kabel lesen Sie auch die [Checks vor der Anschaffung eines USB-C-Ladegeräts](/sns-affiliate-loop/de/2026/12/11/usb-charger-checklist/), und zum reinen Auflegenladen die [Checks vor der Anschaffung eines kabellosen Ladegeräts](/sns-affiliate-loop/de/2026/12/11/wireless-charger-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

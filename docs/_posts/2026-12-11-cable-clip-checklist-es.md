@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-357.svg
 ---
 
-Cuando los cables se caen por el borde del escritorio, fijarlos con clips para cables facilita su manejo. Confirmar de antemano si el material de la superficie de fijación y el grosor de los cables que pasarán son compatibles reduce los fallos. Para el método de agrupar cables, consulte también la [comprobación antes de introducir bridas para cables](/es/2026/12/11/cable-tie-checklist/); para el cableado bajo el escritorio, la comprobación antes de introducir una bandeja para cables. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando los cables se caen por el borde del escritorio, fijarlos con clips para cables facilita su manejo. Confirmar de antemano si el material de la superficie de fijación y el grosor de los cables que pasarán son compatibles reduce los fallos. Para el método de agrupar cables, consulte también la [comprobación antes de introducir bridas para cables](/sns-affiliate-loop/es/2026/12/11/cable-tie-checklist/); para el cableado bajo el escritorio, la comprobación antes de introducir una bandeja para cables. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirlos
 

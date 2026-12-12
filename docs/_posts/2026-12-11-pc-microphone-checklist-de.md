@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
 ---
 
-Beim Einsatz in Webkonferenzen oder bei Anrufen kann die Anschaffung eines PC-Mikrofons infrage kommen. Vor der Auswahl ist es wichtig, Aufstellort und Anschlussart zu prüfen. Zum Testen der Stimme lesen Sie auch den Web-Meeting-Audio-Check, und zu den begleitenden Geräten die [Checks vor der Anschaffung eines Kopfhörers](/de/2026/12/11/headphone-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Beim Einsatz in Webkonferenzen oder bei Anrufen kann die Anschaffung eines PC-Mikrofons infrage kommen. Vor der Auswahl ist es wichtig, Aufstellort und Anschlussart zu prüfen. Zum Testen der Stimme lesen Sie auch den Web-Meeting-Audio-Check, und zu den begleitenden Geräten die [Checks vor der Anschaffung eines Kopfhörers](/sns-affiliate-loop/de/2026/12/11/headphone-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

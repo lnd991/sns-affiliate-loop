@@ -26,14 +26,14 @@ Mit der Verbreitung von Homeoffice verschwimmen die Grenzen zwischen Arbeit und 
 
 ## Pausen und Privatzeit sichern
 
-- **Pausen verlässlich einhalten**: Machen Sie es zur Gewohnheit, in der Mittagspause, bei kurzen Pausen und nach Feierabend vom Schreibtisch aufzustehen. Das Aufräumen des Schreibtischs (siehe auch [Schubladen am Schreibtisch organisieren](/de/2026/12/09/iteration-103-home-office-drawer-organization/)) und die Sicherung der Pausenzeit gehen Hand in Hand.
+- **Pausen verlässlich einhalten**: Machen Sie es zur Gewohnheit, in der Mittagspause, bei kurzen Pausen und nach Feierabend vom Schreibtisch aufzustehen. Das Aufräumen des Schreibtischs (siehe auch [Schubladen am Schreibtisch organisieren](/sns-affiliate-loop/de/2026/12/09/iteration-103-home-office-drawer-organization/)) und die Sicherung der Pausenzeit gehen Hand in Hand.
 - **Asynchrone Kommunikation**: Nutzen Sie je nach Situation synchrone und asynchrone Kommunikation mit Familie und Team, damit die Arbeit nicht gestört wird.
 - **Zeit für Hobbys und Weiterbildung**: Sichern Sie sich Zeit für Hobbys, Bewegung und Weiterbildung außerhalb der Arbeit und verbessern Sie so die Lebensqualität. Achten Sie auch auf ausreichend Schlaf und Erholung und schaffen Sie Wechsel zwischen Arbeit und Ruhe.
 
 ## Nebenjob und Hauptberuf vereinbaren
 
 - **Zeit budgetieren**: Wenn Sie Hauptberuf und Nebenjob haben, schätzen Sie vorab Ihr Zeitbudget ein und legen Sie eine Routine für den Wechsel fest.
-- **Zeiten für den Nebenjob begrenzen**: Beschränken Sie ihn auf Feiertage und freie Zeit, damit er nicht in die Arbeitszeit des Hauptberufs eindringt. Überlegen Sie auch, ob Sie die Arbeitsumgebung (siehe auch [Ergonomie-Zubehör](/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) für Nebenjob und Hauptberuf trennen.
+- **Zeiten für den Nebenjob begrenzen**: Beschränken Sie ihn auf Feiertage und freie Zeit, damit er nicht in die Arbeitszeit des Hauptberufs eindringt. Überlegen Sie auch, ob Sie die Arbeitsumgebung (siehe auch [Ergonomie-Zubehör](/sns-affiliate-loop/de/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) für Nebenjob und Hauptberuf trennen.
 - **Gelegenheit zum Rückblick**: Überprüfen Sie regelmäßig die Zeitverteilung zwischen Arbeit, Nebenjob und Privatleben und gleichen Sie nach, wenn die Belastung einseitig wird.
 
 ## Zusammenfassung

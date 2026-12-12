@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
 ---
 
-Saat memakai laptop dalam waktu lama, Anda mungkin mempertimbangkan alas pendingin. Sebelum memilih, penting untuk memeriksa posisi lubang ventilasi laptop dan tempat meletakkannya. Untuk memeriksa ketinggian dan cara meletakkan, lihat juga panduan penyangga laptop; untuk dasar tempat meletakkan, lihat panduan [matras meja](/id/2026/12/11/desk-mat-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memakai laptop dalam waktu lama, Anda mungkin mempertimbangkan alas pendingin. Sebelum memilih, penting untuk memeriksa posisi lubang ventilasi laptop dan tempat meletakkannya. Untuk memeriksa ketinggian dan cara meletakkan, lihat juga panduan penyangga laptop; untuk dasar tempat meletakkan, lihat panduan [matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memakai
 

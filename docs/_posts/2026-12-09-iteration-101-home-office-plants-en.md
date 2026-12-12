@@ -36,7 +36,7 @@ Having greenery on your desk can make it easier to switch your mood when you loo
 
 ## Do not expect too much
 
-Houseplants are sometimes said to purify the air, but indoor air quality is greatly affected by ventilation, and a plant alone will not improve it. Prioritize regular ventilation and humidity and temperature management. For a review of your overall desk environment, see the article on desk organization, and for how to take breaks, see also [the article on stretching](/en/2026/12/09/iteration-102-home-office-stretch/).
+Houseplants are sometimes said to purify the air, but indoor air quality is greatly affected by ventilation, and a plant alone will not improve it. Prioritize regular ventilation and humidity and temperature management. For a review of your overall desk environment, see the article on desk organization, and for how to take breaks, see also [the article on stretching](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Summary
 

@@ -35,7 +35,7 @@ Un convertisseur de bureau assis-debout est un dispositif que l'on pose sur un b
 - Sur un sol glissant, veillez à ce que le dispositif ne bouge pas.
 - Si vous ressentez des vertiges ou des douleurs, asseyez-vous immédiatement et reposez-vous.
 
-Les effets du travail debout varient selon les personnes. Il n'y a pas de problème à prévoir davantage de temps en position assise selon votre état physique. À ce sujet, consultez aussi la hauteur du bureau et la posture et [les étirements](/fr/2026/12/09/iteration-102-home-office-stretch/).
+Les effets du travail debout varient selon les personnes. Il n'y a pas de problème à prévoir davantage de temps en position assise selon votre état physique. À ce sujet, consultez aussi la hauteur du bureau et la posture et [les étirements](/sns-affiliate-loop/fr/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Vérifications avant l'installation
 

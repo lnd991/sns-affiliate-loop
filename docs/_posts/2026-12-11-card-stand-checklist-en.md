@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-306.svg
 ---
 
-When displaying cards upright, you may consider introducing a card stand. Before choosing, it is important to check the range of cards to stand and where you will put it. For related checks, see the [book stand check before buying](/en/2026/12/11/book-stand-checklist/) and the [file stand check before buying](/en/2026/12/11/file-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When displaying cards upright, you may consider introducing a card stand. Before choosing, it is important to check the range of cards to stand and where you will put it. For related checks, see the [book stand check before buying](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/) and the [file stand check before buying](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

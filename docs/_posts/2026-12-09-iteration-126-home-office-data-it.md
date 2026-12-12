@@ -20,7 +20,7 @@ Nel lavoro da casa, anche come attività secondaria, i dati di lavoro tendono ad
 
 ## Gestione dei dati nel lavoro da casa
 
-- **Registrazione dei dati di lavoro**: si registrano conoscenze e risultati ottenuti nel lavoro e li si accumula come conoscenza (vedi anche la [gestione delle informazioni e della conoscenza nel lavoro da casa](/it/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Registrazione dei dati di lavoro**: si registrano conoscenze e risultati ottenuti nel lavoro e li si accumula come conoscenza (vedi anche la [gestione delle informazioni e della conoscenza nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Gestione dei dati di clienti e commesse**: si gestiscono sistematicamente le informazioni su clienti e commesse, assicurando conformità normativa ed efficienza lavorativa.
 - **Gestione dei dati finanziari**: si gestisce l'aspetto finanziario dei dati di lavoro, integrando la contabilizzazione delle spese (vedi anche la registrazione delle spese e le procedure di fatturazione per i freelance) e la gestione delle risorse (vedi anche la gestione di entrate e uscite e il piano finanziario per il lavoro secondario).
 

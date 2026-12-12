@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 ---
 
-Como medio para dar a conocer una actividad secundaria o un negocio, en ocasiones se encarga el desarrollo de una aplicación a un tercero. Antes de encargarlo, es importante organizar las funciones necesarias, el entorno de uso y el alcance del mantenimiento. Consulte también el procedimiento de comprobación al externalizar un trabajo y el [procedimiento de comprobación antes de contratar un servidor de alquiler para un sitio web de un trabajo secundario](/es/2026/12/11/rental-server-contract-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Como medio para dar a conocer una actividad secundaria o un negocio, en ocasiones se encarga el desarrollo de una aplicación a un tercero. Antes de encargarlo, es importante organizar las funciones necesarias, el entorno de uso y el alcance del mantenimiento. Consulte también el procedimiento de comprobación al externalizar un trabajo y el [procedimiento de comprobación antes de contratar un servidor de alquiler para un sitio web de un trabajo secundario](/sns-affiliate-loop/es/2026/12/11/rental-server-contract-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos de comprobación antes del encargo
 

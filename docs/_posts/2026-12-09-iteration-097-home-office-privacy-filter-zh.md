@@ -37,7 +37,7 @@ image: /assets/img/post-097.svg
 - 屏幕亮度过高会更容易被窥视
 - 滤镜的厚度可能导致笔记本电脑难以合上
 
-关于屏幕的配置和照明，可参考[桌面照明方面的文章](/zh-cn/2026/12/09/iteration-089-home-office-lighting/)，网络方面的对策可参考[Wi-Fi安全方面的文章](/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
+关于屏幕的配置和照明，可参考[桌面照明方面的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-089-home-office-lighting/)，网络方面的对策可参考[Wi-Fi安全方面的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
 
 ## 总结
 

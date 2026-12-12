@@ -33,7 +33,7 @@ Da die Heimarbeit sich etabliert hat, wird die Netzwerkumgebung zu Hause zur Gru
 
 ## Überprüfung des Heimnetzwerks
 
-- **Überprüfung des Anschlusses**: Je nach Arbeitsumfang kann eine Erhöhung der Bandbreite infrage kommen (siehe auch [Vier Punkte, die Sie vor der Beauftragung eines Glasfaseranschlusses für zu Hause prüfen sollten](/de/2026/12/09/iteration-068-home-internet-line/)). Sorgen Sie für ausreichende Bandbreite und Stabilität.
+- **Überprüfung des Anschlusses**: Je nach Arbeitsumfang kann eine Erhöhung der Bandbreite infrage kommen (siehe auch [Vier Punkte, die Sie vor der Beauftragung eines Glasfaseranschlusses für zu Hause prüfen sollten](/sns-affiliate-loop/de/2026/12/09/iteration-068-home-internet-line/)). Sorgen Sie für ausreichende Bandbreite und Stabilität.
 - **Mobile Umgebung**: Nutzen Sie mobile Geräte und Smartphones, um die Flexibilität der Netzwerkumgebung zu erhöhen.
 - **Regelmäßige Überprüfung**: Prüfen Sie Netzwerkaufbau und Sicherheitsmaßnahmen regelmäßig und reagieren Sie so auf neue Bedrohungen.
 
@@ -43,7 +43,7 @@ Da die Heimarbeit sich etabliert hat, wird die Netzwerkumgebung zu Hause zur Gru
 - Gastnetzwerk trennen und Firmware aktualisieren
 - Ein VPN nutzen, um Geschäftsdaten zu verschlüsseln und den Fernzugriff abzusichern
 - Mit regelmäßigen Backups und Zugriffsverwaltung den Datenschutz stärken
-- Den Anschluss (siehe auch [Vier Punkte, die Sie vor der Beauftragung eines Glasfaseranschlusses für zu Hause prüfen sollten](/de/2026/12/09/iteration-068-home-internet-line/)) sowie die mobile Umgebung nutzen, um ein sicheres Heimnetzwerk zu erhalten
+- Den Anschluss (siehe auch [Vier Punkte, die Sie vor der Beauftragung eines Glasfaseranschlusses für zu Hause prüfen sollten](/sns-affiliate-loop/de/2026/12/09/iteration-068-home-internet-line/)) sowie die mobile Umgebung nutzen, um ein sicheres Heimnetzwerk zu erhalten
 
 ## Quellen
 

@@ -20,7 +20,7 @@ Working from home, including as a side job, can involve different stress factors
 
 ## Improving wellbeing
 
-- **Rest and recovery**: After long hours of work, take proper rest and recovery (see also [stretching between desk work](/en/2026/12/09/iteration-102-home-office-stretch/)).
+- **Rest and recovery**: After long hours of work, take proper rest and recovery (see also [stretching between desk work](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/)).
 - **Exercise and rhythm**: Maintain your physical and mental health through regular exercise and physical activity.
 - **Mindfulness**: Incorporate techniques such as mindfulness and meditation to manage stress.
 

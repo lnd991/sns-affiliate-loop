@@ -27,7 +27,7 @@ Prima di connetterti, controlla i seguenti elementi.
 | Connessione automatica | È impostato che la VPN si attivi automaticamente quando ti connetti al Wi-Fi? |
 | Velocità di comunicazione | Con la VPN connessa e disconnessa, riunioni e trasferimento file funzionano senza problemi? |
 
-Quando usi il Wi-Fi pubblico, verifica che il punto di accesso a cui ti connetti sia quello corretto e usa insieme la comunicazione HTTPS. Per le impostazioni del Wi-Fi in sé consulta anche come [impostare la sicurezza del Wi-Fi di casa](/it/2026/12/09/iteration-073-home-wifi-security/).
+Quando usi il Wi-Fi pubblico, verifica che il punto di accesso a cui ti connetti sia quello corretto e usa insieme la comunicazione HTTPS. Per le impostazioni del Wi-Fi in sé consulta anche come [impostare la sicurezza del Wi-Fi di casa](/sns-affiliate-loop/it/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Isolare i problemi
 

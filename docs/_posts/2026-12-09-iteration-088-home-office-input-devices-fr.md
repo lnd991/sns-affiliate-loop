@@ -37,7 +37,7 @@ Les claviers partagés ou de forme ergonomique peuvent demander du temps d'adapt
 - Le repose-poignet doit soutenir le poignet sans le faire flotter, sans le presser fortement.
 - Placez la souris juste à côté du clavier, dans une position permettant d'opérer les épaules ouvertes.
 
-Le choix du repose-poignet est détaillé dans [l'article sur le repose-poignet](/fr/2026/12/09/iteration-093-home-office-wrist-rest/), et la hauteur du bureau et la posture dans [l'article sur la posture](/fr/2026/12/09/iteration-106-home-office-posture/).
+Le choix du repose-poignet est détaillé dans [l'article sur le repose-poignet](/sns-affiliate-loop/fr/2026/12/09/iteration-093-home-office-wrist-rest/), et la hauteur du bureau et la posture dans [l'article sur la posture](/sns-affiliate-loop/fr/2026/12/09/iteration-106-home-office-posture/).
 
 ## Revoir les réglages
 

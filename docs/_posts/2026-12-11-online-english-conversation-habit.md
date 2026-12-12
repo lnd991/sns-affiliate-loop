@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
 affiliate_advertiser: "レアジョブ英会話"
 ---
 
-在宅ワークの合間にオンライン英会話を続けるときは、受講の時間帯と準備の手順を決めておくと、仕事の流れを崩さずに学習を続けやすくなります。ここでは、受講前・受講中・受講後に確認する項目を整理します。学習時間の組み立て方は[在宅ワークの学習プラン](/2026/12/09/iteration-140-home-office-learning-plan/)、読書とメモの習慣は[電子書籍で学びを続ける工夫](/2026/12/11/ebook-learning-habit/)も参考にしてください。
+在宅ワークの合間にオンライン英会話を続けるときは、受講の時間帯と準備の手順を決めておくと、仕事の流れを崩さずに学習を続けやすくなります。ここでは、受講前・受講中・受講後に確認する項目を整理します。学習時間の組み立て方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、読書とメモの習慣は[電子書籍で学びを続ける工夫](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/)も参考にしてください。
 
 ## 受講前に決めること
 
@@ -24,7 +24,7 @@ affiliate_advertiser: "レアジョブ英会話"
 | 環境 | 静かな場所と、安定した通信環境が確保できるか |
 | 機材 | マイクとスピーカー（またはヘッドセット）の動作を確認したか |
 
-音声の確認手順は[Web会議の音声チェック](/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+音声の確認手順は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
 ## 受講中の確認
 

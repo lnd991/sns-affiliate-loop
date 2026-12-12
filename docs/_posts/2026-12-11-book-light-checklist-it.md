@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
 ---
 
-Quando si valuta l'acquisto di una lampada da lettura, è importante verificare prima della scelta il punto di fissaggio e la regolazione della luminosità. In base alla posizione in cui appoggi il libro, consulta anche i [controlli prima dell'acquisto di un leggio](/it/2026/12/11/book-stand-checklist/), e per un'idea sull'illuminazione dell'intera scrivania l'articolo sull'illuminazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si valuta l'acquisto di una lampada da lettura, è importante verificare prima della scelta il punto di fissaggio e la regolazione della luminosità. In base alla posizione in cui appoggi il libro, consulta anche i [controlli prima dell'acquisto di un leggio](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/), e per un'idea sull'illuminazione dell'intera scrivania l'articolo sull'illuminazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Punti da verificare prima dell'acquisto
 

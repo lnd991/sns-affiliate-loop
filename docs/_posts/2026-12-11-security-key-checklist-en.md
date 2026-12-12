@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-250.svg
 ---
 
-If you want to add another way to confirm your identity when logging in, you may consider introducing a security key. Before choosing one, it is important to check the services it supports and how it connects. For protecting your device, see also [the pre-purchase check for a laptop lock](/en/2026/12/11/laptop-lock-checklist/), and for checking the screen, [the pre-purchase check for a webcam cover](/en/2026/12/11/webcam-cover-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you want to add another way to confirm your identity when logging in, you may consider introducing a security key. Before choosing one, it is important to check the services it supports and how it connects. For protecting your device, see also [the pre-purchase check for a laptop lock](/sns-affiliate-loop/en/2026/12/11/laptop-lock-checklist/), and for checking the screen, [the pre-purchase check for a webcam cover](/sns-affiliate-loop/en/2026/12/11/webcam-cover-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
 ---
 
-Lorsque vous transportez des documents en les séparant, vous pouvez envisager l'adoption d'une pochette transparente. Avant de choisir, il est important de vérifier la taille des documents à insérer et le nombre de pochettes. Pour la méthode de classement des documents, consultez aussi la [vérification avant achat d'un classeur](/fr/2026/12/11/binder-checklist/), et pour ranger les documents debout, la [vérification avant achat d'un porte-documents](/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous transportez des documents en les séparant, vous pouvez envisager l'adoption d'une pochette transparente. Avant de choisir, il est important de vérifier la taille des documents à insérer et le nombre de pochettes. Pour la méthode de classement des documents, consultez aussi la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/), et pour ranger les documents debout, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

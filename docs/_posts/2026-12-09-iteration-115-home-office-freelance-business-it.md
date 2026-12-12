@@ -14,15 +14,15 @@ Per chi lavora da casa o ha un'attività secondaria e guadagna come libero profe
 
 ## Fondamenti della deduzione delle spese
 
-- **Individuare le spese**: individuare le uscite legate all'attività, come scrivania, sedia, PC, periferiche, monitor, illuminazione, libri e software usati nel lavoro da casa. Prima dell'acquisto è importante chiedersi «posso far valere questa spesa?» (vedi anche [accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/) e [organizzazione delle periferiche e scelta dell'hub USB](/it/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Individuare le spese**: individuare le uscite legate all'attività, come scrivania, sedia, PC, periferiche, monitor, illuminazione, libri e software usati nel lavoro da casa. Prima dell'acquisto è importante chiedersi «posso far valere questa spesa?» (vedi anche [accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/) e [organizzazione delle periferiche e scelta dell'hub USB](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Conservare gli scontrini**: per le spese legate all'attività, ordinare e conservare scontrini e registrazioni dei pagamenti. Le spese senza scontrino possono essere difficili da dedurre.
 - **Classificare le spese**: dividere per categorie fiscali come costi per stampi, trasferte, comunicazioni e materiali di consumo. Valutare anche l'uso di software contabile o fogli di calcolo.
 
 ## Gestione delle uscite nel lavoro da casa
 
-- **Spese per la postazione**: verificare se PC, monitor, sedia, scrivania e accessori acquistati per il lavoro da casa (vedi anche [accessori ergonomici](/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) sono a uso aziendale e decidere se dedurli.
+- **Spese per la postazione**: verificare se PC, monitor, sedia, scrivania e accessori acquistati per il lavoro da casa (vedi anche [accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) sono a uso aziendale e decidere se dedurli.
 - **Acquisto di elettrodomestici e mobili**: se una spesa per migliorare l'attività sia un costo aziendale si valuta in base alla quota d'uso personale o aziendale. Può essere richiesto il calcolo pro quota.
-- **Spese di comunicazione**: dedurre la quota aziendale di un ambiente di comunicazione costoso (vedi anche [4 punti da verificare prima di attivare la fibra ottica a casa](/it/2026/12/09/iteration-068-home-internet-line/)), della linea internet e della comunicazione mobile.
+- **Spese di comunicazione**: dedurre la quota aziendale di un ambiente di comunicazione costoso (vedi anche [4 punti da verificare prima di attivare la fibra ottica a casa](/sns-affiliate-loop/it/2026/12/09/iteration-068-home-internet-line/)), della linea internet e della comunicazione mobile.
 
 ## Pratica della fatturazione
 

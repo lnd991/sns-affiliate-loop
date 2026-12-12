@@ -15,13 +15,13 @@ Bei Homeoffice und Nebenjob ist die Gestaltung der Arbeit selbst entscheidend, u
 ## Grundlagen der Arbeitsgestaltung
 
 - **Klare Zielsetzung**: Das Ziel jeder Arbeit klar benennen und das gewünschte Ergebnis eindeutig definieren. Vage Ziele führen zu geringerer Produktivität und Qualität.
-- **Realistischer Plan**: Einen Plan aufstellen, der Zeit und Ressourcen berücksichtigt. Ein überzogener Plan führt zu Qualitätseinbußen oder Erschöpfung (siehe auch [Zeitmanagement im Homeoffice](/de/2026/12/09/iteration-108-home-office-scheduling/), [Informations- und Wissensmanagement im Homeoffice](/de/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Realistischer Plan**: Einen Plan aufstellen, der Zeit und Ressourcen berücksichtigt. Ein überzogener Plan führt zu Qualitätseinbußen oder Erschöpfung (siehe auch [Zeitmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-108-home-office-scheduling/), [Informations- und Wissensmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Priorisierung**: Wichtige Arbeiten bevorzugen und dringende, aber unwichtige Arbeiten angemessen steuern.
 
 ## Steigerung der Produktivität
 
 - **Umgebung für Konzentration**: Eine konzentrationsfördernde Umgebung schaffen und tiefe Konzentration ermöglichen (siehe auch Konzentration im Homeoffice, Gesamtgestaltung der Arbeitsumgebung im Homeoffice).
-- **Zeitmanagement**: Techniken wie die Pomodoro-Methode und Zeitblöcke nutzen, um die Produktivität zu erhöhen (siehe auch [Zeitmanagement im Homeoffice](/de/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Zeitmanagement**: Techniken wie die Pomodoro-Methode und Zeitblöcke nutzen, um die Produktivität zu erhöhen (siehe auch [Zeitmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Beseitigung unnötiger Arbeit**: Unnötige Besprechungen, Abstimmungen und Formalitäten streichen und die Zeit auf die wesentliche Arbeit verwenden.
 
 ## Sicherung der Qualität
@@ -33,7 +33,7 @@ Bei Homeoffice und Nebenjob ist die Gestaltung der Arbeit selbst entscheidend, u
 ## Integration in die Heimarbeit-Umgebung
 
 - **Umgebung und Arbeitsgestaltung**: Die Heimarbeit-Umgebung (siehe auch Gesamtgestaltung der Arbeitsumgebung im Homeoffice) und die Arbeitsgestaltung verbinden, um Produktivität und Qualität zu vereinbaren.
-- **Information und Wissen**: Erworbenes Wissen in die Informationsverwaltung übernehmen (siehe auch [Informations- und Wissensmanagement im Homeoffice](/de/2026/12/09/iteration-121-home-office-knowledge/)) und für Wiederverwendung und Verbesserung nutzen.
+- **Information und Wissen**: Erworbenes Wissen in die Informationsverwaltung übernehmen (siehe auch [Informations- und Wissensmanagement im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-121-home-office-knowledge/)) und für Wiederverwendung und Verbesserung nutzen.
 
 ## Zusammenfassung
 

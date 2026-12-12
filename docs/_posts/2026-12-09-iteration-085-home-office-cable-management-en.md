@@ -46,7 +46,7 @@ Deciding where to fit things before buying helps avoid buying the wrong size or 
 - Do not block the exhaust vents of devices that generate heat
 - Wipe off dust regularly and check for damage to cable insulation or signs of overheating
 
-If anything about the wiring seems abnormal, do not take equipment apart yourself; consider replacing the device or power strip. See also [organizing peripheral devices](/en/2026/12/09/iteration-105-home-office-peripherals/) and checking power and outlets.
+If anything about the wiring seems abnormal, do not take equipment apart yourself; consider replacing the device or power strip. See also [organizing peripheral devices](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/) and checking power and outlets.
 
 ## Summary
 

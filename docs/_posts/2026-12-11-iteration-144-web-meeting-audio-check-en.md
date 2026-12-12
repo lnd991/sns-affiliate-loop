@@ -43,7 +43,7 @@ Hard-to-hear audio mainly falls into the following four causes. If the other per
 
 ## Check your own audio
 
-First, check that your voice is being picked up correctly. Use the meeting app's audio test feature or a recording feature to record your voice briefly and play it back. Check whether the volume meter responds and whether your voice cuts out. With a microphone, the volume changes greatly depending on its distance from your mouth and its direction. With a headset or lapel microphone close to your mouth, simply changing its position a little can improve the sound. How to choose equipment itself is covered in the [headset article](/en/2026/12/09/iteration-098-home-office-headset/), but first check the position and connection of the equipment you already have.
+First, check that your voice is being picked up correctly. Use the meeting app's audio test feature or a recording feature to record your voice briefly and play it back. Check whether the volume meter responds and whether your voice cuts out. With a microphone, the volume changes greatly depending on its distance from your mouth and its direction. With a headset or lapel microphone close to your mouth, simply changing its position a little can improve the sound. How to choose equipment itself is covered in the [headset article](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/), but first check the position and connection of the equipment you already have.
 
 ## Review the room sound
 
@@ -51,11 +51,11 @@ If voice echo bothers you, the room environment also matters. In a quiet room su
 
 ## Isolating connection and wired/wireless issues
 
-For symptoms such as your voice cutting out or arriving late, consider the connection side as well. Stopping video and using audio alone shows whether the connection load is affecting things, by whether it stabilizes. With a wireless connection, the distance to the router and any obstacles also matter. For an important meeting, switching to a wired connection if possible is also an option. Checking connection equipment is also covered in the [webcam article](/en/2026/12/09/iteration-092-home-office-webcam/), but for an audio problem, first think of input and connection separately.
+For symptoms such as your voice cutting out or arriving late, consider the connection side as well. Stopping video and using audio alone shows whether the connection load is affecting things, by whether it stabilizes. With a wireless connection, the distance to the router and any obstacles also matter. For an important meeting, switching to a wired connection if possible is also an option. Checking connection equipment is also covered in the [webcam article](/sns-affiliate-loop/en/2026/12/09/iteration-092-home-office-webcam/), but for an audio problem, first think of input and connection separately.
 
 ## A 30-second check just before a meeting
 
-Immediately before a meeting, check just these three things: that your microphone is not left muted, that earphones or a headset are connected to the device you intend, and that unnecessary sounds such as notification sounds are set not to come through. Audio trouble often arises from choosing the wrong device or forgetting to unmute rather than from equipment failure, so this check alone can sometimes prevent it. For the overall picture of meeting tools, see also the [communication tools article](/en/2026/12/09/iteration-109-home-office-communication-tools/).
+Immediately before a meeting, check just these three things: that your microphone is not left muted, that earphones or a headset are connected to the device you intend, and that unnecessary sounds such as notification sounds are set not to come through. Audio trouble often arises from choosing the wrong device or forgetting to unmute rather than from equipment failure, so this check alone can sometimes prevent it. For the overall picture of meeting tools, see also the [communication tools article](/sns-affiliate-loop/en/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Summary
 

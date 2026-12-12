@@ -35,7 +35,7 @@ Nel lavoro da casa capita spesso che l'inizio e la fine dell'attività si confon
 
 ## Registrazione e revisione
 
-Annotare brevemente orari e contenuti del lavoro aiuta a vedere le proprie tendenze. Va bene sia un'app sia il foglio di carta. Ogni settimana conviene confrontare previsto e realizzato, il numero di interruzioni e le fasce in cui ci si è concentrati meglio, per poi adattare l'organizzazione della settimana seguente. Per il modo di pensare alla gestione del tempo può essere utile anche [l'articolo sulla pianificazione](/it/2026/12/09/iteration-108-home-office-scheduling/).
+Annotare brevemente orari e contenuti del lavoro aiuta a vedere le proprie tendenze. Va bene sia un'app sia il foglio di carta. Ogni settimana conviene confrontare previsto e realizzato, il numero di interruzioni e le fasce in cui ci si è concentrati meglio, per poi adattare l'organizzazione della settimana seguente. Per il modo di pensare alla gestione del tempo può essere utile anche [l'articolo sulla pianificazione](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Riepilogo
 

@@ -35,7 +35,7 @@ To protect the data on the PC used for home-office work, this article sets out b
 3. **Recover from File History**
    - From "Settings" → "Update & Security" → "Backup" → "File History", click "Restore personal files", and select the files you need from the destination to restore them.
 
-See also [PC updates and maintenance for home-office work](/en/2026/12/09/iteration-079-home-office-pc-maintenance/) and [desk drawer organization](/en/2026/12/09/iteration-103-home-office-drawer-organization/).
+See also [PC updates and maintenance for home-office work](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/) and [desk drawer organization](/sns-affiliate-loop/en/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Summary
 

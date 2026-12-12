@@ -35,7 +35,7 @@ Definir os itens a seguir nesta ordem antes da introdução ajuda a manter a ope
 3. Estabelecer como alertar quando se repetirem trabalho em feriados, trabalho noturno ou trabalho fora do horário previsto
 4. Preparar também mecanismos que evitem jornadas excessivas, como o intervalo entre jornadas e o limite de horas extras
 
-Relacionado a isso, consulte também despesas do trabalho em casa e [o que confirmar antes de abrir um site para a renda extra](/pt-br/2026/12/09/iteration-080-home-office-website-checklist/).
+Relacionado a isso, consulte também despesas do trabalho em casa e [o que confirmar antes de abrir um site para a renda extra](/sns-affiliate-loop/pt-br/2026/12/09/iteration-080-home-office-website-checklist/).
 
 ## Resumo
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
 ---
 
-Saat menangani dokumen sebagai data elektronik, Anda mungkin mempertimbangkan memperkenalkan pemindai. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyimpanan data yang ditangani, lihat juga pencadangan dan pemulihan PC; untuk perangkat seputar koneksi, lihat juga [pemeriksaan sebelum memperkenalkan hub USB-C](/id/2026/12/11/usb-c-hub-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menangani dokumen sebagai data elektronik, Anda mungkin mempertimbangkan memperkenalkan pemindai. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyimpanan data yang ditangani, lihat juga pencadangan dan pemulihan PC; untuk perangkat seputar koneksi, lihat juga [pemeriksaan sebelum memperkenalkan hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memperkenalkan
 

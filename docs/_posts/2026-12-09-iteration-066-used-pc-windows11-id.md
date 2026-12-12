@@ -51,7 +51,7 @@ Setelah tiba, pertama-tama terapkan Windows Update dan buat drive pemulihan. Seb
 
 Pengaturan manajemen kata sandi dan enkripsi disk juga sebaiknya diselesaikan sebelum menangani data pekerjaan. Untuk syarat garansi dan pengembalian, menyimpan foto dan catatan sebelum memulai pengaturan awal akan memudahkan pemeriksaan nanti.
 
-Terkait hal ini, lihat juga [pemeriksaan persyaratan PC untuk penyuntingan video](/id/2026/12/09/iteration-074-video-edit-pc/) dan [pembaruan serta perawatan PC untuk bekerja dari rumah](/id/2026/12/09/iteration-079-home-office-pc-maintenance/).
+Terkait hal ini, lihat juga [pemeriksaan persyaratan PC untuk penyuntingan video](/sns-affiliate-loop/id/2026/12/09/iteration-074-video-edit-pc/) dan [pembaruan serta perawatan PC untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Ringkasan
 

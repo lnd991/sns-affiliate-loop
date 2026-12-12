@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 ---
 
-Per i biglietti da visita di lavoro, un errore nelle informazioni o dati di stampa incompleti possono rendere necessaria la ristampa. Stabilire in anticipo le voci da controllare prima dell'ordine facilita la gestione delle bozze e dei tempi di consegna. La procedura per ordinare materiale stampato è trattata anche in [Controlli per la stampa dei biglietti di auguri di fine anno per il lavoro](/it/2026/12/11/business-new-year-card-printing/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Per i biglietti da visita di lavoro, un errore nelle informazioni o dati di stampa incompleti possono rendere necessaria la ristampa. Stabilire in anticipo le voci da controllare prima dell'ordine facilita la gestione delle bozze e dei tempi di consegna. La procedura per ordinare materiale stampato è trattata anche in [Controlli per la stampa dei biglietti di auguri di fine anno per il lavoro](/sns-affiliate-loop/it/2026/12/11/business-new-year-card-printing/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Voci da verificare prima dell'ordine
 

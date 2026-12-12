@@ -15,7 +15,7 @@ Nel lavoro da casa, un problema alla linea significa direttamente un'interruzion
 ## Criteri per scegliere la linea
 
 - **Velocità e stabilità**: assicurare la velocità necessaria per videoconferenze e trasferimento file, dando importanza alla stabilità della connessione.
-- **Cambio di operatore o passaggio a un altro**: se la linea attuale è instabile, valutare il cambio di operatore o il passaggio a un'altra linea (vedi anche i [quattro punti da verificare prima di sottoscrivere la fibra ottica di casa](/it/2026/12/09/iteration-068-home-internet-line/) e il passaggio della fibra ottica per il lavoro da casa e le pratiche burocratiche).
+- **Cambio di operatore o passaggio a un altro**: se la linea attuale è instabile, valutare il cambio di operatore o il passaggio a un'altra linea (vedi anche i [quattro punti da verificare prima di sottoscrivere la fibra ottica di casa](/sns-affiliate-loop/it/2026/12/09/iteration-068-home-internet-line/) e il passaggio della fibra ottica per il lavoro da casa e le pratiche burocratiche).
 - **Uso distinto di cavo e wireless**: usare la LAN via cavo per le attività importanti e il Wi-Fi per i dispositivi mobili.
 
 ## Preparazione dell'ambiente Wi-Fi
@@ -28,7 +28,7 @@ Nel lavoro da casa, un problema alla linea significa direttamente un'interruzion
 
 - **Password Wi-Fi**: impostare una password robusta e cambiarla periodicamente.
 - **Rete ospiti**: separare una rete ospiti dedicata ai dispositivi dei visitatori.
-- **Aggiornamento del firmware**: mantenere aggiornato il firmware del router e adottare misure contro le vulnerabilità (vedi anche la [sicurezza di rete nel lavoro da casa](/it/2026/12/09/iteration-116-home-office-network-security/)).
+- **Aggiornamento del firmware**: mantenere aggiornato il firmware del router e adottare misure contro le vulnerabilità (vedi anche la [sicurezza di rete nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Isolare il problema in base ai sintomi
 

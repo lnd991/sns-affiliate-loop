@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
 ---
 
-Quando se quer prender documentos para manuseá-los, pode-se considerar introduzir uma prancheta. Antes de escolher, é importante confirmar o escopo e o tamanho dos documentos a prender. Para armazenar documentos, consulte também a [confirmação antes de introduzir o estojo de documentos](/pt-br/2026/12/11/document-case-checklist/); para encadernar documentos, consulte também a [confirmação antes de introduzir o fichário](/pt-br/2026/12/11/binder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando se quer prender documentos para manuseá-los, pode-se considerar introduzir uma prancheta. Antes de escolher, é importante confirmar o escopo e o tamanho dos documentos a prender. Para armazenar documentos, consulte também a [confirmação antes de introduzir o estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/); para encadernar documentos, consulte também a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

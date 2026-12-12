@@ -51,7 +51,7 @@ When it arrives, first apply Windows Update and create a recovery drive. Before 
 
 Complete password management and disk encryption settings before handling work data. For the warranty and return conditions, keeping photos and records before you start the initial setup makes them easier to check later.
 
-For related reading, see also [Checking requirements for a PC used for video editing](/en/2026/12/09/iteration-074-video-edit-pc/) and [Updates and maintenance for a home-office PC](/en/2026/12/09/iteration-079-home-office-pc-maintenance/).
+For related reading, see also [Checking requirements for a PC used for video editing](/sns-affiliate-loop/en/2026/12/09/iteration-074-video-edit-pc/) and [Updates and maintenance for a home-office PC](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Summary
 

@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
 ---
 
-Em trabalhos em que se passa muito tempo sentado, uma pequena diferença na altura do assento já muda a sensação na lombar e nos joelhos. Uma almofada de assento eleva o assento, então vale conferir antes a combinação de altura com a mesa. Para ajustar os pés, consulte também o [guia de apoio para os pés](/pt-br/2026/12/11/footrest-checklist/); para o apoio das mãos, o [guia de tapete de mesa e apoio de punho](/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Em trabalhos em que se passa muito tempo sentado, uma pequena diferença na altura do assento já muda a sensação na lombar e nos joelhos. Uma almofada de assento eleva o assento, então vale conferir antes a combinação de altura com a mesa. Para ajustar os pés, consulte também o [guia de apoio para os pés](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/); para o apoio das mãos, o [guia de tapete de mesa e apoio de punho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

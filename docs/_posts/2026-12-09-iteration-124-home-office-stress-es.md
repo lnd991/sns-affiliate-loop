@@ -20,7 +20,7 @@ En el trabajo desde casa y las actividades secundarias, los factores de estrés 
 
 ## Mejora del bienestar
 
-- **Descanso y recuperación**: tras un trabajo prolongado, se descansa y se recupera adecuadamente (véase también [Estiramientos entre tareas de escritorio](/es/2026/12/09/iteration-102-home-office-stretch/)).
+- **Descanso y recuperación**: tras un trabajo prolongado, se descansa y se recupera adecuadamente (véase también [Estiramientos entre tareas de escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-102-home-office-stretch/)).
 - **Ejercicio y ritmo**: mediante ejercicio periódico y actividad física, se mantiene la salud física y mental.
 - **Atención plena**: se incorporan técnicas como la atención plena y la meditación para gestionar el estrés.
 

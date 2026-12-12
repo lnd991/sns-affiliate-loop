@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
 ---
 
-Se você aponta lápis com frequência, conferir antes o lápis a apontar e o lugar onde o apontador vai ficar facilita o trabalho. Para o cuidado com a ponta e o corpo do lápis, consulte também o [guia do lápis](/pt-br/2026/12/11/pencil-checklist/); para o item que apaga erros de escrita, o [guia da borracha](/pt-br/2026/12/11/eraser-checklist/). Veja também se é um lugar onde as aparas caem com facilidade. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Se você aponta lápis com frequência, conferir antes o lápis a apontar e o lugar onde o apontador vai ficar facilita o trabalho. Para o cuidado com a ponta e o corpo do lápis, consulte também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para o item que apaga erros de escrita, o [guia da borracha](/sns-affiliate-loop/pt-br/2026/12/11/eraser-checklist/). Veja também se é um lugar onde as aparas caem com facilidade. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

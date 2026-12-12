@@ -36,7 +36,7 @@ Keep only what the current task requires on the desk. When the work changes, swa
 - **Small storage cases**: Sort small items such as clips and cables.
 - **Labels**: Labeling contents clearly reduces the time spent searching.
 
-Rather than buying storage tools first, measure the size of what you will store before choosing, so you do not end up with unnecessary items. Drawer organization is covered in detail in [the drawer organization article](/en/2026/12/09/iteration-103-home-office-drawer-organization/), and peripheral organization in [the peripherals article](/en/2026/12/09/iteration-105-home-office-peripherals/).
+Rather than buying storage tools first, measure the size of what you will store before choosing, so you do not end up with unnecessary items. Drawer organization is covered in detail in [the drawer organization article](/sns-affiliate-loop/en/2026/12/09/iteration-103-home-office-drawer-organization/), and peripheral organization in [the peripherals article](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Maintain the organization
 

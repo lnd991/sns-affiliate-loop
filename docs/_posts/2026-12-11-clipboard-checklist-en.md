@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
 ---
 
-When you handle documents by clipping them together, you may consider introducing a clipboard. Before choosing, it is important to check the range of documents you will clip and the size. For storing documents, the [document case check before buying](/en/2026/12/11/document-case-checklist/) is also helpful; for binding documents, the [binder check before buying](/en/2026/12/11/binder-checklist/) is worth a look. This English edition does not carry the Japanese edition's affiliate link.
+When you handle documents by clipping them together, you may consider introducing a clipboard. Before choosing, it is important to check the range of documents you will clip and the size. For storing documents, the [document case check before buying](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/) is also helpful; for binding documents, the [binder check before buying](/sns-affiliate-loop/en/2026/12/11/binder-checklist/) is worth a look. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

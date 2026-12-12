@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 ---
 
-Ao criar etiquetas para organizar, você pode considerar a compra de uma etiquetadora. Antes de escolher, é importante confirmar o que será impresso e os tipos de fita. Para organizar o espaço da mesa, veja também o artigo sobre organização da mesa em home office; para organizar papéis, veja também o [guia de fragmentadora de papel](/pt-br/2026/12/11/shredder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao criar etiquetas para organizar, você pode considerar a compra de uma etiquetadora. Antes de escolher, é importante confirmar o que será impresso e os tipos de fita. Para organizar o espaço da mesa, veja também o artigo sobre organização da mesa em home office; para organizar papéis, veja também o [guia de fragmentadora de papel](/sns-affiliate-loop/pt-br/2026/12/11/shredder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

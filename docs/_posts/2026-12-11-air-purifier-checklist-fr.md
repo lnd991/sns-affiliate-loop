@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 ---
 
-Si vous envisagez d'installer un petit purificateur d'air autour de votre bureau, il est important de vérifier l'emplacement et la méthode d'entretien avant de choisir. Pour des vérifications associées, consultez aussi [les vérifications avant l'installation d'un humidificateur de bureau](/fr/2026/12/11/desk-humidifier-checklist/) et l'organisation du bureau en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envisagez d'installer un petit purificateur d'air autour de votre bureau, il est important de vérifier l'emplacement et la méthode d'entretien avant de choisir. Pour des vérifications associées, consultez aussi [les vérifications avant l'installation d'un humidificateur de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-humidifier-checklist/) et l'organisation du bureau en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

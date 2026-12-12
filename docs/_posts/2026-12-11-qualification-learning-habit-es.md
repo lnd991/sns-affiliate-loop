@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 ---
 
-Si busca obtener una certificación, es importante decidir primero qué certificación va a estudiar y cómo va a distribuir el tiempo de estudio. Antes de inscribirse, compruebe el objetivo de estudio, las condiciones de precio y el procedimiento de cancelación. Para los cursos técnicos, consulte también [el aprendizaje de un curso técnico desde casa](/es/2026/12/11/technical-course-learning-habit/); para elaborar un plan de estudio, consulte también el plan de aprendizaje para trabajar desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si busca obtener una certificación, es importante decidir primero qué certificación va a estudiar y cómo va a distribuir el tiempo de estudio. Antes de inscribirse, compruebe el objetivo de estudio, las condiciones de precio y el procedimiento de cancelación. Para los cursos técnicos, consulte también [el aprendizaje de un curso técnico desde casa](/sns-affiliate-loop/es/2026/12/11/technical-course-learning-habit/); para elaborar un plan de estudio, consulte también el plan de aprendizaje para trabajar desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de empezar
 

@@ -16,7 +16,7 @@ To learn new skills while continuing home-based work or side work, you need both
 
 - **Set goals**: Decide specifically what you want to learn and by when you want to achieve it.
 - **Prioritize**: Learn first the skills that connect directly to your home-based work.
-- **Allocate time**: Secure weekly learning time and make a realistic plan (see also [Time management for home-based work](/en/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Allocate time**: Secure weekly learning time and make a realistic plan (see also [Time management for home-based work](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## How to build skills
 
@@ -27,8 +27,8 @@ To learn new skills while continuing home-based work or side work, you need both
 ## Setting up your learning environment
 
 - **A place to concentrate**: Secure a dedicated space for learning and create an environment where you can focus (see also Home-office environment design).
-- **Devices and tools**: Prepare the devices and software you need for learning (see also [Device selection and care for home-based work](/en/2026/12/09/iteration-138-home-office-device-maintenance/)).
-- **Recording and review**: Record and organize what you learn so you can look back on it later (see also [Information and knowledge management for home-based work](/en/2026/12/09/iteration-121-home-office-knowledge/), [Data management for home-based work](/en/2026/12/09/iteration-126-home-office-data/)).
+- **Devices and tools**: Prepare the devices and software you need for learning (see also [Device selection and care for home-based work](/sns-affiliate-loop/en/2026/12/09/iteration-138-home-office-device-maintenance/)).
+- **Recording and review**: Record and organize what you learn so you can look back on it later (see also [Information and knowledge management for home-based work](/sns-affiliate-loop/en/2026/12/09/iteration-121-home-office-knowledge/), [Data management for home-based work](/sns-affiliate-loop/en/2026/12/09/iteration-126-home-office-data/)).
 
 ## Reviewing your learning record weekly
 

@@ -44,7 +44,7 @@ image: /assets/img/post-077.svg
 
 如果通过调整可以应对，先重新审视设置。如果腰部和肩部的负担仍持续，则通过休息和改变姿势来分散负担，并将其列为考虑更换的对象。
 
-另外，请参阅“整理居家办公桌面环境的清单”和[在居家办公的桌上摆放观叶植物](/zh-cn/2026/12/09/iteration-101-home-office-plants/)。
+另外，请参阅“整理居家办公桌面环境的清单”和[在居家办公的桌上摆放观叶植物](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-101-home-office-plants/)。
 
 ## 总结
 

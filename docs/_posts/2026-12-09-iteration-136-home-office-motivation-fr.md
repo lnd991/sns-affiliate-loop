@@ -20,8 +20,8 @@ Dans le travail à domicile, y compris les activités annexes, le maintien de la
 
 ## Maintenir la motivation dans le travail à domicile
 
-- **Faire régulièrement le point** : faites régulièrement le point pour prendre conscience de vos progrès (voir aussi [l'auto-gestion en télétravail](/fr/2026/12/09/iteration-130-home-office-self-management/)).
-- **Le lien avec les autres** : reliez-vous à des communautés en ligne ou à des collègues pour réduire le sentiment de solitude (voir aussi [la collaboration au sein d'une équipe à distance](/fr/2026/12/09/iteration-131-home-office-collaboration/)).
+- **Faire régulièrement le point** : faites régulièrement le point pour prendre conscience de vos progrès (voir aussi [l'auto-gestion en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-130-home-office-self-management/)).
+- **Le lien avec les autres** : reliez-vous à des communautés en ligne ou à des collègues pour réduire le sentiment de solitude (voir aussi [la collaboration au sein d'une équipe à distance](/sns-affiliate-loop/fr/2026/12/09/iteration-131-home-office-collaboration/)).
 - **Apprendre et progresser** : apprenez de nouvelles compétences et prenez conscience de vos progrès (voir aussi l'habitude d'apprentissage pour le télétravail et les activités annexes).
 
 ## Environnement à domicile et maintien de la motivation

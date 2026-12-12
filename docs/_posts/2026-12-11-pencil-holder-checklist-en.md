@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
 ---
 
-A pencil holder is a tool you use by inserting a shortened pencil, making up for its length as you use it. Before you use one, if you confirm that the thickness and length of the pencil you insert fit and that it feels right in your hand when you grip it, you can reduce wobbling while you use it. For choosing the pencil itself, see [Pencil before you buy](/en/2026/12/11/pencil-checklist/); for a tool that protects the lead, see [Pencil cap before you buy](/en/2026/12/11/pencil-cap-checklist/) as well. This English edition does not carry the Japanese edition's affiliate link.
+A pencil holder is a tool you use by inserting a shortened pencil, making up for its length as you use it. Before you use one, if you confirm that the thickness and length of the pencil you insert fit and that it feels right in your hand when you grip it, you can reduce wobbling while you use it. For choosing the pencil itself, see [Pencil before you buy](/sns-affiliate-loop/en/2026/12/11/pencil-checklist/); for a tool that protects the lead, see [Pencil cap before you buy](/sns-affiliate-loop/en/2026/12/11/pencil-cap-checklist/) as well. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

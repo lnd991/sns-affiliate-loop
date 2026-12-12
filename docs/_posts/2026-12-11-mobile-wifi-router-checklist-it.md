@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
 ---
 
-Se hai bisogno di una connessione a Internet in movimento o fuori casa, può capitare di valutare l'introduzione di un router Wi-Fi mobile. Prima della scelta è importante verificare il contenuto del contratto e i luoghi d'uso. Per la ricarica dei dispositivi da portare con te consulta anche la verifica prima di introdurre una batteria portatile, mentre per i dispositivi dotati di schermo la [verifica prima di introdurre un tablet](/it/2026/12/11/tablet-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se hai bisogno di una connessione a Internet in movimento o fuori casa, può capitare di valutare l'introduzione di un router Wi-Fi mobile. Prima della scelta è importante verificare il contenuto del contratto e i luoghi d'uso. Per la ricarica dei dispositivi da portare con te consulta anche la verifica prima di introdurre una batteria portatile, mentre per i dispositivi dotati di schermo la [verifica prima di introdurre un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Elementi da verificare prima dell'introduzione
 

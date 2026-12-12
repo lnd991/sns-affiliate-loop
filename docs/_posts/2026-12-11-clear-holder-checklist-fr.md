@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
 ---
 
-Lorsqu'on veut transporter tel quel un document distribué, une chemise transparente évite que les feuilles ne se dispersent. Comme elle réunit plusieurs feuilles, l'épaisseur et la présence d'un fermoir influencent le confort d'utilisation. Pour séparer les documents un par un, consultez aussi la [vérification avant achat d'un fichier de documents](/fr/2026/12/11/clear-file-checklist/), et pour transporter les documents sans encombrement, la [vérification avant achat d'un porte-documents](/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on veut transporter tel quel un document distribué, une chemise transparente évite que les feuilles ne se dispersent. Comme elle réunit plusieurs feuilles, l'épaisseur et la présence d'un fermoir influencent le confort d'utilisation. Pour séparer les documents un par un, consultez aussi la [vérification avant achat d'un fichier de documents](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/), et pour transporter les documents sans encombrement, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

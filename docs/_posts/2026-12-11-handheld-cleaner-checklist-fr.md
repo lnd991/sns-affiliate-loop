@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
 ---
 
-Si vous souhaitez éliminer les petites poussières tombées autour de votre bureau, vous pouvez envisager l'installation d'un aspirateur portatif. Avant de choisir, il est important de vérifier la zone d'aspiration et l'emplacement. Pour l'organisation du bureau à domicile, consultez l'organisation du bureau à domicile en télétravail, et pour la gestion du papier, consultez aussi les [points à vérifier avant d'installer un broyeur](/fr/2026/12/11/shredder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez éliminer les petites poussières tombées autour de votre bureau, vous pouvez envisager l'installation d'un aspirateur portatif. Avant de choisir, il est important de vérifier la zone d'aspiration et l'emplacement. Pour l'organisation du bureau à domicile, consultez l'organisation du bureau à domicile en télétravail, et pour la gestion du papier, consultez aussi les [points à vérifier avant d'installer un broyeur](/sns-affiliate-loop/fr/2026/12/11/shredder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'installation : points à vérifier
 

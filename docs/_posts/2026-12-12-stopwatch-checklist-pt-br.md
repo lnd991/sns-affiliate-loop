@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-443.svg
 ---
 
-Quanto tempo levou uma tarefa ou um bloco de estudo costuma ser difícil de saber antes de terminar. Com um cronômetro, é possível medir exatamente do início até a parada e também registrar laps de cada trecho, o que permite revisar depois a diferença entre estimativa e resultado real. Para usar o tempo medido na criação de hábitos, leia também os guias de [hábito de aprendizado em trabalho remoto e atividades paralelas](/pt-br/2026/12/09/iteration-114-home-office-learning/) e de [gestão do tempo no trabalho em casa](/pt-br/2026/12/09/iteration-108-home-office-scheduling/); juntos eles ajudam a decidir como usar os registros. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quanto tempo levou uma tarefa ou um bloco de estudo costuma ser difícil de saber antes de terminar. Com um cronômetro, é possível medir exatamente do início até a parada e também registrar laps de cada trecho, o que permite revisar depois a diferença entre estimativa e resultado real. Para usar o tempo medido na criação de hábitos, leia também os guias de [hábito de aprendizado em trabalho remoto e atividades paralelas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/) e de [gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/); juntos eles ajudam a decidir como usar os registros. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da aquisição
 

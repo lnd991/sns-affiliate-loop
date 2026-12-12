@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
 ---
 
-Saat menggunakan tablet untuk pekerjaan menggambar atau memasukkan teks, penting untuk terlebih dahulu memeriksa perangkat yang didukung dan cara menghubungkannya. Sebelum memilih sesuai perangkat yang akan digunakan, periksa juga [pemeriksaan sebelum memperkenalkan tablet](/id/2026/12/11/tablet-checklist/) dan pemeriksaan sebelum memperkenalkan stylus pen. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggunakan tablet untuk pekerjaan menggambar atau memasukkan teks, penting untuk terlebih dahulu memeriksa perangkat yang didukung dan cara menghubungkannya. Sebelum memilih sesuai perangkat yang akan digunakan, periksa juga [pemeriksaan sebelum memperkenalkan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/) dan pemeriksaan sebelum memperkenalkan stylus pen. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Item yang diperiksa sebelum memperkenalkan
 

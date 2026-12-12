@@ -33,7 +33,7 @@ When seated in the chair, a height at which your elbows are at roughly a right a
 - Keep a comfortable distance between your eyes and the screen. The Ministry of Health, Labour and Welfare's guideline gives 40 cm or more as a guide.
 - Position the top edge of the screen at, or slightly below, eye level.
 - Place the screen directly in front of you, and avoid looking at it from an angle for long periods.
-- A monitor arm makes it easier to adjust the height and distance. See also the [monitor arm article](/en/2026/12/09/iteration-086-home-office-monitor-arm/).
+- A monitor arm makes it easier to adjust the height and distance. See also the [monitor arm article](/sns-affiliate-loop/en/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Wrists and shoulders
 
@@ -42,11 +42,11 @@ When seated in the chair, a height at which your elbows are at roughly a right a
 - Do not press your wrists hard into a wrist rest
 - Place the mouse immediately beside the keyboard, and operate it with your shoulders open
 
-Choosing a wrist rest is covered in the [wrist rest article](/en/2026/12/09/iteration-093-home-office-wrist-rest/), and input devices are covered in the [mouse and keyboard article](/en/2026/12/09/iteration-088-home-office-input-devices/).
+Choosing a wrist rest is covered in the [wrist rest article](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/), and input devices are covered in the [mouse and keyboard article](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## The habit of changing posture
 
-No matter how well you adjust your setup, strain builds up if you stay in the same posture. Stand up once an hour and move your shoulders and neck. For stretch routines, see also the [stretch article](/en/2026/12/09/iteration-102-home-office-stretch/).
+No matter how well you adjust your setup, strain builds up if you stay in the same posture. Stand up once an hour and move your shoulders and neck. For stretch routines, see also the [stretch article](/sns-affiliate-loop/en/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Summary
 

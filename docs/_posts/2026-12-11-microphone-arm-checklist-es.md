@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
 ---
 
-Si coloca el micrófono sobre el escritorio, puede plantearse instalar un brazo para micrófono. Antes de elegirlo, es importante comprobar el lugar de montaje y el micrófono compatible. Para comprobar el micrófono en sí, consulte también [Comprobaciones antes de instalar un micrófono para PC](/es/2026/12/11/pc-microphone-checklist/); y para comprobar el audio en general, consulte también «Comprobación del audio en reuniones web». Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si coloca el micrófono sobre el escritorio, puede plantearse instalar un brazo para micrófono. Antes de elegirlo, es importante comprobar el lugar de montaje y el micrófono compatible. Para comprobar el micrófono en sí, consulte también [Comprobaciones antes de instalar un micrófono para PC](/sns-affiliate-loop/es/2026/12/11/pc-microphone-checklist/); y para comprobar el audio en general, consulte también «Comprobación del audio en reuniones web». Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

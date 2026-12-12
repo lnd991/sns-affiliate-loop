@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
 ---
 
-Ao levar documentos com você, às vezes se quer escolher algo que feche para o conteúdo não se espalhar. No caso da pasta com fecho, a praticidade depende de o tipo de fecho e a presença ou não de divisórias internas combinarem com o uso. Para agrupar documentos finos, consulte também a confirmação antes de introduzir a pasta transparente; para guardar muitos documentos, consulte também a [confirmação antes de introduzir o estojo de documentos](/pt-br/2026/12/11/document-case-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao levar documentos com você, às vezes se quer escolher algo que feche para o conteúdo não se espalhar. No caso da pasta com fecho, a praticidade depende de o tipo de fecho e a presença ou não de divisórias internas combinarem com o uso. Para agrupar documentos finos, consulte também a confirmação antes de introduzir a pasta transparente; para guardar muitos documentos, consulte também a [confirmação antes de introduzir o estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

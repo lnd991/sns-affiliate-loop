@@ -44,7 +44,7 @@ affiliate_advertiser: "PC WRAP"
 - 3か月に一度、中身を見直して不要なものを処分する
 - 新しいものを買う前に、しまう場所を決める
 
-デスク全体の整理は[デスク整理の記事](/2026/12/09/iteration-087-home-office-desk-organization/)、書類の扱いは[書類管理の記事](/2026/12/09/iteration-126-home-office-data/)も参考にしてください。
+デスク全体の整理は[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、書類の扱いは[書類管理の記事](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)も参考にしてください。
 
 ## まとめ
 

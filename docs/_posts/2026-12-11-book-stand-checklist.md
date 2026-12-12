@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%83%E3%82%AF%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-書籍や資料を開いて作業する場合、ブックスタンドの導入を検討することがあります。選ぶ前に、置く資料の大きさとデスク上の置き場所を確認しておくことが大切です。画面まわりの置き方は[スマホスタンドの導入前確認](/2026/12/11/smartphone-stand-checklist/)、学習の進め方は[在宅ワークと副業の学習習慣](/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
+書籍や資料を開いて作業する場合、ブックスタンドの導入を検討することがあります。選ぶ前に、置く資料の大きさとデスク上の置き場所を確認しておくことが大切です。画面まわりの置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、学習の進め方は[在宅ワークと副業の学習習慣](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 導入前の確認項目
 

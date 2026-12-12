@@ -44,7 +44,7 @@ Before issuing and before keeping, check in the following order.
 4. Keep a copy of each invoice you issue, and also keep the invoices you receive
 5. For whether a credit is available and whether special measures apply, check the National Tax Agency's information for each form of transaction
 
-As related reading, see also [what to check before opening a website for side work](/en/2026/12/09/iteration-080-home-office-website-checklist/) and the article on freelancers' expense recording and invoice procedures.
+As related reading, see also [what to check before opening a website for side work](/sns-affiliate-loop/en/2026/12/09/iteration-080-home-office-website-checklist/) and the article on freelancers' expense recording and invoice procedures.
 
 ## Summary
 

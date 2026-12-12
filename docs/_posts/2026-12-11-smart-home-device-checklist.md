@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
 affiliate_advertiser: "SwitchBot"
 ---
 
-スマートホーム機器は、照明や家電の操作を自動化する手段として在宅ワーク環境にも組み込めます。導入前に用途と設定の考え方を決めておくと、誤作動や使いにくさを防ぐことができます。照明の選び方は[在宅ワークの照明](/2026/12/09/iteration-089-home-office-lighting/)、電源まわりの整理は[在宅ワークの電源管理](/2026/12/09/iteration-083-home-office-power/)も参考にしてください。
+スマートホーム機器は、照明や家電の操作を自動化する手段として在宅ワーク環境にも組み込めます。導入前に用途と設定の考え方を決めておくと、誤作動や使いにくさを防ぐことができます。照明の選び方は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、電源まわりの整理は[在宅ワークの電源管理](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)も参考にしてください。
 
 ## 導入前の確認項目
 

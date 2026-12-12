@@ -26,7 +26,7 @@ When working from home for telework or side work, devices such as PCs and periph
 
 ## Working with peripherals
 
-- **Monitors and peripherals**: Set up peripherals that directly affect your work efficiency, such as monitor arms, keyboards, and mice (see also "Home-office monitor arms and desk ergonomics", ["Organizing peripherals and choosing a USB hub"](/en/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Monitors and peripherals**: Set up peripherals that directly affect your work efficiency, such as monitor arms, keyboards, and mice (see also "Home-office monitor arms and desk ergonomics", ["Organizing peripherals and choosing a USB hub"](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Cable management**: Organize cables so they are not pulled out or damaged by accident (see also "Home-office cable organization").
 - **Power management**: Make power management thorough, such as turning off devices you do not need.
 

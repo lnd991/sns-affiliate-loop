@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%
 affiliate_advertiser: "Amazon"
 ---
 
-職務経歴書は、これまでの仕事を伝えるための書類です。期間と実績が整理されているかで、読み手に伝わるかどうかが変わります。基本情報を書く書類は[履歴書の導入前確認](/2026/12/11/resume-checklist/)、提出書類の保管は[ファイルボックスの導入前確認](/2026/12/11/file-box-checklist/)も参考にしてください。
+職務経歴書は、これまでの仕事を伝えるための書類です。期間と実績が整理されているかで、読み手に伝わるかどうかが変わります。基本情報を書く書類は[履歴書の導入前確認](/sns-affiliate-loop/2026/12/11/resume-checklist/)、提出書類の保管は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

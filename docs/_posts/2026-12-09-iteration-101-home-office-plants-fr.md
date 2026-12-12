@@ -36,7 +36,7 @@ La présence de verdure sur un bureau facilite le changement d'ambiance lorsque 
 
 ## Ne pas en attendre trop
 
-On dit parfois que les plantes d'intérieur ont un effet de purification de l'air, mais la qualité de l'air intérieur dépend largement de l'effet de la ventilation et ne s'améliore pas rien qu'avec les plantes. Privilégiez une ventilation régulière ainsi que la gestion de l'humidité et de la température. Pour revoir l'ensemble de l'environnement du bureau, consultez l'article sur l'organisation du bureau, et pour la façon de prendre des pauses, reportez-vous également à [l'article sur les étirements](/fr/2026/12/09/iteration-102-home-office-stretch/).
+On dit parfois que les plantes d'intérieur ont un effet de purification de l'air, mais la qualité de l'air intérieur dépend largement de l'effet de la ventilation et ne s'améliore pas rien qu'avec les plantes. Privilégiez une ventilation régulière ainsi que la gestion de l'humidité et de la température. Pour revoir l'ensemble de l'environnement du bureau, consultez l'article sur l'organisation du bureau, et pour la façon de prendre des pauses, reportez-vous également à [l'article sur les étirements](/sns-affiliate-loop/fr/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Résumé
 

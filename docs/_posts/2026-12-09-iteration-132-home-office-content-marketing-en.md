@@ -20,14 +20,14 @@ For publishing information about a side job, narrowing down "whose problem, and 
 
 ## How to publish content
 
-- **Blog and articles**: Publish useful information as a blog or articles to gain readers (see also [marketing for a side job at home](/en/2026/12/09/iteration-128-home-office-marketing/)).
+- **Blog and articles**: Publish useful information as a blog or articles to gain readers (see also [marketing for a side job at home](/sns-affiliate-loop/en/2026/12/09/iteration-128-home-office-marketing/)).
 - **Social media publishing**: Use social media to spread information, and gain fans and customers.
 - **Email newsletter**: Maintain relationships with existing and prospective customers through an email newsletter.
 
 ## Integrating the home environment with content marketing
 
 - **Home environment and publishing**: Integrate the home environment (see also the overall design of the working-from-home environment) with content marketing to support publishing.
-- **Time management and publishing**: Integrate time management (see also [time management for working from home](/en/2026/12/09/iteration-108-home-office-scheduling/)) with publishing to achieve sustainable publishing activity.
+- **Time management and publishing**: Integrate time management (see also [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/)) with publishing to achieve sustainable publishing activity.
 
 ## Building themes and updates
 

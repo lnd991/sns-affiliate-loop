@@ -35,7 +35,7 @@ Untuk melindungi data PC yang dipakai saat kerja dari rumah, berikut rangkuman l
 3. **Memulihkan dari Riwayat File**
    - Dari «Pengaturan» → «Pembaruan dan Keamanan» → «Backup» → «Riwayat File», klik «Pulihkan file pribadi», lalu pilih file yang diperlukan dari lokasi penyimpanan dan pulihkan.
 
-Terkait hal ini, lihat juga [Pembaruan dan perawatan PC untuk kerja dari rumah](/id/2026/12/09/iteration-079-home-office-pc-maintenance/) dan [Merapikan laci meja](/id/2026/12/09/iteration-103-home-office-drawer-organization/).
+Terkait hal ini, lihat juga [Pembaruan dan perawatan PC untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-079-home-office-pc-maintenance/) dan [Merapikan laci meja](/sns-affiliate-loop/id/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Ringkasan
 

@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E6%A3%
 affiliate_advertiser: "Amazon"
 ---
 
-デスク上の物が増えてくると、棚を足して縦に収めたくなります。デスク棚は、置く物の重さと設置方法が合っているかで、机の使い勝手が変わります。机上の収納は[ペンポットの導入前確認](/2026/12/11/pen-pot-checklist/)、画面の高さは[モニター台の導入前確認](/2026/12/11/monitor-riser-checklist/)も参考にしてください。
+デスク上の物が増えてくると、棚を足して縦に収めたくなります。デスク棚は、置く物の重さと設置方法が合っているかで、机の使い勝手が変わります。机上の収納は[ペンポットの導入前確認](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/)、画面の高さは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

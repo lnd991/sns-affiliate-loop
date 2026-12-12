@@ -20,7 +20,7 @@ Lorsque vous travaillez depuis chez vous, vous êtes plus souvent chargé(e) de 
 
 ## Sécurité du travail à domicile
 
-- **Protection des données** : protéger correctement les données manipulées dans le cadre du travail à domicile et prévenir les fuites (voir aussi [Gestion des données dans le télétravail](/fr/2026/12/09/iteration-126-home-office-data/)).
+- **Protection des données** : protéger correctement les données manipulées dans le cadre du travail à domicile et prévenir les fuites (voir aussi [Gestion des données dans le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-126-home-office-data/)).
 - **Sécurité du réseau** : assurer la sécurité du réseau (voir aussi « Sécurité réseau dans le télétravail à domicile ») et garantir une communication sûre.
 - **Sécurité des terminaux** : assurer la sécurité des terminaux utilisés et appliquer des mesures antivirus et des mises à jour.
 

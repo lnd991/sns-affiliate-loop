@@ -37,7 +37,7 @@ image: /assets/img/post-088.svg
 - 腕托支撑到手腕不悬空的程度，不要用力压迫。
 - 将鼠标放在键盘正旁边，使肩部保持打开的状态下也能操作。
 
-腕托的选择方法详见[腕托的文章](/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)，桌子高度和姿势详见[姿势的文章](/zh-cn/2026/12/09/iteration-106-home-office-posture/)。
+腕托的选择方法详见[腕托的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)，桌子高度和姿势详见[姿势的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-106-home-office-posture/)。
 
 ## 重新审视设置
 

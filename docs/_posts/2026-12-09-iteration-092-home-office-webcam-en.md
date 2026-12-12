@@ -31,7 +31,7 @@ On video calls when working from home, how your face appears and how clear your 
 - **Use a ring light**: Attaching a ring light around the webcam lights your whole face with even light. With a brightness adjustment function, you can adjust it to the time of day.
 - **Background brightness**: Making the background darker than your face makes your face stand out and easier for the other party to see. Adjust with indirect lighting or curtains.
 
-Relatedly, also refer to Choosing a headset for home work and [Selecting and caring for devices for home work](/en/2026/12/09/iteration-138-home-office-device-maintenance/).
+Relatedly, also refer to Choosing a headset for home work and [Selecting and caring for devices for home work](/sns-affiliate-loop/en/2026/12/09/iteration-138-home-office-device-maintenance/).
 
 ## Summary
 

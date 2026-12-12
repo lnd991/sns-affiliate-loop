@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
 ---
 
-Quando sulla scrivania si vogliono tenere i documenti in verticale per organizzarli, può essere utile valutare l'introduzione di un porta-documenti. Prima della scelta è importante verificare le dimensioni dei documenti da riporre e il luogo in cui collocarlo. Per l'ordine attorno alla scrivania vedi anche l'organizzazione della scrivania per il lavoro da casa, e per i dispositivi da leggere in verticale i [controlli prima di introdurre un reggilibri](/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando sulla scrivania si vogliono tenere i documenti in verticale per organizzarli, può essere utile valutare l'introduzione di un porta-documenti. Prima della scelta è importante verificare le dimensioni dei documenti da riporre e il luogo in cui collocarlo. Per l'ordine attorno alla scrivania vedi anche l'organizzazione della scrivania per il lavoro da casa, e per i dispositivi da leggere in verticale i [controlli prima di introdurre un reggilibri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Punti da verificare prima dell'acquisto
 

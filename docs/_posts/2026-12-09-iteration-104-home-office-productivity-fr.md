@@ -29,13 +29,13 @@ En télétravail, la frontière entre le début et la fin de la journée a tenda
 ## Après la fin du travail
 
 - **Revoir les progrès** : écrivez ce qui est terminé, ce qui reste et ce que vous reportez au lendemain.
-- **Remettre le bureau en ordre** : remettez les fournitures et les documents utilisés à leur place d'origine. L'utilisation des tiroirs est traitée dans [l'article sur l'organisation des tiroirs](/fr/2026/12/09/iteration-103-home-office-drawer-organization/).
+- **Remettre le bureau en ordre** : remettez les fournitures et les documents utilisés à leur place d'origine. L'utilisation des tiroirs est traitée dans [l'article sur l'organisation des tiroirs](/sns-affiliate-loop/fr/2026/12/09/iteration-103-home-office-drawer-organization/).
 - **Décider la première tâche du lendemain** : décider à l'avance par quoi vous commencerez permet de démarrer plus vite le lendemain matin.
 - **Quitter le mode travail** : une légère séance d'étirements ou une promenade crée une bascule entre le travail et la vie quotidienne.
 
 ## Tenir un registre et réviser
 
-En notant simplement votre temps de travail et son contenu, vos tendances deviennent visibles. Une application ou des notes manuscrites conviennent toutes deux. Chaque semaine, vérifiez l'écart entre vos prévisions et la réalité, le nombre d'interruptions et les plages horaires où vous avez bien pu vous concentrer, puis ajustez l'organisation de la semaine suivante. Pour une réflexion sur la gestion du temps, consultez aussi [l'article sur l'établissement des horaires](/fr/2026/12/09/iteration-108-home-office-scheduling/).
+En notant simplement votre temps de travail et son contenu, vos tendances deviennent visibles. Une application ou des notes manuscrites conviennent toutes deux. Chaque semaine, vérifiez l'écart entre vos prévisions et la réalité, le nombre d'interruptions et les plages horaires où vous avez bien pu vous concentrer, puis ajustez l'organisation de la semaine suivante. Pour une réflexion sur la gestion du temps, consultez aussi [l'article sur l'établissement des horaires](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Résumé
 

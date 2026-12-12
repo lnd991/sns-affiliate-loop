@@ -26,7 +26,7 @@ Pemeriksaan dilakukan setiap kali dalam urutan yang sama untuk lima butir beriku
 
 ## Memeriksa daya dan pengisian
 
-Pertama, periksa bagian daya. Untuk laptop, jangan hanya melihat sisa baterai; periksa juga apakah kabel pengisian benar-benar tersambung. Untuk PC desktop dan monitor, jangan hanya melihat apakah tampilan menyala; lihat juga apakah kabel tersangkut di kaki meja atau laci. Untuk perangkat yang terasa panas, periksa juga apakah ada benda yang diletakkan di sekitar lubang hisap udara. Pemeriksaan bagian daya juga dibahas di [pemeriksaan daya dan stopkontak](/id/2026/12/09/iteration-083-home-office-power/).
+Pertama, periksa bagian daya. Untuk laptop, jangan hanya melihat sisa baterai; periksa juga apakah kabel pengisian benar-benar tersambung. Untuk PC desktop dan monitor, jangan hanya melihat apakah tampilan menyala; lihat juga apakah kabel tersangkut di kaki meja atau laci. Untuk perangkat yang terasa panas, periksa juga apakah ada benda yang diletakkan di sekitar lubang hisap udara. Pemeriksaan bagian daya juga dibahas di [pemeriksaan daya dan stopkontak](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/).
 
 ## Memeriksa koneksi dan alat
 
@@ -34,11 +34,11 @@ Berikutnya koneksi. Jangan hanya memeriksa apakah sudah tersambung, tetapi juga 
 
 ## Menyiapkan materi dan tempat kerja
 
-Periksa juga apakah materi yang akan dipakai bisa segera dibuka. Untuk folder bersama atau berkas di cloud, memutuskan satu cara membuka dengan mencarinya lewat tanggal atau nama proyek, bukan lewat nama khusus, akan menghemat waktu pencarian. Di atas meja, sisakan hanya benda yang dipakai hari ini dan rapikan sisa hari sebelumnya. Posisi layar, tinggi kursi, dan pencahayaan ruangan disesuaikan sekali saat mulai bekerja. Jika digabungkan dengan ide penataan yang dibahas di [artikel penataan meja](/id/2026/12/09/iteration-087-home-office-desk-organization/), persiapan setiap pagi menjadi lebih stabil.
+Periksa juga apakah materi yang akan dipakai bisa segera dibuka. Untuk folder bersama atau berkas di cloud, memutuskan satu cara membuka dengan mencarinya lewat tanggal atau nama proyek, bukan lewat nama khusus, akan menghemat waktu pencarian. Di atas meja, sisakan hanya benda yang dipakai hari ini dan rapikan sisa hari sebelumnya. Posisi layar, tinggi kursi, dan pencahayaan ruangan disesuaikan sekali saat mulai bekerja. Jika digabungkan dengan ide penataan yang dibahas di [artikel penataan meja](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/), persiapan setiap pagi menjadi lebih stabil.
 
 ## Cara agar pemeriksaan tetap berlanjut
 
-Butir pemeriksaan ditempelkan di tempat yang mudah terlihat, seperti catatan kertas atau sticky note di samping layar. Jika butirnya bertambah, pisahkan antara yang dilihat setiap hari dan yang cukup sekali seminggu. Misalnya, pembaruan perangkat lunak dipindahkan ke pemeriksaan seminggu sekali, bukan setiap hari, dan hanya pemeriksaan dasar daya serta koneksi yang tetap menjadi butir harian. Untuk butir yang tidak normal, mencatat penyebab dan penanganannya secara singkat pada hari yang sama akan mempercepat penelusuran jika gangguan yang sama terulang. [Daftar periksa lingkungan meja](/id/2026/12/09/iteration-067-home-desk-checklist/) juga bisa dipakai bersama sebagai pemeriksaan saat pengaturan.
+Butir pemeriksaan ditempelkan di tempat yang mudah terlihat, seperti catatan kertas atau sticky note di samping layar. Jika butirnya bertambah, pisahkan antara yang dilihat setiap hari dan yang cukup sekali seminggu. Misalnya, pembaruan perangkat lunak dipindahkan ke pemeriksaan seminggu sekali, bukan setiap hari, dan hanya pemeriksaan dasar daya serta koneksi yang tetap menjadi butir harian. Untuk butir yang tidak normal, mencatat penyebab dan penanganannya secara singkat pada hari yang sama akan mempercepat penelusuran jika gangguan yang sama terulang. [Daftar periksa lingkungan meja](/sns-affiliate-loop/id/2026/12/09/iteration-067-home-desk-checklist/) juga bisa dipakai bersama sebagai pemeriksaan saat pengaturan.
 
 ## Ringkasan
 

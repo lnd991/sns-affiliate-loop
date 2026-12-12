@@ -26,7 +26,7 @@ Com a consolidação do trabalho em casa, a fronteira entre trabalho e vida pess
 
 ## Garantir pausas e tempo pessoal
 
-- **Garantir os intervalos**: estabeleça o hábito de sair da mesa no almoço, nas pausas curtas e no fim do expediente. Organizar a mesa (veja também [Organização das gavetas da mesa](/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/)) e garantir os intervalos são feitos em conjunto.
+- **Garantir os intervalos**: estabeleça o hábito de sair da mesa no almoço, nas pausas curtas e no fim do expediente. Organizar a mesa (veja também [Organização das gavetas da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/)) e garantir os intervalos são feitos em conjunto.
 - **Comunicação assíncrona**: conforme a situação, alterne entre comunicação síncrona e assíncrona com a família e a equipe, sem atrapalhar as tarefas.
 - **Tempo para hobbies e estudo**: garanta tempo para hobbies, exercícios e estudo fora do trabalho, elevando a qualidade de vida. Durma e descanse o suficiente, criando distinção entre trabalho e descanso.
 

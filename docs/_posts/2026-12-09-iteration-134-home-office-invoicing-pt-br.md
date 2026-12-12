@@ -20,7 +20,7 @@ Quando os negócios paralelos aumentam, a emissão de faturas e a conciliação 
 
 ## Como fazer a gestão de pagamentos
 
-- **Cronograma de pagamentos**: gerencie o cronograma de pagamentos e planeje o fluxo de caixa (veja também [gestão de receitas e despesas e planejamento financeiro de trabalhos paralelos](/pt-br/2026/12/09/iteration-120-home-office-finance/)).
+- **Cronograma de pagamentos**: gerencie o cronograma de pagamentos e planeje o fluxo de caixa (veja também [gestão de receitas e despesas e planejamento financeiro de trabalhos paralelos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-120-home-office-finance/)).
 - **Escolha do meio de pagamento**: escolha o meio de pagamento considerando tarifas e prazos.
 - **Confirmação do recebimento**: confirme o recebimento e resolva os valores pendentes o quanto antes.
 

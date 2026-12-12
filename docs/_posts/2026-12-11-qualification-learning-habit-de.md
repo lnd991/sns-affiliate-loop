@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 ---
 
-Wenn Sie eine Qualifikation anstreben, ist es wichtig, zuerst zu entscheiden, welche Qualifikation Sie zum Ziel nehmen und wie Sie die Zeit für das Weiterlernen einplanen. Vor der Anmeldung prüfen Sie das Lernziel, die Preisbedingungen und das Vorgehen bei der Kündigung. Zu technischen Kursen lesen Sie auch das [Lernen für technische Kurse von zu Hause](/de/2026/12/11/technical-course-learning-habit/), und zur Erstellung eines Lernplans den Lernplan für Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie eine Qualifikation anstreben, ist es wichtig, zuerst zu entscheiden, welche Qualifikation Sie zum Ziel nehmen und wie Sie die Zeit für das Weiterlernen einplanen. Vor der Anmeldung prüfen Sie das Lernziel, die Preisbedingungen und das Vorgehen bei der Kündigung. Zu technischen Kursen lesen Sie auch das [Lernen für technische Kurse von zu Hause](/sns-affiliate-loop/de/2026/12/11/technical-course-learning-habit/), und zur Erstellung eines Lernplans den Lernplan für Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor dem Start
 

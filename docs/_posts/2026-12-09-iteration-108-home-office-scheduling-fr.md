@@ -35,7 +35,7 @@ Pour découper le temps, on peut par exemple travailler 25 minutes puis se repos
 - Utiliser des écouteurs ou un casque pour atténuer les sons environnants
 - En cas d'interruption, noter d'abord la tâche sur un mémo et y répondre au prochain moment de pause
 
-Pour l'organisation du bureau, consultez l'article sur l'organisation du bureau, et pour la façon de prendre les pauses, consultez aussi [l'article sur les étirements](/fr/2026/12/09/iteration-102-home-office-stretch/).
+Pour l'organisation du bureau, consultez l'article sur l'organisation du bureau, et pour la façon de prendre les pauses, consultez aussi [l'article sur les étirements](/sns-affiliate-loop/fr/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Noter et passer en revue
 

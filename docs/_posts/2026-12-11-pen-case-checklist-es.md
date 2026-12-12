@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
 ---
 
-Cuando se quiere tener juntos los instrumentos de escritura, a veces se considera instalar un estuche de bolígrafos. Antes de elegirlo, es importante confirmar el alcance de los instrumentos que se guardarán y la ubicación. Para almacenarlos de pie, consulte también [Antes de comprar un portalápices](/es/2026/12/11/pen-holder-checklist/), y para el lugar de los objetos pequeños, [Comprobaciones antes de introducir una bandeja de escritorio](/es/2026/12/11/desk-tray-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se quiere tener juntos los instrumentos de escritura, a veces se considera instalar un estuche de bolígrafos. Antes de elegirlo, es importante confirmar el alcance de los instrumentos que se guardarán y la ubicación. Para almacenarlos de pie, consulte también [Antes de comprar un portalápices](/sns-affiliate-loop/es/2026/12/11/pen-holder-checklist/), y para el lugar de los objetos pequeños, [Comprobaciones antes de introducir una bandeja de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-tray-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de comprarlo
 

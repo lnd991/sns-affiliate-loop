@@ -52,7 +52,7 @@ Windows 11が動いても、動画編集や大量のタブ操作では余裕が�
 
 パスワード管理とディスク暗号化の設定も、業務データを扱う前に済ませます。保証や返品の条件は、初期設定を始める前に写真と控えを残しておくと、後から確認しやすくなります。
 
-関連して、[動画編集に使うPCの要件確認](/2026/12/09/iteration-074-video-edit-pc/)や[在宅ワークのPCのアップデートと保守](/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+関連して、[動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)や[在宅ワークのPCのアップデートと保守](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
 ## まとめ
 

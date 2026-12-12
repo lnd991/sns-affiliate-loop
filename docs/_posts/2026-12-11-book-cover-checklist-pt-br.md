@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
 ---
 
-Ao querer proteger a capa de um livro que se leva na bagagem, ter uma capa de livro faz com que ele se danifique menos. Se o tamanho do livro a envolver combina com as dimensões da capa, a facilidade de colocar muda. Para o modo de ler com o livro apoiado, consulte também a [confirmação antes de introduzir o suporte para livros](/pt-br/2026/12/11/book-stand-checklist/); para o modo de marcar o lugar de leitura, a [confirmação antes de introduzir o marcador de páginas](/pt-br/2026/12/11/page-marker-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao querer proteger a capa de um livro que se leva na bagagem, ter uma capa de livro faz com que ele se danifique menos. Se o tamanho do livro a envolver combina com as dimensões da capa, a facilidade de colocar muda. Para o modo de ler com o livro apoiado, consulte também a [confirmação antes de introduzir o suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/); para o modo de marcar o lugar de leitura, a [confirmação antes de introduzir o marcador de páginas](/sns-affiliate-loop/pt-br/2026/12/11/page-marker-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

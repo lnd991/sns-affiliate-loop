@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%93%E4%B8%8A%E6%99%82%E8%A8%
 affiliate_advertiser: "Amazon"
 ---
 
-デスク上で時刻を確認する場合、卓上時計の導入を検討することがあります。選ぶ前に、置き場所と表示の見え方を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/2026/12/09/iteration-087-home-office-desk-organization/)、メモの置き場所は[デスク用ホワイトボードの導入前確認](/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
+デスク上で時刻を確認する場合、卓上時計の導入を検討することがあります。選ぶ前に、置き場所と表示の見え方を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、メモの置き場所は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

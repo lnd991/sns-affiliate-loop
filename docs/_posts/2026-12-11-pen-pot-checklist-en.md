@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
 ---
 
-If you use writing tools standing upright on your desk, a pen pot is a candidate to bring in. Before buying, check the range of writing tools you will put in it and where you will place it. For storing the same writing tools, a [pen case](/en/2026/12/11/pen-case-checklist/) is for carrying them together and a [pen holder](/en/2026/12/11/pen-holder-checklist/) is just for standing them shallowly, so the uses differ. This English edition does not carry the Japanese edition's affiliate link.
+If you use writing tools standing upright on your desk, a pen pot is a candidate to bring in. Before buying, check the range of writing tools you will put in it and where you will place it. For storing the same writing tools, a [pen case](/sns-affiliate-loop/en/2026/12/11/pen-case-checklist/) is for carrying them together and a [pen holder](/sns-affiliate-loop/en/2026/12/11/pen-holder-checklist/) is just for standing them shallowly, so the uses differ. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

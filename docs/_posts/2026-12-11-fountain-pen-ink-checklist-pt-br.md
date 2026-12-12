@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
 ---
 
-Ao escolher tinta de caneta-tinteiro, é mais tranquilo confirmar primeiro a variedade de tinta que vai usar e como recarregar a partir do frasco. Também vale definir de antemão o procedimento para lavar a ponta e a forma de armazenar. Para a ideia de recarga de refil, consulte também a [confirmação antes de comprar refis de caneta esferográfica](/pt-br/2026/12/11/ballpoint-refill-checklist/); para o modo de recarga de tinta, a confirmação antes de comprar tinta de carimbo também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao escolher tinta de caneta-tinteiro, é mais tranquilo confirmar primeiro a variedade de tinta que vai usar e como recarregar a partir do frasco. Também vale definir de antemão o procedimento para lavar a ponta e a forma de armazenar. Para a ideia de recarga de refil, consulte também a [confirmação antes de comprar refis de caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-refill-checklist/); para o modo de recarga de tinta, a confirmação antes de comprar tinta de carimbo também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

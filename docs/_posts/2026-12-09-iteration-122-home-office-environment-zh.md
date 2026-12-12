@@ -15,14 +15,14 @@ image: /assets/img/post-122.svg
 ## 环境设计的基本原则
 
 - **功能的分离**：考虑按功能划分环境，例如专注作业、创意作业和管理作业。如果都混杂在一个场所，切换成本会上升（也可参考远程办公的专注力）。
-- **场所的确保**：确保休息和创造的场所，使专注与创造之间的切换更加顺畅（也可参考[远程办公的工作与生活平衡](/zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/)）。
+- **场所的确保**：确保休息和创造的场所，使专注与创造之间的切换更加顺畅（也可参考[远程办公的工作与生活平衡](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/)）。
 - **空间的调整**：根据作业内容，结合所需面积、照明和噪音对策等，进行空间调整。
 
 ## 专注环境的设计
 
-- **书桌的精简**：将专注作业用的书桌精简为最小限度，只放置必要的东西（也可参考[外围设备的整理与USB集线器的选购方法](/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)、[人体工学配件](/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）。
+- **书桌的精简**：将专注作业用的书桌精简为最小限度，只放置必要的东西（也可参考[外围设备的整理与USB集线器的选购方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)、[人体工学配件](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）。
 - **通知的分离**：整备在专注时段遮断通知的机制（也可参考远程办公的专注力）。
-- **视觉上的分离**：考虑在专注作业与创造作业之间在视觉上划分环境（也可参考[远程办公的工作与生活平衡](/zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/)）。
+- **视觉上的分离**：考虑在专注作业与创造作业之间在视觉上划分环境（也可参考[远程办公的工作与生活平衡](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/)）。
 
 ## 创造环境的设计
 
@@ -33,7 +33,7 @@ image: /assets/img/post-122.svg
 ## 管理环境的设计
 
 - **管理工作**：确保管理业务用的环境，使其与专注环境的切换更加顺畅。
-- **记录与信息管理**：系统地管理管理业务中处理的信息和知识（也可参考[远程办公的信息管理与知识管理](/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)）。
+- **记录与信息管理**：系统地管理管理业务中处理的信息和知识（也可参考[远程办公的信息管理与知识管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)）。
 
 ## 综合设计的实践
 

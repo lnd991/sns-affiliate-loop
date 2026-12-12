@@ -16,7 +16,7 @@ Pour acquérir de nouvelles compétences tout en continuant le télétravail ou 
 
 - **Définition de l'objectif** : Décidez concrètement de ce que vous voulez apprendre et de la date à laquelle vous voulez l'avoir atteint.
 - **Priorisation** : Apprenez en priorité les compétences directement liées à votre travail à domicile.
-- **Répartition du temps** : Réservez chaque semaine un temps d'apprentissage et établissez un planning tenable (voir aussi [Gestion du temps en télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Répartition du temps** : Réservez chaque semaine un temps d'apprentissage et établissez un planning tenable (voir aussi [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Méthodes de montée en compétences
 
@@ -26,9 +26,9 @@ Pour acquérir de nouvelles compétences tout en continuant le télétravail ou 
 
 ## Aménagement de l'environnement d'apprentissage
 
-- **Lieu de concentration** : Réservez un espace dédié à l'étude et aménagez un environnement propice à la concentration (voir aussi [Conception globale de l'environnement de travail à domicile](/fr/2026/12/09/iteration-122-home-office-environment/)).
-- **Appareils et outils** : Préparez les appareils et logiciels nécessaires à l'apprentissage (voir aussi [Choix et entretien des appareils en télétravail](/fr/2026/12/09/iteration-138-home-office-device-maintenance/)).
-- **Enregistrement et révision** : Enregistrez et organisez le contenu appris pour pouvoir y revenir plus tard (voir aussi [Gestion de l'information et gestion des connaissances en télétravail](/fr/2026/12/09/iteration-121-home-office-knowledge/), [Gestion des données en télétravail](/fr/2026/12/09/iteration-126-home-office-data/)).
+- **Lieu de concentration** : Réservez un espace dédié à l'étude et aménagez un environnement propice à la concentration (voir aussi [Conception globale de l'environnement de travail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-122-home-office-environment/)).
+- **Appareils et outils** : Préparez les appareils et logiciels nécessaires à l'apprentissage (voir aussi [Choix et entretien des appareils en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-138-home-office-device-maintenance/)).
+- **Enregistrement et révision** : Enregistrez et organisez le contenu appris pour pouvoir y revenir plus tard (voir aussi [Gestion de l'information et gestion des connaissances en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-121-home-office-knowledge/), [Gestion des données en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-126-home-office-data/)).
 
 ## Enregistrement d'apprentissage revu chaque semaine
 

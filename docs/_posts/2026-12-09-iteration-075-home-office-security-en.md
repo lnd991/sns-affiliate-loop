@@ -46,7 +46,7 @@ Checking your measures in the following five areas, in order, makes omissions le
 
 Also check whether you have security software, and consider introducing it if you have not. Do not treat the check as a one-off: make a habit of re-checking when you change devices or software.
 
-See also [Phishing countermeasures for working from home](/en/2026/12/09/iteration-076-home-office-fraud/) and [Setting up security for your home Wi-Fi](/en/2026/12/09/iteration-073-home-wifi-security/).
+See also [Phishing countermeasures for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-076-home-office-fraud/) and [Setting up security for your home Wi-Fi](/sns-affiliate-loop/en/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Summary
 

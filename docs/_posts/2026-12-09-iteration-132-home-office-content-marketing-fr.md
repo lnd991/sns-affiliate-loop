@@ -20,14 +20,14 @@ La diffusion d'informations pour une activité complémentaire a plus de chances
 
 ## Méthodes de diffusion de contenu
 
-- **Blog et articles** : diffusez des informations utiles sous forme de blog ou d'articles pour attirer des lecteurs ([Marketing d'une activité complémentaire à domicile](/fr/2026/12/09/iteration-128-home-office-marketing/)).
+- **Blog et articles** : diffusez des informations utiles sous forme de blog ou d'articles pour attirer des lecteurs ([Marketing d'une activité complémentaire à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-128-home-office-marketing/)).
 - **Diffusion sur les réseaux sociaux** : utilisez les réseaux sociaux pour diffuser l'information et attirer des fans et des clients.
 - **Newsletter** : entretenez la relation avec vos clients existants et vos prospects grâce à une newsletter.
 
 ## Intégration du marketing de contenu et de l'environnement de travail à domicile
 
 - **Environnement à domicile et diffusion d'informations** : intégrez le marketing de contenu à votre environnement de travail à domicile (Conception globale de l'environnement de travail à domicile) pour soutenir votre diffusion d'informations.
-- **Gestion du temps et diffusion d'informations** : intégrez la gestion du temps ([Gestion du temps dans le travail à domicile](/fr/2026/12/09/iteration-108-home-office-scheduling/)) à votre diffusion d'informations pour réaliser une activité de diffusion durable.
+- **Gestion du temps et diffusion d'informations** : intégrez la gestion du temps ([Gestion du temps dans le travail à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)) à votre diffusion d'informations pour réaliser une activité de diffusion durable.
 
 ## Structurer les thèmes et les mises à jour
 

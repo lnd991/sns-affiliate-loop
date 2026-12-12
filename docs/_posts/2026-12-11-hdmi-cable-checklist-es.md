@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
 ---
 
-Al conectar un equipo y una pantalla, el tipo de conector y la longitud del cable HDMI afectan a la comodidad de uso. Antes de elegirlo, es importante confirmar el equipo que se va a conectar y la distancia hasta el lugar de colocación. Consulte también [las comprobaciones antes de instalar un cable USB-C](/es/2026/12/11/usb-c-cable-checklist/) para otros cables y [las comprobaciones antes de instalar un concentrador USB-C](/es/2026/12/11/usb-c-hub-checklist/) para comprobar el entorno de conexión. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al conectar un equipo y una pantalla, el tipo de conector y la longitud del cable HDMI afectan a la comodidad de uso. Antes de elegirlo, es importante confirmar el equipo que se va a conectar y la distancia hasta el lugar de colocación. Consulte también [las comprobaciones antes de instalar un cable USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-cable-checklist/) para otros cables y [las comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/) para comprobar el entorno de conexión. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la instalación
 

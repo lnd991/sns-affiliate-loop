@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%81%E4%BB%98%E7%8A%B6&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-書類を送るとき、送付状があると何を送ったかが一目で分かります。宛先と同封物が合っているかを先に確かめると、送った後の行き違いを減らせます。書類を包む方法は[封筒の導入前確認](/2026/12/11/envelope-checklist/)、送る前の書類の整理は[クリアファイルの導入前確認](/2026/12/11/clear-file-checklist/)も参考にしてください。
+書類を送るとき、送付状があると何を送ったかが一目で分かります。宛先と同封物が合っているかを先に確かめると、送った後の行き違いを減らせます。書類を包む方法は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)、送る前の書類の整理は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

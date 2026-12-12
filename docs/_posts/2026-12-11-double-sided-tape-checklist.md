@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%A1%E9%9D%A2%E3%83%86%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-物を貼り合わせる場合、両面テープの導入を検討することがあります。選ぶ前に、貼る物の範囲と置き場所を確認しておくことが大切です。貼って印を付ける方法は[マスキングテープの導入前確認](/2026/12/11/masking-tape-checklist/)、塗って貼る方法は[グルースティックの導入前確認](/2026/12/11/glue-stick-checklist/)も参考にしてください。
+物を貼り合わせる場合、両面テープの導入を検討することがあります。選ぶ前に、貼る物の範囲と置き場所を確認しておくことが大切です。貼って印を付ける方法は[マスキングテープの導入前確認](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)、塗って貼る方法は[グルースティックの導入前確認](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

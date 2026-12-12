@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=LAN%E3%83%86%E3%82%B9%E3%82%BF%E3%
 affiliate_advertiser: "Amazon"
 ---
 
-LANケーブルのつながりを確認する場合、LANテスターの導入を検討することがあります。選ぶ前に、確認するケーブルの範囲と接続する方法を確認しておくことが大切です。ケーブルの準備は[LANケーブルの導入前確認](/2026/12/11/lan-cable-checklist/)、接続まわりの整理は[スイッチングハブの導入前確認](/2026/12/11/switching-hub-checklist/)も参考にしてください。
+LANケーブルのつながりを確認する場合、LANテスターの導入を検討することがあります。選ぶ前に、確認するケーブルの範囲と接続する方法を確認しておくことが大切です。ケーブルの準備は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)、接続まわりの整理は[スイッチングハブの導入前確認](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -41,7 +41,7 @@ image: /assets/img/post-076.svg
 | 支持诈骗 | 伪装成支持窗口的联系 | 联系方式是否为官方的，不要直接相信画面显示的号码 |
 | 单次点击诈骗 | 伪装成使用费等的账单 | 账单内容是否与合同状况一致，在官方个人页面确认 |
 
-另外，请参阅[居家办公的信息安全对策](/zh-cn/2026/12/09/iteration-075-home-office-security/)和[设置家庭Wi-Fi安全](/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
+另外，请参阅[居家办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)和[设置家庭Wi-Fi安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
 
 ## 总结
 

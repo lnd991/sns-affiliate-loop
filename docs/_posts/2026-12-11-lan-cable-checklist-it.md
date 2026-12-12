@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 ---
 
-Quando si collegano i dispositivi via cavo, la lunghezza del cavo LAN e il percorso del cablaggio influenzano l'usabilità. Prima di scegliere è importante verificare la distanza tra i dispositivi da collegare e il punto in cui verranno posizionati. Per i controlli sulla linea, consulta anche la scelta della linea e del Wi-Fi per il lavoro da casa; per altri cavi, vedi anche i [controlli prima di installare un cavo USB-C](/it/2026/12/11/usb-c-cable-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si collegano i dispositivi via cavo, la lunghezza del cavo LAN e il percorso del cablaggio influenzano l'usabilità. Prima di scegliere è importante verificare la distanza tra i dispositivi da collegare e il punto in cui verranno posizionati. Per i controlli sulla linea, consulta anche la scelta della linea e del Wi-Fi per il lavoro da casa; per altri cavi, vedi anche i [controlli prima di installare un cavo USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-cable-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Punti da verificare prima dell'installazione
 

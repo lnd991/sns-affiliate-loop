@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
 ---
 
-Cuando quiera reunir pequeños objetos sobre el escritorio, puede plantearse introducir una bandeja de escritorio. Antes de elegirla, es importante comprobar el alcance de lo que se va a colocar y el lugar de colocación. Para la disposición sobre el escritorio, consulte también Organización del escritorio para el teletrabajo en casa; para el almacenamiento de utensilios de escritura, consulte también [Comprobaciones antes de introducir un portabolígrafos](/es/2026/12/11/pen-holder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando quiera reunir pequeños objetos sobre el escritorio, puede plantearse introducir una bandeja de escritorio. Antes de elegirla, es importante comprobar el alcance de lo que se va a colocar y el lugar de colocación. Para la disposición sobre el escritorio, consulte también Organización del escritorio para el teletrabajo en casa; para el almacenamiento de utensilios de escritura, consulte también [Comprobaciones antes de introducir un portabolígrafos](/sns-affiliate-loop/es/2026/12/11/pen-holder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la introducción
 

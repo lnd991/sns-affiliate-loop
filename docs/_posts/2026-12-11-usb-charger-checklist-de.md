@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
 ---
 
-Zum Laden von Smartphone oder Tablet kann die Anschaffung eines USB-C-Ladegeräts infrage kommen. Vor der Auswahl ist es wichtig, die zu ladenden Geräte, die benötigten Kabel und die Steckdosenposition zu prüfen. Für das Laden unterwegs lesen Sie auch die Checks vor der Anschaffung einer mobilen Powerbank, und zur Prüfung der Anschlusssituation die [Checks vor der Anschaffung eines USB-C-Hubs](/de/2026/12/11/usb-c-hub-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Zum Laden von Smartphone oder Tablet kann die Anschaffung eines USB-C-Ladegeräts infrage kommen. Vor der Auswahl ist es wichtig, die zu ladenden Geräte, die benötigten Kabel und die Steckdosenposition zu prüfen. Für das Laden unterwegs lesen Sie auch die Checks vor der Anschaffung einer mobilen Powerbank, und zur Prüfung der Anschlusssituation die [Checks vor der Anschaffung eines USB-C-Hubs](/sns-affiliate-loop/de/2026/12/11/usb-c-hub-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

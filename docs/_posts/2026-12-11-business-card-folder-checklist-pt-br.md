@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
 ---
 
-Os cartões de visita recebidos de parceiros comerciais devem ser organizados para que possam ser encontrados depois. Ao escolher uma pasta para cartões de visita, além de verificar se o tamanho dos cartões cabe e se o número de compartimentos é suficiente, decidir antes a ordem de inserção ajuda a evitar dúvidas. Para saber como retirar os cartões rapidamente, consulte também a [confirmação antes de adquirir um porta-cartões de visita](/pt-br/2026/12/11/business-card-case-checklist/); para guardar junto com documentos, consulte também a [confirmação antes de adquirir uma pasta transparente](/pt-br/2026/12/11/clear-file-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Os cartões de visita recebidos de parceiros comerciais devem ser organizados para que possam ser encontrados depois. Ao escolher uma pasta para cartões de visita, além de verificar se o tamanho dos cartões cabe e se o número de compartimentos é suficiente, decidir antes a ordem de inserção ajuda a evitar dúvidas. Para saber como retirar os cartões rapidamente, consulte também a [confirmação antes de adquirir um porta-cartões de visita](/sns-affiliate-loop/pt-br/2026/12/11/business-card-case-checklist/); para guardar junto com documentos, consulte também a [confirmação antes de adquirir uma pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

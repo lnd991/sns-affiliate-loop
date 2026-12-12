@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 ---
 
-If you take notes or do work on a tablet, you may consider adopting a stylus pen. Before choosing one, it is important to check the guidance on compatible devices and how to charge it. For preparing a tablet, see [Tablet pre-purchase check](/en/2026/12/11/tablet-checklist/); for placement, see book stand pre-purchase check. This English edition does not carry the Japanese edition's affiliate link.
+If you take notes or do work on a tablet, you may consider adopting a stylus pen. Before choosing one, it is important to check the guidance on compatible devices and how to charge it. For preparing a tablet, see [Tablet pre-purchase check](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/); for placement, see book stand pre-purchase check. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

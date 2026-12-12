@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%BC%E3%82%BC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-資料を立てて見せたいとき、イーゼルがあると手で持たずに済みます。載せる物の大きさと、設置する場所の広さが合っているかが選び方の分かれ目になります。立てて読む方法は[ブックスタンドの導入前確認](/2026/12/11/book-stand-checklist/)、表示の工夫は[名札立ての導入前確認](/2026/12/11/name-card-stand-checklist/)も参考にしてください。
+資料を立てて見せたいとき、イーゼルがあると手で持たずに済みます。載せる物の大きさと、設置する場所の広さが合っているかが選び方の分かれ目になります。立てて読む方法は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)、表示の工夫は[名札立ての導入前確認](/sns-affiliate-loop/2026/12/11/name-card-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

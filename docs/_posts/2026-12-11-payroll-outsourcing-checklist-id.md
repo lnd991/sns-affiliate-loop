@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 ---
 
-Saat mempekerjakan karyawan, volume pekerjaan penggajian bisa meningkat. Jika meminta bantuan pihak luar, penting untuk memastikan lebih dulu cakupan pekerjaan dan cara berbagi informasinya. Untuk persiapan membuka usaha, lihat juga [prosedur pengajuan pemberitahuan pembukaan usaha](/id/2026/12/11/business-opening-notification-checklist/); untuk merapikan urusan biaya, lihat juga catatan biaya dan prosedur penagihan bagi pekerja lepas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mempekerjakan karyawan, volume pekerjaan penggajian bisa meningkat. Jika meminta bantuan pihak luar, penting untuk memastikan lebih dulu cakupan pekerjaan dan cara berbagi informasinya. Untuk persiapan membuka usaha, lihat juga [prosedur pengajuan pemberitahuan pembukaan usaha](/sns-affiliate-loop/id/2026/12/11/business-opening-notification-checklist/); untuk merapikan urusan biaya, lihat juga catatan biaya dan prosedur penagihan bagi pekerja lepas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Hal yang perlu diperiksa sebelum memesan
 

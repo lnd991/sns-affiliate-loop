@@ -31,7 +31,7 @@ Dalam panggilan video saat kerja dari rumah, cara wajah tampil dan kejernihan su
 - **Pemanfaatan ring light**: Memasang ring light di sekitar webcam menerangi seluruh wajah dengan jumlah cahaya yang merata. Jika ada fungsi pengaturan kecerahan, penyesuaian sesuai waktu hari menjadi mungkin.
 - **Kecerahan latar belakang**: Membuat latar belakang lebih gelap daripada wajah membuat wajah menonjol dan lebih mudah tersampaikan kepada lawan bicara. Sesuaikan dengan lampu tidak langsung atau tirai.
 
-Terkait hal ini, silakan rujuk juga panduan memilih headset untuk kerja dari rumah dan [panduan memilih serta merawat perangkat untuk kerja dari rumah](/id/2026/12/09/iteration-138-home-office-device-maintenance/).
+Terkait hal ini, silakan rujuk juga panduan memilih headset untuk kerja dari rumah dan [panduan memilih serta merawat perangkat untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-138-home-office-device-maintenance/).
 
 ## Ringkasan
 

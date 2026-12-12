@@ -21,7 +21,7 @@ Nel lavoro da casa e nel lavoro a distanza per il telelavoro e le attività seco
 ## Pratiche per la collaborazione da remoto
 
 - **Riunioni periodiche**: tenere riunioni online periodiche e condividere progressi e problemi (vedi anche Come gestire una riunione online).
-- **Condivisione di file e documenti**: unificare l'archiviazione cloud e la gestione dei documenti per rendere fluida la condivisione dei file (vedi anche [La gestione dei dati nel lavoro da casa](/it/2026/12/09/iteration-126-home-office-data/)).
+- **Condivisione di file e documenti**: unificare l'archiviazione cloud e la gestione dei documenti per rendere fluida la condivisione dei file (vedi anche [La gestione dei dati nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/)).
 - **Gestione delle attività**: usare strumenti di gestione dei progetti e delle attività per rendere visibili compiti e scadenze (vedi anche La gestione del tempo nel lavoro da casa).
 
 ## Integrazione tra ambiente domestico e collaborazione in team

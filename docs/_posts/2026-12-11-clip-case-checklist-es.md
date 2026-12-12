@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-301.svg
 ---
 
-Cuando se guardan clips juntos, a veces se considera la posibilidad de introducir un estuche de clips. Antes de elegirlo, es importante confirmar el alcance de los clips que se guardarán y el lugar donde se colocará. Para comprobaciones relacionadas, consulte también la [comprobación antes de introducir un estuche de bolígrafos](/es/2026/12/11/pen-case-checklist/) y la [comprobación antes de introducir una bandeja de escritorio](/es/2026/12/11/desk-tray-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se guardan clips juntos, a veces se considera la posibilidad de introducir un estuche de clips. Antes de elegirlo, es importante confirmar el alcance de los clips que se guardarán y el lugar donde se colocará. Para comprobaciones relacionadas, consulte también la [comprobación antes de introducir un estuche de bolígrafos](/sns-affiliate-loop/es/2026/12/11/pen-case-checklist/) y la [comprobación antes de introducir una bandeja de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-tray-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirlo
 

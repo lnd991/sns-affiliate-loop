@@ -15,7 +15,7 @@ When working from home, a connection problem can stop work directly. Because vid
 ## Criteria for choosing a connection
 
 - **Speed and stability**: Secure the speed needed for video meetings and file transfers, and prioritize connection stability.
-- **Changing provider or switching**: If your current connection is unstable, consider changing provider or switching lines (see also [Four things to check before ordering a home fibre line](/en/2026/12/09/iteration-068-home-internet-line/) and [Switching your home fibre line for working from home and the paperwork](/en/2026/12/09/iteration-082-home-office-line-switch/)).
+- **Changing provider or switching**: If your current connection is unstable, consider changing provider or switching lines (see also [Four things to check before ordering a home fibre line](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/) and [Switching your home fibre line for working from home and the paperwork](/sns-affiliate-loop/en/2026/12/09/iteration-082-home-office-line-switch/)).
 - **Using wired and wireless connections separately**: Use wired LAN for important work and Wi-Fi for mobile devices.
 
 ## Setting up your Wi-Fi environment
@@ -28,7 +28,7 @@ When working from home, a connection problem can stop work directly. Because vid
 
 - **Wi-Fi password**: Set a strong password and change it regularly.
 - **Guest network**: Separate a guest network for visitors' devices.
-- **Firmware updates**: Keep your router firmware up to date and protect against vulnerabilities (see also [Network security when working from home](/en/2026/12/09/iteration-116-home-office-network-security/)).
+- **Firmware updates**: Keep your router firmware up to date and protect against vulnerabilities (see also [Network security when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Isolating the problem by symptom
 

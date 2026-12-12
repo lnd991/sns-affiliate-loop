@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%
 affiliate_advertiser: "Amazon"
 ---
 
-停電時にも機器を止めないようにする場合、UPSの導入を検討することがあります。選ぶ前に、つなぐ機器と置き場所を確認しておくことが大切です。電源まわりの一般的な確認は[在宅ワークの電源とコンセント](/2026/12/09/iteration-083-home-office-power/)、別の電源の置き方は[ポータブル電源の導入前確認](/2026/12/11/portable-power-checklist/)も参考にしてください。
+停電時にも機器を止めないようにする場合、UPSの導入を検討することがあります。選ぶ前に、つなぐ機器と置き場所を確認しておくことが大切です。電源まわりの一般的な確認は[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、別の電源の置き方は[ポータブル電源の導入前確認](/sns-affiliate-loop/2026/12/11/portable-power-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

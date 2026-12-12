@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-書き続けてインクが薄くなったとき、本体を変えずに芯だけ替える方法があります。替え芯は、本体の型と芯の長さが合っているかで、きちんと収まるかが変わります。本体の選び方は[ボールペンの導入前確認](/2026/12/11/ballpoint-pen-checklist/)、インクの補充は[万年筆インクの導入前確認](/2026/12/11/fountain-pen-ink-checklist/)も参考にしてください。
+書き続けてインクが薄くなったとき、本体を変えずに芯だけ替える方法があります。替え芯は、本体の型と芯の長さが合っているかで、きちんと収まるかが変わります。本体の選び方は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)、インクの補充は[万年筆インクの導入前確認](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

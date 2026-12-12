@@ -20,7 +20,7 @@ Bei der Arbeit von zu Hause im Rahmen von Homeoffice und Nebentätigkeit können
 
 ## Wohlbefinden verbessern
 
-- **Pausen und Erholung**: Nach langer Arbeit angemessen pausieren und sich erholen (siehe auch [Dehnen während der Bildschirmarbeit](/de/2026/12/09/iteration-102-home-office-stretch/)).
+- **Pausen und Erholung**: Nach langer Arbeit angemessen pausieren und sich erholen (siehe auch [Dehnen während der Bildschirmarbeit](/sns-affiliate-loop/de/2026/12/09/iteration-102-home-office-stretch/)).
 - **Bewegung und Rhythmus**: Durch regelmäßige Bewegung und körperliche Aktivität die Gesundheit von Körper und Geist erhalten.
 - **Achtsamkeit**: Techniken wie Achtsamkeit oder Meditation einsetzen, um Stress zu bewältigen.
 
@@ -32,7 +32,7 @@ Bei der Arbeit von zu Hause im Rahmen von Homeoffice und Nebentätigkeit können
 ## Heimische Umgebung und Stressmanagement integrieren
 
 - **Umgebung und Stress**: Die heimische Umgebung (siehe auch Gesamtkonzept der Arbeitsumgebung für die Arbeit von zu Hause) und das Stressmanagement integrieren und eine Umgebung zur Stressreduktion schaffen.
-- **Arbeit und Wohlbefinden**: Arbeitsgestaltung (siehe auch [Produktivität und Qualität bei der Arbeit von zu Hause](/de/2026/12/09/iteration-123-home-office-productivity/)) und Wohlbefinden integrieren und Produktivität und Gesundheit in Balance bringen.
+- **Arbeit und Wohlbefinden**: Arbeitsgestaltung (siehe auch [Produktivität und Qualität bei der Arbeit von zu Hause](/sns-affiliate-loop/de/2026/12/09/iteration-123-home-office-productivity/)) und Wohlbefinden integrieren und Produktivität und Gesundheit in Balance bringen.
 
 ## Zusammenfassung
 

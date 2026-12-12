@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
 ---
 
-If you are considering a book light, before choosing one it is important to check the mounting location and brightness adjustment. Depending on where you place the book, also see [the book stand checklist](/en/2026/12/11/book-stand-checklist/). For overall desk lighting, see also home office lighting. This English edition does not carry the Japanese edition's affiliate link.
+If you are considering a book light, before choosing one it is important to check the mounting location and brightness adjustment. Depending on where you place the book, also see [the book stand checklist](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). For overall desk lighting, see also home office lighting. This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

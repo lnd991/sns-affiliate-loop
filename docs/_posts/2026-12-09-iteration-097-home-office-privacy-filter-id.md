@@ -37,7 +37,7 @@ Filter efektif terhadap pandangan dari tempat duduk yang jauh, tetapi terbatas j
 - Jika kecerahan layar terlalu tinggi, layar lebih mudah diintip
 - Ketebalan filter kadang membuat laptop sulit ditutup
 
-Untuk penempatan layar dan pencahayaan, silakan lihat juga [artikel pencahayaan meja](/id/2026/12/09/iteration-089-home-office-lighting/); untuk tindakan dari sisi jaringan, [artikel keamanan Wi-Fi](/id/2026/12/09/iteration-073-home-wifi-security/).
+Untuk penempatan layar dan pencahayaan, silakan lihat juga [artikel pencahayaan meja](/sns-affiliate-loop/id/2026/12/09/iteration-089-home-office-lighting/); untuk tindakan dari sisi jaringan, [artikel keamanan Wi-Fi](/sns-affiliate-loop/id/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Ringkasan
 

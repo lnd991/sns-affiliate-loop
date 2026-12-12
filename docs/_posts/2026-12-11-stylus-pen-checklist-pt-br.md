@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
 ---
 
-Ao fazer anotações ou trabalhar em um tablet, você pode considerar a introdução de uma caneta stylus. Antes de escolher, é importante confirmar as orientações dos dispositivos compatíveis e a forma de carregamento. Para preparar o tablet, veja também a [verificação antes de adquirir um tablet](/pt-br/2026/12/11/tablet-checklist/); para a organização do local de colocação, veja também a [verificação antes de adquirir um suporte para livros](/pt-br/2026/12/11/book-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao fazer anotações ou trabalhar em um tablet, você pode considerar a introdução de uma caneta stylus. Antes de escolher, é importante confirmar as orientações dos dispositivos compatíveis e a forma de carregamento. Para preparar o tablet, veja também a [verificação antes de adquirir um tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/); para a organização do local de colocação, veja também a [verificação antes de adquirir um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

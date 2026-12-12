@@ -29,13 +29,13 @@ When working from home, the boundaries between starting and finishing work can e
 ## After you finish work
 
 - **Review your progress**: Write down what you finished, what is left, and what you will carry over to the next day.
-- **Put your desk back in order**: Return the stationery and materials you used to their original places. [The article on drawer organization](/en/2026/12/09/iteration-103-home-office-drawer-organization/) covers how to use drawers.
+- **Put your desk back in order**: Return the stationery and materials you used to their original places. [The article on drawer organization](/sns-affiliate-loop/en/2026/12/09/iteration-103-home-office-drawer-organization/) covers how to use drawers.
 - **Decide your first task for tomorrow**: Deciding in advance what you will start with next makes it quicker to get going the following morning.
 - **Switch out of work mode**: Light stretching or a walk creates a switch between work and private life.
 
 ## Records and review
 
-Keeping a simple record of your working hours and what you did makes your own tendencies visible. An app or handwriting both work. Once a week, check the gap between your plan and what you actually did, how often you were interrupted, and the times of day when you could focus, and adjust how you organize the following week. For ideas on time management, see also [the article on scheduling](/en/2026/12/09/iteration-108-home-office-scheduling/).
+Keeping a simple record of your working hours and what you did makes your own tendencies visible. An app or handwriting both work. Once a week, check the gap between your plan and what you actually did, how often you were interrupted, and the times of day when you could focus, and adjust how you organize the following week. For ideas on time management, see also [the article on scheduling](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Summary
 

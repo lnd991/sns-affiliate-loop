@@ -37,7 +37,7 @@ Los teclados divididos o con forma ergonómica pueden requerir tiempo hasta acos
 - El reposamuñecas debe apoyar las muñecas en la medida en que no queden flotando, sin presionarlas con fuerza.
 - Coloque el ratón justo al lado del teclado, en una posición en la que pueda usarlo con los hombros abiertos.
 
-La elección del reposamuñecas se trata en detalle en [el artículo sobre el reposamuñecas](/es/2026/12/09/iteration-093-home-office-wrist-rest/) y la altura del escritorio y la postura en [el artículo sobre la postura](/es/2026/12/09/iteration-106-home-office-posture/).
+La elección del reposamuñecas se trata en detalle en [el artículo sobre el reposamuñecas](/sns-affiliate-loop/es/2026/12/09/iteration-093-home-office-wrist-rest/) y la altura del escritorio y la postura en [el artículo sobre la postura](/sns-affiliate-loop/es/2026/12/09/iteration-106-home-office-posture/).
 
 ## Revisar la configuración
 

@@ -14,7 +14,7 @@ Quando si esternalizzano la realizzazione di un sito web, il design, la scrittur
 
 ## Verificare i presupposti dell'esternalizzazione
 
-Innanzitutto, chiarire lo scopo del lavoro da commissionare e il risultato da consegnare. Per la creazione o il miglioramento di un sito web consulta anche i [controlli prima di creare un sito per il lavoro secondario](/it/2026/12/09/iteration-141-home-office-hp/), mentre per la pianificazione dei contenuti da pubblicare vedi anche come procedere nel content marketing. Il modo di procedere di chi riceve incarichi come lavoro secondario è trattato in come iniziare un lavoro secondario.
+Innanzitutto, chiarire lo scopo del lavoro da commissionare e il risultato da consegnare. Per la creazione o il miglioramento di un sito web consulta anche i [controlli prima di creare un sito per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-141-home-office-hp/), mentre per la pianificazione dei contenuti da pubblicare vedi anche come procedere nel content marketing. Il modo di procedere di chi riceve incarichi come lavoro secondario è trattato in come iniziare un lavoro secondario.
 
 ## Elementi da definire prima dell'ordine
 

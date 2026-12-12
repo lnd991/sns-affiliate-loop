@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
 ---
 
-Pour effacer un mot mal écrit, le ruban correcteur a l'avantage de corriger sans attendre que ça sèche. La facilité à ne pas déborder dépend de la correspondance entre la largeur du ruban et la zone à corriger. Pour corriger à l'encre, consultez aussi la vérification avant l'achat d'un fluide correcteur ; pour l'outil d'écriture, consultez aussi [la vérification avant l'achat d'un stylo à bille](/fr/2026/12/11/ballpoint-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour effacer un mot mal écrit, le ruban correcteur a l'avantage de corriger sans attendre que ça sèche. La facilité à ne pas déborder dépend de la correspondance entre la largeur du ruban et la zone à corriger. Pour corriger à l'encre, consultez aussi la vérification avant l'achat d'un fluide correcteur ; pour l'outil d'écriture, consultez aussi [la vérification avant l'achat d'un stylo à bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

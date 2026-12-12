@@ -41,7 +41,7 @@ I punti di verifica per ciascuna tecnica sono i seguenti.
 | Truffa di supporto tecnico | Contatto che finge un centro di supporto | Se il mezzo di contatto è ufficiale, non fidarsi ciecamente del numero mostrato sullo schermo |
 | Truffa a un clic | Richiesta di pagamento che finge un costo di utilizzo | Se il contenuto della richiesta coincide con lo stato contrattuale, verificare nell'area personale ufficiale |
 
-A proposito, consulta anche le [misure di sicurezza informatica per il lavoro da casa](/it/2026/12/09/iteration-075-home-office-security/) e la [configurazione della sicurezza del Wi-Fi domestico](/it/2026/12/09/iteration-073-home-wifi-security/).
+A proposito, consulta anche le [misure di sicurezza informatica per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-075-home-office-security/) e la [configurazione della sicurezza del Wi-Fi domestico](/sns-affiliate-loop/it/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Riepilogo
 

@@ -40,7 +40,7 @@ Before starting work, check the brightness of the work surface and display, and 
 
 The guidelines state that where work using a display and keyboard constantly is carried out for four hours or more a day, among other conditions, the employer is required to provide a health check for information equipment work. If your way of working falls under this, confirm it with your employer or contract counterparty. If eye or shoulder pain persists, do not judge it yourself — consult a medical institution.
 
-See also the [home-office chair](/en/2026/12/09/iteration-077-home-office-chair/) and home-office focus articles.
+See also the [home-office chair](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/) and home-office focus articles.
 
 ## Summary
 

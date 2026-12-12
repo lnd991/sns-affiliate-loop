@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 ---
 
-Wenn Sie einen Platz für Ihren Drucker schaffen möchten, kann die Anschaffung eines Druckerständers infrage kommen. Vor der Auswahl ist es wichtig, die Größe des aufzustellenden Druckers und den Aufstellort zu prüfen. Zum Umgang mit unnötigen Unterlagen lesen Sie auch die [Checks vor der Anschaffung eines Aktenvernichters](/de/2026/12/11/shredder-checklist/), und zur Aufbewahrung von Dokumenten die [Checks vor der Anschaffung einer Dokumententasche](/de/2026/12/11/document-case-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie einen Platz für Ihren Drucker schaffen möchten, kann die Anschaffung eines Druckerständers infrage kommen. Vor der Auswahl ist es wichtig, die Größe des aufzustellenden Druckers und den Aufstellort zu prüfen. Zum Umgang mit unnötigen Unterlagen lesen Sie auch die [Checks vor der Anschaffung eines Aktenvernichters](/sns-affiliate-loop/de/2026/12/11/shredder-checklist/), und zur Aufbewahrung von Dokumenten die [Checks vor der Anschaffung einer Dokumententasche](/sns-affiliate-loop/de/2026/12/11/document-case-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -20,7 +20,7 @@ No trabalho em home office, inclusive como atividade secundária, manter a motiv
 
 ## Manter a motivação no trabalho em home office
 
-- **Revisão periódica**: revisar periodicamente e perceber o próprio crescimento (veja também a [autogestão no home office](/pt-br/2026/12/09/iteration-130-home-office-self-management/)).
+- **Revisão periódica**: revisar periodicamente e perceber o próprio crescimento (veja também a [autogestão no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-130-home-office-self-management/)).
 - **Conexão com colegas**: conectar-se a comunidades online e a colegas e reduzir a sensação de solidão (veja também a colaboração em equipes remotas).
 - **Aprendizado e crescimento**: aprender novas habilidades e perceber o próprio crescimento (veja também o hábito de aprendizado no home office e em atividades paralelas).
 

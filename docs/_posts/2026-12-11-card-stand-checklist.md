@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-カードを立てて表示するときに、カードスタンドの導入を検討することがあります。選ぶ前に、立てるカードの範囲と置き場所を確認しておくことが大切です。関連する確認は[ブックスタンドの導入前確認](/2026/12/11/book-stand-checklist/)や[ファイルスタンドの導入前確認](/2026/12/11/file-stand-checklist/)も参考にしてください。
+カードを立てて表示するときに、カードスタンドの導入を検討することがあります。選ぶ前に、立てるカードの範囲と置き場所を確認しておくことが大切です。関連する確認は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)や[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

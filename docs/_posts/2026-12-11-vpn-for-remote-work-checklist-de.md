@@ -27,7 +27,7 @@ Prüfen Sie vor dem Verbinden die folgenden Punkte.
 | Automatische Verbindung | Ist eingestellt, dass das VPN beim Verbinden mit WLAN automatisch aktiv wird? |
 | Übertragungsgeschwindigkeit | Gibt es bei verbundenem und getrenntem VPN keine Beeinträchtigung von Meetings oder Dateiübertragungen? |
 
-Bei Nutzung eines öffentlichen WLAN prüfen Sie, ob der Access Point der richtige ist, und nutzen zusätzlich HTTPS. Zur Konfiguration des WLAN selbst lesen Sie auch den Artikel über die [Sicherheit des heimischen WLAN](/de/2026/12/09/iteration-073-home-wifi-security/).
+Bei Nutzung eines öffentlichen WLAN prüfen Sie, ob der Access Point der richtige ist, und nutzen zusätzlich HTTPS. Zur Konfiguration des WLAN selbst lesen Sie auch den Artikel über die [Sicherheit des heimischen WLAN](/sns-affiliate-loop/de/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Eingrenzung bei Störungen
 

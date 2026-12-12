@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
 ---
 
-Un NAS domestique peut être envisagé comme destination de sauvegarde des données sur le même réseau. Avant l'achat, si vous définissez l'étendue des données à sauvegarder et la répartition des rôles avec une autre destination, vous assurerez plus facilement un moyen de restauration. Pour les bases de la sauvegarde, consultez aussi « Sauvegarde et restauration du PC pour le travail à domicile », et pour la sauvegarde côté cloud, [« Partage de fichiers pour le travail à domicile »](/fr/2026/12/11/cloud-storage-sharing-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Un NAS domestique peut être envisagé comme destination de sauvegarde des données sur le même réseau. Avant l'achat, si vous définissez l'étendue des données à sauvegarder et la répartition des rôles avec une autre destination, vous assurerez plus facilement un moyen de restauration. Pour les bases de la sauvegarde, consultez aussi « Sauvegarde et restauration du PC pour le travail à domicile », et pour la sauvegarde côté cloud, [« Partage de fichiers pour le travail à domicile »](/sns-affiliate-loop/fr/2026/12/11/cloud-storage-sharing-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Avant l'achat : points à vérifier
 

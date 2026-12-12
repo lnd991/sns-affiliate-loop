@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
 ---
 
-Cuando se unen documentos, a veces se considera la posibilidad de introducir una grapadora. Antes de elegirla, es importante confirmar el alcance de los documentos que se unirán y el lugar donde se colocará. Para saber cómo encuadernar documentos, consulte también la [comprobación antes de introducir una carpeta archivadora](/es/2026/12/11/binder-checklist/), y para ordenar documentos, la [comprobación antes de introducir una cortadora de papel](/es/2026/12/11/paper-cutter-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se unen documentos, a veces se considera la posibilidad de introducir una grapadora. Antes de elegirla, es importante confirmar el alcance de los documentos que se unirán y el lugar donde se colocará. Para saber cómo encuadernar documentos, consulte también la [comprobación antes de introducir una carpeta archivadora](/sns-affiliate-loop/es/2026/12/11/binder-checklist/), y para ordenar documentos, la [comprobación antes de introducir una cortadora de papel](/sns-affiliate-loop/es/2026/12/11/paper-cutter-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirla
 

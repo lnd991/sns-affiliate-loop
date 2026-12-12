@@ -14,15 +14,15 @@ Pour un freelance qui tire un revenu du télétravail ou d'une activité complé
 
 ## Les bases de la comptabilisation des frais
 
-- **Suivi des frais** : repérez les dépenses liées à l'activité, telles que le bureau, la chaise, le PC, les périphériques, le moniteur, l'éclairage, les livres et les logiciels utilisés en télétravail. Il est important d'adopter le point de vue consistant à vérifier, avant l'achat, si la dépense « peut être comptée comme frais » (voir aussi [accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [Organisation des périphériques et choix d'un hub USB](/fr/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Suivi des frais** : repérez les dépenses liées à l'activité, telles que le bureau, la chaise, le PC, les périphériques, le moniteur, l'éclairage, les livres et les logiciels utilisés en télétravail. Il est important d'adopter le point de vue consistant à vérifier, avant l'achat, si la dépense « peut être comptée comme frais » (voir aussi [accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [Organisation des périphériques et choix d'un hub USB](/sns-affiliate-loop/fr/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Conservation des reçus** : pour les dépenses liées à l'activité, organisez et conservez les reçus et les traces de paiement. Une dépense sans reçu peut être difficile à comptabiliser comme frais.
 - **Classification des frais** : organisez-les selon les catégories fiscales de frais, telles que frais de moules, frais de déplacement, frais de communications et frais de fournitures. Envisagez aussi l'utilisation d'un logiciel de comptabilité ou d'un tableur.
 
 ## Gestion des dépenses en télétravail
 
-- **Dépenses pour l'environnement de bureau** : vérifiez si le PC, le moniteur, la chaise, le bureau et les accessoires achetés pour le télétravail (voir aussi [accessoires ergonomiques](/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) sont destinés à l'activité, et jugez s'ils peuvent être comptés comme frais.
+- **Dépenses pour l'environnement de bureau** : vérifiez si le PC, le moniteur, la chaise, le bureau et les accessoires achetés pour le télétravail (voir aussi [accessoires ergonomiques](/sns-affiliate-loop/fr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) sont destinés à l'activité, et jugez s'ils peuvent être comptés comme frais.
 - **Achat d'appareils électroménagers et de meubles** : le fait qu'une dépense destinée à améliorer le travail devienne un frais d'activité se juge selon la part d'utilisation personnelle et d'utilisation pour l'activité. Un calcul de répartition peut être nécessaire.
-- **Frais de communications** : comptez la part utilisée pour l'activité d'un environnement de communication coûteux (voir aussi [les quatre points à vérifier avant de souscrire une fibre optique à domicile](/fr/2026/12/09/iteration-068-home-internet-line/)), d'une ligne internet et de communications mobiles.
+- **Frais de communications** : comptez la part utilisée pour l'activité d'un environnement de communication coûteux (voir aussi [les quatre points à vérifier avant de souscrire une fibre optique à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-068-home-internet-line/)), d'une ligne internet et de communications mobiles.
 
 ## La pratique des procédures de facturation
 

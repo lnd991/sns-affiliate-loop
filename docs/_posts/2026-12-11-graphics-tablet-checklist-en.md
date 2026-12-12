@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
 ---
 
-If you use a tablet for drawing or text input, it is important to first check compatible devices and connection methods. Before choosing one to suit the device you will use, also check the [tablet pre-introduction checklist](/en/2026/12/11/tablet-checklist/) and the [stylus pen pre-introduction checklist](/en/2026/12/11/stylus-pen-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you use a tablet for drawing or text input, it is important to first check compatible devices and connection methods. Before choosing one to suit the device you will use, also check the [tablet pre-introduction checklist](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/) and the [stylus pen pre-introduction checklist](/sns-affiliate-loop/en/2026/12/11/stylus-pen-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 
 ## Before you buy: what to check
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
 ---
 
-Juntar documentos em caixas e guardá-los na estante ocupa menos espaço do que deixá-los planos. Na pasta-caixa, a facilidade de uso muda conforme as dimensões montadas combinam com o local de armazenamento. Para o modo de guardar em pé, consulte também a confirmação antes de introduzir a caixa de arquivo; para o modo de encadernar documentos, a [confirmação antes de introduzir o fichário](/pt-br/2026/12/11/binder-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Juntar documentos em caixas e guardá-los na estante ocupa menos espaço do que deixá-los planos. Na pasta-caixa, a facilidade de uso muda conforme as dimensões montadas combinam com o local de armazenamento. Para o modo de guardar em pé, consulte também a confirmação antes de introduzir a caixa de arquivo; para o modo de encadernar documentos, a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

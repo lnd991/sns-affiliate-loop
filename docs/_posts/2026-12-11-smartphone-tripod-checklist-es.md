@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
 ---
 
-Para fotografiar o grabar, puede plantearse introducir un trípode para smartphone. Antes de elegirlo, es importante comprobar la forma de colocación y el ajuste de la altura. Para la colocación sobre el escritorio, consulte también las [comprobaciones antes de introducir un soporte para smartphone](/es/2026/12/11/smartphone-stand-checklist/), y para el entorno de grabación, consulte también la webcam para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Para fotografiar o grabar, puede plantearse introducir un trípode para smartphone. Antes de elegirlo, es importante comprobar la forma de colocación y el ajuste de la altura. Para la colocación sobre el escritorio, consulte también las [comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/), y para el entorno de grabación, consulte también la webcam para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Comprobaciones antes de la introducción
 

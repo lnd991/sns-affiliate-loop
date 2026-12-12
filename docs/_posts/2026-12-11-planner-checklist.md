@@ -10,7 +10,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-予定を管理する場合、スケジュール帳の導入を検討することがあります。選ぶ前に、書く予定と大きさを確認しておくことが大切です。日付の確認方法は[卓上カレンダーの導入前確認](/2026/12/11/desk-calendar-checklist/)、記入する紙の確認は[ノートの導入前確認](/2026/12/11/notebook-checklist/)も参考にしてください。
+予定を管理する場合、スケジュール帳の導入を検討することがあります。選ぶ前に、書く予定と大きさを確認しておくことが大切です。日付の確認方法は[卓上カレンダーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-calendar-checklist/)、記入する紙の確認は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

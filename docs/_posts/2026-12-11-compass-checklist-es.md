@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
 ---
 
-Al dibujar círculos, puede plantearse introducir un compás. Antes de elegirlo, es importante comprobar el tamaño del círculo que se quiere dibujar y el lugar donde se va a usar. Para comprobaciones relacionadas, consulte también la comprobación antes de introducir una regla y la comprobación antes de introducir un [portaminas](/es/2026/12/11/mechanical-pencil-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al dibujar círculos, puede plantearse introducir un compás. Antes de elegirlo, es importante comprobar el tamaño del círculo que se quiere dibujar y el lugar donde se va a usar. Para comprobaciones relacionadas, consulte también la comprobación antes de introducir una regla y la comprobación antes de introducir un [portaminas](/sns-affiliate-loop/es/2026/12/11/mechanical-pencil-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de introducirlo
 

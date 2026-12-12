@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
 ---
 
-Cuando se trata de unir objetos, a veces se plantea la compra de cinta adhesiva de doble cara. Antes de elegirla, es importante comprobar la superficie a pegar y el lugar donde la va a guardar. Para pegar y marcar, consulte también las comprobaciones antes de comprar cinta de enmascarar; para pegar aplicando, [Comprobaciones antes de comprar una barra de pegamento](/es/2026/12/11/glue-stick-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se trata de unir objetos, a veces se plantea la compra de cinta adhesiva de doble cara. Antes de elegirla, es importante comprobar la superficie a pegar y el lugar donde la va a guardar. Para pegar y marcar, consulte también las comprobaciones antes de comprar cinta de enmascarar; para pegar aplicando, [Comprobaciones antes de comprar una barra de pegamento](/sns-affiliate-loop/es/2026/12/11/glue-stick-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 
 ## Puntos a comprobar antes de la compra
 

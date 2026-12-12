@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-241.svg
 ---
 
-Saat memindahkan foto atau data dari kartu SD ke perangkat, Anda mungkin mempertimbangkan untuk memakai pembaca kartu SD. Sebelum memilih, penting untuk memeriksa jenis kartu yang dibaca dan cara koneksinya. Untuk menyiapkan tempat penyimpanan, lihat juga pemeriksaan SSD eksternal; untuk memeriksa perangkat yang dihubungkan, lihat juga [panduan tablet](/id/2026/12/11/tablet-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memindahkan foto atau data dari kartu SD ke perangkat, Anda mungkin mempertimbangkan untuk memakai pembaca kartu SD. Sebelum memilih, penting untuk memeriksa jenis kartu yang dibaca dan cara koneksinya. Untuk menyiapkan tempat penyimpanan, lihat juga pemeriksaan SSD eksternal; untuk memeriksa perangkat yang dihubungkan, lihat juga [panduan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 
 ## Item yang diperiksa sebelum memakai
 

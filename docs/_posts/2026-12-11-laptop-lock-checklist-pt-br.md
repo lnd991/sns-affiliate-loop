@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-228.svg
 ---
 
-Ao decidir onde colocar o notebook, pode-se considerar a introdução de um travamento para notebook. Antes de escolher, é importante confirmar a posição da conexão e o comprimento do cabo. Consulte também as medidas de segurança da informação para trabalho em casa e o [guia do suporte para notebook](/pt-br/2026/12/11/laptop-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao decidir onde colocar o notebook, pode-se considerar a introdução de um travamento para notebook. Antes de escolher, é importante confirmar a posição da conexão e o comprimento do cabo. Consulte também as medidas de segurança da informação para trabalho em casa e o [guia do suporte para notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da introdução
 

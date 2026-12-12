@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 ---
 
-Pour les cartes de visite professionnelles, une erreur dans les informations ou un défaut dans les données à imprimer impose de les refaire. Si vous déterminez à l'avance les points à vérifier avant la commande, vous pourrez gérer plus facilement l'épreuve et les délais. La procédure de commande de produits imprimés est également traitée dans [Impression des cartes de Nouvel An professionnelles](/fr/2026/12/11/business-new-year-card-printing/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour les cartes de visite professionnelles, une erreur dans les informations ou un défaut dans les données à imprimer impose de les refaire. Si vous déterminez à l'avance les points à vérifier avant la commande, vous pourrez gérer plus facilement l'épreuve et les délais. La procédure de commande de produits imprimés est également traitée dans [Impression des cartes de Nouvel An professionnelles](/sns-affiliate-loop/fr/2026/12/11/business-new-year-card-printing/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant la commande
 
@@ -25,7 +25,7 @@ Avant de commander, vérifiez les points suivants.
 | Nombre d'exemplaires et délais | Nombre d'exemplaires nécessaire et délais calculés à rebours depuis le début d'utilisation prévu |
 | Format des données | Format de données et méthode d'envoi des données spécifiés par l'imprimerie |
 
-Pour l'orthographe du domaine et des coordonnées, vous pourrez unifier les informations en les alignant sur le contenu traité dans [Enregistrement d'un domaine pour le site web d'une activité secondaire](/fr/2026/12/11/domain-registration-checklist/).
+Pour l'orthographe du domaine et des coordonnées, vous pourrez unifier les informations en les alignant sur le contenu traité dans [Enregistrement d'un domaine pour le site web d'une activité secondaire](/sns-affiliate-loop/fr/2026/12/11/domain-registration-checklist/).
 
 ## Vérification des données à imprimer
 

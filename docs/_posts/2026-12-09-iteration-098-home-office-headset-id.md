@@ -36,7 +36,7 @@ Dalam rapat online saat bekerja dari rumah, seberapa mudah suara Anda didengar m
 
 ## Uji coba sebelum rapat
 
-Tepat sebelum rapat, periksa suara dengan fitur perekaman atau panggilan uji. Jika suara sulit didengar, periksa berurutan: jarak ke mikrofon, volume input, lalu pengaturan penekan bising. Untuk merapikan perangkat pendukung, lihat juga [artikel periferal](/id/2026/12/09/iteration-105-home-office-peripherals/); untuk cara menjalankan rapat, lihat [artikel rapat online](/id/2026/12/09/iteration-107-home-office-communication/).
+Tepat sebelum rapat, periksa suara dengan fitur perekaman atau panggilan uji. Jika suara sulit didengar, periksa berurutan: jarak ke mikrofon, volume input, lalu pengaturan penekan bising. Untuk merapikan perangkat pendukung, lihat juga [artikel periferal](/sns-affiliate-loop/id/2026/12/09/iteration-105-home-office-peripherals/); untuk cara menjalankan rapat, lihat [artikel rapat online](/sns-affiliate-loop/id/2026/12/09/iteration-107-home-office-communication/).
 
 ## Ringkasan
 

@@ -43,7 +43,7 @@ Meça o tamanho do que vai guardar antes de comprar itens de armazenamento. Se c
 - A cada três meses, revise o conteúdo e descarte o que não é necessário
 - Antes de comprar algo novo, defina onde guardar
 
-Para a organização de toda a mesa, consulte também o artigo sobre organização da mesa, e para o cuidado com documentos, o [artigo sobre gestão de documentos](/pt-br/2026/12/09/iteration-126-home-office-data/).
+Para a organização de toda a mesa, consulte também o artigo sobre organização da mesa, e para o cuidado com documentos, o [artigo sobre gestão de documentos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/).
 
 ## Resumo
 

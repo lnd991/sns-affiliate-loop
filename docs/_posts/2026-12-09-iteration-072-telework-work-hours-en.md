@@ -35,7 +35,7 @@ Deciding the following in order before introduction helps keep operations from d
 3. Decide how to alert workers when holiday work, late-night work, or work outside prescribed hours continues
 4. Together put in place mechanisms to prevent long working hours, such as rest intervals between shifts and limits on overtime work
 
-See also home-office expenses and [what to check before opening a website for a side business](/en/2026/12/09/iteration-080-home-office-website-checklist/).
+See also home-office expenses and [what to check before opening a website for a side business](/sns-affiliate-loop/en/2026/12/09/iteration-080-home-office-website-checklist/).
 
 ## Summary
 

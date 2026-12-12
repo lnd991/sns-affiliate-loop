@@ -41,7 +41,7 @@ affiliate_advertiser: "オフィスコム"
 
 ガイドラインでは、ディスプレイやキーボードを常時使用する作業を1日4時間以上行う場合などに、事業者による情報機器作業の健康診断が求められています。該当する働き方なら、雇い主や契約先に確認します。眼や肩の痛みが続く場合は、自分で判断せず医療機関に相談します。
 
-関連して、[在宅ワークの椅子](/2026/12/09/iteration-077-home-office-chair/)や[在宅ワークの集中力](/2026/12/09/iteration-117-home-office-focus/)も参考にしてください。
+関連して、[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)や[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)も参考にしてください。
 
 ## まとめ
 

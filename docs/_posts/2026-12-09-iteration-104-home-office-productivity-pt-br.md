@@ -29,7 +29,7 @@ No home office, a divisão entre o início e o fim do expediente tende a ficar n
 ## Depois de terminar o trabalho
 
 - **Revise o progresso**: escreva o que terminou, o que sobrou e o que fica para o dia seguinte.
-- **Recolha a mesa**: devolva o material de escritório e os documentos ao lugar de origem. O uso das gavetas é tratado no [artigo sobre organização de gavetas](/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/).
+- **Recolha a mesa**: devolva o material de escritório e os documentos ao lugar de origem. O uso das gavetas é tratado no [artigo sobre organização de gavetas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/).
 - **Decida a primeira tarefa do dia seguinte**: definir por onde começar facilita o arranque na manhã seguinte.
 - **Saia do modo trabalho**: com alongamento leve ou uma caminhada, crie a transição entre trabalho e vida pessoal.
 

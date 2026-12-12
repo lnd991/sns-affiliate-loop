@@ -43,7 +43,7 @@ Mesurez la taille des objets à ranger avant d'acheter des accessoires de rangem
 - Tous les trois mois, examinez le contenu et éliminez ce qui est inutile
 - Avant d'acheter quelque chose de nouveau, décidez où le ranger
 
-Pour l'organisation du bureau dans son ensemble, consultez l'article sur l'organisation du bureau, et pour le traitement des documents, consultez aussi [l'article sur la gestion des documents](/fr/2026/12/09/iteration-126-home-office-data/).
+Pour l'organisation du bureau dans son ensemble, consultez l'article sur l'organisation du bureau, et pour le traitement des documents, consultez aussi [l'article sur la gestion des documents](/sns-affiliate-loop/fr/2026/12/09/iteration-126-home-office-data/).
 
 ## Résumé
 

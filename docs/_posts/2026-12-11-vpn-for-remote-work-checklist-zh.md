@@ -27,7 +27,7 @@ image: /assets/img/post-149.svg
 | 自动连接 | 连接Wi-Fi时，是否设置为自动启用VPN |
 | 通信速度 | 连接VPN时和断开时，会议或文件传输是否不受影响 |
 
-使用公共Wi-Fi时，请确认连接的接入点是否正确，并同时使用HTTPS通信。关于Wi-Fi本身的设置，也请参阅[设置家庭Wi-Fi安全](/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
+使用公共Wi-Fi时，请确认连接的接入点是否正确，并同时使用HTTPS通信。关于Wi-Fi本身的设置，也请参阅[设置家庭Wi-Fi安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
 
 ## 故障时的排查
 
@@ -38,7 +38,7 @@ image: /assets/img/post-149.svg
 3. 更换线路（家庭线路和移动线路等），确认症状是否变化
 4. 在会议等重要工作时，优先保证连接稳定，必要时切换到有线连接或在家工作
 
-网络整体的对策请参阅居家办公的网络安全，最低限度的对策请参阅[居家办公的信息安全对策](/zh-cn/2026/12/09/iteration-075-home-office-security/)。
+网络整体的对策请参阅居家办公的网络安全，最低限度的对策请参阅[居家办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)。
 
 ## 总结
 

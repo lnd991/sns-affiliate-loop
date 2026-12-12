@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-キーボードのケーブルを取り回さない場合、ワイヤレスキーボードの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。置き方の調整は[キーボードトレイの導入前確認](/2026/12/11/keyboard-tray-checklist/)、キーボードの保護は[キーボードカバーの導入前確認](/2026/12/11/keyboard-cover-checklist/)も参考にしてください。
+キーボードのケーブルを取り回さない場合、ワイヤレスキーボードの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。置き方の調整は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)、キーボードの保護は[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

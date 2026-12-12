@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
 ---
 
-Lorsqu'on utilise un smartphone ou une tablette en déplacement, on est parfois amené à envisager l'adoption d'une batterie externe. Avant de choisir, il est important de vérifier la lecture de la capacité, la borne utilisée pour la recharge et la facilité de transport. Pour la vérification de l'environnement de connexion, consultez aussi [les vérifications avant l'adoption d'un hub USB-C](/fr/2026/12/11/usb-c-hub-checklist/), et pour revoir la manière de poser, [les vérifications avant l'adoption d'un support pour smartphone](/fr/2026/12/11/smartphone-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on utilise un smartphone ou une tablette en déplacement, on est parfois amené à envisager l'adoption d'une batterie externe. Avant de choisir, il est important de vérifier la lecture de la capacité, la borne utilisée pour la recharge et la facilité de transport. Pour la vérification de l'environnement de connexion, consultez aussi [les vérifications avant l'adoption d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/), et pour revoir la manière de poser, [les vérifications avant l'adoption d'un support pour smartphone](/sns-affiliate-loop/fr/2026/12/11/smartphone-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'adoption
 

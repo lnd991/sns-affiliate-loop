@@ -22,12 +22,12 @@ Dans le travail à domicile, y compris les activités secondaires, l'utilisation
 
 - **Collaboration** : utilisez des outils adaptés à la collaboration avec l'équipe (voir aussi Outils de communication pour le télétravail).
 - **Partage de fichiers** : intégrez le partage de fichiers et la gestion des documents afin de fluidifier la circulation de l'information.
-- **Gestion de projet** : utilisez des outils de gestion de projet pour visualiser les tâches et l'avancement (voir aussi [Gestion du temps dans le télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Gestion de projet** : utilisez des outils de gestion de projet pour visualiser les tâches et l'avancement (voir aussi [Gestion du temps dans le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Intégration de l'environnement de télétravail et des outils
 
 - **Environnement de télétravail et outils** : intégrez l'environnement de télétravail (voir aussi Conception globale de l'environnement de travail à domicile) et l'utilisation des outils afin d'améliorer la productivité.
-- **Gestion du temps et outils** : intégrez la gestion du temps (voir aussi [Gestion du temps dans le télétravail](/fr/2026/12/09/iteration-108-home-office-scheduling/)) et l'utilisation des outils afin d'améliorer la productivité.
+- **Gestion du temps et outils** : intégrez la gestion du temps (voir aussi [Gestion du temps dans le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)) et l'utilisation des outils afin d'améliorer la productivité.
 
 ## Résumé
 

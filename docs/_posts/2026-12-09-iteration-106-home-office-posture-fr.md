@@ -33,7 +33,7 @@ Assis sur la chaise, la hauteur où les coudes forment presque un angle droit se
 - Prenez une distance lisible entre les yeux et l'écran. Les directives du Ministère japonais de la Santé, du Travail et des Affaires sociales indiquent 40 cm ou plus comme repère.
 - Placez le bord supérieur de l'écran à hauteur du regard, ou légèrement en dessous.
 - Placez l'écran face à vous et évitez de le regarder en diagonale pendant de longues périodes.
-- Un bras de moniteur facilite le réglage de la hauteur et de la distance. Consultez aussi [l'article sur le bras de moniteur](/fr/2026/12/09/iteration-086-home-office-monitor-arm/).
+- Un bras de moniteur facilite le réglage de la hauteur et de la distance. Consultez aussi [l'article sur le bras de moniteur](/sns-affiliate-loop/fr/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Poignets et épaules
 
@@ -42,11 +42,11 @@ Assis sur la chaise, la hauteur où les coudes forment presque un angle droit se
 - N'appuyez pas fortement les poignets sur le repose-poignets
 - Placez la souris juste à côté du clavier et utilisez-la les épaules ouvertes
 
-Pour le choix d'un repose-poignets, voir [l'article sur le repose-poignets](/fr/2026/12/09/iteration-093-home-office-wrist-rest/), et pour les appareils de saisie, [l'article sur la souris et le clavier](/fr/2026/12/09/iteration-088-home-office-input-devices/).
+Pour le choix d'un repose-poignets, voir [l'article sur le repose-poignets](/sns-affiliate-loop/fr/2026/12/09/iteration-093-home-office-wrist-rest/), et pour les appareils de saisie, [l'article sur la souris et le clavier](/sns-affiliate-loop/fr/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Habitude de changer de posture
 
-Même avec tous les réglages, poursuivre la même posture accumule la charge. Levez-vous une fois par heure et bougez les épaules et le cou. Pour le contenu des étirements, consultez aussi [l'article sur les étirements](/fr/2026/12/09/iteration-102-home-office-stretch/).
+Même avec tous les réglages, poursuivre la même posture accumule la charge. Levez-vous une fois par heure et bougez les épaules et le cou. Pour le contenu des étirements, consultez aussi [l'article sur les étirements](/sns-affiliate-loop/fr/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Résumé
 

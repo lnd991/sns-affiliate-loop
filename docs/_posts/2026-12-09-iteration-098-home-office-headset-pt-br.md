@@ -36,7 +36,7 @@ Nas reuniões online do trabalho em casa, a forma como a mensagem chega muda con
 
 ## Teste antes da reunião
 
-Pouco antes da reunião, confirme sua voz com a função de gravação ou em uma chamada de teste. Se estiver difícil de ouvir, revise na ordem: a distância do microfone, o volume de entrada e a configuração de supressão de ruído. Para organizar os periféricos, veja também o [artigo sobre periféricos](/pt-br/2026/12/09/iteration-105-home-office-peripherals/); para conduzir a reunião, veja também o [artigo sobre reuniões online](/pt-br/2026/12/09/iteration-107-home-office-communication/).
+Pouco antes da reunião, confirme sua voz com a função de gravação ou em uma chamada de teste. Se estiver difícil de ouvir, revise na ordem: a distância do microfone, o volume de entrada e a configuração de supressão de ruído. Para organizar os periféricos, veja também o [artigo sobre periféricos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/); para conduzir a reunião, veja também o [artigo sobre reuniões online](/sns-affiliate-loop/pt-br/2026/12/09/iteration-107-home-office-communication/).
 
 ## Resumo
 

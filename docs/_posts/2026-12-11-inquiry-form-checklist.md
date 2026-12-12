@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
 affiliate_advertiser: "formrun"
 ---
 
-副業のホームページや仕事の案内ページでは、連絡手段として問い合わせフォームが使われます。フォームを設置する前に、集める項目と個人情報の扱い、送信後の返信対応を決めておくことが大切です。ホームページ開設前の確認は[副業でHPを開設する前に確認すること](/2026/12/09/iteration-080-home-office-website-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
+副業のホームページや仕事の案内ページでは、連絡手段として問い合わせフォームが使われます。フォームを設置する前に、集める項目と個人情報の扱い、送信後の返信対応を決めておくことが大切です。ホームページ開設前の確認は[副業でHPを開設する前に確認すること](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 
 ## 設置前の確認項目
 

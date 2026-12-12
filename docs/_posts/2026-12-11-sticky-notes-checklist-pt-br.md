@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
 ---
 
-Ao usar adesivos (sticky notes), é importante confirmar antes da escolha o local onde vai colar e o tamanho. Pensar também na quantidade necessária e na forma de armazenar, de acordo com o local e o tamanho, facilita o uso depois da compra. Consulte também a [confirmação antes de comprar um quadro branco de mesa](/pt-br/2026/12/11/desk-whiteboard-checklist/) e a confirmação antes de comprar um caderno. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao usar adesivos (sticky notes), é importante confirmar antes da escolha o local onde vai colar e o tamanho. Pensar também na quantidade necessária e na forma de armazenar, de acordo com o local e o tamanho, facilita o uso depois da compra. Consulte também a [confirmação antes de comprar um quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/) e a confirmação antes de comprar um caderno. Esta edição em português não inclui o link de afiliado da edição japonesa.
 
 ## Itens a confirmar antes da compra
 

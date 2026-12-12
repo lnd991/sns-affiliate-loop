@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
 ---
 
-Pour tracer un cercle, on peut envisager l'adoption d'un compas. Avant de choisir, il est important de vérifier la taille du cercle à tracer et l'endroit où l'utiliser. Pour les vérifications associées, consultez aussi la vérification avant achat d'une règle et la [vérification avant achat d'un porte-mine](/fr/2026/12/11/mechanical-pencil-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour tracer un cercle, on peut envisager l'adoption d'un compas. Avant de choisir, il est important de vérifier la taille du cercle à tracer et l'endroit où l'utiliser. Pour les vérifications associées, consultez aussi la vérification avant achat d'une règle et la [vérification avant achat d'un porte-mine](/sns-affiliate-loop/fr/2026/12/11/mechanical-pencil-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 
 ## Points à vérifier avant l'achat
 

@@ -16,7 +16,7 @@ image: /assets/img/post-140.svg
 
 - **目标设定**：具体决定想学什么、希望何时达成。
 - **确定优先级**：优先学习与居家办公工作直接相关的技能。
-- **分配时间**：确保每周的学习时间，制定无负担的计划（另请参阅[居家办公的时间管理](/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）。
+- **分配时间**：确保每周的学习时间，制定无负担的计划（另请参阅[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）。
 
 ## 提升技能的方法
 
@@ -26,9 +26,9 @@ image: /assets/img/post-140.svg
 
 ## 整备学习环境
 
-- **能专注的场所**：确保学习专用空间，整备能专注的环境（另请参阅[居家办公工作环境的综合设计](/zh-cn/2026/12/09/iteration-122-home-office-environment/)）。
-- **设备与工具**：准备学习所需的设备和软件（另请参阅[居家办公设备的选定与保养](/zh-cn/2026/12/09/iteration-138-home-office-device-maintenance/)）。
-- **记录与复盘**：记录、整理学习内容，以便日后回顾（另请参阅[居家办公的信息管理与知识管理](/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)、[居家办公的数据管理](/zh-cn/2026/12/09/iteration-126-home-office-data/)）。
+- **能专注的场所**：确保学习专用空间，整备能专注的环境（另请参阅[居家办公工作环境的综合设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/)）。
+- **设备与工具**：准备学习所需的设备和软件（另请参阅[居家办公设备的选定与保养](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-138-home-office-device-maintenance/)）。
+- **记录与复盘**：记录、整理学习内容，以便日后回顾（另请参阅[居家办公的信息管理与知识管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)、[居家办公的数据管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-126-home-office-data/)）。
 
 ## 每周复盘学习记录
 
