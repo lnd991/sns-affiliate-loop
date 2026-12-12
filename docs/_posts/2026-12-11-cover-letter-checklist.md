@@ -4,6 +4,7 @@ title: "送付状の導入前確認 — 同封物と宛先の確認"
 description: "送付状を書く前に、書く項目の範囲、宛先の確認、同封物の確認、日付の書き方、送付方法、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: cover-letter-checklist
 image: /assets/img/post-412.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%81%E4%BB%98%E7%8A%B6&tag=loopbg-22"

@@ -4,6 +4,7 @@ title: "契約書の保管前確認 — 署名欄と保管方法の確認"
 description: "契約書を保管する前に、署名欄や日付、控えの有無、保管場所、料金条件を確認し、保管後は目録で取り出せる状態にする手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: contract-checklist
 image: /assets/img/post-406.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A5%91%E7%B4%84%E6%9B%B8&tag=loopbg-22"

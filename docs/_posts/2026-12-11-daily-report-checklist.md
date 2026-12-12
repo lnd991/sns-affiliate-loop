@@ -4,6 +4,7 @@ title: "日報の導入前確認 — 終業時の記録と持ち越しの書き�
 description: "日報を書く前に、記録する時刻、作業の区切り、数字の書き方、持ち越しの書き方、提出先、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: daily-report-checklist
 image: /assets/img/post-408.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%97%A5%E5%A0%B1&tag=loopbg-22"

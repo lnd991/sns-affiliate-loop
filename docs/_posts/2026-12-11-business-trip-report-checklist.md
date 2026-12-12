@@ -4,6 +4,7 @@ title: "出張報告書の導入前確認 — 旅程と経費の突き合わせ"
 description: "出張報告書をまとめる前に、書く項目の範囲、旅程の整理、経費との突き合わせ、領収書の有無、提出先、料金条件を確認する手順を整理します。"
 category: business
 date: 2026-12-11 00:00:00 +0900
+translation_key: business-trip-report-checklist
 image: /assets/img/post-434.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%87%BA%E5%BC%B5%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
