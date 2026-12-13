@@ -70,7 +70,7 @@ image: /assets/img/post-9073.svg
 - 電気・ガスの精算
 - 保険の住所
 - クレジットカードの請求先
-- 全体の家計は[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 全体の家計は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
 
 ## 8. 荷造り
 

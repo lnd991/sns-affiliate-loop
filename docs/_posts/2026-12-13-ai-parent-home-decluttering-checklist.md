@@ -91,7 +91,7 @@ image: /assets/img/post-50014.svg
 - 運搬
 - 掃除
 - 処分
-- 家計への影響は[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 家計への影響は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
 
 ## 10. 記録して次につなげる
 

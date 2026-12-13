@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9045.svg
 translation_key: usb-c-to-rs232-mini-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%9F%E3%83%8B&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 8ピンのmini-DIN端子は見た目が同じでも、機器によって信号の割り当てが異なります。とくに古いMacの丸型シリアル端子はRS-232ではなくRS-422なので、コネクタの形だけが合うアダプターではつながりません。RS-232変換の基本は[USB-C→RS-232変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)で整理しています。ルーターなどに接続して設定を変える前に控えを残すなら、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考になります。
@@ -65,6 +68,8 @@ macOSではIntel版とApple Silicon版、WindowsでもOSのバージョンで対
 - Macの旧シリアル端子はRS-422なので、RS-232アダプターとは信号規格が合わない
 - チップの型番から公式ドライバの対応表を確認し、OSの版とCPUの種類まで照合する
 - 料金は付属品、送料、保証、返品条件を含めた総額で比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50008.svg
 translation_key: usb-c-to-rs232-plotter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%97%E3%83%AD%E3%83%83%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 古いプロッターは、図面やイラストの出力に今も使われます。USB-Cの端子しかないノートパソコンからRS-232でつなぐには、プロッター側の通信設定と、変換アダプター・ケーブルの仕様を突き合わせます。一項目でも違うと文字化けや途中停止が起きるため、購入前に説明書を確認します。ケーブルの基本は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、アダプター単体は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、プリンター全体の選び方は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: usb-c-to-rs232-plotter-checklist
 - 導入前に、シリアル仕様、ボーレート、フロー制御、ケーブルの雄雄、ドライバー、料金の6項目を説明書と突き合わせる
 - ケーブルは両端の雄雄と、ハードウェア制御線の有無を配線図で確認する
 - 購入後はCOMポートの認識、ループバック、通信設定の順に切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

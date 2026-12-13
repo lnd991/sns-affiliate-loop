@@ -46,7 +46,7 @@ date: 2026-12-13 00:00:00 +0900
 - 家賃、食費、通信費
 - 返還額
 - 余裕のある月と苦しい月
-- 詳しくは[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
+- 詳しくは[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
 - AIに「返還額を固定費として家計表に入れた例を作って」と頼む
 
 ## 5. 繰上返還を考える

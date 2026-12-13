@@ -66,7 +66,7 @@ image: /assets/img/post-9066.svg
 - 年収に対する割合
 - 更新で上がる年齢
 - 払い続けられるか
-- 詳しくは[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
+- 詳しくは[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
 
 ## 7. 貯蓄と保障を分けて考える
 

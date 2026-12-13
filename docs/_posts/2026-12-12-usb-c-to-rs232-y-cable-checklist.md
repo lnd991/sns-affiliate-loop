@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9055.svg
 translation_key: usb-c-to-rs232-y-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20Y%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 RS-232の機器は、ルーターのコンソール、測定器のログ、PLCの保守など在宅の作業でも使います。USB-CからRS-232へ変換するYケーブルは1つの端子を2つに分けますが、中身は「1つの変換チップの信号を2つのコネクタへ並列に出すもの」と「2つの独立したシリアルポートを持つもの」に分かれます。まず何を同時に使うかを決めます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-checklist/)、変換アダプターは[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -53,6 +56,8 @@ USB-C側の変換チップはFTDI、Silicon Labs、Prolific、WCHなどがあり
 
 - 2台同時に使えるのは独立した2ポートがある製品だけ。1ポート品でTXを共有すると衝突する
 - 片側だけの使用や1台ずつの切り替えはできる。チップ、対応OS、料金は総額で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

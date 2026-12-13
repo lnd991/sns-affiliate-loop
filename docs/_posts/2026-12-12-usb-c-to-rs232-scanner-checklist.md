@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50001.svg
 translation_key: usb-c-to-rs232-scanner-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ハンディスキャナー、固定式の読み取り機、ラベルプリンター内蔵のスキャナなど、現場向けの機器はRS-232（シリアル）で通信するものが少なくありません。USB-C端子しかないノートPCにつなぐときは、アダプターを挟むだけで動くとは限らず、スキャナー側の通信設定とPC側の受け口を先に確認する必要があります。USB-CからRS-232への変換そのものの考え方は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、読み取った書類の電子化は[書類スキャナーアプリの導入前確認](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/)、出力先の印刷は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: usb-c-to-rs232-scanner-checklist
 - 導入前に、シリアル仕様、ケーブル、ボーレートとパリティ、ドライバー、給電、料金の6項目を説明書と突き合わせる
 - RS-232CかTTLか、DTEかDCEかを確認し、ストレートとクロスのどちらが必要かを決める
 - 通信設定はスキャナーとアプリで同じ値に揃え、購入後はアダプター単体のループバックから試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

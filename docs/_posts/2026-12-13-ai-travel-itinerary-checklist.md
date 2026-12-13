@@ -68,7 +68,7 @@ date: 2026-12-13 00:00:00 +0900
 - お土産の予算
 - 支払い方法
 - 旅行保険
-- 全体の家計は[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 全体の家計は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
 
 ## 7. 健康と安全を考える
 
