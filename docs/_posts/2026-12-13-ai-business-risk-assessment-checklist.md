@@ -5,10 +5,7 @@ description: "自分の業務や小さな事業のリスクをAIで整理する�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1445.svg
-
-
-
-
+translation_key: ai-business-risk-assessment-checklist
 ---
 
 

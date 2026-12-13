@@ -5,6 +5,7 @@ description: "デスク下収納を導入する前に、脚との干渉、設置
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-427.svg
+translation_key: under-desk-storage-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

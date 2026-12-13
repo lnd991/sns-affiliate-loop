@@ -5,6 +5,7 @@ description: "ホワイトボードイレイサーを導入する前に、消す
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-323.svg
+translation_key: whiteboard-eraser-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%E3%82%A4%E3%83%AC%E3%82%A4%E3%82%B5%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

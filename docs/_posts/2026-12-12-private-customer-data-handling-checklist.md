@@ -5,10 +5,7 @@ description: "顧客情報や個人情報を自宅で扱うときに、受け入
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-471.svg
-
-
-
-
+translation_key: private-customer-data-handling-checklist
 ---
 
 

@@ -5,10 +5,7 @@ description: "iDeCoの老齢給付金を受け取るときに確認したい、6
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-922.svg
-
-
-
-
+translation_key: home-office-ideco-receiving-checklist
 ---
 
 

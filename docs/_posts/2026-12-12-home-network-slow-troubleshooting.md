@@ -5,13 +5,10 @@ description: "在宅ワーク中に回線が遅いと感じたとき、計測の
 category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-463.svg
+translation_key: home-network-slow-troubleshooting
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4BZL9U+3SPO+3MZKSY"
 affiliate_advertiser: "SoftBank Air"
-
-
-
-
 ---
 
 

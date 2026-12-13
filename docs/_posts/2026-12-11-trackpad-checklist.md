@@ -5,6 +5,7 @@ description: "トラックパッドを導入する前に、置き場所、大き
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-355.svg
+translation_key: trackpad-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

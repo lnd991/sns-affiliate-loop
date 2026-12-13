@@ -5,10 +5,7 @@ description: "仕事で使うツールを乗り換えるときに、目的、デ
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9086.svg
-
-
-
-
+translation_key: ai-tool-migration-checklist
 ---
 
 

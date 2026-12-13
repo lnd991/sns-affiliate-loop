@@ -5,6 +5,7 @@ description: "ノートカバーを導入する前に、収納するノートの
 category: learn
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-419.svg
+translation_key: notebook-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

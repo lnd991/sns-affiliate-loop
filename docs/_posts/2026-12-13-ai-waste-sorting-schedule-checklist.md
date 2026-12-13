@@ -4,10 +4,8 @@ title: "AIでごみの分別と回収日を管理するチェックリスト"
 description: "家庭のごみを正しく出すために、自治体のルール確認、分別表の作り方、回収日の管理、危険なごみ、粗大ごみ、AIに渡してよい情報、引っ越し時の注意、家族での共有をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50042.svg
+translation_key: ai-waste-sorting-schedule-checklist
 ---
 
 

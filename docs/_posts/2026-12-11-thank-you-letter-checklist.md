@@ -5,6 +5,7 @@ description: "お礼状を書く前に、感謝する出来事の範囲、宛名
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-414.svg
+translation_key: thank-you-letter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%8A%E7%A4%BC%E7%8A%B6&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

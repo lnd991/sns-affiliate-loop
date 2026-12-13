@@ -4,10 +4,8 @@ title: "AIで高齢の親の運転を家族で話し合うチェックリスト"
 description: "高齢の親の運転を家族で話し合うときに、目的、本人の気持ち、今の運転の記録、AIに渡してよい情報、免許の手続き、危険のサイン、代わりの移動手段、家族の分担、話し合いの進め方、記録と見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50023.svg
+translation_key: ai-elderly-driving-conversation-checklist
 ---
 
 

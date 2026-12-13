@@ -5,10 +5,7 @@ description: "AIを確定申告の準備に使うときに、渡してよい情�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1429.svg
-
-
-
-
+translation_key: ai-tax-filing-prep-checklist
 ---
 
 

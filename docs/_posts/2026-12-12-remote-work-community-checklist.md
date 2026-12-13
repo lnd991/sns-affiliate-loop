@@ -5,10 +5,7 @@ description: "在宅ワーク中心の生活で雑談や相談相手が減った
 category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-472.svg
-
-
-
-
+translation_key: remote-work-community-checklist
 ---
 
 

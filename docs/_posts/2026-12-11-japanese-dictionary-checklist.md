@@ -5,6 +5,7 @@ description: "国語辞典を導入する前に、調べる言葉の範囲、引
 category: learn
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
+translation_key: japanese-dictionary-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9B%BD%E8%AA%9E%E8%BE%9E%E5%85%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

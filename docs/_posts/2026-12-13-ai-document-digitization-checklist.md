@@ -5,10 +5,7 @@ description: "AIの読み取り（OCR）で紙の書類を電子化するとき�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1344.svg
-
-
-
-
+translation_key: ai-document-digitization-checklist
 ---
 
 

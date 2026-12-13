@@ -5,6 +5,7 @@ description: "ホッチキス針を補充する前に、針のサイズ記号、
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
+translation_key: staple-refill-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9%E9%87%9D&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

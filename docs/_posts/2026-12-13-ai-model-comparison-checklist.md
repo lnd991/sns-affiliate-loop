@@ -5,10 +5,7 @@ description: "複数のAIモデルの回答を比べるときに、目的、比�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9071.svg
-
-
-
-
+translation_key: ai-model-comparison-checklist
 ---
 
 

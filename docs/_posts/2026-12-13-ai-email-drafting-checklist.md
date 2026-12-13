@@ -5,10 +5,7 @@ description: "AIでメールの返信文を作るときに、入力前の情報�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1408.svg
-
-
-
-
+translation_key: ai-email-drafting-checklist
 ---
 
 

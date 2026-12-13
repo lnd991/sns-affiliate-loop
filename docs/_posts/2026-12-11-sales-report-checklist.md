@@ -5,6 +5,7 @@ description: "売上報告書を作る前に、集計する項目の範囲、期
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-435.svg
+translation_key: sales-report-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

@@ -4,10 +4,8 @@ title: "AIで旅行のしおりと持ち物リストを作るチェックリス�
 description: "旅行の計画をAIで整理するときに、目的と旅の形、日程と移動、AIに渡してよい情報、行き先と予約、持ち物、お金と保険、健康、家族やペット、しおりの項目、旅行中の変更と記録をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50041.svg
+translation_key: ai-travel-itinerary-checklist
 ---
 
 

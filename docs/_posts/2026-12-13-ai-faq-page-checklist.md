@@ -5,10 +5,7 @@ description: "AIでFAQページを作るときに、質問の収集、AIに渡�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1437.svg
-
-
-
-
+translation_key: ai-faq-page-checklist
 ---
 
 

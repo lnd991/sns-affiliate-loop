@@ -5,10 +5,7 @@ description: "AIで画像を作って仕事に使うときに、用途、参照�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1309.svg
-
-
-
-
+translation_key: ai-image-generation-work-checklist
 ---
 
 

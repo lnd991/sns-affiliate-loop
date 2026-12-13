@@ -4,10 +4,8 @@ title: "AIで自治体の子育て支援を調べるチェックリスト"
 description: "子育ての支援を調べるときに、困りごと、家族の状況、AIに渡してよい情報、自治体の窓口、支援の種類、条件と書類、期限、質問、AIの回答の確認、記録をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50020.svg
+translation_key: ai-childcare-support-research-checklist
 ---
 
 

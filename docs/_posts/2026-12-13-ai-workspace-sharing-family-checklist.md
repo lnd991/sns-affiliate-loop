@@ -4,10 +4,8 @@ title: "AIで在宅ワークの作業スペースを家族と分けるチェッ�
 description: "家の中で仕事の場所を確保するために、必要な広さ、家族の生活時間、机と椅子、音と光、収納、オンライン会議、家族のルール、AIに渡してよい情報、1週間の見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50044.svg
+translation_key: ai-workspace-sharing-family-checklist
 ---
 
 

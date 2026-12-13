@@ -5,10 +5,7 @@ description: "社内の用語集をAIで作るときに、目的、使う人、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50011.svg
-
-
-
-
+translation_key: ai-glossary-creation-checklist
 ---
 
 

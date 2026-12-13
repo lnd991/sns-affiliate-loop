@@ -4,10 +4,8 @@ title: "AIで高齢の親のスマホ設定を手伝うチェックリスト"
 description: "親のスマホの設定を手伝うときに、目的と本人の意思、今の端末と契約、AIに渡してよい情報、最初の設定、詐欺対策、よく使うアプリ、写真とデータのバックアップ、家族の連絡方法、練習、見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50031.svg
+translation_key: ai-parent-smartphone-support-checklist
 ---
 
 

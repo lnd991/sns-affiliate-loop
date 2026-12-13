@@ -5,10 +5,7 @@ description: "AIチャットボットを顧客対応に導入するときに、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1329.svg
-
-
-
-
+translation_key: ai-customer-support-chatbot-checklist
 ---
 
 

@@ -5,6 +5,7 @@ description: "提案書を書く前に、盛り込む項目の範囲、課題の
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
+translation_key: proposal-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

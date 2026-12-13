@@ -4,10 +4,8 @@ title: "AIで要件定義を整理するチェックリスト"
 description: "システムや業務改善の要件定義をAIで整理するときに、目的と背景、関係者、現状と課題、AIに渡してよい情報、機能要件、非機能要件、制約、優先順位、合意、変更管理をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50038.svg
+translation_key: ai-requirements-definition-checklist
 ---
 
 

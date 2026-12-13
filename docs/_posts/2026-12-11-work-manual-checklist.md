@@ -5,6 +5,7 @@ description: "業務マニュアルを作る前に、まとめる手順の範囲
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-410.svg
+translation_key: work-manual-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A5%AD%E5%8B%99%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

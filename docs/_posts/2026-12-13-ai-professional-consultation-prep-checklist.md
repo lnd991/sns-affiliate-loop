@@ -5,10 +5,7 @@ description: "弁護士・税理士・医師などに相談する前に、AIで�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1423.svg
-
-
-
-
+translation_key: ai-professional-consultation-prep-checklist
 ---
 
 

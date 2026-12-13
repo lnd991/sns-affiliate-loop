@@ -5,6 +5,7 @@ description: "ゴム印を導入する前に、押す書類の範囲、台の持
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-380.svg
+translation_key: rubber-stamp-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B4%E3%83%A0%E5%8D%B0&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

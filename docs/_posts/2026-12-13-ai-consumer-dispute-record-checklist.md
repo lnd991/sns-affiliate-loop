@@ -4,10 +4,8 @@ title: "ai-consumer-dispute-record-checklist"
 description: "契約や購入のトラブルにあったときに、時系列の記録、証拠の保存、AIに渡してよい情報、相談先、事業者への連絡、クーリング・オフや契約の確認、家族と共有する方法をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50021.svg
+translation_key: ai-consumer-dispute-record-checklist
 ---
 
 

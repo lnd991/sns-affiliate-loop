@@ -5,10 +5,7 @@ description: "AIに健康や医療の情報を聞くときに、緊急時の対�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1349.svg
-
-
-
-
+translation_key: ai-health-information-checklist
 ---
 
 

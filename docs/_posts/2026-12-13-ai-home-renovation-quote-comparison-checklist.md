@@ -4,10 +4,8 @@ title: "AIで住宅リフォームの見積もりを比べるチェックリス�
 description: "住宅リフォームを検討するときに、目的と予算、依頼内容の整理、業者の探し方、見積もりの比較項目、AIに渡してよい情報、追加費用の確認、契約前の確認、工事中の記録、引き渡し後の確認をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50028.svg
+translation_key: ai-home-renovation-quote-comparison-checklist
 ---
 
 

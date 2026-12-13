@@ -5,10 +5,7 @@ description: "AIで業務マニュアルを作るときに、目的と読者、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1355.svg
-
-
-
-
+translation_key: ai-work-manual-checklist
 ---
 
 

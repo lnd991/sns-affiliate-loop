@@ -5,10 +5,7 @@ description: "NISAの非課税の仕組み、つみたて投資枠と成長投�
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-855.svg
-
-
-
-
+translation_key: home-office-nisa-start-checklist
 ---
 
 

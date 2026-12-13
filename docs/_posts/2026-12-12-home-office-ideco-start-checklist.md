@@ -5,10 +5,7 @@ description: "iDeCoの加入区分、掛金の決め方、60歳までの引き�
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-852.svg
-
-
-
-
+translation_key: home-office-ideco-start-checklist
 ---
 
 

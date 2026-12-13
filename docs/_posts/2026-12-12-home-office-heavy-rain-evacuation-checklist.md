@@ -5,10 +5,7 @@ description: "大雨や台風のときに、警戒レベル5段階の意味、�
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-928.svg
-
-
-
-
+translation_key: home-office-heavy-rain-evacuation-checklist
 ---
 
 

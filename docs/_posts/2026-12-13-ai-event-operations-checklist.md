@@ -5,10 +5,7 @@ description: "セミナーやイベントの運営で、企画、告知、申込
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1410.svg
-
-
-
-
+translation_key: ai-event-operations-checklist
 ---
 
 

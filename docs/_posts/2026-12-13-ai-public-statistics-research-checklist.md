@@ -5,10 +5,7 @@ description: "市場や働き方の数字を調べるときに、目的、公式
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9079.svg
-
-
-
-
+translation_key: ai-public-statistics-research-checklist
 ---
 
 

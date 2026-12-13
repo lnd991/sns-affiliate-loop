@@ -5,6 +5,7 @@ description: "職務経歴書を用意する前に、書く項目の範囲、期
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-401.svg
+translation_key: work-history-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%B4%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

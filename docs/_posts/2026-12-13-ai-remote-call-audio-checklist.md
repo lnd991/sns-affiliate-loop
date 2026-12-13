@@ -4,10 +4,8 @@ title: "ai-remote-call-audio-checklist"
 description: "オンライン会議や電話の声を聞き取りやすくするために、マイクの位置、静かな場所、エコー、イヤホン、回線、アプリの設定、事前テスト、AIに頼めること、録音の扱いをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50036.svg
+translation_key: ai-remote-call-audio-checklist
 ---
 
 

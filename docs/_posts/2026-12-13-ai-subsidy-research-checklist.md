@@ -5,10 +5,7 @@ description: "補助金・助成金を探すときに、自分の課題の整理
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1427.svg
-
-
-
-
+translation_key: ai-subsidy-research-checklist
 ---
 
 

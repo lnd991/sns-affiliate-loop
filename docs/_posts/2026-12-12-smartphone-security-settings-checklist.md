@@ -5,10 +5,7 @@ description: "仕事にも使うスマートフォンの画面ロック、OS更�
 category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-474.svg
-
-
-
-
+translation_key: smartphone-security-settings-checklist
 ---
 
 

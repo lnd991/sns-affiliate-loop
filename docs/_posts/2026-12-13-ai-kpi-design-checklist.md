@@ -5,10 +5,7 @@ description: "仕事や副業のKPIをAIで設計するときに、目的、対�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9069.svg
-
-
-
-
+translation_key: ai-kpi-design-checklist
 ---
 
 

@@ -5,10 +5,7 @@ description: "不審メール・端末や書類の紛失・アカウント漏え
 category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-473.svg
-
-
-
-
+translation_key: security-incident-first-response-checklist
 ---
 
 

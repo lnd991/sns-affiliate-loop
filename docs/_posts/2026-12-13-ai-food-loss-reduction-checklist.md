@@ -4,10 +4,8 @@ title: "AIで食品ロスを減らす買い物・保存チェックリスト"
 description: "家庭で食品ロスを減らすために、冷蔵庫の在庫確認、買い物リスト、保存方法、作り置き、残り物の使い切り、期限の管理、AIに渡してよい情報、記録と見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50026.svg
+translation_key: ai-food-loss-reduction-checklist
 ---
 
 

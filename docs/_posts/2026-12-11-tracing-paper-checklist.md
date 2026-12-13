@@ -5,6 +5,7 @@ description: "トレーシングペーパーを導入する前に、写す範囲
 category: learn
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-371.svg
+translation_key: tracing-paper-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

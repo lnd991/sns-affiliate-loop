@@ -5,6 +5,7 @@ description: "名札立てを導入する前に、差し込む名札の範囲と
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-342.svg
+translation_key: name-card-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%90%8D%E6%9C%AD%E7%AB%8B%E3%81%A6&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

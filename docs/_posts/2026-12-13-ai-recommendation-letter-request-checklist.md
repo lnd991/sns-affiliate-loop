@@ -5,10 +5,7 @@ description: "仕事や応募で推薦状や紹介文を頼むときに、必要
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9081.svg
-
-
-
-
+translation_key: ai-recommendation-letter-request-checklist
 ---
 
 

@@ -4,10 +4,8 @@ title: "AIでマイナンバーカードの手続きを確認するチェック�
 description: "マイナンバーカードの手続きをAIで調べるときに、目的、使う場面、AIに渡してはいけない情報、AIに聞いてよいこと、有効期限と更新、引っ越し、紛失、スマホ搭載、公式情報での確認、家族の分と記録をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50030.svg
+translation_key: ai-mynumber-card-procedures-checklist
 ---
 
 

@@ -5,6 +5,7 @@ description: "木工用ボンドを使う前に、接ぐ物の範囲、塗り方
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-383.svg
+translation_key: wood-glue-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%A8%E5%B7%A5%E7%94%A8%E3%83%9C%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

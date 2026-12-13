@@ -5,10 +5,7 @@ description: "AIでアンケートを作るときに、目的と仮説、回答�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1428.svg
-
-
-
-
+translation_key: ai-survey-design-checklist
 ---
 
 

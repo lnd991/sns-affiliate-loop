@@ -5,6 +5,7 @@ description: "クラフト紙を導入する前に、包む物の範囲、紙の
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
+translation_key: kraft-paper-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E7%B4%99&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

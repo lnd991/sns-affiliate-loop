@@ -5,13 +5,10 @@ description: "生成AIで文章や画像を作るときに、入力する素材�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1406.svg
+translation_key: ai-copyright-work-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
 affiliate_advertiser: "文賢"
-
-
-
-
 ---
 
 

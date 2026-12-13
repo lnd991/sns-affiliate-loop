@@ -5,10 +5,7 @@ description: "上司やフリーランスが1on1面談を準備するときに�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9074.svg
-
-
-
-
+translation_key: ai-one-on-one-meeting-prep-checklist
 ---
 
 

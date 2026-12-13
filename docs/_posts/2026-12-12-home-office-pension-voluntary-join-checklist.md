@@ -5,10 +5,7 @@ description: "60歳以降に国民年金へ任意加入して老齢基礎年金�
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-898.svg
-
-
-
-
+translation_key: home-office-pension-voluntary-join-checklist
 ---
 
 

@@ -5,10 +5,7 @@ description: "AIで動画の字幕や文字起こしを作るときに、目的�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1354.svg
-
-
-
-
+translation_key: ai-video-captioning-checklist
 ---
 
 

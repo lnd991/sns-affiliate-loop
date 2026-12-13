@@ -5,10 +5,7 @@ description: "定型作業をAIで自動化するときに、対象の選び方�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1432.svg
-
-
-
-
+translation_key: ai-work-automation-checklist
 ---
 
 

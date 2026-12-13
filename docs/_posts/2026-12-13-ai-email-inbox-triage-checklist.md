@@ -5,10 +5,7 @@ description: "AIでメールの仕分けや返信の優先順位を決めると�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1409.svg
-
-
-
-
+translation_key: ai-email-inbox-triage-checklist
 ---
 
 

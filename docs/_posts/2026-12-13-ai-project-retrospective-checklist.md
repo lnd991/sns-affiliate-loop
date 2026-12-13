@@ -5,10 +5,7 @@ description: "プロジェクトの振り返りをAIで進めるときに、目�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50015.svg
-
-
-
-
+translation_key: ai-project-retrospective-checklist
 ---
 
 

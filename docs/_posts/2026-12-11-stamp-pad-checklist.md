@@ -5,6 +5,7 @@ description: "スタンプ台を導入する前に、使う印の範囲、置き
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-302.svg
+translation_key: stamp-pad-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E5%8F%B0&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

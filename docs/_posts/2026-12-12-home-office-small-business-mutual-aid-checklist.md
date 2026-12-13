@@ -5,10 +5,7 @@ description: "小規模企業共済に加入する前に、制度の目的、加
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-859.svg
-
-
-
-
+translation_key: home-office-small-business-mutual-aid-checklist
 ---
 
 

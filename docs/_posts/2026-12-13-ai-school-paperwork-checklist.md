@@ -4,10 +4,8 @@ title: "AIで子どもの学校の書類を整理するチェックリスト"
 description: "学校から来る書類をAIで整理するときに、目的、書類の種類、AIに渡してよい情報、届いた日の対応、期限の管理、記入の下書き、提出物の確認、家族での共有、保管と廃棄、学期ごとの見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50039.svg
+translation_key: ai-school-paperwork-checklist
 ---
 
 

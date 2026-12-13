@@ -5,10 +5,7 @@ description: "問い合わせフォームを改善するときに、目的、必
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1446.svg
-
-
-
-
+translation_key: ai-inquiry-form-improvement-checklist
 ---
 
 

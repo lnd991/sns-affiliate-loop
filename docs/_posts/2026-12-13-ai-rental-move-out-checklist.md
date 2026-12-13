@@ -4,10 +4,8 @@ title: "AIで賃貸住宅の退去を準備するチェックリスト"
 description: "賃貸を出るときに、契約書の確認、退去の連絡、AIに渡してよい情報、原状回復、写真、立ち会い、敷金の精算、鍵とライフライン、郵便の転送、退去後の記録をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50037.svg
+translation_key: ai-rental-move-out-checklist
 ---
 
 

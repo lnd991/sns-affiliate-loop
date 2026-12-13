@@ -5,6 +5,7 @@ description: "Wi-Fi中継器を導入する前に、置き場所、接続する�
 category: network
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-282.svg
+translation_key: wifi-repeater-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

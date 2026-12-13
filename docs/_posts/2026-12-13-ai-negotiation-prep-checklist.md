@@ -5,10 +5,7 @@ description: "価格や納期の交渉前に、目的、相手の立場、自分
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1416.svg
-
-
-
-
+translation_key: ai-negotiation-prep-checklist
 ---
 
 

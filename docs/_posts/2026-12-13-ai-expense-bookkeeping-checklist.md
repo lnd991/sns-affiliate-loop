@@ -5,10 +5,7 @@ description: "経費をAIで整理するときに、目的、記録する項目�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9061.svg
-
-
-
-
+translation_key: ai-expense-bookkeeping-checklist
 ---
 
 

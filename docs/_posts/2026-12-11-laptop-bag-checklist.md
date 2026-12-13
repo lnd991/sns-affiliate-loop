@@ -5,6 +5,7 @@ description: "ノートPCバッグを選ぶ前に、収まるノートPCの大�
 category: device
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-398.svg
+translation_key: laptop-bag-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%83%90%E3%83%83%E3%82%B0&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

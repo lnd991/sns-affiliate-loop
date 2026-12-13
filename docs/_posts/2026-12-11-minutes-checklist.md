@@ -5,6 +5,7 @@ description: "議事録を書く前に、書く項目の範囲、決定事項の
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-404.svg
+translation_key: minutes-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%AD%B0%E4%BA%8B%E9%8C%B2&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

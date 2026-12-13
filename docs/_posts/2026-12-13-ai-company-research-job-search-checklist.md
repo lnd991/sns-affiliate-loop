@@ -5,10 +5,7 @@ description: "転職先を調べるときに、目的、候補企業、AIに渡�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9092.svg
-
-
-
-
+translation_key: ai-company-research-job-search-checklist
 ---
 
 

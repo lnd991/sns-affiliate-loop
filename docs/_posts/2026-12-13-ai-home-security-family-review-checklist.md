@@ -4,10 +4,8 @@ title: "AIで家庭の防犯対策を家族で見直すチェックリスト"
 description: "家と家族を守るために、玄関・窓・鍵、留守の見せ方、宅配と訪問、電話やメールの詐欺、家族の役割、AIに渡してよい情報、緊急時の連絡先、見直しの周期をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50029.svg
+translation_key: ai-home-security-family-review-checklist
 ---
 
 

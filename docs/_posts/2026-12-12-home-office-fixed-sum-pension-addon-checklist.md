@@ -5,10 +5,7 @@ description: "国民年金の付加保険料（月400円）を上乗せして将
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-883.svg
-
-
-
-
+translation_key: home-office-fixed-sum-pension-addon-checklist
 ---
 
 

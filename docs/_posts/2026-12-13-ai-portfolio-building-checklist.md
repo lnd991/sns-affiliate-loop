@@ -5,13 +5,10 @@ description: "AIで仕事の実績をまとめるときに、目的と相手、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1419.svg
+translation_key: ai-portfolio-building-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E"
 affiliate_advertiser: "ロリポップ！AIホームページ"
-
-
-
-
 ---
 
 

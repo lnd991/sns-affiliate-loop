@@ -5,10 +5,7 @@ description: "犬や猫の記録をAIで整理するときに、目的、基本�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9075.svg
-
-
-
-
+translation_key: ai-pet-health-record-checklist
 ---
 
 

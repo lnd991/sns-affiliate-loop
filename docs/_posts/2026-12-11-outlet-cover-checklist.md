@@ -5,6 +5,7 @@ description: "コンセントカバーを導入する前に、覆う差し込み
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-425.svg
+translation_key: outlet-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%88%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

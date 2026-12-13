@@ -5,10 +5,7 @@ description: "旅先で在宅ワークをするときに、目的、仕事環境
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1433.svg
-
-
-
-
+translation_key: ai-workation-travel-checklist
 ---
 
 

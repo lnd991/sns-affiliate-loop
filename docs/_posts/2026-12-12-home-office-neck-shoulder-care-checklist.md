@@ -5,10 +5,7 @@ description: "画面の高さと距離、椅子と肘の位置、キーボード
 category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-854.svg
-
-
-
-
+translation_key: home-office-neck-shoulder-care-checklist
 ---
 
 
