@@ -4,7 +4,7 @@ title: "ペンシルホルダーを下に置けるモニター台の導入前確
 description: "モニター台の下にペンシルホルダーを収める前に、ホルダーの寸法、台の耐荷重、出し入れのしやすさ、放熱、設置サイズ、料金を実測値で照らし合わせる手順をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1416.svg
+image: /assets/img/post-1441.svg
 translation_key: desk-monitor-riser-pencil-holder-checklist
 ---
 

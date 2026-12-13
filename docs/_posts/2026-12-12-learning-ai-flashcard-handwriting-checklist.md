@@ -4,7 +4,7 @@ title: "AIで手書き風フラッシュカードを作るときの確認項目"
 description: "AIで手書き風のフラッシュカードを作る前に、手書きにする理由、文字の正確さ、図や記号の崩れ、元の内容との照合、読みやすさ、使った後の見直しの6項目を確認する手順を整理します。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1417.svg
+image: /assets/img/post-1442.svg
 translation_key: learning-ai-flashcard-handwriting-checklist
 ---
 

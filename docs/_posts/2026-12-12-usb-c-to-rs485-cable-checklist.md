@@ -4,7 +4,7 @@ title: "USB-C→RS-485ケーブルの選び方の導入前確認"
 description: "USB-C端子からRS-485の機器へつなぐケーブルを買う前に、2線/4線の違い、終端抵抗、アイソレーション、対応OS、給電、料金の6項目を、接続機器とケーブルの説明書で突き合わせる手順を整理します。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1419.svg
+image: /assets/img/post-1444.svg
 translation_key: usb-c-to-rs485-cable-checklist
 ---
 

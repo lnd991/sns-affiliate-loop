@@ -4,7 +4,7 @@ title: "IPv6のMLDロバストネス変数を確認するチェックリスト"
 description: "MLDのロバストネス変数の意味と既定値、パケットロスが多い回線での考え方、クエリ間隔との関係、変更したときの影響、確認方法、元に戻す手順を整理します。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1418.svg
+image: /assets/img/post-1443.svg
 translation_key: router-ipv6-mld-robustness-checklist
 ---
 
