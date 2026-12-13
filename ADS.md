@@ -1977,3 +1977,43 @@
   - Amazon ノートPCバッグ（bagasin 耐衝撃 PCケース 15-16インチ）: https://www.amazon.co.jp/dp/B0BLNHG168/?tag=loopbg-22
   - Amazon ノートPC（整備済み品 ノートPC LIFEBOOK U9310）: https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22
 - **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。
+
+## 2026-12-14 Amazonリンクを商品ページ（ASIN）へ変換
+
+- **商品ページの広告リンク（検索一覧ページから置換。tag=loopbg-22 付き）**:
+  - Amazon 単語カード（コクヨ 単語カード カードリングとじ 85枚）: https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22
+  - Amazon インデックス（3M ポストイット インデックスシール）: https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22
+  - Amazon ラップクーラー（ノートPC冷却パッド 6ファン 高さ調整）: https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22
+  - Amazon ノートPCロック（サンワダイレクト セキュリティワイヤー ダイヤル錠）: https://www.amazon.co.jp/dp/B0042IQRD0/?tag=loopbg-22
+  - Amazon レターケース（アステージ レターケース M5 ブラック）: https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22
+  - Amazon レターファイル（コクヨ レターファイル A4縦 12mm 5冊）: https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22
+  - Amazon レターオープナー（ミドリ マグネットレターカッター）: https://www.amazon.co.jp/dp/B0CY22P5PH/?tag=loopbg-22
+  - Amazon ルーズリーフ（コクヨ ルーズリーフ B5 100枚×3）: https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22
+  - Amazon マグネット（マグネットフック 4個セット ステンレス）: https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22
+  - Amazon マグネットボード（マグネットボード 壁掛け 強力磁石）: https://www.amazon.co.jp/dp/B0G1Z6H4X5/?tag=loopbg-22
+  - Amazon マグネットクリップ（マグネット ケーブルクリップ）: https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22
+  - Amazon 養生テープ（APMジャパン 養生テープ 50mm×25m）: https://www.amazon.co.jp/dp/B0F7XHCLX9/?tag=loopbg-22
+  - Amazon マスキングテープ（3M スコッチ マスキングテープ 30mm 4巻）: https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22
+  - Amazon シャープペンシル（ぺんてる シャープペン スマッシュ 0.5mm）: https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22
+  - Amazon メモスタンド（fogman メモクリップ カードスタンド 木製）: https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22
+  - Amazon モバイルバッテリー（モバイルバッテリー 20000mAh 22.5W）: https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22
+  - Amazon モバイルWi-Fiルーター（リチャージWiFi ポケットWiFi 100GB）: https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22
+  - Amazon マウスバンジー（Pulsar マイクロバンジーES マウスバンジー）: https://www.amazon.co.jp/dp/B0C81FSVCC/?tag=loopbg-22
+  - Amazon マウス（エレコム ワイヤレスマウス 5ボタン）: https://www.amazon.co.jp/dp/B088P8QYWN/?tag=loopbg-22
+  - Amazon 名札立て（ポップスタンド カード立て L型 アクリル）: https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22
+  - Amazon ノート（Dingbats 罫線入りノート A5+ ハードカバー）: https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22
+  - Amazon ノートカバー（コクヨ ノートカバー システミック B5）: https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22
+  - Amazon 油性マーカー（Amazonベーシック 油性マーカー 24本）: https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22
+  - Amazon コンセントカバー（コンセントカバー 24個入 ロック機能）: https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22
+  - Amazon ページマーカー（ブックマーカー ステンレス 30個）: https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22
+  - Amazon ゼムクリップ（Amazonベーシック ゼムクリップ 1000個）: https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22
+  - Amazon 裁断機（裁断機 ペーパーカッター A4対応）: https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22
+  - Amazon 文鎮（呉竹 書道用 文鎮 2本組）: https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22
+  - Amazon PCマイク（エレコム USBスタンドマイク HS-MC0）: https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22
+  - Amazon ペンケース（ARASAWA ペンケース 大容量）: https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22
+  - Amazon ペン立て（Amazonベーシック ペン立て ワイヤーメッシュ）: https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22
+  - Amazon ペンポット（FRETONBA 回転ペン立て 大容量）: https://www.amazon.co.jp/dp/B0BZTXF2FH/?tag=loopbg-22
+  - Amazon 鉛筆キャップ（クツワ STAD 鉛筆キャップ）: https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22
+  - Amazon 鉛筆（トンボ鉛筆 ippo! 2B 1ダース）: https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22
+  - Amazon 鉛筆ホルダー（鉛筆延長ホルダー 6本セット）: https://www.amazon.co.jp/dp/B0CP356YJ1/?tag=loopbg-22
+- **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。

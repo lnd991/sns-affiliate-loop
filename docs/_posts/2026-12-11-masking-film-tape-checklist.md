@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-423.svg
 translation_key: masking-film-tape-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A4%8A%E7%94%9F%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0F7XHCLX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
