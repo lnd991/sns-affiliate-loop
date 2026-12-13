@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1338.svg
 translation_key: learning-ai-flashcard-image-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%89%E3%83%AA%E3%83%B3%E3%82%B0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 フラッシュカードに添える図は、AIに文章で頼めば数秒で出てきます。ただし、出来上がった画像は、それらしく見えるのに部品の数や向きが違うことがよくあります。そのまま覚えると、間違った形を記憶してしまいます。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像を使う場面と出典の記録を押さえ、[フラッシュカードの図解を作る前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-diagram-checklist/)で図に残す情報を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、後から作り直す枚数が減ります。
@@ -52,6 +55,8 @@ AIに作らせても、著作権の確認が不要になるわけではありま
 - 生成した画像は元の教材と一つずつ照合し、直せない誤りは捨てる
 - 既存作品に似せず、生成物の利用条件とサービス名・指示文・日付を記録する
 - 使った後に、答えのヒントになりすぎていないかを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

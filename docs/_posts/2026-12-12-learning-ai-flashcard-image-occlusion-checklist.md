@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1374.svg
 translation_key: learning-ai-flashcard-image-occlusion-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 画像隠し（image occlusion）カードは、図や写真の一部を隠し、隠れた部分の名称や位置を答えるカードです。AIを使えば、元になる図の作成や、ラベルの下書き、隠す候補の洗い出しまで速くなります。ただし、AIが出した画像や文字は、それらしく見えるのに数や向きが違うことがあります。そのまま覚えると、間違った形を覚えてしまいます。作り始める前に、[画像穴埋めカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-occlusion-checklist/)で隠し方の基本を押さえ、[フラッシュカードの図解を作る前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-diagram-checklist/)で図に残す情報を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、作り直す枚数が減ります。
@@ -58,6 +61,8 @@ AIの説明が自信ありげでも、そのまま信じないことが大切で
 - 1枚1問・答え1つに決め、表記は元資料にそろえる
 - 隠す枠の位置とラベルの読みやすさを、実際の画面で確かめる
 - 数・向き・順番・名称を照合し、曖昧なカードは使った後に直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -1685,3 +1685,21 @@
   - 楽天市場 シュレッダー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-secure-disposal-for-remote-work`
   - 楽天市場 カードケース検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-learning-ai-flashcard-deck-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半V（楽天多め）: Amazon 7 / 楽天市場 6）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C RS232 アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-driver-install-checklist`
+  - Amazon 外付けSSD（検索）: https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91SSD&tag=loopbg-22 → `2026-12-13-pc-disk-space-cleanup-checklist`
+  - Amazon メッシュWi-Fi（検索）: https://www.amazon.co.jp/s?k=%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi&tag=loopbg-22 → `2026-12-12-mesh-wifi-placement-checklist`
+  - Amazon ルーター（検索）: https://www.amazon.co.jp/s?k=%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-router-firmware-update-checklist`
+  - Amazon ルーター（検索）: https://www.amazon.co.jp/s?k=%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-port-forwarding-basics-checklist`
+  - Amazon カードリング（検索）: https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%89%E3%83%AA%E3%83%B3%E3%82%B0&tag=loopbg-22 → `2026-12-12-learning-ai-flashcard-image-checklist`
+  - Amazon UPS（検索）: https://www.amazon.co.jp/s?k=UPS&tag=loopbg-22 → `2026-12-12-pc-sleep-settings-checklist`
+  - 楽天市場 介護用品検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%258B%25E8%25AD%25B7%25E7%2594%25A8%25E5%2593%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-ai-eldercare-procedures-checklist`
+  - 楽天市場 救急箱検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2595%2591%25E6%2580%25A5%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-ai-home-medicine-cabinet-checklist`
+  - 楽天市場 園芸用品検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%259C%2592%25E8%258A%25B8%25E7%2594%25A8%25E5%2593%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-ai-vegetable-garden-plan-checklist`
+  - 楽天市場 キッチン収納検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2581%25E3%2583%25B3%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-ai-weekly-meal-plan-checklist`
+  - 楽天市場 引越し 資材検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E8%25B6%258A%25E3%2581%2597%2520%25E8%25B3%2587%25E6%259D%2590%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-ai-moving-checklist`
+  - 楽天市場 インデックスカード検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-learning-ai-flashcard-image-occlusion-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

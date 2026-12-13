@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-748.svg
 translation_key: port-forwarding-basics-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークで自宅のNASやリモートデスクトップ、VPN、ゲーム機などを外出先から使いたいとき、ルーターのポート開放（ポートフォワーディング）を検討します。ポート開放は、インターネット側から届いた通信を、指定した1台の機器の決まったポートへ転送する設定です。まずは[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)と[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を読み、公開範囲が広い[DMZ設定の導入前確認](/sns-affiliate-loop/2026/12/12/router-dmz-checklist/)と比べて、必要な範囲だけを開ける方法かどうかを判断してください。
@@ -50,6 +53,8 @@ translation_key: port-forwarding-basics-checklist
 - 目的と必要なポートを書き出し、クラウドやVPNで代えられないか先に検討する
 - 転送先のIPを固定し、パスワードや更新を整えてから最小限のポートだけを開ける
 - 設定を控え、使い終わったら無効化して外部から接続できないことまで確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

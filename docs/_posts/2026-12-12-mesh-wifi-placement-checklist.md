@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-639.svg
 translation_key: mesh-wifi-placement-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 メッシュWi-Fiは、親機と複数の子機を組み合わせて家中に電波を広げる仕組みです。子機は「電波が弱い場所に置けばよい」と考えると、親機と子機の間で通信が途切れて逆効果になることがあります。導入の全体像は[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、親機の置き場所は[自宅Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)でまとめています。子機の位置を決める前に、[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)もあわせて読むと、置き場所の問題と干渉の問題を切り分けやすくなります。
@@ -56,6 +59,8 @@ translation_key: mesh-wifi-placement-checklist
 - 子機は親機から離しすぎず、壁や階を挟む場合は取扱説明書の範囲内で候補を絞る
 - 障害物を避け、有線バックホールが使えるなら優先して検討する
 - 設置前と設置後を同じ条件で測り、変更は一度に一つだけ行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
