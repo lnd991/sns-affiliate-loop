@@ -4,6 +4,7 @@ title: "AIでSNS投稿を作るチェックリスト"
 description: "AIでSNS投稿を作るときに、目的、事実確認、広告表示、画像の権利、個人情報、炎上リスク、投稿前の確認、予約投稿、返信の扱いを整理します。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-1353.svg
 
 
 
