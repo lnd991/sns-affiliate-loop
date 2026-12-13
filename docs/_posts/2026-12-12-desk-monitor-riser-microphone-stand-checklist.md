@@ -63,3 +63,8 @@ translation_key: desk-monitor-riser-microphone-stand-checklist
 - マイクと付属品の重さを合計し、スタンドと台の耐荷重に余裕があるかを見る
 - クランプは最大・最小の厚み、下に出るノブ、天板の素材まで確認する
 - 料金は台、スタンド、付属品、送料を足した総額で比べる
+
+## 参考資料
+
+- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-14)
+- 消費者庁: [ページ](https://www.caa.go.jp/) (確認日: 2026-12-14)
