@@ -32,8 +32,8 @@
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
     <text x="88" y="128" fill="#67e8f9" font-size="15" letter-spacing="5" opacity="0.9">AI WORKFLOW</text>
     <rect x="88" y="148" width="52" height="4" rx="2" fill="url(#ac)"/>
-    <text x="84" y="214" fill="#ffffff" font-size="56" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AI 活用</text>
-    <text x="88" y="252" fill="#ffffff" font-size="18" opacity="0.5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">仕事と学びに取り入れる</text>
+    <text x="88" y="234" fill="#ffffff" font-size="56" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AI活用</text>
+    <text x="88" y="278" fill="#ffffff" font-size="18" opacity="0.5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">仕事と学びに取り入れる</text>
   </g>
 
   <text x="612" y="332" font-family="Helvetica,Arial,sans-serif" font-size="120" font-weight="900" fill="#ffffff" opacity="0.05">AI</text>
