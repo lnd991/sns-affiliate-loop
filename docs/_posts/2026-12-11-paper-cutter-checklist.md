@@ -7,7 +7,7 @@ translation_key: paper-cutter-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%A3%81%E6%96%AD%E6%A9%9F&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

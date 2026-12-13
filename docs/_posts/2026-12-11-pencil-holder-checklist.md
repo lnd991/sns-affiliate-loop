@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: pencil-holder-checklist
 image: /assets/img/post-418.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%89%9B%E7%AD%86%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CP356YJ1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

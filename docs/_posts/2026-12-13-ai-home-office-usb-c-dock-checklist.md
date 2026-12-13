@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用のUSB-Cドックを選ぶチェックリスト"
 description: "在宅ワークの配線をまとめるUSB-Cドックを選ぶために、つなぐ機器、端子の数、映像出力、充電、電源、ケーブル、発熱、セキュリティ、試し方、AIに頼めることをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-home-office-usb-c-dock-checklist
 
 
 

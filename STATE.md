@@ -79,7 +79,7 @@
   - 実Publish先: **GitHub Pages(静的/Jekyll)**。`docs/_posts/` へ書き出し commit & push。API・認証情報・サーバー費用は不要
   - 収益化: 当分はA8中心。AdSenseはPV蓄積後に独自ドメイン移行を前提に再評価する(2026-12-02 選択B)
 - niche / kpi:
-  - 公開チャネル: Blog / SEO型コンテンツ(SNS不使用 — 選択B)
+  - 公開チャネル: Blog / SEO型コンテンツ + SNS（2026-12-14に方針変更。旧「SNS不使用—選択B」から変更、下記「SNS運用の開始(2026-12-14)」参照）
   - 編集テーマ・読者・対象カテゴリ: `docs/_data/editorial.yml` を参照
   - 商品・広告リンク: 現在の編集テーマへの適合性と個別提携承認を確認してから使用
   - KPI: GA4の記事別広告クリックを先行指標、ネットワークの確定成果を別指標として管理
@@ -313,3 +313,39 @@
 - 2026-12-12 イタリア語第5バッチ: 8並列で16本追加（laptop-cooling-pad / headphone-stand / logistics-warehouse / laminator / switching-hub / book-light / voice-recorder-meeting-notes / usb-memory / cup-warmer / laptop-stand / payroll-outsourcing / power-tap / desk-humidifier / microphone-arm / wireless-pointer / technical-course-learning-habit）。統合検証でイタリア語81本すべて問題0、全体3489本で `check-posts` PASS。固定範囲のイタリア語残り119本
 - 2026-12-12 イタリア語第6バッチ: 8並列で16本追加（desk-calendar / sd-card-reader / laptop-lock / tablet-stand / security-key / tablet-case / rental-space / qualification-learning-habit / desk-fan / rental-office-meeting / monitor-light-bar / app-development-ordering / air-purifier / internet-fax-usage / external-ssd / smartphone-tripod）。統合検証でイタリア語97本すべて問題0、全体3541本で `check-posts` PASS。固定範囲のイタリア語残り103本
 - 2026-12-12 イタリア語第7バッチ: 8並列で16本追加（online-shop-setup / scanner / smart-home-device / electronic-dictionary / mobile-battery / mail-delivery / portable-monitor / label-printer / meeting-scheduling / inquiry-form / iteration-133-home-office-invoice (12/09) / proofreading-writing / fixed-ip-vpn / phone-forwarding / file-stand / rental-server-contract）。統合検証でイタリア語113本すべて問題0、全体3557本で `check-posts` PASS。固定範囲のイタリア語残り87本
+
+- SNS運用の開始（2026-12-14の利用者決定）: 2026-12-11の「SNSアカウント連携・自動投稿は実施しない（見送り）」を変更し、SNS運用を**開始する**方針に変更した。運用方針: (1) 自動投稿・API・BOTは使わず手動投稿から開始する。(2) 投稿物は記事の要約＋リンクとし、誇大表現・根拠のない数値・体験談の捏造はしない（`editorial.yml` の除外事項を準用）。(3) SNSプロフィール等のリンク先にはNotion「LoopBlog 公式リンク集」ページ（2026-12-14整備済み: 今月の人気TOP5・カテゴリ別6分類・多言語版15言語・A8アフィリエイト13本・Amazon/楽天検索）を活用する。(4) アフィリエイトリンクをSNSに直接貼る場合は、事前に各プログラム（A8/Amazon PAAPI規約/楽天）のSNS掲載可否を確認してからにする（未確認のまま貼らない。Amazonリンクは規約上の制約が特に厳しい）。(5) アカウント開設・ログイン・2FAは利用者操作を要するため、利用者側の準備完了を待って着手する。(6) 実施の都度、本ファイルと `ADS.md`（広告リンクを扱う場合）に記録する。
+- SNS準備の進捗（2026-12-14）:
+  - **Notionページの整備完了**: ページタイトルを「LoopBlog 公式リンク集」に設定（旧状態は無題）。テンプレ文章「これから、より良い働き方を体験していただきます。」の復元と「あなたのチームにもお役に」の「も」修復を完了し、同時編集競合での損失分はすべて解消。
+  - **NotionページをWeb公開**: `https://daily-haumea-780.notion.site/LoopBlog-435bd1de281e805a831ef8be52f8c8ca` で公開済み。公開ページでTOP5・カテゴリ別・A8 13本・Amazon/楽天リンクの表示を確認済み。SNSプロフィールのリンク先はこのURLを使う。ネット検索（インデックス）はオフのまま（検索流入はブログに集約）。
+  - **Xアカウント確認**: ログイン済みアカウントは `@LndStickam`（2009年からの既存アカウント、公開・フォロワー5）。ユーザーの指示でXの作業は一時保留中。
+  - **アフィリエイトリンクのSNS掲載可否の確認完了**: A8（2026-09-01からX掲載可・副サイト事前登録とSNS・note用リンクが条件）、楽天（Xは認定SNS・公開投稿可）、Amazon（事前登録＋公式ツール発行リンク＋プロフィール参加表明が条件）の調査結果を `ADS.md`「2026-12-14 SNS(X)掲載の規約確認」に記録済み。
+  - **次の未着手タスク**: ①X初回ポスト（記事要約＋ブログURL。アフィリエイトリンクは直接貼らないので規約上の事前登録は不要の想定）②Xプロフィールのウェブサイト欄にNotion公開URLを設定 ③（アフィリエイトリンクを直接貼る場合のみ）A8副サイト登録・AmazonのXアカウント登録 — ユーザーのX作業再開指示を待つ。
+- SNS基盤の重大不具合の発見と修復（2026-12-14午後）:
+  - **不具合**: GitHub PagesのJekyllビルドが 529d18a9（SNS: Phase 0-3 コミット、並行セッション作成）以降**全て失敗**していた。原因は並行セッションが追加した `docs/links/index.html`（リンクインバイオページ）が存在しない `layout: default` を参照したため、ビルド全体が失敗し、サイトが最終成功ビルド（529d18a9以前）で凍結 → 529d18a9以降に追加された記事（`2026-12-12-monitor-arm-checklist` 等、Notionリンク集のTOP5含む）やsitemap更新が公開されていなかった。並行セッションは「rebuildトリガー」コミットで対処していたが根本原因に未到達。一部のURLはFastlyのCDNキャッシュが200空レスポンスを返し、実態（404）の把握を遅らせた。
+  - **修復**: `docs/links/index.html` をサイト規約（`layout: null`＋完全HTML文書、`guide.html` と同形式）に変換（コミット `41aaf231`）。その後、残存していた `relative_url` への `/sns-affiliate-loop/` 接頭辞付き引数によるURL二重化（15箇所のリンク切れ）も修正（コミット `dee01b6a`）。
+  - **結果**: Pagesビルドが 529d18a9 以来初めて成功（status: built）。モニターアーム記事・Wi-Fiセキュリティ記事・請求書記事など404だった記事が復活（OGP/Twitterカード付きで確認）、`/links/` が初公開、sitemap.xmlが更新された。全リンクの二重baseurl解消をライブで確認。
+  - **教訓**: Jekyllは参照layoutが無いと**サイト全体**のビルドが落ちる。新規ページ追加時はローカル `jekyll build`（Jekyll 4.4.1＋同梱プラグインで検証可能、所要約3分）で確認してからpushする。CDNの200空レスポンスはキャッシュバスティング（`?cb=`）で実態を確認する。
+- X初回ポスト文案の作成（2026-12-14）:
+  - `drafts/sns/posts/first-posts-2026-12-14.md` に5本のポスト文案を作成（ブログ紹介・モニターアーム・Wi-Fiセキュリティ・中古PC・請求書端数処理）。全て記事要約＋ブログURLのみ（アフィリエイトリンクなし）で、XのWeighted Length（日本語2ユニット/URL 23/上限140）で機械検算済み（合計106〜127ユニット）。
+  - 投稿対象5URL＋`/links/` の200応答をライブで確認済み。
+  - **プロフィールリンク先の決定**: Xのプロフィールには `https://lnd991.github.io/sns-affiliate-loop/links/` を使う（自ドメイン管理・SNSアカウント相互リンク付き・並行セッション制作のリンクインバイオ）。Notion公開ページは補助的に使用。
+  - Xへの実際の投稿・プロフィール設定はユーザーのX作業再開指示を待って実施する（投稿手順・注意事項は文案ファイルに記載）。
+- 🔴緊急修正： プレースホルダーA8リンクの全記事修復（2026-12-14夕方、完了）:
+  - **不具合**: 529d18a9 が既存の全5,258記事に対し、実在しないA8プレースホルダーリンク（`https://rpx.a8.net/xxxxxxxx`）＋未審査の広告メタデータ（`affiliate: true`・`affiliate_advertiser`・`head_cta_text` 等）を一括追加していた。ライブの Wi-Fi 2.4/5GHz 記事などで壊れたCTA（クリックでエラー）が表示されていた。`check-posts.js` は4,859件の問題を検出し、CI「Verify site content」も失敗継続中だった。
+  - **修正方針の判断**: 実リンクへの置き換えではなく**529d18a9以前の状態への復元**を選択。理由： ①529d18a9 の変更は「審査済み実リンクの改変」ではなく「未審査プレースホルダーの追加」だった（diffで確認： 以前は広告メタデータ自体が無かった記事が大多数）②リポジトリの治理方針では、アフィリエイトリンクの新規CTA掲載は ADS.md 記録・掲載URL提出・レビューを経るべきで、4,000本超への一括新設はこのプロセスを無視している。
+  - **修正1（コミット `f2360959`）**: 後続コミットによるposts変更がゼロであることを確認（`git log 529d18a9..HEAD --name-only -- docs/_posts/` → 0件）した上で、`git checkout 529d18a9~1 -- docs/_posts/` で5,258本を一括復元。529d18a9 が新規作成した3本（email-misdelivery / meeting-recording-retention / screen-sharing-safety）は記事本文を残し、プレースホルダーの広告ブロック（`sponsor_unit` 含む）のみ削除。復元で「参考資料」セクションが元々欠けていたことが判明した1本（learning-ai-flashcard-summarize-notes-checklist、5d564016 で公開時に未整備だった）には参考資料2件（The Learning Scientists「Retrieval Practice」／OpenAI「Why language models hallucinate」、確認日2026-12-14、URL実在確認済み）を追加。
+  - **修正2（コミット `0d20e025`）**: `2026-12-13-ai-*`／`2026-12-14-ai-*` の新規記事50本に `translation_key: <slug>` が欠落していたため追加（`check-translations.js` のFAIL原因）。先行のPowerShell集計「189本」はコマンドエラーによる誤計上で、実欠落は50本だった。
+  - **検証**: `check-posts.js` 全5,261本PASS、`check-translations.js` 1,561グループPASS、`language_test.js` PASS、ローカルJekyllビルド成功（168秒）。ビルド成果物で「壊れたCTA消滅・元の審査済み実リンク（フレッツ光 `a8mat=4BIND2+...`）復活・プレースホルダー0件」を確認。
+  - **結果**: CI「Verify site content」が復旧後初めて**成功**（run 49171991194）。Pagesビルドも成功（`0d20e025`、status: built）。ライブで Wi-Fi 2.4/5GHz 記事・メール誤送信記事・AI規約記事のプレースホルダーCTA消滅を200応答付きで確認。
+  - **申送事項**: 並行セッションが「GMOとくとくBB・EasyFactor等のCTAを大量新設する意図」だった場合は、ADS.md への記事単位の記録＋掲載URL提出を経てから実リンクで再実装すること（プレースホルダーのままマージしない）。529d18a9 系のAIバッチ記事（`2026-12-13-ai-*` 等）は参考資料・確認日が整備されているか個別確認が望ましい。
+- ANTHROPIC_API_KEY のSecret登録とContent Loopワークフロー疎通（2026-12-14夜、クレジット不足で保留）:
+  - **Secret登録完了**: `gh secret set ANTHROPIC_API_KEY` で登録（2026-12-13T22:45Z）。`gh secret list` で確認済み。
+  - **workflow修正（コミット `e7b878f4`）**: 手動実行で `claude-code-action@v1` が「Could not fetch an OIDC token」で失敗。原因は `github_token` 未指定時に Claude GitHub App のインストールトークンをOIDCで取得するため。対処として両ステップに `github_token: ${{ github.token }}` を追加＋`permissions` に `id-token: write` を追加。あわせて無効入力になっていた `allowedTools` を `claude_args: "--allowedTools Read,Write,Glob,Grep,WebSearch"` に移行（修正後、Claude Code自体は起動を確認）。
+  - **残るブロッカー**: Claude Codeが即座に `is_error: true` で終了。ローカルから直接API検証した結果、キーは有効だが **Anthropicアカウントのクレジット残高が不足**（`credit balance is too low`）ことが判明。利用者が Console（https://console.anthropic.com/settings/billing）でクレジット購入またはプラン登録を行う必要がある。
+  - **クレジット購入後の確認手順**: `gh workflow run "Blog Content Loop"` で手動実行 → 記事生成・独立レビュー・Human Gate用Issue作成まで通ることを確認（公開はIssueを利用者がCloseしない限り発生しない）。なお実行モデルはログ上 `claude-opus-5-5` が既定のため、コストを抑えたい場合は `claude_args` に `--model claude-haiku-4-5` 等の指定を検討。
+- 🔵固定ページの言語切替相互リンク整備（2026-12-14夜、完了）:
+  - **課題**: 固定ページ（各言語の index/guide/about/privacy/search）の言語切替ナビがハードコードで「当該言語＋ja/en/zh-CN のみ」（en/zh-cn トップは日本語リンクのみ）。記事ページ（post.html）は全公開言語をサーバー側描画済みだったのに対し、固定ページはJavaScript無効環境で相互リンクが欠落していた（統合時の申し送り事項）。
+  - **実装（コミット `1c7ad8cb`）**: 新規include `docs/_includes/lang-switch.html` を作成し、`locales.yml` の `published: true` 言語（ja＋14言語）をサーバー側で全描画。リンク先は**同一ページの各言語版**（例: `/fr/search.html` → `/hi/search.html`。language-head.html と同じURL接頭辞スワップ方式、存在チェックとホームフォールバック付き）。現在言語は除外（post.html と同様）。74ファイル（14言語×5ページ＋ルートの index/guide/privacy/search）に一括適置換（Nodeスクリプトで既存の data-loop-lang リンクを除去・includeに置換）。
+  - **検証**: ローカルJekyllビルド成功（167秒）。生成物74ページすべてで「14リンク・自言語除外・同一ページURL・baseurl 正」を機械検証済み。`check-posts` 5,261本PASS・`check-translations` 1,561グループPASS・`language_test` PASS。CI「Verify site content」成功、Pagesビルド成功（`1c7ad8cb`）。ライブで `/hi/guide.html`・`/en/`・`/fr/search.html`・`/search.html` の14リンク表示を確認。
+  - **補足**: `language.js` の `completeSwitcher` は足りない言語をJSで補完する作りだったが、サーバー側で全言語を描画するため補完は不要になり、JS無効環境でも完全な切替が可能に。ドロップダウン化（collapseSwitcher）は従来どおり動作。tr/ko は `published: false` のため自動的に除外（公開時に自動で追加される）。

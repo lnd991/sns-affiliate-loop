@@ -4,6 +4,7 @@ title: "AIで自宅のWi-Fi環境を見直すチェックリスト"
 description: "家のWi-Fiが遅い・つながらないときに、契約と回線の確認、ルーターの置き場所、速度の測り方、パスワードと更新、ゲスト用の使い分け、家族の端末の整理、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-home-wifi-network-checklist
 
 
 

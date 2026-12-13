@@ -32,7 +32,7 @@ layout: null
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
   {% include hreflang-home.html %}
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261214">
   {% include language-head.html %}
   {% include analytics.html %}
   <script type="application/ld+json">
@@ -77,7 +77,7 @@ layout: null
       <nav>
         <a href="{{ '/search.html' | relative_url }}">記事検索</a>
         <a href="{{ site.baseurl }}/privacy.html">プライバシー</a>
-        <a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a>
+        {% include lang-switch.html %}
       </nav>
     </div>
   </header>

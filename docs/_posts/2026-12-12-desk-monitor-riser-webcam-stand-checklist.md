@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50161-desk-monitor-riser-webcam-stand-checklist.svg
 translation_key: desk-monitor-riser-webcam-stand-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下にウェブカメラのスタンドを置くと、机の天板を広く使えます。ただし台の高さが足りないと、カメラが顔を見上げる角度になり、台の前端が画角に入って顔の下半分が隠れることがあります。画面を上げる台の確認は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、カメラ側は[ウェブカメラスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-stand-checklist/)、配線は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)も参考にしてください。
@@ -59,6 +62,8 @@ USBケーブルは、台の下からPCまで届く長さか、コネクタが無
 - スタンドの高さは、座った姿勢の目線から逆算し、台の下の有効高さと比べる
 - 画角は対角・水平・垂直の区別を確認し、普段の距離のプレビューで余白を見る
 - 台の内寸、ケーブルの長さ、耐荷重の合計、料金の総額を先に突き合わせる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-313.svg
 translation_key: safety-pin-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%89%E5%85%A8%E3%83%94%E3%83%B3&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

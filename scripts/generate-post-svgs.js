@@ -43,7 +43,7 @@ const categories = {
   },
   ai: {
     en: 'AI TOOLS', ja: 'AI活用', tagline: 'AIを使いこなす',
-    bgMid: '#062a33', a1: '#22d3ee', a2: '#a5f3fc',
+    bgMid: '#02141e', a1: '#06b6d4', a2: '#67e8f9',
   },
   default: {
     en: 'LOOP BLOG', ja: '在宅ワーク', tagline: '環境と学びのガイド',

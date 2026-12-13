@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="3.0" app="CapCut" platform="desktop">
+  <metadata>
+    <name>iteration-074-video-edit-pc_short</name>
+    <duration>21000000</duration>
+    <fps>30</fps>
+    <width>1080</width>
+    <height>1920</height>
+    <aspect_ratio>9:16</aspect_ratio>
+    <category_color>#a855f7</category_color>
+    <created>2026-12-13T20:07:00.035Z</created>
+  </metadata>
+  <tracks>
+    <video_tracks>
+      <track id="video_main" type="video" enabled="true">
+        <clips>
+          <clip id="clip_hook" track="video_main" start="0" duration="3500000">
+            <source type="placeholder" note="HOOK: デスク全景 → 手元クローズアップ（チェックリストを指差す）"/>
+            <text_overlay>
+              <content>💻 動画編集に使うPCの要件確認 — 公式システム要件から判断する — 失敗しない PC・機器 の判断軸を 30 秒で</content>
+              <font>Noto Sans JP Bold</font>
+              <size>64</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>fade_in</animation_in>
+              <animation_out>fade_out</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut1" track="video_main" start="3500000" duration="3500000">
+            <source type="placeholder" note="CUT 1: 手元実演（イントロ の確認動作）"/>
+            <text_overlay>
+              <content>イントロ — 動画編集に使うPCは、編集ソフトの動作要件を確認してから購入を決める必要があります。ここでは、OSのサポート状況と編集ソフトのシステム要件を確認する視点で整理します。</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut2" track="video_main" start="7000000" duration="3500000">
+            <source type="placeholder" note="CUT 2: 手元実演（動画編集に必要なOSとソフト要件 の確認動作）"/>
+            <text_overlay>
+              <content>動画編集に必要なOSとソフト要件 — 動画編集ソフトの公式サイトでは、対応OSと最低スペックを確認できます。Blackmagic DesignのDaVinci Resolveについては、Windows 10 Creators Update</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut3" track="video_main" start="10500000" duration="3500000">
+            <source type="placeholder" note="CUT 3: 手元実演（中古PCで動画編集に使う場合 の確認動作）"/>
+            <text_overlay>
+              <content>中古PCで動画編集に使う場合 — 中古PCを動画編集に使う場合も、OSのサポート終了とソフト要件の両方を確認します。購入前に互換性を確認し、保証と返品条件をセットで確認します。</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut4" track="video_main" start="14000000" duration="3500000">
+            <source type="placeholder" note="CUT 4: 比較スライド（Before/After または ✓/✗）"/>
+            <text_overlay>
+              <content>PC・機器 選びで見落としがちな「サポート」の確認</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cta" track="video_main" start="17500000" duration="3500000">
+            <source type="placeholder" note="CTA: 記事サムネイル or /links/ 画面録画"/>
+            <text_overlay>
+              <content>「詳細はプロフィールのリンクから／ブログで全手順公開中」</content>
+              <font>Noto Sans JP Bold</font>
+              <size>52</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>zoom_in</animation_in>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+            <cta_button>
+              <text>プロフィールリンク 👉 詳細チェック</text>
+              <background>#a855f7</background>
+              <text_color>#FFFFFF</text_color>
+              <position>bottom_center</position>
+              <margin_bottom>200</margin_bottom>
+            </cta_button>
+          </clip>
+        </clips>
+      </track>
+      
+      <track id="video_broll" type="video" enabled="true">
+        <clips>
+          <!-- B-roll clips go here (generated from shotlist) -->
+        </clips>
+      </track>
+    </video_tracks>
+    
+    <audio_tracks>
+      <track id="audio_voice" type="audio" enabled="true">
+        <clips>
+          <!-- Voiceover clips - record separately and import -->
+        </clips>
+      </track>
+      <track id="audio_bgm" type="audio" enabled="true" volume="0.15">
+        <clips>
+          <clip id="bgm_main" start="0" duration="21000000">
+            <source type="file" path="assets/bgm/lofi_short.mp3" note="Low volume Lo-fi, voice priority"/>
+          </clip>
+        </clips>
+      </track>
+      <track id="audio_sfx" type="audio" enabled="true">
+        <clips>
+          <!-- Sound effects for transitions -->
+        </clips>
+      </track>
+    </audio_tracks>
+  </tracks>
+  
+  <effects>
+    <transition id="trans_default" type="cross_dissolve" duration="300000"/>
+    <color_grading preset="clean_natural" intensity="0.8"/>
+  </effects>
+  
+  <export_settings>
+    <format>mp4</format>
+    <codec>h264</codec>
+    <bitrate>8000000</bitrate>
+    <fps>30</fps>
+    <resolution>1080x1920</resolution>
+  </export_settings>
+</project>

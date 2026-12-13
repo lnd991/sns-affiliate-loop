@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用のWebカメラを選ぶチェックリスト"
 description: "オンライン会議用のWebカメラを選ぶために、使う場面、画質と明るさ、音、取り付け、背景と光、プライバシーの工夫、接続方法、試し方、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-home-office-webcam-selection-checklist
 
 
 

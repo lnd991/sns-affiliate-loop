@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: scissors-checklist
 image: /assets/img/post-291.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%95%E3%81%BF&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

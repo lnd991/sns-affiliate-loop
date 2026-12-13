@@ -4,6 +4,7 @@ title: "AIで在宅ワークの停電に備えるチェックリスト"
 description: "停電しても在宅ワークを続けられるように、作業の優先順位、バッテリー、通信、データ、医療や冷蔵の心配、明かり、家族の連絡、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-remote-work-power-outage-preparation-checklist
 
 
 

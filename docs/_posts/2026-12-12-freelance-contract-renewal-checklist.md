@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-650.svg
 translation_key: freelance-contract-renewal-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 契約の更新は、前回の契約をそのまま延長する手続きではありません。仕事の中身は開始時と比べて増えたり変わったりしていることが多く、単価や範囲が実態と合わないまま次期に入ると、あとから調整が難しくなります。更新の前に、旧契約・今の作業内容・最近の請求書を並べ、差分を見つける時間を取ります。契約全体の確認は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、控えの扱いは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、支払遅れが起きたときは[入金督促の前確認](/sns-affiliate-loop/2026/12/12/payment-reminder-checklist/)も参考にしてください。
@@ -48,6 +51,8 @@ translation_key: freelance-contract-renewal-checklist
 - 更新前に、契約期間と更新条件、単価、業務範囲の変化、変更の書面化、控えの保管、相談先の6項目を確認する
 - 業務の追加や範囲の変化は事実として書き出し、見積りと承認を得てから着手し、メールで記録を残す
 - 更新後は新しい契約書と旧版の差分をまとめ、請求書・入金と突き合わせ、次の更新日を登録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

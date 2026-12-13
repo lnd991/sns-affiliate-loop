@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用のキーボードとマウスを選ぶチェッ�
 description: "長時間の在宅ワークに向くキーボードとマウスを選ぶために、手の大きさと姿勢、キーの配列、打鍵感、静音、接続方式、マウスの形とボタン、机との組み合わせ、試し方、予算、AIに頼めることをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-home-office-keyboard-mouse-checklist
 
 
 

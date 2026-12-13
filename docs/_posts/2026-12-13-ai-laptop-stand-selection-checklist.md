@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用のノートPCスタンドを選ぶチェック�
 description: "ノートパソコンの画面を目に合わせるスタンドを選ぶために、パソコンの大きさ、高さ、角度、安定性、キーボードとの組み合わせ、放熱、持ち運び、価格、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-laptop-stand-selection-checklist
 
 
 

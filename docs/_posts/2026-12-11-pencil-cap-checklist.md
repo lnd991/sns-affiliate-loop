@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: pencil-cap-checklist
 image: /assets/img/post-390.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%89%9B%E7%AD%86%E3%82%AD%E3%83%A3%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

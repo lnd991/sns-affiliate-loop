@@ -4,6 +4,7 @@ title: "AIで在宅ワークの睡眠を整えるチェックリスト"
 description: "在宅ワークで睡眠のリズムを保つために、寝る時間と起きる時間、仕事の終わり、昼寝、画面と光、食事とカフェイン、寝室、記録、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-remote-work-sleep-routine-checklist
 
 
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-589.svg
 translation_key: client-contract-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 契約は、仕事の範囲とお金の条件を後から確認できる形にしておく取り決めです。見積書や口頭の依頼、チャットのやり取りだけで始めると、納品後に「これは含まれていたのか」で意見が食い違うことがあります。契約書の署名と控えの確認は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、着手後の追加依頼は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、報酬から源泉徴収される場合の扱いは[フリーランス・副業の源泉徴収](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: client-contract-checklist
 - 業務範囲、納期、報酬と支払条件、著作権、変更の扱い、費用の6項目を書面で確認する
 - 決まっていない項目は着手前に質問し、合意内容を一つの文書に残す
 - 契約後は控えと変更記録を保管し、請求書と入金を突き合わせる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -4,6 +4,7 @@ title: "ai-sole-proprietor-business-succession-checklist"
 description: "個人事業を続ける人・たたむ人に引き継ぐために、誰に承継するか、事業の棚卸し、顧客と契約、負債と保証、許認可、財産と知的財産、税と相続、専門家への相談、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-14 00:00:00 +0900
+translation_key: ai-sole-proprietor-business-succession-checklist
 
 
 

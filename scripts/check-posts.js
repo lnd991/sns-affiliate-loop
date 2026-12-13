@@ -208,6 +208,34 @@ for (const name of files) {
       fail(name, `reference line lacks a checked date: ${urls[0] || line.slice(0, 60)}`);
     }
   }
+
+  // UTM campaign validation: if utm_campaign is set, it should match the article slug
+  const utmCampaign = field('utm_campaign');
+  if (utmCampaign) {
+    const expectedSlug = name.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.md$/, '');
+    if (utmCampaign !== expectedSlug) {
+      fail(name, `utm_campaign "${utmCampaign}" does not match article slug "${expectedSlug}"`);
+    }
+  }
+
+  // SNS link validation: if sns_links is present, validate structure
+  const snsLinks = field('sns_links');
+  if (snsLinks) {
+    try {
+      const parsed = JSON.parse(snsLinks);
+      const validPlatforms = ['youtube', 'tiktok', 'instagram'];
+      for (const platform of validPlatforms) {
+        if (parsed[platform] && typeof parsed[platform] !== 'string') {
+          fail(name, `sns_links.${platform} must be a string URL`);
+        }
+        if (parsed[platform] && !/^https?:\/\//.test(parsed[platform])) {
+          fail(name, `sns_links.${platform} must be a valid URL`);
+        }
+      }
+    } catch (e) {
+      fail(name, `sns_links is not valid JSON: ${e.message}`);
+    }
+  }
 }
 
 const summary = `Checked ${files.length} posts, ${categories.size} categories.`;

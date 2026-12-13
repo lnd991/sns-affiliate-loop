@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="3.0" app="CapCut" platform="desktop">
+  <metadata>
+    <name>ai-copyright-work-checklist_short</name>
+    <duration>21000000</duration>
+    <fps>30</fps>
+    <width>1080</width>
+    <height>1920</height>
+    <aspect_ratio>9:16</aspect_ratio>
+    <category_color>#06b6d4</category_color>
+    <created>2026-12-13T20:07:00.023Z</created>
+  </metadata>
+  <tracks>
+    <video_tracks>
+      <track id="video_main" type="video" enabled="true">
+        <clips>
+          <clip id="clip_hook" track="video_main" start="0" duration="3500000">
+            <source type="placeholder" note="HOOK: デスク全景 → 手元クローズアップ（チェックリストを指差す）"/>
+            <text_overlay>
+              <content>🤖 生成AIを使った仕事の著作権チェックリスト — 失敗しない AI活用 の判断軸を 30 秒で</content>
+              <font>Noto Sans JP Bold</font>
+              <size>64</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>fade_in</animation_in>
+              <animation_out>fade_out</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#06b6d4</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut1" track="video_main" start="3500000" duration="3500000">
+            <source type="placeholder" note="CUT 1: 手元実演（イントロ の確認動作）"/>
+            <text_overlay>
+              <content>イントロ — 生成AIで作った文章や画像を仕事で使うときは、著作権の確認が必要です。文化庁は2024年3月に「AIと著作権に関する考え方について」を取りまとめ、2024年7月にはチェックリスト＆ガイダンスを公表して</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#06b6d4</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut2" track="video_main" start="7000000" duration="3500000">
+            <source type="placeholder" note="CUT 2: 手元実演（1. 入力と出力を分けて考える の確認動作）"/>
+            <text_overlay>
+              <content>1. 入力と出力を分けて考える — 入力: AIに読み込ませる文章・画像・データ / 出力: AIが生成した文章・画像・音声</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#06b6d4</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut3" track="video_main" start="10500000" duration="3500000">
+            <source type="placeholder" note="CUT 3: 手元実演（2. 入力する素材の権利を確認する の確認動作）"/>
+            <text_overlay>
+              <content>2. 入力する素材の権利を確認する — 他人の著作物をアップロードしてよいか、AIサービスの利用規約と業務契約を確認する / 取引先から預かった資料を外部サービスに送ってよいか、契約書で確認する</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#06b6d4</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut4" track="video_main" start="14000000" duration="3500000">
+            <source type="placeholder" note="CUT 4: 比較スライド（Before/After または ✓/✗）"/>
+            <text_overlay>
+              <content>AI活用 選びで見落としがちな「サポート」の確認</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#06b6d4</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cta" track="video_main" start="17500000" duration="3500000">
+            <source type="placeholder" note="CTA: 記事サムネイル or /links/ 画面録画"/>
+            <text_overlay>
+              <content>「詳細はプロフィールのリンクから／ブログで全手順公開中」</content>
+              <font>Noto Sans JP Bold</font>
+              <size>52</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>zoom_in</animation_in>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#06b6d4</color>
+            </color_bar>
+            <cta_button>
+              <text>プロフィールリンク 👉 詳細チェック</text>
+              <background>#06b6d4</background>
+              <text_color>#FFFFFF</text_color>
+              <position>bottom_center</position>
+              <margin_bottom>200</margin_bottom>
+            </cta_button>
+          </clip>
+        </clips>
+      </track>
+      
+      <track id="video_broll" type="video" enabled="true">
+        <clips>
+          <!-- B-roll clips go here (generated from shotlist) -->
+        </clips>
+      </track>
+    </video_tracks>
+    
+    <audio_tracks>
+      <track id="audio_voice" type="audio" enabled="true">
+        <clips>
+          <!-- Voiceover clips - record separately and import -->
+        </clips>
+      </track>
+      <track id="audio_bgm" type="audio" enabled="true" volume="0.15">
+        <clips>
+          <clip id="bgm_main" start="0" duration="21000000">
+            <source type="file" path="assets/bgm/lofi_short.mp3" note="Low volume Lo-fi, voice priority"/>
+          </clip>
+        </clips>
+      </track>
+      <track id="audio_sfx" type="audio" enabled="true">
+        <clips>
+          <!-- Sound effects for transitions -->
+        </clips>
+      </track>
+    </audio_tracks>
+  </tracks>
+  
+  <effects>
+    <transition id="trans_default" type="cross_dissolve" duration="300000"/>
+    <color_grading preset="clean_natural" intensity="0.8"/>
+  </effects>
+  
+  <export_settings>
+    <format>mp4</format>
+    <codec>h264</codec>
+    <bitrate>8000000</bitrate>
+    <fps>30</fps>
+    <resolution>1080x1920</resolution>
+  </export_settings>
+</project>

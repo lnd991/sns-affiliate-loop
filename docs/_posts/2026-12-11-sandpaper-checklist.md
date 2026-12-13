@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-382.svg
 translation_key: sandpaper-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%B4%99%E3%82%84%E3%81%99%E3%82%8A&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0DZVG6C8G/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

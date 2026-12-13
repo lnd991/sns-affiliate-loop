@@ -4,6 +4,7 @@ title: "AIでフリーランスの消費税の課税事業者を確認するチ�
 description: "消費税の扱いを整理するために、売上と経費の集計、免税事業者か課税事業者か、インボイスの登録、簡易課税、申告と納付の期限、記録、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-freelance-consumption-tax-registration-checklist
 
 
 

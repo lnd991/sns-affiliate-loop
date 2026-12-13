@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: pen-case-checklist
 image: /assets/img/post-281.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9A%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

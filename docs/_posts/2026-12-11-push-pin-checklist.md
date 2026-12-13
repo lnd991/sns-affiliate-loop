@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-309.svg
 translation_key: push-pin-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8A%BC%E3%81%97%E3%83%94%E3%83%B3&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

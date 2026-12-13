@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: flash-card-checklist
 image: /assets/img/post-274.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9A%97%E8%A8%98%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

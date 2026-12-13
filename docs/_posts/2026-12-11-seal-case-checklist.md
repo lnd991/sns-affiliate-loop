@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-299.svg
 translation_key: seal-case-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%B0%E9%91%91%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -30,7 +30,7 @@ permalink: /es/
   <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% include hreflang-home.html %}
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261214">
   {% include language-head.html %}
   {% include analytics.html %}
     <script type="application/ld+json">
@@ -66,9 +66,9 @@ permalink: /es/
       <nav>
         <a href="{{ '/es/search.html' | relative_url }}">Buscar artículos</a>
         <a href="{{ '/es/privacy.html' | relative_url }}">Política de privacidad</a>
-        <a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a>
-        <a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a>
-        <a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a>
+        {% include lang-switch.html %}
+        
+        
       </nav>
     </div>
   </header>

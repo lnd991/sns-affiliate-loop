@@ -4,6 +4,7 @@ title: "AIでフリーランスの年金と健康保険を整理するチェッ�
 description: "フリーランスの社会保険を整理するために、今の加入状況、国民年金、国民健康保険、任意継続、保険料の免除・納付猶予、確定申告との関係、引っ越し、記録、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-freelance-pension-health-insurance-checklist
 
 
 

@@ -1977,3 +1977,135 @@
   - Amazon ノートPCバッグ（bagasin 耐衝撃 PCケース 15-16インチ）: https://www.amazon.co.jp/dp/B0BLNHG168/?tag=loopbg-22
   - Amazon ノートPC（整備済み品 ノートPC LIFEBOOK U9310）: https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22
 - **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。
+
+## 2026-12-14 Amazonリンクを商品ページ（ASIN）へ変換
+
+- **商品ページの広告リンク（検索一覧ページから置換。tag=loopbg-22 付き）**:
+  - Amazon 単語カード（コクヨ 単語カード カードリングとじ 85枚）: https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22
+  - Amazon インデックス（3M ポストイット インデックスシール）: https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22
+  - Amazon ラップクーラー（ノートPC冷却パッド 6ファン 高さ調整）: https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22
+  - Amazon ノートPCロック（サンワダイレクト セキュリティワイヤー ダイヤル錠）: https://www.amazon.co.jp/dp/B0042IQRD0/?tag=loopbg-22
+  - Amazon レターケース（アステージ レターケース M5 ブラック）: https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22
+  - Amazon レターファイル（コクヨ レターファイル A4縦 12mm 5冊）: https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22
+  - Amazon レターオープナー（ミドリ マグネットレターカッター）: https://www.amazon.co.jp/dp/B0CY22P5PH/?tag=loopbg-22
+  - Amazon ルーズリーフ（コクヨ ルーズリーフ B5 100枚×3）: https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22
+  - Amazon マグネット（マグネットフック 4個セット ステンレス）: https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22
+  - Amazon マグネットボード（マグネットボード 壁掛け 強力磁石）: https://www.amazon.co.jp/dp/B0G1Z6H4X5/?tag=loopbg-22
+  - Amazon マグネットクリップ（マグネット ケーブルクリップ）: https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22
+  - Amazon 養生テープ（APMジャパン 養生テープ 50mm×25m）: https://www.amazon.co.jp/dp/B0F7XHCLX9/?tag=loopbg-22
+  - Amazon マスキングテープ（3M スコッチ マスキングテープ 30mm 4巻）: https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22
+  - Amazon シャープペンシル（ぺんてる シャープペン スマッシュ 0.5mm）: https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22
+  - Amazon メモスタンド（fogman メモクリップ カードスタンド 木製）: https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22
+  - Amazon モバイルバッテリー（モバイルバッテリー 20000mAh 22.5W）: https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22
+  - Amazon モバイルWi-Fiルーター（リチャージWiFi ポケットWiFi 100GB）: https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22
+  - Amazon マウスバンジー（Pulsar マイクロバンジーES マウスバンジー）: https://www.amazon.co.jp/dp/B0C81FSVCC/?tag=loopbg-22
+  - Amazon マウス（エレコム ワイヤレスマウス 5ボタン）: https://www.amazon.co.jp/dp/B088P8QYWN/?tag=loopbg-22
+  - Amazon 名札立て（ポップスタンド カード立て L型 アクリル）: https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22
+  - Amazon ノート（Dingbats 罫線入りノート A5+ ハードカバー）: https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22
+  - Amazon ノートカバー（コクヨ ノートカバー システミック B5）: https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22
+  - Amazon 油性マーカー（Amazonベーシック 油性マーカー 24本）: https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22
+  - Amazon コンセントカバー（コンセントカバー 24個入 ロック機能）: https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22
+  - Amazon ページマーカー（ブックマーカー ステンレス 30個）: https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22
+  - Amazon ゼムクリップ（Amazonベーシック ゼムクリップ 1000個）: https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22
+  - Amazon 裁断機（裁断機 ペーパーカッター A4対応）: https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22
+  - Amazon 文鎮（呉竹 書道用 文鎮 2本組）: https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22
+  - Amazon PCマイク（エレコム USBスタンドマイク HS-MC0）: https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22
+  - Amazon ペンケース（ARASAWA ペンケース 大容量）: https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22
+  - Amazon ペン立て（Amazonベーシック ペン立て ワイヤーメッシュ）: https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22
+  - Amazon ペンポット（FRETONBA 回転ペン立て 大容量）: https://www.amazon.co.jp/dp/B0BZTXF2FH/?tag=loopbg-22
+  - Amazon 鉛筆キャップ（クツワ STAD 鉛筆キャップ）: https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22
+  - Amazon 鉛筆（トンボ鉛筆 ippo! 2B 1ダース）: https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22
+  - Amazon 鉛筆ホルダー（鉛筆延長ホルダー 6本セット）: https://www.amazon.co.jp/dp/B0CP356YJ1/?tag=loopbg-22
+- **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。
+
+## 2026-12-14 Amazonリンクを商品ページ（ASIN）へ変換
+
+- **商品ページの広告リンク（検索一覧ページから置換。tag=loopbg-22 付き）**:
+  - Amazon のり（トンボ鉛筆 スティックのり 消えいろピット）: https://www.amazon.co.jp/dp/B0GYB96D9J/?tag=loopbg-22
+  - Amazon 議事録（WEMATE 会議ノート 議事録 B5 200ページ）: https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22
+  - Amazon 案内状（ペーパーエントランス 挨拶状・案内状 ハガキ 50枚）: https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22
+  - Amazon 鉛筆削り（カール事務器 手動鉛筆削り CMS-300-B）: https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22
+  - Amazon パイプ式ファイル（コクヨ チューブファイル K2 A4 500枚）: https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22
+  - Amazon スケジュール帳（Study+Diary 2027 勉強手帳）: https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22
+  - Amazon ポケットファイル（プラス ポケットリフィール A4 100枚）: https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22
+  - Amazon モバイルディスプレイ（KEEPTIME モバイルモニター 15.6インチ）: https://www.amazon.co.jp/dp/B0D1K8H4F5/?tag=loopbg-22
+  - Amazon ポータブル電源（Jackery ポータブル電源 1000 New V2）: https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22
+  - Amazon 電源タップ（エレコム 電源タップ 6個口 3m 雷ガード）: https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22
+  - Amazon プロジェクトファイル（FRETONBA ドキュメントファイル 13ポケット）: https://www.amazon.co.jp/dp/B0DK1JH7NL/?tag=loopbg-22
+  - Amazon 分度器（クツワ STAD 算数分度器）: https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22
+  - Amazon 押しピン（Amazonベーシック 押しピン 200ピース）: https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22
+  - Amazon 領収書ファイル（キングジム 領収書ファイル 48ポケット）: https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22
+  - Amazon 赤シート（ゼブラ 暗記用チェックシート 赤）: https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22
+  - Amazon 履歴書（日本法令 履歴書 厚生労働省様式準拠）: https://www.amazon.co.jp/dp/B0C7T5LF48/?tag=loopbg-22
+  - Amazon リングファイル（コクヨ リングファイル 2穴 A4 180枚）: https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22
+  - Amazon リングノート（コクヨ ソフトリングノート B5 5冊）: https://www.amazon.co.jp/dp/B0C32G33NM/?tag=loopbg-22
+  - Amazon 輪ゴム（オーバンド 輪ゴム #16 100g箱）: https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22
+  - Amazon ゴム印（はんこ祭り ゴム印 4行横書き）: https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22
+  - Amazon 定規（方眼入30cm定規 ステンレスエッジ付）: https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22
+  - Amazon 安全ピン（安全ピン 大・小 各12個入り）: https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22
+  - Amazon 紙やすり（紙やすり 40枚10種類 120〜3000番）: https://www.amazon.co.jp/dp/B0DZVG6C8G/?tag=loopbg-22
+  - Amazon はさみ（プラス フィットカットカーブ はさみ）: https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22
+  - Amazon 画面保護フィルム（iPhone 17 ガラスフィルム 2枚セット）: https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22
+  - Amazon SDカードリーダー（Acer SDカードリーダー 2-in-1 Type-C/USB3.0）: https://www.amazon.co.jp/dp/B0DZHB3897/?tag=loopbg-22
+  - Amazon 印鑑ケース（印鑑ケース 実印 13.5/15mm 朱肉付き）: https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22
+  - Amazon 印泥（日光印 印泥 40号 黄口）: https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22
+  - Amazon 押印マット（コクヨ 捺印マット 携帯用 IP-900N）: https://www.amazon.co.jp/dp/B0012RAGBI/?tag=loopbg-22
+  - Amazon シュレッダー（アイリスオーヤマ 家庭用シュレッダー クロスカット）: https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22
+  - Amazon スマホ用ジンバル（DJI Osmo Mobile 7P スマホジンバル）: https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22
+  - Amazon スマホ三脚（MACOO 自撮り棒 四脚モデル 103cm）: https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22
+  - Amazon スマートウォッチ（スマートウォッチ Bluetooth通話対応）: https://www.amazon.co.jp/dp/B0HNN8LBQJ/?tag=loopbg-22
+  - Amazon 吸音パネル（不二貿易 吸音ウォールパネル 木目調）: https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22
+  - Amazon スタンプ台（シャチハタ スタンプ台 中形 黒）: https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22
+  - Amazon ホッチキス針（マックス ホッチキス針 No.10-1M 20箱）: https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22
+- **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチAC（楽天8・Amazon7）: 楽天市場 8 / Amazon 7）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - 楽天市場 デスクライト検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-desk-monitor-riser-desk-lamp-checklist`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-client-contract-checklist`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-client-retainer-checklist`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-contract-renewal-checklist`
+  - 楽天市場 請求書用紙検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-invoice-software-checklist`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-scope-change-checklist`
+  - 楽天市場 電卓検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-13-invoice-rounding-tax-checklist`
+  - 楽天市場 ウェブカメラスタンド検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-desk-monitor-riser-webcam-stand-checklist`
+  - Amazon B0BFDJXBFC（商品ページ）: https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22 → `2026-12-12-desk-monitor-riser-microphone-stand-checklist`
+  - Amazon B086QTS5YM（商品ページ）: https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22 → `2026-12-12-password-manager-mfa-checklist`
+  - Amazon B0CDWRJ32Q（商品ページ）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22 → `2026-12-12-router-bandwidth-monitor-checklist`
+  - Amazon B0CDWRJ32Q（商品ページ）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22 → `2026-12-12-router-ipv6-flow-label-checklist`
+  - Amazon B0CDWRJ32Q（商品ページ）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22 → `2026-12-12-wifi-password-change-checklist`
+  - Amazon B0CDWRJ32Q（商品ページ）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22 → `2026-12-12-wifi-security-audit-checklist`
+  - Amazon B0HK11N44R（商品ページ）: https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22 → `2026-12-13-ai-workation-travel-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-14 SNS(X)掲載の規約確認（アフィリエイトリンクのSNS掲載可否）
+
+SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラムのSNS掲載可否を公式情報で確認した。確認日: 2026-12-14。
+
+- **A8.net（2026-09-01付公式発表以降の現行ルール）**: X・Threadsへの広告掲載に**対応済み**。掲載許可SNS: Instagram / YouTube / TikTok / X / Threads / Pinterest / note。掲載条件:
+  1. 掲載するXアカウントをA8.netに主サイトまたは副サイトとして**事前登録**する（未登録のまま貼ると規約違反の可能性）
+  2. ブログ用のHTML広告コードからURLを抜き出すのではなく、広告リンク作成画面の「**SNS・note用**」タブから発行したリンクをそのまま使う
+  3. プログラムごとにSNS掲載の可否・条件が異なるため、個別にプログラム詳細を確認する（現行の13プログラムは全部がSNS掲載可とは限らない）
+  4. 投稿の**冒頭**に「#PR」「広告」等の表記（文末のハッシュタグ埋め込みは不可）
+  5. Xの**有料パートナーシップ（Paid Partnership）表示**を有効にする（コンテンツ開示設定）
+  6. 投稿後、個別ポストのURLを管理画面「広告掲載URL管理」に提出する
+  7. 鍵付き・非公開アカウントは不可（公開アカウントのみ）。DM・他人の返信欄への掲載も不可
+  8. SNS・note用リンクはレポートにインプレッション数が反映されない
+- **楽天アフィリエイト**: Xは「**認定SNS**」（Instagram / X / YouTube / 楽天ROOM / TikTok / Pinterest / Lemon8 / Facebook / Threads / moflog）であり、公開投稿への掲載は可能。条件:
+  1. リンクは楽天の公式リンク作成画面（商品リンク・ショップリンク）から発行する。公式が提供する短縮URL機能以外の短縮サービス（bit.ly等）の使用はリンク改変として禁止
+  2. DM・メール・LINE等、特定者のみ閲覧可能なツールへのリンク送信は禁止。他人の投稿への返信・コメント欄への掲載も禁止
+  3. 認定SNS以外への掲載は禁止（アフィリエイトリンクを掲載したメディアのURLも含む）
+  4. プロフィール用リンクまとめツール（lit.link / linktree等）の利用は可能と明記。Notionリンク集ページの扱いは明示されていないが同種のツールに相当。不安があれば楽天への事前確認を推奨
+- **Amazonアソシエイト**: Xへの掲載は可能だが条件が最も厳しい:
+  1. Xアカウントをアソシエイト・セントラル「アカウントの管理 → ウェブサイトとモバイルアプリの変更」に**事前登録**する（未登録アカウントでの掲載は規約違反）
+  2. リンクは公式ツール（アソシエイト・ツールバーSiteStripe、Amazonショッピングアプリの共有、公式短縮URL amzn.to）で発行したもののみ使用。ブラウザURL欄からコピーしたURLや、ブログ用に発行したリンクの転用は不可
+  3. Xプロフィール欄に「Amazon.co.jpアソシエイト」等の参加表明を記載する（Amazonサポート回答による）
+  4. 投稿冒頭に #ad / #PR 等の表記＋Xの有料パートナーシップ表示（両方）
+  5. 他人の投稿への返信欄への掲載は不可（登録URL以外での利用になるため）
+- **当面の運用方針（このプロジェクト）**:
+  - SNS投稿は**ブログ記事URLの共有**を基本とする（記事自体は当サイト＝各プログラムに登録済みの媒体。投稿自体にアフィリエイトリンクを直接貼らない限り上記の事前登録要件には抵触しない想定。ただしA8については慎重を期すためXアカウントの副サイト登録を推奨）
+  - アフィリエイトリンクをSNSに直接貼る場合は、上記の事前登録（A8: 副サイト登録 / Amazon: Xアカウント登録＋プロフィール表記 / 楽天: 公式リンク発行）を完了してから行う
+  - すべてのアフィリエイト投稿で #PR 冒頭表記＋X有料パートナーシップ表示を使う
+  - A8プログラムのSNS掲載可否は、個別に貼る前に各プログラム詳細ページで確認する
+- **要ユーザー操作（管理画面ログインが必要）**: A8.netでのXアカウント（@LndStickam）副サイト登録、AmazonアソシエイトへのXアカウントURL追加とプロフィール表記の反映

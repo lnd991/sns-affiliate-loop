@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: pencil-sharpener-checklist
 image: /assets/img/post-317.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%89%9B%E7%AD%86%E5%89%8A%E3%82%8A&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

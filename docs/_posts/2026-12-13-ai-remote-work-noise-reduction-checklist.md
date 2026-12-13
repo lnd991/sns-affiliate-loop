@@ -4,6 +4,7 @@ title: "AIで在宅ワークの騒音を減らすチェックリスト"
 description: "在宅ワーク中の音の悩みを減らすために、音の種類を記録する、近所の音、家族の音、家電の音、会議中の音、耳を守る、防音の工夫、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-remote-work-noise-reduction-checklist
 
 
 

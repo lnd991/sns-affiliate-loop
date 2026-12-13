@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1056.svg
 translation_key: router-ipv6-flow-label-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6のヘッダーには「フローラベル」という20ビットの欄があります。名前だけを見ると設定が必要そうに感じますが、通常の自宅利用では0のままで問題ありません。ここでは、役割の確認から変更の判断、戻し方までを整理します。設定画面を触る前に[Wi-FiのQoS（優先設定）を導入する前の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)と[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を読み、IPv6全体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で見直しておくと、変更する範囲を絞れます。
@@ -46,6 +49,8 @@ Linuxで試す場合は、フローラベルの自動付与に関するsysctl（
 - フローラベルは同じフローを示す目印で、0は「なし」を意味する。通常の自宅利用では0のままで問題ない
 - QoSの優先度は主にDSCPやルーター側の分類で決まり、フローラベルを変えても優先されるとは限らない
 - 変えるなら目的を一つに絞り、元の値と戻し方を記録し、tcpdumpと速度・遅延の測定で前後を比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
