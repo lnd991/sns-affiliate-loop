@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1414.svg
 translation_key: ai-invoice-creation-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%2520%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -96,6 +99,8 @@ translation_key: ai-invoice-creation-checklist
 - 金額と税は表計算で検算する
 - 登録番号・電子保存・税の判断は公式情報と専門家に確認する
 - 送付・入金・保存の記録を残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

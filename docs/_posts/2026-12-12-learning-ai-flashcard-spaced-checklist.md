@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50064-learning-ai-flashcard-spaced-checklist.svg
 translation_key: learning-ai-flashcard-spaced-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは、教材を渡すだけでフラッシュカードを大量に作り、復習の間隔まで提案してくれます。ただし、提案された間隔はあなたの正答率を見たものではなく、一般的な目安にすぎません。間隔反復の基本は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)に、復習スケジュールの組み方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)にまとめています。AI学習アシスタントとの付き合い方の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ AIは「このカードは3日後、あちらは1週間後」と、それらし�
 - 間隔・難易度の調整・1問1概念・試験期限・丸投げしない・見直しの6点を始める前に決める
 - 1枚に問いは1つだけ載せ、複数答えさせそうなカードは分割する
 - AIの間隔の提案は出発点にし、自分の正答率で調整し、週に一度見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9078.svg
 translation_key: ai-prompt-library-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%25A2%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -97,6 +100,8 @@ translation_key: ai-prompt-library-checklist
 - 禁止事項と出力の形式を書く
 - 版と共有範囲を管理する
 - 個人情報を例に入れず、定期的に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
