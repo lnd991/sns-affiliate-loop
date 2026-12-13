@@ -1,0 +1,173 @@
+{% assign page_lang = page.lang | default: site.lang | default: "ja" %}
+{% assign ui = site.data.ui[page_lang] | default: site.data.ui.ja %}
+{% assign page_locale = "ja_JP" %}{% assign page_dir = "ltr" %}{% assign reading_chars = 500 %}
+{% for loc in site.data.locales %}{% if loc.code == page_lang %}{% assign page_locale = loc.og_locale %}{% assign page_dir = loc.dir %}{% if loc.reading_chars_per_minute %}{% assign reading_chars = loc.reading_chars_per_minute %}{% endif %}{% endif %}{% endfor %}
+{% if page_lang == "ja" %}{% assign lang_prefix = "" %}{% else %}{% assign lang_prefix = page_lang | downcase | prepend: "/" %}{% endif %}
+<!DOCTYPE html>
+<html lang="{{ page_lang }}" dir="{{ page_dir }}">
+<head>
+  {% assign site_description = site.data.editorial.description | default: site.description %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>{{ page.title }} | {{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site_description | escape }}">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{ page_locale }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:description" content="{{ page.description | default: site_description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }} - {{ page.title }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title }}">
+  <meta name="twitter:description" content="{{ page.description | default: site_description | escape }}">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% include hreflang-home.html %}
+  {% include language-head.html %}
+  {% include analytics.html %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": {{ page.title | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "description": {{ page.description | default: site_description | jsonify }},
+    "inLanguage": {{ page_locale | replace: "_", "-" | jsonify }}
+  }
+  </script>
+</head>
+<body>
+  {% assign ja_posts = site.posts | where: "lang", "ja" %}
+  {% assign cat_key = page.category | default: page.title %}
+  {% assign cat_posts = ja_posts | where: "category", cat_key %}
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav>
+        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
+        <a href="{{ site.baseurl }}/privacy.html">プライバシー</a>
+        <a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="hero fade-in">
+      <h1>{{ page.title }}</h1>
+      <p>{{ page.description | default: "カテゴリ「{{ page.title }}」の記事一覧です。" }}</p>
+      <div class="site-stats" aria-label="カテゴリ状況">
+        <div><strong>{{ cat_posts | size }}</strong><span>記事</span></div>
+        <div><strong>{{ site.data.editorial.categories | size }}</strong><span>カテゴリ</span></div>
+      </div>
+    </div>
+
+    <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
+      <a href="{{ '/search.html' | relative_url }}">すべて <span>{{ ja_posts | size }}</span></a>
+      {% for category in site.data.editorial.categories %}
+      {% unless category.legacy %}
+      {% assign cat_count = ja_posts | where: "category", category.key | size %}
+      <a class="category-{{ category.key }} {% if category.key == cat_key %}active{% endif %}" href="{{ '/search.html' | relative_url }}?category={{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></a>
+      {% endunless %}
+      {% endfor %}
+    </nav>
+
+    <ul class="post-list fade-in" id="category-posts">
+      {% if paginator.page == 1 or paginator.page == nil %}
+      {% for post in cat_posts limit:12 %}
+      {% include post-card.html post=post %}
+      {% endfor %}
+      {% else %}
+      {% for post in paginator.posts %}
+      {% if post.lang != 'ja' %}{% continue %}{% endif %}
+      {% if post.category != cat_key %}{% continue %}{% endif %}
+      {% include post-card.html post=post %}
+      {% endfor %}
+      {% endif %}
+
+      <!-- A8広告は記事一覧の外側に「広告」ラベル付きで表示する。追加・変更時は ADS.md を更新する。 -->
+    </ul>
+
+    {% assign ad_variant = paginator.page | modulo: 7 %}
+    <aside class="inline-sponsor" aria-label="広告">
+      <span class="sponsor-kicker">広告</span>
+      {% case ad_variant %}
+        {% when 1 %}{% include sponsor-unit.html variant="dx" %}
+        {% when 2 %}{% include sponsor-unit.html variant="fhv" %}
+        {% when 3 %}{% include sponsor-unit.html variant="fg2" %}
+        {% when 4 %}{% include sponsor-unit.html variant="el4" %}
+        {% when 5 %}{% include sponsor-unit.html variant="ex" %}
+        {% when 6 %}{% include sponsor-unit.html variant="bizair300" %}
+        {% else %}{% include sponsor-unit.html variant="easyfactor300" %}
+      {% endcase %}
+    </aside>
+
+    {% if paginator.total_pages > 1 %}
+    <nav class="pagination" aria-label="記事ページ">
+      {% if paginator.previous_page %}
+      <a class="pagination-prev" href="{{ paginator.previous_page_path | relative_url }}" rel="prev">← 前のページ</a>
+      {% else %}
+      <span class="pagination-disabled">← 前のページ</span>
+      {% endif %}
+      <span class="pagination-pages">
+        {% assign total_pages = paginator.total_pages %}
+        {% assign current_page = paginator.page %}
+        {% assign window_start = current_page | minus: 2 %}
+        {% if window_start < 1 %}{% assign window_start = 1 %}{% endif %}
+        {% assign window_end = current_page | plus: 2 %}
+        {% if window_end > total_pages %}{% assign window_end = total_pages %}{% endif %}
+        {% if window_start > 1 %}
+        <a class="page-num" href="{{ site.baseurl }}/categories/{{ cat_key }}/">1</a>
+        {% if window_start > 2 %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
+        {% endif %}
+        {% for page_num in (window_start..window_end) %}
+        {% if page_num == current_page %}
+        <span class="page-num current" aria-current="page">{{ page_num }}</span>
+        {% elsif page_num == 1 %}
+        <a class="page-num" href="{{ site.baseurl }}/categories/{{ cat_key }}/">{{ page_num }}</a>
+        {% else %}
+        <a class="page-num" href="{{ site.baseurl }}/categories/{{ cat_key }}/page{{ page_num }}/">{{ page_num }}</a>
+        {% endif %}
+        {% endfor %}
+        {% if window_end < total_pages %}
+        {% assign last_page_gap_check = total_pages | minus: 1 %}
+        {% if window_end < last_page_gap_check %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
+        <a class="page-num" href="{{ site.baseurl }}/categories/{{ cat_key }}/page{{ total_pages }}/">{{ total_pages }}</a>
+        {% endif %}
+      </span>
+      {% if paginator.next_page %}
+      <a class="pagination-next" href="{{ paginator.next_page_path | relative_url }}" rel="next">次のページ →</a>
+      {% else %}
+      <span class="pagination-disabled">次のページ →</span>
+      {% endif %}
+    </nav>
+    {% endif %}
+
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
+        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
+        <a href="{{ '/about.html' | relative_url }}">運営者情報</a>
+        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

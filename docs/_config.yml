@@ -11,6 +11,17 @@ permalink: /:year/:month/:day/:title/
 plugins:
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-archives
+
+jekyll-archives:
+  enabled:
+    - categories
+  layout: category
+  permalinks:
+    category: /categories/:name/
+
+jekyll-feed:
+  encoding: utf-8
 paginate: 12
 paginate_path: "/page:num/"
 analytics:
