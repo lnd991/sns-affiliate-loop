@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-597.svg
 translation_key: pc-cleanup-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91SSD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCの空き容量が減ると、更新の失敗や動作の重さとして現れます。ただし、思いつきでフォルダを削除すると、仕事のデータや設定まで失うことがあります。クリーンアップは「何が容量を使っているか」を把握するところから始め、消す前にバックアップと戻し方を確認します。日々の熱やファンの手入れは[ノートPCの熱とファンの確認](/sns-affiliate-loop/2026/12/12/laptop-overheating-maintenance/)、データの守り方は[バックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)、保存先の整理は[オンラインストレージの選び方](/sns-affiliate-loop/2026/12/12/online-storage-selection-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: pc-cleanup-checklist
 - 消す前に、容量の内訳と、消してよいファイルの線引きを確認する
 - 必要なファイルはバックアップし、戻せることを確かめてから削除する
 - バックアップ→削除→アプリ整理→再起動の順で進み、最後に容量と動作を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
