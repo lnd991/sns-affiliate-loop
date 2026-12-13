@@ -4,7 +4,7 @@ title: "メモホルダーを下に置けるモニター台の導入前確認"
 description: "モニター台の下にメモホルダーを置く前に、ホルダーの寸法、耐荷重、メモの出し入れ、角度調整、台のサイズ、料金を実測値で確かめる手順をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1446.svg
+image: /assets/img/post-9001.svg
 translation_key: desk-monitor-riser-note-holder-checklist
 ---
 

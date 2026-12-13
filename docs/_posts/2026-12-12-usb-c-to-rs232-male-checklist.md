@@ -4,7 +4,7 @@ title: "USB-C→RS-232（DB9オス）ケーブルの選び方の導入前確認"
 description: "USB-C端子からRS-232機器へつなぐDB9オス端子のケーブルを買う前に、雄の見分け方、ストレートとクロスの違い、接続機器との相性、変換チップ、対応OS、料金の6項目を、機器の説明書と商品の仕様で突き合わせる手順を整理します。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1447.svg
+image: /assets/img/post-9003.svg
 translation_key: usb-c-to-rs232-male-checklist
 ---
 

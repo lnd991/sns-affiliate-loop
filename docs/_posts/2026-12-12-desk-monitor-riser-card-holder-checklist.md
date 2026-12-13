@@ -4,7 +4,7 @@ title: "名刺入れを下に置けるモニター台の導入前確認"
 description: "モニター台の下に名刺入れを置く前に、ホルダーの寸法、台の耐荷重、名刺の出し入れ、角度、全体のサイズ、料金を実測値で確かめる手順をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1445.svg
+image: /assets/img/post-9002.svg
 translation_key: desk-monitor-riser-card-holder-checklist
 ---
 
