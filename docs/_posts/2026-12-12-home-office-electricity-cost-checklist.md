@@ -5,6 +5,9 @@ description: "在宅時間が長くなると増えやすいPC・照明・エア�
 category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-849.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25AF%2580%25E9%259B%25BB%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 
 
 
@@ -92,6 +95,8 @@ PC関連の電力保護を優先したい場合は、[在宅ワークの電源�
 - 待機電力・PC・照明・冷暖房の順に無駄を減らす
 - 暑さ・寒さを我慢せず、体感と設定を調整する
 - 事業分は按分の根拠を残して経費にする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

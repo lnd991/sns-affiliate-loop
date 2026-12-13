@@ -5,6 +5,9 @@ description: "在宅ワーク中に増えがちな作り置き・買い置き・
 category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-853.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%2586%25B7%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 
 
 
@@ -96,6 +99,8 @@ image: /assets/img/post-853.svg
 - 肉・二枚貝は十分に加熱する
 - デスクに食べ物を放置せず、早めに食べる・冷蔵する
 - 迷った食品は捨て、体調不良時は相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

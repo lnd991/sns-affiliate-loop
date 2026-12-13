@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1384.svg
 translation_key: usb-c-to-rs232-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCの制御など、RS-232の機器は在宅の作業環境でもまだ使われます。USB-CからRS-232へ変換するケーブルは、内部の配線、コネクタの形、変換チップが製品ごとに異なるため、つなぐ機器が決まった時点で仕様を突き合わせます。アダプター型は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、ルーター側は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: usb-c-to-rs232-cable-checklist
 - 導入前に、ストレート/クロス、コネクタ形状、チップ、対応OS、給電、料金の6項目を説明書と突き合わせる
 - クロスの要否は機器がDTEかDCEかと使う制御線で決め、DB9とDB25はピン配列表で確認する
 - 購入後はCOMポートの認識、ループバック、通信設定の順に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

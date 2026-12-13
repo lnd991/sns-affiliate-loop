@@ -1556,3 +1556,20 @@
   - 楽天市場 弁当箱検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2581%25E5%25BD%2593%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-lunch-break-checklist`
   - 楽天市場 温度計 湿度計検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25A8%2588%2520%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-ventilation-temperature-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半O: Amazon 8 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C RS232 ケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-cable-checklist`
+  - Amazon USB-C RS232 ミニ（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%9F%E3%83%8B&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-mini-checklist`
+  - Amazon USB-C RS232 クロスケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-null-modem-checklist`
+  - Amazon USB-C RS232 プロッター（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%97%E3%83%AD%E3%83%83%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-plotter-checklist`
+  - Amazon USB-C RS232 RJ45（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20RJ45&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-rj45-checklist`
+  - Amazon USB-C RS232 スキャナー（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-scanner-checklist`
+  - Amazon USB-C RS232 Yケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20Y%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-y-cable-checklist`
+  - Amazon USB-C RS232 オスケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%AA%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-male-checklist`
+  - 楽天市場 イヤーマフ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%25BC%25E3%2583%259E%25E3%2583%2595%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-noise-control`
+  - 楽天市場 ブルーライトカットメガネ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%25E3%2583%25A1%25E3%2582%25AC%25E3%2583%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-vdt-health-checkup-checklist`
+  - 楽天市場 節電タップ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25AF%2580%25E9%259B%25BB%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-electricity-cost-checklist`
+  - 楽天市場 保冷バッグ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%2586%25B7%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-lunch-food-safety-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

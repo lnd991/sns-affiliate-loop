@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9059.svg
 translation_key: usb-c-to-rs232-rj45-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20RJ45&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーター、スイッチ、ファイアウォール、UPS、PLCの初期設定には、RJ45のコンソール端子へUSB-Cからつなぐシリアルケーブルを使うことがあります。見た目はLANケーブルに似ていますが、流れるのはRS-232の信号で、RJ45のピン割り当てはメーカーごとに揃っていません。ケーブル単体の確認は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、シリアル接続全般は[USB-Cシリアルケーブル（コンソールケーブル）の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-cable-checklist/)、接続後の設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
@@ -52,6 +55,8 @@ USB-Cからシリアルへの変換チップは、FTDI、Silicon Labs、Prolific
 - 導入前に、RJ45ピン配置、ロールオーバー、対応機器、チップ、対応OS、料金の6項目を説明書と突き合わせる
 - RJ45の配列はメーカーごとに違い、信号がRS-232かTTLかで壊れる危険もあるため、表記と配線図で確認する
 - 購入後はポートの認識、ループバック、通信設定の順に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
