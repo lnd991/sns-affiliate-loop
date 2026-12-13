@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-938.svg
 translation_key: keyboard-switch-film-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スイッチフィルムは、キースイッチの上ケースと下ケースの間に挟む薄いシートです。ケース同士のガタつきを減らしたり、打鍵音の鳴り方を変えたりする目的で使われます。小さな部品ですが、厚みや穴の位置が合わないとケースが閉まらなかったり、スイッチの脚がずれたりします。まずスイッチの基本は[キーボードのスイッチ選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)で押さえ、潤滑との組み合わせは[キーボードの潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)も参考にしてください。ここでは、フィルムを買う前に書き出しておきたい6項目を見ていきます。
@@ -44,6 +47,8 @@ translation_key: keyboard-switch-film-checklist
 - 購入前に、目的、対応スイッチ、厚み、組み込みやすさ、打鍵音への影響、料金を確認する
 - フィルムは静音化ではなく、ガタつきや音の印象を変える部品として目的を決めておく
 - 1個で仮組みし、ケースの閉まりと打鍵を確かめてから全体に広げ、合わなければ返品条件を見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

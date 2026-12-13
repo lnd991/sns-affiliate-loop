@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-518.svg
 translation_key: desk-privacy-panel-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2590%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2591%25E3%2583%258D%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅の作業スペースが家族の通り道に面していたり、画面に人目が入りやすかったりすると、デスク用の目隠しパネルを検討する場面があります。買う前に、デスクの広さと周りの空気の動きを確認しておくと、置いてから「合わない」を減らせます。デスク上の区切り方は[デスク用パーテーションの導入前確認](/sns-affiliate-loop/2026/12/11/desk-partition-checklist/)、収納まわりの整理は[デスクシェルフの導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、画面ののぞき見対策は[のぞき見防止フィルターの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-privacy-filter-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: desk-privacy-panel-checklist
 - 導入前に、設置面積、高さ、固定方法、通風、見え方、料金条件を確認する
 - 寸法はパネル本体に加えて、クランプの余白と天板の厚みも測る
 - 設置後はぐらつき、見やすさ、風通しを試し、固定のゆるみも定期的に見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

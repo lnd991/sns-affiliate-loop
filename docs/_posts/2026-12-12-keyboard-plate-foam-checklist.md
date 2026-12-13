@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-923.svg
 translation_key: keyboard-plate-foam-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 プレートフォームは、キースイッチと基板の間に入れて響きを抑えたり、打鍵の感触を変えたりする薄い緩衝材です。小さな部品ですが、サイズや厚みが合わないとケースが閉まらなかったり、キーが引っかかったりします。まず自分のキーボードの基本を[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)で押さえ、スイッチの違いは[キーボードのスイッチ選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)を、持ち運びは[キーボードケースの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-case-checklist/)を参考にしてください。
@@ -40,6 +43,8 @@ translation_key: keyboard-plate-foam-checklist
 - 購入前に、目的、対応サイズ、厚み、打鍵感への影響、取り付けやすさ、料金を確認する
 - サイズは配列名だけでなく、プレート周辺の内寸を実測して照らし合わせる
 - 組み付け後はケースの閉まりとキーの引っかかりを確かめ、合わなければ切る前に返品条件を見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

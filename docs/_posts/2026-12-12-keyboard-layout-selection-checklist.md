@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-590.svg
 translation_key: keyboard-layout-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 毎日長く文字を入力するなら、キーボードの配列は入力内容と作業環境から選ぶと後悔が少なくなります。基本の確認項目は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)にまとめています。ここでは日本語配列・英語配列、テンキー、サイズ、慣れ、買い替え、料金の順に、判断のポイントを見ていきます。入力練習は[タイピング練習の導入前確認](/sns-affiliate-loop/2026/12/12/typing-practice-checklist/)、手首の支えは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: keyboard-layout-selection-checklist
 - 配列は、日本語配列と英語配列の違いを理解し、入力する内容から決める
 - テンキーとサイズは、数字を打つ頻度と机上の広さの両方で判断する
 - 買い替え後は、OSの配列設定、記号の入力、変換キーを実際に打って確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
