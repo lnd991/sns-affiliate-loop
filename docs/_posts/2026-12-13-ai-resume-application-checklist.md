@@ -4,7 +4,7 @@ title: "AIで職務経歴書・応募書類を作るチェックリスト"
 description: "AIで職務経歴書や応募書類を作るときに、事実の整理、数字の裏付け、誇張の削除、個人情報と機密、応募先への調整、面接で説明できるか、提出前の確認を整理します。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1352.svg
+image: /assets/img/post-1424.svg
 
 
 

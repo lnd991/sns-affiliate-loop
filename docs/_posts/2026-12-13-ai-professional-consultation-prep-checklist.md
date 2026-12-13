@@ -4,6 +4,7 @@ title: "AIで専門家相談の準備をするチェックリスト"
 description: "弁護士・税理士・医師などに相談する前に、AIで事実、時系列、論点、質問を整理するときの注意点と手順をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-1423.svg
 
 
 

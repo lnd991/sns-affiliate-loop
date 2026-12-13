@@ -4,7 +4,7 @@ title: "AIで写真・画像を整理するチェックリスト"
 description: "AIで仕事の写真や画像を整理するときに、バックアップ、重複の削除、自動タグ付け、個人情報、ファイル名、メタデータ、保存先、定期作業、削除を整理します。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-image: /assets/img/post-1351.svg
+image: /assets/img/post-1418.svg
 
 
 
