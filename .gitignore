@@ -1,0 +1,16 @@
+# Jekyll build output / caches
+_site/
+docs/_site/
+.jekyll-cache/
+docs/.jekyll-cache/
+
+# Temporary analysis scripts and outputs (root and any directory)
+_*.js
+_*.mjs
+_*.txt
+
+# Dependencies / OS files
+node_modules/
+Thumbs.db
+desktop.ini
+.DS_Store
