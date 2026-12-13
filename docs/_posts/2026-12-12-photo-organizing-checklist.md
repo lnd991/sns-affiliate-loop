@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-572.svg
 translation_key: photo-organizing-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 写真が増えると端末の空き容量が減り、必要な1枚を探すのにも時間がかかります。整理アプリやクラウドを入れる前に「どこに残すか」「何を消すか」を決めておくと、後から戻せない削除を避けられます。仕事で使う端末なら、写真に書類や連絡先が写り込むこともあるため、扱いは慎重にします。端末と写真の保護は[スマートフォンの安全設定チェックリスト](/sns-affiliate-loop/2026/12/12/smartphone-security-settings-checklist/)、仕事のファイルの保管は[クラウドストレージの共有前の確認](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)、バックアップ先の考え方は[自宅NASの導入前確認](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: photo-organizing-checklist
 - 整理の前に、保存先、重複の見分け方、フォルダ構成、バックアップ、削除の判断、料金条件を確認する
 - 重複は撮影日時とファイルサイズで比べ、フォルダは日付順で迷わない名前にする
 - 削除はごみ箱から始め、復元期限を確認し、料金と自動更新の条件を公式の案内で見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

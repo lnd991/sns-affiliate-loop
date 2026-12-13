@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-968.svg
 translation_key: webcam-teleprompter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%AC%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Web会議や動画収録で、原稿を読みながらカメラ目線を保ちたいときに候補になるのが、カメラの前に置くテレプロンプターです。ガラス越しに原稿を映し、その奥のレンズに向かって話す仕組みが一般的ですが、カメラの大きさや机の奥行きが合わないと、届いてから置き場所に困ることがあります。まずは[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)でカメラ本体の条件を整理し、[ウェブカメラのマウントとスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mount-checklist/)で取り付け方を確認しておくと、テレプロンプターとの組み合わせを判断しやすくなります。読み上げる原稿そのものは、[動画の台本を作る前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-script-writing-checklist/)を参考に、話す長さと区切りを決めてから用意します。
@@ -36,6 +39,8 @@ Web会議や動画収録で、原稿を読みながらカメラ目線を保ち�
 - 導入前に、対応カメラサイズ、ガラスの反射、原稿の表示方法、視線の合わせ方、設置方法、料金を確認する
 - 設置後は、実際の距離で文字が読めるか、ガラス越しのピントと映り込みを録画で確かめる
 - 視線が自然に見えるようカメラをガラスの中央に寄せ、ケーブルを固定して定期的に設定を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

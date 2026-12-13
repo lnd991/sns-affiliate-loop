@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-734.svg
 translation_key: monitor-color-temperature-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%96%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 色温度は「画面が青っぽいか、オレンジっぽいか」の指標です。作業の種類と部屋の照明によって合う値が変わるので、数値を固定するより、変更して数日比べる方が合いやすい設定もあります。
@@ -51,6 +54,8 @@ translation_key: monitor-color-temperature-checklist
 ## まとめ
 
 色温度は用途と照明に合わせて選び、明るさ・距離・休憩とセットで見直します。変更は1つずつ、数日単位で記録し、目の症状が続く場合は医療機関に相談します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
