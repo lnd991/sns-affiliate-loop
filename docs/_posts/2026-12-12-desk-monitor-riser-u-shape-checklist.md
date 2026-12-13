@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1134.svg
 translation_key: desk-monitor-riser-u-shape-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FU%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 U字型のモニター台は、左右の脚の間に空間が空いているため、その下にキーボードやノートを収めやすい形です。一方で、重さが天板の中央に集まりやすく、左右の脚が天板の縁に近い位置に来るため、寸法を測らずに買うと、はみ出しやたわみの原因になります。まずは天板の幅と奥行き、モニターの脚や台座の寸法、載せたい物の重さを紙に書き出してください。画面を載せる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、角に置く台の測り方は[コーナー用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-corner-checklist/)、重さの考え方は[デスク天板の耐荷重の確認](/sns-affiliate-loop/2026/12/12/desk-load-capacity-checklist/)も参考になります。
@@ -34,6 +37,8 @@ U字型は天板の中央が左右の脚だけで支えられる形なので、�
 - 導入前に、天板・モニター・載せる物の実測値を書き出し、設置幅・耐荷重・たわみ・両端の収まり・滑り止め・料金の6項目を確認する
 - U字型は中央のたわみが出やすいので、天板の厚み・補強・脚の間隔を商品ページで読み、耐荷重は合計重量で余裕を見る
 - 設置後は空の状態でぐらつきを確かめ、モニターと小物を少しずつ載せながら、たわみ・滑り・傷を定期的に点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
