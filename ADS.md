@@ -2058,3 +2058,23 @@
   - Amazon スタンプ台（シャチハタ スタンプ台 中形 黒）: https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22
   - Amazon ホッチキス針（マックス ホッチキス針 No.10-1M 20箱）: https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22
 - **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチAC（楽天8・Amazon7）: 楽天市場 8 / Amazon 7）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - 楽天市場 デスクライト検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-desk-monitor-riser-desk-lamp-checklist`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-client-contract-checklist`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-client-retainer-checklist`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-contract-renewal-checklist`
+  - 楽天市場 請求書用紙検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-invoice-software-checklist`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-scope-change-checklist`
+  - 楽天市場 電卓検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-13-invoice-rounding-tax-checklist`
+  - 楽天市場 ウェブカメラスタンド検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-desk-monitor-riser-webcam-stand-checklist`
+  - Amazon B0BFDJXBFC（商品ページ）: https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22 → `2026-12-12-desk-monitor-riser-microphone-stand-checklist`
+  - Amazon B086QTS5YM（商品ページ）: https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22 → `2026-12-12-password-manager-mfa-checklist`
+  - Amazon B0CDWRJ32Q（商品ページ）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22 → `2026-12-12-router-bandwidth-monitor-checklist`
+  - Amazon B0CDWRJ32Q（商品ページ）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22 → `2026-12-12-router-ipv6-flow-label-checklist`
+  - Amazon B0CDWRJ32Q（商品ページ）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22 → `2026-12-12-wifi-password-change-checklist`
+  - Amazon B0CDWRJ32Q（商品ページ）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22 → `2026-12-12-wifi-security-audit-checklist`
+  - Amazon B0HK11N44R（商品ページ）: https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22 → `2026-12-13-ai-workation-travel-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

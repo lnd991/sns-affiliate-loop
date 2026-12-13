@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-815.svg
 translation_key: router-bandwidth-monitor-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークで「回線が遅い」「通信量が多すぎる」と感じたとき、ルーターの管理画面にある帯域モニター（通信量の表示）を見ると、どの機器がどれだけ使っているかを知る手がかりになります。ただし、画面に並ぶ数値は意味が一つではなく、そのまま契約速度と比べると誤解しやすいものです。回線全体の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)で押さえ、履歴を残したいときは[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)、特定の通信を優先したいときは[自宅Wi-FiのQoS（優先設定）を導入する前の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)をあわせて読むと、目的が整理しやすくなります。
@@ -52,6 +55,8 @@ translation_key: router-bandwidth-monitor-checklist
 - 目的を決めてから見る。速度と通信量、ビットとバイトを混ぜない
 - WAN と Wi-Fi、機器ごとの内訳を分け、条件をそろえて比べる
 - 記録は必要な分だけ残し、機器名や履歴の扱いを家族で決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

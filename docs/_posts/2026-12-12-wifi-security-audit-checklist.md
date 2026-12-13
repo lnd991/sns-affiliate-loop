@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-840.svg
 translation_key: wifi-security-audit-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークでは、自宅のWi-Fiが仕事の通信経路になります。セキュリティ点検と聞くと設定をあれこれ変えたくなりますが、最初にやるべきことは変更ではなく現状の記録です。何が今どうなっているかを残しておけば、変更でつながらなくなったときにも戻せます。日々の安全設定の考え方は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、管理画面の見方は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、パスワードの保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)もあわせて参考にしてください。
@@ -44,6 +47,8 @@ translation_key: wifi-security-audit-checklist
 - 点検は変更からではなく、管理画面の現状記録と設定の書き出しから始める。
 - 暗号化方式・パスワード・ファームウェア・管理画面・接続機器・不要な機能の6点を、一つずつ確認する。
 - 変更は一度に一つ、実施後は接続確認と機器一覧の見直しを行い、戻せる状態を保つ。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

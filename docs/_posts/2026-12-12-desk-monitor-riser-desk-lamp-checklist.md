@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50166-desk-monitor-riser-desk-lamp-checklist.svg
 translation_key: desk-monitor-riser-desk-lamp-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下に卓上ライトを置くと、手元を照らしながら天板の手前を空けられます。ただし「入りそう」という見た目だけで選ぶと、ライトの頭が天板に当たる、アームを動かすたびにコードが引っ張られる、画面に光が映り込むといった失敗が起きます。台そのものの選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、ライト単体の確認は[デスクランプのアームの導入前確認](/sns-affiliate-loop/2026/12/12/desk-lamp-arm-checklist/)、配線の整理は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)も参考にしてください。
@@ -65,6 +68,8 @@ translation_key: desk-monitor-riser-desk-lamp-checklist
 - 画面を暗くして点灯し、映り込みが出ない向きと明るさを探す
 - コードの出口とアダプターの置き場所を先に決め、挟まない通り道を作る
 - モニターとライトの合計重量を耐荷重と比べ、偏らせずに置く
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

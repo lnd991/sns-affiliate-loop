@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1433.svg
 translation_key: ai-workation-travel-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -99,6 +102,8 @@ translation_key: ai-workation-travel-checklist
 - 持ち出すデータを絞り、暗号化する
 - 休息と健康を計画に入れる
 - 非常時の連絡と帰る基準を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

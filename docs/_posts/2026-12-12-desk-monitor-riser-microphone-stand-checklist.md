@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50152-desk-monitor-riser-microphone-stand-checklist.svg
 translation_key: desk-monitor-riser-microphone-stand-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下は、キーボードや小物をしまうすき間です。ここにマイクスタンドを置くと、机の上を使わずにマイクを口元へ寄せられます。ただし台の下は高さが限られ、スタンドの腕を動かすたびに天板や脚に当たりやすく、録音中は台に伝わる振動をマイクが拾います。画面を上げる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スタンド本体の選び方は[マイクスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/)、下の配線は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)も参考にしてください。
@@ -63,6 +66,8 @@ translation_key: desk-monitor-riser-microphone-stand-checklist
 - マイクと付属品の重さを合計し、スタンドと台の耐荷重に余裕があるかを見る
 - クランプは最大・最小の厚み、下に出るノブ、天板の素材まで確認する
 - 料金は台、スタンド、付属品、送料を足した総額で比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
