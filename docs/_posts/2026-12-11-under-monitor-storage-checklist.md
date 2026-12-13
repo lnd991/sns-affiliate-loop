@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニター下収納の導入前確認 — 入れる小物と高さの確認
-description: モニター下収納の導入前に、入れる小物の範囲、高さ、奥行き、引き出しの有無、置き場所、料金条件を確認する手順を整理します。
+title: "モニター下収納の導入前確認 — 入れる小物と高さの確認"
+description: "モニター下収納の導入前に、入れる小物の範囲、高さ、奥行き、引き出しの有無、置き場所、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-426.svg
 translation_key: under-monitor-storage-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E4%B8%8B%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニター下のすき間に小物をまとめると、天板の手前を広く使えます。まずは、入れたい小物の高さと、モニター下端から天板までの高さを測っておきます。高さの考え方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、手前の整理は[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)も参考にしてください。
 

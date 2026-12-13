@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Monitor riser before you buy — checking height and placement
+title: "Monitor riser before you buy — checking height and placement"
 description: "How to check height, placement, monitor size, stability, and pricing terms before buying a monitor riser."
 category: desk
 translation_key: monitor-riser-checklist
 lang: en
 permalink: /en/2026/12/11/monitor-riser-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 If you want to adjust the height at which you place your monitor, you may consider a monitor riser. Before choosing one, check its height and placement. For arrangement around the screen, also refer to Home-office monitor arms and desk ergonomics, and for laptop placement, refer to Laptop stand before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

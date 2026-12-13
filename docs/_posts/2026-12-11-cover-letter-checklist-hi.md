@@ -1,25 +1,14 @@
 ---
 layout: post
-title: भेजने के पत्र (कवर लेटर) से पहले की पुष्टि — साथ की वस्तुएँ और पता की जाँच
+title: "भेजने के पत्र (कवर लेटर) से पहले की पुष्टि — साथ की वस्तुएँ और पता की जाँच"
 description: "भेजने का पत्र लिखने से पहले, लिखने वाले बिंदुओं का दायरा, पते की जाँच, साथ भेजी वस्तुओं की जाँच, तारीख लिखने का तरीका, भेजने का तरीका और शुल्क संबंधी शर्तें जाँचने की प्रक्रिया का सार।"
 category: business
 translation_key: cover-letter-checklist
 lang: hi
 permalink: /hi/2026/12/11/cover-letter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 दस्तावेज़ भेजते समय भेजने का पत्र साथ हो तो क्या भेजा गया यह एक नज़र में समझ आता है। पता और साथ भेजी वस्तुएँ मेल खाती हैं या नहीं, यह पहले जाँच लें तो भेजने के बाद की गड़बड़ी कम हो सकती है। दस्तावेज़ों को लपेटने का तरीका 'लिफ़ाफ़ा तैयार करने से पहले की पुष्टि' में, और भेजने से पहले दस्तावेज़ों की व्यवस्था [क्लियर फ़ाइल तैयार करने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/clear-file-checklist/) में देख सकते हैं। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

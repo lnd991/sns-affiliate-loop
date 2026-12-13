@@ -1,23 +1,12 @@
 ---
 layout: post
-title: USB-C→RS-232のケーブルテスター・ブレークアウトボードの導入前確認
-description: USB-C→RS-232アダプターの先で、ケーブルテスターやLED付きブレークアウトボードが何を確認でき、何を確認できないのか、LEDの読み方、導通の測り方、オス/メスの組み合わせ、ループバックとの使い分け、料金の見方をまとめます。
+title: "USB-C→RS-232のケーブルテスター・ブレークアウトボードの導入前確認"
+description: "USB-C→RS-232アダプターの先で、ケーブルテスターやLED付きブレークアウトボードが何を確認でき、何を確認できないのか、LEDの読み方、導通の測り方、オス/メスの組み合わせ、ループバックとの使い分け、料金の見方をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50119-usb-c-to-rs232-tester-checklist.svg
 translation_key: usb-c-to-rs232-tester-checklist
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 ルーターのコンソール、測定器のログ取り、PLCの保守など、RS-232機器の配線を切り分けるときに役立つのが、ケーブルテスターとLED付きブレークアウトボードです。どちらもRS-232側の道具で、USB-C側の認識やドライバまでは見られません。ピン配置は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)、ループバックは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-loopback-checklist/)、ボードの選び方は[USB-C→RS-232ブレークアウトボードの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-breakout-checklist/)も参考にしてください。
 

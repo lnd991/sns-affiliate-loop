@@ -1,23 +1,12 @@
 ---
 layout: post
-title: WireGuardのAllowedIPsを決める前の確認
-description: WireGuardのAllowedIPsが何を決める項目なのか、経路との関係、全通信と分割の違い、範囲が重なったときの優先順位、設定の控えと戻し方を、書き始める前に確認する手順にまとめます。
+title: "WireGuardのAllowedIPsを決める前の確認"
+description: "WireGuardのAllowedIPsが何を決める項目なのか、経路との関係、全通信と分割の違い、範囲が重なったときの優先順位、設定の控えと戻し方を、書き始める前に確認する手順にまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1148.svg
 translation_key: router-ipv6-wireguard-allowedips-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 外出先や別拠点から自宅につなぐとき、WireGuardの設定で迷うのがAllowedIPsです。「つなぎたい相手」だけでなく「どの通信をトンネルに通すか」が入るため、間違えると、つながらない、あるいは意図しない通信までトンネルに入ります。方式は[スプリットトンネル](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/)、外出先からの構成は[外出先からの接続](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)、自宅側のアドレスは[IPアドレス設計](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で整理しています。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 問い合わせフォームの準備 — 項目と個人情報の確認手順
-description: 問い合わせフォームを準備するときに、入力項目、個人情報の扱い、送信後の返信対応、迷惑送信への対策、料金条件を確認する手順を整理します。
+title: "問い合わせフォームの準備 — 項目と個人情報の確認手順"
+description: "問い合わせフォームを準備するときに、入力項目、個人情報の扱い、送信後の返信対応、迷惑送信への対策、料金条件を確認する手順を整理します。"
 category: business
 translation_key: inquiry-form-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
-affiliate_advertiser: formrun
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "formrun"
 ---
-
 
 副業のホームページや仕事の案内ページでは、連絡手段として問い合わせフォームが使われます。フォームを設置する前に、集める項目と個人情報の扱い、送信後の返信対応を決めておくことが大切です。ホームページ開設前の確認は[副業でHPを開設する前に確認すること](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 

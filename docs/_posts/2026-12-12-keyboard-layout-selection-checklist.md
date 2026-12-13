@@ -1,18 +1,15 @@
 ---
 layout: post
-title: キーボードの配列選びの導入前確認
-description: キーボードを買い替える前に、日本語配列と英語配列の違い、テンキーの有無、サイズ、慣れ、買い替え時の注意、料金の見方を順に整理します。
+title: "キーボードの配列選びの導入前確認"
+description: "キーボードを買い替える前に、日本語配列と英語配列の違い、テンキーの有無、サイズ、慣れ、買い替え時の注意、料金の見方を順に整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-590.svg
 translation_key: keyboard-layout-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 毎日長く文字を入力するなら、キーボードの配列は入力内容と作業環境から選ぶと後悔が少なくなります。基本の確認項目は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)にまとめています。ここでは日本語配列・英語配列、テンキー、サイズ、慣れ、買い替え、料金の順に、判断のポイントを見ていきます。入力練習は[タイピング練習の導入前確認](/sns-affiliate-loop/2026/12/12/typing-practice-checklist/)、手首の支えは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)も参考にしてください。
 

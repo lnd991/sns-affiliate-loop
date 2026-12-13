@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク用マグウォーマーの導入前確認 — 対応カップ・温度・消費電力・安全機能・こぼれ対策・料金
-description: デスク用マグウォーマーを買う前に、対応カップ、温度設定、消費電力、安全機能、こぼれ対策、料金の6点を確認する手順をまとめます。
+title: "デスク用マグウォーマーの導入前確認 — 対応カップ・温度・消費電力・安全機能・こぼれ対策・料金"
+description: "デスク用マグウォーマーを買う前に、対応カップ、温度設定、消費電力、安全機能、こぼれ対策、料金の6点を確認する手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-675.svg
 translation_key: desk-mug-warmer-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 寒い時期や長時間の在宅作業では、温かい飲み物がこまめな休憩のきっかけになります。デスク用マグウォーマーは小さな家電ですが、カップの素材や底の形状が合わないと温まらなかったり、こぼれた飲み物が機器に入ったりするため、買う前の確認が大切です。机まわりの環境は[デスク用ヒーターの導入前確認](/sns-affiliate-loop/2026/12/12/desk-heater-selection-checklist/)や[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、小物の整理は[デスクオーガナイザーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)もあわせて参考にしてください。
 

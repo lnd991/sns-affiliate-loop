@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 导入文件架前确认 — 要放置的文件与大小的确认
-description: 在导入文件架之前，请确认要放置文件的大小、摆放位置、稳定性、隔板数量、收纳方法和价格条款。
+title: "导入文件架前确认 — 要放置的文件与大小的确认"
+description: "在导入文件架之前，请确认要放置文件的大小、摆放位置、稳定性、隔板数量、收纳方法和价格条款。"
 category: desk
 translation_key: file-stand-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/file-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在桌面上将文件竖立整理时，可以考虑导入文件架。在选择之前，确认要放置文件的大小和摆放位置很重要。桌面周围的整理请参考在宅工作的桌面整理，竖立阅读的设备请参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

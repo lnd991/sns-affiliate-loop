@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ホワイトボードマーカーの導入前確認 — 書く内容と消し方の確認
-description: ホワイトボードマーカーを導入する前に、書く内容の範囲、色の使い方、太さ、消し方、キャップの扱い、料金条件を確認する手順を整理します。
+title: "ホワイトボードマーカーの導入前確認 — 書く内容と消し方の確認"
+description: "ホワイトボードマーカーを導入する前に、書く内容の範囲、色の使い方、太さ、消し方、キャップの扱い、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-322.svg
 translation_key: whiteboard-marker-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%E3%83%9E%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 ホワイトボードに書き込む内容が増えると、マーカーの導入を検討することがあります。選ぶ前に、何を書くのかと、どう消すのかを確認しておくことが大切です。盤面の準備は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)、消えない書き込みの扱いは[油性マーカーの導入前確認](/sns-affiliate-loop/2026/12/11/oil-marker-checklist/)も参考にしてください。
 

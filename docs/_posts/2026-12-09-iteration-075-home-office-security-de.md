@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Informationssicherheit im Homeoffice – die Mindestmaßnahmen
+title: "Informationssicherheit im Homeoffice – die Mindestmaßnahmen"
 description: "Wer von zu Hause arbeitet, nutzt Geräte und Verbindungen im Haushalt für geschäftliche Zwecke und muss deshalb die Informationssicherheit prüfen. Wir fassen die Mindestmaßnahmen zusammen, die die Cybersicherheits-Website des japanischen Innenministeriums für die Bürgerinnen und Bürger empfiehlt."
 category: network
 translation_key: iteration-075-home-office-security
 lang: de
 permalink: /de/2026/12/09/iteration-075-home-office-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Wer von zu Hause arbeitet, verwendet Computer, Smartphones und das WLAN im Haushalt für geschäftliche Informationsverarbeitung. Anders als im Büro müssen Sie die Geräteverwaltung und den Schutz der Verbindung selbst übernehmen. Deshalb ist es wichtig, die Informationssicherheit zu überprüfen.
 

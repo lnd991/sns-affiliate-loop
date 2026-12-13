@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar uma caneta de desenho técnico — espessura das linhas e recarga de tinta
+title: "Antes de comprar uma caneta de desenho técnico — espessura das linhas e recarga de tinta"
 description: "Passos para confirmar em ordem a variedade de espessuras de linha necessárias, os tipos de tinta e o método de recarga, o cuidado com a ponta, a facilidade de secagem e as condições de preço antes de comprar uma caneta de desenho técnico."
 category: learn
 translation_key: drafting-pen-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/drafting-pen-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Como a caneta de desenho técnico é uma ferramenta que desenha linhas de diferentes espessuras, anote antes quais espessuras são necessárias, da linha fina à grossa. Muitas são recarregáveis e duram muito, então confirmar o tipo e o procedimento de recarga evita se desesperar se a linha falhar no meio. A base para traçar linhas retas é a régua, explicada em «O básico do desenho técnico é a régua»; para linhas paralelas, vale ler também «Linhas paralelas são o esquadro», o que facilita decidir a espessura. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

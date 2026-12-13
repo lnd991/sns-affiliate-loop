@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 養生テープの導入前確認 — 貼る面と貼る期間の確認
-description: 養生テープを貼る前に、下地の種類と貼っておく期間、重ねる順番、はがす向き、保管方法、料金条件を確認する手順を整理します。
+title: "養生テープの導入前確認 — 貼る面と貼る期間の確認"
+description: "養生テープを貼る前に、下地の種類と貼っておく期間、重ねる順番、はがす向き、保管方法、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-423.svg
 translation_key: masking-film-tape-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F7XHCLX9/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 養生テープは、塗装や梱包の仮止めなど、あとではがす前提で使うことが多く、貼る面の素材と、貼っておく期間を先に見ておくと安心です。下地がはがれやすい面や、長く貼ったままになる場所では、はがす向きや重ね方も変えておきます。同じ粘着テープでも[マスキングテープの導入前確認](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)や[ガムテープの導入前確認](/sns-affiliate-loop/2026/12/11/cloth-tape-checklist/)で扱う項目は異なるため、用途に合わせて比べてください。
 

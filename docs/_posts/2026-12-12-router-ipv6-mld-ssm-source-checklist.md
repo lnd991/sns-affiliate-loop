@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2のSSM送信元指定を確認するチェックリスト
-description: MLDv2レポートの送信元リストの意味とINCLUDE/EXCLUDEの読み方、送信元アドレスが変わったときに参加が一致しなくなる原因、Sフラグとの関係、Wiresharkや端末・ルーターでの確認手順、設定を戻すときの注意点を整理します。
+title: "MLDv2のSSM送信元指定を確認するチェックリスト"
+description: "MLDv2レポートの送信元リストの意味とINCLUDE/EXCLUDEの読み方、送信元アドレスが変わったときに参加が一致しなくなる原因、Sフラグとの関係、Wiresharkや端末・ルーターでの確認手順、設定を戻すときの注意点を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50019-router-ipv6-mld-ssm-source-checklist.svg
 translation_key: router-ipv6-mld-ssm-source-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 SSM（Source-Specific Multicast）で映像が再生できないとき、グループへの参加自体はできているのに「指定した送信元」だけが実際の送信元とずれていることがあります。ここでは送信元指定の読み方と、送信元アドレスが変わった場合の確認に絞って整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、チャンネル状態の残り方は[MLDv2のSSMチャンネル（S,G）の管理を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
 

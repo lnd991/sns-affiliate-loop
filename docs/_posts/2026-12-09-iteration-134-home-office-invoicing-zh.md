@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 副业发票与付款管理 — 稳定回款流程
-description: 从副业开具发票到确认收款，整理稳定回款的步骤，并介绍到期日管理和未收款时的联系流程。
+title: "副业发票与付款管理 — 稳定回款流程"
+description: "从副业开具发票到确认收款，整理稳定回款的步骤，并介绍到期日管理和未收款时的联系流程。"
 category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-134-home-office-invoicing/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 开展副业后，随着交易增多，开具发票与确认收款的对应处理容易被搁置。过了到期日才发现未收款，不仅影响资金周转，也会影响与交易对方的关系。本文整理按每张发票追踪收款的方法，以及未收款时的联系流程。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Setting up an online shop — items to check before you start selling
+title: "Setting up an online shop — items to check before you start selling"
 description: "How to check the products to sell, payment and delivery methods, pricing terms, shop display, and handling of personal information before opening an online shop."
 category: business
 translation_key: online-shop-setup-checklist
 lang: en
 permalink: /en/2026/12/11/online-shop-setup-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 If you sell products as a side job, opening an online shop requires not only registering products, but also preparing payment, delivery, and inquiry handling. Organising the items to check before opening can help prevent trouble after sales begin. For acquiring a domain, see also the side-job website domain registration procedure, and for contracting a server, see also the rental server contract pre-check procedure for a side-job website. This English edition does not carry the Japanese edition's affiliate link.
 

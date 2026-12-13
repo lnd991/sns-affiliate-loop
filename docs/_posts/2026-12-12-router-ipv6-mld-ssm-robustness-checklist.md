@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2のロバストネス変数とSSMの状態保持を確認するチェックリスト
-description: MLDv2のロバストネス変数の意味と既定値2、QRVとの関係、再送間隔、SSMの状態が保持される時間、変更時の注意、確認手順、戻し方を整理します。
+title: "MLDv2のロバストネス変数とSSMの状態保持を確認するチェックリスト"
+description: "MLDv2のロバストネス変数の意味と既定値2、QRVとの関係、再送間隔、SSMの状態が保持される時間、変更時の注意、確認手順、戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50056-router-ipv6-mld-ssm-robustness-checklist.svg
 translation_key: router-ipv6-mld-ssm-robustness-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 SSMでチャンネルを切り替えても前の映像が残る、逆に1回の取りこぼしで再生が止まる、といった症状は、MLDv2のロバストネス変数（RV）が関係していることがあります。RVは再送回数の基準であると同時に、状態を保持するタイマーの式に入るため、SSMの（S,G）の寿命に直接影響します。SSMの基本は[MLDv2のSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、送信元固有クエリは[MLDv2クエリとSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、RV単体の詳細は[MLDのロバストネス変数の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-robustness-checklist/)、用語は[IPv6のMLDの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)とあわせて読むとつながります。
 

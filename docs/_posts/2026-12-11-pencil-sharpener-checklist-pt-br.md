@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar um apontador de lápis — confira o lápis a apontar e o lugar onde vai ficar
+title: "Antes de comprar um apontador de lápis — confira o lápis a apontar e o lugar onde vai ficar"
 description: "Confirme o lápis a apontar, o lugar onde vai ficar, a forma de apontar, o descarte das aparas, o armazenamento da lâmina e as condições de preço antes de comprar um apontador de lápis."
 category: learn
 translation_key: pencil-sharpener-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/pencil-sharpener-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Se você aponta lápis com frequência, conferir antes o lápis a apontar e o lugar onde o apontador vai ficar facilita o trabalho. Para o cuidado com a ponta e o corpo do lápis, consulte também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para o item que apaga erros de escrita, o [guia da borracha](/sns-affiliate-loop/pt-br/2026/12/11/eraser-checklist/). Veja também se é um lugar onde as aparas caem com facilidade. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

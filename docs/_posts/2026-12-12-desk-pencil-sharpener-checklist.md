@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 電動シャープナーの導入前確認 — 芯径・削り設定・音・屑の容量・電源・料金
-description: 電動シャープナーを買う前に、対応芯径、削りの設定、音、屑の容量、電源、料金の6項目を確認する手順をまとめました。
+title: "電動シャープナーの導入前確認 — 芯径・削り設定・音・屑の容量・電源・料金"
+description: "電動シャープナーを買う前に、対応芯径、削りの設定、音、屑の容量、電源、料金の6項目を確認する手順をまとめました。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-946.svg
 translation_key: desk-pencil-sharpener-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8B%95%E9%89%9B%E7%AD%86%E5%89%8A%E3%82%8A&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 鉛筆や色鉛筆をよく削るなら、電動シャープナーは手回しより楽ですが、芯径や削り加減が合わないと芯が折れたり、屑がすぐ詰まったりします。購入前に、普段使っている鉛筆を机に出して、芯の太さと削る頻度を書き出しておくと、必要な機能が絞れます。机の上を片付ける方法は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、削った紙くずの捨て先は[デスク用ゴミ箱の導入前確認](/sns-affiliate-loop/2026/12/12/desk-waste-bin-checklist/)、紙の細断は[デスク用シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-paper-shredder-checklist/)も参考にしてください。
 

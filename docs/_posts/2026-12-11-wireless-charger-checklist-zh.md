@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 放置式充电的导入前确认 — 摆放位置与支持设备的确认
-description: 导入放置式充电之前，整理支持的设备、摆放位置、电源的取法、充电时的处理方式和收费条件的确认步骤。
+title: "放置式充电的导入前确认 — 摆放位置与支持设备的确认"
+description: "导入放置式充电之前，整理支持的设备、摆放位置、电源的取法、充电时的处理方式和收费条件的确认步骤。"
 category: device
 translation_key: wireless-charger-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/wireless-charger-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 准备只需将智能手机放在上面即可充电的环境时，确认支持的设备和摆放位置很重要。导入前，请确认要充电的设备和电源的取法。关于线缆充电，也请参考USB-C充电器的导入前确认；关于外出时的充电，也请参考移动电源的导入前确认。本中文版不包含日文版的联盟广告链接。
 

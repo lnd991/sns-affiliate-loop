@@ -1,23 +1,12 @@
 ---
 layout: post
-title: OpenVPN over IPv6の前確認（用途・証明書と鍵の管理・エンドポイントの指定・ファイアウォールの許可・速度の目安・戻し方）
-description: OpenVPNをIPv6で公開する前に、用途、証明書と鍵、エンドポイント、ファイアウォール、速度の測り方、戻し方を確認する手順を整理します。
+title: "OpenVPN over IPv6の前確認（用途・証明書と鍵の管理・エンドポイントの指定・ファイアウォールの許可・速度の目安・戻し方）"
+description: "OpenVPNをIPv6で公開する前に、用途、証明書と鍵、エンドポイント、ファイアウォール、速度の測り方、戻し方を確認する手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1100.svg
 translation_key: router-ipv6-openvpn-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 自宅のルーターにVPNサーバーを置き、外出先から家のネットワークに入れるようにする場合、IPv6では接続先の指定やファイアウォールの許可がIPv4とは違う形になります。OpenVPNは証明書と鍵で相手を認証するため、設定を始める前に用途、鍵の保管、接続先、許可範囲、速度の測り方、戻し方を決めておくと作業が安定します。IPv6の基本項目は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、トンネル全般の考え方は[IPv6トンネル設定の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、入口の制御は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。
 

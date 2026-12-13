@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB Wi-Fi子機の選び方チェックリスト
-description: デスクトップPCや古いノートPCにWi-Fiを追加するとき、規格、周波数、アンテナ、USBの速度、ドライバー、相性、設置場所を確認します。
+title: "USB Wi-Fi子機の選び方チェックリスト"
+description: "デスクトップPCや古いノートPCにWi-Fiを追加するとき、規格、周波数、アンテナ、USBの速度、ドライバー、相性、設置場所を確認します。"
 category: network
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1217.svg
 translation_key: usb-wifi-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB%20Wi-Fi%E5%AD%90%E6%A9%9F&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 USB Wi-Fi子機は手軽ですが、規格とUSBの速度が合わないと、回線が速くても体感が伸びません。買う前に、PC側の条件を確認します。
 

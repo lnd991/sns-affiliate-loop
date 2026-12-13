@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-Cシリアル変換アダプターの選び方の導入前確認
-description: USB-Cシリアル変換アダプターを買う前に、対応規格、チップ、ピン配置、ドライバ、ターミナルソフト、料金の6項目を、つなぐ機器の説明書と突き合わせる手順を整理します。
+title: "USB-Cシリアル変換アダプターの選び方の導入前確認"
+description: "USB-Cシリアル変換アダプターを買う前に、対応規格、チップ、ピン配置、ドライバ、ターミナルソフト、料金の6項目を、つなぐ機器の説明書と突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1077.svg
 translation_key: usb-c-to-serial-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 ルーターの設定、マイコンの書き込み、測定器のログ取りなど、シリアル接続が必要な場面は在宅ワークでも少なくありません。USB-Cの端子からRS-232やTTLの信号に変換するアダプターは、見た目が似ていても中身の規格とチップが異なるため、つなぐ機器と合うかを先に確かめる必要があります。周辺機器の端子を増やすなら[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、機器を開けて配線を確認するなら[精密ドライバーセットの導入前確認](/sns-affiliate-loop/2026/12/12/precision-screwdriver-kit-checklist/)、ルーターの設定そのものは[ルーター設定バックアップの確認](/sns-affiliate-loop/2026/12/12/router-backup-config-checklist/)もあわせて参考にしてください。
 

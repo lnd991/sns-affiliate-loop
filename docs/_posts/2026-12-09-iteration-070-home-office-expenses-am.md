@@ -1,25 +1,14 @@
 ---
 layout: post
-title: የቤት ውስጥ ሥራ ወጪዎች — የኮምፒውተር፣ የዴስክና የመገናኛ ወጪን እስከ የት ድረስ ማስመዝገብ ይቻላል
-description: የቤት ውስጥ ሥራ ለሚያገለግሉ ኮምፒውተር፣ ዴስክና የመገናኛ ወጪዎችን ሂደት በአስፈላጊ ወጪ፣ በቤትና ሥራ ወጪ ክፍፍል፣ በአነስተኛ ንብረቶችና በኢንቮይስ አራት ነጥቦች ያብራራል።
+title: "የቤት ውስጥ ሥራ ወጪዎች — የኮምፒውተር፣ የዴስክና የመገናኛ ወጪን እስከ የት ድረስ ማስመዝገብ ይቻላል"
+description: "የቤት ውስጥ ሥራ ለሚያገለግሉ ኮምፒውተር፣ ዴስክና የመገናኛ ወጪዎችን ሂደት በአስፈላጊ ወጪ፣ በቤትና ሥራ ወጪ ክፍፍል፣ በአነስተኛ ንብረቶችና በኢንቮይስ አራት ነጥቦች ያብራራል።"
 category: business
 translation_key: iteration-070-home-office-expenses
 lang: am
 permalink: /am/2026/12/09/iteration-070-home-office-expenses/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 የቤት ውስጥ ሥራ ወጪዎች «ለሥራው አስፈላጊ ነበሩ ወይስ አልነበሩ» በሚለው መሠረት ይወሰናሉ። ሆኖም የቤት ውስጥ ወጪዎች የኑሮንና የሥራን ጎን ያደባልቃሉ። በጃፓን ብሔራዊ የግብር ኤጀንሲ መረጃ መሠረት የኮምፒውተር፣ የዴስክና የመገናኛ ወጪ አያያዝን እናዳምጣለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

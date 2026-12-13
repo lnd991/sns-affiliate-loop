@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで消費者トラブルの記録を整理するチェックリスト
-description: 契約や購入のトラブルにあったときに、時系列の記録、証拠の保存、AIに渡してよい情報、相談先、事業者への連絡、クーリング・オフや契約の確認、家族と共有する方法をまとめます。
+title: "AIで消費者トラブルの記録を整理するチェックリスト"
+description: "契約や購入のトラブルにあったときに、時系列の記録、証拠の保存、AIに渡してよい情報、相談先、事業者への連絡、クーリング・オフや契約の確認、家族と共有する方法をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50021.svg
 translation_key: ai-consumer-dispute-record-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 消費者トラブルは、記録が残っているほど相談が進みます。AIはメモの整理や文章の下書きに使えますが、法律上の判断や期限は、消費者ホットラインや自治体の相談窓口で確認してください。

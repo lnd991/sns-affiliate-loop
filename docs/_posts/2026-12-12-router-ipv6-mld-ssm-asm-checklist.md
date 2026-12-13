@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2でASMとSSMが混在するときの確認チェックリスト
+title: "MLDv2でASMとSSMが混在するときの確認チェックリスト"
 description: "ASMとSSMが同じネットワークに混在すると、グループごとにモードも転送経路も変わります。ff3x::/32の内側と外側の扱い、INCLUDE/EXCLUDE、レコードの単位、確認と戻し方の順序を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50034-router-ipv6-mld-ssm-asm-checklist.svg
 translation_key: router-ipv6-mld-ssm-asm-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 MLDv2では、ASM（Any-Source Multicast）とSSM（Source-Specific Multicast）が混在すると、グループごとにモードも転送経路も変わります。アドレス範囲・レコード種別・ランデブーポイント（RP）の有無をグループごとに確認し、混線させないことが要点です。
 

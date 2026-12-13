@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar o cabo DisplayPort — confirme o formato do conector e o comprimento
+title: "Antes de comprar o cabo DisplayPort — confirme o formato do conector e o comprimento"
 description: "Antes de comprar o cabo DisplayPort, organize os passos para confirmar os equipamentos a conectar, o formato do conector, o comprimento, a presença de trava, o manuseio do cabo e as condições de preço."
 category: device
 translation_key: displayport-cable-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/displayport-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-428.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao conectar o monitor ao PC, o formato do conector determina se a imagem aparece. Com o cabo DisplayPort, é mais tranquilo confirmar antes se o formato do conector e o comprimento do cabo são adequados ao local de instalação. Para cabos de outro tipo de conector, consulte também a verificação antes de comprar o cabo HDMI; para monitores antigos, consulte também a verificação antes de comprar o cabo VGA. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

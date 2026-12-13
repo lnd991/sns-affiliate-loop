@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 扫描仪导入前确认 — 连接方法与放置位置的确认
-description: 在导入扫描仪之前，请确认连接方法、放置位置、电源的接取方式、要读取的文件大小、线缆的走线方式和收费条件。
+title: "扫描仪导入前确认 — 连接方法与放置位置的确认"
+description: "在导入扫描仪之前，请确认连接方法、放置位置、电源的接取方式、要读取的文件大小、线缆的走线方式和收费条件。"
 category: device
 translation_key: scanner-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/scanner-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 如果您将文件作为电子数据处理，可能会考虑导入扫描仪。在选择之前，请确认连接方法和放置位置。关于所处理数据的保存，请参考PC备份与恢复，关于连接周边的设备，请参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 兼用モニター台の導入前確認
-description: モニターを載せる台としても、引き出しとしても使える兼用タイプを選ぶ前に、使い方の切替、耐荷重、サイズ、滑り止め、組み立て、料金の6点を確認する手順を整理します。
+title: "兼用モニター台の導入前確認"
+description: "モニターを載せる台としても、引き出しとしても使える兼用タイプを選ぶ前に、使い方の切替、耐荷重、サイズ、滑り止め、組み立て、料金の6点を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1082.svg
 translation_key: desk-monitor-riser-convertible-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニター台の中には、天板として画面を載せる使い方と、下の段を引き出しや収納に切り替えて使う兼用タイプがあります。ひとつで高さ調整と小物の整理をまかなえる反面、モニターの重さや引き出しの動きが合わないと使いにくくなります。画面の高さだけを考えたい場合は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、引き出し付きの基本形は[モニター台付き引き出しの導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-drawer-checklist/)も参考にしてください。高さを変えられる台を検討するときは、兼用の切替方式が自分の使い方に合うかを先に決めておきます。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 領収書ファイルの導入前確認 — 保管する範囲と仕切りの確認
-description: 領収書ファイルを導入する前に、保管する領収書の範囲、仕切りの数、保管期間、置き場所、取り出し方、料金条件を確認する手順を整理します。
+title: "領収書ファイルの導入前確認 — 保管する範囲と仕切りの確認"
+description: "領収書ファイルを導入する前に、保管する領収書の範囲、仕切りの数、保管期間、置き場所、取り出し方、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
 translation_key: receipt-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 領収書は、受け取ったままにしておくと、いつの分か分からなくなります。ファイルにまとめる前に、どの領収書を残すのか、どう分けるのかを決めておくと、あとから探しやすくなります。請求書の扱いは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、ファイルボックスの選び方は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)も参考にしてください。
 

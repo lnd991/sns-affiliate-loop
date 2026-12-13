@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 引き出し収納の導入前確認 — 入れる小物と置き場所の確認
-description: 引き出し収納を導入する前に、入れる小物の範囲、置き場所、大きさ、仕切りの数、取り出し方、料金条件を確認する手順を整理します。
+title: "引き出し収納の導入前確認 — 入れる小物と置き場所の確認"
+description: "引き出し収納を導入する前に、入れる小物の範囲、置き場所、大きさ、仕切りの数、取り出し方、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: drawer-organizer-checklist
 image: /assets/img/post-300.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H13VQPKC/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 引き出しの中で小物を分ける場合、引き出し収納の導入を検討することがあります。選ぶ前に、入れる小物の範囲と置き場所を確認しておくことが大切です。小物を置く方法は[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)、筆記用具の収納は[ペンケースの導入前確認](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)も参考にしてください。
 

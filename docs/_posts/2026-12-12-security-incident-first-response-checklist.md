@@ -1,23 +1,12 @@
 ---
 layout: post
 title: "在宅ワークで情報セキュリティ事故が起きたら: 初動対応チェックリスト"
-description: 不審メール・端末や書類の紛失・アカウント漏えいの3ケース別に、被害を広げない初動、時刻を軸にした記録、連絡先と期限、再発防止までを時系列でまとめた実践チェックリスト。
+description: "不審メール・端末や書類の紛失・アカウント漏えいの3ケース別に、被害を広げない初動、時刻を軸にした記録、連絡先と期限、再発防止までを時系列でまとめた実践チェックリスト。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-473.svg
 translation_key: security-incident-first-response-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 
 在宅ワークでは、異変に気づくのも、その場で判断するのも自分ひとりになりがちです。だからこそ、慌てて何かを消したり、そのまま使い続けたりせず、決まった順番で動けるようにしておきます。ここでは「不審なメールの添付を開いた」「端末や書類をなくした」「アカウントの漏えいが疑われる」の3つを、時系列で整理します。

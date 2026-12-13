@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买记忆卡前确认 — 记忆范围与保管方法
-description: 在购买记忆卡之前，请确认记忆范围、尺寸、使用方法、保管方法、携带方式和价格条款。
+title: "购买记忆卡前确认 — 记忆范围与保管方法"
+description: "在购买记忆卡之前，请确认记忆范围、尺寸、使用方法、保管方法、携带方式和价格条款。"
 category: learn
 translation_key: flash-card-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/flash-card-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在学习中使用记忆卡时，在选择之前先确认记忆范围和保管方法很重要。请根据记忆范围，同时确认尺寸和携带方式。作为查询方法，可参考[电子词典购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-dictionary-checklist/)和[桌面白板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本中文版不包含日文版的联盟广告链接。
 

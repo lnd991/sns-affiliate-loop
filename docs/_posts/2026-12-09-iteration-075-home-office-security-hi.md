@@ -1,25 +1,14 @@
 ---
 layout: post
-title: घर से काम में सूचना सुरक्षा उपाय — अपनाए जाने वाले न्यूनतम उपाय
+title: "घर से काम में सूचना सुरक्षा उपाय — अपनाए जाने वाले न्यूनतम उपाय"
 description: "घर से काम करने पर, घरेलू उपकरणों और संचार का उपयोग कार्य के लिए होता है, इसलिए सूचना सुरक्षा उपायों की पुष्टि करना आवश्यक है। जापान के आंतरिक मामले और संचार मंत्रालय की नागरिकों के लिए साइबर सुरक्षा वेबसाइट में बताए गए न्यूनतम उपायों को यहाँ प्रस्तुत किया गया है।"
 category: network
 translation_key: iteration-075-home-office-security
 lang: hi
 permalink: /hi/2026/12/09/iteration-075-home-office-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 घर से काम करने पर, कंप्यूटर या स्मार्टफ़ोन और घर के Wi-Fi का उपयोग करके कार्य संबंधी सूचना प्रसंस्करण किया जाता है। कार्यालय से भिन्न, उपकरणों का प्रबंधन और संचार की सुरक्षा स्वयं करनी आवश्यक होती है, इसलिए सूचना सुरक्षा उपायों की पुष्टि करना महत्वपूर्ण है।
 

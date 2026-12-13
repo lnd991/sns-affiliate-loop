@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل إدخال فاصل المكتب — تأكيد مكان الوضع والحجم
-description: خطوات تأكيد مكان الوضع والحجم والثبات وطريقة التركيب وطريقة التخزين وشروط الأسعار قبل إدخال فاصل المكتب.
+title: "قبل إدخال فاصل المكتب — تأكيد مكان الوضع والحجم"
+description: "خطوات تأكيد مكان الوضع والحجم والثبات وطريقة التركيب وطريقة التخزين وشروط الأسعار قبل إدخال فاصل المكتب."
 category: desk
 translation_key: desk-partition-checklist
 lang: ar
 permalink: /ar/2026/12/11/desk-partition-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند تقسيم محيط المكتب، قد تفكر في إدخال فاصل للمكتب. ومن المهم قبل الاختيار تأكيد مكان الوضع والحجم. يُرجى أيضًا الرجوع إلى «التركيز في العمل من المنزل» بشأن تقسيم بيئة العمل، وإلى «تنظيم مكتب العمل من المنزل» بشأن الترتيب على المكتب. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

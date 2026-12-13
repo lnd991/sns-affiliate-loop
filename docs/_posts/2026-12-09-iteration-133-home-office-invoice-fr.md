@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Système japonais de factures qualifiées et frais pour une activité secondaire — points fiscaux à vérifier
+title: "Système japonais de factures qualifiées et frais pour une activité secondaire — points fiscaux à vérifier"
 description: "Au sujet du système japonais de factures qualifiées et du traitement des frais pour une activité secondaire, organisez les points pratiques à vérifier."
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: fr
 permalink: /fr/2026/12/09/iteration-133-home-office-invoice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Pour le travail à domicile dans le télétravail et les activités secondaires, le traitement du système japonais de factures qualifiées et des frais est important. Voici les points fiscaux à vérifier. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-127-home-office-client
 lang: de
 permalink: /de/2026/12/09/iteration-127-home-office-client/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Wenn Sie Kunden von zu Hause betreuen, bleiben Absprachen und Bestätigungen oft nur im Kopf, und Missverständnisse fallen schwer auf. Vertrauen entsteht nicht allein durch höfliche Formulierungen, sondern dadurch, dass Vereinbartes dokumentiert ist. Hier fassen wir zusammen, wie Sie Kontakt, Abstimmung und Dokumentation als einen Ablauf organisieren.
 

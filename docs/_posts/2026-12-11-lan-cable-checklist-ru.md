@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Перед покупкой LAN-кабеля — проверьте длину и прокладку
+title: "Перед покупкой LAN-кабеля — проверьте длину и прокладку"
 description: "Шаги проверки подключаемых устройств, нужной длины, маршрута прокладки, удобства укладки и условий оплаты перед выбором LAN-кабеля."
 category: device
 translation_key: lan-cable-checklist
 lang: ru
 permalink: /ru/2026/12/11/lan-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 При проводном подключении устройств длина LAN-кабеля и маршрут прокладки влияют на удобство использования. Перед выбором важно проверить расстояние между подключаемым устройством и местом установки. О проверке линии связи см. также руководство по выбору подключения и Wi-Fi для работы из дома; о других кабелях — [руководство по проверке перед покупкой USB-C-кабеля](/sns-affiliate-loop/ru/2026/12/11/usb-c-cable-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
 

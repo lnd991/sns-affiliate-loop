@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de adotar uma base de resfriamento para notebook — confirme as saídas de ar e o local de instalação
+title: "Antes de adotar uma base de resfriamento para notebook — confirme as saídas de ar e o local de instalação"
 description: "Passos para confirmar a posição das saídas de ar do notebook, a forma de alimentação, o local de instalação, a estabilidade e as condições de preço antes de adotar uma base de resfriamento para notebook."
 category: device
 translation_key: laptop-cooling-pad-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/laptop-cooling-pad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao usar o notebook por longos períodos, você pode considerar adotar uma base de resfriamento. Antes de escolher, é importante confirmar a posição das saídas de ar do notebook e o local de instalação. Para conferir altura e forma de posicionamento, consulte também o guia de suporte para notebook; para a base do local de instalação, consulte também [o guia de tapete de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-mat-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

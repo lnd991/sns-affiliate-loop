@@ -1,23 +1,12 @@
 ---
 layout: post
-title: PDF資料を読みやすくするチェックリスト
-description: 学習資料や契約書のPDFを、目次・ブックマーク・注釈・検索・ページ管理・OCR・バックアップで扱いやすくする手順です。
+title: "PDF資料を読みやすくするチェックリスト"
+description: "学習資料や契約書のPDFを、目次・ブックマーク・注釈・検索・ページ管理・OCR・バックアップで扱いやすくする手順です。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-740.svg
 translation_key: pdf-reading-workflow-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 PDFは配布しやすい反面、長い資料では「どこを読んだか」「何をメモしたか」が散らかりやすい形式です。読む前の整理と、読んだ後の記録を決めておきます。
 

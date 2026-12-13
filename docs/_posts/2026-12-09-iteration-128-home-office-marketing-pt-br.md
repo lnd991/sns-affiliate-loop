@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Marketing do negócio paralelo feito em casa — como comunicar valor que atrai clientes
-description: Organizamos como comunicar valor e estruturar a divulgação para atrair clientes no negócio paralelo feito em casa. Apresentamos a ordem de decidir primeiro para quem e o que comunicar.
+title: "Marketing do negócio paralelo feito em casa — como comunicar valor que atrai clientes"
+description: "Organizamos como comunicar valor e estruturar a divulgação para atrair clientes no negócio paralelo feito em casa. Apresentamos a ordem de decidir primeiro para quem e o que comunicar."
 category: desk
 translation_key: iteration-128-home-office-marketing
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-128-home-office-marketing/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 O marketing e a captação de clientes no trabalho feito em casa, dentro do trabalho remoto e do negócio paralelo, são essenciais para o crescimento do negócio paralelo. Propomos formas de ampliar o negócio paralelo começado em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

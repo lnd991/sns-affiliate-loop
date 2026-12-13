@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ルーターのDNSフィルタリングを設定する前の確認チェックリスト
-description: 家庭のルーターでDNSフィルタリングを始める前に、目的、ブロックする対象、解除の手順、誤ブロックの確認、ログの見方、元に戻す手順を整理します。
+title: "ルーターのDNSフィルタリングを設定する前の確認チェックリスト"
+description: "家庭のルーターでDNSフィルタリングを始める前に、目的、ブロックする対象、解除の手順、誤ブロックの確認、ログの見方、元に戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-988.svg
 translation_key: router-dns-blocking-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 DNSフィルタリングは、ルーターがドメイン名を解決する段階で、指定したカテゴリやサイトへの接続を止める仕組みです。アプリごとの制限と違い、Wi-Fiと有線につながるすべての端末にまとめて効きます。便利な反面、仕事に必要なサイトまで止まったり、解除の方法が分からず困ったりします。設定前に、目的と戻し方を書き出しておきます。DNSの基本は[ルーターのDNS設定の確認](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)、時間帯の制限は[アクセス制限の確認](/sns-affiliate-loop/2026/12/12/router-access-schedule-checklist/)、家全体の安全設定は[自宅ネットワークの安全設定](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて読んでください。
 

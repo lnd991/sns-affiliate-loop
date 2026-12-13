@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Marketing de conteúdo no trabalho paralelo em casa — estruturando a publicação de conteúdo
-description: Organizamos como definir temas e os passos de publicação para manter a produção de conteúdo em um trabalho paralelo feito em casa. Apresentamos como montar um plano de atualizações sem sobrecarga.
+title: "Marketing de conteúdo no trabalho paralelo em casa — estruturando a publicação de conteúdo"
+description: "Organizamos como definir temas e os passos de publicação para manter a produção de conteúdo em um trabalho paralelo feito em casa. Apresentamos como montar um plano de atualizações sem sobrecarga."
 category: desk
 translation_key: iteration-132-home-office-content-marketing
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-132-home-office-content-marketing/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Na produção de conteúdo de um trabalho paralelo, mais do que o volume publicado, focar em «para quem e qual dúvida responder» ajuda a manter a continuidade. Se o tema for vago, você se cansa a cada vez que precisa buscar assunto. Aqui organizamos como extrair temas de publicação a partir de registros do dia a dia de trabalho e transformá-los em um plano de atualizações sem sobrecarga. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

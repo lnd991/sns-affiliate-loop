@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procédure de commande de cartes de visite professionnelles — vérifiez les informations et les données à imprimer
+title: "Procédure de commande de cartes de visite professionnelles — vérifiez les informations et les données à imprimer"
 description: "Procédure pour commander des cartes de visite professionnelles : vérifiez les informations, les données à imprimer, l'épreuve et les délais."
 category: business
 translation_key: business-card-ordering-checklist
 lang: fr
 permalink: /fr/2026/12/11/business-card-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Pour les cartes de visite professionnelles, une erreur dans les informations ou un défaut dans les données à imprimer impose de les refaire. Si vous déterminez à l'avance les points à vérifier avant la commande, vous pourrez gérer plus facilement l'épreuve et les délais. La procédure de commande de produits imprimés est également traitée dans [Impression des cartes de Nouvel An professionnelles](/sns-affiliate-loop/fr/2026/12/11/business-new-year-card-printing/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Cara mengatur jadwal rapat — cara mengusulkan tanggal dan hal yang perlu diperiksa
+title: "Cara mengatur jadwal rapat — cara mengusulkan tanggal dan hal yang perlu diperiksa"
 description: "Saat mengatur jadwal rapat dalam kerja dari rumah, kami merangkum cara mengusulkan tanggal dan waktu, durasi dan jeda sebelum-sesudah, batas waktu jawaban, serta prosedur menghubungi saat ada perubahan."
 category: business
 translation_key: meeting-scheduling-checklist
 lang: id
 permalink: /id/2026/12/11/meeting-scheduling-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat bekerja dari rumah, mengatur jadwal rapat dengan klien dan pihak terkait bisa memakan waktu. Dengan menetapkan cara mengusulkan tanggal dan waktu serta prosedur pemeriksaan, Anda dapat mengurangi jumlah bolak-balik pesan. Untuk menyusun hari kerja, lihat juga manajemen waktu kerja dari rumah; untuk mencatat penanganan klien, lihat juga respons klien saat kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

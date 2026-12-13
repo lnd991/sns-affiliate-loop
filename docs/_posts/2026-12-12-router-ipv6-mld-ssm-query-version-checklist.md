@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv1とMLDv2が共存するときのSSM確認チェックリスト
-description: MLDv1とMLDv2が同じリンクに混在したとき、互換モードでSSMのレコードがどう変わるか、SSMにv2が必要な理由、Wiresharkとルーターでの確認方法、設定を戻す手順を整理します。
+title: "MLDv1とMLDv2が共存するときのSSM確認チェックリスト"
+description: "MLDv1とMLDv2が同じリンクに混在したとき、互換モードでSSMのレコードがどう変わるか、SSMにv2が必要な理由、Wiresharkとルーターでの確認方法、設定を戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50050-router-ipv6-mld-ssm-query-version-checklist.svg
 translation_key: router-ipv6-mld-ssm-query-version-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 SSM（送信元指定マルチキャスト）で映像が届かないとき、アプリや経路ではなく「同じリンクにMLDv1の機器がいる」ことが原因になっている場合があります。MLDv2のホストはMLDv1のクエリを受けると互換モードに入り、送信元リストを運ばない報告に切り替わるためです。ここでは、両バージョンの違い、互換モードでのレコードの扱い、SSMにv2が必要な理由、確認と戻し方をまとめます。バージョンの基本は[IPv6のMLDバージョンを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-version-checklist/)、クエリの読み方は[MLDv2クエリを受けたときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)も参照してください。
 

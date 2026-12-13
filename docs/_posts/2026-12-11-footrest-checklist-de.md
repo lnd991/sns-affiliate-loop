@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Checks vor der Anschaffung einer Fußstütze – Höhe und Winkel auswählen
+title: "Checks vor der Anschaffung einer Fußstütze – Höhe und Winkel auswählen"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung einer Fußstütze die Sitzhöhe, die Fußhaltung, die Winkeleinstellung, den Bodenbelag und die Preisbedingungen prüfen."
 category: desk
 translation_key: footrest-checklist
 lang: de
 permalink: /de/2026/12/11/footrest-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Bei langer Arbeit am Schreibtisch kann eine Fußstütze in Betracht gezogen werden, um die Ablage der Füße zu ordnen. Vor dem Aufstellen ist es wichtig, die Sitzhöhe, die Fußhaltung und die Methode zur Winkeleinstellung zu prüfen. Zur Stuhlauswahl lesen Sie auch den Artikel über den Stuhl für die Arbeit von zu Hause, und zur Überprüfung der Haltung den Artikel über die Haltung bei der Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

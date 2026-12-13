@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 充電器を下に置けるモニター台の導入前確認
-description: モニター台の下に充電器を収める前に、充電器の寸法、耐荷重、ケーブルの取り回し、放熱、台とモニターのサイズ、料金の6点を実測値と商品表示で照らし合わせる手順をまとめます。
+title: "充電器を下に置けるモニター台の導入前確認"
+description: "モニター台の下に充電器を収める前に、充電器の寸法、耐荷重、ケーブルの取り回し、放熱、台とモニターのサイズ、料金の6点を実測値と商品表示で照らし合わせる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1272.svg
 translation_key: desk-monitor-riser-charger-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%25E5%2585%2585%25E9%259B%25BB%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニター台の下を充電器の置き場所にすると、机の上が広く使えます。ただし「入った」だけでは足りません。充電器は熱を持ち、ケーブルは曲がり、モニターの重さは台にかかります。買う前に、手持ちの充電器とモニター、机の寸法を測り、商品の表示と突き合わせておくと、届いてからのやり直しを減らせます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、充電器の選び方は[デスクのワイヤレス充電器の導入前確認](/sns-affiliate-loop/2026/12/12/desk-wireless-charger-checklist/)、給電の測り方は[USB-C電力計の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-power-meter-checklist/)も参考にしてください。
 

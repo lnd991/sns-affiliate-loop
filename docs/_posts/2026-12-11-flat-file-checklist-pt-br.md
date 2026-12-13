@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar a pasta de arquivo — confirme os documentos e o mecanismo de fixação
+title: "Antes de comprar a pasta de arquivo — confirme os documentos e o mecanismo de fixação"
 description: "Passos para confirmar, antes de comprar a pasta de arquivo, o escopo dos documentos, o mecanismo de fixação, a rigidez da capa, a largura da lombada, o local de armazenamento e as condições de preço."
 category: business
 translation_key: flat-file-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/flat-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Se você vai guardar documentos em maços grossos, fica mais fácil escolher se observar antes o mecanismo de fixação e a rigidez da capa da pasta de arquivo. O mecanismo plano prende os documentos empilhados, então primeiro defina a espessura e o escopo dos documentos e depois procure o modelo adequado. Confira também [checklist antes de comprar o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) e [checklist antes de comprar o álbum de folhas plásticas](/sns-affiliate-loop/pt-br/2026/12/11/clear-book-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

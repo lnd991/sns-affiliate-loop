@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入交换机前确认 — 确认连接设备与摆放位置
-description: 在引入交换机之前，请确认要连接的设备数量、摆放位置、连接方法、电源获取方式、线缆走线和价格条款。
+title: "引入交换机前确认 — 确认连接设备与摆放位置"
+description: "在引入交换机之前，请确认要连接的设备数量、摆放位置、连接方法、电源获取方式、线缆走线和价格条款。"
 category: network
 translation_key: switching-hub-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/switching-hub-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 通过有线局域网连接的设备增多时，可能会考虑引入交换机。在选择之前，请确认要连接的设备数量和摆放位置。线缆的准备可参考[局域网线缆引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/lan-cable-checklist/)，连接周边的整理可参考[USB-C 集线器引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)。本中文版不包含日文版的联盟广告链接。
 

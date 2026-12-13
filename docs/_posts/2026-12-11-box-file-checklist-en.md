@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Box files before you buy — checking how to assemble them and where to keep them
+title: "Box files before you buy — checking how to assemble them and where to keep them"
 description: "How to check the scope of documents to store, assembly method, size, storage place, removal method, and pricing terms before buying a box file."
 category: business
 translation_key: box-file-checklist
 lang: en
 permalink: /en/2026/12/11/box-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Keeping documents together in a box on a shelf takes up less space than laying them flat. How easy a box file is to use depends on whether its assembled dimensions fit the storage place. For a way to store documents upright, see the file box check before buying, and for a way to bind documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

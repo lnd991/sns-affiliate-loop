@@ -1,18 +1,15 @@
 ---
 layout: post
-title: PCスピーカーの導入前確認 — 接続方法と置き場所の確認
-description: PCスピーカーを導入する前に、接続方法、置き場所、音量調整の方法、電源の取り方、料金条件を確認する手順を整理します。
+title: "PCスピーカーの導入前確認 — 接続方法と置き場所の確認"
+description: "PCスピーカーを導入する前に、接続方法、置き場所、音量調整の方法、電源の取り方、料金条件を確認する手順を整理します。"
 category: device
 translation_key: pc-speaker-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 PCの音声をスピーカーで聞く場合、PCスピーカーの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。音声の確認手順は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、ヘッドセットの扱いは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
 

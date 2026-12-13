@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIでフラッシュカードを作るときの確認項目
-description: AIにフラッシュカードを作らせる前に、元資料を渡す、範囲と枚数を決める、問いの重複を除く、答えを検証する、自分の言葉に直す、出典を残して見直す、という六つの確認手順を整理します。
+title: "AIでフラッシュカードを作るときの確認項目"
+description: "AIにフラッシュカードを作らせる前に、元資料を渡す、範囲と枚数を決める、問いの重複を除く、答えを検証する、自分の言葉に直す、出典を残して見直す、という六つの確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1254.svg
 translation_key: learning-ai-flashcard-generation-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 AIは、教材の一文を数枚のカードに分けたり、穴埋めの形に直したりする作業をすぐにこなします。ただし、出来上がったカードをそのまま覚えると、元資料にない説明や、同じ内容を聞き方だけ変えて繰り返すカードが混ざりやすくなります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の原則を押さえ、[自分で問題を作る学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-question-generation-checklist/)で答えが一意になる問いの形を確認しておくと、後から直す枚数が減ります。
 

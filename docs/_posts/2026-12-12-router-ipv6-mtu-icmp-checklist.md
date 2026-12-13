@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のMTUとICMPv6の関係確認チェックリスト
-description: IPv6でMTUを調整するとき、ICMPv6のPacket Too Bigがなぜ必要なのか、遮断すると何が起きるのか、最小MTU1280の意味、pingで境目を測る方法、許可するルール、元に戻す手順を整理します。
+title: "IPv6のMTUとICMPv6の関係確認チェックリスト"
+description: "IPv6でMTUを調整するとき、ICMPv6のPacket Too Bigがなぜ必要なのか、遮断すると何が起きるのか、最小MTU1280の意味、pingで境目を測る方法、許可するルール、元に戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1339.svg
 translation_key: router-ipv6-mtu-icmp-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 IPv6では途中のルーターがパケットを分割しません。大きすぎるパケットを捨てたルーターは、ICMPv6の「Packet Too Big」（type 2）で送信元に知らせる決まりです。この通知が届かないと、送信元は同じ大きさで送り続け、通信が止まります。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、止まる症状の切り分けは[IPv6でMTUブラックホールを疑うときの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-blackhole-checklist/)、ICMPv6全体の許可範囲は[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
 

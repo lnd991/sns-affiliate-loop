@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestione della qualità nel lavoro da casa — criteri e verifiche per proteggere i risultati
-description: Riassumiamo come definire i criteri di qualità e le procedure di controllo per proteggere i risultati del lavoro da casa. Presentiamo un metodo per rendere uniformi le voci da verificare prima della consegna.
+title: "Gestione della qualità nel lavoro da casa — criteri e verifiche per proteggere i risultati"
+description: "Riassumiamo come definire i criteri di qualità e le procedure di controllo per proteggere i risultati del lavoro da casa. Presentiamo un metodo per rendere uniformi le voci da verificare prima della consegna."
 category: desk
 translation_key: iteration-125-home-office-quality
 lang: it
 permalink: /it/2026/12/09/iteration-125-home-office-quality/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Nel lavoro da casa, anche come attività secondaria, la gestione della qualità è importante. Proponiamo metodi di gestione della qualità per proteggere i risultati del lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

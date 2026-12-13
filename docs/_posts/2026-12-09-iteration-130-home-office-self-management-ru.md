@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Самоменеджмент при работе из дома — система самоуправления и непрерывности
+title: "Самоменеджмент при работе из дома — система самоуправления и непрерывности"
 description: "Как выстроить цели, время и заботу о здоровье, чтобы продолжать самоуправление при работе из дома. Привычка подводить итоги без перегрузки."
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: ru
 permalink: /ru/2026/12/09/iteration-130-home-office-self-management/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 При работе из дома и на подработке самоуправление и способность продолжать определяют результат. В отличие от офиса, вся ответственность за самоуправление лежит на вас, поэтому важно выстроить систему самоменеджмента. В этой русской версии нет партнёрской ссылки из японской версии.
 

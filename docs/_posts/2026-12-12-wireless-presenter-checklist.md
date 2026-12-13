@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ワイヤレスプレゼンターの導入前確認 — 対応OS・接続方式・ボタン・電池・料金
-description: ワイヤレスプレゼンターを買う前に、使うPCとの対応、接続方式、必要なボタン、レーザーポインターの有無、電池、料金を順に確認する手順をまとめます。
+title: "ワイヤレスプレゼンターの導入前確認 — 対応OS・接続方式・ボタン・電池・料金"
+description: "ワイヤレスプレゼンターを買う前に、使うPCとの対応、接続方式、必要なボタン、レーザーポインターの有無、電池、料金を順に確認する手順をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-752.svg
 translation_key: wireless-presenter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 発表の場でスライドをめくりながら話すとき、手元で操作できるワイヤレスプレゼンターがあると、PCの前に戻る回数が減ります。ただし、使うPCや発表ソフトに合わないと、当日になってボタンが反応しないことがあります。プレゼン全体の組み立ては[プレゼン準備の導入前確認](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)、オンライン配信の音声まわりは[Web会議用スピーカーフォンの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-speakerphone-checklist/)、会場で端子を増やしたいときは[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)もあわせて読むと、持ち物の抜けを減らせます。
 

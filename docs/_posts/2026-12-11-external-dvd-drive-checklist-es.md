@@ -6,20 +6,9 @@ category: device
 translation_key: external-dvd-drive-checklist
 lang: es
 permalink: /es/2026/12/11/external-dvd-drive-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-280.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Si está pensando en adquirir una unidad de DVD externa, conviene comprobar de antemano los tipos de disco que va a leer y la forma de conexión. Para preparar la conexión, consulte también [Antes de comprar una memoria USB](/sns-affiliate-loop/es/2026/12/11/usb-memory-checklist/); para organizar la lectura, [Antes de comprar un lector de tarjetas SD](/sns-affiliate-loop/es/2026/12/11/sd-card-reader-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

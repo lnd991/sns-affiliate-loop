@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Uso de VPN no teletrabalho — procedimento a confirmar antes da conexão
+title: "Uso de VPN no teletrabalho — procedimento a confirmar antes da conexão"
 description: "Confirmação do destino da conexão e das credenciais ao usar VPN no teletrabalho, cuidados no uso de Wi-Fi público e como avaliar velocidade e estabilidade."
 category: network
 translation_key: vpn-for-remote-work-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/vpn-for-remote-work-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-149.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao trabalhar fora de casa ou ao usar Wi-Fi público no teletrabalho, a confirmação da rota de comunicação se torna importante. A VPN é um mecanismo que cria um caminho de comunicação criptografado entre o dispositivo e o destino da conexão; definir previamente o procedimento de confirmação para o uso ajuda a não se desesperar no momento. Aqui, organizamos os itens a confirmar antes da conexão e como isolar problemas em caso de falha. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

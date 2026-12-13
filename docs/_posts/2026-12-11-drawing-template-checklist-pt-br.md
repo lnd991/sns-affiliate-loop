@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar o gabarito de desenho — confirme as formas e o tamanho dos furos
+title: "Antes de comprar o gabarito de desenho — confirme as formas e o tamanho dos furos"
 description: "Passos para confirmar no papel, antes de comprar o gabarito de desenho, o escopo das formas a desenhar e o tamanho dos furos, a presença de escalas, a dureza do material, a combinação com instrumentos de escrita e as condições de preço."
 category: learn
 translation_key: drawing-template-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/drawing-template-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 O gabarito de desenho é um instrumento em que se passa o instrumento de escrita pelos furos de círculos, triângulos, quadrados etc. e se traça o contorno ao longo da borda. Anotar antes as formas que se quer desenhar e testar no papel se o corpo da caneta passa pelo furo e se o furo não é grande demais a ponto de a linha oscilar facilita a escolha. Para instrumentos que medem retas e ângulos, veja também o guia do esquadro e o guia do transferidor. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

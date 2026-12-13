@@ -1,23 +1,12 @@
 ---
 layout: post
-title: DHCPv6 Rapid Commitを有効にする前の確認チェックリスト
-description: DHCPv6 Rapid Commitの役割、通常の4メッセージ交換との違い、サーバーとクライアント双方の対応、有効化の確認、不具合時の切り分け、元に戻す手順を整理したチェックリストです。
+title: "DHCPv6 Rapid Commitを有効にする前の確認チェックリスト"
+description: "DHCPv6 Rapid Commitの役割、通常の4メッセージ交換との違い、サーバーとクライアント双方の対応、有効化の確認、不具合時の切り分け、元に戻す手順を整理したチェックリストです。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1270.svg
 translation_key: router-ipv6-rapid-commit-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 IPv6アドレスの配布を短時間で終えたいときに候補になるのがDHCPv6のRapid Commitです。ただしこれはメッセージ交換を短縮する機能で、アドレスが取れない、DNSが届かないといった問題を解決するものではありません。DHCPv6全体の設定は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、貸出期間の考え方は[DHCPのリース期間を変更する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-lease-time-checklist/)、つながらないときの切り分けは[自宅ネットワークの不調時のチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)もあわせて読むと整理しやすくなります。
 

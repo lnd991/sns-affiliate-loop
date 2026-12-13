@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memasang SSD eksternal — port koneksi dan cakupan penyimpanan
+title: "Pemeriksaan sebelum memasang SSD eksternal — port koneksi dan cakupan penyimpanan"
 description: "Langkah memeriksa port koneksi, cakupan data yang disimpan, cara memperkirakan kapasitas, tempat meletakkan, dan ketentuan harga sebelum memasang SSD eksternal."
 category: device
 translation_key: external-ssd-checklist
 lang: id
 permalink: /id/2026/12/11/external-ssd-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-197.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat menyiapkan tempat penyimpanan data pekerjaan, Anda mungkin mempertimbangkan untuk memasang SSD eksternal. Sebelum memilih, penting untuk memeriksa port koneksi dan cakupan data yang akan disimpan. Untuk prosedur pencadangan, lihat juga panduan pencadangan dan pemulihan PC; untuk tujuan penyimpanan jaringan, lihat juga panduan pemeriksaan sebelum memasang NAS rumahan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

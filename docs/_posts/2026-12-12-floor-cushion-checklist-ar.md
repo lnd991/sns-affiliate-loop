@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل شراء وسادة الجلوس — تأكيد صلابة المقعد وحجمه
-description: خطوات تأكيد صلابة المقعد والحجم ومنع الانزلاق والعناية ومكان الوضع وشروط الأسعار قبل شراء وسادة الجلوس.
+title: "قبل شراء وسادة الجلوس — تأكيد صلابة المقعد وحجمه"
+description: "خطوات تأكيد صلابة المقعد والحجم ومنع الانزلاق والعناية ومكان الوضع وشروط الأسعار قبل شراء وسادة الجلوس."
 category: desk
 translation_key: floor-cushion-checklist
 lang: ar
 permalink: /ar/2026/12/12/floor-cushion-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند العمل جالسًا لساعات طويلة، يكفي اختلاف بسيط في ارتفاع المقعد ليتغير الإحساس في الظهر والركبتين. وإضافة وسادة جلوس ترفع المقعد، فيُستحسن النظر أولًا في توافق ارتفاعها مع المكتب. ولترتيب موضع القدمين، راجع أيضًا [التأكد قبل إدخال مسند القدم](/sns-affiliate-loop/ar/2026/12/11/footrest-checklist/)، ولدعم اليدين، راجع أيضًا [حصيرة المكتب ومسند المعصم](/sns-affiliate-loop/ar/2026/12/09/iteration-093-home-office-wrist-rest/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

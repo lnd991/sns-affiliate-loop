@@ -1,18 +1,15 @@
 ---
 layout: post
-title: DM発送代行の発注手順 — 発送物の確認と進め方
-description: DM発送代行を発注するときに、発送物の種類、宛先データの扱い、発送時期、数量、料金条件、個人情報の扱いを確認する手順を整理します。
+title: "DM発送代行の発注手順 — 発送物の確認と進め方"
+description: "DM発送代行を発注するときに、発送物の種類、宛先データの扱い、発送時期、数量、料金条件、個人情報の扱いを確認する手順を整理します。"
 category: business
 translation_key: direct-mail-shipping-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
-affiliate_advertiser: 一括.jp
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "一括.jp"
 ---
-
 
 案内状などをまとめて送る場合、発送業務を外部へ依頼することがあります。発注する前に、発送物の種類と宛先データの扱い、発送時期を決めておくことが大切です。メールでの案内は[メール配信の利用前確認](/sns-affiliate-loop/2026/12/11/mail-delivery-checklist/)、商品の保管と発送は[物流倉庫の利用前確認](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/)も参考にしてください。
 

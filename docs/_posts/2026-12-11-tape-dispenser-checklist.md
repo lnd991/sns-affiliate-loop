@@ -1,18 +1,15 @@
 ---
 layout: post
-title: テープカッターの導入前確認 — 使うテープと置き場所の確認
-description: テープカッターを導入する前に、使うテープの範囲、置き場所、切る方法、大きさ、替え方、料金条件を確認する手順を整理します。
+title: "テープカッターの導入前確認 — 使うテープと置き場所の確認"
+description: "テープカッターを導入する前に、使うテープの範囲、置き場所、切る方法、大きさ、替え方、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-289.svg
 translation_key: tape-dispenser-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%BC%E3%83%97%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 テープを日常的に使う場合、テープカッターの導入を検討することがあります。選ぶ前に、使うテープの範囲と置き場所を確認しておくことが大切です。書類をまとめる道具は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)、メモを貼る道具は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。
 

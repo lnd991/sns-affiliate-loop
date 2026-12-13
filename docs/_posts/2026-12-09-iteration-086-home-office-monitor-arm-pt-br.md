@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Braço de monitor no trabalho em casa e ergonomia ao redor da mesa — conforto visual e melhoria da eficiência
-description: Organizamos como escolher um braço de monitor para trabalho em casa e como ajustar a altura e a distância da tela para reduzir a sobrecarga no pescoço e nos ombros.
+title: "Braço de monitor no trabalho em casa e ergonomia ao redor da mesa — conforto visual e melhoria da eficiência"
+description: "Organizamos como escolher um braço de monitor para trabalho em casa e como ajustar a altura e a distância da tela para reduzir a sobrecarga no pescoço e nos ombros."
 category: device
 translation_key: iteration-086-home-office-monitor-arm
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-086-home-office-monitor-arm/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Trabalhar por longos períodos em casa tende a causar carga visual e postura desorganizada, o que reduz a eficiência do trabalho. Com a introdução de um braço de monitor e a configuração ergonômica ao redor da mesa, é possível otimizar a altura do olhar e reduzir a sobrecarga nos ombros e no pescoço. Aqui organizamos os pontos de configuração que aumentam a eficiência do trabalho. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

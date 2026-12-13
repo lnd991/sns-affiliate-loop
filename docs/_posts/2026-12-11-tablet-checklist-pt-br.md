@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de adquirir um tablet — confirme o tamanho e a conexão
+title: "Antes de adquirir um tablet — confirme o tamanho e a conexão"
 description: "Passos para confirmar o tamanho, o método de conexão, o local de instalação, a forma de recarga e as condições de preço antes de adquirir um tablet."
 category: device
 translation_key: tablet-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/tablet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando você usa um tablet para leitura e entrada de dados, pode considerar adquiri-lo. Antes de escolher, é importante confirmar o tamanho e o método de conexão. Para a forma de posicionar, consulte também o guia de verificação antes de adquirir um suporte para tablet; para posicionar dispositivos menores, consulte também o guia de verificação antes de adquirir um suporte para smartphone. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

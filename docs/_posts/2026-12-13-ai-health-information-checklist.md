@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIに健康情報を聞くときのチェックリスト
-description: AIに健康や医療の情報を聞くときに、緊急時の対応、目的、情報の新しさ、出典、個人情報、受診の準備、薬の注意、相談窓口を整理します。
+title: "AIに健康情報を聞くときのチェックリスト"
+description: "AIに健康や医療の情報を聞くときに、緊急時の対応、目的、情報の新しさ、出典、個人情報、受診の準備、薬の注意、相談窓口を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1349.svg
 translation_key: ai-health-information-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 AIは、体調や医療の情報を調べる助けになります。ただし、診断や処方はできません。緊急性があるときは、AIではなく救急や医療機関に連絡してください。

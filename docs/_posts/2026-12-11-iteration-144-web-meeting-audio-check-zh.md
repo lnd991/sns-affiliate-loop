@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 网络会议音频检查 — 逐步排查听不清的原因
-description: 网络会议中声音听不清时，按自己的麦克风、房间声音、线路、应用设置的顺序逐步排查的确认步骤。
+title: "网络会议音频检查 — 逐步排查听不清的原因"
+description: "网络会议中声音听不清时，按自己的麦克风、房间声音、线路、应用设置的顺序逐步排查的确认步骤。"
 category: device
 translation_key: iteration-144-web-meeting-audio-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 网络会议中感觉“听不清”时，原因可能出在自己的音频环境，也可能出在对方一侧或线路上。在盲目更换设备之前，先把原因分为4类，按顺序确认，就能看出应该修复的地方。这里整理会议前和会议中可以进行的排查步骤。本中文版不包含日文版的联盟广告链接。
 

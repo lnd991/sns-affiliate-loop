@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 画面のちらつき（フリッカー）を切り分けるチェックリスト
-description: モニターやノートPCの画面がちらつくときに、ケーブル、リフレッシュレート、照明との干渉、グラフィックドライバー、省電力、故障の順で確認します。
+title: "画面のちらつき（フリッカー）を切り分けるチェックリスト"
+description: "モニターやノートPCの画面がちらつくときに、ケーブル、リフレッシュレート、照明との干渉、グラフィックドライバー、省電力、故障の順で確認します。"
 category: device
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1216.svg
 translation_key: screen-flicker-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 ちらつきは、画面の故障とは限りません。ケーブルの接触、設定、照明の周期、ソフトの影響など、原因は複数あります。1つずつ切り分けます。
 

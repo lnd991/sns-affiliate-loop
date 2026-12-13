@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワーク用イヤホンの選び方の導入前確認
-description: 在宅ワークで使うイヤホンを買う前に、装着感、マイク、ノイズキャンセリング、接続方式、長時間使用、料金の6点を自分の使い方と照らして確認する手順を整理します。
+title: "在宅ワーク用イヤホンの選び方の導入前確認"
+description: "在宅ワークで使うイヤホンを買う前に、装着感、マイク、ノイズキャンセリング、接続方式、長時間使用、料金の6点を自分の使い方と照らして確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-895.svg
 translation_key: earbuds-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 Web会議と作業中の集中を一つのイヤホンでまかなおうとすると、届いてから「マイクの声が小さい」「電池が会議の途中で切れる」といった困りごとが出がちです。買う前に、一日に使う時間、つなぐ機器、周囲の音を書き出しておくと、商品の案内を見比べる基準ができます。まずは[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)で機器全体の考え方を押さえ、[Webカメラとスピーカーフォンの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-speakerphone-checklist/)で会議まわりの組み合わせも確認しておくと選びやすくなります。マウスなど他の周辺機器は[ワイヤレスマウスの選び方](/sns-affiliate-loop/2026/12/12/wireless-mouse-selection-checklist/)も参考にしてください。
 

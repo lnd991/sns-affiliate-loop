@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar uma caneta esferográfica — confira o que vai escrever e onde guardar
+title: "Antes de comprar uma caneta esferográfica — confira o que vai escrever e onde guardar"
 description: "Confirme o escopo do que vai escrever, o local de armazenamento, a troca de carga, o tamanho, a forma de armazenamento e as condições de preço antes de comprar uma caneta esferográfica."
 category: learn
 translation_key: ballpoint-pen-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/ballpoint-pen-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao escrever em cadernos ou documentos, pode-se considerar a compra de uma caneta esferográfica. Antes de escolher, é importante confirmar o escopo do que vai escrever e o local onde guardar. Para preparar o local de escrita, consulte também o guia do caderno; para guardar os itens de escrita, o guia do estojo de canetas. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

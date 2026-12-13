@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Notes et enregistrements de réunions en ligne — points à vérifier avant d'utiliser un enregistreur vocal
+title: "Notes et enregistrements de réunions en ligne — points à vérifier avant d'utiliser un enregistreur vocal"
 description: "Lorsque vous utilisez un enregistreur vocal ou un autre outil pour prendre des notes et conserver des enregistrements lors de réunions en ligne, organisez la vérification avant l'enregistrement, le lieu de conservation et la procédure de contrôle des résultats de la transcription."
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: fr
 permalink: /fr/2026/12/11/voice-recorder-meeting-notes-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque vous enregistrez le contenu d'une réunion en ligne, décider à l'avance de la prise de notes et du traitement des enregistrements facilite la vérification ultérieure du contenu. Pour la procédure de vérification du son, consultez aussi Vérification audio d'une réunion en ligne. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

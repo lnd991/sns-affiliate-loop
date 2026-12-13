@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 椅子用クッションの導入前確認
-description: 椅子用クッションを導入する前に、座面の硬さ・厚み・ずれにくさ・通気性・長時間使用・料金の6点を確認する手順を整理します。
+title: "椅子用クッションの導入前確認"
+description: "椅子用クッションを導入する前に、座面の硬さ・厚み・ずれにくさ・通気性・長時間使用・料金の6点を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-977.svg
 translation_key: desk-chair-cushion-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%25A7%25E5%25B8%2583%25E5%259B%25A3%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 椅子に長時間座っていると、座面が硬くてお尻が痛くなったり、逆に沈み込みすぎて姿勢が崩れたりします。そんなときは椅子用クッションを検討しますが、硬さや厚みが自分の座面と合わないと、かえって座りにくくなります。購入前に、今の座面の状態と、座ったときの高さを測っておきましょう。腰の負担は[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、肘の負担は[椅子のアームレストパッド導入前確認](/sns-affiliate-loop/2026/12/12/chair-armrest-pad-checklist/)、足元の高さは[フットレストの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)も参考にしてください。
 

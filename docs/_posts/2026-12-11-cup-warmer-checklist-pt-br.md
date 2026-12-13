@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de usar o aquecedor de caneca — confirme o local de instalação e a fonte de energia
+title: "Antes de usar o aquecedor de caneca — confirme o local de instalação e a fonte de energia"
 description: "Passos para confirmar local de instalação, fonte de energia, recipientes compatíveis, organização do cabo e condições de preço antes de usar o aquecedor de caneca."
 category: desk
 translation_key: cup-warmer-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/cup-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Se você costuma deixar a bebida sobre a mesa, pode considerar usar um aquecedor de caneca. Antes de escolher, é importante confirmar o local de instalação e como obter energia. Para equipamentos ao redor da mesa, veja também o guia do umidificador de mesa; para a organização sobre a mesa, veja também o guia de organização da mesa de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

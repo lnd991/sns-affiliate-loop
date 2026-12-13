@@ -1,25 +1,14 @@
 ---
 layout: post
-title: पठन लाइट लगाने से पहले — लगाने की जगह और चमक की पुष्टि
+title: "पठन लाइट लगाने से पहले — लगाने की जगह और चमक की पुष्टि"
 description: "पठन लाइट लगाने से पहले, लगाने की जगह, चमक का समायोजन, बिजली लेने का तरीका, रखने की जगह और मूल्य शर्तों की पुष्टि करने की प्रक्रिया।"
 category: desk
 translation_key: book-light-checklist
 lang: hi
 permalink: /hi/2026/12/11/book-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 पठन लाइट लगाने पर विचार करने के मामले में, चुनने से पहले लगाने की जगह और चमक के समायोजन की पुष्टि करना महत्वपूर्ण है। किताब रखने की स्थिति के अनुसार, [बुक स्टैंड लगाने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/book-stand-checklist/) भी देखें। पूरे डेस्क की प्रकाश व्यवस्था के विचार के लिए घर से काम के लिए डेस्क प्रकाश व्यवस्था भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

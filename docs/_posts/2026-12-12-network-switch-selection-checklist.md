@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ネットワークスイッチ（ハブ）の選び方 — 導入前の確認項目
-description: ネットワークスイッチ（ハブ）を買う前に、接続台数、速度、給電、ファンレスの可否、設置場所、料金の6点を確認する手順をまとめます。
+title: "ネットワークスイッチ（ハブ）の選び方 — 導入前の確認項目"
+description: "ネットワークスイッチ（ハブ）を買う前に、接続台数、速度、給電、ファンレスの可否、設置場所、料金の6点を確認する手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-689.svg
 translation_key: network-switch-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 有線でつなぐ機器が増えてくると、ルーターの空きポートが足りなくなります。そんなときに追加するのがネットワークスイッチ（ハブ）です。ただし、台数を数えずに買うとポートが余るか足りなくなり、速度や給電の条件を見落とすとつないだ機器が思ったように動かないことがあります。選ぶ前に、つなぎたい機器と置き場所を書き出しておきましょう。上流の機器が決まっていない場合は[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、ケーブルの長さは[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)、全体の構成は[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)と合わせて確認すると、買い足し後のつながりが想像しやすくなります。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Braccio per monitor e ergonomia della scrivania nel lavoro da casa — comfort visivo e migliore efficienza
-description: Riassumiamo come scegliere un braccio per monitor per il lavoro da casa e come regolare altezza e distanza dello schermo per ridurre il carico su collo e spalle.
+title: "Braccio per monitor e ergonomia della scrivania nel lavoro da casa — comfort visivo e migliore efficienza"
+description: "Riassumiamo come scegliere un braccio per monitor per il lavoro da casa e come regolare altezza e distanza dello schermo per ridurre il carico su collo e spalle."
 category: device
 translation_key: iteration-086-home-office-monitor-arm
 lang: it
 permalink: /it/2026/12/09/iteration-086-home-office-monitor-arm/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Il lavoro prolungato da casa tende a provocare affaticamento visivo e posture scorrette, e diventa causa di una riduzione dell'efficienza. L'introduzione di un braccio per monitor e un'adeguata impostazione ergonomica della postazione permettono di ottimizzare l'altezza dello sguardo e di ridurre il carico su spalle e collo. Qui riassumiamo i punti chiave di un setup che migliora l'efficienza del lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

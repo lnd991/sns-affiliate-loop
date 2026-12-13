@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Before you buy a compass — checking the circles you draw and where you use it
+title: "Before you buy a compass — checking the circles you draw and where you use it"
 description: "A step-by-step guide to checking the range of circles you draw, where you use it, how to handle the lead, how to set the radius, how to fix the needle, and pricing terms before introducing a compass."
 category: learn
 translation_key: compass-checklist
 lang: en
 permalink: /en/2026/12/11/compass-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When drawing circles, you may consider getting a compass. Before choosing one, it is important to check the size of the circles you want to draw and where you will use it. For related checks, the ruler check before buying and the [mechanical pencil check before buying](/sns-affiliate-loop/en/2026/12/11/mechanical-pencil-checklist/) are also worth a look. This English edition does not carry the Japanese edition's affiliate link.
 

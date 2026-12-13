@@ -1,25 +1,14 @@
 ---
 layout: post
-title: এর্গোনমিক্স আনুষঙ্গিক — কী থেকে শুরু করবেন তা ঠিক করা
+title: "এর্গোনমিক্স আনুষঙ্গিক — কী থেকে শুরু করবেন তা ঠিক করা"
 description: "হোম অফিসের কাজের পরিবেশ গোছানোর সময় কীবোর্ড, মাউস, মনিটর আর্ম ও চেয়ার-সংক্রান্ত সামগ্রী কোন ক্রমে ভাববেন তা সাজানো হয়েছে।"
 category: device
 translation_key: iteration-112-home-office-ergonomics-accessories
 lang: bn
 permalink: /bn/2026/12/09/iteration-112-home-office-ergonomics-accessories/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 কাজের পরিবেশ গোছাতে গেলে নানা রকম সামগ্রী চোখে পড়ে। তবে সামগ্রী যত বাড়ে তত আরাম বাড়ে না। আগে উচ্চতা ও অবস্থান ঠিক করুন, তারপরও যে অংশে ঘাটতি থাকে তা সামগ্রী দিয়ে পূরণ করার ক্রমটাই বাস্তবসম্মত। এখানে বিবেচনার ক্রম ও যাচাইয়ের বিষয়গুলো সাজানো হলো। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

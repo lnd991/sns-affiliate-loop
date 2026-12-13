@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 问候信的寄出前确认 — 写什么内容与何时寄出
-description: 在寄出问候信之前，确认要写的内容范围、收件人、寄出时机、印刷、寄送方式和费用条件，并在寄出前复读日期与收件人，整理这一流程。
+title: "问候信的寄出前确认 — 写什么内容与何时寄出"
+description: "在寄出问候信之前，确认要写的内容范围、收件人、寄出时机、印刷、寄送方式和费用条件，并在寄出前复读日期与收件人，整理这一流程。"
 category: business
 translation_key: greeting-letter-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/greeting-letter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 问候信是把季节性的用语和对对方的敬意浓缩成简短文字寄出的文书。在动笔之前，先决定要写什么、何时寄出，文字内容与时机就能相互契合。关于文面的组织，也可参考“感谢信的前期确认”；关于通知的要素，也可参考“通知信的前期确认”。本中文版不包含日文版的联盟广告链接。
 

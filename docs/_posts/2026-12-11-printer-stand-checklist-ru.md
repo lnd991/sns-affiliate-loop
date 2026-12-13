@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Перед установкой подставки для принтера — проверьте принтер и место установки
+title: "Перед установкой подставки для принтера — проверьте принтер и место установки"
 description: "Шаги проверки размера принтера, места установки, сборки, числа полок, устойчивости и условий оплаты перед приобретением подставки для принтера."
 category: business
 translation_key: printer-stand-checklist
 lang: ru
 permalink: /ru/2026/12/11/printer-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Когда вы подыскиваете место для принтера, может возникнуть мысль о подставке для принтера. Перед выбором важно проверить размер принтера и место установки. Об обращении с ненужными документами см. также [руководство по уничтожителю документов](/sns-affiliate-loop/ru/2026/12/11/shredder-checklist/), о хранении документов — [руководство по кейсу для документов](/sns-affiliate-loop/ru/2026/12/11/document-case-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
 

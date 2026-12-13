@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التأكد قبل استخدام ذاكرة USB — فحص منفذ التوصيل ونطاق الحفظ
-description: ننظّم خطوات فحص منفذ التوصيل، ونطاق البيانات المراد حفظها، وطريقة تقدير السعة المناسبة، ومكان التخزين، وشروط السعر قبل اختيار ذاكرة USB.
+title: "التأكد قبل استخدام ذاكرة USB — فحص منفذ التوصيل ونطاق الحفظ"
+description: "ننظّم خطوات فحص منفذ التوصيل، ونطاق البيانات المراد حفظها، وطريقة تقدير السعة المناسبة، ومكان التخزين، وشروط السعر قبل اختيار ذاكرة USB."
 category: device
 translation_key: usb-memory-checklist
 lang: ar
 permalink: /ar/2026/12/11/usb-memory-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند استخدام ذاكرة USB لنقل البيانات أو حفظها، من المهم التأكد من نوع منفذ التوصيل ونطاق البيانات المراد حفظها. راجع أيضًا «التأكد قبل استخدام SSD خارجي» للتحقق من مكان الحفظ، و«نسخ احتياطي واستعادة الحاسوب» لإجراءات النسخ الاحتياطي. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Kebiasaan belajar untuk kerja jarak jauh dan usaha sampingan — cara menyediakan waktu untuk terus belajar
-description: Merangkum cara menyediakan waktu dan menjaga kebiasaan belajar sambil menjalani kerja jarak jauh dan usaha sampingan.
+title: "Kebiasaan belajar untuk kerja jarak jauh dan usaha sampingan — cara menyediakan waktu untuk terus belajar"
+description: "Merangkum cara menyediakan waktu dan menjaga kebiasaan belajar sambil menjalani kerja jarak jauh dan usaha sampingan."
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: id
 permalink: /id/2026/12/09/iteration-114-home-office-learning/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Terus mempelajari keterampilan baru melalui kerja jarak jauh atau usaha sampingan menjadi sumber pertumbuhan. Namun, tanpa kebiasaan belajar yang berkelanjutan, banyak yang berhenti pada pembelajaran jangka pendek. Kami mengusulkan cara merancang kebiasaan belajar berkelanjutan dan mengembangkan diri secara efektif. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

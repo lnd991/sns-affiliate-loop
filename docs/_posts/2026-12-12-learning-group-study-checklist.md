@@ -1,23 +1,12 @@
 ---
 layout: post
-title: グループ学習を始める前の確認項目
-description: グループ学習を始める前に、目的・人数・役割・進め方・記録・合わないときの離れ方を確認しておく手順を整理します。
+title: "グループ学習を始める前の確認項目"
+description: "グループ学習を始める前に、目的・人数・役割・進め方・記録・合わないときの離れ方を確認しておく手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-780.svg
 translation_key: learning-group-study-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 グループ学習は、一人では詰まりやすいところを互いに説明し合えるのが利点です。ただし、目的や進め方が曖昧なまま始めると、雑談や日程調整だけで時間が過ぎたり、発言する人と聞くだけの人が分かれたりします。始める前に確認する項目を書き出しておくと、後から「思っていたのと違う」となりにくくなります。参加先を探す段階なら[学習コミュニティの選び方](/sns-affiliate-loop/2026/12/12/learning-community-selection-checklist/)、作品や課題を見せ合うなら[学習の相互レビューを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)、継続の仕組みづくりは[学習を続ける仕組みを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-accountability-checklist/)も参考にしてください。
 

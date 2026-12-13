@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Manajemen diri saat bekerja dari rumah — sistem untuk mengelola diri dan menjaga konsistensi
+title: "Manajemen diri saat bekerja dari rumah — sistem untuk mengelola diri dan menjaga konsistensi"
 description: "Cara menata tujuan, waktu, dan kondisi fisik agar manajemen diri tetap berjalan saat bekerja dari rumah. Kebiasaan refleksi yang tidak memberatkan."
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: id
 permalink: /id/2026/12/09/iteration-130-home-office-self-management/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun pekerjaan sampingan, manajemen diri dan kemampuan menjaga konsistensi menentukan hasil. Berbeda dari kantor, karena manajemen diri sepenuhnya menjadi tanggung jawab sendiri, menata sistem manajemen diri menjadi hal yang penting. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

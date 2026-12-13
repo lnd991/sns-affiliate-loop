@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入碎纸机前的确认 — 要碎的文书与摆放位置的确认
-description: 在引入碎纸机之前，整理确认要碎的文书范围、摆放位置、垃圾处理、电源接法和收费条件等流程。
+title: "引入碎纸机前的确认 — 要碎的文书与摆放位置的确认"
+description: "在引入碎纸机之前，整理确认要碎的文书范围、摆放位置、垃圾处理、电源接法和收费条件等流程。"
 category: desk
 translation_key: shredder-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/shredder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 处理不再需要的文书时，有时会考虑在家引入碎纸机。在选用之前，确认要碎的文书范围和摆放位置非常重要。信息的处理请参考居家工作的信息安全对策，桌面上的布置请参考居家工作的桌面整理。本中文版不包含日文版的联盟广告链接。
 

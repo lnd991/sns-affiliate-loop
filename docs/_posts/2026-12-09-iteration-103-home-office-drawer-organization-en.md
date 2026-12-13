@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Organizing desk drawers — rules for storage based on how often you use things
+title: "Organizing desk drawers — rules for storage based on how often you use things"
 description: "Steps for organizing desk drawers for working from home according to frequency of use and your workflow, and rules for keeping them organized."
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: en
 permalink: /en/2026/12/09/iteration-103-home-office-drawer-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 How you use your drawers affects keeping your desk surface clear. If you store everything away, you cannot find what you need, and if you add too much storage, you may actually spend longer searching. Here, I organize the steps for tidying your drawers and rules for maintaining them. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 智能手机云台引入前确认 — 确认要安装的智能手机与连接方式
-description: 整理在引入智能手机云台之前，确认要安装的智能手机的大小、连接方式、使用方法、电池处理、保管方法和费用条件的步骤。
+title: "智能手机云台引入前确认 — 确认要安装的智能手机与连接方式"
+description: "整理在引入智能手机云台之前，确认要安装的智能手机的大小、连接方式、使用方法、电池处理、保管方法和费用条件的步骤。"
 category: device
 translation_key: smartphone-gimbal-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/smartphone-gimbal-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 如果在拍摄或直播中使用智能手机，可能会考虑引入智能手机云台。在选择之前，确认要安装的智能手机的大小和连接方式很重要。固定拍摄的方法请参考[智能手机三脚架引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-tripod-checklist/)，使用电脑的拍摄环境请参考在家办公的网络摄像头。本中文版不包含日文版的联盟广告链接。
 

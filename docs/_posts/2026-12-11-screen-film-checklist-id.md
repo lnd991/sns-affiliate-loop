@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai pelindung layar — periksa perangkat yang didukung dan cara memasangnya
+title: "Pemeriksaan sebelum memakai pelindung layar — periksa perangkat yang didukung dan cara memasangnya"
 description: "Langkah memeriksa perangkat yang didukung, ukuran, cara memasang, cara melepas, tempat menyimpan, dan ketentuan harga sebelum memakai pelindung layar."
 category: device
 translation_key: screen-film-checklist
 lang: id
 permalink: /id/2026/12/11/screen-film-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-264.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Saat memakai pelindung layar, penting untuk memeriksa perangkat yang didukung dan cara memasangnya sebelum memilih. Dengan memeriksa ukuran, cara melepas, dan tempat menyimpan sekaligus, Anda akan lebih mudah memahami langkah setelah pemasangan. Untuk hubungan penempatan dengan perangkat sekitar, lihat juga pemeriksaan sebelum membeli casing tablet dan pemeriksaan sebelum memasang penutup webcam. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

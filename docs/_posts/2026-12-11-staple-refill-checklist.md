@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ホッチキス針の導入前確認 — 針のサイズと保管の確認
-description: ホッチキス針を補充する前に、針のサイズ記号、本体との適合、針の脚の長さ、入れる向き、保管方法、料金条件を確認する手順を整理します。
+title: "ホッチキス針の導入前確認 — 針のサイズと保管の確認"
+description: "ホッチキス針を補充する前に、針のサイズ記号、本体との適合、針の脚の長さ、入れる向き、保管方法、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
 translation_key: staple-refill-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 ホッチキス針は、本体に合うサイズ記号と針の脚の長さがそろっていないと、うまく入らないことがあります。補充の前に、空になった針の箱や本体の表示でサイズを確かめ、余った針をどこに保管するかまで決めておくと、次に補充するときに迷いません。本体側の確認は[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)、外した針の扱いは[ステープルリムーバーの導入前確認](/sns-affiliate-loop/2026/12/11/staple-remover-checklist/)も参考にしてください。
 

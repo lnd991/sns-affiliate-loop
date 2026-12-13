@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 金属製モニター台の導入前確認
-description: 金属製モニター台を買う前に、サイズ・耐荷重・高さ・滑り止め・塗装と傷・料金の6点を、自分の机とモニターの実測値で確かめる手順をまとめます。
+title: "金属製モニター台の導入前確認"
+description: "金属製モニター台を買う前に、サイズ・耐荷重・高さ・滑り止め・塗装と傷・料金の6点を、自分の机とモニターの実測値で確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1054.svg
 translation_key: desk-monitor-riser-metal-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 金属製のモニター台は、板厚の薄い天板と脚で画面を支えるため、同じ高さでも木製やアクリル製より頑丈に見える一方、角や溶接部、塗装の状態が製品ごとに違います。上にモニターを載せ、ときにはキーボードや小物も下に入れる台なので、見た目で選ぶ前に寸法と重さを突き合わせておくと、設置後のやり直しを減らせます。画面の高さ調整の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、材質ごとの比較は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、収納を兼ねるタイプは[モニター台付き引き出しの導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-drawer-checklist/)も参考にしてください。
 

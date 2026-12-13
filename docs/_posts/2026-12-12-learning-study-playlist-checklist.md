@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習プレイリストを作る前の確認事項
-description: 学習プレイリストを作る前に、目的・教材の並べ方・順番の決め方・復習の入れ方・見直し・記録の6点を確認し、途中で迷わない進め方を整理します。
+title: "学習プレイリストを作る前の確認事項"
+description: "学習プレイリストを作る前に、目的・教材の並べ方・順番の決め方・復習の入れ方・見直し・記録の6点を確認し、途中で迷わない進め方を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-985.svg
 translation_key: learning-study-playlist-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 動画講座やポッドキャスト、記事など、学びたい教材が増えると「どれから手を付けるか」で迷いがちです。学習プレイリストは、教材をひとつの流れに並べておく仕組みで、開くたびに次に何をするかを考えずに済みます。作る前に、使える時間の枠を[学習スケジュールの組み方](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で決めておき、耳だけで学ぶ教材が多いなら[ポッドキャスト学習の始め方](/sns-affiliate-loop/2026/12/12/podcast-learning-checklist/)、動画編集を学ぶなら[動画編集の学習リソースの選び方](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/)も合わせて読むと、教材の種類ごとの注意点が分かります。
 

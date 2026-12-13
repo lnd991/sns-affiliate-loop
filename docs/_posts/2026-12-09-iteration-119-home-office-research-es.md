@@ -6,20 +6,9 @@ category: learn
 translation_key: iteration-119-home-office-research
 lang: es
 permalink: /es/2026/12/09/iteration-119-home-office-research/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Al empezar a trabajar desde casa o una actividad secundaria, la recopilación de información y la investigación de mercado son la clave del éxito. Le proponemos un método de investigación para apoyar una actividad secundaria iniciada en casa y un proceso de toma de decisiones aprovechando la información. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

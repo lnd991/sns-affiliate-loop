@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 环形灯导入前确认 — 放置位置与亮度调节方式的确认
-description: 在导入环形灯之前，请确认放置位置、亮度调节方式、兼容设备、取电方式、角度调节方式和价格条款。
+title: "环形灯导入前确认 — 放置位置与亮度调节方式的确认"
+description: "在导入环形灯之前，请确认放置位置、亮度调节方式、兼容设备、取电方式、角度调节方式和价格条款。"
 category: device
 translation_key: ring-light-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ring-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 如果您在为拍摄或直播做准备，可能会考虑导入环形灯。在选择之前，请确认放置位置和亮度调节方式。相机的准备，请参考在宅办公网络摄像头；固定方法方面，请参考智能手机三脚架导入前确认。本中文版不包含日文版的联盟广告链接。
 

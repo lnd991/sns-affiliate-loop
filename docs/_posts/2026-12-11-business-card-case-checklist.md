@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 名刺ケースの導入前確認 — 入れる名刺と保管場所の確認
-description: 名刺ケースを導入する前に、入れる名刺の範囲、大きさ、保管場所、開け閉めの方法、取り出し方、料金条件を確認する手順を整理します。
+title: "名刺ケースの導入前確認 — 入れる名刺と保管場所の確認"
+description: "名刺ケースを導入する前に、入れる名刺の範囲、大きさ、保管場所、開け閉めの方法、取り出し方、料金条件を確認する手順を整理します。"
 category: business
 translation_key: business-card-case-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 名刺ケースを選ぶ前に、入れる名刺と保管場所を確認しておくことが大切です。名刺の発注については[仕事向け名刺の発注手順](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)、書類の保管については[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 

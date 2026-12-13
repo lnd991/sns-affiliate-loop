@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de usar o envelope — confirme os documentos e o tamanho
+title: "Antes de usar o envelope — confirme os documentos e o tamanho"
 description: "Antes de usar o envelope, organizamos o procedimento para confirmar o escopo dos documentos, o tamanho, a aba de colagem, a presença de janela, como escrever e as condições de preço."
 category: business
 translation_key: envelope-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/envelope-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao escolher um envelope, confirmar antes se os documentos a enviar cabem bem evita ter de recolocá-los depois de fechar. Liste os tipos e as quantidades dos documentos que deseja inserir, decida se serão colocados sem dobrar ou dobrados e compare com as dimensões do envelope. Para organizar documentos, consulte também [verificação prévia do arquivo transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/); para guardar documentos em pé, consulte também [verificação prévia da caixa de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

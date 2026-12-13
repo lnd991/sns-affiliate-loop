@@ -6,20 +6,9 @@ category: device
 translation_key: portable-power-checklist
 lang: es
 permalink: /es/2026/12/11/portable-power-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Si va a cargar equipos durante un corte de electricidad o fuera de casa, puede plantearse instalar una fuente de alimentación portátil. Antes de elegirla, es importante confirmar los equipos que se van a cargar y la ubicación. Consulte también la alimentación y las tomas de corriente en el trabajo en casa y las comprobaciones antes de instalar una batería móvil. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -6,20 +6,9 @@ category: desk
 translation_key: sound-absorption-panel-checklist
 lang: es
 permalink: /es/2026/12/11/sound-absorption-panel-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-258.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Si la voz de una videoconferencia resuena en la habitación, puede plantearse instalar un panel de absorción acústica. Antes de elegirlo, es importante confirmar la ubicación de instalación y el tamaño. Consulte también la comprobación del audio de la videoconferencia para el audio en su conjunto y la concentración en el teletrabajo para delimitar el entorno de trabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

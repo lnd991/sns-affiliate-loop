@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 自由职业者的费用记账与开票手续 — 保护收入的实务
-description: 作为自由职业者记录费用、推进开票手续时的实务确认要点进行整理。
+title: "自由职业者的费用记账与开票手续 — 保护收入的实务"
+description: "作为自由职业者记录费用、推进开票手续时的实务确认要点进行整理。"
 category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-115-home-office-freelance-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 对于通过居家工作、副业获得收入的自由职业者来说，费用记账和开票手续是保护事业的重要实务。适当的费用记账和顺畅的开票流程，可以防止税务问题和事业运营混乱。本文提出居家工作中的费用管理和开票手续的实务做法。本中文版不包含日文版的联盟广告链接。
 

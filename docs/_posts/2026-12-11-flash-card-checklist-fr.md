@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Avant d'adopter des cartes de mémorisation — vérifier le périmètre à mémoriser et la méthode de rangement
+title: "Avant d'adopter des cartes de mémorisation — vérifier le périmètre à mémoriser et la méthode de rangement"
 description: "Avant d'adopter des cartes de mémorisation, voici les points à vérifier : périmètre à mémoriser, taille, utilisation, rangement, transport et conditions tarifaires."
 category: learn
 translation_key: flash-card-checklist
 lang: fr
 permalink: /fr/2026/12/11/flash-card-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Si vous envisagez d'adopter des cartes de mémorisation pour apprendre, il est important de vérifier avant de choisir le périmètre à mémoriser et la méthode de rangement. Vérifiez aussi la taille et la façon de les transporter en fonction du périmètre à mémoriser. Pour la recherche d'informations, consultez également [vérification avant l'achat d'un dictionnaire électronique](/sns-affiliate-loop/fr/2026/12/11/electronic-dictionary-checklist/) et [vérification avant l'achat d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

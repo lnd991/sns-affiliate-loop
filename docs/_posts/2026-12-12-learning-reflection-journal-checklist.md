@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習の振り返りジャーナルを始める前の確認項目
-description: 振り返りジャーナルを始める前に、書く頻度、残す項目、うまくいったことの扱い、次への行動へのつなげ方、保存先、続け方を確認する手順を整理します。
+title: "学習の振り返りジャーナルを始める前の確認項目"
+description: "振り返りジャーナルを始める前に、書く頻度、残す項目、うまくいったことの扱い、次への行動へのつなげ方、保存先、続け方を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-750.svg
 translation_key: learning-reflection-journal-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 学習した内容をジャーナルに書いても、読み返して次の行動に変えられなければ、記録が増えるだけになります。振り返りは「書くこと」ではなく「気づきを次に活かすこと」が目的なので、始める前に何を残し、どう見返すのかを決めておくと長続きします。振り返りを習慣にする考え方は[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)、学んだ内容のまとめ方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、日々の記録の例は[動画編集の学習ログを記録する前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/)も参考にしてください。
 

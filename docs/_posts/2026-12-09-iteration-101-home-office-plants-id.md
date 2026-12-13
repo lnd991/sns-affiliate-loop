@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Menaruh tanaman hias di meja kerja dari rumah — cara memilih dan merawatnya
+title: "Menaruh tanaman hias di meja kerja dari rumah — cara memilih dan merawatnya"
 description: "Ringkasan cara berpikir tentang tempat menaruh, penyiraman, dan perawatan saat memasukkan tanaman hias ke ruang kerja dari rumah."
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: id
 permalink: /id/2026/12/09/iteration-101-home-office-plants/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Dengan adanya tanaman hijau di meja, Anda lebih mudah mengalihkan suasana hati saat mengalihkan pandangan dari layar. Di sisi lain, jika salah dalam mengatur tempat meletakkan atau penyiraman, daun bisa rusak, atau meja bisa kotor karena tanah atau air. Di sini, kami merangkum cara berpikir saat menaruh tanaman di meja kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ルーターのログを外部に残す（syslog）前の確認チェックリスト
-description: ルーターのログをsyslogで外部保存する前に、目的、機種の対応、送信先の用意、保存期間、ログの読み方、プライバシーと元に戻す手順を確認します。
+title: "ルーターのログを外部に残す（syslog）前の確認チェックリスト"
+description: "ルーターのログをsyslogで外部保存する前に、目的、機種の対応、送信先の用意、保存期間、ログの読み方、プライバシーと元に戻す手順を確認します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1015.svg
 translation_key: router-syslog-server-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 ルーターのログは、再起動や一定期間で消えることが多く、トラブルや不審な接続を後から調べたいときに残っていないことがあります。syslogで外部の機器に送っておけば記録を長く残せますが、送信先の用意や保存期間を決めずに始めると、容量不足や個人情報の置き忘れにつながります。まずは[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)で見る項目を決め、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で管理画面の設定を整理し、[自宅ネットワークの監視を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-monitoring-checklist/)とあわせて、何を残すかを決めておきましょう。
 

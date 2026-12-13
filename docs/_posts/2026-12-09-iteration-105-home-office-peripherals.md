@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 周辺機器の整理とUSBハブの選び方 — デスクの配線を減らす
-description: 在宅ワークで増える周辺機器とケーブルを整理し、USBハブを選ぶときに確認したい項目を整理します。
+title: "周辺機器の整理とUSBハブの選び方 — デスクの配線を減らす"
+description: "在宅ワークで増える周辺機器とケーブルを整理し、USBハブを選ぶときに確認したい項目を整理します。"
 category: device
 translation_key: iteration-105-home-office-peripherals
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: PC WRAP
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "PC WRAP"
 ---
-
 
 マウス、キーボード、外付けドライブ、カメラなど、周辺機器が増えるとケーブルも増えます。USBハブを使えば接続をまとめられますが、選び方を誤ると速度が出ない、充電できないといった不便が生じます。ここでは、整理の手順とハブの確認点を整理します。
 

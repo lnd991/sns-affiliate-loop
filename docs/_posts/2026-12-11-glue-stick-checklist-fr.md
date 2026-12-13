@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Bâton de colle avant l'achat — vérifier ce que l'on colle et où le ranger
+title: "Bâton de colle avant l'achat — vérifier ce que l'on colle et où le ranger"
 description: "Avant d'acheter un bâton de colle, voici les points à vérifier : l'étendue de ce que vous collez, l'emplacement, l'utilisation, la taille, le rangement et les conditions de prix."
 category: desk
 translation_key: glue-stick-checklist
 lang: fr
 permalink: /fr/2026/12/11/glue-stick-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-292.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Lorsque vous assemblez des feuilles de papier, vous pouvez envisager un bâton de colle. Avant de choisir, il est important de vérifier l'étendue de ce que vous collez et l'emplacement. Pour coller et marquer, consultez aussi la vérification avant l'achat d'un ruban de masquage ; pour les notes à coller, consultez aussi [la vérification avant l'achat de notes adhésives](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

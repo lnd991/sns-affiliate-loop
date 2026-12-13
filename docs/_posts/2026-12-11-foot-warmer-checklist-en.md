@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Foot warmer before you buy — checking placement and power supply
+title: "Foot warmer before you buy — checking placement and power supply"
 description: "How to check placement, power supply, guidance on usage time, cable routing, and pricing terms before introducing a foot warmer."
 category: desk
 translation_key: foot-warmer-checklist
 lang: en
 permalink: /en/2026/12/11/foot-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 If you work at a desk in the cold season, you may consider introducing a foot warmer. Before choosing one, it is important to check where you will place it and how you will connect it to power. For foot placement, see also the footrest checklist before you buy; for equipment around your desk, see also the desk humidifier checklist before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

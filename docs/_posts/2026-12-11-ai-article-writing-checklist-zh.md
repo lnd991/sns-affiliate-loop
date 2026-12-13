@@ -1,25 +1,14 @@
 ---
 layout: post
-title: AI 文章创作工具的确认步骤 — 草稿的出处确认与事实核查
-description: 在使用 AI 文章创作工具制作草稿时，整理出处确认、数值和专有名词的依据核查，以及表达修改的步骤。
+title: "AI 文章创作工具的确认步骤 — 草稿的出处确认与事实核查"
+description: "在使用 AI 文章创作工具制作草稿时，整理出处确认、数值和专有名词的依据核查，以及表达修改的步骤。"
 category: business
 translation_key: ai-article-writing-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ai-article-writing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 即使使用 AI 文章创作工具制作草稿，发布前的确认步骤也需要由人来进行。尤其是数值和专有名词，要确认其依据；表示和条件的表达，要复核是否与实际内容不一致。关于发信内容的企划，请参考内容营销的推进方法；关于包含广告的文章的确认，请参考将联盟广告放入文章之前的标示、内容与合作关系确认。本中文版不包含日文版的联盟广告链接。
 

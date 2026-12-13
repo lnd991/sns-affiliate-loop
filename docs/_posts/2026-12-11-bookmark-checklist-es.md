@@ -6,20 +6,9 @@ category: learn
 translation_key: bookmark-checklist
 lang: es
 permalink: /es/2026/12/11/bookmark-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Cuando se quiere saber en qué punto de un libro se dejó la lectura, a veces se considera introducir un marcapáginas. Antes de elegirlo, es importante confirmar el alcance de los libros donde se colocará y el lugar de guardado. Para preparar el lugar donde se escribe, consulte también la comprobación antes de introducir un cuaderno, y para saber cómo leer un libro colocado de pie, la [comprobación antes de introducir un soporte para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

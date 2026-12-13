@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習を続ける仕組みを作る前の確認事項
-description: 学習を続けるための記録・締切・報告先・ご褒美・立て直しの仕組みを、始める前に確認する6項目と、動かし始めた後の見直し手順を整理します。
+title: "学習を続ける仕組みを作る前の確認事項"
+description: "学習を続けるための記録・締切・報告先・ご褒美・立て直しの仕組みを、始める前に確認する6項目と、動かし始めた後の見直し手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-717.svg
 translation_key: learning-accountability-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 学習が続かない原因は、意志の弱さだけではありません。記録の付け方、締切、報告する相手、ご褒美、遅れたときの立て直し方が決まっていないと、一度予定が崩れただけで元に戻りにくくなります。仕組みは、気合いを足すのではなく、続けられる形を先に整えるものと考えると組み立てやすくなります。学習計画の立て方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、仲間の選び方は[学習コミュニティの選び方](/sns-affiliate-loop/2026/12/12/learning-community-selection-checklist/)、気持ちの整え方は[学習のマインドセットの確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)も参考にしてください。
 

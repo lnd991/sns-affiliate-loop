@@ -6,20 +6,9 @@ category: desk
 translation_key: desk-humidifier-checklist
 lang: es
 permalink: /es/2026/12/11/desk-humidifier-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 En un escritorio de teletrabajo, puede plantearse introducir un humidificador de escritorio. Antes de colocarlo, es importante comprobar la ubicación, el método de rellenado de agua y la frecuencia de limpieza. Como referencia, consulte también la iluminación para el teletrabajo y el diseño integral del entorno de trabajo en el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

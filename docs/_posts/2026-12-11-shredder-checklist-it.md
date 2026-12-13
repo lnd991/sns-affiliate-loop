@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di introdurre un distruggidocumenti — documenti da triturare e posizione
+title: "Controlli prima di introdurre un distruggidocumenti — documenti da triturare e posizione"
 description: "Riassumiamo i passi per verificare l'ambito dei documenti da triturare, la posizione, la gestione dei rifiuti, l'alimentazione e le condizioni di prezzo prima di introdurre un distruggidocumenti."
 category: desk
 translation_key: shredder-checklist
 lang: it
 permalink: /it/2026/12/11/shredder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando si gestiscono in casa documenti non più necessari, può capitare di valutare l'introduzione di un distruggidocumenti. Prima della scelta è importante verificare l'ambito dei documenti da triturare e la posizione. Per la gestione delle informazioni consulta anche la sicurezza informatica per il lavoro da casa, e per la disposizione sulla scrivania anche l'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

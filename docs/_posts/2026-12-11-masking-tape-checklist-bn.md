@@ -1,25 +1,14 @@
 ---
 layout: post
-title: মাস্কিং টেপ বসানোর আগে যাচাই — লাগানোর জায়গা ও আকারের যাচাই
+title: "মাস্কিং টেপ বসানোর আগে যাচাই — লাগানোর জায়গা ও আকারের যাচাই"
 description: "মাস্কিং টেপ ব্যবহার শুরু করার আগে লাগানোর জায়গার পরিসর, আকার, খোলার উপায়, ব্যবহারের পদ্ধতি, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত নির্দেশনা থেকে যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: learn
 translation_key: masking-tape-checklist
 lang: bn
 permalink: /bn/2026/12/11/masking-tape-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 মেমো বা কাগজ সাময়িকভাবে আটকানোর ক্ষেত্রে মাস্কিং টেপ ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে লাগানোর জায়গা আর আকার যাচাই করে নেওয়া গুরুত্বপূর্ণ। সংশ্লিষ্ট যাচাইয়ের জন্য [স্টিকি নোট বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/sticky-notes-checklist/) বা [নোটবুক বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/notebook-checklist/) দেখতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

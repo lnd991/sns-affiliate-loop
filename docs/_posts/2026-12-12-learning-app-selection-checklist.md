@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習アプリの選び方チェックリスト — 使い始める前に確認する6項目
-description: 学習アプリを入れる前に、学習目的との一致、無料版と有料版の違い、復習機能、オフライン利用、広告、料金と解約条件を順に確認する手順をまとめました。
+title: "学習アプリの選び方チェックリスト — 使い始める前に確認する6項目"
+description: "学習アプリを入れる前に、学習目的との一致、無料版と有料版の違い、復習機能、オフライン利用、広告、料金と解約条件を順に確認する手順をまとめました。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-655.svg
 translation_key: learning-app-selection-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 学び直しや資格の勉強を始めるとき、教材と並んで迷うのが学習アプリの選び方です。同じ分野でも、できることと料金の形はアプリごとに違います。先に目的を決めておくと選びやすくなります。目指す資格が決まっているなら[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、講座で学ぶなら[在宅の技術講座学習](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)、1週間の学習時間の置き方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
 

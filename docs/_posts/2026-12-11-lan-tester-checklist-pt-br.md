@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar o testador de LAN — confirme os cabos a verificar e como conectar
+title: "Antes de comprar o testador de LAN — confirme os cabos a verificar e como conectar"
 description: "Organizamos os passos para confirmar o escopo dos cabos a verificar, a forma de conexão, o local de instalação, o manuseio das pilhas, o armazenamento e as condições de preço antes de adquirir um testador de LAN."
 category: network
 translation_key: lan-tester-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/lan-tester-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Se você quer verificar a conexão de um cabo de LAN, pode considerar adquirir um testador de LAN. Antes de escolher, é importante confirmar o escopo dos cabos a verificar e a forma de conexão. Para o preparo dos cabos, consulte também o guia de verificação antes de comprar cabos de LAN; para organizar a parte de conexão, consulte também o guia de verificação antes de comprar um hub switch. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

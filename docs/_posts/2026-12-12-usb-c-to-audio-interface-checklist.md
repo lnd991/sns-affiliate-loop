@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-Cオーディオインターフェースの選び方の導入前確認
-description: USB-CでPCにつなぐオーディオインターフェースを買う前に、入力端子、ファントム電源、サンプリングレート、遅延、ドライバーと対応OS、給電、料金の7項目を、仕様表と取扱説明書で確認する手順を整理します。
+title: "USB-Cオーディオインターフェースの選び方の導入前確認"
+description: "USB-CでPCにつなぐオーディオインターフェースを買う前に、入力端子、ファントム電源、サンプリングレート、遅延、ドライバーと対応OS、給電、料金の7項目を、仕様表と取扱説明書で確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1343.svg
 translation_key: usb-c-to-audio-interface-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 マイクや楽器をPCに録音するとき、USB-C接続のオーディオインターフェースは音の入口と出口をまとめる機器です。端子の形が同じでも、同時に録れる本数、給電の方法、使えるサンプリングレートは製品ごとに違います。入力端子の基本は[USBオーディオインターフェースの導入前確認](/sns-affiliate-loop/2026/12/12/usb-audio-interface-checklist/)、マイクの選び方は[在宅ワーク用マイクの導入前確認](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)、USB-Cの音声変換は[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)も参考にしてください。
 

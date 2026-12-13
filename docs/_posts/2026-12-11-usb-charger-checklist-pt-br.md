@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de adotar um carregador USB-C — aparelhos a carregar e cabos
+title: "Confirmação antes de adotar um carregador USB-C — aparelhos a carregar e cabos"
 description: "Passos para confirmar, antes de adotar um carregador USB-C, os aparelhos a carregar, os cabos necessários, a posição da tomada, a facilidade de transporte e as condições de preço."
 category: device
 translation_key: usb-charger-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/usb-charger-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao carregar smartphones ou tablets, pode-se considerar a adoção de um carregador USB-C. Antes de escolher, é importante confirmar os aparelhos a carregar, os cabos necessários e a posição da tomada. Para carregamento em deslocamentos, veja também o artigo de confirmação antes de adotar uma bateria portátil; para o ambiente de conexão, veja o artigo de confirmação antes de adotar um hub USB-C. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

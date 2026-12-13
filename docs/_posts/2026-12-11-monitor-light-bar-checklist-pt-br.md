@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar a barra de luz para monitor — posição de instalação e ajuste do brilho
+title: "Antes de instalar a barra de luz para monitor — posição de instalação e ajuste do brilho"
 description: "Passos para confirmar posição de instalação, ajuste do brilho, fonte de alimentação, compatibilidade com o monitor e condições de preço antes de instalar a barra de luz para monitor."
 category: desk
 translation_key: monitor-light-bar-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/monitor-light-bar-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando você for instalar uma barra de luz na parte superior do monitor, é importante confirmar antes a posição de instalação e o ajuste do brilho. Antes de instalar, verifique a compatibilidade com o monitor e a forma de obter energia. Para a disposição geral da iluminação, consulte também o guia de iluminação para trabalho em casa; para o ambiente dos pés, veja também o [guia de apoio para os pés](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

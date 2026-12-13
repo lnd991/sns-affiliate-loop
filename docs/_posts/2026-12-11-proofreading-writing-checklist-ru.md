@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Вычитка и корректура текста — что проверять в рабочем тексте
+title: "Вычитка и корректура текста — что проверять в рабочем тексте"
 description: "Порядок проверки при вычитке и корректуре рабочего текста: единообразие написания, опечатки, сверка с источниками, доработка под читателя."
 category: business
 translation_key: proofreading-writing-checklist
 lang: ru
 permalink: /ru/2026/12/11/proofreading-writing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Если после написания перечитать и вычитать рабочий текст, можно избежать ошибок и трудных для чтения мест. Один и тот же порядок проверки подходит и для публикаций, и для писем клиентам. При планировании публикаций пригодится «Как вести контент-маркетинг», а при работе с клиентами — «Работа с клиентами при удалённой работе». В этой русской версии нет партнёрской ссылки из японской версии.
 

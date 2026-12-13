@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérifications avant l'installation d'un projecteur — emplacement et méthode de connexion
+title: "Vérifications avant l'installation d'un projecteur — emplacement et méthode de connexion"
 description: "Avant d'installer un projecteur, organisez les étapes pour vérifier l'emplacement, les appareils à connecter, la méthode de connexion, la taille de l'écran, l'alimentation électrique et les conditions de prix."
 category: device
 translation_key: projector-checklist
 lang: fr
 permalink: /fr/2026/12/11/projector-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si vous envisagez d'installer un projecteur, il est important de vérifier l'emplacement et la méthode de connexion avant de choisir. Pour la préparation autour de l'écran, voir aussi les vérifications avant l'installation d'un moniteur portable, et pour la préparation des connexions, les vérifications avant l'achat d'un câble HDMI. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

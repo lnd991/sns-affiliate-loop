@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-143-work-start-check
 lang: pt-BR
 permalink: /pt-br/2026/12/11/iteration-143-work-start-check/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 No trabalho remoto, pequenos problemas antes de começar podem parar a produção da manhã inteira. Um cabo de energia com mau contato, uma conexão instável, um documento que deveria abrir e não é encontrado. Como investigar tudo isso depois do expediente consome tempo, conferir em ordem nos primeiros minutos antes de começar acelera o diagnóstico. Aqui organizamos como montar uma checagem de pré-expediente que termina em 5 minutos por dia.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ورک سٹیشن کا جائزہ — کام کے ماحول کا باقاعدگی سے معائنہ
-description: گھر سے کام کے ماحول کا باقاعدگی سے معائنہ کرنے کے لیے ڈیسک، کرسی، مانیٹر اور آلات کی جانچ کی فہرست ترتیب دی گئی ہے۔
+title: "ورک سٹیشن کا جائزہ — کام کے ماحول کا باقاعدگی سے معائنہ"
+description: "گھر سے کام کے ماحول کا باقاعدگی سے معائنہ کرنے کے لیے ڈیسک، کرسی، مانیٹر اور آلات کی جانچ کی فہرست ترتیب دی گئی ہے۔"
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: ur
 permalink: /ur/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 کام کا ماحول ایک بار درست کرنے سے مکمل نہیں ہوتا۔ کرسی کے بیٹھنے کا انداز بدل جائے، مانیٹر بڑھا دیا جائے، یا موسم کے ساتھ لباس بدل جائے تو جو ترتیبات پہلے موزوں تھیں وہ اب موزوں نہیں رہتیں۔ یہاں باقاعدہ معائنے کے وقت جانچ کی جانے والی چیزوں کی فہرست دی گئی ہے۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

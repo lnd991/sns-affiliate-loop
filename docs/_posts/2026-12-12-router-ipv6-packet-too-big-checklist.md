@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ICMPv6「Packet Too Big」の確認チェックリスト
-description: IPv6で大きい通信だけ止まるときに、ICMPv6のPacket Too Big（type 2）が何を伝えるメッセージなのか、MTUとの関係、届かないと起きること、ファイアウォールでの許可、pingでの確かめ方、元に戻す手順を整理します。
+title: "ICMPv6「Packet Too Big」の確認チェックリスト"
+description: "IPv6で大きい通信だけ止まるときに、ICMPv6のPacket Too Big（type 2）が何を伝えるメッセージなのか、MTUとの関係、届かないと起きること、ファイアウォールでの許可、pingでの確かめ方、元に戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1375.svg
 translation_key: router-ipv6-packet-too-big-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 IPv6では途中のルーターがパケットを分割しません。通せない大きさのパケットを受け取ったルーターは、ICMPv6の「Packet Too Big」（type 2）で送信元に知らせます。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、ICMPv6とMTUの関係は[IPv6のMTUとICMPv6の関係確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-icmp-checklist/)、フィルタ全体の見直しは[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
 

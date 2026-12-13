@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 在家办公的笔记本电脑与台式电脑 — 按用途的选择方法
-description: 在家长时间工作时，需要考虑选择笔记本电脑还是台式电脑。本文整理根据操作系统要求和工作内容进行选择的要点。
+title: "在家办公的笔记本电脑与台式电脑 — 按用途的选择方法"
+description: "在家长时间工作时，需要考虑选择笔记本电脑还是台式电脑。本文整理根据操作系统要求和工作内容进行选择的要点。"
 category: device
 translation_key: iteration-078-home-office-pc-choice
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-078-home-office-pc-choice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在家工作时，选择笔记本电脑还是台式电脑会因工作内容而异。如果追求移动性，笔记本电脑更合适；如果追求扩展性或性能，台式电脑更合适。本文整理根据操作系统要求和工作内容进行判断的要点。本中文版不包含日文版的联盟广告链接。
 

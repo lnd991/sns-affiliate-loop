@@ -6,20 +6,9 @@ category: business
 translation_key: contract-checklist
 lang: es
 permalink: /es/2026/12/11/contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Un contrato es un documento que sirve para verificar más adelante lo que se acordó, así que antes de archivarlo conviene comprobar «qué se firmó» y «cómo se conserva». Revise las firmas y la fecha, y confirme si tiene en mano su propia copia, aparte de la que se entregó a la otra parte. Antes de decidir la caja o el lugar donde guardarlo, puede consultar cómo colocar y archivar documentos en la [comprobación previa de la caja de archivos](/sns-affiliate-loop/es/2026/12/11/file-box-checklist/) y en la [comprobación previa del maletín de documentos](/sns-affiliate-loop/es/2026/12/11/document-case-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

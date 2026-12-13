@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで業務のリスクを洗い出すチェックリスト
-description: 自分の業務や小さな事業のリスクをAIで整理するときに、対象の業務、AIに渡してよい情報、リスクの種類、起こりやすさと影響、予防策、起きたときの対応、担当、記録、見直しをまとめます。
+title: "AIで業務のリスクを洗い出すチェックリスト"
+description: "自分の業務や小さな事業のリスクをAIで整理するときに、対象の業務、AIに渡してよい情報、リスクの種類、起こりやすさと影響、予防策、起きたときの対応、担当、記録、見直しをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1445.svg
 translation_key: ai-business-risk-assessment-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 リスクを先に洗い出すと、トラブルが起きたときの対応が早くなります。AIは漏れの指摘に使えますが、実際の契約・法律・お金の判断は専門家に確認してください。

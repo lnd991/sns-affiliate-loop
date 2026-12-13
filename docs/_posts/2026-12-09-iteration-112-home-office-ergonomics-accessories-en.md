@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Ergonomic accessories — deciding what to get first
+title: "Ergonomic accessories — deciding what to get first"
 description: "When setting up your home working environment, how to decide the order in which to consider keyboard, mouse, monitor arm, and chair accessories."
 category: device
 translation_key: iteration-112-home-office-ergonomics-accessories
 lang: en
 permalink: /en/2026/12/09/iteration-112-home-office-ergonomics-accessories/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When you try to set up your working environment, all kinds of tools catch your eye. However, adding more tools does not necessarily make things more comfortable. A practical order is to adjust height and position first, and then use tools to make up for what is still missing. Here, we organise the order in which to consider tools and the points to check. This English edition does not carry the Japanese edition's affiliate link.
 

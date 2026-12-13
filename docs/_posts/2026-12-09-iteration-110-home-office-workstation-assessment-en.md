@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Reviewing your workstation — checking your work setup regularly
+title: "Reviewing your workstation — checking your work setup regularly"
 description: "A checklist for your desk, chair, monitor, and peripherals to review your home-work setup regularly."
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: en
 permalink: /en/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Setting up your work environment once is not the end. If your chair seat no longer feels comfortable, you add a monitor, or your clothing changes with the season, settings that once fit may no longer do so. Here, we organize what to check when reviewing your setup regularly. This English edition does not carry the Japanese edition's affiliate link.
 

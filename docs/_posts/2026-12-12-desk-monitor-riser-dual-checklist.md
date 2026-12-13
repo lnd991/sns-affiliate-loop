@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 2台モニター用の台の導入前確認
-description: モニター2台を載せる台を買う前に、耐荷重の合計、必要な幅、たわみ、高さ、滑り止め、料金を自分の環境で確かめる手順を整理します。
+title: "2台モニター用の台の導入前確認"
+description: "モニター2台を載せる台を買う前に、耐荷重の合計、必要な幅、たわみ、高さ、滑り止め、料金を自分の環境で確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1118.svg
 translation_key: desk-monitor-riser-dual-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニター2台を1台の台にまとめると、机の上が広く使え、画面の高さもそろえやすくなります。ただし1台分の感覚で選ぶと、2台の重さで天板がたわむ、幅が足りず画面がはみ出す、下に置いたキーボードが出し入れしにくいといったことが起きます。画面を載せる台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームで固定する場合は[モニターアーム2台運用の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-double-checklist/)も参考にしてください。
 

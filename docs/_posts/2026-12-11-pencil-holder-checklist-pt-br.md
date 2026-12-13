@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar um porta-lápis — confira o lápis que vai encaixar e o jeito de segurar
+title: "Antes de comprar um porta-lápis — confira o lápis que vai encaixar e o jeito de segurar"
 description: "Confirme o lápis a encaixar, a firmeza, o comprimento, a facilidade de segurar, a forma de guardar e as condições de preço antes de comprar um porta-lápis."
 category: learn
 translation_key: pencil-holder-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/pencil-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 O porta-lápis é uma ferramenta em que se encaixa um lápis curto para usá-lo compensando o comprimento. Antes de usar, conferir se a espessura e o comprimento do lápis encaixado servem e se ele se ajusta à mão ao segurar ajuda a reduzir o balanço durante o uso. Para escolher o lápis em si, consulte também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para o item que protege a ponta, o [guia do protetor de ponta de lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-cap-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

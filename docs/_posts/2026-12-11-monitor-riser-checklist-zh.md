@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 显示器支架引入前确认 — 高度与摆放位置的确认
-description: 在引入显示器支架之前，请确认高度、摆放位置、显示器尺寸、稳定性和价格条款。
+title: "显示器支架引入前确认 — 高度与摆放位置的确认"
+description: "在引入显示器支架之前，请确认高度、摆放位置、显示器尺寸、稳定性和价格条款。"
 category: desk
 translation_key: monitor-riser-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/monitor-riser-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在需要调整显示器摆放高度时，可以考虑引入显示器支架。在选择之前确认高度和摆放位置很重要。关于屏幕周围的布局，请参考在宅工作的显示器支架臂与桌面周边工效学；关于笔记本电脑的摆放方法，也请参考笔记本电脑支架引入前确认。本中文版不包含日文版的联盟广告链接。
 

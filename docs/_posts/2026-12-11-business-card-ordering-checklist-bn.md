@@ -1,25 +1,14 @@
 ---
 layout: post
-title: কাজের বিজনেস কার্ড অর্ডারের ধাপ — লেখা তথ্য ও জমার ডেটা যাচাই
+title: "কাজের বিজনেস কার্ড অর্ডারের ধাপ — লেখা তথ্য ও জমার ডেটা যাচাই"
 description: "কাজের বিজনেস কার্ড অর্ডার করার সময় লেখা তথ্য, জমার ডেটা, প্রুফ ও ডেলিভারির সময় যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: business-card-ordering-checklist
 lang: bn
 permalink: /bn/2026/12/11/business-card-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 কাজের বিজনেস কার্ডে লেখা তথ্যে ভুল বা জমার ডেটায় ত্রুটি থাকলে আবার নতুন করে বানাতে হয়। অর্ডারের আগে কী কী যাচাই করবেন তা ঠিক করে রাখলে প্রুফ ও ডেলিভারির সময় সামলানো সহজ হয়। ছাপার কাজের অর্ডারের ধাপ [কাজের নববর্ষ কার্ড ছাপার যাচাইয়ের ধাপ](/sns-affiliate-loop/bn/2026/12/11/business-new-year-card-printing/)এও আলোচনা করা হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

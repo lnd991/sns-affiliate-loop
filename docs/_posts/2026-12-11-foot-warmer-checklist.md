@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 足温器の導入前確認 — 置き場所と電源の確認
-description: 足温器を導入する前に、置き場所、電源の取り方、使用時間の案内、ケーブルの取り回し、料金条件を確認する手順を整理します。
+title: "足温器の導入前確認 — 置き場所と電源の確認"
+description: "足温器を導入する前に、置き場所、電源の取り方、使用時間の案内、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: foot-warmer-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 冷える季節にデスクで作業する場合、足温器の導入を検討することがあります。選ぶ前に、置き場所と電源の取り方を確認しておくことが大切です。足の置き方は[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、デスク周りの機器は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Keamanan informasi saat bekerja dari rumah — langkah pencegahan minimal yang perlu dikuasai
+title: "Keamanan informasi saat bekerja dari rumah — langkah pencegahan minimal yang perlu dikuasai"
 description: "Saat bekerja dari rumah, perangkat dan komunikasi di rumah dipakai untuk urusan kerja, sehingga langkah keamanan informasi perlu diperiksa. Berikut ringkasan langkah minimal dari Situs Keamanan Siber untuk Masyarakat yang dipublikasikan Kementerian Urusan Dalam Negeri dan Komunikasi Jepang."
 category: network
 translation_key: iteration-075-home-office-security
 lang: id
 permalink: /id/2026/12/09/iteration-075-home-office-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Saat bekerja dari rumah, Anda memproses informasi untuk pekerjaan menggunakan komputer, ponsel, dan Wi-Fi di rumah. Berbeda dengan kantor, pengelolaan perangkat dan perlindungan komunikasi harus dilakukan sendiri, sehingga penting untuk memeriksa langkah keamanan informasi.
 

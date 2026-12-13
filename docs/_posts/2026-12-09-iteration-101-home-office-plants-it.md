@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Piante da interno sulla scrivania del lavoro da casa — come sceglierle e curarle
+title: "Piante da interno sulla scrivania del lavoro da casa — come sceglierle e curarle"
 description: "Riassumiamo come ragionare su posizione, annaffiatura e cura quando si introducono piante da interno nello spazio di lavoro da casa."
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: it
 permalink: /it/2026/12/09/iteration-101-home-office-plants/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Avere del verde sulla scrivania aiuta a cambiare idea quando si distoglie lo sguardo dallo schermo. D'altra parte, se si sbagliano la posizione o la gestione dell'annaffiatura, le foglie possono danneggiarsi e il terriccio o l'acqua possono sporcare la scrivania. Qui riassumiamo come ragionare quando si mettono piante sulla scrivania del lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

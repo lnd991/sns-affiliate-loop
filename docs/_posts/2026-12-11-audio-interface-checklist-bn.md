@@ -1,25 +1,14 @@
 ---
 layout: post
-title: অডিও ইন্টারফেস কেনার আগে যাচাই — ইনপুট টার্মিনাল ও রাখার জায়গার যাচাই
+title: "অডিও ইন্টারফেস কেনার আগে যাচাই — ইনপুট টার্মিনাল ও রাখার জায়গার যাচাই"
 description: "অডিও ইন্টারফেস কেনার আগে সংযোগের ডিভাইস, ইনপুট ও আউটপুট টার্মিনাল, রাখার জায়গা, পাওয়ার ও মূল্যের শর্ত যাচাই করুন।"
 category: device
 translation_key: audio-interface-checklist
 lang: bn
 permalink: /bn/2026/12/11/audio-interface-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 অডিও ইন্টারফেস কেনার আগে প্রথমে কী সংযোগ করবেন তা লিখে নিন। মাইক বা বাদ্যযন্ত্র ইনপুট টার্মিনালে, স্পিকার বা হেডফোন আউটপুট টার্মিনালে সংযোগ করার কথা ভেবে টার্মিনালের সংখ্যা ও আকৃতি যথেষ্ট কিনা যাচাই করে নিলে বাছাই সহজ হয়। ইনপুটের মূল বিষয়ের জন্য [পিসি মাইক্রোফোন কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pc-microphone-checklist/), কানের কাছে যাচাইয়ের জন্য ইয়ারফোন কেনার আগে যাচাইও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

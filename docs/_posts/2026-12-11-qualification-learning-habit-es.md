@@ -6,20 +6,9 @@ category: learn
 translation_key: qualification-learning-habit
 lang: es
 permalink: /es/2026/12/11/qualification-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si busca obtener una certificación, es importante decidir primero qué certificación va a estudiar y cómo va a distribuir el tiempo de estudio. Antes de inscribirse, compruebe el objetivo de estudio, las condiciones de precio y el procedimiento de cancelación. Para los cursos técnicos, consulte también [el aprendizaje de un curso técnico desde casa](/sns-affiliate-loop/es/2026/12/11/technical-course-learning-habit/); para elaborar un plan de estudio, consulte también el plan de aprendizaje para trabajar desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

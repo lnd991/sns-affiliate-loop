@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 卡片座的导入前确认 — 要立起的卡片与放置位置的确认
-description: 在引入卡片座之前，通过说明确认要立起的卡片范围、放置位置、角度、尺寸、安装方式、价格条款的步骤。
+title: "卡片座的导入前确认 — 要立起的卡片与放置位置的确认"
+description: "在引入卡片座之前，通过说明确认要立起的卡片范围、放置位置、角度、尺寸、安装方式、价格条款的步骤。"
 category: desk
 translation_key: card-stand-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/card-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-306.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 想把卡片立起来展示时，有时会考虑引入卡片座。挑选之前，先确认要立起的卡片范围和放置位置很重要。相关的确认也可参考[书立的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)和[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

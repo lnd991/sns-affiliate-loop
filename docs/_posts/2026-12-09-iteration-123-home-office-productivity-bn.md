@@ -1,25 +1,14 @@
 ---
 layout: post
-title: হোম অফিসে উৎপাদনশীলতা ও মান — ফলাফলদায়ী কাজের নকশা
-description: হোম অফিসে ফলাফল পেতে কাজের নকশা ও মান যাচাই কীভাবে একসঙ্গে ব্যবহার করবেন তা সাজানো হয়েছে।
+title: "হোম অফিসে উৎপাদনশীলতা ও মান — ফলাফলদায়ী কাজের নকশা"
+description: "হোম অফিসে ফলাফল পেতে কাজের নকশা ও মান যাচাই কীভাবে একসঙ্গে ব্যবহার করবেন তা সাজানো হয়েছে।"
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: bn
 permalink: /bn/2026/12/09/iteration-123-home-office-productivity/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 হোম অফিস ও সাইড জব-এ উৎপাদনশীলতা ও মান একসঙ্গে ধরে রাখতে হলে কাজের নকশা নিজেই গুরুত্বপূর্ণ। হোম অফিসের কাজের উৎপাদনশীলতা ও মান বাড়ানোর উপায় এখানে সাজানো হলো। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

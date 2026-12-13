@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fiの2.4GHzと5GHzを使い分けるチェックリスト
-description: 自宅のWi-Fiで、2.4GHzと5GHzの届きやすさ・速さ・混雑の違いを確認し、機器ごとの接続先、SSIDの分け方、中継機、変更後の確認を整理します。
+title: "Wi-Fiの2.4GHzと5GHzを使い分けるチェックリスト"
+description: "自宅のWi-Fiで、2.4GHzと5GHzの届きやすさ・速さ・混雑の違いを確認し、機器ごとの接続先、SSIDの分け方、中継機、変更後の確認を整理します。"
 category: network
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1240.svg
 translation_key: wifi-24ghz-5ghz-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 2.4GHzは届きやすく混みやすい、5GHzは速いが届きにくい、という違いがあります。部屋と機器に合わせて使い分けます。
 

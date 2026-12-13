@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai kantor sewa dan ruang rapat sewaan — cara menentukan tempat pertemuan
+title: "Pemeriksaan sebelum memakai kantor sewa dan ruang rapat sewaan — cara menentukan tempat pertemuan"
 description: "Langkah memeriksa tujuan, lokasi dan fasilitas, jam penggunaan, ketentuan kontrak, dan penanganan pencantuman alamat saat memakai kantor sewa atau ruang rapat sewaan."
 category: business
 translation_key: rental-office-meeting-checklist
 lang: id
 permalink: /id/2026/12/11/rental-office-meeting-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Kantor sewa dan ruang rapat sewaan kadang digunakan sebagai tempat pertemuan dengan pelanggan atau untuk kerja yang butuh fokus. Dengan memeriksa tujuan pemakaian dan ketentuan penggunaan sebelum mendaftar, Anda dapat mencegah masalah pada hari penggunaan. Untuk cara menangani pelanggan, lihat juga pelayanan pelanggan saat bekerja dari rumah; untuk merapikan catatan, lihat juga pencatatan biaya dan prosedur penagihan freelancer. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

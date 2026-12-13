@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ノートカバーの導入前確認 — 収納する冊数と留め具の確認
-description: ノートカバーを導入する前に、収納するノートの冊数、留め具の種類、表紙の厚み、中紙の保護、置き場所、料金条件を確認する手順を整理します。
+title: "ノートカバーの導入前確認 — 収納する冊数と留め具の確認"
+description: "ノートカバーを導入する前に、収納するノートの冊数、留め具の種類、表紙の厚み、中紙の保護、置き場所、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-419.svg
 translation_key: notebook-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 ノートを複数冊まとめて持ち歩くと、表紙や中紙がかばんの中で傷みやすくなります。ノートカバーは、収納する冊数と留め具の種類が合っているかで、出し入れのしやすさが決まります。ノート本体の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、持ち運びの工夫は[ノートPCバッグの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-bag-checklist/)も参考にしてください。
 

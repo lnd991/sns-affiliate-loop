@@ -6,20 +6,9 @@ category: learn
 translation_key: graph-paper-checklist
 lang: es
 permalink: /es/2026/12/11/graph-paper-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 En el papel cuadriculado, la separación de la cuadrícula sirve tal cual de referencia para las dimensiones de dibujos y tablas, así que decidir de antemano qué se va a escribir y con qué precisión reduce el trabajo de rehacerlo después. Lo primero es medir la separación de la cuadrícula y comprobar en un borrador si lo que va a escribir cabe en una casilla y cuántas casillas usará antes de elegirlo. Para saber cuándo usar cuadrícula, consulte también las comprobaciones antes de comprar un cuaderno, y para leer dimensiones, las comprobaciones antes de comprar una regla. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

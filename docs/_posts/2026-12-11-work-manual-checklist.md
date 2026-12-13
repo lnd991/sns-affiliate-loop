@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 業務マニュアルの導入前確認 — まとめる手順と更新の方法
-description: 業務マニュアルを作る前に、まとめる手順の範囲、読む人、見出し、図や写真、更新の方法、料金条件を確認し、作成後は読み手の立場で見直す手順を整理します。
+title: "業務マニュアルの導入前確認 — まとめる手順と更新の方法"
+description: "業務マニュアルを作る前に、まとめる手順の範囲、読む人、見出し、図や写真、更新の方法、料金条件を確認し、作成後は読み手の立場で見直す手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-410.svg
 translation_key: work-manual-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A5%AD%E5%8B%99%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 業務マニュアルは、作って終わりではなく、使う人の手元で更新されてはじめて役に立ちます。書き始める前に、どの手順までを載せるのかと、変更を誰がどう反映するのかを決めておくと、後からの直しが減ります。手順の洗い出し方は[手順書の導入前確認](/sns-affiliate-loop/2026/12/11/procedure-checklist/)、関係者への共有の仕方は[議事録の導入前確認](/sns-affiliate-loop/2026/12/11/minutes-checklist/)も参考にしてください。
 

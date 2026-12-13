@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ノートPCスタンドの導入前確認 — 置き方と高さの確認
-description: ノートPCスタンドを導入する前に、置き方の種類、画面の高さ、放熱の確保、ケーブルの取り回し、料金条件を確認する手順を整理します。
+title: "ノートPCスタンドの導入前確認 — 置き方と高さの確認"
+description: "ノートPCスタンドを導入する前に、置き方の種類、画面の高さ、放熱の確保、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: laptop-stand-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-183.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 ノートPCをデスクで使う場合、置き方によって画面の位置が変わります。スタンドを導入する前に、置き方の種類と高さ、放熱の確保を確認しておくことが大切です。照明の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、作業環境全体の組み立ては[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 

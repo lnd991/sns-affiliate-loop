@@ -1,18 +1,15 @@
 ---
 layout: post
-title: キーボードのJIS配列とUS配列を確認するチェックリスト
-description: 日本語キーボード（JIS）と英語キーボード（US）の違い、記号の位置、OSの配列設定、キートップとの不一致、買い替え前の確認項目を整理します。
+title: "キーボードのJIS配列とUS配列を確認するチェックリスト"
+description: "日本語キーボード（JIS）と英語キーボード（US）の違い、記号の位置、OSの配列設定、キートップとの不一致、買い替え前の確認項目を整理します。"
 category: device
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1221.svg
 translation_key: keyboard-jis-us-layout-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 キーボードの配列と、OSが認識している配列が違うと、記号や変換キーの入力がずれます。見た目と設定の両方を確認します。
 

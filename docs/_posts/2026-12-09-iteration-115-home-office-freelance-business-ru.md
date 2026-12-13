@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Учёт расходов и выставление счетов у фрилансера — как защитить доход
+title: "Учёт расходов и выставление счетов у фрилансера — как защитить доход"
 description: "Практические моменты, которые стоит проверить, когда фрилансер ведёт учёт расходов и выставляет счета."
 category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: ru
 permalink: /ru/2026/12/09/iteration-115-home-office-freelance-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Для фрилансера, который получает доход от работы из дома или подработки, учёт расходов и выставление счетов — важная практика, защищающая бизнес. Правильный учёт расходов и отлаженный поток счетов предотвращают проблемы с налоговой и путаницу в ведении дела. Вот практические советы по управлению расходами и выставлению счетов при работе из дома. В этой русской версии нет партнёрской ссылки из японской версии.
 

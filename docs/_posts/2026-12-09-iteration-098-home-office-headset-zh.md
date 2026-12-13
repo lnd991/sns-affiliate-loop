@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公耳机的选择 — 让线上会议的语音清晰易听
-description: 整理居家办公线上会议中让语音清晰易听的耳机选购方法，以及设置方面的确认要点。
+title: "居家办公耳机的选择 — 让线上会议的语音清晰易听"
+description: "整理居家办公线上会议中让语音清晰易听的耳机选购方法，以及设置方面的确认要点。"
 category: device
 translation_key: iteration-098-home-office-headset
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-098-home-office-headset/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在居家办公的线上会议中，声音是否清晰易听，会影响传达效果。空调声、交通声、家人说话声等居家特有的背景音也应尽量避免。这里整理耳机的选购方法，以及会议前需要确认的事项。本中文版不包含日文版的联盟广告链接。
 

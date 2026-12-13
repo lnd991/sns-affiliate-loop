@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで家計・経費を整理するチェックリスト
-description: AIで家計簿や仕事の経費を整理するときに、目的、データの準備、個人情報、分類、検算、固定費の見直し、仕事と私用の分離、保存、税務の確認を整理します。
+title: "AIで家計・経費を整理するチェックリスト"
+description: "AIで家計簿や仕事の経費を整理するときに、目的、データの準備、個人情報、分類、検算、固定費の見直し、仕事と私用の分離、保存、税務の確認を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1411.svg
 translation_key: ai-household-budget-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 AIは、明細の分類や支出の傾向の整理を手伝えます。ただし、金額の集計を間違えることがあります。AIの結果は下書きとして扱い、合計は自分で検算してください。

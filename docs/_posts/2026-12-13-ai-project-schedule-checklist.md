@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでプロジェクトのスケジュールを作るチェックリスト
-description: 仕事のプロジェクト計画をAIで作るときに、目的と成果物、関係者、作業の洗い出し、AIに渡してよい情報、依存関係、見積もり、マイルストーン、遅れの備え、共有、更新をまとめます。
+title: "AIでプロジェクトのスケジュールを作るチェックリスト"
+description: "仕事のプロジェクト計画をAIで作るときに、目的と成果物、関係者、作業の洗い出し、AIに渡してよい情報、依存関係、見積もり、マイルストーン、遅れの備え、共有、更新をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50016.svg
 translation_key: ai-project-schedule-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 スケジュールは「いつまでに何を終えるか」を決める表です。AIは作業の抜けを指摘したり、順番を整理したりできますが、実際にかかる時間は、やったことがある人に確認してください。

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIでフラッシュカード用の画像を作るときの確認項目
-description: AIにフラッシュカード用の画像を作らせる前に、描く内容の指定、ラベルの付け方、余計な文字の排除、元の内容との照合、著作権の確認、使った後の見直し、という六つの確認手順を整理します。
+title: "AIでフラッシュカード用の画像を作るときの確認項目"
+description: "AIにフラッシュカード用の画像を作らせる前に、描く内容の指定、ラベルの付け方、余計な文字の排除、元の内容との照合、著作権の確認、使った後の見直し、という六つの確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1338.svg
 translation_key: learning-ai-flashcard-image-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 フラッシュカードに添える図は、AIに文章で頼めば数秒で出てきます。ただし、出来上がった画像は、それらしく見えるのに部品の数や向きが違うことがよくあります。そのまま覚えると、間違った形を記憶してしまいます。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像を使う場面と出典の記録を押さえ、[フラッシュカードの図解を作る前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-diagram-checklist/)で図に残す情報を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、後から作り直す枚数が減ります。
 

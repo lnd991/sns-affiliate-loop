@@ -6,20 +6,9 @@ category: device
 translation_key: iteration-100-home-office-pc-maintenance
 lang: en
 permalink: /en/2026/12/09/iteration-100-home-office-pc-maintenance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 If you use a PC every day for working from home, dust builds up, exhaust airflow worsens, and free space decreases. Rather than waiting until a major problem occurs, checking its condition regularly can reduce interruptions to your work. Here we organize maintenance you can do routinely. This English edition does not carry the Japanese edition's affiliate link.
 

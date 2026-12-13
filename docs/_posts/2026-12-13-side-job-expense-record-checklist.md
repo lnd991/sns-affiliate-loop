@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 副業の経費を分けて記録するチェックリスト
-description: 会社員の副業で、どこまで経費にできるかを判断するために、業務との関連、私用との区分、領収書、按分、帳簿、申告の要否を整理します。
+title: "副業の経費を分けて記録するチェックリスト"
+description: "会社員の副業で、どこまで経費にできるかを判断するために、業務との関連、私用との区分、領収書、按分、帳簿、申告の要否を整理します。"
 category: business
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1235.svg
 translation_key: side-job-expense-record-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 副業の経費は、副業の収入を得るために直接必要だったものに限られます。私用と同じ財布・口座のままだと、後から説明できません。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: キーボード潤滑キットの導入前確認
-description: メカニカルキーボードの潤滑キットを買う前に、潤滑剤の種類、スイッチとの相性、塗りすぎの害、必要な道具、作業前の準備、費用の考え方を確認する手順を整理します。
+title: "キーボード潤滑キットの導入前確認"
+description: "メカニカルキーボードの潤滑キットを買う前に、潤滑剤の種類、スイッチとの相性、塗りすぎの害、必要な道具、作業前の準備、費用の考え方を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-918.svg
 translation_key: keyboard-lubricant-kit-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%20%E3%83%AB%E3%83%96&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 キースイッチの打鍵感を調整したいとき、潤滑剤と道具がそろったキットの購入を検討することがあります。ただし、潤滑はスイッチを分解して作業する場合もあり、道具選びを誤ると逆に不具合を招きます。まず自分のキーボードが対応しているかを確認し、分からない点はメーカーの案内を読んでから作業してください。日々の手入れは[キーボード清掃キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cleaning-kit-checklist/)、スイッチの選び方は[キーボードスイッチの選び方の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)、細部の掃除は[キーボードブラシの確認](/sns-affiliate-loop/2026/12/12/keyboard-brush-checklist/)も参考になります。
 

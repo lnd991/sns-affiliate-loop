@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Domínio para o site do seu negócio paralelo — como registrar e renovar
+title: "Domínio para o site do seu negócio paralelo — como registrar e renovar"
 description: "Organizamos os passos para adquirir o domínio, verificar as informações de registro e gerenciar a renovação quando você mantém um site para trabalho paralelo ou negócio individual."
 category: business
 translation_key: domain-registration-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/domain-registration-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando você mantém um site para trabalho paralelo ou negócio individual, a aquisição do domínio é uma decisão que precisa ser tomada cedo. A aquisição em si é simples, mas se você errar o escopo de divulgação das informações do registrante ou o controle do prazo de renovação, os procedimentos posteriores darão mais trabalho. Aqui organizamos os passos que convém confirmar no momento do registro e na administração seguinte. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

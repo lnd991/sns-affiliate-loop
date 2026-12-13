@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 页面标记的导入前确认 — 夹入页面与保管的确认
-description: 在导入页面标记之前，确认夹入页面的范围、尺寸、贴合程度、有无书写、保管方法和价格条款的步骤。
+title: "页面标记的导入前确认 — 夹入页面与保管的确认"
+description: "在导入页面标记之前，确认夹入页面的范围、尺寸、贴合程度、有无书写、保管方法和价格条款的步骤。"
 category: learn
 translation_key: page-marker-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/page-marker-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 页面标记是夹在书籍或资料的目标页面中、作为记号的一种薄片工具。开始使用之前，先确定要夹在哪些页面，以及不用时如何保管，就不容易犹豫。同样用于纸质记号的工具，也可以在书签的导入前确认和便签的导入前确认中了解。本中文版不包含日文版的联盟广告链接。
 

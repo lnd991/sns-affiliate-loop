@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل شراء حصيرة الكرسي — تأكيد الحجم ومادة الأرضية
-description: خطوات تأكيد الحجم ومادة الأرضية وحركة الكرسي ومكان التركيب وشروط الأسعار قبل شراء حصيرة الكرسي.
+title: "قبل شراء حصيرة الكرسي — تأكيد الحجم ومادة الأرضية"
+description: "خطوات تأكيد الحجم ومادة الأرضية وحركة الكرسي ومكان التركيب وشروط الأسعار قبل شراء حصيرة الكرسي."
 category: desk
 translation_key: chair-mat-checklist
 lang: ar
 permalink: /ar/2026/12/11/chair-mat-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند ترتيب سطح الأرضية بما يناسب حركة الكرسي، قد تفكر في شراء حصيرة للكرسي. ومن المهم قبل الاختيار تأكيد الحجم ومادة الأرضية. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

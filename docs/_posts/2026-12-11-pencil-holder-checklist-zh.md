@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认
-description: 在导入铅笔延长器之前，梳理插入的铅笔范围、套紧程度、长度、易握性、保管方法和价格条款的确认步骤。
+title: "铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认"
+description: "在导入铅笔延长器之前，梳理插入的铅笔范围、套紧程度、长度、易握性、保管方法和价格条款的确认步骤。"
 category: learn
 translation_key: pencil-holder-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pencil-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 铅笔延长器是插入变短的铅笔、在补充长度的同时使用的工具。使用前先确认插入的铅笔粗细和长度是否匹配、握持时是否顺手，可以减少使用过程中的晃动。铅笔本身的选择方法可参考[铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/)，保护笔芯的工具可参考[铅笔笔帽的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-cap-checklist/)。本中文版不包含日文版的联盟广告链接。
 

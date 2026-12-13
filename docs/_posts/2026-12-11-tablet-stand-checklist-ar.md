@@ -1,25 +1,14 @@
 ---
 layout: post
-title: تأكيد ما قبل تركيب حامل الجهاز اللوحي — الحجم ومكان الوضع
-description: خطوات تأكيد حجم الجهاز اللوحي ومكان وضعه وتعديل الزاوية ومسار كابل الشحن وشروط الأسعار قبل تركيب حامل الجهاز اللوحي.
+title: "تأكيد ما قبل تركيب حامل الجهاز اللوحي — الحجم ومكان الوضع"
+description: "خطوات تأكيد حجم الجهاز اللوحي ومكان وضعه وتعديل الزاوية ومسار كابل الشحن وشروط الأسعار قبل تركيب حامل الجهاز اللوحي."
 category: desk
 translation_key: tablet-stand-checklist
 lang: ar
 permalink: /ar/2026/12/11/tablet-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 عند وضع الجهاز اللوحي للعمل أو المشاهدة، قد تفكر في تركيب حامل للجهاز اللوحي. قبل الاختيار، من المهم تأكيد حجم الجهاز اللوحي ومكان وضعه. يمكنك أيضًا الرجوع إلى [تأكيد ما قبل تركيب حامل الهاتف الذكي](/sns-affiliate-loop/ar/2026/12/11/smartphone-stand-checklist/) لوضع الأجهزة الصغيرة، و[تأكيد ما قبل تركيب حامل الكتب](/sns-affiliate-loop/ar/2026/12/11/book-stand-checklist/) لوضع المستندات. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

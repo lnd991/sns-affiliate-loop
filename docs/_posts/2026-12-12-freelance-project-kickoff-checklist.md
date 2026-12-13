@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの案件開始前チェックリスト
-description: 受注後、作業に着手する直前に確認したい契約内容の再確認、連絡窓口、納品物と期限、素材の受領、進め方の共有、記録の6項目を整理します。
+title: "フリーランスの案件開始前チェックリスト"
+description: "受注後、作業に着手する直前に確認したい契約内容の再確認、連絡窓口、納品物と期限、素材の受領、進め方の共有、記録の6項目を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-903.svg
 translation_key: freelance-project-kickoff-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 契約を結んで仕事を受けたあとも、着手直前に条件を読み直す「前確認」をしないまま作業に入ると、納品間際になって「これは契約に含まれていたのか」「素材がまだ来ていない」といった行き違いが出ます。契約の段階で確認する項目は[クライアント契約チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、打ち合わせの記録の残し方は[取引先との打ち合わせメモの導入前確認](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)、見積もり送付後のやり取りは[見積書フォローの導入前確認](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)で整理しています。この記事では、案件を開始する直前に、受注後の前提を6項目で確認する手順をまとめます。
 

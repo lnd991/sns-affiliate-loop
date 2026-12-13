@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習中の休憩の取り方の導入前確認 — 長さ・切り替え・目と体・誘惑・再開の合図・記録
-description: 学習中の休憩を始める前に、休憩の長さ、切り替え方、目と体の休め方、休憩中の誘惑、再開の合図、記録の6点を確認する手順を整理します
+title: "学習中の休憩の取り方の導入前確認 — 長さ・切り替え・目と体・誘惑・再開の合図・記録"
+description: "学習中の休憩を始める前に、休憩の長さ、切り替え方、目と体の休め方、休憩中の誘惑、再開の合図、記録の6点を確認する手順を整理します"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-924.svg
 translation_key: learning-study-break-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 学習の合間の休憩は、集中を戻すための時間です。ただ「少し休む」と決めただけだと、休憩がだらだら延びたり、逆に休みきれずに次の学習へ入ったりします。先に[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)で作業と休憩の区切りを決め、[在宅ワークの目の疲れ対策チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-eye-strain-checklist/)で画面との距離や照明を整えておくと、休憩で何を休めるのかがはっきりします。
 

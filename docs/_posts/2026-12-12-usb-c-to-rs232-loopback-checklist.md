@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→RS-232アダプターのループバックテスト確認
-description: USB-C→RS-232アダプターを機器につなぐ前に、2番・3番の短絡とターミナル設定で送信文字が戻るかを確かめ、フロー制御の扱いと失敗時の切り分け、元に戻す手順までを整理します。
+title: "USB-C→RS-232アダプターのループバックテスト確認"
+description: "USB-C→RS-232アダプターを機器につなぐ前に、2番・3番の短絡とターミナル設定で送信文字が戻るかを確かめ、フロー制御の扱いと失敗時の切り分け、元に戻す手順までを整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50057-usb-c-to-rs232-loopback-checklist.svg
 translation_key: usb-c-to-rs232-loopback-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=RS232%20%E3%83%AB%E3%83%BC%E3%83%97%E3%83%90%E3%83%83%E3%82%AF%20%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 USB-C→RS-232アダプターを買ったら、ルーターや測定器につなぐ前に、パソコンだけで動くかを確かめるのがループバックテストです。配線や機器を疑う前に、アダプター・ドライバ・ターミナル設定のどこに問題があるかを切り分けられます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、DTE/DCEの見分けは[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)、シリアル接続の基礎は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
 

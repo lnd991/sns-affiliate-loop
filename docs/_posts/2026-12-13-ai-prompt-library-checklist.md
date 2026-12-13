@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIでプロンプトを管理・再利用するチェックリスト
-description: うまくいったAIへの指示を再利用するために、目的、記録する項目、変数の置き方、禁止事項、バージョン管理、共有範囲、個人情報、見直し、チームでの運用をまとめます。
+title: "AIでプロンプトを管理・再利用するチェックリスト"
+description: "うまくいったAIへの指示を再利用するために、目的、記録する項目、変数の置き方、禁止事項、バージョン管理、共有範囲、個人情報、見直し、チームでの運用をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9078.svg
 translation_key: ai-prompt-library-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%25A2%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 同じ指示を毎回書き直すと、結果がばらつきます。うまくいった指示を型として残すと、同じ品質で再利用できます。ただし、入力に個人情報や機密情報を入れないようにしてください。

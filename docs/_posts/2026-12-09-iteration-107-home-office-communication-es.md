@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-107-home-office-communication
 lang: es
 permalink: /es/2026/12/09/iteration-107-home-office-communication/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 En una reunión en línea, las expresiones faciales y las pausas se perciben de forma distinta a como ocurre en persona, y pueden surgir problemas como que la voz se oiga mal o que no se sepa cuándo intervenir. Además de configurar el equipo y las herramientas, es necesario aplicar recursos en la forma de dirigir la reunión. Aquí se resume desde la preparación hasta el seguimiento posterior. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

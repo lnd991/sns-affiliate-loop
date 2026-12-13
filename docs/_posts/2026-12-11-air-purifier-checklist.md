@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 小型空気清浄機の導入前確認 — 置き場所と手入れの確認
-description: 小型空気清浄機を導入する前に、置き場所、手入れの方法、電源の取り方、フィルターの扱い、ケーブルの取り回し、料金条件を確認する手順を整理します。
+title: "小型空気清浄機の導入前確認 — 置き場所と手入れの確認"
+description: "小型空気清浄機を導入する前に、置き場所、手入れの方法、電源の取り方、フィルターの扱い、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: air-purifier-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスクまわりで小型空気清浄機の導入を検討する場合、選ぶ前に置き場所と手入れの方法を確認しておくことが大切です。関連する確認として、[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)と[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
 

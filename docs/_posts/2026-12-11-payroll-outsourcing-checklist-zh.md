@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 工资核算外包的订购流程 — 确认业务范围与推进方法
-description: 订购工资核算外包时，请确认委托业务的范围、信息共享方式、收费条件、合同期限以及个人信息的处理方式，并据此整理流程。
+title: "工资核算外包的订购流程 — 确认业务范围与推进方法"
+description: "订购工资核算外包时，请确认委托业务的范围、信息共享方式、收费条件、合同期限以及个人信息的处理方式，并据此整理流程。"
 category: business
 translation_key: payroll-outsourcing-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/payroll-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 雇用员工时，工资核算的业务量可能会增加。如果要委托外部办理，请事先确认委托业务的范围和信息共享方式。关于开业准备的[报送开业届的流程](/sns-affiliate-loop/zh-cn/2026/12/11/business-opening-notification-checklist/)、关于费用整理的自由职业者费用入账与开票手续，也请一并参考。本中文版不包含日文版的联盟广告链接。
 

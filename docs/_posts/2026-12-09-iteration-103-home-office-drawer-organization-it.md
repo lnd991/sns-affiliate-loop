@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Organizzare i cassetti della scrivania — regole di conservazione basate sulla frequenza d'uso
+title: "Organizzare i cassetti della scrivania — regole di conservazione basate sulla frequenza d'uso"
 description: "Riassumiamo la procedura per organizzare i cassetti della scrivania del lavoro da casa in base alla frequenza d'uso e al flusso di lavoro, e le regole per mantenerla."
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: it
 permalink: /it/2026/12/09/iteration-103-home-office-drawer-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Per mantenere ampia la superficie della scrivania conta molto come si usano i cassetti. Se si ripone tutto dentro, non si trova ciò che serve; al contrario, se si aggiungono troppi contenitori, il tempo per cercare finisce per allungarsi. Qui riassumiamo la procedura per organizzare i cassetti e le regole per mantenere l'ordine. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

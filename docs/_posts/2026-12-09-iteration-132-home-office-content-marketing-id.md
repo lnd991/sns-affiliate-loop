@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemasaran konten untuk pekerjaan sampingan dari rumah — menyusun penyampaian informasi
-description: Cara menentukan tema dan langkah menyampaikan informasi agar bisa terus berkarya di pekerjaan sampingan dari rumah. Kami juga membahas cara menyusun rencana pembaruan yang wajar.
+title: "Pemasaran konten untuk pekerjaan sampingan dari rumah — menyusun penyampaian informasi"
+description: "Cara menentukan tema dan langkah menyampaikan informasi agar bisa terus berkarya di pekerjaan sampingan dari rumah. Kami juga membahas cara menyusun rencana pembaruan yang wajar."
 category: desk
 translation_key: iteration-132-home-office-content-marketing
 lang: id
 permalink: /id/2026/12/09/iteration-132-home-office-content-marketing/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Penyampaian informasi untuk pekerjaan sampingan lebih mudah dilanjutkan jika Anda mempersempit "untuk siapa dan masalah apa yang dijawab" daripada mengejar banyaknya konten. Jika temanya kabur, Anda akan lelah mencari ide setiap kali. Di sini kami merangkum cara memetik tema dari catatan pekerjaan nyata dan menuangkannya ke rencana pembaruan yang wajar. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

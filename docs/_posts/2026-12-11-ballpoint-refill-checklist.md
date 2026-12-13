@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ボールペン替え芯の導入前確認 — 本体との適合と交換手順
-description: ボールペン替え芯を導入する前に、替える芯の範囲、本体との適合、芯の長さ、交換手順、保管方法、料金条件を確認する手順を整理します。
+title: "ボールペン替え芯の導入前確認 — 本体との適合と交換手順"
+description: "ボールペン替え芯を導入する前に、替える芯の範囲、本体との適合、芯の長さ、交換手順、保管方法、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: ballpoint-refill-checklist
 image: /assets/img/post-388.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 書き続けてインクが薄くなったとき、本体を変えずに芯だけ替える方法があります。替え芯は、本体の型と芯の長さが合っているかで、きちんと収まるかが変わります。本体の選び方は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)、インクの補充は[万年筆インクの導入前確認](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/)も参考にしてください。
 

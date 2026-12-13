@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل استخدام كمبيوتر مستعمل في العمل — تأكيد متطلبات Windows 11 وموعد انتهاء الدعم
-description: ننظّم خطوات تأكيد انتهاء دعم Windows 10 والحد الأدنى من متطلبات Windows 11 قبل استخدام كمبيوتر مستعمل في العمل.
+title: "قبل استخدام كمبيوتر مستعمل في العمل — تأكيد متطلبات Windows 11 وموعد انتهاء الدعم"
+description: "ننظّم خطوات تأكيد انتهاء دعم Windows 10 والحد الأدنى من متطلبات Windows 11 قبل استخدام كمبيوتر مستعمل في العمل."
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: ar
 permalink: /ar/2026/12/09/iteration-066-used-pc-windows11/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 حتى مع الطراز نفسه، تختلف مدة صلاحية استخدام الكمبيوتر المستعمل باختلاف حالة نظام التشغيل وحالة الدعم. وقبل اتخاذ القرار بالسعر وحده، نؤكد موعد انتهاء دعم نظام التشغيل ومتطلبات Windows 11. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -6,20 +6,9 @@ category: business
 translation_key: freelance-work-ordering-checklist
 lang: fr
 permalink: /fr/2026/12/11/freelance-work-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Lorsque vous confiez la création de sites Web, le design, la rédaction ou la production vidéo à un prestataire externe, organiser au préalable les exigences et les conditions permet d'éviter les écarts de compréhension. Ici, nous présentons les points à vérifier au moment de la commande et ce qu'il convient d'inscrire dans la demande. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

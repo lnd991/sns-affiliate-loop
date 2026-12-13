@@ -6,20 +6,9 @@ category: network
 translation_key: iteration-083-home-office-power
 lang: es
 permalink: /es/2026/12/09/iteration-083-home-office-power/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Se resumen cómo elegir la electricidad y los enchufes para el PC, el monitor y los periféricos, como la impresora, utilizados en el teletrabajo, y los puntos para un cableado seguro. Si se conectan equipos que superan la capacidad de un enchufe doméstico existe riesgo de sobrecalentamiento e incendio. Aquí se presentan los conocimientos básicos de seguridad eléctrica y cómo elegir equipos de cableado adecuados para la oficina en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-143-work-start-check
 lang: en
 permalink: /en/2026/12/11/iteration-143-work-start-check/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 In remote work, a small glitch before you start can stop your morning work. A loose power cable, an unstable connection, a document that should open but cannot be found. Investigating these after work has begun takes time, so checking them in order in the few minutes before starting makes troubleshooting faster. This article sets out a pre-work check you can finish in five minutes a day.
 

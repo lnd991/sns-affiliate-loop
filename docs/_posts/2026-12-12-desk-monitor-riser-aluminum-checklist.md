@@ -1,18 +1,15 @@
 ---
 layout: post
-title: アルミ製モニター台の導入前確認
-description: アルミ製モニター台を買う前に、サイズ・耐荷重・高さ・滑り止め・放熱と傷・料金の6点を、自分の机とモニターの実測値で確かめる手順をまとめます。
+title: "アルミ製モニター台の導入前確認"
+description: "アルミ製モニター台を買う前に、サイズ・耐荷重・高さ・滑り止め・放熱と傷・料金の6点を、自分の机とモニターの実測値で確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1070.svg
 translation_key: desk-monitor-riser-aluminum-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 アルミ製のモニター台は、板が薄く軽いため、同じ高さでも圧迫感が少なく、持ち上げて掃除もしやすいのが特徴です。一方で、軽さはそのまま「動きやすさ」にもつながるので、滑り止めや脚の接地を買う前に確認しておきたいところです。表面はアルマイト処理や塗装など仕上げが製品ごとに異なり、角の処理や傷の入りやすさも変わります。画面の高さの基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、金属製の台との違いは[金属製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-metal-checklist/)、木の質感を比べるなら[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)も参考にしてください。
 

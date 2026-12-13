@@ -1,18 +1,15 @@
 ---
 layout: post
-title: クリアホルダーの導入前確認 — 書類の厚みと持ち歩き方の確認
-description: クリアホルダーを導入する前に、入れる書類の厚み、表紙の硬さ、留め具の有無、取り出す向き、持ち歩き方、料金条件を確認する手順を整理します。
+title: "クリアホルダーの導入前確認 — 書類の厚みと持ち歩き方の確認"
+description: "クリアホルダーを導入する前に、入れる書類の厚み、表紙の硬さ、留め具の有無、取り出す向き、持ち歩き方、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: clear-holder-checklist
 image: /assets/img/post-329.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 配布された資料をそのまま持ち歩きたいとき、クリアホルダーがあると書類がばらけにくくなります。複数枚をまとめるため、厚みと留め具の有無が使い勝手を左右します。1枚ずつ分ける方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)、書類をかさばらず持ち歩く方法は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 

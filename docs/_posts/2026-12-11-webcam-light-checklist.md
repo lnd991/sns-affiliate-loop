@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ウェブカメラライトの導入前確認 — 照らす範囲と取り付け方の確認
-description: ウェブカメラライトを導入する前に、照らす範囲、取り付け方、明るさの調整、色温度の切り替え、電源の取り方、料金条件を確認する手順を整理します。
+title: "ウェブカメラライトの導入前確認 — 照らす範囲と取り付け方の確認"
+description: "ウェブカメラライトを導入する前に、照らす範囲、取り付け方、明るさの調整、色温度の切り替え、電源の取り方、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-362.svg
 translation_key: webcam-light-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 ウェブカメラライトを選ぶ前に、照らしたい範囲がどこまでかと、カメラやモニターにどう取り付けるかを書き出しておくと、確認が進みます。顔の位置は座り方で変わるため、決め打ちにせず、実際に座った状態で試せるかを見ておきます。取り付けまわりの確認は[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)、画面まわりの照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)も参考にしてください。
 

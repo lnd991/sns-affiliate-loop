@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-136-home-office-motivation
 lang: ru
 permalink: /ru/2026/12/09/iteration-136-home-office-motivation/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 При работе из дома и на подработке поддержание мотивации и способность продолжать определяют результат. В отличие от офиса, вся ответственность за самоуправление лежит на вас, поэтому важно выстроить систему поддержания мотивации. В этой русской версии нет партнёрской ссылки из японской версии.
 

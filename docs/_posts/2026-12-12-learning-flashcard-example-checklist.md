@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 例を使うフラッシュカードの導入前確認
-description: 具体例をカードにする前に、例の選び方、例と定義の組み合わせ、例外の扱い、紛らわしい例、見直し、作る量を確認するポイントを整理します。
+title: "例を使うフラッシュカードの導入前確認"
+description: "具体例をカードにする前に、例の選び方、例と定義の組み合わせ、例外の扱い、紛らわしい例、見直し、作る量を確認するポイントを整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1159.svg
 translation_key: learning-flashcard-example-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 例を使うフラッシュカードは、抽象的な用語を身近な場面に結びつけて覚えるのに役立ちます。ただ、例だけを覚えると「この場面ではこう」という一つの印象が残り、条件が変わったときに応用が利きません。作る前に、その例が何を補い、何を補わないかを決めておくと、後から直す手間が減ります。例の作り方の基本は[例え話を使うフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-analogy-checklist/)で、説明の練習と組み合わせたいときは[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)が参考になります。カードの表と裏の役割は、フラッシュカードの基本構造を押さえておくと整理しやすくなります。
 

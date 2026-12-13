@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Verifiche prima di introdurre un caricabatterie USB-C — device da caricare e cavi
+title: "Verifiche prima di introdurre un caricabatterie USB-C — device da caricare e cavi"
 description: "Prima di introdurre un caricabatterie USB-C, riassumiamo i passi per verificare i device da caricare, i cavi necessari, la posizione della presa, la facilità di trasporto e le condizioni di prezzo."
 category: device
 translation_key: usb-charger-checklist
 lang: it
 permalink: /it/2026/12/11/usb-charger-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Per caricare smartphone e tablet si può valutare l'introduzione di un caricabatterie USB-C. Prima della scelta è importante verificare i device da caricare, i cavi necessari e la posizione della presa. Per la ricarica in mobilità consulta anche i controlli prima di introdurre un power bank, e per l'ambiente di connessione i [controlli prima di introdurre un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

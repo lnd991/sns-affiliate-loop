@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスクヒーターの導入前確認 — 置き場所と電源の確認
-description: デスクヒーターを導入する前に、置き場所、電源の取り方、温度の切り替え、タイマーの有無、手入れの方法、料金条件を確認する手順を整理します。
+title: "デスクヒーターの導入前確認 — 置き場所と電源の確認"
+description: "デスクヒーターを導入する前に、置き場所、電源の取り方、温度の切り替え、タイマーの有無、手入れの方法、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: desk-heater-checklist
 image: /assets/img/post-387.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスクヒーターは、選ぶ前に置き場所と電源の取り方を決めておくと、届いてからの設置で迷いません。足元のスペースとコンセントの位置を測り、温度の切り替えとタイマーの使い方も案内で確認しておきます。足の置き方を整えるなら[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、足元の暖を取る方法を比べるなら[足温器の導入前確認](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)も参考にしてください。
 

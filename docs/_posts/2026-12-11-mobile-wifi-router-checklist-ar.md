@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال موجّه Wi-Fi المحمول — تأكيد محتوى العقد ومكان الاستخدام
-description: قبل إدخال موجّه Wi-Fi محمول، تأكيد محتوى العقد ومكان الاستخدام والأجهزة المتصلة وطريقة الشحن ومكان الوضع وشروط الأسعار.
+title: "التحقق قبل إدخال موجّه Wi-Fi المحمول — تأكيد محتوى العقد ومكان الاستخدام"
+description: "قبل إدخال موجّه Wi-Fi محمول، تأكيد محتوى العقد ومكان الاستخدام والأجهزة المتصلة وطريقة الشحن ومكان الوضع وشروط الأسعار."
 category: network
 translation_key: mobile-wifi-router-checklist
 lang: ar
 permalink: /ar/2026/12/11/mobile-wifi-router-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 قد تفكر في إدخال موجّه Wi-Fi محمول عندما تحتاج إلى اتصال بالإنترنت أثناء الخروج أو التنقل. ومن المهم قبل الاختيار تأكيد محتوى العقد ومكان الاستخدام. وفيما يتعلق بشحن الأجهزة المحمولة، يُرجى الرجوع أيضًا إلى التحقق قبل إدخال بطارية متنقلة، وإلى [التحقق قبل إدخال الجهاز اللوحي](/sns-affiliate-loop/ar/2026/12/11/tablet-checklist/) بشأن الأجهزة المزوّدة بشاشة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

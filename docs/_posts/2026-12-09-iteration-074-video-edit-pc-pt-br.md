@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Requisitos de PC para edição de vídeo — avaliar a partir dos requisitos oficiais de sistema
+title: "Requisitos de PC para edição de vídeo — avaliar a partir dos requisitos oficiais de sistema"
 description: "Ao escolher um PC para edição de vídeo, é preciso confirmar os requisitos oficiais de sistema do software de edição e a situação de suporte do sistema operacional. Organizamos o procedimento para verificar os requisitos."
 category: device
 translation_key: iteration-074-video-edit-pc
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-074-video-edit-pc/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 A compra de um PC para edição de vídeo deve ser decidida depois de confirmar os requisitos de funcionamento do software de edição. Aqui organizamos o tema sob a ótica de verificar a situação de suporte do sistema operacional e os requisitos de sistema do software de edição. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

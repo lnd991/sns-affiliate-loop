@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フラッシュカードを共有する前に確認したい6項目
-description: フラッシュカードのデッキを家族や仲間に共有する前に、共有する範囲、受け渡し方法、著作権と出典、相手の環境、更新の扱い、バックアップの6点を確認する手順をまとめました。
+title: "フラッシュカードを共有する前に確認したい6項目"
+description: "フラッシュカードのデッキを家族や仲間に共有する前に、共有する範囲、受け渡し方法、著作権と出典、相手の環境、更新の扱い、バックアップの6点を確認する手順をまとめました。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1031.svg
 translation_key: learning-flashcard-sharing-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 自分で作ったフラッシュカードは、勉強会の仲間や家族に渡すと、お互いに作り直す手間が省けます。ただし、共有のしかたはアプリによって違い、範囲や更新の扱いを決めずに渡すと、相手のデッキが勝手に変わったり、元のデータを失ったりします。渡す前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で共有と書き出しの機能を、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)でデッキの分け方を確かめておくと、渡す単位がはっきりします。以下では、渡す前と渡した後に分けて確認項目をまとめます。
 

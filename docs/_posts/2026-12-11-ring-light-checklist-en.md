@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Ring light pre-install checklist — checking placement and how to adjust brightness
+title: "Ring light pre-install checklist — checking placement and how to adjust brightness"
 description: "How to check placement, how to adjust brightness, compatible devices, how to obtain power, how to adjust angle, and pricing terms before introducing a ring light."
 category: device
 translation_key: ring-light-checklist
 lang: en
 permalink: /en/2026/12/11/ring-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When preparing for filming or streaming, you may consider introducing a ring light. Before choosing one, it is important to check placement and how to adjust brightness in advance. For camera preparation, also refer to the home-office webcam guide, and for how to fix it, also refer to the smartphone tripod pre-install checklist. This English edition does not carry the Japanese edition's affiliate link.
 

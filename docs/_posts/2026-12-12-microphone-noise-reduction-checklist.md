@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マイクのノイズ対策チェックリスト ― 在宅オフィスで「ブーン」「サー」「割れ」を切り分ける
-description: 在宅ワークの通話や録音でマイクにノイズが乗るときに、ハム・ヒス・打鍵音・反響・クリッピングを聞き分け、ケーブル、ゲイン、ファントム電源、サンプルレート、USB給電、置き方、ソフト処理、部屋の順に確認する手順を整理します。
+title: "マイクのノイズ対策チェックリスト ― 在宅オフィスで「ブーン」「サー」「割れ」を切り分ける"
+description: "在宅ワークの通話や録音でマイクにノイズが乗るときに、ハム・ヒス・打鍵音・反響・クリッピングを聞き分け、ケーブル、ゲイン、ファントム電源、サンプルレート、USB給電、置き方、ソフト処理、部屋の順に確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-864.svg
 translation_key: microphone-noise-reduction-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 マイクのノイズは、マイク本体よりケーブル、給電、設定、置き方、部屋で出ることが多くあります。買い替える前に、どのノイズかを決めて一つずつ消していきます。
 

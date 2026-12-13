@@ -1,18 +1,15 @@
 ---
 layout: post
-title: パイプ式ファイルの導入前確認 — パイプの開閉と置き場所の確認
-description: パイプ式ファイルを導入する前に、綴じる書類の範囲、パイプの開閉、穴の位置、表紙の硬さ、置き場所、料金条件を確認する手順を整理します。
+title: "パイプ式ファイルの導入前確認 — パイプの開閉と置き場所の確認"
+description: "パイプ式ファイルを導入する前に、綴じる書類の範囲、パイプの開閉、穴の位置、表紙の硬さ、置き場所、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-348.svg
 translation_key: pipe-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 パイプ式ファイルは、書類を差し込んだあとにパイプを閉じてまとめる仕組みなので、開け閉めのしやすさと置き場所を先に確かめておくと選びやすくなります。パイプが途中で止まらず最後まで閉じるか、書類の穴が金具の位置にそろうかは、買う前に見ておきたい点です。関連する確認は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)と[フラットファイルの導入前確認](/sns-affiliate-loop/2026/12/11/flat-file-checklist/)にもまとめています。
 

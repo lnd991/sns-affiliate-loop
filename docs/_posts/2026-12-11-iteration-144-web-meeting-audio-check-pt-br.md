@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Checagem de áudio em reuniões online — como isolar a dificuldade de audição
+title: "Checagem de áudio em reuniões online — como isolar a dificuldade de audição"
 description: "Organizamos o procedimento para isolar, na ordem, seu microfone, o som da sala, a conexão e as configurações do aplicativo quando a voz está difícil de ouvir em reuniões online."
 category: device
 translation_key: iteration-144-web-meeting-audio-check
 lang: pt-BR
 permalink: /pt-br/2026/12/11/iteration-144-web-meeting-audio-check/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando você sente que está «difícil de ouvir» em uma reunião online, a causa pode estar no seu ambiente de áudio, no lado do interlocutor ou na conexão. Antes de trocar equipamentos sem critério, dividir a causa em quatro partes e verificar em ordem deixa claro o que precisa ser corrigido. Aqui organizamos um procedimento de diagnóstico que pode ser feito antes e durante a reunião. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

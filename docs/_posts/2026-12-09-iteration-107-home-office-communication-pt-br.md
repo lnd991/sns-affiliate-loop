@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-107-home-office-communication
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-107-home-office-communication/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Em reuniões online, as expressões faciais e o uso das pausas são diferentes do presencial, e surgem problemas como voz difícil de ouvir ou não saber a hora de falar. Além da configuração dos equipamentos e ferramentas, é preciso planejar como conduzir. Aqui organizamos desde a preparação até o acompanhamento depois da reunião. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

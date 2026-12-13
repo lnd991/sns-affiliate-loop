@@ -1,23 +1,12 @@
 ---
 layout: post
-title: WireGuardのMTUを変える前の確認チェックリスト
-description: WireGuardはカプセル化で使えるパケットが小さくなるため、大きい通信だけ止まるときは、外側回線のMTU、オーバーヘッド、トンネルの既定値、MSSクランプとの関係を順に確認します。
+title: "WireGuardのMTUを変える前の確認チェックリスト"
+description: "WireGuardはカプセル化で使えるパケットが小さくなるため、大きい通信だけ止まるときは、外側回線のMTU、オーバーヘッド、トンネルの既定値、MSSクランプとの関係を順に確認します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1132.svg
 translation_key: router-ipv6-wireguard-mtu-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 WireGuardはUDPのVPNで、パケットを暗号化して包むため、トンネル内で使える大きさが小さくなります。包んだ後のパケットが経路上のMTUを超えると、ハンドシェイクや小さいpingは通るのに、Webページの読み込みやファイル転送だけが途中で止まることがあります。また、[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、[WireGuardのスプリットトンネルを設定する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/)も参考にしてください。
 

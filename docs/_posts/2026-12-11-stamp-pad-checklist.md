@@ -1,18 +1,15 @@
 ---
 layout: post
-title: スタンプ台の導入前確認 — 使う印と置き場所の確認
-description: スタンプ台を導入する前に、使う印の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。
+title: "スタンプ台の導入前確認 — 使う印と置き場所の確認"
+description: "スタンプ台を導入する前に、使う印の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-302.svg
 translation_key: stamp-pad-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 印を押すときに、スタンプ台の導入を検討することがあります。選ぶ前に、使う印の範囲と置き場所を確認しておくことが大切です。関連する確認は[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)や[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 

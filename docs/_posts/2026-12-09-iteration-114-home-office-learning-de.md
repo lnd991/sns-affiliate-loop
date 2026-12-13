@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Lerngewohnheiten für Homeoffice und Nebenjob – wie man Zeit zum Weiterlernen findet
+title: "Lerngewohnheiten für Homeoffice und Nebenjob – wie man Zeit zum Weiterlernen findet"
 description: "Wir fassen zusammen, wie man beim Arbeiten von zu Hause und im Nebenjob Zeit für Lernen sichert und Gewohnheiten aufbaut, um dranzubleiben."
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: de
 permalink: /de/2026/12/09/iteration-114-home-office-learning/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Wer im Homeoffice oder im Nebenjob immer wieder neue Fähigkeiten lernt, schöpft daraus Wachstum. Ohne eine Lerngewohnheit bleibt es aber oft beim kurzfristigen Lernen. Wir zeigen, wie man eine dauerhafte Lerngewohnheit gestaltet und die eigene Weiterbildung wirksam vorantreibt. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

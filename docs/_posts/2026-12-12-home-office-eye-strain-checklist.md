@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの目の疲れ対策チェックリスト — 画面距離・休憩・照明・ドライアイを順に確認する
-description: 画面との距離と高さ、1時間ごとの休憩、照明の明暗差、ドライアイのセルフケア、症状が続くときの相談先を、厚生労働省のガイドラインに沿って順に確認する手順です。
+title: "在宅ワークの目の疲れ対策チェックリスト — 画面距離・休憩・照明・ドライアイを順に確認する"
+description: "画面との距離と高さ、1時間ごとの休憩、照明の明暗差、ドライアイのセルフケア、症状が続くときの相談先を、厚生労働省のガイドラインに沿って順に確認する手順です。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-464.svg
 translation_key: home-office-eye-strain-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 在宅ワークでは、誰も作業環境を点検してくれません。目の疲れは、距離・休憩・照明・乾燥の4点を確認するだけでも変わります。厚生労働省の情報機器作業ガイドラインに沿って、実行できる項目を整理します。

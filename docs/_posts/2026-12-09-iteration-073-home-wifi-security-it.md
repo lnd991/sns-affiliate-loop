@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Configurare la sicurezza del Wi-Fi domestico — 5 punti di intervento
+title: "Configurare la sicurezza del Wi-Fi domestico — 5 punti di intervento"
 description: "Anche il Wi-Fi domestico può subire intercettazioni delle comunicazioni, quindi è importante verificare la crittografia e la gestione. Organizziamo le misure delle linee guida per gli utenti del Wi-Fi domestico pubblicate dal Ministero giapponese degli affari interni e delle comunicazioni."
 category: network
 translation_key: iteration-073-home-wifi-security
 lang: it
 permalink: /it/2026/12/09/iteration-073-home-wifi-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando si usa il Wi-Fi a casa per lavorare, si controllano la gestione dei dispositivi connessi e le impostazioni di crittografia. Poiché la LAN wireless sostituisce il cavo, esiste il rischio che il contenuto delle comunicazioni venga intercettato. A differenza di un ufficio aziendale, non c'è un responsabile della gestione delle apparecchiature che effettui i controlli, quindi è l'utente stesso a dover verificare le impostazioni.
 

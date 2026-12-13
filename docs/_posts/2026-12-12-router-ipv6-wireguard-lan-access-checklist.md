@@ -1,23 +1,12 @@
 ---
 layout: post
-title: WireGuardで自宅LAN全体にアクセスする前の確認
-description: WireGuard経由で自宅LANの全機器に届くようにする前に、LANのプレフィックス、サーバー側のAllowedIPs、IP転送、ファイアウォール、経路、戻し方を順に確認する手順を整理します。
+title: "WireGuardで自宅LAN全体にアクセスする前の確認"
+description: "WireGuard経由で自宅LANの全機器に届くようにする前に、LANのプレフィックス、サーバー側のAllowedIPs、IP転送、ファイアウォール、経路、戻し方を順に確認する手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1164.svg
 translation_key: router-ipv6-wireguard-lan-access-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 外出先から自宅のNAS、プリンター、ルーターの管理画面までまとめて使いたいときは、LAN全体へのアクセスを許可します。通信が通らない原因はクライアント側だけにあるとは限らず、サーバー側のピア設定、IP転送、ファイアウォールの転送許可がそろって初めて届きます。行き先の振り分けは[WireGuardのスプリットトンネルを設定する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/)、AllowedIPsの考え方は[WireGuardのAllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)、自宅側のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で整理しています。
 

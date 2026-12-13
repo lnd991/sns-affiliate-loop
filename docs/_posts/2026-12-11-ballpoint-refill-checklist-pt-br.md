@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar uma carga de caneta esferográfica — compatibilidade com o corpo e procedimento de troca
+title: "Antes de comprar uma carga de caneta esferográfica — compatibilidade com o corpo e procedimento de troca"
 description: "Confirme o escopo da carga a trocar, a compatibilidade com o corpo, o comprimento da carga, o procedimento de troca, a forma de armazenamento e as condições de preço antes de comprar uma carga de caneta esferográfica."
 category: learn
 translation_key: ballpoint-refill-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/ballpoint-refill-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando a tinta fica fraca de tanto escrever, há a opção de trocar só a carga, sem trocar o corpo. Se a carga encaixa bem depende de o modelo do corpo e o comprimento da carga combinarem. Para escolher o corpo, consulte também o [guia da caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/); para reabastecer a tinta, o guia da tinta de caneta-tinteiro. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

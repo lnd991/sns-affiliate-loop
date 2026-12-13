@@ -1,25 +1,14 @@
 ---
 layout: post
-title: নোটবুক ব্যবহার শুরু করার আগে যাচাই — লেখার বিষয় ও আকারের যাচাই
+title: "নোটবুক ব্যবহার শুরু করার আগে যাচাই — লেখার বিষয় ও আকারের যাচাই"
 description: "নোটবুক ব্যবহার শুরু করার আগে লেখার বিষয়ের পরিসর, আকার, বাঁধাইয়ের ধরন, রাখার জায়গা, বহনের উপায় ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: learn
 translation_key: notebook-checklist
 lang: bn
 permalink: /bn/2026/12/11/notebook-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 কাগজে লিখে গুছিয়ে রাখার ক্ষেত্রে নোটবুক ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে লেখার বিষয়ের পরিসর ও আকার যাচাই করে নেওয়া গুরুত্বপূর্ণ। ইলেকট্রনিক যন্ত্রে লেখার উপায়ের জন্য [ইলেকট্রনিক মেমো প্যাড ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/electronic-memo-pad-checklist/), নথি বাঁধাইয়ের উপায়ের জন্য [বাইন্ডার ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Logistics warehouse before you use it — checking storage and shipping arrangements
+title: "Logistics warehouse before you use it — checking storage and shipping arrangements"
 description: "How to check the type of goods to store, the inbound and outbound flow, the minimum contract term, pricing terms, and handling of personal information before using a logistics warehouse."
 category: business
 translation_key: logistics-warehouse-checklist
 lang: en
 permalink: /en/2026/12/11/logistics-warehouse-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 If you sell goods, storing and shipping them from home can become a burden. If you are considering using a logistics warehouse, it is important to check the goods you will store, the inbound and outbound flow, and the contract terms beforehand. For setting up a shop, see online shop setup procedures, and for address-related preparations, see checking a virtual office before using it. This English edition does not carry the Japanese edition's affiliate link.
 

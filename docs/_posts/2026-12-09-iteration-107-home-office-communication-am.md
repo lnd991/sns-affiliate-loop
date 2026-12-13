@@ -1,25 +1,14 @@
 ---
 layout: post
-title: የመስመር ላይ ስብሰባን እንዴት ማስተዳደር እንደሚቻል — ዝግጅት፣ ንግግርና ክትትል
-description: በቤት ሥራ የመስመር ላይ ስብሰባዎችን ለማሳለጥ ከስብሰባ በፊት መዘጋጀት፣ በሚናገሩበት ጊዜ እና ከስብሰባ በኋላ ክትትል ላይ ትኩረት የሚያድርጉባቸውን ነጥቦች ያብራራል።
+title: "የመስመር ላይ ስብሰባን እንዴት ማስተዳደር እንደሚቻል — ዝግጅት፣ ንግግርና ክትትል"
+description: "በቤት ሥራ የመስመር ላይ ስብሰባዎችን ለማሳለጥ ከስብሰባ በፊት መዘጋጀት፣ በሚናገሩበት ጊዜ እና ከስብሰባ በኋላ ክትትል ላይ ትኩረት የሚያድርጉባቸውን ነጥቦች ያብራራል።"
 category: desk
 translation_key: iteration-107-home-office-communication
 lang: am
 permalink: /am/2026/12/09/iteration-107-home-office-communication/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 በመስመር ላይ ስብሰባ ውስጥ የፊት ገጽታና የንግግር ክፍተት መያዝ ከፊት ለፊት ስብሰባ ይለያል፤ ድምፅ ለመስማት መቸገር፣ የሚናገሩበትን ጊዜ አለማወቅ የመሳሰሉ ችግሮች ይከሰታሉ። ከመሣሪያና ከመሣሪያ ቅንብር በተጨማሪ የስብሰባ አስተዳደር ዘዴ ያስፈልጋል። እዚህ ከዝግጅት እስከ ከስብሰባ በኋላ ክትትል ድረስ እናብራራለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

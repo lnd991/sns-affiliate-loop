@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procédure de commande d'impression en ligne — préparation des données d'impression et points à vérifier
+title: "Procédure de commande d'impression en ligne — préparation des données d'impression et points à vérifier"
 description: "Lorsque vous commandez une impression en ligne, organisez la préparation des données d'impression, la taille de finition, le nombre d'exemplaires et le délai, les conditions de prix et la procédure de vérification des épreuves."
 category: business
 translation_key: online-printing-checklist
 lang: fr
 permalink: /fr/2026/12/11/online-printing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque vous commandez des documents imprimés tels que des prospectus, vous pouvez utiliser l'impression en ligne. Avant de passer commande, il est important de décider comment préparer les données d'impression et comment vérifier la finition. Pour l'impression des cartes de vœux du Nouvel An, consultez également Procédure de vérification de l'impression des cartes de vœux du Nouvel An destinées au travail, et pour la commande de cartes de visite, Procédure de commande de cartes de visite destinées au travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar uma luminária de leitura — confirme o local de fixação e o brilho
+title: "Antes de instalar uma luminária de leitura — confirme o local de fixação e o brilho"
 description: "Passos para confirmar o local de fixação, o ajuste do brilho, a fonte de alimentação, o local de apoio e as condições de preço antes de instalar uma luminária de leitura."
 category: desk
 translation_key: book-light-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/book-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao considerar a instalação de uma luminária de leitura, é importante confirmar antes o local de fixação e o ajuste do brilho. De acordo com a posição em que você coloca o livro, veja também o guia de verificação antes de instalar um suporte para livros. Para pensar na iluminação de toda a mesa, veja também o guia de iluminação de mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

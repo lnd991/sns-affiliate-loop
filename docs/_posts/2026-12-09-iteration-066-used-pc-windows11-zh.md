@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 将二手PC用于工作之前 — 确认Windows 11的要求与支持期限
-description: 整理将二手PC用于工作之前，确认Windows 10支持结束与Windows 11最低要求的步骤。
+title: "将二手PC用于工作之前 — 确认Windows 11的要求与支持期限"
+description: "整理将二手PC用于工作之前，确认Windows 10支持结束与Windows 11最低要求的步骤。"
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-066-used-pc-windows11/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 二手PC即使是同一型号，能够使用的期限也会因OS的状态和支持情况而改变。在仅凭价格决定之前，请确认OS的期限和Windows 11的要求。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Coussin de sol avant l'achat — vérifiez la dureté et la taille de l'assise
+title: "Coussin de sol avant l'achat — vérifiez la dureté et la taille de l'assise"
 description: "Avant d'acheter un coussin de sol : dureté et taille de l'assise, antidérapant, entretien, emplacement et prix."
 category: desk
 translation_key: floor-cushion-checklist
 lang: fr
 permalink: /fr/2026/12/12/floor-cushion-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Lorsqu'on reste assis longtemps, une légère différence de hauteur d'assise suffit à changer la sensation au niveau du dos ou des genoux. Ajouter un coussin surélève l'assise, il vaut donc mieux vérifier d'abord la combinaison de hauteur avec le bureau. Pour ajuster le repose-pieds, consultez aussi [Repose-pieds avant l'achat](/sns-affiliate-loop/fr/2026/12/11/footrest-checklist/), et pour le soutien des mains, [Tapis de bureau et repose-poignet](/sns-affiliate-loop/fr/2026/12/09/iteration-093-home-office-wrist-rest/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

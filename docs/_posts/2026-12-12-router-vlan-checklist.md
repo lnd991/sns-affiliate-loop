@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 自宅ルーターのVLAN設定前チェックリスト
-description: 自宅のルーターでVLANを設定する前に、分ける目的、セグメントの設計、ゲスト用Wi-Fiとの違い、機種の対応、設定後の確認、戻し方を整理します。
+title: "自宅ルーターのVLAN設定前チェックリスト"
+description: "自宅のルーターでVLANを設定する前に、分ける目的、セグメントの設計、ゲスト用Wi-Fiとの違い、機種の対応、設定後の確認、戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-800.svg
 translation_key: router-vlan-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在宅ワークの仕事用PC、スマート家電、来客の端末が同じネットワークにつながっていると、何かあったときに影響がどこまで及ぶのか分かりにくくなります。VLANは、ルーターやスイッチの中を論理的に複数のネットワークに分ける仕組みです。設定を触る前に、何のために分けるのかと、失敗したときにどう戻すかを決めておくと安心です。ルーター側の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の分離は[ゲストWi-Fiの設定前チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、機器の選び直しは[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。
 

@@ -6,20 +6,9 @@ category: business
 translation_key: document-tray-checklist
 lang: es
 permalink: /es/2026/12/11/document-tray-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-338.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 La bandeja de documentos permite separar los documentos por niveles, así que si escribe primero los tipos y la cantidad de documentos que va a colocar, resulta más fácil decidir el número de niveles. Después de decidir qué poner en cada nivel, compare la profundidad y si hay o no antideslizante al elegir. Como candidato para el lugar de almacenamiento, consulte también la revisión previa del organizador de cajones y, si la coloca sobre el escritorio, [la revisión previa de la bandeja de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-tray-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

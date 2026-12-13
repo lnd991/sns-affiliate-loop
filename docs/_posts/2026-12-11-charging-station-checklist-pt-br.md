@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar a estação de carregamento — confirme os aparelhos a carregar e o local de instalação
+title: "Antes de instalar a estação de carregamento — confirme os aparelhos a carregar e o local de instalação"
 description: "Passos para confirmar os aparelhos a carregar, o local de instalação, a forma de obter energia, a necessidade de carregamento simultâneo e as condições de preço antes de instalar uma estação de carregamento."
 category: device
 translation_key: charging-station-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/charging-station-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao carregar vários aparelhos de uma vez, você pode considerar a instalação de uma estação de carregamento. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para carregamento por cabo, veja também o guia do carregador USB-C; para carregamento por indução, veja também o guia da [base de carregamento por indução](/sns-affiliate-loop/pt-br/2026/12/11/wireless-charger-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

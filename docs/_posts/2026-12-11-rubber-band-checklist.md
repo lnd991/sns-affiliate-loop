@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 輪ゴムの導入前確認 — まとめる物と置き場所の確認
-description: 輪ゴムを導入する前に、まとめる物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。
+title: "輪ゴムの導入前確認 — まとめる物と置き場所の確認"
+description: "輪ゴムを導入する前に、まとめる物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-310.svg
 translation_key: rubber-band-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類や小物をまとめるために、輪ゴムの導入を検討することがあります。選ぶ前に、まとめる物の範囲と置き場所を確認しておくことが大切です。関連する確認は[クリップケースの導入前確認](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)や[ペンケースの導入前確認](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)も参考にしてください。
 

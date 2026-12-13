@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの生産性と品質 — 成果を出す作業の設計
-description: 在宅ワークで成果を出すために、作業の設計と品質の確認をどう組み合わせるかを整理します。
+title: "在宅ワークの生産性と品質 — 成果を出す作業の設計"
+description: "在宅ワークで成果を出すために、作業の設計と品質の確認をどう組み合わせるかを整理します。"
 category: desk
 translation_key: iteration-123-home-office-productivity
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: BSP Design まるなげHP
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 
 在宅ワーク・副業において、生産性と品質を両立させるためには、作業そのものの設計が重要です。在宅作業の生産性と品質を高めるための方法を提案します。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのクライアント対応 — 信頼を保つ連絡と記録
-description: 在宅ワークのクライアント対応で、信頼を保つための連絡・確認・記録の進め方を整理します。
+title: "在宅ワークのクライアント対応 — 信頼を保つ連絡と記録"
+description: "在宅ワークのクライアント対応で、信頼を保つための連絡・確認・記録の進め方を整理します。"
 category: desk
 translation_key: iteration-127-home-office-client
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: BSP Design まるなげHP
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 
 在宅でクライアント対応をすると、連絡や確認の記録が頭の中だけに残り、認識のずれに気づきにくくなります。信頼は、丁寧な言葉遣いだけでなく「合意したことが記録に残っていること」で保たれます。ここでは、連絡・確認・記録を一つの流れとして整える方法を整理します。
 

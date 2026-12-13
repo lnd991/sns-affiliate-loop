@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 仕事用の電話番号を分ける — 2回線目・050番号・専用端末の選び方
-description: 個人の番号を仕事に使わず、2枚目のSIM・050番号・専用端末から用途に合う方法を選び、請求書やサイトへの公開、転送、解約までの注意点を整理します。
+title: "仕事用の電話番号を分ける — 2回線目・050番号・専用端末の選び方"
+description: "個人の番号を仕事に使わず、2枚目のSIM・050番号・専用端末から用途に合う方法を選び、請求書やサイトへの公開、転送、解約までの注意点を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1002.svg
 translation_key: business-phone-number
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DRD697NV/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 仕事用の番号は、用途を決めてから選びます。
 

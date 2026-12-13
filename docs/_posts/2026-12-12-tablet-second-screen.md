@@ -1,18 +1,15 @@
 ---
 layout: post
-title: タブレットをサブ画面として使う前の確認
-description: タブレットを2台目の画面にする前に、表示する用途、有線と無線の違い、解像度と遅延のトレードオフ、充電、置き方、モニターと比べる判断基準を順に整理します。
+title: "タブレットをサブ画面として使う前の確認"
+description: "タブレットを2台目の画面にする前に、表示する用途、有線と無線の違い、解像度と遅延のトレードオフ、充電、置き方、モニターと比べる判断基準を順に整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-984.svg
 translation_key: tablet-second-screen
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 ノートPC 1台で作業していると、資料を見ながら入力する場面では画面の行き来が増えます。手元のタブレットをサブ画面にできないか、と考えるのは自然です。ただし、タブレットはモニターの代わりになるとは限りません。用途と接続方法を先に決めると失敗が減ります。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Flat file before you buy — the documents to bind and the binding mechanism
+title: "Flat file before you buy — the documents to bind and the binding mechanism"
 description: "How to check the range of documents to bind, the binding mechanism, cover stiffness, spine width, placement, and pricing terms before buying a flat file."
 category: business
 translation_key: flat-file-checklist
 lang: en
 permalink: /en/2026/12/11/flat-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 If you keep documents as a thick bundle, it is easier to choose a flat file if you first look at its binding mechanism and cover stiffness. A flat binding mechanism holds documents by sandwiching stacked sheets, so decide the thickness and range of documents to bind before looking for one that fits. Related checks are gathered in the [binder buying guide](/sns-affiliate-loop/en/2026/12/11/binder-checklist/) and the [clear book buying guide](/sns-affiliate-loop/en/2026/12/11/clear-book-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

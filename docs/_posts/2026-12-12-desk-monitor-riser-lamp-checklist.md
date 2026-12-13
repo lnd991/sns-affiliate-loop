@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 卓上ライトを下に置けるモニター台の導入前確認
-description: モニター台の下に卓上ライトを置きたいときに、内寸とライトの寸法、耐荷重、光の当たり方、放熱、設置サイズ、料金の6項目を順に確かめる手順をまとめます
+title: "卓上ライトを下に置けるモニター台の導入前確認"
+description: "モニター台の下に卓上ライトを置きたいときに、内寸とライトの寸法、耐荷重、光の当たり方、放熱、設置サイズ、料金の6項目を順に確かめる手順をまとめます"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1268.svg
 translation_key: desk-monitor-riser-lamp-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニター台の下に空間があると、キーボードの手前に卓上ライトを収められ、天板の上が広く使えます。ただし「下に入りそう」という見た目だけで選ぶと、ライトの頭が当たる、コードが出せない、熱がこもるといった問題が起きます。モニター台そのものの選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、ライト単体の確認は[デスクランプのアームの導入前確認](/sns-affiliate-loop/2026/12/12/desk-lamp-arm-checklist/)や[机下ライトの導入前確認](/sns-affiliate-loop/2026/12/12/desk-under-desk-light-checklist/)も参考にしてください。
 

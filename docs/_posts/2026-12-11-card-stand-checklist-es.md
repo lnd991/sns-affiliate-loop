@@ -6,20 +6,9 @@ category: desk
 translation_key: card-stand-checklist
 lang: es
 permalink: /es/2026/12/11/card-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-306.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Al exhibir tarjetas de pie, a veces se plantea introducir un soporte para tarjetas. Antes de elegir, es importante comprobar el alcance de las tarjetas que se colocarán de pie y el lugar donde se pondrá. Para comprobaciones relacionadas, consulte también la [comprobación antes de introducir un soporte para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/) y la [comprobación antes de introducir un soporte para archivos](/sns-affiliate-loop/es/2026/12/11/file-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

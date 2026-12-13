@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Invoices and the qualified invoice system — a practical checklist for freelancers
+title: "Invoices and the qualified invoice system — a practical checklist for freelancers"
 description: "Japan's consumption tax invoice system began in October 2023, and keeping invoices is a condition for using input tax credits. This article organizes the entries required on an invoice and how to keep them."
 category: business
 translation_key: iteration-071-invoice-practice
 lang: en
 permalink: /en/2026/12/09/iteration-071-invoice-practice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When freelancers start issuing and receiving invoices, it is time to confirm how to handle the qualified invoice system. Japan's consumption tax invoice system began on 1 October 2023. This English edition does not carry the Japanese edition's affiliate link.
 

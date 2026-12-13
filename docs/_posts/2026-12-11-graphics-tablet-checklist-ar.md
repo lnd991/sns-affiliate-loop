@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل إدخال الجهاز اللوحي الرسومي — تأكيد الأجهزة المتوافقة وطريقة الاتصال
-description: خطوات تأكيد الأجهزة المتوافقة وطريقة الاتصال ومكان الوضع وطريقة أخذ القلم وتوجيه الكابلات وشروط الأسعار قبل إدخال الجهاز اللوحي الرسومي.
+title: "قبل إدخال الجهاز اللوحي الرسومي — تأكيد الأجهزة المتوافقة وطريقة الاتصال"
+description: "خطوات تأكيد الأجهزة المتوافقة وطريقة الاتصال ومكان الوضع وطريقة أخذ القلم وتوجيه الكابلات وشروط الأسعار قبل إدخال الجهاز اللوحي الرسومي."
 category: device
 translation_key: graphics-tablet-checklist
 lang: ar
 permalink: /ar/2026/12/11/graphics-tablet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 عند استخدام جهاز لوحي لأعمال الرسم أو إدخال النصوص، من المهم أولاً تأكيد الأجهزة المتوافقة وطريقة الاتصال. قبل الاختيار بما يناسب الجهاز الذي ستستخدمه، تأكد أيضاً من [التأكيد قبل إدخال الجهاز اللوحي](/sns-affiliate-loop/ar/2026/12/11/tablet-checklist/) والتأكيد قبل إدخال قلم الستايلس. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

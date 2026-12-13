@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ヒント付きフラッシュカードを作る前の確認項目
-description: ヒント付きカードを作る前に、ヒントを出す条件、段階的な出し方、答えを漏らさない書き方、表示方法、使った後の扱い、見直しの6点を確認する手順を整理します。
+title: "ヒント付きフラッシュカードを作る前の確認項目"
+description: "ヒント付きカードを作る前に、ヒントを出す条件、段階的な出し方、答えを漏らさない書き方、表示方法、使った後の扱い、見直しの6点を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1183.svg
 translation_key: learning-flashcard-hint-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 ヒント付きのカードは、答えを思い出せないときに手がかりを出して、最後は自分で答えを言い切る練習です。ヒントの中身や順番を決めずに作ると、答えをそのまま見せてしまったり、ヒントに頼りきりになったりします。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-fill-in-blank-checklist/)で空欄と文脈の残し方を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の基本を、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を押さえておくと、後から作り直す手間が減ります。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 用电子书坚持学习的方法 — 居家办公的阅读与笔记
-description: 整理在居家办公空隙用电子书学习时的选书方法、笔记记录方式以及免费试用条件的确认步骤。
+title: "用电子书坚持学习的方法 — 居家办公的阅读与笔记"
+description: "整理在居家办公空隙用电子书学习时的选书方法、笔记记录方式以及免费试用条件的确认步骤。"
 category: learn
 translation_key: ebook-learning-habit
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ebook-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在居家办公的空隙学习，电子书很方便。不过，如果只是读完就结束，就很难记住，时间也会白白流逝。这里从选书方法到笔记记录方式，整理让学习成果留在工作中的使用方法。本中文版不包含日文版的联盟广告链接。
 

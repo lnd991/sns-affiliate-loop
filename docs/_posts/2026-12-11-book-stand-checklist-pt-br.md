@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar um suporte para livros — confirme o material a colocar e o ângulo
+title: "Antes de comprar um suporte para livros — confirme o material a colocar e o ângulo"
 description: "Passos para confirmar o tamanho do material a colocar, o local de instalação, o método de ajuste do ângulo, a estabilidade e as condições de preço antes de adquirir um suporte para livros."
 category: desk
 translation_key: book-stand-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/book-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao abrir livros ou materiais para trabalhar, você pode considerar a introdução de um suporte para livros. Antes de escolher, é importante confirmar o tamanho do material a colocar e o local de instalação sobre a mesa. Para a disposição ao redor da tela, veja também a verificação antes de adquirir um suporte para smartphone; para o andamento dos estudos, veja também o hábito de estudo para trabalho em casa e renda extra. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニター台付き引き出しの導入前確認
-description: モニター台付き引き出しを買う前に、耐荷重・天板サイズ・引き出しの滑り・組み立て方・しまいたい物・料金の6点を確認する手順をまとめます。
+title: "モニター台付き引き出しの導入前確認"
+description: "モニター台付き引き出しを買う前に、耐荷重・天板サイズ・引き出しの滑り・組み立て方・しまいたい物・料金の6点を確認する手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-662.svg
 translation_key: desk-monitor-riser-drawer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニター台に引き出しが付いたタイプは、画面の高さを少し上げながら、ペンやメモなどの小物を手元にしまえます。ただし台の上にモニターを載せる製品なので、見た目だけで選ぶと重さやサイズが合わないことがあります。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、机の上の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、棚との組み合わせは[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)も参考にしてください。
 

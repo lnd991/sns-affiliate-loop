@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar o aquecedor de mesa — confirme o local de instalação e a fonte de energia
+title: "Antes de comprar o aquecedor de mesa — confirme o local de instalação e a fonte de energia"
 description: "Antes de comprar o aquecedor de mesa, organize os passos para confirmar o local de instalação, a tomada de energia, a troca de temperatura, a presença de timer, o método de limpeza e as condições de preço."
 category: desk
 translation_key: desk-heater-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-heater-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-387.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Com o aquecedor de mesa, decidir antes o local de instalação e a tomada de energia evita dúvidas na montagem quando ele chegar. Meça o espaço para os pés e a posição da tomada, e confira também nas informações como trocar a temperatura e usar o timer. Para ajustar a posição dos pés, consulte também a verificação antes de comprar o apoio para os pés; para comparar formas de aquecer os pés, consulte também a verificação antes de comprar o aquecedor de pés. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

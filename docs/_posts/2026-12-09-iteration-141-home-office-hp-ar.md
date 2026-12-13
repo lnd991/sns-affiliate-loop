@@ -1,25 +1,14 @@
 ---
 layout: post
-title: إنشاء موقع إلكتروني للعمل الجانبي وصفحة لجذب العملاء — كيف تبني قاعدة للنشر
-description: نرتّب تنظيم الهدف وبنيّة الصفحات ومراجعة الموقع بعد نشره عندما تمتلك موقعًا إلكترونيًا في عمل جانبي من المنزل.
+title: "إنشاء موقع إلكتروني للعمل الجانبي وصفحة لجذب العملاء — كيف تبني قاعدة للنشر"
+description: "نرتّب تنظيم الهدف وبنيّة الصفحات ومراجعة الموقع بعد نشره عندما تمتلك موقعًا إلكترونيًا في عمل جانبي من المنزل."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: ar
 permalink: /ar/2026/12/09/iteration-141-home-office-hp/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 في العمل الجانبي من المنزل، يكون الموقع الإلكتروني قاعدة لبث المعلومات. نرتّب هنا تدفقًا يبدأ بتحديد الهدف والجمهور ثم التفكير في البنيّة، حتى المراجعة بعد النشر. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

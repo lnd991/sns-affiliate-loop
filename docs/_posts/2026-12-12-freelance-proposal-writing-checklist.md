@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの提案書、送る前の確認リスト
-description: 提案書を書き始める前に、提案先の課題、解決の道筋、根拠、見積りとの対応、読みやすさ、送付前のチェックを順に確かめる手順を整理します。
+title: "フリーランスの提案書、送る前の確認リスト"
+description: "提案書を書き始める前に、提案先の課題、解決の道筋、根拠、見積りとの対応、読みやすさ、送付前のチェックを順に確かめる手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-826.svg
 translation_key: freelance-proposal-writing-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 提案書は、相手の課題をどう理解し、何をどこまで変えられるのかを一枚で伝える文書です。読み手は提案の中身だけでなく、こちらの見積りや契約条件とも突き合わせて判断します。金額の根拠は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、書式の整え方は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、着手後の条件は[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)と合わせて読むと、抜けを減らせます。
 

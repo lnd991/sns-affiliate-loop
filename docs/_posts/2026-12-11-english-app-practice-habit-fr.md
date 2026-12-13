@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pratiquer l'expression orale avec une application d'anglais — procédure de vérification pour continuer
+title: "Pratiquer l'expression orale avec une application d'anglais — procédure de vérification pour continuer"
 description: "Lorsque vous continuez à pratiquer l'expression orale avec une application d'anglais, organisez les points à vérifier concernant la place du temps de pratique, la méthode de révision, les conditions de prix et la procédure de résiliation."
 category: learn
 translation_key: english-app-practice-habit
 lang: fr
 permalink: /fr/2026/12/11/english-app-practice-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Une application d'anglais est utilisée pour pratiquer l'expression orale pendant un court moment entre les tâches. Pour continuer, il est important de décider à l'avance du moment de pratique et de la méthode de révision. Pour l'apprentissage sous forme de leçons, reportez-vous à poursuivre l'apprentissage des conversations en anglais en ligne, et pour l'apprentissage par l'écoute, à [Apprendre avec un livre audio](/sns-affiliate-loop/fr/2026/12/11/audiobook-learning-habit/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

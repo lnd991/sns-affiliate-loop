@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memasang pembersih udara kecil — lokasi penempatan dan perawatan
+title: "Pemeriksaan sebelum memasang pembersih udara kecil — lokasi penempatan dan perawatan"
 description: "Langkah memeriksa lokasi penempatan, cara perawatan, sumber daya, penanganan filter, pengelolaan kabel, dan ketentuan harga sebelum memasang pembersih udara kecil."
 category: desk
 translation_key: air-purifier-checklist
 lang: id
 permalink: /id/2026/12/11/air-purifier-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Saat mempertimbangkan pembersih udara kecil di sekitar meja, penting untuk memeriksa lokasi penempatan dan cara perawatan sebelum memilih. Sebagai pemeriksaan terkait, lihat juga [pemeriksaan sebelum memasang pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/) dan penataan meja kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

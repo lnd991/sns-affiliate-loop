@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのリモートツール活用 — 目的別の選び方と定着
-description: 在宅ワークのリモートツールを、目的別に選び定着させるための確認点を整理します。連絡・会議・共有の役割分けを紹介します。
+title: "在宅ワークのリモートツール活用 — 目的別の選び方と定着"
+description: "在宅ワークのリモートツールを、目的別に選び定着させるための確認点を整理します。連絡・会議・共有の役割分けを紹介します。"
 category: desk
 translation_key: iteration-129-home-office-tool
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: CJ School
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "CJ School"
 ---
-
 
 在宅ワーク・副業における在宅作業では、リモートワーク向けのツールを活用することで、生産性と効率を高めることができます。リモートワーク向けツールの活用方法を提案します。
 

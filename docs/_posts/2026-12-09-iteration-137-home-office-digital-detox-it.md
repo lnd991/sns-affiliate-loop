@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Digital detox nel lavoro da casa — equilibrio tra schermo e tempo di riposo
-description: Rivediamo il tempo trascorso davanti allo schermo e organizziamo accorgimenti per equilibrare riposo e concentrazione. Introduciamo la gestione delle notifiche e la suddivisione del tempo di lavoro.
+title: "Digital detox nel lavoro da casa — equilibrio tra schermo e tempo di riposo"
+description: "Rivediamo il tempo trascorso davanti allo schermo e organizziamo accorgimenti per equilibrare riposo e concentrazione. Introduciamo la gestione delle notifiche e la suddivisione del tempo di lavoro."
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: it
 permalink: /it/2026/12/09/iteration-137-home-office-digital-detox/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Nel lavoro da casa, sia nel telelavoro sia nel lavoro secondario, il tempo trascorso davanti allo schermo tende ad allungarsi. Proponiamo il digital detox e un modo equilibrato di rapportarsi agli schermi, per organizzare un rapporto sano con i dispositivi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

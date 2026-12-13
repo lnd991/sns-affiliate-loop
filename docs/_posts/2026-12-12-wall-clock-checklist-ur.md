@@ -1,25 +1,14 @@
 ---
 layout: post
-title: دیوار گھڑی لگانے سے پہلے تصدیق — لگانے کی جگہ اور ڈسپلے کی تصدیق
-description: دیوار گھڑی لگانے سے پہلے جگہ، ڈسپلے، بیٹری، وقت درست کرنے، ڈائل کا سائز اور قیمت کی شرائط کی تصدیق کے اقدامات۔
+title: "دیوار گھڑی لگانے سے پہلے تصدیق — لگانے کی جگہ اور ڈسپلے کی تصدیق"
+description: "دیوار گھڑی لگانے سے پہلے جگہ، ڈسپلے، بیٹری، وقت درست کرنے، ڈائل کا سائز اور قیمت کی شرائط کی تصدیق کے اقدامات۔"
 category: desk
 translation_key: wall-clock-checklist
 lang: ur
 permalink: /ur/2026/12/12/wall-clock-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 دیوار گھڑی کام کرتے ہوئے صرف نظر اٹھانے سے وقت معلوم ہو جاتا ہے، اس لیے یہ میز پر زیادہ جگہ بچانا چاہنے والوں کے لیے موزوں ہے۔ تاہم، اگر لگانے کی اونچائی اور سمت پہلے سے طے نہ ہو تو روشنی منعکس ہو کر پڑھنا مشکل ہو سکتا ہے۔ ہاتھ کے پاس وقت دیکھنے کے لیے [ڈیسک کلاک لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/desk-clock-checklist/)، اور دن کے وقت کی ترتیب کے لیے [گھر سے کام میں وقت کا انتظام](/sns-affiliate-loop/ur/2026/12/09/iteration-108-home-office-scheduling/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

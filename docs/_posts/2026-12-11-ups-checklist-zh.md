@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入UPS前确认事项 — 连接的设备与放置位置
-description: 在引入UPS之前，请确认连接的设备、放置位置、连接方法、充电方法、保管方法和价格条款。
+title: "引入UPS前确认事项 — 连接的设备与放置位置"
+description: "在引入UPS之前，请确认连接的设备、放置位置、连接方法、充电方法、保管方法和价格条款。"
 category: device
 translation_key: ups-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ups-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在停电时也不想让设备停止运行时，有时会考虑引入UPS。在选择之前，确认连接的设备和放置位置很重要。关于电源方面的一般确认，请参考在宅办公的电源与插座，另一种电源的放置方式请参考便携式电源的引入前确认。本中文版不包含日文版的联盟广告链接。
 

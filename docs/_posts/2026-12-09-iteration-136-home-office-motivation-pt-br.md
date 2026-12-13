@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Manter a motivação no home office — mecanismos para preservar o ânimo
+title: "Manter a motivação no home office — mecanismos para preservar o ânimo"
 description: "Organizamos como definir metas, registrar o progresso e fazer pausas para manter o ânimo no home office. Reunimos pequenos ajustes fáceis de continuar."
 category: desk
 translation_key: iteration-136-home-office-motivation
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-136-home-office-motivation/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 No trabalho em home office, inclusive como atividade secundária, manter a motivação e a continuidade influencia os resultados. Como, ao contrário do escritório, a autogestão é inteiramente responsabilidade da própria pessoa, é importante organizar mecanismos para manter a motivação. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

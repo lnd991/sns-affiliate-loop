@@ -6,20 +6,9 @@ category: device
 translation_key: iteration-089-home-office-lighting
 lang: es
 permalink: /es/2026/12/09/iteration-089-home-office-lighting/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Al trabajar muchas horas mirando el monitor en el teletrabajo, el cansancio visual varía según el brillo y la orientación de la iluminación. Tanto un exceso como una escasez de luz suponen una carga, por lo que conviene ajustar la iluminación según el contenido del trabajo y la franja horaria. Aquí organizamos los conceptos básicos de la iluminación del escritorio. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

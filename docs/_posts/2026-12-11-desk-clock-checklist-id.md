@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum membeli jam meja — tempat meletakkan dan tampilan
+title: "Pemeriksaan sebelum membeli jam meja — tempat meletakkan dan tampilan"
 description: "Langkah memeriksa tempat meletakkan, keterbacaan tampilan, sumber daya, cara menyetel waktu, dan ketentuan harga sebelum membeli jam meja."
 category: desk
 translation_key: desk-clock-checklist
 lang: id
 permalink: /id/2026/12/11/desk-clock-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat ingin melihat waktu di atas meja, Anda mungkin mempertimbangkan membeli jam meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan keterbacaan tampilannya. Untuk penataan di atas meja, lihat juga merapikan meja kerja dari rumah; untuk tempat meletakkan catatan, lihat juga [pemeriksaan sebelum membeli papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

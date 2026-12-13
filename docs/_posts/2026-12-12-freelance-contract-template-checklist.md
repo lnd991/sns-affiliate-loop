@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 業務委託契約テンプレートの導入前確認
-description: 業務委託契約のひな形を使う前に、テンプレートの出所、自社の条件への修正、必須項目、相手方との合意、改訂の記録、相談先の6項目を確認する手順を整理します。
+title: "業務委託契約テンプレートの導入前確認"
+description: "業務委託契約のひな形を使う前に、テンプレートの出所、自社の条件への修正、必須項目、相手方との合意、改訂の記録、相談先の6項目を確認する手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-673.svg
 translation_key: freelance-contract-template-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 業務委託契約のテンプレートは、契約の骨組みを整えられる出発点です。ただし、配布されているひな形は一般論で作られており、そのまま使えば自分の仕事に合うとは限りません。契約全体の論点は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、秘密情報の扱いは[フリーランスの秘密保持契約（NDA）の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-nda-checklist/)、署名後の控えは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。ここでは、テンプレートを手に取ってから署名するまでに確認する順序を整理します。
 

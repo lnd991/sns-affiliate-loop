@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pencahayaan meja saat bekerja dari rumah — kecerahan yang nyaman untuk mata dan penempatannya
+title: "Pencahayaan meja saat bekerja dari rumah — kecerahan yang nyaman untuk mata dan penempatannya"
 description: "Merangkum pencahayaan meja untuk bekerja dari rumah: kecerahan, suhu warna, dan cara menghindari silau. Memperkenalkan cara mempertimbangkan kecerahan layar dan area kerja secara terpisah."
 category: device
 translation_key: iteration-089-home-office-lighting
 lang: id
 permalink: /id/2026/12/09/iteration-089-home-office-lighting/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat menatap monitor lama-lama ketika bekerja dari rumah, kelelahan mata berbeda tergantung kecerahan dan arah pencahayaan. Karena terlalu terang maupun terlalu gelap sama-sama membebani, sesuaikan dengan jenis pekerjaan dan waktu. Di sini, kami merangkum dasar-dasar pemikiran tentang pencahayaan meja. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

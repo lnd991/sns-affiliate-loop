@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Druckkosten im Homeoffice verwalten – Tintenauswahl und Prüfschritte
+title: "Druckkosten im Homeoffice verwalten – Tintenauswahl und Prüfschritte"
 description: "Wir fassen zusammen, wie Sie im Homeoffice die Druckmenge erfassen, Tinte auswählen und Kompatibilität sowie Kosten prüfen."
 category: device
 translation_key: printer-ink-cost-management
 lang: de
 permalink: /de/2026/12/11/printer-ink-cost-management/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Im Homeoffice gibt es häufig Anlässe, Unterlagen zu drucken, doch Tinte ist ein Verbrauchsmaterial – ist sie aufgebraucht, stockt die Arbeit. Hier fassen wir zusammen, wie Sie die Druckmenge erfassen, welche Punkte Sie bei der Tintenauswahl prüfen und wie Sie die Kosten sichtbar machen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

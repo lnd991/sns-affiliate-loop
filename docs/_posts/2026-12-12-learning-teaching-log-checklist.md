@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 人に教えた記録を残す学習法を始める前の確認項目
-description: 人に教えたときの相手と内容、分かりにくかった点、質問、あとで調べ直す項目、見返し方、続け方を導入前に確認する手順を整理します。
+title: "人に教えた記録を残す学習法を始める前の確認項目"
+description: "人に教えたときの相手と内容、分かりにくかった点、質問、あとで調べ直す項目、見返し方、続け方を導入前に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-910.svg
 translation_key: learning-teaching-log-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 人に教えると、自分の理解が浅い場所がはっきりします。ただし、教えた直後の「あれ、うまく説明できなかった」という感覚は数時間で薄れ、記録がなければ同じ穴を何度も踏み直すことになります。まずは[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)のように教える前提で説明する練習を思い浮かべ、[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)で見てもらう側の目的をそろえ、教えた内容は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)の要領で関係ごと残すと、教えた経験が次の学習につながります。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 文鎮の導入前確認 — 押さえる書類と置き場所の確認
-description: 文鎮を導入する前に、押さえる書類の範囲、置き場所、大きさ、重さの目安、取り扱い方、料金条件を確認する手順を整理します。
+title: "文鎮の導入前確認 — 押さえる書類と置き場所の確認"
+description: "文鎮を導入する前に、押さえる書類の範囲、置き場所、大きさ、重さの目安、取り扱い方、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-304.svg
 translation_key: paperweight-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類が動かないように押さえる場合、文鎮の導入を検討することがあります。選ぶ前に、押さえる書類の範囲と置き場所を確認しておくことが大切です。書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)、書類を整える方法は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)も参考にしてください。
 

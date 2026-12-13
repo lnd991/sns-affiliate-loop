@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ডকুমেন্ট ক্যামেরা চালু করার আগে যাচাই — রাখার জায়গা ও সংযোগ পদ্ধতির যাচাই
+title: "ডকুমেন্ট ক্যামেরা চালু করার আগে যাচাই — রাখার জায়গা ও সংযোগ পদ্ধতির যাচাই"
 description: "ডকুমেন্ট ক্যামেরা চালু করার আগে রাখার জায়গা, সংযোগ করার ডিভাইস, সংযোগ পদ্ধতি, ব্যবহারের উপায়, কেবলের ব্যবস্থাপনা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: document-camera-checklist
 lang: bn
 permalink: /bn/2026/12/11/document-camera-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 কাগজপত্র বা জিনিস স্ক্রিনে দেখানোর প্রয়োজন হলে ডকুমেন্ট ক্যামেরা চালু করার কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার জায়গা ও সংযোগ পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। সংযোগ করার ডিভাইস বাছাইয়ের জন্য ঘরে থেকে কাজের ওয়েবক্যাম, আর কাগজপত্র পড়ার প্রস্তুতির জন্য [স্ক্যানার চালু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/scanner-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

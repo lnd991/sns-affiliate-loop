@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Commander un service de saisie de données — vérification de l'étendue des tâches et procédure
+title: "Commander un service de saisie de données — vérification de l'étendue des tâches et procédure"
 description: "Lorsque vous commandez un service de saisie de données, organisez la procédure pour vérifier l'étendue des tâches concernées, la définition du format de saisie, la méthode de vérification, le traitement des informations personnelles et les conditions tarifaires."
 category: business
 translation_key: data-entry-outsourcing-checklist
 lang: fr
 permalink: /fr/2026/12/11/data-entry-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Quand le travail de saisie de documents augmente, vous pouvez envisager de le confier à un prestataire externe. Avant de commander, il est important de définir l'étendue des tâches concernées, le format de saisie et la méthode de vérification. Pour la procédure générale d'externalisation, reportez-vous également à la procédure de vérification lors de l'externalisation d'un travail, et pour l'organisation des données, à la gestion des données en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

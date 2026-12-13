@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで間隔反復用のフラッシュカードを作るときの確認チェックリスト
-description: AIにカードと復習間隔の下書きを作らせるときに、間隔の設計、難易度による調整、1問1概念、期限の近い試験への対応、丸投げしない姿勢、見直しの6点を確認する手順を整理します。
+title: "AIで間隔反復用のフラッシュカードを作るときの確認チェックリスト"
+description: "AIにカードと復習間隔の下書きを作らせるときに、間隔の設計、難易度による調整、1問1概念、期限の近い試験への対応、丸投げしない姿勢、見直しの6点を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50064-learning-ai-flashcard-spaced-checklist.svg
 translation_key: learning-ai-flashcard-spaced-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 AIは、教材を渡すだけでフラッシュカードを大量に作り、復習の間隔まで提案してくれます。ただし、提案された間隔はあなたの正答率を見たものではなく、一般的な目安にすぎません。間隔反復の基本は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)に、復習スケジュールの組み方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)にまとめています。AI学習アシスタントとの付き合い方の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

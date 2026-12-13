@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Checks vor der Anschaffung eines Schreibtisch-Tabletts – Ablagegut und Größe prüfen
+title: "Checks vor der Anschaffung eines Schreibtisch-Tabletts – Ablagegut und Größe prüfen"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Schreibtisch-Tabletts den Ablagebereich, den Stellplatz, die Größe, die Stabilität, die Aufbewahrung und die Preisbedingungen prüfen."
 category: desk
 translation_key: desk-tray-checklist
 lang: de
 permalink: /de/2026/12/11/desk-tray-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Wenn Sie kleine Utensilien auf dem Schreibtisch zusammenfassen möchten, kann die Anschaffung eines Schreibtisch-Tabletts infrage kommen. Vor der Auswahl ist es wichtig, den Ablagebereich und den Stellplatz zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch den Artikel über die Schreibtischorganisation bei der Arbeit von zu Hause, und zur Aufbewahrung von Schreibutensilien die [Checks vor der Anschaffung eines Stiftehalters](/sns-affiliate-loop/de/2026/12/11/pen-holder-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

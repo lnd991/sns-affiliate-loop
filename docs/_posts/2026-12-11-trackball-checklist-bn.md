@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ট্র্যাকবল বসানোর আগে যাচাই — রাখার জায়গা ও সংযোগের পদ্ধতির যাচাই
+title: "ট্র্যাকবল বসানোর আগে যাচাই — রাখার জায়গা ও সংযোগের পদ্ধতির যাচাই"
 description: "ট্র্যাকবল ব্যবহার শুরু করার আগে রাখার জায়গা, সংযোগের পদ্ধতি, আকার, ব্যাটারির ব্যবহার, বোতামের বিন্যাস ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: trackball-checklist
 lang: bn
 permalink: /bn/2026/12/11/trackball-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 কম্পিউটার চালনায় ট্র্যাকবল ব্যবহারের কথা ভাবলে, বেছে নেওয়ার আগে রাখার জায়গা ও সংযোগের পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। এর সঙ্গে সম্পর্কিত ওয়্যারলেস পয়েন্টার বসানোর আগে যাচাই এবং পিসি মাইক বসানোর আগে যাচাইও দেখে নিতে পারেন। ডেস্কের জায়গা ও সংযোগের পরিবেশ অনুযায়ী যাচাইয়ের বিষয়গুলো একে একে মিলিয়ে নিন।
 

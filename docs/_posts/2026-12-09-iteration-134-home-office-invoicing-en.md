@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Side-job invoicing and payment management — making receipts more reliable
+title: "Side-job invoicing and payment management — making receipts more reliable"
 description: "From issuing invoices for side work to confirming receipt, this guide organizes steps to make collection more reliable, including due-date management and what to do when payment is late."
 category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: en
 permalink: /en/2026/12/09/iteration-134-home-office-invoicing/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 As side-work transactions increase, matching invoices to receipts tends to be put off. Discovering an unpaid invoice only after its due date affects not only cash flow but also your relationship with the client. Here, we organize how to track receipts invoice by invoice and how to follow up when payment is late. This English edition does not carry the Japanese edition's affiliate link.
 

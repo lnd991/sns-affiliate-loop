@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Barre lumineuse pour moniteur avant l'installation — position d'installation et réglage de la luminosité
+title: "Barre lumineuse pour moniteur avant l'installation — position d'installation et réglage de la luminosité"
 description: "Avant d'installer une barre lumineuse pour moniteur, organisez les étapes pour vérifier la position d'installation, le réglage de la luminosité, la façon de l'alimenter, la combinaison avec le moniteur et les conditions de prix."
 category: desk
 translation_key: monitor-light-bar-checklist
 lang: fr
 permalink: /fr/2026/12/11/monitor-light-bar-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Si vous installez une barre lumineuse à fixer sur le dessus d'un moniteur, il est important de vérifier la position d'installation et le réglage de la luminosité. Avant la fixation, vérifiez la combinaison avec le moniteur et la façon de l'alimenter. Pour la disposition générale de l'éclairage, reportez-vous également à l'éclairage pour le télétravail à domicile, et pour l'environnement au niveau des pieds, à [Vérifications avant l'installation d'un repose-pieds](/sns-affiliate-loop/fr/2026/12/11/footrest-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

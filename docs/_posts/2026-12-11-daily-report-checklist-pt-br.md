@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de começar o relatório diário — registros ao fim do dia e o que fica para depois
+title: "Antes de começar o relatório diário — registros ao fim do dia e o que fica para depois"
 description: "Passos para confirmar o horário do registro, as divisões do trabalho, a forma de escrever os números, como registrar o que fica pendente, o destino de entrega e as condições de preço antes de escrever o relatório diário."
 category: business
 translation_key: daily-report-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/daily-report-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Registrar brevemente no fim do dia ajuda a definir o planejamento da manhã seguinte. O relatório diário dura mais quando se decide em que momento escrever o quê e o que fica para depois. Para saber como reunir por semana, consulte também o guia de verificação prévia do relatório semanal; para o registro de reuniões, o guia de verificação prévia da ata. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

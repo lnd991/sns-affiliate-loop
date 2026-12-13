@@ -1,25 +1,14 @@
 ---
 layout: post
-title: কম্পাস কেনার আগে যাচাই — আঁকা বৃত্ত ও রাখার জায়গার যাচাই
+title: "কম্পাস কেনার আগে যাচাই — আঁকা বৃত্ত ও রাখার জায়গার যাচাই"
 description: "কম্পাস কেনার আগে আঁকা বৃত্তের পরিধি, রাখার জায়গা, শিষের ব্যবহার, ব্যাসার্ধ মেলানোর পদ্ধতি, কাঁটা আটকে রাখা ও মূল্যের শর্ত নির্দেশিকা থেকে যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: learn
 translation_key: compass-checklist
 lang: bn
 permalink: /bn/2026/12/11/compass-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 বৃত্ত আঁকতে গেলে কম্পাস কেনার কথা ভাবতে পারেন। বেছে নেওয়ার আগে আঁকতে চাওয়া বৃত্তের আকার এবং কোথায় ব্যবহার করবেন তা যাচাই করে নেওয়া জরুরি। সংশ্লিষ্ট যাচাইয়ের জন্য স্কেল কেনার আগে যাচাই এবং [মেকানিক্যাল পেন্সিল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/mechanical-pencil-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 例え話を使うフラッシュカードを作る前の確認事項
-description: 例え話を使ったフラッシュカードを作る前に、例えの作り方、正確さとのバランス、限界の書き方、思い出す練習、混乱しやすい例え、見直しの手順を整理します。
+title: "例え話を使うフラッシュカードを作る前の確認事項"
+description: "例え話を使ったフラッシュカードを作る前に、例えの作り方、正確さとのバランス、限界の書き方、思い出す練習、混乱しやすい例え、見直しの手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1131.svg
 translation_key: learning-flashcard-analogy-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 例え話は、抽象的な用語を身近な経験に置き換えて覚える助けになります。ただし例えは分かりやすさと引き換えに細部を落とすので、フラッシュカードに載せる前に「何を伝え、何を伝えないか」を決めておく必要があります。説明の練習の進め方は[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で、仕組みの理解は[メンタルモデルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mental-model-checklist/)で整理できます。物語で覚える方法と組み合わせたいときは、フラッシュカードにストーリーを使う考え方も参考になります。
 

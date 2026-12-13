@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの「お客様の声」掲載前チェックリスト
-description: お客様の声をサイトや資料に載せる前に、掲載許可の取り方、個人情報の伏せ方、誇張しない書き方、実績との整合、掲載場所、更新と取り下げの手順を整理します。
+title: "フリーランスの「お客様の声」掲載前チェックリスト"
+description: "お客様の声をサイトや資料に載せる前に、掲載許可の取り方、個人情報の伏せ方、誇張しない書き方、実績との整合、掲載場所、更新と取り下げの手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-882.svg
 translation_key: freelance-client-testimonial-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 お客様の声は、仕事の雰囲気を伝える材料になる一方、許可の範囲や個人情報の扱いをあいまいにしたまま載せると、後から修正や取り下げの対応が必要になります。掲載する事例を選ぶ段階では、[ポートフォリオを公開する前の確認](/sns-affiliate-loop/2026/12/12/portfolio-preparation-checklist/)と同じように、「公開してよい情報か」「数字を出してよいか」を分けて考えます。守秘義務や著作権の扱いは[契約前の確認](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)で決めた内容が基準になるので、声を掲載する前に契約書ややり取りを読み返しておきます。サービスメニューの説明と声の内容が食い違わないかも、あわせて見ておきたいところです。
 

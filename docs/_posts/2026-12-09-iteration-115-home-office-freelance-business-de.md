@@ -6,20 +6,9 @@ category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: de
 permalink: /de/2026/12/09/iteration-115-home-office-freelance-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Für Freelancer, die mit Heimarbeit oder als Nebentätigkeit Einkommen erzielen, sind der Ausgabenabzug und die Rechnungsstellung wichtige praktische Aufgaben, die das Geschäft absichern. Eine ordnungsgemäße Erfassung der Ausgaben und ein reibungsloser Rechnungsprozess beugen steuerlichen Problemen und betrieblichen Verwicklungen vor. Wir stellen die Praxis der Ausgabenverwaltung und Rechnungsstellung bei Heimarbeit vor. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

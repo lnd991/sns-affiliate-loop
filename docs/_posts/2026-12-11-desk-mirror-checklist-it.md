@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di acquistare uno specchio da tavolo — collocazione e dimensioni
+title: "Controlli prima di acquistare uno specchio da tavolo — collocazione e dimensioni"
 description: "Riassumiamo i passi per verificare collocazione, dimensioni, regolazione dell'angolo, stabilità e condizioni di prezzo prima di acquistare uno specchio da tavolo."
 category: desk
 translation_key: desk-mirror-checklist
 lang: it
 permalink: /it/2026/12/11/desk-mirror-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Quando si vuole controllare il proprio aspetto prima di una chiamata, si può valutare l'acquisto di uno specchio da tavolo. Prima di sceglierlo è importante verificare dove collocarlo e le sue dimensioni. Per i controlli intorno alla fotocamera consulta anche l'articolo sulla webcam per il lavoro da casa, e per l'organizzazione della scrivania l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

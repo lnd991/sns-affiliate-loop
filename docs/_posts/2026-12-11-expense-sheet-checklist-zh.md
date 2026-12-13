@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 经费报销单的前期确认 — 收据的粘贴方式与合计的确认
-description: 在填写经费报销单之前，确认要填写的项目范围、收据的粘贴方式、日期的处理、合计的确认、提交方式和费用条件，整理这一流程。
+title: "经费报销单的前期确认 — 收据的粘贴方式与合计的确认"
+description: "在填写经费报销单之前，确认要填写的项目范围、收据的粘贴方式、日期的处理、合计的确认、提交方式和费用条件，整理这一流程。"
 category: business
 translation_key: expense-sheet-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/expense-sheet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 报销垫付费用时，金额依据是否齐全会影响被退回的次数。经费报销单如果事先决定好收据的粘贴方式和合计的确认方法，就会更容易填写。关于收据的保管，也可参考“收据文件的前期确认”；关于出差的记录，也可参考[出差报告书的前期确认](/sns-affiliate-loop/zh-cn/2026/12/11/business-trip-report-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar o desumidificador — confirme o local de instalação e o manuseio do tanque
+title: "Antes de instalar o desumidificador — confirme o local de instalação e o manuseio do tanque"
 description: "Passos para confirmar local de instalação, manuseio do tanque, modo de operação, alimentação elétrica, armazenamento e condições de preço antes de adquirir o desumidificador."
 category: desk
 translation_key: dehumidifier-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/dehumidifier-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-271.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao reduzir a umidade do ambiente, você pode considerar a compra de um desumidificador. Antes de escolher, é importante confirmar o local de instalação e o manuseio do tanque. Para aparelhos que aumentam a umidade, veja também o [guia do umidificador de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/); para aparelhos relacionados ao ar, veja também o [guia do purificador de ar compacto](/sns-affiliate-loop/pt-br/2026/12/11/air-purifier-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

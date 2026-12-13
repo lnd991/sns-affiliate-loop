@@ -1,18 +1,15 @@
 ---
 layout: post
-title: プロジェクターの導入前確認 — 置き場所と接続方法の確認
-description: プロジェクターを導入する前に、置き場所、接続する機器、接続方法、画面の大きさ、電源の取り方、料金条件を確認する手順を整理します。
+title: "プロジェクターの導入前確認 — 置き場所と接続方法の確認"
+description: "プロジェクターを導入する前に、置き場所、接続する機器、接続方法、画面の大きさ、電源の取り方、料金条件を確認する手順を整理します。"
 category: device
 translation_key: projector-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 プロジェクターの導入を検討する場合、選ぶ前に置き場所と接続方法を確認しておくことが大切です。画面まわりの準備は[モバイルディスプレイの導入前確認](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/)、接続まわりの準備は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
 

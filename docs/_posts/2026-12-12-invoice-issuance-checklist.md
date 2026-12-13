@@ -1,18 +1,15 @@
 ---
 layout: post
-title: フリーランスの請求書発行前チェックリスト
-description: 請求書を送る前に、宛名、登録番号、項目と金額、支払期限、送付方法、控えの保管を順に確かめる手順を整理します。
+title: "フリーランスの請求書発行前チェックリスト"
+description: "請求書を送る前に、宛名、登録番号、項目と金額、支払期限、送付方法、控えの保管を順に確かめる手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-588.svg
 translation_key: invoice-issuance-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B0%2581%25E7%25AD%2592%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 請求書は、金額だけを伝える書類ではなく、誰に、何を、いつまでに支払ってもらうかを一枚で示す書類です。発行のたびに同じ項目を見直す習慣をつけておくと、宛名の誤りや金額のずれを送る前に見つけられます。見積書の段階の確認は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、テンプレートの選び方は[フリーランスの見積書テンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、発行後の番号管理は[請求書番号の管理の導入前確認](/sns-affiliate-loop/2026/12/12/invoice-number-management-checklist/)も参考にしてください。
 

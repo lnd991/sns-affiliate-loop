@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Points à vérifier avant de créer un site web pour une activité complémentaire — liste de contrôle pour la création de site web
+title: "Points à vérifier avant de créer un site web pour une activité complémentaire — liste de contrôle pour la création de site web"
 description: "Lorsque vous créez ou faites créer un site web pour une activité complémentaire ou une activité indépendante, il faut vérifier l'objectif, l'organisation, les indications et les informations personnelles. À partir des documents publiés par l'Agence de la consommation du Japon et la Commission de la protection des informations personnelles, nous organisons une liste de contrôle avant l'ouverture du site."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: fr
 permalink: /fr/2026/12/09/iteration-080-home-office-website-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque vous créez un site web pour une activité complémentaire ou une activité indépendante, si vous organisez d'abord, au-delà du design, les raisons pour lesquelles vous le créez, à qui il s'adresse et ce qu'il doit transmettre, vous pouvez réduire les prises de retard dans la création et l'exploitation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

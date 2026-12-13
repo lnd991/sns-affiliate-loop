@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Home-office PC updates and maintenance — regular OS and software updates
+title: "Home-office PC updates and maintenance — regular OS and software updates"
 description: "When you use a work PC at home, you need to check OS and software updates regularly. This article organizes the update steps based on Microsoft's support status and update policy."
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 lang: en
 permalink: /en/2026/12/09/iteration-079-home-office-pc-maintenance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When you use a work PC at home, OS and software updates are important as a security measure. Especially after support for Windows 10 ends, you will need to migrate to Windows 11 and check updates. Here, based on Microsoft's support status and update policy, this article organizes the steps for updating a PC used for working from home. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: হোম ওয়ার্কে ফাইল শেয়ারিং — ক্লাউড স্টোরেজ ব্যবহারের আগে যাচাইয়ের ধাপ
+title: "হোম ওয়ার্কে ফাইল শেয়ারিং — ক্লাউড স্টোরেজ ব্যবহারের আগে যাচাইয়ের ধাপ"
 description: "হোম ওয়ার্কে ক্লাউড স্টোরেজ দিয়ে ফাইল শেয়ার করার সময় শেয়ারের পরিসর, অনুমতি, ব্যাকআপ ও চুক্তি শেষে করণীয় যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: cloud-storage-sharing-checklist
 lang: bn
 permalink: /bn/2026/12/11/cloud-storage-sharing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 হোম ওয়ার্কে ফাইল শেয়ার করার সময় ক্লাউড স্টোরেজের শেয়ারের পরিসর ও অনুমতির সেটিংস আগে যাচাই করে রাখলে অপ্রয়োজনীয় শেয়ারিং বা ভুলভাবে প্রকাশ আটকানো যায়। এখানে ব্যবহারের আগে যাচাইয়ের বিষয়গুলো এবং চালানোর সময়ের যাচাইয়ের ধাপগুলো সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

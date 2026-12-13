@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 活页夹选用前确认 — 装订文件与尺寸确认
-description: 在选用活页夹之前，请确认要装订的文件范围、尺寸、装订方式、存放位置、取出方式和价格条款。
+title: "活页夹选用前确认 — 装订文件与尺寸确认"
+description: "在选用活页夹之前，请确认要装订的文件范围、尺寸、装订方式、存放位置、取出方式和价格条款。"
 category: business
 translation_key: binder-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/binder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 装订文件进行保管时，可能会考虑选用活页夹。在选择之前，确认要装订的文件范围和尺寸很重要。文件保管可参考文件盒的选用前确认，文件竖放收纳可参考文件架的选用前确认。本中文版不包含日文版的联盟广告链接。
 

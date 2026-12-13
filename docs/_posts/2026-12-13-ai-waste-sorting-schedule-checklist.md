@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでごみの分別と回収日を管理するチェックリスト
-description: 家庭のごみを正しく出すために、自治体のルール確認、分別表の作り方、回収日の管理、危険なごみ、粗大ごみ、AIに渡してよい情報、引っ越し時の注意、家族での共有をまとめます。
+title: "AIでごみの分別と回収日を管理するチェックリスト"
+description: "家庭のごみを正しく出すために、自治体のルール確認、分別表の作り方、回収日の管理、危険なごみ、粗大ごみ、AIに渡してよい情報、引っ越し時の注意、家族での共有をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50042.svg
 translation_key: ai-waste-sorting-schedule-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 ごみの分別は自治体ごとに違います。AIは分別表の整理や質問の下書きに使えますが、最終判断はお住まいの自治体の公式案内で確認してください。

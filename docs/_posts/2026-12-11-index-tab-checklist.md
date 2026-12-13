@@ -1,18 +1,15 @@
 ---
 layout: post
-title: インデックスの導入前確認 — 付ける範囲と貼る位置の確認
-description: インデックスタブを貼る前に、見出しを付ける範囲、貼る位置、大きさ、文字の書き方、はがれやすさの確認方法、料金条件を確かめる手順を整理します。
+title: "インデックスの導入前確認 — 付ける範囲と貼る位置の確認"
+description: "インデックスタブを貼る前に、見出しを付ける範囲、貼る位置、大きさ、文字の書き方、はがれやすさの確認方法、料金条件を確かめる手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-330.svg
 translation_key: index-tab-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類やノートの端に目印を付けて、探す時間を短くしたいときは、インデックスの導入が候補になります。買う前に、どのページや書類に見出しを付けるのかと、タブを貼る位置を書き出しておくと選びやすくなります。書類をまとめる前の確認は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)、綴じた書類の整理は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。貼ってからはがす手間を減らすため、位置は一度紙に描いて確かめておきましょう。
 

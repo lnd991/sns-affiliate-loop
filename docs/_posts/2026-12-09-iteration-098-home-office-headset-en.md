@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Choosing a headset for working from home — making your voice clear in online meetings
-description: How to choose and set up a headset so your voice is easy to hear in online meetings when working from home.
+title: "Choosing a headset for working from home — making your voice clear in online meetings"
+description: "How to choose and set up a headset so your voice is easy to hear in online meetings when working from home."
 category: device
 translation_key: iteration-098-home-office-headset
 lang: en
 permalink: /en/2026/12/09/iteration-098-home-office-headset/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 In online meetings when working from home, whether your voice is easy to hear affects how well you get your message across. You also want to avoid background noise typical at home, such as air-conditioner noise, traffic noise, and family members talking. Here we organize how to choose a headset and what to check before a meeting. This English edition does not carry the Japanese edition's affiliate link.
 

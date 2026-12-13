@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで定型作業を自動化するチェックリスト
-description: 定型作業をAIで自動化するときに、対象の選び方、手順の書き出し、小さく試す、人の確認ポイント、失敗時の対応、セキュリティ、効果の測定を整理します。
+title: "AIで定型作業を自動化するチェックリスト"
+description: "定型作業をAIで自動化するときに、対象の選び方、手順の書き出し、小さく試す、人の確認ポイント、失敗時の対応、セキュリティ、効果の測定を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1432.svg
 translation_key: ai-work-automation-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 自動化は、いきなり大きな作業を任せるのではなく、繰り返しが多く、ルールが明確な作業から始めると失敗しにくくなります。AIは手順の整理や下書きに使えますが、最終確認は人が行います。

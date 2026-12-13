@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Netzwerksicherheit bei der Heimarbeit – VPN und den heimischen Anschluss schützen
+title: "Netzwerksicherheit bei der Heimarbeit – VPN und den heimischen Anschluss schützen"
 description: "Wir fassen die Prüfpunkte zu Routereinstellungen, VPN und Geräteverwaltung zusammen, mit denen Sie das Netzwerk zu Hause schützen."
 category: network
 translation_key: iteration-116-home-office-network-security
 lang: de
 permalink: /de/2026/12/09/iteration-116-home-office-network-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Da die Heimarbeit sich etabliert hat, wird die Netzwerkumgebung zu Hause zur Grundlage der Arbeit. Mit geeigneten Sicherheitsmaßnahmen und dem Einsatz eines VPN schützen Sie Geschäftsdaten und schaffen eine sichere Umgebung für den Fernzugriff. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

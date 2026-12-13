@@ -1,25 +1,14 @@
 ---
 layout: post
-title: হোম ওয়ার্কের ডেস্ক আলো — চোখের জন্য আরামদায়ক উজ্জ্বলতা ও অবস্থান
+title: "হোম ওয়ার্কের ডেস্ক আলো — চোখের জন্য আরামদায়ক উজ্জ্বলতা ও অবস্থান"
 description: "হোম ওয়ার্কে ডেস্ক আলো নিয়ে উজ্জ্বলতা, রঙের তাপমাত্রা ও ঝলক এড়ানোর উপায় সাজানো হয়েছে। স্ক্রিন ও হাতের কাজের জায়গার উজ্জ্বলতা আলাদা করে ভাবার পদ্ধতি তুলে ধরা হয়েছে।"
 category: device
 translation_key: iteration-089-home-office-lighting
 lang: bn
 permalink: /bn/2026/12/09/iteration-089-home-office-lighting/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 হোম ওয়ার্কে দীর্ঘ সময় মনিটরের দিকে তাকালে আলোর উজ্জ্বলতা ও দিকভেদে চোখের ক্লান্তির ধরন বদলে যায়। খুব উজ্জ্বল বা খুব অন্ধকার—দুটোই চাপ তৈরি করে, তাই কাজের ধরন ও সময় অনুযায়ী সমন্বয় করতে হয়। এখানে ডেস্ক আলোর মৌলিক ধারণাগুলো সাজানো হলো। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

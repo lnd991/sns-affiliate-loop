@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 速読の学習を始める前の確認事項
-description: 速読を練習する前に、読む目的、速度と理解度の釣り合い、目の動かし方、要点の拾い方、向く資料と向かない資料、記録の6項目を確認する手順を整理します。
+title: "速読の学習を始める前の確認事項"
+description: "速読を練習する前に、読む目的、速度と理解度の釣り合い、目の動かし方、要点の拾い方、向く資料と向かない資料、記録の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-930.svg
 translation_key: learning-speed-reading-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 速読は、文字を追う速さを上げるだけではなく、読んだ内容をどれだけ残せるかとセットで考えます。目的が曖昧なまま練習を始めると、速く読めた気がしても内容を説明できない、という状態になりがちです。学習の区切り方は[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)で、読んだ内容の残し方は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)で整理しています。合間にこまめな休憩を挟むことも、集中を保つうえでは欠かせません。
 

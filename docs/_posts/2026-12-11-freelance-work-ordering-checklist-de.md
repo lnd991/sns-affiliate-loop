@@ -6,20 +6,9 @@ category: business
 translation_key: freelance-work-ordering-checklist
 lang: de
 permalink: /de/2026/12/11/freelance-work-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Wenn Sie Website-Erstellung, Design, Texte, Videoproduktion und Ähnliches auslagern, lassen sich Missverständnisse vermeiden, indem Sie Anforderungen und Bedingungen vor der Vergabe ordnen. Hier fassen wir zusammen, welche Punkte Sie bei der Vergabe prüfen und was Sie in die Anfrage schreiben sollten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: रेतघड़ी खरीदने से पहले — मापने का समय और रेत की मात्रा देखने का तरीका
+title: "रेतघड़ी खरीदने से पहले — मापने का समय और रेत की मात्रा देखने का तरीका"
 description: "रेतघड़ी लेने से पहले मापने का समय, रेत की मात्रा, रखने की जगह, उपयोग, विराम और मूल्य शर्तों की पुष्टि।"
 category: learn
 translation_key: hourglass-checklist
 lang: hi
 permalink: /hi/2026/12/12/hourglass-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 एकाग्रता के विराम को कितने मिनट का रखें यह तय करते समय रेतघड़ी की रेत गिरने की अवधि को मानदंड बनाया जा सकता है, ताकि बचा समय अंकों के बजाय रेत के घटने से देखा जा सके। रेतघड़ी न बैटरी न ध्वनि का उपयोग करती है और उसे उलटने पर वही अवधि दोहराई जा सकती है, इसलिए मेज़ पर एक रखने भर से विराम का संकेत मिल जाता है। काम का वातावरण व्यवस्थित करने के लिए [घर से काम में डिजिटल डिटॉक्स](/sns-affiliate-loop/hi/2026/12/09/iteration-137-home-office-digital-detox/) और दिन के समय की योजना के लिए [घर से काम में समय प्रबंधन](/sns-affiliate-loop/hi/2026/12/09/iteration-108-home-office-scheduling/) भी देख सकते हैं। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

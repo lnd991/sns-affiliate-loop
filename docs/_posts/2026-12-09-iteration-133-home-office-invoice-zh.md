@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 副业发票制度与经费 — 税务确认事项
-description: 关于副业的发票制度与经费处理，整理值得确认的实务要点。
+title: "副业发票制度与经费 — 税务确认事项"
+description: "关于副业的发票制度与经费处理，整理值得确认的实务要点。"
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-133-home-office-invoice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在家工作·副业中的在家作业，发票制度和经费的处理很重要。现提出税务上的确认事项。本中文版不包含日文版的联盟广告链接。
 

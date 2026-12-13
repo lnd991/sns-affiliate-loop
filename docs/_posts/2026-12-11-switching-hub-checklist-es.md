@@ -6,20 +6,9 @@ category: network
 translation_key: switching-hub-checklist
 lang: es
 permalink: /es/2026/12/11/switching-hub-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si ha aumentado el número de equipos conectados por LAN por cable, puede plantearse introducir un conmutador de red. Antes de elegirlo, es importante comprobar el número de equipos que conectar y el lugar de colocación. Para preparar los cables, consulte también [Comprobaciones antes de instalar un cable LAN](/sns-affiliate-loop/es/2026/12/11/lan-cable-checklist/) y, para organizar las conexiones, [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

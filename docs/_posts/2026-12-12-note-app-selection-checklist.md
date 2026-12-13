@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ノートアプリの選び方の導入前確認
-description: ノートアプリを選ぶ前に、用途・検索・同期・オフライン・書き出し・料金の6項目を確認する手順を整理します。
+title: "ノートアプリの選び方の導入前確認"
+description: "ノートアプリを選ぶ前に、用途・検索・同期・オフライン・書き出し・料金の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-594.svg
 translation_key: note-app-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 ノートアプリは無料で試せるものが多く、使い始めてから「別の端末で開けない」「書き出せない」と気づくこともあります。講義のメモ、読書の記録、仕事の議事録など、何を残すのかを先に決めておくと、選ぶ基準がぶれません。ノートの取り方のルールは[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、紙のノートとの使い分けは[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、覚え直しの工夫は[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)も参考にしてください。
 

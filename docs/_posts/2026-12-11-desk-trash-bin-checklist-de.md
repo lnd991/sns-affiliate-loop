@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Checks vor der Anschaffung eines Schreibtisch-Abfalleimers – Größe und Standort prüfen
+title: "Checks vor der Anschaffung eines Schreibtisch-Abfalleimers – Größe und Standort prüfen"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Schreibtisch-Abfalleimers Größe, Standort, Umgang mit Müllbeuteln, Deckel und Preisbedingungen prüfen."
 category: desk
 translation_key: desk-trash-bin-checklist
 lang: de
 permalink: /de/2026/12/11/desk-trash-bin-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Wenn Sie die Abfälle rund um den Schreibtisch sammeln möchten, kann die Anschaffung eines Schreibtisch-Abfalleimers infrage kommen. Vor der Auswahl ist es wichtig, Größe und Standort zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch die Schreibtischorganisation für die Heimarbeit, zum Umgang mit Papier die Checks vor der Anschaffung eines Aktenvernichters. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

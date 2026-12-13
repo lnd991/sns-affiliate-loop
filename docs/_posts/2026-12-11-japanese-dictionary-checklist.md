@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 国語辞典の導入前確認 — 調べる言葉と引き方の確認
-description: 国語辞典を導入する前に、調べる言葉の範囲、引き方、文字の大きさ、収録語数の表示、置き場所、料金条件を確認する手順を整理します。
+title: "国語辞典の導入前確認 — 調べる言葉と引き方の確認"
+description: "国語辞典を導入する前に、調べる言葉の範囲、引き方、文字の大きさ、収録語数の表示、置き場所、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
 translation_key: japanese-dictionary-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 読めない漢字や意味のあいまいな言葉に出会ったとき、国語辞典は紙面を指でたどりながら調べられます。調べたい言葉を先に書き出し、五十音順と漢字の部首のどちらから引くかを決めておくと、選ぶときに迷いません。手元で似た用途をまかなうなら[電子辞書の導入前確認](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)、語を探す手がかりを付けるなら[インデックスの導入前確認](/sns-affiliate-loop/2026/12/11/index-tab-checklist/)も参考にしてください。
 

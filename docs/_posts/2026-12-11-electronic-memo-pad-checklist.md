@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 電子メモパッドの導入前確認 — 書く場所と消し方の確認
-description: 電子メモパッドを導入する前に、書く場所、消し方、置き場所、大きさ、電池の扱い、料金条件を確認する手順を整理します。
+title: "電子メモパッドの導入前確認 — 書く場所と消し方の確認"
+description: "電子メモパッドを導入する前に、書く場所、消し方、置き場所、大きさ、電池の扱い、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: electronic-memo-pad-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 電子メモパッドの導入を検討する場合、選ぶ前に書く場所と消し方を確認しておくことが大切です。デスク上で書く方法は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)、大画面での作業は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)も参考にしてください。置き場所や大きさも合わせて確認しておくと選びやすくなります。
 

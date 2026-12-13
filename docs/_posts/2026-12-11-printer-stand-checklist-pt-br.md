@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar o suporte para impressora — confirme a impressora e o local de instalação
+title: "Antes de instalar o suporte para impressora — confirme a impressora e o local de instalação"
 description: "Passos para confirmar o tamanho da impressora, o local de instalação, a montagem, o número de prateleiras, a estabilidade e as condições de preço antes de instalar um suporte para impressora."
 category: business
 translation_key: printer-stand-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/printer-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao reservar um lugar para colocar a impressora, você pode considerar a instalação de um suporte para impressora. Antes de escolher, é importante confirmar o tamanho da impressora e o local de instalação. Para o descarte de documentos desnecessários, veja também o guia antes de comprar um triturador de papel; para guardar documentos, veja também o guia antes de comprar uma caixa para documentos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

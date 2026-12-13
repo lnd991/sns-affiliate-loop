@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Come presentare la dichiarazione di apertura d'impresa — preparazione per i lavoratori autonomi
+title: "Come presentare la dichiarazione di apertura d'impresa — preparazione per i lavoratori autonomi"
 description: "Riassumiamo i passi per verificare il contenuto dell'attività, la data di inizio, il domicilio fiscale, l'ufficio competente e la conservazione delle copie prima di presentare la dichiarazione di apertura d'impresa."
 category: business
 translation_key: business-opening-notification-checklist
 lang: it
 permalink: /it/2026/12/11/business-opening-notification-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Se inizi a lavorare come lavoratore autonomo, devi preparare le comunicazioni legate all'apertura dell'attività. Prima di presentarle, verificare le voci da compilare, l'ufficio competente e come conservare le copie rende più semplice procedere. Per iniziare un'attività secondaria da casa consulta anche come iniziare un'attività secondaria da casa, e per l'organizzazione di fatture e spese l'articolo su come registrare le spese e gestire le fatture da freelance. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

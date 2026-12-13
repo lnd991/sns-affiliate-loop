@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Cambio de línea de fibra óptica para el teletrabajo y trámites administrativos — lista de comprobación para cambiar de operador
+title: "Cambio de línea de fibra óptica para el teletrabajo y trámites administrativos — lista de comprobación para cambiar de operador"
 description: "Para mantener y mejorar la calidad de la comunicación en el teletrabajo, se ordenan los trámites administrativos y los puntos a comprobar al cambiar de línea de fibra óptica. Se resumen el procedimiento y las precauciones a partir de la información del Ministerio de Asuntos Internos y Comunicaciones y de los sitios oficiales de los operadores."
 category: network
 translation_key: iteration-082-home-office-line-switch
 lang: es
 permalink: /es/2026/12/09/iteration-082-home-office-line-switch/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Para mantener y mejorar la calidad de la comunicación en el teletrabajo, se ordenan los trámites administrativos y los puntos a comprobar al cambiar de línea de fibra óptica. Cambiar del proveedor actual a uno nuevo puede dejar la línea inutilizable temporalmente si los trámites no se hacen correctamente, por lo que la preparación previa es importante. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

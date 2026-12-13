@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Time management for working from home — structuring your day and protecting your focus
+title: "Time management for working from home — structuring your day and protecting your focus"
 description: "How to set priorities, build a daily routine, and reduce distractions to create clear boundaries for your time when working from home."
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: en
 permalink: /en/2026/12/09/iteration-108-home-office-scheduling/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When working from home, there is no commute or clocking-out boundary, so how you use your time is left to you. Packing your schedule too full, or deciding nothing at all, both make it hard to stay focused. Here, we organize how to structure your day and how to reduce distractions that break your focus. This English edition does not carry the Japanese edition's affiliate link.
 

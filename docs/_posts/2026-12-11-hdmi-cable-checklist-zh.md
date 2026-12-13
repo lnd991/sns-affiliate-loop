@@ -1,25 +1,14 @@
 ---
 layout: post
-title: HDMI线缆安装前确认 — 接口种类和长度确认
-description: 在选择HDMI线缆之前，请确认要连接的设备、接口种类、所需长度、布线方式、保管方法和价格条款。
+title: "HDMI线缆安装前确认 — 接口种类和长度确认"
+description: "在选择HDMI线缆之前，请确认要连接的设备、接口种类、所需长度、布线方式、保管方法和价格条款。"
 category: device
 translation_key: hdmi-cable-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/hdmi-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 连接设备和显示器时，HDMI线缆的接口种类和长度会影响使用便利性。在选择之前，确认要连接的设备与摆放位置之间的距离很重要。关于其他线缆，请参考[USB-C线缆安装前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-cable-checklist/)；关于连接环境的确认，请参考[USB-C集线器安装前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)。本中文版不包含日文版的联盟广告链接。
 

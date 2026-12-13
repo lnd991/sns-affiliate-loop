@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 見積書を改訂して再送する前のチェックリスト
-description: 見積書を改訂して送り直す前に、改訂の理由、版の管理、変更点の示し方、再送の文面、期限、費用を確認する手順をまとめます。
+title: "見積書を改訂して再送する前のチェックリスト"
+description: "見積書を改訂して送り直す前に、改訂の理由、版の管理、変更点の示し方、再送の文面、期限、費用を確認する手順をまとめます。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-614.svg
 translation_key: estimate-revision-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 見積書は一度送って終わりではなく、作業範囲の追加や素材の変更で金額と納期が変わることがあります。そのときに新しい金額だけを送ると、相手は「どこが、なぜ変わったのか」を自力で比べることになります。改訂前の基本項目は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、様式の選び方は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、条件面の確認は[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)も参考にしてください。
 

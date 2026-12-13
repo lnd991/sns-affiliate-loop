@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di introdurre un braccio per microfono — punto di installazione e verifica delle indicazioni del microfono
+title: "Controlli prima di introdurre un braccio per microfono — punto di installazione e verifica delle indicazioni del microfono"
 description: "Riassumiamo la procedura per verificare, prima di introdurre un braccio per microfono, il punto di installazione, i microfoni compatibili, il metodo di montaggio, la regolazione della posizione, la gestione dei cavi e le condizioni di prezzo."
 category: device
 translation_key: microphone-arm-checklist
 lang: it
 permalink: /it/2026/12/11/microphone-arm-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Se appoggi il microfono sulla scrivania, può capitare di valutare l'introduzione di un braccio per microfono. Prima della scelta è importante verificare il punto di installazione e i microfoni compatibili. Per i controlli sul microfono stesso consulta anche i [controlli prima dell'acquisto di un microfono per PC](/sns-affiliate-loop/it/2026/12/11/pc-microphone-checklist/), e per la verifica complessiva dell'audio l'articolo sul controllo audio per le riunioni web. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

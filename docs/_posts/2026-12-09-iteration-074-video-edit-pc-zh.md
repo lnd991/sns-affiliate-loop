@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 用于视频编辑的 PC 的要求确认 — 从官方系统要求判断
-description: 用于视频编辑的 PC，需要先确认编辑软件的官方系统要求与操作系统的支持情况再进行选择。现整理确认要求的步骤。
+title: "用于视频编辑的 PC 的要求确认 — 从官方系统要求判断"
+description: "用于视频编辑的 PC，需要先确认编辑软件的官方系统要求与操作系统的支持情况再进行选择。现整理确认要求的步骤。"
 category: device
 translation_key: iteration-074-video-edit-pc
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-074-video-edit-pc/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 用于视频编辑的 PC，需要先确认编辑软件的运行要求，再决定是否购买。这里从确认操作系统的支持情况与编辑软件系统要求的角度进行整理。本中文版不包含日文版的联盟广告链接。
 

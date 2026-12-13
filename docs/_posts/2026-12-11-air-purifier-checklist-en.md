@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Small air purifier before you buy — checking placement and maintenance
+title: "Small air purifier before you buy — checking placement and maintenance"
 description: "How to check placement, maintenance, power supply, filter handling, cable routing, and pricing terms before introducing a small air purifier."
 category: desk
 translation_key: air-purifier-checklist
 lang: en
 permalink: /en/2026/12/11/air-purifier-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 If you are considering a small air purifier around your desk, it is important to check where it will be placed and how it is maintained before choosing one. As related checks, please also refer to the [desk humidifier before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/) and home-office desk organization. This English edition does not carry the Japanese edition's affiliate link.
 

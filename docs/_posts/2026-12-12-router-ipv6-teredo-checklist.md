@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Teredoを使う前に確認するチェックリスト
-description: TeredoでIPv6をつなぐ前に、UDPトンネルの仕組み、NAT越えの条件、使う場面、セキュリティ上の注意、無効化されている場合の考え方と戻し方を確認する項目を整理します。
+title: "Teredoを使う前に確認するチェックリスト"
+description: "TeredoでIPv6をつなぐ前に、UDPトンネルの仕組み、NAT越えの条件、使う場面、セキュリティ上の注意、無効化されている場合の考え方と戻し方を確認する項目を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1281.svg
 translation_key: router-ipv6-teredo-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Teredoは、IPv4のNAT（アドレス変換）の内側からIPv6通信を通すためのトンネル方式です。IPv6を直接提供していない回線でも使えますが、現在はIPoEなどネイティブIPv6が選べるため、まずそちらを確認します。トンネル全体は[IPv6トンネル接続を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、上流機器に任せる方式は[IPv6パススルーを使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-passthrough-checklist/)、自宅の防御は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。
 

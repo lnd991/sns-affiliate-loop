@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 印泥の導入前確認 — 補充のしやすさと保管の確認
-description: 印泥を導入する前に、使う印の範囲、補充のしやすさ、色の種類、蓋の閉まり方、保管方法、料金条件を確認する手順を整理します。
+title: "印泥の導入前確認 — 補充のしやすさと保管の確認"
+description: "印泥を導入する前に、使う印の範囲、補充のしやすさ、色の種類、蓋の閉まり方、保管方法、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-365.svg
 translation_key: seal-ink-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 印を押す機会が多いと、朱肉が薄くなってきます。印泥は、補充のしやすさと蓋の閉まり方で長く使えるかが変わります。印を押す土台は[押印マットの導入前確認](/sns-affiliate-loop/2026/12/11/seal-mat-checklist/)、印の保管は[印鑑ケースの導入前確認](/sns-affiliate-loop/2026/12/11/seal-case-checklist/)も参考にしてください。
 

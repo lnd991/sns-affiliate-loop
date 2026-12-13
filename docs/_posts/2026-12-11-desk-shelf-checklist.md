@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク棚の導入前確認 — 置く物と設置方法の確認
-description: デスク棚を導入する前に、置く物の範囲、設置方法、高さ、大きさ、組み立て方、料金条件を確認する手順を整理します。
+title: "デスク棚の導入前確認 — 置く物と設置方法の確認"
+description: "デスク棚を導入する前に、置く物の範囲、設置方法、高さ、大きさ、組み立て方、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: desk-shelf-checklist
 image: /assets/img/post-360.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CBFB9CLL/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスク上の物が増えてくると、棚を足して縦に収めたくなります。デスク棚は、置く物の重さと設置方法が合っているかで、机の使い勝手が変わります。机上の収納は[ペンポットの導入前確認](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/)、画面の高さは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)も参考にしてください。
 

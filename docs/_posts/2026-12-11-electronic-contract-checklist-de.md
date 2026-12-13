@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Prüfung vor der Nutzung elektronischer Verträge – Ablauf der Vertragsarbeit und Prüfpunkte
+title: "Prüfung vor der Nutzung elektronischer Verträge – Ablauf der Vertragsarbeit und Prüfpunkte"
 description: "Wir fassen die Punkte zusammen, die Sie vor der Nutzung elektronischer Verträge prüfen sollten: Zustimmung der Gegenseite, Identitätsprüfung, Aufbewahrung von Dokumenten sowie Ablauf von Änderung und Kündigung."
 category: business
 translation_key: electronic-contract-checklist
 lang: de
 permalink: /de/2026/12/11/electronic-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Wenn Sie im Homeoffice mit Kunden arbeiten, entsteht Aufwand beim Versenden und Austauschen von Verträgen. Auch bei elektronischen Verträgen ist es wichtig, vor dem Abschluss die abgestimmten Inhalte mit der Gegenseite, die Methode der Identitätsprüfung und die Aufbewahrung danach zu klären. Zur Kundenbetreuung lesen Sie auch den Artikel über Kundenbetreuung im Homeoffice, und zur Abrechnung die Unterlagen über Kostenabrechnung und Rechnungsstellung für Freelancer. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

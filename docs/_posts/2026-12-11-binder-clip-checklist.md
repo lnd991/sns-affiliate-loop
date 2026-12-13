@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ダブルクリップの導入前確認 — まとめる書類と置き場所の確認
-description: ダブルクリップを導入する前に、まとめる書類の範囲、置き場所、使い方、大きさ、取り外し方、料金条件を確認する手順を整理します。
+title: "ダブルクリップの導入前確認 — まとめる書類と置き場所の確認"
+description: "ダブルクリップを導入する前に、まとめる書類の範囲、置き場所、使い方、大きさ、取り外し方、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: binder-clip-checklist
 image: /assets/img/post-307.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類を束ねてまとめる場合、ダブルクリップの導入を検討することがあります。選ぶ前に、まとめる書類の範囲と置き場所を確認しておくことが大切です。クリップの収納は[クリップケースの導入前確認](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)、書類をとめる方法は[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)も参考にしてください。
 

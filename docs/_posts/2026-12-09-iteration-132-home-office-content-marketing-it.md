@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Content marketing per il lavoro secondario da casa — impostare la pubblicazione dei contenuti
-description: Riassumiamo come scegliere i temi e impostare i passi della pubblicazione per continuare a comunicare nel lavoro secondario da casa. Introduciamo anche come costruire un piano di aggiornamento sostenibile.
+title: "Content marketing per il lavoro secondario da casa — impostare la pubblicazione dei contenuti"
+description: "Riassumiamo come scegliere i temi e impostare i passi della pubblicazione per continuare a comunicare nel lavoro secondario da casa. Introduciamo anche come costruire un piano di aggiornamento sostenibile."
 category: desk
 translation_key: iteration-132-home-office-content-marketing
 lang: it
 permalink: /it/2026/12/09/iteration-132-home-office-content-marketing/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Nella pubblicazione di contenuti per il lavoro secondario, più della quantità conta restringere «a chi e a quale problema» si risponde, e questo rende più facile continuare. Se il tema è vago, si finisce per stancarsi ogni volta che si cercano nuovi argomenti. Qui riassumiamo come raccogliere i temi di pubblicazione dai registri del lavoro svolto e come trasformarli in un piano di aggiornamento sostenibile. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

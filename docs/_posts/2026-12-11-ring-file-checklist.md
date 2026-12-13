@@ -1,18 +1,15 @@
 ---
 layout: post
-title: リングファイルの導入前確認 — リング径と穴あけの確認
-description: リングファイルを導入する前に、綴じる書類の範囲、リング径、穴あけの位置、表紙の硬さ、置き場所、料金条件を確認する手順を整理します。
+title: "リングファイルの導入前確認 — リング径と穴あけの確認"
+description: "リングファイルを導入する前に、綴じる書類の範囲、リング径、穴あけの位置、表紙の硬さ、置き場所、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: ring-file-checklist
 image: /assets/img/post-347.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類を開いたまま参照することが多いなら、リングで綴じる形式が向いています。リングファイルは、リング径と穴あけの位置が書類に合っているかでめくりやすさが決まります。穴あけの前に書類を保管する方法は[ドキュメントファイルの導入前確認](/sns-affiliate-loop/2026/12/11/document-file-checklist/)、綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 

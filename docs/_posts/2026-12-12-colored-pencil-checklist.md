@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 色鉛筆の導入前確認 — 使う色数と芯の硬さの確認
-description: 色鉛筆を導入する前に、使う色数、芯の硬さ、削り方、塗り重ね、保管方法、料金条件を確認する手順を整理します。
+title: "色鉛筆の導入前確認 — 使う色数と芯の硬さの確認"
+description: "色鉛筆を導入する前に、使う色数、芯の硬さ、削り方、塗り重ね、保管方法、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 translation_key: colored-pencil-checklist
 image: /assets/img/post-444.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 ノートの書き分けや図の彩色に色鉛筆を使うと、色で意味を分けておけるので、あとから見返すときに内容が追いやすくなります。色数が多すぎても選ぶのに迷うため、まずは使う色を決めてから揃えます。芯を整える道具は[鉛筆削りの導入前確認](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/)、書き直しの道具は[消しゴムの導入前確認](/sns-affiliate-loop/2026/12/11/eraser-checklist/)も参考にしてください。
 

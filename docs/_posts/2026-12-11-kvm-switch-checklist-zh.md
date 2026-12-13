@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入KVM切换器前的确认事项 — 连接设备与切换方法的确认
-description: 在引入KVM切换器之前，请确认要连接的设备、连接方法、切换方法、线缆布线、放置位置和价格条款。
+title: "引入KVM切换器前的确认事项 — 连接设备与切换方法的确认"
+description: "在引入KVM切换器之前，请确认要连接的设备、连接方法、切换方法、线缆布线、放置位置和价格条款。"
 category: device
 translation_key: kvm-switch-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/kvm-switch-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 考虑引入KVM切换器时，在选择之前确认要连接的设备和切换方法很重要。周边设备的连接方法可参考USB-C集线器引入前确认，显示器的连接方法可参考HDMI线缆引入前确认。本中文版不包含日文版的联盟广告链接。
 

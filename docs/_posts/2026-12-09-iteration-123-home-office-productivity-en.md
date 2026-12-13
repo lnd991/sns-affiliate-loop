@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Productivity and quality in remote work — designing work to get results
-description: How to combine work design and quality checks to get results when working remotely.
+title: "Productivity and quality in remote work — designing work to get results"
+description: "How to combine work design and quality checks to get results when working remotely."
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: en
 permalink: /en/2026/12/09/iteration-123-home-office-productivity/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 When working from home or doing side work, designing the work itself is important if you want to balance productivity and quality. This article suggests ways to improve productivity and quality when working from home. This English edition does not carry the Japanese edition's affiliate link.
 

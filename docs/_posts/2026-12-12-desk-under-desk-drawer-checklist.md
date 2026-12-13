@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 机下引き出しの導入前確認
-description: 机下引き出しを取り付ける前に、取り付け方法、耐荷重、サイズ、引き出しの滑り、天板への影響、料金を確認する手順を整理します。
+title: "机下引き出しの導入前確認"
+description: "机下引き出しを取り付ける前に、取り付け方法、耐荷重、サイズ、引き出しの滑り、天板への影響、料金を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-950.svg
 translation_key: desk-under-desk-drawer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E4%25B8%258B%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 机下引き出しは、ペン、ノート、小さな機器を天板の下に収納して、作業面を広く保つための方法です。取り付けてから「引き出しが天板に当たる」「重さで天板がたわむ」と気づくと、位置の変更や穴の補修が必要になります。取り付ける前に、設置する場所と収納したい物を書き出しておきましょう。机下への取り付け全般は[机下マウントの導入前確認](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/)、天板上の収納は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、棚の選び方は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)も参考にしてください。
 

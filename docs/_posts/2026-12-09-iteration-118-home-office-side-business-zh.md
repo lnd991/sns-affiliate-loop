@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 在家开始副业 — 开业准备与第一步
-description: 在家开始副业时，整理目的、申报、工作选择与推进方式，并介绍如何决定与本职工作的时间分配。
+title: "在家开始副业 — 开业准备与第一步"
+description: "在家开始副业时，整理目的、申报、工作选择与推进方式，并介绍如何决定与本职工作的时间分配。"
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-118-home-office-side-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 靠在家工作或副业获得收入的人很多，但新开始副业时，准备与环境打造很重要。本文介绍在家开始副业的第一步与开业准备的基本事项。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 钢笔墨水的导入前确认 — 补充方法与保管的确认
-description: 在导入钢笔墨水之前，梳理所用墨水的范围、从瓶中的补充方法、颜色样本、笔的清洗方法、保管方法和价格条款的确认步骤。
+title: "钢笔墨水的导入前确认 — 补充方法与保管的确认"
+description: "在导入钢笔墨水之前，梳理所用墨水的范围、从瓶中的补充方法、颜色样本、笔的清洗方法、保管方法和价格条款的确认步骤。"
 category: learn
 translation_key: fountain-pen-ink-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/fountain-pen-ink-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 选择钢笔墨水时，先确认所用墨水的范围以及如何从瓶中补充，会更安心。清洗笔尖的步骤和保管方式也一并确定下来。替芯的思路可参考[圆珠笔替芯导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-refill-checklist/)，补充墨水的方法可参考印泥的导入前确认。本中文版不包含日文版的联盟广告链接。
 

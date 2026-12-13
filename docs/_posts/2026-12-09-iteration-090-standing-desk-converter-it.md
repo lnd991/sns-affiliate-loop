@@ -1,25 +1,14 @@
 ---
 layout: post
 title: "Convertitore per scrivania standing: alternare posizione seduta e in piedi senza sforzo"
-description: Come scegliere un convertitore per scrivania standing da appoggiare sulla scrivania esistente e cosa considerare quando si passa dalla posizione seduta a quella in piedi.
+description: "Come scegliere un convertitore per scrivania standing da appoggiare sulla scrivania esistente e cosa considerare quando si passa dalla posizione seduta a quella in piedi."
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: it
 permalink: /it/2026/12/09/iteration-090-standing-desk-converter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Il convertitore per scrivania standing è un dispositivo che si appoggia sulla scrivania esistente per cambiarne l'altezza. Permette di alternare posizione seduta e in piedi senza comprare una nuova scrivania, ma l'obiettivo non è restare in piedi a lungo. Qui riassumiamo come sceglierlo e cosa considerare nell'uso. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

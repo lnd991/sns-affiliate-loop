@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Before sending a cover letter — checking the enclosures and the recipient
+title: "Before sending a cover letter — checking the enclosures and the recipient"
 description: "Steps for checking the scope of what to write, the recipient, the enclosures, how to write the date, the sending method, and cost terms before writing a cover letter."
 category: business
 translation_key: cover-letter-checklist
 lang: en
 permalink: /en/2026/12/11/cover-letter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When you send documents, a cover letter makes it clear at a glance what you sent. Confirming first that the recipient and the enclosures match reduces mix-ups after sending. For how to wrap documents, see the envelope before you buy, and for organizing documents before sending, see also the [clear file before you buy](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

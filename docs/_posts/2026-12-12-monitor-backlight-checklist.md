@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニター背面照明（バイアスライト）の導入前確認
-description: モニターの背面に照明を置く前に、取り付け方法、明るさ、色温度、画面との位置、配線、料金の6点を確認する手順を整理します。
+title: "モニター背面照明（バイアスライト）の導入前確認"
+description: "モニターの背面に照明を置く前に、取り付け方法、明るさ、色温度、画面との位置、配線、料金の6点を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-540.svg
 translation_key: monitor-backlight-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニターの背面に光を当てるバイアスライトは、画面と周囲の明暗差をやわらげるために使います。画面だけが明るい暗い部屋では目が疲れやすくなるため、背面に淡い光を足すと画面のまぶしさが相対的に落ち着いて見えます。ただし、取り付け場所や明るさが合わないと、画面に光が反射したり配線が散らかったりします。購入前に、自分のモニターとデスクで使えるかを確認しておきましょう。画面の手前を照らす照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、デスク全体の明かりは[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、モニターの設置環境は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
 

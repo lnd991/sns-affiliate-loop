@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买桌面置物架前确认 — 放置物品与安装方式
-description: 在购买桌面置物架之前，确认放置物品的范围、安装方式、高度、尺寸、组装方法和价格条款的步骤。
+title: "购买桌面置物架前确认 — 放置物品与安装方式"
+description: "在购买桌面置物架之前，确认放置物品的范围、安装方式、高度、尺寸、组装方法和价格条款的步骤。"
 category: desk
 translation_key: desk-shelf-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-shelf-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 桌面上的物品增多时，就会想加个架子，把东西纵向收纳起来。桌面置物架会根据放置物品的重量与安装方式是否匹配，改变桌子的使用便利性。桌面收纳还可参考[笔筒的购入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-pot-checklist/)，屏幕高度可参考[显示器增高架的购入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-riser-checklist/)。本中文版不包含日文版的联盟广告链接。
 

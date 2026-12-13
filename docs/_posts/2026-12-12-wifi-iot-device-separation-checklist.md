@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IoT機器を別ネットワークに分ける前の確認チェックリスト
-description: スマート家電やカメラなどのIoT機器を分離する前に、分ける目的、対象機器、ゲスト回線とVLANの選び分け、必要な通信の許可、スマホからの操作、元に戻す方法を整理します。
+title: "IoT機器を別ネットワークに分ける前の確認チェックリスト"
+description: "スマート家電やカメラなどのIoT機器を分離する前に、分ける目的、対象機器、ゲスト回線とVLANの選び分け、必要な通信の許可、スマホからの操作、元に戻す方法を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-936.svg
 translation_key: wifi-iot-device-separation-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 スマートスピーカー、カメラ、照明、ロボット掃除機といったIoT機器は、気づくと自宅のWi-Fiに何台もつながっています。仕事用のPCやNASと同じネットワークに置いたままにすると、機器の不具合や更新の影響がどこまで及ぶのか分かりにくくなります。分離の考え方は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の回線は[ゲストWi-Fiの設定前チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、より細かい分割は[ルーターのVLAN設定前チェックリスト](/sns-affiliate-loop/2026/12/12/router-vlan-checklist/)も参考にしてください。
 

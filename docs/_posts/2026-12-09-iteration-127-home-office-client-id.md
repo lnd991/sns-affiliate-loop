@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Menangani klien saat bekerja dari rumah — komunikasi dan catatan yang menjaga kepercayaan
+title: "Menangani klien saat bekerja dari rumah — komunikasi dan catatan yang menjaga kepercayaan"
 description: "Cara mengatur alur komunikasi, konfirmasi, dan pencatatan agar kepercayaan tetap terjaga saat menangani klien dalam bekerja dari rumah."
 category: desk
 translation_key: iteration-127-home-office-client
 lang: id
 permalink: /id/2026/12/09/iteration-127-home-office-client/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat menangani klien dari rumah, catatan komunikasi dan konfirmasi sering hanya tersimpan di kepala, sehingga selisih pemahaman sulit disadari. Kepercayaan terjaga bukan hanya karena pilihan kata yang sopan, tetapi karena "hal yang telah disepakati tetap tercatat". Di sini, kami mengatur cara menata komunikasi, konfirmasi, dan pencatatan sebagai satu alur. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

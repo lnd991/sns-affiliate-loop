@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 在宅ワークのスマートフォン安全設定チェックリスト
-description: 仕事にも使うスマートフォンの画面ロック、OS更新、アプリ権限、紛失時の備え、公衆Wi-Fiの扱いを、一つずつ確認する手順にまとめました。
+title: "在宅ワークのスマートフォン安全設定チェックリスト"
+description: "仕事にも使うスマートフォンの画面ロック、OS更新、アプリ権限、紛失時の備え、公衆Wi-Fiの扱いを、一つずつ確認する手順にまとめました。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-474.svg
 translation_key: smartphone-security-settings-checklist
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 
 在宅ワークでは、スマートフォンがメール確認、二要素認証、チャット、請求の承認の入り口になります。なくしたときや盗み見されたときに困らないよう、項目ごとに設定を確認します。以下は総務省とIPA（情報処理推進機構）の公開資料に沿ったチェックリストです。

@@ -3,23 +3,12 @@ layout: post
 title: "Antes de comprar una escuadra: cómo apoyar el ángulo recto y leer la escala"
 description: "Pasos para comprobar el ángulo de las líneas que va a trazar, cómo apoyar el ángulo recto, la lectura de la escala, la combinación de las dos piezas, la forma de conservarla y las condiciones de precio antes de comprar una escuadra."
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: triangle-ruler-checklist
 lang: es
 permalink: /es/2026/12/11/triangle-ruler-checklist/
 image: /assets/img/post-436.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Al dibujar figuras, que las líneas perpendiculares o paralelas salgan rectas depende de cómo se apoya la herramienta. En una escuadra, la facilidad de uso cambia según si la escala se puede leer y si los ángulos coinciden al combinar las dos piezas. Para medir en línea recta, consulte también [Antes de comprar una regla](/sns-affiliate-loop/es/2026/12/11/ruler-checklist/); para medir ángulos, consulte también Antes de comprar un transportador de ángulos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

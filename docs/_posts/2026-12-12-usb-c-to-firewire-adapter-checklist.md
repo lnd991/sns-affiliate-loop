@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→FireWire変換アダプターの導入前確認
-description: USB-CポートしかないPCにFireWire（IEEE 1394）機器をつなぐ前に、変換の経路、FireWire 400/800の違い、対応OS、映像・音声機器との相性、給電、ケーブル形状、料金を順に確認する手順を整理します。
+title: "USB-C→FireWire変換アダプターの導入前確認"
+description: "USB-CポートしかないPCにFireWire（IEEE 1394）機器をつなぐ前に、変換の経路、FireWire 400/800の違い、対応OS、映像・音声機器との相性、給電、ケーブル形状、料金を順に確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1267.svg
 translation_key: usb-c-to-firewire-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20FireWire%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 古い外付けHDDやDVカムコーダ、FireWire対応のオーディオインターフェースを、USB-C端子しかないノートPCで使いたいときに「USB-C→FireWire変換アダプター」を探すことになります。ただし、USBとFireWireは別の規格で、端子の形だけを変えるアダプターでは動きません。まずは[USB-C→USB-A変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-adapter-checklist/)と同じように、接続する機器とポートの組み合わせを書き出し、音声機器なら[USBオーディオインターフェースの導入前確認](/sns-affiliate-loop/2026/12/12/usb-audio-interface-checklist/)、端子の保護なら[ノートPCの端子カバーの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-port-cover-checklist/)も参考にしてください。
 

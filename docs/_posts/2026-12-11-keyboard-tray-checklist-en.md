@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Keyboard tray before you buy — checking mounting location and height
+title: "Keyboard tray before you buy — checking mounting location and height"
 description: "How to check mounting location, height, size, stability, cable routing, and pricing terms before buying a keyboard tray."
 category: desk
 translation_key: keyboard-tray-checklist
 lang: en
 permalink: /en/2026/12/11/keyboard-tray-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When placing a keyboard underneath your desk, you may consider buying a keyboard tray. Before choosing one, it is important to check the mounting location and height. For how to choose input devices, see Mice and keyboards for telework, and for checking your desk setup, see also the checklist for setting up a telework desk environment. This English edition does not carry the Japanese edition's affiliate link.
 

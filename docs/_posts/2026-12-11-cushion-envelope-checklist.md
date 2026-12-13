@@ -1,18 +1,15 @@
 ---
 layout: post
-title: クッション封筒の導入前確認 — 入れる物と封の仕方の確認
-description: クッション封筒を導入する前に、入れる物の範囲と大きさ、緩衝材の厚み、封の仕方、宛名の書き方、料金条件を確認する手順を整理します。
+title: "クッション封筒の導入前確認 — 入れる物と封の仕方の確認"
+description: "クッション封筒を導入する前に、入れる物の範囲と大きさ、緩衝材の厚み、封の仕方、宛名の書き方、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: cushion-envelope-checklist
 image: /assets/img/post-367.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 割れ物や厚みのある物を送るときは、中身を包んで守れる封筒かどうかを先に確かめると安心です。クッション封筒は、入れる物の大きさと緩衝材の厚み、封の仕方が合っているかで使い勝手が変わります。封筒全般は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)、書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 

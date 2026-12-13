@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memasang PBX cloud — prosedur memeriksa nomor dan ekstensi
+title: "Pemeriksaan sebelum memasang PBX cloud — prosedur memeriksa nomor dan ekstensi"
 description: "Merangkum hal yang perlu diperiksa sebelum memasang PBX cloud: nomor telepon yang digunakan, cakupan ekstensi, alur panggilan masuk dan keluar, ketentuan harga, serta prosedur pembatalan."
 category: business
 translation_key: cloud-pbx-checklist
 lang: id
 permalink: /id/2026/12/11/cloud-pbx-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 PBX cloud digunakan sebagai sistem yang memungkinkan nomor telepon kerja dipakai di mana saja. Sebelum memasangnya, penting untuk memeriksa nomor yang digunakan, cakupan ekstensi, serta alur panggilan masuk dan keluar. Untuk cara menerima telepon, lihat juga prosedur penggunaan penerusan panggilan; untuk catatan penanganan pelanggan, lihat juga cara menangani klien saat bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

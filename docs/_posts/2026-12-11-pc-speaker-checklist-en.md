@@ -1,25 +1,14 @@
 ---
 layout: post
-title: PC speakers before you buy — checking connection method and placement
+title: "PC speakers before you buy — checking connection method and placement"
 description: "How to check connection method, placement, volume adjustment, power supply, and pricing terms before buying PC speakers."
 category: device
 translation_key: pc-speaker-checklist
 lang: en
 permalink: /en/2026/12/11/pc-speaker-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 If you want to listen to PC audio through speakers, you may consider PC speakers. Before choosing them, check the connection method and placement. For audio check procedures, see also the web meeting audio check, and for handling headsets, see also the home-office headset selection guide. This English edition does not carry the Japanese edition's affiliate link.
 

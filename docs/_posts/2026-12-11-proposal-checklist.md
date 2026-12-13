@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 提案書の導入前確認 — 書く項目と構成の確認
-description: 提案書を書く前に、盛り込む項目の範囲、課題の整理、根拠、費用の見せ方、送付方法、料金条件を確かめる手順を整理します。
+title: "提案書の導入前確認 — 書く項目と構成の確認"
+description: "提案書を書く前に、盛り込む項目の範囲、課題の整理、根拠、費用の見せ方、送付方法、料金条件を確かめる手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
 translation_key: proposal-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 提案書は、相手の課題をどう理解し、どの案で解くかを限られた紙幅で伝える書類です。書き始める前に、何を載せるかと、どの順で並べるかを決めておくと、主張と根拠がかみ合います。項目の抜けを確かめる進め方は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、書いた後の読み返しは[報告書の導入前確認](/sns-affiliate-loop/2026/12/11/report-checklist/)も参考にしてください。
 

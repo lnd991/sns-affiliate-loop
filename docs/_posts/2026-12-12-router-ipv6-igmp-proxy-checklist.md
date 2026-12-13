@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6でIGMP/MLDプロキシを設定する前の確認チェックリスト
-description: IPv6のマルチキャストを上流へまとめて転送するIGMP/MLDプロキシについて、必要になる場面、MLDの考え方、有効化の確認、不具合の切り分け、戻し方を整理します。
+title: "IPv6でIGMP/MLDプロキシを設定する前の確認チェックリスト"
+description: "IPv6のマルチキャストを上流へまとめて転送するIGMP/MLDプロキシについて、必要になる場面、MLDの考え方、有効化の確認、不具合の切り分け、戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1256.svg
 translation_key: router-ipv6-igmp-proxy-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 IPv6で映像配信や端末検出のマルチキャストを扱うとき、ルーターの管理画面に「IGMPプロキシ」「MLDプロキシ」「マルチキャストプロキシ」といった項目があることがあります。これは下流の受信者の参加情報をまとめて上流へ伝え、上流から届いたデータを必要な下流ポートへ複製する機能です。設定の前後で何を見るかを、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)、[自宅ネットワークのトラブル切り分け](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)と合わせて整理します。
 

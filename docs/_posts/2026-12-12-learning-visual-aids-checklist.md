@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習の図解の使い方の導入前確認
-description: 学習で図解を使い始める前に、何を図にするか、図の種類の選び方、単純に保つコツ、言葉との組み合わせ、見直し、記録の6項目を確認する手順を整理します。
+title: "学習の図解の使い方の導入前確認"
+description: "学習で図解を使い始める前に、何を図にするか、図の種類の選び方、単純に保つコツ、言葉との組み合わせ、見直し、記録の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1014.svg
 translation_key: learning-visual-aids-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 図解は、文章だけではつかみにくい関係や流れを、形で見えるようにする学習の道具です。ただし、何でも図にすれば分かりやすくなるわけではありません。要素が増えるほど線が込み入り、後から読めない図になりがちです。使い始める前にルールを決めておくと、1回の学習で「描く・確かめる・見直す・残す」の流れが毎回同じになります。関係の整理に使う場合は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、書き出しながら考える場合は[ホワイトボード学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-whiteboard-study-checklist/)、図に残す前のメモの取り方は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
 

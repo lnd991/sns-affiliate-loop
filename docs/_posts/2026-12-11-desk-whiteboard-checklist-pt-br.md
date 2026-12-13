@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de adquirir um quadro branco de mesa — confirme o local e o material de escrita
+title: "Antes de adquirir um quadro branco de mesa — confirme o local e o material de escrita"
 description: "Passos para confirmar o local de colocação, o tamanho, o material de escrita, como apagar, como fixar e as condições de preço antes de adquirir um quadro branco de mesa."
 category: desk
 translation_key: desk-whiteboard-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-whiteboard-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando você organiza anotações e compromissos sobre a mesa, pode considerar adquirir um quadro branco de mesa. Antes de escolher, é importante confirmar o local onde vai colocá-lo e o material de escrita. Para a disposição sobre a mesa, veja também a organização da mesa para trabalho em casa; para organizar o ambiente de escrita, veja também a verificação antes de adquirir um suporte para livros. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

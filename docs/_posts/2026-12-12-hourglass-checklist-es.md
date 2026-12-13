@@ -6,20 +6,9 @@ category: learn
 translation_key: hourglass-checklist
 lang: es
 permalink: /es/2026/12/12/hourglass-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Cuando decida de cuántos minutos hacer cada bloque de concentración, si toma como referencia el tiempo que tarda en caer toda la arena del reloj de arena, podrá ver el tiempo restante no en números, sino por cómo disminuye la arena. El reloj de arena no usa pila ni sonido, y al darle la vuelta repite la misma duración, así que basta con tener uno sobre el escritorio como señal de corte. Para preparar el entorno de trabajo, puede ver también [Desintoxicación digital en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-137-home-office-digital-detox/) y, para organizar el día, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

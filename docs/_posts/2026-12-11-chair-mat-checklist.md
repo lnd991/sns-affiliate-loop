@@ -1,18 +1,15 @@
 ---
 layout: post
-title: チェアマットの導入前確認 — 大きさと床の素材の確認
-description: チェアマットを導入する前に、大きさ、床の素材、椅子の動き、置き場所、料金条件を確認する手順を整理します。
+title: "チェアマットの導入前確認 — 大きさと床の素材の確認"
+description: "チェアマットを導入する前に、大きさ、床の素材、椅子の動き、置き場所、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: chair-mat-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 椅子の移動に合わせて床面を整える場合、チェアマットの導入を検討することがあります。選ぶ前に、大きさと床の素材を確認しておくことが大切です。足の置き方は[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、椅子の選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 

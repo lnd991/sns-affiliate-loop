@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Productivité et qualité du télétravail — concevoir un travail qui donne des résultats
+title: "Productivité et qualité du télétravail — concevoir un travail qui donne des résultats"
 description: "Pour obtenir des résultats en télétravail, organisez la manière de combiner conception du travail et vérification de la qualité."
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: fr
 permalink: /fr/2026/12/09/iteration-123-home-office-productivity/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Dans le télétravail et les activités secondaires, pour concilier productivité et qualité, la conception du travail lui-même est importante. Voici des méthodes pour améliorer la productivité et la qualité du travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

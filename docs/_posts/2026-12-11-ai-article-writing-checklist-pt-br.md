@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimento de verificação de ferramentas de criação de artigos por IA — confirmação das fontes e checagem de fatos do rascunho
+title: "Procedimento de verificação de ferramentas de criação de artigos por IA — confirmação das fontes e checagem de fatos do rascunho"
 description: "Organizamos o procedimento para confirmar fontes, comprovar números e nomes próprios e revisar a redação ao criar um rascunho com ferramentas de criação de artigos por IA."
 category: business
 translation_key: ai-article-writing-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/ai-article-writing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Mesmo ao criar um rascunho com uma ferramenta de criação de artigos por IA, o procedimento de confirmação antes da publicação precisa ser feito por uma pessoa. Em especial, confirme a base de números e nomes próprios e revise se as expressões sobre exibição e condições não divergem do conteúdo real. Para o planejamento do conteúdo a ser publicado, consulte também o guia de como conduzir o marketing de conteúdo; para a revisão de artigos que incluem anúncios, consulte também o guia de exibição, conteúdo e parceria antes de inserir anúncios de afiliados em um artigo. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

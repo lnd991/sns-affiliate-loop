@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集のショートカットを覚える前の確認項目
-description: 動画編集のショートカットを覚える前に、覚える順番、よく使う操作、環境ごとの違い、練習方法、記録、時間短縮の確認を整理します。
+title: "動画編集のショートカットを覚える前の確認項目"
+description: "動画編集のショートカットを覚える前に、覚える順番、よく使う操作、環境ごとの違い、練習方法、記録、時間短縮の確認を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-605.svg
 translation_key: video-editing-shortcut-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 動画編集はマウスだけでも進められますが、同じ操作を繰り返すなら、ショートカットで作業時間が変わります。学び始めの計画は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、使うソフトは[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)、動作の重さが気になる場合は[動画編集用のPC](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)も参考にしてください。
 

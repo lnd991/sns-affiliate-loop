@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar um filtro de linha — confirme os aparelhos a conectar e o local de instalação
+title: "Antes de instalar um filtro de linha — confirme os aparelhos a conectar e o local de instalação"
 description: "Organiza o procedimento para confirmar os aparelhos a conectar, o local de instalação, o comprimento do cabo, o número de tomadas, a presença de interruptor e as condições de preço antes de instalar um filtro de linha."
 category: desk
 translation_key: power-tap-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/power-tap-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao usar um filtro de linha ao redor da mesa, é importante primeiro confirmar os aparelhos a conectar e o local de instalação antes de escolher. Organizar os tipos e a quantidade de aparelhos a conectar e o espaço disponível no local de instalação facilita a escolha. Para o planejamento geral da fiação, consulte também o guia sobre energia elétrica e tomadas no trabalho em casa; para outros assuntos relacionados à energia, consulte também o [guia de confirmação antes de instalar uma estação de energia portátil](/sns-affiliate-loop/pt-br/2026/12/11/portable-power-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

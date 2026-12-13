@@ -1,25 +1,14 @@
 ---
 layout: post
-title: የቤት ውስጥ ሥራ የዴስክ አካባቢን ለማስተካከል የማረጋገጫ ዝርዝር — በሚኒስቴር መመሪያ መሠረት 6 ነጥቦች
-description: ዴስክ፣ ወንበር፣ ማሳያ፣ መብራት፣ እረፍትና ጽዳት የሚሉትን 6 ነጥቦች በጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር የመረጃ መሣሪያ ሥራ መመሪያ መሠረት ያረጋግጣል።
+title: "የቤት ውስጥ ሥራ የዴስክ አካባቢን ለማስተካከል የማረጋገጫ ዝርዝር — በሚኒስቴር መመሪያ መሠረት 6 ነጥቦች"
+description: "ዴስክ፣ ወንበር፣ ማሳያ፣ መብራት፣ እረፍትና ጽዳት የሚሉትን 6 ነጥቦች በጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር የመረጃ መሣሪያ ሥራ መመሪያ መሠረት ያረጋግጣል።"
 category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: am
 permalink: /am/2026/12/09/iteration-067-home-desk-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 ከኩባንያው ቢሮ በተለየ፣ በቤትዎ የዴስክ አካባቢን እርስዎ ራስዎ መወሰን ይችላሉ። በተቃራኒው ግን ማንም አይመረምርም። የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «የመረጃ መሣሪያ ሥራ የሠራተኛ ጤና አጠባበቅ መመሪያ» የኮምፒውተር ሥራ አካባቢንና የሥራ ዘዴን ለማስተካከል የሚያስፈልጉ መርሆችን ያሳያል። ወንበርና ዴስክ ከመቀየር በፊት አሁን ያለውን አካባቢ በ6 ነጥቦች ያረጋግጡ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

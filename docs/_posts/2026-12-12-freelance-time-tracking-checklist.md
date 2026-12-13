@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの作業時間記録 導入前チェックリスト
-description: 作業時間の記録を始める前に、記録する単位、案件ごとの分け方、見積りとの比較、ツールの選び方、振り返り方、続け方を決めておくための確認項目を整理します。
+title: "フリーランスの作業時間記録 導入前チェックリスト"
+description: "作業時間の記録を始める前に、記録する単位、案件ごとの分け方、見積りとの比較、ツールの選び方、振り返り方、続け方を決めておくための確認項目を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-912.svg
 translation_key: freelance-time-tracking-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 作業時間の記録は、タイマーを押すだけでは続きません。何を1件として数えるか、どの案件に付けるか、たまった数字を何に使うかを先に決めておくと、月末に「合計は出たけれど使い道がない」状態を避けられます。時間から単価を出す考え方は[フリーランスの単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)、工数を請求に反映する流れは[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、見積りの作り方は[フリーランスの見積書テンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
 

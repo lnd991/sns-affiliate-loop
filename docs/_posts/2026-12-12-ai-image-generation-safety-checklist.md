@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで画像を作る前の安全チェックリスト
-description: AI画像を公開・納品する前に、用途、入力素材と出力の権利、人物・商標との類似、ライセンス表示、生成記録、公開後の見直しを確認する手順をまとめます。
+title: "AIで画像を作る前の安全チェックリスト"
+description: "AI画像を公開・納品する前に、用途、入力素材と出力の権利、人物・商標との類似、ライセンス表示、生成記録、公開後の見直しを確認する手順をまとめます。"
 category: ai
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
 translation_key: ai-image-generation-safety-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 AI画像は作り直せますが、公開すると検索結果やSNS、納品物に残ります。作る前と公開前の確認を分けると、出所と利用範囲を説明しやすくなります。
 

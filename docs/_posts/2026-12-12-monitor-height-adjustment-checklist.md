@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニターの高さ調整の導入前確認
-description: モニターの高さを調整する前に、目の高さ、画面との距離、首の角度、スタンドの可動域、複数台の揃え方、料金を確認する手順を整理します。
+title: "モニターの高さ調整の導入前確認"
+description: "モニターの高さを調整する前に、目の高さ、画面との距離、首の角度、スタンドの可動域、複数台の揃え方、料金を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-591.svg
 translation_key: monitor-height-adjustment-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E9%AB%98%E3%81%95%E8%AA%BF%E6%95%B4%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニターの前に座ったまま作業が長くなると、目の高さや画面との距離が少しずれているだけで、首や肩に疲れがたまりやすくなります。高さを変える手段は、スタンドの買い替え、アームの取り付け、台の追加などいくつかあるため、先に自分の姿勢と机の寸法を書き出しておくのが近道です。スタンドの選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、机に固定するアームは[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)も参考にしてください。
 

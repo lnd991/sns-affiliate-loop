@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Tapis de bureau et repose-poignets — comment choisir des accessoires qui soutiennent les poignets
-description: Comment choisir un tapis de bureau et un repose-poignets pour éviter de solliciter les poignets lors de longues heures de frappe en télétravail.
+title: "Tapis de bureau et repose-poignets — comment choisir des accessoires qui soutiennent les poignets"
+description: "Comment choisir un tapis de bureau et un repose-poignets pour éviter de solliciter les poignets lors de longues heures de frappe en télétravail."
 category: device
 translation_key: iteration-093-home-office-wrist-rest
 lang: fr
 permalink: /fr/2026/12/09/iteration-093-home-office-wrist-rest/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Lorsqu'on tape longtemps au clavier en télétravail, les poignets et les avant-bras sont sollicités. Le tapis de bureau et le repose-poignets sont des accessoires qui soutiennent les poignets et qui protègent la surface du bureau contre les rayures et le glissement. Toutefois, un mauvais usage peut augmenter la sollicitation. Nous présentons ici comment les choisir et les utiliser. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

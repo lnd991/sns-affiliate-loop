@@ -1,23 +1,12 @@
 ---
 layout: post
-title: まとめカードを作る前の確認項目
-description: フラッシュカードのまとめカードを作る前に、要点の絞り方、箇条書きの使い方、情報を詰めすぎない基準、関連カードとの役割分担、見直しの日、作る量を確認するチェックリストです。
+title: "まとめカードを作る前の確認項目"
+description: "フラッシュカードのまとめカードを作る前に、要点の絞り方、箇条書きの使い方、情報を詰めすぎない基準、関連カードとの役割分担、見直しの日、作る量を確認するチェックリストです。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1163.svg
 translation_key: learning-flashcard-summary-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 まとめカードは、章や節の内容を1枚に集約するカードです。個別の用語カードと並べて使うと復習の流れをつかみやすくなりますが、要点を詰め込みすぎると「読むだけのカード」になり、思い出す練習になりません。作る前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の基本を、[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)で要点の選び方を、[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)で見直しのタイミングを確認しておくと、この記事の項目がつながります。
 

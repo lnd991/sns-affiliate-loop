@@ -1,25 +1,14 @@
 ---
 layout: post
-title: কাঁচি বসানোর আগে যাচাই — কী কাটবেন ও কোথায় রাখবেন তার যাচাই
+title: "কাঁচি বসানোর আগে যাচাই — কী কাটবেন ও কোথায় রাখবেন তার যাচাই"
 description: "কাঁচি ব্যবহার শুরু করার আগে কী কী কাটবেন, রাখার জায়গা, ব্যবহারের পদ্ধতি, আকার, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: scissors-checklist
 lang: bn
 permalink: /bn/2026/12/11/scissors-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 কাগজ বা টেপ কাটার ক্ষেত্রে কাঁচি ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে কী কী কাটবেন আর কোথায় রাখবেন তা যাচাই করে নেওয়া গুরুত্বপূর্ণ। একসঙ্গে অনেকটা কাটার পদ্ধতির জন্য [পেপার কাটার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/paper-cutter-checklist/), আর টেপ কাটার পদ্ধতির জন্য টেপ ডিসপেনসার বসানোর আগে যাচাই দেখতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

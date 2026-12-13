@@ -6,20 +6,9 @@ category: learn
 translation_key: fountain-pen-ink-checklist
 lang: en
 permalink: /en/2026/12/11/fountain-pen-ink-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When choosing fountain pen ink, it is reassuring to first check the range of ink you will use and how you will refill from the bottle. Decide the procedure for cleaning the nib and how to store the ink at the same time. For ideas on refills, see [Ballpoint pen refills before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-refill-checklist/), and for how to top up ink, see Seal ink before you buy as well. This English edition does not carry the Japanese edition's affiliate link.
 

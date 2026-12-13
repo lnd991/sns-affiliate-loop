@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Ferramentas de comunicação para trabalho em casa — como escolher por objetivo
+title: "Ferramentas de comunicação para trabalho em casa — como escolher por objetivo"
 description: "Organiza os pontos a confirmar ao escolher ferramentas de videoconferência, chat e gestão de projetos para trabalho em casa, conforme o objetivo e o tamanho da equipe."
 category: desk
 translation_key: iteration-109-home-office-communication-tools
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-109-home-office-communication-tools/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 No trabalho em casa, contato, reuniões, compartilhamento de arquivos e gestão de progresso são feitos com ferramentas. Há muitas ferramentas úteis, mas se forem adotadas com objetivos vagos, as mensagens se espalham por vários lugares. Aqui organizamos os pontos a confirmar por objetivo. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

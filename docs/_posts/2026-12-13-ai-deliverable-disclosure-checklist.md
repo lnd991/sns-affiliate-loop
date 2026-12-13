@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで作った成果物を納品するときの確認チェックリスト
-description: AIを使って作った文章・画像・資料をクライアントに納品する前に、契約での可否、開示、権利、品質、データの扱い、記録、修正対応を整理します。
+title: "AIで作った成果物を納品するときの確認チェックリスト"
+description: "AIを使って作った文章・画像・資料をクライアントに納品する前に、契約での可否、開示、権利、品質、データの扱い、記録、修正対応を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1308.svg
 translation_key: ai-deliverable-disclosure-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 AIを使って成果物を作るときは、作る技術よりも「納品できるか」の確認が重要です。契約、開示、権利、品質の順に確認してください。

@@ -6,20 +6,9 @@ category: device
 translation_key: mobile-battery-checklist
 lang: es
 permalink: /es/2026/12/11/mobile-battery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Cuando utiliza un smartphone o una tableta fuera de casa, puede plantearse introducir una batería móvil. Antes de elegirla, es importante comprobar cómo interpretar la capacidad, los conectores utilizados para cargar y la facilidad de transporte. Para comprobar el entorno de conexión, consulte también [Comprobaciones antes de introducir un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/); para revisar cómo colocarlo, consulte también [Comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

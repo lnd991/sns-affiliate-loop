@@ -1,25 +1,14 @@
 ---
 layout: post
-title: گھر سے کام کی پیداواریت اور معیار — نتائج دینے والے کام کا ڈیزائن
-description: گھر سے کام میں نتائج حاصل کرنے کے لیے کام کے ڈیزائن اور معیار کی تصدیق کو کیسے یکجا کیا جائے، اس کا خلاصہ پیش کیا گیا ہے۔
+title: "گھر سے کام کی پیداواریت اور معیار — نتائج دینے والے کام کا ڈیزائن"
+description: "گھر سے کام میں نتائج حاصل کرنے کے لیے کام کے ڈیزائن اور معیار کی تصدیق کو کیسے یکجا کیا جائے، اس کا خلاصہ پیش کیا گیا ہے۔"
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: ur
 permalink: /ur/2026/12/09/iteration-123-home-office-productivity/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 گھر سے کام اور ضمنی کام میں پیداواریت اور معیار دونوں کو برقرار رکھنے کے لیے کام کے انداز کا ڈیزائن اہم ہے۔ گھر سے کام کی پیداواریت اور معیار کو بڑھانے کے طریقے تجویز کیے جا رہے ہیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

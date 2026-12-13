@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Atendimento a clientes no home office — comunicação e registros que mantêm a confiança
+title: "Atendimento a clientes no home office — comunicação e registros que mantêm a confiança"
 description: "Organiza como conduzir comunicação, confirmação e registro no atendimento a clientes em home office, para manter a confiança."
 category: desk
 translation_key: iteration-127-home-office-client
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-127-home-office-client/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao atender clientes em home office, os registros de contatos e confirmações ficam só na cabeça, e fica mais difícil perceber divergências de entendimento. A confiança se mantém não apenas com uma linguagem cuidadosa, mas com o fato de que o que foi combinado fica registrado. Aqui organizamos como estruturar contato, confirmação e registro como um único fluxo. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

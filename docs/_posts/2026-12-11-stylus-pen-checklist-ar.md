@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل إدخال قلم اللمس — تأكيد الأجهزة المتوافقة والشحن
-description: خطوات تأكيد الأجهزة المتوافقة وطريقة الشحن ومكان التخزين والتعامل مع طرف القلم والحجم وشروط الأسعار قبل إدخال قلم اللمس.
+title: "قبل إدخال قلم اللمس — تأكيد الأجهزة المتوافقة والشحن"
+description: "خطوات تأكيد الأجهزة المتوافقة وطريقة الشحن ومكان التخزين والتعامل مع طرف القلم والحجم وشروط الأسعار قبل إدخال قلم اللمس."
 category: device
 translation_key: stylus-pen-checklist
 lang: ar
 permalink: /ar/2026/12/11/stylus-pen-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 إذا كنت ستستخدم الجهاز اللوحي في التدوين أو العمل، فقد تفكر في إدخال قلم لمس. ومن المهم قبل الاختيار تأكيد دليل الأجهزة المتوافقة وطريقة الشحن. ولإعداد الجهاز اللوحي، يُرجى الرجوع أيضًا إلى [تأكيدات ما قبل إدخال الجهاز اللوحي](/sns-affiliate-loop/ar/2026/12/11/tablet-checklist/)، ولترتيب مكان الموضع يُرجى الرجوع أيضًا إلى [تأكيدات ما قبل إدخال حامل الكتاب](/sns-affiliate-loop/ar/2026/12/11/book-stand-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

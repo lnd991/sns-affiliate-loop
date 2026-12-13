@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Checks vor der Anschaffung eines Tischuhres – Standort und Ablesbarkeit prüfen
+title: "Checks vor der Anschaffung eines Tischuhres – Standort und Ablesbarkeit prüfen"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Tischuhres Standort, Ablesbarkeit der Anzeige, Stromversorgung, Zeiteinstellung und Preisbedingungen prüfen."
 category: desk
 translation_key: desk-clock-checklist
 lang: de
 permalink: /de/2026/12/11/desk-clock-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Wenn Sie am Schreibtisch die Uhrzeit prüfen möchten, kann die Anschaffung eines Tischuhres infrage kommen. Vor der Auswahl ist es wichtig, Standort und Ablesbarkeit der Anzeige zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch die Organisation des Homeoffice-Schreibtischs, zum Aufbewahrungsort von Notizen die [Checks vor der Anschaffung eines Schreibtisch-Whiteboards](/sns-affiliate-loop/de/2026/12/11/desk-whiteboard-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

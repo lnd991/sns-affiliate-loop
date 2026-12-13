@@ -1,25 +1,14 @@
 ---
 layout: post
-title: সাইড বিজনেসের ওয়েবসাইটের ডোমেইন নেওয়া — নিবন্ধন ও নবায়নের যাচাইয়ের ধাপ
+title: "সাইড বিজনেসের ওয়েবসাইটের ডোমেইন নেওয়া — নিবন্ধন ও নবায়নের যাচাইয়ের ধাপ"
 description: "সাইড বিজনেস বা একক ব্যবসায় ওয়েবসাইট রাখার সময় প্রয়োজনীয় ডোমেইন নেওয়া, নিবন্ধনের তথ্য ও নবায়ন ব্যবস্থাপনার যাচাইয়ের ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: domain-registration-checklist
 lang: bn
 permalink: /bn/2026/12/11/domain-registration-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 সাইড বিজনেস বা একক ব্যবসায় হোমপেজ রাখার সময় ডোমেইন নেওয়ার বিষয়টি আগেই ঠিক করে নেওয়া প্রয়োজন। নেওয়া নিজে সহজ হলেও, নিবন্ধনকারীর তথ্যের প্রকাশের পরিধি বা নবায়নের মেয়াদের ব্যবস্থাপনা ভুল হলে পরে কার্যক্রমে ঝামেলা হয়। এখানে নিবন্ধনের সময় এবং তারপরের ব্যবস্থাপনায় যাচাই করার ধাপগুলো সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

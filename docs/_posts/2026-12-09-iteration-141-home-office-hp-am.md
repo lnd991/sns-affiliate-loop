@@ -1,25 +1,14 @@
 ---
 layout: post
-title: የጎን ሥራ ድረ-ገጽ ዝግጅትና ደንበኛ መሳብ ገጽች — የማስተላለፊያ መሠረትን መገንባት
-description: በቤት ውስጥ ጎን ሥራ ድረ-ገጽ ሲኖርዎት፣ ዓላማን ማብራራት፣ የገጽ አወቃቀር እና ከታተመ በኋላ መከለስን ያብራራል።
+title: "የጎን ሥራ ድረ-ገጽ ዝግጅትና ደንበኛ መሳብ ገጽች — የማስተላለፊያ መሠረትን መገንባት"
+description: "በቤት ውስጥ ጎን ሥራ ድረ-ገጽ ሲኖርዎት፣ ዓላማን ማብራራት፣ የገጽ አወቃቀር እና ከታተመ በኋላ መከለስን ያብራራል።"
 category: business
 translation_key: iteration-141-home-office-hp
 lang: am
 permalink: /am/2026/12/09/iteration-141-home-office-hp/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 በቤት ውስጥ ጎን ሥራ ድረ-ገጹ የመረጃ ማስተላለፊያ መሠረት ይሆናል። እዚህ ዓላማና ተጠቃሚዎችን ከወሰኑ በኋላ አወቃቀሩን እንዴት ማሰብ እንደሚቻልና ከታተመ በኋላ እስከሚደረግ መከለስ ያለውን ሂደት ያብራራል። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

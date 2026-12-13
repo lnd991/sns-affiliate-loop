@@ -1,23 +1,12 @@
 ---
 layout: post
-title: USB-C→RS-232アダプターのチップメーカー別の見分け方
-description: USB-C→RS-232アダプターの中身をFTDI・Silicon Labs・Prolific・WCHの4メーカー別に整理し、ハードウェアIDでの見分け方、公式ドライバの入手先、対応OS、相性の注意、偽チップ、料金の考え方をまとめます。
+title: "USB-C→RS-232アダプターのチップメーカー別の見分け方"
+description: "USB-C→RS-232アダプターの中身をFTDI・Silicon Labs・Prolific・WCHの4メーカー別に整理し、ハードウェアIDでの見分け方、公式ドライバの入手先、対応OS、相性の注意、偽チップ、料金の考え方をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50167-usb-c-to-rs232-adapter-brand-checklist.svg
 translation_key: usb-c-to-rs232-adapter-brand-checklist
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 USB-C→RS-232アダプターは外観が同じでも、中のUSBシリアル変換チップが違うと、必要なドライバ、対応OS、通信の安定性が変わります。商品ページの「FTDI搭載」といった文言ではなく、ハードウェアIDで見分けるのが基本です。アダプターの選び方は[USB-C→RS-232アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ドライバの入れ方は[USB-C→RS-232アダプターのドライバ導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-driver-install-checklist/)、LEDは[USB-C→RS-232アダプターのLED表示の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-led-checklist/)も参考にしてください。
 

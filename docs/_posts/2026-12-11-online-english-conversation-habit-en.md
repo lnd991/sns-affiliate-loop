@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Making online English conversation lessons stick — study steps during breaks from working from home
+title: "Making online English conversation lessons stick — study steps during breaks from working from home"
 description: "How to decide lesson times, check your audio environment, and prepare and review when continuing online English conversation lessons between work-from-home tasks."
 category: learn
 translation_key: online-english-conversation-habit
 lang: en
 permalink: /en/2026/12/11/online-english-conversation-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When continuing online English conversation lessons between work-from-home tasks, deciding the lesson time slot and preparation steps in advance makes it easier to keep learning without disrupting the flow of work. Here, the items to check before, during, and after lessons are set out. This English edition does not carry the Japanese edition's affiliate link. For how to structure study time, see the working from home learning plan, and for reading and note-taking habits, also see keeping learning going with ebooks.
 

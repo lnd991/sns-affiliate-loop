@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 稟議書の導入前確認 — 決裁者と添付資料の確認
-description: 稟議書を書く前に、書く項目の範囲、決裁者の確認、添付資料、金額の表示、提出方法、料金条件を確認する手順を整理します。
+title: "稟議書の導入前確認 — 決裁者と添付資料の確認"
+description: "稟議書を書く前に、書く項目の範囲、決裁者の確認、添付資料、金額の表示、提出方法、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-432.svg
 translation_key: ringi-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A8%9F%E8%AD%B0%E6%9B%B8&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 社内で物事を進めるには、決める人に内容を伝えて承認をもらう場面があります。稟議書は、決裁者が判断しやすい順番で書けているかで、確認に時間がかかるかが変わります。報告の形は[報告書の導入前確認](/sns-affiliate-loop/2026/12/11/report-checklist/)、提案の形は[提案書の導入前確認](/sns-affiliate-loop/2026/12/11/proposal-checklist/)も参考にしてください。
 

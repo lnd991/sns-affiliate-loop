@@ -1,25 +1,14 @@
 ---
 layout: post
-title: বুকমার্ক ব্যবহার শুরু করার আগে যাচাই — রাখার বই ও রাখার জায়গার যাচাই
+title: "বুকমার্ক ব্যবহার শুরু করার আগে যাচাই — রাখার বই ও রাখার জায়গার যাচাই"
 description: "বুকমার্ক ব্যবহার শুরু করার আগে রাখার বইয়ের পরিধি, আকার, রাখার জায়গা, সংখ্যা, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: bookmark-checklist
 lang: bn
 permalink: /bn/2026/12/11/bookmark-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 বইয়ের পড়ার জায়গা চেনা রাখার সময় বুকমার্ক ব্যবহারের কথা ভাবা হতে পারে। বাছাই করার আগে রাখার বইয়ের পরিধি ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। লেখার জায়গা প্রস্তুত করার জন্য নোটবুক ব্যবহার শুরু করার আগে যাচাই, আর বই খাড়া করে পড়ার পদ্ধতির জন্য [বুক স্ট্যান্ড ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/) দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

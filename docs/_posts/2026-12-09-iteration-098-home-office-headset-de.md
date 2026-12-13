@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Headset für die Heimarbeit wählen – den Ton für Online-Meetings abstimmen
+title: "Headset für die Heimarbeit wählen – den Ton für Online-Meetings abstimmen"
 description: "Wir fassen zusammen, worauf Sie bei der Wahl eines Headsets und bei den Einstellungen achten sollten, damit Ihre Stimme in Online-Meetings bei der Heimarbeit gut verständlich ist."
 category: device
 translation_key: iteration-098-home-office-headset
 lang: de
 permalink: /de/2026/12/09/iteration-098-home-office-headset/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Bei Online-Meetings in der Heimarbeit entscheidet die Verständlichkeit der Stimme darüber, wie gut Sie ankommen. Auch Hintergrundgeräusche, die typisch für das eigene Zuhause sind – das Geräusch der Klimaanlage, Verkehrslärm, Gespräche der Familienmitglieder – möchten Sie vermeiden. Hier fassen wir zusammen, wie Sie ein Headset auswählen und was Sie vor einer Besprechung prüfen sollten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

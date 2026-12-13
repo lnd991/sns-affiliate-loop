@@ -1,18 +1,15 @@
 ---
 layout: post
-title: HDMI→VGA変換アダプターの選び方の導入前確認
-description: HDMI出力のPC映像をVGA端子の古いモニターやプロジェクターへ出す前に、変換の向き・音声・対応解像度・給電・相性・料金の6点を仕様表で確かめる手順をまとめます。
+title: "HDMI→VGA変換アダプターの選び方の導入前確認"
+description: "HDMI出力のPC映像をVGA端子の古いモニターやプロジェクターへ出す前に、変換の向き・音声・対応解像度・給電・相性・料金の6点を仕様表で確かめる手順をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-804.svg
 translation_key: hdmi-to-vga-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI-VGA%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 HDMI端子しかないノートPCやデスクトップから、VGA端子だけを持つ古いモニターやプロジェクターへ映像を出したいとき、HDMI→VGAの変換アダプターを使います。HDMIは映像と音声をデジタルで伝え、VGAは映像だけをアナログで伝える規格なので、形を変えるだけのケーブルではなく、変換チップを積んだアダプターが必要です。逆向きの製品との違いは[VGA→HDMI変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/vga-to-hdmi-adapter-checklist/)、モニター側の端子の見分けは[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)で整理しています。HDMI側のケーブルは[HDMIケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-cable-selection-checklist/)も参考にしてください。
 

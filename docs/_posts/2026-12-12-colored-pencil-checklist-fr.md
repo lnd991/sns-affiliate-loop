@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Crayons de couleur avant l'achat — vérifiez le nombre de couleurs et la dureté de la mine
+title: "Crayons de couleur avant l'achat — vérifiez le nombre de couleurs et la dureté de la mine"
 description: "Avant d'acheter des crayons de couleur, vérifiez couleurs, dureté de la mine, taille, superposition, rangement et prix."
 category: learn
 translation_key: colored-pencil-checklist
 lang: fr
 permalink: /fr/2026/12/12/colored-pencil-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Utiliser des crayons de couleur pour distinguer vos notes ou colorier des schémas permet d'attribuer un sens à chaque couleur et de rendre le contenu plus facile à relire. Comme trop de couleurs finissent par compliquer le choix, commencez par décider des couleurs dont vous avez besoin avant de les réunir. Pour les outils qui affûtent la mine, consultez aussi Taille-crayon avant l'achat, et pour les outils de correction, Gomme avant l'achat. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

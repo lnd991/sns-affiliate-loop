@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Checking flashcards before you buy — the range to memorize and how to store them
+title: "Checking flashcards before you buy — the range to memorize and how to store them"
 description: "Steps to check the range to memorize, size, how to use, storage, portability, and pricing terms before you introduce flashcards."
 category: learn
 translation_key: flash-card-checklist
 lang: en
 permalink: /en/2026/12/11/flash-card-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 If you are considering flashcards for studying, it is important to check the range you will memorize and how you will store them before choosing. Match the size and how you carry them to the range you want to memorize. For how to look things up, see also [Electronic dictionary before you buy](/sns-affiliate-loop/en/2026/12/11/electronic-dictionary-checklist/) and [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

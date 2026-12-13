@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Keseimbangan kerja dan kehidupan pribadi saat bekerja dari rumah — memisahkan waktu kerja dan waktu keluarga
+title: "Keseimbangan kerja dan kehidupan pribadi saat bekerja dari rumah — memisahkan waktu kerja dan waktu keluarga"
 description: "Menata cara memisahkan diri untuk membangun batas antara pekerjaan dan kehidupan pribadi saat bekerja dari rumah, serta memastikan waktu bersama keluarga."
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: id
 permalink: /id/2026/12/09/iteration-113-home-office-work-life-balance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Dengan semakin meluasnya kerja dari rumah, batas antara pekerjaan dan kehidupan pribadi mudah menjadi kabur. Bukan hanya dengan menetapkan meja sebagai tempat kerja, tetapi dengan menata cara menghabiskan waktu bersama keluarga dan cara menggunakan waktu, kita membangun lingkungan yang menjaga konsentrasi kerja sekaligus menjaga hubungan baik dengan keluarga. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

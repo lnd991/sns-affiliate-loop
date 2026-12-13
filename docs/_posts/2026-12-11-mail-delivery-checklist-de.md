@@ -1,25 +1,14 @@
 ---
 layout: post
-title: E-Mail-Versand vor der Nutzung prüfen – Vorgehen und Prüfpunkte für den Newsletter-Versand
+title: "E-Mail-Versand vor der Nutzung prüfen – Vorgehen und Prüfpunkte für den Newsletter-Versand"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Nutzung eines E-Mail-Versands die Herkunft und Einwilligung der Empfängerliste, die Versandfrequenz, das Abmeldeverfahren, den Umgang mit personenbezogenen Daten und die Preisbedingungen prüfen."
 category: business
 translation_key: mail-delivery-checklist
 lang: de
 permalink: /de/2026/12/11/mail-delivery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Bei der Arbeit von zu Hause oder im Nebenjob kann es vorkommen, dass Sie Hinweise per E-Mail an Leser oder Kunden versenden. Vor der Nutzung eines E-Mail-Versands ist es wichtig, die Herkunft der Empfängerliste, die Art der Einwilligung und das Abmeldeverfahren zu prüfen. Für die Planung Ihrer Inhalte lesen Sie auch den Artikel zum Vorgehen beim Content-Marketing, und für die Aufzeichnung der Kundenkommunikation den Artikel zur Kundenbetreuung bei der Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

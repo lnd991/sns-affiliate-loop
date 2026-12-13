@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ইলেকট্রনিক অভিধান কেনার আগে যাচাই — শব্দের পরিসর ও রাখার জায়গার যাচাই
+title: "ইলেকট্রনিক অভিধান কেনার আগে যাচাই — শব্দের পরিসর ও রাখার জায়গার যাচাই"
 description: "ইলেকট্রনিক অভিধান কেনার আগে শব্দের পরিসর, রাখার জায়গা, চার্জ দেওয়ার পদ্ধতি, অক্ষরের আকার, কভারের ব্যবহার ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: learn
 translation_key: electronic-dictionary-checklist
 lang: bn
 permalink: /bn/2026/12/11/electronic-dictionary-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 শেখা বা কাজের জন্য শব্দ খুঁজতে দেখার সময় ইলেকট্রনিক অভিধান কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে শব্দের পরিসর ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। শেখার ধারা নিয়ে বাড়ি থেকে কাজ ও সাইড কাজে শেখার অভ্যাস, আর রাখার পরিবেশ গোছাতে [বুক স্ট্যান্ড কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/) দেখতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

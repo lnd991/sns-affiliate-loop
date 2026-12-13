@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6優先の環境でWireGuard経由のIPv4 DNSを使う前の確認
-description: IPv6が優先される端末で、WireGuardのトンネル内にあるIPv4のDNSを使うときに、優先順位・DNSの指定場所・漏えい・名前解決・戻し方を順に確かめる手順を整理します。
+title: "IPv6優先の環境でWireGuard経由のIPv4 DNSを使う前の確認"
+description: "IPv6が優先される端末で、WireGuardのトンネル内にあるIPv4のDNSを使うときに、優先順位・DNSの指定場所・漏えい・名前解決・戻し方を順に確かめる手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1179.svg
 translation_key: router-ipv6-wireguard-ipv4-dns-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 IPv6が使える回線では、端末は名前解決の結果やDNSサーバーの選択でIPv6を優先しがちです。そこへWireGuardで接続し、トンネル内のIPv4 DNSを使おうとすると、設定したはずのDNSではなく、ルーターのお知らせ（RA）で配られたIPv6のDNSに問い合わせが流れることがあります。DNS全般の切り替え手順は[WireGuard接続時のDNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-checklist/)、ルーター側の値の見直しは[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)にまとめています。ここではIPv6とIPv4が混在する環境に絞って、作業前後で見る項目を整理します。
 

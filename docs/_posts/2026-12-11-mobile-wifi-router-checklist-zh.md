@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 移动Wi-Fi路由器引入前确认 — 合同内容与使用场所
-description: 在引入移动Wi-Fi路由器之前，请确认合同内容、使用场所、要连接的设备、充电方法、放置位置和收费条件。
+title: "移动Wi-Fi路由器引入前确认 — 合同内容与使用场所"
+description: "在引入移动Wi-Fi路由器之前，请确认合同内容、使用场所、要连接的设备、充电方法、放置位置和收费条件。"
 category: network
 translation_key: mobile-wifi-router-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/mobile-wifi-router-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在外出或移动中需要互联网连接时，有时会考虑引入移动Wi-Fi路由器。在选择之前，确认合同内容和使用场所很重要。关于便携设备的充电，请参考移动电源引入前确认；关于带屏幕设备的确认，请参考[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)。本中文版不包含日文版的联盟广告链接。
 

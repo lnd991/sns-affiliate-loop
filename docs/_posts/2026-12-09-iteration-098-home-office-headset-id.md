@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Memilih headset untuk kerja dari rumah — menata suara rapat online
-description: Cara memilih headset dan hal-hal yang perlu diperiksa pada pengaturan agar suara mudah didengar dalam rapat online saat bekerja dari rumah.
+title: "Memilih headset untuk kerja dari rumah — menata suara rapat online"
+description: "Cara memilih headset dan hal-hal yang perlu diperiksa pada pengaturan agar suara mudah didengar dalam rapat online saat bekerja dari rumah."
 category: device
 translation_key: iteration-098-home-office-headset
 lang: id
 permalink: /id/2026/12/09/iteration-098-home-office-headset/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Dalam rapat online saat bekerja dari rumah, seberapa mudah suara Anda didengar memengaruhi cara pesan tersampaikan. Suara latar khas rumah, seperti suara AC, suara lalu lintas, dan suara percakapan keluarga, juga sebaiknya dihindari. Di sini, kami merangkum cara memilih headset dan hal-hal yang perlu diperiksa sebelum rapat. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

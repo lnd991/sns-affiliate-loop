@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买直尺前确认 — 测量对象与摆放位置
-description: 在购买直尺之前，整理通过产品说明确认测量对象范围、摆放位置、使用方法、尺寸、保管方式和价格条款的步骤。
+title: "购买直尺前确认 — 测量对象与摆放位置"
+description: "在购买直尺之前，整理通过产品说明确认测量对象范围、摆放位置、使用方法、尺寸、保管方式和价格条款的步骤。"
 category: desk
 translation_key: ruler-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ruler-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 测量物品时，可能会考虑购买直尺。在选择之前，重要的是先确认测量对象的范围和摆放位置。相关的确认可参考[裁纸机购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)和[笔记本购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本中文版不包含日文版的联盟广告链接。
 

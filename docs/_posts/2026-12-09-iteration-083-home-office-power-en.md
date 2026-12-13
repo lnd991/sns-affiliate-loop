@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Home-office power and outlets — wiring and equipment choices for working safely
+title: "Home-office power and outlets — wiring and equipment choices for working safely"
 description: "How to choose power and outlets for a PC, monitor, and peripherals for home-office work, and key points for safe wiring, to prevent fire risks and equipment trouble."
 category: network
 translation_key: iteration-083-home-office-power
 lang: en
 permalink: /en/2026/12/09/iteration-083-home-office-power/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 This article sets out how to choose power and outlets for a PC, monitor, printer, and other peripherals used for home-office work, and key points for safe wiring. Connecting equipment that exceeds the capacity of a household outlet creates a risk of overheating and fire. Here are the basics of electrical safety and how to choose wiring equipment suited to a home office. This English edition does not carry the Japanese edition's affiliate link.
 

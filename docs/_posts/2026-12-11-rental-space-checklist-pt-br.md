@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de usar um espaço para aluguel — como escolher o local para pequenas reuniões
+title: "Confirmação antes de usar um espaço para aluguel — como escolher o local para pequenas reuniões"
 description: "Antes de usar um espaço para aluguel, confirme o número de pessoas, o horário de uso, os equipamentos, as condições de preço e o tratamento de cancelamento, organizando o procedimento para escolher o local de uma pequena reunião."
 category: business
 translation_key: rental-space-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/rental-space-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Em alguns casos, usa-se um espaço para aluguel como local para pequenas reuniões ou encontros. Se você confirmar antes da reserva o número de pessoas, o horário de uso e os equipamentos, a preparação do dia fica mais fácil. Para o uso de salas de reunião, consulte também a confirmação antes de usar escritório de aluguel e sala de reunião para aluguel; para a preparação em torno do endereço, consulte também a confirmação antes de usar escritório virtual. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

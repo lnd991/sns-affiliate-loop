@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv4 over IPv6方式の違いを確認するチェックリスト
-description: 光回線のIPv6接続で使われる方式（IPoE、MAP-E、DS-Liteなど）の違いと、利用中のプロバイダでの対応、ルーター設定、IPv4サイトの表示、切り替え時の注意を整理します。
+title: "IPv4 over IPv6方式の違いを確認するチェックリスト"
+description: "光回線のIPv6接続で使われる方式（IPoE、MAP-E、DS-Liteなど）の違いと、利用中のプロバイダでの対応、ルーター設定、IPv4サイトの表示、切り替え時の注意を整理します。"
 category: network
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1231.svg
 translation_key: ipv4-over-ipv6-method-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 IPv6でつなぐ方式は1つではありません。方式によって、IPv4のサイトが使えるか、設定が自動か手動か、使える機器が変わります。
 

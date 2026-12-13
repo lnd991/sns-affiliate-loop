@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 自宅ネットワークの定期保守の前確認
-description: 自宅Wi-Fiの定期保守を始める前に、ファームウェア更新、設定のバックアップ、速度の記録、接続機器の確認、ケーブルの点検、作業の間隔の決め方を順に整理します。
+title: "自宅ネットワークの定期保守の前確認"
+description: "自宅Wi-Fiの定期保守を始める前に、ファームウェア更新、設定のバックアップ、速度の記録、接続機器の確認、ケーブルの点検、作業の間隔の決め方を順に整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-897.svg
 translation_key: home-network-maintenance-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在宅ワーク中に回線が不安定になると、会議や作業がその場で止まってしまいます。自宅のネットワークは、不具合が起きてから直すよりも、定期的に見ておくほうが結果的に手間が少なく済みます。ただし、確認のつもりで設定画面を開いたまま、元の値を控えずに触ってしまうと、戻せなくて困ることがあります。作業を始める前に、[自宅ネットワーク機器の棚卸し前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-device-inventory-checklist/)で機器を洗い出し、[ルーターのファームウェア更新前チェックリスト](/sns-affiliate-loop/2026/12/12/router-firmware-update-checklist/)と[ルーター設定のバックアップ前チェックリスト](/sns-affiliate-loop/2026/12/12/router-backup-config-checklist/)で、何を控えてから触るかを決めておきましょう。
 

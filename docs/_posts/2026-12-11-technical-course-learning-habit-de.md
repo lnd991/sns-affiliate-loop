@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Technische Kurse von zu Hause lernen – Ablauf und Prüfpunkte für den Fernkurs
+title: "Technische Kurse von zu Hause lernen – Ablauf und Prüfpunkte für den Fernkurs"
 description: "Wir fassen die Schritte zusammen, mit denen Sie beim Lernen in technischen Kursen und Fernkursen zwischen der Arbeit von zu Hause Lernzeit, Material, Fragemöglichkeit und Lernprotokoll prüfen."
 category: learn
 translation_key: technical-course-learning-habit
 lang: de
 permalink: /de/2026/12/11/technical-course-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Wenn Sie zwischen der Arbeit von zu Hause in technischen Kursen oder Fernkursen lernen, stockt es weniger leicht, wenn Sie Kurszeit und Umgang mit dem Lernmaterial vorab prüfen. Hier fassen wir die Punkte vor dem Kurs zusammen und wie Sie beim Dranbleiben ein Protokoll führen. Zur Einteilung der Lernzeit lesen Sie auch den Lernplan für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

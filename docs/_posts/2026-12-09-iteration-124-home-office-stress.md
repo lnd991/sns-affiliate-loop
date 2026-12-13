@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのストレス管理 — 心身の健康を保つ過ごし方
-description: 在宅ワークでストレスをためないための、休息・運動・人とのつながりの取り方を整理します。
+title: "在宅ワークのストレス管理 — 心身の健康を保つ過ごし方"
+description: "在宅ワークでストレスをためないための、休息・運動・人とのつながりの取り方を整理します。"
 category: desk
 translation_key: iteration-124-home-office-stress
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: BSP Design まるなげHP
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 
 在宅ワーク・副業における在宅作業は、オフィスと比べてストレス要因が異なる場合があります。長時間の画面作業、孤独感、過度な責任感、環境要因などから、ストレスや心身の不調を防ぐための管理とウェルネス向上が必要です。
 

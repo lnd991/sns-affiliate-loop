@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 英語リスニング習慣の始め方の導入前確認
-description: 英語リスニングを習慣にする前に、目標、教材、練習時間、字幕の扱い、聞き直し、継続の6項目を確認する手順を整理します。
+title: "英語リスニング習慣の始め方の導入前確認"
+description: "英語リスニングを習慣にする前に、目標、教材、練習時間、字幕の扱い、聞き直し、継続の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-599.svg
 translation_key: english-listening-habit-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 英語の音声は、聞き流すだけでも耳には入りますが、何が聞き取れるようになりたいのかを決めずに始めると、教材を次々に変えてしまい、上達を確かめにくくなります。声に出して練習する方法は[英語シャドーイングの導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、人と話す機会を増やすなら[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、学習全体の計画は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。
 

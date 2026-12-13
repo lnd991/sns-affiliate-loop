@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスクの書類スタンドの導入前確認
-description: 書類スタンドをデスクに置く前に、角度・サイズ・耐荷重・滑り止め・置き場所・料金の6点を、使う書類と作業姿勢に合わせて確かめる手順を整理します。
+title: "デスクの書類スタンドの導入前確認"
+description: "書類スタンドをデスクに置く前に、角度・サイズ・耐荷重・滑り止め・置き場所・料金の6点を、使う書類と作業姿勢に合わせて確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-707.svg
 translation_key: desk-document-stand-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 紙の資料を見ながらパソコンで入力するとき、書類を平置きのままにしていると、目線が下がって首が前に出やすくなります。書類スタンドは、資料を立てて視線に近づける道具ですが、角度や大きさが合わないと、文字が読みにくかったり、机の上がかえって狭くなったりします。買う前に、よく使う書類のサイズと枚数、置きたい場所を書き出しておきます。書類の整理は[書類フォルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-file-holder-checklist/)、本の立て方の参考には[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-bookstand-checklist/)、小物を含めた机の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
 

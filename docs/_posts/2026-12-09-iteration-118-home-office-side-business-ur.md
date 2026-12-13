@@ -1,25 +1,14 @@
 ---
 layout: post
-title: گھر سے سائیڈ بزنس شروع کرنا — کاروبار کی تیاری اور پہلا قدم
-description: گھر سے سائیڈ بزنس شروع کرتے وقت مقصد کی وضاحت، اندراج و اعلان، کام کے انتخاب اور طریقہ کار کو ترتیب دینا۔ مرکزی کام کے ساتھ وقت کی تقسیم کا طریقہ بھی بتایا گیا ہے۔
+title: "گھر سے سائیڈ بزنس شروع کرنا — کاروبار کی تیاری اور پہلا قدم"
+description: "گھر سے سائیڈ بزنس شروع کرتے وقت مقصد کی وضاحت، اندراج و اعلان، کام کے انتخاب اور طریقہ کار کو ترتیب دینا۔ مرکزی کام کے ساتھ وقت کی تقسیم کا طریقہ بھی بتایا گیا ہے۔"
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: ur
 permalink: /ur/2026/12/09/iteration-118-home-office-side-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 بہت سے لوگ گھر سے کام یا سائیڈ بزنس سے آمدنی حاصل کرتے ہیں، لیکن نیا سائیڈ بزنس شروع کرتے وقت تیاری اور ماحول کی تشکیل اہم ہے۔ گھر سے سائیڈ بزنس شروع کرنے کے پہلے قدم اور کاروبار کی تیاری کی بنیادی باتیں پیش کی جاتی ہیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的工作与生活平衡 — 区分工作和家庭时间
-description: 在居家办公中建立工作与私人生活的界限，并确保与家人共度的时间，整理区分的方法。
+title: "居家办公的工作与生活平衡 — 区分工作和家庭时间"
+description: "在居家办公中建立工作与私人生活的界限，并确保与家人共度的时间，整理区分的方法。"
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 随着居家办公的普及，工作与私人生活的界限容易变得模糊。不仅要把桌子固定为工作场所，还要整顿与家人相处的方式和时间的使用方法，在保持工作专注力的同时，构建与家人关系也良好的环境。本中文版不包含日文版的联盟广告链接。
 

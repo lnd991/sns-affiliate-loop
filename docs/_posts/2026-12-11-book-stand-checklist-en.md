@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Book stand before you buy — checking your documents and angle
+title: "Book stand before you buy — checking your documents and angle"
 description: "How to check the size of the documents you will place, placement, angle adjustment, stability, and pricing terms before buying a book stand."
 category: desk
 translation_key: book-stand-checklist
 lang: en
 permalink: /en/2026/12/11/book-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When working with a book or documents open, you may consider adding a book stand. Before choosing one, check the size of the documents you will place and where it will go on your desk. For placement around the screen, see the smartphone stand checklist, and for how to proceed with learning, see the article on learning habits for home office work and side jobs. This English edition does not carry the Japanese edition's affiliate link.
 

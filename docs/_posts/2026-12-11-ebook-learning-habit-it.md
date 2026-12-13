@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Continuare a imparare con gli e-book — lettura e appunti nel lavoro da casa
+title: "Continuare a imparare con gli e-book — lettura e appunti nel lavoro da casa"
 description: "Riassumiamo come scegliere i libri, annotare e verificare le condizioni della prova gratuita quando si impara con gli e-book nelle pause del lavoro da casa."
 category: learn
 translation_key: ebook-learning-habit
 lang: it
 permalink: /it/2026/12/11/ebook-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Nelle pause del lavoro da casa, gli e-book sono comodi per imparare. Tuttavia, se ci si limita a leggere è difficile che resti in memoria, e il tempo passa senza lasciare traccia. Qui riassumiamo come scegliere i libri e come annotare, così che l'apprendimento resti utile anche nel lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

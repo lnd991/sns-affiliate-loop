@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Apprendimento di corsi tecnici da casa — procedura e punti da verificare per continuare un corso per corrispondenza
+title: "Apprendimento di corsi tecnici da casa — procedura e punti da verificare per continuare un corso per corrispondenza"
 description: "Riassumiamo la procedura per verificare durata del corso, materiali, modalità di domande e registrazioni quando si studia un corso tecnico o per corrispondenza tra un impegno e l'altro del lavoro da casa."
 category: learn
 translation_key: technical-course-learning-habit
 lang: it
 permalink: /it/2026/12/11/technical-course-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando si studia con corsi tecnici o per corrispondenza tra un impegno e l'altro del lavoro da casa, verificare in anticipo la durata del corso e come procedere con i materiali aiuta a non fermarsi a metà. Qui riassumiamo i punti da verificare prima di iniziare e il metodo per registrare i progressi mentre si continua. Per organizzare il tempo di studio consulta anche il piano di apprendimento per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

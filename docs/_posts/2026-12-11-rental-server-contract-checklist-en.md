@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Rental server for a side-business website — steps to check before signing up
+title: "Rental server for a side-business website — steps to check before signing up"
 description: "How to check the purpose, contract period, renewal terms, domain integration, and support scope before signing up for a rental server for a side-business website."
 category: business
 translation_key: rental-server-contract-checklist
 lang: en
 permalink: /en/2026/12/11/rental-server-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 When opening a side-business website, check the contract terms for the rental server where it will be hosted, together with obtaining a domain. For points to check for the website itself, see what to check before opening a website for a side business; for the steps to obtain a domain, see obtaining a domain for a side-business website. This English edition does not carry the Japanese edition's affiliate link.
 

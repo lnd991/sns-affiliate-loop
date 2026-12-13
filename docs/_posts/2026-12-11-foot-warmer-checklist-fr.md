@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Chauffe-pieds avant l'achat — vérifiez l'emplacement et l'alimentation électrique
+title: "Chauffe-pieds avant l'achat — vérifiez l'emplacement et l'alimentation électrique"
 description: "Avant d'acheter un chauffe-pieds, vérifiez l'emplacement, l'alimentation électrique, les indications sur la durée d'utilisation, la disposition du câble et les conditions de prix."
 category: desk
 translation_key: foot-warmer-checklist
 lang: fr
 permalink: /fr/2026/12/11/foot-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Lorsque vous travaillez à votre bureau pendant la saison froide, vous pouvez envisager d'installer un chauffe-pieds. Avant de choisir, il est important de vérifier l'emplacement et l'alimentation électrique. Pour la façon de placer les pieds, consultez aussi la vérification avant l'achat d'un repose-pieds, et pour les appareils autour du bureau, la vérification avant l'achat d'un humidificateur de bureau. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

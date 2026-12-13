@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 便携式电源导入前确认 — 充电设备与存放位置确认
-description: 在导入便携式电源之前，请确认充电设备、存放位置、充电方法、线缆走线、保管方法和价格条款，并整理确认步骤。
+title: "便携式电源导入前确认 — 充电设备与存放位置确认"
+description: "在导入便携式电源之前，请确认充电设备、存放位置、充电方法、线缆走线、保管方法和价格条款，并整理确认步骤。"
 category: device
 translation_key: portable-power-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/portable-power-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在停电时或外出时需要为设备充电的情况下，可以考虑导入便携式电源。在选择之前，请确认要充电的设备和存放位置。关于电源周边的整理方法，请参考居家办公的电源与插座；关于便携式选项，请参考移动电源导入前确认。本中文版不包含日文版的联盟广告链接。
 

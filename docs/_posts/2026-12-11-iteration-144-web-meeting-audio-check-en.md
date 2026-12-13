@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Web meeting audio check — steps to isolate why speech is hard to hear
+title: "Web meeting audio check — steps to isolate why speech is hard to hear"
 description: "When voices are hard to hear in a web meeting, a step-by-step check to isolate the cause, starting with your microphone, then room sound, your connection, and app settings."
 category: device
 translation_key: iteration-144-web-meeting-audio-check
 lang: en
 permalink: /en/2026/12/11/iteration-144-web-meeting-audio-check/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When you find voices hard to hear in a web meeting, the cause may lie in your own audio environment, or it may be on the other side or in the connection. Before replacing equipment at random, it helps to split the possible causes into four and check them in order, so you can see what actually needs fixing. Here, we organize the isolation steps you can use before and during a meeting. This English edition does not carry the Japanese edition's affiliate link.
 

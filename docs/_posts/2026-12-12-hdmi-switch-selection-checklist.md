@@ -1,18 +1,15 @@
 ---
 layout: post
-title: HDMI切替器の選び方の導入前確認 — 入力端子数・対応解像度・HDR・給電・自動切替・料金
-description: HDMI切替器を導入する前に、入力端子数、対応解像度、HDR、給電、自動切替、料金の6項目を、モニターと接続機器の仕様と突き合わせる手順を整理します。
+title: "HDMI切替器の選び方の導入前確認 — 入力端子数・対応解像度・HDR・給電・自動切替・料金"
+description: "HDMI切替器を導入する前に、入力端子数、対応解像度、HDR、給電、自動切替、料金の6項目を、モニターと接続機器の仕様と突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-773.svg
 translation_key: hdmi-switch-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 在宅ワークで会社のPCと個人のPC、ゲーム機などを1台のモニターに集めると、ケーブルを抜き差しする手間がなくなります。HDMI切替器は複数の機器の映像を1つの画面にまとめる機器ですが、端子の数だけで選ぶと、4Kの画面が出ない、HDRにならない、給電が足りない、自動切替が意図せず働くといった食い違いが起きます。まず、モニター側の端子は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブル自体は[HDMIケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-cable-selection-checklist/)で確かめ、キーボードとマウスも共有するなら[USB切替器の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-switch-selection-checklist/)を合わせて読んでください。
 

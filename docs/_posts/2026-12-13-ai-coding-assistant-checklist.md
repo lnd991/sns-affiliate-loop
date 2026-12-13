@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでコード・Webページを直すチェックリスト
-description: エンジニアでない人がAIにコードやホームページの修正を頼むときに、目的、バックアップ、機密情報、指示の出し方、生成コードの確認、テスト、セキュリティ、本番反映、記録を整理します。
+title: "AIでコード・Webページを直すチェックリスト"
+description: "エンジニアでない人がAIにコードやホームページの修正を頼むときに、目的、バックアップ、機密情報、指示の出し方、生成コードの確認、テスト、セキュリティ、本番反映、記録を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1347.svg
 translation_key: ai-coding-assistant-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 AIは、小さなサイトの修正やエラーの原因の説明に役立ちます。ただし、生成されたコードをそのまま公開すると、表示の崩れやセキュリティの問題が起きることがあります。修正の前後で確認してください。

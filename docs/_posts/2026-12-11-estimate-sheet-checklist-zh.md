@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 报价单的前期确认 — 要写的项目与有效期的确认
-description: 在整理报价单格式之前，确认要写的项目范围、金额明细、有效期、收件方、寄送方式和费用条件，整理这一流程。
+title: "报价单的前期确认 — 要写的项目与有效期的确认"
+description: "在整理报价单格式之前，确认要写的项目范围、金额明细、有效期、收件方、寄送方式和费用条件，整理这一流程。"
 category: business
 translation_key: estimate-sheet-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/estimate-sheet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 报价单是用一张纸传达每个品目的明细与金额、收件方以及有效期的文书。事先决定要写的项目，就能减少明细遗漏和忘记写期限的情况。有效期要事先决定好，是从开具日起按天数写，还是直接写截止日期。关于金额的表示方法，也可参考“发票与发票制度”；关于收到的文书整理，也可参考“收据文件的前期确认”。本中文版不包含日文版的联盟广告链接。
 

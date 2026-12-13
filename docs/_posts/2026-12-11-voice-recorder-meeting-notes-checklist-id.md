@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Catatan dan rekaman rapat daring — langkah pemeriksaan sebelum memakai perekam suara
+title: "Catatan dan rekaman rapat daring — langkah pemeriksaan sebelum memakai perekam suara"
 description: "Langkah memeriksa sebelum merekam, tempat penyimpanan, dan cara memeriksa hasil transkripsi saat memakai perekam suara untuk catatan rapat daring."
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: id
 permalink: /id/2026/12/11/voice-recorder-meeting-notes-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Saat mencatat isi rapat daring, menentukan lebih dulu cara mencatat dan cara menangani rekaman akan memudahkan pemeriksaan isi nanti. Untuk prosedur pemeriksaan audio, lihat juga "Pemeriksaan audio rapat daring". Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

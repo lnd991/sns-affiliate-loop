@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant achat d'un taille-crayon — crayons à tailler et emplacement
+title: "Vérification avant achat d'un taille-crayon — crayons à tailler et emplacement"
 description: "Avant d'acheter un taille-crayon : crayons à tailler, emplacement, méthode de taille, gestion des copeaux, rangement de la lame et conditions tarifaires."
 category: learn
 translation_key: pencil-sharpener-checklist
 lang: fr
 permalink: /fr/2026/12/11/pencil-sharpener-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si vous taillez souvent des crayons, vérifier avant de choisir les crayons à tailler et l'emplacement facilite le travail. Pour la manipulation de la mine et du corps du crayon, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour l'outil qui efface les erreurs, la [vérification avant achat d'une gomme](/sns-affiliate-loop/fr/2026/12/11/eraser-checklist/). Regardez également si l'emplacement est un endroit où les copeaux tombent facilement. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

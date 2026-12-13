@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买平板电脑保护套前确认 — 适配尺寸与放入方式确认
-description: 在购买平板电脑保护套之前，请确认适配的平板电脑尺寸、放入方式、放置位置、盖子的开合方式、取出方法和价格条款。
+title: "购买平板电脑保护套前确认 — 适配尺寸与放入方式确认"
+description: "在购买平板电脑保护套之前，请确认适配的平板电脑尺寸、放入方式、放置位置、盖子的开合方式、取出方法和价格条款。"
 category: device
 translation_key: tablet-case-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/tablet-case-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-245.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 如果需要将平板电脑放入保护套中保管，可以考虑购买平板电脑保护套。在选择之前，请确认适配的平板电脑尺寸和放入方式。关于平板电脑的选择，请参考[平板电脑购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)，关于放置方式的确认，请参考平板电脑支架购买前确认。本中文版不包含日文版的联盟广告链接。
 

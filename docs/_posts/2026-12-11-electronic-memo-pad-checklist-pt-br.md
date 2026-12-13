@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar o bloco de notas eletrônico — confirme onde escrever e como apagar
+title: "Antes de comprar o bloco de notas eletrônico — confirme onde escrever e como apagar"
 description: "Passos para confirmar a área de escrita, a forma de apagar, o local de colocação, o tamanho, o uso da bateria e as condições de preço antes de comprar um bloco de notas eletrônico."
 category: desk
 translation_key: electronic-memo-pad-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/electronic-memo-pad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao considerar a introdução de um bloco de notas eletrônico, é importante confirmar antes de escolher onde você vai escrever e como apagar. Para escrever na mesa, consulte também a verificação antes de introduzir o quadro branco de mesa; para trabalhar em telas grandes, consulte também a verificação antes de introduzir o tablet. Confirmar também o local de colocação e o tamanho facilita a escolha. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Smartphone-Stativ vor der Anschaffung prüfen – Aufstellung und Höhe klären
+title: "Smartphone-Stativ vor der Anschaffung prüfen – Aufstellung und Höhe klären"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Smartphone-Stativs den Aufstellort, die Höhen- und Winkeleinstellung, die Stabilität, die Kabelführung des Ladekabels und die Preisbedingungen prüfen."
 category: device
 translation_key: smartphone-tripod-checklist
 lang: de
 permalink: /de/2026/12/11/smartphone-tripod-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Für Aufnahmen und Videoaufzeichnungen kann die Anschaffung eines Smartphone-Stativs infrage kommen. Vor der Auswahl ist es wichtig, die Aufstellung und die Höheneinstellung zu prüfen. Zur Aufstellung auf dem Schreibtisch lesen Sie auch die [Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/), und zur Aufnahmeumgebung den Artikel über die Webcam für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

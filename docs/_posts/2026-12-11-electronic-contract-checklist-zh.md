@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 电子合同的使用前确认 — 合同业务的推进方式与确认项目
-description: 在使用电子合同之前，整理要确认的项目：对方的合意、确认方法、文书的保管、变更和解约的手续。
+title: "电子合同的使用前确认 — 合同业务的推进方式与确认项目"
+description: "在使用电子合同之前，整理要确认的项目：对方的合意、确认方法、文书的保管、变更和解约的手续。"
 category: business
 translation_key: electronic-contract-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/electronic-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 远程工作中与客户推进业务，会产生寄送和互交合同书的手续。使用电子合同时，在缔结前确认与对方的合意内容、本人确认的方法以及缔结后的保管方法也很重要。客户应对的推进方式请参考“远程工作的客户应对”，账单相关的整理请参考“自由职业者的费用计入与开票手续”。本中文版不包含日文版的联盟广告链接。
 

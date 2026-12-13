@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 仕事用と個人用でブラウザを分ける
-description: 仕事と個人のブラウザを同じにすると、アカウントの取り違えや通知・拡張機能・同期の混線が起きます。Chrome・Edge・Firefoxのプロファイル作成、同期とパスワードのルール、ブックマーク整理、削除前のバックアップを整理します。
+title: "仕事用と個人用でブラウザを分ける"
+description: "仕事と個人のブラウザを同じにすると、アカウントの取り違えや通知・拡張機能・同期の混線が起きます。Chrome・Edge・Firefoxのプロファイル作成、同期とパスワードのルール、ブックマーク整理、削除前のバックアップを整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-841.svg
 translation_key: browser-profile-separation
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在宅の仕事と私用を同じブラウザで使うと、ログインの取り違えや拡張機能・同期の混線が起きます。プロファイルを分けると、ブックマーク・履歴・パスワードを用途別に保てます。
 

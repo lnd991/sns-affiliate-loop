@@ -6,20 +6,9 @@ category: learn
 translation_key: eraser-checklist
 lang: es
 permalink: /es/2026/12/11/eraser-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Al corregir letras o líneas, puede plantearse comprar una goma de borrar. Antes de elegirla, es importante comprobar el rango de lo que se va a corregir y el lugar donde guardarla. Para las comprobaciones relacionadas, consulte también Antes de comprar un cuaderno y Antes de comprar un subrayador. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

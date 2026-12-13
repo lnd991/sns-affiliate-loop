@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フェインマン式学習を始める前の確認事項
-description: フェインマン式学習を始める前に、教える相手の設定、簡単な言葉への言い換え、穴の見つけ方、調べ直す戻り方、記録と続け方を順に確認する手順をまとめました。
+title: "フェインマン式学習を始める前の確認事項"
+description: "フェインマン式学習を始める前に、教える相手の設定、簡単な言葉への言い換え、穴の見つけ方、調べ直す戻り方、記録と続け方を順に確認する手順をまとめました。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-813.svg
 translation_key: learning-feynman-technique-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 フェインマン式学習は、覚えたいテーマを「人に教えるつもりで説明する」ことで理解を確かめる方法です。説明しようとすると、言葉に詰まる箇所や、曖昧なまま覚えていた部分が表に出るので、読み返すだけより穴に気づきやすくなります。始める前に、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で説明の基本の形を押さえ、人に説明を聞いてもらう場合は[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)で依頼の仕方を整えておくと、もらえる指摘が具体的になります。
 

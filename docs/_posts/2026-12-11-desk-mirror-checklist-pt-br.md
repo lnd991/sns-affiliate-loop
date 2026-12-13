@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir o espelho de mesa — confirme o local e o tamanho
+title: "Antes de introduzir o espelho de mesa — confirme o local e o tamanho"
 description: "Passos para confirmar local de instalação, tamanho, ajuste de ângulo, estabilidade e condições de preço antes de introduzir o espelho de mesa."
 category: desk
 translation_key: desk-mirror-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-mirror-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao verificar a aparência antes de uma chamada, você pode considerar a introdução de um espelho de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para a verificação ao redor da câmera, veja também o guia de webcam para trabalho em casa; para a organização sobre a mesa, veja também o guia de organização de mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

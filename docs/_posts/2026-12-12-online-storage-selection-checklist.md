@@ -1,18 +1,15 @@
 ---
 layout: post
-title: オンラインストレージの選び方の導入前確認
-description: オンラインストレージを選ぶ前に、容量・共有・同期の仕組み・セキュリティ・オフライン利用・料金の6点を確認する手順を整理します。
+title: "オンラインストレージの選び方の導入前確認"
+description: "オンラインストレージを選ぶ前に、容量・共有・同期の仕組み・セキュリティ・オフライン利用・料金の6点を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-592.svg
 translation_key: online-storage-selection-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: XServerドライブ
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "XServerドライブ"
 ---
-
 
 在宅ワークでは、資料の受け渡しや端末間の移動でオンラインストレージを使う場面が増えます。容量や料金だけを見て契約すると、共有の権限設定が合わなかったり、圏外でファイルを開けなかったりして、あとから運用を変えることになります。まずは何を保存し、誰と共有し、どの端末で開くのかを書き出してから候補を絞り込みます。共有範囲の設定は[クラウドストレージの共有前の確認](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)、バックアップ先の考え方は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)、写真の保存先は[スマホ写真の整理の導入前確認](/sns-affiliate-loop/2026/12/12/photo-organizing-checklist/)も参考にしてください。
 

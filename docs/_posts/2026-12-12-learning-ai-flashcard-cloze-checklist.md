@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで穴埋めカードを作るときの確認項目
-description: AIに穴埋め（cloze）カードを作らせる前に、元の文を渡す、空所を1つに絞る、文脈を残す、答えが一意になるか確かめる、関連カードと重複させない、作った後に見直す、という六つの確認手順を整理します。
+title: "AIで穴埋めカードを作るときの確認項目"
+description: "AIに穴埋め（cloze）カードを作らせる前に、元の文を渡す、空所を1つに絞る、文脈を残す、答えが一意になるか確かめる、関連カードと重複させない、作った後に見直す、という六つの確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1352.svg
 translation_key: learning-ai-flashcard-cloze-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 AIは、渡した一文の一部を隠して穴埋めカードにする作業をすぐにこなします。ただし、出来上がった空所をそのまま覚えると、文脈を消しすぎて答えられないカードや、複数の語が入る曖昧なカードが混ざりやすくなります。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の基本を押さえ、[穴あき（fill-in-the-blank）フラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-fill-in-blank-checklist/)と見比べておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
 

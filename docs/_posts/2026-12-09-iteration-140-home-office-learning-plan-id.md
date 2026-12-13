@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Rencana belajar untuk kerja dari rumah — menyusun agar terus meningkatkan keterampilan
-description: Cara menyusun dan meninjau rencana belajar untuk mengembangkan keterampilan di sela-sela kerja dari rumah dan kerja sampingan.
+title: "Rencana belajar untuk kerja dari rumah — menyusun agar terus meningkatkan keterampilan"
+description: "Cara menyusun dan meninjau rencana belajar untuk mengembangkan keterampilan di sela-sela kerja dari rumah dan kerja sampingan."
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: id
 permalink: /id/2026/12/09/iteration-140-home-office-learning-plan/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Untuk menguasai keterampilan baru sambil menjalani kerja dari rumah atau kerja sampingan, dibutuhkan pengaturan waktu sekaligus cara agar tetap konsisten. Banyak orang sudah menetapkan tujuan belajar tetapi rencananya runtuh karena sibuk. Di sini diuraikan cara menyusun rencana belajar yang bisa berjalan tanpa memaksakan diri, serta cara mencatat dan meninjaunya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

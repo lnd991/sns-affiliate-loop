@@ -1,25 +1,14 @@
 ---
 layout: post
-title: La silla para trabajar desde casa — medidas de seguridad para el entorno de escritorio
+title: "La silla para trabajar desde casa — medidas de seguridad para el entorno de escritorio"
 description: "Cuando se trabaja desde casa durante períodos prolongados sentado, la elección y la configuración de la silla afectan a la salud. A partir de la Guía del Ministerio de Salud, Trabajo y Bienestar de Japón sobre el trabajo con equipos de información, se organiza cómo elegir y configurar la silla."
 category: desk
 translation_key: iteration-077-home-office-chair
 lang: es
 permalink: /es/2026/12/09/iteration-077-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Al trabajar desde casa, si se permanece sentado durante períodos prolongados aumenta el riesgo de dolor lumbar y de alteración de la postura. A diferencia de la oficina, no hay un responsable de la gestión de las instalaciones que la prepare, por lo que la propia persona usuaria debe elegir y configurar la silla. A partir de la Guía del Ministerio de Salud, Trabajo y Bienestar de Japón para la higiene laboral en el trabajo con equipos de información, se organizan la comprobación y la configuración de la silla. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

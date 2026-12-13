@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIでプレゼン練習をするときの確認チェックリスト
-description: AIにプレゼンの相手役を頼むときに、聴衆と目的の伝え方、時間の測り方、想定質問の出し方、詰まった箇所の指摘の頼み方、話し言葉の直し方、練習後の見直しを順に確認する手順を整理します。
+title: "AIでプレゼン練習をするときの確認チェックリスト"
+description: "AIにプレゼンの相手役を頼むときに、聴衆と目的の伝え方、時間の測り方、想定質問の出し方、詰まった箇所の指摘の頼み方、話し言葉の直し方、練習後の見直しを順に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1326.svg
 translation_key: learning-ai-presentation-practice-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 AIは、プレゼンの聞き手役や質問役を気軽に頼める相手です。ただし「プレゼンを添削して」とだけ頼むと、どの場面にも当てはまる感想が返り、自分の課題は残りません。先に[プレゼン準備のチェックリスト](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)で目的と聞き手を固め、[AIでプレゼン資料を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-presentation-slides-checklist/)で資料を整えておくと、練習で見るべき点が絞れます。話す速さや言いにくい言葉が気になる場合は[英語発音練習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)の録音して聞き返す考え方も参考になります。
 

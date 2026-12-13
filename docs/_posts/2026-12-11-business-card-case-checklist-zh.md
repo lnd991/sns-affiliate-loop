@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 名片夹导入前确认 — 装入的名片与保管位置
-description: 在导入名片夹之前，请确认可装入名片的范围、尺寸、保管位置、开合方法、取出方法和价格条款，并整理确认步骤。
+title: "名片夹导入前确认 — 装入的名片与保管位置"
+description: "在导入名片夹之前，请确认可装入名片的范围、尺寸、保管位置、开合方法、取出方法和价格条款，并整理确认步骤。"
 category: business
 translation_key: business-card-case-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-card-case-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在选择名片夹之前，请务必确认要装入的名片和保管位置。关于名片订购，请参考工作用名片订购步骤，关于文件保管，请参考文件盒导入前确认。本中文版不包含日文版的联盟广告链接。
 

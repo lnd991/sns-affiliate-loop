@@ -1,18 +1,15 @@
 ---
 layout: post
-title: Web会議の照明の整え方の導入前確認
-description: Web会議で顔が自然に映るように、光源の向きと色、逆光、背景、使う時間帯、費用を事前に確かめる手順を整理します。
+title: "Web会議の照明の整え方の導入前確認"
+description: "Web会議で顔が自然に映るように、光源の向きと色、逆光、背景、使う時間帯、費用を事前に確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-596.svg
 translation_key: web-meeting-lighting-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 Web会議では、話す内容と同じくらい、顔がどう映るかが見え方を左右します。照明を足す前に、窓の位置と部屋の明かりを確認し、カメラに映る範囲で何が明るく、何が暗いかを書き出すと、必要なものが絞れます。デスクまわりの色温度の考え方は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、カメラの置き場所は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、画面共有を伴う発表は[プレゼン準備の導入前確認](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)も参考にしてください。
 

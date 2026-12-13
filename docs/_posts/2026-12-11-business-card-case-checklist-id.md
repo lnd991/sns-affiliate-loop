@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai tempat kartu nama
+title: "Pemeriksaan sebelum memakai tempat kartu nama"
 description: "Langkah memeriksa cakupan kartu nama yang dimasukkan, ukuran, tempat penyimpanan, cara membuka dan menutup, cara mengeluarkan, dan ketentuan harga sebelum memakai tempat kartu nama."
 category: business
 translation_key: business-card-case-checklist
 lang: id
 permalink: /id/2026/12/11/business-card-case-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Sebelum memilih tempat kartu nama, penting untuk memeriksa kartu nama yang akan dimasukkan dan tempat penyimpanannya. Untuk pemesanan kartu nama, lihat juga panduan pemesanan kartu nama untuk keperluan kerja; untuk menyimpan dokumen, lihat juga panduan pemeriksaan sebelum memakai kotak dokumen. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

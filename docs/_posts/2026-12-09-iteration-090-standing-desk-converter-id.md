@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Konverter standing desk — bergantian antara duduk dan berdiri dengan nyaman
+title: "Konverter standing desk — bergantian antara duduk dan berdiri dengan nyaman"
 description: "Cara memilih konverter standing desk yang diletakkan di atas meja yang sudah ada, serta hal-hal yang perlu diperhatikan saat bergantian antara posisi duduk dan berdiri."
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: id
 permalink: /id/2026/12/09/iteration-090-standing-desk-converter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Konverter standing desk adalah alat yang diletakkan di atas meja yang sudah ada untuk mengubah ketinggiannya. Anda dapat bergantian antara posisi duduk dan berdiri tanpa membeli meja baru, tetapi tujuannya bukan berdiri terus-menerus dalam waktu lama. Di sini, kami merangkum cara memilih dan hal-hal yang perlu diperhatikan saat menggunakannya secara bergantian. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク用ゴミ箱の導入前確認 — 大きさと置き場所の確認
-description: デスク用ゴミ箱を導入する前に、大きさ、置き場所、ごみ袋の扱い、ふたの有無、料金条件を確認する手順を整理します。
+title: "デスク用ゴミ箱の導入前確認 — 大きさと置き場所の確認"
+description: "デスク用ゴミ箱を導入する前に、大きさ、置き場所、ごみ袋の扱い、ふたの有無、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: desk-trash-bin-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスク周りのごみをまとめる場合、デスク用ゴミ箱の導入を検討することがあります。選ぶ前に、大きさと置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、紙類の扱いは[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
 

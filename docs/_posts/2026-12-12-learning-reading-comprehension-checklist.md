@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 読解の学習を始める前の確認事項
-description: 読解の練習を始める前に、読む目的、精読と速読の使い分け、分からない語の扱い、要点のメモ、問題で確かめる方法、記録の6項目を確認する手順を整理します。
+title: "読解の学習を始める前の確認事項"
+description: "読解の練習を始める前に、読む目的、精読と速読の使い分け、分からない語の扱い、要点のメモ、問題で確かめる方法、記録の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-965.svg
 translation_key: learning-reading-comprehension-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 読解は、本をたくさん読むだけでは伸びにくい学習です。何のために読み、どこを正確に読み、何を残すのかを先に決めておくと、練習のたびに同じ迷いがなくなります。読む速さを上げたいときは[速読の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-speed-reading-checklist/)、読んだ内容を残す方法は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、ためたメモの整理は[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)で整理しています。この記事では、練習を始める前の6項目を確認します。
 

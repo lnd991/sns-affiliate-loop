@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sumber daya dan stopkontak saat kerja dari rumah — pengkabelan dan pemilihan perangkat agar tetap aman bekerja
+title: "Sumber daya dan stopkontak saat kerja dari rumah — pengkabelan dan pemilihan perangkat agar tetap aman bekerja"
 description: "Cara memilih sumber daya dan stopkontak untuk PC, monitor, dan periferal yang dipakai saat kerja dari rumah, serta poin pengkabelan yang aman. Berdasarkan pedoman keselamatan listrik dan praktik pengkabelan nyata, disajikan daftar periksa untuk mencegah risiko kebakaran dan gangguan perangkat."
 category: network
 translation_key: iteration-083-home-office-power
 lang: id
 permalink: /id/2026/12/09/iteration-083-home-office-power/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Berikut dirapikan cara memilih sumber daya dan stopkontak untuk PC, monitor, printer, dan periferal lain yang dipakai saat kerja dari rumah, serta poin pengkabelan yang aman. Menyambungkan perangkat yang melebihi kapasitas stopkontak rumah tangga berisiko panas berlebih dan kebakaran. Di sini disajikan dasar keselamatan listrik dan cara memilih perangkat pengkabelan yang cocok untuk kantor rumahan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

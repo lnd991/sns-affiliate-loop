@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIでフラッシュカードのデッキを作るときの確認項目
-description: AIにフラッシュカードのデッキを作らせる前に、分野の絞り方、カードの枚数、重複の除き方、難易度の揃え方、タグの付け方、最後の見直しの6点を確認する手順をまとめます。
+title: "AIでフラッシュカードのデッキを作るときの確認項目"
+description: "AIにフラッシュカードのデッキを作らせる前に、分野の絞り方、カードの枚数、重複の除き方、難易度の揃え方、タグの付け方、最後の見直しの6点を確認する手順をまとめます。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1297.svg
 translation_key: learning-ai-flashcard-deck-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 AIに「この教材からカードを作って」と頼むと、短時間でデッキの形になります。ただし、分野が広すぎたり、同じ内容のカードが混ざったりすると、復習の効率が落ちます。デッキの分け方は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)、1枚ずつの作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と合わせて確認しておくと、後から直す枚数が減ります。
 

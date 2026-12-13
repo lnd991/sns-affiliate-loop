@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Como seguir com o estudo para certificações — como escolher o alvo de estudo e itens a confirmar
+title: "Como seguir com o estudo para certificações — como escolher o alvo de estudo e itens a confirmar"
 description: "Ao começar o estudo para uma certificação, organizo os itens a confirmar: como escolher o alvo de estudo, o tempo de estudo semanal, a confirmação do material, as condições de preço e o procedimento de cancelamento."
 category: learn
 translation_key: qualification-learning-habit
 lang: pt-BR
 permalink: /pt-br/2026/12/11/qualification-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao buscar uma certificação, é importante decidir primeiro qual certificação será o alvo e como reservar tempo para continuar estudando. Antes de se inscrever, confirme o alvo de estudo, as condições de preço e o procedimento de cancelamento. Para cursos técnicos, consulte também o [estudo de cursos técnicos em casa](/sns-affiliate-loop/pt-br/2026/12/11/technical-course-learning-habit/); para montar o plano de estudo, consulte também o plano de estudo para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

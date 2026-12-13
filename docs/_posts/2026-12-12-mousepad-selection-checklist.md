@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マウスパッドの選び方の導入前確認
-description: マウスパッドを買う前に、置く場所のサイズ、滑りの硬さ、素材、端の処理、裏面の滑り止め、料金の6項目を自分の使い方と照らして確かめる手順を整理します。
+title: "マウスパッドの選び方の導入前確認"
+description: "マウスパッドを買う前に、置く場所のサイズ、滑りの硬さ、素材、端の処理、裏面の滑り止め、料金の6項目を自分の使い方と照らして確かめる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-700.svg
 translation_key: mousepad-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 在宅ワークでマウスを長く動かすなら、マウス本体だけでなく、その下に敷くマウスパッドも作業のしやすさに関わります。机と手元の環境をまとめて考えるために、[マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)、[マウス用リストレストの導入前確認](/sns-affiliate-loop/2026/12/12/wrist-rest-mouse-checklist/)、[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)もあわせて読むと、机の上で手を使う範囲を決めやすくなります。
 

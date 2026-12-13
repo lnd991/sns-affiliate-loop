@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sicurezza informatica nel lavoro da casa — le misure minime da adottare
+title: "Sicurezza informatica nel lavoro da casa — le misure minime da adottare"
 description: "Quando si lavora da casa si usano dispositivi e reti domestiche per le attività professionali, perciò è necessario verificare le misure di sicurezza informatica. Riassumiamo le misure minime indicate dal sito sulla cybersecurity per i cittadini del Ministero giapponese degli affari interni e delle comunicazioni."
 category: network
 translation_key: iteration-075-home-office-security
 lang: it
 permalink: /it/2026/12/09/iteration-075-home-office-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando si lavora da casa, si usano PC, smartphone e il Wi-Fi domestico per elaborare informazioni di lavoro. A differenza dell'ufficio, occorre gestire da soli la protezione dei dispositivi e delle comunicazioni, per questo è importante verificare le misure di sicurezza informatica.
 

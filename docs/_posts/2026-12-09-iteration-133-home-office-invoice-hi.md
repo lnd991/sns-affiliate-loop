@@ -1,25 +1,14 @@
 ---
 layout: post
-title: साइड-जॉब में इनवॉइस प्रणाली और व्यय — कर संबंधी पुष्टि बिंदु
+title: "साइड-जॉब में इनवॉइस प्रणाली और व्यय — कर संबंधी पुष्टि बिंदु"
 description: "साइड-जॉब में इनवॉइस प्रणाली और व्यय प्रबंधन के बारे में, पुष्टि कर लेना चाहने वाले व्यावहारिक बिंदुओं का आयोजन।"
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: hi
 permalink: /hi/2026/12/09/iteration-133-home-office-invoice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 घर से काम और साइड-जॉब में घर पर काम करने के मामले में, इनवॉइस प्रणाली और व्यय का प्रबंधन महत्वपूर्ण है। कर संबंधी पुष्टि बिंदु प्रस्तुत करते हैं। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

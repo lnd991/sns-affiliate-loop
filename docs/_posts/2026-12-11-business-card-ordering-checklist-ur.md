@@ -1,25 +1,14 @@
 ---
 layout: post
-title: کام کے لیے بزنس کارڈ آرڈر کرنے کا طریقہ — درج معلومات اور جمع کردہ ڈیٹا کی تصدیق
-description: کام کے لیے بزنس کارڈ آرڈر کرتے وقت درج معلومات، جمع کردہ ڈیٹا، پروف اور ترسیل کی مدت کی تصدیق کا طریقہ ترتیب دیا گیا ہے۔
+title: "کام کے لیے بزنس کارڈ آرڈر کرنے کا طریقہ — درج معلومات اور جمع کردہ ڈیٹا کی تصدیق"
+description: "کام کے لیے بزنس کارڈ آرڈر کرتے وقت درج معلومات، جمع کردہ ڈیٹا، پروف اور ترسیل کی مدت کی تصدیق کا طریقہ ترتیب دیا گیا ہے۔"
 category: business
 translation_key: business-card-ordering-checklist
 lang: ur
 permalink: /ur/2026/12/11/business-card-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 کام کے لیے بزنس کارڈ میں درج معلومات کی غلطی یا جمع کردہ ڈیٹا کی خامی کی صورت میں دوبارہ چھاپنا پڑ سکتا ہے۔ آرڈر سے پہلے تصدیق کی جانے والی اشیاء پہلے سے طے کر لینے سے پروف اور ترسیل کی مدت کا انتظام آسان ہو جاتا ہے۔ مطبوعہ اشیاء کے آرڈر کا طریقہ [کام کے لیے نئے سال کے کارڈ کی چھپائی کی تصدیق کا طریقہ](/sns-affiliate-loop/ur/2026/12/11/business-new-year-card-printing/) میں بھی بیان کیا گیا ہے۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

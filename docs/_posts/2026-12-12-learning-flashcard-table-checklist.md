@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 表形式で覚えるフラッシュカードの導入前確認
-description: 表の形で覚えるフラッシュカードを作る前に、行と列の決め方、1マス1情報、比較しやすい並べ方、空欄の作り方、見直し、量を確認するチェックリストです。
+title: "表形式で覚えるフラッシュカードの導入前確認"
+description: "表の形で覚えるフラッシュカードを作る前に、行と列の決め方、1マス1情報、比較しやすい並べ方、空欄の作り方、見直し、量を確認するチェックリストです。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1147.svg
 translation_key: learning-flashcard-table-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 用語が増えてくると、1枚1問のカードを並べるだけでは、似た項目同士の関係が見えにくくなります。行と列に情報を並べる表形式のカードは、複数の項目を同じ目線で見比べられるのが利点です。作る前に、[比較で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-comparison-checklist/)で比べる軸の絞り方を、[因果関係を覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-cause-effect-checklist/)で問いと答えの向きを、[コンセプトマップで整理する学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)で項目同士の関係の整理を確認しておくと、表の設計がぶれません。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→シリアルコンソールアダプターの選び方の導入前確認
-description: USB-C端子からルーターやスイッチのコンソールポートへつなぐアダプターを買う前に、コンソールの用途、RS-232とTTLの電圧差、ピン配置、変換チップ、対応OSとターミナル設定、料金の6項目を、接続する機器の説明書と突き合わせる手順を整理します。
+title: "USB-C→シリアルコンソールアダプターの選び方の導入前確認"
+description: "USB-C端子からルーターやスイッチのコンソールポートへつなぐアダプターを買う前に、コンソールの用途、RS-232とTTLの電圧差、ピン配置、変換チップ、対応OSとターミナル設定、料金の6項目を、接続する機器の説明書と突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50035-usb-c-to-rs232-serial-console-checklist.svg
 translation_key: usb-c-to-rs232-serial-console-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 ルーターやスイッチ、サーバー、NASの設定は、ネットワークが使えないときでもシリアルコンソールから行えます。USB-C→RS-232アダプターは見た目が似ていても、電圧、ピン配置、チップ、対応OSが異なります。全体像は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ルーター側は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
 

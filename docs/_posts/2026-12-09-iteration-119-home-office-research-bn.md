@@ -1,25 +1,14 @@
 ---
 layout: post
-title: সাইড কাজের তথ্য সংগ্রহ ও বাজার গবেষণা — জরিপের ক্রম ও তথ্য যাচাই
-description: সাইড কাজের পরিকল্পনায় ব্যবহৃত তথ্য সংগ্রহ ও বাজার গবেষণা সম্পর্কে জরিপের ক্রম ও তথ্য যাচাই করার পদ্ধতি গুছিয়ে দেওয়া হয়েছে।
+title: "সাইড কাজের তথ্য সংগ্রহ ও বাজার গবেষণা — জরিপের ক্রম ও তথ্য যাচাই"
+description: "সাইড কাজের পরিকল্পনায় ব্যবহৃত তথ্য সংগ্রহ ও বাজার গবেষণা সম্পর্কে জরিপের ক্রম ও তথ্য যাচাই করার পদ্ধতি গুছিয়ে দেওয়া হয়েছে।"
 category: learn
 translation_key: iteration-119-home-office-research
 lang: bn
 permalink: /bn/2026/12/09/iteration-119-home-office-research/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 বাড়ি থেকে কাজ বা সাইড কাজ শুরু করলে তথ্য সংগ্রহ ও বাজার গবেষণা সফলতার চাবিকাঠি হয়ে ওঠে। বাড়িতে শুরু করা সাইড কাজের জন্য সহায়ক জরিপের পদ্ধতি এবং তথ্য কাজে লাগিয়ে সিদ্ধান্ত নেওয়ার প্রক্রিয়া এখানে তুলে ধরা হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

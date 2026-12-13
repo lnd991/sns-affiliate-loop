@@ -6,20 +6,9 @@ category: desk
 translation_key: cable-holder-checklist
 lang: es
 permalink: /es/2026/12/11/cable-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Si los cables se desordenan sobre su escritorio, puede plantearse instalar un soporte para cables. Antes de elegirlo, compruebe el alcance de los cables a fijar y la ubicación. Consulte también [las comprobaciones antes de instalar una estación de carga](/sns-affiliate-loop/es/2026/12/11/charging-station-checklist/) y [las comprobaciones antes de instalar un cable USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-cable-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

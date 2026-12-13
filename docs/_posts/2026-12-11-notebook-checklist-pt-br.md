@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar um caderno — confirme o que vai escrever e o tamanho
+title: "Antes de comprar um caderno — confirme o que vai escrever e o tamanho"
 description: "Passos para confirmar o escopo do conteúdo, o tamanho, a encadernação, o local de armazenamento, como transportar e as condições de preço antes de comprar um caderno."
 category: learn
 translation_key: notebook-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/notebook-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao organizar anotações no papel, você pode considerar a compra de um caderno. Antes de escolher, é importante confirmar o escopo do conteúdo e o tamanho. Para escrever em dispositivos eletrônicos, veja também [Antes de comprar o bloco de notas eletrônico](/sns-affiliate-loop/pt-br/2026/12/11/electronic-memo-pad-checklist/); para arquivar documentos, veja também [Antes de adquirir um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

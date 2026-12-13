@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 問いの形を工夫するフラッシュカードを作る前の確認項目
-description: フラッシュカードの問いを作る前に、聞き方の種類、why・how・what if の使い分け、答えが一意になる形、曖昧な問いの直し方、使った後の見直しを確認する手順を整理します。
+title: "問いの形を工夫するフラッシュカードを作る前の確認項目"
+description: "フラッシュカードの問いを作る前に、聞き方の種類、why・how・what if の使い分け、答えが一意になる形、曖昧な問いの直し方、使った後の見直しを確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1244.svg
 translation_key: learning-flashcard-question-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 フラッシュカードは、表に問い、裏に答えを書くだけの道具ですが、覚えられるかどうかは問いの形で大きく変わります。「〜について説明せよ」のような広い問いでは、答えを見るたびに違う説明が浮かび、正解したのか分からなくなります。逆に問いを絞りすぎると、答えを丸暗記するだけで理由を説明できません。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)で問いを深める順序を参考にし、復習の間隔は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で決めておくと、後からカードを作り直す手間が減ります。
 

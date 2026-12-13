@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Bras de moniteur pour le télétravail et ergonomie autour du bureau — améliorer le confort visuel et l'efficacité du travail
-description: Comment choisir un bras de moniteur pour le télétravail et régler la hauteur et la distance de l'écran afin de réduire la charge sur le cou et les épaules.
+title: "Bras de moniteur pour le télétravail et ergonomie autour du bureau — améliorer le confort visuel et l'efficacité du travail"
+description: "Comment choisir un bras de moniteur pour le télétravail et régler la hauteur et la distance de l'écran afin de réduire la charge sur le cou et les épaules."
 category: device
 translation_key: iteration-086-home-office-monitor-arm
 lang: fr
 permalink: /fr/2026/12/09/iteration-086-home-office-monitor-arm/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Un travail prolongé à domicile favorise la fatigue visuelle et une mauvaise posture, ce qui peut réduire l'efficacité du travail. L'installation d'un bras de moniteur et un réglage ergonomique autour du bureau permettent d'optimiser la hauteur du regard et de réduire la charge sur les épaules et le cou. Vous trouverez ici les points à régler pour une installation qui améliore l'efficacité du travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

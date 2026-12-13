@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai standar berkas — ukuran dokumen dan tempat meletakkannya
+title: "Pemeriksaan sebelum memakai standar berkas — ukuran dokumen dan tempat meletakkannya"
 description: "Langkah memeriksa ukuran dokumen, tempat meletakkan, kestabilan, jumlah sekat, cara penyimpanan, dan ketentuan harga sebelum memakai standar berkas."
 category: desk
 translation_key: file-stand-checklist
 lang: id
 permalink: /id/2026/12/11/file-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Saat menata dokumen secara berdiri di meja, Anda mungkin mempertimbangkan memakai standar berkas. Sebelum memilih, penting untuk memeriksa ukuran dokumen yang akan diletakkan dan tempat meletakkannya. Untuk penataan area meja, lihat juga panduan penataan meja kerja dari rumah; untuk perangkat yang dibaca berdiri, lihat juga [pemeriksaan sebelum memakai standar buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

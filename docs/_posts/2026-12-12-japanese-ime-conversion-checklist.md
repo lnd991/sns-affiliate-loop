@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 日本語入力の変換効率を上げるチェックリスト
-description: IMEの設定、辞書登録、文節の区切り、誤変換の直し方、記号の入力、音声入力との使い分けを確認します。毎日のメールやチャットの入力を少しずつ楽にする手順です。
+title: "日本語入力の変換効率を上げるチェックリスト"
+description: "IMEの設定、辞書登録、文節の区切り、誤変換の直し方、記号の入力、音声入力との使い分けを確認します。毎日のメールやチャットの入力を少しずつ楽にする手順です。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
 translation_key: japanese-ime-conversion-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 日本語入力の速さは、タイピングだけでなく「変換して、直して、確定する」回数で決まります。誤変換を減らし、よく使う言葉を登録すると、同じ文章でも打鍵数とストレスが変わります。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Eye strain when working from home — blue-light cutting glasses and how to view your screen
-description: How to choose blue-light cutting glasses and habits for resting your eyes when you spend long hours looking at a screen while working from home.
+title: "Eye strain when working from home — blue-light cutting glasses and how to view your screen"
+description: "How to choose blue-light cutting glasses and habits for resting your eyes when you spend long hours looking at a screen while working from home."
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: en
 permalink: /en/2026/12/09/iteration-099-home-office-blue-light/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When working from home, you spend long hours looking at a screen, which makes eye fatigue and dryness more likely. Blue-light cutting glasses are one option, but distance from the screen and how you take breaks can matter more. This article organizes methods you can continue without forcing yourself. This English edition does not carry the Japanese edition's affiliate link.
 

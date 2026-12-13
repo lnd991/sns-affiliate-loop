@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 画面1枚でも散らからないウィンドウ配置 ― 用途別の型と切り替え方
-description: 画面が1枚しかないときは、アプリごとに場所を覚えるより、用途ごとの配置の型を決めて繰り返す方が速くなります。スナップ、仮想デスクトップ、FancyZones、キーボード操作を組み合わせ、小さい画面でも広く使う方法をまとめます。
+title: "画面1枚でも散らからないウィンドウ配置 ― 用途別の型と切り替え方"
+description: "画面が1枚しかないときは、アプリごとに場所を覚えるより、用途ごとの配置の型を決めて繰り返す方が速くなります。スナップ、仮想デスクトップ、FancyZones、キーボード操作を組み合わせ、小さい画面でも広く使う方法をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-941.svg
 translation_key: window-management
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 画面が1枚だと、資料・メール・チャットが重なり、ウィンドウを探す時間が増えます。アプリごとに場所を覚えるより、作業の型を決めて繰り返す方が速くなります。
 

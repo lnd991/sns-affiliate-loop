@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال أغلفة الكتب — تأكيد الكتب المراد تغليفها والتركيب والإزالة
-description: خطوات تأكيد نطاق الكتب المراد تغليفها والحجم والتركيب والإزالة وجودة الورق وطريقة التخزين وشروط الأسعار قبل إدخال أغلفة الكتب.
+title: "التحقق قبل إدخال أغلفة الكتب — تأكيد الكتب المراد تغليفها والتركيب والإزالة"
+description: "خطوات تأكيد نطاق الكتب المراد تغليفها والحجم والتركيب والإزالة وجودة الورق وطريقة التخزين وشروط الأسعار قبل إدخال أغلفة الكتب."
 category: learn
 translation_key: book-cover-checklist
 lang: ar
 permalink: /ar/2026/12/11/book-cover-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 عند الرغبة في حماية غلاف الكتاب الذي تحمله معك، يساعد وجود غلاف للكتاب على تقليل تلفه. تتغير سهولة التركيب بحسب تطابق حجم الكتاب المراد تغليفه مع مقاس الغلاف. ولطريقة إسناد الكتاب أثناء القراءة، راجع [التحقق قبل إدخال حامل الكتب](/sns-affiliate-loop/ar/2026/12/11/book-stand-checklist/)، ولطريقة الإشارة إلى موضع القراءة، راجع [التحقق قبل إدخال علامات الصفحات](/sns-affiliate-loop/ar/2026/12/11/page-marker-checklist/) أيضًا. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

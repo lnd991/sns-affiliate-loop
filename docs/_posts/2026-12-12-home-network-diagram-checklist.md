@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 自宅ネットワーク構成図を作る前の確認
-description: 自宅ネットワークの構成図を作る前に、機器の洗い出し、接続関係、IPアドレスの記録、更新方法、保管、共有時の注意の6項目を確認する手順をまとめます。
+title: "自宅ネットワーク構成図を作る前の確認"
+description: "自宅ネットワークの構成図を作る前に、機器の洗い出し、接続関係、IPアドレスの記録、更新方法、保管、共有時の注意の6項目を確認する手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-674.svg
 translation_key: home-network-diagram-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在宅ワークで回線やルーター、中継機が増えてくると、「どの機器が何にどうつながっているか」を思い出せなくなります。構成図を1枚作っておくと、通信が遅いときや機器を買い替えるときの切り分けが早くなります。作り始める前に、[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、[Wi-Fi中継機を買い足す前の確認](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/)に目を通して、機器と設定の観点を揃えておくと、図に残す情報がぶれません。
 

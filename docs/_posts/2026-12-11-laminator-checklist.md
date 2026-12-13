@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ラミネーターの導入前確認 — ラミネートする書類と置き場所の確認
-description: ラミネーターを導入する前に、ラミネートする書類の範囲、置き場所、使い方、大きさ、フィルムの扱い、料金条件を確認する手順を整理します。
+title: "ラミネーターの導入前確認 — ラミネートする書類と置き場所の確認"
+description: "ラミネーターを導入する前に、ラミネートする書類の範囲、置き場所、使い方、大きさ、フィルムの扱い、料金条件を確認する手順を整理します。"
 category: business
 translation_key: laminator-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類をフィルムで包む場合、ラミネーターの導入を検討することがあります。選ぶ前に、ラミネートする書類の範囲と置き場所を確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)、仕事向けの名刺の準備は[仕事向け名刺の発注手順](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)も参考にしてください。
 

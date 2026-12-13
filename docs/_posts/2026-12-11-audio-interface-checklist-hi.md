@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ऑडियो इंटरफ़ेस लगाने से पहले की पुष्टि — इनपुट पोर्ट और रखने की जगह की जाँच
+title: "ऑडियो इंटरफ़ेस लगाने से पहले की पुष्टि — इनपुट पोर्ट और रखने की जगह की जाँच"
 description: "ऑडियो इंटरफ़ेस लेने से पहले जोड़ने वाले उपकरण, इनपुट और आउटपुट पोर्ट, रखने की जगह, बिजली और मूल्य शर्तों की पुष्टि।"
 category: device
 translation_key: audio-interface-checklist
 lang: hi
 permalink: /hi/2026/12/11/audio-interface-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 ऑडियो इंटरफ़ेस खरीदने से पहले सबसे पहले लिख लें कि आप क्या जोड़ना चाहते हैं। माइक और वाद्य यंत्र इनपुट पोर्ट से, और स्पीकर व हेडफ़ोन आउटपुट पोर्ट से जोड़ने की कल्पना के साथ, पोर्ट की संख्या और आकार पर्याप्त हैं या नहीं, यह पहले से पुष्टि कर लेने से चुनाव आसान होता है। इनपुट की मूल बातों के लिए [PC माइक खरीदने से पहले की जाँच](/sns-affiliate-loop/hi/2026/12/11/pc-microphone-checklist/) भी देखें, और कान के पास की पुष्टि के लिए ईयरफ़ोन खरीदने से पहले की जाँच भी। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

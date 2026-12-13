@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memasang kabel LAN — periksa panjang dan jalur kabel
+title: "Pemeriksaan sebelum memasang kabel LAN — periksa panjang dan jalur kabel"
 description: "Langkah memeriksa perangkat yang akan dihubungkan, panjang yang dibutuhkan, jalur kabel, penataan kabel, dan ketentuan harga sebelum memilih kabel LAN."
 category: device
 translation_key: lan-cable-checklist
 lang: id
 permalink: /id/2026/12/11/lan-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Saat menghubungkan perangkat dengan kabel, panjang kabel LAN dan jalur kabel memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk pemeriksaan seputar koneksi internet, lihat panduan pemilihan koneksi dan Wi-Fi untuk kerja dari rumah; untuk kabel lain, lihat juga [pemeriksaan sebelum memasang kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

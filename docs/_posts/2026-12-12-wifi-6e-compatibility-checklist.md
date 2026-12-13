@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fi 6E/7への買い替え前確認チェックリスト
-description: Wi-Fi 6E/7への買い替え前に、対応端末、周波数帯、ルーターと子機の組み合わせ、設定の引き継ぎ、体感差の確認方法、料金の6点を確認する手順をまとめます。
+title: "Wi-Fi 6E/7への買い替え前確認チェックリスト"
+description: "Wi-Fi 6E/7への買い替え前に、対応端末、周波数帯、ルーターと子機の組み合わせ、設定の引き継ぎ、体感差の確認方法、料金の6点を確認する手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-609.svg
 translation_key: wifi-6e-compatibility-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Wi-Fi 6Eや7という規格名を見て買い替えを考えても、手持ちの端末が対応していなければ速さは体感できません。まずは今つないでいる機器がどの規格・周波数帯に対応しているかを書き出し、そのうえで候補のルーターを比べます。機器の選び方全般は[自宅Wi-Fiルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、置き場所は[Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)、つながりにくいときの切り分けは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)も参考にしてください。
 

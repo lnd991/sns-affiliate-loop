@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで採用の求人票を作るチェックリスト
-description: 採用の求人票をAIで作るときに、募集する仕事の整理、求める人材、AIに渡してよい情報、仕事内容、必須と歓迎、労働条件、働き方、応募方法、誇張や差別を避ける確認、掲載後の見直しをまとめます。
+title: "AIで採用の求人票を作るチェックリスト"
+description: "採用の求人票をAIで作るときに、募集する仕事の整理、求める人材、AIに渡してよい情報、仕事内容、必須と歓迎、労働条件、働き方、応募方法、誇張や差別を避ける確認、掲載後の見直しをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9065.svg
 translation_key: ai-hiring-job-posting-checklist
-sponsor_unit: bizair300
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
 
 
 求人票は、応募する人が「自分に合うか」を判断する最初の資料です。AIは文章を整えたり、抜けを指摘したりできますが、労働条件は正確に、実際の雇用と一致させてください。

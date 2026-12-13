@@ -1,25 +1,14 @@
 ---
 layout: post
-title: LAN কেবল কেনার আগে যাচাই — দৈর্ঘ্য ও তারের পথের যাচাই
+title: "LAN কেবল কেনার আগে যাচাই — দৈর্ঘ্য ও তারের পথের যাচাই"
 description: "LAN কেবল কেনার আগে সংযুক্ত করার ডিভাইস, প্রয়োজনীয় দৈর্ঘ্য, তারের পথ, ব্যবস্থাপনা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: lan-cable-checklist
 lang: bn
 permalink: /bn/2026/12/11/lan-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 ডিভাইস তারের মাধ্যমে সংযুক্ত করার সময়ে LAN কেবলের দৈর্ঘ্য ও তারের পথ ব্যবহারের সুবিধাকে প্রভাবিত করে। বেছে নেওয়ার আগে সংযুক্ত করার ডিভাইস ও রাখার জায়গার দূরত্ব যাচাই করে নেওয়া গুরুত্বপূর্ণ। লাইন সংক্রান্ত যাচাইয়ের জন্য বাড়ি থেকে কাজের লাইন নির্বাচন ও Wi-Fi, এবং অন্য কেবলের জন্য [USB-C কেবল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/usb-c-cable-checklist/) দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

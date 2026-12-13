@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画サムネイルを作る前の確認チェックリスト
-description: 動画のサムネイルを作る前に、文字の大きさと量、コントラスト、構図、画像サイズ、確認方法、著作権の6項目を順に確認する手順をまとめます。
+title: "動画サムネイルを作る前の確認チェックリスト"
+description: "動画のサムネイルを作る前に、文字の大きさと量、コントラスト、構図、画像サイズ、確認方法、著作権の6項目を順に確認する手順をまとめます。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-643.svg
 translation_key: video-editing-thumbnail-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 サムネイルは、動画の内容を一覧画面で伝える最初の接点です。開いてもらえるかどうかは、動画の中身だけでなく、小さく表示されたときに何が伝わるかで変わります。作る前に「誰に、何を一目で伝えたいか」を1行で書き出しておくと、文字や色を足しすぎずに済みます。動画編集の流れ全体は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、文字の見せ方は[動画編集のテロップアニメーションの確認](/sns-affiliate-loop/2026/12/12/video-editing-text-animation-checklist/)、書き出しの基礎は[動画編集の書き出し設定の確認](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。
 

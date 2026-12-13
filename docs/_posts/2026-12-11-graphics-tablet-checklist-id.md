@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memperkenalkan tablet grafis — memeriksa perangkat yang didukung dan cara menghubungkan
+title: "Pemeriksaan sebelum memperkenalkan tablet grafis — memeriksa perangkat yang didukung dan cara menghubungkan"
 description: "Langkah memeriksa perangkat yang didukung, cara menghubungkan, tempat meletakkan, cara mengambil pena, penataan kabel, dan ketentuan harga sebelum memperkenalkan tablet grafis."
 category: device
 translation_key: graphics-tablet-checklist
 lang: id
 permalink: /id/2026/12/11/graphics-tablet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat menggunakan tablet untuk pekerjaan menggambar atau memasukkan teks, penting untuk terlebih dahulu memeriksa perangkat yang didukung dan cara menghubungkannya. Sebelum memilih sesuai perangkat yang akan digunakan, periksa juga [pemeriksaan sebelum memperkenalkan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/) dan pemeriksaan sebelum memperkenalkan stylus pen. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

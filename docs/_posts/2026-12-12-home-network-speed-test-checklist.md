@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 自宅ネットワークの速度測定の導入前チェックリスト
-description: 自宅の回線速度を測る前に、測定の目的、有線と無線の比較、測定条件の統一、複数サービスの比較、結果の読み方、記録の残し方を確認する手順をまとめます。
+title: "自宅ネットワークの速度測定の導入前チェックリスト"
+description: "自宅の回線速度を測る前に、測定の目的、有線と無線の比較、測定条件の統一、複数サービスの比較、結果の読み方、記録の残し方を確認する手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-676.svg
 translation_key: home-network-speed-test-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在宅ワークでWeb会議が途切れる、ファイルの送受信に時間がかかると感じたとき、まず速度を測りたくなります。ただし、目的を決めずに測ると、数字だけが出て何を直せばよいか分かりません。測定は、回線全体なのか、Wi-Fiなのか、特定の時間帯なのかを切り分けるための材料として使います。切り分けの考え方は[回線が遅いときの切り分け手順](/sns-affiliate-loop/2026/12/12/home-network-slow-troubleshooting/)、Wi-Fi側が疑わしいときは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)、機器の買い替えを検討する段階になったら[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。
 

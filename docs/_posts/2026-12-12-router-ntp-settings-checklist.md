@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ルーターの時刻設定（NTP）を見直す前のチェックリスト
-description: ルーターの時刻がずれると、ログの順序や機器との突き合わせが崩れます。自動同期、タイムゾーン、参照先、ログとの関係、戻し方を確認する手順を整理します。
+title: "ルーターの時刻設定（NTP）を見直す前のチェックリスト"
+description: "ルーターの時刻がずれると、ログの順序や機器との突き合わせが崩れます。自動同期、タイムゾーン、参照先、ログとの関係、戻し方を確認する手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-958.svg
 translation_key: router-ntp-settings-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在宅ワークでは、ルーターのログ、接続機器の一覧、オンライン会議やクラウドの操作履歴を突き合わせて「いつ何が起きたか」を確かめる場面があります。このとき基準になるのがルーターの時計です。まず[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で管理画面の全体像を押さえ、[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)と[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて読むと、時刻を直したあとに何を見るかが決めやすくなります。
 

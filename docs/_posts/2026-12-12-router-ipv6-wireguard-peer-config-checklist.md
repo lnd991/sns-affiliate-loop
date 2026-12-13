@@ -1,23 +1,12 @@
 ---
 layout: post
-title: WireGuardのピア設定を始める前の確認チェックリスト
-description: WireGuardでピアを追加・変更する前に、PublicKey、Endpoint、AllowedIPs、PersistentKeepaliveを確認し、設定の適用後の検証と元に戻す手順までを整理します。
+title: "WireGuardのピア設定を始める前の確認チェックリスト"
+description: "WireGuardでピアを追加・変更する前に、PublicKey、Endpoint、AllowedIPs、PersistentKeepaliveを確認し、設定の適用後の検証と元に戻す手順までを整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1172.svg
 translation_key: router-ipv6-wireguard-peer-config-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 WireGuardのピア設定は数行で書けますが、公開鍵を取り違えたり、AllowedIPsを広げすぎたりすると、つながらないだけでなく、意図しない通信までトンネルに入ることがあります。まず設定全体の考え方を[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で、端末が増える場合は[複数ピアを管理する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-multiple-peers-checklist/)で、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)で押さえてください。
 

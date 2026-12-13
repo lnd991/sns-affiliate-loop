@@ -1,18 +1,15 @@
 ---
 layout: post
-title: Web会議の音声チェック — 聞き取りにくさを切り分ける手順
-description: Web会議で声が聞き取りにくいときに、自分のマイク・部屋の音・回線・アプリ設定の順で切り分ける確認手順を整理します。
+title: "Web会議の音声チェック — 聞き取りにくさを切り分ける手順"
+description: "Web会議で声が聞き取りにくいときに、自分のマイク・部屋の音・回線・アプリ設定の順で切り分ける確認手順を整理します。"
 category: device
 translation_key: iteration-144-web-meeting-audio-check
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: e☆イヤホン
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "e☆イヤホン"
 ---
-
 
 Web会議で「聞き取りにくい」と感じたとき、原因は自分の音声環境にある場合と、相手側や回線にある場合があります。やみくもに機器を買い替える前に、原因を4つに分けて順番に確認すると、直すべき箇所が見えてきます。ここでは、会議の前と最中にできる切り分け手順を整理します。
 

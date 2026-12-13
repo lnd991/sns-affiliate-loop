@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 远程办公与副业的学习习惯 — 如何安排持续学习的时间
-description: 整理在持续远程办公与副业的同时养成学习习惯的方法，包括如何确保学习时间和持续的方法。
+title: "远程办公与副业的学习习惯 — 如何安排持续学习的时间"
+description: "整理在持续远程办公与副业的同时养成学习习惯的方法，包括如何确保学习时间和持续的方法。"
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-114-home-office-learning/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在远程办公或副业中持续学习新技能，是成长的源泉。但是，如果没有持续学习的习惯，往往只能以短期的学习告终。本文提出设计持续学习习惯、有效推进自我提升的方法。本中文版不包含日文版的联盟广告链接。
 

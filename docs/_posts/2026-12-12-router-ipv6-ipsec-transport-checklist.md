@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のIPsec（トランスポートモード）を確認するチェックリスト
-description: IPv6でIPsecのトランスポートモードを使うときに、AHとESPの違い、IKEv2とポリシー・SAの関係、許可しておくICMPv6、確認コマンド、元に戻す手順を順に整理します。
+title: "IPv6のIPsec（トランスポートモード）を確認するチェックリスト"
+description: "IPv6でIPsecのトランスポートモードを使うときに、AHとESPの違い、IKEv2とポリシー・SAの関係、許可しておくICMPv6、確認コマンド、元に戻す手順を順に整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1371.svg
 translation_key: router-ipv6-ipsec-transport-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 トランスポートモードは、通信する2台の機器（ホスト同士）の間を保護する方式で、元のIPv6ヘッダはそのまま残り、AHまたはESPのヘッダがTCPやUDP、ICMPv6などの上位プロトコルの手前に挿入されます。拠点間VPNのように、パケット全体を新しいヘッダで包み直すのはトンネルモードです。導入前の全般的な準備は[IPsecをIPv6で使う前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-ipsec-checklist/)、ICMPv6の絞り込みは[IPv6のICMPフィルタ設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)、自宅全体の方針は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)が参考になります。
 

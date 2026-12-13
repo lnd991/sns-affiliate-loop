@@ -1,23 +1,12 @@
 ---
 layout: post
-title: オンライン講座の選び方 — 申し込む前の確認項目
-description: オンライン講座を申し込む前に、目的、講師の経歴、カリキュラム、期間、返金条件、料金を確認する手順を整理します。
+title: "オンライン講座の選び方 — 申し込む前の確認項目"
+description: "オンライン講座を申し込む前に、目的、講師の経歴、カリキュラム、期間、返金条件、料金を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-564.svg
 translation_key: online-course-selection-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 オンライン講座は、申し込みの数クリックで受講が始まる分、買う前の確認が後回しになりがちです。まず「何をできるようになりたいのか」を一枚のメモに書き出し、講座の説明と照らし合わせると、選ぶ基準がぶれにくくなります。学習を続けるコツは[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、語学を続ける工夫は[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、通信講座の進め方は[在宅の技術講座学習](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)も参考にしてください。
 

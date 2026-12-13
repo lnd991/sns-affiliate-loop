@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 荧光笔的导入前确认 — 标记范围与放置位置的确认
-description: 在导入荧光笔之前，梳理标记范围、颜色用法、放置位置、尺寸、保管方法和价格条款的确认步骤。
+title: "荧光笔的导入前确认 — 标记范围与放置位置的确认"
+description: "在导入荧光笔之前，梳理标记范围、颜色用法、放置位置、尺寸、保管方法和价格条款的确认步骤。"
 category: learn
 translation_key: highlighter-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/highlighter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在文件或笔记本上做标记时，可能会考虑导入荧光笔。选择之前，先确认标记范围和放置位置很重要。相关的确认也可以参考笔记本的导入前确认和便签的导入前确认。本中文版不包含日文版的联盟广告链接。
 

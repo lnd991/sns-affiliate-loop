@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでペットを迎える準備をするチェックリスト
-description: ペットを迎える前に、目的と家族の合意、住まいと規則、動物の種類、AIに渡してよい情報、費用、必要な物、世話の分担、迎える前の確認、最初の1週間、記録と見直しをまとめます。
+title: "AIでペットを迎える準備をするチェックリスト"
+description: "ペットを迎える前に、目的と家族の合意、住まいと規則、動物の種類、AIに渡してよい情報、費用、必要な物、世話の分担、迎える前の確認、最初の1週間、記録と見直しをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50033.svg
 translation_key: ai-pet-adoption-preparation-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 ペットを迎えるのは、長い間の責任が始まることです。AIは種類の比較や必要な物の抜けの指摘に使えますが、最後は家族で話し合い、住まいの規則と費用を確認してください。

@@ -1,15 +1,14 @@
 ---
 layout: post
-title: ai-work-pc-slowness-troubleshooting-checklist
-description: パソコンの動作が遅いときに、最近の変化、同時に開いているアプリ、空き容量、更新、ブラウザのタブ、起動時に動くソフト、熱と電源、ウイルスの疑い、AIに頼めること、AIに渡さない情報をまとめます。
+title: "ai-work-pc-slowness-troubleshooting-checklist"
+description: "パソコンの動作が遅いときに、最近の変化、同時に開いているアプリ、空き容量、更新、ブラウザのタブ、起動時に動くソフト、熱と電源、ウイルスの疑い、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+date: 2026-12-13 00:00:00 +0900
+
+
+
+
 ---
-
-
 
 
 重い原因は、ハードの古さだけでなく、空き容量や同時に動くソフトのこともあります。1つずつ変えて結果を記録すると、何が効いたか分かります。おかしい動きが続くときは、セキュリティの窓口や専門家に相談してください。

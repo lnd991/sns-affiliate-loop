@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 箱式文件盒的导入前确认 — 组装方法与放置位置的确认
-description: 在引入箱式文件盒之前，梳理要放入的文件范围、组装方法、尺寸、放置位置、取出方法和价格条款的确认步骤。
+title: "箱式文件盒的导入前确认 — 组装方法与放置位置的确认"
+description: "在引入箱式文件盒之前，梳理要放入的文件范围、组装方法、尺寸、放置位置、取出方法和价格条款的确认步骤。"
 category: business
 translation_key: box-file-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/box-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 把文件集中放进箱子收在书架上，比平放更省空间。箱式文件盒组装后的尺寸是否与放置位置相符，会影响使用的便利性。立起来收纳的方法可参考文件盒的导入前确认，装订文件的方法也可参考[活页夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本中文版不包含日文版的联盟广告链接。
 

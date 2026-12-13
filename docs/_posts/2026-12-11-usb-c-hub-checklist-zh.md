@@ -1,25 +1,14 @@
 ---
 layout: post
-title: USB-C 集线器导入前确认 — 连接设备与接口的确认
-description: 在导入 USB-C 集线器之前，请确认要连接的设备、所需的接口、电源来源、线缆长度和价格条款。
+title: "USB-C 集线器导入前确认 — 连接设备与接口的确认"
+description: "在导入 USB-C 集线器之前，请确认要连接的设备、所需的接口、电源来源、线缆长度和价格条款。"
 category: device
 translation_key: usb-c-hub-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/usb-c-hub-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 笔记本电脑的接口较少时，可以考虑用 USB-C 集线器增加连接对象。在导入之前，确认要连接的设备和所需接口、电源来源很重要。摆放方式的调整可参考笔记本电脑支架导入前确认，外围设备整体的确认可参考居家办公的外围设备。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de introduzir a prancheta — documentos a prender e tamanho
+title: "Confirmação antes de introduzir a prancheta — documentos a prender e tamanho"
 description: "Organiza os passos para confirmar, antes de introduzir a prancheta, o escopo dos documentos a prender, o tamanho, o modo de prender, o local de armazenamento, o modo de retirar e as condições de preço."
 category: business
 translation_key: clipboard-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/clipboard-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando se quer prender documentos para manuseá-los, pode-se considerar introduzir uma prancheta. Antes de escolher, é importante confirmar o escopo e o tamanho dos documentos a prender. Para armazenar documentos, consulte também a [confirmação antes de introduzir o estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/); para encadernar documentos, consulte também a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

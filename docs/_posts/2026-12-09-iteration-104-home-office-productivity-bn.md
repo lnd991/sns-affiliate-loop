@@ -1,25 +1,14 @@
 ---
 layout: post
-title: বাড়ি থেকে কাজের অভ্যাস — শুরু ও শেষ করার রুটিন
+title: "বাড়ি থেকে কাজের অভ্যাস — শুরু ও শেষ করার রুটিন"
 description: "বাড়ি থেকে কাজে মনোযোগ ধরে রাখতে সহজ হয় যদি কাজ শুরুর আগে, কাজের সময় ও শেষের পরে রুটিন এবং রেকর্ড রাখার উপায় ঠিক থাকে, সেগুলোই সাজানো হয়েছে।"
 category: device
 translation_key: iteration-104-home-office-productivity
 lang: bn
 permalink: /bn/2026/12/09/iteration-104-home-office-productivity/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 বাড়ি থেকে কাজে কাজ শুরু আর শেষের সীমারেখা প্রায়ই অস্পষ্ট হয়ে যায়। কাজ শুরুর ও শেষের ধরন ঠিক করে রাখলে মনোযোগ বদলানো সহজ হয় আর অযথা টেনে চলা সময় কমে। এখানে সহজে ধরে রাখা যায় এমন অভ্যাস সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

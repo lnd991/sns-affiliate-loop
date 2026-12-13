@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Outils de communication pour le télétravail — comment choisir selon l'objectif
+title: "Outils de communication pour le télétravail — comment choisir selon l'objectif"
 description: "Présente les points à vérifier pour choisir les outils de visioconférence, de messagerie et de gestion de projet utilisés en télétravail, selon l'objectif et la taille de l'équipe."
 category: desk
 translation_key: iteration-109-home-office-communication-tools
 lang: fr
 permalink: /fr/2026/12/09/iteration-109-home-office-communication-tools/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 En télétravail, les échanges, les réunions, le partage de fichiers et le suivi de l'avancement se font au moyen d'outils. Il existe de nombreux outils pratiques, mais si l'objectif reste flou au moment de l'introduction, les échanges se dispersent en plusieurs endroits. Voici les points à vérifier selon l'objectif. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

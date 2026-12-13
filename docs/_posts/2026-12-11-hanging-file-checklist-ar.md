@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل شراء الملف المعلّق — موضع اللسان وتوافقه مع الدرج
-description: خطوات تأكيد نطاق المستندات المراد وضعها وموضع اللسان والقياسات الداخلية للدرج ووجود السكة وطريقة الإخراج وشروط الأسعار قبل شراء الملف المعلّق.
+title: "قبل شراء الملف المعلّق — موضع اللسان وتوافقه مع الدرج"
+description: "خطوات تأكيد نطاق المستندات المراد وضعها وموضع اللسان والقياسات الداخلية للدرج ووجود السكة وطريقة الإخراج وشروط الأسعار قبل شراء الملف المعلّق."
 category: business
 translation_key: hanging-file-checklist
 lang: ar
 permalink: /ar/2026/12/11/hanging-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-343.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 الملف المعلّق هو تخزين تُعلَّق فيه المستندات في الدرج مع تقسيمها بألسنة. وإذا تحققت قبل الشراء من موضع تركيب اللسان ومن ملاءمة السكة للدرج الذي لديك، لم تحتج إلى الاستبدال لاحقًا. راجع أيضًا [قبل شراء صندوق الملفات](/sns-affiliate-loop/ar/2026/12/11/file-box-checklist/) لطريقة وضع المستندات منتصبة، و[قبل شراء منظّم الأدراج](/sns-affiliate-loop/ar/2026/12/11/drawer-organizer-checklist/) لتقسيم داخل الدرج. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

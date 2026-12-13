@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フラッシュカードアプリの選び方 — 使い始める前に確認する6項目
-description: フラッシュカードアプリを導入する前に、カード作成のしやすさ、復習の間隔設定、同期、オフライン、書き出し、料金の6点を順に確認する手順をまとめました。
+title: "フラッシュカードアプリの選び方 — 使い始める前に確認する6項目"
+description: "フラッシュカードアプリを導入する前に、カード作成のしやすさ、復習の間隔設定、同期、オフライン、書き出し、料金の6点を順に確認する手順をまとめました。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-762.svg
 translation_key: learning-flashcard-app-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 覚えたい内容をカードに分けてくり返す学習では、紙のカードだけでなくアプリを使うと、めくる手間を省いて復習の間隔を管理しやすくなります。ただし、アプリごとにできることと料金の形は違い、見た目だけで選ぶと、後から「書き出せない」「オフラインで使えない」といった不便が出ます。紙のカードとの使い分けは[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)、自分への問いかけ方を工夫するなら[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)も参考にしてください。復習の間隔を空けてくり返す考え方は、アプリを選ぶときの判断基準にもなります。先に目的を決めておくと、必要な機能だけを比べられます。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: خطوات التحقق قبل افتتاح متجر إلكتروني — البنود المراد تأكيدها قبل بدء بيع المنتجات
+title: "خطوات التحقق قبل افتتاح متجر إلكتروني — البنود المراد تأكيدها قبل بدء بيع المنتجات"
 description: "نرتّب خطوات التحقق قبل افتتاح متجر إلكتروني: المنتجات المراد بيعها، وطرق الدفع والشحن، وشروط الأسعار، وعرض بيانات المتجر، والتعامل مع المعلومات الشخصية."
 category: business
 translation_key: online-shop-setup-checklist
 lang: ar
 permalink: /ar/2026/12/11/online-shop-setup-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 عند بيع منتجات كعمل إضافي، لا يقتصر افتتاح متجر إلكتروني على تسجيل المنتجات، بل يتطلب أيضًا الاستعداد للدفع والشحن والرد على الاستفسارات. وترتيب بنود التحقق قبل الافتتاح يساعد على منع المشكلات بعد بدء البيع. بخصوص الحصول على النطاق، راجع خطوات الحصول على النطاق لموقع العمل الإضافي؛ وبخصوص التعاقد على الخادم، راجع أيضًا [خطوات التحقق قبل التعاقد على خادم مستأجر لموقع العمل الإضافي](/sns-affiliate-loop/ar/2026/12/11/rental-server-contract-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

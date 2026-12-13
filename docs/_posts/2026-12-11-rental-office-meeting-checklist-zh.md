@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 使用租赁办公室和出租会议室前的确认 — 会面地点的决定方法
-description: 使用租赁办公室或出租会议室时，整理确认目的、位置与设备、使用时间、合同条件和地址表记处理方式的步骤。
+title: "使用租赁办公室和出租会议室前的确认 — 会面地点的决定方法"
+description: "使用租赁办公室或出租会议室时，整理确认目的、位置与设备、使用时间、合同条件和地址表记处理方式的步骤。"
 category: business
 translation_key: rental-office-meeting-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/rental-office-meeting-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 作为与客户会面或集中工作的场所，有时会使用租赁办公室或出租会议室。在申请之前确认用途和利用条件，可以避免使用当天的麻烦。关于客户应对的推进方法，请参考在家办公的客户应对，关于记录的整理，请参考自由职业者的经费核算与开票手续。本中文版不包含日文版的联盟广告链接。
 

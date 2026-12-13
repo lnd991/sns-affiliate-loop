@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ケーブルボックスを下に置けるモニター台の導入前確認
-description: モニター台の下にケーブルボックスを置く前に、ボックスの外形と内寸、収められる差込口とケーブル本数、フタの開閉、放熱、耐荷重、モニターと机のサイズ、送料込みの料金を、実測値と商品表示で照らし合わせる手順をまとめます。
+title: "ケーブルボックスを下に置けるモニター台の導入前確認"
+description: "モニター台の下にケーブルボックスを置く前に、ボックスの外形と内寸、収められる差込口とケーブル本数、フタの開閉、放熱、耐荷重、モニターと机のサイズ、送料込みの料金を、実測値と商品表示で照らし合わせる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50144-desk-monitor-riser-cable-box-checklist.svg
 translation_key: desk-monitor-riser-cable-box-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニター台の下は、電源タップやACアダプター、余ったケーブルをまとめるのに向いた空間です。ただし「ボックスが入った」だけでは足りません。フタが開かない、プラグが天板に当たる、アダプターの熱がこもる、といったことは届いてから気づきがちです。買う前に、ボックスと中身、モニターの重さ、机の寸法を測り、商品表示と突き合わせておきます。台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、下の配線は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、ボックス単体は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)も参考にしてください。
 

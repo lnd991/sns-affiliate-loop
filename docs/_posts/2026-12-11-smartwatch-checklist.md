@@ -1,18 +1,15 @@
 ---
 layout: post
-title: スマートウォッチの導入前確認 — 画面の大きさと充電方法の確認
-description: スマートウォッチを導入する前に、画面の大きさ、バンドの種類、充電方法、通知の設定、装着感、料金条件を確認する手順を整理します。
+title: "スマートウォッチの導入前確認 — 画面の大きさと充電方法の確認"
+description: "スマートウォッチを導入する前に、画面の大きさ、バンドの種類、充電方法、通知の設定、装着感、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-421.svg
 translation_key: smartwatch-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HNN8LBQJ/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 腕で時間や通知を確認できると、作業中に画面を切り替える回数が減ります。スマートウォッチは、画面の大きさと充電方法が生活に合っているかで使い続けやすさが変わります。デスク上の時計は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、作業環境の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 

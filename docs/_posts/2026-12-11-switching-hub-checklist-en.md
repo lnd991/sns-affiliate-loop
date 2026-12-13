@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Switching hub before you buy — checking devices to connect and placement
+title: "Switching hub before you buy — checking devices to connect and placement"
 description: "Steps for checking the number of devices to connect, placement, connection method, power supply, cable routing, and pricing terms before introducing a switching hub."
 category: network
 translation_key: switching-hub-checklist
 lang: en
 permalink: /en/2026/12/11/switching-hub-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When the number of devices connected by wired LAN grows, you may consider introducing a switching hub. Before choosing one, it is important to check the number of devices to connect and where it will be placed. For cable preparation, see [LAN cable before you buy](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/), and for organizing connections, see [USB-C hub before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

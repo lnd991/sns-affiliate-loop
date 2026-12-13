@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のマルチWAN（複数回線）を設定する前の確認チェックリスト
-description: IPv6で回線を2本以上使う前に、目的、回線ごとのプレフィックスの扱い、経路の優先順位、フェイルオーバーの条件、設定場所、元に戻す手順を確認する項目を整理します。
+title: "IPv6のマルチWAN（複数回線）を設定する前の確認チェックリスト"
+description: "IPv6で回線を2本以上使う前に、目的、回線ごとのプレフィックスの扱い、経路の優先順位、フェイルオーバーの条件、設定場所、元に戻す手順を確認する項目を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1088.svg
 translation_key: router-ipv6-multi-wan-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 回線を2本にすると、IPv4は比較的単純に負荷分散や予備系として扱えますが、IPv6はアドレスの塊（プレフィックス）が回線ごとに配られるため、少し事情が異なります。設定を触る前に、[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)を読み、用語と今の構成を揃えておきます。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで概念カードを作るときの確認項目
-description: AIに概念カードを作らせる前に、概念を1つに絞る、定義と特徴を分ける、例と反例を入れる、関係する概念と混同しない、元の資料と照合する、使った後に見直す、という六つの確認手順を整理します。
+title: "AIで概念カードを作るときの確認項目"
+description: "AIに概念カードを作らせる前に、概念を1つに絞る、定義と特徴を分ける、例と反例を入れる、関係する概念と混同しない、元の資料と照合する、使った後に見直す、という六つの確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50039-learning-ai-flashcard-concept-checklist.svg
 translation_key: learning-ai-flashcard-concept-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 概念カードは、1つの概念について「何であるか（定義）」「どんな特徴があるか」「当てはまる例と当てはまらない例」「近い概念との違い」を1枚にまとめたカードです。AIはこれらを短時間で下書きしてくれますが、そのまま覚えると、定義と特徴が混ざったり、似た概念が1枚に合流したりします。作り始める前に、[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)で概念のつながりを整理し、[定義を覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)で定義の書き方を押さえ、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)の「答えを鵜呑みにしない」前提を置いておくと、AIに任せる範囲と自分で直す範囲が分かれます。
 

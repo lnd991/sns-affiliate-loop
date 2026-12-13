@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Organização de periféricos e como escolher um hub USB — reduzir a fiação da mesa
-description: Organiza os periféricos e cabos que aumentam no home office e os itens a confirmar na hora de escolher um hub USB.
+title: "Organização de periféricos e como escolher um hub USB — reduzir a fiação da mesa"
+description: "Organiza os periféricos e cabos que aumentam no home office e os itens a confirmar na hora de escolher um hub USB."
 category: device
 translation_key: iteration-105-home-office-peripherals
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-105-home-office-peripherals/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Mouse, teclado, drive externo, câmera: quando os periféricos aumentam, os cabos também. Com um hub USB dá para reunir as conexões, mas uma escolha errada causa transtornos como falta de velocidade ou impossibilidade de carregar. Aqui organizamos o procedimento de arrumação e os pontos a confirmar no hub. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで小規模事業の在庫を整理するチェックリスト
-description: 在庫をAIで整理するときに、対象の範囲、AIに渡してよい情報、現在の数を数える、表の項目、入出庫の記録、発注の目安、不良在庫と期限、棚卸し、ツール連携、見直しをまとめます。
+title: "AIで小規模事業の在庫を整理するチェックリスト"
+description: "在庫をAIで整理するときに、対象の範囲、AIに渡してよい情報、現在の数を数える、表の項目、入出庫の記録、発注の目安、不良在庫と期限、棚卸し、ツール連携、見直しをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9068.svg
 translation_key: ai-inventory-management-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E5%258D%25B8%25E3%2581%2597%25E7%2594%25A8%25E5%2593%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 在庫の記録は、売上と資金の両方に関わります。AIは表の整理や発注の目安の計算に使えますが、実際の数とお金の判断は人が確認してください。

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Перед покупкой лампы для чтения — место крепления и яркость
+title: "Перед покупкой лампы для чтения — место крепления и яркость"
 description: "Порядок проверки перед покупкой лампы для чтения: место крепления, регулировка яркости, питание, место размещения и условия оплаты."
 category: desk
 translation_key: book-light-checklist
 lang: ru
 permalink: /ru/2026/12/11/book-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Если вы думаете о лампе для чтения, перед выбором важно проверить место крепления и регулировку яркости. В зависимости от того, куда вы кладёте книгу, см. также [руководство по подставке для книг](/sns-affiliate-loop/ru/2026/12/11/book-stand-checklist/). Об освещении всего рабочего стола см. также материал «Освещение рабочего стола для работы из дома». В этой русской версии нет партнёрской ссылки из японской версии.
 

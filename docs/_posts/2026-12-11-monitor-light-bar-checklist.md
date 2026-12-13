@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニターライトバーの導入前確認 — 設置位置と明るさの調整
-description: モニターライトバーを導入する前に、設置位置、明るさの調整、電源の取り方、モニターとの組み合わせ、料金条件を確認する手順を整理します。
+title: "モニターライトバーの導入前確認 — 設置位置と明るさの調整"
+description: "モニターライトバーを導入する前に、設置位置、明るさの調整、電源の取り方、モニターとの組み合わせ、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: monitor-light-bar-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニターの上に取り付けるライトバーを導入する場合、設置位置と明るさの調整を確認しておくことが大切です。取り付ける前に、モニターとの組み合わせと電源の取り方を確認しておきます。照明全体の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、足元の環境は[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)も参考にしてください。
 

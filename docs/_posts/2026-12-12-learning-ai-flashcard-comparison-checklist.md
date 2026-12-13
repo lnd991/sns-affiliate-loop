@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで比較カードを作るときの確認項目
-description: AIに「AとBの違い」のフラッシュカードを作らせる前に、比べる2つの選び方、観点のそろえ方、違いの短い書き方、元の内容との照合、共通点の残し方、作った後の見直しを確認するチェックリストです。
+title: "AIで比較カードを作るときの確認項目"
+description: "AIに「AとBの違い」のフラッシュカードを作らせる前に、比べる2つの選び方、観点のそろえ方、違いの短い書き方、元の内容との照合、共通点の残し方、作った後の見直しを確認するチェックリストです。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50003.svg
 translation_key: learning-ai-flashcard-comparison-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 AIに「AとBの違いをカードにして」と頼むと、それらしい比較がすぐに出てきます。ただし、観点が混ざっていたり、違いだけが長く並んでいたり、元の資料にない違いが足されていたりすると、間違った形で覚えてしまいます。まず[比較で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-comparison-checklist/)で比べる軸の基本を、[表形式のフラッシュカードの確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-table-checklist/)で行と列のそろえ方を、[AI学習アシスタントを使う前の確認](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIの答えを確かめる順番を押さえておくと、出てきたカードをそのまま覚えずに済みます。
 

@@ -6,20 +6,9 @@ category: business
 translation_key: business-new-year-card-printing
 lang: fr
 permalink: /fr/2026/12/11/business-new-year-card-printing/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Les cartes de Nouvel An professionnelles se préparent en une fois pendant la période chargée de fin d'année. Si vous sous-traitez l'impression, les erreurs dans les données ou les délais manqués influent directement sur l'impression laissée au destinataire. Voici la procédure pour vérifier l'adresse, le texte, le nombre d'exemplaires et les délais avant de sous-traiter. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

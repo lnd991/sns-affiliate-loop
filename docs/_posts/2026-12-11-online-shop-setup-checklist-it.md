@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedure di verifica per l'apertura di un negozio online — controlli prima di iniziare a vendere prodotti
+title: "Procedure di verifica per l'apertura di un negozio online — controlli prima di iniziare a vendere prodotti"
 description: "Riassumiamo i passi per verificare i prodotti da vendere, i metodi di pagamento e spedizione, le condizioni tariffarie, le informazioni del negozio e la gestione dei dati personali prima di aprire un negozio online."
 category: business
 translation_key: online-shop-setup-checklist
 lang: it
 permalink: /it/2026/12/11/online-shop-setup-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando si vendono prodotti come seconda attività, l'apertura di un negozio online richiede non solo la registrazione dei prodotti, ma anche la preparazione di pagamenti, spedizioni e gestione delle richieste. Organizzare in anticipo i punti da verificare permette di prevenire problemi dopo l'inizio delle vendite. Per l'acquisizione del dominio consulta anche la procedura per ottenere il dominio del sito web per il lavoro da casa, e per il contratto del server la [procedura di verifica prima del contratto di server in affitto](/sns-affiliate-loop/it/2026/12/11/rental-server-contract-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

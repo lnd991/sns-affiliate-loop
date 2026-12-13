@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买椅垫前确认 — 尺寸与地板材质
-description: 在购买椅垫之前，请确认尺寸、地板材质、椅子的移动范围、摆放位置和价格条款。
+title: "购买椅垫前确认 — 尺寸与地板材质"
+description: "在购买椅垫之前，请确认尺寸、地板材质、椅子的移动范围、摆放位置和价格条款。"
 category: desk
 translation_key: chair-mat-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/chair-mat-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 如果您想保护椅子移动区域的地板，可以考虑购买椅垫。在选择之前，请确认尺寸和地板材质。本中文版不包含日文版的联盟广告链接。
 

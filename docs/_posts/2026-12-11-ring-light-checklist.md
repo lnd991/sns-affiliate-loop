@@ -1,18 +1,15 @@
 ---
 layout: post
-title: リングライトの導入前確認 — 置き場所と明るさの調整方法の確認
-description: リングライトを導入する前に、置き場所、明るさの調整方法、対応する機器、電源の取り方、角度の調整方法、料金条件を確認する手順を整理します。
+title: "リングライトの導入前確認 — 置き場所と明るさの調整方法の確認"
+description: "リングライトを導入する前に、置き場所、明るさの調整方法、対応する機器、電源の取り方、角度の調整方法、料金条件を確認する手順を整理します。"
 category: device
 translation_key: ring-light-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 撮影や配信の準備でリングライトの導入を検討することがあります。選ぶ前に、置き場所と明るさの調整方法を確認しておくことが大切です。カメラの準備は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、固定方法は[スマホ用三脚の導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-tripod-checklist/)も参考にしてください。
 

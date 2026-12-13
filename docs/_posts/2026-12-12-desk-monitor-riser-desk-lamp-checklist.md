@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 卓上ライトを下に置けるモニター台の導入前確認
-description: モニター台の下に卓上ライトを収める前に、ライトの高さとアームの可動範囲、台の内寸、画面への映り込み、ケーブルの取り回し、耐荷重、設置サイズ、料金を実測値で確かめる手順をまとめます。
+title: "卓上ライトを下に置けるモニター台の導入前確認"
+description: "モニター台の下に卓上ライトを収める前に、ライトの高さとアームの可動範囲、台の内寸、画面への映り込み、ケーブルの取り回し、耐荷重、設置サイズ、料金を実測値で確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50166-desk-monitor-riser-desk-lamp-checklist.svg
 translation_key: desk-monitor-riser-desk-lamp-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニター台の下に卓上ライトを置くと、手元を照らしながら天板の手前を空けられます。ただし「入りそう」という見た目だけで選ぶと、ライトの頭が天板に当たる、アームを動かすたびにコードが引っ張られる、画面に光が映り込むといった失敗が起きます。台そのものの選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、ライト単体の確認は[デスクランプのアームの導入前確認](/sns-affiliate-loop/2026/12/12/desk-lamp-arm-checklist/)、配線の整理は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)も参考にしてください。
 

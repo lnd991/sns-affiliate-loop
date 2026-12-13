@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 气吹导入前确认 — 要吹的位置与喷嘴处理的确认
-description: 在导入气吹之前，请确认要吹的位置范围、喷嘴的处理、喷射方向、保管方法、灰尘飞散和价格条款。
+title: "气吹导入前确认 — 要吹的位置与喷嘴处理的确认"
+description: "在导入气吹之前，请确认要吹的位置范围、喷嘴的处理、喷射方向、保管方法、灰尘飞散和价格条款。"
 category: desk
 translation_key: air-duster-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/air-duster-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 键盘的缝隙和通风口里堆积的灰尘，有时只靠擦拭很难清除。使用气吹时，先确定要吹的位置和喷嘴的方向，就不容易让灰尘飞散到周围。关于键盘的处理，也可以参考[键盘保护盖的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-cover-checklist/)，桌面周围的清洁可以参考显示器清洁剂的导入前确认。本中文版不包含日文版的联盟广告链接。
 

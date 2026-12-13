@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIに学習計画を作ってもらう前に確認する6つのこと
-description: 目標と期限、使える時間、復習の間隔、計画の大きさ、振り返りの日、見直しの6点を先に決め、AIへの依頼文に落とし込む手順を整理します。
+title: "AIに学習計画を作ってもらう前に確認する6つのこと"
+description: "目標と期限、使える時間、復習の間隔、計画の大きさ、振り返りの日、見直しの6点を先に決め、AIへの依頼文に落とし込む手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1317.svg
 translation_key: learning-ai-study-plan-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 AIは数秒でそれらしい学習計画を出してくれますが、渡す情報が少ないと「どこでも通用するが自分には合わない」表になりがちです。計画の質は、依頼する前に決めた条件でほぼ決まります。まずは[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で計画の基本を押さえ、[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の入れ方を確認し、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)とあわせて、AIとの付き合い方を決めておくと安心です。
 

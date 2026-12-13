@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Electronic dictionary before you buy — checking what words you look up and where to place it
+title: "Electronic dictionary before you buy — checking what words you look up and where to place it"
 description: "How to check the range of words you look up, placement, charging method, character size, case handling, and pricing terms before buying an electronic dictionary."
 category: learn
 translation_key: electronic-dictionary-checklist
 lang: en
 permalink: /en/2026/12/11/electronic-dictionary-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 When looking up words for learning or work, you may consider buying an electronic dictionary. Before choosing one, it is important to check the range of words you look up and where you will place it. For how to proceed with learning, see Telework and side-work learning habits, and for how to set up the environment where you place things, see also the [book stand checklist](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

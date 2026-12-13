@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال الحاملة الشفافة — تأكيد سماكة المستندات وطريقة الحمل
-description: خطوات تأكيد سماكة المستندات المراد إدخالها وصلابة الغلاف ووجود المشبك واتجاه الإخراج وطريقة الحمل وشروط الأسعار قبل إدخال الحاملة الشفافة.
+title: "التحقق قبل إدخال الحاملة الشفافة — تأكيد سماكة المستندات وطريقة الحمل"
+description: "خطوات تأكيد سماكة المستندات المراد إدخالها وصلابة الغلاف ووجود المشبك واتجاه الإخراج وطريقة الحمل وشروط الأسعار قبل إدخال الحاملة الشفافة."
 category: business
 translation_key: clear-holder-checklist
 lang: ar
 permalink: /ar/2026/12/11/clear-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عندما تريد حمل المواد الموزَّعة كما هي، تساعد الحاملة الشفافة على منع تفرّق المستندات. ولأنها تجمع عدة ورقات، فإن السماكة ووجود المشبك يؤثران في سهولة الاستخدام. راجع أيضًا [التحقق قبل إدخال الملف الشفاف](/sns-affiliate-loop/ar/2026/12/11/clear-file-checklist/) لطريقة الفصل ورقة بورقة، و[التحقق قبل إدخال حافظة المستندات](/sns-affiliate-loop/ar/2026/12/11/document-case-checklist/) لطريقة حمل المستندات دون زيادة الحجم. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

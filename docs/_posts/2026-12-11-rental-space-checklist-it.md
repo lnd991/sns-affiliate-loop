@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Verifiche prima di usare uno spazio in affitto — scegliere il luogo per un piccolo incontro
+title: "Verifiche prima di usare uno spazio in affitto — scegliere il luogo per un piccolo incontro"
 description: "Prima di usare uno spazio in affitto, riassumiamo i passi per verificare numero di persone, orari, attrezzature, condizioni di prezzo e gestione delle cancellazioni, e scegliere il luogo per un piccolo incontro."
 category: business
 translation_key: rental-space-checklist
 lang: it
 permalink: /it/2026/12/11/rental-space-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Per un piccolo incontro o una riunione può capitare di usare uno spazio in affitto. Prima di prenotare, verificare il numero di persone, gli orari e le attrezzature rende più semplice prepararsi il giorno stesso. Per l'uso di una sala riunioni consulta anche le verifiche prima di usare un [ufficio in affitto e una sala riunioni](/sns-affiliate-loop/it/2026/12/11/rental-office-meeting-checklist/), e per i preparativi legati all'indirizzo le verifiche prima di usare un ufficio virtuale. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

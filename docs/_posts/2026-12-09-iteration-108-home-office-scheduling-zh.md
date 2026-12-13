@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的时间管理 — 一天的安排与保持专注
-description: 为了在居家办公中形成时间的分界，整理确定优先级的方法、一日的日常安排以及减少妨碍专注的因素的方法。
+title: "居家办公的时间管理 — 一天的安排与保持专注"
+description: "为了在居家办公中形成时间的分界，整理确定优先级的方法、一日的日常安排以及减少妨碍专注的因素的方法。"
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-108-home-office-scheduling/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 居家办公中，由于没有通勤和下班的分界，时间的使用完全取决于自己。把日程排得过满，或者什么都不决定，都无法保持专注。这里整理一天的安排方法，以及减少妨碍专注因素的方法。本中文版不包含日文版的联盟广告链接。
 

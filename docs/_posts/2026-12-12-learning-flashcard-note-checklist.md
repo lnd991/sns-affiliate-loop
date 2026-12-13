@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フラッシュカードに補足メモを付ける前の確認
-description: フラッシュカードに補足メモを付ける前に、付ける場面、短く保つ長さ、答えを漏らさない位置、出典の書き方、見直しの回し方、全体の量を確認する手順を整理します。
+title: "フラッシュカードに補足メモを付ける前の確認"
+description: "フラッシュカードに補足メモを付ける前に、付ける場面、短く保つ長さ、答えを漏らさない位置、出典の書き方、見直しの回し方、全体の量を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1119.svg
 translation_key: learning-flashcard-note-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 フラッシュカードは、表の問いと裏の答えだけで完結させると、思い出す練習がぶれません。ところが学習を進めると、用例や注意点、出典を添えたくなり、メモが増えていきます。メモが多すぎるカードは、1枚で覚えることが増え、復習のたびに読む量が膨らみます。メモは「思い出せなかったときの手がかり」と割り切り、付ける前にルールを決めておきます。カードの作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、書いた内容の整理は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、たまったメモの手入れは[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)も参考にしてください。
 

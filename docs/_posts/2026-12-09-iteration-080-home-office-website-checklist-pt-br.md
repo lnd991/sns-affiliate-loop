@@ -1,25 +1,14 @@
 ---
 layout: post
-title: O que verificar antes de criar um site no trabalho paralelo — checklist de produção de homepage
+title: "O que verificar antes de criar um site no trabalho paralelo — checklist de produção de homepage"
 description: "Ao criar ou contratar a produção de um site para um trabalho paralelo ou negócio individual, é preciso verificar objetivo, estrutura, divulgação e dados pessoais. Com base nos materiais publicados pela Agência de Assuntos do Consumidor do Japão e pela Comissão de Proteção de Dados Pessoais, organizamos uma lista de verificação antes da abertura."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-080-home-office-website-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao abrir um site em um trabalho paralelo ou negócio individual, organizar antes não só o design, mas também para quê, para quem e o que comunicar ajuda a reduzir o retrabalho na produção e na operação. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

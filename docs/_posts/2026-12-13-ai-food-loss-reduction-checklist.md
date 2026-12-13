@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで食品ロスを減らす買い物・保存チェックリスト
-description: 家庭で食品ロスを減らすために、冷蔵庫の在庫確認、買い物リスト、保存方法、作り置き、残り物の使い切り、期限の管理、AIに渡してよい情報、記録と見直しをまとめます。
+title: "AIで食品ロスを減らす買い物・保存チェックリスト"
+description: "家庭で食品ロスを減らすために、冷蔵庫の在庫確認、買い物リスト、保存方法、作り置き、残り物の使い切り、期限の管理、AIに渡してよい情報、記録と見直しをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50026.svg
 translation_key: ai-food-loss-reduction-checklist
-sponsor_unit: bizair300
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
 
 
 食品ロスは、買いすぎ、保存の失敗、作りすぎ、期限切れから生まれます。AIは在庫の整理や献立の提案に使えますが、傷んだ食品の判断やアレルギーへの対応は自分で確認してください。

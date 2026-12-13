@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 開業時の初期費用を整理するチェックリスト
-description: 個人事業を始めるときに、届出、銀行口座、PC・ソフト、名刺・HP、会計、保険、予備費の順で、開業までにかかる費用と後回しにできる費用を分けます。
+title: "開業時の初期費用を整理するチェックリスト"
+description: "個人事業を始めるときに、届出、銀行口座、PC・ソフト、名刺・HP、会計、保険、予備費の順で、開業までにかかる費用と後回しにできる費用を分けます。"
 category: business
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1225.svg
 translation_key: business-opening-costs-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 開業は、まとめてお金が出ていく時期です。全部を最初にそろえず、「必須」「あると便利」「後回し」に分けると、資金繰りが楽になります。
 

@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-143-work-start-check
 lang: bn
 permalink: /bn/2026/12/11/iteration-143-work-start-check/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 বাড়ি থেকে কাজে কাজ শুরুর আগের ছোট ত্রুটি সকালের কাজ আটকে দিতে পারে। পাওয়ার কেবলের সংযোগগত ত্রুটি, লাইনের অস্থিরতা, খোলার কথা থাকা নথি না পাওয়া। কাজের পরে একসঙ্গে খুঁজলে এসব সময় নেয়, তাই শুরুর আগে কয়েক মিনিটে ধারাবাহিকভাবে যাচাই করে রাখলে কারণ আলাদা করা দ্রুত হয়। এখানে প্রতিদিন 5 মিনিটে শেষ হওয়া শুরুর আগের যাচাই কীভাবে সাজাবেন তা আলোচনা করা হয়েছে।
 

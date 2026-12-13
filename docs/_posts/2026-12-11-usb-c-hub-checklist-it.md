@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di installare un hub USB-C — verificare dispositivi e connettori
+title: "Controlli prima di installare un hub USB-C — verificare dispositivi e connettori"
 description: "Riassumiamo i passi per verificare dispositivi da collegare, connettori necessari, alimentazione, lunghezza del cavo e condizioni di prezzo prima di installare un hub USB-C."
 category: device
 translation_key: usb-c-hub-checklist
 lang: it
 permalink: /it/2026/12/11/usb-c-hub-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando il notebook ha pochi connettori, si valuta un hub USB-C per aumentare le porte disponibili. Prima di installarlo è importante verificare i dispositivi da collegare, i connettori necessari e il modo di alimentarlo. Per rivedere il posizionamento consulta anche i controlli prima di installare un supporto per notebook, e per una verifica complessiva delle periferiche vedi anche le periferiche per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

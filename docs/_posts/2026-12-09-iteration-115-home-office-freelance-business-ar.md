@@ -1,25 +1,14 @@
 ---
 layout: post
-title: تسجيل مصروفات المستقل وإجراءات الفوترة — ممارسات تحمي دخلك
-description: نرتّب نقاط التحقق العملية عند تسجيل المصروفات للمستقل والسير في إجراءات الفوترة.
+title: "تسجيل مصروفات المستقل وإجراءات الفوترة — ممارسات تحمي دخلك"
+description: "نرتّب نقاط التحقق العملية عند تسجيل المصروفات للمستقل والسير في إجراءات الفوترة."
 category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: ar
 permalink: /ar/2026/12/09/iteration-115-home-office-freelance-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 بالنسبة إلى المستقل الذي يحقق دخلًا من العمل من المنزل أو العمل الجانبي، فإن تسجيل المصروفات وإجراءات الفوترة من الأعمال المهمة التي تحمي المشروع. فتسجيل المصروفات على نحو سليم وسير الفوترة بسلاسة يمنعان المشكلات الضريبية والارتباك في إدارة المشروع. نقترح هنا ممارسات إدارة المصروفات وإجراءات الفوترة في العمل من المنزل. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

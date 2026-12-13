@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的办公椅与人体工学 — 舒适度与对身体的关照
-description: 关于居家办公的办公椅，整理座面、靠背和扶手的调整要点与选择方法。
+title: "居家办公的办公椅与人体工学 — 舒适度与对身体的关照"
+description: "关于居家办公的办公椅，整理座面、靠背和扶手的调整要点与选择方法。"
 category: device
 translation_key: iteration-091-home-office-chair
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-091-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 长时间在家办公久坐，会成为腰痛、肩颈僵硬、血液循环不良的原因。选择合适的办公椅，实践人体工学的坐姿，可以减轻身体负担、提高工作效率，这里整理相关工具和方法。本中文版不包含日文版的联盟广告链接。
 

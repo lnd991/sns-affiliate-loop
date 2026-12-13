@@ -1,25 +1,14 @@
 ---
 layout: post
-title: گھر سے کام کا ڈیجیٹل ڈیٹاکس — اسکرین اور آرام کے وقت کا توازن
-description: اسکرین کے سامنے وقت کو دیکھتے ہوئے آرام اور توجہ کے توازن کے لیے تدبیریں ترتیب دی گئی ہیں۔ اطلاعات اور کام کے وقت کو الگ کرنے کے طریقے کا تعارف پیش کیا گیا ہے۔
+title: "گھر سے کام کا ڈیجیٹل ڈیٹاکس — اسکرین اور آرام کے وقت کا توازن"
+description: "اسکرین کے سامنے وقت کو دیکھتے ہوئے آرام اور توجہ کے توازن کے لیے تدبیریں ترتیب دی گئی ہیں۔ اطلاعات اور کام کے وقت کو الگ کرنے کے طریقے کا تعارف پیش کیا گیا ہے۔"
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: ur
 permalink: /ur/2026/12/09/iteration-137-home-office-digital-detox/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 گھر سے کام اور ضمنی کام میں گھر پر کام کے دوران اسکرین دیکھنے کا وقت طویل ہوتا جاتا ہے۔ ڈیجیٹل ڈیٹاکس اور توازن پیدا کرنے کا مشورہ دیا گیا ہے اور اسکرین کے ساتھ صحت مند تعلق کو منظم کیا گیا ہے۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

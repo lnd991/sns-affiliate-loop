@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フラッシュカードを一時停止する前の確認項目
-description: フラッシュカードの一時停止（suspended）を使う前に、一時停止の意味・使う場面・戻し方・削除との違い・デッキ整理との関係・記録の6点を確認する手順を整理します。
+title: "フラッシュカードを一時停止する前の確認項目"
+description: "フラッシュカードの一時停止（suspended）を使う前に、一時停止の意味・使う場面・戻し方・削除との違い・デッキ整理との関係・記録の6点を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1051.svg
 translation_key: learning-flashcard-suspend-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 フラッシュカードを続けていると、今は復習したくないカードや、内容が古くなったカードが出てきます。そのたびに削除してしまうと、後で必要になったときに作り直すことになります。一時停止（suspended）は、カードを消さずに復習の出題から外しておく機能です。アプリの設定項目に含まれることが多く、使い方を決めておかないと、止めたまま忘れてしまうカードも増えます。アプリごとの機能差は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、カードが増えたときの整理は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)、復習の間隔は[復習スケジュールを始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)も参考にしてください。
 

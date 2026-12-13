@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 複数の空欄があるカードを作る前の確認チェックリスト
-description: 1枚のカードに空欄を複数置く前に、空欄を増やしてよい条件、答えの依存関係、ヒントの順番、部分点の扱い、見直しの手順を整理します。
+title: "複数の空欄があるカードを作る前の確認チェックリスト"
+description: "1枚のカードに空欄を複数置く前に、空欄を増やしてよい条件、答えの依存関係、ヒントの順番、部分点の扱い、見直しの手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1180.svg
 translation_key: learning-flashcard-multiple-blank-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 1枚のカードに空欄を2つ以上置くと、単語ひとつを覚えるだけでなく、文の流れや前後の関係まで思い出す練習になります。ただし、空欄を増やせば増やすほど良いカードになるわけではありません。答えが別の空欄に依存していたり、ヒントを出す順番が決まっていなかったりすると、間違えたときに「何が分からなかったのか」を説明できないカードになります。作る前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の基本を押さえ、[問題を作り始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-question-generation-checklist/)で問いの形を決め、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で答え合わせの方法をそろえておくと、後から直しやすくなります。
 

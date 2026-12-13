@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的信息安全对策 — 应掌握的最低限度的对策
-description: 在家工作时，家庭终端和通信会用于业务，因此需要确认信息安全对策。本文整理日本总务省面向国民的网络安全网站提出的最低限度的对策。
+title: "居家办公的信息安全对策 — 应掌握的最低限度的对策"
+description: "在家工作时，家庭终端和通信会用于业务，因此需要确认信息安全对策。本文整理日本总务省面向国民的网络安全网站提出的最低限度的对策。"
 category: network
 translation_key: iteration-075-home-office-security
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-075-home-office-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在家工作时，会使用电脑、智能手机和家庭Wi-Fi进行业务信息处理。与办公室不同，需要自行管理终端和保护通信，因此确认信息安全对策很重要。
 

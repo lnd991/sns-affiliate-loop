@@ -1,18 +1,15 @@
 ---
 layout: post
-title: エアダスターの導入前確認 — 吹く場所とノズルの扱いの確認
-description: エアダスターを導入する前に、吹く場所の範囲、ノズルの扱い、噴射の向き、保管方法、ごみの飛び散り、料金条件を確認する手順を整理します。
+title: "エアダスターの導入前確認 — 吹く場所とノズルの扱いの確認"
+description: "エアダスターを導入する前に、吹く場所の範囲、ノズルの扱い、噴射の向き、保管方法、ごみの飛び散り、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: air-duster-checklist
 image: /assets/img/post-359.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 キーボードの隙間や通気口にたまったほこりは、拭くだけでは取りにくいことがあります。エアダスターは、吹く場所とノズルの向きを決めてから使うと、周囲に散らばりにくくなります。キーボードの扱いは[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)、デスク周りの掃除は[モニタークリーナーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-cleaner-checklist/)も参考にしてください。
 

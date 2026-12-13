@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Filtro privacy per monitor — come sceglierlo per evitare sguardi indiscreti
+title: "Filtro privacy per monitor — come sceglierlo per evitare sguardi indiscreti"
 description: "Quando lavorando da casa ci si preoccupa degli sguardi sullo schermo, ecco come scegliere un filtro privacy per monitor e quali altre misure adottare, come il blocco schermo."
 category: device
 translation_key: iteration-097-home-office-privacy-filter
 lang: it
 permalink: /it/2026/12/09/iteration-097-home-office-privacy-filter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Lavorando da casa, le informazioni sui clienti o i contenuti delle chat visualizzati sullo schermo possono finire sotto gli occhi dei familiari o di chi entra in casa. Il filtro privacy è uno strumento che rende lo schermo leggibile frontalmente ma difficile da vedere di lato. Da solo, però, non basta a evitare fughe di informazioni. Qui riassumiamo come sceglierlo e quali altre misure adottare. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

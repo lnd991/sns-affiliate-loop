@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Chaise de bureau pour le télétravail et ergonomie — confort d'assise et attention au corps
+title: "Chaise de bureau pour le télétravail et ergonomie — confort d'assise et attention au corps"
 description: "Pour une chaise de bureau en télétravail, points de réglage de l'assise, du dossier et des accoudoirs et façon de la choisir."
 category: device
 translation_key: iteration-091-home-office-chair
 lang: fr
 permalink: /fr/2026/12/09/iteration-091-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Le fait de rester assis longtemps en télétravail peut provoquer des douleurs lombaires, des raideurs dans les épaules et une mauvaise circulation sanguine. En choisissant une chaise de bureau adaptée et en adoptant une façon ergonomique de s'asseoir, vous pouvez alléger la charge pour le corps et améliorer votre efficacité au travail ; nous présentons ici les outils et les méthodes à cet effet. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

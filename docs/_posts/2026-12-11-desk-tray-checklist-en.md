@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Desk tray before you buy — checking what to put on it and its size
+title: "Desk tray before you buy — checking what to put on it and its size"
 description: "How to check the range of items to put on a desk tray, where to place it, its size, stability, storage method, and pricing terms before buying."
 category: desk
 translation_key: desk-tray-checklist
 lang: en
 permalink: /en/2026/12/11/desk-tray-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 If you want to keep small items together on your desk, you may consider a desk tray. Before choosing one, it is important to check the range of items you will put on it and where you will place it. For desk placement, see home-office desk organization, and for storing writing implements, see [checking a pen holder before you buy](/sns-affiliate-loop/en/2026/12/11/pen-holder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

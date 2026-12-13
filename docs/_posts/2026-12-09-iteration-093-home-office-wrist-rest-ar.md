@@ -1,25 +1,14 @@
 ---
 layout: post
-title: حصيرة المكتب ومسند المعصم — كيفية اختيار الأدوات التي تدعم المعصم
-description: نرتّب هنا كيفية اختيار حصيرة المكتب ومسند المعصم لتخفيف العبء عن المعصم أثناء الكتابة الطويلة في العمل من المنزل.
+title: "حصيرة المكتب ومسند المعصم — كيفية اختيار الأدوات التي تدعم المعصم"
+description: "نرتّب هنا كيفية اختيار حصيرة المكتب ومسند المعصم لتخفيف العبء عن المعصم أثناء الكتابة الطويلة في العمل من المنزل."
 category: device
 translation_key: iteration-093-home-office-wrist-rest
 lang: ar
 permalink: /ar/2026/12/09/iteration-093-home-office-wrist-rest/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 عند الكتابة لفترة طويلة في العمل من المنزل، يتعرّض المعصم والساعد للإجهاد. حصيرة المكتب ومسند المعصم أدوات تدعم المعصم وتحدّ من خدوش سطح المكتب وانزلاقه. غير أن الاستخدام الخاطئ قد يزيد العبء. نرتّب هنا كيفية الاختيار والاستخدام. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの紹介案件、受ける前の確認チェックリスト
-description: 紹介で回ってきた仕事を引き受ける前に、お礼の扱い、依頼内容、見積り、契約、紹介元への情報共有、記録の残し方を6項目で確認する手順をまとめます。
+title: "フリーランスの紹介案件、受ける前の確認チェックリスト"
+description: "紹介で回ってきた仕事を引き受ける前に、お礼の扱い、依頼内容、見積り、契約、紹介元への情報共有、記録の残し方を6項目で確認する手順をまとめます。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-927.svg
 translation_key: freelance-referral-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 紹介で回ってきた案件は、条件があいまいなまま話が進みやすいものです。最初に依頼内容を文書にし、[業務範囲・報酬・著作権を確認する契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)の項目と照らし合わせます。金額のやり取りの前に、[見積書フォローの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)で回答期限を決め、見積書は[フリーランスの見積書テンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)で整えます。お礼の扱いも先に決めておきます。
 

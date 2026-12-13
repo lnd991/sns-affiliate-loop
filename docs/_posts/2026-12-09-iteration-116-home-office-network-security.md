@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのネットワークセキュリティ — VPNと自宅回線の守り方
-description: 自宅のネットワークを守るための、ルーター設定・VPN・端末管理の確認点を整理します。
+title: "在宅ワークのネットワークセキュリティ — VPNと自宅回線の守り方"
+description: "自宅のネットワークを守るための、ルーター設定・VPN・端末管理の確認点を整理します。"
 category: network
 translation_key: iteration-116-home-office-network-security
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: とくとくBB光 mini
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "とくとくBB光 mini"
 ---
-
 
 在宅ワークの定着により、自宅のネットワーク環境が仕事の基盤となります。適切なセキュリティ対策とVPNの活用により、業務データの保護と安全なリモートアクセス環境を構築します。
 

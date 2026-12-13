@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de adotar a luminária de clipe — onde prender e que área iluminar
+title: "Antes de adotar a luminária de clipe — onde prender e que área iluminar"
 description: "Passos para confirmar onde prender, o alcance da luz, o ângulo, o ajuste de brilho, a fonte de energia e as condições de preço antes de adotar a luminária de clipe."
 category: desk
 translation_key: clip-light-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/clip-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando você quer iluminar apenas um livro ou as mãos, a luminária de clipe é útil sem ocupar espaço. Fica mais fácil de usar se você confirmar antes a espessura do lugar onde vai prender e se o alcance da luz é adequado. Para a iluminação de toda a mesa, consulte também a verificação antes de adotar a luminária de mesa; para a iluminação ao redor da tela, consulte também a [verificação antes de adotar a barra de luz para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-light-bar-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

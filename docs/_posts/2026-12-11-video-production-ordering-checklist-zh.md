@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 视频制作委托流程 — 目的与素材准备、确认事项
-description: 委托制作视频时，确认制作目的、所需素材、时长与交期、收费条件以及发布后的确认方法等流程。
+title: "视频制作委托流程 — 目的与素材准备、确认事项"
+description: "委托制作视频时，确认制作目的、所需素材、时长与交期、收费条件以及发布后的确认方法等流程。"
 category: business
 translation_key: video-production-ordering-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/video-production-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 如果要将视频用于业务介绍或说明，可能需要委托外部制作。在委托之前，确定目的、所需素材、时长和交期非常重要。关于外包工作的整体推进方法，请参考“外包工作时的确认流程”；关于内容传播的企划，请参考“内容营销的推进方法”。本中文版不包含日文版的联盟广告链接。
 

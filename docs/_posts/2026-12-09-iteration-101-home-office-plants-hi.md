@@ -1,25 +1,14 @@
 ---
 layout: post
-title: घर से काम के डेस्क पर हाउसप्लांट रखना — चयन और देखभाल
+title: "घर से काम के डेस्क पर हाउसप्लांट रखना — चयन और देखभाल"
 description: "घर से काम के कार्यस्थान में हाउसप्लांट शामिल करते समय रखने के स्थान, पानी देने और देखभाल के बारे में विचारों की व्यवस्था।"
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: hi
 permalink: /hi/2026/12/09/iteration-101-home-office-plants/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 डेस्क पर हरियाली होने से, स्क्रीन से नज़र हटाते समय मन बदलना आसान हो जाता है। दूसरी ओर, यदि रखने के स्थान या पानी देने का प्रबंधन गलत हो, तो पत्तियाँ खराब हो सकती हैं या मिट्टी और पानी से डेस्क गंदा हो सकता है। यहाँ, घर से काम के डेस्क पर पौधा रखते समय ध्यान रखने योग्य बातों की व्यवस्था की गई है। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

@@ -6,20 +6,9 @@ category: device
 translation_key: wireless-keyboard-checklist
 lang: es
 permalink: /es/2026/12/11/wireless-keyboard-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si no quiere tratar con el cable del teclado, puede plantearse introducir un teclado inalámbrico. Antes de elegirlo, es importante confirmar el método de conexión y el lugar de colocación. Para ajustar la colocación, consulte también las comprobaciones previas a la introducción de una bandeja para teclado; para proteger el teclado, consulte también [las comprobaciones previas a la compra de una cubierta para teclado](/sns-affiliate-loop/es/2026/12/11/keyboard-cover-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

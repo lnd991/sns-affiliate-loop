@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ایرگونومک لوازمات — کون سی چیزیں پہلے خریدیں، اس کا فیصلہ
-description: گھر سے کام کا ماحول درست کرتے وقت کی بورڈ، ماؤس، مانیٹر آرم اور کرسی کے گرد لوازمات کو کس ترتیب سے دیکھنا چاہیے، اس کا خلاصہ پیش کیا گیا ہے۔
+title: "ایرگونومک لوازمات — کون سی چیزیں پہلے خریدیں، اس کا فیصلہ"
+description: "گھر سے کام کا ماحول درست کرتے وقت کی بورڈ، ماؤس، مانیٹر آرم اور کرسی کے گرد لوازمات کو کس ترتیب سے دیکھنا چاہیے، اس کا خلاصہ پیش کیا گیا ہے۔"
 category: device
 translation_key: iteration-112-home-office-ergonomics-accessories
 lang: ur
 permalink: /ur/2026/12/09/iteration-112-home-office-ergonomics-accessories/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 کام کا ماحول درست کرنے کی کوشش میں بہت سے آلات نظر آتے ہیں۔ تاہم آلات بڑھانے سے آرام لازمی نہیں بڑھتا۔ پہلے اونچائی اور جگہ کو ایڈجسٹ کرنا اور پھر بھی جو کمی رہ جائے اسے آلات سے پورا کرنے کی ترتیب زیادہ حقیقت پسندانہ ہے۔ یہاں دیکھنے کی ترتیب اور تصدیق کے نکات کا خلاصہ ہے۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

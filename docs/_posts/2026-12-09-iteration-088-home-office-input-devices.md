@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのマウスとキーボード — 手首と肩の負担を抑える選び方
-description: 在宅ワークで長時間使うマウスとキーボードを、手首の角度と肩の負担を踏まえて選ぶポイントを整理します。
+title: "在宅ワークのマウスとキーボード — 手首と肩の負担を抑える選び方"
+description: "在宅ワークで長時間使うマウスとキーボードを、手首の角度と肩の負担を踏まえて選ぶポイントを整理します。"
 category: device
 translation_key: iteration-088-home-office-input-devices
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: PC WRAP
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "PC WRAP"
 ---
-
 
 在宅ワークで長時間マウスとキーボードを使うと、手首の曲がりや肩のすくみが負担になります。道具の形だけでなく、デスクの高さと置き方を含めて調整することが大切です。ここでは、選ぶときの確認点を整理します。
 

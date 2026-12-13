@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant achat d'un marqueur permanent — objets à marquer et emplacement
+title: "Vérification avant achat d'un marqueur permanent — objets à marquer et emplacement"
 description: "Avant d'acheter un marqueur permanent : objets à marquer, emplacement, mode d'emploi, taille, mode de rangement et conditions tarifaires, à vérifier dans la notice."
 category: learn
 translation_key: oil-marker-checklist
 lang: fr
 permalink: /fr/2026/12/11/oil-marker-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque vous marquez des documents ou des outils, vous pouvez envisager l'achat d'un marqueur permanent. Avant de choisir, il est important de vérifier les objets à marquer et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'un surligneur](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/) et la [vérification avant achat d'un stylo à bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

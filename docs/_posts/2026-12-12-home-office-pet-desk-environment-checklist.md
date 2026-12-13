@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワーク中にペットと過ごすデスク環境チェックリスト
-description: 犬や猫と一緒に在宅ワークをするときに、配線・小物・空調・植物・掃除・作業の区切り・災害の備えまで、デスク周りで見直せる項目を整理します。
+title: "在宅ワーク中にペットと過ごすデスク環境チェックリスト"
+description: "犬や猫と一緒に在宅ワークをするときに、配線・小物・空調・植物・掃除・作業の区切り・災害の備えまで、デスク周りで見直せる項目を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-857.svg
 translation_key: home-office-pet-desk-environment-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%2583%25E3%2583%2588%25E3%2583%2599%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 ペットと一緒に在宅ワークをする時間が長くなると、かわいいだけでなく、コードをかじる、キーボードの上に乗る、抜け毛が機器に入るといった小さなトラブルも増えます。ここでは、ペットの安全と仕事の集中の両方を守るために、デスク環境を点検する順番をまとめます。動物の健康やしつけについては、かかりつけの獣医師や自治体の窓口にも相談してください。

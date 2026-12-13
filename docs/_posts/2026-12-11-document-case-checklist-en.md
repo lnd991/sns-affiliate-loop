@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Document case before you buy — checking the documents to store and the size
+title: "Document case before you buy — checking the documents to store and the size"
 description: "How to check the range of documents it will hold, its size, storage location, number of dividers, how it opens and closes, and pricing terms before introducing a document case."
 category: business
 translation_key: document-case-checklist
 lang: en
 permalink: /en/2026/12/11/document-case-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When storing documents together, you may consider introducing a document case. Before choosing one, it is important to check the range of documents it will hold and its size. For storing documents upright, see also the file stand checklist before you buy, and for handling documents you no longer need, see also the shredder checklist before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

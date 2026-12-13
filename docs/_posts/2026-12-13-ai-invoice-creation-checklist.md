@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで請求書の下書きを作るときの確認チェックリスト
-description: AIに請求書の下書きを作らせるときに、渡してよい情報、AIに任せる範囲、金額の検算、税と登録番号の確認先、宛先と振込先、送付前の確認、入金記録、保存を整理します。
+title: "AIで請求書の下書きを作るときの確認チェックリスト"
+description: "AIに請求書の下書きを作らせるときに、渡してよい情報、AIに任せる範囲、金額の検算、税と登録番号の確認先、宛先と振込先、送付前の確認、入金記録、保存を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1414.svg
 translation_key: ai-invoice-creation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%2520%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 請求書の発行手続きや税の計算は、既存の記事と公式情報で確認してください。この記事は、AIに下書きを作らせるときの情報管理と検算に絞ります。

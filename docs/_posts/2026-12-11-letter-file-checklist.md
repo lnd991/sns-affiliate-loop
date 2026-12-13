@@ -1,18 +1,15 @@
 ---
 layout: post
-title: レターファイルの導入前確認 — 入れる書類と仕切りの確認
-description: レターファイルを導入する前に、入れる書類の範囲、仕切りの数、表紙の硬さ、背の幅、置き場所、料金条件を確認する手順を整理します。
+title: "レターファイルの導入前確認 — 入れる書類と仕切りの確認"
+description: "レターファイルを導入する前に、入れる書類の範囲、仕切りの数、表紙の硬さ、背の幅、置き場所、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-336.svg
 translation_key: letter-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 レターファイルは硬い表紙で書類を挟み、背に厚みが出る形なので、入れる書類を決めてから仕切りの数と表紙の硬さを合わせると選びやすくなります。書類をどこまで分けるか、背の幅に収まる厚みかを見ておくと、後から差し替える手間が減ります。近い用途の収納は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)と[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)にもまとめています。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: フリーランス向け請求書ソフトの導入前チェックリスト
-description: 請求書ソフトを契約する前に、発行機能、テンプレート、自動計算、保存と検索、連携、料金の6点を自分の仕事に当てはめて確認する手順を整理します。
+title: "フリーランス向け請求書ソフトの導入前チェックリスト"
+description: "請求書ソフトを契約する前に、発行機能、テンプレート、自動計算、保存と検索、連携、料金の6点を自分の仕事に当てはめて確認する手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-664.svg
 translation_key: freelance-invoice-software-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 請求書ソフトは、請求書を一枚ずつ作る手間を減らし、番号・入金・保存を一か所にまとめる道具です。表計算でも請求書は作れますが、件数が増えると「あの請求書はどこに保存したか」「入金済みだったか」を探す時間が増えます。導入を決める前に、自分の請求書の形と、毎月の作業の流れを書き出しておくと、必要な機能が絞れます。請求書を送る前の確認は[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、番号の決め方は[フリーランスの請求書番号の管理 導入前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-invoice-numbering-checklist/)、経費側の書類は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)も参考にしてください。
 

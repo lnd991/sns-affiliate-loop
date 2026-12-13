@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6接続になっているか確認するチェックリスト
-description: 光回線でIPv6（IPoE）を使うときに、ルーターの設定、プロバイダの方式、速度測定、IPv4との違い、切り分けの順番を確認します。
+title: "IPv6接続になっているか確認するチェックリスト"
+description: "光回線でIPv6（IPoE）を使うときに、ルーターの設定、プロバイダの方式、速度測定、IPv4との違い、切り分けの順番を確認します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-743.svg
 translation_key: ipv6-connection-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 「IPv6対応」と聞いても、実際にIPv6で通信しているとは限りません。ルーターの表示と測定結果を分けて確認します。
 

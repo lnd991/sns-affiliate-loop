@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Konfirmasi sebelum menggunakan gudang logistik - cara penyimpanan dan pengiriman
+title: "Konfirmasi sebelum menggunakan gudang logistik - cara penyimpanan dan pengiriman"
 description: "Langkah memeriksa jenis produk yang disimpan, alur masuk dan keluar barang, jangka waktu kontrak minimum, ketentuan biaya, dan penanganan informasi pribadi sebelum menggunakan gudang logistik."
 category: business
 translation_key: logistics-warehouse-checklist
 lang: id
 permalink: /id/2026/12/11/logistics-warehouse-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Dalam usaha yang menjual produk, penyimpanan dan pengiriman di rumah bisa terasa memberatkan. Jika mempertimbangkan penggunaan gudang logistik, penting untuk memeriksa terlebih dahulu produk yang disimpan, alur masuk dan keluar barang, serta ketentuan kontrak. Untuk pembukaan toko, lihat langkah konfirmasi pembukaan toko online; untuk persiapan seputar alamat, lihat juga konfirmasi sebelum menggunakan kantor virtual. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

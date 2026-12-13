@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل اقتناء بطاقات الحفظ — التحقق من نطاق الحفظ وطريقة التخزين
-description: خطوات التحقق من نطاق الحفظ والحجم وطريقة الاستخدام وطريقة التخزين وطريقة الحمل وشروط الأسعار قبل اقتناء بطاقات الحفظ.
+title: "التحقق قبل اقتناء بطاقات الحفظ — التحقق من نطاق الحفظ وطريقة التخزين"
+description: "خطوات التحقق من نطاق الحفظ والحجم وطريقة الاستخدام وطريقة التخزين وطريقة الحمل وشروط الأسعار قبل اقتناء بطاقات الحفظ."
 category: learn
 translation_key: flash-card-checklist
 lang: ar
 permalink: /ar/2026/12/11/flash-card-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 عند التفكير في اقتناء بطاقات حفظ للتعلم، من المهم التحقق من نطاق الحفظ وطريقة التخزين قبل الاختيار. وبحسب نطاق الحفظ، تحقق أيضًا من الحجم وطريقة الحمل. ويمكنك أيضًا الرجوع إلى [التحقق قبل اقتناء القاموس الإلكتروني](/sns-affiliate-loop/ar/2026/12/11/electronic-dictionary-checklist/) و[التحقق قبل اقتناء السبورة البيضاء المكتبية](/sns-affiliate-loop/ar/2026/12/11/desk-whiteboard-checklist/) لطرق البحث. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

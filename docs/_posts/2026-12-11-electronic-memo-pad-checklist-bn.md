@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ইলেকট্রনিক মেমো প্যাড কেনার আগে যাচাই — লেখার জায়গা ও মোছার পদ্ধতির যাচাই
+title: "ইলেকট্রনিক মেমো প্যাড কেনার আগে যাচাই — লেখার জায়গা ও মোছার পদ্ধতির যাচাই"
 description: "ইলেকট্রনিক মেমো প্যাড কেনার আগে লেখার জায়গা, মোছার পদ্ধতি, রাখার জায়গা, আকার, ব্যাটারির ব্যবহার ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: electronic-memo-pad-checklist
 lang: bn
 permalink: /bn/2026/12/11/electronic-memo-pad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 ইলেকট্রনিক মেমো প্যাড কেনার কথা ভাবলে, বেছে নেওয়ার আগে লেখার জায়গা ও মোছার পদ্ধতি যাচাই করে নেওয়া জরুরি। ডেস্কে লেখার পদ্ধতির জন্য ডেস্কের জন্য হোয়াইটবোর্ড কেনার আগে যাচাই, বড় পর্দায় কাজের জন্য [ট্যাবলেট কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/tablet-checklist/) দেখুন। রাখার জায়গা ও আকারও 함께 যাচাই করলে বেছে নেওয়া সহজ হয়। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

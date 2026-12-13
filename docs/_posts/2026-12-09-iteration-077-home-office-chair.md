@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの椅子 — デスク環境の安全策
-description: 在宅ワークで長時間座る場合は、椅子の選び方と設定が健康に影響します。厚生労働省の情報機器作業ガイドラインに基づき、椅子をどう選び、どう設定するかを整理します。
+title: "在宅ワークの椅子 — デスク環境の安全策"
+description: "在宅ワークで長時間座る場合は、椅子の選び方と設定が健康に影響します。厚生労働省の情報機器作業ガイドラインに基づき、椅子をどう選び、どう設定するかを整理します。"
 category: desk
 translation_key: iteration-077-home-office-chair
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: オフィスコム
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "オフィスコム"
 ---
-
 
 在宅で仕事をする場合、長時間の座位が続くと腰痛や姿勢の乱れのリスクがあります。オフィスと違い設備管理者が用意しないため、利用者自身で椅子を選び、設定する必要があります。ここでは厚生労働省の情報機器作業における労働衛生のためのガイドラインに基づき、椅子の確認と設定を整理します。
 

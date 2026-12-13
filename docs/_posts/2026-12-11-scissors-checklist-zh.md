@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买剪刀前确认 — 剪切对象与放置位置
-description: 在购买剪刀之前，整理确认剪切对象范围、放置位置、使用方法、尺寸、保管方法以及价格条款的步骤。
+title: "购买剪刀前确认 — 剪切对象与放置位置"
+description: "在购买剪刀之前，整理确认剪切对象范围、放置位置、使用方法、尺寸、保管方法以及价格条款的步骤。"
 category: desk
 translation_key: scissors-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/scissors-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 剪切纸张或胶带时，可能会考虑购买剪刀。选择之前，确认剪切对象的范围和放置位置很重要。批量裁剪的方法可参考[购买裁纸机前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)，剪切胶带的方法可参考购买胶带座前确认。本中文版不包含日文版的联盟广告链接。
 

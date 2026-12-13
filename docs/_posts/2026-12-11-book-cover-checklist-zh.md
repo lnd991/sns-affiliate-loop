@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 书皮的导入前确认 — 包裹的书本与装取的确认
-description: 在引入书皮之前，梳理要包裹的书本范围、尺寸、装取、纸张质地、保管方法和价格条款的确认步骤。
+title: "书皮的导入前确认 — 包裹的书本与装取的确认"
+description: "在引入书皮之前，梳理要包裹的书本范围、尺寸、装取、纸张质地、保管方法和价格条款的确认步骤。"
 category: learn
 translation_key: book-cover-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/book-cover-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 想要保护随身携带的书本封面时，有书皮就不容易受损。要包裹的书本尺寸与书皮的尺寸是否合适，会影响装上的难易程度。把书立起来阅读的方法可参考[读书架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)，标记阅读位置的方法可参考[页标的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/page-marker-checklist/)。本中文版不包含日文版的联盟广告链接。
 

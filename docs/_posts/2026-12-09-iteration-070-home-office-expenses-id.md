@@ -6,20 +6,9 @@ category: business
 translation_key: iteration-070-home-office-expenses
 lang: id
 permalink: /id/2026/12/09/iteration-070-home-office-expenses/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Biaya kerja dari rumah dinilai dari «apakah benar-benar diperlukan untuk pekerjaan». Meski begitu, biaya rumah tangga bercampur antara kehidupan dan pekerjaan. Berdasarkan informasi Badan Pajak Nasional Jepang, berikut perlakuan untuk PC, meja, dan biaya komunikasi. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

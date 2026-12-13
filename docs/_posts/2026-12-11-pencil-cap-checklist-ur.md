@@ -1,25 +1,14 @@
 ---
 layout: post
-title: پنسل کیپ لگانے سے پہلے تصدیق — سائز اور ٹھہرنے کی مضبوطی کی تصدیق
-description: پنسل کیپ لگانے سے پہلے، جس پنسل پر لگانی ہے اس کی حد، سائز، ٹھہرنے کی مضبوطی، رنگوں کی تقسیم، رکھنے کا طریقہ اور قیمت کی شرائط کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔
+title: "پنسل کیپ لگانے سے پہلے تصدیق — سائز اور ٹھہرنے کی مضبوطی کی تصدیق"
+description: "پنسل کیپ لگانے سے پہلے، جس پنسل پر لگانی ہے اس کی حد، سائز، ٹھہرنے کی مضبوطی، رنگوں کی تقسیم، رکھنے کا طریقہ اور قیمت کی شرائط کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔"
 category: learn
 translation_key: pencil-cap-checklist
 lang: ur
 permalink: /ur/2026/12/11/pencil-cap-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 تراشیدہ پنسل قلم دان میں رکھتے وقت سیسہ ٹوٹ سکتا ہے یا گندا ہو سکتا ہے۔ پنسل کیپ کا ٹھہرنا اس بات پر منحصر ہے کہ یہ پنسل کی موٹائی سے میل کھاتی ہے یا نہیں۔ پنسل کے انتخاب کے بارے میں [پنسل استعمال کرنے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/pencil-checklist/)، اور تراشنے کے اوزار کے لیے [پنسل تراش استعمال کرنے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/pencil-sharpener-checklist/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

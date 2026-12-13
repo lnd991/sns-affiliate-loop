@@ -6,20 +6,9 @@ category: learn
 translation_key: pencil-sharpener-checklist
 lang: en
 permalink: /en/2026/12/11/pencil-sharpener-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 If you sharpen pencils often, checking what you will sharpen and where you will put it before choosing one makes the work easier to carry on. For handling the lead and body of a pencil, see [Pencil before you buy](/sns-affiliate-loop/en/2026/12/11/pencil-checklist/); for a tool to erase mistakes, see [Eraser before you buy](/sns-affiliate-loop/en/2026/12/11/eraser-checklist/) as well. Also look at whether it is a place where shavings are likely to fall. This English edition does not carry the Japanese edition's affiliate link.
 

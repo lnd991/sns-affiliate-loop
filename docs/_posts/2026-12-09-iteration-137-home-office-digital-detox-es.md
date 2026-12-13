@@ -1,25 +1,14 @@
 ---
 layout: post
 title: "Desintoxicación digital en el trabajo desde casa: equilibrio entre el tiempo de pantalla y el descanso"
-description: Cómo revisar el tiempo frente a la pantalla y equilibrar el descanso y la concentración. Se presentan maneras de delimitar las notificaciones y el tiempo de trabajo.
+description: "Cómo revisar el tiempo frente a la pantalla y equilibrar el descanso y la concentración. Se presentan maneras de delimitar las notificaciones y el tiempo de trabajo."
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: es
 permalink: /es/2026/12/09/iteration-137-home-office-digital-detox/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 En el trabajo desde casa, incluido el trabajo secundario, el tiempo dedicado a mirar pantallas tiende a prolongarse. Se propone una desintoxicación digital y un equilibrio adecuado para ordenar una relación saludable con las pantallas. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

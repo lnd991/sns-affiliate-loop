@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスのポートフォリオ準備の導入前確認
-description: ポートフォリオを公開する前に、掲載する実績、事例の書き方、公開範囲、更新方法、問い合わせ導線、費用を順に確認する手順を整理します。
+title: "フリーランスのポートフォリオ準備の導入前確認"
+description: "ポートフォリオを公開する前に、掲載する実績、事例の書き方、公開範囲、更新方法、問い合わせ導線、費用を順に確認する手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-595.svg
 translation_key: portfolio-preparation-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 ポートフォリオは、作って終わりではなく、何を載せて誰に見せるかを先に決めたほうが後が楽になります。掲載する実績を選ぶ段階で、見積もりの書き方や契約の保管方法が分かっていると、事例に書ける数字と書けない数字の区別もしやすくなります。見積もりの項目は[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、事例を発表資料にまとめるなら[プレゼン準備の導入前確認](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)、守秘義務の確認は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。
 

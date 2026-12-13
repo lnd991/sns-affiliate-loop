@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 透明文件夹的导入前确认 — 装入文档与取出方式的确认
-description: 在引入透明文件夹之前，梳理装入文档的大小、口袋数量、索引标注方式、取出方式、放置位置、价格条款的确认步骤。
+title: "透明文件夹的导入前确认 — 装入文档与取出方式的确认"
+description: "在引入透明文件夹之前，梳理装入文档的大小、口袋数量、索引标注方式、取出方式、放置位置、价格条款的确认步骤。"
 category: business
 translation_key: clear-file-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/clear-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 需要把文档分开携带时，有时会考虑引入透明文件夹。选择之前，先确认装入文档的大小和口袋数量很重要。文档的装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)，把文档竖起来收纳的方法可参考[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

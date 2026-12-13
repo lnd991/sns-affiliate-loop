@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Lernplan für die Arbeit von zu Hause – Struktur für kontinuierliche Weiterbildung
+title: "Lernplan für die Arbeit von zu Hause – Struktur für kontinuierliche Weiterbildung"
 description: "Wie Sie neben Homeoffice und Nebentätigkeit Lernziele setzen, die Lernzeit einteilen und den Plan wöchentlich überprüfen – ein strukturierter Überblick."
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: de
 permalink: /de/2026/12/09/iteration-140-home-office-learning-plan/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Um neben Homeoffice und Nebentätigkeit neue Fähigkeiten zu erlernen, braucht es sowohl Zeit als auch eine Methode zum Dranbleiben. Viele setzen sich Lernziele, doch die Alltagshektik bringt den Plan dann durcheinander. Hier fassen wir zusammen, wie Sie einen Lernplan aufstellen, der sich ohne Überforderung halten lässt, und wie Sie ihn dokumentieren und überprüfen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

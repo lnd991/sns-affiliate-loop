@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIに試験の出題予想を頼むときの確認チェックリスト
-description: AIに試験の出題予想を頼むときに、過去問と範囲の渡し方、根拠の確認、予想を鵜呑みにしない使い方、弱点の特定、学習計画への戻し方、見直しの6点を順に確認する手順を整理します。
+title: "AIに試験の出題予想を頼むときの確認チェックリスト"
+description: "AIに試験の出題予想を頼むときに、過去問と範囲の渡し方、根拠の確認、予想を鵜呑みにしない使い方、弱点の特定、学習計画への戻し方、見直しの6点を順に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1276.svg
 translation_key: learning-ai-exam-prediction-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 AIは過去問の傾向を短時間で整理できますが、実際の試験問題を知っているわけではありません。出てきた予想は「当てるため」ではなく「自分の弱点を見つけるための仮説」として使うのが安全です。試験対策全体の進め方は[試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)、自分の得意・苦手の整理は[スキルを自己評価するときの確認](/sns-affiliate-loop/2026/12/12/learning-skill-assessment-checklist/)、AI学習ツール全般の使い分けは[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

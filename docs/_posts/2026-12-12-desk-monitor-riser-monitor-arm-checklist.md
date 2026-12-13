@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニターアームを下に置けるモニター台の導入前確認
-description: モニター台の下にアームのクランプを通す前に、アームの寸法、耐荷重、クランプの厚み、配線、台と画面のサイズ、料金の6点を実測値と仕様で照らし合わせる手順をまとめます。
+title: "モニターアームを下に置けるモニター台の導入前確認"
+description: "モニター台の下にアームのクランプを通す前に、アームの寸法、耐荷重、クランプの厚み、配線、台と画面のサイズ、料金の6点を実測値と仕様で照らし合わせる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1369.svg
 translation_key: desk-monitor-riser-monitor-arm-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニターアームを使うと画面の下が空き、そのすき間にモニター台を置けば、キーボードや小物の置き場所を増やせます。ただし、台の下にアームの根元を入れる構成は、台とアームが当たったり、クランプが締められなくなったりしやすい場所です。買う前に、手持ちのアーム・モニター・机を測り、仕様と突き合わせておきます。アーム自体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、クランプ下の傷防止は[クランプパッドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-clamp-pad-checklist/)、台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
 

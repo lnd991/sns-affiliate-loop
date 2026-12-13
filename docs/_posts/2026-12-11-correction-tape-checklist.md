@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 修正テープの導入前確認 — テープの幅とヘッドの扱い
-description: 修正テープを導入する前に、直す範囲、テープの幅、ヘッドの扱い、押さえ方、保管方法、料金条件を確認する手順を整理します。
+title: "修正テープの導入前確認 — テープの幅とヘッドの扱い"
+description: "修正テープを導入する前に、直す範囲、テープの幅、ヘッドの扱い、押さえ方、保管方法、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: correction-tape-checklist
 image: /assets/img/post-384.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 書き間違えた字を消すとき、修正テープは乾かさずに直せるのが特徴です。テープの幅と直す範囲が合っているかで、はみ出しにくさが変わります。インクで直す方法は[修正液の導入前確認](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/)、書く道具は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 

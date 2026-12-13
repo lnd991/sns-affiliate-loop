@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestão de receitas e despesas e planejamento financeiro no trabalho paralelo — a base do negócio vista em números
-description: Organiza os itens a registrar e as ideias ao acompanhar receitas e despesas do trabalho paralelo e montar um planejamento financeiro. Apresenta o procedimento para revisar o resultado mês a mês.
+title: "Gestão de receitas e despesas e planejamento financeiro no trabalho paralelo — a base do negócio vista em números"
+description: "Organiza os itens a registrar e as ideias ao acompanhar receitas e despesas do trabalho paralelo e montar um planejamento financeiro. Apresenta o procedimento para revisar o resultado mês a mês."
 category: business
 translation_key: iteration-120-home-office-finance
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-120-home-office-finance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando se obtém renda com trabalho em casa ou atividade paralela, a gestão de receitas e despesas e o planejamento financeiro são importantes para proteger o negócio. Propomos formas de estabelecer a base econômica da atividade paralela e buscar uma gestão sustentável. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

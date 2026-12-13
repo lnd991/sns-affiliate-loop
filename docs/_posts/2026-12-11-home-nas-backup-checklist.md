@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 自宅NASの導入前確認 — バックアップ保存先としての検討手順
-description: 自宅NASをバックアップ保存先として導入するときに、保存するデータの範囲、アクセス権限、別の保存先との併用を確認する手順を整理します。
+title: "自宅NASの導入前確認 — バックアップ保存先としての検討手順"
+description: "自宅NASをバックアップ保存先として導入するときに、保存するデータの範囲、アクセス権限、別の保存先との併用を確認する手順を整理します。"
 category: device
 translation_key: home-nas-backup-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
-affiliate_advertiser: UGREEN NAS
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "UGREEN NAS"
 ---
-
 
 自宅NASは、バックアップデータを同一ネットワーク上に置く保存先として検討されます。導入前に保存するデータの範囲と、別の保存先との役割分担を決めておくと、復旧の手段を確保しやすくなります。バックアップの基本は[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)、クラウド側の保存は[在宅ワークのファイル共有](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)も参考にしてください。
 

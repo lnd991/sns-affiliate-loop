@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Escolha da conexão e Wi-Fi para o trabalho remoto — conciliar estabilidade e segurança
-description: Organizo os pontos de verificação de estabilidade e segurança na escolha da conexão e no ambiente Wi-Fi para o trabalho remoto.
+title: "Escolha da conexão e Wi-Fi para o trabalho remoto — conciliar estabilidade e segurança"
+description: "Organizo os pontos de verificação de estabilidade e segurança na escolha da conexão e no ambiente Wi-Fi para o trabalho remoto."
 category: network
 translation_key: iteration-139-home-office-network
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-139-home-office-network/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 No trabalho remoto, um problema na conexão leva diretamente à interrupção do trabalho. Como videochamadas e compartilhamento de arquivos são o centro das tarefas, mais do que a velocidade máxima, os critérios de escolha são «não cair» e «conseguir verificar as configurações por conta própria». Aqui organizo como escolher a conexão e o procedimento de triagem quando surgem sintomas. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

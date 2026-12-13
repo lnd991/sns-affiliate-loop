@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで定義カードを作るときの確認項目
-description: AIに用語の定義カードを作らせる前に、用語を1つに絞る、定義を1文に短くする、境界の例と反例を添える、元の資料と照合する、同義語を整理する、使った後に見直す、という六つの確認手順を整理します。
+title: "AIで定義カードを作るときの確認項目"
+description: "AIに用語の定義カードを作らせる前に、用語を1つに絞る、定義を1文に短くする、境界の例と反例を添える、元の資料と照合する、同義語を整理する、使った後に見直す、という六つの確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50014-learning-ai-flashcard-definition.svg
 translation_key: learning-ai-flashcard-definition-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 AIは、用語とその説明をすぐにカードの形にしてくれます。ただし、出来上がった定義をそのまま覚えると、条件を詰め込みすぎた長い説明や、似た用語と少しずれた定義が混ざりやすくなります。作り始める前に、[定義を問うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)で定義の基本を押さえ、[非例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-non-example-checklist/)で境界の書き方を見ておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提も大切です。
 

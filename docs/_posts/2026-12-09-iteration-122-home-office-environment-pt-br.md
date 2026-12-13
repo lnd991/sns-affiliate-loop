@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Design integrado do ambiente de trabalho em casa — um lugar que concilia concentração e criatividade
+title: "Design integrado do ambiente de trabalho em casa — um lugar que concilia concentração e criatividade"
 description: "Organiza a forma de pensar o design do local de trabalho em casa, com foco no equilíbrio entre concentração e descanso. Apresenta ideias de disposição que ajudam a criar intervalos no trabalho."
 category: desk
 translation_key: iteration-122-home-office-environment
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-122-home-office-environment/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 No trabalho em casa e nos trabalhos paralelos, buscar conciliar concentração e criatividade em um único lugar mostra a importância do design do ambiente. Ao projetar de forma integrada o ambiente de trabalho em casa, é possível aumentar a produtividade e a criatividade. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

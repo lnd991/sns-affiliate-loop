@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Silla de escritorio y ergonomía para el teletrabajo — comodidad al sentarse y cuidado del cuerpo
+title: "Silla de escritorio y ergonomía para el teletrabajo — comodidad al sentarse y cuidado del cuerpo"
 description: "Cómo organizar los puntos de ajuste del asiento, el respaldo y el apoyabrazos, y cómo elegir una silla de escritorio para el teletrabajo."
 category: device
 translation_key: iteration-091-home-office-chair
 lang: es
 permalink: /es/2026/12/09/iteration-091-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Trabajar sentado durante muchas horas en el teletrabajo puede provocar dolor lumbar, rigidez en los hombros y mala circulación sanguínea. Al elegir una silla de escritorio adecuada y practicar una forma ergonómica de sentarse, se puede reducir la carga sobre el cuerpo y aumentar la eficiencia laboral; aquí organizamos las herramientas y los métodos para lograrlo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

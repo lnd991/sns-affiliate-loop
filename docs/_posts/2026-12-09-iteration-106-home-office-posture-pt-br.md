@@ -6,20 +6,9 @@ category: device
 translation_key: iteration-106-home-office-posture
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-106-home-office-posture/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando dores no ombro e nas costas persistem durante o trabalho em casa, a causa pode estar na combinação entre a altura da mesa e da cadeira. Antes de trocar os equipamentos, confirme em ordem a altura da cadeira, a altura da escrivaninha, a posição do monitor e a forma de apoiar os pulsos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

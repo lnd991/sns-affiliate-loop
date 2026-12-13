@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 音読学習の始め方の導入前確認
-description: 音読を始める前に、目的、読む素材、声に出すペース、分からない語の扱い、録音して聞き直す方法、継続の6項目を確認する手順を整理します。
+title: "音読学習の始め方の導入前確認"
+description: "音読を始める前に、目的、読む素材、声に出すペース、分からない語の扱い、録音して聞き直す方法、継続の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-970.svg
 translation_key: learning-read-aloud-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 音読は、黙読では流してしまう語の読み方や文の区切りを、声に出して確かめる学習です。目的を決めずに始めると、速く読むことだけが目標になり、どこを直せばよいか分からなくなります。似た練習として、英語の音を追う[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、録音を学習に使う[音声ノートで学ぶときの導入前確認](/sns-affiliate-loop/2026/12/12/learning-audio-notes-checklist/)も参考にしてください。
 

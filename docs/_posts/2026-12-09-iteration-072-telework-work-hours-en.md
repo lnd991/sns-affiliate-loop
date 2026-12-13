@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Managing telework working hours and preventing long working hours
+title: "Managing telework working hours and preventing long working hours"
 description: "Telework makes direct observation difficult, so working hours must be tracked and managed. Based on the Ministry of Health, Labour and Welfare's telework guidelines, this article sets out points to check to prevent long working hours."
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: en
 permalink: /en/2026/12/09/iteration-072-telework-work-hours/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Introducing telework raises the question of how to manage working hours between the office and home. The Ministry of Health, Labour and Welfare has published guidelines for promoting the appropriate introduction and implementation of telework.
 

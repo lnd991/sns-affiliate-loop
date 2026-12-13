@@ -1,25 +1,14 @@
 ---
 layout: post
-title: হোম ওয়ার্কে অনুপ্রেরণা ধরে রাখা — ইচ্ছা বজায় রাখার কাঠামো
+title: "হোম ওয়ার্কে অনুপ্রেরণা ধরে রাখা — ইচ্ছা বজায় রাখার কাঠামো"
 description: "হোম ওয়ার্কে ইচ্ছা ধরে রাখার জন্য লক্ষ্য নির্ধারণ ও রেকর্ড রাখা, বিরতি নেওয়ার পদ্ধতি সাজানো হয়েছে। চালিয়ে যেতে সহজ ছোট ছোট উপায়গুলো সংক্ষেপে দেওয়া হয়েছে।"
 category: desk
 translation_key: iteration-136-home-office-motivation
 lang: bn
 permalink: /bn/2026/12/09/iteration-136-home-office-motivation/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 হোম ওয়ার্ক ও সাইড জবের বাড়ির কাজে অনুপ্রেরণা ধরে রাখা ও চালিয়ে যাওয়াই ফলাফল নির্ধারণ করে। অফিসের মতো নয়, নিজের ব্যবস্থাপনা সম্পূর্ণ নিজের দায়িত্ব হওয়ায় অনুপ্রেরণা ধরে রাখার কাঠামো সাজানো গুরুত্বপূর্ণ। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

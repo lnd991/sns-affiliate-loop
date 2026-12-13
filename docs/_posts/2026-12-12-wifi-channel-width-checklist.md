@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fiのチャンネル幅の設定前確認
-description: 20/40/80/160MHzの違いと干渉の関係を整理し、速度と安定性のどちらを優先するか、周波数帯ごとの設定箇所、変更方法と戻し方を確認する手順をまとめます。
+title: "Wi-Fiのチャンネル幅の設定前確認"
+description: "20/40/80/160MHzの違いと干渉の関係を整理し、速度と安定性のどちらを優先するか、周波数帯ごとの設定箇所、変更方法と戻し方を確認する手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-776.svg
 translation_key: wifi-channel-width-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 自宅のWi-Fiが遅い、または会議中に切れると感じたら、次に目を付けるのがチャンネル幅（帯域幅）です。変更する前に、[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で原因を切り分け、複数端末をまとめているなら[バンドステアリングの導入前確認](/sns-affiliate-loop/2026/12/12/wifi-band-steering-checklist/)、設定画面の探し方に迷うなら[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)もあわせて読んでください。
 

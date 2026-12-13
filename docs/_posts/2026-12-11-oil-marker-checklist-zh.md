@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 油性马克笔的导入前确认 — 标记对象与放置位置的确认
-description: 在导入油性马克笔之前，梳理标记对象的范围、放置位置、用法、尺寸、保管方法和价格条款的确认步骤。
+title: "油性马克笔的导入前确认 — 标记对象与放置位置的确认"
+description: "在导入油性马克笔之前，梳理标记对象的范围、放置位置、用法、尺寸、保管方法和价格条款的确认步骤。"
 category: learn
 translation_key: oil-marker-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/oil-marker-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 为了在文件和工具上做标记，可能会考虑导入油性马克笔。选择之前，先确认标记对象的范围和放置位置很重要。相关的确认也可以参考[荧光笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)和[圆珠笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/)。本中文版不包含日文版的联盟广告链接。
 

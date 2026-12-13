@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Verifiche prima di introdurre una custodia portadocumenti — documenti da inserire e dimensioni
+title: "Verifiche prima di introdurre una custodia portadocumenti — documenti da inserire e dimensioni"
 description: "Riassumiamo i passi per verificare l'ambito dei documenti da inserire, le dimensioni, il luogo di conservazione, il numero di divisori, il modo di aprire e chiudere e le condizioni di prezzo prima di introdurre una custodia portadocumenti."
 category: business
 translation_key: document-case-checklist
 lang: it
 permalink: /it/2026/12/11/document-case-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando si vogliono raccogliere e conservare insieme i documenti, può capitare di valutare l'introduzione di una custodia portadocumenti. Prima di sceglierla è importante verificare l'ambito dei documenti da inserire e le dimensioni. Per la conservazione verticale dei documenti consulta anche le verifiche prima dell'acquisto di un portadocumenti verticale, e per il trattamento dei documenti inutili le verifiche prima dell'acquisto di un distruggidocumenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

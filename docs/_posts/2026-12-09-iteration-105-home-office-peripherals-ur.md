@@ -1,25 +1,14 @@
 ---
 layout: post
-title: پیریفرل آلات کی تنظیم اور USB ہب کا انتخاب — ڈیسک کی وائرنگ کم کرنا
-description: گھر سے کام میں بڑھتے پیریفرل آلات اور کیبلز کی تنظیم اور USB ہب منتخب کرتے وقت تصدیق کی جانے والی چیزوں کی ترتیب دی گئی ہے۔
+title: "پیریفرل آلات کی تنظیم اور USB ہب کا انتخاب — ڈیسک کی وائرنگ کم کرنا"
+description: "گھر سے کام میں بڑھتے پیریفرل آلات اور کیبلز کی تنظیم اور USB ہب منتخب کرتے وقت تصدیق کی جانے والی چیزوں کی ترتیب دی گئی ہے۔"
 category: device
 translation_key: iteration-105-home-office-peripherals
 lang: ur
 permalink: /ur/2026/12/09/iteration-105-home-office-peripherals/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 ماؤس، کی بورڈ، ایکسٹرنل ڈرائیو، کیمرہ وغیرہ جیسے پیریفرل آلات بڑھنے سے کیبلز بھی بڑھ جاتی ہیں۔ USB ہب استعمال کرنے سے کنکشنز ایک جگہ جمع کیے جا سکتے ہیں، لیکن غلط انتخاب کرنے پر رفتار نہ ملنا، چارج نہ ہونا جیسی مشکلات پیش آ سکتی ہیں۔ یہاں تنظیم کے طریقے اور ہب کی تصدیق کے نکات ترتیب دیے گئے ہیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

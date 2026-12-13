@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 理线夹的导入前确认 — 粘贴面与穿过电缆的确认
-description: 在引入理线夹之前，梳理要穿过的电缆范围、粘贴面、尺寸、安装方法、拆卸方法、价格条款的确认步骤。
+title: "理线夹的导入前确认 — 粘贴面与穿过电缆的确认"
+description: "在引入理线夹之前，梳理要穿过的电缆范围、粘贴面、尺寸、安装方法、拆卸方法、价格条款的确认步骤。"
 category: desk
 translation_key: cable-clip-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cable-clip-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-357.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 当电缆在桌边滑落时，用理线夹固定会更便于布线。先确认粘贴面的材质与要穿过的电缆粗细是否匹配，就更不容易失败。整理电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)，桌下的布线可参考理线托盘的导入前确认。本中文版不包含日文版的联盟广告链接。
 

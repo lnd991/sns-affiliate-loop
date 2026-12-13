@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 在居家办公的桌上摆放观叶植物 — 选择与养护
-description: 整理在居家办公工作空间引入观叶植物时的摆放位置、浇水和养护思路。
+title: "在居家办公的桌上摆放观叶植物 — 选择与养护"
+description: "整理在居家办公工作空间引入观叶植物时的摆放位置、浇水和养护思路。"
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-101-home-office-plants/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 桌面上有绿色时，从屏幕上移开视线更容易切换心情。另一方面，如果摆放位置或浇水管理不当，叶片可能受损，或者土壤和水弄脏桌面。这里整理居家办公桌面摆放植物时的思路。本中文版不包含日文版的联盟广告链接。
 

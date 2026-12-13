@@ -1,23 +1,12 @@
 ---
 layout: post
-title: コンセプトマップで整理する学習の始め方の導入前確認
-description: コンセプトマップを学習に使う前に、中心テーマ・関係の書き方・ノードの数・見直し・復習への使い方・続け方の6項目を確認する手順を整理します。
+title: "コンセプトマップで整理する学習の始め方の導入前確認"
+description: "コンセプトマップを学習に使う前に、中心テーマ・関係の書き方・ノードの数・見直し・復習への使い方・続け方の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-806.svg
 translation_key: learning-concept-map-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 コンセプトマップは、学習した内容を単語だけでなく、単語どうしの関係まで図にして残す方法です。中心になるテーマを紙や画面の真ん中に書き、関連する言葉を線でつないでいきます。手順を決めずに始めると、線が増えるほど読みにくくなり、図を作ること自体が目的になってしまいます。講義のメモを整理する場合は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、書き込み先を選ぶ場合は[ノートアプリの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/note-app-selection-checklist/)、学習を続けるコツは[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。
 

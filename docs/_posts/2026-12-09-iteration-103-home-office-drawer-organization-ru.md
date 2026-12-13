@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Порядок в ящиках стола — правила хранения по частоте использования
+title: "Порядок в ящиках стола — правила хранения по частоте использования"
 description: "Разбираем, как навести порядок в ящиках стола при удалённой работе с учётом частоты использования и хода работы, а также правила, как поддерживать результат."
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: ru
 permalink: /ru/2026/12/09/iteration-103-home-office-drawer-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 На то, насколько просторным остаётся стол, влияет то, как используются ящики. Если прятать туда всё подряд, нужное не найти, а если завести слишком много мест хранения, время на поиски, наоборот, вырастет. Здесь мы разберём порядок наведения порядка в ящиках и правила, как его поддерживать. В этой русской версии нет партнёрской ссылки из японской версии.
 

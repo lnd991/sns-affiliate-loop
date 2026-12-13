@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Bookends before you buy — checking book size and placement
+title: "Bookends before you buy — checking book size and placement"
 description: "How to check book size, placement, stability, installation, and pricing terms before buying bookends."
 category: desk
 translation_key: bookend-checklist
 lang: en
 permalink: /en/2026/12/11/bookend-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When you rearrange books on a shelf or desk, you may consider bookends. Before choosing a pair, check the size of the books and where they will stand. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Zimmerpflanzen am Homeoffice-Schreibtisch – Auswahl und Pflege
+title: "Zimmerpflanzen am Homeoffice-Schreibtisch – Auswahl und Pflege"
 description: "Wir fassen zusammen, worauf Sie bei Standort, Gießen und Pflege achten sollten, wenn Sie Zimmerpflanzen in Ihren Homeoffice-Arbeitsplatz integrieren."
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: de
 permalink: /de/2026/12/09/iteration-101-home-office-plants/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Grün auf dem Schreibtisch erleichtert den Wechsel der Stimmung, wenn Sie den Blick vom Bildschirm abwenden. Andererseits können ein falscher Standort oder eine nachlässige Wasserpflege die Blätter schädigen oder den Schreibtisch durch Erde und Wasser beschmutzen. Hier fassen wir zusammen, worauf Sie achten sollten, wenn Sie Pflanzen auf den Homeoffice-Schreibtisch stellen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

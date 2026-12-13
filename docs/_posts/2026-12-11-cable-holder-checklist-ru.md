@@ -6,20 +6,9 @@ category: desk
 translation_key: cable-holder-checklist
 lang: ru
 permalink: /ru/2026/12/11/cable-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Если кабели на столе путаются, может возникнуть мысль о держателе для кабелей. Перед выбором важно проверить, какие кабели и где вы будете закреплять. Об организации зарядки см. также руководство по зарядной станции; о выборе кабелей — [руководство по кабелю USB-C](/sns-affiliate-loop/ru/2026/12/11/usb-c-cable-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
 

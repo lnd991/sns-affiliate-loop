@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 在家办公远程工具的应用 — 按目的选用并形成习惯
-description: 整理按目的选用在家办公远程工具并使其稳定应用的确认事项，并介绍沟通、会议与共享的职能划分。
+title: "在家办公远程工具的应用 — 按目的选用并形成习惯"
+description: "整理按目的选用在家办公远程工具并使其稳定应用的确认事项，并介绍沟通、会议与共享的职能划分。"
 category: desk
 translation_key: iteration-129-home-office-tool
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-129-home-office-tool/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在家办公与副业的在家工作中，运用面向远程办公的工具，可以提高生产率和效率。本文提出远程办公工具的应用方法。本中文版不包含日文版的联盟广告链接。
 

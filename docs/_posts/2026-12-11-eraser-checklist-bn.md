@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ইরেজার কেনার আগে যাচাই — মোছার বিষয়বস্তু ও রাখার জায়গা যাচাই
+title: "ইরেজার কেনার আগে যাচাই — মোছার বিষয়বস্তু ও রাখার জায়গা যাচাই"
 description: "ইরেজার কেনার আগে মোছার বিষয়বস্তুর পরিধি, রাখার জায়গা, ব্যবহারের পদ্ধতি, আকার, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত নির্দেশিকায় যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: eraser-checklist
 lang: bn
 permalink: /bn/2026/12/11/eraser-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 অক্ষর বা দাগ মোছার সময় ইরেজার কেনার কথা ভাবা যায়। বাছাইয়ের আগে মোছার বিষয়বস্তুর পরিধি ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। সম্পর্কিত যাচাইয়ের জন্য নোটবুক কেনার আগে যাচাই ও হাইলাইটার কেনার আগে যাচাই দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

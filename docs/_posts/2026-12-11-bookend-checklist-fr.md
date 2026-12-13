@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Serre-livres avant l'installation — vérifiez la taille des livres à ranger et l'emplacement
+title: "Serre-livres avant l'installation — vérifiez la taille des livres à ranger et l'emplacement"
 description: "Avant d'installer un serre-livres, vérifiez la taille des livres à ranger, l'emplacement, la stabilité, la méthode d'installation et les conditions de prix."
 category: desk
 translation_key: bookend-checklist
 lang: fr
 permalink: /fr/2026/12/11/bookend-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Si vous réorganisez vos livres sur une étagère ou sur votre bureau, vous pouvez envisager d'installer un serre-livres. Avant de choisir, il est important de vérifier la taille des livres à ranger et l'emplacement. Consultez également la vérification avant installation d'un support de livre et la vérification avant installation d'un porte-documents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

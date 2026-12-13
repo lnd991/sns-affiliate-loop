@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの情報の安全な廃棄と共有解除
-description: PC、リムーバブルメディア、印刷物、クラウド、バックアップ、アカウントを手放すとき、データの確認、削除、共有解除、記録を確認します。
+title: "在宅ワークの情報の安全な廃棄と共有解除"
+description: "PC、リムーバブルメディア、印刷物、クラウド、バックアップ、アカウントを手放すとき、データの確認、削除、共有解除、記録を確認します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 translation_key: secure-disposal-for-remote-work
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
+affiliate_advertiser: "楽天市場"
 image: /assets/img/post-455.svg
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
 
 在宅ワークの情報は、PCを買い替えるとき、仕事を終えるとき、退職・移転・機器返却のとき、アカウントを閉じるときなどに、手放す状態になります。ファイルを見えなくしただけ、ごみ箱へ入れただけ、工場出荷時に戻しただけでは、必ずしも復旧できない状態ではありません。組織の規程と機器・サービスの公式案内に従って処分します。
 

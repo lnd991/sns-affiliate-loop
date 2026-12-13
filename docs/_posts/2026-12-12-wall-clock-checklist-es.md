@@ -6,20 +6,9 @@ category: desk
 translation_key: wall-clock-checklist
 lang: es
 permalink: /es/2026/12/12/wall-clock-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Un reloj de pared permite saber la hora con solo levantar la vista mientras trabaja, por lo que resulta útil para quien quiere aprovechar más espacio sobre el escritorio. Sin embargo, si no decide de antemano la altura y la orientación de la instalación, la luz puede reflejarse y dificultar la lectura. Para consultar la hora a mano, puede ver también [Antes de instalar un reloj de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-clock-checklist/) y, para organizar el día, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

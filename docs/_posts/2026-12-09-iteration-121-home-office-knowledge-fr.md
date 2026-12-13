@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestion de l'information et gestion des connaissances en télétravail — transformer vos recherches en atout
+title: "Gestion de l'information et gestion des connaissances en télétravail — transformer vos recherches en atout"
 description: "Nous résumons comment conserver, sous une forme réutilisable ultérieurement, les informations et les connaissances traitées dans une activité secondaire. Nous présentons une façon de classer les informations pour faciliter la recherche dans vos archives."
 category: learn
 translation_key: iteration-121-home-office-knowledge
 lang: fr
 permalink: /fr/2026/12/09/iteration-121-home-office-knowledge/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Les informations et les connaissances traitées dans le télétravail et les activités secondaires deviennent, avec le temps, un atout important qui s'accumule. Une gestion systématique de l'information et des connaissances permet de créer un environnement qui favorise l'apprentissage, le travail et la créativité. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

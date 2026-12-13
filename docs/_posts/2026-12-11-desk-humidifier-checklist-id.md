@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai pelembap udara di meja kerja — tempat menaruh dan perawatan di sekitar meja
+title: "Pemeriksaan sebelum memakai pelembap udara di meja kerja — tempat menaruh dan perawatan di sekitar meja"
 description: "Merangkum hal yang perlu diperiksa di sekitar meja sebelum memakai pelembap udara di atas meja, yaitu tempat menaruh, cara mengisi air, frekuensi perawatan, suara saat beroperasi, dan ketentuan harga."
 category: desk
 translation_key: desk-humidifier-checklist
 lang: id
 permalink: /id/2026/12/11/desk-humidifier-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Di sekitar meja kerja saat bekerja dari rumah, Anda mungkin mempertimbangkan memakai pelembap udara di atas meja. Sebelum menaruhnya, penting untuk memeriksa tempat menaruh, cara mengisi air, dan frekuensi perawatan. Untuk penataan pencahayaan, lihat panduan pencahayaan untuk bekerja dari rumah; untuk merancang keseluruhan lingkungan kerja, lihat panduan rancangan menyeluruh lingkungan kerja bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

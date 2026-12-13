@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di acquistare una penna stylus — verificare i dispositivi compatibili e la ricarica
+title: "Controlli prima di acquistare una penna stylus — verificare i dispositivi compatibili e la ricarica"
 description: "Riassumiamo i passi per verificare dispositivi compatibili, modalità di ricarica, luogo di custodia, gestione della punta, dimensioni e condizioni di prezzo prima di acquistare una penna stylus."
 category: device
 translation_key: stylus-pen-checklist
 lang: it
 permalink: /it/2026/12/11/stylus-pen-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Se usi un tablet per prendere appunti o lavorare, può capitare di valutare l'acquisto di una penna stylus. Prima della scelta è importante controllare le indicazioni sui dispositivi compatibili e le modalità di ricarica. Per la preparazione del tablet consulta anche i [controlli prima dell'acquisto di un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/), e per la disposizione sul posto di lavoro l'articolo sui [controlli prima di acquistare un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

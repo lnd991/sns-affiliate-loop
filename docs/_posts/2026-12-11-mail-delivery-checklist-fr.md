@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérifications avant l'utilisation de la distribution de courriels — comment procéder à l'envoi de newsletters et points à vérifier
+title: "Vérifications avant l'utilisation de la distribution de courriels — comment procéder à l'envoi de newsletters et points à vérifier"
 description: "Avant d'utiliser la distribution de courriels, organisez la procédure pour vérifier l'origine de la liste de destinataires et le consentement, la fréquence d'envoi, la procédure de désinscription, le traitement des informations personnelles et les conditions de prix."
 category: business
 translation_key: mail-delivery-checklist
 lang: fr
 permalink: /fr/2026/12/11/mail-delivery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Dans la diffusion en télétravail ou en activité secondaire, il peut arriver que vous adressiez des informations à vos lecteurs ou clients par courriel. Avant d'utiliser la distribution de courriels, il est important de vérifier au préalable l'origine de la liste de destinataires et la façon d'obtenir le consentement, ainsi que la procédure de désinscription. Pour la planification de la diffusion, consultez aussi « Comment procéder au marketing de contenu », et pour le suivi de la relation client, « La relation client en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

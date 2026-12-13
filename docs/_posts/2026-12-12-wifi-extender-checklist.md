@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fi中継機（エクステンダー）を買い足す前の確認
-description: Wi-Fi中継機を買い足す前に、親機との互換、置き場所、速度低下、メッシュとの違い、設定、料金を順に確認する手順を整理します。
+title: "Wi-Fi中継機（エクステンダー）を買い足す前の確認"
+description: "Wi-Fi中継機を買い足す前に、親機との互換、置き場所、速度低下、メッシュとの違い、設定、料金を順に確認する手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-644.svg
 translation_key: wifi-extender-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 部屋を移るたびにWi-Fiが切れたり、動画が止まったりするときは、中継機（エクステンダー）の買い足しを考えます。中継機は親機の電波を受けて、もう一度発信する機器です。親機との組み合わせや置き場所を間違えると、つながっても速度が出にくくなるため、買う前に何を確認するかを決めておきます。中継機そのものの選び方は[Wi-Fi中継器の導入前確認](/sns-affiliate-loop/2026/12/11/wifi-repeater-checklist/)、親機を置く位置は[自宅Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)、メッシュWi-Fiと迷うときは[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)もあわせて読んでください。
 

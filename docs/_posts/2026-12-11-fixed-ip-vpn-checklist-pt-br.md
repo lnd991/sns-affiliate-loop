@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de usar IP fixo e VPN dedicada — conexão remota à rede de casa
+title: "Confirmação antes de usar IP fixo e VPN dedicada — conexão remota à rede de casa"
 description: "Organizamos o procedimento para confirmar, antes de usar IP fixo ou VPN dedicada, o equipamento de destino da conexão, a necessidade de conexão permanente, o gerenciamento das credenciais, a combinação com a linha e as condições de preço."
 category: network
 translation_key: fixed-ip-vpn-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/fixed-ip-vpn-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-170.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao se conectar remotamente aos equipamentos de casa, considera-se o uso de IP fixo ou VPN dedicada. Antes de contratar, é importante confirmar o equipamento de destino da conexão, a combinação com a linha e a forma de gerenciar as credenciais. Para a confirmação de uma VPN comum, consulte também o procedimento de confirmação para uso de VPN em trabalho remoto; para a introdução de um NAS em casa, consulte também a confirmação antes da introdução de NAS em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

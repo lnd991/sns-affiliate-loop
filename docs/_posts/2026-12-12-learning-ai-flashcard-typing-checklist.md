@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで入力式フラッシュカードを作るときの確認項目
-description: AIに作らせた入力式フラッシュカードを使う前に、答えの表記の統一、許容する別解、スペルや単位、問題文へのヒント混入、元の内容との照合、使った後の見直しを一枚ずつ確かめる手順です。
+title: "AIで入力式フラッシュカードを作るときの確認項目"
+description: "AIに作らせた入力式フラッシュカードを使う前に、答えの表記の統一、許容する別解、スペルや単位、問題文へのヒント混入、元の内容との照合、使った後の見直しを一枚ずつ確かめる手順です。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1390.svg
 translation_key: learning-ai-flashcard-typing-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 AIは短時間で何十枚ものカードを作れますが、そのぶん表記のゆれや、もっともらしいだけの間違いが混ざります。入力式は答えを自分で打ち込むため、表記の違いがそのまま不正解になります。入力式の基本は[入力式フラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-typing-checklist/)、綴りの出題は[スペルを覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-spelling-checklist/)、AIの答えの確かめ方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

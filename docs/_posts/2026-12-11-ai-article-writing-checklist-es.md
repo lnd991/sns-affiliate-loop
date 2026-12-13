@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimiento de comprobación para herramientas de creación de artículos con IA — Revisión de fuentes del borrador y verificación de hechos
+title: "Procedimiento de comprobación para herramientas de creación de artículos con IA — Revisión de fuentes del borrador y verificación de hechos"
 description: "Cómo revisar, al crear un borrador con una herramienta de creación de artículos con IA, las fuentes, el respaldo de las cifras y los nombres propios, y la expresión utilizada."
 category: business
 translation_key: ai-article-writing-checklist
 lang: es
 permalink: /es/2026/12/11/ai-article-writing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Aunque cree un borrador con una herramienta de creación de artículos con IA, el procedimiento de comprobación antes de la publicación debe realizarlo una persona. En especial, debe confirmar la base de las cifras y los nombres propios, y revisar que las expresiones sobre indicaciones y condiciones no contradigan el contenido real. Para la planificación del contenido publicado, consulte Cómo promover el marketing de contenidos, y para la comprobación de artículos con publicidad, consulte también la comprobación de indicaciones, contenido y afiliación antes de incluir publicidad de afiliación en un artículo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

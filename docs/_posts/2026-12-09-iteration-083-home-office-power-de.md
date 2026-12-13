@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Stromversorgung und Steckdosen bei der Heimarbeit – sichere Verkabelung und Geräteauswahl für konzentriertes Arbeiten
+title: "Stromversorgung und Steckdosen bei der Heimarbeit – sichere Verkabelung und Geräteauswahl für konzentriertes Arbeiten"
 description: "Wir ordnen, wie man Stromversorgung und Steckdosen für PC, Monitor und Peripheriegeräte bei der Heimarbeit auswählt und worauf bei einer sicheren Verkabelung zu achten ist. Auf Grundlage von Leitlinien zur Elektrosicherheit und der praktischen Verkabelung im Alltag geben wir eine Checkliste, um Brandrisiken und Gerätestörungen zu vermeiden."
 category: network
 translation_key: iteration-083-home-office-power
 lang: de
 permalink: /de/2026/12/09/iteration-083-home-office-power/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Wir ordnen, wie man Stromversorgung und Steckdosen für PC, Monitor, Drucker und weitere Peripheriegeräte bei der Heimarbeit auswählt und worauf bei einer sicheren Verkabelung zu achten ist. Schließt man Geräte an, die die Kapazität einer Haushaltssteckdose überschreiten, besteht Überhitzungs- und Brandgefahr. Hier geben wir Grundwissen zur Elektrosicherheit und Hinweise zur Auswahl geeigneter Verkabelungsgeräte für das Homeoffice. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

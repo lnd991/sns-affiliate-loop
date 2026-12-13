@@ -6,14 +6,6 @@ category: business
 date: "2026-12-12 00:00:00 +0900"
 translation_key: email-misdelivery-prevention-checklist
 image: /assets/img/post-453.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
 
 

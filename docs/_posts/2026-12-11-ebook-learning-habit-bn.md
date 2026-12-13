@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ই-বুক দিয়ে শেখা চালিয়ে যাওয়ার কৌশল — বাড়ি থেকে কাজে পড়া ও নোট
+title: "ই-বুক দিয়ে শেখা চালিয়ে যাওয়ার কৌশল — বাড়ি থেকে কাজে পড়া ও নোট"
 description: "বাড়ি থেকে কাজের ফাঁকে ই-বুক দিয়ে শেখার সময় বই বাছাই, নোট রাখা ও ফ্রি ট্রায়ালের শর্ত যাচাইয়ের ধাপগুলো সাজানো হয়েছে।"
 category: learn
 translation_key: ebook-learning-habit
 lang: bn
 permalink: /bn/2026/12/11/ebook-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 বাড়ি থেকে কাজের ফাঁকে শেখার জন্য ই-বুক সুবিধাজনক। তবে শুধু পড়ে শেষ করলে মনে থাকে না, সময় কেটে যায় অথচ কিছু জমে না। এখানে বই বাছাই থেকে নোট রাখা পর্যন্ত, শেখা যাতে কাজে থেকে যায় সে ব্যবহারের ধরন সাজানো হলো। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

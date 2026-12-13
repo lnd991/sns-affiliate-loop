@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de introduzir o clipe de encadernação — documentos a juntar e local de armazenamento
+title: "Confirmação antes de introduzir o clipe de encadernação — documentos a juntar e local de armazenamento"
 description: "Organiza os passos para confirmar, antes de introduzir o clipe de encadernação, o escopo dos documentos a juntar, o local de armazenamento, o modo de uso, o tamanho, o modo de remoção e as condições de preço."
 category: desk
 translation_key: binder-clip-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/binder-clip-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao juntar e organizar documentos, pode-se considerar a introdução do clipe de encadernação. Antes de escolher, é importante confirmar o escopo dos documentos a juntar e o local de armazenamento. Para guardar os clipes, consulte também a confirmação antes de introduzir o estojo de clipes; para o modo de prender documentos, a confirmação antes de introduzir o grampeador também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

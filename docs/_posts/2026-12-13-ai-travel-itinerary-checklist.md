@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで旅行のしおりと持ち物リストを作るチェックリスト
-description: 旅行の計画をAIで整理するときに、目的と旅の形、日程と移動、AIに渡してよい情報、行き先と予約、持ち物、お金と保険、健康、家族やペット、しおりの項目、旅行中の変更と記録をまとめます。
+title: "AIで旅行のしおりと持ち物リストを作るチェックリスト"
+description: "旅行の計画をAIで整理するときに、目的と旅の形、日程と移動、AIに渡してよい情報、行き先と予約、持ち物、お金と保険、健康、家族やペット、しおりの項目、旅行中の変更と記録をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50041.svg
 translation_key: ai-travel-itinerary-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2597%2585%25E8%25A1%258C%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 旅行のしおりは、当日に「次はどうする？」で迷わないためのメモです。AIは日程の案や持ち物の抜けの指摘に役立ちますが、営業時間・料金・予約の条件は、公式サイトや予約先で確かめてください。

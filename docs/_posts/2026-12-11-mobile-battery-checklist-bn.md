@@ -1,25 +1,14 @@
 ---
 layout: post
-title: মোবাইল ব্যাটারি আনার আগে যাচাই — ক্যাপাসিটি ও টার্মিনাল বাছাইয়ের উপায়
+title: "মোবাইল ব্যাটারি আনার আগে যাচাই — ক্যাপাসিটি ও টার্মিনাল বাছাইয়ের উপায়"
 description: "মোবাইল ব্যাটারি আনার আগে ক্যাপাসিটি দেখার উপায়, চার্জ করার টার্মিনাল, বহনের সহজতা, কেবল লাগবে কিনা, মূল্য শর্ত যাচাইয়ের ধাপ গুছিয়ে দেওয়া হয়েছে।"
 category: device
 translation_key: mobile-battery-checklist
 lang: bn
 permalink: /bn/2026/12/11/mobile-battery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 বাইরে বেরিয়ে স্মার্টফোন বা ট্যাবলেট ব্যবহার করলে মোবাইল ব্যাটারি আনার কথা ভাবা যায়। বাছাইয়ের আগে ক্যাপাসিটি দেখার উপায়, চার্জ করার টার্মিনাল ও বহনের সহজতা যাচাই করে নেওয়া জরুরি। সংযোগের পরিবেশ যাচাইয়ের জন্য [USB-C হাব আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/usb-c-hub-checklist/), রাখার পদ্ধতি দেখার জন্য [স্মার্টফোন স্ট্যান্ড আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/smartphone-stand-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

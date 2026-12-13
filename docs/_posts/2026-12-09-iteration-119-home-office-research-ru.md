@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Сбор информации и исследование рынка для подработки — с чего начать и как оценивать источники
+title: "Сбор информации и исследование рынка для подработки — с чего начать и как оценивать источники"
 description: "Как собирать информацию и исследовать рынок для плана подработки: порядок действий и способы оценить источники."
 category: learn
 translation_key: iteration-119-home-office-research
 lang: ru
 permalink: /ru/2026/12/09/iteration-119-home-office-research/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Когда вы начинаете работу из дома или подработку, сбор информации и исследование рынка становятся ключом к успеху. Мы предлагаем методы исследования, которые помогут подработке, начатой из дома, и процесс принятия решений на основе собранных сведений. В этой русской версии нет партнёрской ссылки из японской версии.
 

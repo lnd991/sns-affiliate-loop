@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 電子帳簿保存法の電子保存チェックリスト
-description: 電子帳簿・スキャナ保存・電子取引データ保存の違い、2024年1月からの電子取引データ保存、真実性と可視性の要件、保存フォルダの作り方、バックアップと見直しの手順を整理します。
+title: "電子帳簿保存法の電子保存チェックリスト"
+description: "電子帳簿・スキャナ保存・電子取引データ保存の違い、2024年1月からの電子取引データ保存、真実性と可視性の要件、保存フォルダの作り方、バックアップと見直しの手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-728.svg
 translation_key: electronic-bookkeeping-storage-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 請求書や領収書を紙で保管するか、データで保存するかは、経理の作業量と検索性に直結します。電子帳簿保存法は、保存する対象と方法で要件が異なります。
 

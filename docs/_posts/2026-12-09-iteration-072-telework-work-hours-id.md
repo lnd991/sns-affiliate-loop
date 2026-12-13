@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Manajemen waktu kerja telework dan pencegahan kerja berlebihan
+title: "Manajemen waktu kerja telework dan pencegahan kerja berlebihan"
 description: "Karena sulit diamati langsung, telework menuntut pemahaman dan pengelolaan waktu kerja. Berdasarkan pedoman telework dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, artikel ini merangkum hal-hal yang perlu diperiksa untuk mencegah kerja berlebihan."
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: id
 permalink: /id/2026/12/09/iteration-072-telework-work-hours/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat menerapkan telework, bagaimana mengelola waktu kerja antara kantor dan rumah menjadi tantangan. Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang telah menerbitkan pedoman untuk mendorong pengenalan dan pelaksanaan telework yang tepat.
 

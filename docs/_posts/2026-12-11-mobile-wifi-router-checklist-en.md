@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Mobile Wi-Fi router before you buy — checking your contract and where you will use it
+title: "Mobile Wi-Fi router before you buy — checking your contract and where you will use it"
 description: "How to check contract terms, places of use, devices to connect, charging method, where to keep it, and pricing terms before introducing a mobile Wi-Fi router."
 category: network
 translation_key: mobile-wifi-router-checklist
 lang: en
 permalink: /en/2026/12/11/mobile-wifi-router-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 If you need an internet connection when you are out or on the move, you may consider introducing a mobile Wi-Fi router. Before choosing one, it is important to check your contract terms and where you will use it. For charging the devices you carry, see the pre-purchase check for a mobile battery, and for devices with screens, see [the pre-purchase check for a tablet](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

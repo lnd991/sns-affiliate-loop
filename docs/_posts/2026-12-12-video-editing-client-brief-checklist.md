@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集の依頼を受ける前のヒアリング確認
-description: 動画編集の依頼を受ける前に、目的と視聴者、尺、納品形式、参考例、素材の受け渡し、修正の範囲の6項目をヒアリングで確認する手順を整理します。
+title: "動画編集の依頼を受ける前のヒアリング確認"
+description: "動画編集の依頼を受ける前に、目的と視聴者、尺、納品形式、参考例、素材の受け渡し、修正の範囲の6項目をヒアリングで確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-705.svg
 translation_key: video-editing-client-brief-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 動画編集の依頼は、見積りを出す前にどこまで聞けるかで、後の修正量が変わります。相手の言葉をそのまま作業に移すと、尺や形式の違いで作り直しになったり、素材が揃わずに納期が押したりします。台本が決まっている依頼なら[動画の台本を作る前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-script-writing-checklist/)、契約条件の確認は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、これから編集を学ぶ場合は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)もあわせて参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل شراء سائل التصحيح — تأكيد طريقة التطبيق والتجفيف
-description: خطوات تأكيد النطاق المراد تصحيحه وطريقة التطبيق والتجفيف والعناية بالفرشاة وطريقة التخزين وشروط الأسعار قبل شراء سائل التصحيح.
+title: "قبل شراء سائل التصحيح — تأكيد طريقة التطبيق والتجفيف"
+description: "خطوات تأكيد النطاق المراد تصحيحه وطريقة التطبيق والتجفيف والعناية بالفرشاة وطريقة التخزين وشروط الأسعار قبل شراء سائل التصحيح."
 category: learn
 translation_key: correction-fluid-checklist
 lang: ar
 permalink: /ar/2026/12/11/correction-fluid-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 عند طلاء الحروف المكتوبة بالخطأ لإخفائها، يناسب سائل التصحيح المساحات الدقيقة أيضاً. وإذا حددت مسبقاً طريقة التطبيق والتجفيف، قلّ انتشار الحبر عند إعادة الكتابة فوقه. أما التصحيح بالشريط فانظر إلى [ما قبل شراء شريط التصحيح](/sns-affiliate-loop/ar/2026/12/11/correction-tape-checklist/)، وأما أدوات الكتابة فانظر إلى [ما قبل شراء قلم الحبر الجاف](/sns-affiliate-loop/ar/2026/12/11/ballpoint-pen-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

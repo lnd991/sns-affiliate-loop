@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fiのバンドステアリングの導入前確認
-description: バンドステアリングを有効にする前に、目的・2.4GHzと5GHzの特性・設定箇所・対応機器・切替の弊害・戻し方を確認する手順をまとめます。
+title: "Wi-Fiのバンドステアリングの導入前確認"
+description: "バンドステアリングを有効にする前に、目的・2.4GHzと5GHzの特性・設定箇所・対応機器・切替の弊害・戻し方を確認する手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-672.svg
 translation_key: wifi-band-steering-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 自宅のWi-Fiで2.4GHz帯と5GHz帯を同じSSIDにまとめ、端末を自動で振り分けるのがバンドステアリングです。有効にする前に、[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で遅さの原因を切り分け、会議の安定を狙うなら[QoS（優先設定）の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)、買い替えを考えるなら[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。
 

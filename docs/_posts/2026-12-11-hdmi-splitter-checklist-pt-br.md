@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar um divisor HDMI — confirme os aparelhos conectados e as saídas
+title: "Antes de instalar um divisor HDMI — confirme os aparelhos conectados e as saídas"
 description: "Passos para confirmar os aparelhos conectados, o número de saídas, o método de conexão, a organização dos cabos, o local de instalação e as condições de preço antes de instalar um divisor HDMI."
 category: device
 translation_key: hdmi-splitter-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/hdmi-splitter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando você quer aumentar o número de aparelhos que enviam imagem para a tela, pode considerar a instalação de um divisor HDMI. Antes de escolher, é importante confirmar os aparelhos que serão conectados e o número de saídas. Sobre a preparação dos cabos, veja também o guia de verificação antes de instalar um cabo HDMI; sobre como alternar entre aparelhos, veja o guia de verificação antes de instalar um switch KVM. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

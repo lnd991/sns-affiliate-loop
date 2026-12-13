@@ -1,25 +1,14 @@
 ---
 layout: post
 title: "Plan de aprendizaje para el teletrabajo: cómo organizarlo para seguir mejorando las habilidades"
-description: Cómo elaborar y revisar un plan de aprendizaje para desarrollar habilidades aprovechando los momentos entre el teletrabajo y el trabajo secundario.
+description: "Cómo elaborar y revisar un plan de aprendizaje para desarrollar habilidades aprovechando los momentos entre el teletrabajo y el trabajo secundario."
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: es
 permalink: /es/2026/12/09/iteration-140-home-office-learning-plan/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Para adquirir nuevas habilidades mientras se continúa con el teletrabajo o un trabajo secundario, hacen falta tanto asegurar el tiempo como cómo mantener el hábito. Aunque se fijen los objetivos de aprendizaje, no son pocas las personas a las que el plan se les desmorona por la ocupación. Aquí se organiza cómo elaborar un plan de aprendizaje que se pueda mantener sin forzarse y cómo registrarlo y revisarlo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

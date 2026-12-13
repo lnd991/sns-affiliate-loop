@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 電子契約の利用前確認 — 契約業務の進め方と確認項目
-description: 電子契約を利用する前に、相手方の合意、確認方法、文書の保管、変更や解約の手順を確認する項目を整理します。
+title: "電子契約の利用前確認 — 契約業務の進め方と確認項目"
+description: "電子契約を利用する前に、相手方の合意、確認方法、文書の保管、変更や解約の手順を確認する項目を整理します。"
 category: business
 translation_key: electronic-contract-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
-affiliate_advertiser: KANBEI SIGN
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "KANBEI SIGN"
 ---
-
 
 在宅ワークで顧客と業務を進めると、契約書の送付や取り交わしの手間が生じます。電子契約を利用する場合も、締結前に相手方との合意内容、本人確認の方法、締結後の保管方法を確認しておくことが大切です。顧客対応の進め方は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)、請求まわりの整理は[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
 

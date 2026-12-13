@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで車の維持費を管理するチェックリスト
-description: 車にかかるお金をAIで整理するときに、目的、車の基本情報、AIに渡してよい情報、固定費、変動費、車検と点検、記録、買い替えの判断、事故のとき、見直しをまとめます。
+title: "AIで車の維持費を管理するチェックリスト"
+description: "車にかかるお金をAIで整理するときに、目的、車の基本情報、AIに渡してよい情報、固定費、変動費、車検と点検、記録、買い替えの判断、事故のとき、見直しをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50019.svg
 translation_key: ai-car-cost-management-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 車は、保険・税金・駐車場・燃料・修理と、思った以上にお金がかかります。AIは費用の分類や比較の下書きに使えますが、契約や税の判断は、保険会社・販売店・公的機関に確認してください。

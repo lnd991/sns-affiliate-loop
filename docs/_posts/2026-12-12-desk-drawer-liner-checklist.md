@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 引き出しライナーの導入前確認
-description: 引き出しに敷くライナーを買う前に、内寸の測り方、カットの要否、滑り止め、素材、におい、料金の6点を自分の引き出しで確かめる手順を整理します。
+title: "引き出しライナーの導入前確認"
+description: "引き出しに敷くライナーを買う前に、内寸の測り方、カットの要否、滑り止め、素材、におい、料金の6点を自分の引き出しで確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1018.svg
 translation_key: desk-drawer-liner-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 引き出しの底に敷くライナーは、小物の滑りや底の傷、閉めるときの音をやわらげる手軽な収納用品です。ただし、厚みや素材が合わないと引き出しが閉まりにくくなったり、開けたときのにおいが中身に移ったりします。仕切りの導入は[引き出し用の仕切りトレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-drawer-divider-checklist/)、引き出し全体の整理は[引き出し整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-drawer-organizer-box-checklist/)、デスク上の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
 

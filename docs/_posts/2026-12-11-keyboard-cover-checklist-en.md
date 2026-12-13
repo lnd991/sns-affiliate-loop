@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Keyboard cover before you buy — checking size and fitting method
+title: "Keyboard cover before you buy — checking size and fitting method"
 description: "How to check a keyboard cover's size, fitting method, removal method, key visibility, storage method, and pricing terms before buying."
 category: desk
 translation_key: keyboard-cover-checklist
 lang: en
 permalink: /en/2026/12/11/keyboard-cover-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 If you cover your keyboard when you are not using it, you may consider a keyboard cover. Before choosing one, it is important to check its size and how it is fitted. For choosing input devices, see Home office input devices; for arrangement on the desk, see Home office desk organization. This English edition does not carry the Japanese edition's affiliate link.
 

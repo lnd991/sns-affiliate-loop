@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Chauffe-tasse avant l'adoption — vérifiez l'emplacement et l'alimentation
+title: "Chauffe-tasse avant l'adoption — vérifiez l'emplacement et l'alimentation"
 description: "Avant d'adopter un chauffe-tasse, organisez la vérification de l'emplacement, du mode d'alimentation, des récipients compatibles, du passage des câbles et des conditions de prix."
 category: desk
 translation_key: cup-warmer-checklist
 lang: fr
 permalink: /fr/2026/12/11/cup-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Si vous laissez une boisson sur votre bureau, vous pouvez envisager d'adopter un chauffe-tasse. Avant de choisir, il est important de vérifier l'emplacement et le mode d'alimentation. Pour les appareils autour du bureau, consultez aussi [les vérifications avant l'adoption d'un humidificateur de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-humidifier-checklist/) ; pour la disposition sur le bureau, consultez aussi l'organisation du bureau pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

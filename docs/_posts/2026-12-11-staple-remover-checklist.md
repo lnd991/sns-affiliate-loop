@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ステープルリムーバーの導入前確認 — 外す針と持ち方の確認
-description: ステープルリムーバーを導入する前に、外す針の範囲、先端の形、持ち方、針の捨て方、置き場所、料金条件を順に確認する手順を整理します。
+title: "ステープルリムーバーの導入前確認 — 外す針と持ち方の確認"
+description: "ステープルリムーバーを導入する前に、外す針の範囲、先端の形、持ち方、針の捨て方、置き場所、料金条件を順に確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-379.svg
 translation_key: staple-remover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%86%E3%83%BC%E3%83%97%E3%83%AB%E3%83%AA%E3%83%A0%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 ステープルリムーバーは、外す針の太さや本数によって必要な先端の形と持ち方が変わるため、先に外したい針を書き出しておくと選びやすくなります。書類に残った針を数え、針が深く刺さっているか、曲がっているかを見てから、持ち手を無理なく握れるかを確かめます。針を外したあとの扱いは[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)、綴じ直す方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 

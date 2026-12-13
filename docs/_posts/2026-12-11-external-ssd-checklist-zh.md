@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买外置SSD前确认 — 连接端子与保存范围确认
-description: 在购买外置SSD之前，请确认要连接的端子、要保存的数据范围、容量判断方法、保管位置和价格条款。
+title: "购买外置SSD前确认 — 连接端子与保存范围确认"
+description: "在购买外置SSD之前，请确认要连接的端子、要保存的数据范围、容量判断方法、保管位置和价格条款。"
 category: device
 translation_key: external-ssd-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/external-ssd-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-197.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 如果需要准备工作数据的保存位置，可以考虑购买外置SSD。在选择之前，请确认要连接的端子类型和要保存的数据范围。关于备份步骤，请参考PC备份与恢复，关于网络保存位置，请参考家用NAS购买前确认。本中文版不包含日文版的联盟广告链接。
 

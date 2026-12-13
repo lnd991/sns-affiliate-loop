@@ -1,23 +1,12 @@
 ---
 layout: post
-title: WireGuardクライアントを設定する前の確認事項
-description: WireGuardクライアントの鍵、Endpoint、AllowedIPs、DNS、接続確認、戻し方を点検します。
+title: "WireGuardクライアントを設定する前の確認事項"
+description: "WireGuardクライアントの鍵、Endpoint、AllowedIPs、DNS、接続確認、戻し方を点検します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1167.svg
 translation_key: router-ipv6-wireguard-client-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 外出先や自宅の端末からWireGuardへつなぐとき、クライアント側の設定は数行で済みます。一行の誤りが「つながらない」「名前が引けない」に直結するため、全体像は[WireGuardの基本確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、外出先からの構成は[自宅へつなぐ構成の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)、入口の許可は[IPv6ファイアウォール設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で押さえておきます。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Come usare il fax via internet — punti da verificare prima di inviare e ricevere
+title: "Come usare il fax via internet — punti da verificare prima di inviare e ricevere"
 description: "Riassumiamo i passi per verificare numero, funzionamento di invio e ricezione, conservazione dei dati ricevuti e gestione alla disdetta quando si usa il fax via internet."
 category: business
 translation_key: internet-fax-usage-checklist
 lang: it
 permalink: /it/2026/12/11/internet-fax-usage-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando si usa il fax per inviare e ricevere documenti, nel lavoro da casa si può ricorrere al fax via internet. Prima di iniziare, verificare come ottenere il numero e come trattare i dati ricevuti rende l'operatività più stabile. Per la gestione di fatture e altri documenti consulta anche l'articolo sulla gestione di fatture e pagamenti per il lavoro secondario. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

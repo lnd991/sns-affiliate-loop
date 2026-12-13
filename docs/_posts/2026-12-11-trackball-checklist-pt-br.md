@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar um trackball — confirme o local de instalação e o método de conexão
+title: "Antes de comprar um trackball — confirme o local de instalação e o método de conexão"
 description: "Passos para confirmar local de instalação, método de conexão, tamanho, uso da bateria, disposição dos botões e condições de preço antes de adquirir um trackball."
 category: device
 translation_key: trackball-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/trackball-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao considerar a introdução de um trackball para operar o computador, é importante confirmar o local de instalação e o método de conexão antes de escolher. Para mais informações, consulte também a verificação prévia do ponteiro sem fio e a verificação prévia do microfone para PC. Confira os itens na ordem, de acordo com o espaço na mesa e o ambiente de conexão. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

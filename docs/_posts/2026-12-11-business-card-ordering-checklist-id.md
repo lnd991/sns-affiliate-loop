@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Langkah memesan kartu nama untuk pekerjaan — memeriksa informasi yang dicantumkan dan data cetak
+title: "Langkah memesan kartu nama untuk pekerjaan — memeriksa informasi yang dicantumkan dan data cetak"
 description: "Langkah memeriksa informasi yang dicantumkan, data cetak, koreksi, dan tenggat saat memesan kartu nama untuk pekerjaan."
 category: business
 translation_key: business-card-ordering-checklist
 lang: id
 permalink: /id/2026/12/11/business-card-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Kartu nama untuk pekerjaan perlu dibuat ulang jika ada kesalahan informasi yang dicantumkan atau data cetak yang tidak lengkap. Menetapkan item yang diperiksa sebelum memesan akan memudahkan pengelolaan koreksi dan tenggat. Langkah memesan bahan cetak juga dibahas dalam panduan pemeriksaan cetak kartu tahun baru untuk pekerjaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

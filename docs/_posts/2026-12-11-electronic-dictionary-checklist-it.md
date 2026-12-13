@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Verifiche prima di acquistare un dizionario elettronico — parole da cercare e posto in cui tenerlo
+title: "Verifiche prima di acquistare un dizionario elettronico — parole da cercare e posto in cui tenerlo"
 description: "Riassumiamo i passi per verificare, prima di introdurre un dizionario elettronico, l'ambito delle parole da cercare, il posto in cui tenerlo, come ricaricarlo, la dimensione dei caratteri, la gestione della custodia e le condizioni di prezzo."
 category: learn
 translation_key: electronic-dictionary-checklist
 lang: it
 permalink: /it/2026/12/11/electronic-dictionary-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Quando si cercano parole per lo studio o il lavoro, può capitare di valutare l'introduzione di un dizionario elettronico. Prima di scegliere è importante verificare l'ambito delle parole da cercare e il posto in cui tenerlo. Per come procedere nello studio puoi consultare anche l'articolo sulle abitudini di studio per il lavoro da casa e il lavoro secondario, e per preparare l'ambiente in cui appoggiarlo i [controlli prima dell'acquisto di un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

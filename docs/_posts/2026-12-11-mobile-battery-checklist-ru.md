@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Перед покупкой портативного аккумулятора — как выбрать ёмкость и разъёмы
+title: "Перед покупкой портативного аккумулятора — как выбрать ёмкость и разъёмы"
 description: "Шаги проверки ёмкости, разъёмов для зарядки, удобства переноски, необходимости кабеля и условий оплаты перед покупкой портативного аккумулятора."
 category: device
 translation_key: mobile-battery-checklist
 lang: ru
 permalink: /ru/2026/12/11/mobile-battery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Когда вы пользуетесь смартфоном или планшетом вне дома, может возникнуть мысль о портативном аккумуляторе. Перед выбором важно проверить, как читать ёмкость, какие разъёмы использовать для зарядки и насколько удобно его носить. По вопросам подключения см. также [проверку перед покупкой USB-C хаба](/sns-affiliate-loop/ru/2026/12/11/usb-c-hub-checklist/), а по организации места — [проверку перед покупкой подставки для смартфона](/sns-affiliate-loop/ru/2026/12/11/smartphone-stand-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
 

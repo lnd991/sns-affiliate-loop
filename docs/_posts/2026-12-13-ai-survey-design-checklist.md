@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでアンケートを作るチェックリスト
-description: AIでアンケートを作るときに、目的と仮説、回答者の個人情報、質問の作り方、AIへの依頼、プレテスト、配布と回答数、プライバシー、集計と解釈、保存を整理します。
+title: "AIでアンケートを作るチェックリスト"
+description: "AIでアンケートを作るときに、目的と仮説、回答者の個人情報、質問の作り方、AIへの依頼、プレテスト、配布と回答数、プライバシー、集計と解釈、保存を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1428.svg
 translation_key: ai-survey-design-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 AIは、アンケートの質問案や選択肢を短時間で作れます。ただし、聞きたいことがずれた質問や、答えにくい質問も作ります。目的を先に決め、人が確認してください。

@@ -1,25 +1,14 @@
 ---
 layout: post
 title: "Protezione dal phishing nel lavoro da casa: misure minime da adottare"
-description: Quando si lavora da casa è necessario saper fronteggiare le tecniche di phishing che si spacciano per email o siti web. Riassumiamo le contromisure indicate dal Sito di cybersecurity per i cittadini del Ministero giapponese degli affari interni e delle comunicazioni.
+description: "Quando si lavora da casa è necessario saper fronteggiare le tecniche di phishing che si spacciano per email o siti web. Riassumiamo le contromisure indicate dal Sito di cybersecurity per i cittadini del Ministero giapponese degli affari interni e delle comunicazioni."
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: it
 permalink: /it/2026/12/09/iteration-076-home-office-fraud/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando si lavora da casa, si usano i dispositivi e la connessione domestici per gestire informazioni aziendali. Per questo è importante adottare contromisure contro le tecniche di phishing che si mascherano da email o siti web. Il «Sito di cybersecurity per i cittadini» pubblicato dal Ministero giapponese degli affari interni e delle comunicazioni (Ministry of Internal Affairs and Communications) illustra le misure contro il phishing e gli attacchi mirati.
 

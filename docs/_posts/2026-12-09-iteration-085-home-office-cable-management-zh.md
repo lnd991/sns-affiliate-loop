@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 在家工作的线缆整理 — 保持桌面和脚边安全的技巧
-description: 整理在家工作中容易增加的电脑、显示器和外围设备的线缆，在防止缠绕和积尘的同时进行整理。
+title: "在家工作的线缆整理 — 保持桌面和脚边安全的技巧"
+description: "整理在家工作中容易增加的电脑、显示器和外围设备的线缆，在防止缠绕和积尘的同时进行整理。"
 category: network
 translation_key: iteration-085-home-office-cable-management
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-085-home-office-cable-management/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在家工作中，电脑、显示器、打印机、扬声器等线缆会增加，桌面和脚边容易变得杂乱。缠绕的线缆不仅有损外观，也容易积聚灰尘，还可能成为绊脚的原因。这里整理在合理范围内整理线缆的思路。本中文版不包含日文版的联盟广告链接。
 

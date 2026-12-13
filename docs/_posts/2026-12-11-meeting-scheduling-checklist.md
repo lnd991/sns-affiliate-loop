@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 日程調整の進め方 — 会議候補日の出し方と確認項目
-description: 在宅ワークで会議の日程を調整するときに、候補日時の出し方、所要時間と前後の余白、回答期限、変更時の連絡手順を整理します。
+title: "日程調整の進め方 — 会議候補日の出し方と確認項目"
+description: "在宅ワークで会議の日程を調整するときに、候補日時の出し方、所要時間と前後の余白、回答期限、変更時の連絡手順を整理します。"
 category: business
 translation_key: meeting-scheduling-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
-affiliate_advertiser: bookrun
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "bookrun"
 ---
-
 
 在宅ワークでは、顧客や関係者との会議の日程調整に時間がかかる場合があります。候補日時の出し方と確認手順を決めておくと、やり取りの回数を減らすことができます。1日の組み立ては[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 

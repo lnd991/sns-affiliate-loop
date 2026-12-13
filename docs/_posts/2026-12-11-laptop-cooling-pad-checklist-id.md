@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sebelum memakai alas pendingin laptop — periksa lubang ventilasi dan tempat meletakkan
+title: "Sebelum memakai alas pendingin laptop — periksa lubang ventilasi dan tempat meletakkan"
 description: "Langkah memeriksa posisi lubang ventilasi laptop, cara mengambil daya, tempat meletakkan, kestabilan, dan ketentuan harga sebelum memakai alas pendingin laptop."
 category: device
 translation_key: laptop-cooling-pad-checklist
 lang: id
 permalink: /id/2026/12/11/laptop-cooling-pad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat memakai laptop dalam waktu lama, Anda mungkin mempertimbangkan alas pendingin. Sebelum memilih, penting untuk memeriksa posisi lubang ventilasi laptop dan tempat meletakkannya. Untuk memeriksa ketinggian dan cara meletakkan, lihat juga panduan penyangga laptop; untuk dasar tempat meletakkan, lihat panduan [matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

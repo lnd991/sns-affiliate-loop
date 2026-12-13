@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 副業のインボイス制度と経費 — 税務上の確認事項
-description: 副業のインボイス制度と経費処理について、確認しておきたい実務上のポイントを整理します。
+title: "副業のインボイス制度と経費 — 税務上の確認事項"
+description: "副業のインボイス制度と経費処理について、確認しておきたい実務上のポイントを整理します。"
 category: desk
 translation_key: iteration-133-home-office-invoice
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: 弥生シリーズ
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "弥生シリーズ"
 ---
-
 
 在宅ワーク・副業における在宅作業では、インボイス制度と経費の取り扱いが重要です。税務上の確認事項を提案します。
 

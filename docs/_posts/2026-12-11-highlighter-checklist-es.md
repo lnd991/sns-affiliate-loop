@@ -6,20 +6,9 @@ category: learn
 translation_key: highlighter-checklist
 lang: es
 permalink: /es/2026/12/11/highlighter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Al marcar documentos y cuadernos, a veces se considera comprar un subrayador. Antes de elegirlo, conviene comprobar el alcance de las marcas y el lugar donde se guardará. Para comprobaciones relacionadas, puede consultar también las comprobaciones antes de comprar un cuaderno y las comprobaciones antes de comprar notas adhesivas. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

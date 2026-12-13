@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar uma etiquetadora — confirme o que será impresso e a fita
+title: "Antes de comprar uma etiquetadora — confirme o que será impresso e a fita"
 description: "Passos para confirmar o que será impresso, os tipos de fita, o local de instalação, a fonte de energia, o tamanho das letras e as condições de preço antes de comprar uma etiquetadora."
 category: desk
 translation_key: label-printer-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/label-printer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao criar etiquetas para organizar, você pode considerar a compra de uma etiquetadora. Antes de escolher, é importante confirmar o que será impresso e os tipos de fita. Para organizar o espaço da mesa, veja também o artigo sobre organização da mesa em home office; para organizar papéis, veja também o [guia de fragmentadora de papel](/sns-affiliate-loop/pt-br/2026/12/11/shredder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar o Wi-Fi em malha (mesh) — confirme o local de instalação e os aparelhos conectados
+title: "Antes de instalar o Wi-Fi em malha (mesh) — confirme o local de instalação e os aparelhos conectados"
 description: "Passos para confirmar o local de instalação, os aparelhos conectados, a quantidade de unidades, a organização dos cabos, a forma de obter energia e as condições de preço antes de instalar o Wi-Fi em malha."
 category: network
 translation_key: mesh-wifi-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/mesh-wifi-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao rever o ambiente de comunicação em casa ou no trabalho, você pode considerar a instalação de Wi-Fi em malha. Antes de escolher, é importante confirmar o local de instalação e os aparelhos a conectar. Para conectar aparelhos periféricos, veja também o guia do hub de comutação; para meios de comunicação fora de casa, veja também o guia do [roteador Wi-Fi móvel](/sns-affiliate-loop/pt-br/2026/12/11/mobile-wifi-router-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

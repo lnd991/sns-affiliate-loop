@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 複数回線のIPv6負荷分散を設定する前の確認チェックリスト
-description: 複数の回線をIPv6で負荷分散する前に、目的・方式の違い・プレフィックスの扱い・セッションの一貫性・設定場所・戻し方を確認する手順をまとめます。
+title: "複数回線のIPv6負荷分散を設定する前の確認チェックリスト"
+description: "複数の回線をIPv6で負荷分散する前に、目的・方式の違い・プレフィックスの扱い・セッションの一貫性・設定場所・戻し方を確認する手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1092.svg
 translation_key: router-ipv6-load-balancing-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在宅ワークで回線を2本以上使い、片方が切れても作業を続けたい、会議とファイル転送を同時にさばきたい——そんなときに検討するのが複数回線の負荷分散です。IPv4は比較的情報が多い一方、IPv6はアドレスの配り方が回線ごとに異なるため、同じつもりで設定しても期待どおりに動かないことがあります。まず全体像として[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)を読み、アドレスの配布は[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、効果の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)とあわせて確認しておくと、変更後の判断がしやすくなります。
 

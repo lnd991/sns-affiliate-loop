@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIでマッチング形式のフラッシュカードを作るときの確認項目
-description: AIにマッチング形式のフラッシュカードを作らせるときに、対になる要素の決め方、選択肢の数、紛らわしい組み合わせ、元の内容との照合、答えの重複の除去、見直しの順に確認する項目を整理します。
+title: "AIでマッチング形式のフラッシュカードを作るときの確認項目"
+description: "AIにマッチング形式のフラッシュカードを作らせるときに、対になる要素の決め方、選択肢の数、紛らわしい組み合わせ、元の内容との照合、答えの重複の除去、見直しの順に確認する項目を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1378.svg
 translation_key: learning-ai-flashcard-matching-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 AIは、用語と定義の一覧を渡すと、マッチング形式の組をすぐに作ってくれます。ただし、出てきた組をそのまま使うと、左右が1対1になっていなかったり、同じ答えが二つあったり、元の資料にない説明が混ざったりします。前に[一致（マッチング）形式のフラッシュカードを作り始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-matching-checklist/)で組作りの基本を押さえ、[選択式フラッシュカードを作り始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-multiple-choice-checklist/)で候補の絞り方を参考にし、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように出力を自分で確かめる前提で使うと、作り直しが減ります。
 

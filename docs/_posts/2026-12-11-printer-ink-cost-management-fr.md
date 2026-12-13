@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestion des coûts d'impression en télétravail — choix de l'encre et procédure de vérification
+title: "Gestion des coûts d'impression en télétravail — choix de l'encre et procédure de vérification"
 description: "Cet article organise le suivi du volume d'impression lorsque vous utilisez une imprimante en télétravail, le choix de l'encre et la procédure de vérification des modèles compatibles et des coûts."
 category: device
 translation_key: printer-ink-cost-management
 lang: fr
 permalink: /fr/2026/12/11/printer-ink-cost-management/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Les occasions d'imprimer des documents en télétravail ne sont pas rares, mais l'encre est un consommable : en oublier l'achat arrête le travail. Cet article organise le suivi du volume d'impression, les points à vérifier lors du choix de l'encre et la procédure pour visualiser les coûts. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: グルースティックの導入前確認 — 貼る物と置き場所の確認
-description: グルースティックを導入する前に、貼る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する手順を整理します。
+title: "グルースティックの導入前確認 — 貼る物と置き場所の確認"
+description: "グルースティックを導入する前に、貼る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: glue-stick-checklist
 image: /assets/img/post-292.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 紙を貼り合わせる場合、グルースティックの導入を検討することがあります。選ぶ前に、貼る物の範囲と置き場所を確認しておくことが大切です。貼って印を付ける方法は[マスキングテープの導入前確認](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)、貼り付けるメモの方法は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。
 

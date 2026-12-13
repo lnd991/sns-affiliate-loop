@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Before writing a business trip report — matching the itinerary and expenses
+title: "Before writing a business trip report — matching the itinerary and expenses"
 description: "Steps for checking the scope of what to include, organizing the itinerary, matching it against expenses, confirming receipts, identifying the recipient, and reviewing cost terms before putting a business trip report together."
 category: business
 translation_key: business-trip-report-checklist
 lang: en
 permalink: /en/2026/12/11/business-trip-report-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 After you return from a business trip, line up your itinerary with the expenses you have on hand so you can explain where you went, on what dates, and how much you spent. A report is easier for the reader to check when the travel record and the spending record can be followed in the same order. For tallying travel costs, see also the expense sheet before you buy, and for organizing receipts, see also the receipt file before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

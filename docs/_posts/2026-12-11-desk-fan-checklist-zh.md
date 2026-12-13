@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 桌面风扇导入前确认 — 摆放位置与风向确认
-description: 在导入桌面风扇之前，请确认摆放位置、风向调整、电源获取方式、线缆走线、收纳方法和收费条件。
+title: "桌面风扇导入前确认 — 摆放位置与风向确认"
+description: "在导入桌面风扇之前，请确认摆放位置、风向调整、电源获取方式、线缆走线、收纳方法和收费条件。"
 category: desk
 translation_key: desk-fan-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-fan-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 如果在炎热时期在书桌前工作，可以考虑导入桌面风扇。在选择之前，确认摆放位置和风向非常重要。书桌周边的设备请参考桌面加湿器导入前确认，脚边的设备请参考[足温器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/foot-warmer-checklist/)。本中文版不包含日文版的联盟广告链接。
 

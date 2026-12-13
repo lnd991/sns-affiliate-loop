@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Papierschneidemaschine vor der Anschaffung prüfen – Papier und Aufstellort
+title: "Papierschneidemaschine vor der Anschaffung prüfen – Papier und Aufstellort"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung einer Papierschneidemaschine den Bereich des zu schneidenden Papiers, Aufstellort, Schnittmethode, Größe, Umgang mit Ersatzklingen und Preisbedingungen prüfen."
 category: business
 translation_key: paper-cutter-checklist
 lang: de
 permalink: /de/2026/12/11/paper-cutter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Wenn Sie Papier stapelweise zuschneiden möchten, kann die Anschaffung einer Papierschneidemaschine infrage kommen. Vor der Auswahl ist es wichtig, den Bereich des zu schneidenden Papiers und den Aufstellort zu prüfen. Zum Umgang mit unnötigen Dokumenten lesen Sie auch die Checks vor der Anschaffung eines Aktenvernichters, und zur Aufbewahrung von Dokumenten die Checks vor der Anschaffung einer Dokumentenbox. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

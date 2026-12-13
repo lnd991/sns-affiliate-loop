@@ -1,23 +1,12 @@
 ---
 layout: post
-title: USB-C→RS-232アダプターのネジ止めの導入前確認
-description: USB-C→RS-232アダプターを機器に固定する前に、4-40 UNCとミリネジの違い、オス・メスの組み合わせ、抜け止めの要否、ネジの長さ、対応OS、料金の6点を、機器とアダプターの資料で突き合わせる手順を整理します。
+title: "USB-C→RS-232アダプターのネジ止めの導入前確認"
+description: "USB-C→RS-232アダプターを機器に固定する前に、4-40 UNCとミリネジの違い、オス・メスの組み合わせ、抜け止めの要否、ネジの長さ、対応OS、料金の6点を、機器とアダプターの資料で突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50164-usb-c-to-rs232-adapter-screw-checklist.svg
 translation_key: usb-c-to-rs232-adapter-screw-checklist
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 ルーターのコンソール操作や測定器のログ取りなど、RS-232機器を机の上で使うとき、DB9コネクタの両脇にあるネジでアダプターを固定します。ネジは規格や長さが合わないとかみ合わない、緩む、相手側を傷めるといったトラブルにつながります。ここでは購入前と取り付け前の確認順をまとめます。ケーブル全体の選び方は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、筐体と設置は[USB-C→RS-232アダプターの筐体と設置の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-case-checklist/)、信号の向きは[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)も参考にしてください。
 

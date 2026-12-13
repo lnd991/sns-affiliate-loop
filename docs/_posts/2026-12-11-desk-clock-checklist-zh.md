@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买桌面时钟前确认 — 摆放位置与显示确认
-description: 在购买桌面时钟之前，请确认摆放位置、显示的可见性、供电方式、校对时间的方法和价格条款。
+title: "购买桌面时钟前确认 — 摆放位置与显示确认"
+description: "在购买桌面时钟之前，请确认摆放位置、显示的可见性、供电方式、校对时间的方法和价格条款。"
 category: desk
 translation_key: desk-clock-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-clock-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 如果您想在桌面上确认时间，可以考虑购买桌面时钟。在选择之前，请确认摆放位置和显示的可见性。桌面上的布局可参考在家办公的桌面整理，备忘录的摆放位置可参考[桌面白板引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir o teclado numérico — confirme a disposição das teclas e a conexão
+title: "Antes de introduzir o teclado numérico — confirme a disposição das teclas e a conexão"
 description: "Passos para confirmar disposição das teclas, método de conexão, local de instalação, alimentação e condições de preço antes de introduzir um teclado numérico."
 category: device
 translation_key: numeric-keypad-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/numeric-keypad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando há muito trabalho de entrada de números, você pode considerar a introdução de um teclado numérico. Antes de escolher, é importante confirmar a disposição das teclas e o método de conexão. Para a conferência de valores, veja também a [verificação antes de introduzir uma calculadora](/sns-affiliate-loop/pt-br/2026/12/11/calculator-checklist/); para a escolha de dispositivos de entrada, veja também mouse e teclado para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

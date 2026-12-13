@@ -1,18 +1,15 @@
 ---
 layout: post
-title: データ入力代行の発注手順 — 業務範囲の確認と進め方
-description: データ入力代行を発注するときに、対象業務の範囲、入力形式の指定、確認方法、個人情報の扱い、料金条件を確認する手順を整理します。
+title: "データ入力代行の発注手順 — 業務範囲の確認と進め方"
+description: "データ入力代行を発注するときに、対象業務の範囲、入力形式の指定、確認方法、個人情報の扱い、料金条件を確認する手順を整理します。"
 category: business
 translation_key: data-entry-outsourcing-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
-affiliate_advertiser: EMEAO!
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "EMEAO!"
 ---
-
 
 資料の入力作業が増えると、外部へ依頼することを検討する場合があります。発注する前に、対象業務の範囲と入力形式、確認方法を決めておくことが大切です。外注全般の進め方は[仕事を外注するときの確認手順](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/)、データの整理は[在宅ワークのデータ管理](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)も参考にしてください。
 

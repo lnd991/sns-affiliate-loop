@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Factures et système japonais de factures qualifiées — liste de contrôle pratique pour les indépendants
+title: "Factures et système japonais de factures qualifiées — liste de contrôle pratique pour les indépendants"
 description: "Depuis octobre 2023, le système japonais de factures qualifiées pour la taxe à la consommation a commencé, et si vous utilisez la déduction de la taxe à la consommation payée sur les achats, la conservation des factures devient une condition. Voici les mentions requises sur une facture et sa méthode de conservation."
 category: business
 translation_key: iteration-071-invoice-practice
 lang: fr
 permalink: /fr/2026/12/09/iteration-071-invoice-practice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque les freelances se mettent à émettre et à recevoir des factures, vient le moment de vérifier la conformité au système de factures qualifiées. Le système japonais de factures qualifiées pour la taxe à la consommation a commencé le 1er octobre 2023. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

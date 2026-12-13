@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ヘッドホンスタンドの導入前確認 — 置き場所と大きさの確認
-description: ヘッドホンスタンドを導入する前に、置き場所、大きさ、安定性の案内、ケーブルの取り回し、収納方法、料金条件を確認する手順を整理します。
+title: "ヘッドホンスタンドの導入前確認 — 置き場所と大きさの確認"
+description: "ヘッドホンスタンドを導入する前に、置き場所、大きさ、安定性の案内、ケーブルの取り回し、収納方法、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: headphone-stand-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスクでヘッドホンを使う場合、ヘッドホンスタンドの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。ヘッドホンの扱いは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、デスク周りの機器は[PCスピーカーの導入前確認](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)も参考にしてください。
 

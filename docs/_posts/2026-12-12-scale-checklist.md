@@ -1,18 +1,15 @@
 ---
 layout: post
-title: はかりの導入前確認 — 計る物の重さと表示の単位の確認
-description: はかりを導入する前に、計る物の重さの範囲、表示の単位、置き場所、手入れ、目盛りの読み方、料金条件を確認する手順を整理します。
+title: "はかりの導入前確認 — 計る物の重さと表示の単位の確認"
+description: "はかりを導入する前に、計る物の重さの範囲、表示の単位、置き場所、手入れ、目盛りの読み方、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 translation_key: scale-checklist
 image: /assets/img/post-447.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 送る書類や荷物の重さを先に量っておくと、切手や送料をいくつも貼り足す手間が減ります。はかりは、計る物の重さと表示の単位が合っているかで使い勝手が変わるため、置く前に何を量るのかを書き出しておきます。書類をまとめる方法は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)、割れ物を送る方法は[クッション封筒の導入前確認](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/)も参考にしてください。
 

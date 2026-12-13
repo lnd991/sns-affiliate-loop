@@ -1,18 +1,15 @@
 ---
 layout: post
-title: LANテスターの導入前確認 — 確認するケーブルと接続方法の確認
-description: LANテスターを導入する前に、確認するケーブルの範囲、接続する方法、置き場所、電池の扱い、保管方法、料金条件を確認する手順を整理します。
+title: "LANテスターの導入前確認 — 確認するケーブルと接続方法の確認"
+description: "LANテスターを導入する前に、確認するケーブルの範囲、接続する方法、置き場所、電池の扱い、保管方法、料金条件を確認する手順を整理します。"
 category: network
 translation_key: lan-tester-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 LANケーブルのつながりを確認する場合、LANテスターの導入を検討することがあります。選ぶ前に、確認するケーブルの範囲と接続する方法を確認しておくことが大切です。ケーブルの準備は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)、接続まわりの整理は[スイッチングハブの導入前確認](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)も参考にしてください。
 

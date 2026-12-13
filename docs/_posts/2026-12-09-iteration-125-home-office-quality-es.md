@@ -1,25 +1,14 @@
 ---
 layout: post
 title: "Gestión de calidad en el teletrabajo: criterios y comprobaciones para proteger los entregables"
-description: Cómo definir los criterios de calidad y el procedimiento de comprobación para proteger los entregables del teletrabajo. Se presenta un método para uniformar los puntos a comprobar antes de la entrega.
+description: "Cómo definir los criterios de calidad y el procedimiento de comprobación para proteger los entregables del teletrabajo. Se presenta un método para uniformar los puntos a comprobar antes de la entrega."
 category: desk
 translation_key: iteration-125-home-office-quality
 lang: es
 permalink: /es/2026/12/09/iteration-125-home-office-quality/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 En el trabajo en casa del teletrabajo y los trabajos secundarios, la gestión de calidad es importante. Se propone un método de gestión de calidad para proteger los resultados del trabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

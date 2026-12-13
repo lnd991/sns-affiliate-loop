@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のRAライフタイムを変える前の確認チェックリスト
-description: IPv6のルーター広告（RA）に含まれるRouter LifetimeとValid/Preferred Lifetimeの意味、短すぎ・長すぎの影響、端末への反映と確認コマンド、元に戻す手順をまとめます。
+title: "IPv6のRAライフタイムを変える前の確認チェックリスト"
+description: "IPv6のルーター広告（RA）に含まれるRouter LifetimeとValid/Preferred Lifetimeの意味、短すぎ・長すぎの影響、端末への反映と確認コマンド、元に戻す手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1266.svg
 translation_key: router-ipv6-ra-lifetime-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 IPv6のルーター広告（RA）には「寿命（ライフタイム）」がいくつか入っています。これを変えると、スマートフォンや仕事用PCのアドレスや既定ルーターが、いつまで有効かがまとめて変わります。RA全体の項目は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、アドレス自動生成は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)で整理しています。
 

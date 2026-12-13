@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで模擬試験を作るときの確認チェックリスト
-description: AIで模擬試験を作るときに、範囲と形式の指定、時間配分、解答を後で見る設定、採点基準の渡し方、間違いの分析、見直しを順に確認する手順を整理します。
+title: "AIで模擬試験を作るときの確認チェックリスト"
+description: "AIで模擬試験を作るときに、範囲と形式の指定、時間配分、解答を後で見る設定、採点基準の渡し方、間違いの分析、見直しを順に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1302.svg
 translation_key: learning-ai-mock-exam-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 模擬試験は、本番に近い条件で解いて初めて練習になります。AIは短時間で問題を用意できますが、範囲を伝えなければ一般知識を混ぜ、形式を決めなければ記述式と選択式が混ざります。解いている最中に答えが見える形では、テストではなく読み返しになってしまいます。[試験対策全体の進め方](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)で決めた範囲と時間の目安をもとに、[自己テストのやり方](/sns-affiliate-loop/2026/12/12/learning-self-testing-checklist/)と組み合わせると、練習の質を保ちやすくなります。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Anforderungen an einen PC für die Videobearbeitung prüfen – anhand der offiziellen Systemanforderungen entscheiden
+title: "Anforderungen an einen PC für die Videobearbeitung prüfen – anhand der offiziellen Systemanforderungen entscheiden"
 description: "Ein PC für die Videobearbeitung sollte erst ausgewählt werden, nachdem die offiziellen Systemanforderungen der Bearbeitungssoftware und der Support-Status des Betriebssystems geprüft wurden. Wir fassen das Vorgehen zusammen."
 category: device
 translation_key: iteration-074-video-edit-pc
 lang: de
 permalink: /de/2026/12/09/iteration-074-video-edit-pc/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Bei einem PC für die Videobearbeitung sollten Sie den Kauf erst entscheiden, nachdem Sie die Systemanforderungen der Bearbeitungssoftware geprüft haben. Hier fassen wir es aus der Perspektive zusammen, den Support-Status des Betriebssystems und die Systemanforderungen der Bearbeitungssoftware zu prüfen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: বাড়ি থেকে সাইড বিজনেস শুরু করা — প্রস্তুতি ও প্রথম পদক্ষেপ
+title: "বাড়ি থেকে সাইড বিজনেস শুরু করা — প্রস্তুতি ও প্রথম পদক্ষেপ"
 description: "বাড়ি থেকে সাইড বিজনেস শুরু করার সময় উদ্দেশ্য গুছানো, নিবন্ধন, কাজ বাছাই ও এগিয়ে নেওয়ার পদ্ধতি সাজানো হয়েছে। মূল পেশার সঙ্গে সময় ভাগ করার উপায়ও দেওয়া হয়েছে।"
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: bn
 permalink: /bn/2026/12/09/iteration-118-home-office-side-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 বাড়ি থেকে কাজ বা সাইড বিজনেস করে আয় করেন এমন মানুষ অনেক, কিন্তু নতুন করে সাইড বিজনেস শুরু করলে প্রস্তুতি ও পরিবেশ গড়ে তোলা জরুরি। বাড়ি থেকে সাইড বিজনেস শুরু করার প্রথম পদক্ষেপ ও প্রাথমিক প্রস্তুতির মূল বিষয়গুলো এখানে সাজানো হলো। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

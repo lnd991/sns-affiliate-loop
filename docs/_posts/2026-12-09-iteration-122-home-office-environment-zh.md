@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 远程办公作业环境的综合设计 — 兼顾专注与创造的场所
-description: 整理以兼顾专注与休息为核心设计远程办公作业场所的思路，并介绍有助于划分工作界限的布局方法。
+title: "远程办公作业环境的综合设计 — 兼顾专注与创造的场所"
+description: "整理以兼顾专注与休息为核心设计远程办公作业场所的思路，并介绍有助于划分工作界限的布局方法。"
 category: desk
 translation_key: iteration-122-home-office-environment
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-122-home-office-environment/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在远程办公和副业中，在同一场所兼顾专注与创造，体现了环境设计的重要性。通过综合设计远程办公作业环境，可以提高生产力和创造力。本中文版不包含日文版的联盟广告链接。
 

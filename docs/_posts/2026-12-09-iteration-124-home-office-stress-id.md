@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Manajemen stres saat kerja dari rumah — cara menjaga kesehatan fisik dan mental
+title: "Manajemen stres saat kerja dari rumah — cara menjaga kesehatan fisik dan mental"
 description: "Merangkum cara beristirahat, berolahraga, dan menjaga hubungan dengan orang lain agar stres tidak menumpuk saat bekerja dari rumah."
 category: desk
 translation_key: iteration-124-home-office-stress
 lang: id
 permalink: /id/2026/12/09/iteration-124-home-office-stress/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Bekerja dari rumah, baik untuk pekerjaan utama maupun sampingan, bisa memiliki faktor stres yang berbeda dibanding bekerja di kantor. Karena bekerja lama di depan layar, rasa kesepian, rasa tanggung jawab berlebihan, faktor lingkungan, dan lain-lain, diperlukan manajemen dan peningkatan kesejahteraan untuk mencegah stres serta gangguan fisik dan mental. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

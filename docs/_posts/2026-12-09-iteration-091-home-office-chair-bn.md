@@ -1,25 +1,14 @@
 ---
 layout: post
-title: হোম ওয়ার্কের ডেস্ক চেয়ার ও এরগোনমিকস — বসার আরাম ও শরীরের যত্ন
+title: "হোম ওয়ার্কের ডেস্ক চেয়ার ও এরগোনমিকস — বসার আরাম ও শরীরের যত্ন"
 description: "হোম ওয়ার্কের ডেস্ক চেয়ার নিয়ে সিট, ব্যাকরেস্ট ও আর্মরেস্ট সামঞ্জস্যের দিক এবং বাছাইয়ের পদ্ধতি সাজানো হয়েছে।"
 category: device
 translation_key: iteration-091-home-office-chair
 lang: bn
 permalink: /bn/2026/12/09/iteration-091-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 হোম ওয়ার্কে দীর্ঘ সময় বসে কাজ করা কোমরব্যথা, ঘাড়-কাঁধের টান ও রক্তসঞ্চালনের সমস্যার কারণ হতে পারে। উপযুক্ত ডেস্ক চেয়ার বেছে নিয়ে এরগোনমিকভাবে বসার অভ্যাস গড়লে শরীরের উপর চাপ কমে। এখানে শরীরের চাপ কমিয়ে কাজের দক্ষতা বাড়ানোর সরঞ্জাম ও পদ্ধতি সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

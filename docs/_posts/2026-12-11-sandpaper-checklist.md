@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 紙やすりの導入前確認 — 番手の選び方とごみの扱い
-description: 紙やすりを導入する前に、削る物の範囲、番手の選び方、当て方、ごみの扱い、保管方法、料金条件を確認する手順を整理します。
+title: "紙やすりの導入前確認 — 番手の選び方とごみの扱い"
+description: "紙やすりを導入する前に、削る物の範囲、番手の選び方、当て方、ごみの扱い、保管方法、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-382.svg
 translation_key: sandpaper-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DZVG6C8G/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 紙や木材の角を整えるときは、削る物の範囲と、どの番手から始めるかを先に決めておくと迷いません。番手は粗いものから細かいものへ進める順番で選び、途中でごみを落としながら当てると作業が続けやすくなります。下に敷く物は[カッティングマットの導入前確認](/sns-affiliate-loop/2026/12/11/cutting-mat-checklist/)、線を引いて範囲を決めるときは[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)も参考にしてください。
 

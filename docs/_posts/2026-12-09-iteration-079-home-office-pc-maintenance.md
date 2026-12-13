@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのPCのアップデートと保守 — OS・ソフトウェアの定期更新
-description: 在宅で業務用PCを使う場合は、OSやソフトウェアの更新を定期的に確認する必要があります。Microsoftのサポート状況と更新方針に基づき、更新の手順を整理します。
+title: "在宅ワークのPCのアップデートと保守 — OS・ソフトウェアの定期更新"
+description: "在宅で業務用PCを使う場合は、OSやソフトウェアの更新を定期的に確認する必要があります。Microsoftのサポート状況と更新方針に基づき、更新の手順を整理します。"
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: PC WRAP
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "PC WRAP"
 ---
-
 
 在宅で業務用PCを使う場合、OSやソフトウェアの更新はセキュリティ対策として重要です。特にWindows 10のサポート終了後は、Windows 11への移行と更新確認が必要になります。ここではMicrosoftのサポート状況と更新方針に基づき、在宅ワークでのPC更新の手順を整理します。
 

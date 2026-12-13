@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 学習ノートの見直しの導入前確認
-description: 学習ノートをまとめ直す前に、見直す頻度、残す情報と捨てる情報、まとめ直し方、分からなかった箇所の印、復習へのつなげ方を確認する手順を整理します。
+title: "学習ノートの見直しの導入前確認"
+description: "学習ノートをまとめ直す前に、見直す頻度、残す情報と捨てる情報、まとめ直し方、分からなかった箇所の印、復習へのつなげ方を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-944.svg
 translation_key: learning-note-review-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 ノートは取った量が増えるほど、見返すときにどこを読めばよいか分からなくなります。見直しは「きれいに書き直すこと」ではなく、次の学習と復習に使える形へ整える作業です。先に取り方のルールを[オンライン学習ノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、保存先の選び方を[ノートアプリの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/note-app-selection-checklist/)、間違いの記録方法を[学習エラーログを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)で押さえておくと、見直しの前提がそろいます。
 

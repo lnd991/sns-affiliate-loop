@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Stapler before you buy — checking the documents to fasten and where to keep it
+title: "Stapler before you buy — checking the documents to fasten and where to keep it"
 description: "How to check the scope of documents to fasten, storage place, how to load staples, size, usage, and pricing terms before buying a stapler."
 category: desk
 translation_key: stapler-checklist
 lang: en
 permalink: /en/2026/12/11/stapler-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When fastening documents together, you may consider a stapler. Before choosing, it is important to check the scope of documents to fasten and where you will keep it. For a way to bind documents, see the [binder check before buying](/sns-affiliate-loop/en/2026/12/11/binder-checklist/), and for a way to trim documents, see the [paper cutter check before buying](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

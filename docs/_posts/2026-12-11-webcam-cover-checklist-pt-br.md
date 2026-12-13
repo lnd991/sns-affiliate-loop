@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar a tampa de webcam — confirme a fixação e como abrir e fechar
+title: "Antes de comprar a tampa de webcam — confirme a fixação e como abrir e fechar"
 description: "Organizamos os passos para confirmar a fixação, como abrir e fechar, o tamanho, a posição da câmera e as condições de preço antes de adquirir uma tampa de webcam."
 category: device
 translation_key: webcam-cover-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/webcam-cover-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Se você cobre a câmera após terminar uma chamada, pode considerar adquirir uma tampa de webcam. Antes de escolher, é importante confirmar a forma de fixação e como abrir e fechar. Para verificar o que envolve a câmera, consulte também o guia de webcam para trabalho em casa; para o tratamento de informações, consulte também o guia de medidas de segurança da informação para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

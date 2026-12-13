@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 音声付きフラッシュカードの作り方の導入前確認
-description: 音声付きフラッシュカードを作る前に、音声を使う場面、録音の質、再生速度、文字との組合せ、聞き取れないときの扱い、保管の6項目を確認する手順を整理します。
+title: "音声付きフラッシュカードの作り方の導入前確認"
+description: "音声付きフラッシュカードを作る前に、音声を使う場面、録音の質、再生速度、文字との組合せ、聞き取れないときの扱い、保管の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1083.svg
 translation_key: learning-flashcard-audio-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 音声付きのフラッシュカードは、単語や例文の発音を耳で確かめながらくり返せるため、文字だけのカードより記憶に残りやすい学習方法です。ただし、音声をただ貼るだけでは、聞き取れないまま次へ進んだり、同じ録音が増えたりします。作る前に、どこで音を使うのか、聞き取れないときにどうするのかを決めておくと、あとから直す手間が減ります。カードアプリの基本機能は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、発音の練習と組み合わせるなら[英語発音練習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)、音声メモの扱いは[音声ノートで学ぶときの導入前確認](/sns-affiliate-loop/2026/12/12/learning-audio-notes-checklist/)も参考にしてください。
 

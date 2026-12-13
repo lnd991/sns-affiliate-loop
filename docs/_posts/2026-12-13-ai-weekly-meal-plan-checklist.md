@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで1週間の献立と買い物リストを作るチェックリスト
-description: 家族の献立をAIで考えるときに、目的、家族の条件、AIに渡してよい情報、1週間の献立、買い物リスト、冷蔵庫の残り物、調理の段取り、食の安全、記録、見直しをまとめます。
+title: "AIで1週間の献立と買い物リストを作るチェックリスト"
+description: "家族の献立をAIで考えるときに、目的、家族の条件、AIに渡してよい情報、1週間の献立、買い物リスト、冷蔵庫の残り物、調理の段取り、食の安全、記録、見直しをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50043.svg
 translation_key: ai-weekly-meal-plan-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2581%25E3%2583%25B3%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 毎日の献立を考えるのは地味に大変です。AIは1週間の案や買い物リストの下書きに役立ちますが、アレルギーや保存の可否は、必ず自分で確認してください。

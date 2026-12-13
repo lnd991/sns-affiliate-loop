@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 自宅ネットワークの監視を始める前の確認チェックリスト
-description: 監視を始める前に、見る対象、正常時の記録、通知の範囲、ログの読み方、不審な接続の兆候、プライバシーの扱いを決めておく手順を整理します。
+title: "自宅ネットワークの監視を始める前の確認チェックリスト"
+description: "監視を始める前に、見る対象、正常時の記録、通知の範囲、ログの読み方、不審な接続の兆候、プライバシーの扱いを決めておく手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-904.svg
 translation_key: home-network-security-monitoring-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 自宅ネットワークの監視は、高価な機器をそろえることより「何を正常とみなすか」を先に決めることが大切です。基準がないと、通知が来るたびに判断がぶれ、やがて見なくなりがちです。まずは[自宅ネットワーク機器の棚卸し前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-device-inventory-checklist/)で今つながっている機器を書き出し、[自宅Wi-Fiのセキュリティ点検を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-security-audit-checklist/)で設定の現状を記録しておくと、比較する土台ができます。ログの残し方は[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)も参考にしてください。
 

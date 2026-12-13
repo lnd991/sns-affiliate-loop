@@ -1,18 +1,15 @@
 ---
 layout: post
-title: イーゼルの導入前確認 — 載せる物と設置場所の確認
-description: イーゼルを導入する前に、載せる物の範囲、設置場所、角度、高さ、耐える重さの目安、料金条件を確認する手順を整理します。
+title: "イーゼルの導入前確認 — 載せる物と設置場所の確認"
+description: "イーゼルを導入する前に、載せる物の範囲、設置場所、角度、高さ、耐える重さの目安、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: easel-checklist
 image: /assets/img/post-341.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 資料を立てて見せたいとき、イーゼルがあると手で持たずに済みます。載せる物の大きさと、設置する場所の広さが合っているかが選び方の分かれ目になります。立てて読む方法は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)、表示の工夫は[名札立ての導入前確認](/sns-affiliate-loop/2026/12/11/name-card-stand-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Rivedere la postazione di lavoro — controllare periodicamente l'ambiente di lavoro
+title: "Rivedere la postazione di lavoro — controllare periodicamente l'ambiente di lavoro"
 description: "Riassumiamo le voci da verificare per scrivania, sedia, monitor e periferiche al fine di controllare periodicamente l'ambiente di lavoro nel telelavoro."
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: it
 permalink: /it/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 L'ambiente di lavoro non è qualcosa che si sistema una volta e basta. Quando cambia la comodità della sedia, si aggiunge un monitor o cambiano i vestiti con le stagioni, impostazioni che andavano bene non vanno più bene. Qui riassumiamo le voci da verificare nei controlli periodici. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

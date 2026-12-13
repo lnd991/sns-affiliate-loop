@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤
-description: 在导入圆珠笔替芯之前，梳理要更换的笔芯范围、与笔身的适配、笔芯长度、更换步骤、保管方法和价格条款的确认步骤。
+title: "圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤"
+description: "在导入圆珠笔替芯之前，梳理要更换的笔芯范围、与笔身的适配、笔芯长度、更换步骤、保管方法和价格条款的确认步骤。"
 category: learn
 translation_key: ballpoint-refill-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ballpoint-refill-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 持续书写导致墨水变淡时，有不变换笔身、只更换笔芯的方法。替芯能否顺利装入，取决于笔芯型号与笔身是否匹配、笔芯长度是否合适。笔身的选择方法可参考[圆珠笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/)，墨水补充可参考钢笔墨水的导入前确认。本中文版不包含日文版的联盟广告链接。
 

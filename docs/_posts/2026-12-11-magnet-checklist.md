@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マグネットの導入前確認 — 留める物と貼る面の確認
-description: マグネットを導入する前に、留める物の範囲と貼る面の材質、大きさ、取り付け方、取り外し方、料金条件を確認する手順を整理します。
+title: "マグネットの導入前確認 — 留める物と貼る面の確認"
+description: "マグネットを導入する前に、留める物の範囲と貼る面の材質、大きさ、取り付け方、取り外し方、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-321.svg
 translation_key: magnet-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 マグネットで紙や小物を留めるときは、先に留める物と貼る面の両方を確かめておくと選びやすくなります。留めたい物が磁石に付く素材か、貼る面が金属かを見ておくことが大切です。関連する確認は[押しピンの導入前確認](/sns-affiliate-loop/2026/12/11/push-pin-checklist/)と[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
 

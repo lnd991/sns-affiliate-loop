@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのモニターアームとデスク周りエルゴノミクス — 視覚的快適性と作業効率の向上
-description: 在宅ワークのモニターアームの選び方と、画面の高さ・距離を調整して首と肩の負担を減らす考え方を整理します。
+title: "在宅ワークのモニターアームとデスク周りエルゴノミクス — 視覚的快適性と作業効率の向上"
+description: "在宅ワークのモニターアームの選び方と、画面の高さ・距離を調整して首と肩の負担を減らす考え方を整理します。"
 category: device
 translation_key: iteration-086-home-office-monitor-arm
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: PC WRAP
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "PC WRAP"
 ---
-
 
 在宅ワークでの長時間作業は、視覚的負荷と姿勢の乱れを招きやすく作業効率を下げる原因となります。モニターアームの導入とデスク周りのエルゴノミクス設定により、視線の高さを最適化し、肩や首の負担を軽減できます。ここでは、作業効率を上げるセットアップのポイントを整理します。
 

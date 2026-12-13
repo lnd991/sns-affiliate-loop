@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Building a website and lead-generation page for a home side job — creating your publishing base
+title: "Building a website and lead-generation page for a home side job — creating your publishing base"
 description: "Organizing the purpose, page structure, and post-publication review when having a website for a home-based side job."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: en
 permalink: /en/2026/12/09/iteration-141-home-office-hp/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 For a side job done at home, a website becomes your base for publishing information. Here, we organize the flow from deciding your purpose and audience, to planning the structure, to reviewing the site after publication. This English edition does not carry the Japanese edition's affiliate link.
 

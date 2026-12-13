@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 画面録画の準備と確認 — 教材・オンライン講座を撮る前のチェック項目
-description: チュートリアルやオンライン学習用の画面録画を始める前に、目的と出力形式、解像度とフレームレート、音声の分離、権限と空き容量、通知と個人情報、30秒の試し撮り、ファイル管理、編集の下準備、周囲の人への同意を確認する手順を整理します。
+title: "画面録画の準備と確認 — 教材・オンライン講座を撮る前のチェック項目"
+description: "チュートリアルやオンライン学習用の画面録画を始める前に、目的と出力形式、解像度とフレームレート、音声の分離、権限と空き容量、通知と個人情報、30秒の試し撮り、ファイル管理、編集の下準備、周囲の人への同意を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-869.svg
 translation_key: screen-recording-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 画面録画はボタンひとつで始められますが、撮り終えてから「音が入っていない」「文字が読めない」「通知が映った」と気づくと撮り直しになります。教材やオンライン講座は短い動画を何本も作るので、最初に決めることを固定しておくと後が楽になります。画面共有時の見え方は[画面共有の安全確認](/sns-affiliate-loop/2026/12/12/screen-sharing-safety-checklist/)、録った素材の編集は[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も参考にしてください。
 

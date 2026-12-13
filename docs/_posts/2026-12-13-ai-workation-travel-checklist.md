@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIでワーケーション（旅先の在宅ワーク）を準備するチェックリスト
-description: 旅先で在宅ワークをするときに、目的、仕事環境、通信、電源、セキュリティ、健康、費用、予約、非常時を整理します。
+title: "AIでワーケーション（旅先の在宅ワーク）を準備するチェックリスト"
+description: "旅先で在宅ワークをするときに、目的、仕事環境、通信、電源、セキュリティ、健康、費用、予約、非常時を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1433.svg
 translation_key: ai-workation-travel-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 
 ワーケーションは、旅先で仕事をするスタイルです。AIは旅程や持ち物、作業計画の整理に使えますが、通信・電源・セキュリティは現地の環境次第です。出発前に確認してください。

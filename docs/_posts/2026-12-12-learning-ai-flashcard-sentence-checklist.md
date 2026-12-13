@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで例文カードを作るときの確認項目
-description: 覚えたい語をAIに渡して例文カードを作る前に、語の指定、例文の自然さ、文脈の残し方、訳との照合、難易度、作った後の見直しをどう確かめるかを整理します。
+title: "AIで例文カードを作るときの確認項目"
+description: "覚えたい語をAIに渡して例文カードを作る前に、語の指定、例文の自然さ、文脈の残し方、訳との照合、難易度、作った後の見直しをどう確かめるかを整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9057.svg
 translation_key: learning-ai-flashcard-sentence-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 例文カードは、単語と意味を一対一で覚えるのではなく、語が文の中でどう使われるかごと覚える方法です。AIは短時間で例文を大量に出すので便利ですが、不自然な言い回しや、覚えたい語が文脈から推測できない文も平気で混ざります。作る前に[例文で覚えるフラッシュカードの作り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-sentence-checklist/)で空所と訳の基本を、[例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-example-checklist/)で例と定義の対応を押さえておくと、AIの出力をどこで疑うべきかが分かります。AIの答えをそのまま覚えない姿勢は、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でも扱っています。
 

@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで家計の保険を見直すチェックリスト
-description: 保険を見直すときに、目的、今の保険の一覧、生活の変化、AIに渡してよい情報、保障の重複と不足、保険料、貯蓄と保障の区別、解約前の確認、相談先、記録をまとめます。
+title: "AIで家計の保険を見直すチェックリスト"
+description: "保険を見直すときに、目的、今の保険の一覧、生活の変化、AIに渡してよい情報、保障の重複と不足、保険料、貯蓄と保障の区別、解約前の確認、相談先、記録をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9066.svg
 translation_key: ai-insurance-review-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 保険は、入るのも見直すのも、理由をはっきりさせると迷いが減ります。AIは保障の整理や質問の下書きに使えますが、解約や変更の判断は、契約内容を確認して、必要なら専門家に相談してください。

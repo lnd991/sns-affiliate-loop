@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク天板のエッジガードの導入前確認
-description: 天板の角にエッジガードを貼る前に、天板の厚み、角の形状、貼り付け面、見た目、はがしやすさ、料金を確認する手順を整理します。
+title: "デスク天板のエッジガードの導入前確認"
+description: "天板の角にエッジガードを貼る前に、天板の厚み、角の形状、貼り付け面、見た目、はがしやすさ、料金を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-554.svg
 translation_key: desk-edge-guard-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A8%25E3%2583%2583%25E3%2582%25B8%25E3%2582%25AC%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 デスクの角に腕や手首が当たって痛いとき、エッジガードを貼るという方法があります。ただし天板の厚みや角の丸みは机によって違うため、合わないものを貼ると浮いたり、はがすときに跡が残ったりします。貼る前に、自分の天板を測っておきましょう。天板の上を整えるなら[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、手首の置き方は[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、天板の裏を使うなら[机下マウントの導入前確認](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/)も参考にしてください。
 

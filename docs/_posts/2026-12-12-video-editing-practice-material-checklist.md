@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集の練習素材の選び方の導入前確認
-description: 練習用の動画・音声・画像素材を集める前に、入手先、利用条件、尺と内容、難易度、保存、使い回しの6点を確認する手順を整理します。
+title: "動画編集の練習素材の選び方の導入前確認"
+description: "練習用の動画・音声・画像素材を集める前に、入手先、利用条件、尺と内容、難易度、保存、使い回しの6点を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-690.svg
 translation_key: video-editing-practice-material-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 練習素材は、数をそろえることより、あとで編集の練習に使えるかを先に見極めるほうが近道です。学習の順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)で決め、教材との組み合わせは[動画編集の学習リソースの選び方](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/)を参考にしてください。本編に差し込む映像を集めるときは[Bロールの確認](/sns-affiliate-loop/2026/12/12/video-editing-broll-checklist/)も役立ちます。
 

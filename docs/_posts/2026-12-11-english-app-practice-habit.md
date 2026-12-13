@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 英会話アプリで話す練習 — 続けるための確認手順
-description: 英会話アプリで話す練習を続けるときに、練習時間の置き方、復習の方法、料金条件、解約の手順を確認する項目を整理します。
+title: "英会話アプリで話す練習 — 続けるための確認手順"
+description: "英会話アプリで話す練習を続けるときに、練習時間の置き方、復習の方法、料金条件、解約の手順を確認する項目を整理します。"
 category: learn
 translation_key: english-app-practice-habit
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D9HNXU+4FL0+BWVTE"
-affiliate_advertiser: LanCul
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "LanCul"
 ---
-
 
 英会話アプリは、仕事の合間に短い時間で話す練習を行う場合に使われます。続けるためには、練習する時間帯と復習の方法を決めておくことが大切です。レッスンを受ける形の学習は[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、聴く学習は[オーディオブックで学ぶ工夫](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/)も参考にしてください。
 

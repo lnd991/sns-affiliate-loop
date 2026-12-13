@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのデスク環境を整えるチェックリスト — 厚労省ガイドラインで見る6項目
-description: 机・椅子・ディスプレイ・照明・休憩・清掃の6項目を、厚生労働省の情報機器作業ガイドラインに沿って点検します。
+title: "在宅ワークのデスク環境を整えるチェックリスト — 厚労省ガイドラインで見る6項目"
+description: "机・椅子・ディスプレイ・照明・休憩・清掃の6項目を、厚生労働省の情報機器作業ガイドラインに沿って点検します。"
 category: desk
 translation_key: iteration-067-home-desk-checklist
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: オフィスコム
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "オフィスコム"
 ---
-
 
 会社のオフィスと違い、自宅のデスク環境は自分で決められます。反面、誰も点検してくれません。厚生労働省の「情報機器作業における労働衛生管理のためのガイドライン」は、パソコン作業の環境と作業方法を整える考え方を示しています。椅子や机を買い替える前に、今ある環境を6項目で確認します。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のRAガードを有効にする前の確認チェックリスト
-description: IPv6のRAガードを有効にする前に、偽装RAで起きること、RAガードの役割、対応機器、設定場所、有効化の影響、戻し方を整理します。
+title: "IPv6のRAガードを有効にする前の確認チェックリスト"
+description: "IPv6のRAガードを有効にする前に、偽装RAで起きること、RAガードの役割、対応機器、設定場所、有効化の影響、戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1029.svg
 translation_key: router-ipv6-ra-guard-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 IPv6では、ルーターが「ルーター広告（RA）」を定期的に送り、端末はそれをもとにIPv6アドレスやデフォルトゲートウェイ、DNSを自動で設定します。同じネットワーク上の機器が偽のRAを送ると、端末の通信先を書き換えられてしまうため、RAを送るべきでない場所からの広告を遮断するのがRAガードです。設定を変える前に、[IPv6の設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)と[自宅ネットワークのセキュリティを見直すチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、[ルーターのファイアウォール設定の確認](/sns-affiliate-loop/2026/12/12/router-firewall-rules-checklist/)もあわせて読んでください。
 

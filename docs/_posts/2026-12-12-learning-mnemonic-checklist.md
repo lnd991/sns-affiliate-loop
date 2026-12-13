@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 記憶術（ニーモニック）を始める前の確認チェックリスト
-description: 記憶術を始める前に、覚えたい情報の整理、語呂合わせや物語の作り方、イメージの具体性、思い出す練習、記録、続け方を確認する手順を整理します。
+title: "記憶術（ニーモニック）を始める前の確認チェックリスト"
+description: "記憶術を始める前に、覚えたい情報の整理、語呂合わせや物語の作り方、イメージの具体性、思い出す練習、記録、続け方を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-827.svg
 translation_key: learning-mnemonic-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 人名、用語、手順のように、意味のつながりが薄い情報は、そのままでは覚えにくいものです。記憶術（ニーモニック）は、覚えたい内容に語呂合わせや物語、映像的なイメージを結びつけて、思い出しやすくする工夫です。特別な道具は要りませんが、何を覚えるのかがあいまいなまま始めると、作った語呂を思い出せても中身が出てこない、ということが起きます。まずは覚えたい情報を整理し、[クイズ式の復習の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)や[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)と組み合わせて、思い出す機会を決めておくと続けやすくなります。
 

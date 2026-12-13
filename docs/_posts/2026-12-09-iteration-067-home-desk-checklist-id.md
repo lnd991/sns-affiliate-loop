@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: id
 permalink: /id/2026/12/09/iteration-067-home-desk-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Berbeda dengan kantor perusahaan, lingkungan meja kerja di rumah dapat Anda tentukan sendiri. Namun sebaliknya, tidak ada yang memeriksanya untuk Anda. «Panduan pengelolaan higiene kerja dalam pekerjaan dengan peralatan informasi» dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang menunjukkan cara berpikir untuk menata lingkungan dan cara kerja saat bekerja dengan komputer. Sebelum mengganti kursi atau meja, periksa lingkungan yang ada sekarang melalui 6 poin. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

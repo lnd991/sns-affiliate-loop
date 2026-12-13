@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir uma estação de energia portátil — confirme os aparelhos a carregar e o local de instalação
+title: "Antes de introduzir uma estação de energia portátil — confirme os aparelhos a carregar e o local de instalação"
 description: "Organiza os passos para confirmar os aparelhos a carregar, o local de instalação, a forma de carregar, a organização dos cabos, o armazenamento e as condições de preço antes de introduzir uma estação de energia portátil."
 category: device
 translation_key: portable-power-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/portable-power-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Para carregar aparelhos durante quedas de energia ou fora de casa, pode-se considerar a introdução de uma estação de energia portátil. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para organizar a parte elétrica, veja também o guia de energia e tomadas para home office; para opções portáteis, veja também a verificação prévia de power banks. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

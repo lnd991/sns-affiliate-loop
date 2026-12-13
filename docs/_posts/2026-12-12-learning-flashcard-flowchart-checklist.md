@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フローチャート型フラッシュカードを作る前の確認事項
-description: 分岐の作り方、条件の書き方、行き止まり、図の大きさ、覚えやすい形、見直しの6点から、フローチャート型フラッシュカードを作る前の確認手順を整理します。
+title: "フローチャート型フラッシュカードを作る前の確認事項"
+description: "分岐の作り方、条件の書き方、行き止まり、図の大きさ、覚えやすい形、見直しの6点から、フローチャート型フラッシュカードを作る前の確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1155.svg
 translation_key: learning-flashcard-flowchart-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 「エラーが出たら元に戻す」「入力が空なら確認画面へ」のように、条件によって次の行動が変わる知識は、表裏の一問一答だけでは抜けやすいところが残ります。フローチャート型のフラッシュカードは、判断の枝を図でたどる形なので、どの条件でどの道に進むかをまとめて確認できます。手順全体の分け方は[手順・プロセスを覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)、言葉のつながりを整理する場合は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、覚え方の工夫は[記憶術を使うフラッシュカードを作る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-mnemonic-checklist/)も参考にしてください。
 

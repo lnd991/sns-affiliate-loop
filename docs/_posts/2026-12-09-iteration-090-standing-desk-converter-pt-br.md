@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Conversor de mesa para trabalho em pé — alternar entre sentado e em pé sem esforço
-description: Como escolher um conversor de mesa para trabalho em pé que se coloca sobre a mesa existente e os pontos de atenção ao alternar entre sentado e em pé.
+title: "Conversor de mesa para trabalho em pé — alternar entre sentado e em pé sem esforço"
+description: "Como escolher um conversor de mesa para trabalho em pé que se coloca sobre a mesa existente e os pontos de atenção ao alternar entre sentado e em pé."
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-090-standing-desk-converter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 O conversor de mesa para trabalho em pé é um equipamento que se coloca sobre a mesa existente para alterar a altura. Ele permite alternar entre sentado e em pé sem comprar uma mesa nova, mas não tem como objetivo permanecer em pé por longos períodos. Aqui organizamos como escolhê-lo e os pontos de atenção ao alternar entre as posições. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

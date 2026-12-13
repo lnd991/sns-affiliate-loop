@@ -1,25 +1,14 @@
 ---
 layout: post
-title: File box before you buy — checking the documents to stand and where to keep it
+title: "File box before you buy — checking the documents to stand and where to keep it"
 description: "How to check the scope of documents to stand, depth, whether it has dividers, storage place, removal method, and pricing terms before buying a file box."
 category: business
 translation_key: file-box-checklist
 lang: en
 permalink: /en/2026/12/11/file-box-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When standing documents upright to store them beside your desk, you may consider a file box. Before choosing, it is important to check the scope of documents to stand and the depth of the box. For a way to separate documents, see the clear file check before buying, and for a way to stand documents and read them, see the [file stand check before buying](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

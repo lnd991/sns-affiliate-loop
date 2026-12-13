@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの昼休みの取り方｜昼食・眠気・家族との区切り・午後の立て直し
-description: 在宅ワークの昼休みを「時間を決める」「仕事を切る」「食後の眠気に対処する」「家族と区切る」「午後を立て直す」の5つに分け、デスクを離れる具体的な手順とチェックリストをまとめました。
+title: "在宅ワークの昼休みの取り方｜昼食・眠気・家族との区切り・午後の立て直し"
+description: "在宅ワークの昼休みを「時間を決める」「仕事を切る」「食後の眠気に対処する」「家族と区切る」「午後を立て直す」の5つに分け、デスクを離れる具体的な手順とチェックリストをまとめました。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-466.svg
 translation_key: home-office-lunch-break-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2581%25E5%25BD%2593%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 在宅ワークでは昼休みが曖昧になり、食べながら画面を見たり、休憩のつもりで家事をしたりして午後に疲れを持ち越しがちです。短い手順で整理します。

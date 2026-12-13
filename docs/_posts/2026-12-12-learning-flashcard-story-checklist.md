@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 物語で覚えるフラッシュカードを作る前の確認項目
-description: 物語で覚えるフラッシュカードを作る前に、話の組み立て、登場人物や場面、情報のつなぎ方、短く保つ長さ、思い出す練習、見直しの日を確認するチェックリストです。
+title: "物語で覚えるフラッシュカードを作る前の確認項目"
+description: "物語で覚えるフラッシュカードを作る前に、話の組み立て、登場人物や場面、情報のつなぎ方、短く保つ長さ、思い出す練習、見直しの日を確認するチェックリストです。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1127.svg
 translation_key: learning-flashcard-story-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 覚えたい用語の並びは、そのままでは覚えにくくても、小さな物語にすると思い出しやすくなります。ただし、要素を詰め込みすぎた物語は、作った本人でも途中で分からなくなります。作り始める前に、[記憶術（ニーモニック）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で覚える対象を短い単位に分け、[記憶の宮殿（場所法）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mind-palace-checklist/)で場面の置き方を決めておくと、物語の骨組みがぶれません。カードの形に落とす前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)もあわせて読むと、1枚に詰め込みすぎるのを防げます。
 

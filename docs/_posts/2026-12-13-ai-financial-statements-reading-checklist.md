@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで決算書を読むチェックリスト
-description: 決算書をAIで読むときに、目的、見る書類、AIに渡してよい情報、数字の確認、損益計算書、貸借対照表、キャッシュフロー、前期比較、AIへの質問、専門家と記録をまとめます。
+title: "AIで決算書を読むチェックリスト"
+description: "決算書をAIで読むときに、目的、見る書類、AIに渡してよい情報、数字の確認、損益計算書、貸借対照表、キャッシュフロー、前期比較、AIへの質問、専門家と記録をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9063.svg
 translation_key: ai-financial-statements-reading-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 決算書は、会社や自分の事業の状態を数字で示す資料です。AIは用語の説明や気になる点の指摘に使えますが、数字の転記ミスや誤った解釈があるため、元の書類と照らし合わせてください。

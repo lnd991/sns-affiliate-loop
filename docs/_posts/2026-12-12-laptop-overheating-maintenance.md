@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ノートPCが熱い・ファンがうるさいときの確認と手入れ
-description: ノートPCの発熱やファンの詰まりを、通気口のふさがり・ほこり・高負荷のアプリ・充電中の動作に切り分け、安全にできる確認と掃除、やってはいけないこと、保証との関係を整理します。
+title: "ノートPCが熱い・ファンがうるさいときの確認と手入れ"
+description: "ノートPCの発熱やファンの詰まりを、通気口のふさがり・ほこり・高負荷のアプリ・充電中の動作に切り分け、安全にできる確認と掃除、やってはいけないこと、保証との関係を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-470.svg
 translation_key: laptop-overheating-maintenance
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E5%86%B7%E5%8D%B4%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 
 ノートPCが熱くなったり、ファンの音が大きくなったりすると、故障ではないかと不安になります。ただ、多くの場合は置き方やほこり、動かしているアプリが原因で、外側から確認できることも少なくありません。ここでは、原因の切り分けから、安全にできる手入れまでを順に整理します。

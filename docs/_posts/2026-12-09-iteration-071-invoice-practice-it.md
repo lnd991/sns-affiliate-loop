@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Fatture e sistema Invoice giapponese (fattura qualificata) — checklist pratica per i liberi professionisti
+title: "Fatture e sistema Invoice giapponese (fattura qualificata) — checklist pratica per i liberi professionisti"
 description: "Da ottobre 2023 è entrato in vigore in Giappone il sistema della fattura qualificata (Invoice) ai fini dell'IVA sui consumi: per usufruire della detrazione dell'imposta sugli acquisti è necessario conservare le fatture. Riassumiamo le informazioni richieste nella fattura e come conservarla."
 category: business
 translation_key: iteration-071-invoice-practice
 lang: it
 permalink: /it/2026/12/09/iteration-071-invoice-practice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando un libero professionista inizia a emettere e a ricevere fatture, è il momento di verificare l'adeguamento al sistema della fattura qualificata (Invoice). In Giappone il sistema Invoice ai fini dell'IVA sui consumi è entrato in vigore il 1° ottobre 2023. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

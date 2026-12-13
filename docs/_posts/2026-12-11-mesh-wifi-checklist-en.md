@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Mesh Wi-Fi before you buy — checking placement and the devices to connect
+title: "Mesh Wi-Fi before you buy — checking placement and the devices to connect"
 description: "How to check placement, devices to connect, number of units, cable routing, power supply, and pricing terms before buying mesh Wi-Fi."
 category: network
 translation_key: mesh-wifi-checklist
 lang: en
 permalink: /en/2026/12/11/mesh-wifi-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When reviewing your network setup at home or at work, you may consider introducing mesh Wi-Fi. Before choosing one, it is important to check placement and the devices you will connect. For how to connect peripheral devices, see also the switching hub pre-purchase checklist, and for connectivity away from home or the office, see also the mobile Wi-Fi router pre-purchase checklist. This English edition does not carry the Japanese edition's affiliate link.
 

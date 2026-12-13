@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→Micro-USB変換アダプターの導入前確認 — OTG対応と給電・転送の見極め方
-description: USB-C→Micro-USB変換アダプターを買う前に、接続する機器、OTG（ホスト/周辺機器）の向き、給電とデータ転送の対応、端子の形状、耐久性、料金条件を確認する手順を整理します。
+title: "USB-C→Micro-USB変換アダプターの導入前確認 — OTG対応と給電・転送の見極め方"
+description: "USB-C→Micro-USB変換アダプターを買う前に、接続する機器、OTG（ホスト/周辺機器）の向き、給電とデータ転送の対応、端子の形状、耐久性、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1049.svg
 translation_key: usb-c-to-micro-usb-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%ADUSB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 Micro-USB の差込口しかない古いスマートフォンや小型機器を、USB-C のケーブルや充電器で使いたいときに便利なのが USB-C→Micro-USB 変換アダプターです。ケーブルそのものを買い替えるのではなく、手持ちのケーブルの端を変換する小さな部品なので、まず「どちら側の端子を何に変えたいのか」を書き出します。同じ組み合わせのケーブルについては[USB-C→Micro-USBケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-micro-usb-cable-checklist/)、USB-C 側の基本は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、別の変換先は[USB-C→USB-Aケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-cable-checklist/)も参考にしてください。
 

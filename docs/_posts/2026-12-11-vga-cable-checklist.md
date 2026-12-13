@@ -1,18 +1,15 @@
 ---
 layout: post
-title: VGAケーブルの導入前確認 — 端子の固定と長さの確認
-description: VGAケーブルを導入する前に、つなぐ機器、端子の固定ねじ、長さ、映像の目安、取り回し、料金条件を確認する手順を整理します。
+title: "VGAケーブルの導入前確認 — 端子の固定と長さの確認"
+description: "VGAケーブルを導入する前に、つなぐ機器、端子の固定ねじ、長さ、映像の目安、取り回し、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-429.svg
 translation_key: vga-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=VGA%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 古いモニターやプロジェクターをつなぐとき、VGA端子が必要になることがあります。端子がねじで固定できるかどうかは、線が抜けたり映らなくなったりを防ぐのに役立ちます。別の端子のケーブルは[DisplayPortケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/)、HDMIは[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
 

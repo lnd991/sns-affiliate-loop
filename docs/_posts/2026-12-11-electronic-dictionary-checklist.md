@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 電子辞書の導入前確認 — 調べる言葉と置き場所の確認
-description: 電子辞書を導入する前に、調べる言葉の範囲、置き場所、充電の取り方、文字の大きさ、ケースの扱い、料金条件を確認する手順を整理します。
+title: "電子辞書の導入前確認 — 調べる言葉と置き場所の確認"
+description: "電子辞書を導入する前に、調べる言葉の範囲、置き場所、充電の取り方、文字の大きさ、ケースの扱い、料金条件を確認する手順を整理します。"
 category: learn
 translation_key: electronic-dictionary-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 学習や仕事で言葉を調べる場合、電子辞書の導入を検討することがあります。選ぶ前に、調べる言葉の範囲と置き場所を確認しておくことが大切です。学習の進め方は[在宅ワークと副業の学習習慣](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、置く環境の整え方は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。
 

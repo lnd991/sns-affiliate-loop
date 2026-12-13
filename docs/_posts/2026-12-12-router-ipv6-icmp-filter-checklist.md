@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のICMPv6フィルタを変える前の確認チェックリスト
-description: ICMPv6は近隣探索や経路MTU探索を支えるため、丸ごと遮断すると通信が不安定になります。許可する種別の考え方、ND・PMTUDとの関係、設定後の確認、戻し方を整理します。
+title: "IPv6のICMPv6フィルタを変える前の確認チェックリスト"
+description: "ICMPv6は近隣探索や経路MTU探索を支えるため、丸ごと遮断すると通信が不安定になります。許可する種別の考え方、ND・PMTUDとの関係、設定後の確認、戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1060.svg
 translation_key: router-ipv6-icmp-filter-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 ICMPv6はIPv4のICMPに相当しますが、単なる疎通確認のためだけのものではありません。IPv6ではアドレス解決の近隣探索（ND）、経路の大きさを調整するPMTUD、ルーターの発見、マルチキャストへの参加などがICMPv6のメッセージで行われます。フィルタを変える前に、IPv6ファイアウォールの既定方針は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、大きい通信の不調は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、ルーター広告の役割は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)で整理しています。
 

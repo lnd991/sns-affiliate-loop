@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家工作的网络摄像头与视频通话环境 — 以画质和音质赢得好印象
-description: 整理在居家工作的视频通话中改善画面呈现和声音效果的网络摄像头、照明与音频确认要点。
+title: "居家工作的网络摄像头与视频通话环境 — 以画质和音质赢得好印象"
+description: "整理在居家工作的视频通话中改善画面呈现和声音效果的网络摄像头、照明与音频确认要点。"
 category: device
 translation_key: iteration-092-home-office-webcam
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-092-home-office-webcam/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 居家工作的视频通话中，面部的呈现方式和声音的清晰度会影响商务印象。通过网络摄像头的选择，以及音质和光线环境的整理，打造一个能给对方留下好印象的视频通话环境。本中文版不包含日文版的联盟广告链接。
 

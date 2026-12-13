@@ -1,25 +1,14 @@
 ---
 layout: post
-title: የቤት ውስጥ ሥራ ፒሲ ምትኬና መልሶ ማቋቋም — ውሂብን መጠበቅና ለድንገተኛ ችግር መዘጋጀት
-description: የቤት ውስጥ ሥራ ፒሲ ውሂብን ለመጠበቅ የምትኬና የስርዓት መልሶ ማቋቋም ሂደቶችን ያብራራል። በMicrosoft የምትኬ ተግባራትና የመልሶ ማቋቋሚያ መሣሪያዎች ላይ ተመሥርቶ፣ ከመጀመሪያ ማዋቀሪያ እስከ ችግር ጊዜ ምላሽ ድረስ ያብራራል።
+title: "የቤት ውስጥ ሥራ ፒሲ ምትኬና መልሶ ማቋቋም — ውሂብን መጠበቅና ለድንገተኛ ችግር መዘጋጀት"
+description: "የቤት ውስጥ ሥራ ፒሲ ውሂብን ለመጠበቅ የምትኬና የስርዓት መልሶ ማቋቋም ሂደቶችን ያብራራል። በMicrosoft የምትኬ ተግባራትና የመልሶ ማቋቋሚያ መሣሪያዎች ላይ ተመሥርቶ፣ ከመጀመሪያ ማዋቀሪያ እስከ ችግር ጊዜ ምላሽ ድረስ ያብራራል።"
 category: device
 translation_key: iteration-081-home-office-backup
 lang: am
 permalink: /am/2026/12/09/iteration-081-home-office-backup/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 የቤት ውስጥ ሥራ ፒሲ ውሂብን ለመጠበቅ የምትኬና የስርዓት መልሶ ማቋቋም ሂደቶችን እናሰባስባለን። Windows 11 በመጀመሪያ ማዋቀሪያ ወዲያውኑ ሊጠቀሙባቸው የሚችሉ የምትኬ ተግባራት አሉት። እዚህ ደግሞ በMicrosoft መመሪያዎች ላይ ተመሥርተን፣ አስቀድሞ የምትኬ ማዋቀሪያንና በስርዓት ችግር ጊዜ የመልሶ ማቋቋሚያ ሂደቶችን እናስተካክላለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

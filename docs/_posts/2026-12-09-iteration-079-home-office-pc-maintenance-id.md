@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pembaruan dan pemeliharaan PC untuk bekerja dari rumah — pembaruan berkala OS dan perangkat lunak
+title: "Pembaruan dan pemeliharaan PC untuk bekerja dari rumah — pembaruan berkala OS dan perangkat lunak"
 description: "Saat memakai PC kerja di rumah, pembaruan OS dan perangkat lunak perlu diperiksa secara berkala. Berdasarkan status dukungan dan kebijakan pembaruan Microsoft, kami merangkum langkah pembaruannya."
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 lang: id
 permalink: /id/2026/12/09/iteration-079-home-office-pc-maintenance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat memakai PC kerja di rumah, pembaruan OS dan perangkat lunak penting sebagai langkah keamanan. Terutama setelah dukungan Windows 10 berakhir, migrasi ke Windows 11 dan pemeriksaan pembaruan menjadi diperlukan. Di sini kami merangkum langkah pembaruan PC untuk bekerja dari rumah berdasarkan status dukungan dan kebijakan pembaruan Microsoft. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: サブウーファーを下に置けるモニター台の導入前確認
-description: モニター台の下にサブウーファーを収める前に、本体の寸法、台の耐荷重と内寸、振動対策、放熱と電源、設置サイズ、料金を自分の机と機器の実測値で確かめる手順をまとめます。
+title: "サブウーファーを下に置けるモニター台の導入前確認"
+description: "モニター台の下にサブウーファーを収める前に、本体の寸法、台の耐荷重と内寸、振動対策、放熱と電源、設置サイズ、料金を自分の机と機器の実測値で確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1284.svg
 translation_key: desk-monitor-riser-speaker-subwoofer-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%96%E3%82%A6%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニター台の下の空間は、キーボードや書類の置き場として考えられがちですが、サブウーファーを収められれば足元がすっきりし、スピーカーの配線もまとめやすくなります。ただしサブウーファーは重さと低音の振動が大きく、台の下は放熱しにくい場所でもあるため、モニターだけを想定した台では揺れや熱のこもりが起きやすくなります。画面を上げる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スピーカー側の選び方は[デスクトップスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-speaker-selection-checklist/)、台の上にスピーカーを載せる場合の確認は[スピーカーを載せるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-speaker-checklist/)を参考にしてください。
 

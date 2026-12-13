@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir a lixeira de mesa — confirme o tamanho e o local de instalação
+title: "Antes de introduzir a lixeira de mesa — confirme o tamanho e o local de instalação"
 description: "Passos para confirmar tamanho, local de instalação, uso de sacos de lixo, presença de tampa e condições de preço antes de introduzir uma lixeira de mesa."
 category: desk
 translation_key: desk-trash-bin-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-trash-bin-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao organizar o lixo ao redor da mesa, você pode considerar a introdução de uma lixeira de mesa. Antes de escolher, é importante confirmar o tamanho e o local de instalação. Para a organização sobre a mesa, veja também a organização de mesa para trabalho em casa; para o descarte de papéis, veja também a verificação antes de introduzir uma fragmentadora de papel. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

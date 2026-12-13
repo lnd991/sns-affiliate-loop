@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ルーターのDMZ設定の導入前確認
-description: ルーターのDMZ（公開ホスト）を使う前に、用途、対象機器の固定IP、公開される範囲、ファームウェア、ログの確認、戻し方を整理します。
+title: "ルーターのDMZ設定の導入前確認"
+description: "ルーターのDMZ（公開ホスト）を使う前に、用途、対象機器の固定IP、公開される範囲、ファームウェア、ログの確認、戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-720.svg
 translation_key: router-dmz-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在宅ワークで自宅のNASやVPN機器、ゲーム機を外部から使いたいとき、ルーターのDMZ（公開ホスト）設定を検討することがあります。DMZは、指定した1台の機器をインターネットにほぼそのまま公開する設定です。必要なポートだけを開けるポート開放より手軽な一方、公開範囲は広くなります。まずは[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)と[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を読み、本当にDMZが必要かを判断してください。
 

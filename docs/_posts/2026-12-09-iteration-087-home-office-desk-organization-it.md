@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Organizzare la scrivania nel lavoro da casa — contenimento e disposizione per mantenere libera la superficie
+title: "Organizzare la scrivania nel lavoro da casa — contenimento e disposizione per mantenere libera la superficie"
 description: "Riassumiamo come suddividere per frequenza d'uso PC, cancelleria e documenti che si accumulano sulla scrivania del lavoro da casa."
 category: device
 translation_key: iteration-087-home-office-desk-organization
 lang: it
 permalink: /it/2026/12/09/iteration-087-home-office-desk-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Nel lavoro da casa è facile che PC, monitor, cancelleria e documenti si accumulino sulla scrivania. Quando lo spazio di lavoro si restringe, aumenta il tempo passato a cercare i documenti e la concentrazione cala più facilmente. Qui riassumiamo come organizzare la scrivania in base alla frequenza d'uso. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

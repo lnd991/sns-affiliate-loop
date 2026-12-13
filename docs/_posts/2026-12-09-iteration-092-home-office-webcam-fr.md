@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Webcam et environnement de visioconférence pour le télétravail à domicile — une bonne impression grâce à l'image et au son
+title: "Webcam et environnement de visioconférence pour le télétravail à domicile — une bonne impression grâce à l'image et au son"
 description: "Organisez les points à vérifier concernant la webcam, l'éclairage et l'audio pour améliorer ce que l'on voit et ce que l'on entend lors d'une visioconférence en télétravail à domicile."
 category: device
 translation_key: iteration-092-home-office-webcam
 lang: fr
 permalink: /fr/2026/12/09/iteration-092-home-office-webcam/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Lors d'une visioconférence en télétravail, la façon dont votre visage apparaît et la clarté du son déterminent l'impression professionnelle que vous laissez. Nous vous proposons un environnement de visioconférence qui donne une bonne impression à votre interlocuteur, grâce au choix de la webcam et à l'organisation du son et de l'éclairage. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

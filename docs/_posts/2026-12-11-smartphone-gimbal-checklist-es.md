@@ -6,20 +6,9 @@ category: device
 translation_key: smartphone-gimbal-checklist
 lang: es
 permalink: /es/2026/12/11/smartphone-gimbal-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si va a utilizar un smartphone para grabar o transmitir, es posible que considere introducir un gimbal para smartphone. Antes de elegirlo, es importante comprobar el tamaño del smartphone que se va a montar y el método de conexión. En cuanto al método de grabación con fijación, consulte también [Comprobaciones antes de introducir un trípode para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-tripod-checklist/) y, en cuanto al entorno de grabación con ordenador, consulte también la webcam para el trabajo desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Faturas e o sistema de invoice — checklist prático para freelancers
+title: "Faturas e o sistema de invoice — checklist prático para freelancers"
 description: "O sistema de invoice do imposto sobre o consumo começou em outubro de 2023 e, para usar a dedução do imposto pago na compra, é necessário guardar as faturas. Organizamos os itens obrigatórios na fatura e como armazená-las."
 category: business
 translation_key: iteration-071-invoice-practice
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-071-invoice-practice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando o freelancer passa a emitir e receber faturas, é o momento de verificar o tratamento dado ao sistema de invoice. O sistema de invoice do imposto sobre o consumo começou em 1º de outubro de 2023. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

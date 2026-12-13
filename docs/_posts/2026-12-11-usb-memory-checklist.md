@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USBメモリの導入前確認 — 接続端子と保存範囲の確認
-description: USBメモリを選ぶ前に、接続する端子、保存するデータの範囲、容量の目安の確認方法、保管場所、料金条件を確認する手順を整理します。
+title: "USBメモリの導入前確認 — 接続端子と保存範囲の確認"
+description: "USBメモリを選ぶ前に、接続する端子、保存するデータの範囲、容量の目安の確認方法、保管場所、料金条件を確認する手順を整理します。"
 category: device
 translation_key: usb-memory-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CBPF2ZJ1/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 データの受け渡しや保存にUSBメモリを使う場合、接続する端子の種類と保存するデータの範囲を確認しておくことが大切です。保存先の確認は[外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)、バックアップの手順は[PCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)も参考にしてください。
 

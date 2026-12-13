@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ケーブルボックスの導入前確認 — 入れるケーブルと置き場所の確認
-description: ケーブルボックスを導入する前に、入れるケーブルの範囲、置き場所、大きさ、取り出し方、ケーブルの取り回し、料金条件を確認する手順を整理します。
+title: "ケーブルボックスの導入前確認 — 入れるケーブルと置き場所の確認"
+description: "ケーブルボックスを導入する前に、入れるケーブルの範囲、置き場所、大きさ、取り出し方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: cable-box-checklist
 image: /assets/img/post-287.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CPSHQM2Y/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスクまわりのケーブルをまとめる場合、ケーブルボックスの導入を検討することがあります。選ぶ前に、入れるケーブルの範囲と置き場所を確認しておくことが大切です。ケーブルを固定する方法は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、電源の取り方は[電源タップの導入前確認](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)も参考にしてください。
 

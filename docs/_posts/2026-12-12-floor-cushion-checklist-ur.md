@@ -1,25 +1,14 @@
 ---
 layout: post
-title: بیٹھنے کا گدا اپنانے سے پہلے تصدیق — بیٹھک کی سختی اور جسامت کی تصدیق
-description: بیٹھنے کا گدا اپنانے سے پہلے بیٹھک کی سختی، جسامت، نہ پھسلنے، دیکھ بھال، جگہ اور قیمت کی شرائط کی تصدیق کے اقدامات۔
+title: "بیٹھنے کا گدا اپنانے سے پہلے تصدیق — بیٹھک کی سختی اور جسامت کی تصدیق"
+description: "بیٹھنے کا گدا اپنانے سے پہلے بیٹھک کی سختی، جسامت، نہ پھسلنے، دیکھ بھال، جگہ اور قیمت کی شرائط کی تصدیق کے اقدامات۔"
 category: desk
 translation_key: floor-cushion-checklist
 lang: ur
 permalink: /ur/2026/12/12/floor-cushion-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 لمبے وقت تک بیٹھ کر کام کرنے میں بیٹھک کی اونچائی ذرا سی مختلف ہونے سے کمر اور گھٹنوں کا احساس بدل جاتا ہے۔ ایک گدا شامل کرنے سے بیٹھک بلند ہو جاتی ہے، اس لیے میز کے ساتھ اونچائی کا امتزاج پہلے دیکھ لینا چاہیے۔ پاؤں کی جگہ درست کرنے کے لیے [فٹ ریسٹ اپنانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/footrest-checklist/)، اور ہاتھ کے سہارے کے لیے [ڈیسک میٹ اور رسٹ ریسٹ](/sns-affiliate-loop/ur/2026/12/09/iteration-093-home-office-wrist-rest/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

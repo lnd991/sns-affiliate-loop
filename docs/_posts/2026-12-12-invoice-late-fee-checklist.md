@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの支払遅延対応の導入前チェック
-description: 入金が遅れたときに、契約上の定め、最初の連絡、遅延損害金の扱い、文面、証拠の保管、相談先の6項目を整理しておく手順をまとめます。
+title: "フリーランスの支払遅延対応の導入前チェック"
+description: "入金が遅れたときに、契約上の定め、最初の連絡、遅延損害金の扱い、文面、証拠の保管、相談先の6項目を整理しておく手順をまとめます。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-638.svg
 translation_key: invoice-late-fee-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 支払期日を過ぎても入金がないとき、遅延損害金をいくら請求するか、いつ最初に連絡するか、どこまで記録を残すかは、その場で決めるとぶれます。連絡の前に契約書と請求書を広げ、事実を一枚のメモに整理しておくのが安全です。督促文の作り方は[入金督促の導入前チェック](/sns-affiliate-loop/2026/12/12/payment-reminder-checklist/)、契約の読み返しは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、取引先との取り決めの確認は[秘密保持契約の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-nda-checklist/)も参考にしてください。
 

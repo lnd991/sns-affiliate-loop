@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-127-home-office-client
 lang: es
 permalink: /es/2026/12/09/iteration-127-home-office-client/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Al atender a clientes desde casa, los registros de la comunicación y las confirmaciones quedan solo en la cabeza y es difícil detectar discrepancias en la comprensión. La confianza se mantiene no solo con un lenguaje cortés, sino también porque «lo acordado queda registrado». Aquí se organiza un método para ordenar la comunicación, la confirmación y el registro como un único flujo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

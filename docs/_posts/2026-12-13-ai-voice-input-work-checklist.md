@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AI音声入力で仕事をするチェックリスト
-description: AIの音声入力や文字起こしを在宅ワークで使うときに、目的、マイクと環境、音声データの扱い、誤変換の確認、校正、機密情報、保存を整理します。
+title: "AI音声入力で仕事をするチェックリスト"
+description: "AIの音声入力や文字起こしを在宅ワークで使うときに、目的、マイクと環境、音声データの扱い、誤変換の確認、校正、機密情報、保存を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1430.svg
 translation_key: ai-voice-input-work-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 音声入力は、長い文章の下書きや、手がふさがっているときのメモに便利です。ただし、誤変換や周囲に聞かれるリスクがあります。使う場面と確認の手順を決めてください。

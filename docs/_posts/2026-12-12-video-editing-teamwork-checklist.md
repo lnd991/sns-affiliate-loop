@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集を分担する前に決めておきたい確認項目
-description: 動画編集を複数人で分担する前に、役割、ファイルの受け渡し、命名規則、編集ソフトのバージョン、連絡方法、最終確認をどう決めるかを手順でまとめます。
+title: "動画編集を分担する前に決めておきたい確認項目"
+description: "動画編集を複数人で分担する前に、役割、ファイルの受け渡し、命名規則、編集ソフトのバージョン、連絡方法、最終確認をどう決めるかを手順でまとめます。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-722.svg
 translation_key: video-editing-teamwork-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 動画編集は一人でも工程が多い作業ですが、撮影・編集・テロップ・確認を分担すると、待ち時間を減らせます。一方で、誰が何をしているか、どのファイルが最新かを決めていないと、同じ作業の重複や上書きが起きます。分担を始める前に、ルールを話し合ってメモに残しておくのが近道です。編集全体の段取りは[動画編集のプロジェクト管理](/sns-affiliate-loop/2026/12/12/video-editing-project-management-checklist/)、修正依頼の回し方は[動画編集のフィードバック対応](/sns-affiliate-loop/2026/12/12/video-editing-feedback-handling-checklist/)、受け渡し後の書き出しは[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。
 

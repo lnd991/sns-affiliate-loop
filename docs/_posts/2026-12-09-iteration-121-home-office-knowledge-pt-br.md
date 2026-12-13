@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestão de informações e de conhecimento no home office — transformar o que você pesquisa em ativo
-description: Reúno métodos de organização para registrar informações e conhecimentos do trabalho paralelo de forma reutilizável depois. Apresento uma ideia de classificação que facilita a busca nos registros.
+title: "Gestão de informações e de conhecimento no home office — transformar o que você pesquisa em ativo"
+description: "Reúno métodos de organização para registrar informações e conhecimentos do trabalho paralelo de forma reutilizável depois. Apresento uma ideia de classificação que facilita a busca nos registros."
 category: learn
 translation_key: iteration-121-home-office-knowledge
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-121-home-office-knowledge/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 As informações e os conhecimentos tratados no home office e no trabalho paralelo são ativos importantes que se acumulam com o tempo. Com uma gestão sistemática de informações e de conhecimento, construímos um ambiente que amplia o aprendizado, o trabalho e a criatividade. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

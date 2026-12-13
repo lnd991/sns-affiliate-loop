@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 数码收纳包的导入前确认 — 放入的小物件与隔板的确认
-description: 在选择数码收纳包之前，梳理放入的小物件范围、隔板数量、开合方式、大小、携带方式、价格条款的确认步骤。
+title: "数码收纳包的导入前确认 — 放入的小物件与隔板的确认"
+description: "在选择数码收纳包之前，梳理放入的小物件范围、隔板数量、开合方式、大小、携带方式、价格条款的确认步骤。"
 category: device
 translation_key: gadget-pouch-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/gadget-pouch-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-399.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 选择数码收纳包时，比起外观，应先确认放入的小物件与隔板是否合适。耳机、充电线、转换适配器等随身携带物品的数量与形状确定后，就更容易缩小隔板数量与口袋布局的范围。如果要捆扎线缆，请参考[扎带的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)；如果要随身携带充电备用电源，也请参考[移动电源的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-battery-checklist/)。本中文版不包含日文版的联盟广告链接。
 

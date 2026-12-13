@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入阅读灯前的确认 — 安装位置与亮度的确认
-description: 在引入阅读灯之前，整理确认安装位置、亮度调节、电源接法、摆放位置和费用条件等步骤。
+title: "引入阅读灯前的确认 — 安装位置与亮度的确认"
+description: "在引入阅读灯之前，整理确认安装位置、亮度调节、电源接法、摆放位置和费用条件等步骤。"
 category: desk
 translation_key: book-light-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/book-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 考虑引入阅读灯时，在选择之前，确认安装位置和亮度调节非常重要。根据书籍的摆放位置，还可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。关于整个桌面的照明思路，还可参考居家办公的桌面照明。本中文版不包含日文版的联盟广告链接。
 

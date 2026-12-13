@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Managing stress when working from home — looking after your physical and mental health
+title: "Managing stress when working from home — looking after your physical and mental health"
 description: "How to take rest, exercise, and stay connected with people, so you do not build up stress when working from home."
 category: desk
 translation_key: iteration-124-home-office-stress
 lang: en
 permalink: /en/2026/12/09/iteration-124-home-office-stress/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Working from home, including as a side job, can involve different stress factors from working in an office. Long hours of screen work, loneliness, an excessive sense of responsibility, and environmental factors can all contribute, so managing stress and improving wellbeing are needed to prevent stress and harm to your physical and mental health. This English edition does not carry the Japanese edition's affiliate link.
 

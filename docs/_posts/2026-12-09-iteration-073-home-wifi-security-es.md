@@ -6,20 +6,9 @@ category: network
 translation_key: iteration-073-home-wifi-security
 lang: es
 permalink: /es/2026/12/09/iteration-073-home-wifi-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Cuando se trabaja desde casa con Wi-Fi, hay que comprobar la gestión de los dispositivos conectados y la configuración del cifrado. Como la red inalámbrica sustituye al cable, existe el riesgo de que se intercepte el contenido de las comunicaciones. A diferencia de la oficina de una empresa, no hay un responsable de mantenimiento de equipos que lo inspeccione, por lo que el propio usuario debe comprobar la configuración.
 

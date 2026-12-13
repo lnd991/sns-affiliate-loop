@@ -6,20 +6,9 @@ category: learn
 translation_key: drafting-pen-checklist
 lang: es
 permalink: /es/2026/12/11/drafting-pen-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 El estilógrafo es una herramienta que permite trazar líneas de distintos grosores, así que primero anote qué grosores necesita, desde la línea fina hasta la gruesa. Muchos se usan durante mucho tiempo recargando tinta, por lo que, si confirma el tipo y el procedimiento de recarga, no se alarmará aunque la línea salga tenue a mitad de camino. La base para trazar líneas rectas es la regla, lo básico del dibujo técnico, y para trazar líneas paralelas, si lee también la escuadra, le resultará más fácil decidir el grosor. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 置くだけ充電の導入前確認 — 置き場所と対応機器の確認
-description: 置くだけ充電を導入する前に、対応する機器、置き場所、電源の取り方、充電中の扱い、料金条件を確認する手順を整理します。
+title: "置くだけ充電の導入前確認 — 置き場所と対応機器の確認"
+description: "置くだけ充電を導入する前に、対応する機器、置き場所、電源の取り方、充電中の扱い、料金条件を確認する手順を整理します。"
 category: device
 translation_key: wireless-charger-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%91%E5%85%85%E9%9B%BB&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 スマートフォンを置くだけで充電できる環境を整える場合、対応する機器と置き場所の確認が大切です。導入する前に、充電する機器と電源の取り方を確認しておきます。ケーブル充電は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)、外出用の充電は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 桌面托盘购买前确认 — 摆放物品与尺寸确认
-description: 在购买桌面托盘之前，请确认摆放物品的范围、摆放位置、尺寸、稳定性、收纳方法和价格条款。
+title: "桌面托盘购买前确认 — 摆放物品与尺寸确认"
+description: "在购买桌面托盘之前，请确认摆放物品的范围、摆放位置、尺寸、稳定性、收纳方法和价格条款。"
 category: desk
 translation_key: desk-tray-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-tray-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 如果要将小物件集中放在桌面上，可以考虑购买桌面托盘。在选择之前，确认摆放物品的范围和摆放位置很重要。关于桌面上的布局，请参考居家办公的桌面整理；关于书写用具的收纳，请参考[笔筒购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)。本中文版不包含日文版的联盟广告链接。
 

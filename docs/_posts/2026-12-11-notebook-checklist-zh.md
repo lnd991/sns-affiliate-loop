@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买笔记本前确认 — 书写内容与尺寸
-description: 在购买笔记本之前，整理确认书写内容范围、尺寸、装订方式、摆放位置、携带方式和价格条款的步骤。
+title: "购买笔记本前确认 — 书写内容与尺寸"
+description: "在购买笔记本之前，整理确认书写内容范围、尺寸、装订方式、摆放位置、携带方式和价格条款的步骤。"
 category: learn
 translation_key: notebook-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/notebook-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在纸上书写整理时，可能会考虑购买笔记本。在选择之前，重要的是先确认书写内容的范围和尺寸。用电子设备书写的方法可参考[电子备忘板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/)，装订文件的方法可参考[活页夹购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本中文版不包含日文版的联盟广告链接。
 

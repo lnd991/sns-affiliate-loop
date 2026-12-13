@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Chemise à plat avant l'achat — vérifiez les documents à relier et le mécanisme de reliure
+title: "Chemise à plat avant l'achat — vérifiez les documents à relier et le mécanisme de reliure"
 description: "Avant d'adopter une chemise à plat, cette procédure récapitule les points à vérifier : l'étendue des documents à relier, le mécanisme de reliure, la rigidité de la couverture, la largeur du dos, l'emplacement et les conditions tarifaires."
 category: business
 translation_key: flat-file-checklist
 lang: fr
 permalink: /fr/2026/12/11/flat-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si vous conservez vos documents en liasses épaisses, il est plus facile de choisir en examinant d'abord le mécanisme de reliure et la rigidité de la couverture d'une chemise à plat. Comme le mécanisme plat insère les documents les uns sur les autres, déterminez l'épaisseur et l'étendue des documents à relier avant de chercher un modèle adapté. Les vérifications associées sont aussi récapitulées dans [Classeur avant l'achat](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/) et [Porte-vues transparent avant l'achat](/sns-affiliate-loop/fr/2026/12/11/clear-book-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

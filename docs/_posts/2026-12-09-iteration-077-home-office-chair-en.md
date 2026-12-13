@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Home-office chair — keeping your desk setup safe
+title: "Home-office chair — keeping your desk setup safe"
 description: "When you sit for long periods working from home, how you choose and set up your chair affects your health. Based on the Ministry of Health, Labour and Welfare's guidelines for work using information equipment, this article sets out how to choose and set up a chair."
 category: desk
 translation_key: iteration-077-home-office-chair
 lang: en
 permalink: /en/2026/12/09/iteration-077-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When you work from home, sitting for long periods carries a risk of back pain and poor posture. Unlike an office, there is no facilities manager to provide equipment, so you need to choose and set up your own chair. Based on the Ministry of Health, Labour and Welfare's Guidelines for Occupational Health in Work Using Information Equipment, this article sets out how to check and set up a chair. This English edition does not carry the Japanese edition's affiliate link.
 

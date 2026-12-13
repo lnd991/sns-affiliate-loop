@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集のカラー調整を始める前の確認項目
-description: 動画の色調整を始める前に、モニター環境、補正の順番、色かぶりの見分け方、過剰調整の避け方、書き出し、練習素材の準備を確認する手順を整理します。
+title: "動画編集のカラー調整を始める前の確認項目"
+description: "動画の色調整を始める前に、モニター環境、補正の順番、色かぶりの見分け方、過剰調整の避け方、書き出し、練習素材の準備を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-613.svg
 translation_key: video-editing-color-grading-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 カラー調整は、明るさや色を勘で動かす前に「見える環境」と「直す順番」を決めておくと迷いにくくなります。学び始めの計画は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、操作の効率は[動画編集のショートカット](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/)、画面の見え方は[モニターの色調整](/sns-affiliate-loop/2026/12/12/monitor-calibration-checklist/)も参考にしてください。
 

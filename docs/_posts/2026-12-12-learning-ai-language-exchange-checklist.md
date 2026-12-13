@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIを語学の会話相手にするときの確認チェックリスト
-description: AIを語学の会話相手にするときに、場面とレベルを伝える、間違いは後でまとめて直す、言い換えを頼む、日本語を混ぜない、フレーズを記録する、見直す、の6点を順に確認する手順を整理します。
+title: "AIを語学の会話相手にするときの確認チェックリスト"
+description: "AIを語学の会話相手にするときに、場面とレベルを伝える、間違いは後でまとめて直す、言い換えを頼む、日本語を混ぜない、フレーズを記録する、見直す、の6点を順に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1333.svg
 translation_key: learning-ai-language-exchange-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 AIを語学の会話相手にすると、相手の都合を気にせず何度でも話せます。ただし指示が曖昧なままだと「なんとなく通じた」会話で終わり、何が身についたのか分かりません。英語の音に慣れる練習は[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、聞いて繰り返す練習は[聞いて繰り返す学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-listen-and-repeat-checklist/)、学習全体の進め方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と組み合わせると、会話を記録と復習につなげやすくなります。
 

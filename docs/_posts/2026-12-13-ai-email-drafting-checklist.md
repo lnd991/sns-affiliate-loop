@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでメール返信の下書きを作るチェックリスト
-description: AIでメールの返信文を作るときに、入力前の情報の整理、指示の出し方、事実の確認、敬語と社内ルール、送信前の最終確認を整理します。
+title: "AIでメール返信の下書きを作るチェックリスト"
+description: "AIでメールの返信文を作るときに、入力前の情報の整理、指示の出し方、事実の確認、敬語と社内ルール、送信前の最終確認を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1408.svg
 translation_key: ai-email-drafting-checklist
-sponsor_unit: bizair300
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
 
 
 メールの返信は、AIに下書きを作らせると時間を短縮できます。ただし、宛先・金額・日付・約束事は人が確認しなければなりません。送信前に、次の流れで確認してください。

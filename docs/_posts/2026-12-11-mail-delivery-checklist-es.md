@@ -6,20 +6,9 @@ category: business
 translation_key: mail-delivery-checklist
 lang: es
 permalink: /es/2026/12/11/mail-delivery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 En la comunicación del trabajo en casa o de actividades secundarias, puede que envíe información a lectores o clientes por correo electrónico. Antes de utilizar el envío de correos, es importante comprobar la procedencia de la lista de destinatarios y cómo obtener el consentimiento, así como el procedimiento de baja. Consulte también Cómo avanzar en el marketing de contenidos para planificar su comunicación y Atención al cliente en el trabajo en casa para el registro de la atención al cliente. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

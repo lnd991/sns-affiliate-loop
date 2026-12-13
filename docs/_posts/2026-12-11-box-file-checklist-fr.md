@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant adoption d'une boîte-classeur — montage et emplacement
+title: "Vérification avant adoption d'une boîte-classeur — montage et emplacement"
 description: "Avant d'adopter une boîte-classeur, cette procédure récapitule les points à vérifier : étendue des documents à ranger, montage, taille, emplacement, méthode de retrait et conditions tarifaires."
 category: business
 translation_key: box-file-checklist
 lang: fr
 permalink: /fr/2026/12/11/box-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Lorsqu'on regroupe des documents dans une boîte et qu'on les range sur une étagère, cela prend moins de place qu'à plat. Pour une boîte-classeur, la facilité d'utilisation dépend de l'adéquation entre les dimensions une fois montée et l'emplacement. Pour la façon de ranger debout, consultez aussi la vérification avant adoption d'une boîte de classement, et pour la façon de relier des documents, [la vérification avant adoption d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

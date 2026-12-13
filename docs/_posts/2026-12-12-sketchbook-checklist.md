@@ -1,18 +1,15 @@
 ---
 layout: post
-title: スケッチブックの導入前確認 — 使う画材と紙の厚みの確認
-description: スケッチブックを導入する前に、使う画材、紙の厚み、綴じ方、ページ数、保管方法、料金条件を確認する手順を整理します。
+title: "スケッチブックの導入前確認 — 使う画材と紙の厚みの確認"
+description: "スケッチブックを導入する前に、使う画材、紙の厚み、綴じ方、ページ数、保管方法、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 translation_key: sketchbook-checklist
 image: /assets/img/post-445.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%83%96%E3%83%83%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 学んだことを図でまとめるとき、順番を気にせず1冊に書きためられるノートがあると整理が楽になります。スケッチブックは、使う画材と紙の厚みが合っているかで書き心地が変わるので、先に決めておきます。紙の下に敷く道具は[下敷きの導入前確認](/sns-affiliate-loop/2026/12/11/writing-board-checklist/)、書きかけの紙を留める道具は[クリップボードの導入前確認](/sns-affiliate-loop/2026/12/11/clipboard-checklist/)も参考にしてください。
 

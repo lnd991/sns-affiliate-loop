@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Prosedur memesan jasa penggajian (payroll outsourcing) — memastikan cakupan pekerjaan dan cara menjalankannya
+title: "Prosedur memesan jasa penggajian (payroll outsourcing) — memastikan cakupan pekerjaan dan cara menjalankannya"
 description: "Langkah memeriksa cakupan pekerjaan yang diminta, cara berbagi informasi, ketentuan harga, jangka waktu kontrak, dan penanganan data pribadi saat memesan jasa penggajian."
 category: business
 translation_key: payroll-outsourcing-checklist
 lang: id
 permalink: /id/2026/12/11/payroll-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat mempekerjakan karyawan, volume pekerjaan penggajian bisa meningkat. Jika meminta bantuan pihak luar, penting untuk memastikan lebih dulu cakupan pekerjaan dan cara berbagi informasinya. Untuk persiapan membuka usaha, lihat juga [prosedur pengajuan pemberitahuan pembukaan usaha](/sns-affiliate-loop/id/2026/12/11/business-opening-notification-checklist/); untuk merapikan urusan biaya, lihat juga catatan biaya dan prosedur penagihan bagi pekerja lepas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

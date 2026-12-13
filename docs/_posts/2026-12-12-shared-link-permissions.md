@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 取引先とファイルを共有するときの権限設定
-description: 顧客とファイルを共有する前に、相手ごとの権限、リンクの範囲、有効期限、フォルダの継承、所有者の移転、プロジェクト終了後の解除、リンクが漏れたときの手順を整理します。Google ドライブと OneDrive の公式ヘルプに沿って確認します。
+title: "取引先とファイルを共有するときの権限設定"
+description: "顧客とファイルを共有する前に、相手ごとの権限、リンクの範囲、有効期限、フォルダの継承、所有者の移転、プロジェクト終了後の解除、リンクが漏れたときの手順を整理します。Google ドライブと OneDrive の公式ヘルプに沿って確認します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-967.svg
 translation_key: shared-link-permissions
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 顧客に資料を渡すときは、リンクを送る前に、相手・範囲・期限・解除方法の4点を決めます。
 

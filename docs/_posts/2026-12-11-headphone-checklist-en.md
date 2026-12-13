@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Headphones before you buy — checking fit and compatible devices
+title: "Headphones before you buy — checking fit and compatible devices"
 description: "How to check fit, compatible devices, connection method, cable routing, storage, and pricing terms before buying headphones."
 category: device
 translation_key: headphone-checklist
 lang: en
 permalink: /en/2026/12/11/headphone-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 If you need to listen to sound for web meetings or music playback, you may consider buying headphones. Before choosing one, check how they are worn and which devices they support. For where to keep them, see also the headphone stand pre-purchase check, and for how sound is played, see also the PC speaker pre-purchase check. This English edition does not carry the Japanese edition's affiliate link.
 

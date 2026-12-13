@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di acquistare una tavoletta grafica — verificare i dispositivi compatibili e il metodo di connessione
+title: "Controlli prima di acquistare una tavoletta grafica — verificare i dispositivi compatibili e il metodo di connessione"
 description: "Riassumiamo i passi per verificare i dispositivi compatibili, il metodo di connessione, la posizione, l'estrazione della penna, la gestione dei cavi e le condizioni di prezzo prima di acquistare una tavoletta grafica."
 category: device
 translation_key: graphics-tablet-checklist
 lang: it
 permalink: /it/2026/12/11/graphics-tablet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Se usi una tavoletta per disegnare o per inserire testo, è importante verificare in anticipo i dispositivi compatibili e il metodo di connessione. Prima di scegliere in base ai dispositivi che usi, controlla anche i [controlli prima di acquistare un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/) e i controlli prima di acquistare una penna stilo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 委托外包工作前的确认流程 — 整理要求、工期与修改条件
-description: 外包网站制作、文案写作等工作时，整理下单前需要确认的要求、工期、修改条件和联系方式等确认步骤。
+title: "委托外包工作前的确认流程 — 整理要求、工期与修改条件"
+description: "外包网站制作、文案写作等工作时，整理下单前需要确认的要求、工期、修改条件和联系方式等确认步骤。"
 category: business
 translation_key: freelance-work-ordering-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/freelance-work-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 外包网站制作、设计、文案写作、视频制作等工作时，事前整理要求和条件，可以防止认识偏差。这里整理下单时需要确认的项目，以及委托文应写明的内容。本中文版不包含日文版的联盟广告链接。
 

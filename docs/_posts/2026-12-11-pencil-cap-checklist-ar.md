@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال غطاء قلم الرصاص — تأكيد الحجم وثبات التثبيت
-description: خطوات تأكيد نطاق الأقلام التي سيُركَّب عليها الغطاء والحجم وثبات التثبيت وتوزيع الألوان وطريقة التخزين وشروط الأسعار قبل إدخال غطاء قلم الرصاص.
+title: "التحقق قبل إدخال غطاء قلم الرصاص — تأكيد الحجم وثبات التثبيت"
+description: "خطوات تأكيد نطاق الأقلام التي سيُركَّب عليها الغطاء والحجم وثبات التثبيت وتوزيع الألوان وطريقة التخزين وشروط الأسعار قبل إدخال غطاء قلم الرصاص."
 category: learn
 translation_key: pencil-cap-checklist
 lang: ar
 permalink: /ar/2026/12/11/pencil-cap-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 عند وضع قلم رصاص مبري في المقلمة، قد ينكسر السن أو يتسخ. ويختلف ثبات تثبيت غطاء قلم الرصاص بحسب توافقه مع سُمك القلم. راجع أيضًا اختيار القلم في [«التحقق قبل إدخال قلم الرصاص»](/sns-affiliate-loop/ar/2026/12/11/pencil-checklist/)، وأداة البري في [«التحقق قبل إدخال مبراة الأقلام»](/sns-affiliate-loop/ar/2026/12/11/pencil-sharpener-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

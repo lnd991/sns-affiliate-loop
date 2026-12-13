@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 电缆固定架导入前确认 — 要固定的电缆与位置确认
-description: 在导入电缆固定架之前，请确认要固定的电缆范围、固定位置、安装方法、电缆数量、拆卸方法和费用条款。
+title: "电缆固定架导入前确认 — 要固定的电缆与位置确认"
+description: "在导入电缆固定架之前，请确认要固定的电缆范围、固定位置、安装方法、电缆数量、拆卸方法和费用条款。"
 category: desk
 translation_key: cable-holder-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cable-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 如果电缆在桌面上散乱，可以考虑引入电缆固定架。在选择之前，确认要固定的电缆范围和位置很重要。充电周围的布局可参考[充电站导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/charging-station-checklist/)，电缆的选择方法可参考[USB-C电缆导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-cable-checklist/)。本中文版不包含日文版的联盟广告链接。
 

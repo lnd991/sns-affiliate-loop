@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ノートPC清掃キットの導入前確認
-description: ノートPC清掃キットを買う前に、画面のコーティング、清掃液の成分、付属品、通気口、キーボード、料金条件を確認する手順を整理します。
+title: "ノートPC清掃キットの導入前確認"
+description: "ノートPC清掃キットを買う前に、画面のコーティング、清掃液の成分、付属品、通気口、キーボード、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-506.svg
 translation_key: laptop-cleaning-kit-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%AD%E3%83%83%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 ノートPCは、画面・キーボード・通気口など、掃除したい場所によって適した道具が変わります。清掃キットは道具をまとめてそろえられる反面、中身が自分の機種や画面の加工に合うかは確認が必要です。とくに画面は、コーティングの種類によって使えない液があり、メーカーの注意事項を読まずに拭くと、ムラや傷の原因になります。ほこりの飛び散りを抑える方法は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)、キーボードの隙間の扱いは[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)、作業姿勢は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Mesures de sécurité de l'information pour le télétravail — les mesures minimales à appliquer
+title: "Mesures de sécurité de l'information pour le télétravail — les mesures minimales à appliquer"
 description: "Lorsque vous travaillez à domicile, vous utilisez des appareils et des communications domestiques pour le travail, et vous devez donc vérifier vos mesures de sécurité de l'information. Cet article présente les mesures minimales indiquées par le site de cybersécurité destiné aux citoyens du ministère japonais des Affaires intérieures et des Communications."
 category: network
 translation_key: iteration-075-home-office-security
 lang: fr
 permalink: /fr/2026/12/09/iteration-075-home-office-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque vous travaillez à domicile, vous traitez des informations professionnelles à l'aide d'un ordinateur, d'un smartphone et du Wi-Fi domestique. Contrairement au bureau, vous devez gérer vous-même les appareils et protéger les communications : il est donc important de vérifier vos mesures de sécurité de l'information.
 

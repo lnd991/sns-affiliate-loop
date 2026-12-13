@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 足温器选用前确认 — 摆放位置与电源确认
-description: 在选用足温器之前，请确认摆放位置、供电方式、使用时间说明、线缆走线、收纳方式和价格条款。
+title: "足温器选用前确认 — 摆放位置与电源确认"
+description: "在选用足温器之前，请确认摆放位置、供电方式、使用时间说明、线缆走线、收纳方式和价格条款。"
 category: desk
 translation_key: foot-warmer-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/foot-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 天气变冷时在桌前工作，可能会考虑选用足温器。在选择之前，确认摆放位置和供电方式很重要。脚的摆放方式可参考搁脚凳的选用前确认，桌边设备可参考桌面加湿器的选用前确认。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: SD কার্ড রিডার আনার আগে যাচাই — পড়ার কার্ড ও সংযোগের পদ্ধতির যাচাই
+title: "SD কার্ড রিডার আনার আগে যাচাই — পড়ার কার্ড ও সংযোগের পদ্ধতির যাচাই"
 description: "SD কার্ড রিডার আনার আগে পড়ার কার্ডের ধরন, সংযুক্ত করার যন্ত্র, সংযোগের পদ্ধতি, রাখার জায়গা, কেবলের ব্যবস্থাপনা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: sd-card-reader-checklist
 lang: bn
 permalink: /bn/2026/12/11/sd-card-reader-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-241.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 SD কার্ডের ছবি বা ডেটা যন্ত্রে আনার ক্ষেত্রে SD কার্ড রিডার আনার কথা ভাবা যায়। বেছে নেওয়ার আগে পড়ার কার্ডের ধরন ও সংযোগের পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। সংরক্ষণের জায়গা প্রস্তুত করার জন্য [এক্সটার্নাল SSD আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/external-ssd-checklist/), সংযুক্ত করার যন্ত্র যাচাইয়ের জন্য [ট্যাবলেট আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/tablet-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

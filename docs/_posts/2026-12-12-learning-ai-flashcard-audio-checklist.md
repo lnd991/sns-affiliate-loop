@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで音声付きフラッシュカードを作るときの確認項目
-description: AIの音声合成でフラッシュカードの読み上げを作るときに、読み上げ原稿の作り方、記号や数式の読み方の指定、速さの調整、元の内容との照合、聞き直す前提の設計、見直しの順に確認する項目を整理します。
+title: "AIで音声付きフラッシュカードを作るときの確認項目"
+description: "AIの音声合成でフラッシュカードの読み上げを作るときに、読み上げ原稿の作り方、記号や数式の読み方の指定、速さの調整、元の内容との照合、聞き直す前提の設計、見直しの順に確認する項目を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1397.svg
 translation_key: learning-ai-flashcard-audio-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 音声合成は、テキストを渡すだけで自然な読み上げを作ってくれます。ただし、表の文字をそのまま読ませると、記号や数式が意図と違う読み方になったり、速すぎて聞き取れなかったり、聞き直すときに手がかりが消えていたりします。前に[音声付きフラッシュカードの作り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-audio-checklist/)で録音と再生の基本を、[音声ノートで学ぶときの導入前確認](/sns-affiliate-loop/2026/12/12/learning-audio-notes-checklist/)で聞き直す前提の残し方を押さえておくと、AIに任せる範囲がはっきりします。AI学習アシスタント全体の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

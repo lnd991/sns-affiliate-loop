@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 文章的推敲与校对步骤 — 整理工作文章的确认事项
-description: 校对工作文章时，整理表记统一、错字确认、依据核对、面向读者的复核步骤。
+title: "文章的推敲与校对步骤 — 整理工作文章的确认事项"
+description: "校对工作文章时，整理表记统一、错字确认、依据核对、面向读者的复核步骤。"
 category: business
 translation_key: proofreading-writing-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/proofreading-writing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 工作文章在写完后进行推敲和校对，可以防止错误和难读之处。发送业务的文章也好，给客户的联络也好，都可以使用相同的确认流程。关于发送内容的策划，请参考内容营销的推进方法，关于客户应对，请参考在家工作的客户应对。本中文版不包含日文版的联盟广告链接。
 

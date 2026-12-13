@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 封筒の導入前確認 — 入れる書類と大きさの確認
-description: 封筒を導入する前に、入れる書類の範囲、大きさ、糊しろ、窓の有無、書き方、料金条件を確認する手順を整理します。
+title: "封筒の導入前確認 — 入れる書類と大きさの確認"
+description: "封筒を導入する前に、入れる書類の範囲、大きさ、糊しろ、窓の有無、書き方、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: envelope-checklist
 image: /assets/img/post-366.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 封筒を選ぶときは、送る書類がきちんと入るかを先に確かめておくと、封をしたあとで入れ直さずに済みます。入れたい書類の種類と枚数を書き出し、折らずに入れるのか折って入れるのかを決めてから、封筒の寸法と照らし合わせます。書類をまとめる方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)、書類を立てて保管する方法は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 

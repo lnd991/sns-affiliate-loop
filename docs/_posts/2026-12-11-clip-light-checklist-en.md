@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Clip light before you buy — checking where it clips and what it lights
+title: "Clip light before you buy — checking where it clips and what it lights"
 description: "How to check where a clip light clips, the area it lights, angle, brightness adjustment, power source, and pricing terms before buying."
 category: desk
 translation_key: clip-light-checklist
 lang: en
 permalink: /en/2026/12/11/clip-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When you want to light only a book or your hands, a clip light takes up no space. It is easier to use if you first check whether the thickness of the place you clip it to and the area it lights are a good match. For lighting the whole desk, see Desk light before you buy; for lighting around the screen, see [Monitor light bar before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: HDMIキャプチャーカードの選び方の導入前確認
-description: HDMIキャプチャーカードを買う前に、対応解像度とフレームレート、パススルー出力、遅延、対応OS、接続方式、料金の6項目を、録画したい映像とPC・カメラの仕様で突き合わせる手順を整理します。
+title: "HDMIキャプチャーカードの選び方の導入前確認"
+description: "HDMIキャプチャーカードを買う前に、対応解像度とフレームレート、パススルー出力、遅延、対応OS、接続方式、料金の6項目を、録画したい映像とPC・カメラの仕様で突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-837.svg
 translation_key: hdmi-capture-card-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 ゲーム画面の録画、カメラ映像の取り込み、配信の素材づくりなどで使うHDMIキャプチャーカードは、同じ「HDMI入力」の製品でも取り込める映像の範囲や遅延の大きさが異なります。解像度だけを見て選ぶと、せっかくの高フレームレートが使えない、映像は出るが音が出ない、といった食い違いが起きます。ケーブル側の考え方は[HDMIケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-cable-selection-checklist/)、USB端子の取り回しは[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、取り込んだ映像を会議で使う場合は[Webカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)も参考にしてください。
 

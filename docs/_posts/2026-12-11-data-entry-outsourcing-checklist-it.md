@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedura per affidare l'inserimento dati a un fornitore esterno — verificare l'ambito del lavoro e come procedere
+title: "Procedura per affidare l'inserimento dati a un fornitore esterno — verificare l'ambito del lavoro e come procedere"
 description: "Riassumiamo i passi per verificare l'ambito delle attività, il formato di inserimento, il metodo di controllo, il trattamento dei dati personali e le condizioni di prezzo quando si incarica un fornitore di inserimento dati."
 category: business
 translation_key: data-entry-outsourcing-checklist
 lang: it
 permalink: /it/2026/12/11/data-entry-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando il lavoro di inserimento dei documenti aumenta, può capitare di valutare di affidarlo a un fornitore esterno. Prima di ordinare è importante decidere l'ambito delle attività, il formato di inserimento e il metodo di controllo. Per come procedere in generale con l'esternalizzazione consulta anche la procedura di verifica quando si esternalizza un lavoro, e per l'organizzazione dei dati anche la gestione dei dati nel lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

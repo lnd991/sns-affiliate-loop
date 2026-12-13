@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Atualização e manutenção do PC no home office — atualizações periódicas do sistema operacional e dos softwares
+title: "Atualização e manutenção do PC no home office — atualizações periódicas do sistema operacional e dos softwares"
 description: "Ao usar um PC de trabalho em casa, é necessário verificar periodicamente as atualizações do sistema operacional e dos softwares. Organizamos o procedimento de atualização com base na situação de suporte e na política de atualizações da Microsoft."
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao usar um PC de trabalho em casa, manter o sistema operacional e os softwares atualizados é importante como medida de segurança. Em especial após o fim do suporte do Windows 10, é necessária a migração para o Windows 11 e a verificação de atualizações. Aqui organizamos o procedimento de atualização do PC no home office com base na situação de suporte e na política de atualizações da Microsoft. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

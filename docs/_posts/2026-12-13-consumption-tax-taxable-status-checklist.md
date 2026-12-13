@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 消費税の課税事業者になるか判断するチェックリスト
-description: フリーランス・個人事業主が消費税の課税事業者になるかを見るために、基準期間の売上、特定期間、インボイス登録、簡易課税、2割特例の考え方を整理します。
+title: "消費税の課税事業者になるか判断するチェックリスト"
+description: "フリーランス・個人事業主が消費税の課税事業者になるかを見るために、基準期間の売上、特定期間、インボイス登録、簡易課税、2割特例の考え方を整理します。"
 category: business
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1210.svg
 translation_key: consumption-tax-taxable-status-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 消費税は、売上だけでなく、取引先の求め、インボイス登録、前年の売上などで扱いが変わります。年度ごとに条件を確認します。
 

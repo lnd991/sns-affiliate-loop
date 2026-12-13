@@ -1,25 +1,14 @@
 ---
 layout: post
-title: बिज़नेस कार्ड फ़ोल्डर लेने से पहले की पुष्टि — जेबों की संख्या और रखने की जगह की जाँच
+title: "बिज़नेस कार्ड फ़ोल्डर लेने से पहले की पुष्टि — जेबों की संख्या और रखने की जगह की जाँच"
 description: "बिज़नेस कार्ड फ़ोल्डर लेने से पहले, बिज़नेस कार्ड के आकार के अनुरूपता, जेबों की संख्या, खुलने पर दिशा, रखने की जगह, कार्ड रखने का क्रम और शुल्क की शर्तों की पुष्टि करने की प्रक्रिया यहाँ संक्षेप में दी गई है।"
 category: business
 translation_key: business-card-folder-checklist
 lang: hi
 permalink: /hi/2026/12/11/business-card-folder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 कारोबारी साझेदार से मिले बिज़नेस कार्ड को बाद में खोज सकें ऐसे क्रम में रखना चाहिए। बिज़नेस कार्ड फ़ोल्डर चुनते समय यह देखें कि कार्ड उस आकार में आते हैं या नहीं और जेबें पर्याप्त हैं या नहीं, साथ ही रखने का क्रम पहले तय कर लें तो उलझन कम होती है। कार्ड तुरंत निकालने का तरीका [बिज़नेस कार्ड केस लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/business-card-case-checklist/) में, और दस्तावेज़ों के साथ भंडारण का तरीका [क्लियर फ़ाइल लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/clear-file-checklist/) में भी देख सकते हैं। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

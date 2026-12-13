@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの単価計算の導入前確認
-description: 単価を決める前に、作業時間の実測・経費と税・稼働日数・予備費から下限を出し、見直しの時期まで決める手順をまとめます。
+title: "フリーランスの単価計算の導入前確認"
+description: "単価を決める前に、作業時間の実測・経費と税・稼働日数・予備費から下限を出し、見直しの時期まで決める手順をまとめます。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-832.svg
 translation_key: freelance-rate-calculation-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 単価は相場より先に、自分の数字で下限を出します。作業時間・経費と税・稼働日数・予備費が決まっていないと、提示額の高低は判断できません。値上げは[値上げの進め方の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-price-increase-checklist/)、見積もりは[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、税は[確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 

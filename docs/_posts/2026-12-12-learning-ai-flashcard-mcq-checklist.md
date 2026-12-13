@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで選択問題（多肢選択）カードを作るときの確認項目
-description: AIに多肢選択のフラッシュカードを作らせるときに、正解を1つにする、誤答を実際の勘違いから作る、選択肢の長さを揃える、引っかけ表現を避ける、正解の根拠を照合する、見直す、という六つの確認手順を整理します。
+title: "AIで選択問題（多肢選択）カードを作るときの確認項目"
+description: "AIに多肢選択のフラッシュカードを作らせるときに、正解を1つにする、誤答を実際の勘違いから作る、選択肢の長さを揃える、引っかけ表現を避ける、正解の根拠を照合する、見直す、という六つの確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50141-learning-ai-flashcard-mcq-checklist.svg
 translation_key: learning-ai-flashcard-mcq-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 AIは、用語と説明の一覧を渡すと、選択肢つきのカードをすぐに作ってくれます。ただし、出来上がった問いをそのまま覚えると、正解が二つあったり、明らかに変な選択肢だけで消去できたり、正解の根拠が元の資料とずれていたりします。前に[選択式フラッシュカードを作り始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-multiple-choice-checklist/)で選択肢の基本を、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)でAIへの指示の整え方を押さえておくと、ここで確認する点が絞れます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
 

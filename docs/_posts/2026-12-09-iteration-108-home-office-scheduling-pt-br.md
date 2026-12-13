@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestão do tempo no trabalho em casa — como montar o dia e garantir a concentração
+title: "Gestão do tempo no trabalho em casa — como montar o dia e garantir a concentração"
 description: "Para criar divisões de tempo no trabalho em casa, organizamos como definir prioridades, a rotina diária e como reduzir os fatores que atrapalham a concentração."
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-108-home-office-scheduling/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 No trabalho em casa, como não há a divisão do deslocamento e do fim do expediente, o uso do tempo fica a seu critério. Agendar demais, ou ao contrário não decidir nada, não sustenta a concentração. Aqui organizamos como montar o dia e como reduzir os fatores que atrapalham a concentração. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

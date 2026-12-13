@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di introdurre un UPS — verificare i dispositivi da collegare e la posizione
+title: "Controlli prima di introdurre un UPS — verificare i dispositivi da collegare e la posizione"
 description: "Riassumiamo i passi per verificare i dispositivi da collegare, la posizione, il metodo di connessione, la ricarica, la conservazione e le condizioni di prezzo prima di introdurre un UPS."
 category: device
 translation_key: ups-checklist
 lang: it
 permalink: /it/2026/12/11/ups-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Se si vuole evitare che i dispositivi si arrestino durante un'interruzione di corrente, si può valutare l'introduzione di un UPS. Prima della scelta è importante verificare i dispositivi da collegare e la posizione. Per i controlli generali sull'alimentazione consulta anche l'articolo sull'alimentazione e le prese per il lavoro da casa, e per un altro modo di collocare l'alimentazione l'articolo sui controlli prima di introdurre una batteria portatile. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

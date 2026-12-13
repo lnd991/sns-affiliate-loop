@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل شراء المقص — ما سيُقصّ ومكان وضعه
-description: خطوات التحقق من نطاق ما سيُقصّ ومكان الوضع وطريقة الاستخدام والحجم وطريقة التخزين وشروط السعر قبل شراء المقص.
+title: "التحقق قبل شراء المقص — ما سيُقصّ ومكان وضعه"
+description: "خطوات التحقق من نطاق ما سيُقصّ ومكان الوضع وطريقة الاستخدام والحجم وطريقة التخزين وشروط السعر قبل شراء المقص."
 category: desk
 translation_key: scissors-checklist
 lang: ar
 permalink: /ar/2026/12/11/scissors-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 عند قص الورق أو الشريط اللاصق، قد تفكر في شراء مقص. ومن المهم قبل الاختيار التحقق من نطاق ما سيُقصّ ومكان وضعه. راجع أيضًا [التحقق قبل شراء قاطعة الورق](/sns-affiliate-loop/ar/2026/12/11/paper-cutter-checklist/) لطريقة القص دفعة واحدة، و«التحقق قبل شراء قاطع الشريط اللاصق» لطريقة قص الشريط. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

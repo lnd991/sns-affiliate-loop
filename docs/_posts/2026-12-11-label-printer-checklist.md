@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ラベルライターの導入前確認 — 印字する物とテープの確認
-description: ラベルライターを導入する前に、印字する物、テープの種類、置き場所、電源の取り方、文字の大きさ、料金条件を確認する手順を整理します。
+title: "ラベルライターの導入前確認 — 印字する物とテープの確認"
+description: "ラベルライターを導入する前に、印字する物、テープの種類、置き場所、電源の取り方、文字の大きさ、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: label-printer-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 ラベルを作って整理する場合、ラベルライターの導入を検討することがあります。選ぶ前に、印字する物とテープの種類を確認しておくことが大切です。デスク周りの整理は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、紙類の整理は[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
 

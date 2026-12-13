@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Règle courbe avant l'achat — vérifiez la pose et l'entretien
+title: "Règle courbe avant l'achat — vérifiez la pose et l'entretien"
 description: "Avant d'acheter une règle courbe, passez en revue la plage des courbes à tracer, l'ordre de pose, les types de courbes, la souplesse du matériau, l'entretien et les conditions de prix."
 category: learn
 translation_key: curve-ruler-checklist
 lang: fr
 permalink: /fr/2026/12/11/curve-ruler-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Il arrive de tracer à la main des courbes qu'une ligne droite ne permet pas de dessiner, comme sur une carte ou un graphique. Avec une règle courbe, tracer la ligne après avoir décidé de la position de pose rend les raccords plus réguliers. Pour les outils de tracé de lignes droites, voyez aussi la vérification avant l'achat d'une règle ; pour les outils servant à vérifier les angles, celle d'une équerre. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIでマインドマップを作るときの確認チェックリスト
-description: AIにマインドマップの下書きを作らせるときに、元資料の渡し方、階層の深さ、重複ノードの整理、原文との照合、自分の言葉への直し方、見直しの6項目を確認する手順を整理します。
+title: "AIでマインドマップを作るときの確認チェックリスト"
+description: "AIにマインドマップの下書きを作らせるときに、元資料の渡し方、階層の深さ、重複ノードの整理、原文との照合、自分の言葉への直し方、見直しの6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1265.svg
 translation_key: learning-ai-mind-map-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 AIは、中心テーマを1つ渡すだけで、関連する言葉を枝分かれさせたマインドマップの下書きを短時間で作ります。ただし、そのまま使うと、同じ意味の言葉が別の枝に並んだり、元資料にない項目が混ざったりして、図を見るほど迷うことがあります。枝を広げる作業はAIに任せ、階層・重複・根拠を確かめる作業は自分で行う分担にすると扱いやすくなります。図の作り方は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、書き込み先は[マインドマップソフトの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-mind-map-software-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

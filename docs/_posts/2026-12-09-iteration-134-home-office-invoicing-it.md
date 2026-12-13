@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Fatture e gestione dei pagamenti nel lavoro secondario — stabilizzare fino all'incasso
+title: "Fatture e gestione dei pagamenti nel lavoro secondario — stabilizzare fino all'incasso"
 description: "Organizziamo le procedure per stabilizzare la riscossione, dall'emissione della fattura alla conferma dell'incasso nel lavoro secondario. Presentiamo la gestione delle scadenze e il flusso di contatto in caso di mancato pagamento."
 category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: it
 permalink: /it/2026/12/09/iteration-134-home-office-invoicing/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Quando le transazioni del lavoro secondario aumentano, l'abbinamento tra emissione delle fatture e conferma dei pagamenti tende a essere rimandato. Un mancato incasso notato dopo la scadenza influisce non solo sulla liquidità ma anche sui rapporti con i committenti. Qui organizziamo come tenere traccia degli incassi fattura per fattura e il flusso di contatto in caso di mancato pagamento. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

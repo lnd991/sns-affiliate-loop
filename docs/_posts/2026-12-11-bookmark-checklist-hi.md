@@ -1,25 +1,14 @@
 ---
 layout: post
-title: बुकमार्क लेने से पहले की पुष्टि — किताबों में लगाने और रखने की जगह की जाँच
+title: "बुकमार्क लेने से पहले की पुष्टि — किताबों में लगाने और रखने की जगह की जाँच"
 description: "बुकमार्क लेने से पहले, जिन किताबों में लगाना है उनका दायरा, आकार, रखने की जगह, संख्या, सहेजने का तरीका और शुल्क की शर्तों की पुष्टि करने की प्रक्रिया यहाँ संक्षेप में दी गई है।"
 category: learn
 translation_key: bookmark-checklist
 lang: hi
 permalink: /hi/2026/12/11/bookmark-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 किताब में पढ़ने की जगह पहचानने के लिए बुकमार्क लेने पर विचार किया जा सकता है। चुनने से पहले जिन किताबों में लगाना है उनका दायरा और रखने की जगह की पुष्टि कर लेना ज़रूरी है। लिखने की जगह तैयार करने के लिए नोटबुक लेने से पहले की पुष्टि, और किताब खड़ी करके पढ़ने के तरीके के लिए [बुक स्टैंड लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/book-stand-checklist/) भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Desk mirror before you buy — checking placement and size
+title: "Desk mirror before you buy — checking placement and size"
 description: "Before introducing a desk mirror, this organizes the steps to check placement, size, angle adjustment, stability, and pricing terms."
 category: desk
 translation_key: desk-mirror-checklist
 lang: en
 permalink: /en/2026/12/11/desk-mirror-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 If you check your appearance before a call, you may consider introducing a desk mirror. Before choosing one, it is important to check the placement and size. For checks around the camera, see also Home-office webcam, and for arrangement on the desk, see also Home-office desk organization. This English edition does not carry the Japanese edition's affiliate link.
 

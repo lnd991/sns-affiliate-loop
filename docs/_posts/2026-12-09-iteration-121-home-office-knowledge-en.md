@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Information and knowledge management for working from home — turning what you research into an asset
-description: How to organize information and knowledge handled in a side job so they remain in a form you can use later. Introduces a way of classifying records to make them easier to search.
+title: "Information and knowledge management for working from home — turning what you research into an asset"
+description: "How to organize information and knowledge handled in a side job so they remain in a form you can use later. Introduces a way of classifying records to make them easier to search."
 category: learn
 translation_key: iteration-121-home-office-knowledge
 lang: en
 permalink: /en/2026/12/09/iteration-121-home-office-knowledge/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Information and knowledge handled in working from home and a side job become an important asset that accumulates over time. Systematic information management and knowledge management build an environment that improves learning, work, and creativity. This English edition does not carry the Japanese edition's affiliate link.
 

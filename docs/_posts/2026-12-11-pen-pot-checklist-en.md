@@ -6,20 +6,9 @@ category: desk
 translation_key: pen-pot-checklist
 lang: en
 permalink: /en/2026/12/11/pen-pot-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 If you use writing tools standing upright on your desk, a pen pot is a candidate to bring in. Before buying, check the range of writing tools you will put in it and where you will place it. For storing the same writing tools, a [pen case](/sns-affiliate-loop/en/2026/12/11/pen-case-checklist/) is for carrying them together and a [pen holder](/sns-affiliate-loop/en/2026/12/11/pen-holder-checklist/) is just for standing them shallowly, so the uses differ. This English edition does not carry the Japanese edition's affiliate link.
 

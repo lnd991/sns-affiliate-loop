@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Was vor der Einrichtung einer Website im Nebenberuf zu prüfen ist – Checkliste für die Erstellung einer Homepage
+title: "Was vor der Einrichtung einer Website im Nebenberuf zu prüfen ist – Checkliste für die Erstellung einer Homepage"
 description: "Wenn Sie im Nebenberuf oder als Einzelunternehmer eine Website einrichten oder erstellen lassen, sind Zweck, Struktur, Angaben und personenbezogene Daten zu prüfen. Anhand der Veröffentlichungen der Japanischen Verbraucherbehörde und der Japanischen Kommission für den Schutz personenbezogener Daten fassen wir eine Checkliste vor der Einrichtung zusammen."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: de
 permalink: /de/2026/12/09/iteration-080-home-office-website-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Wenn Sie im Nebenberuf oder als Einzelunternehmer eine Homepage einrichten, verringert es spätere Nacharbeit bei Erstellung und Betrieb, wenn Sie vorab klären, wofür, für wen und was Sie vermitteln wollen – nicht nur das Design. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

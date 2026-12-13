@@ -6,20 +6,9 @@ category: desk
 translation_key: label-printer-checklist
 lang: es
 permalink: /es/2026/12/11/label-printer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Si quiere crear etiquetas para organizar, puede plantearse instalar una impresora de etiquetas. Antes de elegirla, es importante comprobar qué va a imprimir y el tipo de cinta. Para organizar el escritorio en el trabajo desde casa, consulte también Organización del escritorio en el trabajo desde casa, y para organizar documentos en papel, consulte [Comprobaciones antes de instalar una destructora de documentos](/sns-affiliate-loop/es/2026/12/11/shredder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

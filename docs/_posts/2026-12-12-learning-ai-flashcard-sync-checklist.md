@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで作ったフラッシュカードを同期するときの確認項目
-description: AIで作ったカードを複数の端末で同期する前に、同期先の決め方、重複の解決、削除と編集の扱い、競合を避ける作業順、バックアップ、同期後の見直しを順に確かめる手順を整理します。
+title: "AIで作ったフラッシュカードを同期するときの確認項目"
+description: "AIで作ったカードを複数の端末で同期する前に、同期先の決め方、重複の解決、削除と編集の扱い、競合を避ける作業順、バックアップ、同期後の見直しを順に確かめる手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9034.svg
 translation_key: learning-ai-flashcard-sync-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 AIにフラッシュカードを作らせると、同じ問いが少し違う言い回しで何枚もできたり、作り直したときに前のカードが残ったりします。その状態で複数の端末から使い始めると、重複が増えるだけでなく、片方で直した答えや削除したカードが同期のたびに戻ることがあります。まず[フラッシュカードの同期を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-sync-checklist/)で基本を、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で同期と書き出しの手段を押さえておくと、ここで決めることが絞れます。
 

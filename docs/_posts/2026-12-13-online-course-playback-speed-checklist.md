@@ -1,23 +1,12 @@
 ---
 layout: post
-title: オンライン講座の倍速視聴を使いこなすチェックリスト
-description: 動画講座を1.25倍・1.5倍などで見るときに、理解が落ちる場面、メモの取り方、繰り返し視聴、字幕、演習との組み合わせを整理します。
+title: "オンライン講座の倍速視聴を使いこなすチェックリスト"
+description: "動画講座を1.25倍・1.5倍などで見るときに、理解が落ちる場面、メモの取り方、繰り返し視聴、字幕、演習との組み合わせを整理します。"
 category: learn
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1214.svg
 translation_key: online-course-playback-speed-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 倍速視聴は時間を短縮できますが、すべての内容に向くわけではありません。手順の説明や計算、初めての概念は、等速の方が理解しやすいことがあります。
 

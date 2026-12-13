@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Notebook oder Desktop-PC für die Heimarbeit – Auswahl nach Einsatzzweck
+title: "Notebook oder Desktop-PC für die Heimarbeit – Auswahl nach Einsatzzweck"
 description: "Wer zu Hause lange arbeitet, muss sich entscheiden, ob ein Notebook oder ein Desktop-PC infrage kommt. Wir fassen die Auswahlpunkte nach OS-Anforderungen und Arbeitsinhalt zusammen."
 category: device
 translation_key: iteration-078-home-office-pc-choice
 lang: de
 permalink: /de/2026/12/09/iteration-078-home-office-pc-choice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Wenn Sie von zu Hause aus arbeiten, hängt die Wahl zwischen Notebook und Desktop-PC vom Arbeitsinhalt ab. Wer Mobilität braucht, ist mit einem Notebook gut bedient; wer Erweiterbarkeit und Leistung benötigt, eher mit einem Desktop-PC. Hier fassen wir die Entscheidungspunkte nach OS-Anforderungen und Arbeitsinhalt zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

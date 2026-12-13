@@ -6,20 +6,9 @@ category: business
 translation_key: freelance-work-ordering-checklist
 lang: id
 permalink: /id/2026/12/11/freelance-work-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat memesan pembuatan situs web, desain, penulisan, produksi video, dan sebagainya ke pihak luar, merapikan persyaratan dan ketentuan sebelum memesan dapat mencegah perbedaan pemahaman. Di sini, kami merangkum hal-hal yang perlu diperiksa saat memesan dan hal-hal yang sebaiknya ditulis dalam teks permintaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

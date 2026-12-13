@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Lettre de salutation avant l'envoi — vérifier le contenu et le moment de l'envoi
+title: "Lettre de salutation avant l'envoi — vérifier le contenu et le moment de l'envoi"
 description: "Avant d'envoyer une lettre de salutation, cet article organise la démarche : vérifier l'étendue du contenu, la suscription, le moment de l'envoi, l'impression, le mode d'envoi et les conditions tarifaires, puis relire la date et la suscription avant l'envoi."
 category: business
 translation_key: greeting-letter-checklist
 lang: fr
 permalink: /fr/2026/12/11/greeting-letter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 La lettre de salutation est un document qui rassemble en un texte court les mots de la saison et le respect envers le destinataire. Si vous décidez, avant de commencer à écrire, ce que vous allez dire et quand l'envoyer, le texte et le moment se correspondent mieux. Pour construire le texte, consultez aussi la vérification préalable des lettres de remerciement ; pour les éléments d'une annonce, la vérification préalable des lettres d'invitation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

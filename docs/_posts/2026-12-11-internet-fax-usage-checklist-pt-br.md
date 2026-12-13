@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Uso do fax pela internet — itens a confirmar antes do envio e recebimento
+title: "Uso do fax pela internet — itens a confirmar antes do envio e recebimento"
 description: "Passos para confirmar obtenção do número, teste de envio e recebimento, armazenamento dos dados recebidos e tratamento no cancelamento ao usar o fax pela internet."
 category: business
 translation_key: internet-fax-usage-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/internet-fax-usage-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando se usa fax para enviar e receber documentos, uma opção no trabalho em casa é o fax pela internet. Confirmar antes de começar a usar a forma de obtenção do número e o tratamento dos dados recebidos ajuda a manter a operação estável. Para a gestão de documentos como faturas, consulte também o guia de gestão de faturas e pagamentos do trabalho autônomo. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

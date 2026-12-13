@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マイクスタンドを下に置けるモニター台の導入前確認
-description: モニター台の下にマイクスタンドを収める前に、スタンドの高さと腕の長さ、マイクの重さ、クランプの厚み、ケーブルの取り回し、台のサイズ、料金を実測値で突き合わせる手順をまとめます。
+title: "マイクスタンドを下に置けるモニター台の導入前確認"
+description: "モニター台の下にマイクスタンドを収める前に、スタンドの高さと腕の長さ、マイクの重さ、クランプの厚み、ケーブルの取り回し、台のサイズ、料金を実測値で突き合わせる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50152-desk-monitor-riser-microphone-stand-checklist.svg
 translation_key: desk-monitor-riser-microphone-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニター台の下は、キーボードや小物をしまうすき間です。ここにマイクスタンドを置くと、机の上を使わずにマイクを口元へ寄せられます。ただし台の下は高さが限られ、スタンドの腕を動かすたびに天板や脚に当たりやすく、録音中は台に伝わる振動をマイクが拾います。画面を上げる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スタンド本体の選び方は[マイクスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/)、下の配線は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)も参考にしてください。
 

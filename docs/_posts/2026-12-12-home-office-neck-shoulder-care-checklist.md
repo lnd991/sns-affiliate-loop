@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの首・肩こり対策チェックリスト
-description: 画面の高さと距離、椅子と肘の位置、キーボード・マウス、休憩、温冷の使い分け、受診の目安を「首と肩」に絞って確認するチェックリストです。
+title: "在宅ワークの首・肩こり対策チェックリスト"
+description: "画面の高さと距離、椅子と肘の位置、キーボード・マウス、休憩、温冷の使い分け、受診の目安を「首と肩」に絞って確認するチェックリストです。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-854.svg
 translation_key: home-office-neck-shoulder-care-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A6%2596%2520%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 在宅ワークでは、作業環境を点検してくれる人がいません。首や肩のこりは、画面・座り方・入力機器・休憩の複数の原因が重なって起こります。上から順に確認してください。

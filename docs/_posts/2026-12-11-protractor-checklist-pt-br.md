@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar o transferidor — como ler a escala e alinhar o centro
+title: "Antes de comprar o transferidor — como ler a escala e alinhar o centro"
 description: "Passos para confirmar, com desenhos reais, o intervalo de ângulos a medir, a unidade da escala, o alinhamento do centro, o tamanho, a transparência e as condições de preço antes de comprar o transferidor."
 category: learn
 translation_key: protractor-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/protractor-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 O transferidor exige alinhar o centro ao vértice do ângulo a medir, e a leitura muda conforme qual lado coincide com a marca de 0 grau. Primeiro defina o intervalo de ângulos a medir e anote no desenho se usará o semicírculo ou o círculo completo e se lerá a escala interna ou a externa, para não se confundir. Para a ferramenta de traçar retas, veja também [Antes de comprar a régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/); para o papel de desenho, veja [Antes de comprar o papel milimetrado](/sns-affiliate-loop/pt-br/2026/12/11/graph-paper-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

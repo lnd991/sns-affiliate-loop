@@ -1,25 +1,14 @@
 ---
 layout: post
-title: HDMI cable before you buy — checking connector types and length
+title: "HDMI cable before you buy — checking connector types and length"
 description: "Before choosing an HDMI cable, check the devices you will connect, the connector type, the length you need, cable routing, storage, and pricing terms."
 category: device
 translation_key: hdmi-cable-checklist
 lang: en
 permalink: /en/2026/12/11/hdmi-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When connecting equipment to a display, the HDMI cable's connector type and length affect how easy it is to use. Before choosing one, it is important to check the distance between the equipment you will connect and where it will be placed. For other cables, see also [the USB-C cable pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/), and for checking your connection setup, see also [the USB-C hub pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

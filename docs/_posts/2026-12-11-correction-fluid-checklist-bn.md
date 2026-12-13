@@ -1,25 +1,14 @@
 ---
 layout: post
-title: কোরেকশন ফ্লুইড ব্যবহারের আগে যাচাই — লাগানোর ধরন ও শুকানোর ধরনের যাচাই
+title: "কোরেকশন ফ্লুইড ব্যবহারের আগে যাচাই — লাগানোর ধরন ও শুকানোর ধরনের যাচাই"
 description: "কোরেকশন ফ্লুইড ব্যবহারের আগে সংশোধনের পরিসর, লাগানোর ধরন, শুকানোর ধরন, ব্রাশের যত্ন, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: correction-fluid-checklist
 lang: bn
 permalink: /bn/2026/12/11/correction-fluid-checklist/
 image: /assets/img/post-385.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 ভুল করে লেখা অক্ষর ঢেকে মুছতে চাইলে কোরেকশন ফ্লুইড সরু পরিসরের জন্যও উপযুক্ত। লাগানোর ও শুকানোর ধরন আগে ঠিক করে নিলে উপরে আবার লেখার সময় মাখা লেগে যাওয়ার ঝুঁকি কমে। টেপ দিয়ে সংশোধনের উপায়ের জন্য [কোরেকশন টেপ ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/correction-tape-checklist/), আর লেখার সরঞ্জামের জন্য [বলপয়েন্ট কলম ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/ballpoint-pen-checklist/) দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク棚ライザーの導入前確認
-description: デスク棚のライザーを導入する前に、棚の高さ、耐荷重、足元の安定、天板との相性、組み立て、料金を確認する手順を整理します。
+title: "デスク棚ライザーの導入前確認"
+description: "デスク棚のライザーを導入する前に、棚の高さ、耐荷重、足元の安定、天板との相性、組み立て、料金を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-519.svg
 translation_key: desk-shelf-riser-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 デスクの上に棚を重ねると、モニターやプリンターの下に収納が増え、天板の面積を有効に使えます。ただし、高さや耐荷重が合わないと、載せた物が傾いたり、棚板がたわんだりします。ライザーは「何を載せるか」を先に決め、その寸法と重さを測ってから選ぶと失敗が減ります。棚そのものの選び方は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、モニターの高さは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、小物の収納は[デスク収納トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デュアルディスプレイの配置と接続の確認
-description: 2台目のモニターを足すときの配線、入力切替、画面配置、解像度とリフレッシュレート、机の高さまでを順番に確認する手順をまとめます。
+title: "デュアルディスプレイの配置と接続の確認"
+description: "2台目のモニターを足すときの配線、入力切替、画面配置、解像度とリフレッシュレート、机の高さまでを順番に確認する手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-843.svg
 translation_key: dual-display-setup-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4%20%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 自宅の作業机にモニターを2台並べると作業領域は広がりますが、設定でつまずきやすいのもこのタイミングです。ケーブルを差したのに映らない、マウスが画面の間で止まる、片方だけ文字がにじむ、といった問題は「配線 → 認識 → 配置 → 表示設定 → 机の配置」の順に確認すると切り分けやすくなります。1台目の確認項目は[モニターの確認項目](/sns-affiliate-loop/2026/12/11/monitor-checklist/)にまとめています。
 

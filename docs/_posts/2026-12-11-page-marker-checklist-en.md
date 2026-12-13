@@ -6,20 +6,9 @@ category: learn
 translation_key: page-marker-checklist
 lang: en
 permalink: /en/2026/12/11/page-marker-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 A page marker is a tool you slip thinly into the target page of a book or document to mark it. Before you start using one, deciding which pages you will clip it to and how you will store it when not in use makes things less confusing. Tools that mark paper in a similar way are covered in Bookmark before you buy and Sticky notes before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

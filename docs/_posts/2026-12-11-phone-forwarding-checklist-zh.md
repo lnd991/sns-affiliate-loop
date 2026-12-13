@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 电话转接的使用步骤 — 业务电话的接听方式与确认项目
-description: 在使用电话转接时，整理转接目的地、受理时间、留言记录、个人信息的处理、费用条件等业务电话接听方式的确认步骤。
+title: "电话转接的使用步骤 — 业务电话的接听方式与确认项目"
+description: "在使用电话转接时，整理转接目的地、受理时间、留言记录、个人信息的处理、费用条件等业务电话接听方式的确认步骤。"
 category: business
 translation_key: phone-forwarding-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/phone-forwarding-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在家办公时专注于工作，可能会推迟应答业务电话。使用电话转接时，如事先决定转接目的地、受理时间和留言记录方法，可以防止电话应对出现遗漏。关于客户应对的推进方式，可参考“居家办公的客户应对”，日程调整的推进方式可参考[日程调整的推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/meeting-scheduling-checklist/)。本中文版不包含日文版的联盟广告链接。
 

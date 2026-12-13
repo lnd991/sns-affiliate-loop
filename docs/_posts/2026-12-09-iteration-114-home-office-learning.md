@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークと副業の学習習慣 — 学びを続ける時間の作り方
-description: 在宅ワークと副業を続けながら学習を習慣にするための、時間の確保と続け方の工夫を整理します。
+title: "在宅ワークと副業の学習習慣 — 学びを続ける時間の作り方"
+description: "在宅ワークと副業を続けながら学習を習慣にするための、時間の確保と続け方の工夫を整理します。"
 category: learn
 translation_key: iteration-114-home-office-learning
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: CJ School
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "CJ School"
 ---
-
 
 在宅ワークや副業で新しいスキルを学び続けることは、成長の源泉となります。しかし、学習を継続する習慣がないと、短期的な学習で終わってしまうことが多いものです。継続的な学習習慣を設計し、自己啓発を効果的に進める方法を提案します。
 

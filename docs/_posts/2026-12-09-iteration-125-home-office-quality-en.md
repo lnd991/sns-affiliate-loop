@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Home-office quality management — standards and checks to protect deliverables
+title: "Home-office quality management — standards and checks to protect deliverables"
 description: "How to guard home-office deliverables by deciding quality standards and organising checking steps, so that pre-delivery checks are consistent."
 category: desk
 translation_key: iteration-125-home-office-quality
 lang: en
 permalink: /en/2026/12/09/iteration-125-home-office-quality/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quality management is important for home-based work, including telework and side work. This article proposes quality management methods to protect the results of that work. This English edition does not carry the Japanese edition's affiliate link.
 

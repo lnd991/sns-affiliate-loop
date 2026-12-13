@@ -1,23 +1,12 @@
 ---
 layout: post
-title: マインドマップソフトの選び方の導入前確認
-description: マインドマップソフトを選ぶ前に、ノードの作りやすさ、整理、検索、書き出し、同期、料金の6項目を自分の使い方に照らして確認する手順を整理します。
+title: "マインドマップソフトの選び方の導入前確認"
+description: "マインドマップソフトを選ぶ前に、ノードの作りやすさ、整理、検索、書き出し、同期、料金の6項目を自分の使い方に照らして確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1019.svg
 translation_key: learning-mind-map-software-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 マインドマップは、ひとつのテーマから言葉を枝分かれさせて、考えの広がりを1枚の図に残す方法です。無料で試せるソフトが多いため、見た目だけで選ぶと、使い始めてから「ノードが増えると探せない」「別の端末で開けない」「書き出せない」と気づくことがあります。何を記録し、どの端末で使うのかを先に決めておくと、選ぶ基準がぶれません。図の作り方の基本は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、下書きやメモの置き場所は[ノートアプリの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/note-app-selection-checklist/)も参考にしてください。
 

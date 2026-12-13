@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Prosedur pemesanan jasa entri data — memastikan lingkup pekerjaan dan cara pelaksanaannya
+title: "Prosedur pemesanan jasa entri data — memastikan lingkup pekerjaan dan cara pelaksanaannya"
 description: "Langkah memeriksa lingkup pekerjaan yang menjadi objek, penentuan format input, cara pemeriksaan, penanganan data pribadi, dan ketentuan harga saat memesan jasa entri data."
 category: business
 translation_key: data-entry-outsourcing-checklist
 lang: id
 permalink: /id/2026/12/11/data-entry-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ketika pekerjaan input dokumen bertambah, Anda mungkin mempertimbangkan untuk memintakannya kepada pihak luar. Sebelum memesan, penting untuk menetapkan lingkup pekerjaan yang menjadi objek, format input, dan cara pemeriksaan. Untuk cara umum alur pekerjaan outsourcing, lihat juga pemeriksaan saat mengalihdayakan pekerjaan, dan untuk pengorganisasian data, lihat juga pengelolaan data kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

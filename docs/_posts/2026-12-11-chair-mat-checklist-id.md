@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sebelum membeli matras kursi — periksa ukuran dan bahan lantai
+title: "Sebelum membeli matras kursi — periksa ukuran dan bahan lantai"
 description: "Langkah memeriksa ukuran, bahan lantai, gerakan kursi, tempat meletakkan, dan ketentuan harga sebelum membeli matras kursi."
 category: desk
 translation_key: chair-mat-checklist
 lang: id
 permalink: /id/2026/12/11/chair-mat-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat menyesuaikan permukaan lantai dengan gerakan kursi, Anda mungkin mempertimbangkan menggunakan matras kursi. Sebelum memilih, penting untuk memeriksa ukuran dan bahan lantai. Untuk cara meletakkan kaki, lihat juga panduan pijakan kaki; untuk memilih kursi, lihat panduan kursi kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

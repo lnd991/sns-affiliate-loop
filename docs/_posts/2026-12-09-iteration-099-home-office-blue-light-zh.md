@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法
-description: 长时间居家办公看屏幕时，整理防蓝光眼镜的挑选方法以及让眼睛休息的习惯。
+title: "居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法"
+description: "长时间居家办公看屏幕时，整理防蓝光眼镜的挑选方法以及让眼睛休息的习惯。"
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-099-home-office-blue-light/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 居家办公时看屏幕的时间变长，更容易感到眼睛疲劳和干涩。防蓝光眼镜是选择之一，但屏幕距离和休息方式的影响可能更大。这里整理可以无负担持续进行的方法。本中文版不包含日文版的联盟广告链接。
 

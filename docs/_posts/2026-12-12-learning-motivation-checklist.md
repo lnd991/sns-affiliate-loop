@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習のモチベーションを保つ前の確認事項
-description: 学習のモチベーションを保つために、目的の言語化、小さな達成、環境の整備、記録、行き詰まったときの立て直し、続け方を始める前に確認する手順を整理します。
+title: "学習のモチベーションを保つ前の確認事項"
+description: "学習のモチベーションを保つために、目的の言語化、小さな達成、環境の整備、記録、行き詰まったときの立て直し、続け方を始める前に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-900.svg
 translation_key: learning-motivation-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 学習を始めたばかりのときは気持ちが高くても、仕事や家事が重なると、次第に手が止まりがちです。モチベーションは気合いで補うものではなく、目的・達成感・環境・記録といった続けられる形を先に整えておくことで保ちやすくなります。目標の決め方は[学習目標を設定する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-goal-setting-checklist/)、記録と締切の仕組みは[学習を続ける仕組みを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-accountability-checklist/)、気持ちの向け方は[学習のマインドセットの確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)も参考にしてください。
 

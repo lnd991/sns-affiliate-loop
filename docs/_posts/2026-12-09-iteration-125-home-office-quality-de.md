@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Qualitätsmanagement bei der Heimarbeit – Standards und Prüfung zum Schutz der Ergebnisse
+title: "Qualitätsmanagement bei der Heimarbeit – Standards und Prüfung zum Schutz der Ergebnisse"
 description: "Um die Ergebnisse der Heimarbeit zu schützen, fassen wir zusammen, wie Qualitätsstandards festgelegt und Prüfschritte durchgeführt werden. Wir zeigen, wie die Prüfpunkte vor der Abgabe einheitlich werden."
 category: desk
 translation_key: iteration-125-home-office-quality
 lang: de
 permalink: /de/2026/12/09/iteration-125-home-office-quality/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Bei Heimarbeit und Nebenjobs ist das Qualitätsmanagement der Arbeit von zu Hause wichtig. Wir zeigen Methoden des Qualitätsmanagements, mit denen die Arbeitsergebnisse geschützt werden. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

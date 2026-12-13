@@ -6,14 +6,9 @@ category: business
 translation_key: iteration-142-affiliate-advertising-checklist
 lang: it
 permalink: /it/2026/12/10/iteration-142-affiliate-advertising-checklist/
-date: "2026-12-10 00:00:00 +0900"
+date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
-sponsor_unit: easyfactor300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 Per la pubblicità di affiliazione è importante mantenere il lettore in condizione di scegliere in modo autonomo e razionale. Distinguiamo il fatto che l'articolo contenga pubblicità, l'ambito in cui i fatti sono stati verificati, il fondamento della raccomandazione e le condizioni non verificate. Qui non si raccomanda alcun prodotto o servizio specifico, ma si organizza l'ordine dei controlli prima della pubblicazione. Se su questo stesso articolo viene mostrata pubblicità, leggere quella pubblicità separatamente dal giudizio dell'articolo.
 

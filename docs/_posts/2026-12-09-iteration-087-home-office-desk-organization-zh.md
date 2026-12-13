@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的桌面整理 — 保持桌面的收纳与布局
-description: 按使用频率对居家办公桌面上铺开的电脑、文具和资料进行分类收纳的方法整理。
+title: "居家办公的桌面整理 — 保持桌面的收纳与布局"
+description: "按使用频率对居家办公桌面上铺开的电脑、文具和资料进行分类收纳的方法整理。"
 category: device
 translation_key: iteration-087-home-office-desk-organization
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-087-home-office-desk-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 居家办公时，电脑、显示器、文具、资料等容易在桌面上铺开。作业空间变窄后，找文件的时间会增加，集中力也容易中断。这里按使用频率整理桌面整理的方法。本中文版不包含日文版的联盟广告链接。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで誤答ログ用のカードを作るときの確認項目
-description: AIに誤答ログからフラッシュカードを作らせる前に、間違えた理由の記録、原因ごとの分類、同じ間違いの再出題、正解だけを写さない工夫、弱点に偏らない出題、数日後の見直しを順に確認する手順を整理します。
+title: "AIで誤答ログ用のカードを作るときの確認項目"
+description: "AIに誤答ログからフラッシュカードを作らせる前に、間違えた理由の記録、原因ごとの分類、同じ間違いの再出題、正解だけを写さない工夫、弱点に偏らない出題、数日後の見直しを順に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50055-learning-ai-flashcard-error-log-checklist.svg
 translation_key: learning-ai-flashcard-error-log-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 間違えた問題をそのままカードにすると、「正解はこれ」と覚えるだけで、次も同じところでつまずきます。AIに誤答ログからカードを作ってもらうときは、何を間違えたかだけでなく、なぜ間違えたかを一緒に渡すのが出発点です。記録の形は[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を参考にしてください。
 

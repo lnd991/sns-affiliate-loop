@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestión de la información y gestión del conocimiento en el teletrabajo — convertir lo investigado en un activo
-description: Cómo organizar la información y el conocimiento tratados en el trabajo secundario para conservarlos en una forma reutilizable posteriormente. Se presenta la idea de clasificación para facilitar la búsqueda de los registros.
+title: "Gestión de la información y gestión del conocimiento en el teletrabajo — convertir lo investigado en un activo"
+description: "Cómo organizar la información y el conocimiento tratados en el trabajo secundario para conservarlos en una forma reutilizable posteriormente. Se presenta la idea de clasificación para facilitar la búsqueda de los registros."
 category: learn
 translation_key: iteration-121-home-office-knowledge
 lang: es
 permalink: /es/2026/12/09/iteration-121-home-office-knowledge/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 La información y el conocimiento que se manejan en el teletrabajo y en el trabajo secundario se convierten, con el tiempo, en un activo importante que se acumula. Con una gestión sistemática de la información y del conocimiento, se construye un entorno que favorece el aprendizaje, el trabajo y la creatividad. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

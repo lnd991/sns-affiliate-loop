@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 网络会议的笔记与记录 — 使用语音记录器前的确认步骤
-description: 在使用语音记录器等工具记录网络会议的笔记和内容时，整理录音前的确认、保存地点以及确认转写结果的步骤。
+title: "网络会议的笔记与记录 — 使用语音记录器前的确认步骤"
+description: "在使用语音记录器等工具记录网络会议的笔记和内容时，整理录音前的确认、保存地点以及确认转写结果的步骤。"
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/voice-recorder-meeting-notes-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 记录网络会议内容时，如果事先决定记录笔记的方法以及如何处理记录，之后确认内容会更容易。关于音频的确认步骤，也请参考网络会议的音频检查。本中文版不包含日文版的联盟广告链接。
 

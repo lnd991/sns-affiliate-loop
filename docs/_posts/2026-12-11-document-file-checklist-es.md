@@ -6,20 +6,9 @@ category: business
 translation_key: document-file-checklist
 lang: es
 permalink: /es/2026/12/11/document-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-345.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si reúne los documentos en un solo volumen y los ordena en la estantería, le resultará más fácil encontrarlos cuando los necesite. Con los archivadores de documentos, la facilidad de meter y sacar hojas cada día depende de que el tipo de cierre y la forma de extraer los documentos sean adecuados. Una vez decidida la cantidad de documentos que va a guardar, compruebe de antemano el procedimiento para abrir y cerrar el cierre y la orientación para introducir y sacar hojas. También encontrará comprobaciones relacionadas en Antes de comprar un archivador plano y [Antes de comprar un archivador de carpeta](/sns-affiliate-loop/es/2026/12/11/case-file-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

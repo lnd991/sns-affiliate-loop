@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの眼の疲れ — ブルーライトカットと画面の見方
-description: 在宅ワークで画面を見続ける時間が長くなるときに、ブルーライトカットメガネの選び方と眼を休める習慣を整理します。
+title: "在宅ワークの眼の疲れ — ブルーライトカットと画面の見方"
+description: "在宅ワークで画面を見続ける時間が長くなるときに、ブルーライトカットメガネの選び方と眼を休める習慣を整理します。"
 category: device
 translation_key: iteration-099-home-office-blue-light
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: PC WRAP
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "PC WRAP"
 ---
-
 
 在宅ワークでは画面を見る時間が長くなり、眼の疲れや乾きを感じやすくなります。ブルーライトカットメガネは選択肢の一つですが、画面との距離や休憩の取り方のほうが影響が大きい場合もあります。ここでは、無理なく続けられる方法を整理します。
 

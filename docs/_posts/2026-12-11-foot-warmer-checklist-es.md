@@ -6,20 +6,9 @@ category: desk
 translation_key: foot-warmer-checklist
 lang: es
 permalink: /es/2026/12/11/foot-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Cuando se trabaja en el escritorio en la época fría, puede plantearse introducir un calentador de pies. Antes de elegirlo, es importante comprobar la ubicación y la fuente de alimentación. En cuanto a la forma de colocar los pies, consulte también la comprobación previa a la introducción de un reposapiés, y en cuanto a los equipos alrededor del escritorio, la comprobación previa a la introducción de un humidificador de escritorio. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

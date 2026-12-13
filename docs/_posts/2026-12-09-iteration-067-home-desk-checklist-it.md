@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: it
 permalink: /it/2026/12/09/iteration-067-home-desk-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 A differenza dell'ufficio aziendale, la postazione di lavoro a casa si può decidere da sé. Di contro, nessuno la controlla per noi. Le «Linee guida per la gestione dell'igiene del lavoro nel lavoro con apparecchiature informatiche» del Ministero giapponese della salute, del lavoro e del welfare indicano come impostare ambiente e metodo di lavoro al computer. Prima di sostituire sedia o scrivania, verifichiamo in 6 punti l'ambiente attuale. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

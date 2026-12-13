@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 目打ちの導入前確認 — 使う場面と先端の扱いの確認
-description: 目打ちを導入する前に、使う場面の範囲、持ち方、先端の扱い、穴を開ける位置、保管方法、料金条件を確認する手順を整理します。
+title: "目打ちの導入前確認 — 使う場面と先端の扱いの確認"
+description: "目打ちを導入する前に、使う場面の範囲、持ち方、先端の扱い、穴を開ける位置、保管方法、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: awl-checklist
 image: /assets/img/post-381.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 紙に小さな穴を開けたり、折り目を付けたりするとき、目打ちが使えます。先端の細さと持ち方のバランスが合っているかで、狙った位置に当てやすさが変わります。穴を開ける道具は[パンチの導入前確認](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/)、切る道具は[カッターナイフの導入前確認](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/)も参考にしてください。
 

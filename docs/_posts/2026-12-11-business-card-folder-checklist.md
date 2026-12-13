@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 名刺フォルダーの導入前確認 — ポケットの段数と保管場所の確認
-description: 名刺フォルダーを導入する前に、名刺のサイズ対応、ポケットの段数、見開きの向き、保管場所、名刺を足す順番、料金条件を確認する手順を整理します。
+title: "名刺フォルダーの導入前確認 — ポケットの段数と保管場所の確認"
+description: "名刺フォルダーを導入する前に、名刺のサイズ対応、ポケットの段数、見開きの向き、保管場所、名刺を足す順番、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: business-card-folder-checklist
 image: /assets/img/post-324.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 取引先から受け取った名刺は、後で探せるように整理しておきたいものです。名刺フォルダーを選ぶときは、名刺が入るサイズか、段数が足りるかに加えて、足す順番を決めておくと迷いにくくなります。名刺をすぐ取り出す方法は[名刺ケースの導入前確認](/sns-affiliate-loop/2026/12/11/business-card-case-checklist/)、書類ごと保管する方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)も参考にしてください。
 

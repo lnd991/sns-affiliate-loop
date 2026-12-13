@@ -1,23 +1,12 @@
 ---
 layout: post
-title: チャンク化で覚える学習の導入前確認
-description: ばらばらの情報を意味のある「まとまり」に分けて覚えるチャンク化を始める前に、まとまりの作り方、名前の付け方、例での確認、つなげて理解する方法、復習、記録の6項目を整理します。
+title: "チャンク化で覚える学習の導入前確認"
+description: "ばらばらの情報を意味のある「まとまり」に分けて覚えるチャンク化を始める前に、まとまりの作り方、名前の付け方、例での確認、つなげて理解する方法、復習、記録の6項目を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-939.svg
 translation_key: learning-chunking-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 電話番号や英文を覚えるとき、一文字ずつではなく数文字ずつのまとまりで区切ると覚えやすい、という経験はないでしょうか。チャンク化は、ばらばらの情報を意味のあるまとまりに分け、一度に扱う数を減らして覚える方法です。人の記憶は、短い時間に保持できる「まとまりの数」に限界があるとされ、中の要素を増やすより、まとまりの数を減らすほうが効きやすいと考えられています。始める前に、[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の日を決め、[記憶術（ニーモニック）を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で思い出しやすい手がかりの作り方を押さえておくと、覚えたまとまりを長く保ちやすくなります。仕組みとして理解したい場合は、[メンタルモデルとして学ぶための導入前確認](/sns-affiliate-loop/2026/12/12/learning-mental-model-checklist/)も参考にしてください。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C充電器の導入前確認 — 充電する機器とケーブルの確認
-description: USB-C充電器を導入する前に、充電する機器、必要なケーブル、コンセントの位置、持ち運びのしやすさ、料金条件を確認する手順を整理します。
+title: "USB-C充電器の導入前確認 — 充電する機器とケーブルの確認"
+description: "USB-C充電器を導入する前に、充電する機器、必要なケーブル、コンセントの位置、持ち運びのしやすさ、料金条件を確認する手順を整理します。"
 category: device
 translation_key: usb-charger-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 スマートフォンやタブレットを充電する場合、USB-C充電器の導入を検討することがあります。選ぶ前に、充電する機器と必要なケーブル、コンセントの位置を確認しておくことが大切です。外出用の充電は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)、接続環境の確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
 

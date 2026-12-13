@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 無線LAN子機の導入前確認 — 対応規格と差し込む場所の確認
-description: 無線LAN子機を導入する前に、接続する機器、対応規格、差し込む場所、アンテナの有無、設定の方法、料金条件を確認する手順を整理します。
+title: "無線LAN子機の導入前確認 — 対応規格と差し込む場所の確認"
+description: "無線LAN子機を導入する前に、接続する機器、対応規格、差し込む場所、アンテナの有無、設定の方法、料金条件を確認する手順を整理します。"
 category: network
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
 translation_key: wireless-lan-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E7%B7%9ALAN%E5%AD%90%E6%A9%9F&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスクトップPCや古いノートPCを無線につなぎたいとき、無線LAN子機があると配線を増やさずに接続できます。子機は、対応規格と差し込む場所が機器に合っているかで使えるかどうかが変わります。ルーター側の設定は[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)、配線の整理は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)も参考にしてください。
 

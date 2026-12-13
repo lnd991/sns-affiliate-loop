@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Conception globale de l'environnement de travail à domicile — un lieu qui concilie concentration et créativité
+title: "Conception globale de l'environnement de travail à domicile — un lieu qui concilie concentration et créativité"
 description: "Organiser une manière de concevoir le lieu de travail à domicile en mettant l'accent sur la conciliation de la concentration et du repos, et présenter des aménagements qui créent des séparations dans le travail."
 category: desk
 translation_key: iteration-122-home-office-environment
 lang: fr
 permalink: /fr/2026/12/09/iteration-122-home-office-environment/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 En télétravail ou en activité secondaire, chercher à concilier concentration et créativité dans un même lieu montre l'importance de la conception de l'environnement. En concevant globalement votre environnement de travail à domicile, vous pouvez améliorer votre productivité et votre créativité. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

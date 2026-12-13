@@ -1,25 +1,14 @@
 ---
 layout: post
-title: La revisione e la correzione di bozze dei testi — voci da verificare per rifinire i testi di lavoro
+title: "La revisione e la correzione di bozze dei testi — voci da verificare per rifinire i testi di lavoro"
 description: "Riassumiamo le procedure per uniformare la notazione, controllare gli errori, confrontare le fonti e rivedere in base ai destinatari quando si rivede e si corregge un testo di lavoro."
 category: business
 translation_key: proofreading-writing-checklist
 lang: it
 permalink: /it/2026/12/11/proofreading-writing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 I testi di lavoro, se sottoposti a revisione e correzione dopo la stesura, permettono di evitare errori e passaggi di difficile lettura. Lo stesso flusso di verifica si può usare sia per i testi delle attività di comunicazione sia per i messaggi ai clienti. Per la pianificazione dei contenuti da comunicare consulta anche «Come procedere nel content marketing», e per il rapporto con i clienti «Il rapporto con i clienti nel lavoro da casa». Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: プリンタースタンドの導入前確認 — 置くプリンターと置き場所の確認
-description: プリンタースタンドを導入する前に、置くプリンターの大きさ、置き場所、組み立て方、棚の数、安定性、料金条件を確認する手順を整理します。
+title: "プリンタースタンドの導入前確認 — 置くプリンターと置き場所の確認"
+description: "プリンタースタンドを導入する前に、置くプリンターの大きさ、置き場所、組み立て方、棚の数、安定性、料金条件を確認する手順を整理します。"
 category: business
 translation_key: printer-stand-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 プリンターを置く場所を確保する場合、プリンタースタンドの導入を検討することがあります。選ぶ前に、置くプリンターの大きさと置き場所を確認しておくことが大切です。不要な書類の扱いは[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)、書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 

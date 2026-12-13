@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimento para contratar serviços de folha de pagamento — confirmação do escopo e como proceder
+title: "Procedimento para contratar serviços de folha de pagamento — confirmação do escopo e como proceder"
 description: "Organiza o procedimento para confirmar o escopo das tarefas, a forma de compartilhamento de informações, as condições de preço, o prazo do contrato e o tratamento de dados pessoais ao contratar serviços de folha de pagamento."
 category: business
 translation_key: payroll-outsourcing-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/payroll-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao contratar funcionários, o volume de trabalho de folha de pagamento pode aumentar. Se for solicitar o serviço a uma empresa externa, é importante confirmar antes o escopo das tarefas e a forma de compartilhamento de informações. Para a preparação da abertura do negócio, consulte também o [procedimento de envio da notificação de abertura](/sns-affiliate-loop/pt-br/2026/12/11/business-opening-notification-checklist/); para a organização das despesas, consulte também o guia sobre registro de despesas e procedimento de faturamento para autônomos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで商品説明文を作るチェックリスト
-description: AIで商品説明文を作るときに、商品と読者の整理、AIに渡してよい情報、事実の確認、下書き、誇大表現を避ける見直し、健康・食品の表現、著作権と商標、価格や在庫との照合、公開前の確認をまとめます。
+title: "AIで商品説明文を作るチェックリスト"
+description: "AIで商品説明文を作るときに、商品と読者の整理、AIに渡してよい情報、事実の確認、下書き、誇大表現を避ける見直し、健康・食品の表現、著作権と商標、価格や在庫との照合、公開前の確認をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1422.svg
 translation_key: ai-product-description-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 AIは、商品説明文の下書きを短時間で作れます。ただし、事実と違う説明や、実際より良く見せる表現が混ざることがあります。表示は法律の対象になるため、公開前に人が確認してください。

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Apprendre avec un livre audio — écoute et prise de notes dans les intervalles du télétravail
+title: "Apprendre avec un livre audio — écoute et prise de notes dans les intervalles du télétravail"
 description: "Lorsque vous apprenez avec un livre audio, organisez la façon de décider du temps d'écoute, la prise de notes et la procédure de vérification du contenu, et résumez comment les combiner à votre habitude de lecture."
 category: learn
 translation_key: audiobook-learning-habit
 lang: fr
 permalink: /fr/2026/12/11/audiobook-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Un livre audio est une méthode pour écouter le contenu d'un livre pendant les temps de déplacement ou entre les tâches. Pour ne pas vous contenter de l'écouter, décider du temps d'écoute et de la méthode de prise de notes facilite l'utilisation du contenu dans le travail. Pour l'habitude de lecture sur papier ou en livre électronique, consultez aussi poursuivre l'apprentissage avec les livres électroniques, et pour le plan d'apprentissage, le plan d'apprentissage en télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

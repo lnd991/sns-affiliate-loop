@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 試験対策を始める前の確認事項
-description: 試験対策を始める前に、出題範囲の把握、過去問の使い方、弱点の特定、時間配分、本番前の調整、続け方の6点を確認する手順を整理します。
+title: "試験対策を始める前の確認事項"
+description: "試験対策を始める前に、出題範囲の把握、過去問の使い方、弱点の特定、時間配分、本番前の調整、続け方の6点を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-774.svg
 translation_key: learning-exam-strategy-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 試験対策は、教材をそろえてから「どう進めるか」を考え始めると、範囲の広さに圧倒されて手が止まりがちです。先に、何をどこまでやるかと、間違いをどう扱うかを決めておくと、毎回の学習で迷う時間が減ります。資格そのものの選び方は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、勉強時間の枠の取り方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、覚えた内容の確認方法は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)も参考にしてください。
 

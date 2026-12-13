@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 桌垫与腕托 — 支撑手腕的工具选购方法
-description: 整理桌垫与腕托的选购方法，帮助在居家办公长时间打字时减轻手腕负担。
+title: "桌垫与腕托 — 支撑手腕的工具选购方法"
+description: "整理桌垫与腕托的选购方法，帮助在居家办公长时间打字时减轻手腕负担。"
 category: device
 translation_key: iteration-093-home-office-wrist-rest
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 居家办公时长时间打字，手腕和前臂会承受负担。桌垫和腕托是支撑手腕、减少桌面刮伤和滑动的工具。但使用不当也可能增加负担。本文整理其选购方法与使用方法。本中文版不包含日文版的联盟广告链接。
 

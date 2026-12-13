@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Révision du poste de travail — vérifier régulièrement l'environnement de travail
+title: "Révision du poste de travail — vérifier régulièrement l'environnement de travail"
 description: "Pour vérifier régulièrement l'environnement de travail au télétravail, nous organisons les points à contrôler concernant le bureau, la chaise, le moniteur et les périphériques."
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: fr
 permalink: /fr/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 L'environnement de travail ne se limite pas à une seule installation. Lorsque l'assise de la chaise change, que vous ajoutez un moniteur ou que votre tenue change selon la saison, les réglages qui convenaient ne conviennent plus. Voici les points à vérifier lors d'un contrôle régulier. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

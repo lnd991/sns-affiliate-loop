@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan suara rapat daring — langkah menelusuri penyebab sulit didengar
+title: "Pemeriksaan suara rapat daring — langkah menelusuri penyebab sulit didengar"
 description: "Langkah memeriksa secara berurutan mikrofon sendiri, suara ruangan, koneksi, dan pengaturan aplikasi ketika suara sulit didengar dalam rapat daring."
 category: device
 translation_key: iteration-144-web-meeting-audio-check
 lang: id
 permalink: /id/2026/12/11/iteration-144-web-meeting-audio-check/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ketika merasa «sulit didengar» dalam rapat daring, penyebabnya bisa ada di lingkungan suara Anda sendiri, atau di sisi lawan bicara atau koneksi. Sebelum mengganti perangkat secara sembarangan, membagi penyebab menjadi empat dan memeriksanya berurutan akan memperlihatkan bagian mana yang perlu diperbaiki. Di sini saya rangkum langkah penelusuran yang bisa dilakukan sebelum dan selama rapat. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

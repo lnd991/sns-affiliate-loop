@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ゲーム機・機器用の台の導入前確認
-description: ゲーム機や周辺機器を台に載せる前に、機器の重量、設置面の広さ、耐荷重、高さ、滑り止め、料金の6点を実測して確かめる手順をまとめます。
+title: "ゲーム機・機器用の台の導入前確認"
+description: "ゲーム機や周辺機器を台に載せる前に、機器の重量、設置面の広さ、耐荷重、高さ、滑り止め、料金の6点を実測して確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1170.svg
 translation_key: desk-monitor-riser-console-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 ゲーム機、スピーカー、充電器などの機器を机の上にまとめると、配線が絡みにくくなり、掃除もしやすくなります。ただし、台は「載るだろう」と思って買うと、機器が重すぎたり、奥行きが足りなかったりします。モニターまわりの高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、木製の台は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、小物の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
 

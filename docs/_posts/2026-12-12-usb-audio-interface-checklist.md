@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USBオーディオインターフェースの導入前確認
-description: USBオーディオインターフェースを買う前に、入力端子、マイクプリアンプ、ファントム電源、遅延、対応OS、料金の6項目を仕様表と照らし合わせる手順をまとめます。
+title: "USBオーディオインターフェースの導入前確認"
+description: "USBオーディオインターフェースを買う前に、入力端子、マイクプリアンプ、ファントム電源、遅延、対応OS、料金の6項目を仕様表と照らし合わせる手順をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-756.svg
 translation_key: usb-audio-interface-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25AA%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%2595%25E3%2582%25A7%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 マイクや楽器をPCにつないで録音するとき、USBオーディオインターフェースは音の入口をまとめる機器になります。ただし、つなぐマイクの種類と使うソフトを決めずに選ぶと、ケーブルが合わない、声が小さい、音が遅れて聞こえるといった困りごとが出ます。まずは、使うマイクの基本を[在宅ワーク用マイクの導入前確認](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)、マイクの固定方法を[マイクアームの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/microphone-arm-selection-checklist/)、会議での使い方を[Web会議用スピーカーフォンの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-speakerphone-checklist/)で確認しておくと、必要な端子と機能が絞り込めます。
 

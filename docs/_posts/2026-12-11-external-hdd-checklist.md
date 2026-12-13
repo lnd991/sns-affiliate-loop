@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 外付けHDDの導入前確認 — 保存するデータと接続方法の確認
-description: 外付けHDDを導入する前に、保存するデータの範囲、接続方法、置き場所、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。
+title: "外付けHDDの導入前確認 — 保存するデータと接続方法の確認"
+description: "外付けHDDを導入する前に、保存するデータの範囲、接続方法、置き場所、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。"
 category: device
 translation_key: external-hdd-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 写真や文書などのデータを保存する場合、外付けHDDの導入を検討することがあります。選ぶ前に、保存するデータの範囲と接続方法を確認しておくことが大切です。外付けストレージの比較は[外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)、パソコン内のデータの扱いは[在宅ワークのPCバックアップ](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)も参考にしてください。
 

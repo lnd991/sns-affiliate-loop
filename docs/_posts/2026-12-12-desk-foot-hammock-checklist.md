@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク下フットハンモックの導入前確認
-description: デスク下のフットハンモックを買う前に、取り付け方法、耐荷重、高さ調整、素材、椅子との干渉、料金の6点を確かめる手順をまとめます。
+title: "デスク下フットハンモックの導入前確認"
+description: "デスク下のフットハンモックを買う前に、取り付け方法、耐荷重、高さ調整、素材、椅子との干渉、料金の6点を確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-530.svg
 translation_key: desk-foot-hammock-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%258F%25E3%2583%25B3%25E3%2583%25A2%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 座ったまま足を預けられるフットハンモックは、床に足を付ける位置が合わないときの選択肢になります。ただし、天板にベルトや金具で留める方式が多く、買う前に自分のデスクと椅子で使えるかを確かめる必要があります。足元の置き場所を先に整えるなら[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、冷えが気になる季節は[足温器の導入前確認](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)、天板裏への取り付け全般は[机下マウントの導入前確認](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/)も参考にしてください。
 

@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで社内研修を設計するチェックリスト
-description: 社内研修をAIで設計するときに、目的、対象者、学習目標、AIに渡してよい情報、カリキュラム、演習、確認テスト、資料、アクセシビリティ、実施と振り返りをまとめます。
+title: "AIで社内研修を設計するチェックリスト"
+description: "社内研修をAIで設計するときに、目的、対象者、学習目標、AIに渡してよい情報、カリキュラム、演習、確認テスト、資料、アクセシビリティ、実施と振り返りをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9087.svg
 translation_key: ai-training-design-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 AIは研修の構成案や演習問題の下書きに役立ちますが、現場に合うかどうかは人が確かめる必要があります。受講者の個人情報や社外秘の資料は渡さないでください。

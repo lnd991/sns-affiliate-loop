@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 壁のLANコンセントを使う前の確認
-description: 壁のLAN差込口を使う前に、差込口の規格、配線の行き先、出る速度、管理会社や大家への確認、増設の可否、費用を順に確かめる手順をまとめます。
+title: "壁のLANコンセントを使う前の確認"
+description: "壁のLAN差込口を使う前に、差込口の規格、配線の行き先、出る速度、管理会社や大家への確認、増設の可否、費用を順に確かめる手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-696.svg
 translation_key: ethernet-wall-port-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 賃貸や中古住宅では、壁にLANの差込口（情報コンセント）があっても、そのまま差せば使えるとは限りません。差込口の形が合っていても、裏側の配線がつながっていなかったり、電話線として使われていたりすることがあるためです。まずは[自宅ネットワークの構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)と[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)を読み、使う機器と回線の全体像を紙に書き出しておくと、後の切り分けが楽になります。ケーブル自体の選び方は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)も参考にしてください。
 

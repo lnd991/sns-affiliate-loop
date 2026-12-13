@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买外置DVD光驱前确认 — 读取的光盘与连接方式
-description: 在购买外置DVD光驱之前，请确认要读取的光盘类型、连接的设备、连接方式、摆放位置、线缆布线和价格条款。
+title: "购买外置DVD光驱前确认 — 读取的光盘与连接方式"
+description: "在购买外置DVD光驱之前，请确认要读取的光盘类型、连接的设备、连接方式、摆放位置、线缆布线和价格条款。"
 category: device
 translation_key: external-dvd-drive-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/external-dvd-drive-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-280.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在考虑购买外置DVD光驱时，事先确认要读取的光盘类型和连接方式很重要。关于连接方面的准备，可参考[USB闪存盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-memory-checklist/)；关于读取方面的整理，可参考[SD卡读卡器购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sd-card-reader-checklist/)。本中文版不包含日文版的联盟广告链接。
 

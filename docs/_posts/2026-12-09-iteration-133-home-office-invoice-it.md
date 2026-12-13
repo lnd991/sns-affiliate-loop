@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Il sistema delle fatture (invoice) per il lavoro secondario e le spese — punti da verificare ai fini fiscali
-description: Riassumiamo i punti pratici da verificare sulla gestione del sistema delle fatture e delle spese nel lavoro secondario.
+title: "Il sistema delle fatture (invoice) per il lavoro secondario e le spese — punti da verificare ai fini fiscali"
+description: "Riassumiamo i punti pratici da verificare sulla gestione del sistema delle fatture e delle spese nel lavoro secondario."
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: it
 permalink: /it/2026/12/09/iteration-133-home-office-invoice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Nel lavoro da casa e nel lavoro secondario, è importante il trattamento del sistema delle fatture (invoice) e delle spese. Proponiamo i punti da verificare ai fini fiscali. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 圆规的导入前确认 — 所画圆与放置位置的确认
-description: 在导入圆规之前，整理从说明中确认所画圆的范围、放置位置、笔芯的处理、半径的调整方法、针的固定、价格条款的步骤。
+title: "圆规的导入前确认 — 所画圆与放置位置的确认"
+description: "在导入圆规之前，整理从说明中确认所画圆的范围、放置位置、笔芯的处理、半径的调整方法、针的固定、价格条款的步骤。"
 category: learn
 translation_key: compass-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/compass-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 画圆时，有时会考虑导入圆规。选择之前，先确认想要画的圆的大小以及在哪里使用很重要。相关的确认，可参考直尺的导入前确认和[自动铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/mechanical-pencil-checklist/)。本中文版不包含日文版的联盟广告链接。
 

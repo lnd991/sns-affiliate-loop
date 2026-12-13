@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 取引先との打ち合わせメモの導入前確認
-description: 取引先との打ち合わせメモを運用し始める前に、記録する項目、決定事項と宿題の分け方、担当と期限、共有のタイミング、文面、保管と次の連絡の6項目を確認する手順を整理します。
+title: "取引先との打ち合わせメモの導入前確認"
+description: "取引先との打ち合わせメモを運用し始める前に、記録する項目、決定事項と宿題の分け方、担当と期限、共有のタイミング、文面、保管と次の連絡の6項目を確認する手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
 translation_key: client-meeting-notes-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 打ち合わせメモは、話した内容をそのまま書き残すものではなく、後から「何が決まり、誰が何をいつまでに行うか」を確認できる記録です。型を決めずに取り始めると、決定事項と持ち帰りの課題が同じ欄に混ざり、次回の連絡で同じ確認をやり直すことになります。メモを送る文面は[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)、条件面の整理は[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、見積の変更が出た回のまとめ方は[見積書を改訂して再送する前のチェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)も参考にしてください。
 

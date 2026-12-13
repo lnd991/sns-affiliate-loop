@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认
-description: 在导入铅笔削笔器之前，梳理要削的铅笔范围、放置位置、削法、笔屑处理、刀刃保管和价格条款的确认步骤。
+title: "铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认"
+description: "在导入铅笔削笔器之前，梳理要削的铅笔范围、放置位置、削法、笔屑处理、刀刃保管和价格条款的确认步骤。"
 category: learn
 translation_key: pencil-sharpener-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pencil-sharpener-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 如果削铅笔的机会较多，选择前确认要削的铅笔和放置位置，作业会更顺利。铅笔笔芯和笔杆的处理可参考[铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/)，擦除写错的工具可参考[橡皮的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/eraser-checklist/)。也一并确认放置位置是否容易积落笔屑。本中文版不包含日文版的联盟广告链接。
 

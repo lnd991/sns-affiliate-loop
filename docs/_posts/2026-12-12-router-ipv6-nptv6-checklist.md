@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のNPTv6を導入する前の確認チェックリスト
-description: NPTv6の仕組みとNAT66との違い、プレフィックス変換の利点と限界、必要になる場面、対応機器、元に戻す手順を、導入前に確認する項目として整理します。
+title: "IPv6のNPTv6を導入する前の確認チェックリスト"
+description: "NPTv6の仕組みとNAT66との違い、プレフィックス変換の利点と限界、必要になる場面、対応機器、元に戻す手順を、導入前に確認する項目として整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1084.svg
 translation_key: router-ipv6-nptv6-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 IPv6では原則として各端末にグローバルアドレスが付くため、IPv4のようなアドレス変換は本来不要です。しかし、回線の切り替えや複数のISPの併用などで、内部のアドレスを上流のプレフィックスに合わせて振り直したくない場面があります。そこで候補になるのが、IPv6のプレフィックスだけを変換するNPTv6（Network Prefix Translation for IPv6）です。IPv6設定の全体像は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、上流からプレフィックスを受け取る仕組みは[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、家庭内のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で押さえられます。
 

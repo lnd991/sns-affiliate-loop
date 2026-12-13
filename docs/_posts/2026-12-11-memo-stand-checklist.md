@@ -1,18 +1,15 @@
 ---
 layout: post
-title: メモスタンドの導入前確認 — 立てるメモと置き場所の確認
-description: メモスタンドを導入する前に、立てるメモの範囲、置き場所、角度、大きさ、取り付け方、料金条件を案内で確認する手順を整理します。
+title: "メモスタンドの導入前確認 — 立てるメモと置き場所の確認"
+description: "メモスタンドを導入する前に、立てるメモの範囲、置き場所、角度、大きさ、取り付け方、料金条件を案内で確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-305.svg
 translation_key: memo-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 メモスタンドの導入を検討するときは、選ぶ前に、立てるメモの範囲と置き場所を確認しておきます。関連する確認は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)や[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
 

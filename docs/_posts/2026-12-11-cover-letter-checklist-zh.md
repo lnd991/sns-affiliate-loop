@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 附函的导入前确认 — 随附物与收件人的确认
-description: 在写附函之前，梳理要写的项目范围、收件人的确认、随附物的确认、日期的写法、寄送方法、价格条款的确认步骤。
+title: "附函的导入前确认 — 随附物与收件人的确认"
+description: "在写附函之前，梳理要写的项目范围、收件人的确认、随附物的确认、日期的写法、寄送方法、价格条款的确认步骤。"
 category: business
 translation_key: cover-letter-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cover-letter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 寄送文件时，如果有附函，就能一眼看出寄了什么。先确认收件人和随附物是否一致，可以减少寄出后的差错。包裹文件的方法可参考信封的导入前确认，寄送前文件的整理可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)。本中文版不包含日文版的联盟广告链接。
 

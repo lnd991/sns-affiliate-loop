@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 自宅Wi-Fiの混雑とチャネルを確認する手順
-description: Wi-Fiが遅い・切れるときに、周波数帯ごとの特徴、チャネルの重なり、アナライザーアプリの読み方、変更前後の測り方、元に戻す判断までを順に整理します。
+title: "自宅Wi-Fiの混雑とチャネルを確認する手順"
+description: "Wi-Fiが遅い・切れるときに、周波数帯ごとの特徴、チャネルの重なり、アナライザーアプリの読み方、変更前後の測り方、元に戻す判断までを順に整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-873.svg
 translation_key: wifi-channel-congestion
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 在宅ワークでWeb会議が途切れる、ファイル転送が遅いと感じたら、回線の前にWi-Fiの混雑を疑います。ただし、チャネルを変えれば必ず速くなるわけではありません。まず現状を測り、変える価値があるかを判断します。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestion du temps de travail en télétravail et prévention des longues heures de travail
+title: "Gestion du temps de travail en télétravail et prévention des longues heures de travail"
 description: "En télétravail, le travail ne pouvant pas être constaté directement, il faut saisir et gérer le temps de travail. Sur la base du guide du télétravail du Ministère japonais de la Santé, du Travail et des Affaires sociales, voici les points à vérifier pour prévenir les longues heures de travail."
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: fr
 permalink: /fr/2026/12/09/iteration-072-telework-work-hours/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Lorsqu'on introduit le télétravail, la gestion du temps de travail entre le bureau et le domicile devient un enjeu. Le Ministère japonais de la Santé, du Travail et des Affaires sociales a publié un guide pour promouvoir une mise en place appropriée du télétravail.
 

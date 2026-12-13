@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-107-home-office-communication
 lang: id
 permalink: /id/2026/12/09/iteration-107-home-office-communication/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Dalam rapat online, ekspresi wajah dan cara memberi jeda berbeda dari pertemuan tatap muka, sehingga muncul masalah seperti suara yang sulit didengar atau tidak tahu kapan harus bicara. Selain pengaturan perangkat dan alat, perlu ada cara menjalankan rapat yang lebih baik. Berikut ini hal-hal dari persiapan hingga tindak lanjut setelah rapat. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

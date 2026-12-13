@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ノートPCの端子カバーの導入前確認
-description: ノートPCの端子カバーを選ぶ前に、端子の形と数、はめ込み、抜けにくさ、排気口との干渉、持ち運び、料金の6点を実機と商品表示で確認する手順を整理します。
+title: "ノートPCの端子カバーの導入前確認"
+description: "ノートPCの端子カバーを選ぶ前に、端子の形と数、はめ込み、抜けにくさ、排気口との干渉、持ち運び、料金の6点を実機と商品表示で確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-537.svg
 translation_key: laptop-port-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E7%AB%AF%E5%AD%90%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 端子カバーは、使わないUSBやHDMI、電源の差し込み口にほこりやゴミが入るのを防ぎ、持ち運び中の小さな傷や引っかかりも減らす部品です。ただし、形が合わない、すぐ抜ける、排気口に重なるといった失敗が起きやすい商品でもあります。買う前に自分のPCの端子を一度書き出し、何をふさぎたいのかをはっきりさせておきます。端子の多いPCの整理は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、持ち運びの保護は[ノートPCスリーブの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-sleeve-checklist/)と[ノートPC用保護カバーの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-cover-checklist/)も参考にしてください。
 

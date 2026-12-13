@@ -6,14 +6,6 @@ category: device
 date: "2026-12-12 00:00:00 +0900"
 translation_key: screen-sharing-safety-checklist
 image: /assets/img/post-449.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
 
 

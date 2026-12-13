@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅の技術講座学習 — 通信講座を続ける手順と確認項目
-description: 在宅ワークの合間に技術講座や通信講座を学ぶときに、学習期間・教材・質問方法・受講記録を確認する手順を整理します。
+title: "在宅の技術講座学習 — 通信講座を続ける手順と確認項目"
+description: "在宅ワークの合間に技術講座や通信講座を学ぶときに、学習期間・教材・質問方法・受講記録を確認する手順を整理します。"
 category: learn
 translation_key: technical-course-learning-habit
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
-affiliate_advertiser: JTEX
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "JTEX"
 ---
-
 
 在宅ワークの合間に技術講座や通信講座で学ぶときは、受講期間や教材の進め方をあらかじめ確認しておくと、途中で止まりにくくなります。ここでは、受講前に確認する項目と、続けるときの記録方法を整理します。学習時間の組み立て方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
 

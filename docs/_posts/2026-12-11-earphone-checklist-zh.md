@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 耳机购买前确认 — 佩戴便利性与收纳确认
-description: 在购买耳机之前，整理确认佩戴的便利性、有线还是无线、耳塞尺寸、有无麦克风、收纳方法、价格条款的步骤。
+title: "耳机购买前确认 — 佩戴便利性与收纳确认"
+description: "在购买耳机之前，整理确认佩戴的便利性、有线还是无线、耳塞尺寸、有无麦克风、收纳方法、价格条款的步骤。"
 category: device
 translation_key: earphone-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/earphone-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-420.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在线会议或观看视频听声音时，耳机是否贴合耳朵，会改变长时间使用的舒适度。先确认佩戴的便利性和接口形状，会更容易选择。头戴式类型可参考[头戴耳机的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-checklist/)；把声音从桌面放出的方法，也可参考[PC音箱的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-speaker-checklist/)。本中文版不包含日文版的联盟广告链接。
 

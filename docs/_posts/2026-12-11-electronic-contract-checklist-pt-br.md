@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de usar contratos eletrônicos — como conduzir o trabalho contratual e itens a verificar
+title: "Confirmação antes de usar contratos eletrônicos — como conduzir o trabalho contratual e itens a verificar"
 description: "Organizo os itens a confirmar antes de usar contratos eletrônicos: concordância da outra parte, método de confirmação, guarda dos documentos e procedimentos de alteração e rescisão."
 category: business
 translation_key: electronic-contract-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/electronic-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao conduzir o trabalho com clientes no home office, surgem tarefas de envio e troca de contratos. Mesmo ao usar contratos eletrônicos, é importante confirmar antes da assinatura o conteúdo acordado com a outra parte, o método de verificação de identidade e a forma de guarda após a celebração. Para saber como conduzir o atendimento ao cliente, consulte também o artigo sobre atendimento a clientes no home office; para a organização da parte de faturamento, consulte também o artigo sobre contabilização de despesas e procedimento de faturamento para freelancers. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Приватный фильтр для монитора — как выбрать защиту от подглядывания
+title: "Приватный фильтр для монитора — как выбрать защиту от подглядывания"
 description: "Как выбрать приватный фильтр для монитора, когда при удалённой работе беспокоит подглядывание в экран, и какие ещё есть меры, например блокировка экрана."
 category: device
 translation_key: iteration-097-home-office-privacy-filter
 lang: ru
 permalink: /ru/2026/12/09/iteration-097-home-office-privacy-filter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 При удалённой работе данные клиентов или содержимое чатов на экране могут попасть на глаза семье или гостям. Приватный фильтр — приспособление, которое делает экран видимым только спереди и плохо различимым под углом. Но один фильтр не защищает от утечки информации. Здесь собраны выбор и другие меры. В этой русской версии нет партнёрской ссылки из японской версии.
 

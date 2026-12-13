@@ -1,25 +1,14 @@
 ---
 layout: post
-title: खर्च निपटान पत्रक से पहले की पुष्टि — रसीद चिपकाने और कुल जोड़ की जाँच
+title: "खर्च निपटान पत्रक से पहले की पुष्टि — रसीद चिपकाने और कुल जोड़ की जाँच"
 description: "खर्च निपटान पत्रक लिखने से पहले भरने के मदों की सीमा, रसीद चिपकाने का तरीका, तिथि का उपयोग, कुल जोड़ की पुष्टि, जमा करने का तरीका और शुल्क शर्तों की पुष्टि करने की प्रक्रिया।"
 category: business
 translation_key: expense-sheet-checklist
 lang: hi
 permalink: /hi/2026/12/11/expense-sheet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 अग्रिम भुगतान किए गए खर्च का निपटान करते समय राशि के आधार पूरे हैं या नहीं, इससे वापस लौटाए जाने की संख्या बदलती है। खर्च निपटान पत्रक में रसीद चिपकाने का तरीका और कुल जोड़ की पुष्टि पहले तय कर लेने से लिखना आसान हो जाता है। रसीदों के संरक्षण के लिए रसीद फ़ाइल से पहले की पुष्टि पर लेख, और व्यावसायिक यात्रा के रिकॉर्ड के लिए [व्यावसायिक यात्रा रिपोर्ट से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/business-trip-report-checklist/) भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

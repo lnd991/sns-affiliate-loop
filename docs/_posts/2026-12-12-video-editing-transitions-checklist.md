@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集のトランジションを入れる前の確認チェックリスト
-description: トランジションを使う場面・種類・長さ・多用の弊害・音との合わせ方・確認方法を、入れる前に整理する手順をまとめます。
+title: "動画編集のトランジションを入れる前の確認チェックリスト"
+description: "トランジションを使う場面・種類・長さ・多用の弊害・音との合わせ方・確認方法を、入れる前に整理する手順をまとめます。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-634.svg
 translation_key: video-editing-transitions-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 動画のカットをつなぐときに、フェードやスライドなどのトランジションを入れると、場面の切り替わりが分かりやすくなります。一方で、入れる場所や長さを決めずに作業を進めると、後から「どこに何を入れたか分からない」「全体が落ち着かない」状態になりがちです。入れる作業を始める前に、使う場面とルールを書き出しておくと、編集後の見直しが楽になります。編集の基本を学ぶ順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、音声とのバランスは[動画編集の音声調整の確認](/sns-affiliate-loop/2026/12/12/video-editing-audio-mixing-checklist/)、書き出し前の確認は[動画編集の書き出し設定の確認](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。
 

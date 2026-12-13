@@ -1,25 +1,14 @@
 ---
 layout: post
-title: فلتر خصوصية الشاشة — كيف تختاره لمنع النظر إلى الشاشة
-description: عندما يقلقك النظر إلى الشاشة أثناء العمل من المنزل، ننظّم طريقة اختيار فلتر الخصوصية للشاشة وإجراءات أخرى مثل قفل الشاشة.
+title: "فلتر خصوصية الشاشة — كيف تختاره لمنع النظر إلى الشاشة"
+description: "عندما يقلقك النظر إلى الشاشة أثناء العمل من المنزل، ننظّم طريقة اختيار فلتر الخصوصية للشاشة وإجراءات أخرى مثل قفل الشاشة."
 category: device
 translation_key: iteration-097-home-office-privacy-filter
 lang: ar
 permalink: /ar/2026/12/09/iteration-097-home-office-privacy-filter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 في العمل من المنزل، قد تصل معلومات العملاء أو محتوى المحادثات المعروض على الشاشة إلى نظر أفراد الأسرة أو الزوار. وفلتر الخصوصية أداة تجعل الشاشة مرئية من الأمام ويصعب رؤيتها من الزاوية. لكن الفلتر وحده لا يمنع تسرب المعلومات. هنا ننظّم طريقة الاختيار والإجراءات الأخرى. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

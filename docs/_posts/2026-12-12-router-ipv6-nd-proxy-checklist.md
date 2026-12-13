@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のNDプロキシを使う前の確認チェックリスト
-description: NDプロキシの役割、使う場面、ルーター広告（RA）やプレフィックス委任との関係、対応機器、設定場所、元に戻す手順を整理します。
+title: "IPv6のNDプロキシを使う前の確認チェックリスト"
+description: "NDプロキシの役割、使う場面、ルーター広告（RA）やプレフィックス委任との関係、対応機器、設定場所、元に戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1033.svg
 translation_key: router-ipv6-nd-proxy-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 IPv6のNDプロキシ（近隣探索プロキシ）は、上流から配られたアドレスを家庭内の端末にそのまま使わせたいときに検討する機能です。回線終端装置が1つのプレフィックスしか渡さず、プレフィックス委任（PD）が使えない場面で、NATを使わずにIPv6を通す選択肢になります。RAやPDと密接に関わるため、何を変えるかを先に整理します。ルーター広告は[IPv6のルーター広告（RA）の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、アドレス配布は[プレフィックス委任（PD）の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、二重ルーターは[ブリッジモードの確認](/sns-affiliate-loop/2026/12/12/router-bridge-mode-checklist/)も参考にしてください。
 

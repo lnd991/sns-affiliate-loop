@@ -1,18 +1,15 @@
 ---
 layout: post
-title: バインダーの導入前確認 — 綴じる書類と大きさの確認
-description: バインダーを導入する前に、綴じる書類の範囲、大きさ、綴じ方、保管場所、取り外し方、料金条件を確認する手順を整理します。
+title: "バインダーの導入前確認 — 綴じる書類と大きさの確認"
+description: "バインダーを導入する前に、綴じる書類の範囲、大きさ、綴じ方、保管場所、取り外し方、料金条件を確認する手順を整理します。"
 category: business
 translation_key: binder-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類を綴じて保管する場合、バインダーの導入を検討することがあります。選ぶ前に、綴じる書類の範囲と大きさを確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)、書類を立てる収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Serveur de location pour site d'activité secondaire — procédure à vérifier avant le contrat
+title: "Serveur de location pour site d'activité secondaire — procédure à vérifier avant le contrat"
 description: "Lorsque vous souscrivez un serveur de location pour un site d'activité secondaire, organisez la procédure pour vérifier l'usage, la durée du contrat, les conditions de renouvellement, la liaison du domaine et la portée de l'assistance."
 category: business
 translation_key: rental-server-contract-checklist
 lang: fr
 permalink: /fr/2026/12/11/rental-server-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque vous ouvrez un site d'activité secondaire, vérifiez, en même temps que l'obtention du domaine, les conditions du contrat de serveur de location qui servira d'hébergement. Pour les points à vérifier concernant le site lui-même, reportez-vous à ce qu'il faut vérifier avant d'ouvrir un site pour une activité secondaire, et pour la procédure d'obtention du domaine, à l'obtention d'un domaine pour un site d'activité secondaire. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

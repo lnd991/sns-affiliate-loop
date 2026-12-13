@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ポケットWi-Fiとホームルーターの使い分けチェックリスト
-description: 持ち運べるポケットWi-Fiと、据え置きのホームルーターを、通信量、速度、電波、契約期間、電源、設置場所、費用の面で比べます。
+title: "ポケットWi-Fiとホームルーターの使い分けチェックリスト"
+description: "持ち運べるポケットWi-Fiと、据え置きのホームルーターを、通信量、速度、電波、契約期間、電源、設置場所、費用の面で比べます。"
 category: network
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1215.svg
 translation_key: pocket-wifi-vs-home-router-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 どちらも「Wi-Fiを出す機器」ですが、向き不向きは用途で変わります。持ち歩く頻度と、自宅で使う時間・台数を先に決めます。
 

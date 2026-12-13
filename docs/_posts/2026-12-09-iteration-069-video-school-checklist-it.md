@@ -6,20 +6,9 @@ category: learn
 translation_key: iteration-069-video-school-checklist
 lang: it
 permalink: /it/2026/12/09/iteration-069-video-school-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 I modi per imparare il montaggio video sono vari: studio autonomo, libri, corsi online, scuole. Poiché i corsi tendono a creare problemi con disdette e rimborsi dopo l'iscrizione, conviene stabilire in anticipo gli elementi da verificare prima di premere il pulsante di iscrizione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

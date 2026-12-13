@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de enviar a carta de saudação — confirme o conteúdo e a época de envio
+title: "Antes de enviar a carta de saudação — confirme o conteúdo e a época de envio"
 description: "Antes de enviar uma carta de saudação, organizamos o procedimento para confirmar o escopo do conteúdo, o destinatário, a época de envio, a impressão, o método de envio e as condições de preço, e para reler data e destinatário antes do envio."
 category: business
 translation_key: greeting-letter-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/greeting-letter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 A carta de saudação é um documento que reúne em um texto breve palavras sazonais e respeito pelo destinatário. Antes de começar a escrever, decidir o que escrever e quando enviar faz com que o texto e a época se alinhem. Para a estrutura do texto, consulte também a verificação prévia da carta de agradecimento; para os elementos de um aviso, consulte também a verificação prévia da carta de convite. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

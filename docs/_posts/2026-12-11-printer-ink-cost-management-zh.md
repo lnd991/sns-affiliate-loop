@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 在家办公的打印成本管理 — 墨水的选择与确认步骤
-description: 整理在家办公使用打印机时的打印量把握、墨水的选择、兼容机型与成本的确认步骤。
+title: "在家办公的打印成本管理 — 墨水的选择与确认步骤"
+description: "整理在家办公使用打印机时的打印量把握、墨水的选择、兼容机型与成本的确认步骤。"
 category: device
 translation_key: printer-ink-cost-management
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/printer-ink-cost-management/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在家办公打印资料的机会并不少，但墨水是消耗品，一旦忘记购买，工作就会停滞。这里整理把握打印量、选择墨水时的确认项目，以及将成本可视化的步骤。本中文版不包含日文版的联盟广告链接。
 

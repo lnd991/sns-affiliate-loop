@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤
-description: 使用虚拟办公室之前，整理确认地址可使用范围、邮件转发、访客与电话应对、费用与解约条件的步骤。
+title: "使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤"
+description: "使用虚拟办公室之前，整理确认地址可使用范围、邮件转发、访客与电话应对、费用与解约条件的步骤。"
 category: business
 translation_key: virtual-office-address-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/virtual-office-address-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在家工作时，可能会对将自家地址告知工作相关方有所顾虑。虚拟办公室用于地址标注和收取邮件，但在申请前确认可使用范围很重要。会议室的使用请参考[租赁办公室与会议室使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/rental-office-meeting-checklist/)，客户应对的记录请参考居家工作的客户应对。本中文版不包含日文版的联盟广告链接。
 

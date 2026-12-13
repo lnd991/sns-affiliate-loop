@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Freelancer expense recording and invoicing — practical steps to protect your income
-description: Practical checks for recording expenses and handling invoicing as a freelancer.
+title: "Freelancer expense recording and invoicing — practical steps to protect your income"
+description: "Practical checks for recording expenses and handling invoicing as a freelancer."
 category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: en
 permalink: /en/2026/12/09/iteration-115-home-office-freelance-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 For freelancers earning income from working from home or a side business, expense recording and invoicing are important practical tasks that protect the business. Appropriate expense recording and a smooth invoicing flow prevent tax problems and confusion in running the business. This article proposes practical steps for expense management and invoicing procedures when working from home. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-117-home-office-focus
 lang: de
 permalink: /de/2026/12/09/iteration-117-home-office-focus/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Mit dem Wechsel ins Homeoffice fällt die Dämpfung der Konzentration durch die physische Umgebung weg, wie sie im Büro vorhanden war. Umso wichtiger wird die eigene Steuerung der Konzentration. Wir schlagen eine Umgebung und Gewohnheiten vor, mit denen Sie die Konzentration erhöhen und Multitasking vermeiden. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のホップリミット確認チェックリスト
-description: IPv6のホップリミットの役割、IPv4のTTLとの違い、tracerouteでの見方、値が原因で起きる症状、変更すべきかの判断、元に戻す手順を整理します。
+title: "IPv6のホップリミット確認チェックリスト"
+description: "IPv6のホップリミットの役割、IPv4のTTLとの違い、tracerouteでの見方、値が原因で起きる症状、変更すべきかの判断、元に戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1052.svg
 translation_key: router-ipv6-hop-limit-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在宅ワークでVPNやリモート接続を使うと、「LAN内は届くのにインターネットだけ届かない」「特定のサーバーにだけつながらない」ことがあります。原因の一つがIPv6のホップリミットです。経路の大きさは[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、切り分けの順番は[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)、遅延とあわせて見たいときは[自宅ネットワークの遅延（ping値）の測り方と読み方の前確認](/sns-affiliate-loop/2026/12/12/home-network-latency-checklist/)も参考にしてください。
 

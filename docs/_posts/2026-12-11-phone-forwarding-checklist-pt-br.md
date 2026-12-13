@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimento de uso do desvio de chamadas — como receber ligações comerciais e itens a confirmar
+title: "Procedimento de uso do desvio de chamadas — como receber ligações comerciais e itens a confirmar"
 description: "Organizamos o procedimento para confirmar, ao usar o desvio de chamadas, o destino do desvio, o horário de atendimento, o registro de recados, o tratamento de informações pessoais e as condições de preço, entre outros itens sobre como receber ligações comerciais."
 category: business
 translation_key: phone-forwarding-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/phone-forwarding-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando você se concentra no trabalho em home office, a resposta às ligações comerciais pode ficar para depois. Ao usar o desvio de chamadas, definir antes o destino do desvio, o horário de atendimento e o método de registro dos recados ajuda a evitar falhas no atendimento telefônico. Para saber como conduzir o atendimento ao cliente, consulte também o atendimento a clientes em trabalho remoto; para ajustar datas, consulte também o procedimento de agendamento de reuniões. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

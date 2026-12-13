@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで面接練習をするチェックリスト
-description: AIを面接練習に使うときに、目的、応募先の情報、質問の種類、回答の作り方、数字の確認、話し方、録音・録画、個人情報、フィードバックと逆質問、本番環境の準備を整理します。
+title: "AIで面接練習をするチェックリスト"
+description: "AIを面接練習に使うときに、目的、応募先の情報、質問の種類、回答の作り方、数字の確認、話し方、録音・録画、個人情報、フィードバックと逆質問、本番環境の準備を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1413.svg
 translation_key: ai-interview-practice-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 AIは、面接官の役を演じたり、回答の弱点を指摘したりする練習相手になります。ただし、AIの評価は参考です。最終的には自分の言葉で話せるようにしてください。

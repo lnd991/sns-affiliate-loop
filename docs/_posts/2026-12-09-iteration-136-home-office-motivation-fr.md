@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Maintenir la motivation en télétravail — des mécanismes pour garder l'envie de travailler
+title: "Maintenir la motivation en télétravail — des mécanismes pour garder l'envie de travailler"
 description: "Pour garder l'envie de travailler en télétravail, nous organisons la définition des objectifs, les notes et la prise de pauses. Nous rassemblons de petites astuces faciles à poursuivre."
 category: desk
 translation_key: iteration-136-home-office-motivation
 lang: fr
 permalink: /fr/2026/12/09/iteration-136-home-office-motivation/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Dans le travail à domicile, y compris les activités annexes, le maintien de la motivation et la continuité déterminent les résultats. Contrairement au bureau, l'auto-gestion relève entièrement de votre responsabilité, il est donc important de mettre en place des mécanismes pour maintenir la motivation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

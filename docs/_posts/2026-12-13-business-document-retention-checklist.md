@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 帳簿・請求書・領収書の保存期間チェックリスト
-description: 確定申告や税務調査に備えて、帳簿、請求書、領収書、契約書、給与関係の書類を、何年保存するか、電子データの場合の扱いと保存場所を整理します。
+title: "帳簿・請求書・領収書の保存期間チェックリスト"
+description: "確定申告や税務調査に備えて、帳簿、請求書、領収書、契約書、給与関係の書類を、何年保存するか、電子データの場合の扱いと保存場所を整理します。"
 category: business
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1234.svg
 translation_key: business-document-retention-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 書類の保存期間は、種類によって異なります。一律に捨てると、必要なときに証明できません。まず一覧を作り、保存場所と廃棄の日を決めます。
 

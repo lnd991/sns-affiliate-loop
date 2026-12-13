@@ -6,20 +6,9 @@ category: business
 translation_key: iteration-070-home-office-expenses
 lang: es
 permalink: /es/2026/12/09/iteration-070-home-office-expenses/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Los gastos del teletrabajo se juzgan por si fueron necesarios para la actividad laboral. Sin embargo, en casa los gastos se mezclan entre vida personal y trabajo. A partir de la información de la Agencia Tributaria Nacional, se organiza el tratamiento del PC, el escritorio y los gastos de comunicaciones. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de adquirir o timer de cozinha — confirme o tempo máximo e o som
+title: "Antes de adquirir o timer de cozinha — confirme o tempo máximo e o som"
 description: "Verifique alcance do tempo, som, local, bateria, facilidade de uso e preço antes de comprar o timer de cozinha."
 category: desk
 translation_key: kitchen-timer-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/12/kitchen-timer-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-441.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao definir os intervalos de trabalho e descanso, ter um instrumento para contar o tempo por perto facilita a troca de etapa. Com o timer de cozinha, conferir antes o tempo máximo e o volume do som na hora de tocar ajuda a escolher onde usá-lo sem incomodar. Para consultar as horas a qualquer momento, veja o [guia do relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para montar os intervalos do dia, veja também o [guia de gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

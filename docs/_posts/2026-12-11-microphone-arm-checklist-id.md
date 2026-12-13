@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai lengan mikrofon — tempat pemasangan dan pengecekan panduan mikrofon
+title: "Pemeriksaan sebelum memakai lengan mikrofon — tempat pemasangan dan pengecekan panduan mikrofon"
 description: "Menyusun langkah memeriksa tempat pemasangan, mikrofon yang didukung, cara memasang, cara menyesuaikan posisi, penataan kabel, dan ketentuan harga sebelum memakai lengan mikrofon."
 category: device
 translation_key: microphone-arm-checklist
 lang: id
 permalink: /id/2026/12/11/microphone-arm-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Jika mikrofon diletakkan di atas meja, Anda mungkin mempertimbangkan memakai lengan mikrofon. Sebelum memilih, penting untuk memeriksa tempat pemasangan dan mikrofon yang didukung. Untuk memeriksa mikrofon itu sendiri, lihat [Pemeriksaan sebelum memakai mikrofon PC](/sns-affiliate-loop/id/2026/12/11/pc-microphone-checklist/); untuk memeriksa keseluruhan suara, lihat panduan pengecekan suara rapat web. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

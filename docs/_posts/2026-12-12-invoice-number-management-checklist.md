@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 請求書番号の管理の導入前確認
-description: 請求書番号の管理を始める前に、採番の規則、記録する項目、発行した請求書の保存、再発行、支払い状況、料金条件を確認する手順を整理します。
+title: "請求書番号の管理の導入前確認"
+description: "請求書番号の管理を始める前に、採番の規則、記録する項目、発行した請求書の保存、再発行、支払い状況、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-483.svg
 translation_key: invoice-number-management-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 請求書を何通も出すようになると、番号が重複したり抜けたりして、入金の確認に手間がかかります。番号の付け方を最初に決めておくと、あとから「これはどの請求書の入金か」をたどりやすくなります。請求書の書き方は[請求書とインボイス制度の確認](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、保管は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。
 

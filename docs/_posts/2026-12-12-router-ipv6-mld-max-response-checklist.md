@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のMLD最大応答時間（Max Response Code）を確認するチェックリスト
-description: MLDの問い合わせに含まれる最大応答時間（Max Response Code）の意味と既定値、端末が待つ時間、短く・長くしたときの影響、Wiresharkやルーター画面での確認方法、元に戻す手順を整理します。
+title: "IPv6のMLD最大応答時間（Max Response Code）を確認するチェックリスト"
+description: "MLDの問い合わせに含まれる最大応答時間（Max Response Code）の意味と既定値、端末が待つ時間、短く・長くしたときの影響、Wiresharkやルーター画面での確認方法、元に戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9011.svg
 translation_key: router-ipv6-mld-max-response-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 MLD（Multicast Listener Discovery）の問い合わせ（Query）には、「応答までの最大待ち時間」を表すMax Response Codeというフィールドがあります。端末はこれを見てすぐには応答せず、ランダムな待ち時間の後にレポートを返します。この値を変えると、離脱の反映速度とレポートの集中具合が変わります。ここでは、意味と既定値、端末の待ち方、短く・長くしたときの影響、確認方法、戻し方を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、再送回数との関係は[IPv6のMLDロバストネス変数を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-robustness-checklist/)も参考にしてください。
 

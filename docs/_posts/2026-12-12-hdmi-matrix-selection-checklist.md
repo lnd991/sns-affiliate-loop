@@ -1,18 +1,15 @@
 ---
 layout: post
-title: HDMIマトリクスの選び方の導入前確認 — 入力と出力の数・対応解像度・HDCP・音声分離・給電・料金
-description: HDMIマトリクスを導入する前に、入力と出力の数、対応解像度、HDCP、音声分離、給電、料金の6項目を、モニターと接続機器の仕様と突き合わせる手順を整理します。
+title: "HDMIマトリクスの選び方の導入前確認 — 入力と出力の数・対応解像度・HDCP・音声分離・給電・料金"
+description: "HDMIマトリクスを導入する前に、入力と出力の数、対応解像度、HDCP、音声分離、給電、料金の6項目を、モニターと接続機器の仕様と突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-817.svg
 translation_key: hdmi-matrix-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FHDMI%25E5%2588%2587%25E6%259B%25BF%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 1台のモニターに複数の機器をつなぎ、映す機器を切り替えたいとき、HDMIマトリクスは入力と出力を組み合わせて割り当てられます。切替器が複数の入力を1つの出力にまとめるのに対し、マトリクスは出力も複数あり、モニターとプロジェクターへ同時に映像を配れます。端子の数だけで選ぶと、HDCPで画面が黒くなる、音声が取り出せない、給電が足りないといった食い違いが起きます。モニター側の端子は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブルは[HDMIケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-cable-selection-checklist/)、入力のまとめ方は[HDMI切替器の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-switch-selection-checklist/)も参考にしてください。
 

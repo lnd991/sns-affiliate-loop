@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでよくある質問（FAQ）ページを作るチェックリスト
-description: AIでFAQページを作るときに、質問の収集、AIに渡してよい情報、分類、回答の事実確認、回答の構成、古い情報の扱い、検索しやすい見出し、公開前の確認、更新、効果の測定を整理します。
+title: "AIでよくある質問（FAQ）ページを作るチェックリスト"
+description: "AIでFAQページを作るときに、質問の収集、AIに渡してよい情報、分類、回答の事実確認、回答の構成、古い情報の扱い、検索しやすい見出し、公開前の確認、更新、効果の測定を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1437.svg
 translation_key: ai-faq-page-checklist
-sponsor_unit: bizair300
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
 
 
 FAQは、問い合わせを減らし、顧客が自分で解決できるようにするページです。AIは質問の整理や回答の下書きに役立ちますが、料金、期限、条件は古くなりやすいので、公式情報と照らし合わせてください。

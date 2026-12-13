@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 软木板的导入前确认 — 所固定物品与表面打理的确认
-description: 在导入软木板之前，整理确认所固定物品的范围、图钉的种类、放置位置、大小、表面打理、价格条款的步骤。
+title: "软木板的导入前确认 — 所固定物品与表面打理的确认"
+description: "在导入软木板之前，整理确认所固定物品的范围、图钉的种类、放置位置、大小、表面打理、价格条款的步骤。"
 category: desk
 translation_key: cork-board-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cork-board-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 把便条或日程表贴在墙上展示，能增加看到的次数。软木板会因所固定物品的重量与图钉种类是否匹配，而影响使用感受。图钉的选择，可参考图钉的导入前确认；便条的巧用，可参考[便利贴的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)。本中文版不包含日文版的联盟广告链接。
 

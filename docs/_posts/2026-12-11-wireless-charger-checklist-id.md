@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memasang pengisi daya nirkabel — tempat meletakkan dan perangkat yang didukung
+title: "Pemeriksaan sebelum memasang pengisi daya nirkabel — tempat meletakkan dan perangkat yang didukung"
 description: "Merangkum langkah memeriksa perangkat yang didukung, tempat meletakkan, cara mengambil daya, penanganan saat mengisi daya, dan ketentuan harga sebelum memasang pengisi daya nirkabel."
 category: device
 translation_key: wireless-charger-checklist
 lang: id
 permalink: /id/2026/12/11/wireless-charger-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Saat menyiapkan lingkungan agar ponsel cerdas dapat diisi daya hanya dengan meletakkannya, penting untuk memeriksa perangkat yang didukung dan tempat meletakkannya. Sebelum memasangnya, periksa perangkat yang akan diisi daya dan cara mengambil daya. Untuk pengisian daya dengan kabel, lihat juga panduan pengisi daya USB-C; untuk pengisian daya saat bepergian, lihat juga panduan baterai portabel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

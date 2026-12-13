@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de introduzir a pasta com fecho — fecho e deslocamento do conteúdo
+title: "Confirmação antes de introduzir a pasta com fecho — fecho e deslocamento do conteúdo"
 description: "Organiza os passos para confirmar, antes de introduzir a pasta com fecho, o tipo de fecho, a presença de divisórias internas, a transparência da capa, a proteção dos documentos, o local de armazenamento e as condições de preço."
 category: business
 translation_key: case-file-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/case-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao levar documentos com você, às vezes se quer escolher algo que feche para o conteúdo não se espalhar. No caso da pasta com fecho, a praticidade depende de o tipo de fecho e a presença ou não de divisórias internas combinarem com o uso. Para agrupar documentos finos, consulte também a confirmação antes de introduzir a pasta transparente; para guardar muitos documentos, consulte também a [confirmação antes de introduzir o estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 远程办公电脑维护 — 灰尘、发热与可用容量的管理
-description: 为保持远程办公所用电脑的良好状态，整理清洁、散热措施和软件更新的确认项目。
+title: "远程办公电脑维护 — 灰尘、发热与可用容量的管理"
+description: "为保持远程办公所用电脑的良好状态，整理清洁、散热措施和软件更新的确认项目。"
 category: device
 translation_key: iteration-100-home-office-pc-maintenance
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-100-home-office-pc-maintenance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 远程办公每天使用电脑时，灰尘会积聚，排气变差，可用容量也会减少。不要等到出现较大故障才处理，而是定期确认状态，可以减少作业中断。这里整理日常可以进行的维护工作。本中文版不包含日文版的联盟广告链接。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの経費 — PC・デスク・通信費をどこまで計上できるか
-description: 在宅ワークで使うPC・デスク・通信費の経費処理を、必要経費・家事按分・少額資産・インボイスの4点から整理します。
+title: "在宅ワークの経費 — PC・デスク・通信費をどこまで計上できるか"
+description: "在宅ワークで使うPC・デスク・通信費の経費処理を、必要経費・家事按分・少額資産・インボイスの4点から整理します。"
 category: business
 translation_key: iteration-070-home-office-expenses
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: 弥生シリーズ
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "弥生シリーズ"
 ---
-
 
 在宅ワークの経費は「業務に必要だったか」で判断します。とはいえ、自宅の費用は生活と仕事が混ざります。国税庁の情報をもとに、PC、デスク、通信費の扱いを整理します。
 

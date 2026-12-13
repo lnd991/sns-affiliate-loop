@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2のSSMでマルチキャストアドレスのスコープを確認するチェックリスト
+title: "MLDv2のSSMでマルチキャストアドレスのスコープを確認するチェックリスト"
 description: "SSMのグループアドレスに含まれるスコープ（ff3x::/32のx）の意味、インターフェースや送信元アドレスとの一致、スコープIDとの混同、MLDv2の参加確認と設定を戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50138-router-ipv6-mld-ssm-scope-checklist.svg
 translation_key: router-ipv6-mld-ssm-scope-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 SSMで映像が別セグメントに届かない、あるいは逆に想定より広い範囲に流れているとき、原因がグループアドレスの「スコープ」にあることがあります。スコープはアドレスの1桁に過ぎませんが、ルーターはその境界を越えて転送しません。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、転送経路は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、MLD全体は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)と合わせて読むとつながります。
 

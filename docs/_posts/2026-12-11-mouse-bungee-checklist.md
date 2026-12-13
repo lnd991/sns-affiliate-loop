@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マウスバンジーの導入前確認 — 固定するケーブルと置き場所の確認
-description: マウスバンジーを導入する前に、固定するマウスケーブルの範囲、クリップの形、置き場所、滑り止め、マウスの動く範囲、料金条件を確認する手順を整理します。
+title: "マウスバンジーの導入前確認 — 固定するケーブルと置き場所の確認"
+description: "マウスバンジーを導入する前に、固定するマウスケーブルの範囲、クリップの形、置き場所、滑り止め、マウスの動く範囲、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-356.svg
 translation_key: mouse-bungee-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0C81FSVCC/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 マウスのケーブルが卓上で引っかかると、動かすたびに抵抗を感じます。マウスバンジーは、ケーブルをクリップで浮かせて固定し、マウスの近くに置くことで、ケーブルがマウスの動きについていくようにする道具です。買う前に、固定するケーブルの太さと、バンジーを置く位置を先に測っておくと選びやすくなります。ケーブルの束ね方は[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)、マウスを動かす面は[マウスパッドの導入前確認](/sns-affiliate-loop/2026/12/11/mouse-pad-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Document tray before you buy — checking what goes in and how many tiers
+title: "Document tray before you buy — checking what goes in and how many tiers"
 description: "How to check what documents you'll store, the number of tiers, each tier's depth, non-slip features, placement, and pricing terms before buying a document tray."
 category: business
 translation_key: document-tray-checklist
 lang: en
 permalink: /en/2026/12/11/document-tray-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-338.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 A document tray lets you separate documents by tier, so writing out the types and amounts of documents you'll store beforehand makes it easier to decide the number of tiers. Decide what goes in each tier, then choose by comparing depth and whether there is a non-slip feature. For storage location options, see what to check before buying drawer organizers; if you'll put it on the desk, also check [what to check before buying a desk tray](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

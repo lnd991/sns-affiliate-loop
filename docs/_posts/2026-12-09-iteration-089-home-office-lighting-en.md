@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Desk lighting for working from home — eye-friendly brightness and placement
+title: "Desk lighting for working from home — eye-friendly brightness and placement"
 description: "How to organize brightness, color temperature, and avoiding glare for desk lighting when working from home, thinking separately about screen brightness and desk-surface brightness."
 category: device
 translation_key: iteration-089-home-office-lighting
 lang: en
 permalink: /en/2026/12/09/iteration-089-home-office-lighting/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When you look at a monitor for long periods while working from home, eye strain changes depending on the brightness and direction of the lighting. Too bright or too dark can both put a strain on your eyes, so adjust the lighting to suit the task and the time of day. This article organizes the basic thinking behind desk lighting. This English edition does not carry the Japanese edition's affiliate link.
 

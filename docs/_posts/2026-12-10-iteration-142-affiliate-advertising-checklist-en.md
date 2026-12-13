@@ -6,14 +6,9 @@ category: business
 translation_key: iteration-142-affiliate-advertising-checklist
 lang: en
 permalink: /en/2026/12/10/iteration-142-affiliate-advertising-checklist/
-date: "2026-12-10 00:00:00 +0900"
+date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
-sponsor_unit: easyfactor300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 For affiliate advertising, it is important to keep readers able to choose voluntarily and rationally. Separate out whether an article carries advertising, the scope in which facts have been confirmed, the basis for any recommendation, and unconfirmed terms. Here, without recommending any specific product or service, we organize the checks to make before publishing. If advertising happens to be displayed on this article itself, read that advertising separately from the judgments in the article.
 

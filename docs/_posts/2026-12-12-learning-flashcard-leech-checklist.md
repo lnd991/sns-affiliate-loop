@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フラッシュカードのリーチ（苦手カード）を扱う前の確認
-description: 何度復習しても間違えるカードを「リーチ」と呼びます。リーチの定義、見分け方、カードの書き直しと分解、一時停止との違い、記録の残し方を順に確認します。
+title: "フラッシュカードのリーチ（苦手カード）を扱う前の確認"
+description: "何度復習しても間違えるカードを「リーチ」と呼びます。リーチの定義、見分け方、カードの書き直しと分解、一時停止との違い、記録の残し方を順に確認します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1055.svg
 translation_key: learning-flashcard-leech-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 フラッシュカードを続けていると、何度復習しても間違えるカードが残ります。こうした苦手カードは「リーチ」と呼ばれ、放っておくと復習の時間を奪い、学習全体のペースを重くします。アプリの基本機能は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、数字の読み方は[フラッシュカードの学習統計を見始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-stats-checklist/)も参考にしてください。カードを一時的に休ませる「一時停止」は、リーチを直す作業とは目的が違います。
 

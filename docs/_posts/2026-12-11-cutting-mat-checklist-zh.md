@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 切割垫的购买前确认 — 刻度与尺寸的确认
-description: 在购买切割垫之前，整理确认切割对象范围、尺寸、刻度用法、垫子厚度、保管方法和价格条款的步骤。
+title: "切割垫的购买前确认 — 刻度与尺寸的确认"
+description: "在购买切割垫之前，整理确认切割对象范围、尺寸、刻度用法、垫子厚度、保管方法和价格条款的步骤。"
 category: desk
 translation_key: cutting-mat-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cutting-mat-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 裁切纸张时，如果有垫子，就不必担心弄伤桌面，会更安心。切割垫的刻度位置与自己的作业尺寸是否匹配，会改变使用的便利性。关于切割工具，也可参考美工刀的购买前确认；关于划线工具，也可参考直尺的购买前确认。本中文版不包含日文版的联盟广告链接。
 

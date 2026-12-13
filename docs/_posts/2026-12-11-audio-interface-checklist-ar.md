@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال واجهة الصوت — تأكيد منافذ الإدخال ومكان الوضع
-description: خطوات تأكيد الأجهزة ومنافذ الإدخال والإخراج ومكان الوضع والتغذية الكهربائية وشروط الأسعار قبل إدخال واجهة الصوت.
+title: "التحقق قبل إدخال واجهة الصوت — تأكيد منافذ الإدخال ومكان الوضع"
+description: "خطوات تأكيد الأجهزة ومنافذ الإدخال والإخراج ومكان الوضع والتغذية الكهربائية وشروط الأسعار قبل إدخال واجهة الصوت."
 category: device
 translation_key: audio-interface-checklist
 lang: ar
 permalink: /ar/2026/12/11/audio-interface-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 قبل شراء واجهة صوت، اكتب أولًا ما ستصله. وبافتراض أن الميكروفون والآلات الموسيقية تتصل بمنافذ الإدخال، ومكبّر الصوت وسماعة الرأس بمنافذ الإخراج، يصبح الاختيار أسهل إذا تحققت من كفاية عدد المنافذ وأشكالها. راجع أيضًا [التحقق قبل إدخال ميكروفون الحاسوب](/sns-affiliate-loop/ar/2026/12/11/pc-microphone-checklist/) لأساسيات الإدخال، و«التحقق قبل إدخال سماعة الأذن» للتحقق قرب الأذن. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

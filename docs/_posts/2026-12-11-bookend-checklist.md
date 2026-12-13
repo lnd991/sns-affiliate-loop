@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ブックエンドの導入前確認 — 置く本の大きさと置き場所の確認
-description: ブックエンドを導入する前に、置く本の大きさ、置き場所、安定性、設置の方法、料金条件を確認する手順を整理します。
+title: "ブックエンドの導入前確認 — 置く本の大きさと置き場所の確認"
+description: "ブックエンドを導入する前に、置く本の大きさ、置き場所、安定性、設置の方法、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: bookend-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 本棚やデスク上で本を並べ直すとき、ブックエンドの導入を検討することがあります。選ぶ前に、置く本の大きさと置き場所を確認しておくことが大切です。あわせて、[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)や[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 

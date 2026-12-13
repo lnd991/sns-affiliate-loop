@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→RS-232アダプターのドライバ導入前確認
-description: USB-C→RS-232アダプターを使い始める前に、変換チップの見分け方、公式のドライバ配布元、Windows・macOS・Linux別の手順、署名とセキュリティ警告の扱い、COM番号の確認、動かないときの切り分けを順に整理します。
+title: "USB-C→RS-232アダプターのドライバ導入前確認"
+description: "USB-C→RS-232アダプターを使い始める前に、変換チップの見分け方、公式のドライバ配布元、Windows・macOS・Linux別の手順、署名とセキュリティ警告の扱い、COM番号の確認、動かないときの切り分けを順に整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50093-usb-c-to-rs232-driver-install-checklist.svg
 translation_key: usb-c-to-rs232-driver-install-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 ルーターのコンソール、PLCの保守、測定器のログ取りなど、USB-C→RS-232アダプターは挿すだけで使えると思われがちです。しかし実際には、中に入っている変換チップのドライバが入って初めてCOMポートとして認識されます。ここでは、ドライバを入れる前に確認しておきたい順序をまとめます。アダプター自体の選び方は[USB-C→RS-232アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、配線は[USB-C→RS-232アダプターのピン配置の読み方](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)も参考にしてください。
 

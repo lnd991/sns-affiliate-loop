@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Cup-Warmer vor der Anschaffung prüfen – Standort und Stromversorgung
+title: "Cup-Warmer vor der Anschaffung prüfen – Standort und Stromversorgung"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Cup-Warmers Standort, Stromversorgung, geeignete Gefäße, Kabelverlegung und Preisbedingungen prüfen."
 category: desk
 translation_key: cup-warmer-checklist
 lang: de
 permalink: /de/2026/12/11/cup-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Wenn Sie Getränke auf dem Schreibtisch stehen lassen, kann die Anschaffung eines Cup-Warmers infrage kommen. Vor der Auswahl ist es wichtig, Standort und Stromversorgung zu prüfen. Zu Geräten rund um den Schreibtisch lesen Sie auch die Checks vor der Anschaffung eines Tisch-Luftbefeuchters, und zur Anordnung auf dem Schreibtisch den Artikel über die Schreibtischorganisation für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

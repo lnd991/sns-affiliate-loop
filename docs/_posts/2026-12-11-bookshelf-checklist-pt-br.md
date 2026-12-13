@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de introduzir a estante de livros — livros a colocar e local de instalação
+title: "Confirmação antes de introduzir a estante de livros — livros a colocar e local de instalação"
 description: "Organiza os passos para confirmar, antes de introduzir a estante de livros, o escopo dos livros a colocar, o local de instalação, o tamanho, o número de prateleiras, o modo de montagem e as condições de preço."
 category: desk
 translation_key: bookshelf-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/bookshelf-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao guardar livros juntos, pode-se considerar a introdução de uma estante de livros. Antes de escolher, é importante confirmar o escopo dos livros a colocar e o local de instalação. Para acessórios que deixam os livros em pé, consulte também o [aparador de livros](/sns-affiliate-loop/pt-br/2026/12/11/bookend-checklist/); para armazenamento de documentos em pé, consulte também o [suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

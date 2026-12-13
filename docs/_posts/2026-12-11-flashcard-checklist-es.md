@@ -6,20 +6,9 @@ category: learn
 translation_key: flashcard-checklist
 lang: es
 permalink: /es/2026/12/11/flashcard-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Si divide lo que quiere aprender en tarjetas pequeñas, le resultará más fácil llevarlas consigo y repasarlas. En las tarjetas de vocabulario, la facilidad de uso cambia según si están definidos la cantidad que se escribe en cada tarjeta y la forma de encuadernarlas. Para resumir en un cuaderno, puede ver también Antes de comprar un cuaderno; para marcar y repasar, [Antes de comprar un resaltador](/sns-affiliate-loop/es/2026/12/11/highlighter-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

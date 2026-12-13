@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Belajar kursus teknik dari rumah — prosedur dan hal yang perlu diperiksa untuk melanjutkan kursus jarak jauh
+title: "Belajar kursus teknik dari rumah — prosedur dan hal yang perlu diperiksa untuk melanjutkan kursus jarak jauh"
 description: "Langkah memeriksa masa belajar, materi, cara bertanya, dan catatan belajar saat mempelajari kursus teknik atau kursus jarak jauh di sela-sela kerja dari rumah."
 category: learn
 translation_key: technical-course-learning-habit
 lang: id
 permalink: /id/2026/12/11/technical-course-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat belajar kursus teknik atau kursus jarak jauh di sela-sela kerja dari rumah, memeriksa terlebih dahulu masa belajar dan cara memajukan materi membuat Anda tidak mudah berhenti di tengah jalan. Di sini kami merangkum hal yang perlu diperiksa sebelum mengikuti kursus dan cara mencatat saat melanjutkannya. Untuk cara menyusun waktu belajar, lihat juga «Rencana belajar kerja dari rumah». Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

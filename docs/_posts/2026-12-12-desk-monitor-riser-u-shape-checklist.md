@@ -1,18 +1,15 @@
 ---
 layout: post
-title: U字型モニター台の導入前確認
-description: U字型モニター台を買う前に、天板とモニターの実測値をもとに、設置幅・耐荷重・たわみ・両端の収まり・滑り止め・料金を確認する手順を整理します。
+title: "U字型モニター台の導入前確認"
+description: "U字型モニター台を買う前に、天板とモニターの実測値をもとに、設置幅・耐荷重・たわみ・両端の収まり・滑り止め・料金を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1134.svg
 translation_key: desk-monitor-riser-u-shape-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FU%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 U字型のモニター台は、左右の脚の間に空間が空いているため、その下にキーボードやノートを収めやすい形です。一方で、重さが天板の中央に集まりやすく、左右の脚が天板の縁に近い位置に来るため、寸法を測らずに買うと、はみ出しやたわみの原因になります。まずは天板の幅と奥行き、モニターの脚や台座の寸法、載せたい物の重さを紙に書き出してください。画面を載せる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、角に置く台の測り方は[コーナー用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-corner-checklist/)、重さの考え方は[デスク天板の耐荷重の確認](/sns-affiliate-loop/2026/12/12/desk-load-capacity-checklist/)も参考になります。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: إجراء طلب بطاقات العمل التجارية — تأكيد المعلومات المكتوبة وبيانات الإرسال
-description: خطوات تأكيد المعلومات المكتوبة وبيانات الإرسال والتصحيح وموعد التسليم عند طلب بطاقات العمل التجارية.
+title: "إجراء طلب بطاقات العمل التجارية — تأكيد المعلومات المكتوبة وبيانات الإرسال"
+description: "خطوات تأكيد المعلومات المكتوبة وبيانات الإرسال والتصحيح وموعد التسليم عند طلب بطاقات العمل التجارية."
 category: business
 translation_key: business-card-ordering-checklist
 lang: ar
 permalink: /ar/2026/12/11/business-card-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 عند طلب بطاقات العمل التجارية، قد تحتاج إلى إعادة الإنتاج إذا كان هناك خطأ في المعلومات المكتوبة أو نقص في بيانات الإرسال. إذا حدّدت مسبقًا العناصر التي يجب تأكيدها قبل الطلب، يصبح من الأسهل إدارة التصحيح وموعد التسليم. نتناول إجراء طلب المطبوعات أيضًا في [خطوات تأكيد طبع بطاقات المعايدة للعمل](/sns-affiliate-loop/ar/2026/12/11/business-new-year-card-printing/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

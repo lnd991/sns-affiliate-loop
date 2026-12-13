@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Mobile battery before you buy — checking capacity and connector choice
+title: "Mobile battery before you buy — checking capacity and connector choice"
 description: "How to check how to read capacity, the connector used for charging, portability, whether a cable is needed, and pricing terms before adopting a mobile battery."
 category: device
 translation_key: mobile-battery-checklist
 lang: en
 permalink: /en/2026/12/11/mobile-battery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When using a smartphone or tablet when out, you may consider adopting a mobile battery. Before choosing one, it is important to check how to read its capacity, the connector used for charging, and how easy it is to carry. For checking your connection setup, see also the [USB-C hub before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/), and for reviewing placement, the [smartphone stand before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

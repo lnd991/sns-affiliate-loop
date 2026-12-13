@@ -1,25 +1,14 @@
 ---
 layout: post
-title: چارجنگ اسٹیشن لگانے سے پہلے تصدیق — چارج کیے جانے والے آلات اور رکھنے کی جگہ کی تصدیق
-description: چارجنگ اسٹیشن لگانے سے پہلے، چارج کیے جانے والے آلات، رکھنے کی جگہ، بجلی لینے کا طریقہ، ایک ساتھ چارج کرنے کی ضرورت اور قیمت کی شرائط کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔
+title: "چارجنگ اسٹیشن لگانے سے پہلے تصدیق — چارج کیے جانے والے آلات اور رکھنے کی جگہ کی تصدیق"
+description: "چارجنگ اسٹیشن لگانے سے پہلے، چارج کیے جانے والے آلات، رکھنے کی جگہ، بجلی لینے کا طریقہ، ایک ساتھ چارج کرنے کی ضرورت اور قیمت کی شرائط کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔"
 category: device
 translation_key: charging-station-checklist
 lang: ur
 permalink: /ur/2026/12/11/charging-station-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 متعدد آلات کو ایک ساتھ چارج کرنے کی صورت میں، چارجنگ اسٹیشن لگانے پر غور کیا جا سکتا ہے۔ انتخاب سے پہلے چارج کیے جانے والے آلات اور رکھنے کی جگہ کی تصدیق کر لینا اہم ہے۔ کیبل سے چارج کرنے کے لیے [USB-C چارجر لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/usb-charger-checklist/) اور رکھ کر چارج کرنے کے لیے [رکھ کر چارج کرنے کی تصدیق](/sns-affiliate-loop/ur/2026/12/11/wireless-charger-checklist/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

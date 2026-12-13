@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで逆方向（裏から表）のカードを作るときの確認項目
-description: AIに裏から表の逆カードを作らせる前に、逆カードが向く場面か、両方向にするか、答えが一意か、表裏が対称か、同じ内容の重複がないか、作った後に見直す、という六つの確認を整理します。
+title: "AIで逆方向（裏から表）のカードを作るときの確認項目"
+description: "AIに裏から表の逆カードを作らせる前に、逆カードが向く場面か、両方向にするか、答えが一意か、表裏が対称か、同じ内容の重複がないか、作った後に見直す、という六つの確認を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50150-learning-ai-flashcard-reverse-checklist.svg
 translation_key: learning-ai-flashcard-reverse-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 AIは「逆カードも作って」と頼むと、既存カードの表と裏を入れ替えただけのカードをすぐに量産します。ただし、入れ替えた結果として答えが複数になったり、長すぎて思い出せない問いになったりしても、そのまま出力されます。作り始める前に、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で基本の流れを押さえ、[1枚1問のカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-question-checklist/)で問いの形を確認しておくと、後から直す枚数が減ります。
 

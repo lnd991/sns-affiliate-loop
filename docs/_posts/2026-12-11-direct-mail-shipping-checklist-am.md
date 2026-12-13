@@ -1,25 +1,14 @@
 ---
 layout: post
-title: የDM መላኪያ ውክልና ማዘዣ ሂደት — የሚላኩ እቃዎችን ማረጋገጥና አሠራር
-description: የDM መላኪያ ውክልና ሲያዙ የሚላኩ እቃዎችን ዓይነት፣ የአድራሻ ውሂብ አያያዝ፣ የመላኪያ ጊዜ፣ ብዛት፣ የዋጋ ውሎችና የግል መረጃ አያያዝን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።
+title: "የDM መላኪያ ውክልና ማዘዣ ሂደት — የሚላኩ እቃዎችን ማረጋገጥና አሠራር"
+description: "የDM መላኪያ ውክልና ሲያዙ የሚላኩ እቃዎችን ዓይነት፣ የአድራሻ ውሂብ አያያዝ፣ የመላኪያ ጊዜ፣ ብዛት፣ የዋጋ ውሎችና የግል መረጃ አያያዝን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።"
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: am
 permalink: /am/2026/12/11/direct-mail-shipping-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 ማስታወቂያ ደብዳቤ ወይም መሰል ጽሑፎችን በአንድ ላይ ሲልኩ፣ የመላኪያ ስራውን ለውጭ አካል ሊያዝዙ ይችላሉ። ከማዘዝዎ በፊት የሚላኩ እቃዎችን ዓይነትና የአድራሻ ውሂብ አያያዝ፣ የመላኪያ ጊዜን መወሰን አስፈላጊ ነው። በኢሜይል የሚደረግ ማስታወቂያ «የኢሜይል መላኪያ ከመጠቀም በፊት ማረጋገጫ»፣ የምርት ማከማቻና መላኪያ «የሎጂስቲክስ መጋዘን ከመጠቀም በፊት ማረጋገጫ» ላይም ተመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

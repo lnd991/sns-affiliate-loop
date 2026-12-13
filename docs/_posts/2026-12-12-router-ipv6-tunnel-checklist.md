@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6トンネル接続を使う前に確認するチェックリスト
-description: 6to4・Teredo・トンネルブローカーでIPv6をつなぐ前に、仕組み、速度と安定性、セキュリティ、設定場所、元に戻す手順を確認する項目を整理します。
+title: "IPv6トンネル接続を使う前に確認するチェックリスト"
+description: "6to4・Teredo・トンネルブローカーでIPv6をつなぐ前に、仕組み、速度と安定性、セキュリティ、設定場所、元に戻す手順を確認する項目を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1067.svg
 translation_key: router-ipv6-tunnel-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 IPv6トンネルは、IPv6を直接提供していない回線でも、IPv4回線の上にIPv6の通信を通す仕組みです。現在は国内の多くの回線でIPoEによるIPv6が使えるため、まずネイティブIPv6の有無を確認し、トンネルは必要な場合だけ検討します。IPv6設定全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、遮断設定は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)も参考にしてください。
 

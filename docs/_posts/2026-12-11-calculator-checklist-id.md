@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai kalkulator — periksa tata letak tombol dan tampilan
+title: "Pemeriksaan sebelum memakai kalkulator — periksa tata letak tombol dan tampilan"
 description: "Langkah memeriksa tata letak tombol, keterbacaan tampilan, sumber daya, tempat meletakkan, dan ketentuan harga sebelum memakai kalkulator."
 category: business
 translation_key: calculator-checklist
 lang: id
 permalink: /id/2026/12/11/calculator-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat memeriksa jumlah uang, kalkulator sering digunakan. Sebelum memilih, penting untuk memeriksa tata letak tombol dan keterbacaan tampilan. Untuk pemeriksaan seputar dokumen, panduan tagihan dan sistem invoice juga bisa menjadi referensi; untuk penataan di atas meja, panduan merapikan meja kerja dari rumah juga bisa membantu. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

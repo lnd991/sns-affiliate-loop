@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 写字板的导入前确认 — 夹持文件与尺寸的确认
-description: 在导入写字板之前，整理确认夹持文件的范围、尺寸、夹持方式、保管位置、取下方式、价格条款的步骤。
+title: "写字板的导入前确认 — 夹持文件与尺寸的确认"
+description: "在导入写字板之前，整理确认夹持文件的范围、尺寸、夹持方式、保管位置、取下方式、价格条款的步骤。"
 category: business
 translation_key: clipboard-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/clipboard-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 需要夹持文件来处理时，可能会考虑导入写字板。选择之前，先确认夹持文件的范围和尺寸很重要。文件的保管可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)，装订文件的方法可参考[活页夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本中文版不包含日文版的联盟广告链接。
 

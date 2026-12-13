@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل استخدام بطارية متنقلة — كيفية اختيار السعة والمنافذ
-description: خطوات تأكيد طريقة قراءة السعة، والمنافذ المستخدمة في الشحن، وسهولة الحمل، والحاجة إلى الكابل، وشروط الأسعار قبل استخدام بطارية متنقلة.
+title: "التحقق قبل استخدام بطارية متنقلة — كيفية اختيار السعة والمنافذ"
+description: "خطوات تأكيد طريقة قراءة السعة، والمنافذ المستخدمة في الشحن، وسهولة الحمل، والحاجة إلى الكابل، وشروط الأسعار قبل استخدام بطارية متنقلة."
 category: device
 translation_key: mobile-battery-checklist
 lang: ar
 permalink: /ar/2026/12/11/mobile-battery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند استخدام الهاتف الذكي أو الجهاز اللوحي خارج المنزل، قد تفكر في استخدام بطارية متنقلة. ومن المهم قبل الاختيار تأكيد طريقة قراءة السعة والمنافذ المستخدمة في الشحن وسهولة الحمل. راجع أيضًا [التحقق قبل استخدام موزّع USB-C](/sns-affiliate-loop/ar/2026/12/11/usb-c-hub-checklist/) لفحص بيئة التوصيل، و[التحقق قبل استخدام حامل الهاتف](/sns-affiliate-loop/ar/2026/12/11/smartphone-stand-checklist/) لإعادة النظر في طريقة الوضع. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

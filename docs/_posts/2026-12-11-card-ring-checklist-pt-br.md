@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de introduzir o anel para cartões — cartões a agrupar e diâmetro
+title: "Confirmação antes de introduzir o anel para cartões — cartões a agrupar e diâmetro"
 description: "Organiza os passos para confirmar, antes de introduzir o anel para cartões, o escopo dos cartões a agrupar, o diâmetro, a quantidade, a facilidade de abrir e fechar, a posição dos furos e as condições de preço."
 category: desk
 translation_key: card-ring-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/card-ring-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao agrupar cartões para levar com você, uma opção é reuni-los num anel. Antes de comprar, confira se o diâmetro do anel combina com o tamanho dos furos dos cartões que deseja agrupar. Para guardar clipes e objetos pequenos, consulte também a [confirmação antes de introduzir o estojo de clipes](/sns-affiliate-loop/pt-br/2026/12/11/clip-case-checklist/); para prender maços de papel, a [confirmação antes de introduzir o clipe de encadernação](/sns-affiliate-loop/pt-br/2026/12/11/binder-clip-checklist/) mostra um modo diferente de agrupar. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

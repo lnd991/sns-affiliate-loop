@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Création d'un site web pour une activité secondaire et page d'acquisition de clients — comment créer un point de diffusion
+title: "Création d'un site web pour une activité secondaire et page d'acquisition de clients — comment créer un point de diffusion"
 description: "Organisez l'objectif, la structure des pages et la révision après publication lorsque vous avez un site web pour une activité secondaire exercée à domicile."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: fr
 permalink: /fr/2026/12/09/iteration-141-home-office-hp/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lors d'une activité secondaire à domicile, un site web devient un point de diffusion de l'information. Voici comment organiser le déroulement, depuis la définition de l'objectif et de la cible et la conception de la structure jusqu'à la révision après publication. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

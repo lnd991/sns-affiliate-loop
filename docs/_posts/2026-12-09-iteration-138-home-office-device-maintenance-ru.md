@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Выбор и уход за устройствами для удалённой работы — как использовать их долго
+title: "Выбор и уход за устройствами для удалённой работы — как использовать их долго"
 description: "Пункты проверки при выборе и ежедневный уход, чтобы оборудование для удалённой работы служило долго. Рассказываем, как сделать регулярные проверки постоянными."
 category: device
 translation_key: iteration-138-home-office-device-maintenance
 lang: ru
 permalink: /ru/2026/12/09/iteration-138-home-office-device-maintenance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-138.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 При работе из дома, в том числе при подработке, основой труда становятся такие устройства, как ПК и периферия. Здесь собраны подходы к выбору и обслуживанию устройств, чтобы построить среду инструментов, которая прослужит долго.
 

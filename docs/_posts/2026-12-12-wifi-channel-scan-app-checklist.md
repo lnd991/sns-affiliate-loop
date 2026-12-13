@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fiのチャンネルスキャンアプリの導入前確認
-description: チャンネルスキャンアプリを入れる前に、用途、対応OS、表示の読み方、測定位置、プライバシー、料金の6点を確認する手順を整理します。
+title: "Wi-Fiのチャンネルスキャンアプリの導入前確認"
+description: "チャンネルスキャンアプリを入れる前に、用途、対応OS、表示の読み方、測定位置、プライバシー、料金の6点を確認する手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-652.svg
 translation_key: wifi-channel-scan-app-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在宅でテレビ会議が途切れる、動画が止まるといったとき、周囲のWi-Fiがどのチャンネルで混み合っているかを見える化するのがチャンネルスキャンアプリです。ただしアプリは「測る道具」であり、入れただけで通信が速くなるわけではありません。まずは原因の切り分けとして[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)を読み、機器を買い替える前に[自宅Wi-Fiルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)を確認し、部屋をまたぐ構成なら[メッシュWi-Fiの置き場所の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)と合わせて考えると、必要な測定がはっきりします。
 

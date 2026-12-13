@@ -1,18 +1,15 @@
 ---
 layout: post
-title: HDMIケーブルの導入前確認 — 端子の種類と長さの確認
-description: HDMIケーブルを選ぶ前に、接続する機器、端子の種類、必要な長さ、取り回し、保管方法、料金条件を確認する手順を整理します。
+title: "HDMIケーブルの導入前確認 — 端子の種類と長さの確認"
+description: "HDMIケーブルを選ぶ前に、接続する機器、端子の種類、必要な長さ、取り回し、保管方法、料金条件を確認する手順を整理します。"
 category: device
 translation_key: hdmi-cable-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 機器とディスプレイを接続する場合、HDMIケーブルの端子の種類と長さが使い勝手に影響します。選ぶ前に、接続する機器と置き場所の距離を確認しておくことが大切です。他のケーブルは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、接続環境の確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
 

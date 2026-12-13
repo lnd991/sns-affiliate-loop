@@ -1,18 +1,15 @@
 ---
 layout: post
-title: レターオープナーの導入前確認 — 開ける郵便物と置き場所の確認
-description: レターオープナーを導入する前に、開ける郵便物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。
+title: "レターオープナーの導入前確認 — 開ける郵便物と置き場所の確認"
+description: "レターオープナーを導入する前に、開ける郵便物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-293.svg
 translation_key: letter-opener-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CY22P5PH/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 郵便物を開封する作業を見直す場合、レターオープナーの導入を検討することがあります。選ぶ前に、開ける郵便物と置き場所を確認しておくことが大切です。関連する確認は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)や[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
 

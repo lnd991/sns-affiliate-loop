@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Arbeitszeitmanagement bei Telearbeit und Vermeidung von Überstunden
+title: "Arbeitszeitmanagement bei Telearbeit und Vermeidung von Überstunden"
 description: "Bei Telearbeit ist die Anwesenheit schwer zu überprüfen, daher ist es nötig, die Arbeitszeit zu erfassen und zu verwalten. Anhand der Telearbeit-Leitlinie des japanischen Ministeriums für Gesundheit, Arbeit und Soziales fassen wir die Prüfpunkte zur Vermeidung von Überstunden zusammen."
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: de
 permalink: /de/2026/12/09/iteration-072-telework-work-hours/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Mit der Einführung von Telearbeit wird die Frage, wie die Arbeitszeit zwischen Büro und Zuhause verwaltet wird, zur Aufgabe. Das japanische Ministerium für Gesundheit, Arbeit und Soziales hat eine Leitlinie zur Förderung der angemessenen Einführung und Umsetzung von Telearbeit veröffentlicht.
 

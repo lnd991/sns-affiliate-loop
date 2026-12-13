@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで取引先の与信を確認するチェックリスト
-description: 新しい取引先と取引する前に、目的、対象、公開情報、AIに渡してよい情報、財務、支払い履歴、取引条件、与信限度、継続的な確認、記録をまとめます。
+title: "AIで取引先の与信を確認するチェックリスト"
+description: "新しい取引先と取引する前に、目的、対象、公開情報、AIに渡してよい情報、財務、支払い履歴、取引条件、与信限度、継続的な確認、記録をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9093.svg
 translation_key: ai-credit-check-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 与信の確認は、売ったお金が回収できるかを見積もる作業です。AIは公開情報の整理や質問の洗い出しに使えますが、与信の可否は金額とリスクを踏まえて人が決め、必要なら専門家に相談してください。

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai kalender meja — tempat meletakkan dan keterbacaan tampilan
+title: "Pemeriksaan sebelum memakai kalender meja — tempat meletakkan dan keterbacaan tampilan"
 description: "Langkah memeriksa tempat meletakkan, keterbacaan tampilan, cara membuka lembaran, ukuran, kemampuan menulis, dan ketentuan harga sebelum memakai kalender meja."
 category: desk
 translation_key: desk-calendar-checklist
 lang: id
 permalink: /id/2026/12/11/desk-calendar-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat mengecek tanggal di meja kerja, Anda mungkin mempertimbangkan untuk memakai kalender meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukuran tampilannya. Untuk perangkat pengecek waktu, lihat juga [panduan jam meja](/sns-affiliate-loop/id/2026/12/11/desk-clock-checklist/); untuk merapikan area sekitar meja, panduan merapikan meja kerja dari rumah juga bisa menjadi acuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

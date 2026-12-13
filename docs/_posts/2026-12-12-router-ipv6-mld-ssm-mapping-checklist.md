@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2のSSMとマルチキャストアドレスの対応を確認するチェックリスト
+title: "MLDv2のSSMとマルチキャストアドレスの対応を確認するチェックリスト"
 description: "SSMで使うIPv6マルチキャストアドレスの範囲（ff3x::/32）とff3x::/96内の割り当て区分、送信元SとグループGの対応、MLDv2レポートの送信元指定の読み取り、確認手順、設定を戻すときの注意点を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50004.svg
 translation_key: router-ipv6-mld-ssm-mapping-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 SSM（Source-Specific Multicast）は、マルチキャストグループGだけでなく、送信元Sとの組（S,G）をチャネルとして受信する方式です。IPv6ではMLDv2が送信元リストを運びますが、実際に詰まるのは「アドレスがSSM用になっているか」「SとGの対応が意図どおりか」の確認です。SSMの基本用語は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、MLD全般は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
 

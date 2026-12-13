@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 鉛筆削りの導入前確認 — 削る鉛筆と置き場所の確認
-description: 鉛筆削りを導入する前に、削る鉛筆の範囲、置き場所、削り方、削りくずの扱い、刃の保管、料金条件を確認する手順を整理します。
+title: "鉛筆削りの導入前確認 — 削る鉛筆と置き場所の確認"
+description: "鉛筆削りを導入する前に、削る鉛筆の範囲、置き場所、削り方、削りくずの扱い、刃の保管、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: pencil-sharpener-checklist
 image: /assets/img/post-317.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 鉛筆を削る機会が多いなら、選ぶ前に削る鉛筆と置き場所を確認しておくと、作業が進めやすくなります。鉛筆の芯や軸の扱いは[鉛筆の導入前確認](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、書き間違いを消す道具は[消しゴムの導入前確認](/sns-affiliate-loop/2026/12/11/eraser-checklist/)も参考にしてください。削りくずの落ちやすい場所かどうかも、あわせて見ておきます。
 

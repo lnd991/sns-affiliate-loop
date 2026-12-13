@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ক্লিয়ার হোল্ডার কেনার আগে যাচাই — কাগজপত্রের পুরুত্ব ও বহন করার পদ্ধতির যাচাই
+title: "ক্লিয়ার হোল্ডার কেনার আগে যাচাই — কাগজপত্রের পুরুত্ব ও বহন করার পদ্ধতির যাচাই"
 description: "ক্লিয়ার হোল্ডার কেনার আগে রাখার কাগজপত্রের পুরুত্ব, মলাটের শক্ততা, আটকানোর অংশ আছে কিনা, বের করার দিক, বহন করার পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: clear-holder-checklist
 lang: bn
 permalink: /bn/2026/12/11/clear-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 হাতে পাওয়া নথি যেমন আছে তেমনই বহন করতে চাইলে ক্লিয়ার হোল্ডার থাকলে কাগজপত্র ছড়িয়ে যাওয়া কমে। একাধিক পাতা একসঙ্গে রাখার কারণে পুরুত্ব আর আটকানোর অংশ আছে কিনা, এসবই ব্যবহারের সহজতা নির্ধারণ করে। একটি একটি করে আলাদা করার পদ্ধতির জন্য [ক্লিয়ার ফাইলের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/clear-file-checklist/), আর জায়গা না নিয়ে কাগজপত্র বহন করার পদ্ধতির জন্য [ডকুমেন্ট কেসের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/document-case-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

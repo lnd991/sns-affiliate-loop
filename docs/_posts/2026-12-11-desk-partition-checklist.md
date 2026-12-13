@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク用パーテーションの導入前確認 — 置き場所と大きさの確認
-description: デスク用パーテーションを導入する前に、置き場所、大きさ、安定性、取り付け方、収納方法、料金条件を確認する手順を整理します。
+title: "デスク用パーテーションの導入前確認 — 置き場所と大きさの確認"
+description: "デスク用パーテーションを導入する前に、置き場所、大きさ、安定性、取り付け方、収納方法、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: desk-partition-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスクまわりを区切る場合、デスク用パーテーションの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。作業環境の区切り方は[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
 

@@ -6,20 +6,9 @@ category: network
 translation_key: iteration-116-home-office-network-security
 lang: es
 permalink: /es/2026/12/09/iteration-116-home-office-network-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Con la consolidación del teletrabajo, el entorno de red doméstico se convierte en la base del trabajo. Con medidas de seguridad adecuadas y el uso de una VPN, puede proteger los datos laborales y crear un entorno de acceso remoto seguro. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

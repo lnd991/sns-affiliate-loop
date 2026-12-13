@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニタプライバシーフィルター — 画面のぞき見を防ぐ選び方
-description: 在宅ワークで画面ののぞき見が気になるときに、モニタプライバシーフィルターの選び方と画面ロックなど他の対策を整理します。
+title: "モニタプライバシーフィルター — 画面のぞき見を防ぐ選び方"
+description: "在宅ワークで画面ののぞき見が気になるときに、モニタプライバシーフィルターの選び方と画面ロックなど他の対策を整理します。"
 category: device
 translation_key: iteration-097-home-office-privacy-filter
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: PC WRAP
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "PC WRAP"
 ---
-
 
 在宅ワークでは、画面に表示される顧客情報やチャット内容が、家族や訪問者の目に入る可能性があります。プライバシーフィルターは、画面の正面からは見えても斜めからは見えにくくする道具です。ただし、フィルターだけで情報漏えいが防げるわけではありません。ここでは、選び方と他の対策を整理します。
 

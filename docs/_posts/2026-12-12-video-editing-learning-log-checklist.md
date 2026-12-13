@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集の学習ログを記録する前の確認項目
-description: 動画編集の学習ログを始める前に、記録する項目、残す頻度、失敗の書き方、見返し方、保存先、続け方を確認する手順を整理します。
+title: "動画編集の学習ログを記録する前の確認項目"
+description: "動画編集の学習ログを始める前に、記録する項目、残す頻度、失敗の書き方、見返し方、保存先、続け方を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-694.svg
 translation_key: video-editing-learning-log-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 動画編集は、覚えた操作が増えるほど「前にどうやったか」を思い出しにくくなります。学習ログを残しておくと、同じつまずきを繰り返さず、練習の進み具合も見えるようになります。まず学習全体の組み立てを確認するなら[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、ノートのまとめ方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
 

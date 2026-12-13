@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ウェブカメラのプライバシーシャッターの導入前確認
-description: ウェブカメラにプライバシーシャッターを取り付ける前に、対応サイズ、貼り付け面、レンズへの影響、開閉のしやすさ、取り外し、料金条件を確認する手順を整理します。
+title: "ウェブカメラのプライバシーシャッターの導入前確認"
+description: "ウェブカメラにプライバシーシャッターを取り付ける前に、対応サイズ、貼り付け面、レンズへの影響、開閉のしやすさ、取り外し、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-632.svg
 translation_key: webcam-privacy-shutter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%82%B7%E3%83%A3%E3%83%83%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 在宅でのWeb会議では、カメラを使わないときもレンズが自分や部屋を向いたままになります。物理的に覆えるプライバシーシャッターは、その不安を減らす小さな部品です。ただしシール式の製品は、サイズや貼り付け面が合わないとレンズを隠しきれず、開閉のたびに位置がずれることもあります。カメラ本体の選び方は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、置き場所は[ウェブカメラのマウント・スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mount-checklist/)、端子まわりの保護は[ノートPCの端子カバーの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-port-cover-checklist/)も参考にしてください。
 

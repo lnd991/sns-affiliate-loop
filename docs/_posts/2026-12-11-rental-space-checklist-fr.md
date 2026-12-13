@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérifications avant d'utiliser un espace locatif — choisir un lieu pour un petit rassemblement
+title: "Vérifications avant d'utiliser un espace locatif — choisir un lieu pour un petit rassemblement"
 description: "Avant d'utiliser un espace locatif, vérifiez le nombre de personnes, la durée d'utilisation, les équipements, les conditions de prix et les conditions d'annulation, afin de choisir un lieu adapté à un petit rassemblement."
 category: business
 translation_key: rental-space-checklist
 lang: fr
 permalink: /fr/2026/12/11/rental-space-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Vous pouvez utiliser un espace locatif comme lieu pour un petit rassemblement ou une réunion. Avant de réserver, vérifier le nombre de personnes, la durée d'utilisation et les équipements facilitera la préparation le jour même. Pour l'utilisation d'une salle de réunion, consultez également les vérifications avant l'utilisation d'un bureau locatif et d'une salle de réunion locative, et pour la préparation des questions liées à l'adresse, les vérifications avant l'utilisation d'un bureau virtuel. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: コピー用紙の導入前確認 — 用途と紙の厚さの確認
-description: コピー用紙を導入する前に、使う用途の範囲、紙の厚さの目安、印刷との相性、保管方法、置き場所、料金条件を確認する手順を整理します。
+title: "コピー用紙の導入前確認 — 用途と紙の厚さの確認"
+description: "コピー用紙を導入する前に、使う用途の範囲、紙の厚さの目安、印刷との相性、保管方法、置き場所、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: copy-paper-checklist
 image: /assets/img/post-372.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 印刷やメモに使う紙は、用途が決まっていると選びやすくなります。コピー用紙は、使う場面と紙の厚さが合っているかで、裏写りや詰まりのしやすさが変わります。印刷する機器の確認は[プリンターの導入前確認](/sns-affiliate-loop/2026/12/11/printer-checklist/)、書く紙の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。
 

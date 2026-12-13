@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar o calendário de mesa — confirme o local e a legibilidade
+title: "Antes de comprar o calendário de mesa — confirme o local e a legibilidade"
 description: "Passos para confirmar local de instalação, legibilidade da exibição, forma de virar as páginas, tamanho, possibilidade de anotações e condições de preço antes de comprar o calendário de mesa."
 category: desk
 translation_key: desk-calendar-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-calendar-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Para conferir a data na mesa, você pode considerar a adoção de um calendário de mesa. Antes de escolher, é importante confirmar onde colocá-lo e o tamanho da exibição. Para o aparelho que mostra as horas, veja também o [guia do relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para organizar a mesa, veja também o guia de organização da mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

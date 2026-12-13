@@ -6,20 +6,9 @@ category: business
 translation_key: business-new-year-card-printing
 lang: bn
 permalink: /bn/2026/12/11/business-new-year-card-printing/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 কাজের নববর্ষের শুভেচ্ছা পোস্টকার্ড বছর শেষের ব্যস্ত সময়ে একসঙ্গে তৈরি করতে হয়। ছাপার কাজ বাইরে দিলে তথ্যের ভুল বা ডেলিভারির সময়সীমা না দেখা প্রাপকের কাছে ছাপের ছাপে সরাসরি প্রভাব ফেলে। এখানে বাইরে দেওয়ার আগে ঠিকানা, বার্তা, সংখ্যা ও সময়সীমা যাচাই করার ধাপগুলো গুছিয়ে দেওয়া হলো। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの電源とコンセント — 安全に作業を続けるための配線と機器選び
-description: 在宅ワークで使用するPCやモニタ、周辺機器の電源とコンセントの選び方、安全な配線のポイントを整理します。電気安全ガイドラインと実際の配線実務に基づき、火災リスクや機器トラブルを防ぐためのチェックリストを提示します。
+title: "在宅ワークの電源とコンセント — 安全に作業を続けるための配線と機器選び"
+description: "在宅ワークで使用するPCやモニタ、周辺機器の電源とコンセントの選び方、安全な配線のポイントを整理します。電気安全ガイドラインと実際の配線実務に基づき、火災リスクや機器トラブルを防ぐためのチェックリストを提示します。"
 category: network
 translation_key: iteration-083-home-office-power
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: BSP Design まるなげHP
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 
 在宅ワークで使用するPCやモニタ、プリンタなどの周辺機器の電源とコンセントの選び方、安全な配線のポイントを整理します。家庭用コンセントの容量を超える機器を接続すると過熱・火災のリスクがあります。ここでは電気安全の基礎知識と、在宅オフィスに適した配線機器の選び方を提示します。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ደረሰኝና የኢንቮይስ ስርዓት — የገለልተኛ ሠራተኛ የተግባር ማረጋገጫ ዝርዝር
-description: ከ2023 ኦክቶበር ወር ጀምሮ የፍጆታ ታክስ የኢንቮይስ ስርዓት የጀመረ ሲሆን፣ የግዢ ታክስ ቅናሽ ለሚጠቀሙ ደረሰኝ ማስቀመጥ ቅድመ ሁኔታ ይሆናል። በደረሰኝ ላይ የሚያስፈልጉትን መረጃዎችና የማስቀመጫ ዘዴ ያብራራል።
+title: "ደረሰኝና የኢንቮይስ ስርዓት — የገለልተኛ ሠራተኛ የተግባር ማረጋገጫ ዝርዝር"
+description: "ከ2023 ኦክቶበር ወር ጀምሮ የፍጆታ ታክስ የኢንቮይስ ስርዓት የጀመረ ሲሆን፣ የግዢ ታክስ ቅናሽ ለሚጠቀሙ ደረሰኝ ማስቀመጥ ቅድመ ሁኔታ ይሆናል። በደረሰኝ ላይ የሚያስፈልጉትን መረጃዎችና የማስቀመጫ ዘዴ ያብራራል።"
 category: business
 translation_key: iteration-071-invoice-practice
 lang: am
 permalink: /am/2026/12/09/iteration-071-invoice-practice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 ገለልተኛ ሠራተኛ ደረሰኝ ማውጣትና መቀበል ሲጀምር፣ ከኢንቮይስ ስርዓቱ ጋር ያለውን ተገቢነት ማረጋገጥ የሚያስፈልግበት ጊዜ ነው። የፍጆታ ታክስ የኢንቮይስ ስርዓት ከ2023 ኦክቶበር 1 ቀን ጀምሮ ተጀመረ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

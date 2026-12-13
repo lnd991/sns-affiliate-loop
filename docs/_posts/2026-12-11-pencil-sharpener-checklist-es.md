@@ -6,20 +6,9 @@ category: learn
 translation_key: pencil-sharpener-checklist
 lang: es
 permalink: /es/2026/12/11/pencil-sharpener-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Si afila lápices con frecuencia, comprobar antes de elegir los lápices que va a afilar y el lugar donde colocar el sacapuntas le facilitará el trabajo. Para el manejo de la mina y el cuerpo del lápiz, consulte también [Antes de comprar un lápiz](/sns-affiliate-loop/es/2026/12/11/pencil-checklist/); para la herramienta que borra los errores, [Antes de comprar una goma de borrar](/sns-affiliate-loop/es/2026/12/11/eraser-checklist/). Conviene mirar además si es un lugar donde las virutas caen con facilidad. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

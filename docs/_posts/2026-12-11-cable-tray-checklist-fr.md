@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant achat d'un plateau de câbles sous le bureau — fixation et câbles à faire passer
+title: "Vérification avant achat d'un plateau de câbles sous le bureau — fixation et câbles à faire passer"
 description: "Avant de fixer un plateau de câbles sous le bureau : câbles à faire passer, méthode de fixation, épaisseur du plan de travail, dimensions, facilité de nettoyage et conditions tarifaires, à vérifier dans la notice."
 category: desk
 translation_key: cable-tray-checklist
 lang: fr
 permalink: /fr/2026/12/11/cable-tray-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Pour regrouper les câbles sous le bureau, il est plus facile de choisir si l'on décide d'abord où et comment fixer le plateau. On compare ensuite les dimensions après avoir vérifié la méthode de fixation sous le plan de travail ainsi que l'épaisseur et le nombre de câbles à faire passer. Pour le rangement autour du bureau, consultez aussi la [vérification avant achat d'un boîtier de câbles](/sns-affiliate-loop/fr/2026/12/11/cable-box-checklist/), et pour regrouper les câbles, la [vérification avant achat de serre-câbles](/sns-affiliate-loop/fr/2026/12/11/cable-tie-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

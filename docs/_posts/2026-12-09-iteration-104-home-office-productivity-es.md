@@ -6,20 +6,9 @@ category: device
 translation_key: iteration-104-home-office-productivity
 lang: es
 permalink: /es/2026/12/09/iteration-104-home-office-productivity/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 En el teletrabajo, los límites entre el inicio y el fin de la jornada tienden a volverse difusos. Si decide cómo empezar y cómo terminar el trabajo, le resultará más fácil cambiar el foco de concentración y podrá reducir el tiempo en el que sigue trabajando sin rumbo. Aquí se resumen hábitos que pueden mantenerse sin esfuerzo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

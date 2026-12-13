@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Commande de l'envoi de direct mail — vérification des envois et procédure
+title: "Commande de l'envoi de direct mail — vérification des envois et procédure"
 description: "Lorsque vous commandez l'envoi de direct mail, organisez la procédure permettant de vérifier le type d'envoi, le traitement des données des destinataires, la période d'envoi, la quantité, les conditions tarifaires et le traitement des informations personnelles."
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: fr
 permalink: /fr/2026/12/11/direct-mail-shipping-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si vous envoyez des courriers d'information en nombre, vous pouvez parfois confier l'envoi à un prestataire externe. Avant de commander, il est important de décider du type d'envoi, du traitement des données des destinataires et de la période d'envoi. Pour les informations par e-mail, reportez-vous également à la vérification avant l'utilisation d'un service d'envoi d'e-mails, et pour le stockage et l'envoi des produits, à la vérification avant l'utilisation d'un entrepôt logistique. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

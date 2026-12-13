@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sketchbooks before you buy — checking your medium and paper thickness
+title: "Sketchbooks before you buy — checking your medium and paper thickness"
 description: "How to check your medium, paper thickness, binding, page count, storage, and pricing terms before adding a sketchbook."
 category: learn
 translation_key: sketchbook-checklist
 lang: en
 permalink: /en/2026/12/12/sketchbook-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When you summarize what you have learned in diagrams, having a notebook where you can write things down in any order makes organizing much easier. With a sketchbook, the writing experience changes depending on whether your medium and the paper thickness match, so decide those first. For something to put under the paper, see writing board before you buy; for holding loose pages, see clipboard before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

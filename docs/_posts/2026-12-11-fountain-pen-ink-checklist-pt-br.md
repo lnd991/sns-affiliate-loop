@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar tinta de caneta-tinteiro — método de recarga e armazenamento
+title: "Antes de comprar tinta de caneta-tinteiro — método de recarga e armazenamento"
 description: "Passos para confirmar, antes de usar tinta de caneta-tinteiro, a variedade de tinta, o método de recarga a partir do frasco, a amostra de cor, a lavagem da caneta, o armazenamento e as condições de preço."
 category: learn
 translation_key: fountain-pen-ink-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/fountain-pen-ink-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao escolher tinta de caneta-tinteiro, é mais tranquilo confirmar primeiro a variedade de tinta que vai usar e como recarregar a partir do frasco. Também vale definir de antemão o procedimento para lavar a ponta e a forma de armazenar. Para a ideia de recarga de refil, consulte também a [confirmação antes de comprar refis de caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-refill-checklist/); para o modo de recarga de tinta, a confirmação antes de comprar tinta de carimbo também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

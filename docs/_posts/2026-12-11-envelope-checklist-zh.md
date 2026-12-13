@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 信封的使用前确认 — 要装入的文书与尺寸的确认
-description: 在使用信封之前，确认要装入的文书范围、尺寸、封口余量、是否有窗口、写法以及费用条件，整理这一流程。
+title: "信封的使用前确认 — 要装入的文书与尺寸的确认"
+description: "在使用信封之前，确认要装入的文书范围、尺寸、封口余量、是否有窗口、写法以及费用条件，整理这一流程。"
 category: business
 translation_key: envelope-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/envelope-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 选择信封时，先确认要寄的文书能否好好装入，封口之后就不必重新装。写出想装入的文书种类和张数，决定是不折叠装入还是折叠装入，再与信封的尺寸对照。关于整理文书的方法，也可参考[透明文件夹的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)；关于把文书立起来保管的方法，也可参考[文件盒的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本中文版不包含日文版的联盟广告链接。
 

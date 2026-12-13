@@ -6,20 +6,9 @@ category: business
 translation_key: data-entry-outsourcing-checklist
 lang: es
 permalink: /es/2026/12/11/data-entry-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Cuando aumenta el trabajo de introducción de datos de documentos, puede que considere encargarlos a un proveedor externo. Antes de hacer el encargo, es importante definir el alcance del trabajo, el formato de entrada y el método de verificación. Para el procedimiento general de externalización, consulte «Procedimiento de comprobación al externalizar un trabajo», y para la organización de datos, «Gestión de datos en el trabajo desde casa». Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 使用租赁空间前确认 — 小型聚会场地选择
-description: 在使用租赁空间之前，请确认人数、使用时间、设备、收费条件和取消处理，整理小型聚会的场地决定步骤。
+title: "使用租赁空间前确认 — 小型聚会场地选择"
+description: "在使用租赁空间之前，请确认人数、使用时间、设备、收费条件和取消处理，整理小型聚会的场地决定步骤。"
 category: business
 translation_key: rental-space-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/rental-space-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 作为小型聚会或会议场所，有时可以使用租赁空间。在预订之前确认人数、使用时间和设备，会让当天的准备更顺利。会议室的使用请参考“租赁办公室与会议室使用前确认”，地址方面的准备请参考“虚拟办公室使用前确认”。本中文版不包含日文版的联盟广告链接。
 

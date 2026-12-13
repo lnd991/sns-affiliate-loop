@@ -6,20 +6,9 @@ category: business
 translation_key: paper-cutter-checklist
 lang: es
 permalink: /es/2026/12/11/paper-cutter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Cuando quiera cortar papel alineado, puede plantearse introducir una cortadora de papel. Antes de elegirla, es importante comprobar el alcance del papel a cortar y el lugar de colocación. Consulte también, como referencia, la comprobación previa a la introducción de la trituradora de papel para el manejo de documentos innecesarios y la comprobación previa a la introducción del contenedor para documentos para guardar documentos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

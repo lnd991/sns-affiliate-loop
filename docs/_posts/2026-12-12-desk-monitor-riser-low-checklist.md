@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ロータイプのモニター台の導入前確認
-description: ロータイプのモニター台を買う前に、設置面の広さ、耐荷重、高さ、滑り止め、たわみ、料金を実測値で確認する手順をまとめます。
+title: "ロータイプのモニター台の導入前確認"
+description: "ロータイプのモニター台を買う前に、設置面の広さ、耐荷重、高さ、滑り止め、たわみ、料金を実測値で確認する手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1158.svg
 translation_key: desk-monitor-riser-low-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 ロータイプのモニター台は、天板からの高さが低く、画面を少しだけ上げたいときや、下にキーボードを収めたいときに使う台です。低いぶん重心が安定しやすい一方、下の空間が限られるため、置きたい物の高さを先に測っておかないと、買った後に収まらないことがあります。画面を上げる考え方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、平らな板の台は[フラット型モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-flat-checklist/)、画面を支える台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
 

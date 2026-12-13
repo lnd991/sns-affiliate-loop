@@ -1,25 +1,14 @@
 ---
 layout: post
-title: PC麦克风引入前的确认 — 摆放位置与连接方法的确认
-description: 在引入PC麦克风之前，整理确认摆放位置、连接设备、连接方法、线缆整理、存放方法和收费条件的步骤。
+title: "PC麦克风引入前的确认 — 摆放位置与连接方法的确认"
+description: "在引入PC麦克风之前，整理确认摆放位置、连接设备、连接方法、线缆整理、存放方法和收费条件的步骤。"
 category: device
 translation_key: pc-microphone-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pc-microphone-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在网络会议或通话中使用时，可能会考虑引入PC麦克风。在选购之前，确认摆放位置和连接方法非常重要。关于试音方法，请参考网络会议音频检查，关于一同使用的设备，请参考[购买耳机前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-checklist/)。本中文版不包含日文版的联盟广告链接。
 

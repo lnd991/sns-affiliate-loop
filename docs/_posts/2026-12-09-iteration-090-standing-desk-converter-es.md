@@ -1,25 +1,14 @@
 ---
 layout: post
 title: "Convertidor para escritorio de pie: cómo alternar la posición sentada y de pie sin forzar"
-description: Cómo elegir un convertidor para escritorio de pie que se coloca sobre un escritorio existente y qué tener en cuenta al alternar entre estar sentado y de pie.
+description: "Cómo elegir un convertidor para escritorio de pie que se coloca sobre un escritorio existente y qué tener en cuenta al alternar entre estar sentado y de pie."
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: es
 permalink: /es/2026/12/09/iteration-090-standing-desk-converter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 El convertidor para escritorio de pie es un dispositivo que se coloca sobre un escritorio existente para cambiar su altura. Permite alternar entre estar sentado y de pie sin comprar un escritorio nuevo, pero su objetivo no es permanecer de pie durante largos periodos. Aquí se resumen cómo elegirlo y qué tener en cuenta para alternar ambas posiciones. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

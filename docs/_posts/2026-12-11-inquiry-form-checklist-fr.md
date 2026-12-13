@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Préparation d'un formulaire de contact — vérifiez les champs et le traitement des informations personnelles
+title: "Préparation d'un formulaire de contact — vérifiez les champs et le traitement des informations personnelles"
 description: "Lorsque vous préparez un formulaire de contact, vérifiez les champs à saisir, le traitement des informations personnelles, la réponse après envoi, les mesures contre les envois indésirables et les conditions de prix."
 category: business
 translation_key: inquiry-form-checklist
 lang: fr
 permalink: /fr/2026/12/11/inquiry-form-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Sur un site Web d'activité secondaire ou une page de présentation professionnelle, un formulaire de contact est utilisé comme moyen de contact. Avant de mettre en place un formulaire, il est important de décider des champs à collecter, du traitement des informations personnelles et de la réponse après envoi. Pour la vérification avant l'ouverture d'un site Web, consultez « Ce qu'il faut vérifier avant d'ouvrir un site Web en activité secondaire », et pour le suivi des relations avec les clients, consultez « Relations avec les clients en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

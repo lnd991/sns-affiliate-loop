@@ -1,25 +1,14 @@
 ---
 layout: post
-title: कार्य संबंधी बिज़नेस कार्ड ऑर्डर करने की प्रक्रिया — छपी जानकारी और जमा डेटा की पुष्टि
+title: "कार्य संबंधी बिज़नेस कार्ड ऑर्डर करने की प्रक्रिया — छपी जानकारी और जमा डेटा की पुष्टि"
 description: "कार्य संबंधी बिज़नेस कार्ड ऑर्डर करते समय, छपी जानकारी, जमा डेटा, प्रूफ़ और डिलीवरी समय की पुष्टि करने की प्रक्रिया को व्यवस्थित किया गया है।"
 category: business
 translation_key: business-card-ordering-checklist
 lang: hi
 permalink: /hi/2026/12/11/business-card-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 कार्य संबंधी बिज़नेस कार्ड में छपी जानकारी की ग़लती या जमा डेटा की अपूर्णता होने पर, उसे फिर से बनाना पड़ सकता है। ऑर्डर से पहले पुष्टि करने वाली वस्तुएँ तय कर लेने से, प्रूफ़ और डिलीवरी समय का प्रबंधन करना आसान हो जाता है। मुद्रित सामग्री के ऑर्डर की प्रक्रिया [कार्य के लिए नववर्ष कार्ड छपाई की पुष्टि प्रक्रिया](/sns-affiliate-loop/hi/2026/12/11/business-new-year-card-printing/) में भी बताई गई है। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

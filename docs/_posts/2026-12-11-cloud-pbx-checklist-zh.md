@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入云PBX前的确认事项 — 号码与分机的确认步骤
-description: 整理引入云PBX之前需要确认的事项：使用的电话号码、分机范围、收发电话的流程、收费条件以及解约步骤。
+title: "引入云PBX前的确认事项 — 号码与分机的确认步骤"
+description: "整理引入云PBX之前需要确认的事项：使用的电话号码、分机范围、收发电话的流程、收费条件以及解约步骤。"
 category: business
 translation_key: cloud-pbx-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cloud-pbx-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 云PBX作为不受场所限制使用业务电话号码的机制而被使用。引入之前，确认使用的号码、分机范围和收发电话的流程很重要。电话接听方式可参考转接电话的使用步骤，客户应对记录可参考居家办公的客户应对。本中文版不包含日文版的联盟广告链接。
 

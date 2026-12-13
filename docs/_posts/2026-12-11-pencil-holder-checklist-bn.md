@@ -1,25 +1,14 @@
 ---
 layout: post
-title: পেনসিল হোল্ডার কেনার আগে যাচাই — ঢোকানো পেনসিল ও ধরার পদ্ধতি যাচাই
+title: "পেনসিল হোল্ডার কেনার আগে যাচাই — ঢোকানো পেনসিল ও ধরার পদ্ধতি যাচাই"
 description: "পেনসিল হোল্ডার কেনার আগে ঢোকানো পেনসিলের পরিধি, আটকে থাকার মাত্রা, দৈর্ঘ্য, ধরার সুবিধা, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: pencil-holder-checklist
 lang: bn
 permalink: /bn/2026/12/11/pencil-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 পেনসিল হোল্ডার হলো ছোট হয়ে যাওয়া পেনসিল ঢুকিয়ে দৈর্ঘ্য পূরণ করে ব্যবহারের সরঞ্জাম। ব্যবহারের আগে ঢোকানো পেনসিলের পুরুত্ব ও দৈর্ঘ্য মেলে কিনা, আর ধরার সময় হাতে ভালো লাগে কিনা যাচাই করে নিলে ব্যবহারের মাঝপথে নড়াচড়া কমাতে পারবেন। পেনসিল নিজে বাছাইয়ের পদ্ধতি দেখুন [পেনসিল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-checklist/), আর শিস সুরক্ষার সরঞ্জামের জন্য [পেনসিল ক্যাপ কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-cap-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

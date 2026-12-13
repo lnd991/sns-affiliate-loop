@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Scelta e manutenzione dei dispositivi per il lavoro da casa — come usarli a lungo
-description: Organizziamo i punti da verificare al momento della scelta e la cura quotidiana per far durare a lungo le apparecchiature del lavoro da casa. Spieghiamo come rendere costanti i controlli periodici.
+title: "Scelta e manutenzione dei dispositivi per il lavoro da casa — come usarli a lungo"
+description: "Organizziamo i punti da verificare al momento della scelta e la cura quotidiana per far durare a lungo le apparecchiature del lavoro da casa. Spieghiamo come rendere costanti i controlli periodici."
 category: device
 translation_key: iteration-138-home-office-device-maintenance
 lang: it
 permalink: /it/2026/12/09/iteration-138-home-office-device-maintenance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-138.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Nel lavoro da casa, anche come attività secondaria, PC e periferiche costituiscono la base dell'attività. Proponiamo criteri per la scelta e la manutenzione dei dispositivi, per costruire un ambiente di lavoro che duri a lungo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

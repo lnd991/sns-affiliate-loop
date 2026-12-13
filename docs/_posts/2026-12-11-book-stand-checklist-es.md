@@ -6,20 +6,9 @@ category: desk
 translation_key: book-stand-checklist
 lang: es
 permalink: /es/2026/12/11/book-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Cuando trabaja con libros o documentos abiertos, puede plantearse introducir un atril para libros. Antes de elegirlo, es importante comprobar el tamaño de los documentos que colocará y el lugar en el escritorio. Para la colocación alrededor de la pantalla, consulte también las comprobaciones previas a la introducción de un soporte para smartphone, y para el avance del aprendizaje, consulte también el hábito de aprendizaje en el teletrabajo y el trabajo por cuenta propia. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

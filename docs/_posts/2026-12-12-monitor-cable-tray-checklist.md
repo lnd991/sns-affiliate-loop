@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニター用ケーブルトレーの導入前確認
-description: モニター下の配線をトレーにまとめる前に、耐荷重、取り付け方法、サイズ、放熱、配線の取り回し、料金を確認する手順を整理します。
+title: "モニター用ケーブルトレーの導入前確認"
+description: "モニター下の配線をトレーにまとめる前に、耐荷重、取り付け方法、サイズ、放熱、配線の取り回し、料金を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-587.svg
 translation_key: monitor-cable-tray-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニターの裏でケーブルが垂れ下がると、掃除のときに引っかかったり、差し込みが緩んだりします。トレーにまとめると見た目は整いますが、重さや取り付け方を考えずに選ぶと、たるんだり、熱がこもったりします。ケーブルの選び方は[モニターケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-checklist/)、机まわりの整理は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、電源の収納は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)も参考にしてください。
 

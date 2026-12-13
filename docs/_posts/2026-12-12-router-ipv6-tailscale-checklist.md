@@ -1,23 +1,12 @@
 ---
 layout: post
-title: TailscaleをIPv6環境で使い始める前の確認事項
-description: TailscaleをIPv6回線で使う前に、用途、認証と端末の管理、サブネットルーター、MagicDNS、ファイアウォールの許可、戻し方を順に確認します。
+title: "TailscaleをIPv6環境で使い始める前の確認事項"
+description: "TailscaleをIPv6回線で使う前に、用途、認証と端末の管理、サブネットルーター、MagicDNS、ファイアウォールの許可、戻し方を順に確認します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1113.svg
 translation_key: router-ipv6-tailscale-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Tailscaleは、複数の端末をひとつの仮想的なネットワークにつなぐVPNで、土台にWireGuardを使っています。IPv6が有効な回線では各端末にグローバルアドレスが付くため、接続先の指定やファイアウォールの許可の考え方がIPv4と少し変わります。WireGuard自体の確認は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、入口の絞り方は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、IPv6側の基本設定は[ルーターのIPv6設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で整理しています。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Remote tools for working from home — choosing by purpose and making them stick
+title: "Remote tools for working from home — choosing by purpose and making them stick"
 description: "How to choose remote-work tools by purpose and make them stick, including how to separate roles for communication, meetings, and sharing."
 category: desk
 translation_key: iteration-129-home-office-tool
 lang: en
 permalink: /en/2026/12/09/iteration-129-home-office-tool/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 For work from home, including side work, using remote-work tools can raise productivity and efficiency. This article proposes ways to use remote-work tools. This English edition does not carry the Japanese edition's affiliate link.
 

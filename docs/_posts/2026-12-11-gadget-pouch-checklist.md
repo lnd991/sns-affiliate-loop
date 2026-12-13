@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ガジェットポーチの導入前確認 — 入れる小物と仕切りの確認
-description: ガジェットポーチを選ぶ前に、入れる小物の範囲、仕切りの数、開閉方法、大きさ、持ち運び方、料金条件を確認する手順を整理します。
+title: "ガジェットポーチの導入前確認 — 入れる小物と仕切りの確認"
+description: "ガジェットポーチを選ぶ前に、入れる小物の範囲、仕切りの数、開閉方法、大きさ、持ち運び方、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: gadget-pouch-checklist
 image: /assets/img/post-399.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B087RLFP3C/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 ガジェットポーチを選ぶときは、見た目より先に、入れる小物と仕切りが合うかを確かめます。イヤホンや充電ケーブル、変換アダプターなど、持ち歩く物の数と形が決まっていると、仕切りの数とポケットの配置を絞りやすくなります。ケーブルを束ねるなら[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)、充電用の予備を持ち歩くなら[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)も参考にしてください。
 

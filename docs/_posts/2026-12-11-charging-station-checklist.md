@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 充電ステーションの導入前確認 — 充電する機器と置き場所の確認
-description: 充電ステーションを導入する前に、充電する機器、置き場所、電源の取り方、同時充電の要否、料金条件を確認する手順を整理します。
+title: "充電ステーションの導入前確認 — 充電する機器と置き場所の確認"
+description: "充電ステーションを導入する前に、充電する機器、置き場所、電源の取り方、同時充電の要否、料金条件を確認する手順を整理します。"
 category: device
 translation_key: charging-station-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 複数の機器をまとめて充電する場合、充電ステーションの導入を検討することがあります。選ぶ前に、充電する機器と置き場所を確認しておくことが大切です。ケーブル充電は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)、置くだけ充電は[置くだけ充電の導入前確認](/sns-affiliate-loop/2026/12/11/wireless-charger-checklist/)も参考にしてください。
 

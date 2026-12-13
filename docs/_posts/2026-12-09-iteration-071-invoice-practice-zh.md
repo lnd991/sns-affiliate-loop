@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 请求书与发票制度 — 自由职业者的实务清单
-description: 日本消费税的发票制度从2023年10月开始实施，使用进项税额抵扣时以保存请求书为条件。整理请求书需要记载的事项和保存方法。
+title: "请求书与发票制度 — 自由职业者的实务清单"
+description: "日本消费税的发票制度从2023年10月开始实施，使用进项税额抵扣时以保存请求书为条件。整理请求书需要记载的事项和保存方法。"
 category: business
 translation_key: iteration-071-invoice-practice
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-071-invoice-practice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 自由职业者开始开具、接收请求书后，就到了确认发票制度的时期。2023年10月1日起，日本消费税的发票（Invoice）制度开始实施。本中文版不包含日文版的联盟广告链接。
 

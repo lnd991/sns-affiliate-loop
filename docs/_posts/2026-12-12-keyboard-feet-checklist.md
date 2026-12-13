@@ -1,18 +1,15 @@
 ---
 layout: post
-title: キーボードの脚（角度調整）の導入前確認
-description: キーボードの脚で角度を変える前に、角度の段階、滑り止め、入力姿勢、安定性、取り付け方法、料金条件を確認する手順をまとめます。
+title: "キーボードの脚（角度調整）の導入前確認"
+description: "キーボードの脚で角度を変える前に、角度の段階、滑り止め、入力姿勢、安定性、取り付け方法、料金条件を確認する手順をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-536.svg
 translation_key: keyboard-feet-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E8%B6%B3&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 キーボードの角度を変えると、打ちやすさが変わることがあります。ただし角度を上げれば必ず楽になるわけではなく、手首の反りや肩の上がりにつながることもあります。買い足す前に、今のキーボードの高さと机の環境を測っておくと判断しやすくなります。キーボードの位置は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)、手首の支えは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、角度を変える台は[ノートPCライザーの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-riser-checklist/)も参考にしてください。
 

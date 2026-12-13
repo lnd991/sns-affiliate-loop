@@ -1,23 +1,12 @@
 ---
 layout: post
-title: DHCPのリース期間を変更する前の確認
-description: DHCPのリース期間が何を決める設定なのかを押さえ、短くする・長くする場合の利点と欠点、端末の入れ替わり、固定割り当てとの関係、変更後の確認と戻し方を整理します。
+title: "DHCPのリース期間を変更する前の確認"
+description: "DHCPのリース期間が何を決める設定なのかを押さえ、短くする・長くする場合の利点と欠点、端末の入れ替わり、固定割り当てとの関係、変更後の確認と戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-966.svg
 translation_key: router-dhcp-lease-time-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 DHCPのリース期間は、ルーターが端末にIPアドレスを貸し出す期限です。期限が切れるとアドレスは回収され、別の端末に割り当てられることがあります。変更前に、[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)でアドレス設計を、[DHCPの固定割り当て（予約）を設定する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)で予約との違いを、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で設定画面の場所を確認しておきます。
 

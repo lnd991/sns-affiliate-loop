@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fiの地域（リージョン）設定の前確認
-description: ルーターの地域設定が決めていること、使えるチャンネルへの影響、電波法との関係、自動設定の落とし穴、変更後の確認と戻し方をまとめます。
+title: "Wi-Fiの地域（リージョン）設定の前確認"
+description: "ルーターの地域設定が決めていること、使えるチャンネルへの影響、電波法との関係、自動設定の落とし穴、変更後の確認と戻し方をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1017.svg
 translation_key: wifi-regulatory-domain-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 ルーターの設定画面には「地域」「リージョン」「国」といった項目があります。引っ越しや買い替え、海外製・中古の機器を導入したときに目にしますが、これは表示だけの設定ではありません。電波を出す条件そのものに関わります。設定画面の場所が分からない場合は[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、6GHz帯がつながらないときは[Wi-Fi 6GHz帯がつながらないときの確認](/sns-affiliate-loop/2026/12/12/wifi-6ghz-troubleshooting-checklist/)、チャンネル幅との関係は[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)もあわせて読んでください。
 

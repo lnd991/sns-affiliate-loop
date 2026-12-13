@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 記憶術を使うフラッシュカードを作る前の確認チェックリスト
-description: 語呂合わせやイメージをカードに載せるときに、覚えやすさより先に確認したい「語呂の作り方・具体性・書く量・思い出す練習・混同・見直し」の6点を整理します。
+title: "記憶術を使うフラッシュカードを作る前の確認チェックリスト"
+description: "語呂合わせやイメージをカードに載せるときに、覚えやすさより先に確認したい「語呂の作り方・具体性・書く量・思い出す練習・混同・見直し」の6点を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1123.svg
 translation_key: learning-flashcard-mnemonic-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 用語や人名のように意味のつながりが薄い情報は、語呂合わせや情景と結びつけると覚えやすくなります。ただし、記憶術を使ったカードは、語呂が面白いほど中身が抜けやすく、作りっぱなしでは効果が出ません。まずは[記憶術を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で語呂の基本を押さえ、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)の「1枚に1問」と合わせて、カード1枚の役割を決めておきます。復習は[想起練習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)のように、答えを見る前に思い出す時間を取るのが前提です。
 

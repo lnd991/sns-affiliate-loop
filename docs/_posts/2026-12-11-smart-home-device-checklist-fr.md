@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant l'installation d'un appareil pour maison intelligente — l'intégrer à votre environnement de télétravail
+title: "Vérification avant l'installation d'un appareil pour maison intelligente — l'intégrer à votre environnement de télétravail"
 description: "Lorsque vous installez un appareil pour maison intelligente dans votre environnement de télétravail, organisez la vérification de l'usage, du mode de communication, des réglages d'automatisation et de la gestion de l'alimentation."
 category: desk
 translation_key: smart-home-device-checklist
 lang: fr
 permalink: /fr/2026/12/11/smart-home-device-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Un appareil pour maison intelligente peut être intégré à un environnement de télétravail comme moyen d'automatiser le contrôle de l'éclairage et des appareils électroménagers. Si vous décidez dès avant l'installation de l'usage prévu et de la façon de penser les réglages, vous pouvez éviter les dysfonctionnements et les difficultés d'utilisation. Pour le choix de l'éclairage, consultez aussi l'éclairage pour le télétravail ; pour l'organisation de l'alimentation, consultez aussi la gestion de l'alimentation pour le télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

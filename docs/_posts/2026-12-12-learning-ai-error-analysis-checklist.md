@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIに間違いの原因を分析させる前の確認項目
-description: AIに間違いの原因を分析してもらう前に、誤答と正答の渡し方、原因の候補出し、同じミスの分類、直す練習の依頼、自分の言葉での説明し直し、後日の見直しを順に確認する手順を整理します。
+title: "AIに間違いの原因を分析させる前の確認項目"
+description: "AIに間違いの原因を分析してもらう前に、誤答と正答の渡し方、原因の候補出し、同じミスの分類、直す練習の依頼、自分の言葉での説明し直し、後日の見直しを順に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1293.svg
 translation_key: learning-ai-error-analysis-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 AIは間違いの原因を、もっともらしく整理してくれます。ただし渡す情報が足りないと「ケアレスミス」のような当たり障りのない答えに寄りがちです。分析を頼む前に、[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)で記録の形を整え、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)の「丸投げにしない」姿勢を思い出してください。思い込みが原因のこともあるので、[フラッシュカード学習のよくある誤解を整理する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-misconception-checklist/)のように、自分の理解も疑っておきます。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Focus when working from home — creating an environment that avoids multitasking
-description: How to maintain focus when working from home by avoiding multitasking and organizing your environment and breaks between tasks.
+title: "Focus when working from home — creating an environment that avoids multitasking"
+description: "How to maintain focus when working from home by avoiding multitasking and organizing your environment and breaks between tasks."
 category: desk
 translation_key: iteration-117-home-office-focus
 lang: en
 permalink: /en/2026/12/09/iteration-117-home-office-focus/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Moving to working from home has removed the physical environmental restraints on concentration that were present in an office. Instead, controlling your own concentration has become more important. This article proposes ways to build an environment and habits that improve concentration and prevent multitasking. This English edition does not carry the Japanese edition's affiliate link.
 

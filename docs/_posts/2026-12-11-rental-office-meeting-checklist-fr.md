@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérifications avant l'utilisation d'un bureau locatif et d'une salle de réunion louée — comment choisir le lieu de réunion
+title: "Vérifications avant l'utilisation d'un bureau locatif et d'une salle de réunion louée — comment choisir le lieu de réunion"
 description: "Lorsque vous utilisez un bureau locatif ou une salle de réunion louée, organisez la procédure pour vérifier l'objectif, l'emplacement et les équipements, les heures d'utilisation, les conditions du contrat et l'usage de l'adresse."
 category: business
 translation_key: rental-office-meeting-checklist
 lang: fr
 permalink: /fr/2026/12/11/rental-office-meeting-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Vous pouvez utiliser un bureau locatif ou une salle de réunion louée comme lieu de réunion avec des clients ou de travail concentré. Si vous vérifiez l'usage prévu et les conditions d'utilisation avant de réserver, vous pouvez éviter les problèmes le jour de l'utilisation. Pour la conduite de la relation client en télétravail à domicile, consultez également « Gestion des clients en télétravail à domicile », et pour l'organisation des documents, « Comptabilisation des frais et procédures de facturation pour les indépendants ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

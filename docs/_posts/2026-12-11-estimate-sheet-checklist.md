@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 見積書の導入前確認 — 書く項目と有効期限の確認
-description: 見積書の様式を整える前に、書く項目の範囲、金額の内訳、有効期限、宛先、送付方法、料金条件を確認する手順を整理します。
+title: "見積書の導入前確認 — 書く項目と有効期限の確認"
+description: "見積書の様式を整える前に、書く項目の範囲、金額の内訳、有効期限、宛先、送付方法、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: estimate-sheet-checklist
 image: /assets/img/post-403.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 見積書は、品目ごとの内訳と金額、宛先、そして有効期限を一枚で伝える書類です。書く項目を先に決めておくと、内訳の抜けや期限の書き忘れを減らせます。有効期限は、発行日から数えた日数で書くのか、期限の日付そのもので書くのかを決めておきます。金額の表し方は[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、届いた書類の整理は[領収書ファイルの導入前確認](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)も参考にしてください。
 

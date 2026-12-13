@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ヘッドセットスタンドを下に置けるモニター台の導入前確認
-description: モニター台の下にヘッドセットスタンドを収める前に、スタンドの寸法、耐荷重、ケーブルの取り回し、放熱、台とモニターのサイズ、料金の6点を実測値と商品表示で照らし合わせる手順をまとめます。
+title: "ヘッドセットスタンドを下に置けるモニター台の導入前確認"
+description: "モニター台の下にヘッドセットスタンドを収める前に、スタンドの寸法、耐荷重、ケーブルの取り回し、放熱、台とモニターのサイズ、料金の6点を実測値と商品表示で照らし合わせる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1316.svg
 translation_key: desk-monitor-riser-headset-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニター台の下は、ヘッドセットスタンドの置き場所として便利です。ただし「入った」だけでは足りません。スタンドにはヘッドセットが載り、充電ケーブルが付き、モニターの熱が下へ逃げることもあります。買う前に、スタンドとヘッドセット、モニター、机の寸法を測り、商品表示と突き合わせておきます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ヘッドセットの選び方は[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)、天板のフックは[デスクのヘッドホンハンガーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-headphone-hanger-checklist/)も参考にしてください。
 

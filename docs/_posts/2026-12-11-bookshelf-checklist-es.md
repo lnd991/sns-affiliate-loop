@@ -6,20 +6,9 @@ category: desk
 translation_key: bookshelf-checklist
 lang: es
 permalink: /es/2026/12/11/bookshelf-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Cuando coloca libros juntos, a veces se considera la posibilidad de introducir una estantería. Antes de elegirla, es importante confirmar el alcance de los libros que se colocarán y el lugar donde se pondrá. Para el utensilio que mantiene los libros de pie, consulte también la [comprobación antes de introducir un sujetalibros](/sns-affiliate-loop/es/2026/12/11/bookend-checklist/); para guardar documentos de pie, la [comprobación antes de introducir un soporte de archivos](/sns-affiliate-loop/es/2026/12/11/file-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

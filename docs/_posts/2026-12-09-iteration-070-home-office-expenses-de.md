@@ -6,20 +6,9 @@ category: business
 translation_key: iteration-070-home-office-expenses
 lang: de
 permalink: /de/2026/12/09/iteration-070-home-office-expenses/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ob Ausgaben bei der Heimarbeit absetzbar sind, entscheidet sich daran, ob sie für den Betrieb notwendig waren. Allerdings vermischen sich bei Kosten rund um das eigene Zuhause Wohnen und Arbeit. Auf Grundlage der Informationen der Japanischen Nationalen Steuerbehörde (National Tax Agency) ordnen wir die Behandlung von PC, Schreibtisch und Kommunikationskosten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで家庭菜園の年間計画を立てるチェックリスト
-description: 家庭菜園を始めるときに、目的、場所と日当たり、育てたい作物、AIに渡してよい情報、季節のカレンダー、土と道具、病害虫、収穫と保存、記録、見直しをまとめます。
+title: "AIで家庭菜園の年間計画を立てるチェックリスト"
+description: "家庭菜園を始めるときに、目的、場所と日当たり、育てたい作物、AIに渡してよい情報、季節のカレンダー、土と道具、病害虫、収穫と保存、記録、見直しをまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50018.svg
 translation_key: ai-vegetable-garden-plan-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%259C%2592%25E8%258A%25B8%25E7%2594%25A8%25E5%2593%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 家庭菜園は、計画的に始めると失敗が減ります。AIは作物の組み合わせや作業の時期の下書きに使えますが、地域の気候や病害虫の判断は、地元の情報と農林水産省などの公式情報で確認してください。

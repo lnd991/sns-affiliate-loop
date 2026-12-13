@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニターのリフレッシュレート設定チェックリスト
-description: 60Hz・120Hz・144Hzなどの違い、ケーブルとポートの対応、解像度との両立、可変リフレッシュレート、設定後に確認する項目を整理します。
+title: "モニターのリフレッシュレート設定チェックリスト"
+description: "60Hz・120Hz・144Hzなどの違い、ケーブルとポートの対応、解像度との両立、可変リフレッシュレート、設定後に確認する項目を整理します。"
 category: device
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1213.svg
 translation_key: monitor-refresh-rate-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 リフレッシュレートは、画面が1秒間に何回書き換わるかの数値です。数値を上げても、ケーブル・ポート・解像度・設定のどれかが対応していないと反映されません。
 

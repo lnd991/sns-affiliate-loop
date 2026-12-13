@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir o organizador de cabos — confirme os cabos a fixar e o local
+title: "Antes de introduzir o organizador de cabos — confirme os cabos a fixar e o local"
 description: "Passos para confirmar o escopo dos cabos a fixar, o local de fixação, o método de instalação, a quantidade de cabos, como remover e as condições de preço antes de introduzir o organizador de cabos."
 category: desk
 translation_key: cable-holder-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/cable-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando os cabos ficam espalhados sobre a mesa, você pode considerar a introdução de um organizador de cabos. Antes de escolher, é importante confirmar o escopo dos cabos a fixar e o local. Para o posicionamento ao redor do carregamento, veja também a checklist de estação de carregamento; para a escolha de cabos, veja também a [checklist do cabo USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-cable-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

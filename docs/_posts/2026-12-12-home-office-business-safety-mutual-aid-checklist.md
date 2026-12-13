@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランス・個人事業主の経営セーフティ共済チェックリスト
-description: 取引先の倒産に備える経営セーフティ共済（中小企業倒産防止共済制度）について、掛金、借入れの上限、対象となる倒産、解約手当金、再加入の注意点、小規模企業共済との違いを整理します。
+title: "フリーランス・個人事業主の経営セーフティ共済チェックリスト"
+description: "取引先の倒産に備える経営セーフティ共済（中小企業倒産防止共済制度）について、掛金、借入れの上限、対象となる倒産、解約手当金、再加入の注意点、小規模企業共済との違いを整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-875.svg
 translation_key: home-office-business-safety-mutual-aid-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 
 取引先が突然倒産し、売掛金が回収できなくなると、フリーランスや個人事業主も連鎖的に資金繰りが苦しくなります。経営セーフティ共済（中小企業倒産防止共済制度）は、そうした事態に備えるための制度です。掛金を積み立て、いざというときに借入れができる仕組みで、掛金は事業の経費にもできます。

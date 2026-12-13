@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Faktur dan sistem invoice — daftar periksa praktik untuk pekerja lepas
+title: "Faktur dan sistem invoice — daftar periksa praktik untuk pekerja lepas"
 description: "Sistem invoice untuk pajak konsumsi mulai berlaku sejak Oktober 2023, dan menyimpan faktur menjadi syarat bila menggunakan pengurangan pajak masukan. Merangkum hal-hal yang wajib dicantumkan dalam faktur dan cara menyimpannya."
 category: business
 translation_key: iteration-071-invoice-practice
 lang: id
 permalink: /id/2026/12/09/iteration-071-invoice-practice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ketika seorang pekerja lepas mulai menerbitkan dan menerima faktur, itulah saatnya memeriksa kesiapan terhadap sistem invoice. Sistem invoice untuk pajak konsumsi mulai berlaku pada 1 Oktober 2023. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIにフラッシュカードの見直しを頼むときの確認項目
-description: AIにフラッシュカードの見直しを頼む前に、苦手カードの渡し方、理由の書かせ方、重複や曖昧な問いの直し方、答えの検証、自分の言葉への書き直し、次の復習計画の立て方、という六つの確認手順を整理します。
+title: "AIにフラッシュカードの見直しを頼むときの確認項目"
+description: "AIにフラッシュカードの見直しを頼む前に、苦手カードの渡し方、理由の書かせ方、重複や曖昧な問いの直し方、答えの検証、自分の言葉への書き直し、次の復習計画の立て方、という六つの確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1288.svg
 translation_key: learning-ai-flashcard-review-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 フラッシュカードが増えてくると、1枚ずつ読み直すより、AIに「この束を見直して」と頼んだほうが速い場面があります。ただし、出てきた修正案をそのまま反映すると、元の意図とずれた問いに変わったり、間違った答えを整った文章で残したりします。復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。新しく作る場面の手順は[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)にまとめています。
 

@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで長文資料を要約するチェックリスト
-description: AIに長い資料を要約させるときに、目的、機密情報、分割の仕方、指示、数字・日付・否定の確認、原文との照合、引用と記録を整理します。
+title: "AIで長文資料を要約するチェックリスト"
+description: "AIに長い資料を要約させるときに、目的、機密情報、分割の仕方、指示、数字・日付・否定の確認、原文との照合、引用と記録を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1331.svg
 translation_key: ai-document-summary-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 AIは、長い資料を短時間で要約できます。ただし、都合よく簡略化したり、条件や否定を落としたりすることがあります。要約を「読む前の地図」として使い、重要な部分は原文で確認してください。

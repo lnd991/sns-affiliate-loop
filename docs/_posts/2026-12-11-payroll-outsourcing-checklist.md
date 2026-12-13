@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 給与計算代行の発注手順 — 業務範囲の確認と進め方
-description: 給与計算代行を発注するときに、対象業務の範囲、情報共有の方法、料金条件、契約期間、個人情報の扱いを確認する手順を整理します。
+title: "給与計算代行の発注手順 — 業務範囲の確認と進め方"
+description: "給与計算代行を発注するときに、対象業務の範囲、情報共有の方法、料金条件、契約期間、個人情報の扱いを確認する手順を整理します。"
 category: business
 translation_key: payroll-outsourcing-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
-affiliate_advertiser: EMEAO!
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "EMEAO!"
 ---
-
 
 従業員を雇う場合、給与計算の業務量が増えることがあります。外部へ依頼する場合は、対象業務の範囲と情報共有の方法を先に確認しておくことが大切です。開業準備は[開業届の提出手順](/sns-affiliate-loop/2026/12/11/business-opening-notification-checklist/)、経費まわりの整理は[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
 

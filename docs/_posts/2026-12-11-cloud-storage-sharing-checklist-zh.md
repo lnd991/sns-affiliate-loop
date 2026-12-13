@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 远程办公中的文件共享 — 使用云存储前的确认步骤
-description: 在远程办公中使用云存储共享文件时，整理确认共享范围、权限、备份和合同结束时处理方法的步骤。
+title: "远程办公中的文件共享 — 使用云存储前的确认步骤"
+description: "在远程办公中使用云存储共享文件时，整理确认共享范围、权限、备份和合同结束时处理方法的步骤。"
 category: device
 translation_key: cloud-storage-sharing-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cloud-storage-sharing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在远程办公中共享文件时，事先确认云存储的共享范围和权限设置，可以防止不必要的共享或误公开。这里整理使用前要确认的项目和运行中的确认步骤。本中文版不包含日文版的联盟广告链接。
 

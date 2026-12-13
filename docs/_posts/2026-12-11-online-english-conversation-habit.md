@@ -1,18 +1,15 @@
 ---
 layout: post
-title: オンライン英会話を続ける工夫 — 在宅ワークの合間の学習手順
-description: 在宅ワークの合間にオンライン英会話を続けるときに、受講時間帯の決め方、音声環境の確認、予習と復習の手順を整理します。
+title: "オンライン英会話を続ける工夫 — 在宅ワークの合間の学習手順"
+description: "在宅ワークの合間にオンライン英会話を続けるときに、受講時間帯の決め方、音声環境の確認、予習と復習の手順を整理します。"
 category: learn
 translation_key: online-english-conversation-habit
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
-affiliate_advertiser: レアジョブ英会話
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "レアジョブ英会話"
 ---
-
 
 在宅ワークの合間にオンライン英会話を続けるときは、受講の時間帯と準備の手順を決めておくと、仕事の流れを崩さずに学習を続けやすくなります。ここでは、受講前・受講中・受講後に確認する項目を整理します。学習時間の組み立て方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、読書とメモの習慣は[電子書籍で学びを続ける工夫](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 智能手机支架导入前确认 — 放置方式与充电的取放
-description: 在导入智能手机支架之前，整理放置方式的种类、角度调整、充电线缆的取放、防滑和价格条款的确认步骤。
+title: "智能手机支架导入前确认 — 放置方式与充电的取放"
+description: "在导入智能手机支架之前，整理放置方式的种类、角度调整、充电线缆的取放、防滑和价格条款的确认步骤。"
 category: desk
 translation_key: smartphone-stand-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/smartphone-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在使用智能手机进行网络会议或拍摄的情况下，可能会考虑导入支架。在放置之前，请务必确认放置方式的种类和充电线缆的取放。摄像头的选择方法是“在家办公的网络摄像头”，音频的确认是“网络会议的音频检查”，也请参考这些内容。本中文版不包含日文版的联盟广告链接。
 

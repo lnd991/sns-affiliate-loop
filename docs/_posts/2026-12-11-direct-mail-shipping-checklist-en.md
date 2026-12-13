@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Direct mail shipping agency ordering steps — checking your mail pieces and how to proceed
+title: "Direct mail shipping agency ordering steps — checking your mail pieces and how to proceed"
 description: "How to check the type of mail pieces, handling of address data, shipping timing, quantity, pricing terms, and handling of personal information when ordering a direct mail shipping agency."
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: en
 permalink: /en/2026/12/11/direct-mail-shipping-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When sending invitation letters and similar items in bulk, you may outsource the shipping work. Before placing an order, it is important to decide the type of mail pieces, how address data will be handled, and the shipping timing. For invitations by email, see the checks before using mail delivery, and for storing and shipping products, see [the checks before using a logistics warehouse](/sns-affiliate-loop/en/2026/12/11/logistics-warehouse-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

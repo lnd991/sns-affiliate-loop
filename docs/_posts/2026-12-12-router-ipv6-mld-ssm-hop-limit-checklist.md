@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2のメッセージのホップリミットを確認するチェックリスト
-description: MLDv2のクエリとレポートがホップリミット1で送られる理由、Router Alertとの関係、値が違うときに起きること、キャプチャでの確認手順と設定を戻す手順をまとめます。
+title: "MLDv2のメッセージのホップリミットを確認するチェックリスト"
+description: "MLDv2のクエリとレポートがホップリミット1で送られる理由、Router Alertとの関係、値が違うときに起きること、キャプチャでの確認手順と設定を戻す手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50146-router-ipv6-mld-ssm-hop-limit-checklist.svg
 translation_key: router-ipv6-mld-ssm-hop-limit-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 マルチキャストの映像が急に止まる、ルーターの参加一覧に端末が出ない、といった症状は、MLDv2メッセージのホップリミットが1以外になっていることが原因のことがあります。MLD全体は[IPv6のMLD確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMの受信は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ルーター側の転送は[IPv6マルチキャストルーティング](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、ホップリミットの基本は[IPv6のホップリミット確認](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-limit-checklist/)で扱っています。
 

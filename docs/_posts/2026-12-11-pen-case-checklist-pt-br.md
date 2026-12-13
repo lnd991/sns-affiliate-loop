@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar um estojo de canetas — o que guardar e onde colocar
+title: "Antes de comprar um estojo de canetas — o que guardar e onde colocar"
 description: "Passos para confirmar, antes de comprar um estojo de canetas, o escopo dos materiais de escrita, o local de colocação, o tamanho, como abrir e fechar, como transportar e as condições de preço."
 category: desk
 translation_key: pen-case-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/pen-case-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao guardar materiais de escrita juntos, você pode considerar a compra de um estojo de canetas. Antes de escolher, é importante confirmar o escopo dos materiais que pretende guardar e o local de colocação. Para guardar em pé, veja também a [confirmação antes de comprar o porta-canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-holder-checklist/); para o espaço de objetos pequenos, veja também a [confirmação antes de comprar a bandeja de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

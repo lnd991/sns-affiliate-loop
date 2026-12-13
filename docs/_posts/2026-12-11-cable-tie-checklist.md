@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ケーブルタイの導入前確認 — まとめるケーブルと置き場所の確認
-description: ケーブルタイを導入する前に、まとめるケーブルの範囲、長さの選び方、置き場所、締め方、切り方、料金条件を確認する手順を整理します。
+title: "ケーブルタイの導入前確認 — まとめるケーブルと置き場所の確認"
+description: "ケーブルタイを導入する前に、まとめるケーブルの範囲、長さの選び方、置き場所、締め方、切り方、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: cable-tie-checklist
 image: /assets/img/post-315.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07RNJJMST/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 デスク裏のケーブルを束ねる場合、ケーブルタイの導入を検討することがあります。選ぶ前に、まとめるケーブルの範囲と長さの選び方を確認しておくことが大切です。ケーブルを固定する方法は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、ケーブルの収納は[ケーブルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir o aquecedor de pés — confirme o local e a fonte de energia
+title: "Antes de introduzir o aquecedor de pés — confirme o local e a fonte de energia"
 description: "Passos para confirmar local de instalação, fonte de energia, tempo de uso indicado, organização dos cabos e condições de preço antes de introduzir o aquecedor de pés."
 category: desk
 translation_key: foot-warmer-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/foot-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao trabalhar na mesa em estações frias, você pode considerar a introdução de um aquecedor de pés. Antes de escolher, é importante confirmar o local de instalação e a forma de obter energia. Para a posição dos pés, veja também o guia de apoio para os pés; para equipamentos ao redor da mesa, veja também o guia de umidificador de mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -6,20 +6,9 @@ category: device
 translation_key: sd-card-reader-checklist
 lang: es
 permalink: /es/2026/12/11/sd-card-reader-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-241.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Si quiere transferir fotos o datos de una tarjeta SD a un equipo, puede plantearse introducir un lector de tarjetas SD. Antes de elegirlo, es importante comprobar el tipo de tarjeta que se leerá y el método de conexión. Para preparar el destino de almacenamiento, consulte también [Comprobaciones antes de introducir un SSD externo](/sns-affiliate-loop/es/2026/12/11/external-ssd-checklist/); para comprobar el equipo que se conectará, consulte también [Comprobaciones antes de introducir una tablet](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2のリスナー報告をSSMで確認するチェックリスト
-description: MLDv2のListener Report（タイプ143）の構造とレコード種別の読み方、SSMでのINCLUDE/EXCLUDEの意味、複数送信元がどうまとめられるかを整理し、Wireshark・端末・ルーターでの確認手順と戻し方をまとめます。
+title: "MLDv2のリスナー報告をSSMで確認するチェックリスト"
+description: "MLDv2のListener Report（タイプ143）の構造とレコード種別の読み方、SSMでのINCLUDE/EXCLUDEの意味、複数送信元がどうまとめられるかを整理し、Wireshark・端末・ルーターでの確認手順と戻し方をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50060-router-ipv6-mld-ssm-listener-checklist.svg
 translation_key: router-ipv6-mld-ssm-listener-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 SSMの映像が再生できないとき、端末が送っているMLDv2のリスナー報告（Listener Report）の中身まで見ると原因が分かることがあります。参加は出ているのに届かないなら、レコード種別と送信元リストの読み違いが疑わしいところです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、フィルタのまとまり方は[MLDv2のフィルタモードと送信元リストの変化](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-filter-checklist/)、EXCLUDEの扱いは[EXCLUDEモードが無視される理由](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)で扱っています。
 

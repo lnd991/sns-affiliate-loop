@@ -1,18 +1,15 @@
 ---
 layout: post
-title: クラフト紙の導入前確認 — 包む物と切り方の確認
-description: クラフト紙を導入する前に、包む物の範囲、紙の厚さ、切り方、折り方、保管方法、料金条件を確認する手順を整理します。
+title: "クラフト紙の導入前確認 — 包む物と切り方の確認"
+description: "クラフト紙を導入する前に、包む物の範囲、紙の厚さ、切り方、折り方、保管方法、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
 translation_key: kraft-paper-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 贈り物や書類を包むとき、クラフト紙があると手軽に包めます。包む物の大きさと紙の厚さが合っているかを先に決めると、しわになりにくくなります。包むための封筒は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)、包んだ後の保管は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)も参考にしてください。
 

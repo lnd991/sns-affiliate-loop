@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Équilibre vie professionnelle / vie privée en télétravail — séparer le temps de travail et le temps en famille
-description: Comment créer une frontière entre travail et vie privée en télétravail et préserver le temps passé en famille.
+title: "Équilibre vie professionnelle / vie privée en télétravail — séparer le temps de travail et le temps en famille"
+description: "Comment créer une frontière entre travail et vie privée en télétravail et préserver le temps passé en famille."
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: fr
 permalink: /fr/2026/12/09/iteration-113-home-office-work-life-balance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Avec l'installation du télétravail, la frontière entre travail et vie privée a tendance à devenir floue. En plus de fixer le bureau comme lieu de travail, aménagez la façon de passer du temps en famille et d'utiliser votre temps : vous construirez ainsi un environnement qui préserve votre concentration au travail tout en gardant de bonnes relations avec votre famille. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

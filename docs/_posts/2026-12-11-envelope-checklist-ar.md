@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل استخدام الظرف — المستندات الموضوعة والحجم
-description: خطوات تأكيد نطاق المستندات الموضوعة والحجم وهامش اللصق ووجود نافذة وطريقة الكتابة وشروط التكلفة قبل استخدام الظرف.
+title: "التحقق قبل استخدام الظرف — المستندات الموضوعة والحجم"
+description: "خطوات تأكيد نطاق المستندات الموضوعة والحجم وهامش اللصق ووجود نافذة وطريقة الكتابة وشروط التكلفة قبل استخدام الظرف."
 category: business
 translation_key: envelope-checklist
 lang: ar
 permalink: /ar/2026/12/11/envelope-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند اختيار ظرف، إذا تحققت مسبقاً من أن المستندات المرسلة تدخله بشكل صحيح، لن تحتاج إلى إعادة الإدخال بعد الإغلاق. اكتب نوع المستندات وعددها المراد إدخالها، وقرر هل ستُدخل دون طي أم بطيها، ثم طابقها مع أبعاد الظرف. وللاطلاع على طريقة تجميع المستندات، راجع أيضًا [التحقق قبل استخدام الملف الشفاف](/sns-affiliate-loop/ar/2026/12/11/clear-file-checklist/)، وللاطلاع على طريقة حفظ المستندات واقفة، [التحقق قبل استخدام علبة المستندات](/sns-affiliate-loop/ar/2026/12/11/document-case-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

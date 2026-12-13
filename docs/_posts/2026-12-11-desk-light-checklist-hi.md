@@ -1,25 +1,14 @@
 ---
 layout: post
-title: डेस्क लाइट खरीदने से पहले — रोशनी का दायरा और रखने की जगह की पुष्टि
+title: "डेस्क लाइट खरीदने से पहले — रोशनी का दायरा और रखने की जगह की पुष्टि"
 description: "डेस्क लाइट खरीदने से पहले रोशनी का दायरा, रखने की जगह, डिमिंग का तरीका, रंग तापमान बदलना, बिजली कनेक्शन और मूल्य शर्तों की पुष्टि करने की प्रक्रिया।"
 category: desk
 translation_key: desk-light-checklist
 lang: hi
 permalink: /hi/2026/12/11/desk-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 डेस्क लाइट से काम करने की जगह और दस्तावेज़ों को कितना रोशन करना है, इससे रखने की जगह और चुनाव का तरीका बदलता है। सबसे पहले मेज़ पर रोशन करने का दायरा पुष्टि करें, और लाइट रखने की जगह पर पर्याप्त खाली स्थान है या नहीं देखें। एक ही डेस्क लाइटिंग में भी स्क्रीन के आसपास [मॉनिटर लाइट बार खरीदने से पहले](/sns-affiliate-loop/hi/2026/12/11/monitor-light-bar-checklist/), और हाथ के पास पढ़ने के लिए [बुक लाइट खरीदने से पहले](/sns-affiliate-loop/hi/2026/12/11/book-light-checklist/) उपयोग अलग-अलग होते हैं। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

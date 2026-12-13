@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Backup e ripristino del PC per il lavoro da casa — proteggere i dati e prepararsi agli imprevisti
+title: "Backup e ripristino del PC per il lavoro da casa — proteggere i dati e prepararsi agli imprevisti"
 description: "Organizziamo le procedure di backup e ripristino del sistema per proteggere i dati del PC usato nel lavoro da casa. Sulla base delle funzioni di backup di Microsoft e degli strumenti di ripristino, spieghiamo dalla configurazione iniziale alla gestione dei problemi."
 category: device
 translation_key: iteration-081-home-office-backup
 lang: it
 permalink: /it/2026/12/09/iteration-081-home-office-backup/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Per proteggere i dati del PC usato nel lavoro da casa, organizziamo le procedure di backup e ripristino del sistema. Windows 11 dispone di funzioni di backup utilizzabili subito con la configurazione iniziale. Qui, sulla base delle linee guida di Microsoft, organizziamo la configurazione del backup preventivo e le procedure di ripristino in caso di problemi al sistema. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

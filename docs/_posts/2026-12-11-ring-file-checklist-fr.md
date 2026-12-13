@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant achat d'un classeur à anneaux — diamètre des anneaux et perforation
+title: "Vérification avant achat d'un classeur à anneaux — diamètre des anneaux et perforation"
 description: "Avant d'adopter un classeur à anneaux : étendue des documents à classer, diamètre des anneaux, position de la perforation, rigidité de la couverture, emplacement et conditions tarifaires, à vérifier dans la notice."
 category: business
 translation_key: ring-file-checklist
 lang: fr
 permalink: /fr/2026/12/11/ring-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Si vous consultez souvent des documents en les gardant ouverts, le format relié par anneaux vous conviendra. Pour un classeur à anneaux, la facilité de feuilletage dépend de l'adéquation entre le diamètre des anneaux, la position de la perforation et vos documents. Avant de perforer, consultez aussi la vérification avant achat d'un fichier de documents, et pour la méthode de classement, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

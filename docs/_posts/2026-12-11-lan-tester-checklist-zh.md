@@ -1,25 +1,14 @@
 ---
 layout: post
-title: LAN测试仪引入前确认 — 确认要检查的线缆与连接方法
-description: 在引入LAN测试仪之前，整理确认要检查的线缆范围、连接方法、放置位置、电池处理、保管方法和收费条件的步骤。
+title: "LAN测试仪引入前确认 — 确认要检查的线缆与连接方法"
+description: "在引入LAN测试仪之前，整理确认要检查的线缆范围、连接方法、放置位置、电池处理、保管方法和收费条件的步骤。"
 category: network
 translation_key: lan-tester-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/lan-tester-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在检查LAN线缆是否连通时，可以考虑引入LAN测试仪。选购之前，确认要检查的线缆范围和连接方法很重要。线缆的准备请参考LAN线缆引入前确认，连接周边的整理也请参考交换机引入前确认。本中文版不包含日文版的联盟广告链接。
 

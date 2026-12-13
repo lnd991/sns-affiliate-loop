@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習テーマのブレインストーミングを始める前の確認
-description: 学びたいことを広げるだけで終わらせず、問いの立て方、分類、絞り込み、調べる順番、記録までを先に決めておくための確認手順を整理します。
+title: "学習テーマのブレインストーミングを始める前の確認"
+description: "学びたいことを広げるだけで終わらせず、問いの立て方、分類、絞り込み、調べる順番、記録までを先に決めておくための確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1010.svg
 translation_key: learning-brainstorming-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 「何を学ぶか」を決めるとき、思いついたテーマをそのまま並べるだけでは、どれから手を付けるか決められません。ブレインストーミングは候補を広げる作業ですが、広げたあとに問いを整え、分類し、絞り込み、調べる順番を決めるところまでを一度に設計しておくと、あとで迷いにくくなります。頭の中を書き出す方法は[ブレインダンプ学習を始める前の確認](/sns-affiliate-loop/2026/12/12/learning-brain-dump-checklist/)、出した候補を関係で整理する方法は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、学びたいことを問いの形にする方法は[自分で問題を作る学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-question-generation-checklist/)も参考にしてください。
 

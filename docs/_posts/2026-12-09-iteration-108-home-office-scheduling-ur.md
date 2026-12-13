@@ -1,25 +1,14 @@
 ---
 layout: post
-title: گھر سے کام میں وقت کا انتظام — دن کی ترتیب اور توجہ کو یقینی بنانا
-description: گھر سے کام میں وقت کے وقفے بنانے کے لیے ترجیحات کا تعین، دن کا معمول، اور توجہ میں خلل ڈالنے والے عوامل کم کرنے کے طریقے ترتیب دیے گئے ہیں۔
+title: "گھر سے کام میں وقت کا انتظام — دن کی ترتیب اور توجہ کو یقینی بنانا"
+description: "گھر سے کام میں وقت کے وقفے بنانے کے لیے ترجیحات کا تعین، دن کا معمول، اور توجہ میں خلل ڈالنے والے عوامل کم کرنے کے طریقے ترتیب دیے گئے ہیں۔"
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: ur
 permalink: /ur/2026/12/09/iteration-108-home-office-scheduling/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 گھر سے کام میں سفر یا چھٹی کے وقت کا وقفہ نہ ہونے کی وجہ سے وقت کا استعمال آپ پر منحصر ہوتا ہے۔ شیڈول بہت زیادہ بھر دینے سے بھی، یا کچھ طے نہ کرنے سے بھی، توجہ برقرار نہیں رہتی۔ یہاں دن کی ترتیب اور توجہ میں خلل ڈالنے والے عوامل کم کرنے کے طریقے ترتیب دیے گئے ہیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

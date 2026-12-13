@@ -1,18 +1,15 @@
 ---
 layout: post
-title: プロジェクトファイルの導入前確認 — 分ける案件と持ち歩き方の確認
-description: プロジェクトファイルを導入する前に、分ける案件の範囲、仕切りの数、表紙の素材、持ち歩き方、取り出し方、料金条件を確認する手順を整理します。
+title: "プロジェクトファイルの導入前確認 — 分ける案件と持ち歩き方の確認"
+description: "プロジェクトファイルを導入する前に、分ける案件の範囲、仕切りの数、表紙の素材、持ち歩き方、取り出し方、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-346.svg
 translation_key: project-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DK1JH7NL/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 案件ごとに書類が増えると、どこに何があるか分からなくなりがちです。プロジェクトファイルは、仕切りの数と持ち歩き方が合っているかで整理しやすさが決まります。書類をまとめて運ぶ方法は[ケースファイルの導入前確認](/sns-affiliate-loop/2026/12/11/case-file-checklist/)、分けて保管する方法は[クリアブックの導入前確認](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)も参考にしてください。
 

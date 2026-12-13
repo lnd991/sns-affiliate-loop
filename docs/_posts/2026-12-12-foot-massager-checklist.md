@@ -1,18 +1,15 @@
 ---
 layout: post
-title: フットマッサージャーの導入前確認
-description: デスクでフットマッサージャーを使う前に、置き場所、電源、動作音、使用時間、足元の安全、料金条件を確認する手順を整理します
+title: "フットマッサージャーの導入前確認"
+description: "デスクでフットマッサージャーを使う前に、置き場所、電源、動作音、使用時間、足元の安全、料金条件を確認する手順を整理します"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-493.svg
 translation_key: foot-massager-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%259E%25E3%2583%2583%25E3%2582%25B5%25E3%2583%25BC%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 デスクワークの合間に、足元をほぐすリラクゼーションとしてフットマッサージャーを使いたくなることがあります。ただしデスクの下は狭く、コンセントの位置や椅子の動き、動作音といった制約があります。買う前・使い始める前に、自分の作業環境で無理なく置けるかを確認しておくと、後からの困りごとを減らせます。足元の環境を整えるなら、[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)や[足温器の導入前確認](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)も参考にしてください。
 

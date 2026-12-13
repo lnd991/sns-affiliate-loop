@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir o projetor — confirme o local de instalação e o método de conexão
+title: "Antes de introduzir o projetor — confirme o local de instalação e o método de conexão"
 description: "Organizamos o procedimento para confirmar, antes de introduzir um projetor, o local de instalação, os equipamentos a conectar, o método de conexão, o tamanho da tela, a forma de obter energia e as condições de preço."
 category: device
 translation_key: projector-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/projector-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao considerar a introdução de um projetor, é importante confirmar o local de instalação e o método de conexão antes de escolher. Para os preparativos em torno da tela, consulte também a confirmação antes de introduzir o monitor móvel; para os preparativos de conexão, consulte também a confirmação antes de introduzir o cabo HDMI. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

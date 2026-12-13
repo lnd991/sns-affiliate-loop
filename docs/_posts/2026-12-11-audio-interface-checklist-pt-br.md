@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Interface de áudio antes da compra — confira as entradas e o local de instalação
+title: "Interface de áudio antes da compra — confira as entradas e o local de instalação"
 description: "Confirme aparelhos a conectar, entradas e saídas, instalação, alimentação e preço antes de comprar uma interface de áudio."
 category: device
 translation_key: audio-interface-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/audio-interface-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Antes de comprar uma interface de áudio, primeiro anote o que será conectado. Partindo da ideia de que microfone e instrumentos vão às entradas, e caixas de som e fones de ouvido às saídas, confirmar se a quantidade e o formato dos conectores são suficientes facilita a escolha. Para o básico sobre entrada, veja também a [verificação antes da compra do microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para verificar perto dos ouvidos, a verificação antes da compra do fone de ouvido. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

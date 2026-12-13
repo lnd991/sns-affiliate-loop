@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال الماسح الضوئي — تأكيد طريقة التوصيل ومكان الوضع
+title: "التحقق قبل إدخال الماسح الضوئي — تأكيد طريقة التوصيل ومكان الوضع"
 description: "نرتّب خطوات التحقق قبل إدخال الماسح الضوئي: طريقة التوصيل، ومكان الوضع، وطريقة توفير الطاقة، وحجم المستندات المراد قراءتها، وترتيب الكابل، وشروط الأسعار."
 category: device
 translation_key: scanner-checklist
 lang: ar
 permalink: /ar/2026/12/11/scanner-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند التعامل مع المستندات كبيانات رقمية، قد يُنظر في إدخال ماسح ضوئي. ومن المهم قبل الاختيار التحقق من طريقة التوصيل ومكان الوضع. بخصوص تخزين البيانات المتعامل بها، راجع النسخ الاحتياطي والاستعادة للكمبيوتر؛ وبخصوص الأجهزة المتعلقة بالتوصيل، راجع أيضًا [التحقق قبل إدخال موزّع USB-C](/sns-affiliate-loop/ar/2026/12/11/usb-c-hub-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

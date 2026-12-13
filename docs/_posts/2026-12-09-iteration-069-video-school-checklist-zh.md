@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用
-description: 报名视频剪辑培训前，确认法律要求的标示、退货与解约条件、教材与支持的范围、额外费用以及实绩标示的看法。
+title: "报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用"
+description: "报名视频剪辑培训前，确认法律要求的标示、退货与解约条件、教材与支持的范围、额外费用以及实绩标示的看法。"
 category: learn
 translation_key: iteration-069-video-school-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-069-video-school-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 学习视频剪辑的方法有自学、书籍、在线课程、培训学校等多种。课程在报名后的解约或退款方面容易引发纠纷，因此在点击报名按钮之前，先确定要确认的项目。本中文版不包含日文版的联盟广告链接。
 

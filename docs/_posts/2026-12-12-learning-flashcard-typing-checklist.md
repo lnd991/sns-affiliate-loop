@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 入力式フラッシュカードの導入前確認
-description: 入力式フラッシュカードを作る前に、正解として受け付ける入力、表記ゆれ、ヒントの順番、間違えたときの処理、タイピングの負担、見直しの方法を決めておくためのチェックリストです。
+title: "入力式フラッシュカードの導入前確認"
+description: "入力式フラッシュカードを作る前に、正解として受け付ける入力、表記ゆれ、ヒントの順番、間違えたときの処理、タイピングの負担、見直しの方法を決めておくためのチェックリストです。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1107.svg
 translation_key: learning-flashcard-typing-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 入力式フラッシュカードは、答えを自分で打ち込むぶん、覚えていないのか打ち間違えたのかが分かりにくくなります。作る前に、何を正解とみなすかを決めておくと、学習の記録がぶれません。カードの基本の作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、スペルを問う形は[スペルを覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-spelling-checklist/)、入力の速さと正確さは[タッチタイピング練習の導入前確認](/sns-affiliate-loop/2026/12/12/typing-practice-checklist/)も参考にしてください。
 

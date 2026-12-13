@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの情報管理と知識管理 — 調べたことを資産にする
-description: 副業で扱う情報と知識を、後から使える形で残すための整理方法をまとめます。記録を検索しやすくする分類の考え方を紹介します。
+title: "在宅ワークの情報管理と知識管理 — 調べたことを資産にする"
+description: "副業で扱う情報と知識を、後から使える形で残すための整理方法をまとめます。記録を検索しやすくする分類の考え方を紹介します。"
 category: learn
 translation_key: iteration-121-home-office-knowledge
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: CJ School
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "CJ School"
 ---
-
 
 在宅ワーク・副業で扱う情報や知識は、時間とともに蓄積される重要な資産となります。体系的な情報管理と知識管理により、学習・業務・創造性を高める環境を構築します。
 

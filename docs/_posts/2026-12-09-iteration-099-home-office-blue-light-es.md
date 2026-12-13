@@ -1,25 +1,14 @@
 ---
 layout: post
 title: "Cansancio visual en el teletrabajo: filtros para luz azul y cómo mirar la pantalla"
-description: Cómo elegir unas gafas con filtro para luz azul y hábitos para descansar la vista cuando se mira la pantalla durante mucho tiempo en el teletrabajo.
+description: "Cómo elegir unas gafas con filtro para luz azul y hábitos para descansar la vista cuando se mira la pantalla durante mucho tiempo en el teletrabajo."
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: es
 permalink: /es/2026/12/09/iteration-099-home-office-blue-light/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 En el teletrabajo, el tiempo mirando la pantalla se prolonga y es más fácil sentir cansancio y sequedad en los ojos. Las gafas con filtro para luz azul son una opción, pero la distancia a la pantalla y la forma de hacer descansos pueden tener una influencia mayor. Aquí organizamos métodos que se pueden mantener sin forzarse. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのデバイス選定と手入れ — 長く使うための考え方
-description: 在宅ワークの機器を長く使うための、選定時の確認点と日常の手入れを整理します。定期確認の項目を一定にする方法を紹介します。
+title: "在宅ワークのデバイス選定と手入れ — 長く使うための考え方"
+description: "在宅ワークの機器を長く使うための、選定時の確認点と日常の手入れを整理します。定期確認の項目を一定にする方法を紹介します。"
 category: device
 translation_key: iteration-138-home-office-device-maintenance
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-138.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: PC WRAP
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "PC WRAP"
 ---
-
 
 在宅ワーク・副業における在宅作業では、PC・周辺機器などのデバイスが作業の基盤となります。デバイス選定とメンテナンスの考え方を提案し、長く使える道具環境を構築します。
 

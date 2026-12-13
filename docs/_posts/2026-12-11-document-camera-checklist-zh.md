@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买文档摄像机前确认 — 放置位置与连接方式
-description: 在购买文档摄像机之前，请确认放置位置、要连接的设备、连接方式、使用方法、线缆布线和价格条款。
+title: "购买文档摄像机前确认 — 放置位置与连接方式"
+description: "在购买文档摄像机之前，请确认放置位置、要连接的设备、连接方式、使用方法、线缆布线和价格条款。"
 category: device
 translation_key: document-camera-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/document-camera-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在需要将文件或物品拍摄到画面中时，有时会考虑购买文档摄像机。在选择之前，确认放置位置和连接方式很重要。连接设备的选择方法，请参考居家办公的网络摄像头；读取文件的准备，请参考[扫描仪的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/scanner-checklist/)。本中文版不包含日文版的联盟广告链接。
 

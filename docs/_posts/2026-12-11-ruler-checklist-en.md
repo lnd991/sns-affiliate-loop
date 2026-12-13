@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Ruler before you buy — checking what you'll measure and where to keep it
+title: "Ruler before you buy — checking what you'll measure and where to keep it"
 description: "A step-by-step guide to checking, from the product information, the range of what you'll measure, placement, how to use it, size, storage, and pricing terms before getting a ruler."
 category: desk
 translation_key: ruler-checklist
 lang: en
 permalink: /en/2026/12/11/ruler-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When you measure things, you may consider getting a ruler. Before choosing one, it helps to check the range of what you'll measure and where you'll keep it. For related checks, see [Paper cutter before you buy](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/) and [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

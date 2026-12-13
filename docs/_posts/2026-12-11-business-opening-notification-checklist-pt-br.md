@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimento para apresentar a notificação de abertura de negócio — preparação para iniciar atividade como empresário individual
+title: "Procedimento para apresentar a notificação de abertura de negócio — preparação para iniciar atividade como empresário individual"
 description: "Passos para confirmar conteúdo do negócio, data de abertura, local de tributação, destino de apresentação e guarda do comprovante antes de apresentar a notificação de abertura de negócio."
 category: business
 translation_key: business-opening-notification-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/business-opening-notification-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao começar a trabalhar como empresário individual, é necessário preparar as notificações relacionadas à abertura do negócio. Se, antes de apresentar, você confirmar os itens a preencher, o destino de apresentação e a forma de guardar o comprovante, o procedimento tende a correr melhor. Para saber como começar um trabalho paralelo em casa, consulte também como começar um trabalho paralelo em home office; para organizar a parte de cobranças, consulte também lançamento de despesas e procedimentos de cobrança para freelancers. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

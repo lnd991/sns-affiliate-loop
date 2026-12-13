@@ -6,20 +6,9 @@ category: device
 translation_key: iteration-088-home-office-input-devices
 lang: es
 permalink: /es/2026/12/09/iteration-088-home-office-input-devices/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Usar el ratón y el teclado durante mucho tiempo en el teletrabajo puede cargar la curvatura de las muñecas y la tensión de los hombros. Es importante ajustar no solo la forma de los dispositivos, sino también la altura del escritorio y la forma de colocarlos. Aquí se resumen los puntos a comprobar al elegirlos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

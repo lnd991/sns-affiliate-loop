@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Correcteur liquide avant l'achat — vérifiez l'application et le séchage
+title: "Correcteur liquide avant l'achat — vérifiez l'application et le séchage"
 description: "Avant d'acheter du correcteur liquide, passez en revue la zone à corriger, l'application, le séchage, l'entretien du pinceau, le rangement et les conditions de prix."
 category: learn
 translation_key: correction-fluid-checklist
 lang: fr
 permalink: /fr/2026/12/11/correction-fluid-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Lorsque vous recouvrez une lettre mal écrite pour l'effacer, le correcteur liquide convient aussi aux zones fines. Si vous décidez à l'avance de la façon d'appliquer et de laisser sécher, il est moins probable que l'encre bave lorsque vous réécrivez par-dessus. Pour corriger avec une bande, consultez aussi [Ruban correcteur avant l'achat](/sns-affiliate-loop/fr/2026/12/11/correction-tape-checklist/) ; pour l'outil d'écriture, [Stylo à bille avant l'achat](/sns-affiliate-loop/fr/2026/12/11/ballpoint-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

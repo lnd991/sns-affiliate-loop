@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画のBGM選びの導入前確認チェックリスト
-description: 動画にBGMを付ける前に、用途、雰囲気、テンポ、著作権とライセンス、音量バランス、クレジットの6項目を確認する手順をまとめます。
+title: "動画のBGM選びの導入前確認チェックリスト"
+description: "動画にBGMを付ける前に、用途、雰囲気、テンポ、著作権とライセンス、音量バランス、クレジットの6項目を確認する手順をまとめます。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-648.svg
 translation_key: video-editing-music-selection-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 動画のBGMは、作品の雰囲気を決めるだけでなく、場面の切り替わりや内容の理解を助ける役割も持ちます。一方で、好きな曲をそのまま使うと、公開後に著作権の指摘を受けることがあります。BGMを選ぶ前に「何に使うか」「どんな印象にしたいか」「使ってよい音源か」を書き出しておくと、選曲も確認も迷いません。音声の整え方は[動画編集の音声調整の確認](/sns-affiliate-loop/2026/12/12/video-editing-audio-mixing-checklist/)、映像の素材の扱いは[Bロールの確認](/sns-affiliate-loop/2026/12/12/video-editing-broll-checklist/)、学びの順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)も参考にしてください。
 

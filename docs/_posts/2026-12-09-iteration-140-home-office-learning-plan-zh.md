@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的学习计划 — 如何组织持续提升技能
-description: 利用居家办公和副业的间隙提升技能时，如何制定和复盘学习计划，本文做整理。
+title: "居家办公的学习计划 — 如何组织持续提升技能"
+description: "利用居家办公和副业的间隙提升技能时，如何制定和复盘学习计划，本文做整理。"
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-140-home-office-learning-plan/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 一边持续居家办公或从事副业，一边学习新技能，既要确保时间，也要讲究持续的方法。即使制定了学习目标，也常有人因忙碌而计划落空。这里整理不勉强也能持续的学习计划制定方法，以及记录和复盘的方法。本中文版不包含日文版的联盟广告链接。
 

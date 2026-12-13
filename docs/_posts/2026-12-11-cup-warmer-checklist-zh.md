@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 暖杯器导入前确认 — 放置位置与电源的确认
-description: 在导入暖杯器之前，请确认放置位置、电源的接取方式、适用的容器、线缆的走线方式和收费条件。
+title: "暖杯器导入前确认 — 放置位置与电源的确认"
+description: "在导入暖杯器之前，请确认放置位置、电源的接取方式、适用的容器、线缆的走线方式和收费条件。"
 category: desk
 translation_key: cup-warmer-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cup-warmer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 如果您要在桌面上放着饮料，可能会考虑导入暖杯器。在选择之前，请确认放置位置和电源的接取方式。关于桌面周边的设备，请参考[桌面加湿器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)，关于桌面上的摆放，请参考居家办公的桌面整理。本中文版不包含日文版的联盟广告链接。
 

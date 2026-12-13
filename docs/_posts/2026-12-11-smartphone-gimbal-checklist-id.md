@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memperkenalkan gimbal ponsel — memeriksa ponsel yang dipasang dan cara menghubungkannya
+title: "Pemeriksaan sebelum memperkenalkan gimbal ponsel — memeriksa ponsel yang dipasang dan cara menghubungkannya"
 description: "Langkah memeriksa ukuran ponsel yang akan dipasang, cara menghubungkan, cara penggunaan, penanganan baterai, cara penyimpanan, dan ketentuan harga sebelum memperkenalkan gimbal ponsel."
 category: device
 translation_key: smartphone-gimbal-checklist
 lang: id
 permalink: /id/2026/12/11/smartphone-gimbal-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat menggunakan ponsel untuk merekam atau menyiarkan, Anda mungkin mempertimbangkan gimbal ponsel. Sebelum memilih, penting untuk memeriksa ukuran ponsel yang akan dipasang dan cara menghubungkannya. Untuk cara merekam dengan posisi tetap, lihat [pemeriksaan sebelum memperkenalkan tripod ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-tripod-checklist/); untuk lingkungan perekaman dengan komputer, lihat juga webcam untuk bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

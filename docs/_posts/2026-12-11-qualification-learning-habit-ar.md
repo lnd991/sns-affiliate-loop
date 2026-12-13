@@ -1,25 +1,14 @@
 ---
 layout: post
-title: طريقة المضي في دراسة التأهيل — اختيار موضوع الدراسة وعناصر التحقق
+title: "طريقة المضي في دراسة التأهيل — اختيار موضوع الدراسة وعناصر التحقق"
 description: "عناصر التحقق عند بدء دراسة التأهيل: اختيار موضوع الدراسة، وساعات الدراسة الأسبوعية، والتحقق من المواد، وشروط الأسعار، وإجراءات الإلغاء."
 category: learn
 translation_key: qualification-learning-habit
 lang: ar
 permalink: /ar/2026/12/11/qualification-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 عند السعي للحصول على مؤهل، من المهم أولًا تحديد المؤهل المستهدف وكيفية تخصيص وقت للدراسة المستمرة. وقبل التقديم، تحقق من موضوع الدراسة وشروط الأسعار وإجراءات الإلغاء. راجع أيضًا دراسة الدورات التقنية من المنزل للدورات التقنية، وبناء خطة الدراسة للعمل من المنزل لخطة الدراسة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

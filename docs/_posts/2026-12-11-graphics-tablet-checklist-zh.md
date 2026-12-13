@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入图形平板前的确认 — 确认兼容设备与连接方式
-description: 在引入图形平板之前，请确认兼容设备、连接方式、摆放位置、笔的取放方式、理线方法和价格条款。
+title: "引入图形平板前的确认 — 确认兼容设备与连接方式"
+description: "在引入图形平板之前，请确认兼容设备、连接方式、摆放位置、笔的取放方式、理线方法和价格条款。"
 category: device
 translation_key: graphics-tablet-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/graphics-tablet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在进行绘画作业或文字输入作业时使用平板，首先确认兼容设备和连接方式很重要。在根据要使用的设备进行选择之前，请同时确认[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)和[手写笔引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/stylus-pen-checklist/)。本中文版不包含日文版的联盟广告链接。
 

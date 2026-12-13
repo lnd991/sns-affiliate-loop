@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 在线印刷的下单步骤 — 原稿数据的准备与确认事项
-description: 整理在线印刷下单时的原稿数据准备、成品尺寸、份数与交期、收费条件和校样确认步骤。
+title: "在线印刷的下单步骤 — 原稿数据的准备与确认事项"
+description: "整理在线印刷下单时的原稿数据准备、成品尺寸、份数与交期、收费条件和校样确认步骤。"
 category: business
 translation_key: online-printing-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/online-printing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 下单印刷传单等印刷品时，可能会使用在线印刷。下单之前，确定原稿数据的准备方式和成品确认方法很重要。新年贺卡的印刷，可参考工作用新年贺卡印刷的确认步骤，名片的下单可参考工作用名片的下单步骤。本中文版不包含日文版的联盟广告链接。
 

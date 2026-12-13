@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 副业的收支管理与资金计划 — 从数字看事业的基础
-description: 整理把握副业收入与支出、制定资金计划时的记录项目和思路。介绍每月回顾收支的步骤。
+title: "副业的收支管理与资金计划 — 从数字看事业的基础"
+description: "整理把握副业收入与支出、制定资金计划时的记录项目和思路。介绍每月回顾收支的步骤。"
 category: business
 translation_key: iteration-120-home-office-finance
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-120-home-office-finance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在居家办公、从事副业获得收入的情况下，收支管理和资金计划对于守护事业十分重要。这里提出建立副业经济基础、实现可持续经营的方法。本中文版不包含日文版的联盟广告链接。
 

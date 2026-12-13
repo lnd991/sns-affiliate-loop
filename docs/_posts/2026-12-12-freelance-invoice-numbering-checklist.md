@@ -1,18 +1,15 @@
 ---
 layout: post
-title: フリーランスの請求書番号の管理 導入前チェックリスト
-description: 請求書番号を付け始める前に、番号の付け方、連番の記録、再発行の扱い、ファイル名との対応、保存先、費用の6点を決めておくための確認項目を整理します。
+title: "フリーランスの請求書番号の管理 導入前チェックリスト"
+description: "請求書番号を付け始める前に、番号の付け方、連番の記録、再発行の扱い、ファイル名との対応、保存先、費用の6点を決めておくための確認項目を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-619.svg
 translation_key: freelance-invoice-numbering-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 請求書は一度発行すると、あとから番号を付け直すのが難しい書類です。発行してから「番号が重複していた」「再発行分の扱いを決めていなかった」と気づくと、入金の照合や確定申告の準備で余計な手間がかかります。発行前の確認は[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、受け取る書類の整理は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、番号管理の基本は[請求書番号の管理の導入前確認](/sns-affiliate-loop/2026/12/12/invoice-number-management-checklist/)も参考にしてください。
 

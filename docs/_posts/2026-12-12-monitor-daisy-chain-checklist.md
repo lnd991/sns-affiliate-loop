@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニターのデイジーチェーン接続の導入前確認
-description: モニターを数珠つなぎにする前に、入力・出力端子とMST対応、解像度とリフレッシュレートの上限、ケーブル、電源、総額を確認する手順を整理します。
+title: "モニターのデイジーチェーン接続の導入前確認"
+description: "モニターを数珠つなぎにする前に、入力・出力端子とMST対応、解像度とリフレッシュレートの上限、ケーブル、電源、総額を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-828.svg
 translation_key: monitor-daisy-chain-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%83%87%E3%82%A4%E3%82%B8%E3%83%BC%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 デイジーチェーン接続（数珠つなぎ）は、パソコンから1本のケーブルを1台目のモニターに差し、その出力端子から2台目、3台目へと順につなぐ方法です。ケーブルを減らせる反面、端子や機種の対応が揃わないと、途中の画面が映りません。端子の基本は[モニターの端子の選び方](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブルは[DisplayPortケーブルの選び方](/sns-affiliate-loop/2026/12/12/displayport-cable-selection-checklist/)、モニター全体は[外部モニターの選び方](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/)も参考にしてください。
 

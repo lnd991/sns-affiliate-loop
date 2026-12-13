@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フラッシュカードを作り始める前の確認項目
-description: フラッシュカードを作る前に、1枚に1問の原則、答えの絞り方、表裏の書き方、タグでの分類、作りすぎない枚数、見直しの手順を確認するチェックリストです。
+title: "フラッシュカードを作り始める前の確認項目"
+description: "フラッシュカードを作る前に、1枚に1問の原則、答えの絞り方、表裏の書き方、タグでの分類、作りすぎない枚数、見直しの手順を確認するチェックリストです。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-791.svg
 translation_key: learning-flashcard-creation-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 覚えたい内容をカードに分けておくと、すきま時間に見返せます。ただし、1枚に複数の問いを詰めたり、答えを長く書きすぎたりすると、思い出す練習にならず、ただ読み返すだけのカードになります。作り始める前に、[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)で紙のカードに何を書くかを整理し、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で保存先を決めておくと、後から作り直す手間が減ります。復習の間隔は[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)を参考に、作る枚数とあわせて考えておきます。
 

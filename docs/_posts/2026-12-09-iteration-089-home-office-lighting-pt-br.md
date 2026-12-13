@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Iluminação da mesa no home office — brilho e posição que poupam os olhos
+title: "Iluminação da mesa no home office — brilho e posição que poupam os olhos"
 description: "Sobre a iluminação da mesa no home office, organizamos brilho, temperatura de cor e como evitar o ofuscamento. Apresentamos como pensar separadamente no brilho da tela e da área de trabalho."
 category: device
 translation_key: iteration-089-home-office-lighting
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-089-home-office-lighting/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao passar muito tempo diante do monitor no home office, o cansaço dos olhos varia conforme o brilho e a direção da iluminação. Tanto o excesso quanto a falta de luz sobrecarregam os olhos, por isso ajuste conforme a tarefa e o horário. Aqui organizamos as ideias básicas sobre a iluminação da mesa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

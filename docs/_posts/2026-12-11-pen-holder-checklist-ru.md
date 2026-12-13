@@ -6,20 +6,9 @@ category: desk
 translation_key: pen-holder-checklist
 lang: ru
 permalink: /ru/2026/12/11/pen-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-226.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Когда нужно собрать письменные принадлежности на столе, иногда возникает мысль о подставке для ручек. Перед выбором важно проверить, что вы собираетесь в неё ставить и где она будет стоять. Об организации рабочего стола см. также руководство по организации рабочего стола для работы из дома, о хранении документов — руководство по подставке для файлов. В этой русской версии нет партнёрской ссылки из японской версии.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 持ち運べるモニター台の導入前確認
-description: 折りたたみ式のモニター台を買う前に、台の重さ、折りたたみ方、耐荷重、広げたときのサイズ、滑り止め、料金の6項目を、画面と机の実測値に照らして確認する手順を整理します。
+title: "持ち運べるモニター台の導入前確認"
+description: "折りたたみ式のモニター台を買う前に、台の重さ、折りたたみ方、耐荷重、広げたときのサイズ、滑り止め、料金の6項目を、画面と机の実測値に照らして確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1086.svg
 translation_key: desk-monitor-riser-portable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 持ち運べるモニター台は、使わないときに折りたたんで収納でき、別の部屋や外出先でも画面を上げられる道具です。ただし、軽さを優先すると耐荷重に余裕がなかったり、折りたたみの機構が緩かったりします。買う前に、画面の重さと台の耐荷重、広げたときの寸法を突き合わせておくと、届いてから置けないという行き違いを減らせます。据え置きの台は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、スタンド型は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、持ち運ぶ画面の選び方は[ポータブルモニターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/portable-monitor-selection-checklist/)も参考にしてください。
 

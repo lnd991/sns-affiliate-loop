@@ -1,18 +1,15 @@
 ---
 layout: post
-title: フラットファイルの導入前確認 — 綴じる書類ととじ具の確認
-description: フラットファイルを導入する前に、綴じる書類の範囲、とじ具、表紙の硬さ、背の幅、置き場所、料金条件を確認する手順を整理します。
+title: "フラットファイルの導入前確認 — 綴じる書類ととじ具の確認"
+description: "フラットファイルを導入する前に、綴じる書類の範囲、とじ具、表紙の硬さ、背の幅、置き場所、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: flat-file-checklist
 image: /assets/img/post-334.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類を厚みのある束のまま保管するなら、フラットファイルのとじ具と表紙の硬さを先に見ておくと選びやすくなります。平らなとじ具は書類を重ねたまま挟む形なので、綴じる書類の厚みと範囲を決めてから合うものを探します。関連する確認は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)と[クリアブックの導入前確認](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)にもまとめています。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestão do horário de trabalho e prevenção de jornadas excessivas no teletrabalho
+title: "Gestão do horário de trabalho e prevenção de jornadas excessivas no teletrabalho"
 description: "No teletrabalho é difícil verificar presencialmente, por isso é necessário registrar e gerenciar o horário de trabalho. Com base nas diretrizes de teletrabalho do Ministério da Saúde, Trabalho e Bem-Estar do Japão, organizamos os itens a confirmar para evitar jornadas excessivas."
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-072-telework-work-hours/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao introduzir o teletrabalho, surge o desafio de como gerenciar o horário de trabalho entre o escritório e a casa. O Ministério da Saúde, Trabalho e Bem-Estar do Japão publicou diretrizes para a promoção da introdução e da execução adequadas do teletrabalho.
 

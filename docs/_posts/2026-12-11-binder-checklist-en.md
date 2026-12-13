@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Binder before you buy — checking what documents it will hold and its size
+title: "Binder before you buy — checking what documents it will hold and its size"
 description: "How to check what documents a binder will hold, its size, binding method, storage place, removal method, and pricing terms before buying."
 category: business
 translation_key: binder-checklist
 lang: en
 permalink: /en/2026/12/11/binder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 If you want to bind documents together for storage, you may consider a binder. Before choosing one, check what documents it will hold and its size. For document storage, see the document case check before buying, and for upright document storage, see the file stand check before buying. This English edition does not carry the Japanese edition's affiliate link.
 

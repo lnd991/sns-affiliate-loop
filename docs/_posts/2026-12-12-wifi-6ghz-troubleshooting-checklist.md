@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fi 6GHz帯がつながらないときの確認チェックリスト
-description: 6GHz帯につながらないときに、端末とルーターの対応、6GHzの有効化、チャンネル幅、距離と障害物、接続制限の設定の順に確認し、原因を絞り込む手順をまとめます。
+title: "Wi-Fi 6GHz帯がつながらないときの確認チェックリスト"
+description: "6GHz帯につながらないときに、端末とルーターの対応、6GHzの有効化、チャンネル幅、距離と障害物、接続制限の設定の順に確認し、原因を絞り込む手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-881.svg
 translation_key: wifi-6ghz-troubleshooting-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 6GHz帯は、近隣のWi-Fiや家電の電波が少なく、広いチャンネル幅を使いやすい帯域です。一方で、ルーターと端末の両方が対応していることが前提で、壁や距離にも弱いため、ルーターだけを新しくした、隣の部屋ではつながらない、という形でつまずきがちです。買い替え前の確認は[Wi-Fi 6E/7への買い替え前確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-6e-compatibility-checklist/)、帯域ごとの設定は[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)、複数のアクセスポイントを使うときは[Wi-Fiローミングの設定前確認](/sns-affiliate-loop/2026/12/12/wifi-roaming-checklist/)も参考にしてください。
 

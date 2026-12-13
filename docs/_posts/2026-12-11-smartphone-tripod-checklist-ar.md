@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل إدخال حامل ثلاثي القوائم للهاتف الذكي — تأكيد طريقة الوضع والارتفاع
-description: خطوات تأكيد مكان الوضع، وضبط الارتفاع والزاوية، والثبات، وترتيب كابل الشحن، وشروط الأسعار قبل إدخال حامل ثلاثي القوائم للهاتف الذكي.
+title: "قبل إدخال حامل ثلاثي القوائم للهاتف الذكي — تأكيد طريقة الوضع والارتفاع"
+description: "خطوات تأكيد مكان الوضع، وضبط الارتفاع والزاوية، والثبات، وترتيب كابل الشحن، وشروط الأسعار قبل إدخال حامل ثلاثي القوائم للهاتف الذكي."
 category: device
 translation_key: smartphone-tripod-checklist
 lang: ar
 permalink: /ar/2026/12/11/smartphone-tripod-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 عند التصوير أو التسجيل، قد تفكر في إدخال حامل ثلاثي القوائم للهاتف الذكي. ومن المهم قبل الاختيار تأكيد طريقة الوضع وضبط الارتفاع. وبشأن طريقة الوضع على المكتب، راجع [التأكيد قبل إدخال حامل الهاتف الذكي](/sns-affiliate-loop/ar/2026/12/11/smartphone-stand-checklist/)، وبشأن بيئة التصوير، راجع أيضًا «كاميرا الويب للعمل من المنزل». لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

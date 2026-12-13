@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの領収書管理の導入前確認
-description: 領収書をため込む前に、受け取る枚数、保存方法、電子化、経費との紐付け、保管期間、費用の6点を決めておく手順を整理します。
+title: "フリーランスの領収書管理の導入前確認"
+description: "領収書をため込む前に、受け取る枚数、保存方法、電子化、経費との紐付け、保管期間、費用の6点を決めておく手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-601.svg
 translation_key: receipt-management-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 フリーランスになりたての頃は、領収書をひとつの箱に入れたままにし、確定申告の直前にまとめて見返すことになりがちです。枚数が増えるほど、どの領収書が何の経費の根拠なのかを思い出す手間も膨らみます。管理を始める前に、1か月で何枚くらい受け取るのかを見積もり、保存と記録の流れを決めておくと、あとが格段に楽になります。経費のまとめ方は[経費精算書の導入前確認](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)、申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、売上の書類は[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
 

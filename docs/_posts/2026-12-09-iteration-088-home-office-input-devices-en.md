@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Mouse and keyboard for working from home — choosing to reduce strain on your wrists and shoulders
+title: "Mouse and keyboard for working from home — choosing to reduce strain on your wrists and shoulders"
 description: "Key points for choosing a mouse and keyboard for long hours of work at home, taking wrist angle and shoulder strain into account."
 category: device
 translation_key: iteration-088-home-office-input-devices
 lang: en
 permalink: /en/2026/12/09/iteration-088-home-office-input-devices/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Using a mouse and keyboard for long hours when working from home can strain your wrists if they bend and your shoulders if they hunch. It is important to adjust not only the shape of the tools but also the desk height and placement. Here are the points to check when choosing. This English edition does not carry the Japanese edition's affiliate link.
 

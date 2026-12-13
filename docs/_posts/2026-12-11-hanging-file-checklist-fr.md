@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Chemise suspendue avant l'achat — position des onglets et compatibilité avec le tiroir
+title: "Chemise suspendue avant l'achat — position des onglets et compatibilité avec le tiroir"
 description: "Avant d'adopter une chemise suspendue, cette procédure récapitule les points à vérifier : l'étendue des documents à ranger, la position des onglets, les dimensions intérieures du tiroir, la présence de rails, la façon de sortir les documents et les conditions tarifaires."
 category: business
 translation_key: hanging-file-checklist
 lang: fr
 permalink: /fr/2026/12/11/hanging-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-343.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 La chemise suspendue est un rangement qui sépare les documents par onglets et les suspend dans un tiroir. Avant d'acheter, vérifiez où se fixent les onglets et si les rails correspondent à votre tiroir actuel : vous éviterez ainsi de tout remplacer plus tard. Pour poser les documents debout, consultez aussi [Boîte de rangement pour documents avant l'achat](/sns-affiliate-loop/fr/2026/12/11/file-box-checklist/), et pour séparer l'intérieur du tiroir, [Rangement de tiroir avant l'achat](/sns-affiliate-loop/fr/2026/12/11/drawer-organizer-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

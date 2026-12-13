@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 电子备忘板导入前确认 — 书写位置与擦除方式的确认
-description: 在导入电子备忘板之前，请确认书写位置、擦除方式、放置位置、尺寸、电池处理方法和价格条款。
+title: "电子备忘板导入前确认 — 书写位置与擦除方式的确认"
+description: "在导入电子备忘板之前，请确认书写位置、擦除方式、放置位置、尺寸、电池处理方法和价格条款。"
 category: desk
 translation_key: electronic-memo-pad-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/electronic-memo-pad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 如果您考虑导入电子备忘板，在选择之前，请确认书写位置和擦除方式。在桌面上书写的方法，请参考桌面白板导入前确认；大画面作业方面，请参考[平板电脑导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)。同时确认放置位置和尺寸，会更容易选择。本中文版不包含日文版的联盟广告链接。
 

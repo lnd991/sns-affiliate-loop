@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ゲル素材のリストパッドの導入前確認
-description: ゲル素材のリストパッドを買う前に、高さ、硬さ、サイズ、滑り止め、手入れ、料金の6項目を自分の机と手で確かめる手順を整理します。
+title: "ゲル素材のリストパッドの導入前確認"
+description: "ゲル素材のリストパッドを買う前に、高さ、硬さ、サイズ、滑り止め、手入れ、料金の6項目を自分の机と手で確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1012.svg
 translation_key: desk-wrist-pad-gel-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 キーボードやマウスを使う時間が長くなると、手首を机の上に浮かせたまま操作しがちです。ゲル素材のリストパッドは、手首を柔らかく支える小さなクッションですが、高さや硬さが合わないと手首が反ったり、逆に腕が持ち上がったりします。購入前に、キーボード側の支えは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、マウス側は[マウス用リストレストの導入前確認](/sns-affiliate-loop/2026/12/12/wrist-rest-mouse-checklist/)、机まわりの下地は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)もあわせて読むと、自分の作業環境に必要なものが整理しやすくなります。
 

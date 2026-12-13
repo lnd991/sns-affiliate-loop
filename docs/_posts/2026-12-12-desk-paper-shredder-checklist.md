@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク用シュレッダーの導入前確認 — 裁断方式・連続使用時間・投入幅・安全機能・ゴミの処理・料金
-description: デスク用シュレッダーを買う前に、裁断方式、連続使用時間、投入幅、安全機能、ゴミの処理、料金の6項目を確認する手順をまとめました。
+title: "デスク用シュレッダーの導入前確認 — 裁断方式・連続使用時間・投入幅・安全機能・ゴミの処理・料金"
+description: "デスク用シュレッダーを買う前に、裁断方式、連続使用時間、投入幅、安全機能、ゴミの処理、料金の6項目を確認する手順をまとめました。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-711.svg
 translation_key: desk-paper-shredder-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 領収書、送り状、請求書の控えなど、個人情報や取引の中身が載った紙をそのままゴミに出すのは避けたいところです。シュレッダーがあれば、机のそばで細断してから捨てられます。ただし、裁断方式や投入幅が合わないと、途中で止まったり、入れたい紙が入らなかったりします。ため込んだ領収書の整理は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、細断くずの捨て先は[デスク用ゴミ箱の導入前確認](/sns-affiliate-loop/2026/12/12/desk-waste-bin-checklist/)、書類の置き場所は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
 

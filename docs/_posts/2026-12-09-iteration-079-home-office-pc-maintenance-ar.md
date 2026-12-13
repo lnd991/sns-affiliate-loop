@@ -1,25 +1,14 @@
 ---
 layout: post
-title: تحديث وصيانة الكمبيوتر في العمل عن بُعد — التحديث الدوري لنظام التشغيل والبرمجيات
-description: عند استخدام كمبيوتر للعمل من المنزل، يلزم التحقق الدوري من تحديثات نظام التشغيل والبرمجيات. ننظّم خطوات التحديث بناءً على حالة دعم Microsoft وسياسة التحديث.
+title: "تحديث وصيانة الكمبيوتر في العمل عن بُعد — التحديث الدوري لنظام التشغيل والبرمجيات"
+description: "عند استخدام كمبيوتر للعمل من المنزل، يلزم التحقق الدوري من تحديثات نظام التشغيل والبرمجيات. ننظّم خطوات التحديث بناءً على حالة دعم Microsoft وسياسة التحديث."
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 lang: ar
 permalink: /ar/2026/12/09/iteration-079-home-office-pc-maintenance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند استخدام كمبيوتر للعمل من المنزل، تُعدّ تحديثات نظام التشغيل والبرمجيات مهمة كإجراء أمني. وبعد انتهاء دعم Windows 10 على وجه الخصوص، يصبح الانتقال إلى Windows 11 والتحقق من التحديثات أمرًا ضروريًا. فيما يلي تنظيم لخطوات تحديث الكمبيوتر في العمل عن بُعد بناءً على حالة دعم Microsoft وسياسة التحديث. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

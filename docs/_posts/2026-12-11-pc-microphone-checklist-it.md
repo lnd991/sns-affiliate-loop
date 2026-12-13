@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Verifiche prima di introdurre un microfono per PC — controllare la posizione e il metodo di connessione
+title: "Verifiche prima di introdurre un microfono per PC — controllare la posizione e il metodo di connessione"
 description: "Riassumiamo i passi per verificare posizione, dispositivi da collegare, metodo di connessione, gestione del cavo, conservazione e condizioni di prezzo prima di introdurre un microfono per PC."
 category: device
 translation_key: pc-microphone-checklist
 lang: it
 permalink: /it/2026/12/11/pc-microphone-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Se lo usi per riunioni web o chiamate, può capitare di valutare l'introduzione di un microfono per PC. Prima della scelta è importante verificare la posizione e il metodo di connessione. Per provare l'audio consulta anche il controllo audio per riunioni web, e per i dispositivi da abbinare le [verifiche prima di introdurre le cuffie](/sns-affiliate-loop/it/2026/12/11/headphone-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

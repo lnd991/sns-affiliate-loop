@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Configurar a segurança do Wi-Fi de casa — 5 pontos de medida
+title: "Configurar a segurança do Wi-Fi de casa — 5 pontos de medida"
 description: "Mesmo o Wi-Fi de casa pode ter o conteúdo da comunicação interceptado, por isso é preciso confirmar as medidas de criptografia e gestão. Organizamos as medidas das diretrizes do Ministério de Assuntos Internos e Comunicações do Japão para usuários do Wi-Fi doméstico."
 category: network
 translation_key: iteration-073-home-wifi-security
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-073-home-wifi-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando se trabalha por Wi-Fi em casa, é necessário confirmar a gestão dos dispositivos conectados e as configurações de criptografia. Como a LAN sem fio é usada no lugar do cabo, há o risco de o conteúdo da comunicação ser interceptado. Diferente de um escritório corporativo, não há um responsável pela gestão dos equipamentos fazendo inspeções, então a verificação das configurações fica a cargo do próprio usuário.
 

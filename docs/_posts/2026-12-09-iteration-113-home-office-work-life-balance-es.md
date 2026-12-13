@@ -1,25 +1,14 @@
 ---
 layout: post
 title: "Equilibrio entre trabajo y vida personal en el teletrabajo: separar el trabajo del tiempo en familia"
-description: Cómo crear límites entre el trabajo y la vida privada en el teletrabajo y asegurar el tiempo para pasar con la familia.
+description: "Cómo crear límites entre el trabajo y la vida privada en el teletrabajo y asegurar el tiempo para pasar con la familia."
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: es
 permalink: /es/2026/12/09/iteration-113-home-office-work-life-balance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Con la consolidación del teletrabajo, los límites entre el trabajo y la vida privada tienden a volverse difusos. Además de fijar el escritorio como lugar de trabajo, al ordenar cómo pasar el tiempo con la familia y cómo usar el tiempo, se construye un entorno que mantiene la concentración en el trabajo y, al mismo tiempo, unas buenas relaciones con la familia. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

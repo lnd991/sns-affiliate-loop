@@ -1,25 +1,14 @@
 ---
 layout: post
-title: পেন কেস ব্যবহারের আগে যাচাই — রাখার লেখনসামগ্রী ও রাখার জায়গার যাচাই
+title: "পেন কেস ব্যবহারের আগে যাচাই — রাখার লেখনসামগ্রী ও রাখার জায়গার যাচাই"
 description: "পেন কেস ব্যবহার শুরুর আগে রাখার লেখনসামগ্রীর পরিধি, রাখার জায়গা, আকার, খোলা-বন্ধ করার পদ্ধতি, বহনের উপায় ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: desk
 translation_key: pen-case-checklist
 lang: bn
 permalink: /bn/2026/12/11/pen-case-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 লেখনসামগ্রী একসঙ্গে রাখলে পেন কেস ব্যবহারের কথা ভাবা হতে পারে। বাছাই করার আগে রাখার লেখনসামগ্রীর পরিধি ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। খাড়া করে সংরক্ষণের উপায়ের জন্য [পেন হোল্ডার ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pen-holder-checklist/), আর ছোট জিনিস রাখার জায়গার জন্য [ডেস্ক ট্রে ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-tray-checklist/) দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

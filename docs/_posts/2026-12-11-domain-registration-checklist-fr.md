@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Enregistrement d'un domaine pour un site d'activité secondaire — vérification de l'enregistrement et du renouvellement
+title: "Enregistrement d'un domaine pour un site d'activité secondaire — vérification de l'enregistrement et du renouvellement"
 description: "Procédure de vérification de l'obtention d'un domaine, des informations d'enregistrement et de la gestion du renouvellement, nécessaires pour disposer d'un site dans le cadre d'une activité secondaire ou d'une entreprise individuelle."
 category: business
 translation_key: domain-registration-checklist
 lang: fr
 permalink: /fr/2026/12/11/domain-registration-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Lorsqu'on dispose d'une page d'accueil dans le cadre d'une activité secondaire ou d'une entreprise individuelle, le choix du domaine doit être décidé dès le début. L'obtention elle-même est simple, mais si l'étendue de publication des informations du titulaire ou la gestion de la date limite de renouvellement sont mal gérées, les démarches ultérieures deviennent compliquées. Voici les procédures à vérifier lors de l'enregistrement et dans la gestion qui suit. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

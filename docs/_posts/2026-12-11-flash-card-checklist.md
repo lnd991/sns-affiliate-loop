@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 暗記カードの導入前確認 — 覚える範囲と保管方法の確認
-description: 暗記カードを導入する前に、覚える範囲、大きさ、使い方、保管方法、持ち運び方、料金条件を確認する手順を整理します。
+title: "暗記カードの導入前確認 — 覚える範囲と保管方法の確認"
+description: "暗記カードを導入する前に、覚える範囲、大きさ、使い方、保管方法、持ち運び方、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: flash-card-checklist
 image: /assets/img/post-274.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 学習に暗記カードの導入を検討する場合、選ぶ前に覚える範囲と保管方法を確認しておくことが大切です。覚える範囲に合わせて、大きさや持ち運び方もあわせて確認してください。調べ方としては[電子辞書の導入前確認](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)や[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
 

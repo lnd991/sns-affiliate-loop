@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Learning habits for remote work and side work — how to make time to keep learning
-description: How to make time for learning and keep it going as a habit while continuing remote work and a side job.
+title: "Learning habits for remote work and side work — how to make time to keep learning"
+description: "How to make time for learning and keep it going as a habit while continuing remote work and a side job."
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: en
 permalink: /en/2026/12/09/iteration-114-home-office-learning/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Continuing to learn new skills in remote work and side work is a source of growth. However, without a habit of continuing to learn, learning often ends as a short-term effort. This article proposes how to design a continuing learning habit and pursue self-development effectively. This English edition does not carry the Japanese edition's affiliate link.
 

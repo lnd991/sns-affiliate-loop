@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIでフラッシュカードを作り直すときの確認チェックリスト
-description: AIにカードを直させる前に、作り直す基準、元のカードの残し方、変更内容の指定、学習履歴への影響、古いカードの扱い、見直しの手順を整理します。
+title: "AIでフラッシュカードを作り直すときの確認チェックリスト"
+description: "AIにカードを直させる前に、作り直す基準、元のカードの残し方、変更内容の指定、学習履歴への影響、古いカードの扱い、見直しの手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50091-learning-ai-flashcard-rebuild-checklist.svg
 translation_key: learning-ai-flashcard-rebuild-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 AIにフラッシュカードの整理を頼むと、問いと答えを短時間で書き直せます。ただし、作り直しは「新しいカードを増やす」作業でもあります。元のカードを消してしまうと、積み上げた復習の記録まで一緒に失われかねません。作るときの基本は[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、何度も落とすカードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)も参考にしてください。
 

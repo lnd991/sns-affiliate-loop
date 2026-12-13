@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで下請けの支払い条件を確認するチェックリスト
-description: 発注者から仕事を受けるときに、下請け取引の条件、AIに渡してよい情報、発注書と契約、支払い日、手形や相殺、支払い遅延、値下げの協議、記録、相談先、請求書を整理します。
+title: "AIで下請けの支払い条件を確認するチェックリスト"
+description: "発注者から仕事を受けるときに、下請け取引の条件、AIに渡してよい情報、発注書と契約、支払い日、手形や相殺、支払い遅延、値下げの協議、記録、相談先、請求書を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9084.svg
 translation_key: ai-subcontract-payment-terms-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 フリーランスや小さな会社が大きな発注者と取引するとき、支払いの条件は生活と資金繰りに直結します。契約の内容はAIに整理させられますが、法的な判断は公式情報や専門家に確認してください。

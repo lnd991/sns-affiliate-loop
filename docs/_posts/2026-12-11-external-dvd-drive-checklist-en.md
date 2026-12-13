@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Checking an external DVD drive before you buy — the discs you read and how you connect it
+title: "Checking an external DVD drive before you buy — the discs you read and how you connect it"
 description: "Steps to check the types of discs you will read, the device you connect to, the connection method, placement, cable routing, and pricing terms before you introduce an external DVD drive."
 category: device
 translation_key: external-dvd-drive-checklist
 lang: en
 permalink: /en/2026/12/11/external-dvd-drive-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-280.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 If you are considering an external DVD drive, it is important to check in advance the types of discs you will read and how you will connect it. For preparing the connection, see also [USB flash drive before you buy](/sns-affiliate-loop/en/2026/12/11/usb-memory-checklist/); for organizing what you read, see [SD card reader before you buy](/sns-affiliate-loop/en/2026/12/11/sd-card-reader-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

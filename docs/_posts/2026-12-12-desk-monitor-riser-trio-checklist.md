@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 3台モニター用の台の導入前確認
-description: 3台のモニターを1台の台に載せる前に、合計の耐荷重、必要な幅、中央のたわみ、画面の高さ、滑り止め、総額の料金を実測値で確かめる手順を整理します。
+title: "3台モニター用の台の導入前確認"
+description: "3台のモニターを1台の台に載せる前に、合計の耐荷重、必要な幅、中央のたわみ、画面の高さ、滑り止め、総額の料金を実測値で確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1122.svg
 translation_key: desk-monitor-riser-trio-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F3%25E5%258F%25B0%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 3台のモニターを1台の台にまとめると、画面の下端をそろえやすく、机の上も広く使えます。ただし1台や2台分の感覚で選ぶと、合計の重さで天板が沈む、3台の幅が天板からはみ出す、中央の画面だけ高さが合わないといったことが起きます。まずは自分のモニター3台の重さと脚の寸法を量り、製品の表示と突き合わせるのが基本です。台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、幅の広い台の考え方は[ワイドモニター用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wide-checklist/)、アームで並べる場合は[モニターアーム2台運用の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-double-checklist/)も参考にしてください。
 

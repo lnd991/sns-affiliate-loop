@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Massicot avant l'installation — vérifiez les feuilles à couper et l'emplacement
+title: "Massicot avant l'installation — vérifiez les feuilles à couper et l'emplacement"
 description: "Avant d'installer un massicot, vérifiez l'étendue des feuilles à couper, l'emplacement, la méthode de coupe, la taille, le maniement de la lame de rechange et les conditions de prix."
 category: business
 translation_key: paper-cutter-checklist
 lang: fr
 permalink: /fr/2026/12/11/paper-cutter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si vous souhaitez couper des feuilles alignées uniformément, vous pouvez envisager d'installer un massicot. Avant de choisir, il est important de vérifier l'étendue des feuilles à couper et l'emplacement. Consultez également la vérification avant installation d'un destructeur de documents pour le traitement des documents inutiles, et la vérification avant installation d'une boîte de rangement pour documents pour la conservation des documents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

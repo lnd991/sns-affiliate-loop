@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: hi
 permalink: /hi/2026/12/09/iteration-067-home-desk-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 कंपनी के कार्यालय के विपरीत, घर के डेस्क पर्यावरण को स्वयं तय किया जा सकता है। दूसरी ओर, कोई जाँच करने वाला नहीं होता। जापान स्वास्थ्य, श्रम और कल्याण मंत्रालय के “सूचना उपकरण कार्य में श्रम स्वच्छता के लिए दिशानिर्देश” PC कार्य के पर्यावरण और कार्य विधि को व्यवस्थित करने का विचार प्रस्तुत करते हैं। कुर्सी या डेस्क बदलने से पहले, वर्तमान पर्यावरण की 6 विषयों से पुष्टि करें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

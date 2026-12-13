@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Disque dur externe avant l'installation — vérifiez les données à conserver et le mode de connexion
+title: "Disque dur externe avant l'installation — vérifiez les données à conserver et le mode de connexion"
 description: "Avant d'installer un disque dur externe, vérifiez l'étendue des données à conserver, le mode de connexion, l'emplacement, le passage des câbles, le rangement et les conditions de prix."
 category: device
 translation_key: external-hdd-checklist
 lang: fr
 permalink: /fr/2026/12/11/external-hdd-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Lorsque vous souhaitez conserver des données telles que des photos ou des documents, vous pouvez envisager l'installation d'un disque dur externe. Avant de choisir, il est important de vérifier l'étendue des données à conserver et le mode de connexion. Pour comparer les stockages externes, reportez-vous également à la vérification avant l'installation d'un SSD externe, et pour le traitement des données sur l'ordinateur, à la sauvegarde du PC en télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 使用英语会话应用进行口语练习 — 坚持练习的确认步骤
-description: 使用英语会话应用进行口语练习并坚持下去时，需要确认练习时间的安排、复习方法、收费条件和取消手续等项目，现对这些确认事项进行整理。
+title: "使用英语会话应用进行口语练习 — 坚持练习的确认步骤"
+description: "使用英语会话应用进行口语练习并坚持下去时，需要确认练习时间的安排、复习方法、收费条件和取消手续等项目，现对这些确认事项进行整理。"
 category: learn
 translation_key: english-app-practice-habit
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/english-app-practice-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 英语会话应用可以在工作间隙用短时间进行口语练习。为了坚持下去，预先确定练习时间段和复习方法非常重要。关于授课型学习，请参考在线英语会话的持续方法，关于听力学习，请参考[通过有声书学习的方法](/sns-affiliate-loop/zh-cn/2026/12/11/audiobook-learning-habit/)。本中文版不包含日文版的联盟广告链接。
 

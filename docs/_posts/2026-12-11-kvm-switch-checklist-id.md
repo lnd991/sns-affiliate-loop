@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memasang sakelar KVM — periksa perangkat yang dihubungkan dan cara beralih
+title: "Pemeriksaan sebelum memasang sakelar KVM — periksa perangkat yang dihubungkan dan cara beralih"
 description: "Langkah memeriksa perangkat yang dihubungkan, cara menghubungkan, cara beralih, penataan kabel, tempat meletakkan, dan ketentuan harga sebelum memasang sakelar KVM."
 category: device
 translation_key: kvm-switch-checklist
 lang: id
 permalink: /id/2026/12/11/kvm-switch-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Saat mempertimbangkan pemasangan sakelar KVM, penting untuk memeriksa perangkat yang akan dihubungkan dan cara beralih sebelum memilih. Untuk cara menghubungkan periferal, lihat juga panduan USB-C hub; untuk cara menghubungkan ke layar, lihat juga panduan kabel HDMI. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

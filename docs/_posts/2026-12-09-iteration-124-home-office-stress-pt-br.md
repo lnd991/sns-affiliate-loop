@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestão do estresse no trabalho em casa — como manter a saúde física e mental
+title: "Gestão do estresse no trabalho em casa — como manter a saúde física e mental"
 description: "Organizamos formas de descanso, exercício e convivência com outras pessoas para não acumular estresse no trabalho em casa."
 category: desk
 translation_key: iteration-124-home-office-stress
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-124-home-office-stress/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 No trabalho em casa, seja no home office ou no trabalho remoto de um segundo emprego, os fatores de estresse podem ser diferentes dos de um escritório. O trabalho prolongado diante da tela, a solidão, o excesso de senso de responsabilidade e fatores ambientais tornam necessários a gestão e o aumento do bem-estar para prevenir estresse e problemas físicos e mentais. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

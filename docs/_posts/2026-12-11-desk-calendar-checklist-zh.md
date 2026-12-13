@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 桌面日历导入前确认 — 放置位置与显示确认
-description: 在导入桌面日历之前，整理放置位置、显示的可见性、翻页方式、尺寸、是否可书写，以及费用条件等确认步骤。
+title: "桌面日历导入前确认 — 放置位置与显示确认"
+description: "在导入桌面日历之前，整理放置位置、显示的可见性、翻页方式、尺寸、是否可书写，以及费用条件等确认步骤。"
 category: desk
 translation_key: desk-calendar-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-calendar-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在桌面确认日期时，可能会考虑导入桌面日历。在选择之前，确认放置位置和显示尺寸很重要。确认时间的设备可参考[桌面时钟导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/)，桌面周边的整理可参考居家办公的办公桌整理。本中文版不包含日文版的联盟广告链接。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: クランプ式デスクライトの導入前確認
-description: クランプ式デスクライトを買う前に、天板の厚み、挟む位置、光の届く範囲、関節の可動域、安定性、料金を実物と表示で確かめる手順をまとめます。
+title: "クランプ式デスクライトの導入前確認"
+description: "クランプ式デスクライトを買う前に、天板の厚み、挟む位置、光の届く範囲、関節の可動域、安定性、料金を実物と表示で確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-669.svg
 translation_key: desk-lamp-clamp-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 クランプ式のデスクライトは、台座を置くタイプと違って机の上の面積を取らない代わりに、天板の端を挟んで固定します。そのため、買う前の確認は「光が明るいか」よりも「自分の机に取り付けられるか」から始めたほうが失敗が少なくなります。デスクライト全体の選び方は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、電球の交換は[デスクライトの電球選び](/sns-affiliate-loop/2026/12/12/desk-lamp-bulb-checklist/)、画面まわりの明かりは[モニターライトバーの設置前確認](/sns-affiliate-loop/2026/12/12/monitor-light-bar-placement-checklist/)も参考にしてください。
 

@@ -6,20 +6,9 @@ category: device
 translation_key: microphone-arm-checklist
 lang: es
 permalink: /es/2026/12/11/microphone-arm-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Si coloca el micrófono sobre el escritorio, puede plantearse instalar un brazo para micrófono. Antes de elegirlo, es importante comprobar el lugar de montaje y el micrófono compatible. Para comprobar el micrófono en sí, consulte también [Comprobaciones antes de instalar un micrófono para PC](/sns-affiliate-loop/es/2026/12/11/pc-microphone-checklist/); y para comprobar el audio en general, consulte también «Comprobación del audio en reuniones web». Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 卓上加湿器の導入前確認 — デスク周りの置き場所と手入れ
-description: 卓上加湿器を導入する前に、置き場所、給水方法、手入れの頻度、運転音の確認、料金条件など、デスク周りの確認項目を整理します。
+title: "卓上加湿器の導入前確認 — デスク周りの置き場所と手入れ"
+description: "卓上加湿器を導入する前に、置き場所、給水方法、手入れの頻度、運転音の確認、料金条件など、デスク周りの確認項目を整理します。"
 category: desk
 translation_key: desk-humidifier-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 在宅ワークのデスク周りでは、卓上加湿器の導入を検討する場合があります。置く前に、置き場所と給水方法、手入れの頻度を確認しておくことが大切です。照明の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、作業環境全体の組み立ては[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 

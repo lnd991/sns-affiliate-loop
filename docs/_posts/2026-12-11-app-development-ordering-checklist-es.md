@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimiento para encargar el desarrollo de una aplicación — organización de las funciones necesarias y puntos de comprobación
+title: "Procedimiento para encargar el desarrollo de una aplicación — organización de las funciones necesarias y puntos de comprobación"
 description: "Cómo organizar el procedimiento para comprobar, al encargar el desarrollo de una aplicación, las funciones necesarias, el entorno de uso, el tratamiento de los datos, el alcance del mantenimiento y las condiciones de precio."
 category: business
 translation_key: app-development-ordering-checklist
 lang: es
 permalink: /es/2026/12/11/app-development-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Como medio para dar a conocer una actividad secundaria o un negocio, en ocasiones se encarga el desarrollo de una aplicación a un tercero. Antes de encargarlo, es importante organizar las funciones necesarias, el entorno de uso y el alcance del mantenimiento. Consulte también el procedimiento de comprobación al externalizar un trabajo y el [procedimiento de comprobación antes de contratar un servidor de alquiler para un sitio web de un trabajo secundario](/sns-affiliate-loop/es/2026/12/11/rental-server-contract-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

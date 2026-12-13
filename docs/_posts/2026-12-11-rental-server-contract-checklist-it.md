@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Server in affitto per il sito web del lavoro secondario — procedura da verificare prima del contratto
+title: "Server in affitto per il sito web del lavoro secondario — procedura da verificare prima del contratto"
 description: "Riassumiamo la procedura per verificare uso, durata del contratto, condizioni di rinnovo, collegamento del dominio e ambito di assistenza quando si stipula un contratto per un server in affitto destinato al sito web del lavoro secondario."
 category: business
 translation_key: rental-server-contract-checklist
 lang: it
 permalink: /it/2026/12/11/rental-server-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Quando si apre un sito web per il lavoro secondario, insieme all'acquisizione del dominio conviene verificare le condizioni contrattuali del server in affitto su cui installarlo. Per i punti da verificare sul sito web stesso vedi i controlli prima di aprire un sito web per il lavoro secondario, mentre la procedura per acquisire un dominio è riassunta in acquisizione del dominio per il sito web del lavoro secondario. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

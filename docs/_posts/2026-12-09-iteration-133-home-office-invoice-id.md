@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sistem invoice dan biaya untuk pekerjaan sampingan — hal pajak yang perlu diperiksa
-description: Merangkum poin-poin praktis yang perlu diperiksa terkait sistem invoice dan perlakuan biaya untuk pekerjaan sampingan.
+title: "Sistem invoice dan biaya untuk pekerjaan sampingan — hal pajak yang perlu diperiksa"
+description: "Merangkum poin-poin praktis yang perlu diperiksa terkait sistem invoice dan perlakuan biaya untuk pekerjaan sampingan."
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: id
 permalink: /id/2026/12/09/iteration-133-home-office-invoice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Saat mengerjakan pekerjaan sampingan dari rumah, sistem invoice dan perlakuan biaya menjadi hal yang penting. Artikel ini menyusun hal-hal pajak yang perlu diperiksa. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

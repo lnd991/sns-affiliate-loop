@@ -6,20 +6,9 @@ category: desk
 translation_key: monitor-riser-checklist
 lang: es
 permalink: /es/2026/12/11/monitor-riser-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si quiere ajustar la altura a la que se coloca el monitor, puede plantearse instalar un soporte para monitor. Antes de elegirlo, es importante comprobar la altura y la ubicación. Para la disposición alrededor de la pantalla, consulte Brazo para monitor para el teletrabajo y ergonomía alrededor del escritorio; para la forma de colocar un ordenador portátil, consulte también Comprobaciones antes de comprar un soporte para ordenador portátil. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

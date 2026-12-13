@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Setting up home Wi-Fi security — 5 measures to take
+title: "Setting up home Wi-Fi security — 5 measures to take"
 description: "Home Wi-Fi communications can be intercepted, so check encryption and management measures. This article summarizes the measures in the guidelines for home Wi-Fi users published by the Ministry of Internal Affairs and Communications."
 category: network
 translation_key: iteration-073-home-wifi-security
 lang: en
 permalink: /en/2026/12/09/iteration-073-home-wifi-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When doing work over Wi-Fi at home, check connected-device management and encryption settings. Wireless LAN, being used in place of cables, carries a risk that communications content will be intercepted. Unlike a company office, there is no facility manager to inspect it for you, so in practice you check the settings yourself.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Troca de fibra óptica no home office e trâmites administrativos — checklist para mudança de operadora
+title: "Troca de fibra óptica no home office e trâmites administrativos — checklist para mudança de operadora"
 description: "Para manter e melhorar a qualidade da comunicação no home office, organizamos os trâmites administrativos e os pontos a confirmar na troca de fibra óptica. Com base em informações do Ministério dos Assuntos Internos e Comunicações do Japão e dos sites oficiais das operadoras, resumimos o procedimento e os cuidados."
 category: network
 translation_key: iteration-082-home-office-line-switch
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-082-home-office-line-switch/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Organizamos os trâmites administrativos e os pontos a confirmar ao trocar de fibra óptica para manter e melhorar a qualidade da comunicação no home office. A troca do provedor atual para um novo provedor exige preparação prévia, pois um erro no procedimento pode deixar a linha temporariamente sem uso. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestion de la qualité en télétravail — critères et vérifications pour protéger les livrables
+title: "Gestion de la qualité en télétravail — critères et vérifications pour protéger les livrables"
 description: "Pour protéger les livrables en télétravail, organisez la définition des critères de qualité et la procédure de vérification. Présentation d'une méthode pour uniformiser les points à vérifier avant la livraison."
 category: desk
 translation_key: iteration-125-home-office-quality
 lang: fr
 permalink: /fr/2026/12/09/iteration-125-home-office-quality/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Pour le travail à domicile et les activités annexes effectués depuis le domicile, la gestion de la qualité est importante. Voici une proposition de méthode de gestion de la qualité pour protéger les résultats du travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

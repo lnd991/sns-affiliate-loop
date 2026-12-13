@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 画面との距離・高さ・角度を自宅デスクで調整するチェックリスト
-description: モニターまでの距離を腕の長さから測り、画面上端の高さと傾きを合わせ、椅子・机・照明の映り込みまで順に確認する手順です。出典ごとに数値の幅があるため目安として使い、痛みやかすみが続くときの相談先も整理します。
+title: "画面との距離・高さ・角度を自宅デスクで調整するチェックリスト"
+description: "モニターまでの距離を腕の長さから測り、画面上端の高さと傾きを合わせ、椅子・机・照明の映り込みまで順に確認する手順です。出典ごとに数値の幅があるため目安として使い、痛みやかすみが続くときの相談先も整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-868.svg
 translation_key: screen-distance-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 自宅のデスクは、オフィスのように誰かが配置を点検してくれません。画面が近すぎたり高すぎたりしても気づきにくく、首肩のこりや目の疲れとして後から出てきます。ここでは距離・高さ・角度の順に、測って直す手順をまとめます。これは一般的な作業環境の情報で、診断や治療の代わりにはなりません。
 

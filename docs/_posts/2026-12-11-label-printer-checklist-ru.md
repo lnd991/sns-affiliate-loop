@@ -6,20 +6,9 @@ category: desk
 translation_key: label-printer-checklist
 lang: ru
 permalink: /ru/2026/12/11/label-printer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Если вы делаете этикетки, чтобы навести порядок, может возникнуть мысль о принтере этикеток. Перед выбором важно проверить, на чём печатать и какой тип ленты нужен. Об организации рабочего стола см. также материал об организации рабочего места при удалённой работе; о порядке с бумагами — [руководство по шредеру](/sns-affiliate-loop/ru/2026/12/11/shredder-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
 

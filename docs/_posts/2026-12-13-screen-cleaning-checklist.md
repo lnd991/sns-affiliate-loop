@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニターとノートPCの画面を清掃するチェックリスト
-description: 液晶画面のほこり・指紋・油汚れを、電源を切ってから、柔らかい布と適切な洗剤で傷めずに落とす手順です。やってはいけない洗剤と拭き方も整理します。
+title: "モニターとノートPCの画面を清掃するチェックリスト"
+description: "液晶画面のほこり・指紋・油汚れを、電源を切ってから、柔らかい布と適切な洗剤で傷めずに落とす手順です。やってはいけない洗剤と拭き方も整理します。"
 category: device
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1220.svg
 translation_key: screen-cleaning-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%25E3%2583%25AD%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%2590%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 液晶画面は、アルコールやガラスクリーナーで拭くと、コーティングが剥がれることがあります。まず乾いた布でほこりを取り、汚れに応じて方法を変えます。
 

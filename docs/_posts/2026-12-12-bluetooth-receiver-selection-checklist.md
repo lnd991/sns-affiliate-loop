@@ -1,18 +1,15 @@
 ---
 layout: post
-title: Bluetoothレシーバーの選び方の導入前確認
-description: Bluetoothレシーバーを買う前に、接続方式、対応プロファイル、遅延、給電、同時接続、料金の6項目を、つなぎたい機器の説明書と商品の案内で突き合わせる手順を整理します。
+title: "Bluetoothレシーバーの選び方の導入前確認"
+description: "Bluetoothレシーバーを買う前に、接続方式、対応プロファイル、遅延、給電、同時接続、料金の6項目を、つなぎたい機器の説明書と商品の案内で突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-902.svg
 translation_key: bluetooth-receiver-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 有線のスピーカーやアンプ、ヘッドホンを Bluetooth でつなぎたいときに使うのが Bluetooth レシーバーです。届いてから「音は出るがマイクが使えない」「動画と音がずれる」といった食い違いが起きるのは、たいてい購入前の確認不足によるものです。PC 側に Bluetooth がない場合の追加は[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)、音を出す機器側の選び方は[Bluetoothスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-speaker-selection-checklist/)、有線の音声端子まわりは[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)も参考にしてください。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マウスの導入前確認 — 手に合う大きさと接続方法の確認
-description: マウスを導入する前に、手に合う大きさ、クリック音、接続方法、電池か充電か、置き場所、料金条件を確認する手順を整理します。
+title: "マウスの導入前確認 — 手に合う大きさと接続方法の確認"
+description: "マウスを導入する前に、手に合う大きさ、クリック音、接続方法、電池か充電か、置き場所、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-392.svg
 translation_key: mouse-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B088P8QYWN/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 毎日使うマウスは、手の大きさに合っているかで疲れ方が変わります。選ぶときは、クリック音と接続方法も合わせて確認しておくと、買った後の使い勝手が想像しやすくなります。入力機器全体の考え方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)、滑りを整える方法は[マウスパッドの導入前確認](/sns-affiliate-loop/2026/12/11/mouse-pad-checklist/)も参考にしてください。
 

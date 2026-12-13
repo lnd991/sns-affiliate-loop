@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの税額シミュレーション前チェックリスト
-description: 税額を試算する前に、売上と経費の見込み、控除、住民税、予備資金、記録の準備を確認する手順を整理します。
+title: "フリーランスの税額シミュレーション前チェックリスト"
+description: "税額を試算する前に、売上と経費の見込み、控除、住民税、予備資金、記録の準備を確認する手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-836.svg
 translation_key: freelance-tax-simulation-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 税額シミュレーションは、いくつかの数字を入れるだけで概算が出るため、手軽な反面、根拠のあいまいな数字を入れたまま進めると、実際の納付額と大きくずれることがあります。試算の前に一年分の売上と経費の見込みをまとめ、使えそうな控除を洗い出しておくと、結果をどう読むかが変わります。申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、経費の根拠になる書類は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、売上の土台になる請求書は[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)で確認しておくと、試算に入れる数字の出どころがはっきりします。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال حامل قلم الرصاص — تأكيد القلم المدخل وطريقة الإمساك
-description: خطوات تأكيد نطاق القلم المدخل وثبات تثبيته وطوله وسهولة إمساكه وطريقة التخزين وشروط الأسعار قبل إدخال حامل قلم الرصاص.
+title: "التحقق قبل إدخال حامل قلم الرصاص — تأكيد القلم المدخل وطريقة الإمساك"
+description: "خطوات تأكيد نطاق القلم المدخل وثبات تثبيته وطوله وسهولة إمساكه وطريقة التخزين وشروط الأسعار قبل إدخال حامل قلم الرصاص."
 category: learn
 translation_key: pencil-holder-checklist
 lang: ar
 permalink: /ar/2026/12/11/pencil-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 حامل قلم الرصاص أداة تُدخل فيها الأقلام القصيرة لتعويض الطول أثناء الاستخدام. وإذا تأكدت قبل الاستخدام من توافق سُمك القلم وطوله مع الحامل، ومن ملاءمته ليدك عند الإمساك، أمكنك تقليل التذبذب أثناء الاستعمال. راجع أيضًا اختيار القلم نفسه في [«التحقق قبل إدخال قلم الرصاص»](/sns-affiliate-loop/ar/2026/12/11/pencil-checklist/)، والأداة التي تحمي السن في [«التحقق قبل إدخال غطاء قلم الرصاص»](/sns-affiliate-loop/ar/2026/12/11/pencil-cap-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

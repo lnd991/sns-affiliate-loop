@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モニターアームの導入前確認
-description: モニターアームを導入する前に、対応する画面の大きさと重さ、VESA規格、クランプの厚み、可動範囲、配線、料金条件を確認する手順を整理します。
+title: "モニターアームの導入前確認"
+description: "モニターアームを導入する前に、対応する画面の大きさと重さ、VESA規格、クランプの厚み、可動範囲、配線、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-476.svg
 translation_key: monitor-arm-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 画面の下に台の分のすき間ができて、キーボードを置く場所が広がるのが、モニターアームの利点です。ただし、画面の重さと取り付け先の天板が合わないと、下がってきたり倒れたりするため、買う前の確認が欠かせません。画面の明るさは[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、机の上の配置は[デスクシェルフの導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)も参考にしてください。
 

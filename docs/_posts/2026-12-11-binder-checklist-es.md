@@ -6,20 +6,9 @@ category: business
 translation_key: binder-checklist
 lang: es
 permalink: /es/2026/12/11/binder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Cuando se encuadernan documentos para guardarlos, puede plantearse introducir una carpeta archivadora. Antes de elegirla, es importante comprobar el alcance de los documentos a encuadernar y el tamaño. En cuanto al almacenamiento de documentos, consulte también la comprobación previa a la introducción de una caja para documentos, y en cuanto al almacenamiento vertical de documentos, la comprobación previa a la introducción de un soporte para archivos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

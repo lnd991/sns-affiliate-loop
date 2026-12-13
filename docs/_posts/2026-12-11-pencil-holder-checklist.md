@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 鉛筆ホルダーの導入前確認 — 差し込む鉛筆と握り方の確認
-description: 鉛筆ホルダーを導入する前に、差し込む鉛筆の範囲、留まり具合、長さ、握りやすさ、保管方法、料金条件を確認する手順を整理します。
+title: "鉛筆ホルダーの導入前確認 — 差し込む鉛筆と握り方の確認"
+description: "鉛筆ホルダーを導入する前に、差し込む鉛筆の範囲、留まり具合、長さ、握りやすさ、保管方法、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: pencil-holder-checklist
 image: /assets/img/post-418.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CP356YJ1/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 鉛筆ホルダーは、短くなった鉛筆を差し込んで、長さを補いながら使う道具です。使う前に、差し込む鉛筆の太さや長さが合うか、握ったときに手になじむかを確かめておくと、使っている途中でのぐらつきを減らせます。鉛筆そのものの選び方は[鉛筆の導入前確認](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、芯を保護する道具は[鉛筆キャップの導入前確認](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/)も参考にしてください。
 

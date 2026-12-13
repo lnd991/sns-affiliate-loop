@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集の作品づくりを始める前の確認項目
-description: 動画の作品を作り始める前に、目的、尺と題材、素材の権利、工程の区切り、公開先、振り返りの6項目を順に確認する手順を整理します。
+title: "動画編集の作品づくりを始める前の確認項目"
+description: "動画の作品を作り始める前に、目的、尺と題材、素材の権利、工程の区切り、公開先、振り返りの6項目を順に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-698.svg
 translation_key: video-editing-portfolio-project-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 作品づくりは、素材を集めて編集ソフトを開く前に、何を作るかを決めておくと迷いが減ります。学習の順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、素材の集め方は[動画編集の練習素材の選び方](/sns-affiliate-loop/2026/12/12/video-editing-practice-material-checklist/)、仕上げの設定は[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)を参考にしてください。
 

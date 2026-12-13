@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Fatigue oculaire en télétravail — lunettes anti-lumière bleue et usage de l'écran
+title: "Fatigue oculaire en télétravail — lunettes anti-lumière bleue et usage de l'écran"
 description: "Lorsque le temps passé devant l'écran s'allonge en télétravail, nous présentons le choix de lunettes filtrant la lumière bleue et les habitudes pour reposer les yeux."
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: fr
 permalink: /fr/2026/12/09/iteration-099-home-office-blue-light/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 En télétravail, le temps passé à regarder un écran s'allonge, ce qui rend la fatigue et la sécheresse oculaires plus probables. Les lunettes anti-lumière bleue sont une option, mais la distance par rapport à l'écran et la façon de prendre des pauses peuvent aussi avoir un impact plus important. Nous présentons ici des méthodes que l'on peut poursuivre sans forcer. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

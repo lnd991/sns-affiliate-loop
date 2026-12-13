@@ -6,20 +6,9 @@ category: device
 translation_key: iteration-102-home-office-stretch
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-102-home-office-stretch/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Quando a mesma postura se prolonga no trabalho em casa, a tensão tende a se acumular nos ombros, no pescoço e na lombar. O alongamento pode ser começado sem ferramentas especiais, mas, se houver dor ou doença pré-existente, a premissa é não forçar. Aqui organizamos movimentos que podem ser feitos entre uma tarefa e outra. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

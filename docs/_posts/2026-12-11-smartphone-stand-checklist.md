@@ -1,18 +1,15 @@
 ---
 layout: post
-title: スマホスタンドの導入前確認 — 置き方と充電の取り回し
-description: スマホスタンドを導入する前に、置き方の種類、角度の調整、充電ケーブルの取り回し、滑り止め、料金条件を確認する手順を整理します。
+title: "スマホスタンドの導入前確認 — 置き方と充電の取り回し"
+description: "スマホスタンドを導入する前に、置き方の種類、角度の調整、充電ケーブルの取り回し、滑り止め、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: smartphone-stand-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 Web会議や撮影でスマートフォンを使う場合、スタンドの導入を検討することがあります。置く前に、置き方の種類と充電ケーブルの取り回しを確認しておくことが大切です。カメラの選び方は[在宅ワークのWebカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、音声の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 

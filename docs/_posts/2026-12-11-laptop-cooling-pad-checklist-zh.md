@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入笔记本电脑冷却台前确认 — 确认排气口与摆放位置
-description: 在引入笔记本电脑冷却台之前，请确认笔记本电脑排气口的位置、电源获取方式、摆放位置、稳定性和价格条款。
+title: "引入笔记本电脑冷却台前确认 — 确认排气口与摆放位置"
+description: "在引入笔记本电脑冷却台之前，请确认笔记本电脑排气口的位置、电源获取方式、摆放位置、稳定性和价格条款。"
 category: device
 translation_key: laptop-cooling-pad-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/laptop-cooling-pad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 长时间使用笔记本电脑时，可能会考虑引入冷却台。在选择之前，请确认笔记本电脑排气口的位置和摆放位置。高度和摆放方式可参考笔记本电脑支架引入前确认，摆放位置的垫面可参考[办公桌垫引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mat-checklist/)。本中文版不包含日文版的联盟广告链接。
 

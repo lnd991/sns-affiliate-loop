@@ -6,20 +6,9 @@ category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: es
 permalink: /es/2026/12/09/iteration-080-home-office-website-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Si va a abrir una página web para una actividad secundaria o un negocio individual, organizar de antemano no solo el diseño, sino para qué, para quién y qué va a transmitir permite reducir la improvisación en la creación y la operación. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

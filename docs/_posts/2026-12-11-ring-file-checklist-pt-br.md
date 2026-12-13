@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de introduzir o fichário de anéis — diâmetro dos anéis e furos
+title: "Confirmação antes de introduzir o fichário de anéis — diâmetro dos anéis e furos"
 description: "Organiza os passos para confirmar, antes de introduzir o fichário de anéis, o escopo dos documentos a arquivar, o diâmetro dos anéis, a posição dos furos, a rigidez da capa, o local de armazenamento e as condições de preço."
 category: business
 translation_key: ring-file-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/ring-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Se você consulta documentos abertos com frequência, o formato encadernado com anéis é mais adequado. No fichário de anéis, a facilidade de folhear depende de os anéis e a posição dos furos combinarem com os documentos. Para métodos de guardar documentos antes de furar, consulte também a confirmação antes de adquirir uma caixa para documentos; para métodos de encadernação, consulte também o [fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

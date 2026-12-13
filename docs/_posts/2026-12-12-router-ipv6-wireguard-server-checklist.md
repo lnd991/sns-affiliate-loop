@@ -1,23 +1,12 @@
 ---
 layout: post
-title: WireGuardサーバーを自宅に立てる前の確認
-description: 自宅にWireGuardサーバーを置く前に、設置場所、鍵の生成と保管、インターフェース設定、NATとファイアウォール、クライアント追加、戻し方を順に確認する手順を整理します。
+title: "WireGuardサーバーを自宅に立てる前の確認"
+description: "自宅にWireGuardサーバーを置く前に、設置場所、鍵の生成と保管、インターフェース設定、NATとファイアウォール、クライアント追加、戻し方を順に確認する手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1160.svg
 translation_key: router-ipv6-wireguard-server-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 自宅の外から端末を内部ネットワークにつなぐために、WireGuardサーバーを立てることがあります。設定前に「どこに置くか」「鍵をどう守るか」「失敗したらどう戻すか」を決めておくと迷いません。土台となる考え方は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、接続先の書き方は[WireGuardのEndpoint指定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-endpoint-checklist/)、入口を開ける判断は[ポート開放（ポートフォワーディング）を設定する前の確認](/sns-affiliate-loop/2026/12/12/port-forwarding-basics-checklist/)にまとめています。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスクコーナーシェルフの導入前確認 — 置く物・耐荷重・設置面積を先に決める
-description: デスクの角に棚を置く前に、載せる物の重さ、耐荷重の表示、設置面積、組み立ての難易度、安定性、料金の6項目を確かめる手順をまとめます。買ってから「入らない」「ぐらつく」を防ぐための確認ポイントです。
+title: "デスクコーナーシェルフの導入前確認 — 置く物・耐荷重・設置面積を先に決める"
+description: "デスクの角に棚を置く前に、載せる物の重さ、耐荷重の表示、設置面積、組み立ての難易度、安定性、料金の6項目を確かめる手順をまとめます。買ってから「入らない」「ぐらつく」を防ぐための確認ポイントです。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-523.svg
 translation_key: desk-corner-shelf-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 デスクの角は、書類や小物が積まれやすいのに、天板の中央ほど使いにくい場所でもあります。コーナーシェルフはその角に棚を立てて縦の収納を増やす道具ですが、大きさと重さの見積もりを誤ると、天板が狭くなったり、棚ごと傾いたりします。机上の収納全体を考えるなら[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、小物の仕分けは[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、画面の高さを上げるなら[ノートPCライザーの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-riser-checklist/)も参考にしてください。ここでは、買う前に紙へ書き出しておきたい6項目を順に説明します。
 

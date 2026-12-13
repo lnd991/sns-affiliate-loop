@@ -1,25 +1,14 @@
 ---
 layout: post
-title: የቴሌወርክ የሠራተኛ ሰዓት አስተዳደርና የረዥም ሰዓት ሥራን መከላከል
-description: ቴሌወርክ በሚሠራበት ጊዜ በአካል ማረጋገጥ ስለሚቸገር የሠራተኛ ሰዓትን መከታተልና ማስተዳደር ያስፈልጋል። በጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር የቴሌወርክ መመሪያ መሠረት ረዥም ሰዓት ሥራን ለመከላከል የሚያስፈልጉ ማረጋገጫዎችን ያብራራል።
+title: "የቴሌወርክ የሠራተኛ ሰዓት አስተዳደርና የረዥም ሰዓት ሥራን መከላከል"
+description: "ቴሌወርክ በሚሠራበት ጊዜ በአካል ማረጋገጥ ስለሚቸገር የሠራተኛ ሰዓትን መከታተልና ማስተዳደር ያስፈልጋል። በጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር የቴሌወርክ መመሪያ መሠረት ረዥም ሰዓት ሥራን ለመከላከል የሚያስፈልጉ ማረጋገጫዎችን ያብራራል።"
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: am
 permalink: /am/2026/12/09/iteration-072-telework-work-hours/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 ቴሌወርክን ሲያስተዋውቁ፣ በቢሮና በቤት መካከል የሠራተኛ ሰዓትን እንዴት ማስተዳደር እንደሚቻል ፈተና ይሆናል። የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር ቴሌወርክን በተገቢው ለማስተዋወቅና ለመተግበር የሚያገለግል መመሪያ አውጥቷል።
 

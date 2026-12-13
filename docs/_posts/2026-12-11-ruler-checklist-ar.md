@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل شراء المسطرة — تأكيد ما تقيسه ومكان الوضع
-description: خطوات تأكيد نطاق ما تقيسه ومكان الوضع وطريقة الاستخدام والحجم وطريقة التخزين وشروط الأسعار كما هي موضحة في المعلومات قبل شراء المسطرة.
+title: "قبل شراء المسطرة — تأكيد ما تقيسه ومكان الوضع"
+description: "خطوات تأكيد نطاق ما تقيسه ومكان الوضع وطريقة الاستخدام والحجم وطريقة التخزين وشروط الأسعار كما هي موضحة في المعلومات قبل شراء المسطرة."
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: ruler-checklist
 lang: ar
 permalink: /ar/2026/12/11/ruler-checklist/
 image: /assets/img/post-296.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند قياس الأشياء، قد تفكر في شراء مسطرة. ومن المهم قبل الاختيار تأكيد نطاق ما تقيسه ومكان الوضع. راجع أيضًا [قبل شراء قاطعة الورق](/sns-affiliate-loop/ar/2026/12/11/paper-cutter-checklist/) للتأكيدات ذات الصلة، وكذلك [قبل شراء دفتر الملاحظات](/sns-affiliate-loop/ar/2026/12/11/notebook-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

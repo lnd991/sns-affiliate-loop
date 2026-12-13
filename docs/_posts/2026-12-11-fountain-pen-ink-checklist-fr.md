@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant achat d'une encre de stylo-plume — méthode de recharge et conservation
+title: "Vérification avant achat d'une encre de stylo-plume — méthode de recharge et conservation"
 description: "Avant d'adopter une encre de stylo-plume : étendue des encres utilisées, méthode de recharge depuis le flacon, échantillons de couleur, lavage du stylo, conservation et conditions tarifaires."
 category: learn
 translation_key: fountain-pen-ink-checklist
 lang: fr
 permalink: /fr/2026/12/11/fountain-pen-ink-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Lorsque vous choisissez une encre de stylo-plume, il est rassurant de vérifier d'abord l'étendue des encres que vous utiliserez et la façon de recharger depuis le flacon. Définissez également la procédure de lavage de la plume et le mode de conservation. Pour la logique des recharges, consultez aussi la [vérification avant achat d'une recharge de stylo-bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-refill-checklist/), et pour la méthode de recharge d'encre, la vérification avant achat d'encre de tampon. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

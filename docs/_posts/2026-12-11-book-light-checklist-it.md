@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di introdurre una lampada da lettura — verificare il punto di fissaggio e la luminosità
+title: "Controlli prima di introdurre una lampada da lettura — verificare il punto di fissaggio e la luminosità"
 description: "Riassumiamo i passi per verificare il punto di fissaggio, la regolazione della luminosità, l'alimentazione, la posizione e le condizioni di prezzo prima di introdurre una lampada da lettura."
 category: desk
 translation_key: book-light-checklist
 lang: it
 permalink: /it/2026/12/11/book-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando si valuta l'acquisto di una lampada da lettura, è importante verificare prima della scelta il punto di fissaggio e la regolazione della luminosità. In base alla posizione in cui appoggi il libro, consulta anche i [controlli prima dell'acquisto di un leggio](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/), e per un'idea sull'illuminazione dell'intera scrivania l'articolo sull'illuminazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

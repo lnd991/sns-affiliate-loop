@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入书挡前确认 — 所放图书尺寸与摆放位置
-description: 在引入书挡之前，请确认所放图书的尺寸、摆放位置、稳定性、安装方法和价格条款。
+title: "引入书挡前确认 — 所放图书尺寸与摆放位置"
+description: "在引入书挡之前，请确认所放图书的尺寸、摆放位置、稳定性、安装方法和价格条款。"
 category: desk
 translation_key: bookend-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/bookend-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在书架或办公桌上重新整理图书摆放时，可以考虑引入书挡。在选择之前，确认所放图书的尺寸和摆放位置很重要。也请参考书立的引入前确认和文件架的引入前确认。本中文版不包含日文版的联盟广告链接。
 

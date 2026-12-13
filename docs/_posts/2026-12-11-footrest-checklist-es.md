@@ -6,20 +6,9 @@ category: desk
 translation_key: footrest-checklist
 lang: es
 permalink: /es/2026/12/11/footrest-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si trabaja durante mucho tiempo en un escritorio, puede plantearse introducir un reposapiés para organizar el lugar donde colocar los pies. Antes de colocarlo, es importante comprobar la altura de la silla, la colocación de los pies y el método de ajuste del ángulo. Como referencia, consulte también la silla para trabajar desde casa y la postura al trabajar desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

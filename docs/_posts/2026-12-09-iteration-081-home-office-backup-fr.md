@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sauvegarde et restauration du PC en télétravail — protéger les données et se préparer aux incidents soudains
+title: "Sauvegarde et restauration du PC en télétravail — protéger les données et se préparer aux incidents soudains"
 description: "Pour protéger les données du PC utilisé en télétravail, nous organisons les procédures de sauvegarde et de restauration du système. D'après les fonctions de sauvegarde et les outils de restauration de Microsoft, nous expliquons de la configuration initiale à la gestion des incidents."
 category: device
 translation_key: iteration-081-home-office-backup
 lang: fr
 permalink: /fr/2026/12/09/iteration-081-home-office-backup/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Pour protéger les données du PC utilisé en télétravail, nous organisons les procédures de sauvegarde et de restauration du système. Windows 11 dispose de fonctions de sauvegarde utilisables dès la configuration initiale. Ici, nous organisons, d'après les directives de Microsoft, la configuration de sauvegarde préalable et les procédures de restauration en cas de problème système. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: पेंसिल कैप लेने से पहले की पुष्टि — आकार और टिकने की जाँच
+title: "पेंसिल कैप लेने से पहले की पुष्टि — आकार और टिकने की जाँच"
 description: "पेंसिल कैप लेने से पहले, किन पेंसिलों पर लगानी है, आकार, टिकने की क्षमता, रंगों का अलग-अलग उपयोग, भंडारण का तरीका और मूल्य शर्तों की पुष्टि करने की प्रक्रिया।"
 category: learn
 translation_key: pencil-cap-checklist
 lang: hi
 permalink: /hi/2026/12/11/pencil-cap-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 छीली हुई पेंसिल को पेंसिल केस में रखते समय सीसा टूट सकता है या गंदगी लग सकती है। पेंसिल कैप का टिकना इस बात पर निर्भर करता है कि वह पेंसिल की मोटाई से मेल खाती है या नहीं। पेंसिल चुनने का तरीका [पेंसिल लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/pencil-checklist/), और छीलने के औज़ार के लिए [पेंसिल शार्पनर लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/pencil-sharpener-checklist/) भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

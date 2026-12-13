@@ -1,18 +1,15 @@
 ---
 layout: post
-title: セロハンテープの導入前確認 — 貼る物と貼る面の確認
-description: セロハンテープを導入する前に、テープの幅、貼る面の範囲、粘着面の扱い、切り方、置き場所、料金条件を確認する手順を整理します。
+title: "セロハンテープの導入前確認 — 貼る物と貼る面の確認"
+description: "セロハンテープを導入する前に、テープの幅、貼る面の範囲、粘着面の扱い、切り方、置き場所、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: cellophane-tape-checklist
 image: /assets/img/post-312.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 紙の端を留めたり、物を仮に貼ったりする場合、セロハンテープの導入を検討することがあります。選ぶ前に、テープの幅と、貼る面の範囲を確認しておくことが大切です。切る道具は[テープカッターの導入前確認](/sns-affiliate-loop/2026/12/11/tape-dispenser-checklist/)、貼る方法は[両面テープの導入前確認](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/)も参考にしてください。
 

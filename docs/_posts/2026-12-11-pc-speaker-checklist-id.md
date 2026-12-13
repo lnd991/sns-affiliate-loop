@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai speaker PC — cara koneksi dan tempat meletakkan
+title: "Pemeriksaan sebelum memakai speaker PC — cara koneksi dan tempat meletakkan"
 description: "Langkah memeriksa cara koneksi, tempat meletakkan, cara mengatur volume, sumber daya, dan ketentuan harga sebelum memakai speaker PC."
 category: device
 translation_key: pc-speaker-checklist
 lang: id
 permalink: /id/2026/12/11/pc-speaker-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Saat mendengarkan audio PC melalui speaker, Anda mungkin mempertimbangkan untuk memakai speaker PC. Sebelum memilih, penting untuk memastikan cara koneksi dan tempat meletakkannya. Untuk langkah pemeriksaan audio, lihat juga panduan pemeriksaan audio rapat daring; untuk penanganan headset, lihat juga panduan memilih headset untuk kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

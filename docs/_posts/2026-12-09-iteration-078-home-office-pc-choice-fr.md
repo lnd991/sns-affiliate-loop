@@ -1,25 +1,14 @@
 ---
 layout: post
-title: PC portable et PC de bureau pour le télétravail — comment choisir selon l'usage
+title: "PC portable et PC de bureau pour le télétravail — comment choisir selon l'usage"
 description: "Lorsque vous travaillez longtemps à domicile, vous devez réfléchir au choix entre un PC portable et un PC de bureau. Résumé des points à considérer en fonction des exigences du système d'exploitation et de la nature du travail."
 category: device
 translation_key: iteration-078-home-office-pc-choice
 lang: fr
 permalink: /fr/2026/12/09/iteration-078-home-office-pc-choice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque vous travaillez à domicile, le choix entre un PC portable et un PC de bureau dépend de la nature du travail. Si vous recherchez la mobilité, le PC portable convient ; si vous recherchez l'évolutivité ou la performance, le PC de bureau convient. Voici les points de décision à considérer en fonction des exigences du système d'exploitation et de la nature du travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

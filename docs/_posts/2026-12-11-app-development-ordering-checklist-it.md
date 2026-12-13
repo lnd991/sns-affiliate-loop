@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedura per ordinare lo sviluppo di un'app — organizzare le funzioni necessarie e i punti da verificare
+title: "Procedura per ordinare lo sviluppo di un'app — organizzare le funzioni necessarie e i punti da verificare"
 description: "Riassumiamo i passi per verificare funzioni necessarie, ambiente di utilizzo, gestione dei dati, ambito della manutenzione e condizioni di prezzo quando si ordina lo sviluppo di un'app."
 category: business
 translation_key: app-development-ordering-checklist
 lang: it
 permalink: /it/2026/12/11/app-development-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Come strumento di comunicazione per un lavoro secondario o un'attività, può capitare di commissionare lo sviluppo di un'app a un soggetto esterno. Prima di ordinarlo, è importante organizzare le funzioni necessarie, l'ambiente di utilizzo e l'ambito della manutenzione. Per l'approccio generale all'esternalizzazione consulta anche la procedura di verifica quando si esternalizza un lavoro, e per il contratto del server la verifica prima del contratto di un server in affitto per il sito del lavoro secondario. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

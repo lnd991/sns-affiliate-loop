@@ -1,25 +1,14 @@
 ---
 layout: post
-title: टेलीवर्क में कार्य-समय प्रबंधन और लंबे समय तक काम करने से बचाव
+title: "टेलीवर्क में कार्य-समय प्रबंधन और लंबे समय तक काम करने से बचाव"
 description: "टेलीवर्क में प्रत्यक्ष देख पाना कठिन होता है, इसलिए कार्य-समय को समझना और उसका प्रबंधन आवश्यक होता है। जापान स्वास्थ्य, श्रम और कल्याण मंत्रालय के टेलीवर्क दिशानिर्देश के आधार पर, लंबे समय तक काम करने से रोकने के लिए पुष्टि करने वाली बातों को व्यवस्थित किया गया है।"
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: hi
 permalink: /hi/2026/12/09/iteration-072-telework-work-hours/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 टेलीवर्क शुरू करने पर, कार्यालय और घर के बीच कार्य-समय का प्रबंधन कैसे किया जाए, यह एक समस्या बन जाती है। जापान स्वास्थ्य, श्रम और कल्याण मंत्रालय टेलीवर्क को उचित रूप से शुरू करने और कार्यान्वयन को बढ़ावा देने के लिए दिशानिर्देश प्रकाशित करता है।
 

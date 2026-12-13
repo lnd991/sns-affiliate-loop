@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→JTAG変換アダプターの選び方の導入前確認
-description: USB-CからJTAGへ変換するアダプターを買う前に、対応する信号線と規格、電圧レベル、ピン配置、ドライバとソフト、対象チップ、総額を機器の説明書と突き合わせる手順を整理します。
+title: "USB-C→JTAG変換アダプターの選び方の導入前確認"
+description: "USB-CからJTAGへ変換するアダプターを買う前に、対応する信号線と規格、電圧レベル、ピン配置、ドライバとソフト、対象チップ、総額を機器の説明書と突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1104.svg
 translation_key: usb-c-to-jtag-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20JTAG%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 基板のデバッグ、マイコンの書き込み、FPGAの設定などで、PCからJTAG端子を扱う場面はあります。USB-C→JTAG変換アダプターは、USBの信号をJTAGのTCK・TMS・TDI・TDOなどの線に変換する小さな基板です。見た目が似ていても、対応する電圧やピンの並び、使えるソフトが異なります。USB側の受け口を増やすなら[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、別の方式でつなぐなら[USB-C→SPI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-spi-adapter-checklist/)も参考にしてください。
 

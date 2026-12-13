@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 导入便携显示器前确认 — 连接方式与摆放位置的确认
-description: 在导入便携显示器之前，请确认连接方式、摆放位置、电源获取方式、线缆走线和价格条款。
+title: "导入便携显示器前确认 — 连接方式与摆放位置的确认"
+description: "在导入便携显示器之前，请确认连接方式、摆放位置、电源获取方式、线缆走线和价格条款。"
 category: device
 translation_key: portable-monitor-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/portable-monitor-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-201.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 如果在作业时想将笔记本电脑的屏幕横向扩展，可以考虑导入便携显示器。在选择之前，确认连接方式和摆放位置很重要。笔记本电脑的摆放方式请参考[笔记本电脑支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)，屏幕周围的布置请参考在宅工作的显示器支臂与桌面周边人体工学。本中文版不包含日文版的联盟广告链接。
 

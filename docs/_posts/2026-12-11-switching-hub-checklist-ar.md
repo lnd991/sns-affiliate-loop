@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال مبدّل الشبكة — الأجهزة المتصلة ومكان الوضع
-description: خطوات التحقق قبل إدخال مبدّل الشبكة من عدد الأجهزة المتصلة ومكان الوضع وطريقة التوصيل ومصدر الطاقة وترتيب الكابلات وشروط الأسعار.
+title: "التحقق قبل إدخال مبدّل الشبكة — الأجهزة المتصلة ومكان الوضع"
+description: "خطوات التحقق قبل إدخال مبدّل الشبكة من عدد الأجهزة المتصلة ومكان الوضع وطريقة التوصيل ومصدر الطاقة وترتيب الكابلات وشروط الأسعار."
 category: network
 translation_key: switching-hub-checklist
 lang: ar
 permalink: /ar/2026/12/11/switching-hub-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 عند زيادة عدد الأجهزة المتصلة عبر شبكة LAN سلكية، قد تفكر في إدخال مبدّل شبكة. ومن المهم قبل الاختيار التحقق من عدد الأجهزة المتصلة ومكان الوضع. راجع أيضًا [التحقق قبل إدخال كابل الشبكة](/sns-affiliate-loop/ar/2026/12/11/lan-cable-checklist/) لتحضير الكابلات، و[التحقق قبل إدخال موزّع USB-C](/sns-affiliate-loop/ar/2026/12/11/usb-c-hub-checklist/) لترتيب ما يتعلق بالتوصيل. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 交互学習（インターリービング）を始める前の確認事項
-description: 交互学習を始める前に、混ぜる題材の選び方、1回の時間配分、混乱したときの戻し方、記録する項目、続け方を確認する手順を整理します。
+title: "交互学習（インターリービング）を始める前の確認事項"
+description: "交互学習を始める前に、混ぜる題材の選び方、1回の時間配分、混乱したときの戻し方、記録する項目、続け方を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-794.svg
 translation_key: learning-interleaving-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 ひとつの単元をまとめて解き続けると、手順を覚えやすくはなりますが、問題の種類が切り替わったときに「どれを使うか」を判断する練習にはなりにくいことがあります。交互学習（インターリービング）は、似ているけれど解き方が異なる題材を意図的に混ぜて解く方法です。ただし、何でもかき混ぜればよいわけではなく、題材の選び方や1回の量を決めずに始めると、ただ混乱して終わりがちです。始める前に、次の点を決めておくと、後から記録を見比べて調整しやすくなります。復習の間隔は[間隔反復を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)、自分への問いかけ方は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、学習全体の計画は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)も参考にしてください。
 

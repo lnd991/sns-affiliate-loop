@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Porte-documents avant l'achat — vérifiez les documents à placer et leur taille
+title: "Porte-documents avant l'achat — vérifiez les documents à placer et leur taille"
 description: "Avant d'acheter un porte-documents, vérifiez la taille des documents à placer, l'emplacement, la stabilité, le nombre de compartiments, la méthode de rangement et les conditions de prix."
 category: desk
 translation_key: file-stand-checklist
 lang: fr
 permalink: /fr/2026/12/11/file-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Si vous souhaitez organiser des documents à la verticale sur votre bureau, vous pouvez envisager un porte-documents. Avant de choisir, il est important de vérifier la taille des documents à placer et l'emplacement. Pour l'organisation autour du bureau, Organisation du bureau dans le travail à domicile ; pour les appareils à lire à la verticale, [Vérifications avant l'achat d'un support pour livre](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/) peuvent aussi servir de référence. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买固体胶前确认 — 粘贴对象与放置位置
-description: 在购买固体胶之前，整理确认粘贴范围、放置位置、使用方法、尺寸、保管方法和价格条款的步骤。
+title: "购买固体胶前确认 — 粘贴对象与放置位置"
+description: "在购买固体胶之前，整理确认粘贴范围、放置位置、使用方法、尺寸、保管方法和价格条款的步骤。"
 category: desk
 translation_key: glue-stick-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/glue-stick-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-292.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 粘合纸张时，有时会考虑购买固体胶。在选择之前，先确认粘贴对象和放置位置很重要。关于用粘贴做标记的方法，也可参考美纹纸胶带的购买前确认；关于粘贴便签的方法，也可参考[便利贴的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)。本中文版不包含日文版的联盟广告链接。
 

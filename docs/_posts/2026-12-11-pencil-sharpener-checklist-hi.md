@@ -1,25 +1,14 @@
 ---
 layout: post
-title: पेंसिल शार्पनर लेने से पहले की पुष्टि — छीलने वाली पेंसिल और रखने की जगह की जाँच
+title: "पेंसिल शार्पनर लेने से पहले की पुष्टि — छीलने वाली पेंसिल और रखने की जगह की जाँच"
 description: "पेंसिल शार्पनर लेने से पहले, छीलने वाली पेंसिलों का दायरा, रखने की जगह, छीलने का तरीका, छीलन का प्रबंधन, ब्लेड का भंडारण और मूल्य शर्तों की पुष्टि करने की प्रक्रिया।"
 category: learn
 translation_key: pencil-sharpener-checklist
 lang: hi
 permalink: /hi/2026/12/11/pencil-sharpener-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 अगर पेंसिल छीलने के मौके ज़्यादा हैं, तो चुनने से पहले छीलने वाली पेंसिल और रखने की जगह की पुष्टि कर लेने से काम आसान हो जाता है। पेंसिल के सीसा और डंडी को संभालने के लिए [पेंसिल लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/pencil-checklist/), और लिखने की गलती मिटाने के औज़ार के लिए [इरेज़र लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/eraser-checklist/) भी देखें। यह भी देख लें कि छीलन गिरने की जगह ठीक है या नहीं। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

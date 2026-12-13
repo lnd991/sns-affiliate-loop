@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 自宅ネットワークのIPアドレスを設計する前の確認
-description: 自宅ネットワークでIPアドレスを固定する前に、固定する機器、DHCPの範囲、重複の避け方、記録の残し方、変更時の影響、戻し方を確認する手順をまとめます。
+title: "自宅ネットワークのIPアドレスを設計する前の確認"
+description: "自宅ネットワークでIPアドレスを固定する前に、固定する機器、DHCPの範囲、重複の避け方、記録の残し方、変更時の影響、戻し方を確認する手順をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-793.svg
 translation_key: home-network-ip-planning-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在宅ワークでPCやNAS、プリンター、スマート家電が増えると、IPアドレスが再起動のたびに変わって、共有フォルダやプリンターが見えなくなることがあります。アドレスを固定すれば安定しますが、範囲や記録を決めずに始めると、あとで重複や「つながらない」の原因になります。作業の前に[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)で機器を洗い出し、設定画面の入口は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、NASを固定する場合は[NASの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/nas-selection-checklist/)もあわせて読んでおくと、決めることが整理されます。
 

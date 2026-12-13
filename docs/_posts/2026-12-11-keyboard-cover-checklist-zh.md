@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 键盘保护盖购买前确认 — 尺寸与安装方法
-description: 在引入键盘保护盖之前，请整理确认尺寸、安装方法、拆卸方法、按键的可见性、收纳方法和价格条款的步骤。
+title: "键盘保护盖购买前确认 — 尺寸与安装方法"
+description: "在引入键盘保护盖之前，请整理确认尺寸、安装方法、拆卸方法、按键的可见性、收纳方法和价格条款的步骤。"
 category: desk
 translation_key: keyboard-cover-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/keyboard-cover-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 不使用键盘时，可以考虑用键盘保护盖将其盖住。在选择之前，确认尺寸和安装方法很重要。输入设备的选择可参考在宅办公的鼠标和键盘，桌面布局可参考在宅办公的桌面整理。本中文版不包含日文版的联盟广告链接。
 

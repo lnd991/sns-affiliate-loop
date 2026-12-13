@@ -1,18 +1,15 @@
 ---
 layout: post
-title: Web会議のメモと記録 — ボイスレコーダー利用前の確認手順
-description: Web会議のメモや記録にボイスレコーダーなどを使うときに、録音前の確認、保管場所、文字起こし結果の確認手順を整理します。
+title: "Web会議のメモと記録 — ボイスレコーダー利用前の確認手順"
+description: "Web会議のメモや記録にボイスレコーダーなどを使うときに、録音前の確認、保管場所、文字起こし結果の確認手順を整理します。"
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
-affiliate_advertiser: Plaud
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Plaud"
 ---
-
 
 Web会議の内容を記録するときは、メモの取り方と記録の扱いをあらかじめ決めておくと、後で内容を確認しやすくなります。音声の確認手順は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 

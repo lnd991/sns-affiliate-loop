@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集の書き出し設定を決める前の確認項目
-description: 動画の書き出しで迷わないために、用途ごとの解像度・フレームレート・ビットレート・音声形式・ファイル形式の決め方と、書き出したファイルの確認方法を整理します。
+title: "動画編集の書き出し設定を決める前の確認項目"
+description: "動画の書き出しで迷わないために、用途ごとの解像度・フレームレート・ビットレート・音声形式・ファイル形式の決め方と、書き出したファイルの確認方法を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-617.svg
 translation_key: video-editing-export-settings-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 書き出し設定は、編集が終わった後に慌てて選ぶより、動画の使い道を決めた段階で先に決めておくほうが安全です。学び始めの全体像は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、仕上がりの色は[動画編集のカラー調整](/sns-affiliate-loop/2026/12/12/video-editing-color-grading-checklist/)も参考にしてください。音声の形式や音量の考え方は、書き出し前に使用ソフトの公式ヘルプで確認しておくと、書き出した後に「音だけ小さい」という失敗を減らせます。
 

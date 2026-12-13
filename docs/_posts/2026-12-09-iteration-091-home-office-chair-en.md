@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Desk chairs and ergonomics for working from home — comfort and care for your body
+title: "Desk chairs and ergonomics for working from home — comfort and care for your body"
 description: "How to choose a desk chair for working from home, organizing adjustment points for the seat, backrest, and armrests."
 category: device
 translation_key: iteration-091-home-office-chair
 lang: en
 permalink: /en/2026/12/09/iteration-091-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Long hours sitting while working from home can cause lower back pain, stiff shoulders, and poor circulation. This article organizes tools and methods that reduce strain on your body and improve work efficiency by choosing an appropriate desk chair and practicing ergonomic sitting. This English edition does not carry the Japanese edition's affiliate link.
 

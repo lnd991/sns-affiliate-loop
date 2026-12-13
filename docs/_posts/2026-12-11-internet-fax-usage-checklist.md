@@ -1,18 +1,15 @@
 ---
 layout: post
-title: インターネットFAXの利用手順 — 送受信前に確認する項目
-description: インターネットFAXを使うときに、番号の取得、送受信の動作確認、受信データの保管、解約時の扱いを確認する手順を整理します。
+title: "インターネットFAXの利用手順 — 送受信前に確認する項目"
+description: "インターネットFAXを使うときに、番号の取得、送受信の動作確認、受信データの保管、解約時の扱いを確認する手順を整理します。"
 category: business
 translation_key: internet-fax-usage-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
-affiliate_advertiser: 秒速FAX Plus
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "秒速FAX Plus"
 ---
-
 
 書類の送受信にFAXを使う場合、在宅ワークではインターネットFAXを利用する方法があります。使い始める前に、番号の取得方法や受信データの扱いを確認しておくと、運用が安定します。請求書などの書類管理は[副業の請求書と支払い管理](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 

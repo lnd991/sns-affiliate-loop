@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gebrauchter PC für die Arbeit – Windows-11-Anforderungen und Support-Ende prüfen
+title: "Gebrauchter PC für die Arbeit – Windows-11-Anforderungen und Support-Ende prüfen"
 description: "Bevor Sie einen gebrauchten PC für die Arbeit nutzen, fassen wir die Schritte zusammen, mit denen Sie das Support-Ende von Windows 10 und die Mindestanforderungen von Windows 11 prüfen."
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: de
 permalink: /de/2026/12/09/iteration-066-used-pc-windows11/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Bei gebrauchten PCs kann die nutzbare Dauer selbst bei gleicher Modellnummer je nach OS-Zustand und Supportlage variieren. Bevor Sie allein nach dem Preis entscheiden, prüfen Sie das OS-Enddatum und die Anforderungen von Windows 11. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

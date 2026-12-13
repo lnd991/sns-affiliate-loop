@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のプレフィックスが変わる・変わらない問題の前確認チェックリスト
-description: IPv6のプレフィックスが変わる原因、PDの寿命、固定したいときの考え方、変化の確認方法、元に戻す手順を整理します。
+title: "IPv6のプレフィックスが変わる・変わらない問題の前確認チェックリスト"
+description: "IPv6のプレフィックスが変わる原因、PDの寿命、固定したいときの考え方、変化の確認方法、元に戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1327.svg
 translation_key: router-ipv6-prefix-stability-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 自宅のIPv6アドレスが再起動のたびに変わったり、逆にいつまでも同じだったりすると、「どちらが正常なのか」が分かりにくくなります。ここでは、払い出しの仕組み、変わる原因、固定したい場合の考え方、確認と戻し方を順にまとめます。PDの設定手順は[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、RAの寿命は[IPv6のRAライフタイムを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ra-lifetime-checklist/)、IPv6設定全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で整理しています。
 

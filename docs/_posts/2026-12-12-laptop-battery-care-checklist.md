@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ノートPCバッテリーの扱い方の導入前確認
-description: ノートPCのバッテリーを長く使う前に、充電の目安、置き場所の温度、保管の仕方、劣化のサイン、電源設定、交換の判断を確かめる手順を整理します。
+title: "ノートPCバッテリーの扱い方の導入前確認"
+description: "ノートPCのバッテリーを長く使う前に、充電の目安、置き場所の温度、保管の仕方、劣化のサイン、電源設定、交換の判断を確かめる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-583.svg
 translation_key: laptop-battery-care-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%2520%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 ノートPCは電源につないだまま使うことが多く、バッテリーの状態は後回しになりがちです。リチウムイオン電池は熱と、充電量が極端に高い・低い状態が続くことで劣化が進みやすいため、扱い方を見直す前に、充電の習慣と置き場所、電源の設定を確認します。充電の基本は[スマートフォンの充電習慣の導入前確認](/sns-affiliate-loop/2026/12/12/smartphone-battery-charging-checklist/)、放熱の考え方は[ノートPCスタンド用ファンの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-stand-fan-checklist/)、充電器の確認は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)も参考にしてください。
 

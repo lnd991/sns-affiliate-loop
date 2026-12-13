@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 修改带的购买前确认 — 胶带宽度与带头的使用
-description: 在购买修改带之前，整理确认修改范围、胶带宽度、带头的使用、按压方法、保管方法和价格条款的步骤。
+title: "修改带的购买前确认 — 胶带宽度与带头的使用"
+description: "在购买修改带之前，整理确认修改范围、胶带宽度、带头的使用、按压方法、保管方法和价格条款的步骤。"
 category: learn
 translation_key: correction-tape-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/correction-tape-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 擦除写错的字时，修改带的特点是无需等待干燥即可修正。胶带宽度与修改范围是否匹配，会影响是否容易超出范围。关于用墨水修正的方法，也可参考修正液的购买前确认；关于书写工具，也可参考[圆珠笔的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/)。本中文版不包含日文版的联盟广告链接。
 

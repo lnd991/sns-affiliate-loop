@@ -1,23 +1,12 @@
 ---
 layout: post
-title: WireGuardの事前共有鍵（PSK）を設定する前の確認事項
-description: WireGuardの事前共有鍵を追加の保護として使う前に、役割、両端で同じ値を使うこと、生成と保管、受け渡し、元に戻す手順を確認します。
+title: "WireGuardの事前共有鍵（PSK）を設定する前の確認事項"
+description: "WireGuardの事前共有鍵を追加の保護として使う前に、役割、両端で同じ値を使うこと、生成と保管、受け渡し、元に戻す手順を確認します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1143.svg
 translation_key: router-ipv6-wireguard-preshared-key-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 WireGuardは公開鍵と秘密鍵で通信を暗号化するVPNです。事前共有鍵（PSK）は任意で足せる32バイトの鍵で、なくても通信できますが、入れておくと鍵のやり取りにもう一段の保護を重ねられます。基本の設定は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で整理しています。PSKの保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)の考え方が参考になります。
 

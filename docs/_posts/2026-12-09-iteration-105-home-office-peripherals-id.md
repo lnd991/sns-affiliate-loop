@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Merapikan periferal dan cara memilih USB hub — mengurangi kabel di meja
+title: "Merapikan periferal dan cara memilih USB hub — mengurangi kabel di meja"
 description: "Merapikan periferal dan kabel yang bertambah saat bekerja dari rumah, serta hal-hal yang perlu diperiksa saat memilih USB hub."
 category: device
 translation_key: iteration-105-home-office-peripherals
 lang: id
 permalink: /id/2026/12/09/iteration-105-home-office-peripherals/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Mouse, keyboard, drive eksternal, kamera, dan sebagainya — semakin banyak periferal, semakin banyak pula kabel. USB hub dapat menyatukan koneksi, tetapi jika salah memilih, akan muncul ketidaknyamanan seperti kecepatan yang tidak maksimal atau perangkat yang tidak bisa diisi daya. Di sini, kami mengatur langkah merapikan serta hal-hal yang perlu diperiksa pada hub. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

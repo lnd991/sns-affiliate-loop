@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 三角定規の導入前確認 — 直角の当て方と目盛りの確認
-description: 三角定規を導入する前に、引く線の角度、直角の当て方、目盛りの読み方、2枚の組み合わせ、保管方法、料金条件を確認する手順を整理します。
+title: "三角定規の導入前確認 — 直角の当て方と目盛りの確認"
+description: "三角定規を導入する前に、引く線の角度、直角の当て方、目盛りの読み方、2枚の組み合わせ、保管方法、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: triangle-ruler-checklist
 image: /assets/img/post-436.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 図形を描くとき、直角や平行線をまっすぐ引けるかは道具の当て方で決まります。三角定規は、目盛りが読めるかどうかと、2枚を組み合わせたときの角度が合うかで使いやすさが変わります。まっすぐ測る道具は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)、角度を測る道具は[分度器の導入前確認](/sns-affiliate-loop/2026/12/11/protractor-checklist/)も参考にしてください。
 

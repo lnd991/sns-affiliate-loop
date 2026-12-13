@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マイクスタンドの導入前確認
-description: マイクスタンドを選ぶ前に、置き場所と天板の条件、支えるマイクの重さ、高さの調整範囲、取り付け方式、ケーブルの取り回し、料金の表示を確認する手順を整理します。
+title: "マイクスタンドの導入前確認"
+description: "マイクスタンドを選ぶ前に、置き場所と天板の条件、支えるマイクの重さ、高さの調整範囲、取り付け方式、ケーブルの取り回し、料金の表示を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-496.svg
 translation_key: mic-stand-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 通話や録音でマイクを使うとき、手で持つのではなくスタンドに固定すると、両手が自由になり、口との距離も保ちやすくなります。ただし、スタンドはマイクを支える道具です。自分のデスクとマイクに合うかを先に確かめないと、取り付けられない、使うたびにぐらつく、といった困りごとが起きます。マイク本体の確認は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、アーム式を検討するなら[マイクアームの導入前確認](/sns-affiliate-loop/2026/12/11/microphone-arm-checklist/)、ヘッドホン周りは[ヘッドホンスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/)も参考にしてください。購入を決める前に、次の点を確認しておきましょう。
 

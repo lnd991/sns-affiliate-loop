@@ -1,25 +1,14 @@
 ---
 layout: post
-title: বসার কুশন আনার আগে যাচাই — আসনের কাঠিন্য ও আকার
+title: "বসার কুশন আনার আগে যাচাই — আসনের কাঠিন্য ও আকার"
 description: "বসার কুশন আনার আগে আসনের কাঠিন্য, আকার, পিছলে যাওয়া রোধ, পরিচর্যা, রাখার জায়গা ও দামের শর্ত যাচাইয়ের ধাপ।"
 category: desk
 translation_key: floor-cushion-checklist
 lang: bn
 permalink: /bn/2026/12/12/floor-cushion-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 বহুক্ষণ বসে কাজ করার সময় আসনের উচ্চতা সামান্য আলাদা হলেও কোমর ও হাঁটুর অনুভূতি বদলে যায়। একটি বসার কুশন যোগ করলে আসন উঁচু হয়, তাই ডেস্কের সঙ্গে উচ্চতার সমন্বয় আগে দেখে নেওয়া ভালো। পায়ের নিচের অংশ গোছাতে চাইলে [ফুটরেস্ট আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/footrest-checklist/), আর হাতের নিচের অবলম্বনের জন্য [ডেস্ক ম্যাট ও রিস্ট রেস্ট](/sns-affiliate-loop/bn/2026/12/09/iteration-093-home-office-wrist-rest/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

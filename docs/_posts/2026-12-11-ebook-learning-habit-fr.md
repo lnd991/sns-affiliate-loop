@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Poursuivre ses apprentissages avec les livres électroniques — lecture et notes en télétravail
+title: "Poursuivre ses apprentissages avec les livres électroniques — lecture et notes en télétravail"
 description: "Comment choisir des livres électroniques pour apprendre entre deux tâches en télétravail, comment prendre des notes et comment vérifier les conditions des essais gratuits."
 category: learn
 translation_key: ebook-learning-habit
 lang: fr
 permalink: /fr/2026/12/11/ebook-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Pour apprendre entre deux tâches en télétravail, les livres électroniques sont pratiques. Toutefois, si vous vous contentez de lire, le contenu reste difficilement en mémoire et le temps passe sans résultat. Ici, nous présentons, du choix des livres à la prise de notes, une utilisation qui fait profiter le travail de vos apprentissages. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

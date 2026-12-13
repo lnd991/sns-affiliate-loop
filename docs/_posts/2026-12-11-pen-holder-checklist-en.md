@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pen holder before you buy — checking what it will hold and its size
+title: "Pen holder before you buy — checking what it will hold and its size"
 description: "How to check what a pen holder will hold, where to place it, its size, stability, storage, and pricing terms before buying."
 category: desk
 translation_key: pen-holder-checklist
 lang: en
 permalink: /en/2026/12/11/pen-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-226.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 If you want to keep writing instruments together on your desk, you may consider a pen holder. Before choosing one, check what it will hold and where you will place it. For arranging your desk, see the home-office desk organization article, and for storing documents, see the file stand check before buying. This English edition does not carry the Japanese edition's affiliate link.
 

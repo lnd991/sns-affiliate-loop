@@ -1,17 +1,12 @@
 ---
 layout: post
-title: 在宅ワークでAIチャットを安全に使うチェックリスト
-description: 在宅ワークでAIチャットを使うときに、入力してよい情報、データの学習利用と保持期間、設定の確認、出力の見直しを整理します。
+title: "在宅ワークでAIチャットを安全に使うチェックリスト"
+description: "在宅ワークでAIチャットを使うときに、入力してよい情報、データの学習利用と保持期間、設定の確認、出力の見直しを整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1250.svg
 translation_key: ai-chat-work-safety-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 AIチャットは、文章の下書きや要約、調べ物に便利です。一方で、入力した内容がサービス側に保存・利用される可能性があります。在宅ワークでは、勤務先や取引先の情報を扱う機会も多いため、使う前にデータの扱いを確認してください。

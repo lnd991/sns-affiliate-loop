@@ -1,25 +1,14 @@
 ---
 layout: post
-title: पंच लेने से पहले की पुष्टि — छेद की जगह और कचरे के प्रबंधन की जाँच
+title: "पंच लेने से पहले की पुष्टि — छेद की जगह और कचरे के प्रबंधन की जाँच"
 description: "पंच लेने से पहले, छेद करने वाले दस्तावेज़ों का दायरा, छेद की जगह, एक बार में छेद करने की पत्तों की संख्या, कचरे का प्रबंधन, रखने की जगह और शुल्क की शर्तों की पुष्टि करने की प्रक्रिया यहाँ संक्षेप में दी गई है।"
 category: business
 translation_key: hole-punch-checklist
 lang: hi
 permalink: /hi/2026/12/11/hole-punch-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 दस्तावेज़ों को फ़ाइल में बाँधने के लिए छेद करने का अवसर आता है। पंच में छेद की जगह और छेद करने की संख्या दस्तावेज़ों से मेल खाती है या नहीं, इससे साफ़ छेद होगा या नहीं, यह बदलता है। बाँधने का औज़ार रिंग फ़ाइल लेने से पहले की पुष्टि, और छेद वाले दस्तावेज़ों को समेटने का तरीका [बाइंडर लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/binder-checklist/) में भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

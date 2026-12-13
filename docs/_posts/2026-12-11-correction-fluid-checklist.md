@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 修正液の導入前確認 — 塗り方と乾かし方の確認
-description: 修正液を導入する前に、直す範囲、塗り方、乾かし方、筆の手入れ、保管方法、料金条件を確認する手順を整理します。
+title: "修正液の導入前確認 — 塗り方と乾かし方の確認"
+description: "修正液を導入する前に、直す範囲、塗り方、乾かし方、筆の手入れ、保管方法、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: correction-fluid-checklist
 image: /assets/img/post-385.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 書き間違えた字を塗って消すとき、修正液は細い範囲にも向いています。塗り方と乾かし方を先に決めておくと、上から書き直すときににじみにくくなります。テープで直す方法は[修正テープの導入前確認](/sns-affiliate-loop/2026/12/11/correction-tape-checklist/)、書く道具は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 

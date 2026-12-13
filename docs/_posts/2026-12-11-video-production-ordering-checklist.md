@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 動画制作の発注手順 — 目的と素材の準備、確認項目
-description: 動画制作を発注するときに、制作の目的、必要な素材、尺と納期、料金条件、公開後の確認方法を確認する手順を整理します。
+title: "動画制作の発注手順 — 目的と素材の準備、確認項目"
+description: "動画制作を発注するときに、制作の目的、必要な素材、尺と納期、料金条件、公開後の確認方法を確認する手順を整理します。"
 category: business
 translation_key: video-production-ordering-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
-affiliate_advertiser: 一括.jp
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "一括.jp"
 ---
-
 
 事業の案内や説明に動画を使う場合、制作を外部へ依頼することがあります。発注する前に、目的と必要な素材、尺と納期を決めておくことが大切です。外注全般の進め方は[仕事を外注するときの確認手順](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/)、発信の企画は[コンテンツマーケティングの進め方](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)も参考にしてください。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: WireGuardで外出先から自宅につなぐ前の確認事項
-description: 外出先の端末から自宅のWireGuardサーバーへつなぐロードウォリアー構成の前に、目的、サーバー側の待ち受け、クライアントの鍵、AllowedIPs、IPv6アドレスの扱い、戻し方を順に確認します。
+title: "WireGuardで外出先から自宅につなぐ前の確認事項"
+description: "外出先の端末から自宅のWireGuardサーバーへつなぐロードウォリアー構成の前に、目的、サーバー側の待ち受け、クライアントの鍵、AllowedIPs、IPv6アドレスの扱い、戻し方を順に確認します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1120.svg
 translation_key: router-ipv6-wireguard-roadwarrior-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 外出先のノートPCやスマートフォンから自宅の機器へつなぐWireGuardの使い方を、ロードウォリアーと呼ぶことがあります。接続元のアドレスが決まらないため、自宅側は「待ち受ける」、外出先は「接続先を指定する」という役割の違いを意識すると、設定の見直しがしやすくなります。WireGuardの基本は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、入口の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、鍵の保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)で整理しています。
 

@@ -6,20 +6,9 @@ category: business
 translation_key: ring-file-checklist
 lang: es
 permalink: /es/2026/12/11/ring-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Si consulta documentos abiertos con frecuencia, el formato que se archiva con anillas resulta adecuado. En un archivador de anillas, la facilidad para pasar las hojas depende de si el diámetro de las anillas y la posición de la perforación encajan con los documentos. Para saber cómo guardar documentos antes de perforarlos, consulte también la comprobación antes de introducir un archivador de documentos; para el método de archivo, la [comprobación antes de introducir un archivador](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

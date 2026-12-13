@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de introduzir a capa de livro — livros a envolver e colocação e remoção
+title: "Confirmação antes de introduzir a capa de livro — livros a envolver e colocação e remoção"
 description: "Organiza os passos para confirmar, antes de introduzir a capa de livro, o escopo dos livros a envolver, o tamanho, a colocação e remoção, a qualidade do papel, o método de guarda e as condições de preço."
 category: learn
 translation_key: book-cover-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/book-cover-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Ao querer proteger a capa de um livro que se leva na bagagem, ter uma capa de livro faz com que ele se danifique menos. Se o tamanho do livro a envolver combina com as dimensões da capa, a facilidade de colocar muda. Para o modo de ler com o livro apoiado, consulte também a [confirmação antes de introduzir o suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/); para o modo de marcar o lugar de leitura, a [confirmação antes de introduzir o marcador de páginas](/sns-affiliate-loop/pt-br/2026/12/11/page-marker-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

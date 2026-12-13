@@ -6,20 +6,9 @@ category: device
 translation_key: printer-ink-cost-management
 lang: it
 permalink: /it/2026/12/11/printer-ink-cost-management/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Nel lavoro da casa le occasioni per stampare documenti non sono poche, ma l'inchiostro è un consumabile: se lo si dimentica, il lavoro si ferma. Qui riassumiamo come capire il volume di stampa, i punti da verificare quando si sceglie l'inchiostro e la procedura per rendere visibili i costi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 仕事向け名刺の発注手順 — 記載情報と入稿データを確認する
-description: 仕事向け名刺を発注するときに、記載情報・入稿データ・校正・納期を確認する手順を整理します。
+title: "仕事向け名刺の発注手順 — 記載情報と入稿データを確認する"
+description: "仕事向け名刺を発注するときに、記載情報・入稿データ・校正・納期を確認する手順を整理します。"
 category: business
 translation_key: business-card-ordering-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
-affiliate_advertiser: 名刺通販ドットコム
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "名刺通販ドットコム"
 ---
-
 
 仕事向けの名刺は、記載情報の誤りや入稿データの不備があると作り直しが必要になります。発注前に確認する項目を決めておくと、校正や納期の管理がしやすくなります。印刷物の発注手順は[仕事向け年賀状印刷の確認手順](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/)でも扱っています。
 

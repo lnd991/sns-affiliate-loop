@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de adotar a régua curva — como encostar e como cuidar
+title: "Antes de adotar a régua curva — como encostar e como cuidar"
 description: "Passos para confirmar o alcance das curvas a desenhar, a ordem de encostar, os tipos de curva, a flexibilidade do material, o cuidado e as condições de preço antes de adotar a régua curva."
 category: learn
 translation_key: curve-ruler-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/curve-ruler-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Há situações em que se desenha à mão uma curva que não se consegue com linha reta, como em mapas ou gráficos. Com a régua curva, ao definir a posição de encosto antes de traçar a linha, as emendas ficam mais suaves. Para o instrumento de traçar linhas retas, consulte também a verificação antes de adotar a régua; para o instrumento de conferir ângulos, consulte também a verificação antes de adotar o esquadro. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

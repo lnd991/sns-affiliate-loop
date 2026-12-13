@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 仕事を外注するときの確認手順 — 要件・納期・修正条件を整える
-description: Webサイト制作やライティングなどを外注するときに、発注前に整理する要件・納期・修正条件・連絡方法の確認手順をまとめます。
+title: "仕事を外注するときの確認手順 — 要件・納期・修正条件を整える"
+description: "Webサイト制作やライティングなどを外注するときに、発注前に整理する要件・納期・修正条件・連絡方法の確認手順をまとめます。"
 category: business
 translation_key: freelance-work-ordering-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
-affiliate_advertiser: ココナラ
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "ココナラ"
 ---
-
 
 Webサイト制作、デザイン、ライティング、動画制作などを外注するときは、発注前に要件と条件を整理しておくと、認識のずれを防ぐことができます。ここでは、発注時に確認する項目と、依頼文に書いておくことを整理します。
 

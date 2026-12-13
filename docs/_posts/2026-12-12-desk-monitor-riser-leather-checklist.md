@@ -1,18 +1,15 @@
 ---
 layout: post
-title: レザー調モニター台の導入前確認
-description: レザー調モニター台を買う前に、サイズ・耐荷重・高さ・滑り止め・傷や汚れの手入れ・料金の6点を自分の机とモニターで確かめる手順をまとめます。
+title: "レザー調モニター台の導入前確認"
+description: "レザー調モニター台を買う前に、サイズ・耐荷重・高さ・滑り止め・傷や汚れの手入れ・料金の6点を自分の机とモニターで確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1062.svg
 translation_key: desk-monitor-riser-leather-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 レザー調のモニター台は、表面が布や木と違ってつるりとしていて、ほこりを拭き取りやすいのが特徴です。一方で、合皮やポリウレタンなどの素材は製品ごとに違い、角の縫い目や裏面の処理も様々なので、見た目だけで選ぶと、載せたときの安定や手入れのしやすさで迷うことがあります。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、木製の台は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、引き出し付きの台は[モニター台付き引き出しの導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-drawer-checklist/)も参考にしてください。
 

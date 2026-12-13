@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで「画像が答え」になるフラッシュカードを作るときの確認項目
-description: 答え側が画像になるカードをAIで作るときに、画像が答えとして一意か、問いと説明文が対応しているか、著作権と出典、解像度、拡大したときの見やすさ、使った後の見直し、という六つの観点で確認する手順を整理します。
+title: "AIで「画像が答え」になるフラッシュカードを作るときの確認項目"
+description: "答え側が画像になるカードをAIで作るときに、画像が答えとして一意か、問いと説明文が対応しているか、著作権と出典、解像度、拡大したときの見やすさ、使った後の見直し、という六つの観点で確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50155-learning-ai-flashcard-image-answer-checklist.svg
 translation_key: learning-ai-flashcard-image-answer-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 画像を答えとして使うカードは記憶に残りやすい反面、画像が曖昧だと別の正解が生まれます。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で出典と大きさの扱いを押さえ、[画像穴埋めカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-occlusion-checklist/)で答えを隠す範囲を確認し、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を疑う習慣を付けておくと安心です。
 

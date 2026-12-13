@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Kelelahan mata saat bekerja dari rumah — kacamata blue light cut dan cara melihat layar
-description: Merangkum cara memilih kacamata blue light cut dan kebiasaan mengistirahatkan mata saat waktu menatap layar makin lama ketika bekerja dari rumah.
+title: "Kelelahan mata saat bekerja dari rumah — kacamata blue light cut dan cara melihat layar"
+description: "Merangkum cara memilih kacamata blue light cut dan kebiasaan mengistirahatkan mata saat waktu menatap layar makin lama ketika bekerja dari rumah."
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: id
 permalink: /id/2026/12/09/iteration-099-home-office-blue-light/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat bekerja dari rumah, waktu menatap layar menjadi lebih lama sehingga mata lebih mudah terasa lelah dan kering. Kacamata blue light cut adalah salah satu pilihan, tetapi jarak ke layar dan cara beristirahat kadang lebih besar pengaruhnya. Di sini kami merangkum cara yang bisa dilakukan tanpa memaksakan diri. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: タブレットの導入前確認 — 大きさと接続の確認
-description: タブレットを導入する前に、大きさ、接続方法、置き場所、充電の取り方、料金条件を確認する手順を整理します。
+title: "タブレットの導入前確認 — 大きさと接続の確認"
+description: "タブレットを導入する前に、大きさ、接続方法、置き場所、充電の取り方、料金条件を確認する手順を整理します。"
 category: device
 translation_key: tablet-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 閲覧や入力をタブレットで行う場合、導入を検討することがあります。選ぶ前に、大きさと接続方法を確認しておくことが大切です。置き方は[タブレットスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/)、小さな機器の置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)も参考にしてください。
 

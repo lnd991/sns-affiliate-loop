@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Стул для работы из дома и эргономика — комфорт при сидении и забота о теле
+title: "Стул для работы из дома и эргономика — комфорт при сидении и забота о теле"
 description: "О стульях для работы из дома: что регулировать в сиденье, спинке и подлокотниках и как выбирать."
 category: device
 translation_key: iteration-091-home-office-chair
 lang: ru
 permalink: /ru/2026/12/09/iteration-091-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Долгое сидение за рабочим столом дома может стать причиной болей в пояснице, напряжения в плечах и нарушения кровообращения. Выбрав подходящий рабочий стул и освоив эргономичную посадку, можно снизить нагрузку на тело и повысить эффективность работы; здесь собраны инструменты и подходы для этого. В этой русской версии нет партнёрской ссылки из японской версии.
 

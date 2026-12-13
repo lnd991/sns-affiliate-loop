@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 会議録画の保存期間の導入前確認
-description: 会議の録画を残す前に、保存する目的、保存期間、保存先と権限、参加者への案内、削除の方法、料金条件を確認する手順を整理します。
+title: "会議録画の保存期間の導入前確認"
+description: "会議の録画を残す前に、保存する目的、保存期間、保存先と権限、参加者への案内、削除の方法、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-488.svg
 translation_key: meeting-recording-retention-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 会議を録画しておくと、欠席した人の共有や議事録の確認に役立ちます。一方で、残す期間や見られる人を決めずに置いておくと、不要な録画がたまり、共有の事故も起きやすくなります。残す目的と消す時期を最初に決めておきます。顧客情報の扱いは[顧客データの取扱いの確認](/sns-affiliate-loop/2026/12/12/private-customer-data-handling-checklist/)、漏えい時の対応は[セキュリティ事故の初動対応](/sns-affiliate-loop/2026/12/12/security-incident-first-response-checklist/)も参考にしてください。
 

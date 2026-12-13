@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Double-sided tape before you buy — checking what you will stick and where you will keep it
+title: "Double-sided tape before you buy — checking what you will stick and where you will keep it"
 description: "How to check the area to stick, storage location, how to cut, size, handling after use, and pricing terms before buying double-sided tape."
 category: desk
 translation_key: double-sided-tape-checklist
 lang: en
 permalink: /en/2026/12/11/double-sided-tape-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When joining things together, you may consider double-sided tape. Before choosing, it is important to check the area of the object you will stick and where you will keep it. For a method of sticking and marking, see Masking tape before you buy; for a method of applying and sticking, see [Glue stick before you buy](/sns-affiliate-loop/en/2026/12/11/glue-stick-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: LAN-Kabel vor der Anschaffung prüfen – Länge und Verlegung kontrollieren
+title: "LAN-Kabel vor der Anschaffung prüfen – Länge und Verlegung kontrollieren"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Auswahl eines LAN-Kabels die anzuschließenden Geräte, die benötigte Länge, den Verlegeweg, die Handhabung und die Preisbedingungen prüfen."
 category: device
 translation_key: lan-cable-checklist
 lang: de
 permalink: /de/2026/12/11/lan-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Wenn Sie Geräte per Kabel verbinden, beeinflussen die Länge des LAN-Kabels und der Verlegeweg die Handhabung. Vor der Auswahl ist es wichtig, den Abstand zwischen den anzuschließenden Geräten und ihrem Standort zu prüfen. Zur Prüfung der Internetleitung lesen Sie auch den Artikel über die Leitungsauswahl und WLAN für die Arbeit von zu Hause, und zu anderen Kabeln den Artikel über [USB-C-Kabel vor der Anschaffung](/sns-affiliate-loop/de/2026/12/11/usb-c-cable-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

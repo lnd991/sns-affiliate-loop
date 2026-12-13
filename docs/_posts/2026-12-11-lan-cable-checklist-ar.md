@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل شراء كابل LAN — تأكيد الطول ومسار التوصيل
-description: خطوات تأكيد الأجهزة المراد توصيلها والطول اللازم ومسار التوصيل وطريقة الترتيب وشروط الأسعار قبل شراء كابل LAN.
+title: "قبل شراء كابل LAN — تأكيد الطول ومسار التوصيل"
+description: "خطوات تأكيد الأجهزة المراد توصيلها والطول اللازم ومسار التوصيل وطريقة الترتيب وشروط الأسعار قبل شراء كابل LAN."
 category: device
 translation_key: lan-cable-checklist
 lang: ar
 permalink: /ar/2026/12/11/lan-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 عند توصيل الأجهزة سلكيًا، يؤثر طول كابل LAN ومسار توصيله في سهولة الاستخدام. ومن المهم قبل الاختيار تأكيد الأجهزة المراد توصيلها والمسافة إلى مكان وضعها. ولتأكيد ما حول خط الاتصال، راجع أيضًا اختيار خط اتصال العمل من المنزل وWi-Fi، وللكابلات الأخرى، راجع أيضًا [تأكيدات قبل شراء كابل USB-C](/sns-affiliate-loop/ar/2026/12/11/usb-c-cable-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -6,20 +6,9 @@ category: business
 translation_key: scale-checklist
 lang: es
 permalink: /es/2026/12/12/scale-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si pesa de antemano los documentos o paquetes que va a enviar, se ahorra el trabajo de añadir varios sellos o gastos de envío. En una balanza, la facilidad de uso cambia según si coinciden el peso de lo que medirá y la unidad mostrada, así que antes de colocarla anote qué va a pesar. Para organizar documentos, consulte también Antes de introducir sobres, y para enviar objetos frágiles, Antes de introducir sobres acolchados. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

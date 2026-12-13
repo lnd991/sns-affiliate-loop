@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 電源タップの定格と発熱チェックリスト
-description: デスク周りの電源タップについて、定格電力の見方、合計ワットの計算、たこ足配線、延長コード、発熱・ほこり・家具下の設置を確認します。
+title: "電源タップの定格と発熱チェックリスト"
+description: "デスク周りの電源タップについて、定格電力の見方、合計ワットの計算、たこ足配線、延長コード、発熱・ほこり・家具下の設置を確認します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-737.svg
 translation_key: desk-power-strip-capacity-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FOA%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 電源タップは便利ですが、接続する機器の合計が定格を超えると、発熱や火災の原因になります。1台ずつの消費電力ではなく、タップ全体の合計で考えます。
 

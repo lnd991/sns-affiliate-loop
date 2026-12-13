@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→ゲームポート変換アダプターの導入前確認
-description: USB-Cからゲームポート（DA-15）へ変換するアダプターを買う前に、対応規格、レトロ機器との相性、ドライバ、端子形状、遅延、料金の6点を確認する手順を整理します。
+title: "USB-C→ゲームポート変換アダプターの導入前確認"
+description: "USB-Cからゲームポート（DA-15）へ変換するアダプターを買う前に、対応規格、レトロ機器との相性、ドライバ、端子形状、遅延、料金の6点を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1125.svg
 translation_key: usb-c-to-gameport-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%9D%E3%83%BC%E3%83%88%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 古いジョイスティックやMIDI機器を、ゲームポート（15ピンのDA-15端子）経由でUSB-CのPCにつなぎたいとき、変換アダプターは便利です。ただし商品名が似ていても、変換できる信号や端子の向きは機種ごとに異なります。まずは手持ちの機器の端子と、PC側のUSB-Cの扱いを書き出しておきましょう。[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)や[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)とあわせて接続の全体像を決めておくと、買った後の行き違いを減らせます。同じようにUSB-Cで別の端子へ変換する場合は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考になります。
 

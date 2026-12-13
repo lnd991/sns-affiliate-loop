@@ -1,18 +1,15 @@
 ---
 layout: post
-title: HDMI分配器の導入前確認 — 接続する機器と出力先の確認
-description: HDMI分配器を導入する前に、接続する機器、出力先の数、接続方法、ケーブルの取り回し、置き場所、料金条件を確認する手順を整理します。
+title: "HDMI分配器の導入前確認 — 接続する機器と出力先の確認"
+description: "HDMI分配器を導入する前に、接続する機器、出力先の数、接続方法、ケーブルの取り回し、置き場所、料金条件を確認する手順を整理します。"
 category: device
 translation_key: hdmi-splitter-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 画面に出力する機器を増やす場合、HDMI分配器の導入を検討することがあります。選ぶ前に、接続する機器と出力先の数を先に確認しておくことが大切です。ケーブルの用意は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)、機器の切り替え方法は[KVMスイッチの導入前確認](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/)も参考にしてください。
 

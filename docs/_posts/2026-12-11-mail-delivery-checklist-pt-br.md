@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de usar o envio de e-mails — como conduzir a newsletter e o que confirmar
+title: "Antes de usar o envio de e-mails — como conduzir a newsletter e o que confirmar"
 description: "Passos para confirmar, antes de usar o envio de e-mails, a origem e o consentimento da lista de destinatários, a frequência de envio, o procedimento de descadastro, o tratamento de dados pessoais e as condições de preço."
 category: business
 translation_key: mail-delivery-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/mail-delivery-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 No trabalho remoto ou na divulgação de um negócio paralelo, você pode enviar avisos a leitores e clientes por e-mail. Antes de usar um serviço de envio de e-mails, é importante confirmar a origem da lista de destinatários, como o consentimento foi obtido e o procedimento de descadastro. Para planejar o conteúdo, veja também como conduzir o marketing de conteúdo; para registrar o atendimento a clientes, veja também o atendimento a clientes no trabalho remoto. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

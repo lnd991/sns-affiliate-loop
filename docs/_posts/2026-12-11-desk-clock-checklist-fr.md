@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Horloge de bureau avant l'installation — vérifiez l'emplacement et l'affichage
+title: "Horloge de bureau avant l'installation — vérifiez l'emplacement et l'affichage"
 description: "Avant d'installer une horloge de bureau, vérifiez l'emplacement, la lisibilité de l'affichage, l'alimentation, la méthode de réglage de l'heure et les conditions de prix."
 category: desk
 translation_key: desk-clock-checklist
 lang: fr
 permalink: /fr/2026/12/11/desk-clock-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Si vous souhaitez vérifier l'heure sur votre bureau, vous pouvez envisager l'installation d'une horloge de bureau. Avant de choisir, il est important de vérifier l'emplacement et la lisibilité de l'affichage. Pour l'agencement sur le bureau, consultez également l'organisation du bureau en télétravail à domicile ; pour l'emplacement des notes, consultez la [vérification avant l'installation d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

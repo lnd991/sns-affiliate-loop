@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Carnet de croquis avant l'achat — vérifiez le matériel et l'épaisseur du papier
+title: "Carnet de croquis avant l'achat — vérifiez le matériel et l'épaisseur du papier"
 description: "Avant d'acheter un carnet de croquis : matériel, épaisseur du papier, reliure, pages, rangement et conditions de prix."
 category: learn
 translation_key: sketchbook-checklist
 lang: fr
 permalink: /fr/2026/12/12/sketchbook-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Pour résumer ce que vous apprenez sous forme de schémas, un carnet où écrire dans l'ordre que vous voulez est pratique pour organiser vos idées. Avec un carnet de croquis, le confort d'écriture dépend de l'adéquation entre le matériel utilisé et l'épaisseur du papier, alors décidez-le à l'avance. Pour l'outil à placer sous le papier, consultez aussi Planche à écrire avant l'achat, et pour fixer les feuilles en cours, Porte-bloc avant l'achat. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

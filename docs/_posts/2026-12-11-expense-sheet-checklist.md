@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 経費精算書の導入前確認 — 領収書の貼り方と合計の確認
-description: 経費精算書を書く前に、記入する項目の範囲、領収書の貼り方、日付の扱い、合計の確認、提出方法、料金条件を確認する手順を整理します。
+title: "経費精算書の導入前確認 — 領収書の貼り方と合計の確認"
+description: "経費精算書を書く前に、記入する項目の範囲、領収書の貼り方、日付の扱い、合計の確認、提出方法、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: expense-sheet-checklist
 image: /assets/img/post-433.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 立て替えた費用を精算するとき、金額の根拠がそろっているかで差し戻しの回数が変わります。経費精算書は、領収書の貼り方と合計の確認を先に決めておくと書きやすくなります。領収書の保管は[領収書ファイルの導入前確認](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)、出張の記録は[出張報告書の導入前確認](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/)も参考にしてください。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習マイルストーンを振り返る前の確認事項
-description: 学習の区切りを決め、達成を判断し、うまくいかなかったときに見直すための、マイルストーン振り返りの前準備を整理します。
+title: "学習マイルストーンを振り返る前の確認事項"
+description: "学習の区切りを決め、達成を判断し、うまくいかなかったときに見直すための、マイルストーン振り返りの前準備を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-839.svg
 translation_key: learning-milestone-review-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 学習は長く続くので、区切りを決めずに進めると、どこまで来たのか、次に何をするのかが分からなくなります。マイルストーンは期限だけでなく「何ができたら達成か」まで決めておくと、振り返りのたびに判断がぶれません。計画の立て方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、振り返りの習慣化は[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)、記録の残し方は[学習の振り返りジャーナルを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-reflection-journal-checklist/)も参考にしてください。
 

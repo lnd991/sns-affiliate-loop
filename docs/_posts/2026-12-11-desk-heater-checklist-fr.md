@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Chauffe-bureau avant l'achat — vérifier l'emplacement et l'alimentation
+title: "Chauffe-bureau avant l'achat — vérifier l'emplacement et l'alimentation"
 description: "Avant d'adopter un chauffe-bureau, voici les étapes pour vérifier l'emplacement, l'alimentation, le réglage de la température, la présence d'une minuterie, l'entretien et les conditions tarifaires."
 category: desk
 translation_key: desk-heater-checklist
 lang: fr
 permalink: /fr/2026/12/11/desk-heater-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-387.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Avec un chauffe-bureau, si vous décidez de l'emplacement et de l'alimentation avant de choisir, vous ne serez pas perdu au moment de l'installer. Mesurez l'espace pour les pieds et la position de la prise, et vérifiez aussi dans les informations le réglage de la température et l'utilisation de la minuterie. Pour ajuster la position des pieds, consultez aussi [Repose-pieds avant l'achat](/sns-affiliate-loop/fr/2026/12/11/footrest-checklist/), et pour comparer les méthodes de chauffage des pieds, [Chauffe-pieds avant l'achat](/sns-affiliate-loop/fr/2026/12/11/foot-warmer-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

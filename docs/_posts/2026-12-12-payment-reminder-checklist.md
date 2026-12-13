@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの入金督促の導入前チェック
-description: 支払期限を過ぎた入金を督促する前に、期限の確認、最初の連絡、文面、再送の間隔、証拠の保管、費用の6項目を整理しておく手順をまとめます。
+title: "フリーランスの入金督促の導入前チェック"
+description: "支払期限を過ぎた入金を督促する前に、期限の確認、最初の連絡、文面、再送の間隔、証拠の保管、費用の6項目を整理しておく手順をまとめます。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-593.svg
 translation_key: payment-reminder-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 入金が遅れたとき、感情的になってすぐ強い文面を送るより、事実を整理してから連絡したほうが回収につながりやすくなります。督促は「いつ・何を・いくら・どう払ってほしいか」を相手に正確に伝える作業です。まずは請求書の控えと契約の内容を手元に揃え、見積や契約の読み返しは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、請求の流れは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、文面の作り方は[ビジネスメールのテンプレート確認](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)を参考にしてください。
 

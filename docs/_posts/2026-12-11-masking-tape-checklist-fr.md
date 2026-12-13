@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Ruban de masquage avant l'achat — où le coller et quelle taille
+title: "Ruban de masquage avant l'achat — où le coller et quelle taille"
 description: "Avant d'acheter du ruban de masquage, voici les points à vérifier dans les informations du produit : la zone à coller, la taille, la façon de le décoller, l'utilisation, le rangement et les conditions de prix."
 category: learn
 translation_key: masking-tape-checklist
 lang: fr
 permalink: /fr/2026/12/11/masking-tape-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Pour maintenir provisoirement des notes ou des documents, on envisage parfois du ruban de masquage. Avant de choisir, il est important de vérifier où le coller et quelle taille prendre. Pour des vérifications associées, consultez aussi [la vérification avant l'achat de post-it](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/) et [la vérification avant l'achat d'un carnet](/sns-affiliate-loop/fr/2026/12/11/notebook-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

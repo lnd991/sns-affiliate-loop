@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 站立办公桌转换器 — 不费力地交替使用坐姿与站姿
-description: 整理在现有办公桌上放置的站立办公桌转换器的选购方法，以及切换坐姿与站姿时的注意事项。
+title: "站立办公桌转换器 — 不费力地交替使用坐姿与站姿"
+description: "整理在现有办公桌上放置的站立办公桌转换器的选购方法，以及切换坐姿与站姿时的注意事项。"
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-090-standing-desk-converter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 站立办公桌转换器是放在现有办公桌上、可以改变高度的器具。无需购买新办公桌即可切换坐姿与站姿，但其目的不是长时间站立。这里整理选购方法及交替使用时的注意事项。本中文版不包含日文版的联盟广告链接。
 

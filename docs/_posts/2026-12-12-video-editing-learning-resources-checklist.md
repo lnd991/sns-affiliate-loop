@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集の学習リソースの選び方の導入前確認
-description: 動画編集を学び始める前に、書籍・動画講座・コミュニティ・公式ドキュメント・練習素材・費用の6項目を確認し、自分に合う学習リソースを選ぶ手順を整理します。
+title: "動画編集の学習リソースの選び方の導入前確認"
+description: "動画編集を学び始める前に、書籍・動画講座・コミュニティ・公式ドキュメント・練習素材・費用の6項目を確認し、自分に合う学習リソースを選ぶ手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-668.svg
 translation_key: video-editing-learning-resources-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 動画編集の学びは、教材をひとつ買えば終わりではなく、書籍で基礎を押さえ、動画講座で操作を見て、コミュニティで詰まった点を聞き、公式ドキュメントで正確な仕様を確かめる、という組み合わせで進みます。何をどこから始めるかは[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)で決め、講座を比べるときは[オンライン講座の選び方](/sns-affiliate-loop/2026/12/12/online-course-selection-checklist/)、使うソフトがまだ決まっていない場合は[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も先に読んでおくと、教材の内容が自分に必要か判断しやすくなります。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 温湿度计导入前确认 — 放置位置与显示查看方法
-description: 在导入温湿度计之前，请确认放置位置、显示查看方法、电池处理、尺寸、保管方法和价格条款，并整理确认步骤。
+title: "温湿度计导入前确认 — 放置位置与显示查看方法"
+description: "在导入温湿度计之前，请确认放置位置、显示查看方法、电池处理、尺寸、保管方法和价格条款，并整理确认步骤。"
 category: desk
 translation_key: thermo-hygrometer-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/thermo-hygrometer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在需要确认室温和湿度时，可以考虑导入温湿度计。在选择之前，请务必确认放置位置和显示查看方法。关于湿度方面的家电，请参考桌面加湿器导入前确认，关于空气方面的家电，请参考小型空气净化器导入前确认。本中文版不包含日文版的联盟广告链接。
 

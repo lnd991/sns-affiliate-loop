@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 数据录入代行委托流程 — 业务范围确认与推进方法
-description: 在委托数据录入代行时，请确认对象业务的范围、录入格式的指定、确认方法、个人信息的处理方式以及收费条件，并整理相关流程。
+title: "数据录入代行委托流程 — 业务范围确认与推进方法"
+description: "在委托数据录入代行时，请确认对象业务的范围、录入格式的指定、确认方法、个人信息的处理方式以及收费条件，并整理相关流程。"
 category: business
 translation_key: data-entry-outsourcing-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/data-entry-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 资料的录入工作增加时，可能会考虑委托外部机构。在委托之前，确定对象业务的范围、录入格式和确认方法非常重要。外包工作的整体推进方法请参考外包工作委托时的确认流程，数据的整理请参考在家办公的数据管理。本中文版不包含日文版的联盟广告链接。
 

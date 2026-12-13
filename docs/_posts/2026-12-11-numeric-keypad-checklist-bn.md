@@ -1,25 +1,14 @@
 ---
 layout: post
-title: টেন-কি (নিউমেরিক কি-প্যাড) ব্যবহারের আগে যাচাই — কি-এর বিন্যাস ও সংযোগের যাচাই
+title: "টেন-কি (নিউমেরিক কি-প্যাড) ব্যবহারের আগে যাচাই — কি-এর বিন্যাস ও সংযোগের যাচাই"
 description: "নিউমেরিক কি-প্যাড ব্যবহার শুরু করার আগে কি-এর বিন্যাস, সংযোগের পদ্ধতি, রাখার জায়গা, বিদ্যুৎ পাওয়ার উপায় ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: numeric-keypad-checklist
 lang: bn
 permalink: /bn/2026/12/11/numeric-keypad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 সংখ্যা ইনপুট করার কাজ বেশি হলে নিউমেরিক কি-প্যাড ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে কি-এর বিন্যাস ও সংযোগের পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। মূল্যের যাচাইয়ের জন্য [ক্যালকুলেটর ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/calculator-checklist/), এবং ইনপুট ডিভাইস বাছাইয়ের জন্য বাড়ি থেকে কাজের মাউস ও কিবোর্ডও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

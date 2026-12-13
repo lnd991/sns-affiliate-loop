@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Preparação de formulário de contato — campos e procedimento de verificação de dados pessoais
+title: "Preparação de formulário de contato — campos e procedimento de verificação de dados pessoais"
 description: "Ao preparar um formulário de contato, organize o procedimento para verificar os campos de entrada, o tratamento de dados pessoais, a resposta após o envio, as medidas contra envios indesejados e as condições de preço."
 category: business
 translation_key: inquiry-form-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/inquiry-form-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Em sites de atividades paralelas e páginas de apresentação de serviços, o formulário de contato é usado como meio de comunicação. Antes de instalar o formulário, é importante definir os campos coletados, o tratamento de dados pessoais e a resposta após o envio. Para verificações antes de abrir um site, veja também o guia de verificações antes de abrir um site para atividades paralelas; para o registro do atendimento a clientes, veja também o guia de atendimento a clientes no trabalho remoto. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

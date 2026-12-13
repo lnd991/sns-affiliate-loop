@@ -6,20 +6,9 @@ category: learn
 translation_key: iteration-069-video-school-checklist
 lang: bn
 permalink: /bn/2026/12/09/iteration-069-video-school-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 ভিডিও এডিটিং শেখার উপায় নানা রকম — নিজে নিজে শেখা, বই, অনলাইন কোর্স, স্কুল ইত্যাদি। কোর্সে আবেদনের পর বাতিল বা অর্থ ফেরত নিয়ে ঝামেলা হওয়ার ঝুঁকি থাকে, তাই আবেদনের বোতাম চাপার আগে কী কী যাচাই করবেন তা আগেই ঠিক করে নিন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

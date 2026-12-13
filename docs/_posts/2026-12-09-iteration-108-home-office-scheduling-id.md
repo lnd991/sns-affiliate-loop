@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Manajemen waktu saat kerja dari rumah — menyusun hari dan menjaga fokus
+title: "Manajemen waktu saat kerja dari rumah — menyusun hari dan menjaga fokus"
 description: "Merangkum cara menentukan prioritas, rutinitas harian, dan cara mengurangi hal yang mengganggu fokus untuk membuat pembagian waktu saat bekerja dari rumah."
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: id
 permalink: /id/2026/12/09/iteration-108-home-office-scheduling/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Saat bekerja dari rumah, karena tidak ada pembatas seperti berangkat dan pulang kerja, penggunaan waktu sepenuhnya diserahkan kepada diri sendiri. Fokus tidak akan bertahan baik jika jadwal terlalu padat maupun jika tidak ada yang ditetapkan sama sekali. Di sini saya merangkum cara menyusun satu hari dan cara mengurangi hal yang mengganggu fokus. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: キーボードのコイル状ケーブルの導入前確認
-description: キーボード用のコイル状ケーブルを買う前に、コネクタ形状、コイルの長さ、柔らかさ、見た目と取り回し、耐久性、料金の6点を確認する手順を整理します。
+title: "キーボードのコイル状ケーブルの導入前確認"
+description: "キーボード用のコイル状ケーブルを買う前に、コネクタ形状、コイルの長さ、柔らかさ、見た目と取り回し、耐久性、料金の6点を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-934.svg
 translation_key: keyboard-coiled-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%82%A4%E3%83%AB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 キーボード周りの配線をすっきりさせたいときに候補になるのが、コイル状に巻かれたケーブルです。見た目の印象で選びたくなりますが、コイルの硬さや長さが合わないと、キーボードが動きやすくなったり、端子に力がかかったりします。まずは今使っているケーブルの端子と長さを確認し、配線の整理は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)、ケーブルの固定は[キーボードケーブル用クリップの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-clip-checklist/)、ケーブル自体の基本は[キーボードケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-checklist/)もあわせて参考にしてください。
 

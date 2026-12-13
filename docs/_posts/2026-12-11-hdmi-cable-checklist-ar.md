@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل شراء كابل HDMI — تأكيد نوع الموصل والطول
-description: خطوات تأكيد الجهاز المراد توصيله ونوع الموصل والطول اللازم وتمرير الكابل وطريقة التخزين وشروط الأسعار قبل اختيار كابل HDMI.
+title: "قبل شراء كابل HDMI — تأكيد نوع الموصل والطول"
+description: "خطوات تأكيد الجهاز المراد توصيله ونوع الموصل والطول اللازم وتمرير الكابل وطريقة التخزين وشروط الأسعار قبل اختيار كابل HDMI."
 category: device
 translation_key: hdmi-cable-checklist
 lang: ar
 permalink: /ar/2026/12/11/hdmi-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند توصيل جهاز بشاشة، يؤثر نوع موصل كابل HDMI وطوله في سهولة الاستخدام. ومن المهم قبل الاختيار تأكيد الجهاز المراد توصيله والمسافة إلى مكان التركيب. وفيما يتعلق بالكابلات الأخرى، راجع أيضًا تأكيد ما قبل شراء كابل USB-C، ولتأكيد بيئة التوصيل راجع أيضًا [تأكيد ما قبل شراء موزّع USB-C](/sns-affiliate-loop/ar/2026/12/11/usb-c-hub-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

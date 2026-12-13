@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MACアドレスフィルタリングを設定する前の確認チェックリスト
-description: 接続できる端末をMACアドレスで絞り込む仕組みと限界を整理し、登録の手間、端末を買い替えたときの影響、来客への配慮、元に戻す方法まで、設定前に確認する6項目をまとめます。
+title: "MACアドレスフィルタリングを設定する前の確認チェックリスト"
+description: "接続できる端末をMACアドレスで絞り込む仕組みと限界を整理し、登録の手間、端末を買い替えたときの影響、来客への配慮、元に戻す方法まで、設定前に確認する6項目をまとめます。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-787.svg
 translation_key: wifi-mac-filter-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 MACアドレスフィルタリングは、ルーターが端末ごとの識別番号（MACアドレス）を見て、接続を許可する端末を限定する機能です。許可した端末だけを通す許可リスト方式と、指定した端末だけを拒否する拒否リスト方式があり、家庭では「つないでよい機器だけを登録する」使い方が多いです。ただし、登録していない端末はすべて弾かれるため、設定前に影響の範囲を整理しておきます。家全体の守り方は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の回線分離は[ゲストWi-Fi設定前の確認](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、SSIDの扱いは[Wi-FiのSSID非表示の確認](/sns-affiliate-loop/2026/12/12/wifi-hidden-ssid-checklist/)も参考にしてください。
 

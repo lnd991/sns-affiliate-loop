@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで専門家相談の準備をするチェックリスト
-description: 弁護士・税理士・医師などに相談する前に、AIで事実、時系列、論点、質問を整理するときの注意点と手順をまとめます。
+title: "AIで専門家相談の準備をするチェックリスト"
+description: "弁護士・税理士・医師などに相談する前に、AIで事実、時系列、論点、質問を整理するときの注意点と手順をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1423.svg
 translation_key: ai-professional-consultation-prep-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 専門家への相談は時間が限られます。AIで事前に整理しておくと、聞きたいことを短く伝えられます。ただし、AIは専門家の代わりではありません。相談の前に次の項目をまとめてください。

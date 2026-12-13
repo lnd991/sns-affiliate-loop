@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2のフィルタモードと送信元リストの変化を確認するチェックリスト
-description: MLDv2のフィルタモード（INCLUDE/EXCLUDE）の意味、複数アプリの参加をまとめた送信元リストの決まり方、レコード種別1〜6との対応、ALLOW/BLOCKが現在のモードで逆の意味になる点、確認手順と戻し方を整理します。
+title: "MLDv2のフィルタモードと送信元リストの変化を確認するチェックリスト"
+description: "MLDv2のフィルタモード（INCLUDE/EXCLUDE）の意味、複数アプリの参加をまとめた送信元リストの決まり方、レコード種別1〜6との対応、ALLOW/BLOCKが現在のモードで逆の意味になる点、確認手順と戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50040-router-ipv6-mld-ssm-filter-checklist.svg
 translation_key: router-ipv6-mld-ssm-filter-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 SSMの映像が再生できないのに参加は出ている、というときは、フィルタモードと送信元リストをセットで確認します。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[送信元指定](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)、[EXCLUDEの扱い](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)です。
 

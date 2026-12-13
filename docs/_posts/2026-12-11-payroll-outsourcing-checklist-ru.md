@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Заказ расчёта зарплаты на аутсорсинге — проверка объёма работ и порядок действий
+title: "Заказ расчёта зарплаты на аутсорсинге — проверка объёма работ и порядок действий"
 description: "Пошагово разбираем, что проверить при заказе расчёта зарплаты на аутсорсинге: объём работ, способы обмена информацией, условия оплаты, срок договора и обращение с персональными данными."
 category: business
 translation_key: payroll-outsourcing-checklist
 lang: ru
 permalink: /ru/2026/12/11/payroll-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 При найме сотрудников объём работы по расчёту зарплаты может расти. Если вы поручаете её внешней организации, важно заранее уточнить объём работ и способ обмена информацией. О подготовке к открытию бизнеса см. также в [руководстве по порядку подачи уведомления об открытии бизнеса](/sns-affiliate-loop/ru/2026/12/11/business-opening-notification-checklist/), а об учёте расходов — в материале о постановке расходов на учёт и оформлении счетов фрилансером. В этой русской версии нет партнёрской ссылки из японской версии.
 

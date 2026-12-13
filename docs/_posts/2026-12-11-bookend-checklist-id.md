@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sebelum membeli penyangga buku — periksa ukuran buku dan tempat meletakkannya
+title: "Sebelum membeli penyangga buku — periksa ukuran buku dan tempat meletakkannya"
 description: "Langkah memeriksa ukuran buku yang akan ditata, tempat meletakkan, stabilitas, cara pemasangan, dan ketentuan harga sebelum membeli penyangga buku."
 category: desk
 translation_key: bookend-checklist
 lang: id
 permalink: /id/2026/12/11/bookend-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Saat menata ulang buku di rak buku atau di atas meja, Anda mungkin mempertimbangkan untuk menggunakan penyangga buku. Sebelum memilih, penting untuk memeriksa ukuran buku yang akan ditata dan tempat meletakkannya. Anda juga dapat merujuk pada panduan pemeriksaan sebelum menggunakan dudukan buku dan panduan pemeriksaan sebelum menggunakan dudukan berkas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

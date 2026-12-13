@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérifier la configuration requise d'un PC pour le montage vidéo — juger à partir des spécifications officielles
+title: "Vérifier la configuration requise d'un PC pour le montage vidéo — juger à partir des spécifications officielles"
 description: "Pour un PC destiné au montage vidéo, il faut vérifier les exigences officielles du logiciel de montage et l'état de prise en charge du système d'exploitation avant de choisir. Voici comment vérifier la configuration requise."
 category: device
 translation_key: iteration-074-video-edit-pc
 lang: fr
 permalink: /fr/2026/12/09/iteration-074-video-edit-pc/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Pour un PC destiné au montage vidéo, il faut vérifier la configuration requise du logiciel de montage avant de décider d'un achat. Voici comment l'organiser du point de vue de l'état de prise en charge du système d'exploitation et des spécifications officielles du logiciel de montage. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

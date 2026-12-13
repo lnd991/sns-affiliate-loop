@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Zeitmanagement bei der Arbeit von zu Hause – den Tag strukturieren und Konzentration sichern
+title: "Zeitmanagement bei der Arbeit von zu Hause – den Tag strukturieren und Konzentration sichern"
 description: "Wir fassen zusammen, wie Sie bei der Arbeit von zu Hause Tagesabschnitte schaffen: Prioritäten setzen, eine Tagesroutine aufbauen und Faktoren reduzieren, die die Konzentration stören."
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: de
 permalink: /de/2026/12/09/iteration-108-home-office-scheduling/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Bei der Arbeit von zu Hause gibt es keine klare Trennung durch den Arbeitsweg und den Feierabend, deshalb liegt die Zeiteinteilung bei Ihnen selbst. Weder ein überfüllter Terminplan noch ein Tag ganz ohne Vorgaben halten die Konzentration aufrecht. Hier fassen wir zusammen, wie Sie den Tag strukturieren und Faktoren reduzieren, die die Konzentration stören. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

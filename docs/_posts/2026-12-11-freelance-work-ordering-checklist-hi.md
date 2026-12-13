@@ -6,20 +6,9 @@ category: business
 translation_key: freelance-work-ordering-checklist
 lang: hi
 permalink: /hi/2026/12/11/freelance-work-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 वेबसाइट निर्माण, डिज़ाइन, लेखन, वीडियो निर्माण आदि आउटसोर्स करते समय, ऑर्डर देने से पहले आवश्यकताओं और शर्तों को व्यवस्थित करके रखने से गलतफ़हमी को रोका जा सकता है। यहाँ, ऑर्डर देते समय पुष्टि करने वाली वस्तुओं और अनुरोध पत्र में लिखी जाने वाली बातों को व्यवस्थित किया गया है। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

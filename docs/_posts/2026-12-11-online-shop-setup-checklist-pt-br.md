@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimento de verificação antes de abrir uma loja online — itens a confirmar antes de começar a vender produtos
+title: "Procedimento de verificação antes de abrir uma loja online — itens a confirmar antes de começar a vender produtos"
 description: "Organizamos o procedimento para confirmar, antes de abrir uma loja online, os produtos a vender, os métodos de pagamento e envio, as condições de preço, as informações exibidas na loja e o tratamento de dados pessoais."
 category: business
 translation_key: online-shop-setup-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/online-shop-setup-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao vender produtos como atividade paralela, abrir uma loja online exige não apenas o cadastro de produtos, mas também preparativos para pagamento, envio e atendimento a dúvidas. Organizar os itens a confirmar antes da abertura ajuda a evitar problemas após começar a vender. Para a aquisição do domínio, consulte também o procedimento para obter domínio para o site do trabalho paralelo; para a contratação do servidor, consulte também os itens a confirmar antes de contratar um servidor de hospedagem para o site do trabalho paralelo. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

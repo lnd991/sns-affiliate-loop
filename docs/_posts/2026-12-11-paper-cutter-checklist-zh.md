@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 引入裁纸机前确认 — 所裁用纸与摆放位置
-description: 在引入裁纸机之前，请确认所裁用纸的范围、摆放位置、裁切方法、尺寸、替换刀片的处理方式和价格条款。
+title: "引入裁纸机前确认 — 所裁用纸与摆放位置"
+description: "在引入裁纸机之前，请确认所裁用纸的范围、摆放位置、裁切方法、尺寸、替换刀片的处理方式和价格条款。"
 category: business
 translation_key: paper-cutter-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/paper-cutter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 需要将用纸整齐裁切时，可以考虑引入裁纸机。在选择之前，确认所裁用纸的范围和摆放位置很重要。也请参考碎纸机的引入前确认和文件盒的引入前确认。本中文版不包含日文版的联盟广告链接。
 

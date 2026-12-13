@@ -1,23 +1,12 @@
 ---
 layout: post
-title: MLDv2のSSMでEXCLUDEモードが無視される理由と確認チェックリスト
+title: "MLDv2のSSMでEXCLUDEモードが無視される理由と確認チェックリスト"
 description: "SSM受信で使うINCLUDEとEXCLUDEの違い、SSM範囲（ff3x::/32）でEXCLUDEが無視される理由とRFC上の扱い、INCLUDEへの切り替え方、Wiresharkや端末・ルーターでの確認手順、設定を戻すときの注意点を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50029-router-ipv6-mld-ssm-exclude-checklist.svg
 translation_key: router-ipv6-mld-ssm-exclude-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 SSMで映像を再生しているのにパケットが届かないとき、端末が送っているMLDv2レポートがEXCLUDEモードになっていることがあります。EXCLUDEはASM向けの「除外」の意味を持ち、SSM範囲ではルーターに無視されます。ここでは、[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[(S,G)チャンネルの管理](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて、EXCLUDEに絞って整理します。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Alimentation portable avant l'achat — vérifiez les appareils à charger et l'emplacement
+title: "Alimentation portable avant l'achat — vérifiez les appareils à charger et l'emplacement"
 description: "Avant d'introduire une alimentation portable, voici la procédure pour vérifier les appareils à charger, l'emplacement, la méthode de charge, le passage des câbles, le mode de rangement et les conditions de prix."
 category: device
 translation_key: portable-power-checklist
 lang: fr
 permalink: /fr/2026/12/11/portable-power-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lorsque vous chargez des appareils en cas de coupure de courant ou en déplacement, vous pouvez envisager d'introduire une alimentation portable. Avant de choisir, il est important de vérifier les appareils à charger et l'emplacement. Pour organiser l'alimentation électrique autour de votre espace de travail, reportez-vous à l'alimentation et aux prises au télétravail, et pour les options portables, aux points à vérifier avant l'achat d'une batterie mobile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Outsourcing payroll calculation — checking the scope of work and how to proceed
+title: "Outsourcing payroll calculation — checking the scope of work and how to proceed"
 description: "How to check the scope of work, how information is shared, pricing terms, contract term, and handling of personal information before ordering payroll outsourcing."
 category: business
 translation_key: payroll-outsourcing-checklist
 lang: en
 permalink: /en/2026/12/11/payroll-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 When you employ staff, the amount of payroll work can increase. If you outsource it, it is important to confirm in advance the scope of the work covered and how information will be shared. For preparations to open a business, see [Procedure for submitting a business opening notification](/sns-affiliate-loop/en/2026/12/11/business-opening-notification-checklist/); for organizing expenses, see freelance expense posting and invoicing procedures. This English edition does not carry the Japanese edition's affiliate link.
 

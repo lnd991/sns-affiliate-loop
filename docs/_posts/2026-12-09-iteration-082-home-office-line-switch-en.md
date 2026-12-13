@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Switching your fiber-optic line for working from home — checklist for changing provider and paperwork
+title: "Switching your fiber-optic line for working from home — checklist for changing provider and paperwork"
 description: "How to handle the paperwork and points to check when switching fiber-optic lines to maintain and improve communication quality when working from home, based on information from the Ministry of Internal Affairs and Communications and provider official sites."
 category: network
 translation_key: iteration-082-home-office-line-switch
 lang: en
 permalink: /en/2026/12/09/iteration-082-home-office-line-switch/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 To maintain and improve communication quality when working from home, this article organizes the paperwork and points to check when switching to a new fiber-optic line. When switching from your current provider to a new provider, mistakes in the procedures can temporarily make the line unusable, so preparation in advance is important. This English edition does not carry the Japanese edition's affiliate link.
 

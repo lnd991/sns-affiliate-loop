@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的网络钓鱼对策 — 应掌握的最低限度的对策
-description: 在家工作时，需要应对伪装成电子邮件或网站的网络钓鱼诈骗手法。本文整理日本总务省面向国民的网络安全网站提出的对策。
+title: "居家办公的网络钓鱼对策 — 应掌握的最低限度的对策"
+description: "在家工作时，需要应对伪装成电子邮件或网站的网络钓鱼诈骗手法。本文整理日本总务省面向国民的网络安全网站提出的对策。"
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-076-home-office-fraud/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在家工作时，会使用家庭内的终端和通信来处理业务信息。因此，采取应对伪装成电子邮件或网站的网络钓鱼诈骗手法的措施很重要。日本总务省发布的“面向国民的网络安全网站”中，提出了网络钓鱼诈骗和定向攻击的对策。
 

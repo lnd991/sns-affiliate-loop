@@ -1,18 +1,15 @@
 ---
 layout: post
-title: キーボードのスタビライザーの導入前確認
-description: メカニカルキーボードのスタビライザーを交換する前に、種類と取り付け方式、サイズの測り方、取り付けの順序、ガタつきの見分け方、潤滑との関係、費用の考え方を確認する手順を整理します。
+title: "キーボードのスタビライザーの導入前確認"
+description: "メカニカルキーボードのスタビライザーを交換する前に、種類と取り付け方式、サイズの測り方、取り付けの順序、ガタつきの見分け方、潤滑との関係、費用の考え方を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-929.svg
 translation_key: keyboard-stabilizer-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E3%82%B9%E3%82%BF%E3%83%93%E3%83%A9%E3%82%A4%E3%82%B6%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 スペースキーやシフトキーを押したときのカタつきや傾きが気になって、スタビライザーの交換を考えることがあります。スタビライザーは長いキーキャップの両端を支えるパーツで、種類や取り付け方式がキーボード本体と合っていないと取り付けられません。まずキーキャップを外す準備として[キーキャッププラーラーの確認](/sns-affiliate-loop/2026/12/12/keyboard-keycap-puller-checklist/)、スイッチとの組み合わせは[キーボードスイッチの選び方の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)、作業後の潤滑は[キーボード潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)も参考にしてください。
 

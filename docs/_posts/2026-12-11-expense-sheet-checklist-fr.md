@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Note de frais avant l'établissement — coller les reçus et vérifier le total
+title: "Note de frais avant l'établissement — coller les reçus et vérifier le total"
 description: "Avant de rédiger une note de frais, cet article organise la démarche : vérifier l'étendue des rubriques à remplir, la façon de coller les reçus, le traitement des dates, la vérification du total, le mode de soumission et les conditions tarifaires."
 category: business
 translation_key: expense-sheet-checklist
 lang: fr
 permalink: /fr/2026/12/11/expense-sheet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Lorsque l'on se fait rembourser des frais avancés, le nombre de renvois dépend de la présence des justificatifs de montant. Pour la note de frais, il est plus simple d'écrire une fois décidés la façon de coller les reçus et la vérification du total. Pour conserver les reçus, consultez aussi la vérification préalable du classeur de reçus ; pour les déplacements, [le rapport de déplacement professionnel](/sns-affiliate-loop/fr/2026/12/11/business-trip-report-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

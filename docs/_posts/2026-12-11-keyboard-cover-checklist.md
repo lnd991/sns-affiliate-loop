@@ -1,18 +1,15 @@
 ---
 layout: post
-title: キーボードカバーの導入前確認 — 大きさと取り付け方の確認
-description: キーボードカバーを導入する前に、大きさ、取り付け方、外し方、キーの見え方、収納方法、料金条件を確認する手順を整理します。
+title: "キーボードカバーの導入前確認 — 大きさと取り付け方の確認"
+description: "キーボードカバーを導入する前に、大きさ、取り付け方、外し方、キーの見え方、収納方法、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: keyboard-cover-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 キーボードを使わないときに覆う場合、キーボードカバーの導入を検討することがあります。選ぶ前に、大きさと取り付け方を確認しておくことが大切です。入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
 

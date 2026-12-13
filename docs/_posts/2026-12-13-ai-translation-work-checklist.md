@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AI翻訳の発注・納品チェックリスト
-description: AI翻訳を仕事で発注・納品するときに、用途、機密区分、発注文に書くこと、納品物の確認、表示、記録、納品後の対応を整理します。
+title: "AI翻訳の発注・納品チェックリスト"
+description: "AI翻訳を仕事で発注・納品するときに、用途、機密区分、発注文に書くこと、納品物の確認、表示、記録、納品後の対応を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1324.svg
 translation_key: ai-translation-work-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 AI翻訳は、発注の仕方と納品物の確認で品質が変わります。言語的な仕上がりの確認は[AI翻訳を使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/ai-translation-review-checklist/)にまとめ、この記事では発注・納品・機密情報の管理に絞ります。

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 単語カードの導入前確認 — 書く内容ととじ方の確認
-description: 単語カードを導入する前に、書く内容の範囲、枚数、とじ方、表裏の使い分け、置き場所、料金条件を確認する手順を整理します。
+title: "単語カードの導入前確認 — 書く内容ととじ方の確認"
+description: "単語カードを導入する前に、書く内容の範囲、枚数、とじ方、表裏の使い分け、置き場所、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: flashcard-checklist
 image: /assets/img/post-331.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 覚えたい内容を小さなカードに分けておくと、持ち運んで見返しやすくなります。単語カードは、1枚に書く量ととじ方が決まっているかで使いやすさが変わります。ノートにまとめる方法は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、印を付けて振り返る方法は[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)も参考にしてください。
 

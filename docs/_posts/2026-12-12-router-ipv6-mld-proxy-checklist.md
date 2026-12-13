@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のMLDプロキシを確認するチェックリスト
-description: IPv6のマルチキャスト参加を上流へ取り次ぐMLDプロキシについて、上流と下流で変わる役割、ホスト側・ルーター側の設定項目、IGMPプロキシとの違い、動作確認と戻し方を整理します。
+title: "IPv6のMLDプロキシを確認するチェックリスト"
+description: "IPv6のマルチキャスト参加を上流へ取り次ぐMLDプロキシについて、上流と下流で変わる役割、ホスト側・ルーター側の設定項目、IGMPプロキシとの違い、動作確認と戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1392.svg
 translation_key: router-ipv6-mld-proxy-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 IPv6の映像配信や端末検出でマルチキャストを使うとき、ルーターの管理画面に「MLDプロキシ」「IGMP/MLDプロキシ」という項目が出てくることがあります。MLDプロキシは、下流の端末が希望するグループへの参加を上流へまとめて伝え、上流から届いたマルチキャストを必要な下流へ複製する機能です。設定の前後で何を見るかを、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IPv6でIGMP/MLDプロキシを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-igmp-proxy-checklist/)、[MLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)と合わせて整理します。
 

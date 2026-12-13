@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Учебные привычки для удалённой работы и подработки — как находить время на обучение
+title: "Учебные привычки для удалённой работы и подработки — как находить время на обучение"
 description: "Как сделать обучение привычкой при удалённой работе и подработке: организация времени и приёмы, помогающие продолжать."
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: ru
 permalink: /ru/2026/12/09/iteration-114-home-office-learning/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Продолжать учиться новым навыкам во время удалённой работы и подработки — источник роста. Однако без привычки к обучению дело часто заканчивается краткосрочным усилием. Здесь собраны подходы к тому, как выстроить устойчивую привычку учиться и эффективно развиваться. В этой русской версии нет партнёрской ссылки из японской версии.
 

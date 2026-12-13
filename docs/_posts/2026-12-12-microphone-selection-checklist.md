@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワーク用マイクの導入前確認
-description: 在宅ワーク用のマイクを買う前に、用途、接続方式、指向性、ノイズ対策、設置方法、料金の6項目を確認する手順をまとめます。
+title: "在宅ワーク用マイクの導入前確認"
+description: "在宅ワーク用のマイクを買う前に、用途、接続方式、指向性、ノイズ対策、設置方法、料金の6項目を確認する手順をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-584.svg
 translation_key: microphone-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%20%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 Web会議や録音、配信など、自宅で声を扱う機会が増えると、PC内蔵のマイクでは足りないと感じることがあります。ただし、用途と置き場所を決めずに選ぶと、端子が合わない、デスクに置けない、周りの音を拾いすぎる、といった困りごとが起きます。マイク本体の基本は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、固定方法は[マイクスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/)、届いた後の音声確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认
-description: 在引入抽屉收纳之前，梳理放入的小物件范围、放置位置、大小、隔板数量、取出方式、价格条款的确认步骤。
+title: "抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认"
+description: "在引入抽屉收纳之前，梳理放入的小物件范围、放置位置、大小、隔板数量、取出方式、价格条款的确认步骤。"
 category: desk
 translation_key: drawer-organizer-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/drawer-organizer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-300.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 在抽屉里分隔小物件时，可能会考虑引入抽屉收纳。选择之前，先确认放入的小物件范围与放置位置很重要。关于放置小物件的方法，请参考[桌面托盘的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)；关于书写工具的收纳，也请参考[笔盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/)。本中文版不包含日文版的联盟广告链接。
 

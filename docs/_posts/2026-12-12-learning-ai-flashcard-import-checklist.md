@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで作ったフラッシュカードをアプリに取り込むときの確認項目
-description: AIが出力したカードをアプリへ取り込む前に、書き出し形式、区切り文字、文字コード、タグとデッキ名、重複、取り込み後の見直しの順に確かめる手順を整理します。
+title: "AIで作ったフラッシュカードをアプリに取り込むときの確認項目"
+description: "AIが出力したカードをアプリへ取り込む前に、書き出し形式、区切り文字、文字コード、タグとデッキ名、重複、取り込み後の見直しの順に確かめる手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9029.svg
 translation_key: learning-ai-flashcard-import-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 AIにフラッシュカードを作らせると、問いと答えの一覧が会話の文章やMarkdownの表として返ってきます。そのままアプリに貼り付けると、見出しや説明文まで1枚のカードになったり、答えの途中で列がずれたりします。[フラッシュカードのインポートを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-import-checklist/)で一般的な注意点を、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で取り込みと書き出しの手段を押さえておくと、決めることが絞れます。
 

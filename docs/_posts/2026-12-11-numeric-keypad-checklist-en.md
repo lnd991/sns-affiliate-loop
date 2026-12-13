@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Numeric keypad before you buy — checking key layout and connection
+title: "Numeric keypad before you buy — checking key layout and connection"
 description: "How to check key layout, connection method, placement, power supply, and pricing terms before buying a numeric keypad."
 category: device
 translation_key: numeric-keypad-checklist
 lang: en
 permalink: /en/2026/12/11/numeric-keypad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 If you do a lot of numeric data entry, you may consider adding a numeric keypad. Before choosing one, it is important to check the key layout and connection method. For checking the price, see also the [calculator pre-purchase check](/sns-affiliate-loop/en/2026/12/11/calculator-checklist/); for choosing input devices, see also the work-from-home mouse and keyboard. This English edition does not carry the Japanese edition's affiliate link.
 

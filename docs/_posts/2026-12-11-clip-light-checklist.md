@@ -1,18 +1,15 @@
 ---
 layout: post
-title: クリップライトの導入前確認 — 挟む場所と照らす範囲の確認
-description: クリップライトを導入する前に、挟む場所、照らす範囲、角度、明るさの調整、電源の取り方、料金条件を確認する手順を整理します。
+title: "クリップライトの導入前確認 — 挟む場所と照らす範囲の確認"
+description: "クリップライトを導入する前に、挟む場所、照らす範囲、角度、明るさの調整、電源の取り方、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: clip-light-checklist
 image: /assets/img/post-361.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 本や手元だけを照らしたいとき、クリップライトは置き場所を取らずに使えます。挟む場所の厚みと、照らす範囲が合っているかを先に確かめると使いやすくなります。デスク全体の照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、画面まわりの照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)も参考にしてください。
 

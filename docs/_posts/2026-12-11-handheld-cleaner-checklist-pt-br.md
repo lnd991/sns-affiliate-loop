@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar um aspirador portátil — confirme a área de sucção e o local de armazenamento
+title: "Antes de comprar um aspirador portátil — confirme a área de sucção e o local de armazenamento"
 description: "Passos para confirmar a área de sucção, o local de armazenamento, a forma de recarga, o manuseio do lixo, o método de guardar e as condições de preço antes de comprar um aspirador portátil."
 category: desk
 translation_key: handheld-cleaner-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/handheld-cleaner-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao limpar pequenos detritos que caem ao redor da mesa, pode-se considerar a compra de um aspirador portátil. Antes de escolher, é importante confirmar a área de sucção e o local onde ele será guardado. Para organizar a mesa de trabalho, veja também o guia de organização de mesa para trabalho em casa; para a gestão de papéis, veja também a verificação antes de comprar um triturador de papel. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

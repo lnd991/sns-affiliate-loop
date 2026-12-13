@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで転職先の企業研究をするチェックリスト
-description: 転職先を調べるときに、目的、候補企業、AIに渡してよい情報、公開情報の集め方、事業と顧客、働き方、数字、ニュースとリスク、面接で聞くこと、記録と比較をまとめます。
+title: "AIで転職先の企業研究をするチェックリスト"
+description: "転職先を調べるときに、目的、候補企業、AIに渡してよい情報、公開情報の集め方、事業と顧客、働き方、数字、ニュースとリスク、面接で聞くこと、記録と比較をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9092.svg
 translation_key: ai-company-research-job-search-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 企業研究は、応募するかどうかと、面接で聞くことを決めるために行います。AIは情報の整理や質問の作成に役立ちますが、会社の公式情報や一次資料で確認してください。

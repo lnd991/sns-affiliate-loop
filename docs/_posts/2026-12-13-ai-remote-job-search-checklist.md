@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで在宅ワークに合う仕事を探すチェックリスト
-description: 在宅でできる仕事を探すときに、希望条件、スキルの棚卸し、AIに渡してよい情報、求人の探し方、求人票の比較、怪しい求人の見分け方、応募前の確認、応募と記録を整理します。
+title: "AIで在宅ワークに合う仕事を探すチェックリスト"
+description: "在宅でできる仕事を探すときに、希望条件、スキルの棚卸し、AIに渡してよい情報、求人の探し方、求人票の比較、怪しい求人の見分け方、応募前の確認、応募と記録を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1439.svg
 translation_key: ai-remote-job-search-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 AIは、求人票の要約や自分のスキルの整理に使えます。ただし、仕事を選ぶのは自分です。報酬、契約、勤務時間を確認し、怪しい求人には応募しないようにしてください。

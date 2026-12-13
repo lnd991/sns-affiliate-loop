@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習中に集中が途切れたときの対処の導入前確認
-description: 集中が途切れたことに気づくきっかけ、戻る手順、中断メモ、誘惑の減らし方、休憩との区別、記録の6点を、対処を始める前に整理します。
+title: "学習中に集中が途切れたときの対処の導入前確認"
+description: "集中が途切れたことに気づくきっかけ、戻る手順、中断メモ、誘惑の減らし方、休憩との区別、記録の6点を、対処を始める前に整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-957.svg
 translation_key: learning-mind-wandering-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 学習中に集中が途切れるのは、ほぼ必ず起きることです。問題は切れること自体より、切れたあとに何をするかが決まっていないことです。戻る手順が頭に入っていないと、教科書を閉じてスマートフォンを手に取る流れがそのまま続きます。先に[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)で作業と休憩の区切りを、[学習中の休憩の取り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-study-break-checklist/)で休憩の過ごし方を整えておくと判断しやすくなります。先延ばしが続く場合は[学習の先延ばし対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-procrastination-checklist/)も参考にしてください。
 

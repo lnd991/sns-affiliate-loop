@@ -1,25 +1,14 @@
 ---
 layout: post
-title: تنظيم المكتب للعمل من المنزل — التخزين والترتيب للحفاظ على سطح المكتب
-description: تنظيم طريقة تخزين الحاسوب والأدوات المكتبية والمستندات المتناثرة على مكتب العمل من المنزل، بتصنيفها حسب معدل الاستخدام.
+title: "تنظيم المكتب للعمل من المنزل — التخزين والترتيب للحفاظ على سطح المكتب"
+description: "تنظيم طريقة تخزين الحاسوب والأدوات المكتبية والمستندات المتناثرة على مكتب العمل من المنزل، بتصنيفها حسب معدل الاستخدام."
 category: device
 translation_key: iteration-087-home-office-desk-organization
 lang: ar
 permalink: /ar/2026/12/09/iteration-087-home-office-desk-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 في العمل من المنزل، يسهل أن تتناثر على سطح المكتب أشياء مثل الحاسوب والشاشة والأدوات المكتبية والمستندات. وعندما تضيق مساحة العمل، يزداد الوقت المستغرق في البحث عن الملفات، وينقطع التركيز بسهولة. ننظم هنا طريقة ترتيب سطح المكتب وفقًا لمعدل الاستخدام. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

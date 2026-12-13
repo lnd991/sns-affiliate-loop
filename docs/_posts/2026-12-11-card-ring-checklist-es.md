@@ -6,20 +6,9 @@ category: desk
 translation_key: card-ring-checklist
 lang: es
 permalink: /es/2026/12/11/card-ring-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Cuando se llevan tarjetas agrupadas, una opción es pasarlas por un anillo para tarjetas y unirlas. Antes de comprar, conviene comprobar si el tamaño del orificio de las tarjetas que quiere agrupar coincide con el diámetro del anillo. Si va a guardar clips o artículos pequeños, consulte la [comprobación antes de introducir un estuche para clips](/sns-affiliate-loop/es/2026/12/11/clip-case-checklist/); si va a sujetar un fajo de papel, la [comprobación antes de introducir un clip de carpeta](/sns-affiliate-loop/es/2026/12/11/binder-clip-checklist/), ya que la forma de agrupar es distinta. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

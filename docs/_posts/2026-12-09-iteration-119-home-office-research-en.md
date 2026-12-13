@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gathering information and researching the market for side work — the order to investigate and how to judge information
+title: "Gathering information and researching the market for side work — the order to investigate and how to judge information"
 description: "Organizes the order of information gathering and market research used in planning a side job, and how to judge information."
 category: learn
 translation_key: iteration-119-home-office-research
 lang: en
 permalink: /en/2026/12/09/iteration-119-home-office-research/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When starting work-from-home or side work, gathering information and researching the market are keys to success. This article proposes research methods that support starting a side job from home, and a process for making decisions using information. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: বিজনেস কার্ড ফোল্ডার আনার আগে যাচাই — পকেটের স্তর ও রাখার জায়গার যাচাই
+title: "বিজনেস কার্ড ফোল্ডার আনার আগে যাচাই — পকেটের স্তর ও রাখার জায়গার যাচাই"
 description: "বিজনেস কার্ড ফোল্ডার আনার আগে কার্ডের আকারের উপযোগিতা, পকেটের স্তর, খোলা দুই পৃষ্ঠার দিক, রাখার জায়গা, কার্ড যোগ করার ক্রম ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: business-card-folder-checklist
 lang: bn
 permalink: /bn/2026/12/11/business-card-folder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 ক্লায়েন্ট বা ব্যবসায়িক অংশীদারের কাছ থেকে পাওয়া বিজনেস কার্ড পরে খুঁজে পাওয়ার মতো গুছিয়ে রাখা দরকার। বিজনেস কার্ড ফোল্ডার বাছাই করার সময় কার্ড ঢোকার মতো আকার কিনা, স্তর যথেষ্ট কিনা, তার সঙ্গে কার্ড যোগ করার ক্রম ঠিক করে রাখলে দ্বিধা কমে। কার্ড দ্রুত বের করার উপায় [বিজনেস কার্ড কেস কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/business-card-case-checklist/), নথিসহ সংরক্ষণ করার উপায় [ক্লিয়ার ফাইল আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/clear-file-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

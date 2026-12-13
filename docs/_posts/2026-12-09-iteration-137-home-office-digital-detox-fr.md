@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Détox numérique en télétravail — équilibre entre écran et temps de repos
-description: Revoir le temps passé devant l'écran et trouver un équilibre entre repos et concentration. Présentation de la façon de délimiter les notifications et le temps de travail.
+title: "Détox numérique en télétravail — équilibre entre écran et temps de repos"
+description: "Revoir le temps passé devant l'écran et trouver un équilibre entre repos et concentration. Présentation de la façon de délimiter les notifications et le temps de travail."
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: fr
 permalink: /fr/2026/12/09/iteration-137-home-office-digital-detox/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Lors d'un travail à domicile, en télétravail ou en activité secondaire à domicile, le temps passé devant l'écran a tendance à augmenter. Nous proposons une détox numérique et une façon de trouver l'équilibre, afin d'instaurer une relation saine avec l'écran. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで業務マニュアルを作るチェックリスト
-description: AIで業務マニュアルを作るときに、目的と読者、元情報の収集、機密情報の除去、手順の整理、抜けの指摘、実際の検証、図、表記統一、公開と更新を整理します。
+title: "AIで業務マニュアルを作るチェックリスト"
+description: "AIで業務マニュアルを作るときに、目的と読者、元情報の収集、機密情報の除去、手順の整理、抜けの指摘、実際の検証、図、表記統一、公開と更新を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1355.svg
 translation_key: ai-work-manual-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 AIは、バラバラのメモを手順書の形に整えるのが得意です。ただし、実際に試していない手順や、古い画面の説明を書いてしまうことがあります。AIは下書きに使い、最後は人が検証してください。

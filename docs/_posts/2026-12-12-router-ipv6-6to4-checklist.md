@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 6to4を使う前に確認するチェックリスト
+title: "6to4を使う前に確認するチェックリスト"
 description: "6to4でIPv6をつなぐ前に、2002::/16の仕組み、リレーに依存する理由、避けるべき場面、代替のトンネル方式、戻し方を確認する項目を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1278.svg
 translation_key: router-ipv6-6to4-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 6to4はIPv4回線でIPv6を通す初期の移行方式です。現在は多くの回線でネイティブIPv6が使えるため、まずその有無を確認し、目的がある場合だけ使います。トンネル全体は[IPv6トンネル接続を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、上流機器に任せる方式は[IPv6パススルーを使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-passthrough-checklist/)、自宅の防御は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。
 

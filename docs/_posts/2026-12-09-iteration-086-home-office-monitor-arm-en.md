@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Monitor arms and desk ergonomics for remote work — visual comfort and work efficiency
-description: How to choose a monitor arm for remote work and think about adjusting screen height and distance to reduce strain on the neck and shoulders.
+title: "Monitor arms and desk ergonomics for remote work — visual comfort and work efficiency"
+description: "How to choose a monitor arm for remote work and think about adjusting screen height and distance to reduce strain on the neck and shoulders."
 category: device
 translation_key: iteration-086-home-office-monitor-arm
 lang: en
 permalink: /en/2026/12/09/iteration-086-home-office-monitor-arm/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Long hours of work from home tend to increase visual strain and disrupt posture, which can lower work efficiency. Introducing a monitor arm and setting up the ergonomics around your desk can optimise your eye level and reduce strain on your shoulders and neck. Here, we organise the key points of a setup that helps you work efficiently. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -6,20 +6,9 @@ category: learn
 translation_key: pencil-checklist
 lang: en
 permalink: /en/2026/12/11/pencil-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-298.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 When writing drafts or notes, you may consider a pencil. Before choosing one, it is important to check the scope of what you will write and where you will keep it. For preparing a place to write, see Notebook before you buy; for tools for marking, see Highlighter before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

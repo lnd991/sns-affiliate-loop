@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Document cameras before you buy — checking placement and connection
+title: "Document cameras before you buy — checking placement and connection"
 description: "How to check placement, devices to connect, connection method, usage, cable routing, and pricing terms before buying a document camera."
 category: device
 translation_key: document-camera-checklist
 lang: en
 permalink: /en/2026/12/11/document-camera-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 When you want to show documents or objects on screen, you may consider a document camera. Before choosing one, it is important to check where you will place it and how you will connect it. For choosing devices to connect, see the home-office webcam guide; for preparing to read documents, see the [scanner before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/scanner-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

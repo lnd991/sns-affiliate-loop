@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di introdurre una ring light — verificare il posizionamento e la regolazione della luminosità
+title: "Controlli prima di introdurre una ring light — verificare il posizionamento e la regolazione della luminosità"
 description: "Riassumiamo la procedura per verificare il posizionamento, il metodo di regolazione della luminosità, i dispositivi compatibili, l'alimentazione, la regolazione dell'angolo e le condizioni di prezzo prima di introdurre una ring light."
 category: device
 translation_key: ring-light-checklist
 lang: it
 permalink: /it/2026/12/11/ring-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Nella preparazione di riprese e trasmissioni si può valutare l'introduzione di una ring light. Prima della scelta è importante verificare il posizionamento e il metodo di regolazione della luminosità. Per la preparazione della fotocamera consulta anche la webcam per il lavoro da casa, e per il fissaggio i controlli prima di introdurre un treppiede per smartphone. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

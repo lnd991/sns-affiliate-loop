@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 环形文件夹的导入前确认 — 环径与打孔的确认
-description: 在引入环形文件夹之前，梳理要装订的文档范围、环径、打孔位置、封面硬度、放置位置、价格条款的确认步骤。
+title: "环形文件夹的导入前确认 — 环径与打孔的确认"
+description: "在引入环形文件夹之前，梳理要装订的文档范围、环径、打孔位置、封面硬度、放置位置、价格条款的确认步骤。"
 category: business
 translation_key: ring-file-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ring-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 如果经常需要打开文档一边查看，用环装订的形式更合适。环形文件夹是否便于翻页，取决于环径和打孔位置是否与文档匹配。打孔前如何保管文档，可参考文档文件夹的导入前确认；装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 学習の振り返りを始める前の確認事項
-description: 学習の振り返りを習慣にする前に、振り返る頻度、記録する項目、うまくいかなかった原因の見方、次の行動への落とし込み、記録の置き場所、続け方を確認する手順を整理します。
+title: "学習の振り返りを始める前の確認事項"
+description: "学習の振り返りを習慣にする前に、振り返る頻度、記録する項目、うまくいかなかった原因の見方、次の行動への落とし込み、記録の置き場所、続け方を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-708.svg
 translation_key: learning-mindset-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 学習を進めても振り返りをしないまま次に進むと、同じつまずきをくり返します。振り返りは記録を増やすことよりも、気づいた内容を次の行動に変えられるかで効果が決まります。始める前に、どのくらいの頻度で、何を残し、どう見返すのかを決めておけば、忙しい時期でも続けやすくなります。学習計画の立て方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、学んだ内容の残し方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、日々の記録の例は[動画編集の学習ログを記録する前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/)も参考にしてください。
 

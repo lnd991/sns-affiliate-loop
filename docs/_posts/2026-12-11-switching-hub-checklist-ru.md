@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Перед установкой коммутатора — подключаемые устройства и место размещения
+title: "Перед установкой коммутатора — подключаемые устройства и место размещения"
 description: "Порядок проверки перед установкой коммутатора: количество подключаемых устройств, место размещения, способ подключения, питание, прокладка кабелей и условия оплаты."
 category: network
 translation_key: switching-hub-checklist
 lang: ru
 permalink: /ru/2026/12/11/switching-hub-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Если устройств, подключаемых по проводной LAN, становится больше, может возникнуть мысль о коммутаторе. Перед выбором важно проверить количество подключаемых устройств и место размещения. О подготовке кабелей см. также [руководство по LAN-кабелю](/sns-affiliate-loop/ru/2026/12/11/lan-cable-checklist/), а об организации подключений — [руководство по USB-C-хабу](/sns-affiliate-loop/ru/2026/12/11/usb-c-hub-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Support de moniteur avant l'achat — vérifiez la hauteur et l'emplacement
+title: "Support de moniteur avant l'achat — vérifiez la hauteur et l'emplacement"
 description: "Avant d'installer un support de moniteur, vérifiez la hauteur, l'emplacement, la taille du moniteur, la stabilité et les conditions de prix."
 category: desk
 translation_key: monitor-riser-checklist
 lang: fr
 permalink: /fr/2026/12/11/monitor-riser-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Lorsque vous souhaitez ajuster la hauteur à laquelle votre moniteur est placé, vous pouvez envisager d'installer un support de moniteur. Avant de choisir, il est important de vérifier la hauteur et l'emplacement. Pour l'agencement autour de l'écran, référez-vous également au bras de moniteur en télétravail et à l'ergonomie du bureau, et pour la façon de placer l'ordinateur portable, à la vérification avant l'achat d'un support pour ordinateur portable. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

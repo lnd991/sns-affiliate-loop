@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل تركيب جهاز العرض — تأكيد مكان الوضع وطريقة الاتصال
-description: خطوات تأكيد مكان الوضع والأجهزة المتصلة وطريقة الاتصال وحجم الشاشة وطريقة توصيل الطاقة وشروط الأسعار قبل تركيب جهاز العرض.
+title: "قبل تركيب جهاز العرض — تأكيد مكان الوضع وطريقة الاتصال"
+description: "خطوات تأكيد مكان الوضع والأجهزة المتصلة وطريقة الاتصال وحجم الشاشة وطريقة توصيل الطاقة وشروط الأسعار قبل تركيب جهاز العرض."
 category: device
 translation_key: projector-checklist
 lang: ar
 permalink: /ar/2026/12/11/projector-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 عند التفكير في تركيب جهاز عرض، من المهم قبل الاختيار تأكيد مكان الوضع وطريقة الاتصال. ولتجهيز ما حول الشاشة راجع التحقق قبل تركيب الشاشة المحمولة، ولتجهيز ما حول الاتصال راجع التحقق قبل تركيب كابل HDMI. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

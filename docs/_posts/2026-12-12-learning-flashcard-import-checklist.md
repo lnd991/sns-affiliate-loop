@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フラッシュカードのインポートを始める前の確認項目
-description: フラッシュカードを他のアプリや表計算ソフトから取り込む前に、元データの形式、文字コード、区切りの扱い、重複、取り込み先、バックアップを確認し、取り込んだ後に見直す手順を整理します。
+title: "フラッシュカードのインポートを始める前の確認項目"
+description: "フラッシュカードを他のアプリや表計算ソフトから取り込む前に、元データの形式、文字コード、区切りの扱い、重複、取り込み先、バックアップを確認し、取り込んだ後に見直す手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1036.svg
 translation_key: learning-flashcard-import-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 フラッシュカードを別のアプリや表計算ソフトから取り込めると、手で作り直す手間を省けます。ただし、元データの形が崩れていると、問いと答えが1枚にまとまったり、文字化けしたりして、後から直すのに時間がかかります。取り込みの前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で取り込みと書き出しの手段を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で「1枚に1問」の原則を確かめ、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)で取り込み先を決めておくと、作業がぶれません。
 

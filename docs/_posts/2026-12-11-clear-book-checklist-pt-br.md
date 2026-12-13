@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Confirmação antes de introduzir o livro de bolsos transparente — documentos a inserir e bolsos
+title: "Confirmação antes de introduzir o livro de bolsos transparente — documentos a inserir e bolsos"
 description: "Organiza os passos para confirmar, antes de introduzir o livro de bolsos transparente, o escopo dos documentos a inserir, o número de bolsos, a espessura de cada bolso, a rigidez da capa, o local de armazenamento e as condições de preço."
 category: business
 translation_key: clear-book-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/clear-book-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 O livro de bolsos transparente mantém vários documentos separados em um único volume com múltiplos bolsos, por isso é uma ferramenta prática quando se carrega muitos documentos. Se você confirmar antes de comprar se o escopo dos documentos a inserir corresponde ao número de bolsos, evita ter de trocar tudo depois. Para separar os documentos folha por folha, consulte também a [confirmação antes de introduzir a pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/); para guardar os documentos em pé, consulte também a [confirmação antes de introduzir a caixa de arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Trombones avant l'achat — les documents à réunir et où les ranger
+title: "Trombones avant l'achat — les documents à réunir et où les ranger"
 description: "Avant d'acheter des trombones, voici les points à vérifier : les types de forme, le nombre de feuilles, le sens d'insertion, la façon de les retirer sans plier, la gestion de l'emmêlement et le rangement."
 category: desk
 translation_key: paper-clip-checklist
 lang: fr
 permalink: /fr/2026/12/11/paper-clip-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Pour réunir une liasse de documents fins, on envisage parfois des trombones. Avant de choisir, il est important de vérifier le type de forme et le nombre de feuilles à attacher. Pour les grosses pinces, consultez aussi [la vérification avant l'achat de pinces double clip](/sns-affiliate-loop/fr/2026/12/11/binder-clip-checklist/), et pour ranger les trombones, [la vérification avant l'achat d'un boîtier à trombones](/sns-affiliate-loop/fr/2026/12/11/clip-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

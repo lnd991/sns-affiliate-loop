@@ -1,25 +1,14 @@
 ---
 layout: post
-title: PC portatile o desktop per il lavoro da casa — come scegliere in base all'uso
-description: Quando si lavora a lungo da casa è necessario valutare se scegliere un PC portatile o un desktop. Riassumiamo i punti di scelta in base ai requisiti del sistema operativo e alle attività.
+title: "PC portatile o desktop per il lavoro da casa — come scegliere in base all'uso"
+description: "Quando si lavora a lungo da casa è necessario valutare se scegliere un PC portatile o un desktop. Riassumiamo i punti di scelta in base ai requisiti del sistema operativo e alle attività."
 category: device
 translation_key: iteration-078-home-office-pc-choice
 lang: it
 permalink: /it/2026/12/09/iteration-078-home-office-pc-choice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Quando si lavora da casa, la scelta tra PC portatile e desktop dipende dal tipo di attività. Se si cerca mobilità è adatto il portatile, se si cercano espandibilità e prestazioni è adatto il desktop. Qui riassumiamo i punti di decisione in base ai requisiti del sistema operativo e alle attività. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→DisplayPort変換アダプターの選び方の導入前確認
-description: USB-CからDisplayPortへ映像を出す変換アダプターを買う前に、PC端子の映像出力対応、対応解像度とリフレッシュレート、変換の向き、給電、料金を確認する手順を整理します。
+title: "USB-C→DisplayPort変換アダプターの選び方の導入前確認"
+description: "USB-CからDisplayPortへ映像を出す変換アダプターを買う前に、PC端子の映像出力対応、対応解像度とリフレッシュレート、変換の向き、給電、料金を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-795.svg
 translation_key: usb-c-dp-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20DisplayPort%20%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 ノートPCのUSB-C端子から外部モニターへ映像を出すとき、変換アダプターは手軽な選択肢です。ただし形が合っていても、PC側の端子が映像出力に対応していなければ画面は映りません。端子の見分け方は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブル側は[DisplayPortケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/displayport-cable-selection-checklist/)、給電をまとめる機器は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
 

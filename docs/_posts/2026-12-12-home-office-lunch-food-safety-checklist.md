@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの昼食で食中毒を防ぐチェックリスト
-description: 在宅ワーク中に増えがちな作り置き・買い置き・デリバリー・デスクでの食事を題材に、食中毒予防の3原則、手洗い、調理器具の使い分け、加熱、保存までを順に確認します。
+title: "在宅ワークの昼食で食中毒を防ぐチェックリスト"
+description: "在宅ワーク中に増えがちな作り置き・買い置き・デリバリー・デスクでの食事を題材に、食中毒予防の3原則、手洗い、調理器具の使い分け、加熱、保存までを順に確認します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-853.svg
 translation_key: home-office-lunch-food-safety-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%2586%25B7%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 在宅ワークでは、昼食を自分で作る日もあれば、買い置きやデリバリーで済ませる日もあります。厚生労働省は、食中毒は飲食店だけでなく家庭の食事でも発生し、症状が軽いと風邪や寝冷えと勘違いされやすいと注意を促しています。ここでは、毎日の昼食で実行しやすい順に、確認項目をまとめます。

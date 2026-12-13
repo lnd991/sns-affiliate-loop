@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vor der Anschaffung eines PC-Mikrofons – Aufstellort und Anschlussart prüfen
+title: "Vor der Anschaffung eines PC-Mikrofons – Aufstellort und Anschlussart prüfen"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines PC-Mikrofons Aufstellort, anzuschließende Geräte, Anschlussart, Kabelführung, Aufbewahrung und Preisbedingungen prüfen."
 category: device
 translation_key: pc-microphone-checklist
 lang: de
 permalink: /de/2026/12/11/pc-microphone-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Beim Einsatz in Webkonferenzen oder bei Anrufen kann die Anschaffung eines PC-Mikrofons infrage kommen. Vor der Auswahl ist es wichtig, Aufstellort und Anschlussart zu prüfen. Zum Testen der Stimme lesen Sie auch den Web-Meeting-Audio-Check, und zu den begleitenden Geräten die [Checks vor der Anschaffung eines Kopfhörers](/sns-affiliate-loop/de/2026/12/11/headphone-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

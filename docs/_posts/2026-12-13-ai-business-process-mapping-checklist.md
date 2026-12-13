@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで業務フロー図を作るチェックリスト
-description: 業務の流れをAIで整理して図にするときに、目的、関係者、現行業務の洗い出し、AIに渡してよい情報、手順の分解、分岐と例外、図の作り方、関係者との確認、改善案、更新をまとめます。
+title: "AIで業務フロー図を作るチェックリスト"
+description: "業務の流れをAIで整理して図にするときに、目的、関係者、現行業務の洗い出し、AIに渡してよい情報、手順の分解、分岐と例外、図の作り方、関係者との確認、改善案、更新をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9091.svg
 translation_key: ai-business-process-mapping-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 業務フロー図は、手順の抜けや無駄を見つけるための道具です。AIは文章を手順に分解したり、図の記法に変換したりできますが、実際の現場と合っているかは、業務を知る人に確認してもらう必要があります。

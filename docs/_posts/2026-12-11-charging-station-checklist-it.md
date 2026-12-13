@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di introdurre una stazione di ricarica — verificare i dispositivi da ricaricare e il luogo di collocazione
+title: "Controlli prima di introdurre una stazione di ricarica — verificare i dispositivi da ricaricare e il luogo di collocazione"
 description: "Riassumiamo i passi per verificare dispositivi da ricaricare, luogo di collocazione, alimentazione, necessità di ricarica simultanea e condizioni di prezzo prima di introdurre una stazione di ricarica."
 category: device
 translation_key: charging-station-checklist
 lang: it
 permalink: /it/2026/12/11/charging-station-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando si ricaricano più dispositivi insieme, può essere utile valutare l'introduzione di una stazione di ricarica. Prima della scelta è importante verificare i dispositivi da ricaricare e il luogo di collocazione. Per la ricarica tramite cavo consulta anche i controlli prima di introdurre un caricabatterie USB-C, e per la ricarica a induzione i controlli prima di introdurre un caricabatterie a induzione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

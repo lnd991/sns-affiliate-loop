@@ -1,18 +1,15 @@
 ---
 layout: post
-title: スケジュール帳の導入前確認 — 書く予定と大きさの確認
-description: スケジュール帳を導入する前に、書く予定の範囲、大きさ、書き方、置き場所、持ち運び方、料金条件を確認する手順を整理します。
+title: "スケジュール帳の導入前確認 — 書く予定と大きさの確認"
+description: "スケジュール帳を導入する前に、書く予定の範囲、大きさ、書き方、置き場所、持ち運び方、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-286.svg
 translation_key: planner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 予定を管理する場合、スケジュール帳の導入を検討することがあります。選ぶ前に、書く予定と大きさを確認しておくことが大切です。日付の確認方法は[卓上カレンダーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-calendar-checklist/)、記入する紙の確認は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。
 

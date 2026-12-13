@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで定義カードと例カードを分けるときの確認項目
-description: AIに用語のカードを作らせるときに、定義と例の役割を分け、1枚に混ぜない、例が定義を満たすか照合する、境界の例と反例を添える、元の資料と突き合わせる、使った後に見直す、という確認手順を整理します。
+title: "AIで定義カードと例カードを分けるときの確認項目"
+description: "AIに用語のカードを作らせるときに、定義と例の役割を分け、1枚に混ぜない、例が定義を満たすか照合する、境界の例と反例を添える、元の資料と突き合わせる、使った後に見直す、という確認手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50145-learning-ai-flashcard-definition-vs-example-checklist.svg
 translation_key: learning-ai-flashcard-definition-vs-example-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 AIに「用語のカードを作って」と頼むと、表に用語、裏に定義と例がまとめて入ったカードが返ってくることがあります。情報は多いのに、めくったときに何を答えればよいか分からず、覚えた気だけが残ります。定義と例は役割が違うので、作らせる前に分ける約束を決めておくと、後から直す手間が減ります。
 

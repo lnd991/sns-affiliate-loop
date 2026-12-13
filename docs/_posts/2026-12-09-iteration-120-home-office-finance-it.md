@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestione delle entrate e delle uscite del lavoro secondario e pianificazione finanziaria — le basi dell'attività viste nei numeri
+title: "Gestione delle entrate e delle uscite del lavoro secondario e pianificazione finanziaria — le basi dell'attività viste nei numeri"
 description: "Riassumiamo le voci da registrare e i criteri per impostare una pianificazione finanziaria, comprendendo entrate e uscite del lavoro secondario. Presentiamo la procedura per rivedere mensilmente entrate e uscite."
 category: business
 translation_key: iteration-120-home-office-finance
 lang: it
 permalink: /it/2026/12/09/iteration-120-home-office-finance/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Se si ottengono entrate con il lavoro da casa o un'attività secondaria, la gestione delle entrate e delle uscite e la pianificazione finanziaria sono importanti per proteggere l'attività. Proponiamo metodi per consolidare la base economica del lavoro secondario e puntare a una gestione sostenibile. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Selbstmanagement im Homeoffice – Selbstorganisation und Systeme zum Dranbleiben
+title: "Selbstmanagement im Homeoffice – Selbstorganisation und Systeme zum Dranbleiben"
 description: "Wie Sie im Homeoffice Selbstmanagement aufrechterhalten: Ziele, Zeit und körperliches Wohlbefinden ordnen. Wir stellen Gewohnheiten für eine schonende Rückschau vor."
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: de
 permalink: /de/2026/12/09/iteration-130-home-office-self-management/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Bei der Heimarbeit im Homeoffice oder im Nebenjob entscheiden Selbstmanagement und Durchhaltevermögen über die Ergebnisse. Anders als im Büro liegt die Selbstorganisation ganz in eigener Verantwortung, deshalb ist es wichtig, Systeme für das Selbstmanagement einzurichten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

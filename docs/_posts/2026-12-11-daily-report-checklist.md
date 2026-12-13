@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 日報の導入前確認 — 終業時の記録と持ち越しの書き方
-description: 日報を書く前に、記録する時刻、作業の区切り、数字の書き方、持ち越しの書き方、提出先、料金条件を確認する手順を整理します。
+title: "日報の導入前確認 — 終業時の記録と持ち越しの書き方"
+description: "日報を書く前に、記録する時刻、作業の区切り、数字の書き方、持ち越しの書き方、提出先、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: daily-report-checklist
 image: /assets/img/post-408.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 一日の終わりに短く記録を残すと、翌朝の段取りが決めやすくなります。日報は、どの時点で何を書き、何を持ち越すかを決めておくと長続きします。週単位でまとめる方法は[週報の導入前確認](/sns-affiliate-loop/2026/12/11/weekly-report-checklist/)、会議の記録は[議事録の導入前確認](/sns-affiliate-loop/2026/12/11/minutes-checklist/)も参考にしてください。
 

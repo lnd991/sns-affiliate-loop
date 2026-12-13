@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的专注力 — 避免多任务、营造专注环境
-description: 为了在居家办公中保持专注，整理避免多任务、整顿环境与工作切分的方法。
+title: "居家办公的专注力 — 避免多任务、营造专注环境"
+description: "为了在居家办公中保持专注，整理避免多任务、整顿环境与工作切分的方法。"
 category: desk
 translation_key: iteration-117-home-office-focus
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-117-home-office-focus/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 由于转向居家办公，不再有办公室那样的物理环境带来的对专注力的抑制。但是，也正因如此，自己控制专注力变得更加重要。这里提出提高专注力、防止多任务的环境营造与习惯建议。本中文版不包含日文版的联盟广告链接。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 自宅ネットワークの遅延（ping値）の測り方と読み方の前確認
-description: 自宅回線の遅延を測る前に、pingの向き先、有線と無線の比較、時間帯、ジッター、原因の切り分け、記録の6点を確認する手順を整理します。
+title: "自宅ネットワークの遅延（ping値）の測り方と読み方の前確認"
+description: "自宅回線の遅延を測る前に、pingの向き先、有線と無線の比較、時間帯、ジッター、原因の切り分け、記録の6点を確認する手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-978.svg
 translation_key: home-network-latency-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Web会議で声が途切れる、操作がワンテンポ遅れる、といった不調は、下り・上りの速度だけでは説明できません。ここで見るのが遅延（ping値）と、そのばらつき（ジッター）です。ping値は、小さなデータの往復時間をミリ秒（ms）で表したもので、小さいほど応答が速いことを意味します。速度を測る手順は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、不調の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)、Wi-Fiが疑わしいときは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)もあわせて読んでください。
 

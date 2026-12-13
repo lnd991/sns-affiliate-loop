@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ファイルボックスの導入前確認 — 立てる書類と置き場所の確認
-description: ファイルボックスを導入する前に、立てる書類の範囲、深さ、分割の有無、置き場所、取り出し方、料金条件を確認する手順を整理します。
+title: "ファイルボックスの導入前確認 — 立てる書類と置き場所の確認"
+description: "ファイルボックスを導入する前に、立てる書類の範囲、深さ、分割の有無、置き場所、取り出し方、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: file-box-checklist
 image: /assets/img/post-320.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類を立てて机の横に収める場合、ファイルボックスの導入を検討することがあります。選ぶ前に、立てる書類の範囲と、ボックスの深さを確認しておくことが大切です。書類を分ける方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)、書類を立てて読む方法は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集のBロール（差し込み素材）を入れる前の確認チェックリスト
-description: Bロールを本編に差し込む前に、素材の集め方、著作権と利用条件、撮影の基本、つなぎ方、音量、保管の6項目を確認する手順をまとめます。
+title: "動画編集のBロール（差し込み素材）を入れる前の確認チェックリスト"
+description: "Bロールを本編に差し込む前に、素材の集め方、著作権と利用条件、撮影の基本、つなぎ方、音量、保管の6項目を確認する手順をまとめます。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-631.svg
 translation_key: video-editing-broll-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Bロールとは、話している人の映像や画面の上に差し込む補助的な映像のことです。操作する手元、商品の全体、説明している場所など、言葉だけでは伝わりにくい部分を短い映像で補います。ただ、思いつくままに素材を集めてから並べると、利用条件の確認や音量の調整で手が止まりがちです。編集を始める前に[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)で作業の順番を決め、[音声調整の確認](/sns-affiliate-loop/2026/12/12/video-editing-audio-mixing-checklist/)で音量の基準を押さえておくと、Bロールの作業だけに集中できます。使うソフトがまだ決まっていない場合は[動画編集ソフトの導入前確認](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も参考にしてください。
 

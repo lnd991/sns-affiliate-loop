@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Перед использованием б/у ПК для работы — проверьте требования Windows 11 и срок поддержки
-description: Порядок проверки окончания поддержки Windows 10 и минимальных требований Windows 11 перед использованием б/у ПК для работы.
+title: "Перед использованием б/у ПК для работы — проверьте требования Windows 11 и срок поддержки"
+description: "Порядок проверки окончания поддержки Windows 10 и минимальных требований Windows 11 перед использованием б/у ПК для работы."
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: ru
 permalink: /ru/2026/12/09/iteration-066-used-pc-windows11/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Даже у б/у ПК одной и той же модели срок пригодности к работе зависит от состояния ОС и статуса поддержки. Прежде чем решать только по цене, проверьте срок поддержки ОС и требования Windows 11. В этой русской версии нет партнёрской ссылки из японской версии.
 

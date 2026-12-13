@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランス開業時の事業用銀行口座と屋号
-description: 個人事業主が屋号付き口座を持つ意味、開業届との関係、口座開設で求められる書類、ネット銀行と窓口の違い、事業用と生活用を分ける管理方法を、銀行の公式情報をもとに整理します。
+title: "フリーランス開業時の事業用銀行口座と屋号"
+description: "個人事業主が屋号付き口座を持つ意味、開業届との関係、口座開設で求められる書類、ネット銀行と窓口の違い、事業用と生活用を分ける管理方法を、銀行の公式情報をもとに整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-458.svg
 translation_key: freelance-business-bank-account
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 
 フリーランスや個人事業主として開業すると、「事業用の口座は必要か」「屋号を口座名義にできるのか」が気になります。結論から言えば、個人事業主に事業用口座の開設義務はありません。ただし、売上と生活費が同じ口座に混ざると、帳簿づけや資金繰りの把握が難しくなります。三菱UFJ銀行も、区分する義務はないとしたうえで、会計ソフトと連携すると私的な入出金まで帳簿に入り、「事業主借」「事業主貸」の仕訳が必要になると説明しています。

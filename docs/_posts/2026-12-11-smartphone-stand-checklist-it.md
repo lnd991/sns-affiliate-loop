@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di introdurre un supporto per smartphone — posizionamento e gestione della ricarica
+title: "Controlli prima di introdurre un supporto per smartphone — posizionamento e gestione della ricarica"
 description: "Riassumiamo i passi per verificare il tipo di posizionamento, la regolazione dell'angolo, la gestione del cavo di ricarica, l'antiscivolo e le condizioni di prezzo prima di introdurre un supporto per smartphone."
 category: desk
 translation_key: smartphone-stand-checklist
 lang: it
 permalink: /it/2026/12/11/smartphone-stand-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando si usa lo smartphone per riunioni web o riprese, può capitare di valutare l'introduzione di un supporto. Prima di posizionarlo, è importante verificare il tipo di posizionamento e la gestione del cavo di ricarica. Per la scelta della fotocamera consulta anche la webcam per il lavoro da casa, e per la verifica dell'audio il controllo audio per riunioni web. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

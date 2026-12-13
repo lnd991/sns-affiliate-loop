@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل شراء الشريط اللاصق الورقي — مكان اللصق والحجم
-description: خطوات التحقق من المعلومات من نطاق مكان اللصق والحجم وطريقة الفك وطريقة الاستخدام وطريقة التخزين وشروط السعر قبل شراء الشريط اللاصق الورقي.
+title: "التحقق قبل شراء الشريط اللاصق الورقي — مكان اللصق والحجم"
+description: "خطوات التحقق من المعلومات من نطاق مكان اللصق والحجم وطريقة الفك وطريقة الاستخدام وطريقة التخزين وشروط السعر قبل شراء الشريط اللاصق الورقي."
 category: learn
 translation_key: masking-tape-checklist
 lang: ar
 permalink: /ar/2026/12/11/masking-tape-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 عند تثبيت الملاحظات أو المستندات مؤقتًا، قد تفكر في شراء الشريط اللاصق الورقي. ومن المهم قبل الاختيار التحقق من مكان اللصق والحجم. راجع أيضًا [التحقق قبل شراء الملاحظات اللاصقة](/sns-affiliate-loop/ar/2026/12/11/sticky-notes-checklist/) و[التحقق قبل شراء الدفتر](/sns-affiliate-loop/ar/2026/12/11/notebook-checklist/) للتحققات ذات الصلة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

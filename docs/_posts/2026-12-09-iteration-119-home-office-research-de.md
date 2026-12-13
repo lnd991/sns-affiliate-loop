@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Informationsbeschaffung und Marktforschung im Nebenerwerb – Reihenfolge beim Recherchieren und Bewerten von Informationen
+title: "Informationsbeschaffung und Marktforschung im Nebenerwerb – Reihenfolge beim Recherchieren und Bewerten von Informationen"
 description: "Wir fassen für Informationsbeschaffung und Marktforschung zur Planung eines Nebenerwerbs zusammen, in welcher Reihenfolge Sie recherchieren und wie Sie Informationen bewerten."
 category: learn
 translation_key: iteration-119-home-office-research
 lang: de
 permalink: /de/2026/12/09/iteration-119-home-office-research/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Wenn Sie Homeoffice oder einen Nebenerwerb beginnen, sind Informationsbeschaffung und Marktforschung der Schlüssel zum Erfolg. Wir schlagen Recherchemethoden vor, die einen zu Hause begonnenen Nebenerwerb unterstützen, sowie einen Prozess für Entscheidungen auf Basis von Informationen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

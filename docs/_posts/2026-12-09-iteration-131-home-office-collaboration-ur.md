@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ریموٹ ٹیم میں تعاون — رابطے، اشتراک اور میٹنگ کے قواعد
-description: ریموٹ ٹیم کے تعاون کو ہموار بنانے کے لیے رابطے، اشتراک اور میٹنگ کے قواعد ترتیب دیے گئے ہیں۔ معلومات رکھنے کی جگہ کو یکجا کرنے کا طریقہ بتایا گیا ہے۔
+title: "ریموٹ ٹیم میں تعاون — رابطے، اشتراک اور میٹنگ کے قواعد"
+description: "ریموٹ ٹیم کے تعاون کو ہموار بنانے کے لیے رابطے، اشتراک اور میٹنگ کے قواعد ترتیب دیے گئے ہیں۔ معلومات رکھنے کی جگہ کو یکجا کرنے کا طریقہ بتایا گیا ہے۔"
 category: desk
 translation_key: iteration-131-home-office-collaboration
 lang: ur
 permalink: /ur/2026/12/09/iteration-131-home-office-collaboration/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 گھر سے کام اور فری لانسنگ میں، ٹیم کے ارکان اور کلائنٹس کے ساتھ ریموٹ تعاون اہم ہے۔ ٹیم کے تعاون کے طریقے تجویز کیے گئے ہیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

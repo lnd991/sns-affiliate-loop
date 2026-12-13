@@ -1,25 +1,14 @@
 ---
 layout: post
-title: হোম অফিসের প্রিন্ট খরচ ব্যবস্থাপনা — কালি বাছাই ও যাচাইয়ের ধাপ
+title: "হোম অফিসের প্রিন্ট খরচ ব্যবস্থাপনা — কালি বাছাই ও যাচাইয়ের ধাপ"
 description: "বাড়ি থেকে কাজে প্রিন্টার ব্যবহারের সময় প্রিন্টের পরিমাণ বোঝা, কালি বাছাই, এবং উপযুক্ত মডেল ও খরচ যাচাইয়ের ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: printer-ink-cost-management
 lang: bn
 permalink: /bn/2026/12/11/printer-ink-cost-management/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 বাড়ি থেকে কাজে নথি প্রিন্ট করার সুযোগ কম নয়, আর কালি একটি ক্ষয়িষ্ণু সামগ্রী, কিনতে ভুলে গেলে কাজ বন্ধ হয়ে যায়। এখানে প্রিন্টের পরিমাণ বোঝা, কালি বাছাইয়ের সময় যাচাইয়ের বিষয় এবং খরচ স্পষ্ট করার ধাপগুলো সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 変換アダプタの導入前確認 — つなぐ端子と対応する機器の確認
-description: 変換アダプタを導入する前に、つなぐ端子の種類、対応する機器、接続方法、大きさ、保管方法、料金条件を確認する手順を整理します。
+title: "変換アダプタの導入前確認 — つなぐ端子と対応する機器の確認"
+description: "変換アダプタを導入する前に、つなぐ端子の種類、対応する機器、接続方法、大きさ、保管方法、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: adapter-checklist
 image: /assets/img/post-278.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 パソコンや周辺機器を接続する場合、変換アダプタの導入を検討することがあります。選ぶ前に、つなぐ端子の種類と対応する機器を確認しておくことが大切です。接続まわりの確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、映像接続は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。
 

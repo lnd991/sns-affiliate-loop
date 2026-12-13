@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar a película de proteção de tela — confirme os aparelhos compatíveis e o modo de aplicação
+title: "Antes de comprar a película de proteção de tela — confirme os aparelhos compatíveis e o modo de aplicação"
 description: "Passos para confirmar aparelho compatível, tamanho, modo de aplicação, modo de remoção, local de armazenamento e condições de preço antes de comprar uma película de proteção de tela."
 category: device
 translation_key: screen-film-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/screen-film-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-264.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Ao comprar uma película de proteção de tela, é importante confirmar antes os aparelhos compatíveis e o modo de aplicação. Além disso, confirmar o tamanho, o modo de remoção e o local de armazenamento ajuda a entender os passos depois da compra. Para a relação de posicionamento com periféricos, veja também o guia de capa para tablet e o guia de tampa para webcam. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

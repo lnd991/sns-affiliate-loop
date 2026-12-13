@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Organização das gavetas da mesa de trabalho — regras de armazenamento definidas pela frequência de uso
+title: "Organização das gavetas da mesa de trabalho — regras de armazenamento definidas pela frequência de uso"
 description: "Organizamos o passo a passo para arrumar as gavetas da mesa de trabalho em home office conforme a frequência de uso e o fluxo de trabalho, além das regras para manter a organização."
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-103-home-office-drawer-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Para manter a mesa livre, o uso das gavetas faz diferença. Se você guarda tudo dentro delas, não encontra o que precisa; por outro lado, se criar armazenamento demais, o tempo para procurar acaba aumentando. Aqui organizamos o passo a passo para arrumar as gavetas e as regras para manter a organização. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

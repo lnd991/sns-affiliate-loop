@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ڈیسک کی دراز کی ترتیب — استعمال کی تعدد سے طے شدہ ذخیرہ اندوزی کے اصول
-description: گھر سے کام کے ڈیسک کی دراز کو استعمال کی تعدد اور کام کے بہاؤ کے مطابق ترتیب دینے کے مراحل، اور اسے برقرار رکھنے کے اصولوں کا خاکہ۔
+title: "ڈیسک کی دراز کی ترتیب — استعمال کی تعدد سے طے شدہ ذخیرہ اندوزی کے اصول"
+description: "گھر سے کام کے ڈیسک کی دراز کو استعمال کی تعدد اور کام کے بہاؤ کے مطابق ترتیب دینے کے مراحل، اور اسے برقرار رکھنے کے اصولوں کا خاکہ۔"
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: ur
 permalink: /ur/2026/12/09/iteration-103-home-office-drawer-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 ڈیسک کے اوپر کی جگہ کشادہ رکھنے پر دراز کے استعمال کا اثر پڑتا ہے۔ ہر چیز رکھ دینے سے ضروری چیزیں نہیں ملتیں، اور اس کے برعکس ذخیرہ اندوزی بہت بڑھا دینے سے ڈھونڈنے کا وقت مزید بڑھ جاتا ہے۔ یہاں دراز کو ترتیب دینے کے مراحل اور اسے برقرار رکھنے کے اصولوں کا خاکہ دیا گیا ہے۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: クリップボードの導入前確認 — 留める書類と大きさの確認
-description: クリップボードを導入する前に、留める書類の範囲、大きさ、留め方、保管場所、取り外し方、料金条件を確認する手順を整理します。
+title: "クリップボードの導入前確認 — 留める書類と大きさの確認"
+description: "クリップボードを導入する前に、留める書類の範囲、大きさ、留め方、保管場所、取り外し方、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: clipboard-checklist
 image: /assets/img/post-275.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類を留めて扱う場合、クリップボードの導入を検討することがあります。選ぶ前に、留める書類の範囲と大きさを確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 

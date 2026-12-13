@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Smart-Home-Geräte vor der Anschaffung prüfen – Einbindung in die Homeoffice-Umgebung
+title: "Smart-Home-Geräte vor der Anschaffung prüfen – Einbindung in die Homeoffice-Umgebung"
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung von Smart-Home-Geräten Einsatzbereich, Kommunikationsart, Automatisierungseinstellungen und Stromversorgung prüfen."
 category: desk
 translation_key: smart-home-device-checklist
 lang: de
 permalink: /de/2026/12/11/smart-home-device-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Smart-Home-Geräte lassen sich als Mittel zur Automatisierung von Beleuchtung und Haushaltsgeräten auch in die Homeoffice-Umgebung einbinden. Wenn Sie vor der Anschaffung den Einsatzbereich und die Grundgedanken zur Einrichtung festlegen, lassen sich Fehlfunktionen und Bedienprobleme vermeiden. Zur Auswahl der Beleuchtung lesen Sie auch den Artikel zur Beleuchtung für die Arbeit von zu Hause, und zur Ordnung rund um die Stromversorgung den Artikel zum Strommanagement für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

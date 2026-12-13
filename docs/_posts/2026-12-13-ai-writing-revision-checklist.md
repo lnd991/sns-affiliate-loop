@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで自分の文章を推敲するチェックリスト
-description: AIで自分の文章を推敲するときに、目的と読者、元の文章の保存、AIに渡してよい情報、一度に一つの観点、事実と数字、構成、短くする、自分の文体を残す、提案の選び方、最終確認をまとめます。
+title: "AIで自分の文章を推敲するチェックリスト"
+description: "AIで自分の文章を推敲するときに、目的と読者、元の文章の保存、AIに渡してよい情報、一度に一つの観点、事実と数字、構成、短くする、自分の文体を残す、提案の選び方、最終確認をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9089.svg
 translation_key: ai-writing-revision-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 AIは文章の誤りや分かりにくい部分を指摘できます。ただし、全部を書き換えられると自分の言いたいことが消えることがあります。元の文章を残し、提案を一つずつ選んでください。

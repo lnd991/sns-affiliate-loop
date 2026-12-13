@@ -1,25 +1,14 @@
 ---
 layout: post
-title: স্মার্টফোনের ট্রাইপড কেনার আগে যাচাই — রাখার ধরন ও উচ্চতার যাচাই
+title: "স্মার্টফোনের ট্রাইপড কেনার আগে যাচাই — রাখার ধরন ও উচ্চতার যাচাই"
 description: "স্মার্টফোনের ট্রাইপড কেনার আগে রাখার জায়গা, উচ্চতা ও কোণের সমন্বয়, স্থিতিশীলতা, চার্জিং কেবলের ব্যবস্থাপনা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: smartphone-tripod-checklist
 lang: bn
 permalink: /bn/2026/12/11/smartphone-tripod-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 ছবি বা ভিডিও করার জন্য স্মার্টফোনের ট্রাইপড কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার ধরন ও উচ্চতার সমন্বয় যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কের উপরে রাখার জন্য [স্মার্টফোন স্ট্যান্ড কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/smartphone-stand-checklist/), আর ছবি তোলার পরিবেশের জন্য বাড়ি থেকে কাজের ওয়েবক্যামের কথাও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 売上報告書の導入前確認 — 集計する項目と共有前の確認
-description: 売上報告書を作る前に、集計する項目の範囲、期間の区切り、数字の出どころ、端数の扱い、共有先、料金条件を確認する手順を整理します。
+title: "売上報告書の導入前確認 — 集計する項目と共有前の確認"
+description: "売上報告書を作る前に、集計する項目の範囲、期間の区切り、数字の出どころ、端数の扱い、共有先、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-435.svg
 translation_key: sales-report-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 売上報告書は、どの数字を合計するかと、誰にどう共有するかで読み方が変わります。集計の前に、対象の範囲と期間の区切りをそろえておくと、あとから数字が食い違いにくくなります。週ごとの数字は[週報の導入前確認](/sns-affiliate-loop/2026/12/11/weekly-report-checklist/)、まとめた内容の伝え方は[報告書の導入前確認](/sns-affiliate-loop/2026/12/11/report-checklist/)も参考にしてください。
 

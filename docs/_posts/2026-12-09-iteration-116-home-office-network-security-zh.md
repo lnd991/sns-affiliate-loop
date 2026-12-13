@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的网络安全 — VPN与家庭线路的保护方法
-description: 整理保护家庭网络时需要确认的要点，包括路由器设置、VPN和终端管理。
+title: "居家办公的网络安全 — VPN与家庭线路的保护方法"
+description: "整理保护家庭网络时需要确认的要点，包括路由器设置、VPN和终端管理。"
 category: network
 translation_key: iteration-116-home-office-network-security
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-116-home-office-network-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 随着居家办公的普及，家庭网络环境已成为工作的基础。通过采取适当的安全措施并活用VPN，可以保护业务数据，构建安全的远程访问环境。本中文版不包含日文版的联盟广告链接。
 

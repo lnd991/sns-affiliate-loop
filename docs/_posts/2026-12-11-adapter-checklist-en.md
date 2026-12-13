@@ -6,20 +6,9 @@ category: device
 translation_key: adapter-checklist
 lang: en
 permalink: /en/2026/12/11/adapter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 When you connect a computer or peripheral device, you may consider an adapter. Before choosing one, it is important to check the types of connectors you will use and the devices they support. For connection basics, see [USB-C hub before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); for video connections, see [HDMI cable before you buy](/sns-affiliate-loop/en/2026/12/11/hdmi-cable-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

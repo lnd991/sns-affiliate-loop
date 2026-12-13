@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスが国民年金保険料の免除・納付猶予を使うときのチェックリスト
-description: 収入が落ちたときに国民年金保険料を免除・納付猶予する制度について、対象者、所得の基準、申請できる期間、免除と猶予で将来の年金がどう変わるか、失業等の特例、必要書類、追納までを整理します。
+title: "フリーランスが国民年金保険料の免除・納付猶予を使うときのチェックリスト"
+description: "収入が落ちたときに国民年金保険料を免除・納付猶予する制度について、対象者、所得の基準、申請できる期間、免除と猶予で将来の年金がどう変わるか、失業等の特例、必要書類、追納までを整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-856.svg
 translation_key: home-office-pension-exemption-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 
 フリーランスは収入が月ごとに変わりやすく、国民年金保険料の納付が難しい時期もあるかもしれません。日本年金機構には、経済的に納付が困難な人向けの免除制度と納付猶予制度があります。ただし、免除と猶予では将来の年金額への反映が異なります。まず制度の違いを確認してください。

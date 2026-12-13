@@ -3,23 +3,12 @@ layout: post
 title: "Antes de enviar una carta de saludo: qué escribir y cuándo enviarla"
 description: "Antes de enviar una carta de saludo, revise el alcance del contenido, el destinatario, el momento de envío, la impresión, el método de envío y las condiciones de precio; y relea la fecha y el destinatario antes de enviarla."
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: greeting-letter-checklist
 lang: es
 permalink: /es/2026/12/11/greeting-letter-checklist/
 image: /assets/img/post-413.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Una carta de saludo es un documento en el que se reúnen en un texto breve las palabras de temporada y el respeto hacia el destinatario. Si antes de empezar a escribir decide qué va a escribir y cuándo la va a enviar, el texto y el momento encajarán. Para la estructura del texto, consulte también Antes de enviar una carta de agradecimiento, y para los elementos de un aviso, Antes de enviar una carta de aviso. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

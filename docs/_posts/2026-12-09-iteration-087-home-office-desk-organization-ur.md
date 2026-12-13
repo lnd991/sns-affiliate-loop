@@ -1,25 +1,14 @@
 ---
 layout: post
-title: گھر سے کام کے ڈیسک کی ترتیب — میز پر رکھنے اور ذخیرہ کرنے کا انتظام
-description: گھر سے کام کے دوران ڈیسک پر پھیلنے والے کمپیوٹر، اسٹیشنری اور دستاویزات کو استعمال کی تعدد کے مطابق ذخیرہ کرنے کا طریقہ۔
+title: "گھر سے کام کے ڈیسک کی ترتیب — میز پر رکھنے اور ذخیرہ کرنے کا انتظام"
+description: "گھر سے کام کے دوران ڈیسک پر پھیلنے والے کمپیوٹر، اسٹیشنری اور دستاویزات کو استعمال کی تعدد کے مطابق ذخیرہ کرنے کا طریقہ۔"
 category: device
 translation_key: iteration-087-home-office-desk-organization
 lang: ur
 permalink: /ur/2026/12/09/iteration-087-home-office-desk-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 گھر سے کام میں کمپیوٹر، مانیٹر، اسٹیشنری، دستاویزات وغیرہ ڈیسک پر آسانی سے پھیل جاتے ہیں۔ کام کی جگہ تنگ ہو جائے تو کاغذات تلاش کرنے میں وقت بڑھ جاتا ہے اور یکسوئی بھی آسانی سے ٹوٹ جاتی ہے۔ یہاں استعمال کی تعدد کی بنیاد پر ڈیسک کو ترتیب دینے کا طریقہ بتایا گیا ہے۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

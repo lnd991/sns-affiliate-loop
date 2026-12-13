@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの価格交渉の前確認
-description: 価格交渉に入る前に、自分の下限、根拠の示し方、譲れる条件と譲れない条件、代替案、合意の残し方、断られたときの対応を順に整理する手順をまとめます。
+title: "フリーランスの価格交渉の前確認"
+description: "価格交渉に入る前に、自分の下限、根拠の示し方、譲れる条件と譲れない条件、代替案、合意の残し方、断られたときの対応を順に整理する手順をまとめます。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-896.svg
 translation_key: freelance-price-negotiation-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 価格交渉は金額を伝える場面から始まるように見えて、実際の準備はその前に決まります。自分の下限が曖昧なまま値引きに応じると後から作業量で苦しくなり、根拠を用意していないと「もう少し安く」の一言で押し切られやすくなります。単価の出し方は[単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)、提示額の書き方は[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、条件の読み返しは[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimiento para encargar tarjetas de visita para el trabajo — comprobar la información indicada y los datos de entrega
+title: "Procedimiento para encargar tarjetas de visita para el trabajo — comprobar la información indicada y los datos de entrega"
 description: "Cómo organizar el procedimiento para comprobar la información indicada, los datos de entrega, la corrección de pruebas y el plazo de entrega al encargar tarjetas de visita para el trabajo."
 category: business
 translation_key: business-card-ordering-checklist
 lang: es
 permalink: /es/2026/12/11/business-card-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Si hay errores en la información indicada en las tarjetas de visita para el trabajo o deficiencias en los datos de entrega, será necesario rehacerlas. Si decide de antemano los puntos que comprobará antes de encargarlas, será más fácil gestionar la corrección de pruebas y el plazo de entrega. El procedimiento para encargar impresos también se trata en el [procedimiento de comprobación para la impresión de tarjetas de Año Nuevo para el trabajo](/sns-affiliate-loop/es/2026/12/11/business-new-year-card-printing/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

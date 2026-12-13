@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 应用开发发包流程 — 必要功能的整理与确认项目
-description: 整理委托开发应用时的流程：确认必要功能、使用环境、数据的处理方式、维护范围和收费条件。
+title: "应用开发发包流程 — 必要功能的整理与确认项目"
+description: "整理委托开发应用时的流程：确认必要功能、使用环境、数据的处理方式、维护范围和收费条件。"
 category: business
 translation_key: app-development-ordering-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/app-development-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 副业或业务的宣传手段有时会涉及将应用开发委托给外部机构。委托前，整理好必要功能、使用环境和维护范围非常重要。外包整体的推进方法可参考委托外包工作时的确认流程，服务器签约也可参考[副业主页租赁服务器签约前的确认流程](/sns-affiliate-loop/zh-cn/2026/12/11/rental-server-contract-checklist/)。本中文版不包含日文版的联盟广告链接。
 

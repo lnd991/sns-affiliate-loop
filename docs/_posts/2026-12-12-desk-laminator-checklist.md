@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク用ラミネーターの導入前確認 — 対応サイズ・フィルムの厚み・暖機時間・連続使用・仕上がり・料金
-description: デスク用ラミネーターを買う前に、対応サイズ、フィルムの厚み、暖機時間、連続使用、仕上がりの確認方法、料金の6項目を整理する手順をまとめます。
+title: "デスク用ラミネーターの導入前確認 — 対応サイズ・フィルムの厚み・暖機時間・連続使用・仕上がり・料金"
+description: "デスク用ラミネーターを買う前に、対応サイズ、フィルムの厚み、暖機時間、連続使用、仕上がりの確認方法、料金の6項目を整理する手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-715.svg
 translation_key: desk-laminator-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類やカードをフィルムで包むと、水や汚れから守りやすくなり、手順書や社内向けの案内を繰り返し使う場面でも便利です。ただし、ラミネーターは対応サイズやフィルムの厚みが合わないと、用紙が詰まったり、仕上がりに気泡や反りが出たりします。買う前に、ラミネートしたい物の大きさと枚数を書き出しておくと、選び間違いを減らせます。
 

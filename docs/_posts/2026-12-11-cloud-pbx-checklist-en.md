@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Cloud PBX before you adopt it — checking numbers and extensions
+title: "Cloud PBX before you adopt it — checking numbers and extensions"
 description: "Before adopting a cloud PBX, check the phone numbers you will use, the scope of extensions, the flow of making and receiving calls, pricing terms, and the cancellation procedure."
 category: business
 translation_key: cloud-pbx-checklist
 lang: en
 permalink: /en/2026/12/11/cloud-pbx-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 A cloud PBX can be used as a way to use a business phone number regardless of location. Before adopting one, it is important to confirm the number you will use, the scope of extensions, and the flow of making and receiving calls. Also refer to the steps for using phone forwarding and to client work from home. This English edition does not carry the Japanese edition's affiliate link.
 

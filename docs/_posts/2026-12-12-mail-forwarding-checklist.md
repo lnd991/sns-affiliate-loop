@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 引っ越しと在宅ワークの郵便物整理 — 転送期間と住所変更チェックリスト
-description: 引っ越しや在宅ワークの拠点変更で郵便物を止めないために、日本郵便の転送サービスの期間と対象外、郵便局留・私書箱の使い方、金融機関・税・取引先の住所変更を整理する手順をまとめます。
+title: "引っ越しと在宅ワークの郵便物整理 — 転送期間と住所変更チェックリスト"
+description: "引っ越しや在宅ワークの拠点変更で郵便物を止めないために、日本郵便の転送サービスの期間と対象外、郵便局留・私書箱の使い方、金融機関・税・取引先の住所変更を整理する手順をまとめます。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-863.svg
 translation_key: mail-forwarding-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 引っ越しや在宅ワークの拠点変更では、郵便物が旧住所に届き続けると、請求書や納付書、カードの更新通知、取引先からの書類を受け取れなくなることがあります。まず日本郵便の転送を申し込み、そのうえで各サービスの住所変更を一つずつ済ませる順番が確実です。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIで口頭試問を練習するときの確認チェックリスト
-description: AIを口頭試問の練習相手にするときに、出題範囲の指定、1問ずつの進行、時間の計測、答えの録音、フィードバックの依頼、見直しの六つの観点で確認する手順を整理します。
+title: "AIで口頭試問を練習するときの確認チェックリスト"
+description: "AIを口頭試問の練習相手にするときに、出題範囲の指定、1問ずつの進行、時間の計測、答えの録音、フィードバックの依頼、見直しの六つの観点で確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1313.svg
 translation_key: learning-ai-oral-exam-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 口頭試問は、答えを知っているかではなく、聞かれたことに対して短い時間で筋を通して話せるかを見られます。AIに質問を出してもらえば一人でも繰り返せますが、範囲を渡さなければ教材全体から浅い問題が並び、時間を計らなければ本番の速度が身につきません。練習の設計は[口頭試問・面接形式の試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-oral-exam-checklist/)、AIとの付き合い方の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、答えを思い出す練習は[自己テスト（思い出して確かめる復習）を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-self-testing-checklist/)と合わせて確認しておくと、やり取りがその場限りになりません。
 

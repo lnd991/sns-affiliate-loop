@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIの出力を事実確認するチェックリスト
-description: AIが出した情報を仕事で使う前に、確認が必要な箇所、一次情報への当たり方、数字・引用・日付の確認、専門家への相談、記録の残し方を整理します。
+title: "AIの出力を事実確認するチェックリスト"
+description: "AIが出した情報を仕事で使う前に、確認が必要な箇所、一次情報への当たり方、数字・引用・日付の確認、専門家への相談、記録の残し方を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1320.svg
 translation_key: ai-fact-checking-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 AIは、もっともらしい文章で誤った情報を出すことがあります。OpenAIの利用規約も、出力は常に正確とは限らず、唯一の情報源や専門的助言の代わりにしないよう求めています。公開・納品の前に確認してください。

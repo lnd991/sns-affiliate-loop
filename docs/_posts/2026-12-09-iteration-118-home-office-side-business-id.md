@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Memulai usaha sampingan di rumah — persiapan membuka usaha dan langkah pertama
+title: "Memulai usaha sampingan di rumah — persiapan membuka usaha dan langkah pertama"
 description: "Merangkum penataan tujuan, pelaporan, serta cara memilih dan menjalani pekerjaan saat memulai usaha sampingan di rumah. Cara menentukan alokasi waktu dengan pekerjaan utama juga diperkenalkan."
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: id
 permalink: /id/2026/12/09/iteration-118-home-office-side-business/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Banyak orang memperoleh penghasilan dari kerja jarak jauh atau usaha sampingan, tetapi saat baru memulai usaha sampingan, persiapan dan pembentukan lingkungan menjadi penting. Kami mengusulkan langkah pertama untuk memulai usaha sampingan di rumah dan dasar-dasar persiapan membuka usaha. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

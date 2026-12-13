@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di introdurre un tablet — verificare dimensioni e connessioni
+title: "Controlli prima di introdurre un tablet — verificare dimensioni e connessioni"
 description: "Riassumiamo i passi per verificare dimensioni, metodo di connessione, posizione, modalità di ricarica, gestione della custodia e condizioni di prezzo prima di introdurre un tablet."
 category: device
 translation_key: tablet-checklist
 lang: it
 permalink: /it/2026/12/11/tablet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Se si usa un tablet per consultare contenuti o inserire dati, se ne può valutare l'introduzione. Prima della scelta è importante verificare dimensioni e metodo di connessione. Per il posizionamento consulta anche i controlli prima di introdurre un supporto per tablet, e per come collocare dispositivi più piccoli i controlli prima di introdurre un supporto per smartphone. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérifications avant l'introduction d'un PBX en cloud — procédure de vérification des numéros et des postes internes
+title: "Vérifications avant l'introduction d'un PBX en cloud — procédure de vérification des numéros et des postes internes"
 description: "Avant d'introduire un PBX en cloud, organisez les points à vérifier : le numéro de téléphone à utiliser, l'étendue des postes internes, le déroulement des appels entrants et sortants, les conditions de prix et la procédure de résiliation."
 category: business
 translation_key: cloud-pbx-checklist
 lang: fr
 permalink: /fr/2026/12/11/cloud-pbx-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Le PBX en cloud est utilisé comme un mécanisme permettant d'utiliser les numéros de téléphone professionnels quel que soit l'endroit. Avant son introduction, il est important de vérifier le numéro à utiliser, l'étendue des postes internes et le déroulement des appels entrants et sortants. Pour la réception des appels, consultez également Procédure d'utilisation du renvoi d'appels, et pour l'enregistrement du suivi client, Travail à domicile : suivi des clients. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

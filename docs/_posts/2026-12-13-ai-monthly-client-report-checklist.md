@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで顧客への月次レポートを作るチェックリスト
-description: 顧客向けの月次レポートをAIで作るときに、目的と読み手、数字の集め方、AIに渡してよい情報、前月との比較、成果と課題、次の計画、グラフ、誤りの確認、送付と記録をまとめます。
+title: "AIで顧客への月次レポートを作るチェックリスト"
+description: "顧客向けの月次レポートをAIで作るときに、目的と読み手、数字の集め方、AIに渡してよい情報、前月との比較、成果と課題、次の計画、グラフ、誤りの確認、送付と記録をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9072.svg
 translation_key: ai-monthly-client-report-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 月次レポートは、仕事の進み具合を顧客と共有する資料です。AIは文章の整理や比較の下書きに使えますが、数字と事実は元の記録で確認してください。

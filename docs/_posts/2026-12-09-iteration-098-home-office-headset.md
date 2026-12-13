@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのヘッドセット選び — オンライン会議の音声を整える
-description: 在宅ワークのオンライン会議で聞き取りやすい音声にするための、ヘッドセットの選び方と設定の確認点を整理します。
+title: "在宅ワークのヘッドセット選び — オンライン会議の音声を整える"
+description: "在宅ワークのオンライン会議で聞き取りやすい音声にするための、ヘッドセットの選び方と設定の確認点を整理します。"
 category: device
 translation_key: iteration-098-home-office-headset
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
-affiliate_advertiser: e☆イヤホン
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "e☆イヤホン"
 ---
-
 
 在宅ワークのオンライン会議では、声が聞き取りやすいかどうかで伝わり方が変わります。エアコンの音、交通音、家族の話し声など、自宅ならではの背景音も避けたいところです。ここでは、ヘッドセットの選び方と、会議前の確認事項を整理します。
 

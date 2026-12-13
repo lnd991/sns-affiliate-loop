@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Proteção contra phishing no trabalho em casa — medidas mínimas para se proteger
+title: "Proteção contra phishing no trabalho em casa — medidas mínimas para se proteger"
 description: "Ao trabalhar em casa, é preciso lidar com golpes de phishing que se passam por e-mails ou sites. Organizamos as medidas indicadas pelo Site de segurança cibernética para os cidadãos do Ministério de Assuntos Internos e Comunicações do Japão."
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-076-home-office-fraud/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao trabalhar em casa, você usa terminais e conexões da própria residência para tratar informações de trabalho. Por isso, é importante adotar medidas contra golpes de phishing que se passam por e-mails ou sites. O «Site de segurança cibernética para os cidadãos», publicado pelo Ministério de Assuntos Internos e Comunicações do Japão, apresenta medidas contra phishing e ataques direcionados.
 

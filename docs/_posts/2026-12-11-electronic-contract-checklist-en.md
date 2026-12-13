@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Electronic contracts before you use them — how to proceed and what to check
+title: "Electronic contracts before you use them — how to proceed and what to check"
 description: "Items to check before using electronic contracts: the other party's agreement, identity verification method, document storage, and change and cancellation procedures."
 category: business
 translation_key: electronic-contract-checklist
 lang: en
 permalink: /en/2026/12/11/electronic-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 When you work with customers from home, sending and exchanging contracts takes effort. When using electronic contracts, it is also important to confirm before concluding them the content agreed with the other party, the identity verification method, and how documents will be stored after conclusion. For how to handle customer correspondence, see home-office client correspondence; for organizing invoicing, see also freelance expense recording and invoicing procedures. This English edition does not carry the Japanese edition's affiliate link.
 

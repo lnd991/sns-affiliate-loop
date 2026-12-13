@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 方格纸的购买前确认 — 格线间距与书写内容的确认
-description: 在购买方格纸之前，整理确认格线间距与纸张大小、书写内容范围、使用的书写工具、保管方法和价格条款的步骤。
+title: "方格纸的购买前确认 — 格线间距与书写内容的确认"
+description: "在购买方格纸之前，整理确认格线间距与纸张大小、书写内容范围、使用的书写工具、保管方法和价格条款的步骤。"
 category: learn
 translation_key: graph-paper-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/graph-paper-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 方格纸的刻度间距本身就是图形和表格尺寸的基准，因此先决定要写什么、以多高的精度书写，可以减少之后重写的麻烦。先测量格线间距，用草稿确认书写内容能否容纳在一格内、要使用多少格，然后再选择会更放心。关于方格的不同用法，也可参考笔记本的购买前确认；关于尺寸的读取，也可参考直尺的购买前确认。本中文版不包含日文版的联盟广告链接。
 

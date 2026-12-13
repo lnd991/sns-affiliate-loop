@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Ergonomie-Zubehör fürs Homeoffice – womit man zuerst beginnt
+title: "Ergonomie-Zubehör fürs Homeoffice – womit man zuerst beginnt"
 description: "Beim Einrichten des Arbeitsplatzes für die Arbeit von zu Hause ordnen wir, in welcher Reihenfolge Tastatur, Maus, Monitorarm und Zubehör rund um den Stuhl zu prüfen sind."
 category: device
 translation_key: iteration-112-home-office-ergonomics-accessories
 lang: de
 permalink: /de/2026/12/09/iteration-112-home-office-ergonomics-accessories/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Wenn Sie den Arbeitsplatz verbessern möchten, fallen Ihnen viele Hilfsmittel auf einmal ins Auge. Mehr Hilfsmittel bedeuten aber nicht automatisch mehr Komfort. Zunächst stellt man Höhe und Position ein und ergänzt erst dann mit Hilfsmitteln, wo noch etwas fehlt. Hier fassen wir die Reihenfolge der Prüfung und die Kontrollpunkte zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

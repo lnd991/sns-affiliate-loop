@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Label printer before you buy — checking what to print and tape type
+title: "Label printer before you buy — checking what to print and tape type"
 description: "How to check what you will print, tape type, placement, power supply, character size, and pricing terms before introducing a label printer."
 category: desk
 translation_key: label-printer-checklist
 lang: en
 permalink: /en/2026/12/11/label-printer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 If you make labels to get organized, you may consider introducing a label printer. Before choosing one, it is important to check what you will print and the tape type. For organizing your desk area, see home-office desk organization; for organizing paper files, see also the [shredder pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

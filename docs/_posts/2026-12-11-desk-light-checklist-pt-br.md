@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de instalar a luminária de mesa — confirme a área iluminada e o local de instalação
+title: "Antes de instalar a luminária de mesa — confirme a área iluminada e o local de instalação"
 description: "Passos para confirmar a área iluminada, o local de instalação, o método de regulagem do brilho, a troca de temperatura de cor, a alimentação e as condições de preço antes de instalar a luminária de mesa."
 category: desk
 translation_key: desk-light-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 A luminária de mesa muda o local de instalação e a escolha conforme até onde ela ilumina as mãos e os documentos durante o trabalho. Primeiro, confirme no tampo da mesa a área que deseja iluminar e veja se há espaço suficiente no local onde vai colocar a luminária. Mesmo sendo iluminação de mesa, o uso se divide: ao redor da tela, veja o [guia da barra de luz para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-light-bar-checklist/); para leitura das mãos, veja o [guia da luz de leitura](/sns-affiliate-loop/pt-br/2026/12/11/book-light-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

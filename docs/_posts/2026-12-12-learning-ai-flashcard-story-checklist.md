@@ -1,23 +1,12 @@
 ---
 layout: post
-title: AIでフラッシュカード用のストーリーを作るときの確認項目
-description: AIにフラッシュカード用の物語を作らせるときに、覚える要素の渡し方、長さの抑え方、因果や順番の入れ方、元の内容との照合、自分の言葉への直し方、見直しの順に確認する項目を整理します。
+title: "AIでフラッシュカード用のストーリーを作るときの確認項目"
+description: "AIにフラッシュカード用の物語を作らせるときに、覚える要素の渡し方、長さの抑え方、因果や順番の入れ方、元の内容との照合、自分の言葉への直し方、見直しの順に確認する項目を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1342.svg
 translation_key: learning-ai-flashcard-story-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 AIは、用語の並びを渡すと、短い物語に仕立ててくれます。ただし、出来上がった話をそのまま覚えると、元の内容にはない設定が混ざったり、覚えたい要素が話の中に埋もれたりします。前に[物語で覚えるフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-story-checklist/)で話の骨組みを決め、[記憶術（ニーモニック）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で覚える単位を短くしておくと、AIへの指示が具体的になります。AI学習アシスタント全体の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

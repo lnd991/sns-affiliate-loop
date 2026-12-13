@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memasang penutup webcam — cara memasang dan memeriksa buka-tutup
+title: "Pemeriksaan sebelum memasang penutup webcam — cara memasang dan memeriksa buka-tutup"
 description: "Langkah memeriksa cara memasang, cara membuka dan menutup, ukuran, posisi kamera, dan ketentuan harga sebelum memasang penutup webcam."
 category: device
 translation_key: webcam-cover-checklist
 lang: id
 permalink: /id/2026/12/11/webcam-cover-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Saat menutup kamera setelah panggilan selesai, Anda mungkin mempertimbangkan memasang penutup webcam. Sebelum memilih, penting untuk memeriksa cara memasang dan cara membuka-tutupnya. Untuk pemeriksaan di sekitar kamera, lihat juga panduan webcam untuk kerja dari rumah; untuk penanganan informasi, lihat juga panduan keamanan informasi untuk kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

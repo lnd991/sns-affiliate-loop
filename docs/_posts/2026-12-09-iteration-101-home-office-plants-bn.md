@@ -1,25 +1,14 @@
 ---
 layout: post
-title: হোম অফিসের ডেস্কে গাছ রাখা — বেছে নেওয়া ও পরিচর্যা
+title: "হোম অফিসের ডেস্কে গাছ রাখা — বেছে নেওয়া ও পরিচর্যা"
 description: "হোম অফিসের কাজের জায়গায় গাছ রাখার সময় রাখার জায়গা, পানি দেওয়া ও পরিচর্যার বিষয়গুলো কীভাবে ভাববেন তা সাজানো হয়েছে।"
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: bn
 permalink: /bn/2026/12/09/iteration-101-home-office-plants/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 ডেস্কে সবুজ থাকলে স্ক্রিন থেকে চোখ সরানোর সময় মন বদলাতে সহজ হয়। অন্যদিকে রাখার জায়গা বা পানি দেওয়ার ব্যবস্থাপনা ভুল হলে পাতার ক্ষতি হতে পারে, মাটি বা পানি দিয়ে ডেস্ক নোংরা হতে পারে। এখানে হোম অফিসের ডেস্কে গাছ রাখার সময় কীভাবে ভাববেন তা সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

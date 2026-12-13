@@ -1,18 +1,15 @@
 ---
 layout: post
-title: のぞき見防止フィルターの導入前確認
-description: モニター用ののぞき見防止フィルターを選ぶ前に、画面サイズと比率、取り付け方法、視野角の仕様、明るさへの影響、タッチ操作、料金条件を確認する手順を整理します。
+title: "のぞき見防止フィルターの導入前確認"
+description: "モニター用ののぞき見防止フィルターを選ぶ前に、画面サイズと比率、取り付け方法、視野角の仕様、明るさへの影響、タッチ操作、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-508.svg
 translation_key: monitor-privacy-filter-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2590%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25AB%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 自宅の共有スペースやカフェなど、画面が人目に触れる場所で作業するなら、モニターののぞき見防止フィルターを検討する場面があります。選ぶ前に、画面のサイズと取り付け方を確認しておくと、買ったあとの「合わない」を減らせます。モニターまわりは[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、デスク全体の明るさは[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、カメラの扱いは[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)も参考にしてください。
 

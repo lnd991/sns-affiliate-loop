@@ -1,25 +1,14 @@
 ---
 layout: post
-title: স্টিকি নোট ব্যবহারের আগে যাচাই — লাগানোর জায়গা ও আকারের যাচাই
+title: "স্টিকি নোট ব্যবহারের আগে যাচাই — লাগানোর জায়গা ও আকারের যাচাই"
 description: "স্টিকি নোট ব্যবহার শুরুর আগে লাগানোর জায়গা, আকার, ব্যবহারের পদ্ধতি, সংখ্যা, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: sticky-notes-checklist
 lang: bn
 permalink: /bn/2026/12/11/sticky-notes-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 স্টিকি নোট ব্যবহার করার ক্ষেত্রে বাছাই করার আগে লাগানোর জায়গা ও আকার যাচাই করে নেওয়া গুরুত্বপূর্ণ। লাগানোর জায়গা ও আকার অনুযায়ী প্রয়োজনীয় সংখ্যা ও সংরক্ষণের উপায়ও একসঙ্গে ভেবে নিলে ব্যবহারের পরে আরও সুবিধা হয়। একসঙ্গে [ডেস্ক হোয়াইটবোর্ড ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-whiteboard-checklist/) ও নোট ব্যবহারের আগে যাচাই দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

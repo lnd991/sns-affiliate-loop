@@ -6,20 +6,9 @@ category: learn
 translation_key: sketchbook-checklist
 lang: es
 permalink: /es/2026/12/12/sketchbook-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Al resumir con dibujos lo aprendido, resulta más fácil organizarse si se tiene un cuaderno donde acumular las ideas sin preocuparse por el orden. En un cuaderno de bocetos, la sensación al dibujar cambia según si coinciden los materiales y el grosor del papel, así que decídalos de antemano. Para el utensilio que se coloca debajo del papel, consulte también Antes de introducir una tabla de escribir, y para sujetar las hojas a medio hacer, Antes de introducir un portapapeles. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

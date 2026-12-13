@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで法令の条文を調べるチェックリスト
-description: AIで法令を調べるときに、目的、公式の法令検索、AIに渡してよい情報、条文の原文、用語、改正、AIの解説の確認、自分の状況への当てはめ、専門家への相談、記録をまとめます。
+title: "AIで法令の条文を調べるチェックリスト"
+description: "AIで法令を調べるときに、目的、公式の法令検索、AIに渡してよい情報、条文の原文、用語、改正、AIの解説の確認、自分の状況への当てはめ、専門家への相談、記録をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9070.svg
 translation_key: ai-legal-research-checklist
-sponsor_unit: bizair300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 
 AIは法令の用語を説明したり、条文を要約したりできます。ただし、古い情報や誤った解釈を出すことがあります。最終判断は、公式の法令検索の原文と専門家で確認してください。

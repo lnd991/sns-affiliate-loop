@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ትንሽ የአየር ማጽጃ ከማስተዋወቅ በፊት ማረጋገጫ — የማስቀመጫ ቦታንና የእንክብካቤ ዘዴን ማረጋገጥ
-description: ትንሽ የአየር ማጽጃ ከማስተዋወቅ በፊት የማስቀመጫ ቦታ፣ የእንክብካቤ ዘዴ፣ የኃይል ምንጭ፣ የማጣሪያ አያያዝ፣ የኬብል አስተዳደር እና የዋጋ ውሎችን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።
+title: "ትንሽ የአየር ማጽጃ ከማስተዋወቅ በፊት ማረጋገጫ — የማስቀመጫ ቦታንና የእንክብካቤ ዘዴን ማረጋገጥ"
+description: "ትንሽ የአየር ማጽጃ ከማስተዋወቅ በፊት የማስቀመጫ ቦታ፣ የእንክብካቤ ዘዴ፣ የኃይል ምንጭ፣ የማጣሪያ አያያዝ፣ የኬብል አስተዳደር እና የዋጋ ውሎችን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።"
 category: desk
 translation_key: air-purifier-checklist
 lang: am
 permalink: /am/2026/12/11/air-purifier-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 በዴስክ ዙሪያ ትንሽ የአየር ማጽጃ ለማስተዋወቅ ሲያስቡ፣ ከመምረጥዎ በፊት የማስቀመጫ ቦታንና የእንክብካቤ ዘዴን ማረጋገጥ ያስፈልጋል። ተዛማጅ ማረጋገጫዎችን በተመለከተ፣ [የዴስክ ላይ እርጥበት ማስያዣ ከማስተዋወቅ በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/desk-humidifier-checklist/) እና የቤት ውስጥ ሥራ ዴስክ ማስተካከል ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

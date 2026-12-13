@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 手書き・イラスト付きフラッシュカードを作る前の確認項目
-description: 手書きやイラストでフラッシュカードを作る前に、描く手間と効果のバランス、図の分かりやすさ、色の使い方、文字との組合せ、見直し、作る量の6項目を確認する手順を整理します。
+title: "手書き・イラスト付きフラッシュカードを作る前の確認項目"
+description: "手書きやイラストでフラッシュカードを作る前に、描く手間と効果のバランス、図の分かりやすさ、色の使い方、文字との組合せ、見直し、作る量の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1087.svg
 translation_key: learning-flashcard-drawing-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 手書きの絵やイラストを添えたフラッシュカードは、写真を探す時間をかけずに、覚えたい形や流れを自分で描いて残せるのが利点です。ただし、描くのに時間をかけすぎると、肝心の復習まで手が回らなくなります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像と文字の役割分担を確認し、図の描き方は[学習の図解の使い方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-visual-aids-checklist/)を参考にすると、後から描き直す手間が減ります。
 

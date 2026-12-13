@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买沙漏前确认 — 计时长短与砂量观察方式
-description: 在购买沙漏之前，请确认可计时的时长、砂量的观察方式、放置位置、使用方法、分段方式和价格条款。
+title: "购买沙漏前确认 — 计时长短与砂量观察方式"
+description: "在购买沙漏之前，请确认可计时的时长、砂量的观察方式、放置位置、使用方法、分段方式和价格条款。"
 category: learn
 translation_key: hourglass-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/hourglass-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在决定专注一段多少分钟时，以沙漏砂子落完所需的时间为参考，就能用砂子的减少而不是数字来看剩余时间。沙漏既不用电池也不发声，翻转过来便可重复同样的时长，只要在桌上放一个，就能成为分段的信号。关于整理工作环境，可参考[居家办公的数字排毒](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-137-home-office-digital-detox/)；安排一天的时间，也可参考[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)。本中文版不包含日文版的联盟广告链接。
 

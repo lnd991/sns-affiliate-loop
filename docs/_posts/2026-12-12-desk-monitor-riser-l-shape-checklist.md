@@ -1,18 +1,15 @@
 ---
 layout: post
-title: L字型モニター台の導入前確認
-description: L字型のモニター台を買う前に、設置幅・耐荷重・たわみ・コーナーでの収まり・滑り止め・料金の6項目を、天板とモニターの実測値に照らして確かめる手順をまとめます。
+title: "L字型モニター台の導入前確認"
+description: "L字型のモニター台を買う前に、設置幅・耐荷重・たわみ・コーナーでの収まり・滑り止め・料金の6項目を、天板とモニターの実測値に照らして確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1130.svg
 translation_key: desk-monitor-riser-l-shape-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 L字型のモニター台は、デスクの角に沿って2方向に台面が広がるため、モニターとキーボードを同時に載せたり、小物を左右に分けたりしやすい形です。一方で、片側だけに重さがかかるとたわみやすく、角の形が合わないと壁との間にすき間や干渉が生まれます。画面を台の上に載せる基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、コーナーに置くときの寸法の見方は[コーナー用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-corner-checklist/)、幅の広い台の選び方は[ワイドモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wide-checklist/)も参考にしてください。
 

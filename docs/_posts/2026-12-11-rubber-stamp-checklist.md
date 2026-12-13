@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ゴム印の導入前確認 — 台の持ち方と手入れの確認
-description: ゴム印を導入する前に、押す書類の範囲、台の持ち方、インクの補充、印影の確認、手入れ、料金条件を確認する手順を整理します。
+title: "ゴム印の導入前確認 — 台の持ち方と手入れの確認"
+description: "ゴム印を導入する前に、押す書類の範囲、台の持ち方、インクの補充、印影の確認、手入れ、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-380.svg
 translation_key: rubber-stamp-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類に同じ印を繰り返し押すとき、ゴム印があると手間が減ります。台の持ち方とインクの補充がしやすいかで、押しやすさが変わります。印を押す土台は[押印マットの導入前確認](/sns-affiliate-loop/2026/12/11/seal-mat-checklist/)、インクの扱いは[印泥の導入前確認](/sns-affiliate-loop/2026/12/11/seal-ink-checklist/)も参考にしてください。
 

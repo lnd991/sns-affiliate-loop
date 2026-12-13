@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sécurité réseau du télétravail — protéger le VPN et la connexion à domicile
+title: "Sécurité réseau du télétravail — protéger le VPN et la connexion à domicile"
 description: "Points à vérifier pour protéger votre réseau à domicile : paramètres du routeur, VPN et gestion des appareils."
 category: network
 translation_key: iteration-116-home-office-network-security
 lang: fr
 permalink: /fr/2026/12/09/iteration-116-home-office-network-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Avec l'installation durable du télétravail, l'environnement réseau à domicile devient la base du travail. Des mesures de sécurité appropriées et l'utilisation d'un VPN permettent de protéger les données professionnelles et de construire un environnement d'accès à distance sûr. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

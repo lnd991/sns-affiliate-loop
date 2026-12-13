@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال Mesh Wi-Fi — تأكيد مكان الوضع والأجهزة المتصلة
-description: خطوات تأكيد مكان الوضع والأجهزة المتصلة وعدد الأجهزة المراد تركيبها وترتيب الكابلات وطريقة الحصول على الطاقة وشروط الأسعار قبل إدخال Mesh Wi-Fi.
+title: "التحقق قبل إدخال Mesh Wi-Fi — تأكيد مكان الوضع والأجهزة المتصلة"
+description: "خطوات تأكيد مكان الوضع والأجهزة المتصلة وعدد الأجهزة المراد تركيبها وترتيب الكابلات وطريقة الحصول على الطاقة وشروط الأسعار قبل إدخال Mesh Wi-Fi."
 category: network
 translation_key: mesh-wifi-checklist
 lang: ar
 permalink: /ar/2026/12/11/mesh-wifi-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 عند مراجعة بيئة الاتصالات في المنزل أو مكان العمل، قد تفكر في إدخال Mesh Wi-Fi. ومن المهم قبل الاختيار تأكيد مكان الوضع والأجهزة المتصلة. يُرجى أيضًا الرجوع إلى «التحقق قبل إدخال موزّع التبديل» بشأن توصيل الأجهزة الطرفية، وإلى [التحقق قبل إدخال موجّه Wi-Fi المحمول](/sns-affiliate-loop/ar/2026/12/11/mobile-wifi-router-checklist/) بشأن وسائل الاتصال أثناء الخروج. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

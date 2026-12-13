@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで交渉の準備をするチェックリスト
-description: 価格や納期の交渉前に、目的、相手の立場、自分の強み、代替案、譲れる点、論点、反論、数字、話し方、記録をAIで整理する方法をまとめます。
+title: "AIで交渉の準備をするチェックリスト"
+description: "価格や納期の交渉前に、目的、相手の立場、自分の強み、代替案、譲れる点、論点、反論、数字、話し方、記録をAIで整理する方法をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1416.svg
 translation_key: ai-negotiation-prep-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 交渉は、話し方よりも準備で決まることが多いです。AIに相手の立場や反論を出させると、見落としに気づけます。ただし、最終判断と合意は自分で行ってください。

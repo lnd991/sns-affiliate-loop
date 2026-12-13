@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスクの付箋ホルダーの導入前確認
-description: デスク用の付箋ホルダーを買う前に、収納できる枚数、置けるサイズ、固定方法、取り出しやすさ、見える位置、料金を順に確かめる手順をまとめます。
+title: "デスクの付箋ホルダーの導入前確認"
+description: "デスク用の付箋ホルダーを買う前に、収納できる枚数、置けるサイズ、固定方法、取り出しやすさ、見える位置、料金を順に確かめる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-695.svg
 translation_key: desk-sticky-note-holder-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 付箋は、忘れたくない用事や電話メモを目につく場所に残すのに向いています。ただ、机の上にバラバラと置くと、使いたいときに一枚が見つからず、端が折れたり汚れたりします。付箋ホルダーは付箋をまとめておき、必要なときに一枚ずつ取り出すための道具です。買う前に、どのくらいの枚数を、どこに置き、どう取り出すのかを決めておくと、置いた後に「使いにくい」と感じにくくなります。机の小物の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、予定の見える化は[カレンダーボードの導入前確認](/sns-affiliate-loop/2026/12/12/desk-calendar-board-checklist/)、作業面の保護は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)も参考にしてください。
 

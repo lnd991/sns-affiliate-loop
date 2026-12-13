@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスクのスマホスタンドの導入前確認 — 角度・安定性・充電ケーブル・サイズ・素材・料金
-description: スマホスタンドを買う前に、画面の角度、倒れにくさ、充電ケーブルの取り回し、端末とケースのサイズ、素材、料金の6点を確認する手順を整理します。
+title: "デスクのスマホスタンドの導入前確認 — 角度・安定性・充電ケーブル・サイズ・素材・料金"
+description: "スマホスタンドを買う前に、画面の角度、倒れにくさ、充電ケーブルの取り回し、端末とケースのサイズ、素材、料金の6点を確認する手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-663.svg
 translation_key: desk-phone-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "Amazon"
 ---
-
 
 在宅ワーク中、スマホをサブ画面として通知やカレンダーを表示したり、ビデオ会議の待機中に机へ置いたりする場面は少なくありません。平らに置いたままだと画面を見下ろす姿勢になり、充電ケーブルも机の上で絡みがちです。スタンドはその置き方を整える道具ですが、角度やサイズが合わないと、載せたまま操作しにくかったり、ケーブルが曲がって抜けたりします。
 

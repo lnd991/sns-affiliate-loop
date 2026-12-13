@@ -1,18 +1,15 @@
 ---
 layout: post
-title: フリーランスの経費計上と請求手続き — 収入を守る実務
-description: フリーランスとして経費を記録し、請求手続きを進めるときの実務上の確認点を整理します。
+title: "フリーランスの経費計上と請求手続き — 収入を守る実務"
+description: "フリーランスとして経費を記録し、請求手続きを進めるときの実務上の確認点を整理します。"
 category: business
 translation_key: iteration-115-home-office-freelance-business
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: 弥生シリーズ
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "弥生シリーズ"
 ---
-
 
 在宅ワーク・副業で収入を得ているフリーランスにとって、経費計上と請求手続きは事業を守る重要な実務です。適切な経費計上と円滑な請求フローは、税務上の問題や事業運営上の混乱を防ぎます。在宅ワークでの経費管理と請求手続きの実務を提案します。
 

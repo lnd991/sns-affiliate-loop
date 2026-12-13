@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 機密ファイルの外部共有前に確認すること
-description: 在宅ワーク・副業でファイルを共有するとき、対象範囲、宛先、リンクの範囲、有効期限、解除、誤送信時の対応を確認します。
+title: "機密ファイルの外部共有前に確認すること"
+description: "在宅ワーク・副業でファイルを共有するとき、対象範囲、宛先、リンクの範囲、有効期限、解除、誤送信時の対応を確認します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 translation_key: secure-file-sharing-for-remote-work
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CDXOVM+7QW+2BF1KI"
-affiliate_advertiser: インターリンク専用VPN
+affiliate_advertiser: "インターリンク専用VPN"
 image: /assets/img/post-450.svg
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
 
 ファイルは、メール添付、チャット、共有ドライブ、ダウンロードリンク、クラウドの共有リンクなど、いくつもの経路で渡せます。方法が便利でも、宛先、公開範囲、保存先、取り消し方が決まっていないと、必要以上の人へ届いたり、後から取り返せなかったりします。
 

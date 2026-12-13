@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Humidificateur de bureau avant l'achat — emplacement autour du bureau et entretien
+title: "Humidificateur de bureau avant l'achat — emplacement autour du bureau et entretien"
 description: "Avant d'installer un humidificateur de bureau, vérifiez l'emplacement, la méthode d'approvisionnement en eau, la fréquence d'entretien, le bruit de fonctionnement et les conditions de prix autour du bureau."
 category: desk
 translation_key: desk-humidifier-checklist
 lang: fr
 permalink: /fr/2026/12/11/desk-humidifier-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Autour d'un bureau de télétravail, vous pouvez envisager d'installer un humidificateur de bureau. Avant de le placer, il est important de vérifier l'emplacement, la méthode d'approvisionnement en eau et la fréquence d'entretien. Pour la disposition de l'éclairage, consultez aussi l'éclairage du poste de télétravail, et pour l'aménagement global de l'environnement de travail, consultez aussi la conception globale de l'environnement de travail en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

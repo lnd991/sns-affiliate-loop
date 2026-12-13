@@ -1,18 +1,15 @@
 ---
 layout: post
-title: カップウォーマーの導入前確認 — 置き場所と電源の確認
-description: カップウォーマーを導入する前に、置き場所、電源の取り方、対応する容器、ケーブルの取り回し、料金条件を確認する手順を整理します。
+title: "カップウォーマーの導入前確認 — 置き場所と電源の確認"
+description: "カップウォーマーを導入する前に、置き場所、電源の取り方、対応する容器、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: desk
 translation_key: cup-warmer-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 飲み物をデスク上で置いておく場合、カップウォーマーの導入を検討することがあります。選ぶ前に、置き場所と電源の取り方を確認しておくことが大切です。デスク周りの機器は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
 

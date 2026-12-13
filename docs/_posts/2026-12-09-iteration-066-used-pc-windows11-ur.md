@@ -1,25 +1,14 @@
 ---
 layout: post
-title: پرانے کمپیوٹر کو کام کے لیے استعمال کرنے سے پہلے — Windows 11 کی شرائط اور سپورٹ کی آخری تاریخ کی تصدیق
-description: پرانے کمپیوٹر کو کام کے لیے استعمال کرنے سے پہلے، Windows 10 کی سپورٹ کے خاتمے اور Windows 11 کی کم از کم شرائط کی تصدیق کے مراحل ترتیب دیے گئے ہیں۔
+title: "پرانے کمپیوٹر کو کام کے لیے استعمال کرنے سے پہلے — Windows 11 کی شرائط اور سپورٹ کی آخری تاریخ کی تصدیق"
+description: "پرانے کمپیوٹر کو کام کے لیے استعمال کرنے سے پہلے، Windows 10 کی سپورٹ کے خاتمے اور Windows 11 کی کم از کم شرائط کی تصدیق کے مراحل ترتیب دیے گئے ہیں۔"
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: ur
 permalink: /ur/2026/12/09/iteration-066-used-pc-windows11/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 پرانے کمپیوٹر میں ایک ہی ماڈل نمبر ہوتے ہوئے بھی، OS کی حالت اور سپورٹ کی صورتحال کے مطابق استعمال کی مدت بدل جاتی ہے۔ صرف قیمت کی بنیاد پر فیصلہ کرنے سے پہلے OS کی آخری تاریخ اور Windows 11 کی شرائط کی تصدیق کریں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

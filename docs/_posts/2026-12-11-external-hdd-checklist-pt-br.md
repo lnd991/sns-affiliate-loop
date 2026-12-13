@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de adotar um HDD externo — confirme os dados a salvar e o método de conexão
+title: "Antes de adotar um HDD externo — confirme os dados a salvar e o método de conexão"
 description: "Passos para confirmar o escopo dos dados a salvar, o método de conexão, o local de colocação, a passagem do cabo, o método de armazenamento e as condições de preço antes de adotar um HDD externo."
 category: device
 translation_key: external-hdd-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/external-hdd-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao salvar dados como fotos e documentos, pode-se considerar a adoção de um HDD externo. Antes de escolher, é importante confirmar o escopo dos dados a salvar e o método de conexão. Para comparação de armazenamento externo, veja também o guia de SSD externo; para o tratamento dos dados no computador, o guia de backup de PC para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

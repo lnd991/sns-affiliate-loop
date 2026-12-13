@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ルーズリーフの導入前確認 — 穴の間隔ととじ具の組み合わせ
-description: ルーズリーフを導入する前に、穴の間隔、紙の大きさ、とじ具との組み合わせ、書く内容の範囲、差し替える順番、料金条件を確認する手順を整理します。
+title: "ルーズリーフの導入前確認 — 穴の間隔ととじ具の組み合わせ"
+description: "ルーズリーフを導入する前に、穴の間隔、紙の大きさ、とじ具との組み合わせ、書く内容の範囲、差し替える順番、料金条件を確認する手順を整理します。"
 category: learn
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-327.svg
 translation_key: loose-leaf-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 ノートを差し替えながら使うと、順番の入れ替えや書き直しがしやすくなります。ルーズリーフは穴の間隔がとじ具と合っているかで、めくり心地が変わります。ノート全体の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、書き込み用のペンは[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 

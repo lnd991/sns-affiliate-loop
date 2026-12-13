@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のNDPキャッシュを確認するチェックリスト
-description: IPv6の近隣探索（NDP）とキャッシュの役割を整理し、Windows・macOS・Linuxでの表示コマンド、古い項目の見分け方、クリアの影響と戻し方を確認します。
+title: "IPv6のNDPキャッシュを確認するチェックリスト"
+description: "IPv6の近隣探索（NDP）とキャッシュの役割を整理し、Windows・macOS・Linuxでの表示コマンド、古い項目の見分け方、クリアの影響と戻し方を確認します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1048.svg
 translation_key: router-ipv6-ndp-cache-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 IPv6の通信は、宛先のIPv6アドレスから実際のMACアドレスを引く「近隣探索（NDP）」と、その結果を一時的に覚えるキャッシュに支えられています。つながらない、特定の機器だけ届かない、といったときにキャッシュを見ると、原因が端末側かルーター側かの手がかりになります。IPv6設定の全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、ルーター広告の扱いは[IPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、不調時の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で整理しています。
 

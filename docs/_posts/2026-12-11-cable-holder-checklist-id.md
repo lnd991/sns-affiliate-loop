@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memakai penahan kabel — kabel yang diikat dan lokasinya
+title: "Pemeriksaan sebelum memakai penahan kabel — kabel yang diikat dan lokasinya"
 description: "Langkah memeriksa cakupan kabel yang diikat, lokasi pengikatan, cara pemasangan, jumlah kabel, cara melepas, dan ketentuan harga sebelum memakai penahan kabel."
 category: desk
 translation_key: cable-holder-checklist
 lang: id
 permalink: /id/2026/12/11/cable-holder-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Jika kabel berserakan di atas meja, Anda mungkin mempertimbangkan penggunaan penahan kabel. Sebelum memilih, penting untuk memeriksa cakupan kabel yang akan diikat dan lokasinya. Untuk penataan di sekitar pengisian daya, lihat juga pemeriksaan sebelum memakai stasiun pengisian daya; untuk memilih kabel, lihat juga [Pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di acquistare un tastierino numerico — verificare disposizione dei tasti e connessione
+title: "Controlli prima di acquistare un tastierino numerico — verificare disposizione dei tasti e connessione"
 description: "Riassumiamo i passi per verificare disposizione dei tasti, metodo di connessione, posizione, alimentazione e condizioni di prezzo prima di acquistare un tastierino numerico."
 category: device
 translation_key: numeric-keypad-checklist
 lang: it
 permalink: /it/2026/12/11/numeric-keypad-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Quando si inseriscono molti numeri, può capitare di valutare l'acquisto di un tastierino numerico. Prima di scegliere è importante verificare la disposizione dei tasti e il metodo di connessione. Per il controllo degli importi consulta anche i [controlli prima dell'acquisto di una calcolatrice](/sns-affiliate-loop/it/2026/12/11/calculator-checklist/), e per la scelta dei dispositivi di input il mouse e la tastiera per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

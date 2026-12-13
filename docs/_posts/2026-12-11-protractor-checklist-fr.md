@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Rapporteur avant l'achat — lire les graduations et aligner le centre
+title: "Rapporteur avant l'achat — lire les graduations et aligner le centre"
 description: "Avant d'acheter un rapporteur, voici les étapes pour vérifier sur un dessin réel la plage d'angles à mesurer, l'unité des graduations, l'alignement du centre, la taille, la transparence et les conditions de prix."
 category: learn
 translation_key: protractor-checklist
 lang: fr
 permalink: /fr/2026/12/11/protractor-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Avec un rapporteur, on aligne le centre sur le sommet de l'angle à mesurer, et la façon de lire change selon laquelle des deux graduations à 0 degré coïncide avec le côté. Commencez par décider la plage d'angles à mesurer, puis notez sur le dessin s'il faut un demi-cercle ou un cercle complet, et si vous utilisez la graduation intérieure ou extérieure : vous hésiterez moins. Pour tracer des droites, consultez aussi [la vérification avant l'achat d'une règle](/sns-affiliate-loop/fr/2026/12/11/ruler-checklist/), et pour le papier des schémas, [la vérification avant l'achat de papier quadrillé](/sns-affiliate-loop/fr/2026/12/11/graph-paper-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

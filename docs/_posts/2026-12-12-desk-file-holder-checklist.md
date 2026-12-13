@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスクの書類ホルダーの導入前確認
-description: 書類ホルダーをデスクに置く前に、収納できる枚数、用紙サイズ、仕切り、取り出しやすさ、置き場所、料金の6点を確認する手順をまとめます。
+title: "デスクの書類ホルダーの導入前確認"
+description: "書類ホルダーをデスクに置く前に、収納できる枚数、用紙サイズ、仕切り、取り出しやすさ、置き場所、料金の6点を確認する手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-654.svg
 translation_key: desk-file-holder-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 紙の請求書、契約書、作業中の資料が机の上に重なると、探す時間と片付ける手間が増えます。書類ホルダーは、立ててまとめる・区画に分けるといった方法で書類を一か所に集める道具ですが、買った後に「入りきらない」「出し入れしにくい」「置き場所がない」となりがちです。購入前に、しまう書類の量と形を書き出しておくと、選び間違いを減らせます。
 

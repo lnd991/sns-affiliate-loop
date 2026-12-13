@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで仕事の引き継ぎ資料を作るチェックリスト
-description: 担当業務を引き継ぐときに、引き継ぎの範囲、AIに渡してよい情報、現在の状況、未完了の仕事、連絡先と権限、判断の基準、スケジュール、確認、秘密情報の扱いを整理します。
+title: "AIで仕事の引き継ぎ資料を作るチェックリスト"
+description: "担当業務を引き継ぐときに、引き継ぎの範囲、AIに渡してよい情報、現在の状況、未完了の仕事、連絡先と権限、判断の基準、スケジュール、確認、秘密情報の扱いを整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1438.svg
 translation_key: ai-handover-documentation-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 引き継ぎは、仕事の中身だけでなく、どこまで進んでいるか、誰に確認するか、何に注意するかを伝える作業です。AIは資料の構成や抜けの指摘に使えますが、顧客情報やパスワードは渡さないでください。

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Servidor de alquiler para un sitio web de un trabajo secundario — procedimiento de comprobación antes de contratarlo
+title: "Servidor de alquiler para un sitio web de un trabajo secundario — procedimiento de comprobación antes de contratarlo"
 description: "Cómo organizar el procedimiento para comprobar, al contratar un servidor de alquiler para un sitio web de un trabajo secundario, el uso, el período de contrato, las condiciones de renovación, la vinculación del dominio y el alcance del soporte."
 category: business
 translation_key: rental-server-contract-checklist
 lang: es
 permalink: /es/2026/12/11/rental-server-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Al abrir un sitio web de un trabajo secundario, conviene comprobar, junto con la adquisición del dominio, las condiciones del contrato del servidor de alquiler donde se instalará. Los puntos de comprobación del propio sitio web están resumidos en qué comprobar antes de abrir un sitio web con un trabajo secundario, y el procedimiento de adquisición del dominio está resumido en adquisición del dominio para un sitio web de un trabajo secundario. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

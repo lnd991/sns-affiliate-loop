@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 日报的导入前确认 — 下班时的记录与结转事项的写法
-description: 在写日报之前，梳理要记录的时刻、工作的区段、数字的写法、结转事项的写法、提交对象、价格条款的确认步骤。
+title: "日报的导入前确认 — 下班时的记录与结转事项的写法"
+description: "在写日报之前，梳理要记录的时刻、工作的区段、数字的写法、结转事项的写法、提交对象、价格条款的确认步骤。"
 category: business
 translation_key: daily-report-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/daily-report-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在一天结束时留下简短的记录，第二天早上就更容易安排。日报如果能事先决定在什么时点写什么、什么留到第二天，就更容易持续。按周汇总的方法可参考周报的导入前确认，会议的记录可参考会议记录的导入前确认。本中文版不包含日文版的联盟广告链接。
 

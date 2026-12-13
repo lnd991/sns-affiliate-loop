@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 表計算ソフトで在宅仕事の管理表を作る基本
-description: 在宅ワークの案件管理を表計算ソフトで始めるときに、列の設計、1行1件のルール、見出しの固定、SUM・COUNTIF・IFの使い方、入力規則、並べ替えと絞り込み、バックアップまでを順に整理します。
+title: "表計算ソフトで在宅仕事の管理表を作る基本"
+description: "在宅ワークの案件管理を表計算ソフトで始めるときに、列の設計、1行1件のルール、見出しの固定、SUM・COUNTIF・IFの使い方、入力規則、並べ替えと絞り込み、バックアップまでを順に整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-870.svg
 translation_key: spreadsheet-basics-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 在宅で仕事をしていると、案件ごとの日付、作業時間、請求金額、入金状況が散らかりやすい。表計算ソフトなら、これらを1枚の表にまとめ、合計や集計を自動で出せる。ここでは、ExcelやGoogleスプレッドシートのような表計算ソフトで、無理なく続けられる管理表を作る基本を整理する。
 

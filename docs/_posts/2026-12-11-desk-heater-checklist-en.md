@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Desk heaters before you buy — checking placement and power
+title: "Desk heaters before you buy — checking placement and power"
 description: "How to check placement, power supply, temperature settings, timer, care, and pricing terms before buying a desk heater."
 category: desk
 translation_key: desk-heater-checklist
 lang: en
 permalink: /en/2026/12/11/desk-heater-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-387.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 With a desk heater, deciding where to put it and how to supply power before you choose saves you trouble when setting it up after it arrives. Measure the space for your feet and the position of the outlet, and also check the temperature settings and how the timer works in the product information. If you want to adjust how you rest your feet, see the [footrest before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); if you want to compare ways to warm your feet, see the [foot warmer before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

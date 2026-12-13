@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di utilizzare i contratti elettronici — come procedere nelle attività contrattuali e cosa verificare
+title: "Controlli prima di utilizzare i contratti elettronici — come procedere nelle attività contrattuali e cosa verificare"
 description: "Prima di utilizzare i contratti elettronici, riassumiamo i punti da verificare: consenso della controparte, metodo di conferma, conservazione dei documenti, procedure di modifica e risoluzione."
 category: business
 translation_key: electronic-contract-checklist
 lang: it
 permalink: /it/2026/12/11/electronic-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Quando si lavora con i clienti da casa, nascono incombenze legate all'invio e allo scambio dei contratti. Anche quando si utilizzano contratti elettronici è importante verificare, prima della stipula, quanto concordato con la controparte, il metodo di verifica dell'identità e le modalità di conservazione successive. Per come gestire il rapporto con i clienti puoi consultare anche l'articolo sulla gestione dei clienti nel lavoro da casa, e per l'organizzazione di fatture e pagamenti l'articolo su registrazione delle spese e procedure di fatturazione per i liberi professionisti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

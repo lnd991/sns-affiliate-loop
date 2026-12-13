@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Penataan laci meja — aturan penyimpanan berdasarkan frekuensi penggunaan
+title: "Penataan laci meja — aturan penyimpanan berdasarkan frekuensi penggunaan"
 description: "Ringkasan langkah menata laci meja kerja dari rumah sesuai frekuensi penggunaan dan alur kerja, serta aturan untuk mempertahankannya."
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: id
 permalink: /id/2026/12/09/iteration-103-home-office-drawer-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Menjaga permukaan meja tetap luas dipengaruhi oleh cara menggunakan laci. Jika semua dimasukkan begitu saja, barang yang diperlukan tidak ditemukan; sebaliknya, jika penyimpanan ditambah berlebihan, waktu mencari justru menjadi lebih lama. Di sini, kami merangkum langkah menata laci dan aturan untuk mempertahankannya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

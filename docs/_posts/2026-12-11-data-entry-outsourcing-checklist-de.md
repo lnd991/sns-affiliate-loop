@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Ablauf der Beauftragung eines Datenerfassungsdienstes – Leistungsumfang prüfen und vorgehen
+title: "Ablauf der Beauftragung eines Datenerfassungsdienstes – Leistungsumfang prüfen und vorgehen"
 description: "Wir fassen die Schritte zusammen, mit denen Sie bei der Beauftragung eines Datenerfassungsdienstes den Umfang der zu bearbeitenden Aufgaben, das vorgegebene Eingabeformat, die Prüfmethode, den Umgang mit personenbezogenen Daten und die Preisbedingungen prüfen."
 category: business
 translation_key: data-entry-outsourcing-checklist
 lang: de
 permalink: /de/2026/12/11/data-entry-outsourcing-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Wenn die Eingabearbeit für Unterlagen zunimmt, kann eine Vergabe an einen externen Dienstleister erwogen werden. Vor der Beauftragung ist es wichtig, den Umfang der zu bearbeitenden Aufgaben, das Eingabeformat und die Prüfmethode festzulegen. Zum allgemeinen Vorgehen bei der Vergabe lesen Sie auch die Prüfschritte beim Auslagern von Arbeit, und zur Datenorganisation den Artikel über Datenmanagement bei Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

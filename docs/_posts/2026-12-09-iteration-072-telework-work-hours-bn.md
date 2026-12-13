@@ -1,25 +1,14 @@
 ---
 layout: post
-title: টেলিওয়ার্কে কর্মঘণ্টা ব্যবস্থাপনা ও দীর্ঘ কর্মঘণ্টা প্রতিরোধ
+title: "টেলিওয়ার্কে কর্মঘণ্টা ব্যবস্থাপনা ও দীর্ঘ কর্মঘণ্টা প্রতিরোধ"
 description: "টেলিওয়ার্কে সরাসরি তদারকি করা কঠিন বলে কর্মঘণ্টা হিসাব ও ব্যবস্থাপনা প্রয়োজন হয়। জাপানের স্বাস্থ্য, শ্রম ও কল্যাণ মন্ত্রণালয়ের টেলিওয়ার্ক নির্দেশিকা অনুসারে দীর্ঘ কর্মঘণ্টা রোধের যাচাইয়ের বিষয়গুলো সাজানো হয়েছে।"
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: bn
 permalink: /bn/2026/12/09/iteration-072-telework-work-hours/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 টেলিওয়ার্ক চালু করলে অফিস ও বাড়ির মধ্যে কর্মঘণ্টা কীভাবে ব্যবস্থাপনা করা হবে তা একটি চ্যালেঞ্জ হয়ে দাঁড়ায়। জাপানের স্বাস্থ্য, শ্রম ও কল্যাণ মন্ত্রণালয় টেলিওয়ার্কের যথাযথ প্রবর্তন ও বাস্তবায়ন এগিয়ে নেওয়ার জন্য নির্দেশিকা প্রকাশ করেছে।
 

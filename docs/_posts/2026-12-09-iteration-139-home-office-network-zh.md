@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的线路选择与Wi-Fi — 兼顾稳定与安全
-description: 整理居家办公线路选择与Wi-Fi环境中关于稳定性与安全性的确认要点。
+title: "居家办公的线路选择与Wi-Fi — 兼顾稳定与安全"
+description: "整理居家办公线路选择与Wi-Fi环境中关于稳定性与安全性的确认要点。"
 category: network
 translation_key: iteration-139-home-office-network
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-139-home-office-network/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在居家办公中，线路故障会直接导致工作停滞。由于工作以视频会议和文件共享为中心，选择线路时的重点不在于最高速度，而在于“不会中断”和“能够自行确认设置”。本文整理了线路的选定方法，以及出现症状时的排查步骤。本中文版不包含日文版的联盟广告链接。
 

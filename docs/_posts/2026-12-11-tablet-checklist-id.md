@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sebelum menggunakan tablet — periksa ukuran dan koneksi
+title: "Sebelum menggunakan tablet — periksa ukuran dan koneksi"
 description: "Langkah memeriksa ukuran, cara menyambung, tempat meletakkan, cara mengisi daya, dan ketentuan harga sebelum menggunakan tablet."
 category: device
 translation_key: tablet-checklist
 lang: id
 permalink: /id/2026/12/11/tablet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Jika Anda menggunakan tablet untuk membaca atau memasukkan data, Anda mungkin mempertimbangkan untuk memakainya. Sebelum memilih, penting untuk memeriksa ukuran dan cara menyambung. Untuk cara meletakkannya, lihat panduan sebelum memasang penyangga tablet; untuk meletakkan perangkat kecil, lihat juga panduan sebelum memasang penyangga ponsel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ケーブルカバーを下に置けるモニター台の導入前確認
-description: モニター台の下にケーブルカバーを収める前に、カバーの内径と長さ、通すケーブルの本数、台の耐荷重、モニターと机のサイズ、送料込みの料金を、実測値と商品表示で照らし合わせる手順をまとめます。
+title: "ケーブルカバーを下に置けるモニター台の導入前確認"
+description: "モニター台の下にケーブルカバーを収める前に、カバーの内径と長さ、通すケーブルの本数、台の耐荷重、モニターと机のサイズ、送料込みの料金を、実測値と商品表示で照らし合わせる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50032-desk-monitor-riser-cable-cover-checklist.svg
 translation_key: desk-monitor-riser-cable-cover-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニター台の下にケーブルカバーを置くと、垂れた配線を隠せて足元や掃除の邪魔になりにくくなります。ただし、カバーは「台の下に入った」だけでは足りません。ケーブルは端から通すものが多く、コネクターはケーブル本体より太く、ACアダプターは熱を持ちます。買う前に、束ねるケーブル、カバー、台、机の寸法を測っておくと、届いてからの通し直しを減らせます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、束ねるだけのタイプは[ケーブルスリーブの導入前確認](/sns-affiliate-loop/2026/12/12/cable-sleeve-checklist/)、トレーは[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)も参考にしてください。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのセキュリティポリシー — 端末・データ・アカウントのルール
-description: 在宅ワークのセキュリティルールを、端末・データ・アカウントの面から決める方法を整理します。
+title: "在宅ワークのセキュリティポリシー — 端末・データ・アカウントのルール"
+description: "在宅ワークのセキュリティルールを、端末・データ・アカウントの面から決める方法を整理します。"
 category: desk
 translation_key: iteration-135-home-office-security-policy
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: BSP Design まるなげHP
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 
 在宅で仕事をすると、端末・データ・アカウントの管理を自分で担う場面が増えます。ここでは、情報の保護、アクセス管理、インシデント対応の順に、決めておきたいルールを整理します。
 

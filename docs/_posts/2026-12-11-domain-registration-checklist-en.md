@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Registering a domain for a side-job website — steps to check for registration and renewal
+title: "Registering a domain for a side-job website — steps to check for registration and renewal"
 description: "Steps to check for obtaining a domain, registration information, and renewal management when you have a website for side work or a sole proprietorship."
 category: business
 translation_key: domain-registration-checklist
 lang: en
 permalink: /en/2026/12/11/domain-registration-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When you have a website for side work or a sole proprietorship, you need to decide on a domain early on. Obtaining one is itself simple, but mishandling the scope of published registrant information or renewal deadlines can mean extra work later. Here, we organise the steps to check at registration and in subsequent management. This English edition does not carry the Japanese edition's affiliate link.
 

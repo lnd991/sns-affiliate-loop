@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 開業届の提出手順 — 個人事業主の開業準備
-description: 開業届を提出する前に、事業の内容、開業日、納税地、提出先、控えの保管など、個人事業主の開業準備の確認手順を整理します。
+title: "開業届の提出手順 — 個人事業主の開業準備"
+description: "開業届を提出する前に、事業の内容、開業日、納税地、提出先、控えの保管など、個人事業主の開業準備の確認手順を整理します。"
 category: business
 translation_key: business-opening-notification-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
-affiliate_advertiser: 弥生のかんたん開業届
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "弥生のかんたん開業届"
 ---
-
 
 個人事業主として仕事を始める場合、開業に伴う届出の準備が必要になります。提出する前に、記載する項目と提出先、控えの保管方法を確認しておくと、手続きを進めやすくなります。在宅での副業の始め方は[在宅で副業を始める](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、請求まわりの整理は[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 自宅ネットワーク機器の棚卸し前チェックリスト
-description: 自宅のルーターや中継機、周辺機器を棚卸しする前に、機器の洗い出し、型番とファームウェアの記録、接続機器の一覧、使っていない機器の判断、保管と更新の見直しを整理します。
+title: "自宅ネットワーク機器の棚卸し前チェックリスト"
+description: "自宅のルーターや中継機、周辺機器を棚卸しする前に、機器の洗い出し、型番とファームウェアの記録、接続機器の一覧、使っていない機器の判断、保管と更新の見直しを整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-847.svg
 translation_key: home-network-device-inventory-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 在宅ワーク中に回線が不安定になると、どの機器が原因かを切り分ける必要がありますが、自宅に何がつながっているかを把握していないと、確認のたびに手が止まります。設定を触る前に、まず機器を書き出しておくと、あとから見直すときの判断が早くなります。機器のつながりは[自宅ネットワークの構成図の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)、管理画面の基本操作は[ルーターの管理画面の初期設定チェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、安全設定は[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて参考にしてください。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで外注先を比較・選定するチェックリスト
-description: 仕事を外注するときに、業務の整理、候補の集め方、AIに渡してよい情報、比較する項目、見積もりの比較、小さな試行、契約前の確認、発注後の管理、評価と記録をまとめます。
+title: "AIで外注先を比較・選定するチェックリスト"
+description: "仕事を外注するときに、業務の整理、候補の集め方、AIに渡してよい情報、比較する項目、見積もりの比較、小さな試行、契約前の確認、発注後の管理、評価と記録をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1447.svg
 translation_key: ai-outsourcing-vendor-selection-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CY6FG2+5LPO+5ZMCI"
-affiliate_advertiser: 発注ナビ
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "発注ナビ"
 ---
-
 
 
 外注は、仕事を減らせる一方で、連絡や品質の確認が増えることもあります。AIは候補の比較表や質問の整理に使えますが、契約と支払いの判断は人が行ってください。

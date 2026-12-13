@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gestione del tempo nel lavoro da casa — organizzare la giornata e garantire la concentrazione
+title: "Gestione del tempo nel lavoro da casa — organizzare la giornata e garantire la concentrazione"
 description: "Riassumiamo come stabilire le priorità, costruire una routine quotidiana e ridurre i fattori che disturbano la concentrazione, per creare dei confini di tempo nel lavoro da casa."
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: it
 permalink: /it/2026/12/09/iteration-108-home-office-scheduling/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Nel lavoro da casa, mancando i confini dati dal tragitto casa-ufficio e dall'uscita dal lavoro, è a noi stessi che spetta decidere come usare il tempo. Se si riempie l'agenda di impegni, ma anche se non si decide nulla, la concentrazione non dura. Qui riassumiamo come organizzare la giornata e come ridurre i fattori che disturbano la concentrazione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

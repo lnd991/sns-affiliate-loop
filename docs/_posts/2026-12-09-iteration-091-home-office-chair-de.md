@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Schreibtischstuhl fürs Homeoffice und Ergonomie – Sitzkomfort und Rücksicht auf den Körper
+title: "Schreibtischstuhl fürs Homeoffice und Ergonomie – Sitzkomfort und Rücksicht auf den Körper"
 description: "Wir fassen für Schreibtischstühle im Homeoffice die Einstellpunkte an Sitzfläche, Rückenlehne und Armlehnen und die Auswahlkriterien zusammen."
 category: device
 translation_key: iteration-091-home-office-chair
 lang: de
 permalink: /de/2026/12/09/iteration-091-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Langes Sitzen bei der Arbeit im Homeoffice kann Rückenschmerzen, Nacken- und Schulterschmerzen sowie eine schlechte Durchblutung verursachen. Wir fassen Werkzeuge und Methoden zusammen, mit denen Sie einen passenden Schreibtischstuhl auswählen und eine ergonomische Sitzhaltung einüben, um die Belastung des Körpers zu verringern und die Arbeitseffizienz zu erhöhen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

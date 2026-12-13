@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでメールの受信箱を整理するチェックリスト
-description: AIでメールの仕分けや返信の優先順位を決めるときに、渡してよい情報、分類の基準、優先順位、下書き、ラベル、添付ファイル、誤分類の確認、定期処理を整理します。
+title: "AIでメールの受信箱を整理するチェックリスト"
+description: "AIでメールの仕分けや返信の優先順位を決めるときに、渡してよい情報、分類の基準、優先順位、下書き、ラベル、添付ファイル、誤分類の確認、定期処理を整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1409.svg
 translation_key: ai-email-inbox-triage-checklist
-sponsor_unit: bizair300
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
 
 
 受信箱が増えると、大事なメールを見落としやすくなります。AIは分類や要約を手伝えますが、顧客情報や添付ファイルの扱いには注意してください。

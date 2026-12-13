@@ -1,25 +1,14 @@
 ---
 layout: post
-title: সৌজন্য পত্রের আগে যাচাই — সংযুক্তি ও প্রাপকের যাচাই
+title: "সৌজন্য পত্রের আগে যাচাই — সংযুক্তি ও প্রাপকের যাচাই"
 description: "সৌজন্য পত্র লেখার আগে লেখার বিষয়ের পরিধি, প্রাপকের যাচাই, সংযুক্তির যাচাই, তারিখ লেখার ধরন, পাঠানোর পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: cover-letter-checklist
 lang: bn
 permalink: /bn/2026/12/11/cover-letter-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 কাগজপত্র পাঠানোর সময় সৌজন্য পত্র থাকলে কী পাঠাচ্ছেন তা এক নজরে বোঝা যায়। প্রাপক ও সংযুক্তি মিলছে কিনা আগে যাচাই করলে পাঠানোর পরে ভুল বোঝাবুঝি কমে। কাগজ মোড়ানোর পদ্ধতির জন্য খাম তৈরির আগে যাচাই, আর পাঠানোর আগে কাগজ গোছানোর জন্য [ক্লিয়ার ফাইল তৈরির আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/clear-file-checklist/) দেখতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Перед покупкой штатива для смартфона — проверьте место установки и высоту
+title: "Перед покупкой штатива для смартфона — проверьте место установки и высоту"
 description: "Шаги проверки места установки, регулировки высоты и угла, устойчивости, прокладки кабеля зарядки и условий оплаты перед покупкой штатива для смартфона."
 category: device
 translation_key: smartphone-tripod-checklist
 lang: ru
 permalink: /ru/2026/12/11/smartphone-tripod-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Для съёмки и записи видео может возникнуть мысль о штативе для смартфона. Перед выбором важно проверить место установки и регулировку высоты. О размещении на столе см. также [руководство по подставке для смартфона](/sns-affiliate-loop/ru/2026/12/11/smartphone-stand-checklist/), о съёмочной среде — руководство по веб-камере для работы из дома. В этой русской версии нет партнёрской ссылки из японской версии.
 

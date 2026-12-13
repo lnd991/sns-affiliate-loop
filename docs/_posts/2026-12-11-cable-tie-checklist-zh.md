@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 扎带的导入前确认 — 要捆扎的电缆与放置位置的确认
-description: 在引入扎带之前，梳理要捆扎的电缆范围、长度的选择方法、放置位置、束紧方法、裁剪方法、价格条款的确认步骤。
+title: "扎带的导入前确认 — 要捆扎的电缆与放置位置的确认"
+description: "在引入扎带之前，梳理要捆扎的电缆范围、长度的选择方法、放置位置、束紧方法、裁剪方法、价格条款的确认步骤。"
 category: desk
 translation_key: cable-tie-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cable-tie-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在桌面下捆扎电缆时，有时会考虑引入扎带。选择之前，先确认要捆扎的电缆范围和长度的选择方法很重要。固定电缆的方法可参考[电缆固定架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-holder-checklist/)，电缆的收纳可参考[理线盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-box-checklist/)。本中文版不包含日文版的联盟广告链接。
 

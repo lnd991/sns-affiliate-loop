@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ケーブルマネジメント付きモニター台の導入前確認
-description: ケーブルを収納できるモニター台を買う前に、収納スペースの寸法、通せる本数、仕切りや留め具、耐荷重、放熱、台とモニターのサイズ、料金の7点を実測値と商品表示で照らし合わせる手順をまとめます。
+title: "ケーブルマネジメント付きモニター台の導入前確認"
+description: "ケーブルを収納できるモニター台を買う前に、収納スペースの寸法、通せる本数、仕切りや留め具、耐荷重、放熱、台とモニターのサイズ、料金の7点を実測値と商品表示で照らし合わせる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50068-desk-monitor-riser-cable-management-checklist.svg
 translation_key: desk-monitor-riser-cable-management-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259E%25E3%2583%258D%25E3%2582%25B8%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 背面や下にケーブルを通せるモニター台は、机の上に出る配線を減らし、掃除や差し替えをしやすくします。ただし「収納できる」と書いてあっても、入る本数や太さ、留め方、載せられる重さは商品ごとに違います。買う前に、手元のケーブルとモニター、机の寸法を測り、商品の表示と突き合わせておくと、届いてからのやり直しを減らせます。画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、下に配線トレーを足す方法は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、束ね方を工夫する場合は[ケーブルスリーブの導入前確認](/sns-affiliate-loop/2026/12/12/cable-sleeve-checklist/)も参考にしてください。
 

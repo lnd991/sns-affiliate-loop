@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークのケーブル整理 — 机の上と足元を安全に保つコツ
-description: 在宅ワークで増えがちなPC・モニター・周辺機器のケーブルを、絡まりとほこりを防ぎながら整理する方法を整理します。
+title: "在宅ワークのケーブル整理 — 机の上と足元を安全に保つコツ"
+description: "在宅ワークで増えがちなPC・モニター・周辺機器のケーブルを、絡まりとほこりを防ぎながら整理する方法を整理します。"
 category: network
 translation_key: iteration-085-home-office-cable-management
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: BSP Design まるなげHP
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 
 在宅ワークでは、PC、モニター、プリンタ、スピーカーなどのケーブルが増え、机の上や足元が乱れやすくなります。絡まったケーブルは見た目を損なうだけでなく、ほこりがたまりやすくなり、足を引っかける原因にもなります。ここでは、無理のない範囲でケーブルを整理する考え方を整理します。
 

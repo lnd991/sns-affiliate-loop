@@ -1,23 +1,12 @@
 ---
 layout: post
-title: オンライン受験・CBT試験の環境チェックリスト
-description: 自宅や会場外でオンライン試験を受けるときに、回線、PC、カメラ、マイク、部屋、本人確認、予備手段、当日の手順を確認します。
+title: "オンライン受験・CBT試験の環境チェックリスト"
+description: "自宅や会場外でオンライン試験を受けるときに、回線、PC、カメラ、マイク、部屋、本人確認、予備手段、当日の手順を確認します。"
 category: learn
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1223.svg
 translation_key: online-exam-environment-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 オンライン試験は、知識より先に「受けられる環境」でつまずくことがあります。受験要項を読み、前日までに機材と部屋を試します。
 

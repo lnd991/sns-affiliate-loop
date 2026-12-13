@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-Cカードリーダーの選び方の導入前確認（対応メディア・転送速度・端子形状・給電・耐久性・料金）
-description: USB-Cカードリーダーを買う前に、対応メディア、転送速度、端子形状、給電、耐久性、料金の6点を、使うカードとPCの説明書で突き合わせる手順をまとめます。
+title: "USB-Cカードリーダーの選び方の導入前確認（対応メディア・転送速度・端子形状・給電・耐久性・料金）"
+description: "USB-Cカードリーダーを買う前に、対応メディア、転送速度、端子形状、給電、耐久性、料金の6点を、使うカードとPCの説明書で突き合わせる手順をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-782.svg
 translation_key: usb-c-card-reader-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 カメラの写真、スマートフォンの動画、書類のPDFなど、SDカードやmicroSDに入ったデータをPCへ移す場面は少なくありません。USB-Cカードリーダーは手のひらに収まる小さな道具ですが、読みたいカードの種類、速さの表記、端子の形、給電の考え方によって使い心地が変わります。買ってから「カードが入らない」「思ったより遅い」「PCの端子に合わない」と気づくと、返品や買い直しの手間がかかります。
 

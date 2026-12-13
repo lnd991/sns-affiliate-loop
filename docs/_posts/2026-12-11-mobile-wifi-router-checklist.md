@@ -1,18 +1,15 @@
 ---
 layout: post
-title: モバイルWi-Fiルーターの導入前確認 — 契約の内容と使う場所の確認
-description: モバイルWi-Fiルーターを導入する前に、契約の内容、使う場所、接続する機器、充電の方法、置き場所、料金条件を確認する手順を整理します。
+title: "モバイルWi-Fiルーターの導入前確認 — 契約の内容と使う場所の確認"
+description: "モバイルWi-Fiルーターを導入する前に、契約の内容、使う場所、接続する機器、充電の方法、置き場所、料金条件を確認する手順を整理します。"
 category: network
 translation_key: mobile-wifi-router-checklist
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-247.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 外出先や移動中にインターネット接続が必要な場合、モバイルWi-Fiルーターの導入を検討することがあります。選ぶ前に、契約の内容と使う場所を確認しておくことが大切です。持ち運ぶ機器の充電は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)、画面を備えた機器の確認は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)も参考にしてください。
 

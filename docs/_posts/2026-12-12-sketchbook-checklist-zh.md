@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买速写本前确认 — 使用的画材与纸张厚度
-description: 在购买速写本之前，请确认使用的画材、纸张厚度、装订方式、页数、保管方法和价格条款。
+title: "购买速写本前确认 — 使用的画材与纸张厚度"
+description: "在购买速写本之前，请确认使用的画材、纸张厚度、装订方式、页数、保管方法和价格条款。"
 category: learn
 translation_key: sketchbook-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/sketchbook-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 用图示整理学到的内容时，如果有一本能不按顺序随手记录的笔记本，整理起来会更轻松。速写本的书写手感会因所用画材与纸张厚度是否匹配而不同，所以要先确定下来。垫在纸下的工具可以参考垫板的购买前确认，固定写了一半纸张的工具可以参考夹板的购买前确认。本中文版不包含日文版的联盟广告链接。
 

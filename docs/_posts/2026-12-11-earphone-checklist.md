@@ -1,18 +1,15 @@
 ---
 layout: post
-title: イヤホンの導入前確認 — 装着のしやすさと保管の確認
-description: イヤホンを導入する前に、装着のしやすさ、ケーブルか無線か、イヤーピースの大きさ、マイクの有無、保管方法、料金条件を確認する手順を整理します。
+title: "イヤホンの導入前確認 — 装着のしやすさと保管の確認"
+description: "イヤホンを導入する前に、装着のしやすさ、ケーブルか無線か、イヤーピースの大きさ、マイクの有無、保管方法、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: earphone-checklist
 image: /assets/img/post-420.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H5HWVP58/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 オンライン会議や動画視聴で音を聞くとき、イヤホンは耳に合うかどうかで長時間の使い心地が変わります。装着のしやすさと端子の形を先に確かめると選びやすくなります。頭に掛けるタイプは[ヘッドホンの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-checklist/)、音を机から出す方法は[PCスピーカーの導入前確認](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)も参考にしてください。
 

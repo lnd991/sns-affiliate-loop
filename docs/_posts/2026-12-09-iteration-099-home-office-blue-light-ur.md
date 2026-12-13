@@ -1,25 +1,14 @@
 ---
 layout: post
-title: گھر سے کام میں آنکھوں کی تھکاوٹ — بلیو لائٹ کٹ اور اسکرین دیکھنے کا طریقہ
-description: گھر سے کام کے دوران اسکرین دیکھنے کا وقت بڑھنے پر بلیو لائٹ کٹ چشموں کے انتخاب اور آنکھوں کو آرام دینے کی عادات کا خلاصہ۔
+title: "گھر سے کام میں آنکھوں کی تھکاوٹ — بلیو لائٹ کٹ اور اسکرین دیکھنے کا طریقہ"
+description: "گھر سے کام کے دوران اسکرین دیکھنے کا وقت بڑھنے پر بلیو لائٹ کٹ چشموں کے انتخاب اور آنکھوں کو آرام دینے کی عادات کا خلاصہ۔"
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: ur
 permalink: /ur/2026/12/09/iteration-099-home-office-blue-light/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 گھر سے کام میں اسکرین دیکھنے کا وقت طویل ہو جاتا ہے اور آنکھوں کی تھکاوٹ یا خشکی محسوس ہونا آسان ہو جاتا ہے۔ بلیو لائٹ کٹ چشمے ایک آپشن ہیں، لیکن اسکرین سے فاصلہ اور وقفے لینے کا طریقہ کئی بار زیادہ اثر رکھتا ہے۔ یہاں آسانی سے جاری رکھے جا سکنے والے طریقے ترتیب دیے گئے ہیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

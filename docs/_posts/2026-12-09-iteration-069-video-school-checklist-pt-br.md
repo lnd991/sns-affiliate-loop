@@ -6,20 +6,9 @@ category: learn
 translation_key: iteration-069-video-school-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-069-video-school-checklist/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Há várias formas de aprender edição de vídeo: estudar por conta própria, livros, cursos online, escolas etc. Como os cursos costumam gerar problemas com cancelamento e reembolso após a inscrição, é bom definir os itens a confirmar antes de clicar no botão de inscrição. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

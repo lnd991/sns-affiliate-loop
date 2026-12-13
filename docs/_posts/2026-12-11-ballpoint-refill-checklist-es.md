@@ -6,20 +6,9 @@ category: learn
 translation_key: ballpoint-refill-checklist
 lang: es
 permalink: /es/2026/12/11/ballpoint-refill-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-388.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Cuando, tras seguir escribiendo, la tinta se vuelve más clara, hay la opción de cambiar solo la recarga sin cambiar el cuerpo. En las recargas, que encajen bien depende de si coinciden el modelo del cuerpo y la longitud de la recarga. Para elegir el cuerpo puede consultar [Antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/), y para recargar tinta, Antes de comprar tinta de pluma estilográfica. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

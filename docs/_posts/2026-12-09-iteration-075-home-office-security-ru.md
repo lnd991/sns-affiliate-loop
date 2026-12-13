@@ -6,20 +6,9 @@ category: network
 translation_key: iteration-075-home-office-security
 lang: ru
 permalink: /ru/2026/12/09/iteration-075-home-office-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Когда вы работаете из дома, обработка рабочих данных идёт через компьютер, смартфон и домашний Wi-Fi. В отличие от офиса, управлять устройствами и защищать связь приходится самостоятельно, поэтому важно проверить меры информационной безопасности.
 

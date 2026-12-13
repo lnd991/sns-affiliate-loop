@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum menggunakan kontrak elektronik — cara menjalankan pekerjaan kontrak dan hal yang perlu diperiksa
+title: "Pemeriksaan sebelum menggunakan kontrak elektronik — cara menjalankan pekerjaan kontrak dan hal yang perlu diperiksa"
 description: "Merangkum hal yang perlu diperiksa sebelum menggunakan kontrak elektronik: persetujuan pihak lain, cara verifikasi, penyimpanan dokumen, serta prosedur perubahan dan pembatalan."
 category: business
 translation_key: electronic-contract-checklist
 lang: id
 permalink: /id/2026/12/11/electronic-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Saat menjalankan pekerjaan dengan klien secara remote, muncul kerumitan dalam mengirim dan bertukar dokumen kontrak. Saat menggunakan kontrak elektronik pun, penting untuk memastikan sebelum penandatanganan: isi kesepakatan dengan pihak lain, cara verifikasi identitas, dan cara penyimpanan setelah penandatanganan. Untuk cara menangani klien, lihat juga artikel tentang menangani klien saat bekerja dari rumah; untuk penataan seputar penagihan, lihat juga artikel tentang pencatatan biaya dan prosedur penagihan freelancer. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de adquirir a ampulheta — confirme o tempo medido e como observar a areia
+title: "Antes de adquirir a ampulheta — confirme o tempo medido e como observar a areia"
 description: "Verifique tempo medido, leitura da areia, local, manuseio, uso dos intervalos e preço antes de adquirir a ampulheta."
 category: learn
 translation_key: hourglass-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/12/hourglass-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando você decide quantos minutos terá cada bloco de concentração, usar como referência o tempo até a areia da ampulheta cair por completo permite acompanhar o tempo restante não por números, mas pela quantidade de areia. A ampulheta não usa bateria nem som, e virá-la repete o mesmo intervalo; basta uma na mesa para servir de sinal de pausa. Para organizar o ambiente de trabalho, veja também o [guia de detox digital no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-137-home-office-digital-detox/); para montar o dia, veja o [guia de gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

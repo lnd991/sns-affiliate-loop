@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Sécuriser le Wi-Fi à domicile — cinq mesures de sécurité
+title: "Sécuriser le Wi-Fi à domicile — cinq mesures de sécurité"
 description: "Le contenu des communications pouvant aussi être intercepté sur le Wi-Fi à domicile, vérifiez les mesures relatives au chiffrement et à la gestion. Voici les mesures issues du guide destiné aux utilisateurs du Wi-Fi à domicile publié par le Ministère des Affaires intérieures et des Communications du Japon."
 category: network
 translation_key: iteration-073-home-wifi-security
 lang: fr
 permalink: /fr/2026/12/09/iteration-073-home-wifi-security/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Lorsque vous travaillez à domicile en utilisant le Wi-Fi, vérifiez la gestion des terminaux connectés et les paramètres de chiffrement. Le réseau local sans fil servant d'alternative au câble, le contenu des communications risque d'être intercepté. Contrairement au bureau d'une entreprise, aucun responsable de l'équipement ne vient effectuer les vérifications : il s'agit donc d'une tâche pratique consistant à contrôler soi-même les paramètres.
 

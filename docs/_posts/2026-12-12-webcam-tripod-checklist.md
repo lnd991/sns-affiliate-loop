@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ウェブカメラ用三脚・スタンドの導入前確認
-description: ウェブカメラを三脚やスタンドに載せる前に、ネジ規格、耐荷重、高さ調整、安定性、ケーブルの取り回し、料金をどの順番で確認するかを整理します。
+title: "ウェブカメラ用三脚・スタンドの導入前確認"
+description: "ウェブカメラを三脚やスタンドに載せる前に、ネジ規格、耐荷重、高さ調整、安定性、ケーブルの取り回し、料金をどの順番で確認するかを整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-706.svg
 translation_key: webcam-tripod-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2520%25E4%25B8%2589%25E8%2584%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 ウェブカメラを画面の高さに合わせたいとき、三脚やスタンドは手軽な選択肢です。ただし接続部が合わない、重さに耐えられない、ケーブルが届かないといった理由で、届いてから使えないことがあります。カメラ本体の選び方は[ウェブカメラの選び方](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、机への取り付けは[ウェブカメラのマウント導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mount-checklist/)、画面を動かす前提なら[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)も参考にしてください。
 

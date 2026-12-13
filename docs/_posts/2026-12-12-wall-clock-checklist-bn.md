@@ -1,25 +1,14 @@
 ---
 layout: post
-title: দেয়াল ঘড়ি বসানোর আগে যাচাই — বসানোর জায়গা ও প্রদর্শনের যাচাই
+title: "দেয়াল ঘড়ি বসানোর আগে যাচাই — বসানোর জায়গা ও প্রদর্শনের যাচাই"
 description: "দেয়াল ঘড়ি বসানোর আগে জায়গা, প্রদর্শনের পাঠযোগ্যতা, ব্যাটারি, সময় মেলানো, ডায়ালের আকার ও মূল্য যাচাই করুন।"
 category: desk
 translation_key: wall-clock-checklist
 lang: bn
 permalink: /bn/2026/12/12/wall-clock-checklist/
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 দেয়াল ঘড়ি থাকলে কাজের ফাঁকে মাথা তুলেই সময় বোঝা যায়, তাই ডেস্কের উপরে জায়গা বেশি রাখতে চাইলে এটি উপযুক্ত। তবে বসানোর উচ্চতা ও দিক আগে ঠিক না করলে আলো প্রতিফলিত হয়ে পড়তে অসুবিধা হতে পারে। হাতের কাছে সময় দেখার সরঞ্জামের জন্য [ডেস্ক ঘড়ি বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-clock-checklist/), আর দিনের সময় সাজানোর জন্য [বাড়ি থেকে কাজের সময় ব্যবস্থাপনা](/sns-affiliate-loop/bn/2026/12/09/iteration-108-home-office-scheduling/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

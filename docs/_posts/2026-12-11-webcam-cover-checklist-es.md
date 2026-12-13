@@ -6,20 +6,9 @@ category: device
 translation_key: webcam-cover-checklist
 lang: es
 permalink: /es/2026/12/11/webcam-cover-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Si quiere cubrir la cámara después de terminar una llamada, puede plantearse instalar una cubierta para cámara web. Antes de elegirla, es importante comprobar su método de instalación y su método de apertura y cierre. Como referencia para las comprobaciones del entorno de la cámara, consulte también Cámara web para trabajar desde casa, y para el manejo de la información, Seguridad de la información para trabajar desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

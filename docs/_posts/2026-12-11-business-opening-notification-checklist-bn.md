@@ -1,25 +1,14 @@
 ---
 layout: post
-title: ব্যবসা শুরুর ঘোষণাপত্র জমা দেওয়ার পদ্ধতি — একক মালিকানার ব্যবসার প্রস্তুতি
+title: "ব্যবসা শুরুর ঘোষণাপত্র জমা দেওয়ার পদ্ধতি — একক মালিকানার ব্যবসার প্রস্তুতি"
 description: "ব্যবসা শুরুর ঘোষণাপত্র জমা দেওয়ার আগে ব্যবসার ধরন, শুরুর তারিখ, করের জায়গা, জমা দেওয়ার জায়গা, কপি সংরক্ষণ ইত্যাদি যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: business-opening-notification-checklist
 lang: bn
 permalink: /bn/2026/12/11/business-opening-notification-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 একক মালিকানার ব্যবসা হিসেবে কাজ শুরু করলে ব্যবসা শুরুর ঘোষণাপত্রের প্রস্তুতি দরকার হয়। জমা দেওয়ার আগে লেখার বিষয়গুলো, জমা দেওয়ার জায়গা ও কপি সংরক্ষণের পদ্ধতি যাচাই করে নিলে প্রক্রিয়াটি সহজে এগোয়। বাড়ি থেকে পার্শ্ব-ব্যবসা শুরু করার উপায়, আর চালান-সম্পর্কিত হিসাব গুছানোর প্রস্তুতিও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

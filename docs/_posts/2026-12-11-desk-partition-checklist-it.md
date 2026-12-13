@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Verifiche prima di introdurre una parete divisoria da scrivania — posizione e dimensioni
+title: "Verifiche prima di introdurre una parete divisoria da scrivania — posizione e dimensioni"
 description: "Riassumiamo i passi per verificare posizione, dimensioni, stabilità, metodo di montaggio, modalità di riporre e condizioni di prezzo prima di introdurre una parete divisoria da scrivania."
 category: desk
 translation_key: desk-partition-checklist
 lang: it
 permalink: /it/2026/12/11/desk-partition-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Quando si vuole delimitare lo spazio attorno alla scrivania, può capitare di valutare l'introduzione di una parete divisoria da scrivania. Prima di sceglierla è importante verificare la posizione e le dimensioni. Per come suddividere l'ambiente di lavoro consulta anche la concentrazione nel lavoro da casa, e per la disposizione sulla scrivania l'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

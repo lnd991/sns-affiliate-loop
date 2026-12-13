@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant achat d'une trousse à stylos — instruments à ranger et emplacement
+title: "Vérification avant achat d'une trousse à stylos — instruments à ranger et emplacement"
 description: "Avant d'adopter une trousse à stylos : étendue des instruments rangés, emplacement, taille, méthode d'ouverture et de fermeture, transport et conditions tarifaires."
 category: desk
 translation_key: pen-case-checklist
 lang: fr
 permalink: /fr/2026/12/11/pen-case-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Lorsque vous regroupez vos instruments d'écriture, vous pouvez envisager une trousse à stylos. Avant de choisir, il est important de vérifier l'étendue des instruments à ranger et l'emplacement. Pour le rangement debout, consultez aussi la [vérification avant achat d'un porte-stylos](/sns-affiliate-loop/fr/2026/12/11/pen-holder-checklist/), et pour l'emplacement des petits objets, la [vérification avant achat d'un plateau de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-tray-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

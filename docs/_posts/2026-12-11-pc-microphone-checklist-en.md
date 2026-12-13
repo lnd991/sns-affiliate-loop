@@ -1,25 +1,14 @@
 ---
 layout: post
-title: PC microphone before you buy — checking placement and connection method
+title: "PC microphone before you buy — checking placement and connection method"
 description: "How to check placement, the device to connect, connection method, cable routing, storage method, and pricing terms before introducing a PC microphone."
 category: device
 translation_key: pc-microphone-checklist
 lang: en
 permalink: /en/2026/12/11/pc-microphone-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 If you use it for web meetings or calls, you may consider introducing a PC microphone. Before choosing one, it is important to check the placement and connection method. For how to test audio, see Web meeting audio check, and for equipment used together, also refer to [headphone checklist](/sns-affiliate-loop/en/2026/12/11/headphone-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

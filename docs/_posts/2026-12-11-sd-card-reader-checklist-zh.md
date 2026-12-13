@@ -1,25 +1,14 @@
 ---
 layout: post
-title: SD 读卡器导入前确认 — 读取的卡与连接方式确认
-description: 在导入 SD 读卡器之前，整理确认要读取的卡的类型、要连接的设备、连接方式、放置位置、线缆走线和收费条件的步骤。
+title: "SD 读卡器导入前确认 — 读取的卡与连接方式确认"
+description: "在导入 SD 读卡器之前，整理确认要读取的卡的类型、要连接的设备、连接方式、放置位置、线缆走线和收费条件的步骤。"
 category: device
 translation_key: sd-card-reader-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/sd-card-reader-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-241.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 如果需要将 SD 卡中的照片或数据读入设备，可以考虑导入 SD 读卡器。在选择之前，确认要读取的卡的类型和连接方式很重要。关于保存目标的准备，请参考[外部 SSD 的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/external-ssd-checklist/)；关于要连接的设备的确认，请参考平板电脑的导入前确认。本中文版不包含日文版的联盟广告链接。
 

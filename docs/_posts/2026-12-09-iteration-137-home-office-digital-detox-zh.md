@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家办公的数字排毒 — 屏幕与休息时间的平衡
-description: 重新审视面对屏幕的时间，整理取得休息与集中平衡的办法。介绍通知和工作时间的划分方式。
+title: "居家办公的数字排毒 — 屏幕与休息时间的平衡"
+description: "重新审视面对屏幕的时间，整理取得休息与集中平衡的办法。介绍通知和工作时间的划分方式。"
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-137-home-office-digital-detox/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 在居家办公和副业的居家作业中，观看屏幕的时间往往会变长。本文提出数字排毒和平衡的方法，改善与屏幕的健康相处方式。本中文版不包含日文版的联盟广告链接。
 

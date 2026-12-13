@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 居家工作的自我管理 — 自我管理与持续的机制
-description: 为了在居家工作中持续进行自我管理，整理目标、时间和身体状况的调节方法。介绍不勉强的回顾习惯。
+title: "居家工作的自我管理 — 自我管理与持续的机制"
+description: "为了在居家工作中持续进行自我管理，整理目标、时间和身体状况的调节方法。介绍不勉强的回顾习惯。"
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-130-home-office-self-management/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 居家工作和副业中的居家作业，自我管理和持续力会影响成果。与办公室不同，自我管理全部要自己负责，因此构建自我管理的机制很重要。本中文版不包含日文版的联盟广告链接。
 

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ルーターのDNS設定を変える前の確認チェックリスト
-description: ルーターのDNS設定を触る前に、DNSの役割、現在値の記録、変更する理由、影響する機器、速度やプライバシーへの影響、元に戻す手順を確認する項目を整理します。
+title: "ルーターのDNS設定を変える前の確認チェックリスト"
+description: "ルーターのDNS設定を触る前に、DNSの役割、現在値の記録、変更する理由、影響する機器、速度やプライバシーへの影響、元に戻す手順を確認する項目を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-885.svg
 translation_key: router-dns-settings-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Webサイトの名前から接続先の住所を引くDNSは、ルーターの設定でまとめて切り替えられます。便利な反面、値を変えると家中の端末に影響するため、目的と戻し方を決めてから作業します。管理画面の基本的な見直しは[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、変更後の速度の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)を参考にしてください。管理画面のパスワードを保管するなら[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)もあわせて読むと安心です。
 

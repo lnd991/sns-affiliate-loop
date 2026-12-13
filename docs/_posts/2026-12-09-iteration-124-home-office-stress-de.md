@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-124-home-office-stress
 lang: de
 permalink: /de/2026/12/09/iteration-124-home-office-stress/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Bei der Arbeit von zu Hause im Rahmen von Homeoffice und Nebentätigkeit können sich die Stressfaktoren von denen im Büro unterscheiden. Wegen langer Bildschirmarbeit, Einsamkeit, übermäßigem Verantwortungsgefühl und Umweltfaktoren sind der Umgang mit Stress und die Verbesserung des Wohlbefindens nötig, um psychische und körperliche Beschwerden zu vermeiden. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

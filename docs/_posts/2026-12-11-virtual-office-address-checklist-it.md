@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Controlli prima di usare un ufficio virtuale — come verificare l'indirizzo e l'inoltro della posta
+title: "Controlli prima di usare un ufficio virtuale — come verificare l'indirizzo e l'inoltro della posta"
 description: "Riassumiamo i passi per verificare l'ambito d'uso dell'indirizzo, l'inoltro della posta, la ricezione di visitatori e telefonate, i costi e le condizioni di disdetta prima di usare un ufficio virtuale."
 category: business
 translation_key: virtual-office-address-checklist
 lang: it
 permalink: /it/2026/12/11/virtual-office-address-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Quando si lavora da casa, può capitare di esitare a comunicare il proprio indirizzo di casa ai clienti. L'ufficio virtuale si usa per l'intestazione dell'indirizzo e la ricezione della posta, ma prima di sottoscrivere un contratto è importante verificare l'ambito di utilizzo. Per l'uso delle sale riunioni consulta anche i controlli prima dell'uso di un ufficio in affitto e di una sala riunioni a noleggio, e per la gestione dei rapporti con i clienti l'articolo sulla gestione dei clienti nel lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

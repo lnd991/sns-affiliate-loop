@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Estudo de cursos técnicos em casa — passos e itens a confirmar para continuar cursos a distância
+title: "Estudo de cursos técnicos em casa — passos e itens a confirmar para continuar cursos a distância"
 description: "Organizamos os passos para confirmar o período de estudo, o material didático, o método para tirar dúvidas e o registro das aulas ao estudar cursos técnicos e cursos a distância nos intervalos do trabalho em casa."
 category: learn
 translation_key: technical-course-learning-habit
 lang: pt-BR
 permalink: /pt-br/2026/12/11/technical-course-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Ao estudar cursos técnicos ou cursos a distância nos intervalos do trabalho em casa, confirmar de antemão o período de estudo e como avançar no material didático ajuda a não parar no meio. Aqui organizamos os itens a confirmar antes de se inscrever e o método de registro para continuar. Para organizar o tempo de estudo, consulte também o plano de estudo para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

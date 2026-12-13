@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの手元の冷え対策チェックリスト
-description: 冬のデスクワークで指先が冷えて作業が進まないときに、室温、手袋・リストウォーマー、キーボードの下、飲み物、休憩、暖房の安全を確認します。
+title: "在宅ワークの手元の冷え対策チェックリスト"
+description: "冬のデスクワークで指先が冷えて作業が進まないときに、室温、手袋・リストウォーマー、キーボードの下、飲み物、休憩、暖房の安全を確認します。"
 category: desk
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1227.svg
 translation_key: home-office-cold-hands-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B9%25AF%25E3%2581%259F%25E3%2582%2593%25E3%2581%25BD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 指先が冷えると、キー入力のミスが増え、集中も続きません。部屋全体を暖める前に、手元と足元を部分的に守る方法があります。
 

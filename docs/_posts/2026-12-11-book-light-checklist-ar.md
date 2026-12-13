@@ -1,25 +1,14 @@
 ---
 layout: post
-title: التحقق قبل إدخال مصباح القراءة — مكان التثبيت والتحقق من السطوع
-description: خطوات التحقق قبل إدخال مصباح القراءة من مكان التثبيت وضبط السطوع ومصدر الطاقة ومكان الوضع وشروط الأسعار.
+title: "التحقق قبل إدخال مصباح القراءة — مكان التثبيت والتحقق من السطوع"
+description: "خطوات التحقق قبل إدخال مصباح القراءة من مكان التثبيت وضبط السطوع ومصدر الطاقة ومكان الوضع وشروط الأسعار."
 category: desk
 translation_key: book-light-checklist
 lang: ar
 permalink: /ar/2026/12/11/book-light-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 عند التفكير في إدخال مصباح للقراءة، من المهم قبل الاختيار التحقق من مكان التثبيت وضبط السطوع. وبحسب موضع وضع الكتاب، راجع أيضًا [التحقق قبل إدخال حامل الكتب](/sns-affiliate-loop/ar/2026/12/11/book-stand-checklist/). أما طريقة التفكير في إضاءة المكتب كاملة، فراجع «إضاءة مكتب العمل من المنزل» أيضًا. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

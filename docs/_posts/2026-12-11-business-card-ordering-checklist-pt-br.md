@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Procedimento para pedir cartões de visita profissionais — confirme as informações impressas e os dados enviados
+title: "Procedimento para pedir cartões de visita profissionais — confirme as informações impressas e os dados enviados"
 description: "Organizo o procedimento para confirmar as informações impressas, os dados enviados, a revisão e o prazo ao pedir cartões de visita profissionais."
 category: business
 translation_key: business-card-ordering-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/business-card-ordering-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Nos cartões de visita profissionais, um erro nas informações impressas ou um problema nos dados enviados obriga a refazer o pedido. Se você definir os itens a confirmar antes do pedido, a revisão e o prazo ficam mais fáceis de gerenciar. O procedimento para pedir materiais impressos também é tratado no guia de confirmação para pedir cartões de Ano-Novo impressos para o trabalho. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

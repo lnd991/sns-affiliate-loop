@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅で副業を始める — 開業準備と最初の一歩
-description: 在宅で副業を始めるときの、目的の整理、届出、仕事の選び方と進め方を整理します。本業との時間配分の決め方もあわせて紹介します。
+title: "在宅で副業を始める — 開業準備と最初の一歩"
+description: "在宅で副業を始めるときの、目的の整理、届出、仕事の選び方と進め方を整理します。本業との時間配分の決め方もあわせて紹介します。"
 category: business
 translation_key: iteration-118-home-office-side-business
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
-affiliate_advertiser: クラウディア
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "クラウディア"
 ---
-
 
 在宅ワークや副業で収入を得ている人も多いですが、副業を新たに始める場合、準備と環境づくりが重要です。在宅で副業を始めるための第一歩と、開業準備の基本を提案します。
 

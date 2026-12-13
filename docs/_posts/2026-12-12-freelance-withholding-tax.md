@@ -1,18 +1,15 @@
 ---
 layout: post
-title: フリーランス・副業の源泉徴収 — 報酬・請求書・確定申告の確認手順
-description: 報酬から源泉徴収される場面、請求書への記載、確定申告での精算と還付、年度替わりの確認を、所得税法の条文に沿って実務向けに整理します。
+title: "フリーランス・副業の源泉徴収 — 報酬・請求書・確定申告の確認手順"
+description: "報酬から源泉徴収される場面、請求書への記載、確定申告での精算と還付、年度替わりの確認を、所得税法の条文に沿って実務向けに整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-462.svg
 translation_key: freelance-withholding-tax
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A0%2598%25E5%258F%258E%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 
 フリーランスや副業の報酬は、支払われる前に所得税の一部が差し引かれることがあります。これが源泉徴収です。差し引かれた分は確定申告で精算されるため、請求額と入金額が一致しなくても異常とは限りません。ただし記録の付け方を間違えると、売上の把握や還付の確認でつまずきます。

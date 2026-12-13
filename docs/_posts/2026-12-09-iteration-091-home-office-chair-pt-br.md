@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Cadeira de escritório e ergonomia no trabalho em casa — conforto ao sentar e cuidado com o corpo
+title: "Cadeira de escritório e ergonomia no trabalho em casa — conforto ao sentar e cuidado com o corpo"
 description: "Organiza os pontos de ajuste e a forma de escolher a cadeira de escritório para trabalho em casa, considerando assento, encosto e apoios de braço."
 category: device
 translation_key: iteration-091-home-office-chair
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-091-home-office-chair/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Passar longas horas sentado trabalhando em casa pode causar dor lombar, tensão nos ombros e má circulação. Aqui organizamos ferramentas e métodos para escolher uma cadeira de escritório adequada e praticar uma postura ergonômica, reduzindo a carga sobre o corpo e aumentando a eficiência do trabalho. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

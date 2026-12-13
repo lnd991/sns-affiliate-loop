@@ -1,23 +1,12 @@
 ---
 layout: post
-title: Wi-Fiローミングの設定前確認
-description: 端末が複数のアクセスポイント間を切り替えるローミングの仕組み、メッシュとの違い、切れやすい原因、チャンネル重複の見方、測定方法と設定の戻し方を整理します。
+title: "Wi-Fiローミングの設定前確認"
+description: "端末が複数のアクセスポイント間を切り替えるローミングの仕組み、メッシュとの違い、切れやすい原因、チャンネル重複の見方、測定方法と設定の戻し方を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-820.svg
 translation_key: wifi-roaming-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 部屋を移動するたびにWi-Fiが切れる、オンライン会議で一瞬止まる、というときは、複数のアクセスポイント（AP）の間を端末が切り替える「ローミング」の挙動を疑います。設定を触る前に、電波の届く範囲を[メッシュWi-Fiの子機の置き方の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)で整理し、中継機を使っているなら[Wi-Fi中継機の購入前確認](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/)、帯域ごとの設定は[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)もあわせて読んでください。
 

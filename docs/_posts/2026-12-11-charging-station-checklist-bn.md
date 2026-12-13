@@ -1,25 +1,14 @@
 ---
 layout: post
-title: চার্জিং স্টেশন কেনার আগে যাচাই — চার্জ করার ডিভাইস ও রাখার জায়গার যাচাই
+title: "চার্জিং স্টেশন কেনার আগে যাচাই — চার্জ করার ডিভাইস ও রাখার জায়গার যাচাই"
 description: "চার্জিং স্টেশন কেনার আগে চার্জ করার ডিভাইস, রাখার জায়গা, পাওয়ার নেওয়ার উপায়, একসঙ্গে চার্জিং প্রয়োজন কিনা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: charging-station-checklist
 lang: bn
 permalink: /bn/2026/12/11/charging-station-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 একাধিক ডিভাইস একসঙ্গে চার্জ করার দরকার হলে চার্জিং স্টেশন কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে চার্জ করার ডিভাইস ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। কেবল দিয়ে চার্জিংয়ের জন্য [USB-C চার্জার কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/usb-charger-checklist/), আর রাখলেই চার্জ হয় এমন ব্যবস্থার জন্য [রাখলেই চার্জ হয় এমন চার্জারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/wireless-charger-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

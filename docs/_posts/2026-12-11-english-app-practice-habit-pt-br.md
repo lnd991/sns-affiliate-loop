@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Prática de fala com aplicativos de conversação em inglês — passos a confirmar para continuar
+title: "Prática de fala com aplicativos de conversação em inglês — passos a confirmar para continuar"
 description: "Itens a confirmar para continuar a prática de fala com aplicativos de conversação em inglês: como reservar o tempo de prática, método de revisão, condições de preço e procedimento de cancelamento."
 category: learn
 translation_key: english-app-practice-habit
 lang: pt-BR
 permalink: /pt-br/2026/12/11/english-app-practice-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Os aplicativos de conversação em inglês são usados para praticar a fala em intervalos curtos durante o trabalho. Para continuar, é importante definir o horário de prática e o método de revisão. Para aprender no formato de aulas, veja também o artigo sobre como continuar a conversação online em inglês; para aprender ouvindo, veja também [Como continuar aprendendo com audiolivros](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

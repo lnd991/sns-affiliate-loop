@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの腰痛を防ぐセルフチェックリスト
-description: 長時間の座り作業で腰に負担をかけないために、椅子の合わせ方、足元、モニター位置、立ち上がりのタイミング、記録の付け方、医療機関に相談する目安を整理します。
+title: "在宅ワークの腰痛を防ぐセルフチェックリスト"
+description: "長時間の座り作業で腰に負担をかけないために、椅子の合わせ方、足元、モニター位置、立ち上がりのタイミング、記録の付け方、医療機関に相談する目安を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-731.svg
 translation_key: home-office-lower-back-care-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2585%25B0%25E6%25A4%258E%2520%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "楽天市場"
 ---
-
 
 在宅ワークの腰痛は、一つの姿勢が原因というより、合っていない椅子・足元・画面位置で同じ姿勢を長く続けることで起きやすくなります。環境と休憩の両方を確認します。
 

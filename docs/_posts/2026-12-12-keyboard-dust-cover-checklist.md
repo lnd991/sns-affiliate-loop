@@ -1,18 +1,15 @@
 ---
 layout: post
-title: キーボード防塵カバーの導入前チェック — 配列・素材・打鍵への影響・手入れの確認
-description: キーボード防塵カバーを買う前に、キー配列の対応、素材、打鍵への影響、ほこりの付き方、洗えるか、料金条件を確認する手順を整理します。
+title: "キーボード防塵カバーの導入前チェック — 配列・素材・打鍵への影響・手入れの確認"
+description: "キーボード防塵カバーを買う前に、キー配列の対応、素材、打鍵への影響、ほこりの付き方、洗えるか、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-528.svg
 translation_key: keyboard-dust-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 キーボードは使っていない間もほこりを集めます。防塵カバーはキーの上を覆う道具ですが、形が合わないと端が浮いたり、キーが押しにくくなったりします。掛ける前に、自分のキーボードの機種名と配列を書き出しておきましょう。使わないときにかける布タイプは[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)、キーに密着するシリコンタイプは[キーボードのシリコンカバー導入前チェック](/sns-affiliate-loop/2026/12/12/keyboard-skin-checklist/)、隙間のほこりを吹き飛ばす方法は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)も参考にしてください。
 

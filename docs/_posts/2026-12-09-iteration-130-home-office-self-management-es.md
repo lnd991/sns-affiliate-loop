@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-130-home-office-self-management
 lang: es
 permalink: /es/2026/12/09/iteration-130-home-office-self-management/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 En el trabajo desde casa como teletrabajo o actividad secundaria, la autogestión y la capacidad de continuidad determinan los resultados. A diferencia de la oficina, como la autogestión recae por completo en responsabilidad propia, es importante establecer un sistema de autogestión. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

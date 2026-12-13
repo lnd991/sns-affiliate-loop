@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 見積書の作り方チェックリスト
-description: フリーランスの見積書で、宛名、件名、内訳、単価、数量、税、有効期限、支払条件、追加作業の扱いを、依頼とのずれを防ぐ形で整理します。
+title: "見積書の作り方チェックリスト"
+description: "フリーランスの見積書で、宛名、件名、内訳、単価、数量、税、有効期限、支払条件、追加作業の扱いを、依頼とのずれを防ぐ形で整理します。"
 category: business
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1242.svg
 translation_key: freelance-estimate-sheet-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 見積書は、金額を伝えるだけでなく、作業の範囲を合意する書類です。曖昧な項目は、後からの追加請求や値引きの原因になります。
 

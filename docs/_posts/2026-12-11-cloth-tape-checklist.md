@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ガムテープの導入前確認 — 貼る面と切る方法の確認
-description: ガムテープを導入する前に、貼る面の範囲、テープの幅、切る方法、はがし方、保管方法、料金条件を確認する手順を整理します。
+title: "ガムテープの導入前確認 — 貼る面と切る方法の確認"
+description: "ガムテープを導入する前に、貼る面の範囲、テープの幅、切る方法、はがし方、保管方法、料金条件を確認する手順を整理します。"
 category: desk
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: cloth-tape-checklist
 image: /assets/img/post-422.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 段ボール箱を閉じたり、床に敷くケーブルを仮に留めたりするときに使うガムテープは、貼る面の種類と、手で切るか道具で切るかを先に決めておくと、貼り直しが減ります。布を基材にしたテープは手で裂ける反面、切り口が斜めになりやすいので、切る向きと長さの目安を決めてから使います。荷物をまとめる前に[クラフト紙の導入前確認](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/)、送るときの入れ物は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)も参考にしてください。
 

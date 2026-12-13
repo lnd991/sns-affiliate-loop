@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Panneaux d'absorption acoustique avant l'installation — vérifiez l'emplacement et la taille
+title: "Panneaux d'absorption acoustique avant l'installation — vérifiez l'emplacement et la taille"
 description: "Avant d'installer des panneaux d'absorption acoustique, organisez les étapes de vérification de l'emplacement d'installation, de la taille, de la méthode d'installation, du nombre de panneaux, de la méthode de retrait et des conditions de prix."
 category: desk
 translation_key: sound-absorption-panel-checklist
 lang: fr
 permalink: /fr/2026/12/11/sound-absorption-panel-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-258.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si la voix lors d'une réunion en ligne résonne dans la pièce, vous pouvez envisager d'installer des panneaux d'absorption acoustique. Avant de choisir, il est important de vérifier l'emplacement d'installation et la taille. Pour la vérification globale du son, consultez également « Vérification audio pour les réunions en ligne », et pour la délimitation de l'environnement de travail, consultez également « Concentration en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -6,20 +6,9 @@ category: desk
 translation_key: drawer-organizer-checklist
 lang: es
 permalink: /es/2026/12/11/drawer-organizer-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-300.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Cuando quiera separar objetos pequeños dentro de un cajón, puede plantearse introducir un organizador de cajones. Antes de elegirlo, es importante comprobar el alcance de los objetos que se van a guardar y el lugar de colocación. Para la forma de colocar objetos pequeños, consulte también [Comprobaciones antes de introducir una bandeja de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-tray-checklist/); para guardar útiles de escritura, consulte también [Comprobaciones antes de introducir un estuche de bolígrafos](/sns-affiliate-loop/es/2026/12/11/pen-case-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

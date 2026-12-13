@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 自宅ネットワークの不調時の切り分け前チェックリスト
-description: 自宅の回線やWi-Fiが不調なときに、いきなり再起動や設定変更をする前に、症状の整理、有線と無線の比較、機器ごとの確認、再起動の順番、記録、相談先を確認する手順を整理します。
+title: "自宅ネットワークの不調時の切り分け前チェックリスト"
+description: "自宅の回線やWi-Fiが不調なときに、いきなり再起動や設定変更をする前に、症状の整理、有線と無線の比較、機器ごとの確認、再起動の順番、記録、相談先を確認する手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-908.svg
 translation_key: home-network-troubleshooting-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 在宅ワーク中にWeb会議が途切れる、ファイル転送が遅い、特定の部屋だけWi-Fiが弱い、といった不調は、原因が回線なのか、ルーターなのか、端末なのかで対処が変わります。先に再起動を繰り返すと、症状の手がかりが消えてしまうこともあります。切り分けの前に、何が起きているかを書き出しておくと、後の判断がぐっと楽になります。速度を測る段階になったら[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、ルーターの再起動を検討するときは[ルーターの再起動の判断と手順チェックリスト](/sns-affiliate-loop/2026/12/12/router-reboot-checklist/)、6GHz帯だけつながらないときは[Wi-Fi 6GHz帯がつながらないときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-6ghz-troubleshooting-checklist/)も参考にしてください。
 

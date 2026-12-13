@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum memperkenalkan pengisi daya USB-C — periksa perangkat dan kabel yang diisi
+title: "Pemeriksaan sebelum memperkenalkan pengisi daya USB-C — periksa perangkat dan kabel yang diisi"
 description: "Sebelum memperkenalkan pengisi daya USB-C, kami merangkum langkah memeriksa perangkat yang akan diisi, kabel yang diperlukan, posisi stopkontak, kemudahan dibawa, dan ketentuan biaya."
 category: device
 translation_key: usb-charger-checklist
 lang: id
 permalink: /id/2026/12/11/usb-charger-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Saat mengisi daya ponsel atau tablet, Anda mungkin mempertimbangkan pengisi daya USB-C. Sebelum memilih, penting untuk memeriksa perangkat yang akan diisi, kabel yang diperlukan, dan posisi stopkontak. Untuk pengisian daya saat bepergian, lihat juga pemeriksaan sebelum memperkenalkan baterai portabel; untuk pemeriksaan lingkungan koneksi, lihat juga pemeriksaan sebelum memperkenalkan hub USB-C. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

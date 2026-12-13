@@ -1,25 +1,14 @@
 ---
 layout: post
-title: الفاتورة ونظام الفاتورة — قائمة تحقق عملية للمستقلين
-description: بدأ نظام الفاتورة لضريبة الاستهلاك في أكتوبر 2023، ويصبح حفظ الفاتورة شرطًا لاستخدام خصم ضريبة المدخلات. ننظّم البيانات المطلوبة في الفاتورة وطريقة حفظها.
+title: "الفاتورة ونظام الفاتورة — قائمة تحقق عملية للمستقلين"
+description: "بدأ نظام الفاتورة لضريبة الاستهلاك في أكتوبر 2023، ويصبح حفظ الفاتورة شرطًا لاستخدام خصم ضريبة المدخلات. ننظّم البيانات المطلوبة في الفاتورة وطريقة حفظها."
 category: business
 translation_key: iteration-071-invoice-practice
 lang: ar
 permalink: /ar/2026/12/09/iteration-071-invoice-practice/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 عندما يبدأ المستقل في إصدار الفواتير واستلامها، يحين وقت التحقق من التعامل مع نظام الفاتورة. فقد بدأ نظام الفاتورة لضريبة الاستهلاك في 1 أكتوبر 2023. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

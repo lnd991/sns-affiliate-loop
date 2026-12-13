@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir a divisória de mesa — confirme o local de instalação e o tamanho
+title: "Antes de introduzir a divisória de mesa — confirme o local de instalação e o tamanho"
 description: "Passos para confirmar local de instalação, tamanho, estabilidade, método de fixação, armazenamento e condições de preço antes de introduzir a divisória de mesa."
 category: desk
 translation_key: desk-partition-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-partition-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao separar o espaço ao redor da mesa, você pode considerar a introdução de uma divisória de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para saber como delimitar o ambiente de trabalho, veja também o guia de concentração no trabalho em casa; para a organização sobre a mesa, veja o guia de organização da mesa de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

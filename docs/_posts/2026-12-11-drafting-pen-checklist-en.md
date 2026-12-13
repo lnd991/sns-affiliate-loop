@@ -6,20 +6,9 @@ category: learn
 translation_key: drafting-pen-checklist
 lang: en
 permalink: /en/2026/12/11/drafting-pen-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 A drafting pen is a tool for drawing lines of different weights, so first write down which widths you need, from thin to thick lines. Many are refilled with ink for long use, so confirming the type and the refilling steps means you won't panic if a line fades midway. For the base for drawing straight lines, see Ruler: the basics of drafting. When drawing parallel lines, reading Triangle ruler: parallel lines as well makes it easier to decide on widths. This English edition does not carry the Japanese edition's affiliate link.
 

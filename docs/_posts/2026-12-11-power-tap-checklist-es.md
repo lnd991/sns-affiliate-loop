@@ -6,20 +6,9 @@ category: desk
 translation_key: power-tap-checklist
 lang: es
 permalink: /es/2026/12/11/power-tap-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Si va a utilizar una regleta eléctrica en la zona del escritorio, es importante elegirla después de comprobar primero los equipos a conectar y el lugar de colocación. Si ordena por adelantado los tipos y el número de equipos a conectar y el espacio disponible en el lugar de colocación, elegirla le resultará más fácil. Como referencia sobre el cableado en conjunto, consulte la alimentación eléctrica y las tomas de corriente del trabajo en casa, y sobre otra zona de alimentación eléctrica, consulte también la [comprobación antes de introducir una fuente de alimentación portátil](/sns-affiliate-loop/es/2026/12/11/portable-power-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

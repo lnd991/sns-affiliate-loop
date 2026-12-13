@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯
-description: 整理远程办公中长时间保持同一姿势时，在办公桌旁可以进行的伸展运动和轻量运动，以及坚持下去的方法。
+title: "办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯"
+description: "整理远程办公中长时间保持同一姿势时，在办公桌旁可以进行的伸展运动和轻量运动，以及坚持下去的方法。"
 category: device
 translation_key: iteration-102-home-office-stretch
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-102-home-office-stretch/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 远程办公中如果长时间保持同一姿势，肩部、颈部和腰部容易积聚紧张感。伸展运动即使没有特殊道具也可以开始，但前提是，出现疼痛或患有既往疾病时不要勉强自己。这里整理了工作间隙可以做的动作。本中文版不包含日文版的联盟广告链接。
 

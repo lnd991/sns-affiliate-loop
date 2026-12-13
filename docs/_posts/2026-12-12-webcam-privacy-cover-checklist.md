@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ウェブカメラ用プライバシーカバーの導入前確認
-description: ウェブカメラにプライバシーカバーを貼る前に、サイズ、貼付面、開閉、カメラへの干渉、貼り直し、料金条件を確認する手順を整理します。
+title: "ウェブカメラ用プライバシーカバーの導入前確認"
+description: "ウェブカメラにプライバシーカバーを貼る前に、サイズ、貼付面、開閉、カメラへの干渉、貼り直し、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-517.svg
 translation_key: webcam-privacy-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 ビデオ会議が終わるたびにカメラを物理的に覆いたい、という場面は在宅ワークでも少なくありません。プライバシーカバーは小さな部品ですが、貼ってからサイズが合わない、レンズを隠してしまうと気づくと、剥がす手間がかかります。貼る前に、カメラの外形とレンズの位置を定規で測っておくことが出発点です。カバーの取り付けの基本は[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)、カメラの設置まわりは[ウェブカメラスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-stand-checklist/)、映り込みの明るさは[ウェブカメラライトの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-light-checklist/)も参考にしてください。
 

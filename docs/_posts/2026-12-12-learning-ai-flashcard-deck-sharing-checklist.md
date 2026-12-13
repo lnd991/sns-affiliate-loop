@@ -1,18 +1,15 @@
 ---
 layout: post
-title: AIで作ったフラッシュカードのデッキを共有する前の確認項目
-description: AIで作ったフラッシュカードのデッキを人に渡す前に、共有する範囲の決定、個人情報の除去、出典と作者の記録、形式の統一、受け取る側の使い方の説明、渡した後の見直しの順に確認する項目を整理します。
+title: "AIで作ったフラッシュカードのデッキを共有する前の確認項目"
+description: "AIで作ったフラッシュカードのデッキを人に渡す前に、共有する範囲の決定、個人情報の除去、出典と作者の記録、形式の統一、受け取る側の使い方の説明、渡した後の見直しの順に確認する項目を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9044.svg
 translation_key: learning-ai-flashcard-deck-sharing-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 AIに教材を渡してデッキを作らせると、短時間で何十枚ものカードがそろいます。ただし、そのまま人に配ると、自分や第三者の情報が混ざっていたり、引用元が消えていたり、相手のアプリで読めない形式だったりします。共有の基本は[フラッシュカードを共有する前に確認したい6項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-sharing-checklist/)で、デッキの分け方は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)で押さえられます。AIの出力を確かめる姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。ここでは、AIで作ったデッキを渡す場面に絞って確認します。
 

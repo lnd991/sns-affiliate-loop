@@ -1,18 +1,15 @@
 ---
 layout: post
-title: スマートフォンの充電習慣の導入前確認
-description: スマートフォンの充電習慣を見直す前に、充電器とケーブルの適合、置き場所の温度、充電するタイミング、バッテリー劣化のサイン、料金の内訳を確かめる手順を整理します。
+title: "スマートフォンの充電習慣の導入前確認"
+description: "スマートフォンの充電習慣を見直す前に、充電器とケーブルの適合、置き場所の温度、充電するタイミング、バッテリー劣化のサイン、料金の内訳を確かめる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-569.svg
 translation_key: smartphone-battery-charging-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%20%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 スマートフォンは毎日充電するものだからこそ、充電器やケーブル、置き場所をなんとなく決めてしまいがちです。リチウムイオン電池は熱と、充電量が極端に高い・低い状態が続くことで劣化が進むため、習慣を見直す前に手元の機材と充電する環境を確認します。外出先の充電に備えるなら[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)、ケーブルの選び方は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、充電器の確認は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)も参考にしてください。
 

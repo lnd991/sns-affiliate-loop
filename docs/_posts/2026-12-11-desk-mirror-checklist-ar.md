@@ -1,25 +1,14 @@
 ---
 layout: post
-title: قبل تركيب مرآة المكتب — تأكيد مكان الوضع والحجم
-description: خطوات تأكيد مكان الوضع والحجم وضبط الزاوية والثبات وشروط الأسعار قبل تركيب مرآة المكتب.
+title: "قبل تركيب مرآة المكتب — تأكيد مكان الوضع والحجم"
+description: "خطوات تأكيد مكان الوضع والحجم وضبط الزاوية والثبات وشروط الأسعار قبل تركيب مرآة المكتب."
 category: desk
 translation_key: desk-mirror-checklist
 lang: ar
 permalink: /ar/2026/12/11/desk-mirror-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 عند تأكيد المظهر قبل مكالمة، قد تفكر في تركيب مرآة للمكتب. ومن المهم قبل الاختيار تأكيد مكان الوضع والحجم. ولتأكيد ما حول الكاميرا راجع كاميرا الويب للعمل من المنزل، ولترتيب سطح المكتب راجع تنظيم مكتب العمل من المنزل. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

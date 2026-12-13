@@ -1,18 +1,15 @@
 ---
 layout: post
-title: T字型モニター台の導入前確認
-description: T字型モニター台を買う前に、天板とモニターの実測値をもとに、設置幅・耐荷重・たわみ・中央の収まり・滑り止め・料金を確かめる手順を整理します。
+title: "T字型モニター台の導入前確認"
+description: "T字型モニター台を買う前に、天板とモニターの実測値をもとに、設置幅・耐荷重・たわみ・中央の収まり・滑り止め・料金を確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1138.svg
 translation_key: desk-monitor-riser-t-shape-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FT%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 T字型のモニター台は、中央に支柱や脚があり、そこから左右へ天板が張り出す形です。左右の端に支えがないぶん、モニターや小物を端に寄せると天板が沈みやすく、中央の支柱がキーボードを置く場所を狭めることもあります。寸法を測らずに買うと、はみ出しやたわみ、置きたい物が収まらないといった問題につながります。まずは天板の幅と奥行き、モニターの脚や台座の寸法、載せたい物の重さを紙に書き出してください。画面を載せる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、幅の広い台の測り方は[ワイドモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wide-checklist/)、台の選び方の全体像は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)も参考になります。
 

@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ケースファイルの導入前確認 — 留め具と中身のずれの確認
-description: ケースファイルを導入する前に、留め具の種類、中仕切りの有無、表紙の透明性、書類の保護、置き場所、料金条件を確認する手順を整理します。
+title: "ケースファイルの導入前確認 — 留め具と中身のずれの確認"
+description: "ケースファイルを導入する前に、留め具の種類、中仕切りの有無、表紙の透明性、書類の保護、置き場所、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: case-file-checklist
 image: /assets/img/post-337.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類を持ち歩くとき、中身がばらけないように閉じられるものを選びたい場面があります。ケースファイルは、留め具の種類と中仕切りの有無が合っているかで使い勝手が決まります。薄い書類をまとめる方法は[クリアホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/)、たくさん保管する方法は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 

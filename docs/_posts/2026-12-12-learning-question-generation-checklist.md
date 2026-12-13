@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 自分で問題を作る学習の導入前確認
-description: 自分で問題を作って解く学習を始める前に、問題の作り方、答えの絞り方、難易度、解き直し、記録、続け方を確認する手順を整理します。
+title: "自分で問題を作る学習の導入前確認"
+description: "自分で問題を作って解く学習を始める前に、問題の作り方、答えの絞り方、難易度、解き直し、記録、続け方を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-960.svg
 translation_key: learning-question-generation-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 教材を読み返すだけでは、どこを分かっていないのかに気づきにくいことがあります。自分で問題を作って解くと、あいまいなまま覚えていた部分が問いの形で表れます。ただし、問題の作り方や答えの決め方を曖昧にしたまま始めると、答えが複数ある問いや、簡単すぎる問いばかりになりがちです。始める前に、次の点を決めておくと、後から見直しやすくなります。出題の形は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、答えを隠して思い出す練習は[想起練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)、カードにまとめる方法は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考にしてください。
 

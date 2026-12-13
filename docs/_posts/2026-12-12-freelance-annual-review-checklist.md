@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスの年間振り返りの前確認
-description: 一年を振り返る前に、売上と経費の集計、案件の傾向、単価と稼働、続けたいこととやめたいこと、翌年の計画、記録の保管を順に確認する手順をまとめます。
+title: "フリーランスの年間振り返りの前確認"
+description: "一年を振り返る前に、売上と経費の集計、案件の傾向、単価と稼働、続けたいこととやめたいこと、翌年の計画、記録の保管を順に確認する手順をまとめます。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-942.svg
 translation_key: freelance-annual-review-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 年間の振り返りは、思いついたまま反省を書くより、数字をそろえてから始めたほうが翌年の判断につながります。売上と経費をまとめる段階では[フリーランスの税額シミュレーション前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-tax-simulation-checklist/)が、申告書類の整理は[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)が役立ちます。来年の受け方まで決めたいときは[フリーランスの稼働計画の前確認](/sns-affiliate-loop/2026/12/12/freelance-capacity-planning-checklist/)もあわせて読んでください。
 

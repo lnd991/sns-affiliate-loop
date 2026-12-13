@@ -6,20 +6,9 @@ category: learn
 translation_key: electronic-dictionary-checklist
 lang: es
 permalink: /es/2026/12/11/electronic-dictionary-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 Cuando consulta palabras para el aprendizaje o el trabajo, puede plantearse introducir un diccionario electrónico. Antes de elegirlo, es importante comprobar el alcance de las palabras que se consultan y el lugar de colocación. Para avanzar en el aprendizaje, consulte también el hábito de aprendizaje en el teletrabajo y el trabajo por cuenta propia, y para organizar el entorno donde colocarlo, consulte también las [comprobaciones antes de introducir un atril para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

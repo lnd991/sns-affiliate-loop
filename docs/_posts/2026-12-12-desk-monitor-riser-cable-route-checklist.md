@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ケーブルの通り道を下に通せるモニター台の導入前確認
-description: モニター台の下にケーブルの通り道を作る前に、経路の寸法、通せるコネクタ、曲げ半径、固定方法、耐荷重、モニターと机のサイズ、送料込みの料金の7点を、実測値と商品表示で照らし合わせる手順をまとめます。
+title: "ケーブルの通り道を下に通せるモニター台の導入前確認"
+description: "モニター台の下にケーブルの通り道を作る前に、経路の寸法、通せるコネクタ、曲げ半径、固定方法、耐荷重、モニターと机のサイズ、送料込みの料金の7点を、実測値と商品表示で照らし合わせる手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50059-desk-monitor-riser-cable-route-checklist.svg
 translation_key: desk-monitor-riser-cable-route-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニター台の下にケーブルの通り道を通すと、電源・映像・USBの配線を机の奥に隠せて、天板の上がすっきりします。ただし「ケーブルが通った」だけでは足りません。経路には曲がり角があり、プラグは被覆より太く、ケーブルは曲げると傷みます。買う前に、手持ちのケーブル、モニター、机を測り、商品表示と突き合わせておくと、届いてからのやり直しを減らせます。画面を支える台は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、トレー型との違いは[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、束ねてから通す場合は[ケーブルスリーブの導入前確認](/sns-affiliate-loop/2026/12/12/cable-sleeve-checklist/)も参考にしてください。
 

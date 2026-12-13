@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 资格学习的推进方法 — 学习对象的选择与确认事项
-description: 资格学习开始时，整理学习对象的选择方法、每周学习时间、教材确认、收费条件和解约手续等确认项目。
+title: "资格学习的推进方法 — 学习对象的选择与确认事项"
+description: "资格学习开始时，整理学习对象的选择方法、每周学习时间、教材确认、收费条件和解约手续等确认项目。"
 category: learn
 translation_key: qualification-learning-habit
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/qualification-learning-habit/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 如果您想取得资格，选择以哪个资格为目标、如何安排持续学习的时间很重要。在报名之前，请先确认学习对象、收费条件和解约手续。技术类课程请参考[居家技术课程学习](/sns-affiliate-loop/zh-cn/2026/12/11/technical-course-learning-habit/)，学习计划的制定请参考居家办公的学习计划。本中文版不包含日文版的联盟广告链接。
 

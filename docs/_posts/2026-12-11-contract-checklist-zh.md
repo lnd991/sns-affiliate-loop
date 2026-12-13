@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 合同书的保管前确认 — 签名栏与保管方式的确认
-description: 在保管合同书之前，确认签名栏和日期、副本的有无、保管场所、价格条款，并在保管后用目录使其处于可取出状态，梳理这一步骤。
+title: "合同书的保管前确认 — 签名栏与保管方式的确认"
+description: "在保管合同书之前，确认签名栏和日期、副本的有无、保管场所、价格条款，并在保管后用目录使其处于可取出状态，梳理这一步骤。"
 category: business
 translation_key: contract-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 合同书是为了日后确认所缔结内容的文件，所以在收起之前，先确认“签署了什么”和“如何保留”。重新检查签名栏和日期，确认除交给对方的那份之外，自己手头是否有副本。在决定保管的箱子或场所之前，可参考[文件盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-box-checklist/)与[引入文件收纳盒前确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)，了解文件的竖放和收纳方法。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: گھر سے کام کی عادات — شروع اور اختتام کا معمول
-description: گھر سے کام میں توجہ برقرار رکھنے کے لیے کام شروع کرنے سے پہلے، کام کے دوران، اور اختتام کے بعد کے معمول اور ریکارڈ رکھنے کا طریقہ ترتیب دیا گیا ہے۔
+title: "گھر سے کام کی عادات — شروع اور اختتام کا معمول"
+description: "گھر سے کام میں توجہ برقرار رکھنے کے لیے کام شروع کرنے سے پہلے، کام کے دوران، اور اختتام کے بعد کے معمول اور ریکارڈ رکھنے کا طریقہ ترتیب دیا گیا ہے۔"
 category: device
 translation_key: iteration-104-home-office-productivity
 lang: ur
 permalink: /ur/2026/12/09/iteration-104-home-office-productivity/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 گھر سے کام میں کام شروع اور ختم ہونے کی حد دھندلی ہو جاتی ہے۔ کام شروع کرنے اور ختم کرنے کا طریقہ طے کر لیا جائے تو توجہ کا رخ بدلنا آسان ہوتا ہے اور بے مقصد جاری رہنے والا وقت کم ہو جاتا ہے۔ یہاں ایسی عادات ترتیب دی گئی ہیں جنہیں بغیر ضرورت سے زیادہ محنت کے جاری رکھا جا سکے۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 桌面垃圾桶引入前确认 — 尺寸与放置位置
-description: 在引入桌面垃圾桶之前，确认尺寸、放置位置、垃圾袋的使用、是否带盖和费用条件的操作步骤。
+title: "桌面垃圾桶引入前确认 — 尺寸与放置位置"
+description: "在引入桌面垃圾桶之前，确认尺寸、放置位置、垃圾袋的使用、是否带盖和费用条件的操作步骤。"
 category: desk
 translation_key: desk-trash-bin-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-trash-bin-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 如果要收纳桌面周围的垃圾，可能考虑引入桌面垃圾桶。在选购之前，确认尺寸和放置位置很重要。桌面上的布局请参考居家办公的桌面整理，纸张的处理请参考碎纸机引入前确认。本中文版不包含日文版的联盟广告链接。
 

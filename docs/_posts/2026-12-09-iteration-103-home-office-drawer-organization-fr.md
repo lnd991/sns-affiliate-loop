@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Organisation des tiroirs du bureau — règles de rangement selon la fréquence d'utilisation
+title: "Organisation des tiroirs du bureau — règles de rangement selon la fréquence d'utilisation"
 description: "Organisez les tiroirs de votre bureau à domicile en fonction de la fréquence d'utilisation et du flux de travail, et définissez des règles pour les maintenir en ordre."
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: fr
 permalink: /fr/2026/12/09/iteration-103-home-office-drawer-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Pour garder une surface de bureau dégagée, la façon d'utiliser les tiroirs joue un rôle. Si vous y rangez tout, vous ne trouverez pas ce dont vous avez besoin, et si vous multipliez les rangements, vous passerez au contraire plus de temps à chercher. Ici, nous présentons la procédure pour organiser les tiroirs et les règles pour les maintenir en ordre. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

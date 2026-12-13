@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 绘画纸购买前确认 — 绘制内容与纸张厚度
-description: 在购买绘画纸之前，依次确认绘制内容的范围、纸张厚度、纸张大小、使用的画材、干燥与保存方法、价格条款的步骤。
+title: "绘画纸购买前确认 — 绘制内容与纸张厚度"
+description: "在购买绘画纸之前，依次确认绘制内容的范围、纸张厚度、纸张大小、使用的画材、干燥与保存方法、价格条款的步骤。"
 category: learn
 translation_key: drawing-paper-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/drawing-paper-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 绘画纸会因绘制内容和使用的画材而需要不同的厚度，因此先确定要画什么，选择起来会更容易。纸张的厚度也会影响叠涂和橡皮的使用方式，建议先试画，再决定需要的用量。关于纸张的透光与描摹方法，可参考描摹纸的购买前确认；关于颜色区分和标记方法，也可参考[荧光笔的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)。本中文版不包含日文版的联盟广告链接。
 

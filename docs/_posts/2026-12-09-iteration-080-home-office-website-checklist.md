@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 副業でHPを開設する前に確認すること — ホームページ制作のチェックリスト
-description: 副業や個人事業でホームページを開設・制作依頼する場合は、目的・体制・表示・個人情報の確認が必要です。消費者庁・個人情報保護委員会の公表資料を参考に、開設前の確認リストを整理します。
+title: "副業でHPを開設する前に確認すること — ホームページ制作のチェックリスト"
+description: "副業や個人事業でホームページを開設・制作依頼する場合は、目的・体制・表示・個人情報の確認が必要です。消費者庁・個人情報保護委員会の公表資料を参考に、開設前の確認リストを整理します。"
 category: business
 translation_key: iteration-080-home-office-website-checklist
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: BSP Design まるなげHP
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 
 副業や個人事業でホームページを開設する場合、デザインだけでなく、何のために、誰に、何を伝えるかを先に整理すると、制作と運用の後手回しを減らせます。
 

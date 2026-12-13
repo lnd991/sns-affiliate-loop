@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 键盘托盘导入前确认 — 安装位置与高度的确认
-description: 在导入键盘托盘之前，请确认安装位置、高度、尺寸、稳定性和线缆走线、费用条件。
+title: "键盘托盘导入前确认 — 安装位置与高度的确认"
+description: "在导入键盘托盘之前，请确认安装位置、高度、尺寸、稳定性和线缆走线、费用条件。"
 category: desk
 translation_key: keyboard-tray-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/keyboard-tray-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 将键盘放在桌子下侧时，可能会考虑导入键盘托盘。在选择之前，确认安装位置和高度很重要。关于输入设备的选择方法，请参考居家办公的鼠标和键盘；关于桌面环境的确认，请参考居家办公的桌面环境整理检查清单。本中文版不包含日文版的联盟广告链接。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Checking a dehumidifier before you buy — placement and handling the tank
+title: "Checking a dehumidifier before you buy — placement and handling the tank"
 description: "Steps to check placement, tank handling, operating method, power source, storage, and pricing terms before you introduce a dehumidifier."
 category: desk
 translation_key: dehumidifier-checklist
 lang: en
 permalink: /en/2026/12/11/dehumidifier-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-271.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 When you want to lower the humidity indoors, you may consider introducing a dehumidifier. Before choosing one, it is important to check where it will go and how the tank is handled. For appliances that raise humidity, see also [Desk humidifier before you buy](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/); for air-related appliances, see [Compact air purifier before you buy](/sns-affiliate-loop/en/2026/12/11/air-purifier-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

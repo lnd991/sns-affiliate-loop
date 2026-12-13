@@ -1,18 +1,15 @@
 ---
 layout: post
 title: "サブスクの棚卸し: 毎月の固定費を洗い出して続ける・やめるを決める手順"
-description: クレジットカードやキャリア決済の明細から継続課金を漏れなく書き出し、仕事用と私用・必須と任意に分けて、更新日と無料期間の終了日、サービスごとの解約手順、支払い方法の扱い、記録とリマインダーまでを整理します。
+description: "クレジットカードやキャリア決済の明細から継続課金を漏れなく書き出し、仕事用と私用・必須と任意に分けて、更新日と無料期間の終了日、サービスごとの解約手順、支払い方法の扱い、記録とリマインダーまでを整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1005.svg
 translation_key: subscription-audit
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 動画配信、クラウドストレージ、会計ソフト、ドメイン、アプリ内課金。毎月の固定費は、明細を見ない限り増え続けます。棚卸しは「思い出す」のではなく「明細から書き出す」ところから始めます。
 

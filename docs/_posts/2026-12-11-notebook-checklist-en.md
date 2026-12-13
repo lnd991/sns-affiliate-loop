@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Notebook before you buy — checking what you'll write and the size
+title: "Notebook before you buy — checking what you'll write and the size"
 description: "A step-by-step guide to checking the range of what you'll write, the size, the binding, where you'll keep it, how you'll carry it, and the pricing terms before getting a notebook."
 category: learn
 translation_key: notebook-checklist
 lang: en
 permalink: /en/2026/12/11/notebook-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 When you organize things by writing on paper, you may consider getting a notebook. Before choosing one, it helps to check the range of what you'll write and the size. For writing on an electronic device, see [Electronic memo pad before you buy](/sns-affiliate-loop/en/2026/12/11/electronic-memo-pad-checklist/); for binding documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

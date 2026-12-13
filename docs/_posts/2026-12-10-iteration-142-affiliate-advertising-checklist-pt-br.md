@@ -6,14 +6,9 @@ category: business
 translation_key: iteration-142-affiliate-advertising-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/10/iteration-142-affiliate-advertising-checklist/
-date: "2026-12-10 00:00:00 +0900"
+date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
-sponsor_unit: easyfactor300
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
 
 Para anúncios de afiliados, é importante manter o leitor em condições de escolher de forma autônoma e racional. Separamos a existência do anúncio no artigo, o escopo que pôde ser verificado, a base da recomendação e as condições não confirmadas. Aqui não recomendamos produtos ou serviços específicos e organizamos a ordem de verificação antes da publicação. Se este artigo em si exibir anúncios, leia esses anúncios separadamente do julgamento do artigo.
 

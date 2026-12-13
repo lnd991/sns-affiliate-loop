@@ -1,23 +1,12 @@
 ---
 layout: post
-title: フリーランスがiDeCoを始める前のチェックリスト
-description: iDeCoの加入区分、掛金の決め方、60歳までの引き出し制限、運用商品と金融機関の選び方、受け取り方と確定申告の準備までを順に確認します。
+title: "フリーランスがiDeCoを始める前のチェックリスト"
+description: "iDeCoの加入区分、掛金の決め方、60歳までの引き出し制限、運用商品と金融機関の選び方、受け取り方と確定申告の準備までを順に確認します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-852.svg
 translation_key: home-office-ideco-start-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 
 iDeCo（個人型確定拠出年金）は、将来の年金資金を自分で積み立て、自分で運用する制度です。フリーランスや個人事業主は国民年金だけでは老後の備えが薄くなりやすいため、選択肢の一つになります。ただし、掛けたお金は基本的に60歳まで引き出せません。始める前に、次の項目を確認してください。

@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 図解を使うフラッシュカードを作る前の確認項目
-description: 図解を入れたフラッシュカードを作る前に、図の選び方、要素の絞り方、文字との配置、色の意味、間違えやすい図、見直しの6項目を確認する手順を整理します。
+title: "図解を使うフラッシュカードを作る前の確認項目"
+description: "図解を入れたフラッシュカードを作る前に、図の選び方、要素の絞り方、文字との配置、色の意味、間違えやすい図、見直しの6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1150.svg
 translation_key: learning-flashcard-diagram-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 図解を入れたフラッシュカードは、用語どうしの関係や手順の流れを一目で思い出せるのが利点です。一方で、要素を詰め込みすぎた図は、読み解くだけで復習の時間を使ってしまいます。作り始める前に、[手書き・イラスト付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-drawing-checklist/)で描く手間と効果のバランスを押さえ、[学習の図解の使い方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-visual-aids-checklist/)で図そのものの読みやすさを確認し、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像と文字の役割分担を決めておくと、後から作り直す手間が減ります。
 

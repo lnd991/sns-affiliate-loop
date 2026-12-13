@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 外付けDVDドライブの導入前確認 — 読み込むディスクと接続方法の確認
-description: 外付けDVDドライブを導入する前に、読み込むディスクの種類、接続する機器、接続方法、置き場所、ケーブルの取り回し、料金条件を確認する手順を整理します。
+title: "外付けDVDドライブの導入前確認 — 読み込むディスクと接続方法の確認"
+description: "外付けDVDドライブを導入する前に、読み込むディスクの種類、接続する機器、接続方法、置き場所、ケーブルの取り回し、料金条件を確認する手順を整理します。"
 category: device
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: external-dvd-drive-checklist
 image: /assets/img/post-280.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 外付けDVDドライブの導入を検討する場合、読み込むディスクの種類と接続方法を事前に確認しておくことが大切です。接続まわりの準備は[USBメモリの導入前確認](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/)、読み込みまわりの整理は[SDカードリーダーの導入前確認](/sns-affiliate-loop/2026/12/11/sd-card-reader-checklist/)も参考にしてください。
 

@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIでプロジェクトの振り返りをするチェックリスト
-description: プロジェクトの振り返りをAIで進めるときに、目的、参加者、事実の整理、AIに渡してよい情報、うまくいったこと、課題、原因、次の行動、優先順位、共有、実行の確認をまとめます。
+title: "AIでプロジェクトの振り返りをするチェックリスト"
+description: "プロジェクトの振り返りをAIで進めるときに、目的、参加者、事実の整理、AIに渡してよい情報、うまくいったこと、課題、原因、次の行動、優先順位、共有、実行の確認をまとめます。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50015.svg
 translation_key: ai-project-retrospective-checklist
-sponsor_unit: bizair300
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
 
 
 振り返りは、反省会ではなく、次の仕事を少し楽にするための時間です。AIは事実の整理や、質問の抜けの指摘に使えますが、人の気持ちや責任の話は、参加者が直接話すべきです。

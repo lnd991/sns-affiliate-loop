@@ -1,18 +1,15 @@
 ---
 layout: post
-title: プリンターを下に置けるモニター台の導入前確認
-description: プリンターをモニター台の下に置く前に、プリンターの寸法、耐荷重、排紙口の空間、振動、台のサイズ、料金の6点を実測値で確かめる手順を整理します。
+title: "プリンターを下に置けるモニター台の導入前確認"
+description: "プリンターをモニター台の下に置く前に、プリンターの寸法、耐荷重、排紙口の空間、振動、台のサイズ、料金の6点を実測値で確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1182.svg
 translation_key: desk-monitor-riser-printer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニター台の下にプリンターを置くと、机の上を広く使えますが、プリンターは見た目より場所を取り、印刷のたびに振動します。台の上に載せるモニターの重さと、下に入れるプリンターの寸法を、両方とも実測しておく必要があります。台の選び方は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、プリンター本体の比較は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
 

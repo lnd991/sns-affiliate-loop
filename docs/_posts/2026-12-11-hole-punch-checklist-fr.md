@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Vérification avant achat d'une perforatrice — position des trous et gestion des chutes
+title: "Vérification avant achat d'une perforatrice — position des trous et gestion des chutes"
 description: "Avant d'adopter une perforatrice : étendue des documents à perforer, position des trous, nombre de feuilles à la fois, gestion des chutes, emplacement et conditions tarifaires, à vérifier."
 category: business
 translation_key: hole-punch-checklist
 lang: fr
 permalink: /fr/2026/12/11/hole-punch-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Pour classer des documents dans un fichier, il arrive que l'on perce des trous. Avec une perforatrice, la netteté des trous dépend de la concordance entre la position des trous, le nombre de feuilles perforées et le document. Pour les outils de reliure, consultez aussi la vérification avant achat d'un fichier à anneaux, et pour la façon de regrouper des documents perforés, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

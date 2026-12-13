@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 耳机导入前确认 — 佩戴方式与兼容设备的确认
-description: 在选用耳机之前，请确认佩戴方式、兼容设备、连接方式、线缆走线、收纳方法和费用条件。
+title: "耳机导入前确认 — 佩戴方式与兼容设备的确认"
+description: "在选用耳机之前，请确认佩戴方式、兼容设备、连接方式、线缆走线、收纳方法和费用条件。"
 category: device
 translation_key: headphone-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/headphone-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 在网络会议或播放音乐时聆听声音，可能会考虑选用耳机。在选用之前，请确认佩戴方式和兼容设备。摆放位置的确认可参考耳机支架导入前确认，出声方式的确认可参考 PC 音箱导入前确认。本中文版不包含日文版的联盟广告链接。
 

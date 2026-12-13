@@ -1,25 +1,14 @@
 ---
 layout: post
-title: USB-C cable before you buy — choosing length and connector
+title: "USB-C cable before you buy — choosing length and connector"
 description: "How to check the device you will use, required length, connector orientation, cable routing, and pricing terms before choosing a USB-C cable."
 category: device
 translation_key: usb-c-cable-checklist
 lang: en
 permalink: /en/2026/12/11/usb-c-cable-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 For connecting and charging devices, the length of a USB-C cable and the orientation of its connector affect how easy it is to use. Before choosing one, check the device you will use and the distance to where it is placed. For checking your connection environment, see "USB-C hub checklist before you buy"; for checking your charger, see "USB-C charger checklist before you buy" as well. This English edition does not carry the Japanese edition's affiliate link.
 

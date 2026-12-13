@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买桌面垫前确认 — 尺寸与厚度
-description: 在购买桌面垫之前，请确认桌面大小、尺寸、厚度、表面滑动程度、清洁方法和价格条款。
+title: "购买桌面垫前确认 — 尺寸与厚度"
+description: "在购买桌面垫之前，请确认桌面大小、尺寸、厚度、表面滑动程度、清洁方法和价格条款。"
 category: desk
 translation_key: desk-mat-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-mat-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 如果您想整理桌面的工作区域，可以考虑购买桌面垫。在摆放之前，请确认桌面的大小以及垫子的尺寸和厚度。桌面周边的整理可参考桌面加湿器引入前确认，摆放方式的调整可参考笔记本电脑支架引入前确认。本中文版不包含日文版的联盟广告链接。
 

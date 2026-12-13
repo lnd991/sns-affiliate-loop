@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの仮眠・昼寝チェックリスト
-description: 午後の眠気や集中切れに、短い仮眠をどう取り入れるか。時間、場所、起き方、カフェイン、夜の睡眠への影響、取れない日の代替を整理します。
+title: "在宅ワークの仮眠・昼寝チェックリスト"
+description: "午後の眠気や集中切れに、短い仮眠をどう取り入れるか。時間、場所、起き方、カフェイン、夜の睡眠への影響、取れない日の代替を整理します。"
 category: desk
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1219.svg
 translation_key: home-office-power-nap-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%259E%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "楽天市場"
 ---
-
 
 昼食後に眠くなるのは自然なことです。長く寝ると夜の睡眠に響くので、在宅ワークでは「短く、決まった時間に、起きやすく」を意識します。
 

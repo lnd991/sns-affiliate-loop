@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マイクアームの選び方の導入前確認
-description: マイクアームを買う前に、耐荷重、可動域、クランプの厚み、ケーブル管理、安定性、料金を実測値と突き合わせる手順をまとめます。
+title: "マイクアームの選び方の導入前確認"
+description: "マイクアームを買う前に、耐荷重、可動域、クランプの厚み、ケーブル管理、安定性、料金を実測値と突き合わせる手順をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-697.svg
 translation_key: microphone-arm-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 マイクアームは声を安定させ、デスクも広く使える道具です。ただし、マイクと付属品の重さ、天板の厚み、動かしたい範囲が合わないと、アームが下がったり、クランプが固定できなかったりします。マイク本体は[マイクの導入前確認](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)、画面側の条件は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、カメラの固定は[ウェブカメラのマウント・スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mount-checklist/)も参考にしてください。
 

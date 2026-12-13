@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de comprar a base para monitor — confirme a altura e o local de instalação
+title: "Antes de comprar a base para monitor — confirme a altura e o local de instalação"
 description: "Passos para confirmar altura, local de instalação, tamanho do monitor, estabilidade e condições de preço antes de comprar uma base para monitor."
 category: desk
 translation_key: monitor-riser-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/monitor-riser-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao ajustar a altura em que o monitor fica, você pode considerar a compra de uma base para monitor. Antes de escolher, é importante confirmar a altura e o local de instalação. Para a disposição ao redor da tela, veja também o guia de braço para monitor e ergonomia da mesa de trabalho em casa; para saber onde colocar o notebook, veja também o guia de stand para notebook. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

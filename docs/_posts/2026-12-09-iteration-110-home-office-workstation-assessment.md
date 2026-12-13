@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ワークステーションの見直し — 定期的に作業環境を点検する
-description: 在宅ワークの作業環境を定期的に点検するために、デスク・椅子・モニター・周辺機器の確認項目を整理します。
+title: "ワークステーションの見直し — 定期的に作業環境を点検する"
+description: "在宅ワークの作業環境を定期的に点検するために、デスク・椅子・モニター・周辺機器の確認項目を整理します。"
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: PC WRAP
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "PC WRAP"
 ---
-
 
 作業環境は、一度整えれば終わりではありません。椅子の座り心地が変わったり、モニターを増やしたり、季節で服装が変わったりすると、合っていた設定が合わなくなります。ここでは、定期的に点検するときの確認項目を整理します。
 

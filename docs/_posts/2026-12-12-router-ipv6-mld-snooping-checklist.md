@@ -1,23 +1,12 @@
 ---
 layout: post
-title: IPv6のMLDスヌーピングを有効にする前の確認チェックリスト
-description: MLDスヌーピングの仕組みとスイッチでの役割、MLDクエリアとの関係、有効にしたときの副作用、端末がマルチキャストを受けられているかの確認方法、元に戻す手順を整理します。
+title: "IPv6のMLDスヌーピングを有効にする前の確認チェックリスト"
+description: "MLDスヌーピングの仕組みとスイッチでの役割、MLDクエリアとの関係、有効にしたときの副作用、端末がマルチキャストを受けられているかの確認方法、元に戻す手順を整理します。"
 category: network
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1379.svg
 translation_key: router-ipv6-mld-snooping-checklist
-sponsor_unit: flets728
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: GMOとくとくBB光アクセス
-affiliate_variant: fg2
-affiliate_label: とくとくBB光 mini 公式サイトで確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 IPv6のマルチキャストを扱うスイッチには「MLD Snooping」という項目があります。有効にすると不要な複製を減らせる一方、設定を取りこぼすとIPv6の基本通信まで止まることがあります。触る前に、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)、無線側の帯域の考え方は[Wi-Fiのエアタイムを見直す前の確認](/sns-affiliate-loop/2026/12/12/wifi-airtime-fairness-checklist/)も合わせて読んでおくと、変更する目的がはっきりします。
 

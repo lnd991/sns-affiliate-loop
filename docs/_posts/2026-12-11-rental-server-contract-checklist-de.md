@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Gemieteter Server für die Nebentätigkeit-Homepage – Schritte vor dem Vertragsabschluss
+title: "Gemieteter Server für die Nebentätigkeit-Homepage – Schritte vor dem Vertragsabschluss"
 description: "Wir fassen die Schritte zusammen, mit denen Sie beim Abschluss eines gemieteten Servers für eine Nebentätigkeit-Homepage Einsatzzweck, Vertragslaufzeit, Verlängerungsbedingungen, Domainanbindung und Supportumfang prüfen."
 category: business
 translation_key: rental-server-contract-checklist
 lang: de
 permalink: /de/2026/12/11/rental-server-contract-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 Wenn Sie eine Homepage für eine Nebentätigkeit aufbauen, prüfen Sie neben der Beschaffung der Domain auch die Vertragsbedingungen des gemieteten Servers, auf dem die Seite läuft. Die Prüfpunkte zur Homepage selbst finden Sie unter „Was vor dem Aufbau einer Homepage für die Nebentätigkeit zu prüfen ist“, die Schritte zur Domainbeschaffung unter „Domainregistrierung für die Nebentätigkeit-Homepage“. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

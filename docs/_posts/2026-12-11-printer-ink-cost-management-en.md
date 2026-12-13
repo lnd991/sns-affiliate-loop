@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Managing printing costs when working from home — how to choose ink and what to check
+title: "Managing printing costs when working from home — how to choose ink and what to check"
 description: "How to track how much you print when using a printer at home, how to choose ink, and how to check compatible models and costs."
 category: device
 translation_key: printer-ink-cost-management
 lang: en
 permalink: /en/2026/12/11/printer-ink-cost-management/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 There are not a few occasions to print materials when working from home, but ink is a consumable, and forgetting to buy it brings work to a halt. Here we organize how to track how much you print, what to check when choosing ink, and how to make costs visible. This English edition does not carry the Japanese edition's affiliate link.
 

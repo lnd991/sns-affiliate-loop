@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 外围设备整理与 USB 集线器选购 — 减少桌面布线
-description: 整理居家办公中增多的外围设备与线缆，并整理选择 USB 集线器时应确认的项目。
+title: "外围设备整理与 USB 集线器选购 — 减少桌面布线"
+description: "整理居家办公中增多的外围设备与线缆，并整理选择 USB 集线器时应确认的项目。"
 category: device
 translation_key: iteration-105-home-office-peripherals
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-105-home-office-peripherals/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 鼠标、键盘、外接驱动器、相机等外围设备增多后，线缆也会增多。使用 USB 集线器可以把连接集中起来，但选购不当会出现速度达不到、无法充电等不便。这里整理整理步骤和集线器的确认要点。本中文版不包含日文版的联盟广告链接。
 

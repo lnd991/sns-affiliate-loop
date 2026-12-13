@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→RS-422変換アダプターの選び方の導入前確認
-description: USB-C端子からRS-422機器をつなぐアダプターを買う前に、RS-422とRS-485/RS-232の違い、4線式の配線、終端抵抗、対応OS、給電、料金の6項目を、接続機器とアダプターの説明書で突き合わせる手順を整理します。
+title: "USB-C→RS-422変換アダプターの選び方の導入前確認"
+description: "USB-C端子からRS-422機器をつなぐアダプターを買う前に、RS-422とRS-485/RS-232の違い、4線式の配線、終端抵抗、対応OS、給電、料金の6項目を、接続機器とアダプターの説明書で突き合わせる手順を整理します。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1282.svg
 translation_key: usb-c-to-rs422-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS422%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 RS-422は、2本1組の差動信号を送信と受信に使う4線式の規格です。USB-CからRS-422へ変換するアダプターは外観が似ていても、対応する規格、端子の割り当て、終端抵抗の有無、ドライバの提供状況が異なります。買う前に、つなぐ機器とアダプターの説明書を並べて確認しましょう。関連する規格は[USB-C→RS485変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-adapter-checklist/)、[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
 

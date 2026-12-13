@@ -1,18 +1,15 @@
 ---
 layout: post
-title: デスク下の疲労軽減マットの導入前確認
-description: デスク下に敷く疲労軽減マットを買う前に、厚みと硬さ、サイズ、滑り止め、靴との相性、手入れ、料金を確認する手順をまとめます。
+title: "デスク下の疲労軽減マットの導入前確認"
+description: "デスク下に敷く疲労軽減マットを買う前に、厚みと硬さ、サイズ、滑り止め、靴との相性、手入れ、料金を確認する手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-633.svg
 translation_key: desk-anti-fatigue-mat-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%2596%25B2%25E5%258A%25B4%25E8%25BB%25BD%25E6%25B8%259B%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
+affiliate_advertiser: "楽天市場"
 ---
-
 
 立ち作業や長時間のデスクワークで足元が気になるとき、デスク下にクッション性のあるマットを敷くことがあります。ただし、厚すぎるマットは机との高さのバランスを崩し、滑りやすいものは作業中にずれます。買う前に、自分の作業姿勢と足元の環境を書き出しておきましょう。立ち作業を続けるコツは[スタンディングデスク習慣の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/standing-desk-habit-checklist/)、机の作業面は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、足の支えは[フットレストの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)も参考にしてください。
 

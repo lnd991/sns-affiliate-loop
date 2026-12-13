@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Antes de introduzir a mesa digitalizadora — confirme os dispositivos compatíveis e o método de conexão
+title: "Antes de introduzir a mesa digitalizadora — confirme os dispositivos compatíveis e o método de conexão"
 description: "Passos para confirmar dispositivos compatíveis, método de conexão, local de colocação, forma de retirar a caneta, organização do cabo e condições de preço antes de introduzir a mesa digitalizadora."
 category: device
 translation_key: graphics-tablet-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/graphics-tablet-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 Ao usar uma mesa digitalizadora para desenhar ou digitar texto, é importante primeiro confirmar os dispositivos compatíveis e o método de conexão. Antes de escolher de acordo com o dispositivo que você vai usar, consulte também a confirmação antes de introduzir o tablet e a confirmação antes de introduzir a caneta stylus. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

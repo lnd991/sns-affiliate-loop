@@ -1,23 +1,12 @@
 ---
 layout: post
-title: ビジネスメールのテンプレート導入前チェック
-description: ビジネスメールのテンプレートを使い始める前に、件名、宛名、用件の冒頭、締め、署名、送信前チェックの6項目を確かめ、差し替える箇所と残す箇所を決めておく手順を整理します。
+title: "ビジネスメールのテンプレート導入前チェック"
+description: "ビジネスメールのテンプレートを使い始める前に、件名、宛名、用件の冒頭、締め、署名、送信前チェックの6項目を確かめ、差し替える箇所と残す箇所を決めておく手順を整理します。"
 category: business
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-570.svg
 translation_key: business-email-template-checklist
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 テンプレートは、空欄を埋めて送るだけの便利な雛形ではありません。どこを毎回差し替え、どこを固定しておくかを先に決めておくと、宛名違いや件名の付け忘れ、添付の入れ忘れを減らせます。メールの文面は相手とのやり取りの記録にもなるので、送る前に一度読み返せる形にしておくことが大切です。書類を送る前の確認は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、見積書の雛形の作り方は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
 

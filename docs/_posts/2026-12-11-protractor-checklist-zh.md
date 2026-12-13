@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 购买量角器前确认 — 刻度读法与对准中心的方法
-description: 在购买量角器之前，通过实际图示确认要测量的角度范围、刻度单位、对准中心的方法、尺寸、透明度以及价格条款。
+title: "购买量角器前确认 — 刻度读法与对准中心的方法"
+description: "在购买量角器之前，通过实际图示确认要测量的角度范围、刻度单位、对准中心的方法、尺寸、透明度以及价格条款。"
 category: learn
 translation_key: protractor-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/protractor-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 量角器需要将中心对准要测量的角的顶点，而0度刻度与哪条边重合会影响读法。首先确定要测量的角度范围，把用半圆还是整圆、使用内圈还是外圈刻度写进图里，就不容易混淆。画直线的工具可参考[购买直尺前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)，绘制示意图的纸张可参考[购买方格纸前确认](/sns-affiliate-loop/zh-cn/2026/12/11/graph-paper-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,17 +1,12 @@
 ---
 layout: post
-title: AIで意思決定を整理するチェックリスト
-description: 仕事や副業の判断でAIを使うときに、決めたいこと、選択肢、判断基準、事実と意見の分離、比較、見落としの指摘、バイアス、決定の記録、見直しを整理します。
+title: "AIで意思決定を整理するチェックリスト"
+description: "仕事や副業の判断でAIを使うときに、決めたいこと、選択肢、判断基準、事実と意見の分離、比較、見落としの指摘、バイアス、決定の記録、見直しを整理します。"
 category: ai
-date: "2026-12-13 00:00:00 +0900"
+date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1407.svg
 translation_key: ai-decision-support-checklist
-sponsor_unit: bizair300
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
 
 
 AIは、選択肢を並べたり、比較表を作ったり、反対意見を出したりするのに役立ちます。ただし、最終判断は人が行います。AIに決めさせるのではなく、考える材料にしてください。

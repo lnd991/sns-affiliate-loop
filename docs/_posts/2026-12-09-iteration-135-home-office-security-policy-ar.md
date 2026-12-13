@@ -1,25 +1,14 @@
 ---
 layout: post
-title: سياسة الأمان في العمل من المنزل — قواعد الأجهزة والبيانات والحسابات
-description: تنظيم طرق تحديد قواعد الأمان في العمل من المنزل من جوانب الأجهزة والبيانات والحسابات.
+title: "سياسة الأمان في العمل من المنزل — قواعد الأجهزة والبيانات والحسابات"
+description: "تنظيم طرق تحديد قواعد الأمان في العمل من المنزل من جوانب الأجهزة والبيانات والحسابات."
 category: desk
 translation_key: iteration-135-home-office-security-policy
 lang: ar
 permalink: /ar/2026/12/09/iteration-135-home-office-security-policy/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 عند العمل من المنزل، تزداد المواقف التي تتولى فيها إدارة الأجهزة والبيانات والحسابات بنفسك. فيما يلي تنظيم للقواعد التي يُستحسن تحديدها بالترتيب: حماية المعلومات، وإدارة الوصول، والاستجابة للحوادث. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

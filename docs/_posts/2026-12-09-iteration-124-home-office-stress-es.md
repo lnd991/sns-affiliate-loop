@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-124-home-office-stress
 lang: es
 permalink: /es/2026/12/09/iteration-124-home-office-stress/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 En el trabajo desde casa y las actividades secundarias, los factores de estrés pueden diferir de los de la oficina. Por causas como las largas horas de trabajo frente a la pantalla, la sensación de soledad, una excesiva sensación de responsabilidad y factores ambientales, es necesario gestionar el estrés y mejorar el bienestar para prevenirlo y evitar problemas físicos y mentales. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

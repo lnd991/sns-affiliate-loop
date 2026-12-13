@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Standing desk converter — switching between sitting and standing without strain
+title: "Standing desk converter — switching between sitting and standing without strain"
 description: "How to choose a standing desk converter that sits on your existing desk, and points to watch when switching between sitting and standing."
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: en
 permalink: /en/2026/12/09/iteration-090-standing-desk-converter/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 A standing desk converter is a device you place on your existing desk to change its height. It lets you switch between sitting and standing without buying a new desk, but its purpose is not to keep you standing for long periods. Here, we organize how to choose one and points to watch when switching between the two. This English edition does not carry the Japanese edition's affiliate link.
 

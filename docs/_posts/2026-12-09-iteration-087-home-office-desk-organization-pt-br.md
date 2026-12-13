@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Organização da mesa no trabalho em casa — armazenamento e disposição para manter a mesa livre
+title: "Organização da mesa no trabalho em casa — armazenamento e disposição para manter a mesa livre"
 description: "Organizamos como armazenar o PC, o material de escritório e os documentos que se espalham pela mesa no trabalho em casa, separando-os pela frequência de uso."
 category: device
 translation_key: iteration-087-home-office-desk-organization
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-087-home-office-desk-organization/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 No trabalho em casa, é comum que o PC, o monitor, o material de escritório e os documentos se espalhem pela mesa. Quando o espaço de trabalho fica reduzido, aumenta o tempo gasto procurando documentos e a concentração se interrompe com mais facilidade. Aqui organizamos formas de arrumar a mesa tendo a frequência de uso como critério. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

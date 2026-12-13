@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ケーブルウェイトの導入前確認
-description: ケーブルウェイトを買う前に、固定するケーブルの太さと本数、重さ、机を傷めないか、動かしやすさ、料金の見方を確認する手順をまとめます。
+title: "ケーブルウェイトの導入前確認"
+description: "ケーブルウェイトを買う前に、固定するケーブルの太さと本数、重さ、机を傷めないか、動かしやすさ、料金の見方を確認する手順をまとめます。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-534.svg
 translation_key: cable-weight-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
+affiliate_advertiser: "Amazon"
 ---
-
 
 モニターの後ろや机の端でケーブルがずり落ちたり、椅子を引くたびに配線が動いたりするとき、ケーブルウェイトを置いて動きを抑える方法があります。小さな錘なので手軽に見えますが、ケーブルの太さや本数に合わないと効きが弱く、重すぎれば机に跡が残ることがあります。ケーブルをまとめる方法は[結束バンドの導入前確認](/sns-affiliate-loop/2026/12/12/cable-ties-checklist/)、机まわりの収納は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)、固定方法は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)も参考にしてください。
 

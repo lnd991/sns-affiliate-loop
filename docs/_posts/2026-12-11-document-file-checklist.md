@@ -1,18 +1,15 @@
 ---
 layout: post
-title: ドキュメントファイルの導入前確認 — 留め具と取り出し方の確認
-description: ドキュメントファイルを導入する前に、入れる書類の範囲、留め具の種類、表紙の素材、書類の取り出し方、置き場所、料金条件を確認する手順を整理します。
+title: "ドキュメントファイルの導入前確認 — 留め具と取り出し方の確認"
+description: "ドキュメントファイルを導入する前に、入れる書類の範囲、留め具の種類、表紙の素材、書類の取り出し方、置き場所、料金条件を確認する手順を整理します。"
 category: business
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 translation_key: document-file-checklist
 image: /assets/img/post-345.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002DC6T8K/?tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 書類を1冊にまとめて棚に並べると、必要なときに探しやすくなります。ドキュメントファイルは、留め具の種類と書類の取り出し方が合っているかで、日々の出し入れのしやすさが変わります。入れる書類の量が決まったら、留め具を開け閉めする手順と、書類を抜き差しする向きを先に確かめておきます。関連する確認は[フラットファイルの導入前確認](/sns-affiliate-loop/2026/12/11/flat-file-checklist/)と[ケースファイルの導入前確認](/sns-affiliate-loop/2026/12/11/case-file-checklist/)にもまとめています。
 

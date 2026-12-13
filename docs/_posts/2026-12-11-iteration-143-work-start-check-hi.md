@@ -6,20 +6,9 @@ category: desk
 translation_key: iteration-143-work-start-check
 lang: hi
 permalink: /hi/2026/12/11/iteration-143-work-start-check/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
-sponsor_unit: fhv
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: オフィスコム
-affiliate_variant: fhv
-affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 घर से काम में, काम शुरू करने से पहले की छोटी खराबी सुबह के काम को रोक सकती है। बिजली केबल का संपर्क खराब होना, लाइन का अस्थिर होना, खुलने वाली सामग्री का न मिलना। काम के बाद इनकी एक साथ जाँच करने में समय लगता है, इसलिए काम शुरू करने से पहले के कुछ मिनटों में क्रमवार पुष्टि कर लेने से कारण की पहचान तेज़ हो जाती है। यहाँ, रोज़ पाँच मिनट में समाप्त होने वाली काम-शुरुआत जाँच की संरचना को व्यवस्थित किया गया है।
 

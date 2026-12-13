@@ -1,23 +1,12 @@
 ---
 layout: post
-title: メンタルモデルとして学ぶための導入前確認
-description: 用語の暗記ではなく「何が何に影響するか」という仕組みとして理解するために、構造の把握、例と非例、図、説明、応用問題、見直しの6項目を始める前に確認する手順を整理します。
+title: "メンタルモデルとして学ぶための導入前確認"
+description: "用語の暗記ではなく「何が何に影響するか」という仕組みとして理解するために、構造の把握、例と非例、図、説明、応用問題、見直しの6項目を始める前に確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-888.svg
 translation_key: learning-mental-model-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 料金プランを比較する →
-head_cta_variant: variant_c
 ---
-
-
-
 
 メンタルモデルとして学ぶとは、用語や手順を一つずつ暗記するのではなく、「何が何に影響し、なぜそうなるのか」という仕組みのつながりとして理解することです。仕組みで捉えておくと、初めて見る問題でも、覚えた知識のどこを使うかを判断しやすくなります。始める前に、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で説明の練習の形を押さえ、[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)で関係を図に残す方法を決めておくと、理解の抜けを見つけやすくなります。人に説明を聞いてもらう場合は、[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)も参考にしてください。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: 扁平文件夹的导入前确认 — 装订的文件与装订件的确认
-description: 在引入扁平文件夹之前，梳理装订的文件范围、装订件、封面硬度、书脊宽度、放置位置、价格条款的确认步骤。
+title: "扁平文件夹的导入前确认 — 装订的文件与装订件的确认"
+description: "在引入扁平文件夹之前，梳理装订的文件范围、装订件、封面硬度、书脊宽度、放置位置、价格条款的确认步骤。"
 category: business
 translation_key: flat-file-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/flat-file-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
-sponsor_unit: easyfactor300
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: EasyFactor
-affiliate_variant: easyfactor300
-affiliate_label: 経理・請求の見積もりを依頼する
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 如果要按较厚的文件束保管文件，先查看扁平文件夹的装订件与封面硬度，会更容易选择。扁平的装订件是在文件叠放的状态下夹住的，因此请先确定装订的文件厚度与范围，再寻找合适的产品。相关的确认事项也整理在[活页夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)与[透明资料册的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-book-checklist/)中。本中文版不包含日文版的联盟广告链接。
 

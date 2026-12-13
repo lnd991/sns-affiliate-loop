@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 聞いて繰り返す学習の導入前確認
-description: 音声を聞いて繰り返す学習を始める前に、素材、聞く回数、区切り、繰り返す長さ、録音、記録の6項目を確認する手順を整理します。
+title: "聞いて繰り返す学習の導入前確認"
+description: "音声を聞いて繰り返す学習を始める前に、素材、聞く回数、区切り、繰り返す長さ、録音、記録の6項目を確認する手順を整理します。"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-974.svg
 translation_key: learning-listen-and-repeat-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 音声を聞いて同じ部分を繰り返す学習は、短い区間を何度も往復するうちに、聞き取れる音と発音できる音が少しずつ増えていきます。ただし、素材や回数を決めずに始めると、ただ聞き流す時間になり、上達したかどうかも分かりにくくなります。英語の音に慣れるところから始めるなら[英語リスニング習慣の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/)、声に重ねる練習は[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、練習した内容を残す方法は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
 

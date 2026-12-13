@@ -1,18 +1,15 @@
 ---
 layout: post
-title: マグネット式スマホスタンドの導入前確認
-description: マグネット式スマホスタンドを買う前に、磁力、対応機種とケース、角度、充電との併用、滑り止め、料金を自分の端末と机で確かめる手順を整理します。
+title: "マグネット式スマホスタンドの導入前確認"
+description: "マグネット式スマホスタンドを買う前に、磁力、対応機種とケース、角度、充電との併用、滑り止め、料金を自分の端末と机で確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1022.svg
 translation_key: desk-phone-stand-magnetic-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=MagSafe%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "Amazon"
 ---
-
 
 机の上でスマホを通知やカレンダーの表示に使うなら、置くだけで固定できるマグネット式のスタンドは手軽です。ただし、磁力でくっつく仕組みは、端末の重さやケースの材質によって相性が分かれます。「くっついた」だけで選ぶと、傾けたときにずり落ちたり、充電口が塞がったりすることがあります。
 

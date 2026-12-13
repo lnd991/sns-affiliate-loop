@@ -1,23 +1,12 @@
 ---
 layout: post
-title: 動画編集ソフトの選び方 — 使い始める前の6つの確認
-description: 動画編集ソフトを選ぶ前に、用途・対応OS・書き出し形式・動作の重さ・無料と有料の差・料金を順に確認する手順をまとめます
+title: "動画編集ソフトの選び方 — 使い始める前の6つの確認"
+description: "動画編集ソフトを選ぶ前に、用途・対応OS・書き出し形式・動作の重さ・無料と有料の差・料金を順に確認する手順をまとめます"
 category: learn
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-577.svg
 translation_key: video-editing-software-selection-checklist
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
 ---
-
-
-
 
 動画編集を始めるとき、最初に迷うのがどのソフトを選ぶかです。機能の多さで比べる前に、自分が何を作り、どの環境で動かし、どこへ渡すのかを決めておくと、選択肢はかなり絞られます。使うPCの要件は[動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)、学び始め方は[動画編集スクールの申込前確認](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)、作った動画を外へ出す流れは[動画制作の発注手順](/sns-affiliate-loop/2026/12/11/video-production-ordering-checklist/)も参考にしてください。
 

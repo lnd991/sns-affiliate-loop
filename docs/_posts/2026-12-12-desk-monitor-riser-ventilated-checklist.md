@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 通気孔付きモニター台の導入前確認
-description: 通気孔付きモニター台を買う前に、通気孔の位置と大きさ、ノートPCの排熱との関係、耐荷重、サイズ、滑り止め、料金の6点を、自分の机と機器の実測値で確かめる手順を整理します。
+title: "通気孔付きモニター台の導入前確認"
+description: "通気孔付きモニター台を買う前に、通気孔の位置と大きさ、ノートPCの排熱との関係、耐荷重、サイズ、滑り止め、料金の6点を、自分の机と機器の実測値で確かめる手順を整理します。"
 category: desk
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1098.svg
 translation_key: desk-monitor-riser-ventilated-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2580%259A%25E6%25B0%2597%25E5%25AD%2594%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: 楽天市場
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "楽天市場"
 ---
-
 
 モニター台は画面を高くして、下にキーボードやノートPCを置く空間を作る道具です。通気孔が付いた製品は、下に置いた機器の熱を逃がす目的で作られていますが、穴の位置や大きさが排気口と合っていなければ効果は限られます。購入前に、下に何を置くかを決め、機器の排気口と台の穴を突き合わせておくと、設置後のこもりを避けやすくなります。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ノートPCの冷却は[ノートPCスタンドの冷却効率の確認](/sns-affiliate-loop/2026/12/12/laptop-stand-cooling-checklist/)、木製の台の選び方は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)も参考にしてください。
 

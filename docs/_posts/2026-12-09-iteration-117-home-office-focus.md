@@ -1,18 +1,15 @@
 ---
 layout: post
-title: 在宅ワークの集中力 — マルチタスクを避ける環境づくり
-description: 在宅ワークで集中を保つために、マルチタスクを避け、環境と作業の区切りを整える方法を整理します。
+title: "在宅ワークの集中力 — マルチタスクを避ける環境づくり"
+description: "在宅ワークで集中を保つために、マルチタスクを避け、環境と作業の区切りを整える方法を整理します。"
 category: desk
 translation_key: iteration-117-home-office-focus
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: BSP Design まるなげHP
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
-
 
 在宅ワークへの移行により、オフィスにいた時のような物理的な環境による集中力の抑制がなくなりました。しかし、その分、自分自身による集中力のコントロールがより重要になります。集中力を高め、マルチタスクを防ぐための環境づくりと習慣を提案します。
 

@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Pemeriksaan sebelum membeli kamus elektronik — memeriksa kata yang dicari dan tempat meletakkannya
+title: "Pemeriksaan sebelum membeli kamus elektronik — memeriksa kata yang dicari dan tempat meletakkannya"
 description: "Langkah memeriksa cakupan kata yang dicari, tempat meletakkan, cara pengisian daya, ukuran huruf, penanganan casing, dan ketentuan harga sebelum membeli kamus elektronik."
 category: learn
 translation_key: electronic-dictionary-checklist
 lang: id
 permalink: /id/2026/12/11/electronic-dictionary-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Saat mencari arti kata untuk belajar atau bekerja, Anda mungkin mempertimbangkan membeli kamus elektronik. Sebelum memilih, penting untuk memeriksa cakupan kata yang dicari dan tempat meletakkannya. Untuk cara menjalani belajar, lihat juga panduan kebiasaan belajar untuk kerja dari rumah dan pekerjaan sampingan; untuk menata lingkungan tempat meletakkannya, lihat juga panduan [penyanggah buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

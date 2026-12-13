@@ -1,25 +1,14 @@
 ---
 layout: post
-title: External HDD before you buy — checking the data to store and how to connect
+title: "External HDD before you buy — checking the data to store and how to connect"
 description: "How to check the scope of data to store, connection method, placement, cable routing, storage, and pricing terms before introducing an external HDD."
 category: device
 translation_key: external-hdd-checklist
 lang: en
 permalink: /en/2026/12/11/external-hdd-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 詳細・申し込みはこちら →
-head_cta_variant: variant_a
 ---
-
-
-
 
 When storing data such as photos and documents, you may consider introducing an external HDD. Before choosing one, it is important to check the scope of the data to store and how to connect it. For a comparison of external storage, also refer to external SSD before you buy, and for handling data on your computer, home-office PC backup. This English edition does not carry the Japanese edition's affiliate link.
 

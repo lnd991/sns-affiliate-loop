@@ -6,20 +6,9 @@ category: device
 translation_key: external-hdd-checklist
 lang: es
 permalink: /es/2026/12/11/external-hdd-checklist/
-date: "2026-12-11 00:00:00 +0900"
+date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
-sponsor_unit: dx
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: PC WRAP
-affiliate_variant: dx
-affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Si va a guardar datos como fotografías o documentos, puede plantearse adquirir un HDD externo. Antes de elegirlo, es importante comprobar el alcance de los datos que se guardarán y el método de conexión. Para comparar el almacenamiento externo, consulte también Comprobaciones antes de adquirir un SSD externo; para el tratamiento de los datos dentro del ordenador, Copia de seguridad del PC para el trabajo desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

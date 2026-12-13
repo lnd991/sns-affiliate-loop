@@ -1,25 +1,14 @@
 ---
 layout: post
-title: Plan d'apprentissage pour le télétravail — comment organiser la montée en compétences dans la durée
-description: Comment établir et réviser un plan d'apprentissage pour développer ses compétences entre télétravail et activité secondaire.
+title: "Plan d'apprentissage pour le télétravail — comment organiser la montée en compétences dans la durée"
+description: "Comment établir et réviser un plan d'apprentissage pour développer ses compétences entre télétravail et activité secondaire."
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: fr
 permalink: /fr/2026/12/09/iteration-140-home-office-learning-plan/
-date: "2026-12-09 00:00:00 +0900"
+date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
-sponsor_unit: eqh
-affiliate: true
-affiliate_link: "https://rpx.a8.net/xxxxxxxx"
-affiliate_advertiser: クリエイターズジャパン (CJ School)
-affiliate_variant: eqh
-affiliate_label: CJ School 動画編集講座の詳細を見る
-head_cta_text: 公式サイトで料金・在庫を確認する →
-head_cta_variant: default
 ---
-
-
-
 
 Pour acquérir de nouvelles compétences tout en continuant le télétravail ou une activité secondaire, il faut à la fois vous réserver du temps et trouver une façon de continuer. Même lorsque vous fixez un objectif d'apprentissage, il n'est pas rare que le planning s'effondre à cause de la charge de travail. Voici comment établir un plan d'apprentissage tenable sans forcer, ainsi que comment le consigner et le réviser. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

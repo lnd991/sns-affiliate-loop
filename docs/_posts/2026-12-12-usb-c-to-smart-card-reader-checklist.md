@@ -1,18 +1,15 @@
 ---
 layout: post
-title: USB-C→ICカードリーダーの選び方の導入前確認（対応カード・接触型/非接触型・OS・用途・セキュリティ・料金）
-description: USB-C接続のICカードリーダーを買う前に、マイナンバーカードへの対応、接触型と非接触型の違い、OSとドライバー、e-Taxなどの用途、暗証番号の扱い、支払総額の6点を確認する手順をまとめます。
+title: "USB-C→ICカードリーダーの選び方の導入前確認（対応カード・接触型/非接触型・OS・用途・セキュリティ・料金）"
+description: "USB-C接続のICカードリーダーを買う前に、マイナンバーカードへの対応、接触型と非接触型の違い、OSとドライバー、e-Taxなどの用途、暗証番号の扱い、支払総額の6点を確認する手順をまとめます。"
 category: device
-date: "2026-12-12 00:00:00 +0900"
+date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1315.svg
 translation_key: usb-c-to-smart-card-reader-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: Amazon
-head_cta_text: 今すぐ公式サイトを見る →
-head_cta_variant: variant_b
+affiliate_advertiser: "Amazon"
 ---
-
 
 確定申告のe-Tax、マイナポータル、各種の電子申請では、マイナンバーカードに搭載された電子証明書を読み取る場面があります。USB-CでつながるICカードリーダーなら何でもよいわけではなく、対応カード、読み取り方式、OSとドライバー、用途、セキュリティ、料金を購入前に確認しておくと、届いてから「使えない」という行き違いを避けられます。
 
