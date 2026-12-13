@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1097.svg
 translation_key: usb-c-to-spi-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20SPI%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 センサーの読み出し、表示器の制御、EEPROMの書き換えなど、PCからSPI機器を扱う場面は開発や検証でよくあります。USB-C→SPI変換アダプターは、USBの信号をSPIのクロック・データ線に変換する小さな基板で、見た目が似ていても対応する電圧やチップセレクトの数が異なります。周辺機器の端子を増やすなら[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、別の方式でつなぐなら[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: usb-c-to-spi-adapter-checklist
 - 買う前に、SPIモードと速度、電圧レベル、チップセレクト数、ドライバ、配線端子、総額を説明書と突き合わせる
 - 電圧レベルの不一致は機器の破損につながるため、入出力電圧とレベル変換の要否を先に決める
 - 届いたら、認識確認、電圧測定、低いクロックでの通信確認の順に試し、配線の取り違えを疑う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

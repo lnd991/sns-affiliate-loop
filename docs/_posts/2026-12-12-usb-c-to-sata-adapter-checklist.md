@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-911.svg
 translation_key: usb-c-to-sata-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20SATA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 古いノートPCから取り出したHDDやSSDを読み出したい、内蔵ドライブを一時的に外付けで使いたい、というときに便利なのがUSB-C→SATA変換アダプターです。ケーブル1本で済む手軽さがある一方、ドライブのサイズや必要な電源を確かめずに買うと、認識しない・途中で切れる・思ったより遅いといった食い違いが起きます。買う前に、使いたいドライブを手元で確認しておきましょう。外付けドライブ全体の選び方は[外付けSSDの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/ssd-selection-checklist/)、バックアップ用途は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)、端子まわりの整理は[ドッキングステーションの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: usb-c-to-sata-adapter-checklist
 - 買う前に、使いたいドライブのサイズ・形式と必要な電源を確かめ、対応ドライブ、電源供給、転送速度、UASP対応、放熱、料金の6項目を確認する
 - 速度の公表値は理論値で、実際の速さはドライブとUSB・SATAの組み合わせで決まる
 - 購入後は認識と容量を確かめ、大事なデータを先にコピーしてから書き込み、箱とレシートを保管する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

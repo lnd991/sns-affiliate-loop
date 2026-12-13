@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1081.svg
 translation_key: usb-c-to-rs485-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS485%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCのUSB-C端子から、計測器やPLC、シリアル通信の機器をつなぐとき、RS485への変換アダプターが必要になります。RS485は差動信号で通信するバス規格です。ただし端子の形だけを見て買うと、通信が安定しない、ドライバが入らない、機器を傷めることがあります。買う前に、接続機器とアダプターの説明書を並べて確認しましょう。USBまわりの基本は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、通信機器の設定を控える考え方は[ルーター設定のバックアップ前チェックリスト](/sns-affiliate-loop/2026/12/12/router-backup-config-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: usb-c-to-rs485-adapter-checklist
 - 買う前に、対応規格、終端抵抗、アイソレーション、ドライバ、配線端子、料金の6項目を説明書と突き合わせる
 - 終端抵抗とA/Bは、バス全体と接続機器側の表示を見て決め、二重終端や逆配線を避ける
 - 購入後はドライバを先に入れ、低い通信速度から順に、配線・終端・設定を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
