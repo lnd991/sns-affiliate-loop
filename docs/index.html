@@ -95,11 +95,11 @@ layout: null
     </section>
 
     <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
-      <a class="active" href="{{ '/search.html' | relative_url }}">すべて <span>{{ ja_posts | size }}</span></a>
+      <a class="active" href="{{ site.baseurl }}/">すべて <span>{{ ja_posts | size }}</span></a>
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
       {% assign cat_count = ja_posts | where: "category", category.key | size %}
-      <a class="category-{{ category.key }}" href="{{ '/search.html' | relative_url }}?category={{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></a>
+      <a class="category-{{ category.key }}" href="{{ site.baseurl }}/categories/{{ category.key }}/">{{ category.label }} <span>{{ cat_count }}</span></a>
       {% endunless %}
       {% endfor %}
     </nav>

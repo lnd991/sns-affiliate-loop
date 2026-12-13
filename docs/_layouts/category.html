@@ -74,32 +74,26 @@
     </div>
 
     <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
-      <a href="{{ '/search.html' | relative_url }}">すべて <span>{{ ja_posts | size }}</span></a>
+      <a href="{{ site.baseurl }}/">すべて <span>{{ ja_posts | size }}</span></a>
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
       {% assign cat_count = ja_posts | where: "category", category.key | size %}
-      <a class="category-{{ category.key }} {% if category.key == cat_key %}active{% endif %}" href="{{ '/search.html' | relative_url }}?category={{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></a>
+      <a class="category-{{ category.key }} {% if category.key == cat_key %}active{% endif %}" href="{{ site.baseurl }}/categories/{{ category.key }}/">{{ category.label }} <span>{{ cat_count }}</span></a>
       {% endunless %}
       {% endfor %}
     </nav>
 
+    <p>「{{ page.title }}」の日本語記事 {{ cat_posts | size }} 件を新しい順に表示しています。<a href="{{ '/search.html' | relative_url }}?category={{ cat_key }}">キーワードで絞り込む</a></p>
+
     <ul class="post-list fade-in" id="category-posts">
-      {% if paginator.page == 1 or paginator.page == nil %}
-      {% for post in cat_posts limit:12 %}
+      {% for post in cat_posts %}
       {% include post-card.html post=post %}
       {% endfor %}
-      {% else %}
-      {% for post in paginator.posts %}
-      {% if post.lang != 'ja' %}{% continue %}{% endif %}
-      {% if post.category != cat_key %}{% continue %}{% endif %}
-      {% include post-card.html post=post %}
-      {% endfor %}
-      {% endif %}
 
       <!-- A8広告は記事一覧の外側に「広告」ラベル付きで表示する。追加・変更時は ADS.md を更新する。 -->
     </ul>
 
-    {% assign ad_variant = paginator.page | modulo: 7 %}
+    {% assign ad_variant = cat_posts.size | modulo: 7 %}
     <aside class="inline-sponsor" aria-label="広告">
       <span class="sponsor-kicker">広告</span>
       {% case ad_variant %}
@@ -112,48 +106,6 @@
         {% else %}{% include sponsor-unit.html variant="easyfactor300" %}
       {% endcase %}
     </aside>
-
-    {% if paginator.total_pages > 1 %}
-    <nav class="pagination" aria-label="記事ページ">
-      {% if paginator.previous_page %}
-      <a class="pagination-prev" href="{{ paginator.previous_page_path | relative_url }}" rel="prev">← 前のページ</a>
-      {% else %}
-      <span class="pagination-disabled">← 前のページ</span>
-      {% endif %}
-      <span class="pagination-pages">
-        {% assign total_pages = paginator.total_pages %}
-        {% assign current_page = paginator.page %}
-        {% assign window_start = current_page | minus: 2 %}
-        {% if window_start < 1 %}{% assign window_start = 1 %}{% endif %}
-        {% assign window_end = current_page | plus: 2 %}
-        {% if window_end > total_pages %}{% assign window_end = total_pages %}{% endif %}
-        {% if window_start > 1 %}
-        <a class="page-num" href="{{ site.baseurl }}/categories/{{ cat_key }}/">1</a>
-        {% if window_start > 2 %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
-        {% endif %}
-        {% for page_num in (window_start..window_end) %}
-        {% if page_num == current_page %}
-        <span class="page-num current" aria-current="page">{{ page_num }}</span>
-        {% elsif page_num == 1 %}
-        <a class="page-num" href="{{ site.baseurl }}/categories/{{ cat_key }}/">{{ page_num }}</a>
-        {% else %}
-        <a class="page-num" href="{{ site.baseurl }}/categories/{{ cat_key }}/page{{ page_num }}/">{{ page_num }}</a>
-        {% endif %}
-        {% endfor %}
-        {% if window_end < total_pages %}
-        {% assign last_page_gap_check = total_pages | minus: 1 %}
-        {% if window_end < last_page_gap_check %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
-        <a class="page-num" href="{{ site.baseurl }}/categories/{{ cat_key }}/page{{ total_pages }}/">{{ total_pages }}</a>
-        {% endif %}
-      </span>
-      {% if paginator.next_page %}
-      <a class="pagination-next" href="{{ paginator.next_page_path | relative_url }}" rel="next">次のページ →</a>
-      {% else %}
-      <span class="pagination-disabled">次のページ →</span>
-      {% endif %}
-    </nav>
-    {% endif %}
-
   </main>
 
   <footer class="site">
