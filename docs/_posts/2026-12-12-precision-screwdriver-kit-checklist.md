@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1032.svg
 translation_key: precision-screwdriver-kit-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%B2%BE%E5%AF%86%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 眼鏡のネジ、キーボードのケース、ノートPCの内部など、小さなネジを回す場面は在宅ワークでも意外と多くあります。ただし、手持ちのドライバーで無理に回すとネジ頭を舐めてしまい、かえって外せなくなります。作業前に、機器のネジ頭と自分の道具が合っているかを確認しておくことが大切です。PC周りの手入れは[ノートPCのクリーンアップ前確認](/sns-affiliate-loop/2026/12/12/pc-cleanup-checklist/)、キーボード内部を触るなら[キーボードスイッチオープナーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-opener-checklist/)、デスク上の配置を整えるなら[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)もあわせて参考にしてください。
@@ -38,6 +41,8 @@ translation_key: precision-screwdriver-kit-checklist
 - 導入前に、ビットの種類、磁力、回転式か差し替え式か、持ちやすさ、耐久性、料金を確認する
 - ビットは本数より、手元の機器のネジ頭に合う形が入っているかで選ぶ
 - 購入後は合うビットを試し、空回り・締めすぎ・先端の傷がないかを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

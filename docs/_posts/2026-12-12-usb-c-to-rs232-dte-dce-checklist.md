@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50052-usb-c-to-rs232-dte-dce-checklist.svg
 translation_key: usb-c-to-rs232-dte-dce-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20DTE%20DCE&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール操作、PLCの保守、測定器のログ取りなど、RS-232機器は在宅の作業でも使います。USB-C→RS-232アダプターを選ぶ前に、つなぐ機器がDTE（端末側）かDCE（通信機器側）かを確定させます。ここを取り違えると、コネクタが合っていても送受信が入れ替わり、無応答や文字化けになります。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、DB25の機器は[USB-C→RS-232（DB25）アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-db25-checklist/)、シリアル接続の基礎は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -67,6 +70,8 @@ OSにはCOMポート（Windows）、`/dev/cu.*`（macOS）、`/dev/ttyUSB*`や`/
 - DTE/DCEは説明書、ピン配置、実測の順で確認し、DB9とDB25では2番・3番の信号が入れ替わる点に注意する
 - 役割の組み合わせでストレートかヌルモデムかを決め、制御線の配線図まで確認する
 - 真のRS-232出力か、チップとOSのドライバ対応、総額を購入前にそろえる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

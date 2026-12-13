@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50057-usb-c-to-rs232-loopback-checklist.svg
 translation_key: usb-c-to-rs232-loopback-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=RS232%20%E3%83%AB%E3%83%BC%E3%83%97%E3%83%90%E3%83%83%E3%82%AF%20%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USB-C→RS-232アダプターを買ったら、ルーターや測定器につなぐ前に、パソコンだけで動くかを確かめるのがループバックテストです。配線や機器を疑う前に、アダプター・ドライバ・ターミナル設定のどこに問題があるかを切り分けられます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、DTE/DCEの見分けは[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)、シリアル接続の基礎は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -70,6 +73,8 @@ DB9なら2番と3番、DB25なら2番と3番を、それぞれ短絡します。
 - 2番と3番（DB9・DB25とも）を短絡し、ローカルエコーとフロー制御をオフにして送信文字が戻るかを見る
 - 戻ればアダプター・ドライバ・ポート認識は正常で、戻らなければポート認識、ピン、ボーレートの順に切り分ける
 - 終わったら短絡を外し、フロー制御と通信設定を機器に合わせて戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
