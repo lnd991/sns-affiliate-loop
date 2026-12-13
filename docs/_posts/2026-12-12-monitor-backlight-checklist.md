@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-540.svg
 translation_key: monitor-backlight-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターの背面に光を当てるバイアスライトは、画面と周囲の明暗差をやわらげるために使います。画面だけが明るい暗い部屋では目が疲れやすくなるため、背面に淡い光を足すと画面のまぶしさが相対的に落ち着いて見えます。ただし、取り付け場所や明るさが合わないと、画面に光が反射したり配線が散らかったりします。購入前に、自分のモニターとデスクで使えるかを確認しておきましょう。画面の手前を照らす照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、デスク全体の明かりは[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、モニターの設置環境は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: monitor-backlight-checklist
 - 購入前に、取り付け方法、明るさ、色温度、画面との位置、配線、料金条件を確認する
 - 明るさは画面より十分暗く、色温度は時間帯に合わせて調整する
 - 設置後は、画面への反射、光のむら、ちらつき、熱、配線の張りを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

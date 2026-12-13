@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-630.svg
 translation_key: monitor-arm-laptop-tray-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%83%88%E3%83%AC%E3%83%BC%20%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCをモニターアームの高さに合わせたいとき、モニター用のアームにノートPCトレーを取り付ける方法があります。ただしアームはもともとモニターの重さを想定した製品が多く、トレーとノートPCを足した重さや、画面より手前に重心が来ることを見落とすと、たわみや落下につながります。画面の高さの考え方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、アーム自体の選び方は[モニターアームの記事](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)を参考にしてください。ノートPCの熱が気になる場合は[ノートPCの発熱と手入れ](/sns-affiliate-loop/2026/12/12/laptop-overheating-maintenance/)も合わせて読むと、放熱の確認が具体的になります。
@@ -32,6 +35,8 @@ translation_key: monitor-arm-laptop-tray-checklist
 - 耐荷重はアームの許容値からトレー自重を引いた残りで判断し、ノートPCと周辺機器の合計で確かめる
 - VESA規格・対応サイズ・放熱の開口は、取付前に製品ページと説明書で一致を確認する
 - 取り付け後は空載せ、最上最前の位置、ケーブル接続後の3段階で安定性を確かめ、たわみや異音があれば使用をやめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

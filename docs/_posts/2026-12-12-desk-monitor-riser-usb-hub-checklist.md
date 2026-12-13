@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1292.svg
 translation_key: desk-monitor-riser-usb-hub-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下にUSBハブを置くと、机の上からハブが消え、ケーブルも台の下にまとめられます。ただし台の下の空間は思ったより低く、ハブと電源アダプターを押し込むとケーブルが抜きにくくなったり、熱がこもったりします。画面を上げる基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ハブ自体の選び方は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、モニター背面に付ける方法は[モニター背面のUSBハブの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-usb-hub-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: desk-monitor-riser-usb-hub-checklist
 - 導入前に、ハブの寸法、耐荷重、ケーブルの取り回し、放熱、サイズ、料金の6点を実測して確かめる
 - 耐荷重はモニターだけでなく、上に置く物と下に置くハブ・電源アダプターを足して考える
 - 届いたら、ぐらつき、端子ごとの認識、ハブと電源アダプターの温度を順に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
