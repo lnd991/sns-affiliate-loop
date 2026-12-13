@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-718.svg
 translation_key: mesh-compatibility-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5Wi-Fi%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 メッシュWi-Fiは親機と子機を組み合わせて使うため、後から機器を足すときは「同じメーカーの製品なら大丈夫」と決めつけないことが大切です。子機の置き場所は[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、親機と子機のつなぎ方は[メッシュWi-Fiのバックホールの確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-backhaul-checklist/)、ルーター本体の選び方は[自宅Wi-Fiルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)で整理しています。ここでは、複数の機器を組み合わせる場面に絞って確認項目をまとめます。
@@ -56,6 +59,8 @@ SSID、パスワード、固定IP、ポート開放などの設定を書き出�
 - メーカーだけでなくシリーズと世代を揃え、型番を控え、公式の対応表で確認する
 - 中継機の対応と最大台数、全台のファームウェア、設定のバックアップを購入前に確認する
 - 導入後は1台ずつ追加し、各室で電波強度と速度を同じ条件で測って比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50017.svg
 translation_key: ai-summer-research-project-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B7%25A5%25E4%25BD%259C%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -106,6 +109,8 @@ translation_key: ai-summer-research-project-checklist
 - 予想と実験の計画を自分で立てる
 - 結果は表やグラフにして予想と比べる
 - AIの文章を写さず、出典を書く
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

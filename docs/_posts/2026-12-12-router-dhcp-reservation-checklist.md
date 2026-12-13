@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-915.svg
 translation_key: router-dhcp-reservation-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークでNASやプリンター、仕事用PCを使っていると、再起動のたびにIPアドレスが変わり、共有フォルダや印刷先が見つからなくなることがあります。DHCP予約は、機器のMACアドレスに毎回同じアドレスを割り当てる仕組みで、機器側を触らずに固定できるのが利点です。作業前に[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で全体を、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で入口を、[NASの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/nas-selection-checklist/)で機種選びを確認しておくと整理されます。
@@ -42,6 +45,8 @@ MACアドレスは予約の登録に必要なだけでなく、機器の取り�
 - 固定する機器とMACアドレスを先に洗い出し、有線・Wi-Fiの違いとMACランダム化に注意する
 - 予約用の帯は自動割り当て範囲の外側に取り、プリンターやNASはどちら側で固定するかを1か所に決める
 - 変更は1台ずつ行い、バックアップと戻し方を用意してから設定し、終わったら記録を更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
