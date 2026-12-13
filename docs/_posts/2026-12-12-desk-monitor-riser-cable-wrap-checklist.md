@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50005.svg
 translation_key: desk-monitor-riser-cable-wrap-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259D%25A2%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25B9%25E3%2583%258A%25E3%2583%25BC%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下にケーブルを通すと、机の上が片付きます。マジックテープ（面ファスナー）の巻きテープは、何度でも開閉でき、配線を足したり抜いたりする場所に向きます。ただし幅と長さが合わないと留まらず、締めすぎるとケーブルを傷めることがあります。台の下の開口部と束の太さを先に測っておくと、届いてからのやり直しを減らせます。台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、結束バンド単体は[結束バンドの導入前確認](/sns-affiliate-loop/2026/12/12/cable-ties-checklist/)、配線の整理は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)も参考にしてください。
@@ -54,6 +57,8 @@ translation_key: desk-monitor-riser-cable-wrap-checklist
 - 電源線とデータ線は分け、被覆がへこまない程度に巻く
 - 開閉する配線は巻きテープ、動かない配線は結束バンドと使い分ける
 - 台の高さは画面の位置と目の高さで決め、料金は送料込みの総額で比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1189.svg
 translation_key: usb-c-to-scart-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20SCART%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USB-Cしか持たないノートPCの画面を、SCART端子のある古いテレビに出したいとき、USB-C→SCARTの変換アダプターが必要になります。ただしSCARTはアナログの映像・音声をまとめて扱う大きな端子で、アダプターの向きや音声の取り出し方が製品によって異なります。まずPC側とテレビ側の端子を[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)で確かめ、似た系統の変換は[USB-C→RCA変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rca-adapter-checklist/)、変換アダプター共通の注意点は[VGA→HDMI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/vga-to-hdmi-adapter-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ SCARTはヨーロッパの家電で使われてきた21ピンの端子で、日�
 - 導入前に、映像出力対応、対応解像度、音声の分離、給電、古いテレビとの相性、料金の6点を仕様表と説明書で確認する
 - SCARTは向きと信号の種類が製品ごとに違うため、USB-C側が映像出力に対応しているかとアダプターの向きを先に確かめる
 - 購入後は、入力の切り替え、解像度、音声、給電元を変えての安定性の順に試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1101.svg
 translation_key: usb-c-to-uart-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20UART%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 マイコン基板や計測機器、ルーターのコンソールとパソコンをやり取りするとき、USBをUART（シリアル）に変換するアダプターを使います。端子の形が合っていても、信号の方式や電圧、ピンの並び、ドライバが食い違うと、届いてから動かないことがあります。まずは相手の説明書で電圧とピンの役割を書き出します。USB接続の基本は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、ケーブルは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、機器の切り替えは[USB切替器の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-switch-selection-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: usb-c-to-uart-adapter-checklist
 - 導入前にTTLかRS-232か、電圧レベル、ピン配置、ドライバ、フロー制御、料金の6項目を説明書と照合する
 - 3.3Vの相手に5Vを入れない。自己給電の機器ではVCCをつながない
 - 購入後はポート認識、ループバック、電圧測定の順に確かめてから接続する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

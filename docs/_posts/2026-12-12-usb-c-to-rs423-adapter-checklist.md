@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1295.svg
 translation_key: usb-c-to-rs423-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS423%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 RS-423（TIA/EIA-423）は、1本の信号線と共通グラウンドとの電圧差でデータを送る、不平衡（シングルエンド）のシリアル規格です。差動信号を使うRS-422とは見た目の電圧が似ていても、信号の考え方が異なります。USB-CからRS-423へ変換するアダプターは数が限られるため、買う前に、つなぐ機器とアダプターの説明書を並べて確認しましょう。差動の4線式は[USB-C→RS422変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs422-adapter-checklist/)、一般的な機器は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -50,6 +53,8 @@ RS-423（TIA/EIA-423）は、1本の信号線と共通グラウンドとの電�
 - 買う前に、規格、配線、終端、対応OS、給電、料金の6項目を説明書と突き合わせる
 - RS-423は不平衡なので、信号線と一緒にグラウンドを通し、電位差と二重終端に注意する
 - 購入後はポート認識、ループバック、低い速度での接続の順に確かめ、問題を切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

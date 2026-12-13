@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50013-desk-monitor-riser-cable-tube-checklist.svg
 translation_key: desk-monitor-riser-cable-tube-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下にケーブルチューブを通すと、机の上に出る配線を減らし、掃除のときにまとめて動かせます。ただし、チューブは内径が決まっているとあとからケーブルを足しにくく、台の下は熱がこもりやすい場所です。買う前に、束ねるケーブル、チューブ、台、机の寸法と重さを測っておくと、届いてからのやり直しを減らせます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、スリーブとの違いは[ケーブルスリーブの導入前確認](/sns-affiliate-loop/2026/12/12/cable-sleeve-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、配線の整理は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)も参考にしてください。
@@ -56,6 +59,8 @@ translation_key: desk-monitor-riser-cable-tube-checklist
 - 長さと本数は先に決め、差し替えの多い線は外に出す
 - 耐荷重は台の表示が何を指すか読み分け、合計で余裕を見る
 - 台の下の高さと脚の間を測り、送料込みの総額で比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

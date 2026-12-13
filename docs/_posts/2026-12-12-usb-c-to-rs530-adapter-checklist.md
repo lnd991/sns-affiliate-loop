@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1299.svg
 translation_key: usb-c-to-rs530-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS530%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 RS-530（現在はTIA-530-A）は、DTEとDCEの間のケーブルを定める平衡型シリアルインターフェースの規格で、25ピンのDB-25コネクタを使います。1987年制定、1992年に改訂版Aが出ています。パソコンなどのDTEとモデムなどのDCEを1対1でつなぐ場面を想定しています。信号の電気的な性質は主にRS-422（平衡差動）で、一部はRS-423（不平衡）です。USB-Cからつなぐアダプターは対応信号やコネクタの性別、ドライバの提供状況が製品ごとに違うため、買う前に接続機器とアダプターの説明書を並べて確認します。関連する規格は[USB-C→RS422変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs422-adapter-checklist/)、[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ USB-C側はUSBなので、OSからはUSBシリアル変換チップとして見�
 - 買う前に、規格、コネクタ、配線と終端、対応OS、給電、料金の6項目を説明書と突き合わせる
 - RS-530はDTEとDCEをDB-25でつなぐ規格で、主にRS-422の平衡信号を使い、RS-485やRS-232と同じではない
 - 530と530-Aの違い、DTE/DCE、終端の位置を確認し、購入後はポート認識、ループバック、低い速度の順に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

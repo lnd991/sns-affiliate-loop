@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50049-desk-monitor-riser-cable-winder-checklist.svg
 translation_key: desk-monitor-riser-cable-winder-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下にケーブル巻き取り器を置くと、余った配線をたるませずにしまえます。ただし巻き取り器は「入るか」だけで選べません。ドラムには巻ける量の限度があり、固定方法によっては引っ張るたびに台が動き、モニターの重さも台にかかります。買う前に、巻きたいケーブル、台、モニターを測り、商品の表示と突き合わせておくと、届いてからのやり直しを減らせます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、配線の受け皿は[モニターケーブルトレイの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、束ね方は[ケーブルスリーブの導入前確認](/sns-affiliate-loop/2026/12/12/cable-sleeve-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -64,6 +67,8 @@ translation_key: desk-monitor-riser-cable-winder-checklist
 - 固定方法は、引く力に耐え、台を傷めないものを選ぶ
 - 耐荷重は台に載るものと巻き取り器の重さを合わせて判断し、発熱時は使わない
 - 料金は金具・送料・税込みの総額で比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
