@@ -962,8 +962,11 @@
 - 2026-12-13 に追加で提携申請した（いずれも審査中・未提携のため掲載しない）:
   - AI CONNECT（s00000025233001）
   - AI Agent Camp（s00000027444001）
-  - ロリポップ！AI ホームページ（s00000000404029）
   - Catchy（s00000023655001）
+- 2026-12-13 提携完了を確認して記事CTAを配置した（1記事1枠）:
+  - Notta（s00000024524001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM → `2026-12-13-ai-meeting-minutes-checklist`
+  - ロリポップ！AIホームページ（s00000000404029）: https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E → `2026-12-13-ai-portfolio-building-checklist`
+  - 発注ナビ（s00000026142001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+CY6FG2+5LPO+5ZMCI → `2026-12-13-ai-outsourcing-vendor-selection-checklist`
 - 方針: 提携完了とテーマ適合・広告表示・掲載URL提出を確認できたものから関連する AI 記事へ配置する。AI カテゴリの記事内スポンサー mapping は、提携中の AI プログラムが増えた段階で設定する。
 
 ## 2026-12-13 楽天アフィリエイト サイト登録と広告リンク

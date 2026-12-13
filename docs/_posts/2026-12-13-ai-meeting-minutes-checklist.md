@@ -5,6 +5,9 @@ description: "AIで会議の文字起こしや議事録を作るときに、録�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1310.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM"
+affiliate_advertiser: "Notta"
 
 
 
@@ -84,6 +87,8 @@ AIの文字起こし・要約は、会議の記録を短時間で作れます。
 - 固有名詞・数字・否定を中心に誤りを確認する
 - 決定事項・ToDo・保留を整理してから配布する
 - 保存期間・共有範囲・削除を決めて管理する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
