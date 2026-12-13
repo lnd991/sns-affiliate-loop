@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1429.svg
 translation_key: ai-tax-filing-prep-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -100,6 +103,8 @@ AIは、書類の分類、集計の下書き、分からない用語の整理に
 - AIは書類の分類・集計の下書き・用語の整理に使う
 - 売上・経費・控除・消費税は公式情報と専門家で確認する
 - 提出前に検算し、控えと証拠書類を保存する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

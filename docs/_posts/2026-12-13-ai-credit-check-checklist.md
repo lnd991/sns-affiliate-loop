@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9093.svg
 translation_key: ai-credit-check-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -105,6 +108,8 @@ translation_key: ai-credit-check-checklist
 - AIには個人情報や社外秘を渡さない
 - 与信の上限と条件を書面にする
 - 入金を継続して確認し、必要なら専門家に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
