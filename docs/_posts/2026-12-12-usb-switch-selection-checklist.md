@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-670.svg
 translation_key: usb-switch-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E5%88%87%E6%9B%BF%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークで会社のPCと自分のPCを並べて使うと、キーボードとマウスをその都度抜き差しする手間が増えます。USB切替器は、1組の周辺機器を複数のPCで共有するための機器ですが、端子の数だけで選ぶと、切り替えた先でキーボードが反応しない、外付けストレージの転送が遅い、給電が足りないといった食い違いが起きます。買う前に、切り替えたい機器とPCを書き出し、何を優先するかを決めておきましょう。USB接続の基本は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、複数の機器をまとめる方法は[ドッキングステーションの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/)、共有する入力機器は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: usb-switch-selection-checklist
 - 導入前に、切り替える機器、端子形状、キーボード・マウス対応、給電、速度、料金の6項目を説明書と突き合わせる
 - 無線のキーボードとマウスは、レシーバーの差し先と、切替後に機能が使えるかを確認する
 - 購入後は1台ずつつなぎ、入力・切替・転送・温度の順に確かめ、問題を切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

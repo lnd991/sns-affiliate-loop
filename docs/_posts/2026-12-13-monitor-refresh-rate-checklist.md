@@ -6,6 +6,9 @@ category: device
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1213.svg
 translation_key: monitor-refresh-rate-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 リフレッシュレートは、画面が1秒間に何回書き換わるかの数値です。数値を上げても、ケーブル・ポート・解像度・設定のどれかが対応していないと反映されません。
@@ -44,6 +47,8 @@ translation_key: monitor-refresh-rate-checklist
 ## まとめ
 
 モニター・ケーブル・ポート・解像度の4点が揃って初めて設定が反映されます。変更後は実際の反映と、発熱・安定性を確認します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
