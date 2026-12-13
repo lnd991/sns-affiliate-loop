@@ -71,6 +71,9 @@
         <div><strong>{{ cat_posts | size }}</strong><span>記事</span></div>
         <div><strong>{{ site.data.editorial.categories | size }}</strong><span>カテゴリ</span></div>
       </div>
+      {% if page.hero_image %}
+      <img class="category-hero-img" src="{{ page.hero_image | relative_url }}" alt="" width="1200" height="360">
+      {% endif %}
     </div>
 
     <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
