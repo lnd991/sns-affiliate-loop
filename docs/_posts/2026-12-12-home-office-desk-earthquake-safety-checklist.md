@@ -5,6 +5,9 @@ description: "在宅勤務中に地震が起きたときに備え、本棚やデ
 category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-905.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E9%259C%2587%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 
 
 
@@ -81,6 +84,8 @@ image: /assets/img/post-905.svg
 - 揺れを感じたら頭を守り、机の下などに隠れる
 - 揺れが収まったら火元・家具・避難経路を確認する
 - 停電と余震に備え、備蓄と連絡手段を用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

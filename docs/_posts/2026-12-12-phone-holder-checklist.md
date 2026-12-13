@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-504.svg
 translation_key: phone-holder-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 デスクでスマートフォンを画面の横に置きたい、通知や通話をすぐ確認したい、充電しながら使いたい、といった場面でスマホホルダーを検討します。ただしホルダーは、対応する端末サイズや固定方法によって合う・合わないが分かれます。買う前に、自分のスマホとデスクの状態を突き合わせておくと、「入らない」「グラつく」「ケーブルが届かない」といった困りごとを減らせます。スマホを立てる位置の考え方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、撮影用の固定は[スマホ三脚の導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-tripod-checklist/)、充電まわりの整理は[充電ステーションの導入前確認](/sns-affiliate-loop/2026/12/11/charging-station-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: phone-holder-checklist
 - 導入前に、ケース込みの端末サイズ、固定方法、天板の厚み、充電の取り回し、角度の調整を確認する
 - クランプは天板の厚みの上限と下限、粘着は貼る面の素材と跡の残り方を確認する
 - 取り付け後はグラつき、ケーブルの負担、発熱、作業スペースへの影響を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
