@@ -66,9 +66,9 @@ permalink: /fr/
       <nav>
         <a href="{{ '/fr/search.html' | relative_url }}">Rechercher un article</a>
         <a href="{{ '/fr/privacy.html' | relative_url }}">Politique de confidentialité</a>
-        <a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a>
-        <a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a>
-        <a href="{{ '/zh-cn/' | relative_url }}" hreflang="zh-CN" data-loop-lang="zh-CN">简体中文</a>
+        {% include lang-switch.html %}
+        
+        
       </nav>
     </div>
   </header>

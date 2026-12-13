@@ -1,0 +1,38 @@
+{% comment %}
+Server-side language switcher for static pages (guide/about/privacy/
+search/index under each language prefix, and the Japanese root pages).
+Renders one link per published language (locales.yml `published: true`),
+pointing to the same page in that language when available, otherwise to
+that language's home. Mirrors the switcher in post.html and the hreflang
+alternates emitted by language-head.html. language.js collapses these
+links into a dropdown; because every published language is already
+present, completeSwitcher has nothing left to add (and the links work
+without JavaScript).
+{% endcomment %}
+{% assign current_lang = page.lang | default: site.lang | default: "ja" %}
+{% assign static_path = page.url %}
+{% if static_path == "/index.html" %}{% assign static_path = "/" %}{% endif %}
+{% assign first_seg = static_path | remove_first: "/" | split: "/" | first %}
+{% for loc in site.data.locales %}
+  {% if loc.code != "ja" %}
+    {% assign loc_lower = loc.code | downcase %}
+    {% if first_seg == loc_lower %}
+      {% assign seg_prefix = "/" | append: first_seg | append: "/" %}
+      {% assign static_path = static_path | replace_first: seg_prefix, "/" %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+{% if static_path contains "index.html" %}
+  {% assign static_path = static_path | replace: "index.html", "" %}
+{% endif %}
+{% for loc in site.data.locales %}
+  {% if loc.published and loc.code != current_lang %}
+    {% assign loc_lower = loc.code | downcase %}
+    {% if loc.code == "ja" %}
+      {% assign target_url = static_path %}
+    {% else %}
+      {% assign target_url = static_path | prepend: loc_lower | prepend: "/" %}
+    {% endif %}
+    <a href="{{ target_url | relative_url }}" hreflang="{{ loc.code }}" data-loop-lang="{{ loc.code }}">{{ loc.label }}</a>
+  {% endif %}
+{% endfor %}

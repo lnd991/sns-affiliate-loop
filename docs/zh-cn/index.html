@@ -66,8 +66,8 @@ permalink: /zh-cn/
       <nav>
         <a href="{{ '/zh-cn/search.html' | relative_url }}">搜索文章</a>
         <a href="{{ '/zh-cn/privacy.html' | relative_url }}">隐私政策</a>
-        <a href="{{ '/' | relative_url }}" hreflang="ja" data-loop-lang="ja">日本語</a>
-        <a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a>
+        {% include lang-switch.html %}
+        
       </nav>
     </div>
   </header>
