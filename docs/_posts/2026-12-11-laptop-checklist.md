@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-395.svg
 translation_key: laptop-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

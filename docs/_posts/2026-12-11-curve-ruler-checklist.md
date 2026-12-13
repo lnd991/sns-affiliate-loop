@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: curve-ruler-checklist
 image: /assets/img/post-437.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9B%B2%E7%B7%9A%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

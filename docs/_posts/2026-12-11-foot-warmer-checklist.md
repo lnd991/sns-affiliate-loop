@@ -7,7 +7,7 @@ translation_key: foot-warmer-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%B6%B3%E6%B8%A9%E5%99%A8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

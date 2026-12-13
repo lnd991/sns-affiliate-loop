@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: drawing-paper-checklist
 image: /assets/img/post-374.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%94%BB%E7%94%A8%E7%B4%99&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

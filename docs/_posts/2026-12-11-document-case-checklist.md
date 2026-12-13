@@ -7,7 +7,7 @@ translation_key: document-case-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9B%B8%E9%A1%9E%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

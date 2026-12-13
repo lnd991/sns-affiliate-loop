@@ -7,7 +7,7 @@ translation_key: electronic-memo-pad-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%AD%90%E3%83%A1%E3%83%A2%E3%83%91%E3%83%83%E3%83%89&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

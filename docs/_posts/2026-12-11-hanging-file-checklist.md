@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: hanging-file-checklist
 image: /assets/img/post-343.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%90%8A%E3%82%8A%E4%B8%8B%E3%81%92%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

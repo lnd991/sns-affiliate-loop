@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: external-dvd-drive-checklist
 image: /assets/img/post-280.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91DVD%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

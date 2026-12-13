@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: dehumidifier-checklist
 image: /assets/img/post-271.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%99%A4%E6%B9%BF%E6%A9%9F&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0G1TD8CTB/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

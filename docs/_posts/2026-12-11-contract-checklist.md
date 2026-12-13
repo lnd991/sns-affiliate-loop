@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: contract-checklist
 image: /assets/img/post-406.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A5%91%E7%B4%84%E6%9B%B8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

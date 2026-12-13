@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: gadget-pouch-checklist
 image: /assets/img/post-399.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AC%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%83%9D%E3%83%BC%E3%83%81&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B087RLFP3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
