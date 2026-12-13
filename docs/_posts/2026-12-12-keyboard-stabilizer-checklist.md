@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-929.svg
 translation_key: keyboard-stabilizer-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E3%82%B9%E3%82%BF%E3%83%93%E3%83%A9%E3%82%A4%E3%82%B6%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スペースキーやシフトキーを押したときのカタつきや傾きが気になって、スタビライザーの交換を考えることがあります。スタビライザーは長いキーキャップの両端を支えるパーツで、種類や取り付け方式がキーボード本体と合っていないと取り付けられません。まずキーキャップを外す準備として[キーキャッププラーラーの確認](/sns-affiliate-loop/2026/12/12/keyboard-keycap-puller-checklist/)、スイッチとの組み合わせは[キーボードスイッチの選び方の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)、作業後の潤滑は[キーボード潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: keyboard-stabilizer-checklist
 - 導入前に、取り付け方式、種類と形状、サイズ、取り付け方法、ガタつきの調整、潤滑と費用を確認する
 - 購入後は、ワイヤーの曲がりとハウジングの状態を見てから、向きとねじに注意して取り付ける
 - ガタつきは少しずつ見直し、潤滑は少量から始めて押し心地で調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

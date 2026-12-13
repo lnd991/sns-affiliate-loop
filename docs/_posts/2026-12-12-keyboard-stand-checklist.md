@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-551.svg
 translation_key: keyboard-stand-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 キーボードを打つ姿勢を整えたいとき、キーボードスタンドを検討することがあります。角度を付けたり高さを変えたりできますが、置くキーボードの大きさや重さに合わないと、ぐらつきや滑りの原因になります。手首の支えは[パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、角度は[キーボードの脚の導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-feet-checklist/)、デスク下は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: keyboard-stand-checklist
 - 置くキーボードの寸法と重さを測り、対応サイズと耐荷重に余裕があるか確かめる
 - 角度・安定性・組み立て方法・送料込みの料金を、姿勢と机に合わせて確認する
 - 購入後にぐらつきや滑りがあれば、説明書の範囲で調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

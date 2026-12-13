@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-530.svg
 translation_key: desk-foot-hammock-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%258F%25E3%2583%25B3%25E3%2583%25A2%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 座ったまま足を預けられるフットハンモックは、床に足を付ける位置が合わないときの選択肢になります。ただし、天板にベルトや金具で留める方式が多く、買う前に自分のデスクと椅子で使えるかを確かめる必要があります。足元の置き場所を先に整えるなら[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、冷えが気になる季節は[足温器の導入前確認](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)、天板裏への取り付け全般は[机下マウントの導入前確認](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-foot-hammock-checklist
 - 買う前に、天板の厚みと取り付け方法、耐荷重、高さ調整の範囲を確認する
 - 椅子の脚やキャスター、膝の動きと干渉しないか、座った姿勢で確かめる
 - 素材の手入れと、本体・送料を含めた総額を比べてから決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

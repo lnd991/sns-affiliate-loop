@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-653.svg
 translation_key: desk-bookstand-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクで本を見ながら作業していると、平置きのままでは目線が下がり、ページを押さえる手も必要になります。ブックスタンドはその手間を減らしますが、角度や大きさが合わないと本が倒れたり、机が狭くなったりします。買う前に、使う本と置き場所を具体的に決めておきます。
@@ -44,6 +47,8 @@ translation_key: desk-bookstand-checklist
 - 導入前に、角度、耐荷重、サイズ、滑り止め、組み立て、料金の6項目を使う本と置き場所を決めてから確認する
 - 耐荷重は本を量った最大の重さで比べ、サイズは開いたときの幅と余白まで見る
 - 購入後はぐらつき、角度、滑り止めを実際の本で確かめ、ネジの緩みをときどき見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
