@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9040.svg
 translation_key: usb-c-to-rs232-breakout-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF%E3%82%A2%E3%82%A6%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCや古い工作機械の制御など、RS-232Cの機器は在宅の作業環境でもまだ使われます。USB-CからRS-232Cへ変換し、ピンをターミナルブロックやヘッダへ引き出せるブレークアウトボードは、ケーブル一体型より配線を変えやすい反面、ピンの表記や引き出し方が製品ごとに異なります。まず接続する機器を決め、アダプター型との違いは[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型との比較は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、信号方式の違いは[USB-C→TTL変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-ttl-adapter-checklist/)、クロス接続の考え方は[USB-C→RS-232ヌルモデムアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-checklist/)を参考にしてください。
@@ -38,6 +41,8 @@ translation_key: usb-c-to-rs232-breakout-checklist
 - 導入前に、端子の引き出し方、ピン表記、ジャンパ線、DCE/DTE、対応OS、料金の6項目を配線図と突き合わせる
 - TX・RX・GNDだけで足りるか、制御線が必要かを機器の説明書で先に決める
 - 届いたらボード単体の認識とループバックを試し、その後に通信設定を機器と揃える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9023.svg
 translation_key: usb-c-to-rs232-adapter-male-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%AA%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール操作、UPSの状態監視、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。DB9オスのアダプターは、機器側のメス（穴）端子に差し込む形です。アダプター全般は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、DB9オスのケーブルは[USB-C→RS-232（DB9オス）ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-male-checklist/)、シリアル接続の基本は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -51,6 +54,8 @@ USB-C側は形だけで、内部のUSB-シリアル変換チップで対応OSが
 - DB9オスはピンのある側で、相手もオスならメス-メスの変換と配線まで確認する
 - アダプターはDB9側を替えられるが、接続点と長さの合計が増える
 - 購入後はポートの認識、2番と3番のループバック、通信設定の順に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

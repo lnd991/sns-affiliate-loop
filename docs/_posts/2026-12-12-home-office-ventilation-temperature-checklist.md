@@ -5,6 +5,9 @@ description: "在宅ワークで換気と室温を整えるため、窓の開け
 category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-469.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25A8%2588%2520%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 
 
 
@@ -47,6 +50,8 @@ image: /assets/img/post-469.svg
 - 換気は窓と扉、換気扇を組み合わせ、数値があれば参考にする
 - 温湿度計を置き、体感と数値の両方で調整する
 - 夏はエアコンと水分・休憩、冬は換気の時間を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

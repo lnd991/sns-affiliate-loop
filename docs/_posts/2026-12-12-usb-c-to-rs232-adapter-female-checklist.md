@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9006.svg
 translation_key: usb-c-to-rs232-adapter-female-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%A1%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。DB9メスのアダプターは、機器側のオス（ピン）端子に差し込む形です。アダプター全般は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、DB9メスのケーブルは[USB-C→RS-232（DB9メス）ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-female-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -49,6 +52,8 @@ USB-C側は形だけで、内部のUSB-シリアル変換チップで対応OSが
 - アダプターはDB9側を交換できるが、接続点と長さの合計が増える
 - DB9メスは穴のある側で、相手もメスなら変換の配線まで確認する
 - 購入後はポートの認識、ループバック、通信設定の順に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

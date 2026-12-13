@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1362.svg
 translation_key: usb-c-to-expresscard-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20ExpressCard%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 古いノートPCやカメラ、計測機器で使っていたExpressCardを、USB-C端子しかない今のPCで読みたい——そんなときに候補になるのがUSB-C→ExpressCard変換アダプターです。ただしExpressCardは2003年に策定された規格で、2009年版を最後に改訂が止まり、USB-IFのサイトから仕様が外された時期もあります。アダプターもカードも中古・限定品が多く、「形が合えば動く」という単純なものではありません。買う前に、手元のカードとPCの端子を書き出しておきましょう。カードリーダー全般の選び方は[USB-Cカードリーダーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-card-reader-checklist/)、ストレージ接続は[USB-C→SATA変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-sata-adapter-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ ExpressCardには幅34mmの/34と、54mmでL字型の/54があります。コネ
 - PCIeモードはホスト側もPCIeを扱える端子（Thunderbolt/USB4など）が必要
 - ドライバーはカード、ブリッジチップ、OSの3点で対応を確認する
 - 給電と総額を確認し、購入後は認識→テスト→安全な取り外しの順で試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
