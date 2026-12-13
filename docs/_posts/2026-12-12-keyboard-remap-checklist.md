@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-899.svg
 translation_key: keyboard-remap-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 同じキーを押し間違える、小指だけが疲れる、使わないキーが邪魔になる。そんなときはキーの割り当てを変える「リマップ」が役立ちます。ただしまとめて変えると原因が分からなくなるため、1つずつ変えて試します。
@@ -53,6 +56,8 @@ PowerToys の Keyboard Manager は、PowerToys が動いている間だけ有効
 メモ帳など壊れても困らないアプリで、IME のオン/オフ両方で日本語を入力し、よく使うショートカット、再起動後の設定、1週間使った結果を確認します。
 
 戻し方はツールごとに用意します。macOS は「デフォルトに戻す」、PowerToys は設定の削除か無効化、ファームウェアは書き込み前の設定ファイルを保管します。ログイン画面では Keyboard Manager は動かないため、パスワードに使うキーを変えるときは別のキーボードや画面上のキーボードを使えるようにしてからにします。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

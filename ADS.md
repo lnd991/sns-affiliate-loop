@@ -1147,3 +1147,23 @@
   - 楽天市場 タイマー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-time-tracking-checklist`
   - 楽天市場 モニターアーム検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-screen-distance-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ11（Amazon・楽天ミックス）: Amazon 10 / 楽天市場 5）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C DisplayLink アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20DisplayLink%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-displaylink-adapter-checklist`
+  - Amazon Bluetoothレシーバー（検索）: https://www.amazon.co.jp/s?k=Bluetooth%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22 → `2026-12-12-bluetooth-receiver-selection-checklist`
+  - Amazon Bluetoothページターナー（検索）: https://www.amazon.co.jp/s?k=Bluetooth%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22 → `2026-12-12-bluetooth-page-turner-checklist`
+  - Amazon キャプチャーボード（検索）: https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22 → `2026-12-12-screen-recording-checklist`
+  - Amazon キーボード（検索）: https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22 → `2026-12-12-keyboard-remap-checklist`
+  - Amazon キーボード（検索）: https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22 → `2026-12-12-ime-dictionary-snippets`
+  - Amazon キーボード（検索）: https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22 → `2026-12-12-japanese-ime-conversion-checklist`
+  - Amazon テンキー（検索）: https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%B3%E3%82%AD%E3%83%BC&tag=loopbg-22 → `2026-12-12-spreadsheet-basics-checklist`
+  - Amazon マイク（検索）: https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22 → `2026-12-12-voice-proofreading`
+  - Amazon モニターアーム（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22 → `2026-12-12-window-management`
+  - 楽天市場 ペン立て検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-pen-holder-checklist`
+  - 楽天市場 ケーブルトレー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-monitor-cable-tray-checklist`
+  - 楽天市場 デスク収納検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-organizer-checklist`
+  - 楽天市場 書類トレー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-paper-organizer-checklist`
+  - 楽天市場 ケーブルオーガナイザー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-organizer-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

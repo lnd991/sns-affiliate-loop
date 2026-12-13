@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-527.svg
 translation_key: desk-pen-holder-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 机の上でペンをすぐ手に取りたいとき、ペンホルダーが候補になります。買う前に、入れたいペンの本数と長さ、置き場所を書き出しておくと、届いてから「入らない」「倒れる」といった行き違いを減らせます。筆記用具を深く立てて収める場合は[ペンポットの導入前確認](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/)、机上の小物整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、平置きのトレーとの使い分けは[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: desk-pen-holder-checklist
 - 導入前に、入れる本数、ペンの長さ、重さと太さ、倒れにくさ、置き場所、料金条件を確認する
 - 倒れにくさは、重さと底面の寸法の記載を入れるペンの総量と合わせて判断する
 - 届いたら、ぐらつき、底への届き方、取り出しやすさを確かめ、傾くときは配置を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

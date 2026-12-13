@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-941.svg
 translation_key: window-management
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 画面が1枚だと、資料・メール・チャットが重なり、ウィンドウを探す時間が増えます。アプリごとに場所を覚えるより、作業の型を決めて繰り返す方が速くなります。
@@ -63,6 +66,8 @@ Windowsなら、PowerToysのFancyZonesで独自のゾーンを作れます。エ
 - Windowsはスナップと仮想デスクトップ、macOSはタイルとスペース。
 - FancyZonesで型を固定し、キーボードで切り替える。
 - 1デスクトップに1役割。増えたら減らす。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

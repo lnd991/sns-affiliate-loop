@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1312.svg
 translation_key: desk-monitor-riser-cable-organizer-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下を配線ボックスの置き場所にすると、机の上の電源タップやアダプターをまとめて見た目を整えられます。ただし「入った」だけでは足りません。ボックスにはケーブルが出入りし、アダプターは熱を持ち、モニターの重さは台にかかります。買う前に、手持ちのボックスとモニター、机の寸法を測り、商品の表示と突き合わせておくと、届いてからのやり直しを減らせます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、配線のまとめ方は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)、ボックス自体の選び方は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)も参考にしてください。
@@ -50,6 +53,8 @@ translation_key: desk-monitor-riser-cable-organizer-checklist
 - ボックスは蓋を開けた高さとケーブル込みで測り、耐荷重は載せる物すべての重さで比べる
 - 台の下とボックスの中は熱がこもりやすいので通気を確保し、異常な熱や臭いがあれば使わない
 - ケーブルの出し入れと画面の高さは、設置後に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

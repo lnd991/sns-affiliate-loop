@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-901.svg
 translation_key: voice-proofreading
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 文章を何度も黙読していると、頭が誤りを補ってしまい、同じ見落としを繰り返すことがあります。そこで有効なのが、音声で読み上げさせる方法です。耳で聞くと、つまずく場所が変わります。ただし万能ではないため、限界を知ったうえでチェックリストと組み合わせます。校正の基本は[文章の推敲と校正の手順](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/)にまとめています。
@@ -64,6 +67,8 @@ translation_key: voice-proofreading
 - 速度は遅めから始め、自分の文章だけを区切って読む
 - 同音異義語、固有名詞、数字は元の資料と照合する
 - 機密文書は端末内の読み上げを優先する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

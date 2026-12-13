@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-902.svg
 translation_key: bluetooth-receiver-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 有線のスピーカーやアンプ、ヘッドホンを Bluetooth でつなぎたいときに使うのが Bluetooth レシーバーです。届いてから「音は出るがマイクが使えない」「動画と音がずれる」といった食い違いが起きるのは、たいてい購入前の確認不足によるものです。PC 側に Bluetooth がない場合の追加は[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)、音を出す機器側の選び方は[Bluetoothスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-speaker-selection-checklist/)、有線の音声端子まわりは[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: bluetooth-receiver-selection-checklist
 - 導入前に、接続方式、対応プロファイル、遅延、給電、同時接続、料金の6項目を説明書と突き合わせる
 - 端子は形だけでなく極数まで、対応プロファイルは音楽と通話を分けて確認する
 - 購入後は有線接続から確かめ、再生・マイク・再接続をひとつずつ試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

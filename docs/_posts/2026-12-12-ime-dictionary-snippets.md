@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-951.svg
 translation_key: ime-dictionary-snippets
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 同じ文面を毎回打ち直すのは、時間だけでなく注意力も使います。IMEの単語登録（ユーザー辞書）に定型文を入れておけば、短い読みから候補を出してまとめて入力できます。まずは、本当に繰り返し使うものだけを登録します。
@@ -53,6 +56,8 @@ Microsoft IMEのユーザー辞書ツールでは、［ツール］→［一覧�
 メモ帳など安全なアプリで、登録した読みを打ち、候補の位置と文面を確認します。日本語入力のオンとオフ、別のアプリ、再起動後にもう一度確認し、似た読みで意図しない定型文が出ないかも見ます。
 
 登録は一度に増やさず、1週間使って候補が邪魔になったものから直します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

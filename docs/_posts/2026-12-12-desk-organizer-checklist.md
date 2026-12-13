@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-490.svg
 translation_key: desk-organizer-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクの上にペン、付箋、クリップ、ケーブルなどが散らばると、作業を始める前のひと手間が増えます。整理トレーはそうした小物をまとめる道具ですが、買った後に「入らない」「置けない」「すぐ散らかる」となりがちです。導入前に、何をどこへ置くのかを決めておくと、選び間違いを減らせます。
@@ -42,6 +45,8 @@ translation_key: desk-organizer-checklist
 - 導入前に、置く物の範囲、大きさと区画、置き場所、安定性、取り出しやすさ、手入れと料金を確認する
 - 内寸や耐荷重の表記がない場合は、自分の物を測ってから比較する
 - 導入後1週間は、取り出しやすさと机の圧迫、小物のたまり具合を見て配置を調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

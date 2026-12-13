@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-990.svg
 translation_key: bluetooth-page-turner-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 電子書籍をタブレットで読むとき、画面を毎回タップせず手元のボタンでページを送れると、姿勢を変えずに読み続けられます。ただ、ページターナーは「Bluetoothでつながる」だけでは、使いたいアプリで動くとは限りません。接続の考え方は[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)、読む習慣は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、長文の読み方は[読解の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-reading-comprehension-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: bluetooth-page-turner-checklist
 - 導入前に、対応端末、接続方式、ボタン数、電池、対応アプリ、料金の6項目を説明書と突き合わせる
 - 対応アプリは、外部キーボードと音量ボタンのどちらに反応するかを先に調べる
 - 購入後は、ペアリング、進む・戻る、スリープ復帰後の再接続を試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

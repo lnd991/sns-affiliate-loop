@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-869.svg
 translation_key: screen-recording-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 画面録画はボタンひとつで始められますが、撮り終えてから「音が入っていない」「文字が読めない」「通知が映った」と気づくと撮り直しになります。教材やオンライン講座は短い動画を何本も作るので、最初に決めることを固定しておくと後が楽になります。画面共有時の見え方は[画面共有の安全確認](/sns-affiliate-loop/2026/12/12/screen-sharing-safety-checklist/)、録った素材の編集は[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ OBS公式のクイックスタートでも、本番前に数分のテスト録�
 - システム音声とマイクを分け、権限・容量・通知・個人情報を録画前に確認する。
 - 30秒の試し撮りを再生し、ファイル名とバックアップを整えてから編集に入る。
 - 他の人の顔や声は、目的・公開範囲・保存期間を伝えて同意を取る。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

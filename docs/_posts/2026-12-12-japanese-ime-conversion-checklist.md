@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
 translation_key: japanese-ime-conversion-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 日本語入力の速さは、タイピングだけでなく「変換して、直して、確定する」回数で決まります。誤変換を減らし、よく使う言葉を登録すると、同じ文章でも打鍵数とストレスが変わります。
@@ -50,6 +53,8 @@ translation_key: japanese-ime-conversion-checklist
 ## まとめ
 
 IMEの学習・予測設定を確認し、長い文は文節で区切り、繰り返す誤変換は辞書登録で固定します。登録の整理と、送信前の重点確認をセットで行います。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-870.svg
 translation_key: spreadsheet-basics-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%B3%E3%82%AD%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅で仕事をしていると、案件ごとの日付、作業時間、請求金額、入金状況が散らかりやすい。表計算ソフトなら、これらを1枚の表にまとめ、合計や集計を自動で出せる。ここでは、ExcelやGoogleスプレッドシートのような表計算ソフトで、無理なく続けられる管理表を作る基本を整理する。
@@ -57,6 +60,8 @@ translation_key: spreadsheet-basics-checklist
 - 合計はSUM、件数はCOUNTIF、判定はIFから始める
 - 並べ替えの前は表全体を選び、日付入りで複製して残す
 - 請求・申告・共同編集は専用ソフトも検討する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
