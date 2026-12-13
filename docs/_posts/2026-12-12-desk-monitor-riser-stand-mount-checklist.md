@@ -58,3 +58,8 @@ translation_key: desk-monitor-riser-stand-mount-checklist
 - 台座はモニターを載せた状態で実測する
 - 内寸は脚の内側の幅と天板下の高さで見る
 - 耐荷重は合計重量で、ネジは径と長さを説明書で確認する
+
+## 参考資料
+
+- 独立行政法人製品評価技術基盤機構（NITE）: [ページ](https://www.nite.go.jp/) (確認日: 2026-12-13)
+- 消費者庁: [ページ](https://www.caa.go.jp/) (確認日: 2026-12-13)
