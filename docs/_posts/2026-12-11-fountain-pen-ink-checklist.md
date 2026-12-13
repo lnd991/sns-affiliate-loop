@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: fountain-pen-ink-checklist
 image: /assets/img/post-389.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%87%E5%B9%B4%E7%AD%86%E3%82%A4%E3%83%B3%E3%82%AF&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

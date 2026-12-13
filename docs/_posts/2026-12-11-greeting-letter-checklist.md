@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: greeting-letter-checklist
 image: /assets/img/post-413.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8C%A8%E6%8B%B6%E7%8A%B6&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

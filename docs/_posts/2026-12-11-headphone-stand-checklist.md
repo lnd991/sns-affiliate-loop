@@ -7,7 +7,7 @@ translation_key: headphone-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-212.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -7,7 +7,7 @@ translation_key: hdmi-splitter-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E5%88%86%E9%85%8D%E5%99%A8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

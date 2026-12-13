@@ -1936,3 +1936,44 @@
   - Amazon 画用紙（キョクトウ 画用紙 厚口 八ツ切り 100枚）: https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22
   - Amazon テンプレート（ステッドラー テンプレート 組合せ定規）: https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22
 - **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。
+
+## 2026-12-14 Amazonリンクを商品ページ（ASIN）へ変換
+
+- **商品ページの広告リンク（検索一覧ページから置換。tag=loopbg-22 付き）**:
+  - Amazon 契約書（テージー 契約書ファイル A4 10P 黒）: https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22
+  - Amazon 日報（作業日報 50組5冊 2枚複写 B6）: https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22
+  - Amazon イヤホン（ワイヤレスイヤホン 耳掛け式）: https://www.amazon.co.jp/dp/B0H5HWVP58/?tag=loopbg-22
+  - Amazon イーゼル（イーゼル スチール製 高さ調節3段式）: https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22
+  - Amazon 電子辞書（Canon 電子辞書 wordtank IDP-700G）: https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22
+  - Amazon 電子メモパッド（prendre 電子メモパッド 8.5インチ）: https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22
+  - Amazon 封筒（キングコーポレーション 封筒 長形3号 100枚）: https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22
+  - Amazon 消しゴム（トンボ鉛筆 消しゴム MONO 5個）: https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22
+  - Amazon 見積書（御見積書 2枚複写 DY-10）: https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22
+  - Amazon 経費精算書（コクヨ 経費明細帳 A5 40枚）: https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22
+  - Amazon 外付けDVDドライブ（外付け CD/DVDドライブ USB3.0/Type-C）: https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22
+  - Amazon ファイルスタンド（A4ファイルボックス デスク上置棚）: https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22
+  - Amazon フラットファイル（プラス フラットファイル A4縦 2穴 10冊）: https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22
+  - Amazon 足温器（足温器 フットウォーマー 9段階温度調整）: https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22
+  - Amazon フットレスト（フットレスト デスク下 2in1多機能）: https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22
+  - Amazon 万年筆インク（PILOT 万年筆用ボトルインク 30ml 黒）: https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22
+  - Amazon ガジェットポーチ（エレコム ガジェットポーチ トラベルポーチ）: https://www.amazon.co.jp/dp/B087RLFP3C/?tag=loopbg-22
+  - Amazon グルースティック（グルーガンスティック 7mm×150mm）: https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22
+  - Amazon 方眼紙（コクヨ 方眼紙 1mm目 A4 50枚）: https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22
+  - Amazon グラフィックタブレット（XPPen ペンタブレット Deco）: https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22
+  - Amazon 挨拶状（マルアイ 挨拶状用紙 ハガキサイズ 50枚）: https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22
+  - Amazon ハンディクリーナー（ハンディクリーナー コードレス 強力吸引）: https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22
+  - Amazon 吊り下げファイル（Amazonベーシック 吊り下げファイル 6ポケット）: https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22
+  - Amazon HDMIケーブル（エレコム HDMIケーブル 2m 4K/8K対応）: https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22
+  - Amazon HDMI分配器（HDMI 分配器 1入力2出力 4K60Hz）: https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22
+  - Amazon ヘッドホン（Bluetooth ワイヤレスヘッドホン オーバーイヤー）: https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22
+  - Amazon 蛍光ペン（PILOT フリクションライト 6色セット）: https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22
+  - Amazon パンチ（プラス 2穴パンチ PU-816A）: https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22
+  - Amazon 国語辞典（例解学習国語辞典 第十二版）: https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22
+  - Amazon キーホードカバー（サンワサプライ キーボードカバー FA-MULTI）: https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22
+  - Amazon キーホードトレイ（BONTEC キーボードトレイ クランプ式 650mm）: https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22
+  - Amazon クラフト紙（紺屋商事 クラフト紙 50g 910×30m）: https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22
+  - Amazon KVMスイッチ（エレコム KVMスイッチ 手元スイッチ付）: https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22
+  - Amazon LANテスター（サンワサプライ LANケーブルテスター LAN-TST7）: https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22
+  - Amazon ノートPCバッグ（bagasin 耐衝撃 PCケース 15-16インチ）: https://www.amazon.co.jp/dp/B0BLNHG168/?tag=loopbg-22
+  - Amazon ノートPC（整備済み品 ノートPC LIFEBOOK U9310）: https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22
+- **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。

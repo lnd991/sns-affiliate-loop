@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: hole-punch-checklist
 image: /assets/img/post-376.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%B3%E3%83%81&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

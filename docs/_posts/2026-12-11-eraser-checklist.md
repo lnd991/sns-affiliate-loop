@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: eraser-checklist
 image: /assets/img/post-297.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B6%88%E3%81%97%E3%82%B4%E3%83%A0&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

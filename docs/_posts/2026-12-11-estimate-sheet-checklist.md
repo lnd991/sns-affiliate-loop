@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: estimate-sheet-checklist
 image: /assets/img/post-403.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%A6%8B%E7%A9%8D%E6%9B%B8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

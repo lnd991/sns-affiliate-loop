@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: daily-report-checklist
 image: /assets/img/post-408.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%97%A5%E5%A0%B1&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

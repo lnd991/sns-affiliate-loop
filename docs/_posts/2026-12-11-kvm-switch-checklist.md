@@ -7,7 +7,7 @@ translation_key: kvm-switch-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=KVM%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
