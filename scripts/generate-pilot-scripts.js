@@ -73,7 +73,20 @@ const pilotSlugs = [
   'iteration-067-home-desk-checklist',
   'iteration-068-home-internet-line',
   'iteration-069-video-school-checklist',
-  'iteration-070-home-office-expenses'
+  'iteration-070-home-office-expenses',
+  'iteration-071-invoice-practice',
+  'iteration-072-telework-work-hours',
+  'iteration-073-home-wifi-security',
+  'iteration-074-video-edit-pc',
+  'iteration-075-home-office-security',
+  'iteration-076-home-office-fraud',
+  'iteration-077-home-office-chair',
+  'iteration-078-home-office-pc-choice',
+  'iteration-079-home-office-pc-maintenance',
+  'iteration-080-home-office-website-checklist',
+  'iteration-081-home-office-backup',
+  'iteration-082-home-office-line-switch',
+  'iteration-083-home-office-power'
 ];
 
 const categoryColors = {
