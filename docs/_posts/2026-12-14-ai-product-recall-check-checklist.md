@@ -4,6 +4,7 @@ title: "AIで製品のリコール情報を確認するチェックリスト"
 description: "家電や日用品のリコールを見逃さないために、製品を一覧にする、型番と製造番号を控える、公式の情報を見る、危険があるときの対応、買った店への連絡、古い製品の確認、家族への共有、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-14 00:00:00 +0900
+translation_key: ai-product-recall-check-checklist
 
 
 

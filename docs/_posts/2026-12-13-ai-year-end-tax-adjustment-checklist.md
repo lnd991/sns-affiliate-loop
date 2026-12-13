@@ -4,6 +4,7 @@ title: "AIで年末調整の書類を確認するチェックリスト"
 description: "会社員や家族の年末調整を確認するために、必要書類、保険料控除、扶養、住宅ローン、配偶者、マイナンバー、提出期限、記入の誤り、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-year-end-tax-adjustment-checklist
 
 
 

@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用の昇降デスクを選ぶチェックリスト"
 description: "座り続けないための昇降デスクを選ぶために、机の寸法と体格、昇降の範囲と速さ、安定性、天板、耐える重さ、電源と配線、安全機能、試し方、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-standing-desk-selection-checklist
 
 
 

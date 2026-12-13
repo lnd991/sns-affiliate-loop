@@ -4,6 +4,7 @@ title: "AIで高齢の親の見守りサービスを比べるチェックリス�
 description: "離れて住む高齢の親の見守りを考えるときに、目的、本人の合意、見守りの種類、プライバシー、費用、契約の条件、試す方法、緊急時の連絡、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-elderly-parent-monitoring-service-checklist
 
 
 

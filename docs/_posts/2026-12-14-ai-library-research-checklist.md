@@ -4,6 +4,7 @@ title: "AIで調べ物に図書館を使うチェックリスト"
 description: "調べ物を深めるために図書館を使うときの、調べたいことの整理、使える図書館、資料の探し方、レファレンス、来館と遠隔、貸出と複写、資料の記録、家で使えるサービス、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-14 00:00:00 +0900
+translation_key: ai-library-research-checklist
 
 
 

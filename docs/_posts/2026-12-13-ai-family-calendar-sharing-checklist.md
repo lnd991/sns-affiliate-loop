@@ -4,6 +4,7 @@ title: "AIで家族の予定を1つのカレンダーにまとめるチェック
 description: "家族の予定を1か所にまとめるために、誰の予定を入れるか、仕事・学校・通院・送迎、色分け、共有の範囲、通知、入力の方法、週の振り返り、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-family-calendar-sharing-checklist
 
 
 

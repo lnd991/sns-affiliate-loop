@@ -4,6 +4,7 @@ title: "AIで在宅ワークの宅配便の受け取りを整理するチェッ�
 description: "在宅ワーク中の宅配便を受け取りやすくするために、荷物の予定、置き配、宅配ボックス、再配達、受け取り場所、家族との共有、不在の連絡、紛失や誤配の確認、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-parcel-delivery-management-checklist
 
 
 

@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用のオンライン会議ツールを選ぶチェ�
 description: "在宅ワークの会議に使うツールを選ぶために、使う場面、参加人数、画面共有と録画、字幕と文字起こし、接続の安定、セキュリティ、料金、試し方、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+translation_key: ai-online-meeting-tool-selection-checklist
 
 
 

@@ -4,6 +4,7 @@ title: "AIで自治会・町内会の回覧板を整理するチェックリス�
 description: "回覧板を分かりやすくするために、伝える内容、優先度、一時的な連絡、氏名の扱い、短い文面、期限、紙とデジタルの両方、確認の記録、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-14 00:00:00 +0900
+translation_key: ai-neighborhood-association-circular-checklist
 
 
 
