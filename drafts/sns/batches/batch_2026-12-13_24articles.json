@@ -1,0 +1,319 @@
+{
+  "generated": "2026-12-13T19:54:10.330Z",
+  "count": 24,
+  "weeks": 4,
+  "articles": [
+    {
+      "week": 1,
+      "order": 1,
+      "slug": "router-ipv6-mld-ssm-address-selection-checklist",
+      "title": "MLDv2レポートの送信元アドレス選択を確認するチェックリスト",
+      "category": "network",
+      "score": 28,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 1,
+      "order": 2,
+      "slug": "microphone-noise-reduction-checklist",
+      "title": "マイクのノイズ対策チェックリスト ― 在宅オフィスで「ブーン」「サー」「割れ」を切り分ける",
+      "category": "device",
+      "score": 27,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 1,
+      "order": 3,
+      "slug": "usb-c-to-rs232-adapter-power-checklist",
+      "title": "USB-C→RS-232アダプターの電源確認チェックリスト",
+      "category": "device",
+      "score": 27,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 1,
+      "order": 4,
+      "slug": "router-ipv6-mld-ssm-querier-checklist",
+      "title": "MLDv2のクエリア選出とSSMを確認するチェックリスト",
+      "category": "network",
+      "score": 26,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 1,
+      "order": 5,
+      "slug": "screen-distance-checklist",
+      "title": "画面との距離・高さ・角度を自宅デスクで調整するチェックリスト",
+      "category": "desk",
+      "score": 26,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 1,
+      "order": 6,
+      "slug": "ai-family-kids-use-checklist",
+      "title": "在宅ワーク中の家族・子どもとAIを使うチェックリスト",
+      "category": "ai",
+      "score": 26,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    },
+    {
+      "week": 2,
+      "order": 7,
+      "slug": "iteration-144-web-meeting-audio-check",
+      "title": "Web会議の音声チェック — 聞き取りにくさを切り分ける手順",
+      "category": "device",
+      "score": 25,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 2,
+      "order": 8,
+      "slug": "backup-restore-drill-checklist",
+      "title": "バックアップの復旧訓練チェックリスト",
+      "category": "device",
+      "score": 25,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 2,
+      "order": 9,
+      "slug": "home-office-eye-strain-checklist",
+      "title": "在宅ワークの目の疲れ対策チェックリスト — 画面距離・休憩・照明・ドライアイを順に確認する",
+      "category": "device",
+      "score": 25,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 2,
+      "order": 10,
+      "slug": "router-ipv6-dhcpv6-rapid-checklist",
+      "title": "DHCPv6の応答が遅いときの前確認チェックリスト",
+      "category": "network",
+      "score": 25,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 2,
+      "order": 11,
+      "slug": "router-ipv6-mdns-checklist",
+      "title": "IPv6環境でmDNSを設定する前に確認するチェックリスト",
+      "category": "network",
+      "score": 25,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 2,
+      "order": 12,
+      "slug": "router-ipv6-mld-dad-checklist",
+      "title": "IPv6のMLDと重複アドレス検出（DAD）を確認するチェックリスト",
+      "category": "network",
+      "score": 25,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 3,
+      "order": 13,
+      "slug": "iteration-143-work-start-check",
+      "title": "在宅ワークの始業前チェック — 5分で確認する電源・通信・資料",
+      "category": "desk",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 3,
+      "order": 14,
+      "slug": "chair-caster-wheels-checklist",
+      "title": "椅子のキャスター交換前チェック",
+      "category": "desk",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 3,
+      "order": 15,
+      "slug": "chair-gas-cylinder-checklist",
+      "title": "椅子のガスシリンダーが下がるときのチェックリスト",
+      "category": "desk",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 3,
+      "order": 16,
+      "slug": "desk-chair-monitor-height-measurement-checklist",
+      "title": "デスク・椅子・モニターの高さを測って合わせるチェックリスト",
+      "category": "desk",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Long"
+      ]
+    },
+    {
+      "week": 3,
+      "order": 17,
+      "slug": "learning-app-selection-checklist",
+      "title": "学習アプリの選び方チェックリスト — 使い始める前に確認する6項目",
+      "category": "learn",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    },
+    {
+      "week": 3,
+      "order": 18,
+      "slug": "ai-business-card-management-checklist",
+      "title": "AIで名刺・連絡先を管理するチェックリスト",
+      "category": "ai",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    },
+    {
+      "week": 4,
+      "order": 19,
+      "slug": "ai-contract-review-work-checklist",
+      "title": "AIで契約書を確認するチェックリスト",
+      "category": "ai",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    },
+    {
+      "week": 4,
+      "order": 20,
+      "slug": "ai-copyright-work-checklist",
+      "title": "生成AIを使った仕事の著作権チェックリスト",
+      "category": "ai",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    },
+    {
+      "week": 4,
+      "order": 21,
+      "slug": "ai-credit-check-checklist",
+      "title": "AIで取引先の与信を確認するチェックリスト",
+      "category": "ai",
+      "score": 24,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    },
+    {
+      "week": 4,
+      "order": 22,
+      "slug": "learning-ai-flashcard-mixed-checklist",
+      "title": "AIで複数形式の混在デッキを作るときの確認チェックリスト",
+      "category": "learn",
+      "score": 23,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    },
+    {
+      "week": 4,
+      "order": 23,
+      "slug": "learning-ai-flashcard-summary-checklist",
+      "title": "AIで要約カードを作るときの確認チェックリスト",
+      "category": "learn",
+      "score": 23,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    },
+    {
+      "week": 4,
+      "order": 24,
+      "slug": "screen-recording-checklist",
+      "title": "画面録画の準備と確認 — 教材・オンライン講座を撮る前のチェック項目",
+      "category": "learn",
+      "score": 23,
+      "hasShotlist": true,
+      "suggestedFormats": [
+        "Short",
+        "Carousel"
+      ]
+    }
+  ]
+}

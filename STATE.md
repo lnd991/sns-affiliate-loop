@@ -79,7 +79,7 @@
   - 実Publish先: **GitHub Pages(静的/Jekyll)**。`docs/_posts/` へ書き出し commit & push。API・認証情報・サーバー費用は不要
   - 収益化: 当分はA8中心。AdSenseはPV蓄積後に独自ドメイン移行を前提に再評価する(2026-12-02 選択B)
 - niche / kpi:
-  - 公開チャネル: Blog / SEO型コンテンツ(SNS不使用 — 選択B)
+  - 公開チャネル: Blog / SEO型コンテンツ + SNS（2026-12-14に方針変更。旧「SNS不使用—選択B」から変更、下記「SNS運用の開始(2026-12-14)」参照）
   - 編集テーマ・読者・対象カテゴリ: `docs/_data/editorial.yml` を参照
   - 商品・広告リンク: 現在の編集テーマへの適合性と個別提携承認を確認してから使用
   - KPI: GA4の記事別広告クリックを先行指標、ネットワークの確定成果を別指標として管理
@@ -313,3 +313,11 @@
 - 2026-12-12 イタリア語第5バッチ: 8並列で16本追加（laptop-cooling-pad / headphone-stand / logistics-warehouse / laminator / switching-hub / book-light / voice-recorder-meeting-notes / usb-memory / cup-warmer / laptop-stand / payroll-outsourcing / power-tap / desk-humidifier / microphone-arm / wireless-pointer / technical-course-learning-habit）。統合検証でイタリア語81本すべて問題0、全体3489本で `check-posts` PASS。固定範囲のイタリア語残り119本
 - 2026-12-12 イタリア語第6バッチ: 8並列で16本追加（desk-calendar / sd-card-reader / laptop-lock / tablet-stand / security-key / tablet-case / rental-space / qualification-learning-habit / desk-fan / rental-office-meeting / monitor-light-bar / app-development-ordering / air-purifier / internet-fax-usage / external-ssd / smartphone-tripod）。統合検証でイタリア語97本すべて問題0、全体3541本で `check-posts` PASS。固定範囲のイタリア語残り103本
 - 2026-12-12 イタリア語第7バッチ: 8並列で16本追加（online-shop-setup / scanner / smart-home-device / electronic-dictionary / mobile-battery / mail-delivery / portable-monitor / label-printer / meeting-scheduling / inquiry-form / iteration-133-home-office-invoice (12/09) / proofreading-writing / fixed-ip-vpn / phone-forwarding / file-stand / rental-server-contract）。統合検証でイタリア語113本すべて問題0、全体3557本で `check-posts` PASS。固定範囲のイタリア語残り87本
+
+- SNS運用の開始（2026-12-14の利用者決定）: 2026-12-11の「SNSアカウント連携・自動投稿は実施しない（見送り）」を変更し、SNS運用を**開始する**方針に変更した。運用方針: (1) 自動投稿・API・BOTは使わず手動投稿から開始する。(2) 投稿物は記事の要約＋リンクとし、誇大表現・根拠のない数値・体験談の捏造はしない（`editorial.yml` の除外事項を準用）。(3) SNSプロフィール等のリンク先にはNotion「LoopBlog 公式リンク集」ページ（2026-12-14整備済み: 今月の人気TOP5・カテゴリ別6分類・多言語版15言語・A8アフィリエイト13本・Amazon/楽天検索）を活用する。(4) アフィリエイトリンクをSNSに直接貼る場合は、事前に各プログラム（A8/Amazon PAAPI規約/楽天）のSNS掲載可否を確認してからにする（未確認のまま貼らない。Amazonリンクは規約上の制約が特に厳しい）。(5) アカウント開設・ログイン・2FAは利用者操作を要するため、利用者側の準備完了を待って着手する。(6) 実施の都度、本ファイルと `ADS.md`（広告リンクを扱う場合）に記録する。
+- SNS準備の進捗（2026-12-14）:
+  - **Notionページの整備完了**: ページタイトルを「LoopBlog 公式リンク集」に設定（旧状態は無題）。テンプレ文章「これから、より良い働き方を体験していただきます。」の復元と「あなたのチームにもお役に」の「も」修復を完了し、同時編集競合での損失分はすべて解消。
+  - **NotionページをWeb公開**: `https://daily-haumea-780.notion.site/LoopBlog-435bd1de281e805a831ef8be52f8c8ca` で公開済み。公開ページでTOP5・カテゴリ別・A8 13本・Amazon/楽天リンクの表示を確認済み。SNSプロフィールのリンク先はこのURLを使う。ネット検索（インデックス）はオフのまま（検索流入はブログに集約）。
+  - **Xアカウント確認**: ログイン済みアカウントは `@LndStickam`（2009年からの既存アカウント、公開・フォロワー5）。ユーザーの指示でXの作業は一時保留中。
+  - **アフィリエイトリンクのSNS掲載可否の確認完了**: A8（2026-09-01からX掲載可・副サイト事前登録とSNS・note用リンクが条件）、楽天（Xは認定SNS・公開投稿可）、Amazon（事前登録＋公式ツール発行リンク＋プロフィール参加表明が条件）の調査結果を `ADS.md`「2026-12-14 SNS(X)掲載の規約確認」に記録済み。
+  - **次の未着手タスク**: ①X初回ポスト（記事要約＋ブログURL。アフィリエイトリンクは直接貼らないので規約上の事前登録は不要の想定）②Xプロフィールのウェブサイト欄にNotion公開URLを設定 ③（アフィリエイトリンクを直接貼る場合のみ）A8副サイト登録・AmazonのXアカウント登録 — ユーザーのX作業再開指示を待つ。

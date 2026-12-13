@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="3.0" app="CapCut" platform="desktop">
+  <metadata>
+    <name>iteration-076-home-office-fraud_short</name>
+    <duration>21000000</duration>
+    <fps>30</fps>
+    <width>1080</width>
+    <height>1920</height>
+    <aspect_ratio>9:16</aspect_ratio>
+    <category_color>#f97316</category_color>
+    <created>2026-12-13T19:47:11.036Z</created>
+  </metadata>
+  <tracks>
+    <video_tracks>
+      <track id="video_main" type="video" enabled="true">
+        <clips>
+          <clip id="clip_hook" track="video_main" start="0" duration="3500000">
+            <source type="placeholder" note="HOOK: デスク全景 → 手元クローズアップ（チェックリストを指差す）"/>
+            <text_overlay>
+              <content>🌐 在宅ワークのフィッシング対策 — 身をつけるための最低限の対策 — 失敗しない 回線・通信 の判断軸を 30 秒で</content>
+              <font>Noto Sans JP Bold</font>
+              <size>64</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>fade_in</animation_in>
+              <animation_out>fade_out</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#f97316</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut1" track="video_main" start="3500000" duration="3500000">
+            <source type="placeholder" note="CUT 1: 手元実演（対処と予防の基本 の確認動作）"/>
+            <text_overlay>
+              <content>対処と予防の基本 — 総務省が示す対策の方向性として、メールの送信者やURLの確認、不審な連絡への対処、アカウントの保護、端末の保護、データ保護・バックアップ、インシデント時の初動があります。在宅で作業する場合は、業務端末</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#f97316</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut2" track="video_main" start="7000000" duration="3500000">
+            <source type="placeholder" note="CUT 2: 手元実演（よくある手口と注意点 の確認動作）"/>
+            <text_overlay>
+              <content>よくある手口と注意点 — ワンクリック詐欺やサポート詐欺では、正規の窓口を装った連絡で情報を求める手口があります。その場合、送信者アドレスや連絡手段の確認、公式窓口での確認を徹底します。不正アクセスの兆候として、業務メールの欠</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#f97316</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut3" track="video_main" start="10500000" duration="3500000">
+            <source type="placeholder" note="CUT 3: 手元実演（不審な連絡への初動 の確認動作）"/>
+            <text_overlay>
+              <content>不審な連絡への初動 — リンクや添付ファイルを開かず、送信者アドレスと件名を確認する / 本文の指示だけで判断せず、公式サイトや公式窓口で案内内容が一致するか確認する</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#f97316</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut4" track="video_main" start="14000000" duration="3500000">
+            <source type="placeholder" note="CUT 4: 比較スライド（Before/After または ✓/✗）"/>
+            <text_overlay>
+              <content>回線・通信 選びで見落としがちな「サポート」の確認</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#f97316</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cta" track="video_main" start="17500000" duration="3500000">
+            <source type="placeholder" note="CTA: 記事サムネイル or /links/ 画面録画"/>
+            <text_overlay>
+              <content>「詳細はプロフィールのリンクから／ブログで全手順公開中」</content>
+              <font>Noto Sans JP Bold</font>
+              <size>52</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>zoom_in</animation_in>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#f97316</color>
+            </color_bar>
+            <cta_button>
+              <text>プロフィールリンク 👉 詳細チェック</text>
+              <background>#f97316</background>
+              <text_color>#FFFFFF</text_color>
+              <position>bottom_center</position>
+              <margin_bottom>200</margin_bottom>
+            </cta_button>
+          </clip>
+        </clips>
+      </track>
+      
+      <track id="video_broll" type="video" enabled="true">
+        <clips>
+          <!-- B-roll clips go here (generated from shotlist) -->
+        </clips>
+      </track>
+    </video_tracks>
+    
+    <audio_tracks>
+      <track id="audio_voice" type="audio" enabled="true">
+        <clips>
+          <!-- Voiceover clips - record separately and import -->
+        </clips>
+      </track>
+      <track id="audio_bgm" type="audio" enabled="true" volume="0.15">
+        <clips>
+          <clip id="bgm_main" start="0" duration="21000000">
+            <source type="file" path="assets/bgm/lofi_short.mp3" note="Low volume Lo-fi, voice priority"/>
+          </clip>
+        </clips>
+      </track>
+      <track id="audio_sfx" type="audio" enabled="true">
+        <clips>
+          <!-- Sound effects for transitions -->
+        </clips>
+      </track>
+    </audio_tracks>
+  </tracks>
+  
+  <effects>
+    <transition id="trans_default" type="cross_dissolve" duration="300000"/>
+    <color_grading preset="clean_natural" intensity="0.8"/>
+  </effects>
+  
+  <export_settings>
+    <format>mp4</format>
+    <codec>h264</codec>
+    <bitrate>8000000</bitrate>
+    <fps>30</fps>
+    <resolution>1080x1920</resolution>
+  </export_settings>
+</project>
