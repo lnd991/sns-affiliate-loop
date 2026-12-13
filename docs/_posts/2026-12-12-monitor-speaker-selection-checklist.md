@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-692.svg
 translation_key: monitor-speaker-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=PC%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークの机にスピーカーを置くと、ヘッドセットを外したまま会議の音や作業用の音楽を聞けます。ただし、大きさと置き場所、PCとのつなぎ方、電源の取り方が合わないと、届いてから机の配置を作り直すことになります。会議の音を一人で拾う機器は[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)、複数人で話すときの機器は[Web会議用スピーカーフォンの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-speakerphone-checklist/)、机の上の配置は[外部モニターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/)も参考にしてください。
@@ -48,6 +51,8 @@ Bluetoothでつなぐ場合は、会議アプリで音が遅れないか、再�
 - 導入前に、サイズ、接続方式、音質の確認方法、電源、置き場所、料金の6項目を書き出す
 - 接続方式はPCの端子から逆算し、能動型かアンプが必要かを確かめる
 - 購入後は無音のノイズ、小音量の聞き取りやすさ、左右の偏りを確かめ、気になる点は返品期限のうちに連絡する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

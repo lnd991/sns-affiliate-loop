@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-926.svg
 translation_key: dns-settings-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Webサイトが開かない、または遅いとき、いきなりDNSを変えるのは得策ではありません。DNSはドメイン名をIPアドレスに変換する仕組みです。原因がDNSか、回線か、サイト側かを先に切り分けます。
@@ -74,6 +77,8 @@ DoHは問い合わせをHTTPSで暗号化し、傍受を防ぎます。ただし
 - nslookupで別のDNSと比べる
 - 一時変更は元に戻す
 - DoHやVPNの上書きに注意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

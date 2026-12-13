@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-867.svg
 translation_key: online-interview-preparation
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 オンライン面接は、話す内容に加えて映り方・聞こえ方・接続の安定で印象が変わります。前日までに決めることと当日に確認することを分けて準備しましょう。面接の受け答えやマナーは、[新卒応援ハローワーク](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000132220.html)で相談できます。
@@ -70,6 +73,8 @@ translation_key: online-interview-preparation
 ## まとめ
 
 オンライン面接の準備は、カメラと照明、音声、回線、手元資料、操作の5つに分けると抜けが減ります。前日までに設定を済ませ、当日は15分前から最終確認し、予備の手段を手元に置いて臨みましょう。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

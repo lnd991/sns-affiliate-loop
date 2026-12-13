@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-878.svg
 translation_key: pdf-file-organization
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 仕事のPDFは「あとで探す」ことが前提で増えていきます。名前と置き場所の規則を先に決めれば、保存先でもメール添付でも迷いません。
@@ -78,6 +81,8 @@ PDFのプロパティには、作成者名、会社名、端末名、作成日�
 | パスワード | PDFと別の場所に保管している |
 | メタデータ | 共有前に作成者・端末名を確認した |
 | バックアップ | 別の場所に2種類以上、復元も試した |
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

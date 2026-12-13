@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-879.svg
 translation_key: two-factor-recovery
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AD%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 2段階認証（多要素認証）は、パスワードが漏れても不正ログインを防ぐ有効な対策です。ただし2つ目の手段を1台のスマホだけに置くと、端末をなくした時点でログインできなくなります。復旧手段は平常時に用意します。
@@ -59,6 +62,8 @@ SMSや音声通話のコードは、電話番号を使った攻撃に弱いとGo
 ## 7. 四半期ごとに見直す
 
 電話番号・端末・メールアドレスは変わります。3か月ごとに、バックアップコードの残数、2つ目の認証方法、復旧用の連絡先、登録電話番号を見直します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

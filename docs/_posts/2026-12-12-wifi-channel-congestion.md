@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-873.svg
 translation_key: wifi-channel-congestion
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークでWeb会議が途切れる、ファイル転送が遅いと感じたら、回線の前にWi-Fiの混雑を疑います。ただし、チャネルを変えれば必ず速くなるわけではありません。まず現状を測り、変える価値があるかを判断します。
@@ -49,6 +52,8 @@ translation_key: wifi-channel-congestion
 - アプリの値は目安として、机の上で同じ条件で測る
 - チャネル変更の前に、置き場所・家電・ルーターの世代を確認する
 - 変更は一度に一つ、記録を取り、悪化したら戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-984.svg
 translation_key: tablet-second-screen
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 ノートPC 1台で作業していると、資料を見ながら入力する場面では画面の行き来が増えます。手元のタブレットをサブ画面にできないか、と考えるのは自然です。ただし、タブレットはモニターの代わりになるとは限りません。用途と接続方法を先に決めると失敗が減ります。
@@ -43,6 +46,8 @@ Windowsでタブレットをサブ画面にする場合、OSの標準機能だ�
 - 給電しながら使えるか、端子が取り合わないかを説明書で確認する
 - 文字の大きさと遅延を、買う前に既存のタブレットで試す
 - 常時表示・色・複数ウィンドウ・低遅延が必要ならモニターを検討する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

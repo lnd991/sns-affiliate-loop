@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-871.svg
 translation_key: tethering-work-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 テザリングは、スマートフォンを親機にしてパソコンなどをインターネットにつなぐ機能です。外出先や回線が止まったときの予備として便利ですが、仕事で使うなら料金・容量・接続方法・電池・セキュリティを先に確認します。自宅回線の整え方は[自宅の光回線を申し込む前に確認する4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
@@ -52,6 +55,8 @@ Wi-Fiテザリングでは、推測されにくいパスワードを設定し、
 1. 料金・容量の上限はプランごとに違うため、公式ページで自分の契約を確認する。
 2. 接続方法は、長時間ならUSB、複数機器ならWi-Fi、省電力ならBluetoothで選ぶ。
 3. パスワードを管理し、使わないときはオフにする。遅いときは容量・電波・接続台数の順に切り分ける。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
