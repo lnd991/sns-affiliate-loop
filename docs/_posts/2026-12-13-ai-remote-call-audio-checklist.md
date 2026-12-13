@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ai-remote-call-audio-checklist"
+title: "AIで在宅ワークの通話音声を良くするチェックリスト"
 description: "オンライン会議や電話の声を聞き取りやすくするために、マイクの位置、静かな場所、エコー、イヤホン、回線、アプリの設定、事前テスト、AIに頼めること、録音の扱いをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900

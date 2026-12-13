@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-744.svg
 translation_key: pc-sleep-settings-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=UPS&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 作業中に画面が消える、外付け機器が切れる、朝に電源が入らない。これらは電源設定の1項目で直ることがあります。まず何分後に何が起きるかを確認します。
@@ -45,6 +48,8 @@ translation_key: pc-sleep-settings-checklist
 ## まとめ
 
 「画面オフ」「スリープ」「USB省電力」「カバー」「バッテリー」の5つを分けて確認し、1つずつ変更します。変更前の値をメモしておくと、問題を切り分けやすくなります。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ai-family-online-fraud-prevention-checklist"
+title: "AIで家族のオンライン詐欺対策を話し合うチェックリスト"
 description: "家族で詐欺に備えるために、よくある手口、話し合う項目、しないと決めること、相談の合図、財布と端末の備え、被害にあったときの手順、高齢の家族への伝え方、AIに頼めること、AIに渡さない情報、半年ごとの見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900

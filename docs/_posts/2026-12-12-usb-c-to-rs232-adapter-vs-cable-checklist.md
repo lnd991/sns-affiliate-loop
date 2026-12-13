@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50087-usb-c-to-rs232-adapter-vs-cable-checklist.svg
 translation_key: usb-c-to-rs232-adapter-vs-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でもまだ使われます。USB-CからRS-232へ変換する製品には、コネクタ一体の「アダプター型」と、ケーブルの途中に変換部がある「ケーブル型」があり、どちらも同じように見えて中身の構成が違います。ケーブル型の詳細は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ピン配置の読み方は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -60,6 +63,8 @@ Windows、macOS、Linuxのどれを使うかで、必要なドライバが変わ
 - 対応OSと安定性は形状ではなく搭載チップで決まる
 - 長さとノイズ対策を見て、USB側を短く保てる構成を選ぶ
 - 料金はケーブルや変換コネクタを含めた総額で比較する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50013.svg
 translation_key: ai-home-medicine-cabinet-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2595%2591%25E6%2580%25A5%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -104,6 +107,8 @@ translation_key: ai-home-medicine-cabinet-checklist
 - 期限順に並べ、子どもの届かない場所に置く
 - 救急箱の中身を紙に書いて補充する
 - 飲み方や捨て方は医師・薬剤師・自治体に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

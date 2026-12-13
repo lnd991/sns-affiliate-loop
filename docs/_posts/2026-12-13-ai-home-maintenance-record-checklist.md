@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50012.svg
 translation_key: ai-home-maintenance-record-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B7%25A5%25E5%2585%25B7%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -104,6 +107,8 @@ translation_key: ai-home-maintenance-record-checklist
 - 季節ごとに点検する
 - 不具合は写真と日付で記録する
 - 危険な修理は自分でせず、専門家に頼む
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

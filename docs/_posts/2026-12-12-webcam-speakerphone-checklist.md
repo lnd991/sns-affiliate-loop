@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-635.svg
 translation_key: webcam-speakerphone-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%95%E3%82%A9%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 机の上に一台置いて複数人の声を拾うスピーカーフォンは、会議の人数と部屋の広さに合わせて選びます。集音範囲と置き場所が合わないと、端の席の声が入らない、自分の声が遅れて返る、といった困りごとが出ます。買う前に、何人で、どのくらいの広さで、どのアプリを使うかを書き出します。声を拾うマイクの基本は[在宅ワーク用マイクの導入前確認](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)、一人で使うヘッドセットとの違いは[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)、カメラと合わせた置き方は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)も参考にしてください。
@@ -48,6 +51,8 @@ translation_key: webcam-speakerphone-checklist
 - 導入前に、集音範囲、接続方式、エコーキャンセル、対応ソフト、設置場所、料金の6項目を書き出す
 - 集音範囲は人数と距離、接続方式は端子と電源、エコーキャンセルは本体とアプリのどちらで使うかを決める
 - 購入後は席を変えて録音し、ハウリング時は置き場所と設定を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

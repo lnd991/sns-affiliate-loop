@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1288.svg
 translation_key: learning-ai-flashcard-review-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 フラッシュカードが増えてくると、1枚ずつ読み直すより、AIに「この束を見直して」と頼んだほうが速い場面があります。ただし、出てきた修正案をそのまま反映すると、元の意図とずれた問いに変わったり、間違った答えを整った文章で残したりします。復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。新しく作る場面の手順は[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)にまとめています。
@@ -47,6 +50,8 @@ AIの提案は、いったんメモに移してから、自分で短く書き直
 - 修正案より先に理由を書かせ、納得できる指摘だけを残す
 - 重複と曖昧な問いを直し、答えは元資料と照らして確かめる
 - 自分の言葉に書き直して変更前後を残し、次の復習日を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

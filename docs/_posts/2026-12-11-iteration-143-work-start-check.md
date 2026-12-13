@@ -4,6 +4,9 @@ title: "在宅ワークの始業前チェック — 5分で確認する電源・
 description: "在宅ワークの始業前に5分で確認したい電源・充電、通信、入力機器、資料と姿勢を、順番に点検する手順を整理します。"
 category: desk
 translation_key: iteration-143-work-start-check
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
 ---
@@ -43,6 +46,8 @@ image: /assets/img/post-143.svg
 - 始業前チェックは「電源・通信・入力機器・資料・姿勢」の5項目を毎回同じ順序で行う
 - 異常があれば接続し直す・切り替えるなど、項目ごとの次の一手を決めておく
 - 毎日確認する項目と週1回でよい項目を分け、チェックリストは目に入る場所に固定する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

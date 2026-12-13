@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ai-freelance-sales-lead-list-checklist"
+title: "AIでフリーランスの営業先リストを作るチェックリスト"
 description: "営業先を探すときに、誰に何を売るか、条件、公開情報の集め方、AIに渡してよい情報、連絡先の確認、優先順位、一件ずつの記録、返事への対応、見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
