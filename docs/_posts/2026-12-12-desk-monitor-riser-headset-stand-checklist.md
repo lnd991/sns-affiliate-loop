@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1316.svg
 translation_key: desk-monitor-riser-headset-stand-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下は、ヘッドセットスタンドの置き場所として便利です。ただし「入った」だけでは足りません。スタンドにはヘッドセットが載り、充電ケーブルが付き、モニターの熱が下へ逃げることもあります。買う前に、スタンドとヘッドセット、モニター、机の寸法を測り、商品表示と突き合わせておきます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ヘッドセットの選び方は[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)、天板のフックは[デスクのヘッドホンハンガーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-headphone-hanger-checklist/)も参考にしてください。
@@ -61,6 +64,8 @@ translation_key: desk-monitor-riser-headset-stand-checklist
 - 耐荷重は台に載る物を分けて合計し、表示が天板全体か1段あたりかを読み取る
 - ケーブルは余裕を残して固定し、台の下と充電器まわりの通気を確保する
 - サイズと料金はモニター・机・付属品込みで確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

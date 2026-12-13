@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-952.svg
 translation_key: learning-audio-notes-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 音声ノートは、手を止めずに考えを残せるため、動画講義や読書の途中でも使いやすい記録方法です。ただし録音しただけで満足すると、後から聞き直す時間が膨らみ、使わないファイルが増えてしまいます。何のために録るのか、どう話すのかを先に決めておくと、聞き直しと復習が短く済みます。音声で学ぶ習慣づくりは[ポッドキャスト学習の始め方](/sns-affiliate-loop/2026/12/12/podcast-learning-checklist/)、学んだ内容を文字で残すコツは[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、会議の録音と文字起こしの扱いは[Web会議のメモと記録](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: learning-audio-notes-checklist
 - 録音の前に、目的、話す順番、聞き直す前提の話し方、文字起こしとの使い分け、保管、復習の6項目を決める
 - 録音の冒頭と末尾に「今日学ぶこと」と「まとめ」を話し、聞き直すときは要点を3つ以内に絞る
 - 文字起こしは人が確認してから使い、保存先の取り出しと不要な録音の削除、定期的な復習を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1441.svg
 translation_key: desk-monitor-riser-pencil-holder-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台は画面を上げ、その下にキーボードや小ものを置くすき間を作る道具です。ここにペンシルホルダーを収めれば机の上が広く使えますが、高さが足りないと鉛筆の先が天板の裏に当たり、奥に置くと取り出すたびに手を伸ばすことになります。買う前に、手持ちの鉛筆とホルダー、台の内寸を測り合わせておくと、届いてからの行き違いを減らせます。台そのものの基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、筆記具をまとめる器は[ペンカップの導入前確認](/sns-affiliate-loop/2026/12/12/desk-pencil-cup-checklist/)、ホルダー単体の選び方は[ペンホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-pen-holder-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ translation_key: desk-monitor-riser-pencil-holder-checklist
 - 導入前に、ホルダーの寸法、耐荷重、出し入れのしやすさ、放熱、サイズ、料金を実測値で確認する
 - 鉛筆を入れた状態の高さで測り、台の下のすき間と指の余裕を足して比べる
 - 設置後は、ぐらつき、取り出しやすさ、熱のこもりを確かめ、必要なら配置を変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

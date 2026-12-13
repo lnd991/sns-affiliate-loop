@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9028.svg
 translation_key: desk-monitor-riser-laptop-stand-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 外付けモニターを台に載せ、その下にノートPCとスタンドを置くと、机の上を広く使えて画面も増やせます。ただし「台の下に入った」だけでは足りません。スタンドには角度が付き、ノートPCは熱を出し、モニターの重さは天板にかかります。買う前に、手持ちのスタンド、ノートPC、モニター、机の寸法と重さを測り、商品の表示と突き合わせておくと、届いてからの置き直しを減らせます。画面の高さの基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スタンドの高さ調整は[ノートPCスタンドの高さ調整パーツの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-stand-riser-checklist/)、冷却目的なら[ノートPC用通気スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-vent-stand-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: desk-monitor-riser-laptop-stand-checklist
 - 買う前に、スタンドの寸法・ノートPCの厚み・モニターの重さ・台の内寸と耐荷重を実測し、6項目を商品表示と突き合わせる
 - 耐荷重は「スタンドを机に直接置くか、台の下段に置くか」で変わる。角度と通気は説明書の排気口の位置まで確認する
 - 設置後は空の状態でぐらつきを確かめ、少しずつ載せて、熱と画面の高さを座った状態で見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1325.svg
 translation_key: desk-monitor-riser-cooling-pad-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%AF%E3%83%BC%E3%83%A9%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下にノートPCクーラーを置くと、画面を高い位置に保ちながら、ノートPCの底面に風を当てる場所を確保できます。ただし「台の下に入った」だけでは十分ではありません。クーラーは意外に厚みと奥行きがあり、ファンは吸気と排気の通り道を必要とし、モニターの重さは天板にかかります。買う前に、手持ちのクーラー、ノートPC、モニター、机の寸法を測り、商品の表示と突き合わせておくと、届いてからの置き直しを減らせます。台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ノートPC側の冷却は[ノートPCスタンドの冷却効率の確認](/sns-affiliate-loop/2026/12/12/laptop-stand-cooling-checklist/)と[ノートPC用通気スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-vent-stand-checklist/)も参考にしてください。
@@ -55,6 +58,8 @@ translation_key: desk-monitor-riser-cooling-pad-checklist
 - クーラーは高さと奥行きを台の下と比べ、耐荷重は載せる物すべての重さで比べる
 - 風の吸気口・排気口をふさがず、台の下に熱がこもらないすき間を確保する
 - 料金は送料と別売り部品を含めた総額で比べ、設置後にぐらつきと風当たりを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
