@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1166.svg
 translation_key: desk-monitor-riser-wood-drawer-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259C%25A8%25E8%25A3%25BD%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 木製の引き出し付きモニター台は、画面を少し高くしながら、ペンやメモ、ケーブルなどの小物を手元にしまえる道具です。木の質感と収納を両方取れる一方、台の上に画面を載せるため、引き出しの動きと台全体の安定性を別々に確認する必要があります。まずは木製台そのものの見方は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、引き出しの収納寸法は[モニター台付き引き出しの導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-drawer-checklist/)、高さの合わせ方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-monitor-riser-wood-drawer-checklist
 - 購入前に、引き出しの滑り、耐荷重、サイズ、滑り止め、木の仕上げ、料金の6点を確認する
 - 耐荷重は画面と小物、引き出しの中身まで含め、サイズは引き出しを開けた出っ張りも測る
 - 届いたら空の引き出しで滑りを確かめ、画面を載せたあとに台が動かないか見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

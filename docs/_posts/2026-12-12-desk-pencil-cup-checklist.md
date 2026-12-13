@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-759.svg
 translation_key: desk-pencil-cup-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 ペン、鉛筆、定規、はさみなどの筆記具を一か所にまとめるのがペンカップです。机の上に散らばっていると、使いたいときに探す手間がかかり、先端がぶつかって傷むこともあります。ただ、深さや口径が合わないと、短いペンが底に埋もれたり、長い定規が傾いて倒れたりします。買う前に、入れたい筆記具の長さと本数、置き場所を決めておくと、届いてからの行き違いを減らせます。
@@ -46,6 +49,8 @@ translation_key: desk-pencil-cup-checklist
 - 導入前に、収納量、仕切り、倒れにくさ、筆記具の長さ、掃除のしやすさ、料金を確認する
 - 入れたい筆記具を長さと本数で数え、一番長い物と一番太い物の寸法を測ってから選ぶ
 - 購入後一週間は、出し入れ、傾き、底の汚れを見て、位置や入れ方を調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-713.svg
 translation_key: home-network-rack-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258D%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークでルーター、ハブ、NASなどが増えると、機器が床や棚に散らばり、ケーブルも絡みやすくなります。ラックにまとめる前に収納する機器と置き場所を決めておかないと、奥行き不足や熱のこもり、コンセント不足が起きます。まず[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)でつながりを書き出し、[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)と[ネットワークスイッチ（ハブ）の選び方](/sns-affiliate-loop/2026/12/12/network-switch-selection-checklist/)で増設の予定を確認しておくと、サイズと電源を見積もりやすくなります。
@@ -34,6 +37,8 @@ translation_key: home-network-rack-checklist
 - 導入前に、収納する機器、放熱、電源の確保、配線の整理、サイズ、料金の6項目を確認する
 - 機器の寸法とアダプターの数、合計消費電力を書き出し、奥行きと口数に余裕をとる
 - 設置後は温度・ケーブルの張り・音を見直し、機器を増やしたらラベルと構成図を更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
