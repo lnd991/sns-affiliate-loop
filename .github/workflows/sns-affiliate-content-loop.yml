@@ -22,6 +22,7 @@ on:
 permissions:
   contents: write
   issues: write
+  id-token: write
 
 jobs:
   draft:
@@ -37,6 +38,7 @@ jobs:
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
           prompt: |
             Read docs/_data/editorial.yml, STATE.md, prompts/01-research.md, and prompts/02-draft.md.
             Treat docs/_data/editorial.yml as the single source of truth for the active purpose, theme, audience, scope, exclusions, and categories. Do not infer the current theme from previous posts or history.
@@ -46,7 +48,7 @@ jobs:
             Use a new filename matching drafts/iteration-NNN-slug.md. Research only verifiable public sources.
             Do not write a Review section; the next, separate action performs the independent review.
 
-          allowedTools: "Read,Write,Glob,Grep,WebSearch"
+          claude_args: "--allowedTools Read,Write,Glob,Grep,WebSearch"
 
       - name: Resolve the new draft
         id: draft_path
@@ -86,6 +88,7 @@ jobs:
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
           prompt: |
             Read prompts/03-review.md and independently review only this draft:
             ${{ steps.draft_path.outputs.path }}
@@ -93,7 +96,7 @@ jobs:
             This is a separate review session from the writer. Do not edit the article body.
             Add a ## Review section with the exact PASS or FAIL format required by prompts/03-review.md.
             If evidence, relevance, disclosure, or metadata cannot be verified, fail closed with FAIL.
-          allowedTools: "Read,Write,Glob,Grep,WebSearch"
+          claude_args: "--allowedTools Read,Write,Glob,Grep,WebSearch"
 
       - name: Validate and preview the reviewed draft
         env:
