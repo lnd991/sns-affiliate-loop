@@ -1167,3 +1167,22 @@
   - 楽天市場 書類トレー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-paper-organizer-checklist`
   - 楽天市場 ケーブルオーガナイザー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-organizer-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ12（Amazon・楽天ミックス）: Amazon 9 / 楽天市場 5）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C ハブ（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%83%8F%E3%83%96&tag=loopbg-22 → `2026-12-12-desk-laptop-hub-stand-checklist`
+  - Amazon USB充電器（検索）: https://www.amazon.co.jp/s?k=USB%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-charging-station-checklist`
+  - Amazon ノートPC 冷却ファン（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E5%86%B7%E5%8D%B4%E3%83%95%E3%82%A1%E3%83%B3&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-fan-checklist`
+  - Amazon モニターライト（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-light-bar-checklist`
+  - Amazon プロジェクター（検索）: https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-projector-checklist`
+  - Amazon OAタップ（検索）: https://www.amazon.co.jp/s?k=OA%E3%82%BF%E3%83%83%E3%83%97&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-power-strip-checklist`
+  - Amazon ケーブル管理（検索）: https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E7%AE%A1%E7%90%86&tag=loopbg-22 → `2026-12-12-desk-cable-management-kit-checklist`
+  - Amazon ケーブルウェイト（検索）: https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88&tag=loopbg-22 → `2026-12-12-cable-weight-checklist`
+  - Amazon ケーブルグロメット（検索）: https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%B0%E3%83%AD%E3%83%A1%E3%83%83%E3%83%88&tag=loopbg-22 → `2026-12-12-desk-cable-grommet-checklist`
+  - 楽天市場 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-aluminum-checklist`
+  - 楽天市場 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-bamboo-checklist`
+  - 楽天市場 モニター台 引き出し検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-drawer-checklist`
+  - 楽天市場 デスク棚検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-shelf-organizer-checklist`
+  - 楽天市場 椅子 キャスター マット検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%2585%25E5%25AD%2590%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-chair-caster-floor-protection-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

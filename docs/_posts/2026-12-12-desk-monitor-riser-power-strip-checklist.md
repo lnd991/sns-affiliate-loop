@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1290.svg
 translation_key: desk-monitor-riser-power-strip-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=OA%E3%82%BF%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 電源タップをモニター台の下に置けると、机の上に散らばるコンセントとケーブルを1か所にまとめられます。ただし、台の内側は思ったより狭く、タップの厚みや差込口の向きによっては入らなかったり、コードが挟まったりします。発熱する機器を密閉に近い空間へ入れることになるため、収納先として見た目だけで選ぶのは避けたいところです。画面を支える台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、タップ自体の安全性は[電源タップカバーの導入前確認](/sns-affiliate-loop/2026/12/12/power-strip-cover-checklist/)、配線のまとめ方は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-monitor-riser-power-strip-checklist
 - 購入前に、タップの寸法、耐荷重、コードの取り回し、放熱、台のサイズ、料金の6点を確認する
 - タップはプラグを差した状態で測り、耐荷重は載せる物すべての重さで考える
 - 使用中はタップと充電器の発熱をときどき確認し、通気をふさがない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

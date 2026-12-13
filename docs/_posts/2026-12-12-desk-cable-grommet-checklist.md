@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-955.svg
 translation_key: desk-cable-grommet-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%B0%E3%83%AD%E3%83%A1%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターや電源タップのケーブルを天板の上から下へ通すとき、穴あきのグロメットを使うと配線がすっきりします。ただし、穴を開けてから合わないことに気づくと元には戻せません。先に机の上と下の配線を書き出し、通すケーブルと穴の位置を決めておくことが大切です。配線をまとめる方法は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)、天板下の整理は[デスク配線キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)、小物の固定は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-cable-grommet-checklist
 - 導入前に、穴径、天板の厚み、通せるケーブルの太さと本数、取り付け方法、見た目、料金条件を確認する
 - コネクタの端は穴を通らないことがあるため、ケーブルの端を測っておく
 - 取り付け後は、ケーブルの抜き差しと締め付けの緩みを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

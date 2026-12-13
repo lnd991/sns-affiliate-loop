@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1186.svg
 translation_key: desk-monitor-riser-projector-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下の空間にプロジェクターを置くと、机の上が広く使えますが、本体が入らない、熱がこもる、ファンの振動で映像が揺れるといった問題が起きやすいです。買う前に、台の内寸とプロジェクターの実測値、置く場所の空気の通り道を突き合わせておくと、設置後のやり直しを減らせます。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、排熱の考え方は[通気孔付きモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-ventilated-checklist/)、幅の測り方は[ワイドモニター用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wide-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: desk-monitor-riser-projector-checklist
 - 導入前に、プロジェクターの寸法、耐荷重、放熱の空間、振動、サイズ、料金を実測値で確認する
 - 寸法はレンズや端子の出っ張りを含め、台の内側の有効寸法と比べる
 - 購入後は、ぐらつき、振動、排気のこもりを確かめ、熱がこもるときは配置を変えて風通しを確保する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

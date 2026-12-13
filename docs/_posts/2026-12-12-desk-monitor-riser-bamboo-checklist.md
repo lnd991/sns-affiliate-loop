@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1038.svg
 translation_key: desk-monitor-riser-bamboo-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 竹製のモニター台は、画面を少し高くして、下にキーボードや小物を置く場所を作るのに向いています。竹は木目がまっすぐで、板を重ねた製品が多い一方、製品ごとに厚みや表面の加工が違うため、見た目だけで選ぶと、載せたときのぐらつきや手入れのしにくさが出ることがあります。画面を支える台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、木製の台との違いは[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、高さの考え方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-monitor-riser-bamboo-checklist
 - 購入前に、サイズ、耐荷重、高さ、滑り止め、手入れ、料金の6点を確認する
 - 耐荷重はモニター以外の小物も含め、サイズは台の下に置く物まで測る
 - 届いたら脚のぐらつきと滑り止めを確かめ、湿気を避けて手入れする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

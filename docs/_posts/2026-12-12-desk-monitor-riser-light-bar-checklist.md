@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1296.svg
 translation_key: desk-monitor-riser-light-bar-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下にライトバーを置くと、手元を照らしながら机の上を広く使えます。ただし、台の下の高さが足りない、光が目や画面に入る、モニターの熱がこもるといった失敗が起きやすい場所でもあります。買う前に、手持ちのライトバー、モニター、机をメジャーで測り、商品の表示と突き合わせておきましょう。台そのものの選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面まわりの照明は[モニターライトバーの設置前確認](/sns-affiliate-loop/2026/12/12/monitor-light-bar-placement-checklist/)、画面を上げる高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、棚の下に付ける照明は[棚下ライトの導入前確認](/sns-affiliate-loop/2026/12/12/desk-shelf-light-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: desk-monitor-riser-light-bar-checklist
 - 導入前に、ライトバーの寸法、耐荷重、光の当たり方、放熱、サイズ、料金の6項目を確認する
 - 寸法はクランプとケーブルを含めて測り、耐荷重は合計重量と表示の意味を読み取る
 - 台の下は熱がこもりやすいので、通気口をふさがず、使用後に温度を手で確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1280.svg
 translation_key: desk-monitor-riser-charging-station-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 充電ステーションは、スマートフォンやタブレット、イヤホンなどをまとめて充電する置き場所です。モニター台の下に収めると机の上が広く使えますが、充電器が1台のときよりプラグ、アダプター、ケーブルの本数が増えます。買う前に、充電する機器を数え、台の内側の寸法と重さを測っておくと、届いてからのやり直しを減らせます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、充電ステーションの基本は[充電ステーションの導入前確認](/sns-affiliate-loop/2026/12/11/charging-station-checklist/)、画面を支える台は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -57,6 +60,8 @@ translation_key: desk-monitor-riser-charging-station-checklist
 - 寸法はアダプターとプラグ、ケーブル根元まで測り、耐荷重は載せる物すべての重さで比べる
 - 台の下は熱がこもりやすいので通気を確保し、異常な熱や臭いがあれば使わない
 - ケーブルはラベルと結束で管理し、画面の高さは設置後に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

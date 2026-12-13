@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1228.svg
 translation_key: chair-caster-floor-protection-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%2585%25E5%25AD%2590%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 キャスターの傷は、車輪そのものより、ほこり・髪・砂を巻き込むことで起きます。床材に合うキャスターとマットを選び、掃除を組み合わせます。
@@ -50,6 +53,8 @@ translation_key: chair-caster-floor-protection-checklist
 ## まとめ
 
 床材に合うキャスターと広めのマットを選び、週1回の掃除で砂と髪を取ります。回転が悪くなったら、規格を確認して交換します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

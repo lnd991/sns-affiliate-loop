@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-546.svg
 translation_key: desk-shelf-organizer-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 棚の上は、書類や小物をまとめて置ける反面、奥に押し込むと取り出しにくく、気づくと物がたまります。棚上収納オーガナイザーは、棚板の上に置いて区画を分ける道具ですが、棚板の寸法と耐荷重が合わないと、載せた物ごと傾いたり、はみ出したりします。導入前に、自分の棚を測り、何をどの区画へ置くかを決めておくと、選び間違いを減らせます。
@@ -38,6 +41,8 @@ translation_key: desk-shelf-organizer-checklist
 - 導入前に、棚板の寸法、仕切りの調整、耐荷重、取り出し、滑り止め、料金を確認する
 - 寸法は外寸と内寸を区別し、棚板を実測して余白を残す
 - 耐荷重は載せる物の合計の重さで考え、設置後はぐらつき・滑り・たわみを見て配置を調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

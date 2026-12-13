@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-534.svg
 translation_key: cable-weight-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターの後ろや机の端でケーブルがずり落ちたり、椅子を引くたびに配線が動いたりするとき、ケーブルウェイトを置いて動きを抑える方法があります。小さな錘なので手軽に見えますが、ケーブルの太さや本数に合わないと効きが弱く、重すぎれば机に跡が残ることがあります。ケーブルをまとめる方法は[結束バンドの導入前確認](/sns-affiliate-loop/2026/12/12/cable-ties-checklist/)、机まわりの収納は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)、固定方法は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: cable-weight-checklist
 - 導入前に、ケーブルの太さ・本数、ウェイトの重さ、机への傷、動かしやすさ、料金条件を確認する
 - 届いたら机に載せて底面の接し方を見てから、ケーブルを入れて軽く引いて確かめる
 - 重いと感じたら、細いケーブルや少ない本数の場所に分けて使う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
