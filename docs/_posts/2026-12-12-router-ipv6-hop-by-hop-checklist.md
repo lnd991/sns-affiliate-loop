@@ -4,7 +4,7 @@ title: "IPv6のホップバイホップオプションを確認するチェッ�
 description: "IPv6のHop-by-Hopオプションの役割、Router Alertが必須になる場面、ジャンボペイロード、遮断したときに起きること、確認と戻し方を整理します。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1355.svg
+image: /assets/img/post-1363.svg
 translation_key: router-ipv6-hop-by-hop-checklist
 ---
 
