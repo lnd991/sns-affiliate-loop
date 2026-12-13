@@ -4,6 +4,7 @@ title: "マイクのノイズ対策チェックリスト ― 在宅オフィス�
 description: "在宅ワークの通話や録音でマイクにノイズが乗るときに、ハム・ヒス・打鍵音・反響・クリッピングを聞き分け、ケーブル、ゲイン、ファントム電源、サンプルレート、USB給電、置き方、ソフト処理、部屋の順に確認する手順を整理します。"
 category: device
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-864.svg
 translation_key: microphone-noise-reduction-checklist
 ---
 

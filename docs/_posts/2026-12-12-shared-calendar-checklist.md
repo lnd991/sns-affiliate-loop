@@ -4,6 +4,7 @@ title: "家族・チームで予定を共有するカレンダー設定"
 description: "共有カレンダーを「何のために、誰に、どこまで見せるか」で分け、権限・命名・通知・退出ルールまで決める手順を整理します。Google カレンダーと Outlook の設定チェック付きです。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-916.svg
 translation_key: shared-calendar-checklist
 ---
 

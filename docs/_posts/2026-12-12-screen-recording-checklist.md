@@ -4,6 +4,7 @@ title: "画面録画の準備と確認 — 教材・オンライン講座を撮�
 description: "チュートリアルやオンライン学習用の画面録画を始める前に、目的と出力形式、解像度とフレームレート、音声の分離、権限と空き容量、通知と個人情報、30秒の試し撮り、ファイル管理、編集の下準備、周囲の人への同意を確認する手順を整理します。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-869.svg
 translation_key: screen-recording-checklist
 ---
 

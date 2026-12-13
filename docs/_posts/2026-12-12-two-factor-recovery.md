@@ -4,6 +4,7 @@ title: "2段階認証の復旧手段を準備する — スマホ紛失・機種
 description: "認証アプリや電話番号だけに頼らず、バックアップコードと予備の認証方法を用意し、紛失・機種変更のときにアカウントへ戻れるようにする確認手順をまとめます。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-879.svg
 translation_key: two-factor-recovery
 ---
 

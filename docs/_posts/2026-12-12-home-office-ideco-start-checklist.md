@@ -4,6 +4,7 @@ title: "フリーランスがiDeCoを始める前のチェックリスト"
 description: "iDeCoの加入区分、掛金の決め方、60歳までの引き出し制限、運用商品と金融機関の選び方、受け取り方と確定申告の準備までを順に確認します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-852.svg
 
 
 

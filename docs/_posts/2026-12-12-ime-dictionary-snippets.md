@@ -4,6 +4,7 @@ title: "IMEの単語登録で定型文をすぐ入力する — 読み方・整�
 description: "メールアドレスや署名、請求書の定型文、お礼の返信をIMEのユーザー辞書に登録し、誤変換を避ける読み方、個人辞書と共有の考え方、編集・バックアップ・端末移行、登録後の確認までをMicrosoft IMEとGoogle日本語入力を例に整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-951.svg
 translation_key: ime-dictionary-snippets
 ---
 

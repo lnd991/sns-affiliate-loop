@@ -4,6 +4,7 @@ title: "在宅勤務の防音・吸音チェックリスト — 音漏れのす�
 description: "在宅勤務の通話や作業音が外へ漏れるときに、遮音・吸音・防振の違いを押さえ、ドアや窓のすき間の見つけ方、安価に試せる順番、スマホでの測り方、賃貸住宅での注意点を整理します。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-860.svg
 translation_key: home-office-soundproofing-checklist
 ---
 

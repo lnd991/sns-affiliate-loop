@@ -4,6 +4,7 @@ title: "オンライン面接の環境準備 — カメラ・照明・音声・�
 description: "オンライン面接で映り方・聞こえ方・接続の不安を減らすため、カメラの高さと目線、照明と背景、マイクとエコー対策、回線テストと予備手段、アプリの更新と表示名、手元資料、姿勢、ミュート操作、接続が切れたときの動き、お礼メールまでをチェックリスト形式でまとめます。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-867.svg
 translation_key: online-interview-preparation
 ---
 

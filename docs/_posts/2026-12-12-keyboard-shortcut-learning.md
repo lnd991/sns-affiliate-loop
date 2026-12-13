@@ -4,6 +4,7 @@ title: "ショートカットキーの覚え方 ― デスク作業で無理な�
 description: "毎日使う5つのショートカットを選び、1つずつ練習して小さな早見表に残す覚え方をまとめました。OSやアプリでキーが違うときの確認方法と、無理に使わない方がいい場面も整理します。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-861.svg
 translation_key: keyboard-shortcut-learning
 ---
 

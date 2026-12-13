@@ -4,6 +4,7 @@ title: "自宅Wi-Fiの混雑とチャネルを確認する手順"
 description: "Wi-Fiが遅い・切れるときに、周波数帯ごとの特徴、チャネルの重なり、アナライザーアプリの読み方、変更前後の測り方、元に戻す判断までを順に整理します。"
 category: network
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-873.svg
 translation_key: wifi-channel-congestion
 ---
 

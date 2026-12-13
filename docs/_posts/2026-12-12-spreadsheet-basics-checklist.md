@@ -4,6 +4,7 @@ title: "表計算ソフトで在宅仕事の管理表を作る基本"
 description: "在宅ワークの案件管理を表計算ソフトで始めるときに、列の設計、1行1件のルール、見出しの固定、SUM・COUNTIF・IFの使い方、入力規則、並べ替えと絞り込み、バックアップまでを順に整理します。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-870.svg
 translation_key: spreadsheet-basics-checklist
 ---
 

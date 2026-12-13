@@ -4,6 +4,7 @@ title: "デュアルディスプレイの配置と接続の確認"
 description: "2台目のモニターを足すときの配線、入力切替、画面配置、解像度とリフレッシュレート、机の高さまでを順番に確認する手順をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-843.svg
 translation_key: dual-display-setup-checklist
 ---
 

@@ -4,6 +4,7 @@ title: "キーの割り当てを変えて作業しやすくする — 1つずつ
 description: "押しにくいキーや使わないキーを別の役割に変えるとき、元の割り当ての控え、ツールの選び方、ショートカットとの衝突確認、日本語配列での注意、元に戻す準備を順にまとめます。"
 category: device
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-899.svg
 translation_key: keyboard-remap-checklist
 ---
 

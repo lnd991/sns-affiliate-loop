@@ -4,6 +4,7 @@ title: "集中時間を守る通知の整理"
 description: "通知を重要度で棚卸しし、集中時間を先に予定へ入れ、連絡すべき相手だけを許可する手順を整理します。Windowsの応答不可と、iPhone・Macの集中モードの設定例付きです。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-964.svg
 translation_key: focus-notifications
 ---
 

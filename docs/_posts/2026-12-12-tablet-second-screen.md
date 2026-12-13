@@ -4,6 +4,7 @@ title: "タブレットをサブ画面として使う前の確認"
 description: "タブレットを2台目の画面にする前に、表示する用途、有線と無線の違い、解像度と遅延のトレードオフ、充電、置き方、モニターと比べる判断基準を順に整理します。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-984.svg
 translation_key: tablet-second-screen
 ---
 

@@ -4,6 +4,7 @@ title: "仕事用の電話番号を分ける — 2回線目・050番号・専用
 description: "個人の番号を仕事に使わず、2枚目のSIM・050番号・専用端末から用途に合う方法を選び、請求書やサイトへの公開、転送、解約までの注意点を整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-1002.svg
 translation_key: business-phone-number
 ---
 

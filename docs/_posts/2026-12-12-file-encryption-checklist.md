@@ -4,6 +4,7 @@ title: "仕事のファイルと端末の暗号化を確認する"
 description: "ノートPCやUSBメモリを紛失しても中身を読まれにくくするため、端末全体とファイル単位の暗号化、回復キーの保管、クライアントへの送り方、暗号化で防げないことを順に確認します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-845.svg
 translation_key: file-encryption-checklist
 ---
 

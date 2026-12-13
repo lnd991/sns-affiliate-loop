@@ -4,6 +4,7 @@ title: "フリーランスがNISAを始める前のチェックリスト"
 description: "NISAの非課税の仕組み、つみたて投資枠と成長投資枠、年間・生涯の枠、口座開設、商品選び、売却後の枠の再利用、iDeCoとの使い分けまでを整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-855.svg
 
 
 

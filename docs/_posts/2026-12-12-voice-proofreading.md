@@ -4,6 +4,7 @@ title: "読み上げ機能で文章を校正する"
 description: "音声読み上げを使うと、黙読では見落としやすい助詞の抜けや言葉の重複、長すぎる文に気づきやすくなります。Windows・macOS・Edge の読み上げ機能、速度と範囲の決め方、限界、チェックリストとの組み合わせ、機密文書の扱いを整理します。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-901.svg
 translation_key: voice-proofreading
 ---
 

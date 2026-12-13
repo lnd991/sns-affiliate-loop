@@ -4,6 +4,7 @@ title: "フリーランスの作業時間を記録するチェックリスト"
 description: "フリーランスが自分の作業時間を記録するとき、残す項目、手書きとアプリの使い分け、最低限の粒度、クライアントと決める丸めルール、週次の集計、見積もりへの反映、プライバシーとバックアップを順に整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-872.svg
 translation_key: time-tracking-checklist
 ---
 

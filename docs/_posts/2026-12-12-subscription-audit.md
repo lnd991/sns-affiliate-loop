@@ -4,6 +4,7 @@ title: "サブスクの棚卸し: 毎月の固定費を洗い出して続ける�
 description: "クレジットカードやキャリア決済の明細から継続課金を漏れなく書き出し、仕事用と私用・必須と任意に分けて、更新日と無料期間の終了日、サービスごとの解約手順、支払い方法の扱い、記録とリマインダーまでを整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-1005.svg
 translation_key: subscription-audit
 ---
 

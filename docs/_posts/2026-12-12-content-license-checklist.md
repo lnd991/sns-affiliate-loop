@@ -4,6 +4,7 @@ title: "画像・フォント・文章を使う前の権利確認チェックリ
 description: "画像・フォント・文章を仕事やブログで使う前に、利用規約とライセンスのどこを見るか、商用利用・加工・クレジット・再配布の条件、AI生成画像の注意、記録の残し方、権利者へ問い合わせる目安を整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-842.svg
 translation_key: content-license-checklist
 ---
 

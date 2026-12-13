@@ -4,6 +4,7 @@ title: "仕事のPDF書類を整理する — 名前・置き場所・共有前�
 description: "在宅ワークで増えがちなPDFを、ファイル名の規則、フォルダ構成、結合・分割・OCR、パスワードとメタデータ、圧縮とバックアップの順に整理する手順をまとめます。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-878.svg
 translation_key: pdf-file-organization
 ---
 

@@ -9,6 +9,8 @@
   <a href="{{ card_post.url | relative_url }}">
     {% if card_post.image %}
     <img class="thumb" src="{{ card_post.image | relative_url }}?v=20261211" alt="" loading="lazy" width="720" height="405">
+    {% else %}
+    <img class="thumb" src="{{ '/assets/img/seo-cover.svg' | relative_url }}" alt="" loading="lazy" width="720" height="405">
     {% endif %}
     <div class="body">
       <span class="card-cat">{{ card_topic_label }}</span>

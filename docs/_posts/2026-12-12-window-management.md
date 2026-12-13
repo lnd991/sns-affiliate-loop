@@ -4,6 +4,7 @@ title: "画面1枚でも散らからないウィンドウ配置 ― 用途別の
 description: "画面が1枚しかないときは、アプリごとに場所を覚えるより、用途ごとの配置の型を決めて繰り返す方が速くなります。スナップ、仮想デスクトップ、FancyZones、キーボード操作を組み合わせ、小さい画面でも広く使う方法をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-941.svg
 translation_key: window-management
 ---
 

@@ -4,6 +4,7 @@ title: "画面との距離・高さ・角度を自宅デスクで調整するチ
 description: "モニターまでの距離を腕の長さから測り、画面上端の高さと傾きを合わせ、椅子・机・照明の映り込みまで順に確認する手順です。出典ごとに数値の幅があるため目安として使い、痛みやかすみが続くときの相談先も整理します。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-868.svg
 translation_key: screen-distance-checklist
 ---
 

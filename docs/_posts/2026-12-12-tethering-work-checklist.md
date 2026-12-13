@@ -4,6 +4,7 @@ title: "スマホのテザリングで仕事をするときの確認項目"
 description: "スマホのテザリングを仕事で使う前に、料金プランとデータ容量の上限、接続方法の選び方、電池と発熱、パスワード管理、速度が遅いときの切り分けを確認する手順をまとめました。"
 category: network
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-871.svg
 translation_key: tethering-work-checklist
 ---
 

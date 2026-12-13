@@ -4,6 +4,7 @@ title: "仕事用と個人用でブラウザを分ける"
 description: "仕事と個人のブラウザを同じにすると、アカウントの取り違えや通知・拡張機能・同期の混線が起きます。Chrome・Edge・Firefoxのプロファイル作成、同期とパスワードのルール、ブックマーク整理、削除前のバックアップを整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-841.svg
 translation_key: browser-profile-separation
 ---
 

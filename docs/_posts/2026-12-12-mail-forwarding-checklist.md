@@ -4,6 +4,7 @@ title: "引っ越しと在宅ワークの郵便物整理 — 転送期間と住�
 description: "引っ越しや在宅ワークの拠点変更で郵便物を止めないために、日本郵便の転送サービスの期間と対象外、郵便局留・私書箱の使い方、金融機関・税・取引先の住所変更を整理する手順をまとめます。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-863.svg
 translation_key: mail-forwarding-checklist
 ---
 

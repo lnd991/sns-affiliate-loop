@@ -4,6 +4,7 @@ title: "取引先とファイルを共有するときの権限設定"
 description: "顧客とファイルを共有する前に、相手ごとの権限、リンクの範囲、有効期限、フォルダの継承、所有者の移転、プロジェクト終了後の解除、リンクが漏れたときの手順を整理します。Google ドライブと OneDrive の公式ヘルプに沿って確認します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-967.svg
 translation_key: shared-link-permissions
 ---
 

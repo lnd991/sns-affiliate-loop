@@ -4,6 +4,7 @@ title: "サイトが開かない・遅いときにDNS設定を確認する手順
 description: "特定のサイトだけ開かない、Wi-Fiを変えたらつながらない、最初の表示だけ遅い。そんなときはDNSを疑い、現在値の記録、nslookupでの比較、キャッシュの消去、一時的なDNS変更と元に戻す手順を確認します。"
 category: network
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-926.svg
 translation_key: dns-settings-checklist
 ---
 

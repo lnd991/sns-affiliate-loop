@@ -4,6 +4,7 @@ title: "マウスのDPIとポーリングレートの設定確認 — 用途で�
 description: "DPIはカーソルの移動量、ポーリングレートは位置情報を送る回数です。仕事とゲームで目標値を分け、設定画面と実際の操作で確認する手順、DPI変更時の感度のずれ、ワイヤレスレシーバーの置き場所、高ポーリングとバッテリーの関係を整理します。"
 category: device
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-866.svg
 translation_key: mouse-dpi-polling-checklist
 ---
 

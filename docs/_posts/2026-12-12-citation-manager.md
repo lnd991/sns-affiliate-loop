@@ -4,6 +4,7 @@ title: "レポート執筆の文献管理 — 出典を集め、引用し、提�
 description: "レポートの文献管理を、読んだ時点での出典記録、キーの統一、引用と要約の区別、ライブラリのバックアップ、BibTeX/RISの書き出し、提出前のリンク確認まで順に整理します。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-932.svg
 translation_key: citation-manager
 ---
 

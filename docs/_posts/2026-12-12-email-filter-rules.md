@@ -4,6 +4,7 @@ title: "仕事メールの振り分け設定 ― フォルダ設計からルー�
 description: "仕事のメールをフォルダやラベルで整理するとき、先に分類の設計を決め、送信元ドメインと件名でルールを作り、順番と適用範囲をテストする手順をまとめました。自動化してよいメールと、人が読むべきメールの線引きも整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-844.svg
 translation_key: email-filter-rules
 ---
 
