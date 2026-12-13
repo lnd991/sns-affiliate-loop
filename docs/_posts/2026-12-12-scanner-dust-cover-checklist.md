@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-545.svg
 translation_key: scanner-dust-cover-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 スキャナーは使っていない間もほこりを集めます。特にガラス面や給紙トレイの溝にほこりがたまると、読み取りの筋や給紙の詰まりの原因になります。防塵カバーは本体を覆う道具ですが、トレイの形や排気口をふさぐと使いにくくなります。掛ける前に、自分の機種の形と置き方を書き出しておきましょう。スキャナー本体の選び方は[スキャナーの導入前確認](/sns-affiliate-loop/2026/12/11/scanner-checklist/)、ほこりの掃除は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)、他の機器の覆い方は[モニター防塵カバーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-dust-cover-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ translation_key: scanner-dust-cover-checklist
 - 買う前に、対応機種、通気、使用中に外す前提、素材、畳んだ状態のサイズ、料金条件を確認する
 - 通電中は掛けず、外したカバーを置く場所も確保しておく
 - 届いたら排気口をふさがないか確かめ、結露や汚れが出たら洗って完全に乾かす
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

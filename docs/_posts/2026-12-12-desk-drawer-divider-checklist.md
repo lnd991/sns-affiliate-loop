@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-514.svg
 translation_key: desk-drawer-divider-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E4%25BB%2595%25E5%2588%2587%25E3%2582%258A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 引き出しの中にペン、クリップ、ケーブル、付箋が混ざると、目当ての物を探すたびに手が止まります。仕切りトレーは、小物を区画に分けて定位置を作る道具ですが、大きさが合わないと引き出しの奥で浮いたり、引き出しの縁や本体に当たって閉まらなくなったりします。購入前に、引き出しの内寸と入れたい物を測っておくと、こうした失敗を減らせます。
@@ -36,6 +39,8 @@ translation_key: desk-drawer-divider-checklist
 - 購入前に引き出しの内寸を実測し、仕切りの調整、滑り、取り出し、掃除、料金を確認する
 - 届いたら空の状態で置き、小物を入れて開閉し、ずれや当たりがないかを見る
 - 使い始めたら定期的に取り出して埃を払い、滑り止めの劣化も見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-913.svg
 translation_key: keyboard-keycap-puller-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2597%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 キーキャップを外して掃除したり、キーの配色を替えたりするとき、最初に必要になるのがキーキャッププラーです。プラーはキーキャップをつまんで引き抜く道具ですが、対応するスイッチの形やつまみ方の違いによって、使えるキーと傷のつきやすさが変わります。買う前に、手持ちのキーボードのキーを1つ外してよいか、外すと何に注意するのかを説明書で確認しておきます。キーボードの掃除は[キーボード清掃キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cleaning-kit-checklist/)、隙間のほこりは[キーボードブラシの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-brush-checklist/)、スイッチの選び方は[キーボードのスイッチ選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: keyboard-keycap-puller-checklist
 - 買う前に、スイッチの形、挟み込みの形状、傷の防止、キーキャップの種類、保管、料金条件を確認する
 - 外せないキー（ノートPC内蔵など）がありそうなら、説明書とメーカーの案内を先に読む
 - 届いたら端のキーで試し、真上へ引き、外れないときは無理をせず一旦止める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

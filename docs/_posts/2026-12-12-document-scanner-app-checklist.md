@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-482.svg
 translation_key: document-scanner-app-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 仕事の書類をスマートフォンやパソコンで電子化するとき、手軽さだけでアプリを選ぶと、あとから保存形式や共有先で困ることがあります。書類スキャナーアプリは、読み取るだけでなく、保存・検索・共有・削除までの流れを決める道具です。導入前に、扱う書類と提出先を書き出しておくと、必要な機能を絞りやすくなります。
@@ -38,6 +41,8 @@ translation_key: document-scanner-app-checklist
 - 導入前に、保存形式、読み取り範囲と画質、OCR、データの扱い、料金、対応端末と権限を確認する
 - 業務書類は個人情報を含むため、端末内処理か外部送信かを把握し、社内ルールに照らして判断する
 - 導入後は実際の書類で読み取りから書き出し、共有、削除まで一通り試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
