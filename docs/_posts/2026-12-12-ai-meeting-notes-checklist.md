@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
 translation_key: ai-meeting-notes-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIに会議の録音や文字起こしを渡すと、メモの下書きを短時間で作れます。一方で、同意を得ずに録音したり、文字起こしの誤りをそのまま共有したりすると、後で訂正の手間や情報漏えいの原因になります。AIは下書きを作る係と決めて、次の6点を人側で確認します。
@@ -80,6 +83,8 @@ AIチャットに文字起こしを貼る場合も同じです。顧客情報や
 - 話者ラベルを確かめ、決定事項・ToDo・保留を分けて担当と期限を入れる
 - 人名・数字を原文と照合し、共有前に個人情報と認証情報を消す
 - 共有前の見直しを項目化し、訂正は日付と版を付けて残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

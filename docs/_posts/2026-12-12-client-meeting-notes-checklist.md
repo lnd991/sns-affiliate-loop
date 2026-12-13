@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
 translation_key: client-meeting-notes-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 打ち合わせメモは、話した内容をそのまま書き残すものではなく、後から「何が決まり、誰が何をいつまでに行うか」を確認できる記録です。型を決めずに取り始めると、決定事項と持ち帰りの課題が同じ欄に混ざり、次回の連絡で同じ確認をやり直すことになります。メモを送る文面は[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)、条件面の整理は[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、見積の変更が出た回のまとめ方は[見積書を改訂して再送する前のチェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: client-meeting-notes-checklist
 - 導入前に、記録する項目、決定事項と宿題の分け方、担当と期限、共有のタイミング、文面、保管と次の連絡を確認する
 - 共有前に、決定事項の断定、宿題の担当と期限、次回の連絡日を読み返す
 - 訂正や期限の変更は、元の記録を消さずに日付と版を付けて追記する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

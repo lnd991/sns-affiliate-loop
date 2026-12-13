@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1002.svg
 translation_key: business-phone-number
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 仕事用の番号は、用途を決めてから選びます。
@@ -68,6 +71,8 @@ NTT東日本のボイスワープは、着信を指定番号へ転送し、無�
 番号を残すならMNPを使います。総務省は、MNP後は変更前の契約が解約され、新たに契約すると説明しています。銀行、カード、契約書、サイト、認証の登録先を先に一覧化し、乗り換え中は古いSIMを残します。
 
 番号を捨てる場合は、先に新しい連絡先を周知し、請求書やサイトの表示を更新してから解約します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

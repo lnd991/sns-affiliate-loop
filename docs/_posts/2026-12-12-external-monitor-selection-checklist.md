@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-611.svg
 translation_key: external-monitor-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCに外部モニターを足すと、資料と作業画面を並べられ、ウィンドウを切り替える回数が減ります。ただ、サイズや端子が合わないと、買った後に変換アダプターを足したり、置き場所を作り直したりすることになります。基本の確認は[モニターの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、高さや台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)と[モニターの高さ調整の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: external-monitor-selection-checklist
 - 導入前に、画面サイズ、解像度、接続端子、リフレッシュレート、台座の可動域、料金を実測値と仕様で確認する
 - リフレッシュレートはPC・ケーブル・モニターの対応が揃っているかを対応表で見る
 - 購入後は外形寸法、表示設定、台座の高さとぐらつきを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

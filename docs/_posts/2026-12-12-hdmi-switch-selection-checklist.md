@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-773.svg
 translation_key: hdmi-switch-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E5%88%87%E6%9B%BF%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークで会社のPCと個人のPC、ゲーム機などを1台のモニターに集めると、ケーブルを抜き差しする手間がなくなります。HDMI切替器は複数の機器の映像を1つの画面にまとめる機器ですが、端子の数だけで選ぶと、4Kの画面が出ない、HDRにならない、給電が足りない、自動切替が意図せず働くといった食い違いが起きます。まず、モニター側の端子は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブル自体は[HDMIケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-cable-selection-checklist/)で確かめ、キーボードとマウスも共有するなら[USB切替器の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-switch-selection-checklist/)を合わせて読んでください。
@@ -34,6 +37,8 @@ translation_key: hdmi-switch-selection-checklist
 - 導入前に、入力端子数、対応解像度、HDR、給電、自動切替、料金の6項目を説明書と突き合わせる
 - 解像度とHDRは切替器だけでなく、モニターとケーブル側の対応も確認する
 - 購入後は機器を1台ずつつなぎ、映像・HDR・切替・給電の順に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

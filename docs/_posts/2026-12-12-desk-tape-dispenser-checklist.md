@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-746.svg
 translation_key: desk-tape-dispenser-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2586%25E3%2583%25BC%25E3%2583%2597%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25B5%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 封筒の封をする、書類を貼り合わせる、返送用の箱を閉じる。テープを切って貼る作業は、ひとつひとつは短くても、はさみを探して切るたびに手が止まります。ディスペンサーはテープを片手で引き出して切れる道具ですが、買った後に「手持ちのテープが入らない」「軽すぎて机の上で動く」「切れ味が悪くて端がぎざぎざになる」となりがちです。購入前に、使うテープと置き場所を書き出しておくと、選び間違いを減らせます。
@@ -36,6 +39,8 @@ translation_key: desk-tape-dispenser-checklist
 - 導入前に、対応テープ幅、本体の重さ、カッターの切れ味、芯のサイズ、置き場所、料金を確認する
 - テープは幅と芯の穴を実測し、置き場所は利き手側の余白と回転分の奥行きで決める
 - 購入後は、テープの出方、切り口のそろい方、本体の安定を確かめ、刃の汚れを定期的に拭き取る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

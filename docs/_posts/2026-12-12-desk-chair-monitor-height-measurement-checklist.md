@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-727.svg
 translation_key: desk-chair-monitor-height-measurement-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 「机の高さは70cm前後」と聞いて合わせても、自分の座面・靴・椅子のクッションが変われば、ひじの位置は合いません。順番を決めて測ると、机を買い替えずに直せる場所が見つかります。
@@ -50,6 +53,8 @@ translation_key: desk-chair-monitor-height-measurement-checklist
 ## まとめ
 
 座面、ひじ、モニター上端、視距離、足元の5点を測り、椅子 → 足元 → モニターの順で調整します。数値は目安として使い、最後は自分の感覚と短時間の試し作業で決めます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
