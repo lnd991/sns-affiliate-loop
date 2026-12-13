@@ -331,3 +331,11 @@
   - 投稿対象5URL＋`/links/` の200応答をライブで確認済み。
   - **プロフィールリンク先の決定**: Xのプロフィールには `https://lnd991.github.io/sns-affiliate-loop/links/` を使う（自ドメイン管理・SNSアカウント相互リンク付き・並行セッション制作のリンクインバイオ）。Notion公開ページは補助的に使用。
   - Xへの実際の投稿・プロフィール設定はユーザーのX作業再開指示を待って実施する（投稿手順・注意事項は文案ファイルに記載）。
+- 🔴緊急修正： プレースホルダーA8リンクの全記事修復（2026-12-14夕方、完了）:
+  - **不具合**: 529d18a9 が既存の全5,258記事に対し、実在しないA8プレースホルダーリンク（`https://rpx.a8.net/xxxxxxxx`）＋未審査の広告メタデータ（`affiliate: true`・`affiliate_advertiser`・`head_cta_text` 等）を一括追加していた。ライブの Wi-Fi 2.4/5GHz 記事などで壊れたCTA（クリックでエラー）が表示されていた。`check-posts.js` は4,859件の問題を検出し、CI「Verify site content」も失敗継続中だった。
+  - **修正方針の判断**: 実リンクへの置き換えではなく**529d18a9以前の状態への復元**を選択。理由： ①529d18a9 の変更は「審査済み実リンクの改変」ではなく「未審査プレースホルダーの追加」だった（diffで確認： 以前は広告メタデータ自体が無かった記事が大多数）②リポジトリの治理方針では、アフィリエイトリンクの新規CTA掲載は ADS.md 記録・掲載URL提出・レビューを経るべきで、4,000本超への一括新設はこのプロセスを無視している。
+  - **修正1（コミット `f2360959`）**: 後続コミットによるposts変更がゼロであることを確認（`git log 529d18a9..HEAD --name-only -- docs/_posts/` → 0件）した上で、`git checkout 529d18a9~1 -- docs/_posts/` で5,258本を一括復元。529d18a9 が新規作成した3本（email-misdelivery / meeting-recording-retention / screen-sharing-safety）は記事本文を残し、プレースホルダーの広告ブロック（`sponsor_unit` 含む）のみ削除。復元で「参考資料」セクションが元々欠けていたことが判明した1本（learning-ai-flashcard-summarize-notes-checklist、5d564016 で公開時に未整備だった）には参考資料2件（The Learning Scientists「Retrieval Practice」／OpenAI「Why language models hallucinate」、確認日2026-12-14、URL実在確認済み）を追加。
+  - **修正2（コミット `0d20e025`）**: `2026-12-13-ai-*`／`2026-12-14-ai-*` の新規記事50本に `translation_key: <slug>` が欠落していたため追加（`check-translations.js` のFAIL原因）。先行のPowerShell集計「189本」はコマンドエラーによる誤計上で、実欠落は50本だった。
+  - **検証**: `check-posts.js` 全5,261本PASS、`check-translations.js` 1,561グループPASS、`language_test.js` PASS、ローカルJekyllビルド成功（168秒）。ビルド成果物で「壊れたCTA消滅・元の審査済み実リンク（フレッツ光 `a8mat=4BIND2+...`）復活・プレースホルダー0件」を確認。
+  - **結果**: CI「Verify site content」が復旧後初めて**成功**（run 49171991194）。Pagesビルドも成功（`0d20e025`、status: built）。ライブで Wi-Fi 2.4/5GHz 記事・メール誤送信記事・AI規約記事のプレースホルダーCTA消滅を200応答付きで確認。
+  - **申送事項**: 並行セッションが「GMOとくとくBB・EasyFactor等のCTAを大量新設する意図」だった場合は、ADS.md への記事単位の記録＋掲載URL提出を経てから実リンクで再実装すること（プレースホルダーのままマージしない）。529d18a9 系のAIバッチ記事（`2026-12-13-ai-*` 等）は参考資料・確認日が整備されているか個別確認が望ましい。
