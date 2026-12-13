@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1370.svg
 translation_key: learning-ai-flashcard-ordering-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは、手順書や年表を渡すと、順番を問うフラッシュカードをすぐに作ってくれます。ただし、出来上がった問いをそのまま使うと、答えが二つ以上あったり、番号だけの暗記になったり、似た順序が混ざったりします。前に[順序を覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)で順序カードの基本を、[手順・プロセスを覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)で手順の分け方を押さえておくと、AIへの指示が具体的になります。AIの答えを確かめる順番は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ AIに手順書を渡すときは、「1枚に1つの動作か判断」「答え�
 - 依存関係・分岐・戻り先は、単なる並びと別のカードにする
 - 元の資料と一文ずつ照合し、未確認の内容は覚える対象に混ぜない
 - 逆になりやすいペアを混ぜて区別を確かめ、白紙に書く・並べ替える見直しをする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

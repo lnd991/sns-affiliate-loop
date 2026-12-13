@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50006.svg
 translation_key: learning-ai-flashcard-process-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 設定作業、請求書の作成、動画の書き出しなど、覚えたい手順は身近にあります。AIに手順書を渡せば、順番を問うカードをすぐに作ってくれますが、出来上がりをそのまま覚えると、実際の作業で使えない暗記になります。前に[手順・プロセスを覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)でステップの分け方を、[順序を覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)で順序の手がかりを押さえておくと、AIへの指示が具体的になります。AIの答えを確かめる順番は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -47,6 +50,8 @@ AIに渡す前に、元の手順書を「番号付きの一覧」に直してお
 - 枚数・連続する順番・数字や条件を元の資料と照合し、未確認は外す
 - 分岐・戻り先・中断と再開は「もし〜なら」の形で別のカードにする
 - 白紙に書く・並べ替える見直しをし、数日後に再現できるかで増やすか決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

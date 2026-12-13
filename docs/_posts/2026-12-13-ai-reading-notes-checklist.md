@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9080.svg
 translation_key: ai-reading-notes-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -99,6 +102,8 @@ AIは要約や用語の説明を手伝ってくれますが、本に書かれて
 - 引用は原文とページで確認する
 - 要約に足された内容がないか確かめる
 - 自分の感想と次にやることを残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
