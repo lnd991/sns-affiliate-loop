@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-544.svg
 translation_key: printer-paper-storage-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅で印刷する機会が増えると、用紙をどこにどうしまっておくかで、印刷の調子が変わります。開封したまま立てて置いたり、窓際に積んだりすると、紙が反ったり、給紙で詰まったりしやすくなります。用紙そのものの選び方は[コピー用紙の導入前確認](/sns-affiliate-loop/2026/12/11/copy-paper-checklist/)、印刷する機器の確認は[プリンターの導入前確認](/sns-affiliate-loop/2026/12/11/printer-checklist/)、印刷した書類の置き場は[書類トレーの導入前確認](/sns-affiliate-loop/2026/12/11/document-tray-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: printer-paper-storage-checklist
 - しまう前に、用紙のサイズ、湿気、直射日光、平置き、枚数、料金条件を確認する
 - 開封後は端の反りを確かめ、使いかけは袋かふた付きの箱に平らに入れる
 - 詰まるときは、用紙の反りと保管場所の湿気、用紙の厚さを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

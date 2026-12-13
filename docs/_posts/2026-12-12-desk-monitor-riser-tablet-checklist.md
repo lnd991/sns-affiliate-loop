@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1264.svg
 translation_key: desk-monitor-riser-tablet-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下にタブレットを置くと、マニュアルやチャットを手元に置けてデスクが広く使えます。ただし天板の下は思ったより高さがなく、充電中は熱がこもりやすい場所です。買う前に、下に置くタブレットとモニターの実測値を突き合わせておくと、届いてからのやり直しを減らせます。画面の高さは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、固定方法は[タブレットホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/tablet-holder-checklist/)と[デスクのタブレットホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-tablet-holder-checklist/)も参考にしてください。
@@ -52,6 +55,8 @@ Appleは、iPhoneやiPadなどが0°C〜35°Cの環境で最もよく動作し�
 - 導入前に、ケースとケーブル込みの寸法、耐荷重、充電中の放熱、視野角、サイズ、料金を実測値で確認する
 - 天板の下の高さと奥行きは、タブレットの厚みにコネクタ分とすき間を足して比べる
 - 充電中はケースを外し、熱がこもるときは充電をやめるか置き場所を変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

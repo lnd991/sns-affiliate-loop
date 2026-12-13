@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1178.svg
 translation_key: desk-monitor-riser-dock-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 ドック付きモニター台は、モニターを載せる台にドッキングステーションの機能を組み合わせた製品です。机の上でケーブルをまとめられる一方、端子の数や給電能力が自分のPCや周辺機器に足りないと、買った後に変換アダプターを足すことになります。画面を上げる基本の考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)で、ドック単体の選び方は[ドッキングステーションの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/)、ノートPCを載せるタイプは[ノートPCスタンド一体型ハブの導入前確認](/sns-affiliate-loop/2026/12/12/desk-laptop-hub-stand-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-monitor-riser-dock-checklist
 - 導入前に、端子、給電能力、耐荷重、放熱、サイズ、料金の6点を自分の機器と突き合わせる
 - 耐荷重と給電能力は、モニターやPC本体だけでなく、載せる物と周辺機器を足して考える
 - 届いたら、ぐらつき、通気口、映像出力、充電、USB機器の認識を一つずつ確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
