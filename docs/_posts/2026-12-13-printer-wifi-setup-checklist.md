@@ -6,6 +6,9 @@ category: device
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1230.svg
 translation_key: printer-wifi-setup-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 プリンターのWi-Fiは、一度つながっても、ルーターの変更やパスワード更新で切れることがあります。印刷できないときは、上流から順に確認します。
@@ -53,6 +56,8 @@ translation_key: printer-wifi-setup-checklist
 ## まとめ
 
 プリンターのSSID → ルーター → PCの登録 → ドライバーの順で確認します。IPアドレスの固定と、パスワード変更時の再設定を習慣にします。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

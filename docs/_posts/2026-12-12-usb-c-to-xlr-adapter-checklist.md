@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1161.svg
 translation_key: usb-c-to-xlr-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20XLR%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 XLR端子のマイクをUSB-CのノートPCやスマートフォンに直接つなぐとき、USB-C→XLRの変換アダプターが候補になります。ただし同じ名前でも、XLR側がマイク入力か、ミキサーやスピーカーへの出力かで中身が違います。向きが逆だと声が入らず、マイクの種類が合わなければ音量が足りません。まずマイク本体の選び方を[在宅ワーク用マイクの導入前確認](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)、録音の入口を[USBオーディオインターフェースの導入前確認](/sns-affiliate-loop/2026/12/12/usb-audio-interface-checklist/)、近い用途の[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)で整理しておくと、必要な項目が絞り込めます。
@@ -34,6 +37,8 @@ XLRのメスとオスは見た目が似ており、写真だけでは向きを�
 - 導入前に、入出力の向き、マイク対応、ファンタム電源、音質、端子形状、料金の6項目を仕様表で確認する
 - XLR側がメスかオスか、マイク入力か出力かを、接続例の図で先に確かめる
 - 届いたら、認識、録音と再生、ファンタム電源のON/OFF、遅れの順に試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
