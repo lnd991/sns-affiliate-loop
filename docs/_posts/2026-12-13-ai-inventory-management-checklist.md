@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9068.svg
 translation_key: ai-inventory-management-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E5%258D%25B8%25E3%2581%2597%25E7%2594%25A8%25E5%2593%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -101,6 +104,8 @@ translation_key: ai-inventory-management-checklist
 - 実際に数え、入出庫を記録する
 - 発注の目安は表計算で検算する
 - 棚卸しと見直しを定期的に行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

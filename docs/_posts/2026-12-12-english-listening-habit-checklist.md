@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-599.svg
 translation_key: english-listening-habit-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 英語の音声は、聞き流すだけでも耳には入りますが、何が聞き取れるようになりたいのかを決めずに始めると、教材を次々に変えてしまい、上達を確かめにくくなります。声に出して練習する方法は[英語シャドーイングの導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、人と話す機会を増やすなら[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、学習全体の計画は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: english-listening-habit-checklist
 - 導入前に、目標、教材、練習時間、字幕の扱い、聞き直し、継続の6項目を書き出す
 - 始めたら難易度を調整し、聞き直しは回数を決めてスクリプトで確認する
 - 週ごとに記録を見返し、続かなかった原因を時間帯か教材の長さから見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

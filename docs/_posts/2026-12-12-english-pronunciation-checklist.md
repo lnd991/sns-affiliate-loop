@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-607.svg
 translation_key: english-pronunciation-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 英語の発音を練習したいと思っても、何から直せばよいか分からないまま音をまねするだけでは、上達したかどうかを確かめにくくなります。始める前に、目標と苦手な音をはっきりさせ、練習の記録を残す方法を決めておくと、短い時間でも変化を確認できます。聞き取りの練習と組み合わせるなら[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、人と話しながら直したいなら[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、毎日の練習習慣は[英語アプリで練習を続けるコツ](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/)も参考にしてください。
@@ -53,6 +56,8 @@ translation_key: english-pronunciation-checklist
 - 始める前に、目標、苦手音の見つけ方、教材、録音、練習時間、継続を確認する
 - 苦手音は録音と手本の聞き比べから探し、最初は1〜2個に絞って練習する
 - 練習は短い文で行い、録音を残して1週間後・1か月後に教材と練習量を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
