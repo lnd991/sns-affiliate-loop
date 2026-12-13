@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1181.svg
 translation_key: usb-c-to-rca-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RCA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 古いテレビやAVアンプのRCA入力に、USB-Cしか持たないノートPCの画面や音を出したいとき、USB-C→RCAの変換アダプターが必要になります。ただしRCAはアナログの映像・音声端子で、USB-C側も形が同じでも映像出力に対応する端子と、データや充電だけの端子があります。まずPCとモニター側の端子を[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)で確かめ、音声を別に取り出す場合は[USB-C→同軸デジタル音声変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-coaxial-audio-adapter-checklist/)、変換アダプター共通の注意点は[VGA→HDMI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/vga-to-hdmi-adapter-checklist/)を参考にしてください。
@@ -44,6 +47,8 @@ RCAはアナログ映像・音声の端子で、USB-C側のデジタル信号を
 - 導入前に、映像と音声の扱い、出力形式、対応解像度、端子の色と役割、給電、料金の6点を仕様表と説明書で確認する
 - RCAはアナログなので、USB-C側が映像出力に対応しているかと、音声の取り出し方を先に分けて考える
 - 購入後は、入力の切り替え、解像度、音声、給電元を変えての安定性の順に試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
