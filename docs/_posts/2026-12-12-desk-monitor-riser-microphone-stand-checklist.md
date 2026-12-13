@@ -4,7 +4,7 @@ title: "マイクスタンドを下に置けるモニター台の導入前確認
 description: "モニター台の下にマイクスタンドを収める前に、スタンドの高さと腕の長さ、マイクの重さ、クランプの厚み、ケーブルの取り回し、台のサイズ、料金を実測値で突き合わせる手順をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-50152.svg
+image: /assets/img/post-50152-desk-monitor-riser-microphone-stand-checklist.svg
 translation_key: desk-monitor-riser-microphone-stand-checklist
 ---
 

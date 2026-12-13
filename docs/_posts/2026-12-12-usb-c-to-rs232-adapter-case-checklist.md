@@ -4,7 +4,7 @@ title: "USB-C→RS-232アダプターの筐体と設置の導入前確認"
 description: "USB-C→RS-232アダプターを買う前に、金属と樹脂の筐体の違い、絶縁との関係、ネジ止め、ケーブルの固定、持ち運び、対応OS、料金の7項目を、接続する機器とアダプターの資料で突き合わせる手順を整理します。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-50153.svg
+image: /assets/img/post-50153-usb-c-to-rs232-adapter-case-checklist.svg
 translation_key: usb-c-to-rs232-adapter-case-checklist
 ---
 
