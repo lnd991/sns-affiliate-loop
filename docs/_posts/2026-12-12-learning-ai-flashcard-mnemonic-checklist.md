@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50028-learning-ai-flashcard-mnemonic-checklist.svg
 translation_key: learning-ai-flashcard-mnemonic-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは、用語と意味を渡すだけで語呂合わせや情景をいくつも出せるので、記憶術カード作りの下書きには向いています。ただし、流暢で覚えやすそうに見えても、元の情報と結びついていなかったり、語呂だけが残って答えが出てこなかったりします。まず[記憶術を使うフラッシュカードを作る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-mnemonic-checklist/)で手で作る場合の基本を押さえ、[記憶術（ニーモニック）を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で覚える単位を短くしておくと、AIへの指示が具体的になります。AI学習アシスタント全体の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -60,6 +63,8 @@ AIの語呂は、元の資料にない設定や数字を混ぜることがあり
 - 採用前に、数字・人名・定義・順番・否定を元の資料と照合する
 - 1枚に一つの問いと一つの語呂だけを載せ、補足は分ける
 - 使った後に詰まった語呂だけを作り直し、候補を増やし続けない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

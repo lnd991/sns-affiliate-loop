@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-890.svg
 translation_key: wireless-numpad-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%B3%E3%82%AD%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 表計算や会計ソフトで数字を入力する機会が多いなら、テンキーだけをワイヤレスで足すと机の上がすっきりし、ノートPCでも数字入力が速くなります。ただし、見た目や価格だけで選ぶと、つながらない、キーが足りない、電池がすぐ切れるといった食い違いが起きます。接続方式の基本は[ワイヤレスキーボードの導入前確認](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/)、配列の考え方は[キーボードの配列選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-layout-selection-checklist/)、Bluetoothのつなぎ方で迷うときは[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)も参考にしてください。ここでは、候補を絞る前に確かめたい6項目を順に見ていきます。
@@ -44,6 +47,8 @@ translation_key: wireless-numpad-selection-checklist
 - 接続方式は、使うPCの端子とOSの対応、複数台の切り替えの有無から決める
 - 配列、電卓機能、バッテリー、打鍵感は毎日の入力に影響するため、充電方法と返品条件まで確認する
 - 料金は総額で判断し、購入後は再接続と全キーの入力を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

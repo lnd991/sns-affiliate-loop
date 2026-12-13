@@ -6,6 +6,9 @@ category: device
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1229.svg
 translation_key: laptop-battery-gauge-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 バッテリー残量の表示は、推定値です。使い方や温度で変わるため、1回の数値だけで劣化を判断せず、数日分の傾向を見ます。
@@ -54,6 +57,8 @@ translation_key: laptop-battery-gauge-checklist
 ## まとめ
 
 設計容量と現在の容量、使用時間、充電の停止、温度を数日分記録します。膨張・発熱・異臭があれば使用を中止し、メーカーに相談します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

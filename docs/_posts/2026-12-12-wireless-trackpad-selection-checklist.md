@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-894.svg
 translation_key: wireless-trackpad-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 マウスの代わりにタッチパッドを使うと、机の上で手を動かす距離が減り、指先でスクロールや拡大ができるため、狭いデスクでも扱いやすくなります。ただし、OSのジェスチャーに対応していない、クリックの感触が合わない、電池がすぐ切れるといった食い違いは、届いてから気づきがちです。ポインティング操作全般の考え方は[マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)、キーボードと合わせた配線の整理は[ワイヤレスキーボードの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/wireless-keyboard-selection-checklist/)、Bluetoothのつなぎ方で迷うときは[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)も参考にしてください。ここでは、候補を絞る前に確かめたい6項目を順に見ていきます。
@@ -44,6 +47,8 @@ translation_key: wireless-trackpad-selection-checklist
 - 接続方式とジェスチャー対応は、PCの端子・OSとよく使う操作を先に書き出して照らす
 - クリック方式・サイズ・バッテリーは、持ち方と充電の手間を基準に、寸法と表記を比べる
 - 料金は付属品・保証・設定ソフトまで含めた総額で比べ、購入後は操作をひとつずつ試して確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

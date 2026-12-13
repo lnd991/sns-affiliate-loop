@@ -6,6 +6,9 @@ category: device
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1216.svg
 translation_key: screen-flicker-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ちらつきは、画面の故障とは限りません。ケーブルの接触、設定、照明の周期、ソフトの影響など、原因は複数あります。1つずつ切り分けます。
@@ -51,6 +54,8 @@ translation_key: screen-flicker-checklist
 ## まとめ
 
 ケーブル → 設定 → ドライバー → 省電力 → 照明 → 別機器の順で切り分けます。保証期間中の分解は避け、症状を記録して修理に出します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

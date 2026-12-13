@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1077.svg
 translation_key: usb-c-to-serial-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターの設定、マイコンの書き込み、測定器のログ取りなど、シリアル接続が必要な場面は在宅ワークでも少なくありません。USB-Cの端子からRS-232やTTLの信号に変換するアダプターは、見た目が似ていても中身の規格とチップが異なるため、つなぐ機器と合うかを先に確かめる必要があります。周辺機器の端子を増やすなら[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、機器を開けて配線を確認するなら[精密ドライバーセットの導入前確認](/sns-affiliate-loop/2026/12/12/precision-screwdriver-kit-checklist/)、ルーターの設定そのものは[ルーター設定バックアップの確認](/sns-affiliate-loop/2026/12/12/router-backup-config-checklist/)もあわせて参考にしてください。
@@ -36,6 +39,8 @@ translation_key: usb-c-to-serial-adapter-checklist
 - 導入前に、対応規格、チップ、ピン配置、ドライバ、ターミナルソフト、料金の6項目を説明書と突き合わせる
 - 規格とピン配置は、つなぐ機器側の表記と配線図で確認し、TXとRXのクロス要否を決める
 - 購入後はアダプター単体の認識、ドライバ、通信設定の順に確かめ、文字化けはボーレートとパリティから見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
