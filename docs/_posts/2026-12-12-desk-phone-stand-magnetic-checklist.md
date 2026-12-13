@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1022.svg
 translation_key: desk-phone-stand-magnetic-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=MagSafe%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 机の上でスマホを通知やカレンダーの表示に使うなら、置くだけで固定できるマグネット式のスタンドは手軽です。ただし、磁力でくっつく仕組みは、端末の重さやケースの材質によって相性が分かれます。「くっついた」だけで選ぶと、傾けたときにずり落ちたり、充電口が塞がったりすることがあります。
@@ -42,6 +45,8 @@ translation_key: desk-phone-stand-magnetic-checklist
 - 買う前に磁力、対応機種、角度、充電との併用、滑り止め、料金の6点を自分の端末とケースで確かめる
 - 磁力はケースを付けた状態で見て、カード類を近づけない注意も守る
 - 届いたら傾けても落ちないか、ケーブルの根元、発熱、底面のほこりを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

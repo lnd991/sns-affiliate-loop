@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-663.svg
 translation_key: desk-phone-stand-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワーク中、スマホをサブ画面として通知やカレンダーを表示したり、ビデオ会議の待機中に机へ置いたりする場面は少なくありません。平らに置いたままだと画面を見下ろす姿勢になり、充電ケーブルも机の上で絡みがちです。スタンドはその置き方を整える道具ですが、角度やサイズが合わないと、載せたまま操作しにくかったり、ケーブルが曲がって抜けたりします。
@@ -36,6 +39,8 @@ translation_key: desk-phone-stand-checklist
 - 導入前に、角度、安定性、充電ケーブルとの干渉、サイズ、素材、料金を6点で確認する
 - サイズはケースを付けた状態で測り、充電口とケーブルの向きが合うかを見る
 - 届いたら水平な机でぐらつきと倒れにくさを確かめ、ケーブルの根元が曲がらない位置に調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

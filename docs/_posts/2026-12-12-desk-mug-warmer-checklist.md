@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-675.svg
 translation_key: desk-mug-warmer-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 寒い時期や長時間の在宅作業では、温かい飲み物がこまめな休憩のきっかけになります。デスク用マグウォーマーは小さな家電ですが、カップの素材や底の形状が合わないと温まらなかったり、こぼれた飲み物が機器に入ったりするため、買う前の確認が大切です。机まわりの環境は[デスク用ヒーターの導入前確認](/sns-affiliate-loop/2026/12/12/desk-heater-selection-checklist/)や[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、小物の整理は[デスクオーガナイザーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)もあわせて参考にしてください。
@@ -44,6 +47,8 @@ translation_key: desk-mug-warmer-checklist
 - 購入前に、対応カップ、温度、消費電力、安全機能、こぼれ対策、料金の6点を確認する
 - 対応カップは材質と底のサイズ、消費電力は電気代の概算と同コンセントの機器の合計で確認する
 - 届いたら安全機能の作動とカップの安定を確かめ、こぼしたときはプラグを抜いて冷えてから手入れする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

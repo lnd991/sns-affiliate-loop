@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-633.svg
 translation_key: desk-anti-fatigue-mat-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%2596%25B2%25E5%258A%25B4%25E8%25BB%25BD%25E6%25B8%259B%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 立ち作業や長時間のデスクワークで足元が気になるとき、デスク下にクッション性のあるマットを敷くことがあります。ただし、厚すぎるマットは机との高さのバランスを崩し、滑りやすいものは作業中にずれます。買う前に、自分の作業姿勢と足元の環境を書き出しておきましょう。立ち作業を続けるコツは[スタンディングデスク習慣の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/standing-desk-habit-checklist/)、机の作業面は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、足の支えは[フットレストの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-anti-fatigue-mat-checklist
 - 導入前に、厚みと硬さ、サイズ、滑り止め、靴との相性、手入れ、料金を実際の足元を測って確認する
 - 厚みは机の下で膝やくるぶしが窮屈にならないか、サイズは立つ位置と座る位置で判断する
 - 購入後は滑り・めくれ・椅子との干渉を確かめ、合わなければ位置の調整と返品条件を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

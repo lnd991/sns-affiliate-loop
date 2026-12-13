@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-792.svg
 translation_key: desk-lamp-magnetic-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%83%E3%83%88%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 マグネット式のデスクライトは、台座を置かずに机や棚の金属面へ貼り付けて使うため、設置場所の材質が合わないと、買ったあとに取り付けられないことがあります。まずは「光が明るいか」より「自分の机に磁石で付くか」から確認します。デスクライト全体の選び方は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、挟むタイプは[クランプ式デスクライトの導入前確認](/sns-affiliate-loop/2026/12/12/desk-lamp-clamp-checklist/)、電球の交換は[デスクライトの電球選び](/sns-affiliate-loop/2026/12/12/desk-lamp-bulb-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: desk-lamp-magnetic-checklist
 - 買う前に、取り付けたい面へ磁石を当て、磁石が付く材質かを確かめる
 - アームを伸ばした重さに耐える磁力か、光量・色温度・給電方法が用途に合うかを見る
 - 取り付け後は、滑り・傾き・影・まぶしさ・ケーブルの届きを確かめ、位置のずれをときどき見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

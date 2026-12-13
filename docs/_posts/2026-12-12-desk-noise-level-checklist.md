@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-542.svg
 translation_key: desk-noise-level-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A8%92%E9%9F%B3%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅作業中に気になる音は、話し声、外の交通、PCのファン、扇風機、冷蔵庫の唸りなど、発生源によって対策が変わります。吸音材や耳栓を買う前に、どこから何の音が出ているかを切り分けておくと、無駄な出費を減らせます。耳元の音は[遮音耳栓の導入前確認](/sns-affiliate-loop/2026/12/12/noise-cancelling-earplugs-checklist/)、通話や音楽の聞き方は[ヘッドホンの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-checklist/)、風の音は[卓上扇風機の導入前確認](/sns-affiliate-loop/2026/12/11/desk-fan-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: desk-noise-level-checklist
 - 対策の前に、音の発生源を一つずつ切り分け、同じ位置と高さで騒音計を測って比べる
 - 吸音材は室内の反響、遮音は外からの音と隙間対策、耳栓は通話を伴わない場面と使い分ける
 - 隙間をふさぐときは換気の時間を決め、料金は表示単位・送料・交換費用まで確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
