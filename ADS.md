@@ -1,15 +1,15 @@
 # A8広告素材の棚卸し
 
-## 現在の状況（2026-12-13 再集計）
+## 現在の状況（2026-12-13 14:32 JST 再集計）
 
 **2026-12-13時点の実測値。並行作業で記事・広告が増減するため、公開・提出の前に front matter を再集計する。** 本節が現在の状態。以下の日付付き各節は追加・変更時点の履歴であり、旧節内の「現在」「未決定」「件数」は当時の記録として読む。過去の「公開134本」「376本」等は当時の値。
 
 ### 実測した掲載状況
 
-- 日本語記事: **1,208本**（`docs/_posts` の `lang: ja`。英語・中国語等の翻訳記事は含めない）。測定後も並行セッションが記事を追加しているため、再確認時には増えている場合がある。現在の主カテゴリは desk / device / network / learn / business / ai。
-- `affiliate_link` 付き日本語記事: **535本**（2026-12-13再集計。Amazon 291、楽天市場 134、A8.net 110）。すべて `affiliate: true`, `affiliate_advertiser`, in-article `アフィリエイト広告` 開示あり。`affiliate_link` 未付与・`affiliate` 不整合・広告主未記録なし。`affiliate_link` がない記事には、条件付きのスポンサー枠を1枠表示。
-- A8.netの主な内訳（2026-12-13再集計）: BSP Design 24、PC WRAP 24、CJ School 6、とくとくBB光 mini 5、弥生シリーズ 4、EMEAO! 3、一括.jp 3、オフィスコム 2、e☆イヤホン 2、Value AI Writer 2、文賢 2、その他33プログラム 各1。
-- Amazonアソシエイト: **291本**（商品検索リンク、`tag=loopbg-22`）。楽天アフィリエイト: **134本**（検索結果へのテキストリンク、バッチ1〜12）。
+- 日本語記事: **1,423本**（`docs/_posts` の `lang` が未指定または `ja`。英語・アムハラ語等の翻訳記事は `lang` 付きなので含めない）。測定後も並行セッションが記事を追加しているため、再確認時には増えている場合がある。現在の主カテゴリは desk / device / network / learn / business / ai。
+- `affiliate_link` 付き日本語記事: **813本**（2026-12-13 14:32再集計。Amazon 466、楽天市場 232、A8.net 115）。すべて `affiliate: true`, `affiliate_advertiser`, in-article `アフィリエイト広告` 開示あり。`affiliate_link` 未付与・`affiliate` 不整合・広告主未記録なし。`affiliate_link` がない記事には、条件付きのスポンサー枠を1枠表示。
+- A8.netの主な内訳（2026-12-13 14:32再集計）: BSP Design 24、PC WRAP 24、CJ School 6、とくとくBB光 mini 5、弥生シリーズ 4、EMEAO! 3、一括.jp 3、オフィスコム 2、e☆イヤホン 2、Value AI Writer 2、XServerドライブ 2、インターリンク専用VPN 2、文賢 2、その他34プログラム 各1。
+- Amazonアソシエイト: **466本**（商品検索リンク、`tag=loopbg-22`）。楽天アフィリエイト: **232本**（検索結果へのテキストリンク）。
 - 広告主別の `affiliate_link` 記事数（**2026-12-11時点の内訳**。現在の集計は上記のとおり）:
   - BSP Design まるなげHP: **24**（2026-12-11に弥生2本・クラウディア1本へ差し替え）
   - PC WRAP: **24**（2026-12-11にヘッドセット記事1本をe☆イヤホンへ差し替え）
@@ -962,8 +962,12 @@
 - 2026-12-13 に追加で提携申請した（いずれも審査中・未提携のため掲載しない）:
   - AI CONNECT（s00000025233001）
   - AI Agent Camp（s00000027444001）
-  - ロリポップ！AI ホームページ（s00000000404029）
   - Catchy（s00000023655001）
+- 2026-12-13 提携完了を確認して記事CTAを配置した（1記事1枠）:
+  - Notta（s00000024524001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM → `2026-12-13-ai-meeting-minutes-checklist`
+  - ロリポップ！AIホームページ（s00000000404029）: https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E → `2026-12-13-ai-portfolio-building-checklist`
+  - 発注ナビ（s00000026142001）: https://px.a8.net/svt/ejp?a8mat=4BIO5B+CY6FG2+5LPO+5ZMCI → `2026-12-13-ai-outsourcing-vendor-selection-checklist`
+  - 上記3件の掲載URLは2026-12-13にA8の広告掲載URL管理へ提出済み
 - 方針: 提携完了とテーマ適合・広告表示・掲載URL提出を確認できたものから関連する AI 記事へ配置する。AI カテゴリの記事内スポンサー mapping は、提携中の AI プログラムが増えた段階で設定する。
 
 ## 2026-12-13 楽天アフィリエイト サイト登録と広告リンク

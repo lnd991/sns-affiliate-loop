@@ -5,6 +5,9 @@ description: "AIで仕事の実績をまとめるときに、目的と相手、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1419.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E"
+affiliate_advertiser: "ロリポップ！AIホームページ"
 
 
 
@@ -106,6 +109,8 @@ image: /assets/img/post-1419.svg
 - 担当範囲・期間・数字を事実で確認する
 - 守秘義務とスクリーンショットの個人情報に気をつける
 - AIは構成と下書きに使い、最後は自分の言葉で直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
