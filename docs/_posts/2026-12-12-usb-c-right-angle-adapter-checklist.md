@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1061.svg
 translation_key: usb-c-right-angle-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20L%E5%AD%97%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 机の上の配線をすっきりさせたいときに候補になるのが、USB-CのL字アダプターです。端子が直角に曲がるため、ケーブルを机の面に沿わせたり、本体の横へ逃がしたりできます。ただし、向きや対応する規格が合わないと、差し込んでも充電できない、データが通らないといったことが起こります。買う前に、ケーブル側の基本は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、キーボード周りの端子選びは[キーボードケーブルのコネクタ形状の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-connector-checklist/)、給電の考え方は[ノートPCバッテリーの扱い方の導入前確認](/sns-affiliate-loop/2026/12/12/laptop-battery-care-checklist/)で確かめておくと、判断しやすくなります。
@@ -44,6 +47,8 @@ translation_key: usb-c-right-angle-adapter-checklist
 - 導入前に、向き、給電と転送の対応、ケーブルの負担、耐久性、機器との干渉、料金の6項目を確認する
 - 向きは反転で変わることを知り、機器の端子の位置とケーブルを逃がす方向を紙に描いて確かめる
 - 購入後は直接つないだときと比べて充電とデータを確認し、ぐらつきや発熱があれば向きと固定を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

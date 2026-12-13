@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-948.svg
 translation_key: mouse-skates-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%BD%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークでマウスを長く使っていると、底面の足がすり減って動きが重く感じたり、逆に滑りすぎたりすることがあります。ソールの交換は小さな部品を扱う作業なので、買う前に「何を確かめるか」を決めておくと、届いてから合わないという失敗を減らせます。マウス本体の選び方は[マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)、下に敷く物は[マウスパッドの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mousepad-selection-checklist/)、無線機種は[ワイヤレスマウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/wireless-mouse-selection-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: mouse-skates-checklist
 - 交換前に、形状、材質、滑りの好み、貼り方、はがし方、料金の6点を確認する
 - 対応機種と厚みは型番で照らし、滑りの傾向はマウスパッドとの組み合わせで考える
 - はがすときは底面を傷つけないよう優しく扱い、貼った後はセンサーの反応を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

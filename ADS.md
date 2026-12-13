@@ -1367,3 +1367,20 @@
   - 楽天市場 耐震マット デスク検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E9%259C%2587%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-desk-earthquake-safety-checklist`
   - XServerドライブ XServerドライブ: https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5 → `2026-12-12-online-storage-selection-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半D: Amazon 7 / 楽天市場 4 / XServerドライブ 1）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon デュアルディスプレイ アーム（検索）: https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4%20%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22 → `2026-12-12-dual-display-setup-checklist`
+  - Amazon USB-C L字 アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20L%E5%AD%97%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-right-angle-adapter-checklist`
+  - Amazon USB-C 電力計（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E9%9B%BB%E5%8A%9B%E8%A8%88&tag=loopbg-22 → `2026-12-12-usb-c-power-meter-checklist`
+  - Amazon モニターアーム USBハブ（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20USB%E3%83%8F%E3%83%96&tag=loopbg-22 → `2026-12-12-monitor-arm-usb-checklist`
+  - Amazon ノートPC ファンクリーナー（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22 → `2026-12-12-laptop-fan-cleaner-checklist`
+  - Amazon マウスソール（検索）: https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%BD%E3%83%BC%E3%83%AB&tag=loopbg-22 → `2026-12-12-mouse-skates-checklist`
+  - Amazon マウス スイッチ（検索）: https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%20%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&tag=loopbg-22 → `2026-12-12-mouse-switch-replacement-checklist`
+  - 楽天市場 耐荷重 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E8%258D%25B7%25E9%2587%258D%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-load-capacity-checklist`
+  - 楽天市場 2穴パンチ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F2%25E7%25A9%25B4%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-hole-punch-checklist`
+  - 楽天市場 ワイド モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%2589%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-wide-checklist`
+  - 楽天市場 T字 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FT%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-t-shape-checklist`
+  - インターリンク専用VPN: https://px.a8.net/svt/ejp?a8mat=4BIO5B+CDXOVM+7QW+2BF1KI → `2026-12-12-secure-file-sharing-for-remote-work`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
