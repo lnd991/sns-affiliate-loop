@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ai-business-card-management-checklist_bgm_suno",
+    "slug": "ai-business-card-management-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for ai-business-card-management-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\ai-business-card-management-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "ai-contract-review-work-checklist_bgm_suno",
+    "slug": "ai-contract-review-work-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for ai-contract-review-work-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\ai-contract-review-work-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "ai-copyright-work-checklist_bgm_suno",
+    "slug": "ai-copyright-work-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for ai-copyright-work-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\ai-copyright-work-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "ai-credit-check-checklist_bgm_suno",
+    "slug": "ai-credit-check-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for ai-credit-check-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\ai-credit-check-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "ai-family-kids-use-checklist_bgm_suno",
+    "slug": "ai-family-kids-use-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for ai-family-kids-use-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\ai-family-kids-use-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "backup-restore-drill-checklist_bgm_suno",
+    "slug": "backup-restore-drill-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for backup-restore-drill-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\backup-restore-drill-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "chair-caster-wheels-checklist_bgm_suno",
+    "slug": "chair-caster-wheels-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for chair-caster-wheels-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\chair-caster-wheels-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "chair-gas-cylinder-checklist_bgm_suno",
+    "slug": "chair-gas-cylinder-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for chair-gas-cylinder-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\chair-gas-cylinder-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "desk-chair-monitor-height-measurement-checklist_bgm_suno",
+    "slug": "desk-chair-monitor-height-measurement-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for desk-chair-monitor-height-measurement-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\desk-chair-monitor-height-measurement-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "home-office-eye-strain-checklist_bgm_suno",
+    "slug": "home-office-eye-strain-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for home-office-eye-strain-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\home-office-eye-strain-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-066-used-pc-windows11_bgm_suno",
+    "slug": "iteration-066-used-pc-windows11",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-066-used-pc-windows11, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-066-used-pc-windows11\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-067-home-desk-checklist_bgm_suno",
+    "slug": "iteration-067-home-desk-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-067-home-desk-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-067-home-desk-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-068-home-internet-line_bgm_suno",
+    "slug": "iteration-068-home-internet-line",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-068-home-internet-line, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-068-home-internet-line\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-069-video-school-checklist_bgm_suno",
+    "slug": "iteration-069-video-school-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-069-video-school-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-069-video-school-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-070-home-office-expenses_bgm_suno",
+    "slug": "iteration-070-home-office-expenses",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-070-home-office-expenses, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-070-home-office-expenses\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-071-invoice-practice_bgm_suno",
+    "slug": "iteration-071-invoice-practice",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-071-invoice-practice, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-071-invoice-practice\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-072-telework-work-hours_bgm_suno",
+    "slug": "iteration-072-telework-work-hours",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-072-telework-work-hours, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-072-telework-work-hours\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-073-home-wifi-security_bgm_suno",
+    "slug": "iteration-073-home-wifi-security",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-073-home-wifi-security, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-073-home-wifi-security\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-074-video-edit-pc_bgm_suno",
+    "slug": "iteration-074-video-edit-pc",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-074-video-edit-pc, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-074-video-edit-pc\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-075-home-office-security_bgm_suno",
+    "slug": "iteration-075-home-office-security",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-075-home-office-security, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-075-home-office-security\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-076-home-office-fraud_bgm_suno",
+    "slug": "iteration-076-home-office-fraud",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-076-home-office-fraud, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-076-home-office-fraud\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-077-home-office-chair_bgm_suno",
+    "slug": "iteration-077-home-office-chair",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-077-home-office-chair, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-077-home-office-chair\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-078-home-office-pc-choice_bgm_suno",
+    "slug": "iteration-078-home-office-pc-choice",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-078-home-office-pc-choice, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-078-home-office-pc-choice\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-079-home-office-pc-maintenance_bgm_suno",
+    "slug": "iteration-079-home-office-pc-maintenance",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-079-home-office-pc-maintenance, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-079-home-office-pc-maintenance\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-080-home-office-website-checklist_bgm_suno",
+    "slug": "iteration-080-home-office-website-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-080-home-office-website-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-080-home-office-website-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-081-home-office-backup_bgm_suno",
+    "slug": "iteration-081-home-office-backup",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-081-home-office-backup, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-081-home-office-backup\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-082-home-office-line-switch_bgm_suno",
+    "slug": "iteration-082-home-office-line-switch",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-082-home-office-line-switch, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-082-home-office-line-switch\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-083-home-office-power_bgm_suno",
+    "slug": "iteration-083-home-office-power",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-083-home-office-power, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-083-home-office-power\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-143-work-start-check_bgm_suno",
+    "slug": "iteration-143-work-start-check",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-143-work-start-check, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-143-work-start-check\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "iteration-144-web-meeting-audio-check_bgm_suno",
+    "slug": "iteration-144-web-meeting-audio-check",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for iteration-144-web-meeting-audio-check, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\iteration-144-web-meeting-audio-check\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "learning-ai-flashcard-mixed-checklist_bgm_suno",
+    "slug": "learning-ai-flashcard-mixed-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for learning-ai-flashcard-mixed-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\learning-ai-flashcard-mixed-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "learning-ai-flashcard-summary-checklist_bgm_suno",
+    "slug": "learning-ai-flashcard-summary-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for learning-ai-flashcard-summary-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\learning-ai-flashcard-summary-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "learning-app-selection-checklist_bgm_suno",
+    "slug": "learning-app-selection-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for learning-app-selection-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\learning-app-selection-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "microphone-noise-reduction-checklist_bgm_suno",
+    "slug": "microphone-noise-reduction-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for microphone-noise-reduction-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\microphone-noise-reduction-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "router-ipv6-dhcpv6-rapid-checklist_bgm_suno",
+    "slug": "router-ipv6-dhcpv6-rapid-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for router-ipv6-dhcpv6-rapid-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\router-ipv6-dhcpv6-rapid-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "router-ipv6-mdns-checklist_bgm_suno",
+    "slug": "router-ipv6-mdns-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for router-ipv6-mdns-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\router-ipv6-mdns-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "router-ipv6-mld-dad-checklist_bgm_suno",
+    "slug": "router-ipv6-mld-dad-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for router-ipv6-mld-dad-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\router-ipv6-mld-dad-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "router-ipv6-mld-ssm-address-selection-checklist_bgm_suno",
+    "slug": "router-ipv6-mld-ssm-address-selection-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for router-ipv6-mld-ssm-address-selection-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\router-ipv6-mld-ssm-address-selection-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "router-ipv6-mld-ssm-querier-checklist_bgm_suno",
+    "slug": "router-ipv6-mld-ssm-querier-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for router-ipv6-mld-ssm-querier-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\router-ipv6-mld-ssm-querier-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "screen-distance-checklist_bgm_suno",
+    "slug": "screen-distance-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for screen-distance-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\screen-distance-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "screen-recording-checklist_bgm_suno",
+    "slug": "screen-recording-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for screen-recording-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\screen-recording-checklist\\bgm.mp3",
+    "status": "pending"
+  },
+  {
+    "id": "usb-c-to-rs232-adapter-power-checklist_bgm_suno",
+    "slug": "usb-c-to-rs232-adapter-power-checklist",
+    "shotType": "bgm",
+    "model": "suno",
+    "prompt": "Lo-fi background music for usb-c-to-rs232-adapter-power-checklist, calm, focus, work atmosphere, instrumental, 60 seconds, loopable",
+    "config": {
+      "type": "music",
+      "api": "https://api.suno.ai/v1",
+      "envKey": "SUNO_API_KEY",
+      "model": "chirp-v3.5",
+      "costPerTrack": 0.05,
+      "local": false
+    },
+    "priority": 3,
+    "outputPath": "C:\\Users\\chi\\Downloads\\loop\\drafts\\sns\\generated\\music\\usb-c-to-rs232-adapter-power-checklist\\bgm.mp3",
+    "status": "pending"
+  }
+]
