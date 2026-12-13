@@ -7,7 +7,7 @@ translation_key: business-card-case-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%90%8D%E5%88%BA%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

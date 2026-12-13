@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1292.svg
 translation_key: desk-monitor-riser-usb-hub-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B07ST84PF5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

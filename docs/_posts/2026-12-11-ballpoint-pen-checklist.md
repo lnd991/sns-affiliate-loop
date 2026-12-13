@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: ballpoint-pen-checklist
 image: /assets/img/post-295.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

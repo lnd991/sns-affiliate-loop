@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1117.svg
 translation_key: usb-c-to-rs232-adapter-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

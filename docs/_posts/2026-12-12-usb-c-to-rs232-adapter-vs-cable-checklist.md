@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50087-usb-c-to-rs232-adapter-vs-cable-checklist.svg
 translation_key: usb-c-to-rs232-adapter-vs-cable-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: cellophane-tape-checklist
 image: /assets/img/post-312.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BB%E3%83%AD%E3%83%8F%E3%83%B3%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

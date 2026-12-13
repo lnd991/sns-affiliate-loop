@@ -4,6 +4,9 @@ title: "テレワークの労働時間管理と長時間労働の防止"
 description: "テレワークでは現認が難しいため労働時間の把握と管理が必要になる。厚生労働省のテレワークガイドラインに基づき、長時間労働を防ぐための確認事項を整理します。"
 category: business
 translation_key: iteration-072-telework-work-hours
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
 ---
@@ -41,6 +44,8 @@ image: /assets/img/post-072.svg
 - 管理方法を事前に明確にし、長時間労働を警告できる仕組みを用意する
 - 勤務間インターバルや時間外の事前設定で長時間労働を防ぐ
 - 長時間労働による健康影響は、事業者の健康管理と注意喚起の対象となる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

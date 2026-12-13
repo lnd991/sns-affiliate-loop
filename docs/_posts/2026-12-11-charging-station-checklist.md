@@ -7,7 +7,7 @@ translation_key: charging-station-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%85%85%E9%9B%BB%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

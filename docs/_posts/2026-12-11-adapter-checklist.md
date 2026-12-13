@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: adapter-checklist
 image: /assets/img/post-278.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

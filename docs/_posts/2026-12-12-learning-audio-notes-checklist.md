@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-952.svg
 translation_key: learning-audio-notes-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

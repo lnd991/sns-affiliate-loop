@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1336.svg
 translation_key: ai-service-contract-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%25B0%25E9%2591%2591%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -101,6 +104,8 @@ AIサービスは、個人向けの無料プランから法人向けの契約ま
 - 出力の権利と商用利用を確認する
 - 料金・自動更新・解約・移行を確認する
 - 社内ルールと記録を整え、定期的に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

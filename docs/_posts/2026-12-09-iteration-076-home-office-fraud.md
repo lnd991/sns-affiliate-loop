@@ -4,6 +4,9 @@ title: "在宅ワークのフィッシング対策 — 身をつけるための�
 description: "在宅で仕事をする場合、メールやWebサイトを装ったフィッシング詐欺の手口に対応する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す対策を整理します。"
 category: network
 translation_key: iteration-076-home-office-fraud
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
 ---
@@ -46,6 +49,8 @@ image: /assets/img/post-076.svg
 - 在宅ワークでは、フィッシング詐欺による情報漏えいや不正アクセスに注意する
 - メールの送信者確認・URL確認・多要素認証・アカウント管理・アクセス制御を基本とする
 - 不審な事象時は、端末確認・パスワード変更・バックアップ・インシデント対応の手順を踏む
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

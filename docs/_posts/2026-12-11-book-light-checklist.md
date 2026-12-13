@@ -7,7 +7,7 @@ translation_key: book-light-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%AA%AD%E6%9B%B8%E7%94%A8%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

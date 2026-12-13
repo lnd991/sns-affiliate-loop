@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: business-trip-report-checklist
 image: /assets/img/post-434.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%87%BA%E5%BC%B5%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

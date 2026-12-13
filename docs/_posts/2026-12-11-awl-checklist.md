@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: awl-checklist
 image: /assets/img/post-381.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%9B%AE%E6%89%93%E3%81%A1&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
