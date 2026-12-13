@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="AI活用のイメージ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c16"/>
+      <stop offset="0.5" stop-color="#062a33"/>
+      <stop offset="1" stop-color="#060810"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <circle cx="870" cy="330" r="380" fill="url(#glow)"/>
+
+  <g stroke="#ffffff" opacity=".10" fill="none">
+    <path d="M56 96 V56 H96"/>
+    <path d="M1104 56 H1144 V96"/>
+    <path d="M56 579 V619 H96"/>
+    <path d="M1104 619 H1144 V579"/>
+  </g>
+
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="88" y="250" fill="#a5f3fc" font-size="16" letter-spacing="5" opacity=".9">AI TOOLS</text>
+    <rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac)"/>
+    <text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AI活用</text>
+    <text x="88" y="394" fill="#ffffff" font-size="19" opacity=".5" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AIを使いこなす</text>
+  </g>
+  <text x="76" y="628" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="900" fill="#ffffff" opacity=".06">1354</text>
+
+  <line x1="560" y1="150" x2="560" y2="525" stroke="#ffffff" opacity=".07"/>
+
+  
+  <g fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="820" y="290" width="160" height="160" rx="22"/>
+    <rect x="860" y="330" width="80" height="80" rx="12" opacity=".6"/>
+    <path d="M850 290 V260 M890 290 V260 M930 290 V260 M850 450 V480 M890 450 V480 M930 450 V480"/>
+    <path d="M820 320 H790 M820 360 H790 M820 400 H790 M980 320 H1010 M980 360 H1010 M980 400 H1010"/>
+    <g opacity=".55" stroke-width="2" stroke-dasharray="5 9">
+      <path d="M790 320 C730 320 730 240 670 240"/>
+      <path d="M1010 400 C1070 400 1070 480 1130 480"/>
+      <path d="M900 480 C900 540 820 540 820 580"/>
+    </g>
+    <g fill="url(#ac)" stroke="none">
+      <circle cx="670" cy="240" r="5"/>
+      <circle cx="1130" cy="480" r="5"/>
+      <circle cx="820" cy="580" r="5"/>
+    </g>
+  </g>
+</svg>
