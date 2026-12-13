@@ -61,6 +61,8 @@ Sフラグ（Suppress Router-Side Processing）はクエリ単位の1ビット�
 
 保存後は機器を再起動し、IPv6アドレスの取得、参加グループ、映像の再生を再確認します。レポートを再度キャプチャし、送信元リストが意図したSだけになっているかまで見ておくと、同じ症状の再発を防げます。
 
+関連する記事として、[MLDv2のSSMとMTUを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-mtu-checklist/)、[MLDv2の送信元固有クエリとSSMの応答条件を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-specific-checklist/)、[MLDv2のリスナー報告をSSMで確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-listener-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 送信元リストは「受信したいマルチキャスト送信元」で、MLDメッセージ自身の送信元アドレスとは別物

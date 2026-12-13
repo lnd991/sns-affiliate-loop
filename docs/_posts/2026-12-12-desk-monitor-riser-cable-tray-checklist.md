@@ -50,6 +50,8 @@ ACアダプターや電源タップは使用中に発熱します。台の下と
 
 送料、税、付属品、別売りの延長ケーブルを含めた総額で比べ、返品条件も確認します。
 
+関連する記事として、[ケーブルカバーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-cover-checklist/)、[ケーブルホルダーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-holder-checklist/)、[ケーブルガイドを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-guide-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - トレーは外寸と内寸に加え、プラグを挿した状態の開口部の高さで測る

@@ -33,6 +33,8 @@ translation_key: freelance-project-kickoff-checklist
 
 作業中の変更依頼は、口頭で受けたまま進めず、範囲・追加費用・納期への影響を書き出してから返事をします。納品前には、契約書の納品物リストと実際の成果物を照合し、抜けがないかを確認します。
 
+関連する記事として、[フリーランスの作業時間記録 導入前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-time-tracking-checklist/)、[フリーランスの業務委託契約の更新前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-contract-renewal-checklist/)、[フリーランスの「お客様の声」掲載前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-client-testimonial-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 着手前に、契約内容、窓口、納品物と期限、素材、進め方、記録の6項目を確認する

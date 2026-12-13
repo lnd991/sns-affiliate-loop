@@ -70,6 +70,8 @@ affiliate_advertiser: "楽天市場"
 - 体調が悪い日は休み、翌週に調整する
 - 痛みや息苦しさが続く場合は、自己判断せず医療機関に相談する
 
+関連する記事として、[在宅ワークの仮眠・昼寝チェックリスト](/sns-affiliate-loop/2026/12/13/home-office-power-nap-checklist/)、[在宅ワークの腰痛を防ぐセルフチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-lower-back-care-checklist/)、[在宅ワークの手元の冷え対策チェックリスト](/sns-affiliate-loop/2026/12/13/home-office-cold-hands-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 1週間の歩数を記録し、1日8,000歩を目安にする

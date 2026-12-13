@@ -46,6 +46,8 @@ AIに訳させた場合も、例文と訳を別々に読まず、対応させて
 
 AIは同じ語で似た文を量産するので、同じ語のカードが複数ないかも並べ替えて確認します。カードを増やすことより、1枚の例文が自然で、文脈があり、訳と合っていて、答えが一意であることを優先します。
 
+関連する記事として、[AIで誤答ログ用のカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-error-log-checklist/)、[AIで逆方向（裏から表）のカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-reverse-checklist/)、[AIで選択問題（多肢選択）カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-mcq-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 1枚に1語。品詞・意味・難易度・長さを指定してから例文を出させる

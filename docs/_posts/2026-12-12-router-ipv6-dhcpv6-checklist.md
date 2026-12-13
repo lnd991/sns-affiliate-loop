@@ -41,6 +41,8 @@ MフラグとOフラグはRAに入っており、DHCPv6サーバー側の設定�
 4. つながらない端末は、IPv6だけかIPv4でも失敗するか、アドレスが取れないのかDNSだけ失敗するのかを切り分ける。
 5. 問題があれば元に戻し、再起動後に通信を確認する。
 
+関連する記事として、[DHCPv6ステートレスを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-stateless-checklist/)、[DHCPv6リレーを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-relay-checklist/)、[ルーターの静的ルートを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-static-route-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - DHCPv6はアドレスやDNSを配る仕組み。RAとの分担を決め、ステートフル（Mフラグ）とステートレス（Oフラグ）のどちらを使うか明確にする。

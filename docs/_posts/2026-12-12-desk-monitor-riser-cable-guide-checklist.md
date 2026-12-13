@@ -58,6 +58,8 @@ affiliate_advertiser: "楽天市場"
 - 差し替えたいケーブルに手が届くか
 - 画面の高さが目の高さに合っているか
 
+関連する記事として、[ケーブルホルダーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-holder-checklist/)、[ケーブルスリーブを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-sleeve-checklist/)、[ケーブルトレーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-tray-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - ガイドは外寸に加え、内側の断面・曲がり角・プラグを挿した状態の開口部で測る

@@ -42,6 +42,8 @@ affiliate_advertiser: "Amazon"
 
 アドレスが見つからないときは、電源電圧、SDAとSCLの入れ替え、プルアップの強さ、アドレス設定を順に疑います。過電圧が心配なら、接続機器を外してアダプター側の電圧を測ってからつなぎます。箱とレシート、保証の案内は保管しましょう。
 
+関連する記事として、[USB-C→DALI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dali-adapter-checklist/)、[USB-C→Modbus変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-modbus-adapter-checklist/)、[USB-C→DMX変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dmx-adapter-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 買う前に、対応規格、電圧レベル、プルアップ抵抗、ドライバ/ソフト、配線端子、料金の6項目を説明書と突き合わせる

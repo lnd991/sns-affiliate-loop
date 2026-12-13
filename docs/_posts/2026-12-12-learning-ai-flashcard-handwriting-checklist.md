@@ -58,6 +58,8 @@ AIが描く文字は、一見正しくても、部首が欠けたり、似た字
 
 数枚作り終えたら、実際に復習で使ってみます。間違え続けるカード、簡単すぎるカード、文字や図が答えのヒントになっているカードを分け、手直しします。AIに頼んだ指示文と生成日をメモしておけば、後で同じカードを作り直すときに、どこを直すべきか分かります。
 
+関連する記事として、[AIで表形式のフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-table-checklist/)、[AIで音声付きフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-audio-checklist/)、[AIで順番を覚えるフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-ordering-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 手書き風にする理由を先に決め、書くことで覚えたいなら文字は自分で書く

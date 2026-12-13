@@ -52,6 +52,8 @@ affiliate_advertiser: "Amazon"
 - 外付けへ移した後に、元のファイルを確認しない。
 - 容量不足のまま、大型アップデートを強行する。
 
+関連する記事として、[モニターとノートPCの画面を清掃するチェックリスト](/sns-affiliate-loop/2026/12/13/screen-cleaning-checklist/)、[ノートPCのバッテリー残量表示を確かめるチェックリスト](/sns-affiliate-loop/2026/12/13/laptop-battery-gauge-checklist/)、[キーボードのJIS配列とUS配列を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/keyboard-jis-us-layout-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 ストレージ設定で使用量を確認し、ごみ箱 → ダウンロード → キャッシュ → アプリ → 大きなファイルの順で整理します。システムとバックアップは残します。

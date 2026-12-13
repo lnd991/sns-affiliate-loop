@@ -59,6 +59,8 @@ AIの要約をそのままカードにすると、読んでも思い出せませ
 
 数日後、カードだけを見て内容を説明できるか試します。説明できなければ、カードを分割するか元の文章に戻ります。元の資料の版が変わったときは、古いカードを消さずに作り直します。
 
+関連する記事として、[AIでノートからカードを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-summarize-notes-checklist/)、[AIで試験対策カードを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-exam-checklist/)、[AIで記憶術カードを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-mnemonic-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 元の文章は範囲を欠かさず渡し、出典と版を控える

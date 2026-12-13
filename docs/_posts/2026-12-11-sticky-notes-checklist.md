@@ -30,6 +30,8 @@ affiliate_advertiser: "Amazon"
 
 導入したら、貼る場所と大きさを確認します。貼る場所に合わない場合は、貼る場所を調整します。残りが少なければ、枚数を確認します。
 
+関連する記事として、[赤シートの導入前確認 — 隠す範囲と大きさの確認](/sns-affiliate-loop/2026/12/11/red-sheet-checklist/)、[スケジュール帳の導入前確認 — 書く予定と大きさの確認](/sns-affiliate-loop/2026/12/11/planner-checklist/)、[色鉛筆の導入前確認 — 使う色数と芯の硬さの確認](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に貼る場所、大きさ、使い方、枚数、保管方法、料金条件を確認する

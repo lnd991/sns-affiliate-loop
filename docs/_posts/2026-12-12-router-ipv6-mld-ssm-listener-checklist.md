@@ -58,6 +58,8 @@ Number of Sources（N）は1レコードに入る送信元の数です。同じ�
 
 変更は一度に一つだけ戻し、日時と設定値をメモします。まず同じグループを使うタブやバックグラウンドプロセスをすべて終了し、報告がINCLUDE(S)に戻ったことを確認します。次にMLDのバージョン、SSM範囲、PIMのモードを記録した値に戻して保存し、必要なら機器を再起動して端末を再接続します。IPv6アドレスの取得、参加グループ、映像の再生を再確認し、報告を再取得してレコード種別と送信元が意図どおりかまで見ておくと再発を防げます。
 
+関連する記事として、[MLDv2のSSMでRouter Alertを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-router-alert-checklist/)、[MLDv2のレポート抑制がSSMでどう働くかを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-suppress-checklist/)、[MLDv2メッセージのチェックサムを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checksum-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - リスナー報告はタイプ143で、宛先 `ff02::16`、ホップリミット1、リンクローカル送信元が基本

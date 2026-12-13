@@ -116,6 +116,8 @@ translation_key: ai-home-office-chair-selection-checklist
 - 痛みが続くなら医師に相談する
 - 公式: [厚生労働省 テレワークの適切な導入及び実施の推進のためのガイドライン](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
 
+関連する記事として、[AIで在宅ワーク用の照明を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-lighting-selection-checklist/)、[AIで在宅ワーク用の昇降デスクを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-standing-desk-selection-checklist/)、[AIで在宅ワーク用のプリンターを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-printer-selection-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 身長と膝の裏の高さを測る

@@ -50,6 +50,8 @@ affiliate_advertiser: "楽天市場"
 
 台の価格だけでなく、トレー、追加の段や仕切り、送料を合わせた総額で比べます。トレーが付属するのか別売りなのかを最初に確認し、返品条件と保証も読みます。価格は時期で変わるため、購入時の表示を控えておきます。
 
+関連する記事として、[書類トレーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-paper-tray-checklist/)、[小物整理トレーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-organizer-checklist/)、[プリンターを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-printer-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に、寸法・段数、書類のサイズ、取り出し、耐荷重、サイズ、料金を実測値で確認する

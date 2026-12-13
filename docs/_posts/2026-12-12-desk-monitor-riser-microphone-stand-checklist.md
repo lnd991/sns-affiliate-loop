@@ -60,6 +60,8 @@ affiliate_advertiser: "Amazon"
 
 空の状態でスタンドを固定し、ぐらつきや天板のたわみを確かめます。マイクを載せてゆっくり腕を動かし、干渉や急に下がる箇所がないかを見ます。録音しながら机を軽く叩いて振動を試し、熱を持つ機器を下に入れたら、しばらく使って温度を手で確かめます。表示耐荷重を超える物は載せず、説明書と保証は保管しておきます。
 
+関連する記事として、[ウェブカメラスタンドを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-webcam-stand-checklist/)、[スマホスタンドを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-phone-stand-checklist/)、[ヘッドホンスタンドを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-headphone-stand-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - スタンドの高さとリーチは、座った姿勢の口元から逆算し、畳んだ状態と使う状態の両方で確かめる

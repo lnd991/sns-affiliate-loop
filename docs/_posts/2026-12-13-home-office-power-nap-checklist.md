@@ -58,6 +58,8 @@ affiliate_advertiser: "楽天市場"
 - 眠気をすべて仮眠で解決しようとする。
 - いびき・日中の強い眠気が続くのに、受診しない。
 
+関連する記事として、[在宅ワークの運動不足を補うチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-exercise-sedentary-checklist/)、[在宅ワークの睡眠の質を整えるチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-sleep-quality-checklist/)、[在宅ワークの電気代を見直すチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-electricity-cost-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 15〜20分、15時まで、アラーム2つ、起きたら光と水と軽い運動。夜の睡眠を優先し、眠気が強い日が続く場合は医療機関に相談します。

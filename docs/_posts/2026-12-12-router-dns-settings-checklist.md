@@ -44,6 +44,8 @@ DNSは、www.example.comのような名前をIPアドレスに変換する仕組
 
 切り分けのときは、一度に一つの項目だけを変えます。特定の端末だけおかしいなら端末側の設定、すべてでおかしいならルーター側を疑います。
 
+関連する記事として、[ルーターのDNSフィルタリングを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-blocking-checklist/)、[ルーターの帯域モニターを導入する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-bandwidth-monitor-checklist/)、[DNS over HTTPS（DoH）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-over-https-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - DNSの役割と、設定がルーター・端末のどこで効いているかを確認する

@@ -45,6 +45,8 @@ affiliate_advertiser: "Amazon"
 - 省電力設定を全部無効にして、バッテリーの持ちを悪くする。
 - 変更前の値を控えていない。
 
+関連する記事として、[PCの空き容量を確保するチェックリスト](/sns-affiliate-loop/2026/12/13/pc-disk-space-cleanup-checklist/)、[ノートPCのバッテリー残量表示を確かめるチェックリスト](/sns-affiliate-loop/2026/12/13/laptop-battery-gauge-checklist/)、[モニターの色温度と表示設定チェックリスト](/sns-affiliate-loop/2026/12/12/monitor-color-temperature-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 「画面オフ」「スリープ」「USB省電力」「カバー」「バッテリー」の5つを分けて確認し、1つずつ変更します。変更前の値をメモしておくと、問題を切り分けやすくなります。

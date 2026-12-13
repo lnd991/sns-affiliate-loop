@@ -33,6 +33,8 @@ PMTUDは、途中のルーターが「これ以上は通せない」と判断す
 
 戻すときは、控えた元の値に管理画面で戻し、必要なら再起動して、小さい通信と大きい通信の両方を試します。ICMPv6を変えた場合は、Packet Too Bigが通る状態かも確認します。直ったように見えても数日で再発するなら、別の機器やトンネルが原因として残っています。
 
+関連する記事として、[IPv6のポリシーテーブル確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-policy-table-checklist/)、[IPv4/IPv6デュアルスタックの前確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dual-stack-checklist/)、[IPv6のプレフィックスが変わる・変わらない問題の前確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-stability-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - MTUは1つのIPパケットの上限、MSSはTCPのデータ量の上限。IPv6はヘッダーが40バイトなので、MTU1500でもMSSは1440前後になる

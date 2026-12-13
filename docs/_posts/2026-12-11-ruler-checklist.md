@@ -30,6 +30,8 @@ affiliate_advertiser: "Amazon"
 
 導入したら、実際に測って、置いた場所で使いやすいかを確認します。測りにくい場合は、測る物の範囲を見直します。置きにくい場合は、使い方を調整します。
 
+関連する記事として、[輪ゴムの導入前確認 — まとめる物と置き場所の確認](/sns-affiliate-loop/2026/12/11/rubber-band-checklist/)、[安全ピンの導入前確認 — 留める物と置き場所の確認](/sns-affiliate-loop/2026/12/11/safety-pin-checklist/)、[レターオープナーの導入前確認 — 開ける郵便物と置き場所の確認](/sns-affiliate-loop/2026/12/11/letter-opener-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に測る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する

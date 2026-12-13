@@ -53,6 +53,8 @@ translation_key: freelance-expense-allocation-checklist
 - 家事按分した経費と、全額経費にした経費が混在する。
 - 領収書の名義・宛先が私用のままになっている。
 
+関連する記事として、[フリーランスの案件開始前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-project-kickoff-checklist/)、[フリーランスの付加年金（付加保険料）チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-fixed-sum-pension-addon-checklist/)、[フリーランスの労災保険特別加入チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-workers-comp-freelance-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 按分は「対象の経費・割合の根拠・記録」の3点で決まります。面積や時間の記録を残し、割合は定期的に見直し、迷う場合は専門家に確認します。

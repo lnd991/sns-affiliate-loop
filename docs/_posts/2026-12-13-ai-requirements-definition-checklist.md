@@ -101,6 +101,8 @@ translation_key: ai-requirements-definition-checklist
 - スケジュールは[AIでプロジェクトのスケジュールを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-project-schedule-checklist/)につなげる
 - 公式: [IPA（情報処理推進機構）](https://www.ipa.go.jp/)
 
+関連する記事として、[AIでメールの受信箱を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-email-inbox-triage-checklist/)、[AIで小規模事業の在庫を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-inventory-management-checklist/)、[AIでブログの内部リンクを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-internal-link-organization-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と成功の基準を先に書く

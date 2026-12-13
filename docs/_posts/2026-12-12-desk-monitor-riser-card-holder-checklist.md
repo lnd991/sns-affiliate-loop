@@ -40,6 +40,8 @@ affiliate_advertiser: "楽天市場"
 
 届いたら、モニターを載せる前に台の四隅を押してぐらつきを見ます。名刺入れを下に入れ、一番厚い束と一枚の両方で出し入れし、天板の裏に当たらないかを確かめます。角度を変えて名刺が落ちないか、モニターを載せたあとに排気口をふさいでいないかも見ます。数日使ったら、名刺の反り、台の下のホコリや熱、ケーブルが引っ張られていないかを見直します。
 
+関連する記事として、[付箋を下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-sticky-note-checklist/)、[書類トレーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-paper-tray-checklist/)、[はさみ立てを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-scissors-holder-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に、ホルダーの寸法、耐荷重、名刺の出し入れ、角度、サイズ、料金を実測値で確認する
