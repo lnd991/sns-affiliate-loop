@@ -339,3 +339,8 @@
   - **検証**: `check-posts.js` 全5,261本PASS、`check-translations.js` 1,561グループPASS、`language_test.js` PASS、ローカルJekyllビルド成功（168秒）。ビルド成果物で「壊れたCTA消滅・元の審査済み実リンク（フレッツ光 `a8mat=4BIND2+...`）復活・プレースホルダー0件」を確認。
   - **結果**: CI「Verify site content」が復旧後初めて**成功**（run 49171991194）。Pagesビルドも成功（`0d20e025`、status: built）。ライブで Wi-Fi 2.4/5GHz 記事・メール誤送信記事・AI規約記事のプレースホルダーCTA消滅を200応答付きで確認。
   - **申送事項**: 並行セッションが「GMOとくとくBB・EasyFactor等のCTAを大量新設する意図」だった場合は、ADS.md への記事単位の記録＋掲載URL提出を経てから実リンクで再実装すること（プレースホルダーのままマージしない）。529d18a9 系のAIバッチ記事（`2026-12-13-ai-*` 等）は参考資料・確認日が整備されているか個別確認が望ましい。
+- ANTHROPIC_API_KEY のSecret登録とContent Loopワークフロー疎通（2026-12-14夜、クレジット不足で保留）:
+  - **Secret登録完了**: `gh secret set ANTHROPIC_API_KEY` で登録（2026-12-13T22:45Z）。`gh secret list` で確認済み。
+  - **workflow修正（コミット `e7b878f4`）**: 手動実行で `claude-code-action@v1` が「Could not fetch an OIDC token」で失敗。原因は `github_token` 未指定時に Claude GitHub App のインストールトークンをOIDCで取得するため。対処として両ステップに `github_token: ${{ github.token }}` を追加＋`permissions` に `id-token: write` を追加。あわせて無効入力になっていた `allowedTools` を `claude_args: "--allowedTools Read,Write,Glob,Grep,WebSearch"` に移行（修正後、Claude Code自体は起動を確認）。
+  - **残るブロッカー**: Claude Codeが即座に `is_error: true` で終了。ローカルから直接API検証した結果、キーは有効だが **Anthropicアカウントのクレジット残高が不足**（`credit balance is too low`）ことが判明。利用者が Console（https://console.anthropic.com/settings/billing）でクレジット購入またはプラン登録を行う必要がある。
+  - **クレジット購入後の確認手順**: `gh workflow run "Blog Content Loop"` で手動実行 → 記事生成・独立レビュー・Human Gate用Issue作成まで通ることを確認（公開はIssueを利用者がCloseしない限り発生しない）。なお実行モデルはログ上 `claude-opus-5-5` が既定のため、コストを抑えたい場合は `claude_args` に `--model claude-haiku-4-5` 等の指定を検討。
