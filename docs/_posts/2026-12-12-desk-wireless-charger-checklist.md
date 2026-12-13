@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-703.svg
 translation_key: desk-wireless-charger-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%25AC%25E3%2582%25B9%25E5%2585%2585%25E9%259B%25BB%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクの上にスマートフォンを置くだけで充電できると、ケーブルを抜き差しする手間が減ります。ただし「置けば充電できる」かどうかは、充電器と端末の対応関係や、置き場所の環境によって変わります。充電の習慣全体を見直すなら[スマートフォンの充電習慣の導入前確認](/sns-affiliate-loop/2026/12/12/smartphone-battery-charging-checklist/)、有線の充電器を選ぶなら[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)、机の上の配置を整えるなら[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-wireless-charger-checklist
 - 買う前に、対応規格、出力、対応端末、発熱、置き場所、料金の6点を確認する
 - 設置後は充電表示、端末の位置、ケース、通気を順に確かめる
 - 熱がこもる、途中で止まる場合は、置き場所と置き方を一つずつ変えて切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

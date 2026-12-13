@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-724.svg
 translation_key: ethernet-adapter-selection-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-LAN%25E3%2582%25A2%25E3%2583%2580%25E3%2583%2597%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワーク中にWi-Fiが切れたり画面が固まったりすると、有線LANに切り替えたくなります。ノートPCにLAN端子がなければ、USB有線LAN変換アダプターが候補です。ただし「有線対応」だけで選ぶと、速度が出ない、認識しない、熱くなるといった食い違いが起きます。PCのUSB端子と回線の速度を書き出してから絞り込みましょう。LANケーブルは[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)、測り方は[速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、端子まわりは[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: ethernet-adapter-selection-checklist
 - 導入前に速度、端子形状、チップ、ドライバ、発熱、料金の6項目を商品ページと突き合わせる
 - 速度と端子は、PC側のUSB規格と回線の契約速度をセットで確認する
 - 購入後は有線認識、速度、温度の順に確かめ、動かないときはケーブルとPCを分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

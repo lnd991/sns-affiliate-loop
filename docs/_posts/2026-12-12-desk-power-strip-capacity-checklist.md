@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-737.svg
 translation_key: desk-power-strip-capacity-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FOA%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 電源タップは便利ですが、接続する機器の合計が定格を超えると、発熱や火災の原因になります。1台ずつの消費電力ではなく、タップ全体の合計で考えます。
@@ -47,6 +50,8 @@ translation_key: desk-power-strip-capacity-checklist
 ## まとめ
 
 タップの定格表示を読み、接続機器の合計を計算し、たこ足・家具下・ほこり・緩いプラグを避けます。熱・変形・においがあれば即座に使用をやめます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

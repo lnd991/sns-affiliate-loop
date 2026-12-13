@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-568.svg
 translation_key: pc-backup-drive-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A4%2596%25E4%25BB%2598%25E3%2581%2591HDD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 PCのデータを守るには、バックアップを書き込む場所を決めておく必要があります。容量だけを見て選ぶと、端子が合わなかったり、初回のコピーに時間がかかったりします。何を・どこへ・どのくらいの頻度で保存するのかを書き出してから選ぶと判断がぶれません。バックアップの考え方は[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)、ドライブ単体の選び方は[外付けHDDの導入前確認](/sns-affiliate-loop/2026/12/11/external-hdd-checklist/)、接続端子まわりは[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ PCのデータを守るには、バックアップを書き込む場所を決め
 - 容量は保存するデータと残す世代数から見積もり、接続方式はPCの端子を数えてから決める
 - 速度・耐久性・暗号化は、据え置きか持ち運びか、紛失時にどう守るかで確認する
 - 料金は周辺品を含めた総額で比べ、購入後は復元テストまで行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
