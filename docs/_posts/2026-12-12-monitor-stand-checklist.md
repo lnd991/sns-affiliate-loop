@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-497.svg
 translation_key: monitor-stand-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニタースタンドは、画面を台の上に載せて高さを上げるための道具です。机に置くだけのタイプは取り付けが簡単な一方、画面が重いとぐらついたり、天板が狭いとはみ出したりします。買う前に、画面と机の実測値を突き合わせておくと、設置後のやり直しを減らせます。机の上の高さ調整は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、アームでの固定は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、画面まわりの明るさは[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: monitor-stand-checklist
 - 導入前に、画面の重さと耐荷重、設置面の広さ、高さ、取り付け方法、配線、安定性を実測値で確認する
 - 耐荷重は画面本体だけでなく、付属品の重さも含めて考える
 - 設置後は、高い位置と低い位置でのぐらつき、傾けたときの安定性、ケーブルの引っ張りを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

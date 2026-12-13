@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-704.svg
 translation_key: nas-selection-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNAS%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークのデータが増えると、1台のPCに置きっぱなしにするのは不安になります。NAS（ネットワーク接続ストレージ）は、家中の複数端末から同じ保存先を使えるため、バックアップや共有の受け皿になります。まず何を保存し、誰がどこから使うかを書き出してから候補を絞ります。バックアップ先の考え方は[自宅NASの導入前確認](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)、機器のつながりは[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)、ドライブ単体は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: nas-selection-checklist
 - 購入前に、用途、ドライブ構成、バックアップ、接続速度、アクセス制御、料金を書き出す
 - ドライブ構成は故障時にデータを残せるかで選び、NAS単体に頼らず別の保存先も用意する
 - 購入後は初期設定と更新を済ませ、テストファイルの復元まで確認してからデータを移す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

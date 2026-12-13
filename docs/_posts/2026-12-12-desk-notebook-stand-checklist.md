@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1046.svg
 translation_key: desk-notebook-stand-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクでノートに書き込みながら作業するとき、平置きのままだと目線が下がり、ページを押さえる手も必要になります。ノートスタンドはその負担を減らす道具ですが、対応サイズや角度が合わないとノートがはみ出したり、めくりにくくなったりします。買う前に、よく使うノートの大きさと厚み、置きたい場所を書き出しておきます。本を立てる道具の基本は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-bookstand-checklist/)、紙の資料を読む用途は[書類スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-document-stand-checklist/)、画面を立てる考え方は[タブレットホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-tablet-holder-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: desk-notebook-stand-checklist
 - 導入前に、対応サイズ、角度、安定性、滑り止め、ページの留め方、料金の6項目を使うノートと置き場所に合わせて確認する
 - サイズは開いたときの幅と厚みで測り、書くか読むかで角度の合う段階を選ぶ
 - 購入後はぐらつき、留め具、滑り止めを実際のノートで確かめ、使うたびに位置を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
