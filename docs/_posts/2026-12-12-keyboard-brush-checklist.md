@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-547.svg
 translation_key: keyboard-brush-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 キーボードのキーの隙間にたまるほこりを払うために、ブラシの購入を検討することがあります。毛先がキーの間に届くかどうかで使い勝手が変わるため、買う前に手持ちのキーボードの形状とブラシの用途を照らし合わせておきます。説明書を読み、分からない点はメーカーの案内を確認してください。掃除全般は[キーボード清掃キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cleaning-kit-checklist/)、隙間のほこりは[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: keyboard-brush-checklist
 - 導入前に、毛の硬さ、隙間との相性、静電気、洗えるか、保管方法、料金条件を確認する
 - 電源を切り、毛先を押し込まず、短い動きで払い、払ったほこりは吸い取る
 - 洗ったブラシは完全に乾かし、毛先が広がったら無理に使わず案内を見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

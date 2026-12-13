@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-699.svg
 translation_key: desk-tablet-holder-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクでタブレットを資料閲覧やサブ画面、動画の視聴に使うなら、平置きのままより画面を立てたほうが姿勢は楽になります。ただし、ホルダーの対応サイズや角度が合わないと載せられなかったり、充電ケーブルが曲がって抜けやすくなったりします。導入前に、自分のタブレットと机の環境で何を確かめるべきかを整理しておくと、届いてからの行き違いを減らせます。タブレットを立てる道具の基本は[タブレットスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/)、スマホの置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-stand-checklist/)、机の上を整える考え方は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: desk-tablet-holder-checklist
 - 導入前に、対応サイズ、角度、安定性、充電ケーブルの干渉、素材、料金を6点で確認する
 - サイズはケースを付けた実寸で測り、充電口とケーブルの向きが合うかを見る
 - 届いたら水平な机でぐらつきと倒れにくさを確かめ、ケーブルの根元が曲がらない位置に調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

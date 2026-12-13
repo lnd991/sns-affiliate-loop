@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-579.svg
 translation_key: footrest-selection-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスク作業で足が床に届かず、足がぶらぶらしたり、逆に膝が圧迫されたりするとき、フットレストを検討することがあります。ただし、高さや角度が合わないと、かえって腰や脚に負担がかかります。まずは椅子の高さと座り方を整え、必要なら机の環境も合わせて見直します。椅子の選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、机の環境は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、手元の高さは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: footrest-selection-checklist
 - 導入前に、高さ・角度・サイズ・滑り止め・素材・料金の6点を確認する
 - 高さは椅子に深く座ったときの膝の角度と足裏の位置を測り、調整範囲に収まるかを見る
 - 購入後は膝の圧迫や滑りを確かめ、合わなければ椅子の高さと返品条件も見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-994.svg
 translation_key: desk-air-quality-monitor-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BA%258C%25E9%2585%25B8%25E5%258C%2596%25E7%2582%25AD%25E7%25B4%25A0%2520%25E6%25BF%2583%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅で長く同じ部屋にいると、空気の変化は自分では気づきにくいものです。空気品質モニターは、二酸化炭素、ほこり（PM2.5など）、揮発性有機化合物、温度・湿度を数値で見える化し、換気や加湿のタイミングを判断する手がかりになります。ただし、測れる項目と精度は機種によって差が大きく、「数値が出る」ことと「正確に測れる」ことは別です。導入前に、何を測りたいのか、表示や通知をどう使うのかを決めておきましょう。空気を整える方法全般は[在宅ワークの空気質の導入前確認](/sns-affiliate-loop/2026/12/12/home-office-air-quality-checklist/)、ほこり対策は[卓上空気清浄機の導入前確認](/sns-affiliate-loop/2026/12/12/desk-air-purifier-checklist/)、冬の暖房は[卓上ヒーターの導入前確認](/sns-affiliate-loop/2026/12/12/desk-heater-selection-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: desk-air-quality-monitor-checklist
 - 導入前に、測れる項目、精度の見方、設置場所、表示の読み方、通知、料金の6点を確認する
 - 購入後は暖機と初期化を行い、窓を開け閉めして数値の動きを確かめる
 - 数値は一回で判断せず、時間帯ごとの傾向と換気のタイミングに使う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

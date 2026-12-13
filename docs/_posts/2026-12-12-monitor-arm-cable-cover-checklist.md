@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-865.svg
 translation_key: monitor-arm-cable-cover-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニターアームを使うと画面の下がすっきりしますが、アームの可動部分に沿わせた電源ケーブルや映像ケーブルがむき出しになり、動かすたびに引っかかることがあります。ケーブルカバーは、配線をアームに沿わせてまとめ、見た目と引っ張り対策を同時に狙える部品です。ただし、内側の寸法が合わないとケーブルが入らなかったり、蓋が閉まらなかったりします。アーム本体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、ケーブル自体の選び方は[モニターケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-checklist/)、机の配線整理は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: monitor-arm-cable-cover-checklist
 - 導入前に、ケーブルの太さと本数、アームとの相性、取り付け方法、見た目と放熱、料金条件を確認する
 - ケーブルは外径とコネクタの太さを測り、切るタイプは切り口の処理も見る
 - 取り付け後はアームを上下に動かし、挟み込みと引っ張り、粘着跡を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

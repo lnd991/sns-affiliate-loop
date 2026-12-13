@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-626.svg
 translation_key: docking-station-selection-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークでノートPCにモニター、キーボード、有線LAN、外付けストレージを接続すると、ケーブルが増えて抜き差しも面倒になります。ドッキングステーションは、これらの接続をまとめて机の上を整理できる機器ですが、端子の数だけを見て選ぶと、つないだモニターが映らない、充電が足りない、転送が遅いといった食い違いが起きます。買う前に、つなぎたい機器を全部書き出し、ノートPC側の端子と何を優先するかを決めておきましょう。USB接続の基本は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、端子の形は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、画面まわりの選び方は[外部モニターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: docking-station-selection-checklist
 - 買う前に、つなぎたい機器とノートPCの端子を書き出し、対応端子、映像出力の数、給電能力、速度、発熱、料金の6項目を確認する
 - 解像度や充電の可否は、ドッキングステーションだけでなく、PCとモニターの仕様も突き合わせて判断する
 - 購入後は機器を1つずつ接続して認識を確かめ、箱とレシートを保管する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
