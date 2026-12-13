@@ -963,3 +963,12 @@
   - ロリポップ！AI ホームページ（s00000000404029）
   - Catchy（s00000023655001）
 - 方針: 提携完了とテーマ適合・広告表示・掲載URL提出を確認できたものから関連する AI 記事へ配置する。AI カテゴリの記事内スポンサー mapping は、提携中の AI プログラムが増えた段階で設定する。
+
+## 2026-12-13 楽天アフィリエイト サイト登録と広告リンク
+
+- **サイト登録**: Loop Blog（在宅ワーク・副業の実用ガイド） https://lnd991.github.io/sns-affiliate-loop/ を登録。順位1位、サイトのジャンル PC・家電、扱う商品ジャンル 家電。管理画面: https://affiliate.rakuten.co.jp/user/sites （2026-12-13 確認済み）
+- **広告リンク（2026-12-13 作成、いずれも楽天市場の検索結果ページへのテキストリンク）**:
+  - USB-Cケーブル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-usb-c-to-usb-a-cable-checklist`
+  - マウス検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-mouse-dpi-polling-checklist`
+  - マイク検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-microphone-noise-reduction-checklist`
+- **運用**: 生成HTMLは編集しない（テキストのみリンクのテキスト例外を除く）。日本語記事のみに設置し、本文へ「この記事にはアフィリエイト広告を含みます。」を記載する。手順と注意点は `RAKUTEN.md` を参照。

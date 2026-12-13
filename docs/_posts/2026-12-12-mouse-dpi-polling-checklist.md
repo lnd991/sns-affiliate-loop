@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-866.svg
 translation_key: mouse-dpi-polling-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 マウスの設定画面に並ぶDPIとポーリングレートは、どちらも「マウスの速さ」に見えて混同しやすい項目です。しかし役割は別で、DPIはカーソルがどれだけ動くかを、ポーリングレートは位置情報をどれだけ頻繁にPCへ送るかを決めます。まずはそれぞれの意味を分けてから、自分の用途に合う値を決めます。
@@ -50,6 +53,8 @@ DPIは高ければ精度が上がるわけではなく、単にカーソルが�
 - DPIを変えたらOSとゲーム内感度もセットで調整し、3点セットで記録する
 - レシーバーはマウスの近く、USB 3.0から離して置く
 - 計測値はオンラインツールだけでなく、実際の操作で確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
