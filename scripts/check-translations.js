@@ -37,6 +37,9 @@ for (const p of posts) {
 
 const failures = [];
 const notes = [];
+for (const p of posts) {
+  if (!p.key) failures.push(`${p.file}: missing translation_key`);
+}
 for (const [key, list] of Object.entries(groups)) {
   const langs = {};
   for (const p of list) {
