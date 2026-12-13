@@ -10,6 +10,7 @@
 - `affiliate_link` 付き日本語記事: **813本**（2026-12-13 14:32再集計。Amazon 466、楽天市場 232、A8.net 115）。すべて `affiliate: true`, `affiliate_advertiser`, in-article `アフィリエイト広告` 開示あり。`affiliate_link` 未付与・`affiliate` 不整合・広告主未記録なし。`affiliate_link` がない記事には、条件付きのスポンサー枠を1枠表示。
 - A8.netの主な内訳（2026-12-13 14:32再集計）: BSP Design 24、PC WRAP 24、CJ School 6、とくとくBB光 mini 5、弥生シリーズ 4、EMEAO! 3、一括.jp 3、オフィスコム 2、e☆イヤホン 2、Value AI Writer 2、XServerドライブ 2、インターリンク専用VPN 2、文賢 2、その他34プログラム 各1。
 - Amazonアソシエイト: **466本**（商品検索リンク、`tag=loopbg-22`）。楽天アフィリエイト: **232本**（検索結果へのテキストリンク）。
+- 表示広告（2026-12-13変更）: Google AdSenseのサイト承認が長期化傾向にあるため、記事下の表示ユニットを忍者AdMax手動ユニット（728x90、`https://adm.shinobi.jp/s/4c8575e68cb61bc5e0690bd379bbc4dc`）に戻した（ユーザーの2026-12-13決定）。日本語版の広告対象記事（`has_ad`）のみ、出典一覧の下に1枠。自動広告スクリプト（auto.js）は不使用。AdSenseの設定（`_config.yml` の `adsense` と `adsense-unit.html`）は温存し、承認完了時に戻す。成人向け広告の表示リスクは公式FAQ上排除できないため（FAQ 4277/8835、2026-12-11調査済み）、表示確認で成人向け等を確認した場合は即撤去する。プライバシーポリシーの「第三者配信の広告について」節に忍者AdMaxの開示を追加（Googleの開示は承認後の再開に備えて併記）。管理画面で広告枠1243778（Loop Blog2、PC728x90、配信中）を確認しタグ一致を検証、オーバーレイ広告OFF・「アダルト・出会い等の広告を表示しない」ONの設定を保存。`docs/ads.txt` にShinobiのDIRECT行（`adm.shinobi.jp,233548,DIRECT`）を復旧。
 - 広告主別の `affiliate_link` 記事数（**2026-12-11時点の内訳**。現在の集計は上記のとおり）:
   - BSP Design まるなげHP: **24**（2026-12-11に弥生2本・クラウディア1本へ差し替え）
   - PC WRAP: **24**（2026-12-11にヘッドセット記事1本をe☆イヤホンへ差し替え）

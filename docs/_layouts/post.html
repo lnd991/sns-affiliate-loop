@@ -242,12 +242,17 @@
 
       {{ refs_html }}
 
-      {% comment %}表示広告は日本語版のアフィリエイト枠とは独立。日本語版は従来どおり広告対象記事のみ、非日本語版は設定で有効化する（日本語アフィリエイトの開示文は出さない）。{% endcomment %}
-      {% assign show_adsense = false %}
-      {% if page_lang == "ja" and has_ad %}{% assign show_adsense = true %}{% endif %}
-      {% if page_lang != "ja" and site.adsense.non_ja %}{% assign show_adsense = true %}{% endif %}
-      {% if page.url contains 'affiliate-advertising-checklist' %}{% assign show_adsense = false %}{% endif %}
-      {% if show_adsense %}{% include adsense-unit.html %}{% endif %}
+      {% comment %}表示広告は忍者AdMax手動ユニット（728x90）。Google AdSenseのサイト承認待ちの間は代替としてこちらを利用する（2026-12-13決定）。承認完了時はこのブロックを adsense-unit.html に戻す（AdSense設定は _config.yml に温存）。日本語版の広告対象記事のみ。{% endcomment %}
+      {% if page_lang == "ja" and has_ad %}
+      {% unless page.url contains 'affiliate-advertising-checklist' %}
+      <aside class="admax-unit" aria-label="広告">
+        <span class="sponsor-kicker">広告</span>
+        <!-- admax -->
+        <script src="https://adm.shinobi.jp/s/4c8575e68cb61bc5e0690bd379bbc4dc"></script>
+        <!-- admax -->
+      </aside>
+      {% endunless %}
+      {% endif %}
 
       {% comment %}Same-language list only (ja via _config.yml defaults). where_exp conditions cannot use or/nil in Jekyll 3, so filter with where instead. Newest first, so older = index+1, newer = index-1.{% endcomment %}
       {% assign lang_posts = site.posts | where: "lang", page_lang %}
