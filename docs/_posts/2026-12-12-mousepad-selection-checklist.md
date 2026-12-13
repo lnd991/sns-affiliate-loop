@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-700.svg
 translation_key: mousepad-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークでマウスを長く動かすなら、マウス本体だけでなく、その下に敷くマウスパッドも作業のしやすさに関わります。机と手元の環境をまとめて考えるために、[マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)、[マウス用リストレストの導入前確認](/sns-affiliate-loop/2026/12/12/wrist-rest-mouse-checklist/)、[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)もあわせて読むと、机の上で手を使う範囲を決めやすくなります。
@@ -32,6 +35,8 @@ translation_key: mousepad-selection-checklist
 - 購入前に、サイズ、滑りの硬さ、素材、端の処理、滑り止め、料金の6項目を自分の机とマウスに照らして確認する
 - 届いたら、ずれ・はみ出し・縁の引っかかりを実際にマウスを動かして確かめる
 - 滑りが合わないときは、まずマウスの設定を調整し、手入れは素材に合った方法で乾かしてから行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

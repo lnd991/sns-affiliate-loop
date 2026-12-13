@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-795.svg
 translation_key: usb-c-dp-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20DisplayPort%20%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCのUSB-C端子から外部モニターへ映像を出すとき、変換アダプターは手軽な選択肢です。ただし形が合っていても、PC側の端子が映像出力に対応していなければ画面は映りません。端子の見分け方は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブル側は[DisplayPortケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/displayport-cable-selection-checklist/)、給電をまとめる機器は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ USB-Cの端子は同じ形でも中身が一律ではなく、映像を送るに
 - 購入前に、PCのUSB-C端子が映像出力に対応するかを記号と仕様表で確認する
 - 対応解像度とリフレッシュレート、変換の向き（双方向か片方向か）、給電の有無を商品説明と照らし合わせる
 - 料金は本体だけでなくケーブル代や返品・保証の条件も含めて比べ、購入後に映像・充電・USB機器を別々に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

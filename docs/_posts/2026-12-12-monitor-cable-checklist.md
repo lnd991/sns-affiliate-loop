@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-503.svg
 translation_key: monitor-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターとPCをつなぐケーブルは、端子の形や長さが合わないと画面が映りません。買う前に、機器の端子、ケーブルの規格、必要な長さ、給電の要否を確認しておくと、買い直しを避けられます。端子ごとの違いは[DisplayPortケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/)、[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)、[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ USB-Cで給電もしたい場合は、映像の出力だけでなく、充電や
 - 買う前に、機器の端子の形、ケーブルの規格、長さ、給電の要否、料金条件を確認する
 - つないだ後は、映るか、解像度、ちらつき、端子のぐらつきを確認する
 - 映らないときは、差し込みと入力の切り替えを順に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
