@@ -4,6 +4,7 @@ title: "AIでプレゼン資料を作るチェックリスト"
 description: "AIでプレゼン資料を作るときに、目的と聴衆、構成、数字と根拠、図や画像、デザイン、発表前の確認を整理します。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-1323.svg
 
 
 
