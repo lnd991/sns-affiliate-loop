@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1173.svg
 translation_key: usb-c-to-6-35mm-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=6.35mm%20%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCやスマートフォンのUSB-C端子から、ギターやキーボード、ミキサー、ヘッドホンの6.35mm端子につなぎたい場面があります。6.35mmは楽器や音響機器でよく使われる規格ですが、プラグには2極のTS、3極のTRS、4極のTRRSがあり、見た目が同じでも中身が違います。まず近い用途の[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)、[USB-C→XLR変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-xlr-adapter-checklist/)、[USBオーディオインターフェースの導入前確認](/sns-affiliate-loop/2026/12/12/usb-audio-interface-checklist/)で全体像を整理しておくと、比較しやすくなります。
@@ -34,6 +37,8 @@ TRSとTRRSは、プラグの区切り数で見分けます。TRSは先端・中�
 - 導入前に、端子の規格（TS/TRS/TRRS）、入出力の向き、楽器との接続、マイク対応、音質、端子形状と料金の6項目を仕様表で確認する
 - TRSとTRRSは見た目が似て配線が違うため、極数と接続例を読み、マイクや楽器の用途と合うかを先に確かめる
 - 届いたら、認識、録音と再生、マイクの有無、ノイズの順に試し、返品期限のうちに判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

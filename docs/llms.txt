@@ -8,6 +8,11 @@ sitemap: false
 > {{ site.data.editorial.description }}。対象読者は「{{ site.data.editorial.audience }}」です。
 
 Base URL: {{ site.url }}{{ site.baseurl }}/
+{% assign latest_ja_post = site.posts | where: "lang", "ja" | first %}
+最終更新記事: {{ latest_ja_post.date | date: "%Y-%m-%d" }} [{{ latest_ja_post.title }}]({{ latest_ja_post.url | relative_url }})
+サイトマップ: {{ '/sitemap.xml' | absolute_url }}
+RSS: {{ '/feed.xml' | absolute_url }}
+カテゴリ一覧: {% for category in site.data.editorial.categories %}[{{ category.label }}]({{ '/categories/' | append: category.key | append: '/' | relative_url }}){% unless forloop.last %} / {% endunless %}{% endfor %}
 
 ### このサイトについて
 

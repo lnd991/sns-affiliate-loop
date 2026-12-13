@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1020.svg
 translation_key: mouse-switch-replacement-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%20%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークで毎日使うマウスのクリックが不調になると、買い替えるべきか迷います。ただし、その症状がスイッチの劣化とは限りません。交換用スイッチを買う前に、本当に必要か、交換するなら何をそろえるかを確かめておくと、無駄な出費や失敗を減らせます。本体の選び直しは[マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)、底面の滑りは[マウスソール交換前の確認事項](/sns-affiliate-loop/2026/12/12/mouse-skates-checklist/)、キーボード側は[キーボードのスイッチプラーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-puller-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: mouse-switch-replacement-checklist
 - 交換前に、症状が本当にスイッチ由来かを切り分け、別の原因を先につぶす
 - 型番は刻印とサイズ・ピン数で照合し、はんだ付けの要否と道具を確定する
 - 保証と総額を確認し、道具代を含めて高い場合は新品や修理サービスと比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

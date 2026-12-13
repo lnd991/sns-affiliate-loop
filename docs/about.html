@@ -12,12 +12,45 @@ sitemap: true
   <meta name="theme-color" content="#1e40af">
   <title>運営者情報・編集方針 | {{ site.title }}</title>
   <meta name="description" content="Loop Blog の運営情報と編集・検証方針、広告の取扱いについて">
-  <meta name="robots" content="noindex,follow">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="運営者情報・編集方針 | {{ site.title }}">
   <meta property="og:description" content="Loop Blog の運営情報と編集・検証方針、広告の取扱いについて">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": {{ '/' | absolute_url | append: '#organization' | jsonify }},
+        "name": {{ site.title | jsonify }},
+        "url": {{ '/' | absolute_url | jsonify }},
+        "description": {{ site.data.editorial.description | jsonify }},
+        "logo": {
+          "@type": "ImageObject",
+          "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+          "width": 512,
+          "height": 512
+        },
+        "knowsAbout": [{% for topic in site.data.editorial.scope %}{{ topic | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+      },
+      {
+        "@type": "AboutPage",
+        "@id": {{ page.url | absolute_url | append: '#webpage' | jsonify }},
+        "url": {{ page.url | absolute_url | jsonify }},
+        "name": {{ page.title | append: ' | ' | append: site.title | jsonify }},
+        "description": "Loop Blog の運営情報と編集・検証方針、広告の取扱いについて",
+        "inLanguage": "ja-JP",
+        "isPartOf": { "@type": "WebSite", "@id": {{ '/' | absolute_url | append: '#website' | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ '/' | absolute_url | jsonify }} },
+        "publisher": { "@type": "Organization", "@id": {{ '/' | absolute_url | append: '#organization' | jsonify }}, "name": {{ site.title | jsonify }} }
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% include language-head.html %}
   {% include analytics.html %}

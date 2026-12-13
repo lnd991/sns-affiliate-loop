@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-561.svg
 translation_key: monitor-arm-grommet-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20%E3%82%B0%E3%83%AD%E3%83%A1%E3%83%83%E3%83%88%E5%9B%BA%E5%AE%9A&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターアームの固定方法には、天板の端を挟むクランプ式と、天板に穴を開けて通すグロメット式があります。グロメット式は、机の端から離れた位置に取り付けられ、クランプの口が届かない厚い天板でも使えることがあります。一方で、穴の寸法が合わないと取り付けられず、穴を開けてからでは元に戻せません。アーム本体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、クランプ側の補強は[クランプ補強プレートの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-clamp-plate-checklist/)、据え置き式との比較は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: monitor-arm-grommet-checklist
 - 穴を開ける前に、穴径、天板の厚み、補強、配線、料金を実測値で確認する
 - クランプ式は穴を開けずに付け外しでき、グロメット式は中央固定と厚い天板に向くが、穴を開ける判断が必要
 - 設置後は根元の傾き、自重での落下、ケーブルの引っ張り、穴の周囲の損傷を点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

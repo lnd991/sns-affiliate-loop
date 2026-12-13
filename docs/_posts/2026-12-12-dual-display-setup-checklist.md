@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-843.svg
 translation_key: dual-display-setup-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4%20%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 自宅の作業机にモニターを2台並べると作業領域は広がりますが、設定でつまずきやすいのもこのタイミングです。ケーブルを差したのに映らない、マウスが画面の間で止まる、片方だけ文字がにじむ、といった問題は「配線 → 認識 → 配置 → 表示設定 → 机の配置」の順に確認すると切り分けやすくなります。1台目の確認項目は[モニターの確認項目](/sns-affiliate-loop/2026/12/11/monitor-checklist/)にまとめています。
@@ -49,6 +52,8 @@ translation_key: dual-display-setup-checklist
 - Macでは本体の技術仕様に記載された対応ディスプレイ数を超えないこと、正しいケーブルやアダプターを使うことが前提になる（Appleサポート）
 
 2台目を足したら、1週間ほど使ってから配置と拡大率を見直すと、肩や目の疲れに気づきやすくなります。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

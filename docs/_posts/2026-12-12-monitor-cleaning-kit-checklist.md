@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-533.svg
 translation_key: monitor-cleaning-kit-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%AD%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターの汚れは、ほこり、指紋、皮脂などさまざまです。清掃キットは一つで何役もこなしますが、中身が自分の画面に合っているとは限りません。まずは取扱説明書で、画面を拭いてよいか、どんな液なら使えるかを確認しましょう。画面用の洗浄液は[画面クリーナーの導入前確認](/sns-affiliate-loop/2026/12/12/screen-cleaner-checklist/)、布の選び方は[クリーニングクロスの導入前確認](/sns-affiliate-loop/2026/12/12/cleaning-cloth-checklist/)、ほこりの下処理は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: monitor-cleaning-kit-checklist
 - 導入前に、対応する画面の材質、液の成分、付属品、拭き方、保管、料金を確認する
 - 液は画面に直接かけず、布に少量付けて一方向に軽く拭く
 - 購入後は端で試し、ムラや変色、縁の液だまりを確認してから全体を拭く
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

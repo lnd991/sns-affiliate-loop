@@ -1367,3 +1367,54 @@
   - 楽天市場 耐震マット デスク検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E9%259C%2587%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-desk-earthquake-safety-checklist`
   - XServerドライブ XServerドライブ: https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5 → `2026-12-12-online-storage-selection-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半D: Amazon 7 / 楽天市場 4 / XServerドライブ 1）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon デュアルディスプレイ アーム（検索）: https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4%20%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22 → `2026-12-12-dual-display-setup-checklist`
+  - Amazon USB-C L字 アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20L%E5%AD%97%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-right-angle-adapter-checklist`
+  - Amazon USB-C 電力計（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E9%9B%BB%E5%8A%9B%E8%A8%88&tag=loopbg-22 → `2026-12-12-usb-c-power-meter-checklist`
+  - Amazon モニターアーム USBハブ（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20USB%E3%83%8F%E3%83%96&tag=loopbg-22 → `2026-12-12-monitor-arm-usb-checklist`
+  - Amazon ノートPC ファンクリーナー（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22 → `2026-12-12-laptop-fan-cleaner-checklist`
+  - Amazon マウスソール（検索）: https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%BD%E3%83%BC%E3%83%AB&tag=loopbg-22 → `2026-12-12-mouse-skates-checklist`
+  - Amazon マウス スイッチ（検索）: https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%20%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&tag=loopbg-22 → `2026-12-12-mouse-switch-replacement-checklist`
+  - 楽天市場 耐荷重 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E8%258D%25B7%25E9%2587%258D%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-load-capacity-checklist`
+  - 楽天市場 2穴パンチ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F2%25E7%25A9%25B4%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-hole-punch-checklist`
+  - 楽天市場 ワイド モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%2589%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-wide-checklist`
+  - 楽天市場 T字 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FT%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-t-shape-checklist`
+  - インターリンク専用VPN: https://px.a8.net/svt/ejp?a8mat=4BIO5B+CDXOVM+7QW+2BF1KI → `2026-12-12-secure-file-sharing-for-remote-work`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半E: Amazon 8 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C オーディオアダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-audio-adapter-checklist`
+  - Amazon 6.35mm 変換アダプター（検索）: https://www.amazon.co.jp/s?k=6.35mm%20%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-6-35mm-adapter-checklist`
+  - Amazon ノートPC ダストプラグ（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%83%80%E3%82%B9%E3%83%88%E3%83%97%E3%83%A9%E3%82%B0&tag=loopbg-22 → `2026-12-12-laptop-dust-plug-checklist`
+  - Amazon ノートPC 天板保護シート（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E5%A4%A9%E6%9D%BF%E4%BF%9D%E8%AD%B7%E3%82%B7%E3%83%BC%E3%83%88&tag=loopbg-22 → `2026-12-12-laptop-lid-protector-checklist`
+  - Amazon ノートPC 端子カバー（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E7%AB%AF%E5%AD%90%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22 → `2026-12-12-laptop-port-cover-checklist`
+  - Amazon ノートPCスタンド 高さ調整（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%20%E9%AB%98%E3%81%95%E8%AA%BF%E6%95%B4&tag=loopbg-22 → `2026-12-12-laptop-stand-riser-checklist`
+  - Amazon ノートPC スキンシール（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%82%B9%E3%82%AD%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%AB&tag=loopbg-22 → `2026-12-12-laptop-skin-checklist`
+  - Amazon モニター台下ライト（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E5%8F%B0%E4%B8%8B%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22 → `2026-12-12-monitor-riser-light-checklist`
+  - 楽天市場 モニター台 ウッド検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E3%2582%25A6%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-wood-checklist`
+  - 楽天市場 U字 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FU%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-u-shape-checklist`
+  - 楽天市場 厚型 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258E%259A%25E5%259E%258B%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-thick-checklist`
+  - 楽天市場 付箋 収納検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-sticky-note-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半F: Amazon 8 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon ノートPC 保護カバー（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E4%BF%9D%E8%AD%B7%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22 → `2026-12-12-laptop-cover-checklist`
+  - Amazon ノートPC 冷却グッズ（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E5%86%B7%E5%8D%B4%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22 → `2026-12-12-laptop-overheating-maintenance`
+  - Amazon モニター クリーニングキット（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%AD%E3%83%83%E3%83%88&tag=loopbg-22 → `2026-12-12-monitor-cleaning-kit-checklist`
+  - Amazon モニターアーム クランプパッド（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E3%83%91%E3%83%83%E3%83%89&tag=loopbg-22 → `2026-12-12-monitor-arm-clamp-pad-checklist`
+  - Amazon モニターアーム グロメット固定（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20%E3%82%B0%E3%83%AD%E3%83%A1%E3%83%83%E3%83%88%E5%9B%BA%E5%AE%9A&tag=loopbg-22 → `2026-12-12-monitor-arm-grommet-checklist`
+  - Amazon モニター ベゼルステッカー（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%83%99%E3%82%BC%E3%83%AB%E3%82%B9%E3%83%86%E3%83%83%E3%82%AB%E3%83%BC&tag=loopbg-22 → `2026-12-12-monitor-bezel-sticker-checklist`
+  - Amazon モニター デイジーチェーン ケーブル（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%83%87%E3%82%A4%E3%82%B8%E3%83%BC%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-monitor-daisy-chain-checklist`
+  - Amazon モニター 高さ調整 スタンド（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E9%AB%98%E3%81%95%E8%AA%BF%E6%95%B4%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22 → `2026-12-12-monitor-height-adjustment-checklist`
+  - 楽天市場 ファイルオーガナイザー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-file-organizer-checklist`
+  - 楽天市場 書類トレー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-paper-tray-checklist`
+  - 楽天市場 ケーブルトレー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-tray-checklist`
+  - 楽天市場 ヘッドセットフック検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-headset-hook-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

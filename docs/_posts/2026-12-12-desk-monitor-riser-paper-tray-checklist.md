@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9021.svg
 translation_key: desk-monitor-riser-paper-tray-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下に書類トレーを置くと、画面を上げながら、処理待ちの請求書や郵便物を手元にまとめられます。ただし書類トレーは段ごとに高さがあり、書類を入れると重さも増えるため、すき間に入ったとしても、出し入れのたびに台を持ち上げるはめになったり、トレーが傾いて書類が崩れたりします。買う前に、使うトレー、しまいたい書類、モニター、机を測り、商品ページの表示と突き合わせておきます。台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、書類の整理は[デスクの書類整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-paper-organizer-checklist/)、立てて収めるなら[書類フォルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-file-holder-checklist/)、トレー単体の選び方は[書類トレーの導入前確認](/sns-affiliate-loop/2026/12/11/document-tray-checklist/)も参考にしてください。
@@ -61,6 +64,8 @@ translation_key: desk-monitor-riser-paper-tray-checklist
 - 導入前に、トレーの寸法、耐荷重、書類の出し入れ、段数、サイズ、料金を実測値で確認する
 - トレーは内寸と段の高さを測り、台の下の開口部と指の余裕を足して比べる
 - 耐荷重はモニター・トレー・書類を合わせて考え、購入後はぐらつきと出し入れを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

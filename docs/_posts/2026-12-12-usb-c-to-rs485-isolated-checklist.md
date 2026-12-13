@@ -65,3 +65,8 @@ RS-485のバスは、両端で終端し、必要に応じてバイアスを入�
 - 絶縁型は、PCと機器のグラウンドを切り離し、ノイズや過電圧の経路を断つ
 - 絶縁電圧は、規格・試験条件と、常用電圧・サージ耐量を分けて資料で確認する
 - 終端の二重入れを避け、対応OSはチップメーカー公式の対応表で確かめ、料金は付属品と保証まで比べる
+
+## 参考資料
+
+- Texas Instruments「RS-485/422 Circuit Implementation Guide (SLLA197)」: [PDF](https://www.ti.com/lit/an/slla197/slla197.pdf) (確認日: 2026-12-13)
+- USB Implementers Forum (USB-IF): [ページ](https://www.usb.org/) (確認日: 2026-12-13)
