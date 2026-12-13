@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="AI活用のイメージ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050914"/>
+      <stop offset="0.5" stop-color="#062a33"/>
+      <stop offset="1" stop-color="#0d1030"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <circle cx="930" cy="300" r="300" fill="url(#glow)"/>
+  <ellipse cx="900" cy="150" rx="260" ry="110" fill="#22d3ee" opacity=".12"/>
+  <ellipse cx="1000" cy="480" rx="240" ry="120" fill="#818cf8" opacity=".12"/>
+
+  <g stroke="#ffffff" opacity=".1" fill="none">
+    <path d="M56 96 V56 H96"/>
+    <path d="M1104 56 H1144 V96"/>
+    <path d="M56 534 V574 H96"/>
+    <path d="M1104 574 H1144 V534"/>
+  </g>
+
+  <g fill="none" stroke="url(#ac)" stroke-width="1.6" opacity=".45">
+    <path d="M780 220 L900 180"/>
+    <path d="M780 220 L900 280"/>
+    <path d="M780 220 L900 380"/>
+    <path d="M780 310 L900 180"/>
+    <path d="M780 310 L900 280"/>
+    <path d="M780 310 L900 380"/>
+    <path d="M780 400 L900 180"/>
+    <path d="M780 400 L900 280"/>
+    <path d="M780 400 L900 380"/>
+    <path d="M900 180 L1020 240"/>
+    <path d="M900 180 L1020 340"/>
+    <path d="M900 280 L1020 240"/>
+    <path d="M900 280 L1020 340"/>
+    <path d="M900 380 L1020 240"/>
+    <path d="M900 380 L1020 340"/>
+  </g>
+  <g fill="url(#ac)">
+    <circle cx="780" cy="220" r="7"/>
+    <circle cx="780" cy="310" r="7"/>
+    <circle cx="780" cy="400" r="7"/>
+    <circle cx="900" cy="180" r="7"/>
+    <circle cx="900" cy="280" r="7"/>
+    <circle cx="900" cy="380" r="7"/>
+    <circle cx="1020" cy="240" r="7"/>
+    <circle cx="1020" cy="340" r="7"/>
+  </g>
+  <g fill="none" stroke="url(#ac)" opacity=".25">
+    <circle cx="780" cy="220" r="15"/>
+    <circle cx="780" cy="310" r="15"/>
+    <circle cx="780" cy="400" r="15"/>
+    <circle cx="900" cy="180" r="15"/>
+    <circle cx="900" cy="280" r="15"/>
+    <circle cx="900" cy="380" r="15"/>
+    <circle cx="1020" cy="240" r="15"/>
+    <circle cx="1020" cy="340" r="15"/>
+  </g>
+  <path d="M1040 470 Q1046 492 1068 498 Q1046 504 1040 526 Q1034 504 1012 498 Q1034 492 1040 470 Z" fill="url(#ac)" opacity=".85"/>
+
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="104" y="200" fill="#67e8f9" font-size="18" letter-spacing="5" opacity=".9">AI TOOLS</text>
+    <rect x="104" y="228" width="64" height="6" rx="3" fill="url(#ac)"/>
+  </g>
+  <text x="104" y="336" fill="#ffffff" font-size="86" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AI活用</text>
+  <text x="108" y="400" fill="#ffffff" font-size="30" opacity=".8" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">在宅ワークと学びに取り入れる</text>
+  <g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" fill="#ffffff" opacity=".55">
+    <text x="108" y="530">プロンプト</text>
+    <text x="252" y="530">学習</text>
+    <text x="342" y="530">仕事</text>
+    <text x="432" y="530">暮らし</text>
+  </g>
+  <rect x="108" y="552" width="1016" height="1" fill="#ffffff" opacity=".12"/>
+  <text x="108" y="590" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" fill="#ffffff" opacity=".45">AIツールを無理なく使うための実用ガイド</text>
+</svg>
