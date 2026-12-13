@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-962.svg
 translation_key: usb-c-to-2-5g-ethernet-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%202.5GbE%20LAN%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークで大きな動画やバックアップをやり取りするとき、Wi-Fiより有線のほうが安定しやすい場面があります。ノートPCにLAN端子がない場合は、USB-C接続のLANアダプターが候補になります。ただし「2.5GbE対応」と表示されていても、実際の速度はPC側のUSB端子、ケーブル、接続先のルーターやスイッチのポートで決まります。まずは自宅の回線と機器がどこまで対応しているかを確認し、そのうえでアダプターを選びます。有線LANアダプター全般の確認項目は[USB有線LAN変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/ethernet-adapter-selection-checklist/)、接続先の機器選びは[ネットワークスイッチの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/network-switch-selection-checklist/)、導入後の速度確認は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: usb-c-to-2-5g-ethernet-checklist
 - 導入前に、対応速度、チップ、発熱、給電、ドライバ、料金の6項目をPC・ケーブル・接続先機器の仕様と突き合わせる
 - 2.5Gbpsはアダプター単体ではなく、USB端子、ケーブル、接続先ポートの3点がそろって初めて成立する
 - 購入後はリンク速度、速度測定の前後比較、給電中の充電状態、連続使用時の発熱を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

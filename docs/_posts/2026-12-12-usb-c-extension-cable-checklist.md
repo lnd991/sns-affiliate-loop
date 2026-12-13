@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1065.svg
 translation_key: usb-c-extension-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E5%BB%B6%E9%95%B7%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USB-C延長ケーブルは、ノートPCやスマホと充電器・モニタ・周辺機器の距離が足りないとき、ケーブルをそのまま延ばすために使います。ただしUSB-Cの規格では延長ケーブルの使い方が細かく定められておらず、給電・データ・映像のすべてが商品どおりに通るとは限りません。買う前に、何を延ばしたいのかを1つずつ書き出しておくのが確実です。ケーブル全般の基本は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、端子の向きの考え方は[USB-C→USB-Aケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-cable-checklist/)、変換して使う場合は[USB-C→USB-A変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-adapter-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ USB-C延長ケーブルは、ノートPCやスマホと充電器・モニタ・�
 - 買う前に、給電・データ転送・映像出力の対応を表記で確認し、分からない項目は問い合わせる
 - 長さは距離を測って決め、耐久性は根元の補強と使い方の頻度で判断する
 - 届いたら直結と延長を比べ、発熱や切断があれば別の組み合わせで原因を切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

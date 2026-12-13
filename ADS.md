@@ -1325,3 +1325,19 @@
   - 楽天市場 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-plastic-checklist`
   - 楽天市場 植木鉢スタンド検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%258D%25E6%259C%25A8%25E9%2589%25A2%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-plant-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半A: Amazon 11）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon ノートPC クリーニングキット（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%AD%E3%83%83%E3%83%88&tag=loopbg-22 → `2026-12-12-laptop-cleaning-kit-checklist`
+  - Amazon USB-C 2.5GbE LAN アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%202.5GbE%20LAN%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-2-5g-ethernet-checklist`
+  - Amazon モニターケーブル（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-monitor-cable-checklist`
+  - Amazon マウスパッド（検索）: https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89&tag=loopbg-22 → `2026-12-12-mousepad-selection-checklist`
+  - Amazon プリンター 在宅ワーク（検索）: https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%20%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22 → `2026-12-12-printer-selection-checklist`
+  - Amazon ノートPC 冷却スタンド（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E5%86%B7%E5%8D%B4%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22 → `2026-12-12-laptop-vent-stand-checklist`
+  - Amazon USB-C 延長ケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E5%BB%B6%E9%95%B7%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-extension-cable-checklist`
+  - Amazon USB-C DisplayPort 変換アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20DisplayPort%20%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-dp-adapter-checklist`
+  - Amazon スマートフォン 充電器（検索）: https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%20%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22 → `2026-12-12-smartphone-battery-charging-checklist`
+  - Amazon スピーカースタンド（検索）: https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22 → `2026-12-12-speaker-stand-checklist`
+  - Amazon 在宅ワーク マイク（検索）: https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%20%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22 → `2026-12-12-microphone-selection-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
