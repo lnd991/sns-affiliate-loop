@@ -25,7 +25,7 @@ image: /assets/img/post-1449.svg
 ## 2. AIに渡してよい情報を決める
 
 - 氏名・住所・電話番号・口座は入れない
-- 社名や連絡先は「A社」「placeholder」に置き換える
+- 社名や連絡先は「A社」「仮の連絡先」に置き換える
 - 学習に使われない設定か確認する
 - 詳しくは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
 
