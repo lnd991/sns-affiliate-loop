@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-854.svg
 translation_key: home-office-neck-shoulder-care-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A6%2596%2520%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -68,6 +71,8 @@ translation_key: home-office-neck-shoulder-care-checklist
 - [ ] 休んでも改善しない、または1〜2週間続く
 
 ガイドラインでは、ディスプレイやキーボードを常時使う作業が1日4時間以上の場合や、眼や肩の痛みがある場合に、情報機器作業の健康診断を行うこととされています。首や肩の検査も含まれます。勤務先に対象か確認し、しびれや強い痛みを我慢せず受診してください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

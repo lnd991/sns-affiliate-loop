@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1391.svg
 translation_key: usb-c-to-serial-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターやスイッチのコンソール接続、測定器のログ取り、基板のデバッグなど、USB-Cからシリアルへ変換するケーブルは在宅の作業でも使います。コンソールケーブルは、見た目が同じRJ45やDB9でも、中身がRS-232なのかTTLなのか、どの変換チップを使っているかで、つながる機器と必要なドライバが変わります。アダプター型の確認は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、RS-232機器向けは[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ルーター側の設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ RS-232とTTLは最初に確認します。RS-232はプラスとマイナスの�
 - 導入前に、RS-232/TTL、チップ、ピン配置、対応OS、給電、料金の6項目を説明書と突き合わせる
 - コンソール端子は「CONSOLE」表記と配線図で確認し、RJ45の見た目だけで判断しない
 - 購入後はポートの認識、通信設定の順に確かめ、文字化けはボーレートとパリティから見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
