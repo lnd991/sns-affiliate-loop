@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-847.svg
 translation_key: home-network-device-inventory-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%83%99%E3%83%AB%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワーク中に回線が不安定になると、どの機器が原因かを切り分ける必要がありますが、自宅に何がつながっているかを把握していないと、確認のたびに手が止まります。設定を触る前に、まず機器を書き出しておくと、あとから見直すときの判断が早くなります。機器のつながりは[自宅ネットワークの構成図の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)、管理画面の基本操作は[ルーターの管理画面の初期設定チェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、安全設定は[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて参考にしてください。
@@ -44,6 +47,8 @@ translation_key: home-network-device-inventory-checklist
 - 棚卸し前に、機器の洗い出し、型番、ファームウェア、接続端末、使っていない機器の判断、保管方法を書き出す
 - 型番は設置場所と一緒に控え、同じ型があっても区別できるようにする
 - 更新後はつながりを確かめ、一覧の保存場所と次回の確認時期を共有する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

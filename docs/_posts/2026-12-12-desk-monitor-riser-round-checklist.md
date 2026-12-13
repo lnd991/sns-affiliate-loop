@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1145.svg
 translation_key: desk-monitor-riser-round-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 円形や曲面のモニター台は接地面や上面が丸く、机との当たり方が点や線になりやすい製品です。購入前に机とモニターを実測し、商品ページの記載と突き合わせます。高さの基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、湾曲モニターは[湾曲モニター用のモニター台](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-curved-checklist/)、木製は[木製モニター台](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: desk-monitor-riser-round-checklist
 - 導入前に重さ・脚の間隔・机の表面を実測し、設置面の形状、耐荷重、たわみ、滑り止め、安定性、料金を確認する
 - 耐荷重は合計で考え、円形は直径と脚の配置、曲面は脚の当たる位置を確かめる
 - 設置後は空の状態でぐらつきを確かめ、物を少しずつ載せ、沈み込みや滑りが出たら量を減らす
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
