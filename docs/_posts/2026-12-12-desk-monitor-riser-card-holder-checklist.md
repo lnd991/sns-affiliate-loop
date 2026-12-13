@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9002.svg
 translation_key: desk-monitor-riser-card-holder-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%2590%258D%25E5%2588%25BA%25E5%2585%25A5%25E3%2582%258C%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下は、キーボードや小物を置けるすき間です。ここに名刺入れを収めれば、受け取った名刺や渡す用の名刺を手元に置けて、机の上が片付きます。ただし、名刺入れの高さが合わないと天板の裏に当たり、角度が浅いと名刺が滑り落ちます。名刺は氏名や連絡先を含む紙でもあるので、置き場所は見え方も含めて決めておきましょう。買う前に、名刺入れ、名刺、モニター、机の寸法を測り、商品表示と突き合わせておくと、届いてからの行き違いを減らせます。画面を載せる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、下に小物を収める考え方は[ペン立てを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-pen-holder-checklist/)、名刺の保管は[名刺ケースの導入前確認](/sns-affiliate-loop/2026/12/11/business-card-case-checklist/)、デスク上の小物整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、引き出しにしまう場合は[引き出し整理ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-drawer-organizer-box-checklist/)も参考にしてください。

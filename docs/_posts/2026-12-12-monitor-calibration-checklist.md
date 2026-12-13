@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-489.svg
 translation_key: monitor-calibration-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%96%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 画面の色や明るさを調整するとき、先に決めておきたいのは「何のために合わせるか」です。文字を読む事務作業と、画像や動画を扱う作業では、必要な精度が違います。合わせる前に、モニターの設定とOSの設定のどちらが効いているかを切り分けておくと、調整のやり直しが減ります。画面の明るさの考え方は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、設置位置は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、手元の照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: monitor-calibration-checklist
 - 調整前に、作業内容、部屋の明るさ、接続、モニター側とOS側の設定、比較に使う基準を確認する
 - モニター本体とOSの設定が二重に掛かっていないかを切り分けてから、一項目ずつ変える
 - 調整後は時間帯を変えて見直し、変えた設定をメモして戻せるようにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

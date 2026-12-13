@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1337.svg
 translation_key: desk-monitor-riser-speaker-pair-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=PC%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下にスピーカーを左右2台収められれば、天板の上を書類や小物に使えて机の上がすっきりします。ただし2台分の幅と奥行きが必要になり、片方だけが脚に当たったり、低音で台とモニターが一緒に揺れたりしやすくなります。台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スピーカーの選び方は[デスクトップスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-speaker-selection-checklist/)、天板の上に載せる場合は[スピーカーを載せるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-speaker-checklist/)を参考にしてください。
@@ -38,6 +41,8 @@ translation_key: desk-monitor-riser-speaker-pair-checklist
 - 購入前に、2台分の寸法、耐荷重、左右の間隔、振動対策、設置サイズ、料金の6点を実測値で確認する
 - 2台並べた合計寸法と背面の余裕を測り、下段に置くなら棚の耐荷重も見る
 - 設置後は低音での揺れとモニターの安定を確かめ、問題があれば配置を変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

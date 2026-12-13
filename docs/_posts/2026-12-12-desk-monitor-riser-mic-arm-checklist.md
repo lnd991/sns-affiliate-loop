@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1377.svg
 translation_key: desk-monitor-riser-mic-arm-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 マイクアームをモニター台に固定すると、天板を傷つけずにマイクを口元へ寄せられます。ただしアームは先端にマイクを載せた「てこの棒」で、台の上に物を置くのとは違う力がクランプと天板にかかります。台は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームは[マイクアームの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/microphone-arm-selection-checklist/)、置き型は[マイクスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/)も参考にしてください。
@@ -56,6 +59,8 @@ translation_key: desk-monitor-riser-mic-arm-checklist
 - アームのリーチ、重さ、耐荷重は、マイクと台の組み合わせで合計して考える
 - クランプは最大・最小の厚み、下に出るノブ、天板の素材まで確認する
 - 料金は台、アーム、付属品、送料を足した総額で比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
