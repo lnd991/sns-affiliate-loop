@@ -69,6 +69,7 @@ function renderArray(template, items, itemRenderer) {
 }
 
 const pilotSlugs = [
+  // Week 1-4 Pilot (18 articles)
   'iteration-066-used-pc-windows11',
   'iteration-067-home-desk-checklist',
   'iteration-068-home-internet-line',
@@ -86,7 +87,32 @@ const pilotSlugs = [
   'iteration-080-home-office-website-checklist',
   'iteration-081-home-office-backup',
   'iteration-082-home-office-line-switch',
-  'iteration-083-home-office-power'
+  'iteration-083-home-office-power',
+  // Week 5-8 Batch 2 (24 articles)
+  'router-ipv6-mld-ssm-address-selection-checklist',
+  'microphone-noise-reduction-checklist',
+  'usb-c-to-rs232-adapter-power-checklist',
+  'router-ipv6-mld-ssm-querier-checklist',
+  'screen-distance-checklist',
+  'ai-family-kids-use-checklist',
+  'iteration-144-web-meeting-audio-check',
+  'backup-restore-drill-checklist',
+  'home-office-eye-strain-checklist',
+  'router-ipv6-dhcpv6-rapid-checklist',
+  'router-ipv6-mdns-checklist',
+  'router-ipv6-mld-dad-checklist',
+  'iteration-143-work-start-check',
+  'chair-caster-wheels-checklist',
+  'chair-gas-cylinder-checklist',
+  'desk-chair-monitor-height-measurement-checklist',
+  'learning-app-selection-checklist',
+  'ai-business-card-management-checklist',
+  'ai-contract-review-work-checklist',
+  'ai-copyright-work-checklist',
+  'ai-credit-check-checklist',
+  'learning-ai-flashcard-mixed-checklist',
+  'learning-ai-flashcard-summary-checklist',
+  'screen-recording-checklist'
 ];
 
 const categoryColors = {

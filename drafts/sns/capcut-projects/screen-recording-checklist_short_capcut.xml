@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="3.0" app="CapCut" platform="desktop">
+  <metadata>
+    <name>screen-recording-checklist_short</name>
+    <duration>21000000</duration>
+    <fps>30</fps>
+    <width>1080</width>
+    <height>1920</height>
+    <aspect_ratio>9:16</aspect_ratio>
+    <category_color>#22c55e</category_color>
+    <created>2026-12-13T20:07:00.052Z</created>
+  </metadata>
+  <tracks>
+    <video_tracks>
+      <track id="video_main" type="video" enabled="true">
+        <clips>
+          <clip id="clip_hook" track="video_main" start="0" duration="3500000">
+            <source type="placeholder" note="HOOK: デスク全景 → 手元クローズアップ（チェックリストを指差す）"/>
+            <text_overlay>
+              <content>🎓 画面録画の準備と確認 — 教材・オンライン講座を撮る前のチェック項目 — 失敗しない 学び・スキル の判断軸を 30 秒で</content>
+              <font>Noto Sans JP Bold</font>
+              <size>64</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>fade_in</animation_in>
+              <animation_out>fade_out</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#22c55e</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut1" track="video_main" start="3500000" duration="3500000">
+            <source type="placeholder" note="CUT 1: 手元実演（イントロ の確認動作）"/>
+            <text_overlay>
+              <content>イントロ — 画面録画はボタンひとつで始められますが、撮り終えてから「音が入っていない」「文字が読めない」「通知が映った」と気づくと撮り直しになります。教材やオンライン講座は短い動画を何本も作るので、最初に決めるこ</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#22c55e</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut2" track="video_main" start="7000000" duration="3500000">
+            <source type="placeholder" note="CUT 2: 手元実演（音声はシステム音声とマイクを分ける の確認動作）"/>
+            <text_overlay>
+              <content>音声はシステム音声とマイクを分ける — デモ音（アプリの効果音や動画の再生音）と自分の解説は、別々に録るのが基本です。OBSの音声ミキサーで、デスクトップ音声とマイクのレベルが動いているか確認します。ヘッドセットを使い、スピーカーの音がマイ</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#22c55e</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut3" track="video_main" start="10500000" duration="3500000">
+            <source type="placeholder" note="CUT 3: 手元実演（権限と保存容量の確認 の確認動作）"/>
+            <text_overlay>
+              <content>権限と保存容量の確認 — 初回の録画では、マイクや画面収録の使用許可を求められることがあります。アプリごとに許可状況を確認します。拒否したままだと音や画面が入らないことがあります。空き容量は「1分あたりの容量 × 予定の長さ</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#22c55e</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut4" track="video_main" start="14000000" duration="3500000">
+            <source type="placeholder" note="CUT 4: 比較スライド（Before/After または ✓/✗）"/>
+            <text_overlay>
+              <content>学び・スキル 選びで見落としがちな「サポート」の確認</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#22c55e</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cta" track="video_main" start="17500000" duration="3500000">
+            <source type="placeholder" note="CTA: 記事サムネイル or /links/ 画面録画"/>
+            <text_overlay>
+              <content>「詳細はプロフィールのリンクから／ブログで全手順公開中」</content>
+              <font>Noto Sans JP Bold</font>
+              <size>52</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>zoom_in</animation_in>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#22c55e</color>
+            </color_bar>
+            <cta_button>
+              <text>プロフィールリンク 👉 詳細チェック</text>
+              <background>#22c55e</background>
+              <text_color>#FFFFFF</text_color>
+              <position>bottom_center</position>
+              <margin_bottom>200</margin_bottom>
+            </cta_button>
+          </clip>
+        </clips>
+      </track>
+      
+      <track id="video_broll" type="video" enabled="true">
+        <clips>
+          <!-- B-roll clips go here (generated from shotlist) -->
+        </clips>
+      </track>
+    </video_tracks>
+    
+    <audio_tracks>
+      <track id="audio_voice" type="audio" enabled="true">
+        <clips>
+          <!-- Voiceover clips - record separately and import -->
+        </clips>
+      </track>
+      <track id="audio_bgm" type="audio" enabled="true" volume="0.15">
+        <clips>
+          <clip id="bgm_main" start="0" duration="21000000">
+            <source type="file" path="assets/bgm/lofi_short.mp3" note="Low volume Lo-fi, voice priority"/>
+          </clip>
+        </clips>
+      </track>
+      <track id="audio_sfx" type="audio" enabled="true">
+        <clips>
+          <!-- Sound effects for transitions -->
+        </clips>
+      </track>
+    </audio_tracks>
+  </tracks>
+  
+  <effects>
+    <transition id="trans_default" type="cross_dissolve" duration="300000"/>
+    <color_grading preset="clean_natural" intensity="0.8"/>
+  </effects>
+  
+  <export_settings>
+    <format>mp4</format>
+    <codec>h264</codec>
+    <bitrate>8000000</bitrate>
+    <fps>30</fps>
+    <resolution>1080x1920</resolution>
+  </export_settings>
+</project>

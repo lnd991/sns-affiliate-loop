@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="3.0" app="CapCut" platform="desktop">
+  <metadata>
+    <name>iteration-144-web-meeting-audio-check_short</name>
+    <duration>17500000</duration>
+    <fps>30</fps>
+    <width>1080</width>
+    <height>1920</height>
+    <aspect_ratio>9:16</aspect_ratio>
+    <category_color>#a855f7</category_color>
+    <created>2026-12-13T20:07:00.044Z</created>
+  </metadata>
+  <tracks>
+    <video_tracks>
+      <track id="video_main" type="video" enabled="true">
+        <clips>
+          <clip id="clip_hook" track="video_main" start="0" duration="3500000">
+            <source type="placeholder" note="HOOK: デスク全景 → 手元クローズアップ（チェックリストを指差す）"/>
+            <text_overlay>
+              <content>💻 Web会議の音声チェック — 聞き取りにくさを切り分ける手順 — 失敗しない PC・機器 の判断軸を 30 秒で</content>
+              <font>Noto Sans JP Bold</font>
+              <size>64</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>fade_in</animation_in>
+              <animation_out>fade_out</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut1" track="video_main" start="3500000" duration="3500000">
+            <source type="placeholder" note="CUT 1: 手元実演（イントロ の確認動作）"/>
+            <text_overlay>
+              <content>イントロ — Web会議で「聞き取りにくい」と感じたとき、原因は自分の音声環境にある場合と、相手側や回線にある場合があります。やみくもに機器を買い替える前に、原因を4つに分けて順番に確認すると、直すべき箇所が見えて</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut2" track="video_main" start="7000000" duration="3500000">
+            <source type="placeholder" note="CUT 2: 手元実演（自分の音声を確認する の確認動作）"/>
+            <text_overlay>
+              <content>自分の音声を確認する — 最初に、自分の声が正しく入力されているかを確認します。会議用アプリの音声テスト機能や録音機能で、自分の声を短く録って再生してみます。音量のメーターが反応しているか、声が途切れていないかを確認します。マ</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cut3" track="video_main" start="10500000" duration="3500000">
+            <source type="placeholder" note="CUT 3: 比較スライド（Before/After または ✓/✗）"/>
+            <text_overlay>
+              <content>PC・機器 選びで見落としがちな「サポート」の確認</content>
+              <font>Noto Sans JP Bold</font>
+              <size>56</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>slide_up</animation_in>
+              <animation_out>slide_down</animation_out>
+            </text_overlay>
+            <color_bar>
+              <position>bottom</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+          </clip>
+          <clip id="clip_cta" track="video_main" start="14000000" duration="3500000">
+            <source type="placeholder" note="CTA: 記事サムネイル or /links/ 画面録画"/>
+            <text_overlay>
+              <content>「詳細はプロフィールのリンクから／ブログで全手順公開中」</content>
+              <font>Noto Sans JP Bold</font>
+              <size>52</size>
+              <color>#FFFFFF</color>
+              <stroke_color>#000000</stroke_color>
+              <stroke_width>3</stroke_width>
+              <position>center</position>
+              <animation_in>zoom_in</animation_in>
+            </text_overlay>
+            <color_bar>
+              <position>top</position>
+              <height>4</height>
+              <color>#a855f7</color>
+            </color_bar>
+            <cta_button>
+              <text>プロフィールリンク 👉 詳細チェック</text>
+              <background>#a855f7</background>
+              <text_color>#FFFFFF</text_color>
+              <position>bottom_center</position>
+              <margin_bottom>200</margin_bottom>
+            </cta_button>
+          </clip>
+        </clips>
+      </track>
+      
+      <track id="video_broll" type="video" enabled="true">
+        <clips>
+          <!-- B-roll clips go here (generated from shotlist) -->
+        </clips>
+      </track>
+    </video_tracks>
+    
+    <audio_tracks>
+      <track id="audio_voice" type="audio" enabled="true">
+        <clips>
+          <!-- Voiceover clips - record separately and import -->
+        </clips>
+      </track>
+      <track id="audio_bgm" type="audio" enabled="true" volume="0.15">
+        <clips>
+          <clip id="bgm_main" start="0" duration="17500000">
+            <source type="file" path="assets/bgm/lofi_short.mp3" note="Low volume Lo-fi, voice priority"/>
+          </clip>
+        </clips>
+      </track>
+      <track id="audio_sfx" type="audio" enabled="true">
+        <clips>
+          <!-- Sound effects for transitions -->
+        </clips>
+      </track>
+    </audio_tracks>
+  </tracks>
+  
+  <effects>
+    <transition id="trans_default" type="cross_dissolve" duration="300000"/>
+    <color_grading preset="clean_natural" intensity="0.8"/>
+  </effects>
+  
+  <export_settings>
+    <format>mp4</format>
+    <codec>h264</codec>
+    <bitrate>8000000</bitrate>
+    <fps>30</fps>
+    <resolution>1080x1920</resolution>
+  </export_settings>
+</project>
