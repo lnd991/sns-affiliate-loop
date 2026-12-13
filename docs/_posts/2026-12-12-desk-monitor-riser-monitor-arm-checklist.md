@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1369.svg
 translation_key: desk-monitor-riser-monitor-arm-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターアームを使うと画面の下が空き、そのすき間にモニター台を置けば、キーボードや小物の置き場所を増やせます。ただし、台の下にアームの根元を入れる構成は、台とアームが当たったり、クランプが締められなくなったりしやすい場所です。買う前に、手持ちのアーム・モニター・机を測り、仕様と突き合わせておきます。アーム自体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、クランプ下の傷防止は[クランプパッドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-clamp-pad-checklist/)、台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -57,6 +60,8 @@ translation_key: desk-monitor-riser-monitor-arm-checklist
 - 先にアームの根元寸法・クランプ対応厚み・台の内側寸法を測り、机の厚さと比べる
 - 耐荷重は台に載せる物とモニターで分け、二重に支える使い方は避ける
 - 配線の余裕と画面のいちばん低い位置を確かめ、クランプの緩みも見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

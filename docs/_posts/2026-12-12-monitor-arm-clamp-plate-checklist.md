@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-532.svg
 translation_key: monitor-arm-clamp-plate-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E8%A3%9C%E5%BC%B7%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターアームのクランプは、天板の上下から挟んで固定します。天板が薄い、中空、表面がやわらかいといった場合は、挟む力が一点に集中し、天板がへこんだりクランプがずれたりします。そこに挟むのがクランプ補強プレートです。ただし、プレートを足すと見かけの厚みが増え、クランプの口が届かなくなることがあるため、買う前に寸法を突き合わせておきます。アーム本体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、据え置き式との比較は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、天板裏に取り付ける機器の整理は[机下マウントの導入前確認](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: monitor-arm-clamp-plate-checklist
 - プレートを足すと厚みが増えるため、天板の厚みとクランプの対応範囲を先に測る
 - クランプの接地面、合計重量、天板の裏の障害物を確認する
 - 設置後はたわみとゆるみを点検し、異常があれば締めずに相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

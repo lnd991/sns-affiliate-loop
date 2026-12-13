@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1360.svg
 translation_key: desk-monitor-riser-stand-mount-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下にモニター自身のスタンドを置けると、画面を上げながら台座を隠せます。ただし、スタンドの台座は見た目より幅と奥行きがあり、台の脚と干渉したり、天板がたわんだりします。買う前に、スタンドと机の実測値を台の内寸に突き合わせておくと、設置後のやり直しを減らせます。画面を載せる台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームで固定する方法は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、VESA穴が合わないときの変換は[モニターアームのVESAアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-adapter-checklist/)も参考にしてください。
@@ -58,6 +61,8 @@ translation_key: desk-monitor-riser-stand-mount-checklist
 - 台座はモニターを載せた状態で実測する
 - 内寸は脚の内側の幅と天板下の高さで見る
 - 耐荷重は合計重量で、ネジは径と長さを説明書で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
