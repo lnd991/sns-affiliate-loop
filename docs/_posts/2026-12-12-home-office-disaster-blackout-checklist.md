@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-848.svg
 translation_key: home-office-disaster-blackout-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%2581%25BD%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -68,6 +71,8 @@ translation_key: home-office-disaster-blackout-checklist
 - データはクラウドと控えの二重化
 - 連絡手段を複数用意し、171を練習
 - 復旧までは作業の優先順位を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

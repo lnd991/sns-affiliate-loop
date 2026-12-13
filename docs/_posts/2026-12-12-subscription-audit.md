@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1005.svg
 translation_key: subscription-audit
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 動画配信、クラウドストレージ、会計ソフト、ドメイン、アプリ内課金。毎月の固定費は、明細を見ない限り増え続けます。棚卸しは「思い出す」のではなく「明細から書き出す」ところから始めます。
@@ -33,6 +36,8 @@ translation_key: subscription-audit
 ### 記録を残し、期限をリマインダーにする
 
 解約した日時、サービス名、完了画面や受付メール、問い合わせ番号、最後に請求される金額を1つのフォルダに保存します。完了画面が残らない場合は、オペレーター名と日時をメモします。カレンダーには「更新日の1週間前」と「無料期間終了日の2日前」の通知を入れ、四半期ごとに表を見直します。仕事用と私用を分けて集計すると、フリーランスでは経費の記録にもそのまま使えます。記帳の流れは[フリーランスの記帳を習慣にする前の確認リスト](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/)、科目の分け方は[フリーランスの経費の科目分けの前確認](/sns-affiliate-loop/2026/12/12/freelance-expense-categorization-checklist/)にまとめています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

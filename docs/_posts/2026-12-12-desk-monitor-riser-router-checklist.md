@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50119-desk-monitor-riser-router-checklist.svg
 translation_key: desk-monitor-riser-router-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下は、ルーターやONU（回線終端装置）を置く場所として目を付けやすい一方、閉じた空間になりがちです。寸法が合わない、熱がこもる、ケーブルが折れる、といった失敗は、買う前の採寸と表示の読み方である程度避けられます。台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、ルーターの置き場所は[自宅Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)、下の配線は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、画面を支える台は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ LANケーブル、電源、光ケーブルの本数とプラグの大きさを�
 - 台の下は熱がこもりやすいので通気を確保し、異常な熱や臭いがあれば使わない
 - 光ケーブルは折り曲げと圧迫を避け、延長やONUの移動は回線事業者に確認する
 - 耐荷重は表示が何の重さを指すか読み分け、モニターと機器の合計で余裕を見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

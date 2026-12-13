@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50126-desk-monitor-riser-organizer-checklist.svg
 translation_key: desk-monitor-riser-organizer-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B0%258F%25E7%2589%25A9%25E5%2585%25A5%25E3%2582%258C%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下に小物整理トレーを置くと、画面を少し上げながら、ペンやクリップ、充電ケーブル、付箋などを手元にまとめられます。ただし台の下のすき間は脚や補強板で場所ごとに高さが変わり、トレーに入れた物の重さも台に加わります。すき間に入ったとしても、出すたびに台を持ち上げるはめになったり、トレーが傾いて中身が散らばったりします。買う前に、使うトレー、しまいたい小物、モニター、机を測り、商品ページの表示と突き合わせておきます。台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、机の上の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、配線のまとめ方は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ translation_key: desk-monitor-riser-organizer-checklist
 - 導入前に、トレーの寸法と区画、収納できる小物、取り出しやすさ、耐荷重、サイズ、料金を実測値で確認する
 - トレーは内寸と区画の幅を測り、台の下の開口部と指の余裕を足して比べる
 - 耐荷重はモニター・トレー・小物を合わせて考え、購入後はぐらつきと出し入れを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

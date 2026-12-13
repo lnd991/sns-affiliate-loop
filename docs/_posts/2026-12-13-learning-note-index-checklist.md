@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1224.svg
 translation_key: learning-note-index-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 ノートは書いた時点では役に立ちますが、数か月後に「あの話どこだっけ」となりがちです。索引を作ると、復習と参照の時間が短くなります。
@@ -49,6 +52,8 @@ translation_key: learning-note-index-checklist
 ## まとめ
 
 見出し・用語・問題番号・更新日を1つの索引にまとめ、変更のたびに直します。索引から本文へ戻れる状態を、復習のたびに確かめます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50105-desk-monitor-riser-docking-checklist.svg
 translation_key: desk-monitor-riser-docking-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下にドッキングステーションを置くと、天面を書類や小物に使えて、机の上もすっきりします。ただし、台の内側の高さや奥行きを測らずに買うと、ドックが入らない、ケーブルが折れる、熱がこもるといったことが起きます。画面を上げる基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、ドック側の条件は[ドッキングステーションの導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-checklist/)、配線の整理は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: desk-monitor-riser-docking-checklist
 - 買う前に、ドックの寸法、放熱、ケーブルの取り回し、耐荷重、サイズ、料金を実測値と説明書で確認する
 - 寸法はケーブルを差した状態で測り、通気口を塞がない配置を考える
 - 届いたら、ぐらつき、天面のたわみ、ケーブルの引っ張り、ドックの温度を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-627.svg
 translation_key: freelance-nda-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 NDA（秘密保持契約）は、打ち合わせや試作で受け取った情報を、どこまで・いつまで・どんな場合に使えるかを決める取り決めです。フリーランスは取引先から「先にNDAへ署名してください」と言われて初めて全文を読むことも多く、その場で判断を迫られがちです。契約全体の確認は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、署名後の控えの扱いは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。ここでは、署名する前に何を読み、どこを質問するかを順に整理します。
@@ -44,6 +47,8 @@ NDA（秘密保持契約）は、打ち合わせや試作で受け取った情�
 - 目的、対象情報、期間、例外、返却、相談先の6項目を署名前に確認する
 - 口頭の情報は書面化し、返却・破棄の期限を記録する
 - 違約金や競業避止など重い条項は、納得できるまで質問し、必要なら専門家に相談してから署名する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
