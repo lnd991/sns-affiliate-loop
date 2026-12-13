@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-510.svg
 translation_key: cleaning-cloth-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 画面の指紋やほこりを拭うとき、手近な布なら何でもよいわけではありません。硬いごみを巻き込んだ布でこすると画面に傷が付き、洗剤が合わないと表面のコーティングが変色することがあります。まずは、拭く相手と布の両方の取扱説明書を確認しましょう。ほこりの除去は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)、キーボード周りの手入れは[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)、画面の見え方は[モニターの色調整の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-calibration-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: cleaning-cloth-checklist
 - 使う前に、布の素材、画面の指定、ラベルや縫い目、ほこり、濡らし方、洗濯と保管を確認する
 - 布は用途ごとに分け、液は画面に直接かけず、少量を布に付けて端から拭く
 - 拭いた後は筋や傷、縁の液だまりを確認し、布は洗うか交換する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

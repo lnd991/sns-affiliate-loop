@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-526.svg
 translation_key: cable-sleeve-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスク裏のケーブルを1本の束にまとめると、ほこりがたまりにくく、掃除のときに動かしやすくなります。ただし、スリーブは一度通すとケーブルを足したり抜いたりしにくいため、買う前に束の中身と長さを決めておきます。ケーブルの固定は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、机下周りの収納は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)、短い束を留める方法は[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/12/cable-ties-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: cable-sleeve-checklist
 - 導入前に、まとめる本数、太さ、長さ、差し替えやすさ、熱、料金を確認する
 - 太さは仮留めした束の直径を測り、長さは取り回しの道のりに余裕を足して測る
 - 設置後は、束のきつさとアダプタ周りの熱を確かめ、差し替えの多いケーブルは外に出す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
