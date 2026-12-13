@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-639.svg
 translation_key: mesh-wifi-placement-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

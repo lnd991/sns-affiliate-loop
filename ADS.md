@@ -1797,3 +1797,98 @@
   - Amazon 防犯カメラ（検索）: https://www.amazon.co.jp/s?k=%E9%98%B2%E7%8A%AF%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22 → `2026-12-12-wifi-security-camera-checklist`
   - Amazon USB Wi-Fi子機（検索）: https://www.amazon.co.jp/s?k=USB%20Wi-Fi%E5%AD%90%E6%A9%9F&tag=loopbg-22 → `2026-12-13-usb-wifi-adapter-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチAB（楽天12・Amazon3）: 楽天市場 12 / Amazon 3）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - 楽天市場 タイムカード検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-09-iteration-072-telework-work-hours`
+  - 楽天市場 契約書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-13-ai-contract-review-work-checklist`
+  - 楽天市場 タイマー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-13-ai-focus-time-design-checklist`
+  - 楽天市場 防犯グッズ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%258A%25AF%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-13-ai-home-security-family-review-checklist`
+  - 楽天市場 履歴書用紙検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B1%25A5%25E6%25AD%25B4%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-13-ai-resume-application-checklist`
+  - 楽天市場 印鑑検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%25B0%25E9%2591%2591%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-13-ai-service-contract-checklist`
+  - 楽天市場 電卓検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-invoice-discount-checklist`
+  - 楽天市場 領収書ファイル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A0%2598%25E5%258F%258E%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-withholding-tax`
+  - 楽天市場 防災ラジオ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%2581%25BD%25E3%2583%25A9%25E3%2582%25B8%25E3%2582%25AA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-home-office-heavy-rain-evacuation-checklist`
+  - 楽天市場 鍵付き書庫検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%258D%25B5%25E4%25BB%2598%25E3%2581%258D%25E6%259B%25B8%25E5%25BA%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-private-customer-data-handling-checklist`
+  - 楽天市場 契約書ホルダー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-12-freelance-contract-template-checklist`
+  - 楽天市場 シュレッダー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0 → `2026-12-09-iteration-076-home-office-fraud`
+  - Amazon スキャナー（検索）: https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC&tag=loopbg-22 → `2026-12-13-ai-document-digitization-checklist`
+  - Amazon USBメモリ（検索）: https://www.amazon.co.jp/s?k=USB%E3%83%A1%E3%83%A2%E3%83%AA&tag=loopbg-22 → `2026-12-12-router-backup-config-checklist`
+  - Amazon USB-C RS-232アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS-232%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-adapter-length-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-14 Amazonリンクを商品ページ（ASIN）へ変換
+
+- **商品ページの広告リンク（検索一覧ページから置換。tag=loopbg-22 付き）**:
+  - Amazon スキャナー（キヤノン Canon カラーフラットベッドスキャナ CANOSCAN LIDE 400）: https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22
+  - Amazon USBメモリ（KIOXIA USBフラッシュメモリ 32GB KLU202A032GL）: https://www.amazon.co.jp/dp/B0CBPF2ZJ1/?tag=loopbg-22
+  - Amazon USB-C RS-232アダプター（BENFEI USB-シリアル アダプター RS232C DB9）: https://www.amazon.co.jp/dp/B08B6C1XQN/?tag=loopbg-22
+  - Amazon キーボード（エレコム 有線キーボード TK-FFCM01BK）: https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22
+  - Amazon 外付けSSD（バッファロー ポータブルSSD 500GB SSD-P）: https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22
+  - Amazon モニターアーム（NB ERGONOMIC モニターアーム シングル A5）: https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22
+  - Amazon ルーター（TP-Link WiFiルーター WiFi6 AX1800）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22
+  - Amazon Wi-Fiルーター（TP-Link WiFiルーター WiFi6 AX1800）: https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22
+  - Amazon マイクアーム（CACENCAN M02 マイクアームスタンド）: https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22
+  - Amazon テンキー（バッファロー テンキー 有線 BSTKH100BK）: https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22
+  - Amazon PCスピーカー（Creative Pebble PCスピーカー）: https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22
+  - Amazon スマホスタンド（Lamicall スマホスタンド 折り畳み）: https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22
+  - Amazon ボイスレコーダー（ボイスレコーダー 小型 ICレコーダー 32GB）: https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22
+  - Amazon モニターライト（Quntis モニターライト 40cm）: https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22
+  - Amazon ノートPCスタンド（ノートパソコンスタンド 折りたたみ式）: https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22
+  - Amazon USBハブ（Anker USB3.0 4ポート USBハブ）: https://www.amazon.co.jp/dp/B07ST84PF5/?tag=loopbg-22
+  - Amazon カードリング（カードリング 50mm 10個セット）: https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22
+  - Amazon 外付けHDD（500GB 外付けハードディスク 2.5インチ USB3.0）: https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22
+  - Amazon ヘッドセットスタンド（ヘッドホンスタンド 卓上 Star baby）: https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22
+  - Amazon ラベルライター（NIIMBOT D110 ラベルライター）: https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22
+  - Amazon ラミネーター（SINCHI ラミネーター A4対応）: https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22
+  - Amazon LANケーブル（UGREEN LANケーブル CAT8 1m）: https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22
+  - Amazon メッシュWi-Fi（TP-Link WiFi中継機 AC1200）: https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22
+  - Amazon モニター（ASUSモニター VY249HGR 23.8インチ）: https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22
+  - Amazon モニタークリーナー（エレコム 液晶クリーニングクロスセット）: https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22
+  - Amazon マウスパッド（エレコム マウスパッド MP-095BK）: https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22
+  - Amazon プリンター（キヤノン プリンター TS3730）: https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22
+  - Amazon プロジェクター（Philoent プロジェクター 小型 Android TV）: https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22
+  - Amazon リングライト（高輝度LED リングライト 三脚 10インチ）: https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22
+  - Amazon 防犯カメラ（TP-Link Wi-Fiカメラ フルHD 屋内）: https://www.amazon.co.jp/dp/B07YG7RNF2/?tag=loopbg-22
+  - Amazon セキュリティキー（TrustKey T110 FIDOセキュリティキー）: https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22
+  - Amazon トラックパッド（Amazonベーシック マルチタッチトラックパッド）: https://www.amazon.co.jp/dp/B0F7JV5GP5/?tag=loopbg-22
+  - Amazon ワイヤレスキーボード（エレコム ワイヤレスキーボード TK-FDM110TXBK）: https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22
+  - Amazon ヘッドセット（Bluetooth ヘッドセット マイク付き）: https://www.amazon.co.jp/dp/B0DRD697NV/?tag=loopbg-22
+  - Amazon HDMI切替器（UGREEN HDMI 切替器 2入力1出力 4K60Hz）: https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22
+  - Amazon モニター キャリブレーター（Datacolor Spyder モニターキャリブレーション）: https://www.amazon.co.jp/dp/B0DDYDLPJ4/?tag=loopbg-22
+  - Amazon USB-C RS232 アダプター（USB Type-C to RS232 DB9 シリアルアダプター）: https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22
+  - Amazon USB-C RS232 ケーブル（USB Type-C to RS232 DB9 シリアルアダプター）: https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22
+  - Amazon 変換アダプタ（UGREEN USB Type-C 変換アダプター 10Gbps）: https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22
+  - Amazon エアダスター（電動エアダスター ブロワー）: https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22
+  - Amazon 空気清净機小型（空気清浄機 小型 HEPAフィルター）: https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22
+  - Amazon オーディオインターフェース（M-AUDIO M-Track Solo オーディオインターフェース）: https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22
+  - Amazon 目打ち（目打ち ステンレス製 レザークラフト工具）: https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22
+  - Amazon ボールペン（ゼブラ サラサクリップ 0.5 黒 5本）: https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22
+  - Amazon ボールペン替え芯（三菱鉛筆 ジェットストリーム 替芯 0.5 黒 5本）: https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22
+  - Amazon バインダー（コクヨ クリップホルダー ヨハ-MC50D）: https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22
+  - Amazon ダブルクリップ（ダブルクリップ 4サイズ 60個入り）: https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22
+  - Amazon ブックカバー（goges ブックカバー A5 防水レザー）: https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22
+  - Amazon 読書用ライト（Gritin 読書灯 LED ブックライト）: https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22
+  - Amazon ブックスタンド（ブックスタンド 伸縮 ブックエンド）: https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22
+  - Amazon ブックエンド（ブックスタンド 伸縮 ブックエンド）: https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22
+  - Amazon ブックマーク（Joyberg マグネットブックマーク 15個）: https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22
+  - Amazon 本棚（アイリスオーヤマ 本棚 コミックラック）: https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22
+  - Amazon ボックスファイル（プラス ファイルボックス A4横 10冊）: https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22
+  - Amazon 名刺ケース（名刺ケース 大容量 約100枚）: https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22
+  - Amazon 名刺フォルダー（キングジム 名刺ホルダー 500ポケット）: https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22
+  - Amazon 出張報告書（海外出張ハンドブック）: https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22
+  - Amazon ケーブルボックス（無印良品 スチールタップ収納箱）: https://www.amazon.co.jp/dp/B0CPSHQM2Y/?tag=loopbg-22
+  - Amazon ケーブルクリップ（ケーブルクリップ 30個セット）: https://www.amazon.co.jp/dp/B0G1HNTS8D/?tag=loopbg-22
+  - Amazon 配線カバー（配線カバー モール）: https://www.amazon.co.jp/dp/B0BHPB9XKX/?tag=loopbg-22
+  - Amazon ケーブルホルダー（JOYROOM マグネット式ケーブルホルダー 6個）: https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22
+  - Amazon ケーブルタイ（ケーブル結束バンド 50本）: https://www.amazon.co.jp/dp/B07RNJJMST/?tag=loopbg-22
+  - Amazon ケーブルトレー（ケーブルトレー デスク下 幅40cm）: https://www.amazon.co.jp/dp/B0FT3NG4TC/?tag=loopbg-22
+  - Amazon 電卓（カシオ 電卓 12桁 MW-12GT-N）: https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22
+  - Amazon カードスタンド（角度調整ローダースタンド 10個セット）: https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22
+  - Amazon ケースファイル（コクヨ ケースファイル A4 3冊）: https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22
+  - Amazon セロハンテープ（ニチバン セロテープ 15mm×35m）: https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22
+  - Amazon チェアマット（山善 チェアマット 120×90cm）: https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22
+  - Amazon 充電ステーション（Unitek USB充電ステーション 10ポート）: https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22
+  - Amazon クリアブック（コクヨ クリヤーブック ノビータ A4 40枚）: https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22
+- **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。

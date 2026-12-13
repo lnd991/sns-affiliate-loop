@@ -7,7 +7,7 @@ translation_key: air-purifier-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A9%BA%E6%B0%97%E6%B8%85%E5%87%80%E6%A9%9F%E5%B0%8F%E5%9E%8B&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

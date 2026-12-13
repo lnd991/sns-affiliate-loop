@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50147-usb-c-to-rs232-adapter-length-checklist.svg
 translation_key: usb-c-to-rs232-adapter-length-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08B6C1XQN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール、測定器のログ取り、PLCの保守など、USB-CのノートPCからRS-232機器へつなぐ場面は在宅作業でもあります。アダプターは短いものが多く、機器まで届かないからとケーブルを継ぎ足すと、動くように見えて通信が途切れることがあります。RS-232側の基本は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、給電は[USB-C→RS-232アダプターの電源確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-power-checklist/)も参考にしてください。
@@ -60,6 +63,8 @@ Windows、macOS、Linuxのどれを使うかで必要なドライバが変わり
 - 長距離やグランド電位差が気になる場合は絶縁型を検討する
 - 対応は形状でなく搭載チップとOSの組み合わせで決まる
 - 料金は本体だけでなくケーブル・送料・保証まで含めて比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

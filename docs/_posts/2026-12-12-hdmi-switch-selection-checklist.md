@@ -7,7 +7,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-773.svg
 translation_key: hdmi-switch-selection-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E5%88%87%E6%9B%BF%E5%99%A8&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

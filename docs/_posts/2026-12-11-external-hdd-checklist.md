@@ -7,7 +7,7 @@ translation_key: external-hdd-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

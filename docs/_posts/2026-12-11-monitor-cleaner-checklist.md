@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-284.svg
 translation_key: monitor-cleaner-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

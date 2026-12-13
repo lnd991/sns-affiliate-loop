@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-629.svg
 translation_key: invoice-discount-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 請求書に値引きや調整を入れるときは、金額を一行足すだけでは足りません。なぜ下げたのか、税抜きと税込のどちらから引いたのか、見積書のどの金額に対応するのかを、受け取る側が一枚で追えるようにしておきます。請求書の基本は[請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、見積との差異は[見積書の改訂前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)、値引き欄は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: invoice-discount-checklist
 - 値引きは金額だけでなく、理由・税の基準・見積書との対応を一枚で示す
 - 税抜きと税込のどちらから引いたかを書き、値引き後の金額で税を再計算する
 - 合意はメールで残し、入金額まで突き合わせて二重の値引きを防ぐ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

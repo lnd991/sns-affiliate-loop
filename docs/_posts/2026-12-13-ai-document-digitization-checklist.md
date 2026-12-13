@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1344.svg
 translation_key: ai-document-digitization-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -93,6 +96,8 @@ translation_key: ai-document-digitization-checklist
 - 数字・氏名・日付は原本と照合する
 - ファイル名と保存形式を統一する
 - バックアップと原本の廃棄方法を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

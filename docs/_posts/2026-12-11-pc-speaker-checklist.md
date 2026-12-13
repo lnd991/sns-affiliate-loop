@@ -7,7 +7,7 @@ translation_key: pc-speaker-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=PC%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

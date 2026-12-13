@@ -5,7 +5,7 @@ description: "自宅Wi-Fiでも通信内容が傍受されうるため、暗号�
 category: network
 translation_key: iteration-073-home-wifi-security
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg

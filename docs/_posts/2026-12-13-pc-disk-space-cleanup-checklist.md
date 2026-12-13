@@ -7,7 +7,7 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1239.svg
 translation_key: pc-disk-space-cleanup-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91SSD&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
