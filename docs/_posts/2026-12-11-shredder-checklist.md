@@ -7,7 +7,7 @@ translation_key: shredder-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

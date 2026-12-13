@@ -2017,3 +2017,44 @@
   - Amazon 鉛筆（トンボ鉛筆 ippo! 2B 1ダース）: https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22
   - Amazon 鉛筆ホルダー（鉛筆延長ホルダー 6本セット）: https://www.amazon.co.jp/dp/B0CP356YJ1/?tag=loopbg-22
 - **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。
+
+## 2026-12-14 Amazonリンクを商品ページ（ASIN）へ変換
+
+- **商品ページの広告リンク（検索一覧ページから置換。tag=loopbg-22 付き）**:
+  - Amazon のり（トンボ鉛筆 スティックのり 消えいろピット）: https://www.amazon.co.jp/dp/B0GYB96D9J/?tag=loopbg-22
+  - Amazon 議事録（WEMATE 会議ノート 議事録 B5 200ページ）: https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22
+  - Amazon 案内状（ペーパーエントランス 挨拶状・案内状 ハガキ 50枚）: https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22
+  - Amazon 鉛筆削り（カール事務器 手動鉛筆削り CMS-300-B）: https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22
+  - Amazon パイプ式ファイル（コクヨ チューブファイル K2 A4 500枚）: https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22
+  - Amazon スケジュール帳（Study+Diary 2027 勉強手帳）: https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22
+  - Amazon ポケットファイル（プラス ポケットリフィール A4 100枚）: https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22
+  - Amazon モバイルディスプレイ（KEEPTIME モバイルモニター 15.6インチ）: https://www.amazon.co.jp/dp/B0D1K8H4F5/?tag=loopbg-22
+  - Amazon ポータブル電源（Jackery ポータブル電源 1000 New V2）: https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22
+  - Amazon 電源タップ（エレコム 電源タップ 6個口 3m 雷ガード）: https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22
+  - Amazon プロジェクトファイル（FRETONBA ドキュメントファイル 13ポケット）: https://www.amazon.co.jp/dp/B0DK1JH7NL/?tag=loopbg-22
+  - Amazon 分度器（クツワ STAD 算数分度器）: https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22
+  - Amazon 押しピン（Amazonベーシック 押しピン 200ピース）: https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22
+  - Amazon 領収書ファイル（キングジム 領収書ファイル 48ポケット）: https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22
+  - Amazon 赤シート（ゼブラ 暗記用チェックシート 赤）: https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22
+  - Amazon 履歴書（日本法令 履歴書 厚生労働省様式準拠）: https://www.amazon.co.jp/dp/B0C7T5LF48/?tag=loopbg-22
+  - Amazon リングファイル（コクヨ リングファイル 2穴 A4 180枚）: https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22
+  - Amazon リングノート（コクヨ ソフトリングノート B5 5冊）: https://www.amazon.co.jp/dp/B0C32G33NM/?tag=loopbg-22
+  - Amazon 輪ゴム（オーバンド 輪ゴム #16 100g箱）: https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22
+  - Amazon ゴム印（はんこ祭り ゴム印 4行横書き）: https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22
+  - Amazon 定規（方眼入30cm定規 ステンレスエッジ付）: https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22
+  - Amazon 安全ピン（安全ピン 大・小 各12個入り）: https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22
+  - Amazon 紙やすり（紙やすり 40枚10種類 120〜3000番）: https://www.amazon.co.jp/dp/B0DZVG6C8G/?tag=loopbg-22
+  - Amazon はさみ（プラス フィットカットカーブ はさみ）: https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22
+  - Amazon 画面保護フィルム（iPhone 17 ガラスフィルム 2枚セット）: https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22
+  - Amazon SDカードリーダー（Acer SDカードリーダー 2-in-1 Type-C/USB3.0）: https://www.amazon.co.jp/dp/B0DZHB3897/?tag=loopbg-22
+  - Amazon 印鑑ケース（印鑑ケース 実印 13.5/15mm 朱肉付き）: https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22
+  - Amazon 印泥（日光印 印泥 40号 黄口）: https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22
+  - Amazon 押印マット（コクヨ 捺印マット 携帯用 IP-900N）: https://www.amazon.co.jp/dp/B0012RAGBI/?tag=loopbg-22
+  - Amazon シュレッダー（アイリスオーヤマ 家庭用シュレッダー クロスカット）: https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22
+  - Amazon スマホ用ジンバル（DJI Osmo Mobile 7P スマホジンバル）: https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22
+  - Amazon スマホ三脚（MACOO 自撮り棒 四脚モデル 103cm）: https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22
+  - Amazon スマートウォッチ（スマートウォッチ Bluetooth通話対応）: https://www.amazon.co.jp/dp/B0HNN8LBQJ/?tag=loopbg-22
+  - Amazon 吸音パネル（不二貿易 吸音ウォールパネル 木目調）: https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22
+  - Amazon スタンプ台（シャチハタ スタンプ台 中形 黒）: https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22
+  - Amazon ホッチキス針（マックス ホッチキス針 No.10-1M 20箱）: https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22
+- **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。

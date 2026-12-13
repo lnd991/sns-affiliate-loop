@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-310.svg
 translation_key: rubber-band-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%BC%AA%E3%82%B4%E3%83%A0&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-404.svg
 translation_key: minutes-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%AD%B0%E4%BA%8B%E9%8C%B2&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

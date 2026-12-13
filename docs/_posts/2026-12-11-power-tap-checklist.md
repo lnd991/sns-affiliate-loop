@@ -7,7 +7,7 @@ translation_key: power-tap-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E6%BA%90%E3%82%BF%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

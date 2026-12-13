@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-363.svg
 translation_key: receipt-file-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
