@@ -4,6 +4,7 @@ title: "AI文章作成ツールの選び方チェックリスト"
 description: "在宅ワークでAI文章作成ツールを選ぶときに、用途、データの扱い、出力の権利、料金、日本語の品質、連携、セキュリティ、乗り換えやすさを比較する項目を整理します。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-1298.svg
 
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"

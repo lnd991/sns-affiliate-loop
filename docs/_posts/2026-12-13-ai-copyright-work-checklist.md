@@ -4,6 +4,7 @@ title: "生成AIを使った仕事の著作権チェックリスト"
 description: "生成AIで文章や画像を作るときに、入力する素材の権利、出力の利用条件、既存作品との類似、納品時の確認、記録の残し方を整理します。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-1296.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
 affiliate_advertiser: "文賢"
