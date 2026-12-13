@@ -54,7 +54,7 @@ date: 2026-12-13 00:00:00 +0900
 - 量をそろえる
 - 週の前半と後半で分ける
 - 日持ちする順に並べる
-- 家計への影響は[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 家計への影響は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
 
 ## 6. 冷蔵庫の残り物を使う
 

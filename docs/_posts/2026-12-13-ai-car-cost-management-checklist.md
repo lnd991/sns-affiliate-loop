@@ -105,7 +105,7 @@ date: 2026-12-13 00:00:00 +0900
 - 高くなった項目
 - 使っていない保険
 - 走行距離と燃費
-- 家計への影響は[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
+- 家計への影響は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
 - 公式: [国土交通省](https://www.mlit.go.jp/)
 
 ## まとめ

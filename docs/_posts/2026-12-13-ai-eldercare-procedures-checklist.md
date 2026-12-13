@@ -66,7 +66,7 @@ image: /assets/img/post-9060.svg
 - 施設や住まい
 - 手続きにかかる費用
 - 家族の負担
-- 詳しくは[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 詳しくは[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
 
 ## 7. 日々の記録をつける
 

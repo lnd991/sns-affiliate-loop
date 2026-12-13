@@ -73,7 +73,7 @@ image: /assets/img/post-50012.svg
 - 今月中に見てもらうもの
 - 様子を見るもの
 - 見積もりを2社から取る
-- 家計への影響は[AIで家計簿を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 家計への影響は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
 
 ## 8. 写真と日付を残す
 
