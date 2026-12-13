@@ -4,10 +4,8 @@ title: "AIで1週間の献立と買い物リストを作るチェックリスト
 description: "家族の献立をAIで考えるときに、目的、家族の条件、AIに渡してよい情報、1週間の献立、買い物リスト、冷蔵庫の残り物、調理の段取り、食の安全、記録、見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50043.svg
+translation_key: ai-weekly-meal-plan-checklist
 ---
 
 

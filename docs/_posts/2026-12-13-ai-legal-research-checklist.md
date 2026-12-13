@@ -5,10 +5,7 @@ description: "AIで法令を調べるときに、目的、公式の法令検索�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9070.svg
-
-
-
-
+translation_key: ai-legal-research-checklist
 ---
 
 

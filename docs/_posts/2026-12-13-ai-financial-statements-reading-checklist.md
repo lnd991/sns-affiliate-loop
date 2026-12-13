@@ -5,10 +5,7 @@ description: "決算書をAIで読むときに、目的、見る書類、AIに�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9063.svg
-
-
-
-
+translation_key: ai-financial-statements-reading-checklist
 ---
 
 

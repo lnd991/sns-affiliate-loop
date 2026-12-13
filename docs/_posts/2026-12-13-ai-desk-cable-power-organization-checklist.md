@@ -4,10 +4,8 @@ title: "AIでデスクの配線と電源を整理するチェックリスト"
 description: "在宅ワークの机まわりの配線を安全に整理するために、機器の一覧、コンセントの容量、電源タップ、ケーブルの長さ、熱とホコリ、収納、子どものペット、AIに渡してよい情報、半年ごとの点検をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50022.svg
+translation_key: ai-desk-cable-power-organization-checklist
 ---
 
 

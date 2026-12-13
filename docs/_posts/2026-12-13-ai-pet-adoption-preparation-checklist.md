@@ -4,10 +4,8 @@ title: "AIでペットを迎える準備をするチェックリスト"
 description: "ペットを迎える前に、目的と家族の合意、住まいと規則、動物の種類、AIに渡してよい情報、費用、必要な物、世話の分担、迎える前の確認、最初の1週間、記録と見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50033.svg
+translation_key: ai-pet-adoption-preparation-checklist
 ---
 
 

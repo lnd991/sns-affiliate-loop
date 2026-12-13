@@ -5,6 +5,7 @@ description: "VGAケーブルを導入する前に、つなぐ機器、端子の
 category: device
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-429.svg
+translation_key: vga-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=VGA%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

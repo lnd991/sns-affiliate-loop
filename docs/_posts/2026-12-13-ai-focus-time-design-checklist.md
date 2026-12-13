@@ -4,10 +4,8 @@ title: "AIで在宅ワークの集中時間を設計するチェックリスト"
 description: "在宅ワークで集中できる時間を増やすために、仕事の種類分け、集中しやすい時間帯、時間ブロック、通知の管理、休憩、作業環境、AIに頼むこと、家族との調整、1週間の計測と見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50025.svg
+translation_key: ai-focus-time-design-checklist
 ---
 
 

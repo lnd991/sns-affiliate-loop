@@ -5,10 +5,7 @@ description: "AIで仕事の写真や画像を整理するときに、バック�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1418.svg
-
-
-
-
+translation_key: ai-photo-organizing-checklist
 ---
 
 

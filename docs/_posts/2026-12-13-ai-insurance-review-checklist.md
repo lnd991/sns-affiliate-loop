@@ -5,10 +5,7 @@ description: "保険を見直すときに、目的、今の保険の一覧、生
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9066.svg
-
-
-
-
+translation_key: ai-insurance-review-checklist
 ---
 
 

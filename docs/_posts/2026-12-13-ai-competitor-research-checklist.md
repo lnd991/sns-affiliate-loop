@@ -5,10 +5,7 @@ description: "AIで競合調査をするときに、目的、情報源、料金�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1405.svg
-
-
-
-
+translation_key: ai-competitor-research-checklist
 ---
 
 

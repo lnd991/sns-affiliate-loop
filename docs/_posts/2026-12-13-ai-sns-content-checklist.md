@@ -5,10 +5,7 @@ description: "AIでSNS投稿を作るときに、目的、事実確認、広告�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1425.svg
-
-
-
-
+translation_key: ai-sns-content-checklist
 ---
 
 

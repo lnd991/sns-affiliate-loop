@@ -5,10 +5,7 @@ description: "在庫をAIで整理するときに、対象の範囲、AIに渡�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9068.svg
-
-
-
-
+translation_key: ai-inventory-management-checklist
 ---
 
 

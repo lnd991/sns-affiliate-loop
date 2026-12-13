@@ -5,10 +5,7 @@ description: "会社を辞めてフリーランス・副業になる人が行う
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-460.svg
-
-
-
-
+translation_key: freelance-national-pension-checklist
 ---
 
 

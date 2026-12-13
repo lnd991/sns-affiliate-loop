@@ -4,10 +4,8 @@ title: "AIで特許出願前のアイデアを整理するチェックリスト"
 description: "発明や商品のアイデアをAIで整理するときに、目的、アイデアの書き出し、AIに渡してよい情報、先行技術の調査、言葉の整理、公開する前の注意、発明者と権利、記録、専門家への相談、出願後の管理をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50032.svg
+translation_key: ai-patent-idea-organization-checklist
 ---
 
 

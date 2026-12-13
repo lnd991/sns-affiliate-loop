@@ -5,10 +5,7 @@ description: "停電や災害が起きたときに、在宅ワーカーが「安
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-848.svg
-
-
-
-
+translation_key: home-office-disaster-blackout-checklist
 ---
 
 

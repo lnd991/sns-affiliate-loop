@@ -5,10 +5,7 @@ description: "住まいの点検と修繕をAIで整理するときに、目的�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50012.svg
-
-
-
-
+translation_key: ai-home-maintenance-record-checklist
 ---
 
 

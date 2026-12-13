@@ -5,6 +5,7 @@ description: "インデックスタブを貼る前に、見出しを付ける範
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-330.svg
+translation_key: index-tab-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

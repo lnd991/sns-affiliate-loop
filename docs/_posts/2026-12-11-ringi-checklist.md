@@ -5,6 +5,7 @@ description: "稟議書を書く前に、書く項目の範囲、決裁者の確
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-432.svg
+translation_key: ringi-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A8%9F%E8%AD%B0%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

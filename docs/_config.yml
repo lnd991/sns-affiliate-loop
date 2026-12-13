@@ -4,6 +4,8 @@ baseurl: "/sns-affiliate-loop"
 url: "https://lnd991.github.io"
 timezone: Asia/Tokyo
 lang: ja
+author:
+  name: "Loop Blog"
 markdown: kramdown
 logo: "/sns-affiliate-loop/assets/img/logo-512.png"
 image: "/sns-affiliate-loop/assets/img/og-default.jpg"
@@ -11,6 +13,7 @@ permalink: /:year/:month/:day/:title/
 plugins:
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-paginate
 paginate: 12
 paginate_path: "/page:num/"
 analytics:

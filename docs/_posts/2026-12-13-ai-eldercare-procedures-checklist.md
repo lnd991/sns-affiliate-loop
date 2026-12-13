@@ -5,10 +5,7 @@ description: "親の介護が始まったときに、家族で話すこと、集
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9060.svg
-
-
-
-
+translation_key: ai-eldercare-procedures-checklist
 ---
 
 

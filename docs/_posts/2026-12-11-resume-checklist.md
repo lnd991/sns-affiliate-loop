@@ -5,6 +5,7 @@ description: "履歴書を用意する前に、書く項目の範囲、写真の
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-400.svg
+translation_key: resume-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%B1%A5%E6%AD%B4%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

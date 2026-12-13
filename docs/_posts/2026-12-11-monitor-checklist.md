@@ -5,12 +5,13 @@ description: "モニターを選ぶ前に、画面の大きさ、解像度の表
 category: device
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-394.svg
+translation_key: monitor-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-モニターを選ぶときは、見た目の大きさだけで決めず、置く場所と接続する機器に合うかを先に確かめます。画面の大きさと端子の種類は、作業のしやすさとケーブルの取り回しに直結します。高さを上げたいときは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、位置を動かしたいときは[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/11/iteration-086-home-office-monitor-arm/)も参考にしてください。
+モニターを選ぶときは、見た目の大きさだけで決めず、置く場所と接続する機器に合うかを先に確かめます。画面の大きさと端子の種類は、作業のしやすさとケーブルの取り回しに直結します。高さを上げたいときは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、位置を動かしたいときは[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)も参考にしてください。
 
 ## 導入前の確認項目
 

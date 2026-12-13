@@ -5,10 +5,7 @@ description: "仕事のファイルをAIで整理するときに、目的、バ�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9062.svg
-
-
-
-
+translation_key: ai-file-organization-checklist
 ---
 
 

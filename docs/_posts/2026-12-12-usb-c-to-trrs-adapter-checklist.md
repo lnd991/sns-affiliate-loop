@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1168.svg
 translation_key: usb-c-to-trrs-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20TRRS%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCやスマートフォンのUSB-C端子から、マイク付きヘッドセットの3.5mmプラグ（TRRS）を使う場面があります。同じ「USB-C→3.5mm」でも、音声変換チップを持つものと端末側の音声機能に頼るものがあり、極性や極数が合わないとマイクだけ使えないことがあります。先に[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)と[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)を読んでおくと、必要な項目が絞り込めます。
@@ -34,6 +37,8 @@ translation_key: usb-c-to-trrs-adapter-checklist
 - 導入前に、極性、マイク対応、ヘッドセットとの相性、音質、端子形状、料金の6項目を仕様表と取扱説明書で確認する
 - 極性と極数が合わないとマイクが使えないことがあるため、切り替え式か問い合わせで先に確かめる
 - 届いたら入出力の認識、録音と再生の順に試し、問題があれば極性・挿し込み・接続先を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

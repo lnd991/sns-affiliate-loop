@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50070-usb-c-to-rs232-gender-changer-checklist.svg
 translation_key: usb-c-to-rs232-gender-changer-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC%E3%83%81%E3%82%A7%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール操作、測定器のログ取り、UPSの状態監視など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターのDB9と、つなぐ機器のDB9がどちらも同じ雄雌だと、ケーブルを差せません。そこで挟むのがジェンダーチェンジャーですが、見た目が似た「ヌルモデム（クロス）」とは配線が違います。ケーブル側の雄雌は[USB-C→RS-232（DB9オス）ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-male-checklist/)と[USB-C→RS-232（DB9メス）ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-female-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-adapter-checklist/)、機器の役割は[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ D-subのパネル側には、一般に4-40 UNCのジャックスクリュー（�
 - 9番は標準ではRI。独自の用途がないか説明書で確認し、結線を通すかを決める
 - ネジ止めは4-40の有無と長さを現物で確認する
 - チップとドライバは変わらないので、通信不良の原因は別に切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

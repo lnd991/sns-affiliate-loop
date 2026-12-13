@@ -5,6 +5,7 @@ description: "手順書を書く前に、扱う作業の範囲、手順の順番
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
+translation_key: procedure-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

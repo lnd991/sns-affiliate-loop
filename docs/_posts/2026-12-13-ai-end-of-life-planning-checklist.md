@@ -5,10 +5,7 @@ description: "終活ノートを作るときに、目的と家族との話し合
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50009.svg
-
-
-
-
+translation_key: ai-end-of-life-planning-checklist
 ---
 
 

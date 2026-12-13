@@ -4,10 +4,8 @@ title: "AIで奨学金の返還計画を立てるチェックリスト"
 description: "奨学金の返還を計画するときに、目的、今の状況、AIに渡してよい情報、毎月の額と家計、繰上返還、減額返還や猶予、延滞を防ぐ仕組み、収入の変化、公式情報での確認、記録と見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50040.svg
+translation_key: ai-student-loan-repayment-plan-checklist
 ---
 
 

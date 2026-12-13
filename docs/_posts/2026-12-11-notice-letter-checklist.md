@@ -5,6 +5,7 @@ description: "案内状を書く前に、案内する内容の範囲、日時の
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-415.svg
+translation_key: notice-letter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A1%88%E5%86%85%E7%8A%B6&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

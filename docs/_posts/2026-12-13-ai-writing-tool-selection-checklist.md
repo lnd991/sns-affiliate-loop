@@ -5,7 +5,7 @@ description: "在宅ワークでAI文章作成ツールを選ぶときに、用�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1434.svg
-
+translation_key: ai-writing-tool-selection-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"

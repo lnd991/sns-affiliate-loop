@@ -5,10 +5,7 @@ description: "発注者から仕事を受けるときに、下請け取引の条
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9084.svg
-
-
-
-
+translation_key: ai-subcontract-payment-terms-checklist
 ---
 
 

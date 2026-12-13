@@ -5,10 +5,7 @@ description: "家庭菜園を始めるときに、目的、場所と日当たり
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50018.svg
-
-
-
-
+translation_key: ai-vegetable-garden-plan-checklist
 ---
 
 

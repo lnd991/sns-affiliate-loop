@@ -5,10 +5,7 @@ description: "確定申告・予定納税・住民税・消費税/インボイ�
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-457.svg
-
-
-
-
+translation_key: freelance-annual-tax-schedule
 ---
 
 

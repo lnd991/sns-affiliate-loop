@@ -5,10 +5,7 @@ description: "AIで屋号や商品名の候補を出すときに、候補の絞�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1401.svg
-
-
-
-
+translation_key: ai-brand-name-trademark-checklist
 ---
 
 

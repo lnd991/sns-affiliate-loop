@@ -5,10 +5,7 @@ description: "仕事の電話対応をAIで練習するときに、場面、必�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9076.svg
-
-
-
-
+translation_key: ai-phone-call-practice-checklist
 ---
 
 

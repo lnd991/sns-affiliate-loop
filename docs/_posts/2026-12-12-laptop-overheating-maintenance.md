@@ -5,13 +5,10 @@ description: "ノートPCの発熱やファンの詰まりを、通気口のふ�
 category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-470.svg
+translation_key: laptop-overheating-maintenance
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E5%86%B7%E5%8D%B4%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
-
-
-
-
 ---
 
 

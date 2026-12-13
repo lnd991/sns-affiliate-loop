@@ -5,10 +5,7 @@ description: "新しい取引先と取引する前に、目的、対象、公開
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9093.svg
-
-
-
-
+translation_key: ai-credit-check-checklist
 ---
 
 

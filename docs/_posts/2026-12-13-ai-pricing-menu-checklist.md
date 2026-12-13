@@ -5,10 +5,7 @@ description: "サービスの料金表を作るときに、サービス内容の
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1448.svg
-
-
-
-
+translation_key: ai-pricing-menu-checklist
 ---
 
 

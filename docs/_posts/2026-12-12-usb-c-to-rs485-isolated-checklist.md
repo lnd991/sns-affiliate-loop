@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9032.svg
 translation_key: usb-c-to-rs485-isolated-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS485%20%E7%B5%B6%E7%B8%81&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 計測器、PLC、電力計、センサーなどをノートPCのUSB-C端子からRS-485でつなぐとき、非絶縁型の変換アダプターでは通信が不安定になる、あるいは機器を傷めることがあります。絶縁型は、PC側とRS-485側の電気的なつながりを切り離す部品を積んでいる点が違います。端子の形と商品名だけで選ばないよう、まず用語と確認項目を押さえましょう。一般的なアダプターとの違いは[USB-C→RS485変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-adapter-checklist/)、ケーブル一体型は[USB-C→RS-485ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-cable-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
@@ -65,6 +68,8 @@ RS-485のバスは、両端で終端し、必要に応じてバイアスを入�
 - 絶縁型は、PCと機器のグラウンドを切り離し、ノイズや過電圧の経路を断つ
 - 絶縁電圧は、規格・試験条件と、常用電圧・サージ耐量を分けて資料で確認する
 - 終端の二重入れを避け、対応OSはチップメーカー公式の対応表で確かめ、料金は付属品と保証まで比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -5,10 +5,7 @@ description: "AIで会議のアジェンダを作るときに、目的と種類�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1415.svg
-
-
-
-
+translation_key: ai-meeting-agenda-checklist
 ---
 
 

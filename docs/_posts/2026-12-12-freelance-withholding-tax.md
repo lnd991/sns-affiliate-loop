@@ -5,10 +5,7 @@ description: "報酬から源泉徴収される場面、請求書への記載、
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-462.svg
-
-
-
-
+translation_key: freelance-withholding-tax
 ---
 
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50065-usb-c-to-rs232-null-modem-adapter-checklist.svg
 translation_key: usb-c-to-rs232-null-modem-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=RS232%20%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232のヌルモデムアダプターは、同じ「クロス」でもTXとRXだけを入れ替えるもの、制御線まで交差させるもの、折り返すものが混在しています。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、DTE/DCEの見分けは[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)、購入後の切り分けは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-loopback-checklist/)も参考にしてください。
@@ -56,6 +59,8 @@ USB-C側は形だけで、内部にUSB-シリアル変換チップとRS-232の�
 - ヌルモデムはDTE同士で使うクロスで、DCE相手には使わない
 - 3線で足りるか制御線が要るかを機器の設定で決め、配線図と突き合わせる
 - オス・メス、変換チップとOS対応、総額を購入前に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -5,10 +5,7 @@ description: "収入が落ちたときに国民年金保険料を免除・納付
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-856.svg
-
-
-
-
+translation_key: home-office-pension-exemption-checklist
 ---
 
 

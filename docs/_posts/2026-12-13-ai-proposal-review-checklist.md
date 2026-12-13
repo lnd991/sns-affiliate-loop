@@ -4,10 +4,8 @@ title: "AIでフリーランスの提案書をレビューするチェックリ�
 description: "提案書を送る前に、読み手と目的、依頼内容との対応、課題と提案、根拠と数字、見積もりと範囲、前提とリスク、長さと文体、AIに渡してよい情報、送信前の確認をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50035.svg
+translation_key: ai-proposal-review-checklist
 ---
 
 

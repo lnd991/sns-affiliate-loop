@@ -4,10 +4,8 @@ title: "AIでペットのしつけを計画するチェックリスト"
 description: "犬や猫のしつけを始めるときに、目標、家族の役割、AIに渡してよい情報、基本的な行動、褒め方と記録、困ったときの確認先、子育てとの両立、高齢の家族との暮らし、失敗の見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50034.svg
+translation_key: ai-pet-training-plan-checklist
 ---
 
 

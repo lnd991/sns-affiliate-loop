@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50054-desk-monitor-riser-cable-guide-checklist.svg
 translation_key: desk-monitor-riser-cable-guide-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下にケーブルガイドを通すと、電源・映像・USBの配線を決まった道筋に沿わせられ、机の上がすっきりします。ただしガイドは「入るかどうか」だけで選ぶと、あとからケーブルを足せなかったり、プラグの根元で詰まったりします。買う前に、手持ちのケーブル、モニター、机を測り、商品表示と突き合わせておくと、届いてからのやり直しを減らせます。画面を支える台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、トレー型との違いは[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、束ねてから通す場合は[ケーブルスリーブの導入前確認](/sns-affiliate-loop/2026/12/12/cable-sleeve-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ translation_key: desk-monitor-riser-cable-guide-checklist
 - 固定方法は貼る面・熱・外すときの跡を確認し、ネジ穴は保証への影響も見る
 - 耐荷重はモニター・台座・ガイド・中身の合計で余裕を見る
 - 料金は送料と付属品まで含めた総額で比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

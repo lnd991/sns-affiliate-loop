@@ -48,6 +48,30 @@ if (files.length === 0) {
   process.exit(1);
 }
 
+// Pre-build the set of valid post URLs (with trailing slash) so body
+// internal links can be resolved against it below.
+const validPostUrls = new Set();
+for (const name of files) {
+  const preText = fs.readFileSync(path.join(postsDir, name), 'utf8');
+  const preMatch = preText.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  const preFm = preMatch ? preMatch[1] : '';
+  const preField = (k) => {
+    const m = preFm.match(new RegExp(`^${k}:\\s*(.*)$`, 'm'));
+    return m ? m[1].trim().replace(/^"(.*)"$/, '$1') : '';
+  };
+  const preLang = preField('lang') || 'ja';
+  let preUrl = preField('permalink');
+  if (!preUrl) {
+    const ds = name.match(/^(\d{4})-(\d{2})-(\d{2})-(.+)\.md$/);
+    if (ds) {
+      preUrl = preLang === 'ja'
+        ? `/${ds[1]}/${ds[2]}/${ds[3]}/${ds[4]}/`
+        : `/${preLang.toLowerCase()}/${ds[1]}/${ds[2]}/${ds[3]}/${ds[4]}/`;
+    }
+  }
+  if (preUrl) validPostUrls.add(preUrl.replace(/\/?$/, '/'));
+}
+
 for (const name of files) {
   const text = fs.readFileSync(path.join(postsDir, name), 'utf8');
   const match = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
@@ -124,6 +148,38 @@ for (const name of files) {
 
   if (/\b(TODO|TBD)\b/.test(text) || /プレースホルダー|placeholder/i.test(text)) {
     fail(name, 'unresolved placeholder text');
+  }
+
+  // Liquid runs before Markdown, so literal {{ }} / {% %} in a body (outside
+  // an explicit raw block) will be parsed as template code and disappear.
+  const strippedBody = body.replace(/\{% raw %\}[\s\S]*?\{% endraw %\}/g, '');
+  if (/\{\{|\{%/.test(strippedBody)) {
+    fail(name, 'unescaped Liquid syntax in body (wrap literal examples in {% raw %}...{% endraw %})');
+  }
+
+  // Internal links must resolve to a real post URL (or a known page).
+  const internalLinkRe = /\]\(((?:https:\/\/lnd991\.github\.io)?\/sns-affiliate-loop\/[^)\s]*|\/[^)\s]*)\)/g;
+  let linkMatch;
+  while ((linkMatch = internalLinkRe.exec(body)) !== null) {
+    const rawLink = linkMatch[1];
+    let link = rawLink.replace(/^https:\/\/lnd991\.github\.io/, '');
+    const hasBaseurl = link.startsWith('/sns-affiliate-loop/');
+    if (hasBaseurl) link = link.slice('/sns-affiliate-loop'.length);
+    const clean = link.split(/[?#]/)[0];
+    if (clean === '' || clean === '/') continue;
+    const norm = clean.replace(/\/?$/, '/');
+    if (validPostUrls.has(norm)) {
+      if (!hasBaseurl) fail(name, `internal link missing baseurl prefix: ${rawLink}`);
+      continue;
+    }
+    if (/^\/assets\//.test(clean)) continue;
+    if (/^\/(?:page\d+\/|categories\/[a-z-]+\/|search\.html$|guide\.html$|about\.html$|privacy\.html$|feed\.xml$|sitemap\.xml$|llms\.txt$|search\.json$)/.test(clean)) continue;
+    if (/^\/[a-z]{2}(?:-[a-z]{2})?\/(?:$|search\.html$|guide\.html$|about\.html$|privacy\.html$)/.test(clean)) continue;
+    if (!hasBaseurl && /^\/(?:\d{4}\/|[a-z]{2}(?:-[a-z]{2})?\/\d{4}\/)/.test(clean)) {
+      fail(name, `broken internal link (missing baseurl prefix?): ${rawLink}`);
+    } else if (hasBaseurl) {
+      fail(name, `broken internal link: ${rawLink}`);
+    }
   }
 
   const refStart = body.indexOf(refHeading);

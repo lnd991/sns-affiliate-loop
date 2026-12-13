@@ -5,10 +5,7 @@ description: "災害や障害のあと早く仕事を戻すために、目的、
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9064.svg
-
-
-
-
+translation_key: ai-freelance-bcp-checklist
 ---
 
 

@@ -1595,3 +1595,39 @@
   - 楽天市場 ケーブルカバー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-cover-checklist`
   - 楽天市場 ケーブル収納ボックス検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E5%258F%258E%25E7%25B4%258D%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-holder-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半Q: Amazon 9 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C RS232 メス アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%A1%E3%82%B9%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-female-checklist`
+  - Amazon USB-C RS232 プロジェクター（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-projector-checklist`
+  - Amazon USB-C RS232 コンソール（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-serial-console-checklist`
+  - Amazon USB-C RS423 アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS423%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs423-adapter-checklist`
+  - Amazon USB-C RS530 アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS530%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs530-adapter-checklist`
+  - Amazon USB-C SCART アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20SCART%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-scart-adapter-checklist`
+  - Amazon USB-C スマートカードリーダー（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-smart-card-reader-checklist`
+  - Amazon USB-C TRRS アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20TRRS%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-trrs-adapter-checklist`
+  - Amazon USB-C UART アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20UART%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-uart-adapter-checklist`
+  - 楽天市場 ケーブルガイド検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-guide-checklist`
+  - 楽天市場 ケーブルチューブ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-tube-checklist`
+  - 楽天市場 ケーブルリール検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-winder-checklist`
+  - 楽天市場 面ファスナー ケーブル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259D%25A2%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25B9%25E3%2583%258A%25E3%2583%25BC%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-wrap-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半R: Amazon 9 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C RS232 ジェンダーチェンジャー（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC%E3%83%81%E3%82%A7%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-gender-changer-checklist`
+  - Amazon USB-C RS232 Mini DIN8（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20Mini%20DIN8&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-mini-din8-checklist`
+  - Amazon RS232 クロスアダプター（検索）: https://www.amazon.co.jp/s?k=RS232%20%E3%82%AF%E3%83%AD%E3%82%B9%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-null-modem-adapter-checklist`
+  - Amazon USB-C RS232 TV（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20TV&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-tv-checklist`
+  - Amazon USB-C RS485 ケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS485%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-rs485-cable-checklist`
+  - Amazon USB-C RS485 絶縁（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS485%20%E7%B5%B6%E7%B8%81&tag=loopbg-22 → `2026-12-12-usb-c-to-rs485-isolated-checklist`
+  - Amazon USB-C シリアルケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-serial-cable-checklist`
+  - Amazon USB-C USB-B ケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20USB-B%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-usb-b-cable-checklist`
+  - Amazon USBハブ（検索）: https://www.amazon.co.jp/s?k=USB%E3%83%8F%E3%83%96&tag=loopbg-22 → `2026-12-12-usb-hub-checklist`
+  - 楽天市場 ケーブルマネジメント検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259E%25E3%2583%258D%25E3%2582%25B8%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-management-checklist`
+  - 楽天市場 ケーブルトレー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-route-checklist`
+  - 楽天市場 モニター 目隠し検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2520%25E7%259B%25AE%25E9%259A%25A0%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-monitor-side-panel-checklist`
+  - 楽天市場 首 クッション検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A6%2596%2520%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-neck-shoulder-care-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

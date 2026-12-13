@@ -5,10 +5,7 @@ description: "引っ越しのときにAIを使って、やることの洗い出�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9073.svg
-
-
-
-
+translation_key: ai-moving-checklist
 ---
 
 

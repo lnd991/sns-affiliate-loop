@@ -5,10 +5,7 @@ description: "採用の求人票をAIで作るときに、募集する仕事の�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9065.svg
-
-
-
-
+translation_key: ai-hiring-job-posting-checklist
 ---
 
 

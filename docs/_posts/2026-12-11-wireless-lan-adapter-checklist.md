@@ -5,6 +5,7 @@ description: "無線LAN子機を導入する前に、接続する機器、対応
 category: network
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-396.svg
+translation_key: wireless-lan-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E7%B7%9ALAN%E5%AD%90%E6%A9%9F&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

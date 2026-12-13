@@ -5,10 +5,7 @@ description: "AIで事業計画をまとめるときに、目的と読み手、A
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1403.svg
-
-
-
-
+translation_key: ai-business-plan-drafting-checklist
 ---
 
 

@@ -5,10 +5,7 @@ description: "チームや個人事業でAIを使うときのルールを作る�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1311.svg
-
-
-
-
+translation_key: ai-workplace-rules-checklist
 ---
 
 

@@ -4,10 +4,8 @@ title: "AIで家族の防災会議をするチェックリスト"
 description: "家族で防災の話し合いをするときに、目的、家族の状況、AIに渡してよい情報、起こりうる災害、避難先と集合場所、連絡方法、持ち出し袋、役割分担、訓練、見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
-
-
-
-
+image: /assets/img/post-50024.svg
+translation_key: ai-family-disaster-meeting-checklist
 ---
 
 

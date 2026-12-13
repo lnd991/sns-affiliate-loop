@@ -5,10 +5,7 @@ description: "担当業務を引き継ぐときに、引き継ぎの範囲、AI�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1438.svg
-
-
-
-
+translation_key: ai-handover-documentation-checklist
 ---
 
 

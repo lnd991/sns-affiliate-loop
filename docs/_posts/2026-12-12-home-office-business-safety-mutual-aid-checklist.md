@@ -5,10 +5,7 @@ description: "取引先の倒産に備える経営セーフティ共済（中小
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-875.svg
-
-
-
-
+translation_key: home-office-business-safety-mutual-aid-checklist
 ---
 
 

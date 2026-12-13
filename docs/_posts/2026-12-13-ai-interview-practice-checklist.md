@@ -5,10 +5,7 @@ description: "AIを面接練習に使うときに、目的、応募先の情報�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1413.svg
-
-
-
-
+translation_key: ai-interview-practice-checklist
 ---
 
 

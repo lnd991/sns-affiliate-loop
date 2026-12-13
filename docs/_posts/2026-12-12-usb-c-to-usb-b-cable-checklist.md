@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1044.svg
 translation_key: usb-c-to-usb-b-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20USB-B%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 プリンターやスキャナー、オーディオ機器など、USB-B端子を持つ機器を、USB-Cポートしかないノートパソコンにつなぐときに使うのがUSB-C→USB-Bケーブルです。両端で端子の形が異なるうえ、同じUSB-Bでも規格によって端子の形が違うことがあるため、まずは接続する機器の差込口を実際に見て、写真を撮っておくと比較しやすくなります。USB-C側の基本は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、逆向きの組み合わせは[USB-C→USB-Aケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-cable-checklist/)にまとめています。プリンター側の選び方は[プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: usb-c-to-usb-b-cable-checklist
 - 買う前に、接続する機器、転送速度、給電、端子形状、長さ、料金の6点を確認する
 - 端子形状はUSB-B側の差込口を実際に見て、商品画像と見比べる
 - 届いたら目的の操作を試し、認識しないときは挿し込みと端子の形を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

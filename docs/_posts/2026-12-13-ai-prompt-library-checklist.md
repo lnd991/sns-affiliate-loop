@@ -5,10 +5,7 @@ description: "うまくいったAIへの指示を再利用するために、目�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9078.svg
-
-
-
-
+translation_key: ai-prompt-library-checklist
 ---
 
 
@@ -42,7 +39,7 @@ image: /assets/img/post-9078.svg
 
 ## 4. 変数を置き換えられるようにする
 
-- 顧客名や日付は `{{会社名}}`、`{{日付}}` のようにする
+- 顧客名や日付は {% raw %}`{{会社名}}`{% endraw %}、{% raw %}`{{日付}}`{% endraw %} のようにする
 - 変える部分と固定する部分を分ける
 - 例を一つ入れる
 - 入力が空のときにどうするか決める

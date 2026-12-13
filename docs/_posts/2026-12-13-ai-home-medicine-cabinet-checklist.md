@@ -5,10 +5,7 @@ description: "家庭の薬と救急箱をAIで整理するときに、目的、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50013.svg
-
-
-
-
+translation_key: ai-home-medicine-cabinet-checklist
 ---
 
 

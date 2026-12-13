@@ -5,13 +5,10 @@ description: "花粉症の季節に在宅ワークを快適に過ごすため、
 category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-851.svg
+translation_key: home-office-hay-fever-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%258A%25B1%25E7%25B2%2589%25E7%2597%2587%2520%25E5%25AF%25BE%25E7%25AD%2596%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
-
-
-
-
 ---
 
 

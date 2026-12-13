@@ -5,10 +5,7 @@ description: "AIに表計算の関数や数式を作ってもらうときに、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1426.svg
-
-
-
-
+translation_key: ai-spreadsheet-formula-checklist
 ---
 
 

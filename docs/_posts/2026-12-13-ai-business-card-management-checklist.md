@@ -5,10 +5,7 @@ description: "AIで名刺を電子化して連絡先を管理するときに、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1402.svg
-
-
-
-
+translation_key: ai-business-card-management-checklist
 ---
 
 

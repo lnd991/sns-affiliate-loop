@@ -5,10 +5,7 @@ description: "家系図を作るときに、目的、聞く前の準備、集め
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50010.svg
-
-
-
-
+translation_key: ai-family-tree-records-checklist
 ---
 
 

@@ -5,10 +5,7 @@ description: "資料をAIに渡す前に、識別情報の削除、置換、粒�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1348.svg
-
-
-
-
+translation_key: ai-data-anonymization-checklist
 ---
 
 

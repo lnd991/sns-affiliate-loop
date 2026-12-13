@@ -5,10 +5,7 @@ description: "AIエージェントに作業を任せるときに、任せる範�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1435.svg
-
-
-
-
+translation_key: ai-agent-delegation-checklist
 ---
 
 

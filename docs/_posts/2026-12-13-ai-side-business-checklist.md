@@ -5,10 +5,7 @@ description: "副業やフリーランスの仕事にAIを取り入れるとき�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1321.svg
-
-
-
-
+translation_key: ai-side-business-checklist
 ---
 
 

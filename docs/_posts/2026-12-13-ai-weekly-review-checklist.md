@@ -5,10 +5,7 @@ description: "週次の振り返りをAIで行うときに、記録の集め方�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1431.svg
-
-
-
-
+translation_key: ai-weekly-review-checklist
 ---
 
 

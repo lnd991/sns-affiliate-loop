@@ -5,10 +5,7 @@ description: "AIを使って作った文章・画像・資料をクライアン�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1308.svg
-
-
-
-
+translation_key: ai-deliverable-disclosure-checklist
 ---
 
 

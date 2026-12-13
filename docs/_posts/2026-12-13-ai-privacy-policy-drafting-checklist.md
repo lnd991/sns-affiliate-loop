@@ -5,10 +5,7 @@ description: "個人情報を扱うサービスや仕事で、AIにプライバ�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1421.svg
-
-
-
-
+translation_key: ai-privacy-policy-drafting-checklist
 ---
 
 

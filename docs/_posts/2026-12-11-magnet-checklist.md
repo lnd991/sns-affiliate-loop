@@ -5,6 +5,7 @@ description: "マグネットを導入する前に、留める物の範囲と貼
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-321.svg
+translation_key: magnet-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%83%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

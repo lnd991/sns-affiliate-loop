@@ -5,13 +5,10 @@ description: "AIで会議の文字起こしや議事録を作るときに、録�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1310.svg
+translation_key: ai-meeting-minutes-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM"
 affiliate_advertiser: "Notta"
-
-
-
-
 ---
 
 

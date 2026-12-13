@@ -5,10 +5,7 @@ description: "AIで動画の台本を作るときに、目的と視聴者、長�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1440.svg
-
-
-
-
+translation_key: ai-video-script-checklist
 ---
 
 

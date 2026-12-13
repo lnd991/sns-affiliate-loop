@@ -9,10 +9,11 @@ sitemap: false
 
 Base URL: {{ site.url }}{{ site.baseurl }}/
 {% assign latest_ja_post = site.posts | where: "lang", "ja" | first %}
-最終更新記事: {{ latest_ja_post.date | date: "%Y-%m-%d" }} [{{ latest_ja_post.title }}]({{ latest_ja_post.url | relative_url }})
+最終更新記事: {{ latest_ja_post.date | date: "%Y-%m-%d" }} [{{ latest_ja_post.title }}]({{ latest_ja_post.url | absolute_url }})
 サイトマップ: {{ '/sitemap.xml' | absolute_url }}
 RSS: {{ '/feed.xml' | absolute_url }}
-カテゴリ一覧: {% for category in site.data.editorial.categories %}[{{ category.label }}]({{ '/categories/' | append: category.key | append: '/' | relative_url }}){% unless forloop.last %} / {% endunless %}{% endfor %}
+カテゴリ一覧: {% for category in site.data.editorial.categories %}[{{ category.label }}]({{ '/categories/' | append: category.key | append: '/' | absolute_url }}){% unless forloop.last %} / {% endunless %}{% endfor %}
+記事一覧は各カテゴリの新しい順に最大50件を掲載しています。残りの記事はサイトマップとカテゴリページから参照できます。
 
 ### このサイトについて
 
@@ -33,7 +34,7 @@ RSS: {{ '/feed.xml' | absolute_url }}
 
 {% assign ja_posts = site.posts | where: "lang", "ja" %}
 {% assign cat_posts = ja_posts | where: "category", category.key %}
-{% for post in cat_posts %}
-- [{{ post.title }}]({{ post.url | relative_url }}): {{ post.description | strip_html | strip_newlines }}
+{% for post in cat_posts limit: 50 %}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
 {% endfor %}
 {% endfor %}

@@ -5,10 +5,7 @@ description: "仕事で使う写真をAIで補正するときに、目的、元�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9077.svg
-
-
-
-
+translation_key: ai-photo-editing-checklist
 ---
 
 

@@ -5,10 +5,7 @@ description: "アンケートの自由回答をAIで分類するときに、目�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1450.svg
-
-
-
-
+translation_key: ai-survey-free-text-analysis-checklist
 ---
 
 

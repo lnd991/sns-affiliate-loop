@@ -5,6 +5,7 @@ description: "文鎮を導入する前に、押さえる書類の範囲、置き
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-304.svg
+translation_key: paperweight-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%96%87%E9%8E%AE&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

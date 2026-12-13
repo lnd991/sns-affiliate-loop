@@ -5,6 +5,7 @@ description: "安全ピンを導入する前に、留める物の範囲、置き
 category: desk
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-313.svg
+translation_key: safety-pin-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%89%E5%85%A8%E3%83%94%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

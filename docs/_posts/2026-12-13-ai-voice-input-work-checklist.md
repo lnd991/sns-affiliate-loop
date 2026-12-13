@@ -5,10 +5,7 @@ description: "AIの音声入力や文字起こしを在宅ワークで使うと�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1430.svg
-
-
-
-
+translation_key: ai-voice-input-work-checklist
 ---
 
 

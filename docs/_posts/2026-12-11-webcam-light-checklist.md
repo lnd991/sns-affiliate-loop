@@ -5,6 +5,7 @@ description: "ウェブカメラライトを導入する前に、照らす範囲
 category: device
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-362.svg
+translation_key: webcam-light-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

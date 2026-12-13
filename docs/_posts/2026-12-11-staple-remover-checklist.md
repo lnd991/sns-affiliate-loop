@@ -5,6 +5,7 @@ description: "ステープルリムーバーを導入する前に、外す針の
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-379.svg
+translation_key: staple-remover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%86%E3%83%BC%E3%83%97%E3%83%AB%E3%83%AA%E3%83%A0%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

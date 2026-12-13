@@ -5,10 +5,7 @@ description: "在宅で働きながら子どもがAIを使うときに、仕事�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1345.svg
-
-
-
-
+translation_key: ai-family-kids-use-checklist
 ---
 
 

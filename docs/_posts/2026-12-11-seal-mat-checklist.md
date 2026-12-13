@@ -5,6 +5,7 @@ description: "押印マットを導入する前に、押す書類の範囲、マ
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-364.svg
+translation_key: seal-mat-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8A%BC%E5%8D%B0%E3%83%9E%E3%83%83%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

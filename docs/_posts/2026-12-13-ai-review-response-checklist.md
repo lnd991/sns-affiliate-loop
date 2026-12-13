@@ -5,10 +5,7 @@ description: "ネットショップやSNSのレビューに返信するときに
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9083.svg
-
-
-
-
+translation_key: ai-review-response-checklist
 ---
 
 

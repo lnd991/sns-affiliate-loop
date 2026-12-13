@@ -5,6 +5,7 @@ description: "パイプ式ファイルを導入する前に、綴じる書類の
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-348.svg
+translation_key: pipe-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%A4%E3%83%97%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

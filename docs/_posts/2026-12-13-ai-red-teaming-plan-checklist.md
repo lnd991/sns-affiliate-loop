@@ -5,10 +5,7 @@ description: "仕事の計画や提案をAIに批判させるレッドチーミ�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9082.svg
-
-
-
-
+translation_key: ai-red-teaming-plan-checklist
 ---
 
 

@@ -5,10 +5,7 @@ description: "AIで自分の文章を推敲するときに、目的と読者、�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9089.svg
-
-
-
-
+translation_key: ai-writing-revision-checklist
 ---
 
 

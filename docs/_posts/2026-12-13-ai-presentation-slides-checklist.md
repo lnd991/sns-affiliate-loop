@@ -5,10 +5,7 @@ description: "AIでプレゼン資料を作るときに、目的と聴衆、構�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1323.svg
-
-
-
-
+translation_key: ai-presentation-slides-checklist
 ---
 
 

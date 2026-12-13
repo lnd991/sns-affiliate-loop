@@ -5,10 +5,7 @@ description: "障害やクレーム、情報漏えいの疑いがあるときに
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1412.svg
-
-
-
-
+translation_key: ai-incident-communication-checklist
 ---
 
 

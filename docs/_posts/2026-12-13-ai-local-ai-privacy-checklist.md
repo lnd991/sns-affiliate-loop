@@ -5,10 +5,7 @@ description: "機密性の高い仕事でローカルAIを使うときに、目�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1350.svg
-
-
-
-
+translation_key: ai-local-ai-privacy-checklist
 ---
 
 

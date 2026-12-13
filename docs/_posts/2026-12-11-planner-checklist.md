@@ -5,6 +5,7 @@ description: "スケジュール帳を導入する前に、書く予定の範囲
 category: learn
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-286.svg
+translation_key: planner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E5%B8%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

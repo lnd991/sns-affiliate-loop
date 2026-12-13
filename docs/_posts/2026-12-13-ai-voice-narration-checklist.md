@@ -5,10 +5,7 @@ description: "自分の声でナレーションを作るときに、用途、同
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9088.svg
-
-
-
-
+translation_key: ai-voice-narration-checklist
 ---
 
 

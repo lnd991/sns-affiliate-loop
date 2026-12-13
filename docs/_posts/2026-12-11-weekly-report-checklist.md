@@ -5,6 +5,7 @@ description: "週報を書く前に、まとめる項目の範囲、数字の集
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
+translation_key: weekly-report-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%B1%E5%A0%B1&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

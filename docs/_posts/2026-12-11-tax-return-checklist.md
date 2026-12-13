@@ -5,6 +5,7 @@ description: "確定申告の準備として、集める書類の範囲、収入
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-402.svg
+translation_key: tax-return-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

@@ -5,6 +5,7 @@ description: "印泥を導入する前に、使う印の範囲、補充のしや
 category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-365.svg
+translation_key: seal-ink-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%B0%E6%B3%A5&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

@@ -5,10 +5,7 @@ description: "AI翻訳を仕事で発注・納品するときに、用途、機�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1324.svg
-
-
-
-
+translation_key: ai-translation-work-checklist
 ---
 
 

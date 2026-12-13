@@ -5,10 +5,7 @@ description: "個人事業主が屋号付き口座を持つ意味、開業届と
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-458.svg
-
-
-
-
+translation_key: freelance-business-bank-account
 ---
 
 

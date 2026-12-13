@@ -5,10 +5,7 @@ description: "AIで職務経歴書や応募書類を作るときに、事実の�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1424.svg
-
-
-
-
+translation_key: ai-resume-application-checklist
 ---
 
 

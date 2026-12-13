@@ -5,10 +5,7 @@ description: "AIに長い資料を要約させるときに、目的、機密情�
 category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1331.svg
-
-
-
-
+translation_key: ai-document-summary-checklist
 ---
 
 

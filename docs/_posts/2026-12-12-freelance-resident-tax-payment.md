@@ -5,10 +5,7 @@ description: "個人住民税の普通徴収と特別徴収の違い、確定申
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-461.svg
-
-
-
-
+translation_key: freelance-resident-tax-payment
 ---
 
 
