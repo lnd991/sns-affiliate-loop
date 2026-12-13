@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1340.svg
 translation_key: usb-c-to-nfc-reader-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20NFC%20%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 NFCは13.56MHzの非接触通信で、カードやタグを数cm以内にかざして読み書きします。対応規格はISO/IEC 14443 Type A/B、ISO/IEC 15693、ISO/IEC 18092、JIS X 6319-4（FeliCa）など複数あり、機器によって範囲が異なります。USB-C接続のNFCリーダーを買う前に、対応規格、読み書きの可否、OSとドライバー、用途、セキュリティ、料金の6点を確認しておくと、届いてからの行き違いを避けられます。
@@ -45,6 +48,8 @@ NFCは13.56MHzの非接触通信で、カードやタグを数cm以内にかざ�
 - 読み取り専用か書き込み対応か、対象とロックの可否を確認する
 - OS・ドライバーの対応版と提供終了告知を確認し、料金は変換アダプターまで含めて比べる
 - NFCタグは内容を確認してから書き込み、機密情報を書かず、書き込み後はロックする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

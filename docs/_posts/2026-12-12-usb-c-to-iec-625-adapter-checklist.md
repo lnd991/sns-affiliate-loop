@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1283.svg
 translation_key: usb-c-to-iec-625-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20GPIB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 オシロスコープ、デジタルマルチメーター、電源、周波数カウンターなど、GPIB（IEEE 488、IEC 625、HP-IBとも呼ばれる）端子を持つ測定器は、今も実験や修理の現場で使われています。USB-CからGPIBへ変換するアダプターは、見た目が似ていても、中身が「専用チップ＋専用ドライバー」なのか「マイコン＋仮想シリアルポート」なのかで、使えるソフトと手間が変わります。接続する機器の説明書と製品の対応表を並べて確認しましょう。シリアル変換全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、RS-232Cの機器は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、GPIOの制御は[USB-C→GPIO変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-gpio-adapter-checklist/)も参考になります。
@@ -53,6 +56,8 @@ USB-Cの見た目だけで対応OSは決まりません。Windowsならメーカ
 - 専用チップ型はVISAなどと組み合わせやすく、仮想COMポート型はOSを選びにくいが機能制限を確認する
 - アドレスは0〜30で重複を避け、接続台数15台・総延長20メートルの上限を意識する
 - 購入後は1台ずつ、認識→アドレス→識別問い合わせ→複数台の順に切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

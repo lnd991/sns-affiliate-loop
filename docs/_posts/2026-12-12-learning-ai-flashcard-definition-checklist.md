@@ -4,7 +4,7 @@ title: "AIで定義カードを作るときの確認項目"
 description: "AIに用語の定義カードを作らせる前に、用語を1つに絞る、定義を1文に短くする、境界の例と反例を添える、元の資料と照合する、同義語を整理する、使った後に見直す、という六つの確認手順を整理します。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-50014.svg
+image: /assets/img/post-50014-learning-ai-flashcard-definition.svg
 translation_key: learning-ai-flashcard-definition-checklist
 ---
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1089.svg
 translation_key: usb-c-to-lin-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20LIN%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 車載のスイッチやセンサー、アクチュエーターをつなぐLINは、1本の信号線で通信する車載向けの低速バスです。PCのUSB-C端子からLINに変換するアダプターは、開発中のECUの動作確認やログ取りに使われますが、商品名が同じでも対応する規格やソフト、端子の作りは異なります。USB-Cの端子まわりの基本は[USB-C延長ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-extension-cable-checklist/)、周辺機器をまとめるなら[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、シリアル通信の設定は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考になります。
@@ -46,6 +49,8 @@ translation_key: usb-c-to-lin-adapter-checklist
 - 導入前に、対応規格、アイソレーション、ドライバ/ソフト、配線端子、終端、料金の6項目を、接続する機器の説明書と突き合わせる
 - アイソレーションと終端は、PCと車両を守る大事な条件なので、仕様書に明記があるか、車両側と重複しないかを確認する
 - 購入後は、単体の認識、ドライバ、配線、既知のフレームの受信の順に確かめ、通らないときは速度・マスター設定・GND・終端を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

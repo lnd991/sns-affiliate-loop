@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1318.svg
 translation_key: usb-c-to-barcode-scanner-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 バーコードスキャナーをノートPCやタブレットのUSB-Cポートで使うとき、端子の形が合うだけでは決められません。スキャナー側がUSB-AかUSB-Cか、受け側のUSB-Cポートがデータ通信に対応しているか、読み取った文字をどの入力方式でアプリへ渡すかを先に確認します。USB-Cは向きを気にせず挿せる共通の端子ですが、対応するデータ通信と給電の能力は機器ごとに異なります。変換アダプターの向きとOTGの考え方は[USB-C→USB-A変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-adapter-checklist/)、読み取った領収書の整理は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)も参考にしてください。
@@ -54,6 +57,8 @@ USB Power Delivery（USB PD）は、給電する方向と電力を機器の間�
 - キーボード入力かシリアルかを、使うアプリの受け取り方と合わせ、Enterなどの設定も決める
 - USB-Cは形が同じでも能力が違うため、データ通信対応のケーブル・アダプターと給電の合計を確認する
 - 対応OS、無線の充電とペアリング、料金は本体＋付属品＋ソフトの合計で比べ、届いたら実コードで試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

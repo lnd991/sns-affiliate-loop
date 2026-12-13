@@ -5,6 +5,9 @@ description: "犬や猫と一緒に在宅ワークをするときに、配線・
 category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-857.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%2583%25E3%2583%2588%25E3%2583%2599%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 
 
 
@@ -77,6 +80,8 @@ image: /assets/img/post-857.svg
 - 温度・空気・植物・掃除を、人とペットの両方で確認する
 - 世話の時間を先に予定へ入れ、終業時刻を決める
 - 災害用の備蓄とキャリーを、人の備えと一緒に用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

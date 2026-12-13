@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1117.svg
 translation_key: usb-c-to-rs232-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール接続、測定器のログ取り、ラベルプリンターや古い工作機械の制御など、RS-232Cの機器は在宅の作業環境でもまだ現役です。USB-CからRS-232Cへ変換するアダプターは外観がよく似ていても、対応する信号、コネクタの形、絶縁の有無が異なるため、つなぐ機器を決めた時点で説明書と照らし合わせるのが確実です。シリアル接続全般の考え方は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、差し込む端子を増やしたいときは[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、現場機器がRS-485なら[USB-C→RS485変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-adapter-checklist/)も合わせて読むと、規格の違いがつかみやすくなります。
@@ -36,6 +39,8 @@ translation_key: usb-c-to-rs232-adapter-checklist
 - 導入前に、対応規格、ピン配置、アイソレーション、ドライバ、端子形状、料金の6項目を説明書と突き合わせる
 - 規格とピン配置は、機器側の表記と配線図で確認し、クロス接続と制御線の要否を決める
 - 購入後はアダプター単体の認識とループバック、通信設定の順に確かめ、文字化けはボーレートとパリティから見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

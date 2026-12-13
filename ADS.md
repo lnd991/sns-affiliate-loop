@@ -1471,3 +1471,71 @@
   - 楽天市場 付箋 ノート検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-learning-note-review-checklist`
   - 楽天市場 オンライン学習 ノート検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%25B3%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3%25E5%25AD%25A6%25E7%25BF%2592%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-online-learning-note-taking-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半J: Amazon 8 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C eSATA アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20eSATA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-esata-adapter-checklist`
+  - Amazon USB-C FireWire アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20FireWire%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-firewire-adapter-checklist`
+  - Amazon USB-C ゲームポート アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%9D%E3%83%BC%E3%83%88%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-gameport-adapter-checklist`
+  - Amazon USB-C SFP アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20SFP%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-ethernet-sfp-checklist`
+  - Amazon USB-C 同軸オーディオ アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E5%90%8C%E8%BB%B8%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-coaxial-audio-adapter-checklist`
+  - Amazon USB-C コンポーネント アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%8D%E3%83%B3%E3%83%88%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-component-adapter-checklist`
+  - Amazon USB-C ラベルプリンター（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%83%A9%E3%83%99%E3%83%AB%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-label-printer-checklist`
+  - Amazon USB-C DC アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20DC%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-dc-adapter-checklist`
+  - 楽天市場 ケーブルラベル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-label-checklist`
+  - 楽天市場 結束バンド検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-cable-tie-checklist`
+  - 楽天市場 保存容器検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%25AD%2598%25E5%25AE%25B9%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-meals-snacks-checklist`
+  - 楽天市場 ペットベッド検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%2583%25E3%2583%2588%25E3%2583%2599%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-pet-desk-environment-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半K: Amazon 8 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C I2C アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20I2C%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-i2c-adapter-checklist`
+  - Amazon USB-C JTAG アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20JTAG%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-jtag-adapter-checklist`
+  - Amazon USB-C GPIB アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20GPIB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-iec-625-adapter-checklist`
+  - Amazon USB-C LIN アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20LIN%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-lin-adapter-checklist`
+  - Amazon USB-C MHL アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20MHL%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-mhl-adapter-checklist`
+  - Amazon USB-C MIDI ケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20MIDI%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-midi-cable-checklist`
+  - Amazon USB-C CANバス アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20CAN%E3%83%90%E3%82%B9%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-can-bus-adapter-checklist`
+  - Amazon USB-C オーディオインターフェース（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9&tag=loopbg-22 → `2026-12-12-usb-c-to-audio-interface-checklist`
+  - 楽天市場 リストレスト検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-wrist-rest-checklist`
+  - 楽天市場 マウス リストレスト検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2520%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-wrist-rest-mouse-checklist`
+  - 楽天市場 デスク下 収納検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E4%25B8%258B%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-under-desk-mount-checklist`
+  - 楽天市場 スマホスタンド検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-phone-stand-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半L: Amazon 8 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C CAN FD アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20CAN%20FD%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-can-fd-adapter-checklist`
+  - Amazon USB-C DALI アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20DALI%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-dali-adapter-checklist`
+  - Amazon USB-C DMX アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20DMX%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-dmx-adapter-checklist`
+  - Amazon USB-C GPIO アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20GPIO%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-gpio-adapter-checklist`
+  - Amazon USB-C バーコードスキャナー（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-barcode-scanner-checklist`
+  - Amazon USB-C Art-Net アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20Art-Net%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-artnet-adapter-checklist`
+  - Amazon USB-C マイクロUSB ケーブル（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%ADUSB%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-usb-c-to-micro-usb-cable-checklist`
+  - Amazon USB-C Mini USB アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20Mini%20USB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-mini-usb-adapter-checklist`
+  - 楽天市場 ファイルボックス検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-desk-paperless-files-checklist`
+  - 楽天市場 デスククリーナー検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-desk-surface-cleaning-checklist`
+  - 楽天市場 遮光カーテン検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2581%25AE%25E5%2585%2589%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2586%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-monitor-glare-reduction-checklist`
+  - 楽天市場 加湿器検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258A%25A0%25E6%25B9%25BF%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-air-quality-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ2026-12-13-後半M: Amazon 8 / 楽天市場 4）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon USB-C RS232 アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-rs232-adapter-checklist`
+  - Amazon USB-C 光オーディオ アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E5%85%89%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-optical-audio-adapter-checklist`
+  - Amazon USB-C PS/2 アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20PS%2F2%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-ps2-adapter-checklist`
+  - Amazon USB-C パラレル アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-parallel-adapter-checklist`
+  - Amazon USB-C Modbus アダプター（検索）: https://www.amazon.co.jp/s?k=USB-C%20Modbus%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-modbus-adapter-checklist`
+  - Amazon USB-C NFC リーダー（検索）: https://www.amazon.co.jp/s?k=USB-C%20NFC%20%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-nfc-reader-checklist`
+  - Amazon USB-C PCIe 外付けケース（検索）: https://www.amazon.co.jp/s?k=USB-C%20PCIe%20%E5%A4%96%E4%BB%98%E3%81%91%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22 → `2026-12-12-usb-c-to-pcie-enclosure-checklist`
+  - Amazon USB-C POSプリンター（検索）: https://www.amazon.co.jp/s?k=USB-C%20POS%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22 → `2026-12-12-usb-c-to-pos-printer-checklist`
+  - 楽天市場 花粉症 対策グッズ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%258A%25B1%25E7%25B2%2589%25E7%2597%2587%2520%25E5%25AF%25BE%25E7%25AD%2596%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-hay-fever-checklist`
+  - 楽天市場 ウォーターボトル検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%259C%25E3%2583%2588%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-home-office-heat-hydration-checklist`
+  - 楽天市場 湯たんぽ検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B9%25AF%25E3%2581%259F%25E3%2582%2593%25E3%2581%25BD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-home-office-cold-hands-checklist`
+  - 楽天市場 アイマスク検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%259E%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-home-office-power-nap-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

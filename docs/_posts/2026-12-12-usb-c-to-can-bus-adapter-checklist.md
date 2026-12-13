@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1085.svg
 translation_key: usb-c-to-can-bus-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20CAN%E3%83%90%E3%82%B9%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 CANバスは、車載機器、産業機器、ロボット、マイコン周辺の基板などで使われる通信方式です。USB-Cの端子からCANに変換するアダプターは、見た目が似ていても、対応する規格、絶縁の有無、終端抵抗の扱いが異なります。つなぐ機器と条件が合わないと、通信が切れる、エラーが出る、そもそも認識されないといった問題が起きます。まず機器側の説明書で通信条件を書き出し、アダプターの表記と突き合わせる流れが確実です。CANの前にシリアル接続を確かめるなら[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、USB端子を増やしたいなら[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)もあわせて参考にしてください。
@@ -36,6 +39,8 @@ CANバスは、車載機器、産業機器、ロボット、マイコン周辺�
 - 導入前に、対応規格、アイソレーション、終端抵抗、ドライバ/ソフト、配線端子、料金の6項目を説明書と突き合わせる
 - 終端抵抗は内蔵か外付けかを確認し、購入後はCAN_HとCAN_L間の抵抗値をテスターで測って二重終端を防ぐ
 - ドライバとビットレート設定を先に整え、通信エラーは終端、GND、配線の入れ替わりから順に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

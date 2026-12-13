@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1255.svg
 translation_key: usb-c-to-ps2-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20PS%2F2%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USB-CポートしかないノートPCにPS/2キーボードやマウスをつなぐ。逆に、PS/2ポートしかない古いPCにUSB-Cの入力機器をつなぐ。USB-C→PS/2変換アダプターは端子の違いを埋めますが、形が合うだけでは動きません。変換の向き、機器、OS、給電、古いPCとの相性を先に書き出します。USB接続の基本は[USB-C→USB-A変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-adapter-checklist/)、キーボードは[キーボードの配列選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-layout-selection-checklist/)、マウスは[在宅ワーク用マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)も参考にしてください。
@@ -56,6 +59,8 @@ PS/2しかないPCにUSB-Cの機器をつなぐのは、多くの場合「逆向
 - 買う前に、つなぐ機器、向き、対応OS、給電、古いPCとの相性を書き出す
 - パッシブ型は両対応機器のみ。「双方向」の範囲は説明書で確認する
 - PS/2はホットプラグ非対応。電源を切って接続し、OSとBIOSの両方で試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

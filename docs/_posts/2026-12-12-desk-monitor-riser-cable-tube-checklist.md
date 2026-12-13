@@ -4,7 +4,7 @@ title: "ケーブルチューブを下に置けるモニター台の導入前確
 description: "モニター台の下にケーブルチューブを収める前に、チューブの内径と長さ、入れるケーブルの本数、台の耐荷重、モニターと机のサイズ、送料込みの料金を、実測値と商品表示で照らし合わせる手順をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-50013.svg
+image: /assets/img/post-50013-desk-monitor-riser-cable-tube-checklist.svg
 translation_key: desk-monitor-riser-cable-tube-checklist
 ---
 

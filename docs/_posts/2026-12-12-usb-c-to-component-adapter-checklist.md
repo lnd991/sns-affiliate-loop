@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1184.svg
 translation_key: usb-c-to-component-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%8D%E3%83%B3%E3%83%88%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 古いテレビのコンポーネント入力（緑・青・赤の映像端子）に、USB-C端子のノートPCの画面を映したいときは、USB-C→コンポーネントの変換アダプターを探すことになります。ただしUSB-Cは形が同じでも映像を出せる端子とそうでない端子があり、コンポーネントは音声を含まないアナログ映像の規格です。まずPC側の端子を[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)と[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)で確かめ、変換の向きや給電の考え方は[VGA→HDMI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/vga-to-hdmi-adapter-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ translation_key: usb-c-to-component-adapter-checklist
 - 導入前に、映像出力対応、対応解像度、音声の分離、給電、テレビとの相性、料金の6点を仕様表で確認する
 - コンポーネントとコンポジットは端子の色と本数が違うため、3本が映像か音声かを書き出してから選ぶ
 - 購入後は入力切替、解像度、端子の色、音声、給電元を順に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

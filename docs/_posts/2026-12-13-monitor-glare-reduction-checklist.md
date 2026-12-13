@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1212.svg
 translation_key: monitor-glare-reduction-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2581%25AE%25E5%2585%2589%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2586%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 映り込みは、画面を明るくすれば解決するとは限りません。光源の位置と画面の角度を変える方が、目への負担を増やさずに済みます。
@@ -48,6 +51,8 @@ translation_key: monitor-glare-reduction-checklist
 ## まとめ
 
 画面を消して光源を特定し、窓・照明・デスクライト・壁の順に配置を変えます。明るさを上げるのは最後にし、映り込みが残る場合はフィルムやフードを検討します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
