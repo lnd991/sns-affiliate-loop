@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50002.svg
 translation_key: desk-monitor-riser-phone-stand-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下の空間は、スマートフォンの置き場所として使いやすい一方、高さと奥行きに余裕がなく、スタンドを入れると画面が上を向きすぎたり、充電ケーブルが折れたりしがちです。まず「通知やカレンダーを見る」「ビデオ会議の待機画面にする」「充電しながら置く」のどれが目的かを決め、その使い方に合うスタンドと台の組み合わせを選びます。画面を上げる高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スタンド単体の選び方は[デスクのスマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-stand-checklist/)、充電しながら使うなら[スマホ充電スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-charger-stand-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-monitor-riser-phone-stand-checklist
 - 導入前に、スタンドの寸法、耐荷重、角度、充電ケーブル、サイズ、料金を実測値で確認する
 - スマホはケースとカメラの出っ張りを含めて測り、載せた状態の全高が台の下に収まるかを見る
 - 台の下は熱がこもりやすいので、充電中はスマホを覆わず、熱くなったら台の下から出して冷ます
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
