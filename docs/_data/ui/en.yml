@@ -35,3 +35,5 @@ categories:
     label: Learning
   - key: business
     label: Business basics
+  - key: ai
+    label: AI tools

@@ -41,6 +41,10 @@ const categories = {
     en: 'BUSINESS', ja: '実務・事業', tagline: '仕事を回す',
     bgMid: '#2b1014', a1: '#f87171', a2: '#fecaca',
   },
+  ai: {
+    en: 'AI TOOLS', ja: 'AI活用', tagline: 'AIを使いこなす',
+    bgMid: '#062a33', a1: '#22d3ee', a2: '#a5f3fc',
+  },
   default: {
     en: 'LOOP BLOG', ja: '在宅ワーク', tagline: '環境と学びのガイド',
     bgMid: '#0f2038', a1: '#3b82f6', a2: '#7dd3fc',
@@ -143,6 +147,24 @@ const motifs = {
     <circle cx="1040" cy="470" r="42"/>
     <path d="M1020 470 H1060 M1040 450 V490" opacity=".5"/>
     <path d="M1010 300 L1070 240 M1070 240 H1040 M1070 240 V270" opacity=".7"/>
+  </g>`,
+
+  ai: `
+  <g fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="820" y="290" width="160" height="160" rx="22"/>
+    <rect x="860" y="330" width="80" height="80" rx="12" opacity=".6"/>
+    <path d="M850 290 V260 M890 290 V260 M930 290 V260 M850 450 V480 M890 450 V480 M930 450 V480"/>
+    <path d="M820 320 H790 M820 360 H790 M820 400 H790 M980 320 H1010 M980 360 H1010 M980 400 H1010"/>
+    <g opacity=".55" stroke-width="2" stroke-dasharray="5 9">
+      <path d="M790 320 C730 320 730 240 670 240"/>
+      <path d="M1010 400 C1070 400 1070 480 1130 480"/>
+      <path d="M900 480 C900 540 820 540 820 580"/>
+    </g>
+    <g fill="url(#ac)" stroke="none">
+      <circle cx="670" cy="240" r="5"/>
+      <circle cx="1130" cy="480" r="5"/>
+      <circle cx="820" cy="580" r="5"/>
+    </g>
   </g>`,
 };
 

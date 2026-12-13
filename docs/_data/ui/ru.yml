@@ -35,3 +35,5 @@ categories:
     label: Обучение и навыки
   - key: business
     label: Дело и рабочие процедуры
+  - key: ai
+    label: Работа с ИИ

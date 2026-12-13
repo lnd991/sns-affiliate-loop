@@ -35,3 +35,5 @@ categories:
     label: শেখা ও দক্ষতা
   - key: business
     label: ব্যবসা ও ব্যবহারিক বিষয়
+  - key: ai
+    label: AI ব্যবহার
