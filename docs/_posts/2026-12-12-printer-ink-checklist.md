@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-608.svg
 translation_key: printer-ink-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークで書類を印刷するとき、インク切れは作業を止めます。買う前に、本体の型番、よく印刷する書類、使っているインクの色と型番をメモします。インク代は[プリンターインクのコスト管理](/sns-affiliate-loop/2026/12/11/printer-ink-cost-management/)、本体は[プリンターの導入前確認](/sns-affiliate-loop/2026/12/11/printer-checklist/)、書類の電子化は[書類スキャナーアプリの導入前確認](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: printer-ink-checklist
 - 買う前に、本体とインクの型番を色ごとに照合し、純正品・互換品の販売元と保証・返品条件を確認する
 - 詰め替えは本体の対応と手順を説明書で確かめ、未開封・開封後の保存場所を決める
 - 残量表示は目安として扱い、料金は送料や定期購入の条件を含む総額で比べ、交換後はテスト印刷で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

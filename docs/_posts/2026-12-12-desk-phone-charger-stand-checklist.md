@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1000.svg
 translation_key: desk-phone-charger-stand-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 机の上でスマホを充電しながら画面を見たり、通知やカレンダーを確認したりするなら、充電スタンドはケーブルを散らかさずに置き場所を決める道具になります。ただし「載せれば充電できる」とは限らず、端末のサイズや充電口の位置、使うケーブルによっては載せにくいこともあります。まずは手元の端末で、[デスクのスマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-stand-checklist/)の角度と安定性の考え方、[スマートフォンの充電習慣の導入前確認](/sns-affiliate-loop/2026/12/12/smartphone-battery-charging-checklist/)の充電器とケーブルの確かめ方を押さえておくと、選ぶ基準がぶれません。置くだけで充電したい場合は[デスクのワイヤレス充電器の導入前確認](/sns-affiliate-loop/2026/12/12/desk-wireless-charger-checklist/)も合わせて読んでください。
@@ -36,6 +39,8 @@ translation_key: desk-phone-charger-stand-checklist
 - 導入前に、対応機種、充電方式、出力、角度、ケーブルの干渉、料金の6点を確認する
 - 対応機種はケースを付けた状態で測り、充電口とケーブルの向きが合うかを見る
 - 届いたら水平な机でぐらつきと倒れにくさを確かめ、充電中の発熱とケーブルの根元を点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

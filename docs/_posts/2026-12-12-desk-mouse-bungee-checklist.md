@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-811.svg
 translation_key: desk-mouse-bungee-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 マウスのケーブルが机の上で引っかかると、動かすたびに余計な力が手元に入ります。マウスバンジーはケーブルを浮かせて支え、マウスが動きやすくなるようにする道具です。ただし、ケーブルの太さや引きの強さが合わないと、かえって動かしにくくなることがあります。買う前に、[マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)でマウス本体のケーブルと接続方式を確かめ、[マウスパッドの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mousepad-selection-checklist/)で動かす面の広さを見ておくと、置き場所まで決めやすくなります。机の配線をまとめたいときは[ケーブルクリップの導入前確認](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: desk-mouse-bungee-checklist
 - 導入前に、ケーブルの太さへの対応、固定方法、引きの強さ、滑り止め、置き場所、料金を確認する
 - ケーブルは被覆込みで測り、コネクタではなくコード部分を固定できる位置を選ぶ
 - 設置後はマウスを端まで動かして突っ張りとたるみを見て、ずれやケーブルの傷を定期的に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

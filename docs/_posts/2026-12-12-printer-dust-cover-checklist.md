@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-549.svg
 translation_key: printer-dust-cover-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 プリンターは置きっぱなしにすると、上面や排紙口にほこりがたまります。防塵カバーは本体を覆う道具ですが、機種に合わないと紙詰まりの原因になり、通気口をふさぐと熱がこもります。まずは[プリンターの導入前確認](/sns-affiliate-loop/2026/12/11/printer-checklist/)で置き場所と接続を整理し、[キーボード防塵カバーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-dust-cover-checklist/)や[モニター防塵カバーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-dust-cover-checklist/)も参考に、覆う範囲を決めておくと選びやすくなります。
@@ -40,6 +43,8 @@ translation_key: printer-dust-cover-checklist
 - 型番と外形寸法を確認し、スキャナー部やトレイの出っ張りまで測る
 - 印刷中と電源オン中は掛けず、排紙口と通気口をふさがない
 - 購入後は印刷を1枚試し、結露や紙詰まりが出たら掛け方を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

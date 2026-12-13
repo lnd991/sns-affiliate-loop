@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1174.svg
 translation_key: desk-monitor-riser-speaker-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPC%25E3%2582%25B9%25E3%2583%2594%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の天板は画面を高くするための場所ですが、空いた端にスピーカーを置くと机の上がすっきりします。ただし台はスピーカーの重さと振動を受けるため、モニターだけを想定して選ぶと、音が濁ったり台が揺れたりすることがあります。画面を上げる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スピーカー自体の選び方は[デスクトップスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-speaker-selection-checklist/)、木製の台の確認例は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)を参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-monitor-riser-speaker-checklist
 - 購入前に、スピーカーの重量、耐荷重、振動対策、サイズ、滑り止め、料金の6点を確認する
 - 耐荷重はモニターとスピーカーの合計で考え、サイズは画面をふさがないかまで測る
 - 届いたら脚のぐらつきと滑り止めを確かめ、音を出して台が揺れないか見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

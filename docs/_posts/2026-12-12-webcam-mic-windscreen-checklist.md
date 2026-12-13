@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-989.svg
 translation_key: webcam-mic-windscreen-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%2520%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2583%2589%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 Web会議や録音でマイクを使うと、息が当たる「パ」「バ」行や、エアコンの風による「ボー」という音が入ることがあります。ウィンドスクリーンは、マイクの先端を覆うスポンジやファーのカバーで、こうした風や息の音を和らげる道具です。買う前に、自分のマイクに合うかを確かめておくと、届いてから装着できないという失敗を避けられます。マイク本体の基本は[在宅ワーク用マイクの導入前確認](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)、固定方法は[マイクアームの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/microphone-arm-selection-checklist/)、会議で複数人を拾う道具は[スピーカーフォンの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-speakerphone-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ Web会議や録音でマイクを使うと、息が当たる「パ」「バ」�
 - 購入前に、マイク径、材質、効果の範囲、音質への影響、取り付け方法、料金の6項目を確認する
 - ウィンドスクリーンは風と息の音に効く道具で、部屋の騒音や反響まで消すものではないと理解する
 - 届いたらカバーあり・なしを録音して比べ、こもるときは厚さ、距離、入力レベルの順に調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

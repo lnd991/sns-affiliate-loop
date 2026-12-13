@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1034.svg
 translation_key: desk-monitor-riser-acrylic-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 アクリル製のモニター台は、透明で圧迫感が少なく、画面を少し高くしながら下にキーボードや小物を置けるのが特徴です。ただしアクリルは樹脂製で、衝撃や無理な力がかかるとひび割れすることがあり、表面の傷も目立ちやすい素材です。見た目だけで選ぶと、載せたあとに不安定さや傷で困ることがあるため、買う前に自分の机とモニターの実測値と照らし合わせておきます。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、木の質感を比べたいときは[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、机の上の収納は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-monitor-riser-acrylic-checklist
 - 購入前に、サイズ、耐荷重、高さ、滑り止め、見た目と傷、料金の6点を確認する
 - 耐荷重はモニター以外の小物も含め、サイズは台の下に置く物まで測る
 - 届いたらひびとぐらつきを確かめ、ねじは締めすぎず、アルコール洗剤を避けて手入れする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

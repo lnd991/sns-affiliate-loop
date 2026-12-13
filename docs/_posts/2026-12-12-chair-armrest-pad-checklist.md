@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-637.svg
 translation_key: chair-armrest-pad-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 椅子に座って作業していると、肘置きが硬くて肘が痛くなったり、腕が汗で滑ったりすることがあります。そんなときはアームレストパッド（肘置き用のクッション）を検討しますが、寸法や固定方法が合わないと、かえって肘の位置が不安定になります。購入前に、自分の椅子の肘置きを測って確かめておきましょう。椅子そのものの選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、腰の負担は[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、手首の負担は[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: chair-armrest-pad-checklist
 - 導入前に、サイズ・固定方法・素材・高さ調整との干渉・滑り・料金を確認する
 - サイズは肘置きを実測し、可動範囲の端まで動かして干渉を見る
 - 取り付けたあとは密着と滑りを確かめ、合わなければ無理せず交換する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

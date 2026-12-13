@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1252.svg
 translation_key: desk-monitor-riser-keyboard-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 キーボードを下に置けるモニター台は、画面を高くしつつ作業面を広く使える一方、キーボードが入らなかったり、タイピングのたびに台が揺れたりする失敗もあります。買う前に、手持ちのキーボードとモニター、机の寸法を測り、商品の表示と突き合わせておくと、届いてからのやり直しを減らせます。画面の高さ調整の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、端子や給電も考えるなら[ドック付きモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-dock-checklist/)、ワイドモニターを載せるなら[ワイドモニター用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wide-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: desk-monitor-riser-keyboard-checklist
 - 導入前に、キーボードの寸法、耐荷重、安定性、放熱、サイズ、料金を実測値で確認する
 - キーボードは幅・奥行き・高さを測り、リストレストや脚を立てた状態も含めて考える
 - 購入後は、ぐらつき、滑り止めのずれ、通気口のふさがり、ネジの緩みを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

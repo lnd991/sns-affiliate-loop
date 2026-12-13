@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-969.svg
 translation_key: desk-monitor-magnifier-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 画面の文字が小さくて読みにくいとき、モニター拡大鏡が候補になります。画面の前にレンズを置いて表示を大きく見せる道具ですが、倍率を上げるほど見える範囲は狭くなります。寸法と作業内容を書き出してから選ぶと安全です。画面の位置は[モニターの高さ調整の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/)、映り込みは[モニター遮光フードの導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-sun-shade-checklist/)、台は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: desk-monitor-magnifier-checklist
 - 導入前に、倍率、対応サイズ、取り付け方法、視界、目の負担、料金を実寸と案内で確認する
 - 倍率が高いほど見える範囲は狭くなるため、作業内容に合うかで選ぶ
 - 購入後は、見え方、周辺の歪み、疲れ方、取り外しの跡を数日使って比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
