@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50036.svg
 translation_key: ai-remote-call-audio-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -109,6 +112,8 @@ translation_key: ai-remote-call-audio-checklist
 - 録音や議事録は同意と保存期間を決める
 - AIには機密・個人情報を入れない
 - 会議の後に1つだけ直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-741.svg
 translation_key: blue-return-bookkeeping-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%25A0%2598%25E5%258F%258E%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
 
 青色申告は、帳簿をきちんと付けることで控除や損失の繰越などの扱いが受けられる制度です。期限と記録の順番を決めておくと、確定申告の時期に慌てません。
@@ -52,6 +55,8 @@ translation_key: blue-return-bookkeeping-checklist
 ## まとめ
 
 青色申告は「申請 → 日々の記録 → 月次の照合 → 年末の整理 → 提出」の流れです。期限と控除の要件は年度で変わるため、国税庁の案内と会計ソフトの説明を毎年確認します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

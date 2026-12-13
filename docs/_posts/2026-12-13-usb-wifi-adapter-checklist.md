@@ -6,6 +6,9 @@ category: network
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1217.svg
 translation_key: usb-wifi-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%20Wi-Fi%E5%AD%90%E6%A9%9F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USB Wi-Fi子機は手軽ですが、規格とUSBの速度が合わないと、回線が速くても体感が伸びません。買う前に、PC側の条件を確認します。
@@ -47,6 +50,8 @@ USB Wi-Fi子機は手軽ですが、規格とUSBの速度が合わないと、�
 ## まとめ
 
 規格・周波数・USBの速度・ドライバー・設置場所の5点を確認します。速度が出ないときは、子機よりポート・距離・電波環境を先に見直します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

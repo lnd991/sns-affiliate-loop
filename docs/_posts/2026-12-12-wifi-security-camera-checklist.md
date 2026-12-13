@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-702.svg
 translation_key: wifi-security-camera-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%98%B2%E7%8A%AF%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 防犯カメラは、設置後に「夜は見えない」「通知が多すぎる」「録画が残っていない」と気づいても、買い替えの手間が大きい機器です。Wi-Fiタイプは、カメラ本体だけでなく自宅の回線とスマホアプリも含めて使い方を決めておきます。設置場所の電波は[自宅ネットワークの安全設定のチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の回線分けは[ゲストWi-Fiの設定前チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、回線の見直しは[Wi-Fiルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)で確認できます。
@@ -40,6 +43,8 @@ translation_key: wifi-security-camera-checklist
 - 購入前に、画質、夜間撮影、録画の保存先、アカウント管理、通知、料金の6点を確認する。
 - 届いたら、パスワード変更と2段階認証、更新、昼夜の映像、保存期間、通知を実際に試す。
 - 撮影範囲と共有先を決め、契約内容と解約方法を保管する。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
