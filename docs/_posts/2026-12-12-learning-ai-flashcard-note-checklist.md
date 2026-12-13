@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9005.svg
 translation_key: learning-ai-flashcard-note-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは、カードの表と裏を渡すだけで、用例や背景、覚え方のコツを短時間で補足ノートにまとめてくれます。ただし、出来上がったノートをそのまま貼ると、カード1枚で覚えることが増え、復習のたびに読む量が膨らみます。元の教材に書かれていない説明が混ざったり、ノートに答えそのものが書かれて、思い出す前にヒントを読んでしまったりすることもあります。まず[フラッシュカードに補足メモを付ける前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-note-checklist/)で手で書く場合の基本を押さえ、[AIで学習ノートを要約する前の確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-note-summarizing-checklist/)と[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)を並べて読むと、任せる範囲と自分で確かめる範囲が分かれます。
@@ -50,6 +53,8 @@ AIのノートは流暢で、間違いが混ざっていても読み飛ばしや
 - AIの文を閉じて、自分の言葉で書き直せない箇所を理解の穴とする
 - 表に置くノートは答えを含めず、表だけで答えを連想できないか確かめる
 - 使った後に不要なノートを消し、難しすぎるカードは分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

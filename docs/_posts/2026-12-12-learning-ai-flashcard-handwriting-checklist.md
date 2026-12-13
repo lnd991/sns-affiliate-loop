@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1442.svg
 translation_key: learning-ai-flashcard-handwriting-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは、指定した文字やイラストを手書き風に仕上げるのが得意です。ただし、見た目が自然なぶん、誤字や崩れた記号に気づきにくいという弱点があります。作り始める前に、[手書きでフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-handwriting-checklist/)で手書きとデジタルの使い分けを押さえ、[手書き・イラスト付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-drawing-checklist/)で図と文字の役割分担を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、間違った内容を覚える前に気づけます。
@@ -62,6 +65,8 @@ AIが描く文字は、一見正しくても、部首が欠けたり、似た字
 - 図は数・向き・順番・単位を元の資料と指差しで比べ、直せない誤りは作り直す
 - 実際の表示サイズで読みやすさを確かめ、色がなくても区別できるようにする
 - 使った後に、間違え続けるカードとヒントになりすぎるカードを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-976.svg
 translation_key: webcam-wide-angle-lens-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%E5%BA%83%E8%A7%92%E3%83%AC%E3%83%B3%E3%82%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Web会議で部屋の様子やホワイトボードまで映したいとき、広角レンズを検討することがあります。ただし、多くのWebカメラはレンズが本体に固定されており、クリップ式の補助レンズしか付けられないものもあります。買う前に、自分のカメラのレンズ部分の形状と、レンズの取り付け方法を確認しておきます。カメラ本体の選び方は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、広角で映る範囲が広がったときの背景の整え方は[Web会議の背景の整え方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-background-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ Web会議で部屋の様子やホワイトボードまで映したいとき、�
 - 導入前に、対応するカメラ、画角、歪み、明るさ、取り付け方法、料金を確認する
 - 画角は数字でなく、座る位置から映る範囲と背景で考える
 - 購入後はプレビューと録画で、顔の大きさ・周辺の暗さ・ピントを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
