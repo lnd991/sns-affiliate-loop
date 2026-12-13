@@ -6,6 +6,9 @@ category: device
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1238.svg
 translation_key: external-drive-safe-removal-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91SSD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 外付けドライブは、書き込み中に抜くとデータが壊れることがあります。ランプやアイコンだけで判断せず、OSの取り出し操作を使います。
@@ -52,6 +55,8 @@ OSの再起動やシャットダウン後は、書き込みが完了している
 ## まとめ
 
 アプリを閉じ、取り出し操作をし、表示とランプを確認してから抜きます。取り外せないときは書き込みを止め、再起動後に再試行します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

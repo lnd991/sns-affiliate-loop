@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1268.svg
 translation_key: desk-monitor-riser-lamp-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台の下に空間があると、キーボードの手前に卓上ライトを収められ、天板の上が広く使えます。ただし「下に入りそう」という見た目だけで選ぶと、ライトの頭が当たる、コードが出せない、熱がこもるといった問題が起きます。モニター台そのものの選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、ライト単体の確認は[デスクランプのアームの導入前確認](/sns-affiliate-loop/2026/12/12/desk-lamp-arm-checklist/)や[机下ライトの導入前確認](/sns-affiliate-loop/2026/12/12/desk-under-desk-light-checklist/)も参考にしてください。
@@ -57,6 +60,8 @@ translation_key: desk-monitor-riser-lamp-checklist
 - モニターとライトの重さを足して耐荷重と比べ、偏らせずに置く
 - 画面への映り込み、熱こもり、配線の取り回しを設置後に見直す
 - 台とライト、付属品を合わせた総額で料金を比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

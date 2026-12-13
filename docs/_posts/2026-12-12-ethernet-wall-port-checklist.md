@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-696.svg
 translation_key: ethernet-wall-port-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 賃貸や中古住宅では、壁にLANの差込口（情報コンセント）があっても、そのまま差せば使えるとは限りません。差込口の形が合っていても、裏側の配線がつながっていなかったり、電話線として使われていたりすることがあるためです。まずは[自宅ネットワークの構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)と[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)を読み、使う機器と回線の全体像を紙に書き出しておくと、後の切り分けが楽になります。ケーブル自体の選び方は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: ethernet-wall-port-checklist
 - 差す前に、差込口の規格、配線の行き先、速度、管理会社や大家への確認、増設の可否、費用の6項目を確かめる
 - 接続後は、リンクのランプと速度を確認し、遅いときはケーブル・口・ルーターの順に切り分ける
 - 賃貸では勝手に工事せず、契約書と管理会社の窓口で可否と費用負担を確認してから依頼する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

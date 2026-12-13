@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-964.svg
 translation_key: focus-notifications
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークでは、通知が来るたびに集中が切れ、元の作業に戻るまで時間がかかります。通知を全部切るのではなく、「今すぐ見るもの」「決めた時刻に見るもの」「要らないもの」に分け、集中時間には必要な連絡だけを通すのが現実的です。日本語版Windowsでは「応答不可」、Apple製品では「集中モード」と呼ばれます。
@@ -54,6 +57,8 @@ Windowsでは、設定 > システム > 通知 のアプリ一覧から、アプ
 - 集中時間を終えたら、決まった時刻に必ず確認する
 - 電話は主要な顧客だけ鳴るようにし、それ以外は折り返す
 - 終業前に通知センターをまとめて確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

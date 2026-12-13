@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1066.svg
 translation_key: desk-monitor-riser-silicone-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 シリコン製のモニター台は、やわらかく角が丸い素材で、机やモニターの脚に傷が付きにくいのが特徴です。一方でほこりが付きやすく、重いモニターを長く載せると沈み込みが出ることもあります。見た目だけで選ばず、まず寸法と重量を測ります。画面の高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、素材ごとの違いは[布張りモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-fabric-checklist/)や[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: desk-monitor-riser-silicone-checklist
 - 購入前に、サイズ、耐荷重、高さ、滑り止め、ほこりと手入れ、料金の6点を確認する
 - 耐荷重は小物も含め、サイズは台の下の物と縁まで測る
 - 届いたらにおいと縁を見て、台が動かないか、ほこりの拭き方を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

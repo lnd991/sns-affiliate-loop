@@ -1,14 +1,16 @@
 # A8広告素材の棚卸し
 
-## 現在の状況（2026-12-10・最終整理）
+## 現在の状況（2026-12-13 再集計）
 
-**記事の追加は一旦停止。現在の公開記事は134本。この状況は `iteration-142` 追加後の確定値。** 本節が現在の正確な状態。以下の日付付き各節は追加・変更時点の履歴であり、旧節内の「現在」「未決定」「未接続」「件数」は当時の記録として読む。
+**2026-12-13時点の実測値。並行作業で記事・広告が増減するため、公開・提出の前に front matter を再集計する。** 本節が現在の状態。以下の日付付き各節は追加・変更時点の履歴であり、旧節内の「現在」「未決定」「件数」は当時の記録として読む。過去の「公開134本」「376本」等は当時の値。
 
 ### 実測した掲載状況
 
-- `docs/_posts`: **376本**（2026-12-11に旧ギア系62本を削除。カテゴリは主軸5種のみ。英語版は含めない）。現在の主カテゴリは desk / device / network / learn / business。
-- `affiliate_link` 付き記事: **370本**（2026-12-11自動追加で+297: 弥生+2、e☆イヤホン+1、Rakpo+1、インク革命+1、MillenVPN+1、ココナラ+1、名刺通販ドットコム+1、レアジョブ英会話+1、シンレンタルサーバー+1、XServerドライブ+1、JTEX+1、秒速FAX Plus+1、Plaud+1、UGREEN NAS+1、Audible+1、SwitchBot+1、Value AI Writer+1、文賢+1、Regus+1、KANBEI SIGN+1、bookrun+1、Karigoバーチャルオフィス+1、Toones+1、める配くん+1、おちゃのこネット+1、インターリンク専用VPN+1、弥生のかんたん開業届+1、formrun+1、EMEAO!+1、LanCul+1、EMEAO!データ入力+1、EMEAO!アプリ開発+1、一括.jp物流倉庫+1、一括.jpDM発送+1、インスタベース+1、いろぷり+1、Amazon+263、オンスク.JP+1、一括.jp映像・動画+1、ナイセンクラウド+1、差し替えを含む）。すべて `affiliate: true`, `affiliate_advertiser`, in-article `アフィリエイト広告` 開示あり。`affiliate_link` 未付与・`affiliate` 不整合・広告主未記録なし。`affiliate_link` がない記事には、条件付きのスポンサー枠を1枠表示。
-- 広告主別の `affiliate_link` 記事数（`affiliate_advertiser` 実測）:
+- 日本語記事: **1,208本**（`docs/_posts` の `lang: ja`。英語・中国語等の翻訳記事は含めない）。測定後も並行セッションが記事を追加しているため、再確認時には増えている場合がある。現在の主カテゴリは desk / device / network / learn / business / ai。
+- `affiliate_link` 付き日本語記事: **535本**（2026-12-13再集計。Amazon 291、楽天市場 134、A8.net 110）。すべて `affiliate: true`, `affiliate_advertiser`, in-article `アフィリエイト広告` 開示あり。`affiliate_link` 未付与・`affiliate` 不整合・広告主未記録なし。`affiliate_link` がない記事には、条件付きのスポンサー枠を1枠表示。
+- A8.netの主な内訳（2026-12-13再集計）: BSP Design 24、PC WRAP 24、CJ School 6、とくとくBB光 mini 5、弥生シリーズ 4、EMEAO! 3、一括.jp 3、オフィスコム 2、e☆イヤホン 2、Value AI Writer 2、文賢 2、その他33プログラム 各1。
+- Amazonアソシエイト: **291本**（商品検索リンク、`tag=loopbg-22`）。楽天アフィリエイト: **134本**（検索結果へのテキストリンク、バッチ1〜12）。
+- 広告主別の `affiliate_link` 記事数（**2026-12-11時点の内訳**。現在の集計は上記のとおり）:
   - BSP Design まるなげHP: **24**（2026-12-11に弥生2本・クラウディア1本へ差し替え）
   - PC WRAP: **24**（2026-12-11にヘッドセット記事1本をe☆イヤホンへ差し替え）
   - CJ School: **6**
@@ -376,7 +378,7 @@
 
 - 支払条件（アカウント共通、振込レポートの記載）: 成果報酬の振込は月末締め翌々月15日（金融機関の休日の場合は翌営業日）。2026-12-11時点の振込予定はなし、繰越金額合計0円、振込履歴なし。
 - 広告掲載URLの提出: 2026-12-11にCSV一括提出で146件を提出し、「提出が完了しました」を確認した。内訳は BSP Design 91、PC WRAP 27、GMOとくとくBB 7、CJ School 6、EasyFactor 5、オフィスコム 4、フレッツ光 3、朱雀スタジオ 2、BizAir 1（記事134件＋トップページ12ページ分）。未使用プログラムの提出数は0のまま。
-- 提出URLの整理（2026-12-11）: legacy記事の広告枠停止と弥生シリーズへの差し替えに伴い、BSP Designの提出91件から対象外64件（legacy記事62件＋差し替え済み2件）を削除して27件（記事CTA25＋トップ2）に、EasyFactorの提出5件から071記事1件を削除して4件にした。弥生シリーズ3件を加えた現在の提出総数は84件。2026-12-11の新規記事追加（`iteration-143`/`144`）に伴い2件を追加提出し、その後の第2回・第3回選定（e☆イヤホン、クラウディア）と差し替え4件を反映した総数は86件だった。2026-12-11の第4回選定（お名前.com、いつでも書店の新規記事への掲載）で2件を追加提出し、その後の第5回選定（Rakpo、インク革命.comの新規記事への掲載）でさらに2件を追加した現在の総数は125件（PC WRAP 26件、BSP Design 26件、GMO 7件、CJ School 6件、オフィスコム 5件、弥生 4件、フレッツ光 3件、EasyFactor 3件、朱雀 2件、e☆イヤホン 2件、BizAir 1件、クラウディア 1件、お名前.com 1件、いつでも書店 1件、Rakpo 1件、インク革命.com 1件、MillenVPN 1件、ココナラ 1件、名刺通販ドットコム 1件、レアジョブ英会話 1件、シンレンタルサーバー 1件、XServerドライブ 1件、JTEX 1件、秒速FAX Plus 1件、Plaud 1件、UGREEN NAS 1件、Audible 1件、SwitchBot 1件、Value AI Writer 1件、文賢 1件、Regus 1件、KANBEI SIGN 1件、bookrun 1件、Karigoバーチャルオフィス 1件、Toones 1件、める配くん 1件、おちゃのこネット 1件、インターリンク専用VPN 1件、弥生のかんたん開業届 1件、formrun 1件、EMEAO! 1件、LanCul 1件、EMEAO!データ入力 1件、EMEAO!アプリ開発 1件、一括.jp物流倉庫 1件、一括.jpDM発送 1件、インスタベース 1件、いろぷり 1件、オンスク.JP 1件、ナイセンクラウド 1件、一括.jp映像・動画 1件）。Amazon分はA8提出総数には含めない。
+- 提出URLの整理（2026-12-11）: legacy記事の広告枠停止と弥生シリーズへの差し替えに伴い、BSP Designの提出91件から対象外64件（legacy記事62件＋差し替え済み2件）を削除して27件（記事CTA25＋トップ2）に、EasyFactorの提出5件から071記事1件を削除して4件にした。弥生シリーズ3件を加えた現在の提出総数は84件。2026-12-11の新規記事追加（`iteration-143`/`144`）に伴い2件を追加提出し、その後の第2回・第3回選定（e☆イヤホン、クラウディア）と差し替え4件を反映した総数は86件だった。2026-12-11の第4回選定（お名前.com、いつでも書店の新規記事への掲載）で2件を追加提出し、その後の第5回選定（Rakpo、インク革命.comの新規記事への掲載）でさらに2件を追加した2026-12-11時点の総数は125件（以降の追加分は未集計）（PC WRAP 26件、BSP Design 26件、GMO 7件、CJ School 6件、オフィスコム 5件、弥生 4件、フレッツ光 3件、EasyFactor 3件、朱雀 2件、e☆イヤホン 2件、BizAir 1件、クラウディア 1件、お名前.com 1件、いつでも書店 1件、Rakpo 1件、インク革命.com 1件、MillenVPN 1件、ココナラ 1件、名刺通販ドットコム 1件、レアジョブ英会話 1件、シンレンタルサーバー 1件、XServerドライブ 1件、JTEX 1件、秒速FAX Plus 1件、Plaud 1件、UGREEN NAS 1件、Audible 1件、SwitchBot 1件、Value AI Writer 1件、文賢 1件、Regus 1件、KANBEI SIGN 1件、bookrun 1件、Karigoバーチャルオフィス 1件、Toones 1件、める配くん 1件、おちゃのこネット 1件、インターリンク専用VPN 1件、弥生のかんたん開業届 1件、formrun 1件、EMEAO! 1件、LanCul 1件、EMEAO!データ入力 1件、EMEAO!アプリ開発 1件、一括.jp物流倉庫 1件、一括.jpDM発送 1件、インスタベース 1件、いろぷり 1件、オンスク.JP 1件、ナイセンクラウド 1件、一括.jp映像・動画 1件）。Amazon分はA8提出総数には含めない。
 - 12月の発生レポート（2026-12-11確認時点。日次集計 0:00〜3:30 の時間帯のため確定値ではない）: 合計 imp 139 / click 22 / 発生件数0 / 発生金額0。サイトに掲載していない楽天アフィリエイト（click 5）、DMM FX（click 2）、Rakpo（imp 18 / click 1。e80は未掲載）の数値も含まれており、原因は特定しない（当サイトの掲載外の操作の可能性を排除しない）。GA4の `affiliate_click` とは別データであり、突合はしていない。
 - 配置改善（2026-12-11）: 末尾CTA/スポンサーを「参考資料の後」から「参考資料の前」へ移動し、リード文の直後に同一プログラムへのテキストCTAストリップを追加した（`data-ad-name="article-cta-top"` / `sponsor-top-*` でGA4上も区別可能）。掲載ページとプログラムの組み合わせは従来の提出分（146件）と同一のため、追加提出は不要。
 
@@ -699,14 +701,14 @@
 
 - A8側で未承認・掲載不可、提携終了、必要表示不備、禁止表現、対象者/地域不一致、リンク・画像条件違反、成果条件不一致、リンク先・提供条件変更、事実不一致、テーマ適合喪失、遷移先不備が分かった場合は、該当 `affiliate_link`, `inline-sponsor`, `affiliate_link` front matter, `sponsor-unit` variant, 本文の該当表現を外し、`ADS.md` を更新。
 - A8側の確認は2026-12-11にログインして完了（上記「A8管理画面での確認結果」）。GA4実績との突合は2026-12-12にGA4へログインして実施し、`STATE.md` の「GA4と成果の突合」に観測値を記録した（GA4 `affiliate_click` 6・キーイベント0 対 A8確定成果0）。GA4 `affiliate_click` と購入・申込みCV、確定成果、確定収益は引き続き分けて記録し、クリックを成果として扱わない。
-- 記事追加は停止中。既存の未追跡ドラフト、レビュー済み `drafts/iteration-142-*` は公開済み `docs/_posts` + SVG + commit `9d45a0b` と区別。既存の未追跡ドラフトには変更しない。
+- 記事追加は2026-12-11以降に再開し、逐次公開している。既存の未追跡ドラフト、レビュー済み `drafts/iteration-142-*` は公開済み `docs/_posts` + SVG + commit `9d45a0b` と区別。既存の未追跡ドラフトには変更しない。
 
 ## テーマ転換と記事CTA (2026-12-09・履歴)
 
 サイトのテーマを「在宅ワーク・副業のデスク環境と学び」に転換した。これにより、既存のA8素材のうちPC・オフィス家具・回線・動画編集講座・HP制作がテーマに適合する。
 
 - 2026-12-09時点のトップページ: `dx` → `fhv` → `fg2` → `el4` → `ex` の5件。2026-12-10に7件へ拡張。
-- 2026-12-09時点の記事CTA: テーマ適合する4記事の末尾に `affiliate_link`。現在の総数・広告主別件数は本ファイル冒頭の2026-12-10実測。レイアウト + in-article `アフィリエイト広告` 開示を確認。
+- 2026-12-09時点の記事CTA: テーマ適合する4記事の末尾に `affiliate_link`。現在の総数・広告主別件数は本ファイル冒頭の2026-12-13再集計を参照。レイアウト + in-article `アフィリエイト広告` 開示を確認。
 - 記事CTAのリンク属性: レイアウト側で `rel="sponsored nofollow noopener"`、`data-affiliate="1"`
 - 掲載許可: 2026-12-09 にサイト所有者が確認済み
 
@@ -835,7 +837,7 @@
 - 掲載場所: 記事一覧グリッドの**外側**、ページネーションの直前。`inline-sponsor` として「広告」ラベルを表示し、記事カードと視覚的に分離する
 - 2026-12-09時点のローテーション5件。2026-12-10に7件へ拡張。現在は `paginator.page | modulo: 7`。
 - リンク属性: `rel="sponsored noopener nofollow"`、`target="_blank"`、`data-affiliate="1"`、広告名付き
-- 2026-12-09時点の記事CTA4本。現在の総数は `affiliate_link` 65記事。
+- 2026-12-09時点の記事CTA4本（当時の `affiliate_link` 65記事）。現在の総数は本ファイル冒頭を参照。
 - カテゴリ絞り込み中は広告を非表示にする
 
 理由: 記事一覧と分離した「広告」表示であれば、読者が記事の推奨と誤認しにくい。記事内への埋め込みや商品推奨は行わない。
@@ -947,7 +949,7 @@
 
 ## 2026-12-12 A8 提携申請と SoftbankAir 提携完了
 
-- **SoftbankAir**（株式会社Wiz、プログラムID s00000017718022）: 2026-12-12 に提携申請し、即時で**提携完了**。テキスト広告リンク: https://px.a8.net/svt/ejp?a8mat=4BIOXN+4BZL9U+3SPO+3MZKSY 。掲載先は未定（テーマ適合の記事への配置と広告掲載URLの提出は次回）。
+- **SoftbankAir**（株式会社Wiz、プログラムID s00000017718022）: 2026-12-12 に提携申請し、即時で**提携完了**。テキスト広告リンク: https://px.a8.net/svt/ejp?a8mat=4BIOXN+4BZL9U+3SPO+3MZKSY 。`2026-12-12-home-network-slow-troubleshooting.md` に記事CTAとして掲載済み。報酬条件と広告掲載URLの提出状況は未記録のため、次回確認して追記する。
 - **審査中**（2026-12-12 申請）: LiberNovo s00000027693001、エストレ s00000026481001、YOOR s00000018668007、がくぶん s00000000500001、APTME s00000027143001。
 - 方針: 提携完了後にテーマ適合の記事へ配置し、本ファイルへ記録してからA8の広告掲載URL管理で提出する。チャットレディ・ライブチャット・FANZA系の案件はテーマと品位に合わないため対象外。
 
@@ -1185,4 +1187,24 @@
   - 楽天市場 モニター台 引き出し検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-drawer-checklist`
   - 楽天市場 デスク棚検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-shelf-organizer-checklist`
   - 楽天市場 椅子 キャスター マット検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%2585%25E5%25AD%2590%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-13-chair-caster-floor-protection-checklist`
+- **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。
+
+## 2026-12-13 アフィリエイト広告リンク（バッチ13（Amazon・楽天ミックス）: Amazon 9 / 楽天市場 6）
+
+- **広告リンク（2026-12-13 作成。商品の性質に応じて広告主を選択）**:
+  - Amazon スマホスタンド（検索）: https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-phone-checklist`
+  - Amazon HDMI切替器（検索）: https://www.amazon.co.jp/s?k=HDMI%E5%88%87%E6%9B%BF%E5%99%A8&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-console-checklist`
+  - Amazon ノイズキャンセリングヘッドホン（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3&tag=loopbg-22 → `2026-12-12-focus-notifications`
+  - Amazon 外付けSSD（検索）: https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91SSD&tag=loopbg-22 → `2026-12-12-backup-restore-drill-checklist`
+  - Amazon 外付けSSD（検索）: https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91SSD&tag=loopbg-22 → `2026-12-13-external-drive-safe-removal-checklist`
+  - Amazon LANケーブル（検索）: https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22 → `2026-12-12-ethernet-wall-port-checklist`
+  - Amazon モニターライト（検索）: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-lamp-checklist`
+  - Amazon ノートPCスタンド（検索）: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-portable-checklist`
+  - Amazon USBハブ（検索）: https://www.amazon.co.jp/s?k=USB%E3%83%8F%E3%83%96&tag=loopbg-22 → `2026-12-12-desk-monitor-riser-mini-checklist`
+  - 楽天市場 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-fabric-checklist`
+  - 楽天市場 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-leather-checklist`
+  - 楽天市場 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-curved-checklist`
+  - 楽天市場 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-corner-dual-checklist`
+  - 楽天市場 ペン立て検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-pen-holder-checklist`
+  - 楽天市場 モニター台検索: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9 → `2026-12-12-desk-monitor-riser-silicone-checklist`
 - **運用**: 生成HTMLは編集しない。日本語記事のみ。本文に「この記事にはアフィリエイト広告を含みます。」を記載。選択基準は `AD-POLICY.md`、楽天の手順は `RAKUTEN.md` 参照。

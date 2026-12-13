@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1170.svg
 translation_key: desk-monitor-riser-console-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E5%88%87%E6%9B%BF%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ゲーム機、スピーカー、充電器などの機器を机の上にまとめると、配線が絡みにくくなり、掃除もしやすくなります。ただし、台は「載るだろう」と思って買うと、機器が重すぎたり、奥行きが足りなかったりします。モニターまわりの高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、木製の台は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、小物の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: desk-monitor-riser-console-checklist
 - 購入前に、機器の合計重量、設置面の広さ、耐荷重、高さ、滑り止め、料金の6点を実測する
 - 耐荷重は本体だけでなく、ACアダプターやスピーカーも含めた合計で考える
 - 届いたら脚のぐらつきと滑り止めを確かめ、排気口がふさがらない位置に置く
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1058.svg
 translation_key: desk-monitor-riser-fabric-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 布張りのモニター台は、木や金属の台に比べて手ざわりがやわらかく、机の上の印象を落ち着かせたいときに候補になります。一方で、布はほこりや飲み物の汚れを吸いやすく、縫い目や端の処理が雑だと、使ううちにほつれが出ることもあります。画面を載せる台なので、見た目だけで選ばず、サイズと耐荷重を先に確かめます。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、素材ごとの違いは[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、収納を増やしたいときは[引き出し付きモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-drawer-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: desk-monitor-riser-fabric-checklist
 - 購入前に、サイズ、耐荷重、高さ、滑り止め、汚れの手入れ、料金の6点を確認する
 - 耐荷重はモニター以外の小物も含め、サイズは台の下に置く物と縫い目の位置まで測る
 - 届いたら縫い目とにおいを見て、載せたあとに台が動かないか、汚れの拭き方を決めておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
