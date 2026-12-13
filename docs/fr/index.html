@@ -33,15 +33,28 @@ permalink: /fr/
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% include language-head.html %}
   {% include analytics.html %}
-  <script type="application/ld+json">
+    <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": {{ page.url | absolute_url | append: '#website' | jsonify }},
     "name": {{ site.title | jsonify }},
     "alternateName": "Loop Blog",
     "url": {{ page.url | absolute_url | jsonify }},
     "inLanguage": "fr-FR",
-    "description": "Guides pratiques en français sur l'aménagement d'un espace de travail à domicile, les équipements de bureau, la connexion réseau, l'apprentissage et les bases du travail indépendant."
+    "description": "Guides pratiques en français sur l'aménagement d'un espace de travail à domicile, les équipements de bureau, la connexion réseau, l'apprentissage et les bases du travail indépendant.",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://lnd991.github.io/sns-affiliate-loop/#organization",
+      "name": {{ site.title | jsonify }},
+      "url": "https://lnd991.github.io/sns-affiliate-loop/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+        "width": 512,
+        "height": 512
+      }
+    }
   }
   </script>
 </head>

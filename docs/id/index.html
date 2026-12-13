@@ -33,15 +33,28 @@ permalink: /id/
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% include language-head.html %}
   {% include analytics.html %}
-  <script type="application/ld+json">
+    <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": {{ page.url | absolute_url | append: '#website' | jsonify }},
     "name": {{ site.title | jsonify }},
     "alternateName": "Loop Blog",
     "url": {{ page.url | absolute_url | jsonify }},
     "inLanguage": "id-ID",
-    "description": "Panduan praktis berbahasa Indonesia tentang menata ruang kerja di rumah, perangkat meja, koneksi internet, pembelajaran, dan dasar-dasar bekerja mandiri."
+    "description": "Panduan praktis berbahasa Indonesia tentang menata ruang kerja di rumah, perangkat meja, koneksi internet, pembelajaran, dan dasar-dasar bekerja mandiri.",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://lnd991.github.io/sns-affiliate-loop/#organization",
+      "name": {{ site.title | jsonify }},
+      "url": "https://lnd991.github.io/sns-affiliate-loop/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+        "width": 512,
+        "height": 512
+      }
+    }
   }
   </script>
 </head>

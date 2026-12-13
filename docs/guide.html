@@ -15,11 +15,20 @@ sitemap: true
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="在宅ワーク環境づくりガイド | {{ site.title }}">
   <meta property="og:description" content="在宅ワークの環境づくりを目的別にたどる案内ページです。">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }} - 在宅ワーク環境づくりガイド">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="在宅ワーク環境づくりガイド | {{ site.title }}">
+  <meta name="twitter:description" content="在宅ワークの環境づくりを目的別にたどる案内ページです。">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta name="twitter:image:alt" content="{{ site.title }} - 在宅ワーク環境づくりガイド">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% include language-head.html %}

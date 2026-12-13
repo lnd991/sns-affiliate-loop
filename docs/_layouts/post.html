@@ -10,14 +10,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1e40af">
-  <title>{{ page.title }} | {{ site.title }}</title>
+  <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
   {% assign desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 120 %}
   <meta name="description" content="{{ desc | default: site_description | escape }}">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="{{ page_locale }}">
   <meta property="og:site_name" content="{{ site.title }}">
-  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ desc | default: site_description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta name="twitter:card" content="summary_large_image">
@@ -25,14 +25,13 @@
   <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
-  {% if page.previous %}<link rel="prev" href="{{ page.previous.url | absolute_url }}">{% endif %}
-  {% if page.next %}<link rel="next" href="{{ page.next.url | absolute_url }}">{% endif %}
+  {% comment %}head rel=prev/next は言語をまたぐため出力しない（同言語ナビは本文下で生成）{% endcomment %}
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="{{ site.title }}">
-  <meta name="twitter:title" content="{{ page.title }}">
+  <meta name="twitter:title" content="{{ page.title | escape }}">
   <meta name="twitter:description" content="{{ desc | default: site_description | escape }}">
   <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <meta name="twitter:image:alt" content="{{ site.title }}">
@@ -58,6 +57,7 @@
   {% assign website_id = '/' | absolute_url | append: '#website' %}
   {% assign schema_image = page.image | default: '/assets/img/og-default.jpg' %}
   {% assign schema_modified = page.last_modified_at | default: page.updated | default: page.date %}
+  {% assign full_desc = page.description | default: page.excerpt | strip_html | strip_newlines | default: site_description %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -83,7 +83,7 @@
     },
     "isPartOf": { "@type": "WebSite", "@id": {{ website_id | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ '/' | absolute_url | jsonify }} },
     "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
-    "description": {{ desc | default: site_description | jsonify }}
+    "description": {{ full_desc | jsonify }}
   }
   </script>
   <script type="application/ld+json">
@@ -121,7 +121,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <article class="post">
       <nav class="breadcrumb" aria-label="パンくず">
         <a href="{{ site.baseurl }}{{ lang_prefix }}/">{{ ui.nav_articles }}</a>
@@ -279,8 +279,8 @@
 
     <nav class="share-links" aria-label="{{ ui.share_label }}">
       <span>{{ ui.share_label }}</span>
-      <a id="share-x" href="#" rel="nofollow">X</a>
-      <a id="share-line" href="#" rel="nofollow">LINE</a>
+      <a id="share-x" href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}&amp;url={{ page.url | absolute_url | url_encode }}" rel="nofollow">X</a>
+      <a id="share-line" href="https://social-plugins.line.me/lineit/share?url={{ page.url | absolute_url | url_encode }}" rel="nofollow">LINE</a>
       <button id="share-copy" type="button">{{ ui.copy_link }}</button>
       <button id="print-page" type="button">{{ ui.print }}</button>
     </nav>
@@ -348,7 +348,7 @@
         }
         window.addEventListener('scroll', updateBackToTop, { passive: true });
         backToTop.addEventListener('click', function () {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
+          window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
         });
         updateBackToTop();
       }

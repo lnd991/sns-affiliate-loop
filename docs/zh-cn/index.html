@@ -33,15 +33,28 @@ permalink: /zh-cn/
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% include language-head.html %}
   {% include analytics.html %}
-  <script type="application/ld+json">
+    <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": {{ page.url | absolute_url | append: '#website' | jsonify }},
     "name": {{ site.title | jsonify }},
     "alternateName": "Loop Blog",
     "url": {{ page.url | absolute_url | jsonify }},
     "inLanguage": "zh-CN",
-    "description": "关于居家工作空间搭建、桌面设备、网络连接、学习和自由职业基础的实用简体中文指南。"
+    "description": "关于居家工作空间搭建、桌面设备、网络连接、学习和自由职业基础的实用简体中文指南。",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://lnd991.github.io/sns-affiliate-loop/#organization",
+      "name": {{ site.title | jsonify }},
+      "url": "https://lnd991.github.io/sns-affiliate-loop/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+        "width": 512,
+        "height": 512
+      }
+    }
   }
   </script>
 </head>

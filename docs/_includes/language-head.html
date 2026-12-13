@@ -50,7 +50,7 @@ Counterparts are derived by swapping the language prefix in the URL.
     {% endunless %}
   {% endunless %}
 {% endif %}
-{% if is_static_page %}
+{% if is_static_page and page.sitemap != false %}
   {% assign static_path = page.url %}
   {% assign first_seg = page.url | remove_first: "/" | split: "/" | first %}
   {% for loc in site.data.locales %}
@@ -66,9 +66,13 @@ Counterparts are derived by swapping the language prefix in the URL.
     {% if loc.published %}
       {% assign loc_lower = loc.code | downcase %}
       {% if loc.code == "ja" %}
-  <link rel="alternate" hreflang="{{ loc.hreflang | default: loc.code }}" href="{{ static_path | absolute_url }}">
+        {% assign target_url = static_path %}
       {% else %}
-  <link rel="alternate" hreflang="{{ loc.hreflang | default: loc.code }}" href="{{ static_path | prepend: loc_lower | prepend: '/' | absolute_url }}">
+        {% assign target_url = static_path | prepend: loc_lower | prepend: '/' %}
+      {% endif %}
+      {% assign target_page = site.pages | where: "url", target_url | first %}
+      {% if target_page and target_page.sitemap != false %}
+  <link rel="alternate" hreflang="{{ loc.hreflang | default: loc.code }}" href="{{ target_url | absolute_url }}">
       {% endif %}
     {% endif %}
   {% endfor %}
