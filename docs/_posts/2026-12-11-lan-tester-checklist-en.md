@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "LAN tester before you buy — checking the cables to test and how to connect"
+title: LAN tester before you buy — checking the cables to test and how to connect
 description: "How to check the range of cables to test, how to connect the tester, placement, battery handling, storage, and pricing terms before buying a LAN tester."
 category: network
 translation_key: lan-tester-checklist
 lang: en
 permalink: /en/2026/12/11/lan-tester-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-257.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When checking whether LAN cables are connected correctly, you may consider introducing a LAN tester. Before choosing one, it is important to check the range of cables you will test and how to connect the tester. For preparing cables, see also the LAN cable pre-purchase checklist, and for organising connections, see also the switching hub pre-purchase checklist. This English edition does not carry the Japanese edition's affiliate link.
 

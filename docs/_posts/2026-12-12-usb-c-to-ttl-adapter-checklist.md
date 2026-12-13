@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→TTL変換アダプターの選び方の導入前確認"
-description: "USB-C→TTL変換アダプターを買う前に、電圧の選択、ピン配置、チップ、ドライバ、アイソレーション、料金の6項目を、つなぐ機器の説明書と突き合わせる手順を整理します。"
+title: USB-C→TTL変換アダプターの選び方の導入前確認
+description: USB-C→TTL変換アダプターを買う前に、電圧の選択、ピン配置、チップ、ドライバ、アイソレーション、料金の6項目を、つなぐ機器の説明書と突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1112.svg
 translation_key: usb-c-to-ttl-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20TTL%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 マイコン基板の書き込み、ルーターのコンソール操作、センサーのログ取りなど、USB-C端子からTTLレベルの信号を出したい場面があります。TTLは3.3Vや5Vの論理電圧で通信する方式で、同じ「シリアル」でもRS-232とは電圧の考え方が異なります。まずは説明書で、電圧とピンの役割を書き出します。信号方式の違いは[USB-C→UART変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-uart-adapter-checklist/)、RS-232を含む選び方は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、USBポートを増やす場合は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)も参考にしてください。
 

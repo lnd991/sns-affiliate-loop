@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "引入平板电脑前确认 — 尺寸与连接确认"
-description: "在引入平板电脑之前，请确认尺寸、连接方式、摆放位置、充电方式和价格条款。"
+title: 引入平板电脑前确认 — 尺寸与连接确认
+description: 在引入平板电脑之前，请确认尺寸、连接方式、摆放位置、充电方式和价格条款。
 category: device
 translation_key: tablet-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/tablet-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-217.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 如果用平板电脑进行浏览和输入，可能会考虑引入。在选择之前，确认尺寸和连接方式很重要。摆放方式可参考平板电脑支架的引入前确认，小型设备的摆放方式可参考智能手机支架的引入前确认。本中文版不包含日文版的联盟广告链接。
 

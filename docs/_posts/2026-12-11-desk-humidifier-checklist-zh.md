@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "桌面加湿器导入前确认 — 桌面周围的放置位置与保养"
-description: "在导入桌面加湿器之前，整理放置位置、供水方法、保养频率、运行噪音确认、价格条款等桌面周围的确认项目。"
+title: 桌面加湿器导入前确认 — 桌面周围的放置位置与保养
+description: 在导入桌面加湿器之前，整理放置位置、供水方法、保养频率、运行噪音确认、价格条款等桌面周围的确认项目。
 category: desk
 translation_key: desk-humidifier-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-humidifier-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-181.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在家办公的桌面周围，可能会考虑导入桌面加湿器。在放置之前，请务必确认放置位置和供水方法、保养频率。照明的配置是“在家办公的照明”，作业环境整体的组装是“在家办公的作业环境综合设计”，也请参考这些内容。本中文版不包含日文版的联盟广告链接。
 

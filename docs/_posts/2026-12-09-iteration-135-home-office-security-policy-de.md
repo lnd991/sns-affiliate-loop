@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-135-home-office-security-policy
 lang: de
 permalink: /de/2026/12/09/iteration-135-home-office-security-policy/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-135.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Wer von zu Hause aus arbeitet, übernimmt häufiger selbst die Verwaltung von Geräten, Daten und Konten. Hier fassen wir in der Reihenfolge Schutz der Informationen, Zugriffsverwaltung und Incident-Reaktion die Regeln zusammen, die Sie vorab festlegen sollten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

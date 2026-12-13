@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "UPS before you buy — checking connected devices and placement"
+title: UPS before you buy — checking connected devices and placement
 description: "How to check connected devices, placement, connection method, charging method, storage method, and pricing terms before buying a UPS."
 category: device
 translation_key: ups-checklist
 lang: en
 permalink: /en/2026/12/11/ups-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-254.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 If you want to keep devices running during a power outage, you may consider a UPS. Before choosing one, check the devices you will connect and where you will place it. For general checks around power, also refer to Home-office power and outlets, and for another way to place a power source, refer to Portable power station before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

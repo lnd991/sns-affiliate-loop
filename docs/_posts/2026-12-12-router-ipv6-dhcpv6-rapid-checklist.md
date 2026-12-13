@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "DHCPv6の応答が遅いときの前確認チェックリスト"
-description: "DHCPv6でIPv6アドレスやDNSがなかなか届かないときに、Solicit/Advertise/Request/Replyの流れ、Rapid Commitとの違い、サーバー側の応答設定、端末側の待ち時間、切り分けと戻し方を順に確認します。"
+title: DHCPv6の応答が遅いときの前確認チェックリスト
+description: DHCPv6でIPv6アドレスやDNSがなかなか届かないときに、Solicit/Advertise/Request/Replyの流れ、Rapid Commitとの違い、サーバー側の応答設定、端末側の待ち時間、切り分けと戻し方を順に確認します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1279.svg
 translation_key: router-ipv6-dhcpv6-rapid-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 DHCPv6でIPv6アドレスやDNSが届くまでに時間がかかるときは、設定値を変える前に原因を切り分けます。まず「どのメッセージまで進んでいるか」を確認します。DHCPv6全体の設定項目は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、貸出期間は[DHCPのリース期間を変更する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-lease-time-checklist/)、家庭内の切り分けは[自宅ネットワークのトラブルシューティング](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で整理しています。
 

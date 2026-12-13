@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "キーの割り当てを変えて作業しやすくする — 1つずつ試すリマップ手順"
-description: "押しにくいキーや使わないキーを別の役割に変えるとき、元の割り当ての控え、ツールの選び方、ショートカットとの衝突確認、日本語配列での注意、元に戻す準備を順にまとめます。"
+title: キーの割り当てを変えて作業しやすくする — 1つずつ試すリマップ手順
+description: 押しにくいキーや使わないキーを別の役割に変えるとき、元の割り当ての控え、ツールの選び方、ショートカットとの衝突確認、日本語配列での注意、元に戻す準備を順にまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-899.svg
 translation_key: keyboard-remap-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 同じキーを押し間違える、小指だけが疲れる、使わないキーが邪魔になる。そんなときはキーの割り当てを変える「リマップ」が役立ちます。ただしまとめて変えると原因が分からなくなるため、1つずつ変えて試します。
 

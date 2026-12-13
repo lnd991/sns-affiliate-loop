@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→Mini-USB変換アダプターの導入前確認"
-description: "USB-C→Mini-USB変換アダプターを買う前に、接続する機器、OTG対応、給電と転送、形状、耐久性、料金条件を確認する手順を整理します。"
+title: USB-C→Mini-USB変換アダプターの導入前確認
+description: USB-C→Mini-USB変換アダプターを買う前に、接続する機器、OTG対応、給電と転送、形状、耐久性、料金条件を確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1057.svg
 translation_key: usb-c-to-mini-usb-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20Mini%20USB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 古いデジカメ、MP3プレーヤー、ドライブレコーダー、外付けケースなどには、Mini-USB（Mini-B）の差込口が残っています。手元のUSB-Cケーブルや充電器を使い回したいときに候補になるのがUSB-C→Mini-USB変換アダプターです。名前が似ていても別規格なので、[USB-C→Micro-USB変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-micro-usb-adapter-checklist/)と混同しないよう、まず機器の差込口の形を確認します。USB-C側の基本は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、USB-A側への変換は[USB-C→USB-Aケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-cable-checklist/)も参考にしてください。
 

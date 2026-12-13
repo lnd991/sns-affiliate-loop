@@ -6,9 +6,20 @@ category: business
 translation_key: phone-forwarding-checklist
 lang: es
 permalink: /es/2026/12/11/phone-forwarding-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-167.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Cuando se concentra en el trabajo en casa, puede que la respuesta a las llamadas laborales quede relegada. Si utiliza la desviación de llamadas, definir de antemano el destino de desviación, el horario de atención y el método de registro de mensajes puede evitar que se pase por alto alguna llamada. Consulte también la atención a clientes en el teletrabajo y, para ajustar el horario, [cómo programar reuniones](/sns-affiliate-loop/es/2026/12/11/meeting-scheduling-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

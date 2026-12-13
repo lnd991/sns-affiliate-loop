@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスク・椅子・モニターの高さを測って合わせるチェックリスト"
-description: "在宅ワークの作業台を、身長や平均値ではなく実測で合わせるための手順です。床から座面、ひじの高さ、モニター上端、視距離、足元を順に測り、机と椅子と足置きのどれで調整するかを決めます。"
+title: デスク・椅子・モニターの高さを測って合わせるチェックリスト
+description: 在宅ワークの作業台を、身長や平均値ではなく実測で合わせるための手順です。床から座面、ひじの高さ、モニター上端、視距離、足元を順に測り、机と椅子と足置きのどれで調整するかを決めます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-727.svg
 translation_key: desk-chair-monitor-height-measurement-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 「机の高さは70cm前後」と聞いて合わせても、自分の座面・靴・椅子のクッションが変われば、ひじの位置は合いません。順番を決めて測ると、机を買い替えずに直せる場所が見つかります。
 

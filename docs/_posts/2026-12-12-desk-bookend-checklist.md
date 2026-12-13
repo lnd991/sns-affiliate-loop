@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクのブックエンドの導入前確認 — 本の量と置き場所に合わせた選び方"
-description: "ブックエンドを買う前に、サイズ、重さ、滑り止め、本の量に対する安定性、素材、料金を確認する手順を整理します。"
+title: デスクのブックエンドの導入前確認 — 本の量と置き場所に合わせた選び方
+description: ブックエンドを買う前に、サイズ、重さ、滑り止め、本の量に対する安定性、素材、料金を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-772.svg
 translation_key: desk-bookend-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A8%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 本が倒れないように支えるブックエンドは、支える本の量と棚板の奥行きに合うものを選ぶと、デスクの上が崩れにくくなります。買う前に、立てたい本の厚みの合計と置き場所の幅・高さを測っておくと、届いてから置けないという失敗を減らせます。デスクの棚の整理は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、読みかけの本の立て方は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-bookstand-checklist/)、文房具の収納は[デスク収納の導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。
 

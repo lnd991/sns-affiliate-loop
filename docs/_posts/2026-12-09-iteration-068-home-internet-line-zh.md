@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度"
-description: "在选择远程办公用光纤之前，整理确认提供区域、包含宽带服务商在内的费用、开通施工和速度标示前提条件的步骤。"
+title: 申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度
+description: 在选择远程办公用光纤之前，整理确认提供区域、包含宽带服务商在内的费用、开通施工和速度标示前提条件的步骤。
 category: network
 translation_key: iteration-068-home-internet-line
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-068-home-internet-line/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-068.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 远程办公时，如果线路中断，工作也会中断。如果只看比较网站上的月费就做决定，开通日期和实际速度可能会与预期不符。申请前，请确认以下4点。本中文版不包含日文版的联盟广告链接。
 

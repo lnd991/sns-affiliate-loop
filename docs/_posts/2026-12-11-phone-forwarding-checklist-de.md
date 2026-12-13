@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Rufumleitung nutzen – Anrufe entgegennehmen und die Prüfpunkte im Geschäftsalltag"
+title: Rufumleitung nutzen – Anrufe entgegennehmen und die Prüfpunkte im Geschäftsalltag
 description: "Wir fassen die Prüfschritte für das Entgegennehmen geschäftlicher Anrufe bei der Nutzung einer Rufumleitung zusammen, etwa Umleitungsziel, Annahmezeiten, Notizaufzeichnung, Umgang mit personenbezogenen Daten und Preisbedingungen."
 category: business
 translation_key: phone-forwarding-checklist
 lang: de
 permalink: /de/2026/12/11/phone-forwarding-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-167.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Wenn Sie im Homeoffice konzentriert arbeiten, kann die Beantwortung geschäftlicher Anrufe zu kurz kommen. Bei der Nutzung einer Rufumleitung können Sie Lücken in der telefonischen Erreichbarkeit vermeiden, indem Sie Umleitungsziel, Annahmezeiten und die Art der Notizaufzeichnung vorab festlegen. Zur Kundenkommunikation im Homeoffice lesen Sie auch den Artikel zur Kundenbetreuung im Homeoffice, und zur Terminabstimmung das [Vorgehen bei der Terminabstimmung](/sns-affiliate-loop/de/2026/12/11/meeting-scheduling-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

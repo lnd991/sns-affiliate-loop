@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6でMTUブラックホールを疑うときの確認"
-description: "小さい通信は通るのに大きい通信だけ止まるIPv6のMTUブラックホールについて、症状の見分け方、PMTUDとICMPv6が遮断される場合、pingで境目を測る方法、MSSクランプとの違い、ファイアウォールの許可、元に戻す手順を整理します。"
+title: IPv6でMTUブラックホールを疑うときの確認
+description: 小さい通信は通るのに大きい通信だけ止まるIPv6のMTUブラックホールについて、症状の見分け方、PMTUDとICMPv6が遮断される場合、pingで境目を測る方法、MSSクランプとの違い、ファイアウォールの許可、元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1263.svg
 translation_key: router-ipv6-mtu-blackhole-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 IPv6では途中のルーターがパケットを分割せず、大きすぎるパケットは黙って捨てられます。捨てたことを知らせるICMPv6の「Packet Too Big」が届かないと、送信元は同じ大きさで送り続け、通信が止まります。これがMTUブラックホールです。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、トンネル内の不調は[WireGuardの経路上のMTU探索を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-mtu-discovery-checklist/)、ICMPv6の許可範囲は[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
 

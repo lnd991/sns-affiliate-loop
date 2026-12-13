@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "モニターの色温度と表示設定チェックリスト"
-description: "画面の色温度・明るさ・コントラスト・ガンマを、部屋の明るさと用途に合わせて見直す手順です。写真や動画の色確認と、目の疲れを減らすための設定を分けて考えます。"
+title: モニターの色温度と表示設定チェックリスト
+description: 画面の色温度・明るさ・コントラスト・ガンマを、部屋の明るさと用途に合わせて見直す手順です。写真や動画の色確認と、目の疲れを減らすための設定を分けて考えます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-734.svg
 translation_key: monitor-color-temperature-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DDYDLPJ4/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 色温度は「画面が青っぽいか、オレンジっぽいか」の指標です。作業の種類と部屋の照明によって合う値が変わるので、数値を固定するより、変更して数日比べる方が合いやすい設定もあります。
 

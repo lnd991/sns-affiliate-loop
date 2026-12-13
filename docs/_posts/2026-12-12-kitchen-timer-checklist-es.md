@@ -6,9 +6,20 @@ category: desk
 translation_key: kitchen-timer-checklist
 lang: es
 permalink: /es/2026/12/12/kitchen-timer-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-441.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Al decidir los cortes entre trabajo y descanso, tener a mano un aparato que mida el tiempo facilita el cambio. Con un temporizador de cocina, si comprueba de antemano cuánto tiempo puede medir y el volumen del aviso, podrá usarlo en cualquier lugar. Para consultar la hora en todo momento, puede ver también [Antes de instalar un reloj de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-clock-checklist/) y, para organizar los cortes, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

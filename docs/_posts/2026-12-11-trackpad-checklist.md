@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "トラックパッドの導入前確認 — 置き場所と操作範囲の確認"
-description: "トラックパッドを導入する前に、置き場所、大きさ、接続方法、操作範囲、表面の手入れ、料金条件を確認する手順を整理します。"
+title: トラックパッドの導入前確認 — 置き場所と操作範囲の確認
+description: トラックパッドを導入する前に、置き場所、大きさ、接続方法、操作範囲、表面の手入れ、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-355.svg
 translation_key: trackpad-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F7JV5GP5/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 マウスより指の移動で操作したいとき、トラックパッドが候補になります。指を滑らせる面積と、置く高さが手に合っているかで疲れ方が変わります。マウスの選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)、机の配置は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)も参考にしてください。
 

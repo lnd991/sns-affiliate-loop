@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procédure de dépôt de la notification d'ouverture d'entreprise — préparation de l'ouverture pour un travailleur indépendant"
+title: Procédure de dépôt de la notification d'ouverture d'entreprise — préparation de l'ouverture pour un travailleur indépendant
 description: "Avant de déposer la notification d'ouverture, organisez les vérifications pour la préparation de l'ouverture en tant que travailleur indépendant : contenu de l'activité, date d'ouverture, lieu d'imposition, destinataire du dépôt et conservation de la copie."
 category: business
 translation_key: business-opening-notification-checklist
 lang: fr
 permalink: /fr/2026/12/11/business-opening-notification-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-171.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Lorsque vous commencez à travailler en tant que travailleur indépendant, vous devrez préparer les démarches liées à l'ouverture. Avant le dépôt, vérifier les éléments à indiquer, le destinataire du dépôt et la méthode de conservation de la copie facilitera vos démarches. Pour commencer une activité secondaire à domicile, reportez-vous également à « Commencer une activité secondaire à domicile », et pour l'organisation de la facturation, à « Comptabilisation des frais et procédures de facturation pour les freelances ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

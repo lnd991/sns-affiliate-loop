@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un surligneur — zone à marquer et emplacement"
+title: Vérification avant achat d'un surligneur — zone à marquer et emplacement
 description: "Avant d'acheter un surligneur : zone à marquer, usage des couleurs, emplacement, taille, mode de rangement et conditions tarifaires, à vérifier dans la notice."
 category: learn
 translation_key: highlighter-checklist
 lang: fr
 permalink: /fr/2026/12/11/highlighter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-294.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Lorsque vous marquez des documents ou des notes, vous pouvez envisager l'achat d'un surligneur. Avant de choisir, il est important de vérifier la zone à marquer et l'emplacement. Pour les vérifications associées, consultez aussi la vérification avant achat d'un carnet et la vérification avant achat de notes autocollantes. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un pot à stylos — instruments à ranger et emplacement"
+title: Vérification avant achat d'un pot à stylos — instruments à ranger et emplacement
 description: "Avant d'adopter un pot à stylos : étendue des instruments rangés, emplacement, profondeur, taille, méthode de vérification de la stabilité et conditions tarifaires."
 category: desk
 translation_key: pen-pot-checklist
 lang: fr
 permalink: /fr/2026/12/11/pen-pot-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-325.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Si vous utilisez vos instruments d'écriture debout sur le bureau, un pot à stylos est une option à envisager. Avant l'achat, vérifiez l'étendue des instruments à ranger et l'emplacement. Même pour ranger les mêmes instruments, si vous les emportez ensemble, consultez la [vérification avant achat d'une trousse à stylos](/sns-affiliate-loop/fr/2026/12/11/pen-case-checklist/) ; si vous les posez simplement peu profondément, la [vérification avant achat d'un porte-stylos](/sns-affiliate-loop/fr/2026/12/11/pen-holder-checklist/). Les usages diffèrent. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

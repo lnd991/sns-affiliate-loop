@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークで顧客情報・個人情報を扱うときの確認手順"
-description: "顧客情報や個人情報を自宅で扱うときに、受け入れ前の確認から保管、共有、廃棄、事故発生時の初動までを1つの流れとして整理します。家族と同居する環境で見落としやすいポイントもまとめます。"
+title: 在宅ワークで顧客情報・個人情報を扱うときの確認手順
+description: 顧客情報や個人情報を自宅で扱うときに、受け入れ前の確認から保管、共有、廃棄、事故発生時の初動までを1つの流れとして整理します。家族と同居する環境で見落としやすいポイントもまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-471.svg
 translation_key: private-customer-data-handling-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%258D%25B5%25E4%25BB%2598%25E3%2581%258D%25E6%259B%25B8%25E5%25BA%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 
 在宅ワークでは、顧客情報や個人情報がPC、スマートフォン、紙、クラウドに分散しやすくなります。自宅はオフィスと違い、家族や訪問者が同じ空間にいるため、「情報をどこに置き、誰が触れられるか」を先に決めておくことが大切です。ここでは、作業を始める前から事故が起きた後までを順に確認します。

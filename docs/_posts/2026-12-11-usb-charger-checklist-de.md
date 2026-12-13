@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "USB-C-Ladegerät vor der Anschaffung prüfen – Geräte und Kabel kontrollieren"
+title: USB-C-Ladegerät vor der Anschaffung prüfen – Geräte und Kabel kontrollieren
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines USB-C-Ladegeräts die zu ladenden Geräte, die benötigten Kabel, die Steckdosenposition, die Transportierbarkeit und die Preisbedingungen prüfen."
 category: device
 translation_key: usb-charger-checklist
 lang: de
 permalink: /de/2026/12/11/usb-charger-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-192.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Zum Laden von Smartphone oder Tablet kann die Anschaffung eines USB-C-Ladegeräts infrage kommen. Vor der Auswahl ist es wichtig, die zu ladenden Geräte, die benötigten Kabel und die Steckdosenposition zu prüfen. Für das Laden unterwegs lesen Sie auch die Checks vor der Anschaffung einer mobilen Powerbank, und zur Prüfung der Anschlusssituation die [Checks vor der Anschaffung eines USB-C-Hubs](/sns-affiliate-loop/de/2026/12/11/usb-c-hub-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

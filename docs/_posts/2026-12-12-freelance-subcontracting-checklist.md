@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスが外注を使う前の確認チェックリスト"
-description: "外注を頼む前に、発注内容、相手の選び方、契約と支払条件、納品物の確認、責任の範囲、記録の6項目を整理する手順をまとめました。"
+title: フリーランスが外注を使う前の確認チェックリスト
+description: 外注を頼む前に、発注内容、相手の選び方、契約と支払条件、納品物の確認、責任の範囲、記録の6項目を整理する手順をまとめました。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-917.svg
 translation_key: freelance-subcontracting-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 外注は、自分の手が回らない作業を任せられる一方で、指示があいまいなまま進めると、納品物の基準や支払いの条件で行き違いが起きます。発注の前に、何を・誰に・いくらで・いつまでに頼むのかを書き出し、相手と同じ内容を見られる形にしておくのが出発点です。契約全体の確認は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、秘密情報を渡すときの[フリーランスの秘密保持契約（NDA）の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-nda-checklist/)、報酬と入金は[フリーランスの支払い条件と入金確認チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-payment-terms-checklist/)も参考にしてください。
 

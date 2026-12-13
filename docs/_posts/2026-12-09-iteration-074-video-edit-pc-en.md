@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "PC requirements for video editing — judging from official system requirements"
-description: "A PC for video editing should be chosen after checking the editing software's official system requirements and OS support status. This article organizes the steps for checking the requirements."
+title: PC requirements for video editing — judging from official system requirements
+description: A PC for video editing should be chosen after checking the editing software's official system requirements and OS support status. This article organizes the steps for checking the requirements.
 category: device
 translation_key: iteration-074-video-edit-pc
 lang: en
 permalink: /en/2026/12/09/iteration-074-video-edit-pc/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-074.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 For a PC used for video editing, you need to confirm the editing software's operating requirements before deciding to buy it. Here, this is organized from the perspective of checking OS support status and the editing software's system requirements. This English edition does not carry the Japanese edition's affiliate link.
 

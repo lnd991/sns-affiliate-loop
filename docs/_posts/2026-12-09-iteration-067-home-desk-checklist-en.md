@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Home-office desk checklist — 6 points from the MHLW guidelines"
+title: Home-office desk checklist — 6 points from the MHLW guidelines
 description: "Check your desk, chair, display, lighting, breaks, and cleaning against the Ministry of Health, Labour and Welfare's guidelines for work with information equipment."
 category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: en
 permalink: /en/2026/12/09/iteration-067-home-desk-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-067.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Unlike at a company office, you can decide your home desk setup yourself. On the other hand, nobody inspects it for you. The Ministry of Health, Labour and Welfare's "Guidelines for occupational health management in information equipment work" sets out how to arrange a computer-work environment and working methods. Before replacing a chair or desk, check your current setup in six areas. This English edition does not carry the Japanese edition's affiliate link.
 

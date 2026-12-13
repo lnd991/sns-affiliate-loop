@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Kursi kerja untuk kerja dari rumah dan ergonomi — kenyamanan duduk dan perhatian pada tubuh"
+title: Kursi kerja untuk kerja dari rumah dan ergonomi — kenyamanan duduk dan perhatian pada tubuh
 description: "Merangkum titik penyetelan dan cara memilih kursi kerja untuk kerja dari rumah, dari segi dudukan, sandaran punggung, dan sandaran lengan."
 category: device
 translation_key: iteration-091-home-office-chair
 lang: id
 permalink: /id/2026/12/09/iteration-091-home-office-chair/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-091.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Duduk lama saat kerja dari rumah dapat menyebabkan nyeri pinggang, nyeri bahu, dan peredaran darah yang buruk. Dengan memilih kursi kerja yang tepat dan menerapkan cara duduk yang ergonomis, kami merangkum alat dan cara untuk mengurangi beban pada tubuh serta meningkatkan efisiensi kerja. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

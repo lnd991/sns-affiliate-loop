@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "কেবল বক্স আনার আগে যাচাই — রাখার কেবল ও রাখার জায়গার যাচাই"
+title: কেবল বক্স আনার আগে যাচাই — রাখার কেবল ও রাখার জায়গার যাচাই
 description: "কেবল বক্স আনার আগে রাখার কেবলের পরিধি, রাখার জায়গা, আকার, বের করার পদ্ধতি, কেবল চালানোর পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: cable-box-checklist
 lang: bn
 permalink: /bn/2026/12/11/cable-box-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-287.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 ডেস্কের চারপাশের কেবল গুছানোর সময় কেবল বক্স আনার কথা ভাবা হতে পারে। বেছে নেওয়ার আগে রাখার কেবলের পরিধি ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। কেবল আটকানোর পদ্ধতির জন্য [কেবল হোল্ডার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/cable-holder-checklist/), বিদ্যুৎ নেওয়ার পদ্ধতির জন্য [পাওয়ার ট্যাপ আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/power-tap-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

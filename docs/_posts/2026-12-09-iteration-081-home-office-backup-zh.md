@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家办公电脑的备份与恢复 — 保护数据，应对突发故障"
-description: "为保护居家办公所用电脑的数据，整理备份和系统恢复的步骤。依据 Microsoft 的备份功能与恢复工具，从初始设置到故障时的应对进行说明。"
+title: 居家办公电脑的备份与恢复 — 保护数据，应对突发故障
+description: 为保护居家办公所用电脑的数据，整理备份和系统恢复的步骤。依据 Microsoft 的备份功能与恢复工具，从初始设置到故障时的应对进行说明。
 category: device
 translation_key: iteration-081-home-office-backup
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-081-home-office-backup/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-081.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 为保护居家办公所用电脑的数据，整理备份和系统恢复的步骤。Windows 11 配备了初始设置后即可使用的备份功能。这里依据 Microsoft 的指南，整理事前备份设置和系统故障时的恢复步骤。本中文版不包含日文版的联盟广告链接。
 

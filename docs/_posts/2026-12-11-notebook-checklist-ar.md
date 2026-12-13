@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل شراء دفتر الملاحظات — تأكيد ما تكتبه والحجم"
-description: "خطوات تأكيد نطاق ما تكتبه والحجم وطريقة التجليد ومكان الوضع وطريقة الحمل وشروط الأسعار قبل شراء دفتر الملاحظات."
+title: قبل شراء دفتر الملاحظات — تأكيد ما تكتبه والحجم
+description: خطوات تأكيد نطاق ما تكتبه والحجم وطريقة التجليد ومكان الوضع وطريقة الحمل وشروط الأسعار قبل شراء دفتر الملاحظات.
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: notebook-checklist
 lang: ar
 permalink: /ar/2026/12/11/notebook-checklist/
 image: /assets/img/post-279.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 عند التنظيم بالكتابة على الورق، قد تفكر في شراء دفتر ملاحظات. ومن المهم قبل الاختيار تأكيد نطاق ما تكتبه والحجم. راجع أيضًا [قبل شراء لوحة المذكرات الإلكترونية](/sns-affiliate-loop/ar/2026/12/11/electronic-memo-pad-checklist/) لطريقة الكتابة بالأجهزة الإلكترونية، و[قبل شراء الملف المجلّد](/sns-affiliate-loop/ar/2026/12/11/binder-checklist/) لطريقة تجليد المستندات. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

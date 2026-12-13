@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のポリシーテーブル確認チェックリスト"
-description: "IPv6アドレスが複数あるときに送信元がどう選ばれるか、ポリシーテーブルとラベルテーブルの役割、LinuxとWindowsの表示コマンド、変更すべき場面、元の設定の控え方と戻し方を整理します。"
+title: IPv6のポリシーテーブル確認チェックリスト
+description: IPv6アドレスが複数あるときに送信元がどう選ばれるか、ポリシーテーブルとラベルテーブルの役割、LinuxとWindowsの表示コマンド、変更すべき場面、元の設定の控え方と戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1064.svg
 translation_key: router-ipv6-policy-table-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 PCにIPv6アドレスが複数付いていると、通信のたびにOSが送信元を一つ選び、宛先を試す順番も決めています。この振り分けの土台がポリシーテーブル（宛先の優先順位）とラベルテーブル（送信元との対応付け）です。まずは[SLAACの設定確認](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)でアドレスの付き方を、[自宅ネットワークのIP設計](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で全体の並びを、[自宅ネットワークの切り分け](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で症状の絞り込みを確認しておくと、触る必要があるかを判断しやすくなります。
 

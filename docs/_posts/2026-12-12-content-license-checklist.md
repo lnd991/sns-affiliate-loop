@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "画像・フォント・文章を使う前の権利確認チェックリスト"
-description: "画像・フォント・文章を仕事やブログで使う前に、利用規約とライセンスのどこを見るか、商用利用・加工・クレジット・再配布の条件、AI生成画像の注意、記録の残し方、権利者へ問い合わせる目安を整理します。"
+title: 画像・フォント・文章を使う前の権利確認チェックリスト
+description: 画像・フォント・文章を仕事やブログで使う前に、利用規約とライセンスのどこを見るか、商用利用・加工・クレジット・再配布の条件、AI生成画像の注意、記録の残し方、権利者へ問い合わせる目安を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-842.svg
 translation_key: content-license-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 画像や文章は、検索結果や配布ページから簡単に手に入ります。ただし「見られる」「ダウンロードできる」ことと「自分の資料やサイトに使える」ことは別です。使う前に配布元の規約とライセンスを開き、用途・加工・クレジットの条件を確認しておくと、公開後の差し替えやお詫びを減らせます。素材を動画やサムネイルに使う場合は[動画サムネイルを作る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/video-editing-thumbnail-checklist/)、取引先から素材を受け取る仕事では[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Enveloppes avant utilisation — vérifier les documents à insérer et la taille"
+title: Enveloppes avant utilisation — vérifier les documents à insérer et la taille
 description: "Avant d'utiliser une enveloppe, cet article organise la démarche : vérifier l'étendue des documents à insérer, la taille, la marge de colle, la présence d'une fenêtre, la rédaction et les conditions tarifaires."
 category: business
 translation_key: envelope-checklist
 lang: fr
 permalink: /fr/2026/12/11/envelope-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-366.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Au moment de choisir une enveloppe, vérifier d'abord que les documents à envoyer y entrent correctement évite de les remettre après avoir collé. Écrivez le type et le nombre de documents à insérer, décidez s'ils entrent sans pliage ou pliés, puis comparez avec les dimensions de l'enveloppe. Pour regrouper les documents, consultez aussi [le dossier transparent](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/) ; pour les conserver debout, [la boîte à documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

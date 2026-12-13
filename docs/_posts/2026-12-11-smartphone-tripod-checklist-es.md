@@ -6,9 +6,20 @@ category: device
 translation_key: smartphone-tripod-checklist
 lang: es
 permalink: /es/2026/12/11/smartphone-tripod-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-208.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Para fotografiar o grabar, puede plantearse introducir un trípode para smartphone. Antes de elegirlo, es importante comprobar la forma de colocación y el ajuste de la altura. Para la colocación sobre el escritorio, consulte también las [comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/), y para el entorno de grabación, consulte también la webcam para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

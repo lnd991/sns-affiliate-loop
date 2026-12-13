@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のMLDレポート抑制を確認するチェックリスト"
-description: "MLDのレポート抑制の仕組み、抑制される条件、クエリアがいるときの動き、無効にしたい場面、確認方法、元に戻す手順を整理します。"
+title: IPv6のMLDレポート抑制を確認するチェックリスト
+description: MLDのレポート抑制の仕組み、抑制される条件、クエリアがいるときの動き、無効にしたい場面、確認方法、元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9035.svg
 translation_key: router-ipv6-mld-report-suppression-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 IPv6のマルチキャストでは、同じグループを受信する端末が複数いると、同じ内容のレポートが重なって流れます。MLDv1には、この重複を減らすために他人のレポートを聞いたら自分の送信を取りやめる「レポート抑制」があります。抑制はルーターにとっては無駄を減らす仕組みですが、スヌーピングや端末単位の追跡とは相性が悪いことがあります。ここでは、仕組み、抑制される条件、クエリアがいるときの動き、無効にしたい場面、確認方法、戻し方を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、スイッチ側は[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)も参考にしてください。
 

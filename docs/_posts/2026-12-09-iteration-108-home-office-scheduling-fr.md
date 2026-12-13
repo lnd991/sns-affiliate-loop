@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestion du temps en télétravail — structuration de la journée et concentration"
+title: Gestion du temps en télétravail — structuration de la journée et concentration
 description: "Pour créer des repères temporels en télétravail, organisation de la définition des priorités, de la routine quotidienne et de la réduction des facteurs qui perturbent la concentration."
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: fr
 permalink: /fr/2026/12/09/iteration-108-home-office-scheduling/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-108.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 En télétravail, faute de repères comme le départ et la fin de la journée de travail liés aux déplacements, l'utilisation du temps est laissée à chacun. Trop charger l'emploi du temps, ou au contraire ne rien décider, empêche de rester concentré. Nous organisons ici la structuration de la journée et la réduction des facteurs qui perturbent la concentration. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ファン付きモニター台の導入前確認"
-description: "ファン付きモニター台を買う前に、風量の表記、動作音、電源の取り方、ノートPCの排熱口との位置、耐荷重、料金条件を順に確かめる手順を整理します。"
+title: ファン付きモニター台の導入前確認
+description: ファン付きモニター台を買う前に、風量の表記、動作音、電源の取り方、ノートPCの排熱口との位置、耐荷重、料金条件を順に確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1105.svg
 translation_key: desk-monitor-riser-fan-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E5%86%B7%E5%8D%B4%E3%83%95%E3%82%A1%E3%83%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ファン付きモニター台は、画面を高い位置に置きながら、その下にノートPCを収めて底面へ風を当てる道具です。風が狙った場所に届かなかったり、耐荷重が足りなかったりすると、暑さ対策のつもりが別の不具合につながります。画面の高さと据え付け方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ノートPCへのファンの当て方は[ノートPCスタンド用ファンの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-stand-fan-checklist/)で整理しているので、あわせて読むと役割の違いが分かります。
 

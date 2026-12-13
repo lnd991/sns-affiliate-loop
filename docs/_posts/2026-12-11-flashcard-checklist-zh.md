@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买单词卡前确认 — 书写内容与装订方式"
-description: "在购买单词卡之前，请确认书写内容的范围、张数、装订方式、正反面用法、摆放位置和价格条款。"
+title: 购买单词卡前确认 — 书写内容与装订方式
+description: 在购买单词卡之前，请确认书写内容的范围、张数、装订方式、正反面用法、摆放位置和价格条款。
 category: learn
 translation_key: flashcard-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/flashcard-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-331.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 把想记住的内容分到小卡片上，会更方便携带和回看。单词卡是否好用，取决于每张写多少内容以及装订方式是否固定。把内容整理到笔记本的方法，可参考笔记本购买前确认；做标记来回看的方法，可参考[荧光笔购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)。本中文版不包含日文版的联盟广告链接。
 

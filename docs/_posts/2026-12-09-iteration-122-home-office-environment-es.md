@@ -1,14 +1,25 @@
 ---
 layout: post
 title: "Diseño integral del entorno de trabajo en casa: un lugar que combina concentración y creatividad"
-description: "Se ordena el enfoque para diseñar el lugar de trabajo en casa centrándose en combinar concentración y descanso. Se presentan ideas de disposición para crear límites entre el tiempo de trabajo."
+description: Se ordena el enfoque para diseñar el lugar de trabajo en casa centrándose en combinar concentración y descanso. Se presentan ideas de disposición para crear límites entre el tiempo de trabajo.
 category: desk
 translation_key: iteration-122-home-office-environment
 lang: es
 permalink: /es/2026/12/09/iteration-122-home-office-environment/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-122.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 En el teletrabajo y el trabajo secundario, tratar de lograr al mismo tiempo concentración y creatividad en un único lugar muestra la importancia del diseño del entorno. Diseñar de forma integral el entorno de trabajo en casa permite aumentar la productividad y la creatividad. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで在宅ワークの通話音声を良くするチェックリスト"
-description: "オンライン会議や電話の声を聞き取りやすくするために、マイクの位置、静かな場所、エコー、イヤホン、回線、アプリの設定、事前テスト、AIに頼めること、録音の扱いをまとめます。"
+title: AIで在宅ワークの通話音声を良くするチェックリスト
+description: オンライン会議や電話の声を聞き取りやすくするために、マイクの位置、静かな場所、エコー、イヤホン、回線、アプリの設定、事前テスト、AIに頼めること、録音の扱いをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50036.svg
 translation_key: ai-remote-call-audio-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DRD697NV/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 
 声が聞き取りにくいと、会議の内容が伝わらず時間も失われます。機器と部屋を少し整えるだけで改善することが多いので、まずはテストから始めてください。

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2のSSMでpingを使って疎通確認するときの注意"
+title: MLDv2のSSMでpingを使って疎通確認するときの注意
 description: "MLDv2のSSMでpingを疎通確認に使うと誤判定しやすい理由と、送信元・インターフェース・zone IDの指定、ff3x::/32への送信、応答が返らないときの確認手順、設定を戻すときの注意点を整理します。"
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50135-router-ipv6-mld-ssm-ssm-ping-checklist.svg
 translation_key: router-ipv6-mld-ssm-ssm-ping-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 SSM（Source-Specific Multicast）の動作確認で `ping` を使うと、「応答がある＝届いている」「応答がない＝壊れている」と早合点しやすくなります。しかしpingは受信アプリの (S,G) 参加を作らず、マルチキャスト宛てのICMPv6にはエラーも返りにくいため、疎通確認としては補助的な位置づけです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、転送経路は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、MLDの基礎は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)と合わせて読むとつながります。
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIでメモ・ノートを整理するチェックリスト"
-description: "AIで仕事のメモやノートを整理するときに、目的、保存先、機密情報、タグと検索、要約と分類、元の記録の保持、重複の統合、定期見直し、バックアップを整理します。"
+title: AIでメモ・ノートを整理するチェックリスト
+description: AIで仕事のメモやノートを整理するときに、目的、保存先、機密情報、タグと検索、要約と分類、元の記録の保持、重複の統合、定期見直し、バックアップを整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1417.svg
 translation_key: ai-notes-organization-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%25A2%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 メモは書いただけでは使えません。AIで要約・分類すると探しやすくなりますが、元の記録を失うと根拠が分からなくなります。整理の方針を決めてください。

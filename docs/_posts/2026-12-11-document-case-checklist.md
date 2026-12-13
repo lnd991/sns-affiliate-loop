@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "書類ケースの導入前確認 — 入れる書類と大きさの確認"
-description: "書類ケースを導入する前に、入れる書類の範囲、大きさ、保管場所、仕切りの数、開け閉めの方法、料金条件を確認する手順を整理します。"
+title: 書類ケースの導入前確認 — 入れる書類と大きさの確認
+description: 書類ケースを導入する前に、入れる書類の範囲、大きさ、保管場所、仕切りの数、開け閉めの方法、料金条件を確認する手順を整理します。
 category: business
 translation_key: document-case-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-238.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 書類をまとめて保管する場合、書類ケースの導入を検討することがあります。選ぶ前に、入れる書類の範囲と大きさを確認しておくことが大切です。書類の縦置き収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)、不要な書類の扱いは[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
 

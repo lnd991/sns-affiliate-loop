@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "DHCPの固定割り当て（予約）を設定する前の確認"
-description: "DHCP予約でIPアドレスを固定する前に、対象機器とMACアドレスの調べ方、予約用と自動割り当て用の範囲の分け方、プリンターやNASの扱い、重複の避け方、元に戻す準備を整理します。"
+title: DHCPの固定割り当て（予約）を設定する前の確認
+description: DHCP予約でIPアドレスを固定する前に、対象機器とMACアドレスの調べ方、予約用と自動割り当て用の範囲の分け方、プリンターやNASの扱い、重複の避け方、元に戻す準備を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-915.svg
 translation_key: router-dhcp-reservation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワークでNASやプリンター、仕事用PCを使っていると、再起動のたびにIPアドレスが変わり、共有フォルダや印刷先が見つからなくなることがあります。DHCP予約は、機器のMACアドレスに毎回同じアドレスを割り当てる仕組みで、機器側を触らずに固定できるのが利点です。作業前に[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で全体を、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で入口を、[NASの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/nas-selection-checklist/)で機種選びを確認しておくと整理されます。
 

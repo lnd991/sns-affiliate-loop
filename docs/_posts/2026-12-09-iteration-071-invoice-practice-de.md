@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Rechnungen und das Rechnungssystem – Praxis-Checkliste für Freelancer"
+title: Rechnungen und das Rechnungssystem – Praxis-Checkliste für Freelancer
 description: "Seit Oktober 2023 gilt in Japan das Rechnungssystem für die Verbrauchsteuer; wer den Vorsteuerabzug nutzen will, muss Rechnungen aufbewahren. Wir fassen die erforderlichen Angaben und die Aufbewahrung zusammen."
 category: business
 translation_key: iteration-071-invoice-practice
 lang: de
 permalink: /de/2026/12/09/iteration-071-invoice-practice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-071.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Wenn Freelancer Rechnungen ausstellen und erhalten, ist es Zeit, die Anforderungen des Rechnungssystems zu prüfen. Am 1. Oktober 2023 trat das Rechnungssystem für die Verbrauchsteuer in Kraft.
 

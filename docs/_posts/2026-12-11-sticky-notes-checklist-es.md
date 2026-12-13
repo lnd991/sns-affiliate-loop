@@ -6,9 +6,20 @@ category: learn
 translation_key: sticky-notes-checklist
 lang: es
 permalink: /es/2026/12/11/sticky-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-285.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Al instalar notas adhesivas, es importante confirmar antes de elegirlas el lugar donde se pegarán y el tamaño. Si piensa con antelación en la cantidad necesaria y en la forma de conservarlas según el lugar y el tamaño, será más fácil usarlas después. Consulte también [Comprobaciones antes de instalar una pizarra blanca de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/) y las comprobaciones antes de comprar un cuaderno. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

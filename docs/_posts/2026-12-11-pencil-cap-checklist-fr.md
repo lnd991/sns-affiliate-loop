@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un capuchon de crayon — taille et tenue"
+title: Vérification avant achat d'un capuchon de crayon — taille et tenue
 description: "Avant d'acheter un capuchon de crayon : crayons à équiper, taille, tenue, code couleur, rangement et conditions tarifaires."
 category: learn
 translation_key: pencil-cap-checklist
 lang: fr
 permalink: /fr/2026/12/11/pencil-cap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-390.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous rangez des crayons taillés dans une trousse, la mine peut se casser ou salir. La tenue d'un capuchon de crayon varie selon qu'il correspond ou non au diamètre du crayon. Pour le choix des crayons, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour l'outil de taille, la [vérification avant achat d'un taille-crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-sharpener-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

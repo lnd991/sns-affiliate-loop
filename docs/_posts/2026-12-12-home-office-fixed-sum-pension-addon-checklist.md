@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの付加年金（付加保険料）チェックリスト"
-description: "国民年金の付加保険料（月400円）を上乗せして将来の老齢基礎年金を増やす制度について、対象者、納付できない場合、手続き、やめ方、受け取れる付加年金額を整理します。"
+title: フリーランスの付加年金（付加保険料）チェックリスト
+description: 国民年金の付加保険料（月400円）を上乗せして将来の老齢基礎年金を増やす制度について、対象者、納付できない場合、手続き、やめ方、受け取れる付加年金額を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-883.svg
 translation_key: home-office-fixed-sum-pension-addon-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 
 フリーランスや個人事業主は国民年金の第1号被保険者として、定額の保険料を納めています。付加保険料を上乗せすると、将来の老齢基礎年金を増やせます。ただし、免除を受けている期間は納付できず、iDeCoなど他の制度との関係にも注意が必要です。順に確認してください。

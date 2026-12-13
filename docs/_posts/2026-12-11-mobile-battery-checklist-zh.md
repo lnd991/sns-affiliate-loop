@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "引入移动电源前确认 — 容量与端子的选择方法"
-description: "引入移动电源之前，整理容量查看方法、充电端子、便携性、线缆是否需要、收费条件等确认步骤。"
+title: 引入移动电源前确认 — 容量与端子的选择方法
+description: 引入移动电源之前，整理容量查看方法、充电端子、便携性、线缆是否需要、收费条件等确认步骤。
 category: device
 translation_key: mobile-battery-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/mobile-battery-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-191.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 外出时使用智能手机或平板电脑时，可能会考虑引入移动电源。选择之前，确认容量的查看方法和充电端子、便携性很重要。连接环境的确认请参考[USB-C 集线器引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)，摆放方式的复核请参考[智能手机支架引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Проверка перед покупкой сканера — подключение и место установки"
+title: Проверка перед покупкой сканера — подключение и место установки
 description: "Порядок проверки способа подключения, места установки, питания, размера документов, прокладки кабеля и условий оплаты перед покупкой сканера."
 category: device
 translation_key: scanner-checklist
 lang: ru
 permalink: /ru/2026/12/11/scanner-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-215.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Если вы работаете с документами как с электронными данными, может возникнуть мысль о покупке сканера. Перед выбором важно проверить способ подключения и место установки. О хранении обрабатываемых данных см. резервное копирование и восстановление ПК, об устройствах для подключения см. [проверку перед покупкой USB-C-хаба](/sns-affiliate-loop/ru/2026/12/11/usb-c-hub-checklist/). В этой русской версии нет партнёрской ссылки из японской версии.
 

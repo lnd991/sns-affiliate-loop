@@ -6,9 +6,20 @@ category: device
 translation_key: iteration-102-home-office-stretch
 lang: de
 permalink: /de/2026/12/09/iteration-102-home-office-stretch/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-102.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Wenn bei der Heimarbeit die gleiche Haltung länger anhält, sammeln sich Spannungen in Schultern, Nacken und Rücken. Dehnen lässt sich ohne spezielle Hilfsmittel beginnen, doch bei Schmerzen oder Vorerkrankungen gilt: nicht überfordern. Hier fassen wir Bewegungen zusammen, die sich zwischen den Arbeiten machen lassen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

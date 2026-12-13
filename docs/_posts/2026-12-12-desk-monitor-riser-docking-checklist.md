@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ドッキングステーションを下に置けるモニター台の導入前確認"
-description: "手持ちのドッキングステーションをモニター台の下に収める前に、ドックの寸法、放熱、ケーブルの取り回し、耐荷重、台のサイズ、料金を実測で確かめる手順をまとめます。"
+title: ドッキングステーションを下に置けるモニター台の導入前確認
+description: 手持ちのドッキングステーションをモニター台の下に収める前に、ドックの寸法、放熱、ケーブルの取り回し、耐荷重、台のサイズ、料金を実測で確かめる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50105-desk-monitor-riser-docking-checklist.svg
 translation_key: desk-monitor-riser-docking-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 モニター台の下にドッキングステーションを置くと、天面を書類や小物に使えて、机の上もすっきりします。ただし、台の内側の高さや奥行きを測らずに買うと、ドックが入らない、ケーブルが折れる、熱がこもるといったことが起きます。画面を上げる基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、ドック側の条件は[ドッキングステーションの導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-checklist/)、配線の整理は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
 

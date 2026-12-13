@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "চুক্তিপত্র সংরক্ষণের আগে যাচাই — স্বাক্ষরের ঘর ও সংরক্ষণের পদ্ধতির যাচাই"
+title: চুক্তিপত্র সংরক্ষণের আগে যাচাই — স্বাক্ষরের ঘর ও সংরক্ষণের পদ্ধতির যাচাই
 description: "চুক্তিপত্র সংরক্ষণের আগে স্বাক্ষরের ঘর, তারিখ, কপির উপস্থিতি, সংরক্ষণের স্থান ও মূল্যের শর্ত যাচাই করে সংরক্ষণের পরে তালিকা থেকে বের করা যায় এমন অবস্থায় রাখার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: contract-checklist
 lang: bn
 permalink: /bn/2026/12/11/contract-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-406.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 চুক্তিপত্র হলো পরে সমঝে নেওয়া বিষয় যাচাই করার দলিল, তাই রেখে দেওয়ার আগে «কী স্বাক্ষর করেছেন» আর «কীভাবে সংরক্ষণ করবেন» যাচাই করে নিন। স্বাক্ষরের ঘর ও তারিখ আবার দেখুন, আর প্রতিপক্ষকে দেওয়া অংশের থেকে আলাদা নিজের কপি হাতে আছে কিনা যাচাই করুন। সংরক্ষণের বাক্স বা স্থান ঠিক করার আগে [ফাইল বক্স তৈরির আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-box-checklist/) ও [ডকুমেন্ট কেস তৈরির আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/document-case-checklist/)-এ কাগজ সাজানো ও রাখার ধরন দেখে নিন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

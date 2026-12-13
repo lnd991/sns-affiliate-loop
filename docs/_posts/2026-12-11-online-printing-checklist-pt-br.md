@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pedido em gráfica online — preparação dos dados do original e itens a confirmar"
+title: Pedido em gráfica online — preparação dos dados do original e itens a confirmar
 description: "Ao fazer um pedido em uma gráfica online, organizamos a preparação dos dados do original, o tamanho final, a tiragem e o prazo de entrega, as condições de preço e o procedimento de conferência da prova."
 category: business
 translation_key: online-printing-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/online-printing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-180.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Quando se encomenda material impresso, como panfletos, às vezes se utiliza uma gráfica online. Antes de fazer o pedido, é importante preparar os dados do original e definir como conferir o resultado final. Para a impressão de cartões de Ano-Novo, veja também o procedimento de conferência para a impressão de cartões de Ano-Novo corporativos; para pedidos de cartões de visita, veja também o procedimento de pedido de cartões de visita corporativos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで作ったフラッシュカードを「保留（bury）」するときの確認"
-description: "AIで作ったカードを一時的に保留（bury）する前に、保留の意味、延期・停止との違い、保留する基準、AIに判断させない理由、戻すタイミング、見直しの6点を整理します。"
+title: AIで作ったフラッシュカードを「保留（bury）」するときの確認
+description: AIで作ったカードを一時的に保留（bury）する前に、保留の意味、延期・停止との違い、保留する基準、AIに判断させない理由、戻すタイミング、見直しの6点を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50078-learning-ai-flashcard-bury-checklist.svg
 translation_key: learning-ai-flashcard-bury-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 AIでカードをまとめて作ると、似たカードが何枚も出たり、今日は読み切れない量になったりします。そんなときに使うのが「保留（bury）」です。翌日まで隠すだけの軽い操作で、削除でも停止でもありません。
 

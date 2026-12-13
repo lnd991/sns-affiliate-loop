@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "赤シートの導入前確認 — 隠す範囲と大きさの確認"
-description: "赤シートを導入する前に、隠す範囲、シートの大きさ、色の見え方、重ね方、保管方法、料金条件を確認する手順を整理します。"
+title: 赤シートの導入前確認 — 隠す範囲と大きさの確認
+description: 赤シートを導入する前に、隠す範囲、シートの大きさ、色の見え方、重ね方、保管方法、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-370.svg
 translation_key: red-sheet-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 教材では、覚えたい語句を赤い文字で書き、赤いシートを重ねて隠すことがあります。導入する前に、どの範囲を隠したいのかと、シートの大きさが手元の教材に合うかを確かめておくと選びやすくなります。文字を隠す仕組みは[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)、色を使った印の付け方は[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)も参考にしてください。
 

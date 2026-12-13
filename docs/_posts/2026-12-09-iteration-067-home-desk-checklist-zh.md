@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "打造居家办公桌面环境的检查清单 — 从厚生劳动省指南看6个项目"
-description: "按照日本厚生劳动省的信息设备作业指南，检查桌子、椅子、显示器、照明、休息和清洁这6个项目。"
+title: 打造居家办公桌面环境的检查清单 — 从厚生劳动省指南看6个项目
+description: 按照日本厚生劳动省的信息设备作业指南，检查桌子、椅子、显示器、照明、休息和清洁这6个项目。
 category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-067-home-desk-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-067.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 与公司办公室不同，居家办公的桌面环境由自己决定。另一方面，也没有人会替您检查。日本厚生劳动省的《信息设备作业中的劳动卫生管理指南》指出了整理电脑作业环境和作业方法的思路。在更换椅子或桌子之前，请先用6个项目确认现有环境。本中文版不包含日文版的联盟广告链接。
 

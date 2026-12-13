@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "画架购买前确认 — 放置物品与设置场所"
-description: "在购买画架之前，整理确认放置物品的范围、设置场所、角度、高度、承重参考、价格条款的步骤。"
+title: 画架购买前确认 — 放置物品与设置场所
+description: 在购买画架之前，整理确认放置物品的范围、设置场所、角度、高度、承重参考、价格条款的步骤。
 category: desk
 translation_key: easel-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/easel-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-341.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 想立起资料来展示时，有画架就不必用手拿着。放置物品的大小和设置场所的宽度是否匹配，是选择的关键。关于立起阅读的方法，可参考[书立的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)；关于展示的巧思，也可参考名牌架的购买前确认。本中文版不包含日文版的联盟广告链接。
 

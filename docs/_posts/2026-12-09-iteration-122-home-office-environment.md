@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの作業環境の総合設計 — 集中と創造を両立する場所"
-description: "在宅ワークの作業場所を、集中と休憩の両立を軸に設計する考え方を整理します。仕事の区切りを作る配置の工夫を紹介します。"
+title: 在宅ワークの作業環境の総合設計 — 集中と創造を両立する場所
+description: 在宅ワークの作業場所を、集中と休憩の両立を軸に設計する考え方を整理します。仕事の区切りを作る配置の工夫を紹介します。
 category: desk
 translation_key: iteration-122-home-office-environment
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-122.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅ワーク・副業において、一つの場所で集中と創造の両立を図ることは、環境設計の重要性を示しています。在宅作業環境を総合的に設計することで、生産性と創造性を高めることができます。
 

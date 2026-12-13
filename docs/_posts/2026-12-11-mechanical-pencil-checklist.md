@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "シャープペンシルの導入前確認 — 芯の太さと繰り出し方の確認"
-description: "シャープペンシルを導入する前に、対応する芯の太さ、ノックの繰り出し量、芯の詰め方、クリップの扱い、置き場所、料金条件を確認する手順を整理します。"
+title: シャープペンシルの導入前確認 — 芯の太さと繰り出し方の確認
+description: シャープペンシルを導入する前に、対応する芯の太さ、ノックの繰り出し量、芯の詰め方、クリップの扱い、置き場所、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: mechanical-pencil-checklist
 image: /assets/img/post-316.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 細かい字や図を書く場合、シャープペンシルの導入を検討することがあります。選ぶ前に、対応する芯の太さと、ノックの繰り出し量を確認しておくことが大切です。普通の鉛筆は[鉛筆の導入前確認](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、書く場所の準備は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。
 

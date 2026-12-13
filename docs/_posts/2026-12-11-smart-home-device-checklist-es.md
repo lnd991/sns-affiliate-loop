@@ -6,9 +6,20 @@ category: desk
 translation_key: smart-home-device-checklist
 lang: es
 permalink: /es/2026/12/11/smart-home-device-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-160.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Los dispositivos para el hogar inteligente también se pueden integrar en un entorno de teletrabajo como medio para automatizar el funcionamiento de la iluminación y los electrodomésticos. Si antes de la introducción decide el uso y el enfoque de configuración, podrá evitar funcionamientos erróneos o dificultades de uso. Para elegir la iluminación, consulte también la iluminación para el teletrabajo en casa; para organizar la cuestión de la alimentación eléctrica, consulte también la gestión de la alimentación eléctrica para el teletrabajo en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

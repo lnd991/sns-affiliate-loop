@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Перед покупкой кабеля USB-C — как выбрать длину и разъёмы"
+title: Перед покупкой кабеля USB-C — как выбрать длину и разъёмы
 description: "Шаги проверки используемых устройств, нужной длины, ориентации разъёмов, прокладки кабеля и условий оплаты перед выбором кабеля USB-C."
 category: device
 translation_key: usb-c-cable-checklist
 lang: ru
 permalink: /ru/2026/12/11/usb-c-cable-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-194.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 При подключении устройств и зарядке на удобство влияют длина кабеля USB-C и ориентация разъёмов. Перед выбором важно проверить расстояние между устройством и местом установки. Для проверки условий подключения также посмотрите руководства по выбору USB-C-хаба и USB-C-зарядного устройства. В этой русской версии нет партнёрской ссылки из японской версии.
 

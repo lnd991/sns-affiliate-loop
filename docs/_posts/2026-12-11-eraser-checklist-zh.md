@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "橡皮导入前确认 — 要修正的内容与放置位置的确认"
-description: "在导入橡皮之前，通过说明确认要修正的内容范围、放置位置、用法、尺寸、保管方法和价格条款的步骤。"
+title: 橡皮导入前确认 — 要修正的内容与放置位置的确认
+description: 在导入橡皮之前，通过说明确认要修正的内容范围、放置位置、用法、尺寸、保管方法和价格条款的步骤。
 category: learn
 translation_key: eraser-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/eraser-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-297.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 修正文字或线条时，有时会考虑导入橡皮。选择前，确认要修正的内容范围和放置位置很重要。相关的确认可参考笔记本的导入前确认和荧光笔的导入前确认。本中文版不包含日文版的联盟广告链接。
 

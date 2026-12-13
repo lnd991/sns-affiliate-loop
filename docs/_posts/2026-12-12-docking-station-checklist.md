@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ドッキングステーションの導入前確認 — ノートPCの端子と接続機器の整理"
-description: "ノートPCにドッキングステーションを追加する前に、端子の形、充電の可否、つなぐ機器、画面出力、置き場所、対応OSと料金を確認する手順を整理します。"
+title: ドッキングステーションの導入前確認 — ノートPCの端子と接続機器の整理
+description: ノートPCにドッキングステーションを追加する前に、端子の形、充電の可否、つなぐ機器、画面出力、置き場所、対応OSと料金を確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-491.svg
 translation_key: docking-station-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%89%E3%83%83%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ノートPCにドッキングステーションを追加すると、画面やキーボード、マウス、ネットワークなどをまとめて接続でき、作業のたびにケーブルを抜き差しする手間を減らせます。ただし、すべてのノートPCとドッキングステーションの組み合わせで同じように使えるわけではありません。まずは、ノートPCの端子と、つなぎたい機器を書き出しておくことが大切です。端子まわりの基本は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、画面の接続は[DisplayPortケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/)、電源まわりは[電源タップの導入前確認](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)も参考にしてください。
 

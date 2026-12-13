@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum memakai tempat pena — periksa benda yang ditaruh dan ukurannya"
+title: Sebelum memakai tempat pena — periksa benda yang ditaruh dan ukurannya
 description: "Langkah memeriksa cakupan benda yang ditaruh, tempat meletakkan, ukuran, kestabilan, cara penyimpanan, dan ketentuan harga sebelum memakai tempat pena."
 category: desk
 translation_key: pen-holder-checklist
 lang: id
 permalink: /id/2026/12/11/pen-holder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-226.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat merapikan alat tulis di atas meja, Anda mungkin mempertimbangkan memakai tempat pena. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan ditaruh dan tempat meletakkannya. Untuk penataan di atas meja, lihat juga panduan merapikan meja kerja dari rumah; untuk penyimpanan dokumen, lihat juga panduan sebelum memakai penyangga berkas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

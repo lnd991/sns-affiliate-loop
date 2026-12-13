@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Desk light before you buy — checking the area it lights and where to place it"
+title: Desk light before you buy — checking the area it lights and where to place it
 description: "How to check the area a desk light should illuminate, where to place it, dimming, color temperature switching, power, and pricing terms before buying."
 category: desk
 translation_key: desk-light-checklist
 lang: en
 permalink: /en/2026/12/11/desk-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-353.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 With a desk light, how far it illuminates your hands and materials changes where you place it and how you choose it. First, check on the desk the area you want lit, and see whether there is enough clearance where the light itself will sit. Even among desk lighting, the area around the screen is covered by [what to check before buying a monitor light bar](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/), while reading at hand is covered by [what to check before buying a book light](/sns-affiliate-loop/en/2026/12/11/book-light-checklist/), so their uses differ. This English edition does not carry the Japanese edition's affiliate link.
 

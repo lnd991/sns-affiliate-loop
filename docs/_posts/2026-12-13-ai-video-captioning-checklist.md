@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで動画の字幕を作るチェックリスト"
-description: "AIで動画の字幕や文字起こしを作るときに、目的、音声の品質、機密情報、字幕の整形、タイミング、表記ルール、人の確認、翻訳字幕、ファイル形式、権利を整理します。"
+title: AIで動画の字幕を作るチェックリスト
+description: AIで動画の字幕や文字起こしを作るときに、目的、音声の品質、機密情報、字幕の整形、タイミング、表記ルール、人の確認、翻訳字幕、ファイル形式、権利を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1354.svg
 translation_key: ai-video-captioning-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 AIは、動画の音声を文字にして字幕の下書きを作れます。ただし、聞き取りの誤りやタイミングのずれが残ります。公開前の人による確認までを1つの流れとして決めてください。

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de introduzir o estojo de documentos — confirme os documentos e o tamanho"
+title: Antes de introduzir o estojo de documentos — confirme os documentos e o tamanho
 description: "Passos para confirmar a variedade de documentos, o tamanho, o local de armazenamento, o número de divisórias, o método de abrir e fechar e as condições de preço antes de introduzir o estojo de documentos."
 category: business
 translation_key: document-case-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/document-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-238.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao guardar documentos em conjunto, você pode considerar a introdução de um estojo de documentos. Antes de escolher, é importante confirmar a variedade e o tamanho dos documentos que serão guardados. Para o armazenamento vertical de documentos, veja também o guia do suporte para arquivos; para lidar com documentos desnecessários, veja o guia da fragmentadora. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

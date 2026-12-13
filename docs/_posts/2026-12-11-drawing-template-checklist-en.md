@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Drawing template before you buy — checking the shapes you'll use and the hole sizes"
+title: Drawing template before you buy — checking the shapes you'll use and the hole sizes
 description: "How to check the range of shapes you'll draw, hole sizes, measurement markings, material stiffness, pen compatibility, and pricing terms with the paper in front of you before buying a drawing template."
 category: learn
 translation_key: drawing-template-checklist
 lang: en
 permalink: /en/2026/12/11/drawing-template-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-438.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 A drawing template is a tool for passing a writing instrument through holes shaped like circles, triangles, squares, and so on, and tracing the outline along the edge. Writing out the shapes you want to draw first, and testing on paper whether the barrel of the pen you'll use goes through a hole and whether a hole is so large that the line wobbles, makes choosing easier. For tools that measure straight lines and angles, see also what to check before buying a triangle ruler and what to check before buying a protractor. This English edition does not carry the Japanese edition's affiliate link.
 

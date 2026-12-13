@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar o relógio de parede — confirme a posição e o visor"
+title: Antes de instalar o relógio de parede — confirme a posição e o visor
 description: "Confirme posição, visor, bateria, acerto das horas, mostrador e preço antes de instalar o relógio de parede."
 category: desk
 translation_key: wall-clock-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/12/wall-clock-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-440.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 O relógio de parede permite saber as horas apenas levantando o olhar enquanto trabalha, por isso é indicado para quem quer liberar espaço sobre a mesa. Porém, se a altura e a direção da instalação não forem definidas, a luz pode refletir e dificultar a leitura. Para consultar as horas de perto, veja também o [guia do relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para organizar o dia, veja o [guia de gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

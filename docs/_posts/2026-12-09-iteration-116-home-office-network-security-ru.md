@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Сетевая безопасность при работе из дома — как защитить VPN и домашний интернет"
+title: Сетевая безопасность при работе из дома — как защитить VPN и домашний интернет
 description: "Что проверить в настройках роутера, в VPN и в управлении устройствами, чтобы защитить домашнюю сеть."
 category: network
 translation_key: iteration-116-home-office-network-security
 lang: ru
 permalink: /ru/2026/12/09/iteration-116-home-office-network-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-116.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 По мере того как удалённая работа становится нормой, домашняя сетевая среда превращается в основу труда. Надлежащие меры безопасности и использование VPN помогают защитить рабочие данные и построить безопасную среду удалённого доступа. В этой русской версии нет партнёрской ссылки из японской версии.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "読み上げ機能で文章を校正する"
-description: "音声読み上げを使うと、黙読では見落としやすい助詞の抜けや言葉の重複、長すぎる文に気づきやすくなります。Windows・macOS・Edge の読み上げ機能、速度と範囲の決め方、限界、チェックリストとの組み合わせ、機密文書の扱いを整理します。"
+title: 読み上げ機能で文章を校正する
+description: 音声読み上げを使うと、黙読では見落としやすい助詞の抜けや言葉の重複、長すぎる文に気づきやすくなります。Windows・macOS・Edge の読み上げ機能、速度と範囲の決め方、限界、チェックリストとの組み合わせ、機密文書の扱いを整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-901.svg
 translation_key: voice-proofreading
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 文章を何度も黙読していると、頭が誤りを補ってしまい、同じ見落としを繰り返すことがあります。そこで有効なのが、音声で読み上げさせる方法です。耳で聞くと、つまずく場所が変わります。ただし万能ではないため、限界を知ったうえでチェックリストと組み合わせます。校正の基本は[文章の推敲と校正の手順](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/)にまとめています。
 

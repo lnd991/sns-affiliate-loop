@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "名片册的导入前确认 — 口袋层数与保管位置的确认"
-description: "在引入名片册之前，梳理名片尺寸适配、口袋层数、跨页方向、保管位置、添加名片的顺序、价格条款的确认步骤。"
+title: 名片册的导入前确认 — 口袋层数与保管位置的确认
+description: 在引入名片册之前，梳理名片尺寸适配、口袋层数、跨页方向、保管位置、添加名片的顺序、价格条款的确认步骤。
 category: business
 translation_key: business-card-folder-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-card-folder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-324.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 从客户那里收到的名片，都希望整理好以便日后查找。选择名片册时，除了能装下名片尺寸、层数是否足够之外，事先决定好添加顺序也会更不容易犹豫。快速取出名片的方法可参考[名片夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-case-checklist/)，连同文件一起保管的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)。本中文版不包含日文版的联盟广告链接。
 

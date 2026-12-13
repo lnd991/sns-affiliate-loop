@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6の「Neighbor Unreachable」を調べるときのチェックリスト"
-description: "IPv6で「Neighbor Unreachable（到達不能）」が出たときに、NDPの仕組みとキャッシュ、MACアドレス解決、スヌーピングや端末分離との関係を順に確認する手順をまとめます。切り分けコマンドと設定の戻し方も掲載します。"
+title: IPv6の「Neighbor Unreachable」を調べるときのチェックリスト
+description: IPv6で「Neighbor Unreachable（到達不能）」が出たときに、NDPの仕組みとキャッシュ、MACアドレス解決、スヌーピングや端末分離との関係を順に確認する手順をまとめます。切り分けコマンドと設定の戻し方も掲載します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1346.svg
 translation_key: router-ipv6-neighbor-unreachable-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 IPv6で「Neighbor Unreachable」と表示されるとき、多くは宛先のMACアドレスを解決できていないか、解決の応答が途中で捨てられています。キャッシュの見方は[IPv6のNDPキャッシュを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ndp-cache-checklist/)、マルチキャストは[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、家庭内の切り分け全体は[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で整理しています。
 

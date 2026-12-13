@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "DM寄送代办的委托流程 — 寄送物品的确认与推进方法"
-description: "委托DM寄送代发时，确认寄送物品的种类、收件人数据的处理、寄送时期、数量、收费条件和个人信息的处理流程。"
+title: DM寄送代办的委托流程 — 寄送物品的确认与推进方法
+description: 委托DM寄送代发时，确认寄送物品的种类、收件人数据的处理、寄送时期、数量、收费条件和个人信息的处理流程。
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/direct-mail-shipping-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-178.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 如果要统一寄送介绍信等材料，可能需要将寄送业务委托给外部。在委托之前，确定寄送物品的种类、收件人数据的处理方式和寄送时期非常重要。关于邮件通知，请参考“邮件投递的使用前确认”；关于商品的保管与寄送，请参考“物流仓库的使用前确认”。本中文版不包含日文版的联盟广告链接。
 

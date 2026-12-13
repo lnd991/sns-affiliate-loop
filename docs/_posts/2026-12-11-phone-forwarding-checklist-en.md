@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Phone forwarding before you use it — handling work calls and what to check"
+title: Phone forwarding before you use it — handling work calls and what to check
 description: "How to check the forwarding destination, reception hours, message records, handling of personal information, and pricing terms before using phone forwarding for work calls."
 category: business
 translation_key: phone-forwarding-checklist
 lang: en
 permalink: /en/2026/12/11/phone-forwarding-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-167.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 When you are concentrating on work from home, responses to work calls can end up being put off. If you use phone forwarding, deciding the forwarding destination, reception hours, and how to record messages beforehand can help prevent missed call handling. For how to handle clients while working from home, see "Client handling when working from home," and for scheduling, see [How to schedule meetings](/sns-affiliate-loop/en/2026/12/11/meeting-scheduling-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

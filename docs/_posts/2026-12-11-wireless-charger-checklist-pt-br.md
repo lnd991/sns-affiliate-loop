@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar o carregador por indução — confirme o local e os aparelhos compatíveis"
+title: Antes de comprar o carregador por indução — confirme o local e os aparelhos compatíveis
 description: "Passos para confirmar aparelhos compatíveis, local de instalação, alimentação, manuseio durante o carregamento e condições de preço antes de adotar o carregamento por indução."
 category: device
 translation_key: wireless-charger-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/wireless-charger-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-193.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Se você quer preparar um ambiente em que basta apoiar o smartphone para carregá-lo, é importante confirmar os aparelhos compatíveis e o local de instalação. Antes de adotar, confirme os aparelhos que serão carregados e como a alimentação será ligada. Para carregamento por cabo, veja também o guia de verificação antes de comprar um carregador USB-C; para carregamento fora de casa, consulte o guia antes de comprar um power bank. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで要件定義を整理するチェックリスト"
-description: "システムや業務改善の要件定義をAIで整理するときに、目的と背景、関係者、現状と課題、AIに渡してよい情報、機能要件、非機能要件、制約、優先順位、合意、変更管理をまとめます。"
+title: AIで要件定義を整理するチェックリスト
+description: システムや業務改善の要件定義をAIで整理するときに、目的と背景、関係者、現状と課題、AIに渡してよい情報、機能要件、非機能要件、制約、優先順位、合意、変更管理をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50038.svg
 translation_key: ai-requirements-definition-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 要件定義は「何を作るか」を決める作業です。あいまいなまま進むと、作ってから「こうじゃない」が増えます。AIは抜けの指摘や言葉の整理に使えますが、決めるのは依頼者と使う人です。

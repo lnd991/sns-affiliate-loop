@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认"
-description: "在导入自动铅笔之前，梳理对应笔芯的粗细、按动出芯量、笔芯装入方法、笔夹的处理、放置位置和价格条款的确认步骤。"
+title: 自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认
+description: 在导入自动铅笔之前，梳理对应笔芯的粗细、按动出芯量、笔芯装入方法、笔夹的处理、放置位置和价格条款的确认步骤。
 category: learn
 translation_key: mechanical-pencil-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/mechanical-pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-316.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 书写细小的文字或图形时，有时会考虑导入自动铅笔。选择之前，确认对应笔芯的粗细和按动出芯量非常重要。普通铅笔可参考[铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/)，书写场所的准备可参考笔记本的导入前确认。本中文版不包含日文版的联盟广告链接。
 

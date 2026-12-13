@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの印刷コスト管理 — インクの選び方と確認手順"
-description: "在宅ワークでプリンターを使うときの印刷量の把握、インクの選び方、対応機種とコストの確認手順を整理します。"
+title: 在宅ワークの印刷コスト管理 — インクの選び方と確認手順
+description: 在宅ワークでプリンターを使うときの印刷量の把握、インクの選び方、対応機種とコストの確認手順を整理します。
 category: device
 translation_key: printer-ink-cost-management
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-148.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_advertiser: インク革命.com
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワークで資料を印刷する機会は少なくありませんが、インクは消耗品であり、買い忘れると作業が止まります。ここでは、印刷量を把握し、インクを選ぶときの確認項目と、コストを見える化する手順を整理します。
 

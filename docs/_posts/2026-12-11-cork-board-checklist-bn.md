@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "কর্ক বোর্ড কেনার আগে যাচাই — আটকানো জিনিস ও উপরিতলের যত্নের যাচাই"
+title: কর্ক বোর্ড কেনার আগে যাচাই — আটকানো জিনিস ও উপরিতলের যত্নের যাচাই
 description: "কর্ক বোর্ড কেনার আগে আটকানো জিনিসের পরিধি, পিনের ধরন, রাখার জায়গা, আকার, উপরিতলের যত্ন ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: cork-board-checklist
 lang: bn
 permalink: /bn/2026/12/11/cork-board-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-339.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 নোট বা সময়সূচি দেয়ালে টাঙিয়ে রাখলে চোখে পড়ার সংখ্যা বেড়ে যায়। কর্ক বোর্ডের ক্ষেত্রে আটকানো জিনিসের ওজন আর পিনের ধরন মানানসই কিনা তার ওপর ব্যবহারের অনুভূতি নির্ভর করে। পিন বেছে নেওয়ার জন্য পুশ পিন কেনার আগে যাচাই, টাঙানো নোটের কৌশলের জন্য [স্টিকি নোট কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/sticky-notes-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

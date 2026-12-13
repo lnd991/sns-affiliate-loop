@@ -6,9 +6,20 @@ category: business
 translation_key: direct-mail-shipping-checklist
 lang: es
 permalink: /es/2026/12/11/direct-mail-shipping-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-178.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Si envía cartas de información de forma conjunta, es posible que encargue el trabajo de envío a un proveedor externo. Antes de contratarlo, es importante decidir el tipo de envío y el tratamiento de los datos de los destinatarios, y el momento de envío. En cuanto a la información por correo electrónico, consulte también la comprobación previa al uso de la distribución por correo electrónico, y en cuanto al almacenamiento y envío de productos, la comprobación previa al uso de un almacén logístico. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

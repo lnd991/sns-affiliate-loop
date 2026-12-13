@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Перед покупкой визитницы — проверьте визитки и место хранения"
+title: Перед покупкой визитницы — проверьте визитки и место хранения
 description: "Шаги проверки того, какие визитки будут храниться, размера, места хранения, способа открывания, как доставать визитки и условий оплаты перед покупкой визитницы."
 category: business
 translation_key: business-card-case-checklist
 lang: ru
 permalink: /ru/2026/12/11/business-card-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-252.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Перед выбором визитницы важно проверить, какие визитки вы будете в неё класть и где будете хранить. О заказе визиток см. также порядок заказа визиток для работы, а о хранении документов — материал о кейсе для документов. В этой русской версии нет партнёрской ссылки из японской версии.
 

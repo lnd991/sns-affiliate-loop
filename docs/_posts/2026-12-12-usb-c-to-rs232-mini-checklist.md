@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RS-232 ミニDIN（8ピン）アダプターの選び方の導入前確認"
-description: "USB-CからRS-232の8ピンmini-DIN機器へつなぐ前に、端子形状、ピン配置、信号規格、変換チップ、対応OS、料金の6項目を、機器とアダプターの説明書で突き合わせる手順を整理します。"
+title: USB-C→RS-232 ミニDIN（8ピン）アダプターの選び方の導入前確認
+description: USB-CからRS-232の8ピンmini-DIN機器へつなぐ前に、端子形状、ピン配置、信号規格、変換チップ、対応OS、料金の6項目を、機器とアダプターの説明書で突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9045.svg
 translation_key: usb-c-to-rs232-mini-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%9F%E3%83%8B&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 8ピンのmini-DIN端子は見た目が同じでも、機器によって信号の割り当てが異なります。とくに古いMacの丸型シリアル端子はRS-232ではなくRS-422なので、コネクタの形だけが合うアダプターではつながりません。RS-232変換の基本は[USB-C→RS-232変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)で整理しています。ルーターなどに接続して設定を変える前に控えを残すなら、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考になります。
 

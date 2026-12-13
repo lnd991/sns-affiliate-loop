@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フラッシュカードの同期を始める前の確認チェックリスト"
-description: "フラッシュカードを複数の端末で使う前に、同期する端末、競合したときの扱い、オフライン時の挙動、バックアップ、プライバシー、確認方法を順に整える手順をまとめました。"
+title: フラッシュカードの同期を始める前の確認チェックリスト
+description: フラッシュカードを複数の端末で使う前に、同期する端末、競合したときの扱い、オフライン時の挙動、バックアップ、プライバシー、確認方法を順に整える手順をまとめました。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1043.svg
 translation_key: learning-flashcard-sync-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 スマートフォンで作ったフラッシュカードを、PCやタブレットでも復習したいとき、同期は便利な仕組みです。ただし、同じカードを二つの端末で編集してしまったり、通信が切れた状態で学習したりすると、データが思ったとおりに残らないことがあります。使い始める前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で同期と書き出しの機能を、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)でデッキの分け方を確かめておくと、同期する範囲がはっきりします。複数人でカードを渡す場合は、[フラッシュカードを共有する前に確認したい6項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-sharing-checklist/)もあわせて読むと、更新の扱いで迷いません。
 

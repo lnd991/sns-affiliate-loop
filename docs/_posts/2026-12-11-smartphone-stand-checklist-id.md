@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum memasang penyangga ponsel — cara meletakkan dan pengaturan kabel pengisian"
+title: Sebelum memasang penyangga ponsel — cara meletakkan dan pengaturan kabel pengisian
 description: "Langkah memeriksa jenis cara meletakkan, penyesuaian sudut, pengaturan kabel pengisian, anti-selip, dan ketentuan harga sebelum memasang penyangga ponsel."
 category: desk
 translation_key: smartphone-stand-checklist
 lang: id
 permalink: /id/2026/12/11/smartphone-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-188.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat menggunakan ponsel pintar untuk rapat daring atau pengambilan gambar, Anda mungkin mempertimbangkan memasang penyangga. Sebelum meletakkannya, penting untuk memeriksa jenis cara meletakkan dan pengaturan kabel pengisian. Untuk memilih kamera, lihat juga panduan webcam kerja dari rumah, dan untuk memeriksa suara, lihat juga panduan pemeriksaan audio rapat daring. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "顧問・継続契約の前確認チェックリスト"
-description: "月額の顧問契約や継続契約を結ぶ前に、提供範囲、稼働の上限、報酬と支払条件、応答の目安、契約期間と更新、記録の6項目を書面で確認する手順を整理します。"
+title: 顧問・継続契約の前確認チェックリスト
+description: 月額の顧問契約や継続契約を結ぶ前に、提供範囲、稼働の上限、報酬と支払条件、応答の目安、契約期間と更新、記録の6項目を書面で確認する手順を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-933.svg
 translation_key: freelance-client-retainer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 顧問契約や月次の継続契約は、単発の案件と違って関係が何か月も続きます。始めるときに範囲や上限を決めておかないと、依頼が少しずつ増えて稼働が膨らみ、報酬が見合わなくなります。単発の仕事の条件は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、入金の確認は[支払い条件と入金確認](/sns-affiliate-loop/2026/12/12/freelance-payment-terms-checklist/)、時間の見積もりは[稼働計画の前確認](/sns-affiliate-loop/2026/12/12/freelance-capacity-planning-checklist/)にまとめています。
 

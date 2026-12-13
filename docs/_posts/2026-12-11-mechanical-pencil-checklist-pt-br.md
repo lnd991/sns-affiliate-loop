@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar uma lapiseira — confira a espessura da grafite e como ela avança"
+title: Antes de comprar uma lapiseira — confira a espessura da grafite e como ela avança
 description: "Confirme a espessura de grafite compatível, a quantidade que avança por clique, como colocar a grafite, o manuseio do clipe, o local de armazenamento e as condições de preço antes de comprar uma lapiseira."
 category: learn
 translation_key: mechanical-pencil-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/mechanical-pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-316.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao escrever letras pequenas ou desenhos, pode-se considerar a compra de uma lapiseira. Antes de escolher, é importante confirmar a espessura de grafite compatível e a quantidade que avança por clique. Para o lápis comum, veja também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para preparar o local de escrita, o guia do caderno. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

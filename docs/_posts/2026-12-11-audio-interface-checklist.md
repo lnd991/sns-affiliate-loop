@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "オーディオインターフェースの導入前確認 — 入力端子と置き場所の確認"
-description: "オーディオインターフェースを導入する前に、つなぐ機器、入力端子と出力端子、置き場所、電源の取り方、料金条件を確認する手順を整理します。"
+title: オーディオインターフェースの導入前確認 — 入力端子と置き場所の確認
+description: オーディオインターフェースを導入する前に、つなぐ機器、入力端子と出力端子、置き場所、電源の取り方、料金条件を確認する手順を整理します。
 category: device
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: audio-interface-checklist
 image: /assets/img/post-430.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 オーディオインターフェースを買う前に、まず何をつなぐのかを書き出します。マイクや楽器は入力端子へ、スピーカーやヘッドホンは出力端子へつなぐ想定で、端子の数と形が足りるかを確認しておくと選びやすくなります。入力の基本は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、耳元での確認は[イヤホンの導入前確認](/sns-affiliate-loop/2026/12/11/earphone-checklist/)も参考にしてください。
 

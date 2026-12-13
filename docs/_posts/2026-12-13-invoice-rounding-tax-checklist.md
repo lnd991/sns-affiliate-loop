@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "請求書の端数処理・消費税の丸め方チェックリスト"
-description: "請求書の消費税額や合計金額で、切り捨て・切り上げ・四捨五入のどれを使うか、税率ごとの区分、単価と数量、明細の書き方を整理します。"
+title: 請求書の端数処理・消費税の丸め方チェックリスト
+description: 請求書の消費税額や合計金額で、切り捨て・切り上げ・四捨五入のどれを使うか、税率ごとの区分、単価と数量、明細の書き方を整理します。
 category: business
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1226.svg
 translation_key: invoice-rounding-tax-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 端数処理は、請求書ごとにばらばらだと、取引先との照合でずれます。自社のルールを決め、明細と合計で同じ扱いにします。
 

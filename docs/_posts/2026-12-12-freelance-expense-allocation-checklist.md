@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの家事按分チェックリスト"
-description: "自宅の家賃・電気・通信などを事業用と私用に分ける家事按分について、対象になる経費、按分の根拠、計算例、記録の残し方、申告時の注意点を整理します。"
+title: フリーランスの家事按分チェックリスト
+description: 自宅の家賃・電気・通信などを事業用と私用に分ける家事按分について、対象になる経費、按分の根拠、計算例、記録の残し方、申告時の注意点を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-730.svg
 translation_key: freelance-expense-allocation-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 自宅で仕事をしていると、家賃や電気代の一部は仕事にも使っています。家事按分は、その割合を合理的な根拠で分け、事業分だけを経費にする考え方です。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで記述式・論述式の答案を作るときの確認チェックリスト"
-description: "問いの範囲を限定する、採点基準を先に決める、模範解答と自分の答案を比べる、AIの採点を鵜呑みにしない、抜けを補う、最後に見直す、という6項目を、記述式の対策で順に確認する手順として整理します。"
+title: AIで記述式・論述式の答案を作るときの確認チェックリスト
+description: 問いの範囲を限定する、採点基準を先に決める、模範解答と自分の答案を比べる、AIの採点を鵜呑みにしない、抜けを補う、最後に見直す、という6項目を、記述式の対策で順に確認する手順として整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50162-learning-ai-flashcard-essay-checklist.svg
 translation_key: learning-ai-flashcard-essay-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 記述式・論述式の問題は、選択式のように正解が一つではありません。何をどこまで書くかで点が変わるため、AIに下書きを作らせたり採点させたりするときも、範囲と基準を先に決めておくことが答案の質を左右します。AIを学習に使う前の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、一問一答の作り方は[AIでフラッシュカードを作るときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で整理しています。ここでは記述式に絞り、次の6点を上から順に確かめます。
 

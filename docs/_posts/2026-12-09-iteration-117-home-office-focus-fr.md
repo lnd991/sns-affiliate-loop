@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Concentration en télétravail — aménager un environnement pour éviter le multitâche"
+title: Concentration en télétravail — aménager un environnement pour éviter le multitâche
 description: "Pour garder votre concentration en télétravail, nous résumons comment éviter le multitâche et organiser l’environnement et la séparation du travail."
 category: desk
 translation_key: iteration-117-home-office-focus
 lang: fr
 permalink: /fr/2026/12/09/iteration-117-home-office-focus/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-117.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Le passage au télétravail a fait disparaître la contrainte de concentration qu'exerçait l'environnement physique du bureau. En revanche, le contrôle de votre propre concentration devient d'autant plus important. Nous proposons un aménagement de l'environnement et des habitudes pour améliorer la concentration et éviter le multitâche. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

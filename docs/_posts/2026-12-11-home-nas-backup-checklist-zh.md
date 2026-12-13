@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "家用NAS引入前确认 — 作为备份保存目标的研讨步骤"
-description: "整理将家用NAS作为备份保存目标引入时，确认要保存的数据范围、访问权限、与另一保存目标的并用步骤。"
+title: 家用NAS引入前确认 — 作为备份保存目标的研讨步骤
+description: 整理将家用NAS作为备份保存目标引入时，确认要保存的数据范围、访问权限、与另一保存目标的并用步骤。
 category: device
 translation_key: home-nas-backup-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/home-nas-backup-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-158.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 家用NAS可以作为将备份数据置于同一网络上的保存目标来研讨。引入前确定要保存的数据范围和与另一保存目标的职责分工，更容易确保恢复手段。备份的基础请参考在家办公的PC备份与恢复，云侧的保存请参考[在家办公的文件共享](/sns-affiliate-loop/zh-cn/2026/12/11/cloud-storage-sharing-checklist/)。本中文版不包含日文版的联盟广告链接。
 

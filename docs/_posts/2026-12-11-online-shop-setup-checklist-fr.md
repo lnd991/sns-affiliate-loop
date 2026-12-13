@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procédure de vérification avant l'ouverture d'une boutique en ligne — points à vérifier avant de commencer à vendre des produits"
+title: Procédure de vérification avant l'ouverture d'une boutique en ligne — points à vérifier avant de commencer à vendre des produits
 description: "Avant d'ouvrir une boutique en ligne, voici la procédure pour vérifier les produits à vendre, les méthodes de paiement et de livraison, les conditions tarifaires, les informations affichées par la boutique et la gestion des informations personnelles."
 category: business
 translation_key: online-shop-setup-checklist
 lang: fr
 permalink: /fr/2026/12/11/online-shop-setup-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-169.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Si vous vendez des produits dans le cadre d'une activité secondaire, l'ouverture d'une boutique en ligne nécessite non seulement l'enregistrement des produits, mais aussi la préparation du paiement, de la livraison et du traitement des demandes des clients. Organiser les points à vérifier avant l'ouverture permet d'éviter les problèmes après le début des ventes. Pour l'obtention du domaine, reportez-vous également à Procédure d'obtention du domaine pour un site d'activité secondaire, et pour le contrat de serveur, à Procédure de vérification avant la location d'un serveur pour un site d'activité secondaire. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

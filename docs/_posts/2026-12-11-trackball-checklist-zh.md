@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "轨迹球导入前确认 — 放置位置与连接方式的确认"
-description: "在导入轨迹球之前，请确认放置位置、连接方式、尺寸、电池处理、按键布局和价格条款，并整理确认步骤。"
+title: 轨迹球导入前确认 — 放置位置与连接方式的确认
+description: 在导入轨迹球之前，请确认放置位置、连接方式、尺寸、电池处理、按键布局和价格条款，并整理确认步骤。
 category: device
 translation_key: trackball-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/trackball-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-263.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 如果您考虑在操作电脑时导入轨迹球，在选择之前，确认放置位置和连接方式很重要。还可参考无线指针导入前确认和 PC 麦克风导入前确认。请根据桌面的空间和连接环境，依次确认各项目。本中文版不包含日文版的联盟广告链接。
 

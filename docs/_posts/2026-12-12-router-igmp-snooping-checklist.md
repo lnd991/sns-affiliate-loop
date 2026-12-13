@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IGMPスヌーピングを有効にする前の確認チェックリスト"
-description: "マルチキャストを使う家庭内LANでIGMPスヌーピングを有効にする前に、仕組み、必要な場面、設定する場所、有効化の影響、設定後の確認、戻し方を整理します。"
+title: IGMPスヌーピングを有効にする前の確認チェックリスト
+description: マルチキャストを使う家庭内LANでIGMPスヌーピングを有効にする前に、仕組み、必要な場面、設定する場所、有効化の影響、設定後の確認、戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-971.svg
 translation_key: router-igmp-snooping-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 映像配信や端末の検出など、一台の送信元から複数の機器へ同時に届ける通信をマルチキャストと呼びます。IGMPスヌーピングは、スイッチが受信希望のメッセージを聞き取り、必要なポートにだけマルチキャストを流すための機能です。むやみに有効化すると、かえって機器が見つからなくなることがあるため、変更前に影響範囲を書き出しておきます。ルーターの設定画面の入り方は[ルーターの管理画面の確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、通信の優先度は[Wi-FiのQoS設定の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)、有線の機器構成は[ネットワークスイッチの選び方](/sns-affiliate-loop/2026/12/12/network-switch-selection-checklist/)も参考にしてください。
 

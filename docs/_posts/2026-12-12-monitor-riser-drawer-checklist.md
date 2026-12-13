@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "モニター台付き引き出しの導入前確認"
-description: "モニター台付き引き出しを導入する前に、耐荷重、引き出しの内寸、設置面積、滑り止め、組み立て、料金を確認する手順を整理します。"
+title: モニター台付き引き出しの導入前確認
+description: モニター台付き引き出しを導入する前に、耐荷重、引き出しの内寸、設置面積、滑り止め、組み立て、料金を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-529.svg
 translation_key: monitor-riser-drawer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 モニターを少し高くしたい、キーボードや小物を画面の下にしまいたい。そんなときに候補になるのが、天板の下に引き出しが付いたモニター台です。台の上にモニターを載せ、下の引き出しに物を入れる構造なので、高さと収納を同時に確保できます。ただし、耐荷重や内寸が合わないと、載せたモニターが不安定になったり、引き出しが閉まらなかったりします。導入前に「何を載せ、何をしまうか」を決め、寸法と重さを測ってから選ぶと失敗が減ります。モニターの高さだけを考える場合は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、机の上の小物整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、引き出し収納そのものの考え方は[引き出し収納の導入前確認](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/)も参考にしてください。
 

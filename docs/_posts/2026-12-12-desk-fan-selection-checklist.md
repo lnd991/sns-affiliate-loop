@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクファンの導入前確認 — 風量・音・サイズ・電源・置き場所・料金"
-description: "デスクファンを買う前に、風量、運転音、サイズ、電源の取り方、置き場所、料金の6点を確認する手順をまとめます。"
+title: デスクファンの導入前確認 — 風量・音・サイズ・電源・置き場所・料金
+description: デスクファンを買う前に、風量、運転音、サイズ、電源の取り方、置き場所、料金の6点を確認する手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-598.svg
 translation_key: desk-fan-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2593%25E4%25B8%258A%25E6%2589%2587%25E9%25A2%25A8%25E6%25A9%259F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 夏場や暖房の効いた部屋で作業していると、手元に風を当てたい場面が増えます。デスクファンは小さな商品でも、風の強さや音、電源の取り方で使い勝手が大きく変わります。買う前に、自分の机の広さと電源の位置を確認しておくと、届いてから「置けない」「音が気になる」という行き違いを減らせます。デスクの照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、ノートPCの熱対策は[ノートPCスタンドファンの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-stand-fan-checklist/)、机の表面の保護は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)もあわせて参考にしてください。
 

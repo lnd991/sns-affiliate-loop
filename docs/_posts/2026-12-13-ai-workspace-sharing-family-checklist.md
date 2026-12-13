@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで在宅ワークの作業スペースを家族と分けるチェックリスト"
-description: "家の中で仕事の場所を確保するために、必要な広さ、家族の生活時間、机と椅子、音と光、収納、オンライン会議、家族のルール、AIに渡してよい情報、1週間の見直しをまとめます。"
+title: AIで在宅ワークの作業スペースを家族と分けるチェックリスト
+description: 家の中で仕事の場所を確保するために、必要な広さ、家族の生活時間、机と椅子、音と光、収納、オンライン会議、家族のルール、AIに渡してよい情報、1週間の見直しをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50044.svg
 translation_key: ai-workspace-sharing-family-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2591%25E3%2583%25BC%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 家族がいる家で働くと、場所と時間の取り合いが起きます。AIは間取りのアイデア出しや家族への説明の整理に使えますが、家具の寸法や安全は実際に測って確認してください。

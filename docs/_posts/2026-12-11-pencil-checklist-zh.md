@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "铅笔导入前确认 — 书写内容与放置位置的确认"
-description: "在导入铅笔之前，梳理书写内容的范围、放置位置、削笔方法、尺寸、保管方法和价格条款的确认步骤。"
+title: 铅笔导入前确认 — 书写内容与放置位置的确认
+description: 在导入铅笔之前，梳理书写内容的范围、放置位置、削笔方法、尺寸、保管方法和价格条款的确认步骤。
 category: learn
 translation_key: pencil-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-298.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 书写草稿或笔记时，有时会考虑导入铅笔。选择之前，确认书写内容的范围和放置位置非常重要。书写场所的准备可参考笔记本的导入前确认，做标记的工具可参考荧光笔的导入前确认。本中文版不包含日文版的联盟广告链接。
 

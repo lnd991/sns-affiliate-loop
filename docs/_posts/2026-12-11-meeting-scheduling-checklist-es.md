@@ -6,9 +6,20 @@ category: business
 translation_key: meeting-scheduling-checklist
 lang: es
 permalink: /es/2026/12/11/meeting-scheduling-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-165.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 En el teletrabajo, programar reuniones con clientes y personas relacionadas puede llevar tiempo. Si decide de antemano cómo proponer fechas y horas candidatas y el procedimiento de confirmación, podrá reducir el número de intercambios. Para organizar el día, véase también la gestión del tiempo en el teletrabajo, y para registrar la atención al cliente, véase también la atención al cliente en el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

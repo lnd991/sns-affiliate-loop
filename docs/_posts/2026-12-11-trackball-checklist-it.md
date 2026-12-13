@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un trackball — verificare posizione e modalità di connessione"
+title: Controlli prima di acquistare un trackball — verificare posizione e modalità di connessione
 description: "Riassumiamo i passi per verificare posizione, modalità di connessione, dimensioni, gestione della batteria, disposizione dei pulsanti e condizioni di prezzo prima di acquistare un trackball."
 category: device
 translation_key: trackball-checklist
 lang: it
 permalink: /it/2026/12/11/trackball-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-263.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Se si valuta l'uso di un trackball per controllare il computer, prima di sceglierlo è importante verificare la posizione e la modalità di connessione. Per approfondire, consulta anche i controlli prima dell'acquisto di un puntatore wireless e i controlli prima dell'acquisto di un microfono per PC. Verifica in ordine i punti di controllo in base allo spazio sulla scrivania e all'ambiente di connessione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

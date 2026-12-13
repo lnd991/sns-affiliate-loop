@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランス・個人事業主の小規模企業共済チェックリスト"
-description: "小規模企業共済に加入する前に、制度の目的、加入資格、掛金の決め方、所得控除と経費の違い、共済金の受け取り方、貸付制度までを順に確認します。"
+title: フリーランス・個人事業主の小規模企業共済チェックリスト
+description: 小規模企業共済に加入する前に、制度の目的、加入資格、掛金の決め方、所得控除と経費の違い、共済金の受け取り方、貸付制度までを順に確認します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-859.svg
 translation_key: home-office-small-business-mutual-aid-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 
 小規模企業共済は、独立行政法人中小企業基盤整備機構（中小機構）が運営する、小規模企業の経営者や役員、個人事業主などのための積み立てによる退職金制度です（[中小機構「制度の概要」](https://www.smrj.go.jp/kyosai/skyosai/features/index.html)）。フリーランスには会社の退職金がないため、老後資金や廃業時の資金を自分で用意する手段の一つになります。加入を決める前に、次の順で確認してください。

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Создание сайта и страницы привлечения клиентов в подработке на дому — как построить базу для публикаций"
+title: Создание сайта и страницы привлечения клиентов в подработке на дому — как построить базу для публикаций
 description: "Разбираем, как при наличии сайта в подработке на дому упорядочить цели, структуру страниц и пересмотр после публикации."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: ru
 permalink: /ru/2026/12/09/iteration-141-home-office-hp/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-141.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 В подработке на дому сайт становится базой для публикации информации. Здесь мы разберём весь путь: сначала определить цель и аудиторию, затем продумать структуру и, наконец, пересмотреть сайт после публикации. В этой русской версии нет партнёрской ссылки из японской версии.
 

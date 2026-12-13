@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "プリンター防塵カバーの導入前確認"
-description: "プリンターに防塵カバーを掛ける前に、対応機種、稼働中の扱い、排紙口、通気、素材、料金を確認する手順を整理します。"
+title: プリンター防塵カバーの導入前確認
+description: プリンターに防塵カバーを掛ける前に、対応機種、稼働中の扱い、排紙口、通気、素材、料金を確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-549.svg
 translation_key: printer-dust-cover-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 プリンターは置きっぱなしにすると、上面や排紙口にほこりがたまります。防塵カバーは本体を覆う道具ですが、機種に合わないと紙詰まりの原因になり、通気口をふさぐと熱がこもります。まずは[プリンターの導入前確認](/sns-affiliate-loop/2026/12/11/printer-checklist/)で置き場所と接続を整理し、[キーボード防塵カバーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-dust-cover-checklist/)や[モニター防塵カバーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-dust-cover-checklist/)も参考に、覆う範囲を決めておくと選びやすくなります。
 

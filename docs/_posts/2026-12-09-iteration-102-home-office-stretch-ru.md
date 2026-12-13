@@ -6,9 +6,20 @@ category: device
 translation_key: iteration-102-home-office-stretch
 lang: ru
 permalink: /ru/2026/12/09/iteration-102-home-office-stretch/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-102.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Когда при работе из дома вы долго сидите в одной позе, напряжение накапливается в плечах, шее и пояснице. Для растяжки не нужны особые приспособления, но если есть боль или хронические заболевания, нельзя перенапрягаться. Здесь собраны движения, которые можно делать между задачами. В этой русской версии нет партнёрской ссылки из японской версии.
 

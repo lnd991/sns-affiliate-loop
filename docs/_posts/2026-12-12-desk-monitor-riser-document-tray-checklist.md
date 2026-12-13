@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "書類トレーを下に置けるモニター台の導入前確認"
-description: "モニター台の下に書類トレーを置く前に、トレーの寸法と段数、収納できる書類のサイズ、取り出しやすさ、耐荷重、台と机のサイズ、料金を実測値で確かめる手順を整理します。"
+title: 書類トレーを下に置けるモニター台の導入前確認
+description: モニター台の下に書類トレーを置く前に、トレーの寸法と段数、収納できる書類のサイズ、取り出しやすさ、耐荷重、台と机のサイズ、料金を実測値で確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50137-desk-monitor-riser-document-tray-checklist.svg
 translation_key: desk-monitor-riser-document-tray-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 モニター台の下は、書類トレーを置くのに手頃なすき間です。画面を上げたまま、処理待ちの郵便物や請求書を手元にまとめられます。ただし、トレーの高さに書類の厚みと指の余裕を足すと足りなかったり、書類の重さで台がぐらついたりします。買う前に、トレー・書類・モニター・机を測っておきます。台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、トレー単体の選び方は[書類トレーの導入前確認](/sns-affiliate-loop/2026/12/11/document-tray-checklist/)、配線の整理は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)も参考にしてください。
 

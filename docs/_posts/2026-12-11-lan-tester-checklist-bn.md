@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "LAN টেস্টার বসানোর আগে যাচাই — যাচাইয়ের কেবল ও সংযোগের পদ্ধতি"
+title: LAN টেস্টার বসানোর আগে যাচাই — যাচাইয়ের কেবল ও সংযোগের পদ্ধতি
 description: "LAN টেস্টার বসানোর আগে যাচাইয়ের কেবলের পরিধি, সংযোগের পদ্ধতি, রাখার জায়গা, ব্যাটারির ব্যবহার, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: network
 translation_key: lan-tester-checklist
 lang: bn
 permalink: /bn/2026/12/11/lan-tester-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-257.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 LAN কেবলের সংযোগ যাচাই করার সময় LAN টেস্টার বসানোর কথা ভাবা যায়। বেছে নেওয়ার আগে যাচাইয়ের কেবলের পরিধি ও সংযোগের পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। কেবলের প্রস্তুতির জন্য LAN কেবল বসানোর আগে যাচাই, আর সংযোগের আশপাশ গোছানোর জন্য সুইচিং হাব বসানোর আগে যাচাই দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

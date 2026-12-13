@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un reggilibri — verificare dimensioni dei libri e posizione"
+title: Controlli prima di acquistare un reggilibri — verificare dimensioni dei libri e posizione
 description: "Riassumiamo i passi per verificare dimensioni dei libri da disporre, posizione, stabilità, metodo di installazione e condizioni di prezzo prima di acquistare un reggilibri."
 category: desk
 translation_key: bookend-checklist
 lang: it
 permalink: /it/2026/12/11/bookend-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-235.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Quando si riordinano i libri su uno scaffale o sulla scrivania, si può valutare l'acquisto di un reggilibri. Prima di scegliere è importante verificare le dimensioni dei libri da disporre e la posizione. Consulta anche i controlli prima dell'acquisto di un supporto per libri e i controlli prima dell'acquisto di un supporto per documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Communication tools for working from home — choosing by purpose"
+title: Communication tools for working from home — choosing by purpose
 description: "Points to check when choosing video conferencing, chat, and project management tools for working from home, according to purpose and team size."
 category: desk
 translation_key: iteration-109-home-office-communication-tools
 lang: en
 permalink: /en/2026/12/09/iteration-109-home-office-communication-tools/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-109.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When working from home, you use tools for contact, meetings, file sharing, and progress management. There are many convenient tools, but if you introduce them without a clear purpose, communication scatters across multiple places. Here we organize the points to check for each purpose. This English edition does not carry the Japanese edition's affiliate link.
 

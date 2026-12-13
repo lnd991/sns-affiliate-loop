@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认"
-description: "在引入 Mesh Wi-Fi 之前，整理确认放置位置、连接设备、安装台数、线缆走线、电源接法和收费条件等流程。"
+title: 引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认
+description: 在引入 Mesh Wi-Fi 之前，整理确认放置位置、连接设备、安装台数、线缆走线、电源接法和收费条件等流程。
 category: network
 translation_key: mesh-wifi-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/mesh-wifi-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-251.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 在家里或工作场所重新审视通信环境时，有时会考虑引入 Mesh Wi-Fi。在选择之前，确认放置位置和连接设备很重要。外围设备的连接方法请参考交换机的引入前确认，外出时的通信方式请参考[引入移动 Wi-Fi 路由器前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-wifi-router-checklist/)。本中文版不包含日文版的联盟广告链接。
 

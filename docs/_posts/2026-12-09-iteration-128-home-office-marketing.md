@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅の副業のマーケティング — 集客につながる価値の伝え方"
-description: "在宅の副業で集客を進めるための、価値の伝え方と発信の組み立て方を整理します。誰に何を伝えるかを先に決める順序を紹介します。"
+title: 在宅の副業のマーケティング — 集客につながる価値の伝え方
+description: 在宅の副業で集客を進めるための、価値の伝え方と発信の組み立て方を整理します。誰に何を伝えるかを先に決める順序を紹介します。
 category: desk
 translation_key: iteration-128-home-office-marketing
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-128.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワーク・副業における在宅作業でのマーケティングと集客は、副業の成長に不可欠です。自宅で始める副業を広げるための方法を提案します。
 

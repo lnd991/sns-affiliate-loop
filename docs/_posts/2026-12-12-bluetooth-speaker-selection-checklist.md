@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "Bluetoothスピーカーの選び方の導入前確認"
-description: "Bluetoothスピーカーを買う前に、音質の確かめ方、接続方式、バッテリー、マイクの有無、設置場所、料金を書き出し、商品の案内と照らし合わせる手順をまとめます。"
+title: Bluetoothスピーカーの選び方の導入前確認
+description: Bluetoothスピーカーを買う前に、音質の確かめ方、接続方式、バッテリー、マイクの有無、設置場所、料金を書き出し、商品の案内と照らし合わせる手順をまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-757.svg
 translation_key: bluetooth-speaker-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBluetooth%25E3%2582%25B9%25E3%2583%2594%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 会議の音や作業用の音楽を机の上で聞くとき、配線の少ないBluetoothスピーカーは置き場所を選びやすい道具です。ただし、つなぎ方、電池の持ち、マイクの有無が用途と合わないと、届いてから使いにくさに気づくことになります。机の上の配置は[デスクトップスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-speaker-selection-checklist/)、PCにBluetoothがない場合の追加は[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)、会議で声を拾う機器は[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)も参考にしてください。
 

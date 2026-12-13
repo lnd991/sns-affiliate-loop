@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "下敷きの導入前確認 — 書く紙と硬さの確認"
-description: "下敷きを導入する前に、書く紙の大きさ、硬さ、滑り止め、端の処理、保管方法、料金条件を確認する手順を整理します。"
+title: 下敷きの導入前確認 — 書く紙と硬さの確認
+description: 下敷きを導入する前に、書く紙の大きさ、硬さ、滑り止め、端の処理、保管方法、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-377.svg
 translation_key: writing-board-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%8B%E6%95%B7%E3%81%8D&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 ノートを開いたまま書くとき、下に硬い面があると筆圧が伝わりやすくなります。下敷きは、書く紙の大きさと硬さが合っているかで書き心地が変わります。紙の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、書く道具は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 

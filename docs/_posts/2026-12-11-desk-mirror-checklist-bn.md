@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ডেস্ক মিরর বসানোর আগে যাচাই — রাখার জায়গা ও আকারের যাচাই"
+title: ডেস্ক মিরর বসানোর আগে যাচাই — রাখার জায়গা ও আকারের যাচাই
 description: "ডেস্ক মিরর ব্যবহার শুরু করার আগে রাখার জায়গা, আকার, কোণ সমন্বয়, স্থিতিশীলতা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: desk-mirror-checklist
 lang: bn
 permalink: /bn/2026/12/11/desk-mirror-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-222.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 কলের আগে চেহারা-সাজ দেখে নিতে চাইলে ডেস্ক মিরর ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার জায়গা ও আকার যাচাই করে নেওয়া গুরুত্বপূর্ণ। ক্যামেরার আশপাশের বিষয়গুলো যাচাই করতে বাড়ি থেকে কাজের ওয়েবক্যাম, আর ডেস্কে জিনিস সাজানোর জন্য বাড়ি থেকে কাজের ডেস্ক গোছানোও দেখে নিতে পারেন।
 

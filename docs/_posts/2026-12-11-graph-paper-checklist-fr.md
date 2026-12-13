@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Papier quadrillé avant l'achat — vérifier l'espacement des carreaux et ce que l'on écrit"
+title: Papier quadrillé avant l'achat — vérifier l'espacement des carreaux et ce que l'on écrit
 description: "Avant d'acheter du papier quadrillé, voici les points à vérifier : l'espacement des carreaux et la taille du papier, l'étendue de ce que l'on écrit, les instruments d'écriture, le rangement et les conditions de prix."
 category: learn
 translation_key: graph-paper-checklist
 lang: fr
 permalink: /fr/2026/12/11/graph-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-373.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Avec le papier quadrillé, l'espacement des carreaux sert directement de référence aux dimensions des schémas et des tableaux : en décidant d'abord quoi écrire et avec quelle précision, on réduit le travail de réécriture par la suite. Commencez par mesurer l'espacement des carreaux, puis vérifiez sur un brouillon si le contenu tient dans un carreau et combien de carreaux vous utilisez avant de choisir. Pour le choix des carreaux, consultez aussi la vérification avant l'achat d'un carnet ; pour la lecture des dimensions, consultez aussi la vérification avant l'achat d'une règle. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

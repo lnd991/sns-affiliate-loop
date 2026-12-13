@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "WireGuardのPersistentKeepaliveを設定する前の確認チェックリスト"
-description: "WireGuardのPersistentKeepaliveは、NATやファイアウォールの状態を保つための定期的な送信です。必要な場面、設定値の考え方、電池やデータへの影響、戻し方を確認します。"
+title: WireGuardのPersistentKeepaliveを設定する前の確認チェックリスト
+description: WireGuardのPersistentKeepaliveは、NATやファイアウォールの状態を保つための定期的な送信です。必要な場面、設定値の考え方、電池やデータへの影響、戻し方を確認します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1136.svg
 translation_key: router-ipv6-wireguard-keepalive-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 WireGuardは、通信がないときにはパケットを送らないのが基本です。そのため、間にNATや状態を持つファイアウォールがあると、しばらく使わないうちに変換の記録が消え、外からつなぎ直せなくなることがあります。これを補うのが`PersistentKeepalive`です。まずは[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で設定全体を、[IPv6でNAT66を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-nat66-checklist/)でNATの考え方を、[WireGuardで外出先から自宅につなぐ前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)で外出先からつなぐ構成の前提を押さえてください。
 

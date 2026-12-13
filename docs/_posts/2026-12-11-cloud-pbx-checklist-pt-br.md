@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de introduzir o PBX em nuvem — procedimento para confirmar números e ramais"
+title: Antes de introduzir o PBX em nuvem — procedimento para confirmar números e ramais
 description: "Organizamos os itens a confirmar antes de introduzir um PBX em nuvem: os números de telefone a usar, o alcance dos ramais, o fluxo de chamadas recebidas e feitas, as condições de preço e o procedimento de cancelamento."
 category: business
 translation_key: cloud-pbx-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/cloud-pbx-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-190.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 O PBX em nuvem é usado como um mecanismo que permite usar o número do telefone comercial independentemente do local. Antes de introduzi-lo, é importante confirmar os números a usar, o alcance dos ramais e o fluxo de chamadas recebidas e feitas. Para saber como receber ligações, consulte também o procedimento de uso do desvio de chamadas; para o registro do atendimento ao cliente, consulte também o atendimento a clientes em trabalho remoto. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

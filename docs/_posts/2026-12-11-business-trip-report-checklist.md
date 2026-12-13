@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "出張報告書の導入前確認 — 旅程と経費の突き合わせ"
-description: "出張報告書をまとめる前に、書く項目の範囲、旅程の整理、経費との突き合わせ、領収書の有無、提出先、料金条件を確認する手順を整理します。"
+title: 出張報告書の導入前確認 — 旅程と経費の突き合わせ
+description: 出張報告書をまとめる前に、書く項目の範囲、旅程の整理、経費との突き合わせ、領収書の有無、提出先、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: business-trip-report-checklist
 image: /assets/img/post-434.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 出張から戻ったら、旅程表と手元の経費を並べて、行った場所・日付・使った金額を説明できる状態にしておきます。報告書は、移動の記録と支出の記録が同じ順で追えると、読み手が確認しやすくなります。旅費の集計は[経費精算書の導入前確認](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)、領収書の整理は[領収書ファイルの導入前確認](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)も参考にしてください。
 

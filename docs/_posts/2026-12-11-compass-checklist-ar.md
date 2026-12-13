@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل إدخال الفرجار — تأكيد الدوائر المراد رسمها ومكان الوضع"
-description: "خطوات تأكيد نطاق الدائرة المراد رسمها ومكان الوضع والتعامل مع السن وضبط نصف القطر وتثبيت الإبرة وشروط الأسعار قبل إدخال الفرجار."
+title: التحقق قبل إدخال الفرجار — تأكيد الدوائر المراد رسمها ومكان الوضع
+description: خطوات تأكيد نطاق الدائرة المراد رسمها ومكان الوضع والتعامل مع السن وضبط نصف القطر وتثبيت الإبرة وشروط الأسعار قبل إدخال الفرجار.
 category: learn
 translation_key: compass-checklist
 lang: ar
 permalink: /ar/2026/12/11/compass-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-318.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 عند رسم الدوائر، قد تفكر في إدخال الفرجار. وقبل الاختيار، من المهم تأكيد حجم الدائرة المراد رسمها والمكان الذي ستستخدمه فيه. راجع أيضًا التحقق قبل إدخال المسطرة، و[التحقق قبل إدخال قلم الرصاص الميكانيكي](/sns-affiliate-loop/ar/2026/12/11/mechanical-pencil-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2のレポート抑制がSSMでどう働くかを確認するチェックリスト"
-description: "レポート抑制の意味、MLDv2が原則行わない理由、応答遅延のランダム化、同じグループを複数インターフェースで受ける場合の扱い、確認手順と設定の戻し方を整理します。"
+title: MLDv2のレポート抑制がSSMでどう働くかを確認するチェックリスト
+description: レポート抑制の意味、MLDv2が原則行わない理由、応答遅延のランダム化、同じグループを複数インターフェースで受ける場合の扱い、確認手順と設定の戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50124-router-ipv6-mld-ssm-suppress-checklist.svg
 translation_key: router-ipv6-mld-ssm-suppress-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 同じ(S,G)を受ける端末が2台あるのに片方のレポートしか見えないとき、レポート抑制を疑います。ただしMLDv2とSSMでは扱いがMLDv1と違います。基本は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、抑制の概要は[IPv6のMLDレポート抑制を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-report-suppression-checklist/)を参照してください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un crayon — contenu à écrire et emplacement"
+title: Vérification avant achat d'un crayon — contenu à écrire et emplacement
 description: "Avant d'acheter un crayon : étendue de ce que vous écrivez, emplacement, taille de la mine, dimensions, rangement et conditions tarifaires."
 category: learn
 translation_key: pencil-checklist
 lang: fr
 permalink: /fr/2026/12/11/pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-298.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Lorsque vous rédigez des brouillons ou des notes, vous pouvez envisager l'achat d'un crayon. Avant de choisir, il est important de vérifier l'étendue de ce que vous écrivez et l'emplacement où vous le rangerez. Pour préparer le lieu d'écriture, consultez aussi la vérification avant achat d'un carnet, et pour l'instrument de marquage, la vérification avant achat d'un surligneur. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "物流倉庫の利用前確認 — 保管と発送の進め方"
-description: "物流倉庫を利用する前に、保管する商品の種類、入出庫の流れ、最低契約期間、料金条件、個人情報の扱いを確認する手順を整理します。"
+title: 物流倉庫の利用前確認 — 保管と発送の進め方
+description: 物流倉庫を利用する前に、保管する商品の種類、入出庫の流れ、最低契約期間、料金条件、個人情報の扱いを確認する手順を整理します。
 category: business
 translation_key: logistics-warehouse-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-177.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
-affiliate_advertiser: "一括.jp"
+affiliate_advertiser: 一括.jp
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 商品を販売する事業では、自宅での保管や発送が負担になる場合があります。物流倉庫の利用を検討する場合は、保管する商品と入出庫の流れ、契約条件を確認しておくことが大切です。店舗の開設は[ネットショップ開設の確認手順](/sns-affiliate-loop/2026/12/11/online-shop-setup-checklist/)、住所まわりの準備は[バーチャルオフィスの利用前確認](/sns-affiliate-loop/2026/12/11/virtual-office-address-checklist/)も参考にしてください。
 

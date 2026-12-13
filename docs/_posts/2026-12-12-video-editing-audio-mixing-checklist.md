@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画編集の音声調整を始める前の確認チェックリスト"
-description: "動画編集で音声を整える前に、音量の基準、ノイズ除去、BGMと声のバランス、書き出し設定、モニター環境、練習素材の6項目を確認する手順をまとめます。"
+title: 動画編集の音声調整を始める前の確認チェックリスト
+description: 動画編集で音声を整える前に、音量の基準、ノイズ除去、BGMと声のバランス、書き出し設定、モニター環境、練習素材の6項目を確認する手順をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-620.svg
 translation_key: video-editing-audio-mixing-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 動画の印象は、映像だけでなく音で大きく変わります。声が小さい、BGMがうるさい、空調の音が残るといった問題は、編集の終盤に気づくと直す手間が増えます。音声調整を始める前に「どの音量を基準にするか」「どの環境で聴き比べるか」を決めておくと、作業中に迷いません。動画編集ソフトの準備は[動画編集ソフトの導入前確認](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)、学習の進め方は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、録音機材は[マイクの選び方](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)も参考にしてください。
 

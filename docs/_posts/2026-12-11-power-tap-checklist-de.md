@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vor der Anschaffung einer Steckdosenleiste – anzuschließende Geräte und Aufstellort prüfen"
+title: Vor der Anschaffung einer Steckdosenleiste – anzuschließende Geräte und Aufstellort prüfen
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung einer Steckdosenleiste die anzuschließenden Geräte, den Aufstellort, die Kabellänge, die Anzahl der Steckplätze, einen vorhandenen Schalter und die Preisbedingungen prüfen."
 category: desk
 translation_key: power-tap-checklist
 lang: de
 permalink: /de/2026/12/11/power-tap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-243.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Wenn Sie rund um den Schreibtisch eine Steckdosenleiste nutzen, ist es wichtig, zuerst die anzuschließenden Geräte und den Aufstellort zu prüfen und dann auszuwählen. Wenn Sie Arten und Anzahl der Geräte sowie den Platz am Aufstellort ordnen, fällt die Auswahl leichter. Zur gesamten Verkabelung lesen Sie auch den Artikel über Stromversorgung und Steckdosen bei der Heimarbeit, und zu einem anderen Stromthema die [Prüfung vor der Anschaffung eines tragbaren Stromspeichers](/sns-affiliate-loop/de/2026/12/11/portable-power-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

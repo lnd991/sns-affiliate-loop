@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "План обучения при работе из дома — как продолжать расти в навыках"
+title: План обучения при работе из дома — как продолжать расти в навыках
 description: "Разбираем, как составлять и пересматривать план обучения, чтобы развивать навыки в перерывах между удалённой работой и подработкой."
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: ru
 permalink: /ru/2026/12/09/iteration-140-home-office-learning-plan/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-140.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Чтобы освоить новые навыки, продолжая работать из дома или подрабатывать, нужно и находить время, и удерживать привычку. Многие ставят цель обучения, но из-за занятости их план рушится. Здесь мы разбираем, как составлять план обучения, который реально выдержать, и как записывать и пересматривать результаты. В этой русской версии нет партнёрской ссылки из японской версии.
 

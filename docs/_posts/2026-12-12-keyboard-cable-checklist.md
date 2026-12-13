@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "キーボードケーブルの導入前確認"
-description: "キーボードのケーブルを替える前に、端子の形、PC側の接続先、給電と通信の対応、長さ、取り回し、引っ張りの対策を確認する手順を整理します。"
+title: キーボードケーブルの導入前確認
+description: キーボードのケーブルを替える前に、端子の形、PC側の接続先、給電と通信の対応、長さ、取り回し、引っ張りの対策を確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-500.svg
 translation_key: keyboard-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 キーボードの調子が悪いときや、配線をすっきりさせたいときに、ケーブルだけを替えるかどうかを迷うことがあります。ケーブルは規格の名前が同じでも、端子の形や対応する用途が異なることがあるため、買う前に差し込み口と使い方を確認しておくと、届いてから使えないという失敗を減らせます。周辺機器の確認は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、配線の整理は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、キーボードの置き場所は[キーボードトレーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)も参考にしてください。
 

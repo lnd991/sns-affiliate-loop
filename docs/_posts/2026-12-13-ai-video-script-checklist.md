@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで動画の台本を作るチェックリスト"
-description: "AIで動画の台本を作るときに、目的と視聴者、長さ、AIに渡してよい情報、構成、事実確認、話し言葉への調整、テロップと映像の指示、権利、読み上げテスト、公開前の確認を整理します。"
+title: AIで動画の台本を作るチェックリスト
+description: AIで動画の台本を作るときに、目的と視聴者、長さ、AIに渡してよい情報、構成、事実確認、話し言葉への調整、テロップと映像の指示、権利、読み上げテスト、公開前の確認を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1440.svg
 translation_key: ai-video-script-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 AIは、動画の構成案や話し言葉の下書きを短時間で作れます。ただし、事実の誤り、不自然な言い回し、権利のある素材の指示が混ざることがあります。撮影前に人が確認してください。

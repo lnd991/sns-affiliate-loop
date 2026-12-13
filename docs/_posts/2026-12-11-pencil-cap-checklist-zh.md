@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "铅笔笔帽导入前确认 — 尺寸与套紧程度的确认"
-description: "在导入铅笔笔帽之前，梳理需要套帽的铅笔范围、尺寸、套紧程度、颜色区分、保管方法和价格条款的确认步骤。"
+title: 铅笔笔帽导入前确认 — 尺寸与套紧程度的确认
+description: 在导入铅笔笔帽之前，梳理需要套帽的铅笔范围、尺寸、套紧程度、颜色区分、保管方法和价格条款的确认步骤。
 category: learn
 translation_key: pencil-cap-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pencil-cap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-390.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 把削好的铅笔放进笔袋时，笔芯可能会折断或弄脏。铅笔笔帽是否套得紧，会因铅笔的粗细是否匹配而不同。铅笔的选择方法可参考[铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/)，削笔工具可参考[铅笔削笔器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-sharpener-checklist/)。本中文版不包含日文版的联盟广告链接。
 

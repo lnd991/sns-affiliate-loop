@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "PCバックアップ用ドライブの導入前確認"
-description: "PCのバックアップ用ドライブを購入する前に、保存するデータの量、PC側の端子、速度の見込み、持ち運びの有無、暗号化の方法、支払総額を順に確認する手順をまとめます。"
+title: PCバックアップ用ドライブの導入前確認
+description: PCのバックアップ用ドライブを購入する前に、保存するデータの量、PC側の端子、速度の見込み、持ち運びの有無、暗号化の方法、支払総額を順に確認する手順をまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-568.svg
 translation_key: pc-backup-drive-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A4%2596%25E4%25BB%2598%25E3%2581%2591HDD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 PCのデータを守るには、バックアップを書き込む場所を決めておく必要があります。容量だけを見て選ぶと、端子が合わなかったり、初回のコピーに時間がかかったりします。何を・どこへ・どのくらいの頻度で保存するのかを書き出してから選ぶと判断がぶれません。バックアップの考え方は[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)、ドライブ単体の選び方は[外付けHDDの導入前確認](/sns-affiliate-loop/2026/12/11/external-hdd-checklist/)、接続端子まわりは[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。
 

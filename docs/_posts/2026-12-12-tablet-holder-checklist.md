@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "タブレットホルダーの導入前確認"
-description: "タブレットホルダーをデスクで使う前に、対応するタブレットの大きさと重さ、クランプの厚み、アームの届く範囲、角度調整、充電ケーブルの取り回し、料金条件を確認する手順を整理します。"
+title: タブレットホルダーの導入前確認
+description: タブレットホルダーをデスクで使う前に、対応するタブレットの大きさと重さ、クランプの厚み、アームの届く範囲、角度調整、充電ケーブルの取り回し、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-505.svg
 translation_key: tablet-holder-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 タブレットホルダーは、アームやクランプでタブレットを固定し、手を使わずに画面を見られるようにする道具です。机の天板に固定するタイプが多く、天板の厚みやタブレットの重さが合わないと、アームがたわんだり、ずり落ちたりします。買う前に、タブレットと机の実測値を突き合わせておくと、取り付け後のやり直しを減らせます。タブレット本体の選び方は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)、机に置くタイプは[タブレットスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/)、持ち運び用の保護は[タブレットケースの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-case-checklist/)も参考にしてください。
 

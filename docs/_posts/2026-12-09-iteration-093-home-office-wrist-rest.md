@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクマットとリストレスト — 手首を支える道具の選び方"
-description: "在宅ワークの長時間タイピングで手首に負担をかけないための、デスクマットとリストレストの選び方を整理します。"
+title: デスクマットとリストレスト — 手首を支える道具の選び方
+description: 在宅ワークの長時間タイピングで手首に負担をかけないための、デスクマットとリストレストの選び方を整理します。
 category: device
 translation_key: iteration-093-home-office-wrist-rest
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-093.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅ワークで長時間タイピングをすると、手首や前腕に負担がかかります。デスクマットとリストレストは、手首を支えたり、デスク面の傷や滑りを抑えたりする道具です。ただし、使い方を誤ると負担が増えることもあります。ここでは、選び方と使い方を整理します。
 

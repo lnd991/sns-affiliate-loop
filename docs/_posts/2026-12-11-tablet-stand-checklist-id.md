@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum memasang penyangga tablet — periksa ukuran dan tempat meletakkan"
+title: Sebelum memasang penyangga tablet — periksa ukuran dan tempat meletakkan
 description: "Langkah memeriksa ukuran tablet, tempat meletakkan, penyesuaian sudut, penataan kabel pengisi daya, dan ketentuan harga sebelum memasang penyangga tablet."
 category: desk
 translation_key: tablet-stand-checklist
 lang: id
 permalink: /id/2026/12/11/tablet-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-198.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Saat meletakkan tablet untuk bekerja atau menonton, Anda mungkin mempertimbangkan memasang penyangga tablet. Sebelum memilih, penting untuk memeriksa ukuran tablet dan tempat meletakkannya. Untuk cara meletakkan perangkat kecil, lihat juga [panduan sebelum memasang penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/); untuk cara meletakkan dokumen, lihat [panduan sebelum memasang penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

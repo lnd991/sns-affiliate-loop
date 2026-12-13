@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "桌子高度与坐姿 — 减轻肩部、腰部和手腕负担的调整"
-description: "整理居家办公桌面前调整椅子高度、桌子高度、显示器位置和手腕放置方式的步骤。"
+title: 桌子高度与坐姿 — 减轻肩部、腰部和手腕负担的调整
+description: 整理居家办公桌面前调整椅子高度、桌子高度、显示器位置和手腕放置方式的步骤。
 category: device
 translation_key: iteration-106-home-office-posture
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-106-home-office-posture/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-106.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 居家办公时如果肩颈僵硬或腰痛持续，原因可能在于桌子与椅子高度的组合。在更换工具之前，请依次确认椅子高度、桌子高度、显示器位置和手腕的放置方式。本中文版不包含日文版的联盟广告链接。
 

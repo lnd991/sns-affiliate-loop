@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认"
-description: "在引入HDMI分配器之前，请确认要连接的设备、输出目标数量、连接方法、线缆布线、放置位置和价格条款。"
+title: 引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认
+description: 在引入HDMI分配器之前，请确认要连接的设备、输出目标数量、连接方法、线缆布线、放置位置和价格条款。
 category: device
 translation_key: hdmi-splitter-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/hdmi-splitter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-260.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 需要增加在画面上输出的设备时，可以考虑引入HDMI分配器。在选择之前，先确认要连接的设备和输出目标的数量很重要。线缆的准备可参考HDMI线缆引入前确认，设备切换方法可参考KVM切换器引入前确认。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérifications avant l'installation d'une poubelle de bureau — taille et emplacement"
+title: Vérifications avant l'installation d'une poubelle de bureau — taille et emplacement
 description: "Avant d'installer une poubelle de bureau, organisez les étapes pour vérifier la taille, l'emplacement, l'utilisation des sacs-poubelle, la présence d'un couvercle et les conditions de prix."
 category: desk
 translation_key: desk-trash-bin-checklist
 lang: fr
 permalink: /fr/2026/12/11/desk-trash-bin-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-204.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous souhaitez regrouper les déchets autour de votre bureau, vous pouvez envisager l'installation d'une poubelle de bureau. Avant de choisir, il est important de vérifier la taille et l'emplacement. Pour l'aménagement sur le bureau, voir aussi l'organisation du bureau en télétravail à domicile, et pour le traitement des documents papier, les vérifications avant l'achat d'un broyeur de documents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "誤解を正すフラッシュカードの導入前確認"
-description: "よくある誤解をカードにする前に、誤解の書き方、正しい理解との対比、なぜ間違いかの説明、例での確かめ方、見直し、作る量を確認するポイントを整理します。"
+title: 誤解を正すフラッシュカードの導入前確認
+description: よくある誤解をカードにする前に、誤解の書き方、正しい理解との対比、なぜ間違いかの説明、例での確かめ方、見直し、作る量を確認するポイントを整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1171.svg
 translation_key: learning-flashcard-misconception-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 「よくある誤解」を正すカードは、間違った理解をただ否定するのではなく、「なぜ間違えやすいのか」と「正しくはどう考えるのか」をセットで思い出す練習になります。ただし、誤解の書き方が曖昧だったり、正しい説明と対になっていなかったりすると、かえって混乱を定着させてしまいます。作る前に、カードの目的と形を決めておくと、後から直す手間が減ります。間違いを記録して見直す習慣は[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)、問いかけて思い出す練習は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、表と裏の基本は[フラッシュカードの用語と定義の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)も参考にしてください。
 

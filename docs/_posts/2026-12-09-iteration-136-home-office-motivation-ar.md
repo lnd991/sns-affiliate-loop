@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "الحفاظ على الدافعية أثناء العمل من المنزل — نظام يُبقي الحماس مستمرًا"
-description: "تنظيم تحديد الأهداف والتدوين وأخذ فترات الراحة للحفاظ على الحماس أثناء العمل من المنزل، مع أفكار صغيرة سهلة الاستمرار."
+title: الحفاظ على الدافعية أثناء العمل من المنزل — نظام يُبقي الحماس مستمرًا
+description: تنظيم تحديد الأهداف والتدوين وأخذ فترات الراحة للحفاظ على الحماس أثناء العمل من المنزل، مع أفكار صغيرة سهلة الاستمرار.
 category: desk
 translation_key: iteration-136-home-office-motivation
 lang: ar
 permalink: /ar/2026/12/09/iteration-136-home-office-motivation/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-136.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 في العمل من المنزل أو العمل الحر، يتأثر الإنجاز بالحفاظ على الدافعية والاستمرار. وبخلاف المكتب، تقع مسؤولية التنظيم كلها على عاتقك، لذا من المهم بناء نظام للحفاظ على الدافعية. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

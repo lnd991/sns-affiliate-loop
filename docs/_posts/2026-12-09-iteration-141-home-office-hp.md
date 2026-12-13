@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "副業のHP制作と集客ページ — 発信拠点の作り方"
-description: "在宅の副業でHPを持つときの、目的の整理とページ構成、公開後の見直しを整理します。"
+title: 副業のHP制作と集客ページ — 発信拠点の作り方
+description: 在宅の副業でHPを持つときの、目的の整理とページ構成、公開後の見直しを整理します。
 category: business
 translation_key: iteration-141-home-office-hp
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-141.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅の副業では、HPが情報の発信拠点になります。ここでは、目的と対象を決めてから構成を考え、公開後に見直すまでの流れを整理します。
 

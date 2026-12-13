@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のホップバイホップオプションを確認するチェックリスト"
-description: "IPv6のHop-by-Hopオプションの役割、Router Alertが必須になる場面、ジャンボペイロード、遮断したときに起きること、確認と戻し方を整理します。"
+title: IPv6のホップバイホップオプションを確認するチェックリスト
+description: IPv6のHop-by-Hopオプションの役割、Router Alertが必須になる場面、ジャンボペイロード、遮断したときに起きること、確認と戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1363.svg
 translation_key: router-ipv6-hop-by-hop-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在宅のLANでも、IPv6の拡張ヘッダーをファイアウォールで「まとめて遮断」することがあります。その先頭に来るのがHop-by-Hopオプションです。普段のWeb閲覧にはほとんど現れませんが、マルチキャストなど一部の仕組みが依存しています。設定を変える前に、経路の考え方は[IPv6のホップリミット確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-limit-checklist/)、ICMPv6の扱いは[IPv6のICMPフィルタリング確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)、ヘッダー内の別フィールドは[IPv6のフローラベル確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-flow-label-checklist/)も参考にしてください。
 

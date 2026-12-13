@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Greeting letters before you send — checking what to write and when to send it"
+title: Greeting letters before you send — checking what to write and when to send it
 description: "Before sending a greeting letter, check the scope of what you write, the addressee, the timing, printing, the sending method, and pricing terms, and reread the date and addressee before mailing."
 category: business
 translation_key: greeting-letter-checklist
 lang: en
 permalink: /en/2026/12/11/greeting-letter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-413.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 A greeting letter is a document that sends a short message of seasonal words and respect for the recipient. Before you start writing, deciding what you will write and when you will send it helps the wording and the timing match. For how to put the wording together, see also the thank-you letter pre-send checklist, and for the elements of a notice, the notice letter pre-send checklist. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "レンタルオフィスと貸会議室の利用前確認 — 打ち合わせ場所の決め方"
-description: "レンタルオフィスや貸会議室を利用するときに、目的、立地と設備、利用時間、契約条件、住所表記の扱いを確認する手順を整理します。"
+title: レンタルオフィスと貸会議室の利用前確認 — 打ち合わせ場所の決め方
+description: レンタルオフィスや貸会議室を利用するときに、目的、立地と設備、利用時間、契約条件、住所表記の扱いを確認する手順を整理します。
 category: business
 translation_key: rental-office-meeting-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-163.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
-affiliate_advertiser: "Regus"
+affiliate_advertiser: Regus
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 顧客との打ち合わせや集中作業の場所として、レンタルオフィスや貸会議室を利用する場合があります。申し込む前に、用途と利用条件を確認しておくと、利用当日のトラブルを防ぐことができます。顧客対応の進め方は[在宅ワークの顧客対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)、記録の整理は[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
 

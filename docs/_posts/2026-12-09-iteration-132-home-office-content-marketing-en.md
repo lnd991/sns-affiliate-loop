@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Content marketing for a side job at home — building your publishing"
+title: Content marketing for a side job at home — building your publishing
 description: "Organizes how to choose themes and publishing steps to continue publishing information for a side job at home, and how to plan an update schedule that is sustainable."
 category: desk
 translation_key: iteration-132-home-office-content-marketing
 lang: en
 permalink: /en/2026/12/09/iteration-132-home-office-content-marketing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-132.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 For publishing information about a side job, narrowing down "whose problem, and which concern, you are answering" rather than the volume of publishing is what makes it sustainable. If the theme is vague, searching for a topic each time becomes tiring. Here we organize how to pick publishing themes from records of your actual work and turn them into an update plan that is sustainable. This English edition does not carry the Japanese edition's affiliate link.
 

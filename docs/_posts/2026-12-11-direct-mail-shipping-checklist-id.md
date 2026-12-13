@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Prosedur pemesanan jasa pengiriman surat massal (DM) — pemeriksaan kiriman dan langkah pelaksanaannya"
+title: Prosedur pemesanan jasa pengiriman surat massal (DM) — pemeriksaan kiriman dan langkah pelaksanaannya
 description: "Langkah memeriksa jenis kiriman, penanganan data tujuan, waktu pengiriman, jumlah, ketentuan biaya, dan penanganan informasi pribadi saat memesan jasa pengiriman surat massal (DM)."
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: id
 permalink: /id/2026/12/11/direct-mail-shipping-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-178.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Saat mengirim pemberitahuan atau surat serupa secara massal, pekerjaan pengiriman terkadang diserahkan ke pihak eksternal. Sebelum memesan, penting untuk menentukan jenis kiriman, penanganan data tujuan, dan waktu pengiriman. Untuk pemberitahuan melalui email, lihat juga pemeriksaan sebelum menggunakan pengiriman email; untuk penyimpanan dan pengiriman barang, lihat juga pemeriksaan sebelum menggunakan gudang logistik. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

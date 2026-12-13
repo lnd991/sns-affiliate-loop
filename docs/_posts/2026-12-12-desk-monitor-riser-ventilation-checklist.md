@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "モニター台の通気性を確認する導入前チェック"
-description: "モニター台の下にノートPCや電源アダプターを置く前に、放熱の隙間、ほこりのたまり方、耐荷重、サイズ、料金を実測と商品表示で照らし合わせる手順をまとめます。"
+title: モニター台の通気性を確認する導入前チェック
+description: モニター台の下にノートPCや電源アダプターを置く前に、放熱の隙間、ほこりのたまり方、耐荷重、サイズ、料金を実測と商品表示で照らし合わせる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50077-desk-monitor-riser-ventilation-checklist.svg
 translation_key: desk-monitor-riser-ventilation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 モニター台は画面を上げるだけの道具に見えますが、下の空間にノートPCや小型機器、電源アダプターを置くと、熱とほこりがたまりやすい場所になります。買う前に、下に置くもの、通気口の位置、モニターの重さ、机の寸法を書き出し、商品表示と照らし合わせます。台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、下の配線は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、ノートPCの置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)も参考にしてください。
 

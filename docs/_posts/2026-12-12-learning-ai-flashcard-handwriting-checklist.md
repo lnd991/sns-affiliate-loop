@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで手書き風フラッシュカードを作るときの確認項目"
-description: "AIで手書き風のフラッシュカードを作る前に、手書きにする理由、文字の正確さ、図や記号の崩れ、元の内容との照合、読みやすさ、使った後の見直しの6項目を確認する手順を整理します。"
+title: AIで手書き風フラッシュカードを作るときの確認項目
+description: AIで手書き風のフラッシュカードを作る前に、手書きにする理由、文字の正確さ、図や記号の崩れ、元の内容との照合、読みやすさ、使った後の見直しの6項目を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1442.svg
 translation_key: learning-ai-flashcard-handwriting-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 AIは、指定した文字やイラストを手書き風に仕上げるのが得意です。ただし、見た目が自然なぶん、誤字や崩れた記号に気づきにくいという弱点があります。作り始める前に、[手書きでフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-handwriting-checklist/)で手書きとデジタルの使い分けを押さえ、[手書き・イラスト付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-drawing-checklist/)で図と文字の役割分担を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、間違った内容を覚える前に気づけます。
 

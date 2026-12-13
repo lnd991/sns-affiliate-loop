@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ケーブルトレーを下に置けるモニター台の導入前確認"
-description: "モニター台の下にケーブルトレーを置く前に、トレーの内寸と開口部の高さ、台の耐荷重、ケーブルの出し入れ、放熱、モニターと机のサイズ、送料込みの料金の6点を、実測値と商品表示で照らし合わせる手順をまとめます。"
+title: ケーブルトレーを下に置けるモニター台の導入前確認
+description: モニター台の下にケーブルトレーを置く前に、トレーの内寸と開口部の高さ、台の耐荷重、ケーブルの出し入れ、放熱、モニターと机のサイズ、送料込みの料金の6点を、実測値と商品表示で照らし合わせる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1382.svg
 translation_key: desk-monitor-riser-cable-tray-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 モニター台の下にケーブルトレーを置くと、電源タップやACアダプター、余ったケーブルをまとめて机の上を広く使えます。ただし「トレーが入った」だけでは足りません。トレーにはケーブルが出入りし、アダプターは熱を持ち、モニターの重さは台にかかります。買う前に、モニター、トレー、机の寸法と重さを測り、商品表示と突き合わせておくと、届いてからのやり直しを減らせます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、トレー単体は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、配線の整理は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)も参考にしてください。
 

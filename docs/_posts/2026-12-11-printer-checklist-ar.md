@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل شراء الطابعة — تأكيد مكان الوضع وطريقة التوصيل"
-description: "خطوات تأكيد مكان الوضع وطريقة التوصيل ونوع الورق والحجم وطريقة التغذية بالكهرباء وشروط الأسعار قبل شراء الطابعة."
+title: قبل شراء الطابعة — تأكيد مكان الوضع وطريقة التوصيل
+description: خطوات تأكيد مكان الوضع وطريقة التوصيل ونوع الورق والحجم وطريقة التغذية بالكهرباء وشروط الأسعار قبل شراء الطابعة.
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: printer-checklist
 lang: ar
 permalink: /ar/2026/12/11/printer-checklist/
 image: /assets/img/post-273.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 عند طباعة المستندات، قد تفكر في شراء طابعة. ومن المهم قبل الاختيار تأكيد مكان الوضع وطريقة التوصيل. راجع أيضًا [قبل شراء حامل الطابعة](/sns-affiliate-loop/ar/2026/12/11/printer-stand-checklist/) للتحضير لمكان الوضع، و[قبل شراء جهاز التغليف الحراري](/sns-affiliate-loop/ar/2026/12/11/laminator-checklist/) للأعمال المتعلقة بالورق. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

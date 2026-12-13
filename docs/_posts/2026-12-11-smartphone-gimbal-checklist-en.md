@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Smartphone gimbal before you buy — checking your smartphone size and how it connects"
+title: Smartphone gimbal before you buy — checking your smartphone size and how it connects
 description: "How to check the size of the smartphone to mount, connection method, how it is used, battery handling, storage, and pricing terms before buying a smartphone gimbal."
 category: device
 translation_key: smartphone-gimbal-checklist
 lang: en
 permalink: /en/2026/12/11/smartphone-gimbal-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-268.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 If you use a smartphone for filming or streaming, you may consider buying a smartphone gimbal. Before choosing one, it is important to check the size of the smartphone you will mount and how it connects. For a fixed filming setup, see [Checking a smartphone tripod before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-tripod-checklist/); for a filming setup using a computer, see Webcam use when working from home. This English edition does not carry the Japanese edition's affiliate link.
 

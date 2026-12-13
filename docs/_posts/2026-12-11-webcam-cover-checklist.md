@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ウェブカメラカバーの導入前確認 — 取り付け方と開閉の確認"
-description: "ウェブカメラカバーを導入する前に、取り付け方、開閉の方法、大きさ、カメラの位置、料金条件を確認する手順を整理します。"
+title: ウェブカメラカバーの導入前確認 — 取り付け方と開閉の確認
+description: ウェブカメラカバーを導入する前に、取り付け方、開閉の方法、大きさ、カメラの位置、料金条件を確認する手順を整理します。
 category: device
 translation_key: webcam-cover-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-229.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 通話を終えたあとにカメラを覆う場合、ウェブカメラカバーの導入を検討することがあります。選ぶ前に、取り付け方と開閉の方法を確認しておくことが大切です。カメラまわりの確認は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、情報の扱いは[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)も参考にしてください。
 

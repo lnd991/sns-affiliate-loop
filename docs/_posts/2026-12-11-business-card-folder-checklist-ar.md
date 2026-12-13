@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل إدخال مجلد بطاقات العمل — تأكيد عدد طبقات الجيوب ومكان الحفظ"
-description: "خطوات تأكيد توافق مقاس بطاقات العمل وعدد طبقات الجيوب واتجاه الصفحة المفتوحة ومكان الحفظ وترتيب إضافة البطاقات وشروط الأسعار قبل إدخال مجلد بطاقات العمل."
+title: التحقق قبل إدخال مجلد بطاقات العمل — تأكيد عدد طبقات الجيوب ومكان الحفظ
+description: خطوات تأكيد توافق مقاس بطاقات العمل وعدد طبقات الجيوب واتجاه الصفحة المفتوحة ومكان الحفظ وترتيب إضافة البطاقات وشروط الأسعار قبل إدخال مجلد بطاقات العمل.
 category: business
 translation_key: business-card-folder-checklist
 lang: ar
 permalink: /ar/2026/12/11/business-card-folder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-324.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 من المفيد ترتيب بطاقات العمل المستلمة من العملاء بحيث يمكن العثور عليها لاحقًا. عند اختيار مجلد بطاقات العمل، إلى جانب التأكد من أن المقاس يناسب البطاقات وأن عدد الطبقات كافٍ، فإن تحديد ترتيب الإضافة مسبقًا يقلل الحيرة. راجع أيضًا [التحقق قبل إدخال حافظة بطاقات العمل](/sns-affiliate-loop/ar/2026/12/11/business-card-case-checklist/) لطريقة إخراج البطاقات بسرعة، و[التحقق قبل إدخال الملف الشفاف](/sns-affiliate-loop/ar/2026/12/11/clear-file-checklist/) لطريقة حفظ المستندات كاملة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "資格試験の過去問を回すチェックリスト"
-description: "資格試験の過去問を、解く前の準備、1回目の分析、間違いの分類、2回目以降の解き直し、時間配分、記録の付け方まで順番に整理します。"
+title: 資格試験の過去問を回すチェックリスト
+description: 資格試験の過去問を、解く前の準備、1回目の分析、間違いの分類、2回目以降の解き直し、時間配分、記録の付け方まで順番に整理します。
 category: learn
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1209.svg
 translation_key: certification-past-exam-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 過去問は「何点取れたか」より「なぜ間違えたか」を見る教材です。解く回数と、間違いの扱い方を決めておくと、同じ問題で同じミスを繰り返しにくくなります。
 

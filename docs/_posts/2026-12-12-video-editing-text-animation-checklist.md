@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画編集のテロップアニメーションを入れる前の確認チェックリスト"
-description: "テロップのアニメーションを付ける前に、用途、動きの種類、表示時間、読みやすさ、多用の弊害、確認方法を順に整理する手順をまとめます。"
+title: 動画編集のテロップアニメーションを入れる前の確認チェックリスト
+description: テロップのアニメーションを付ける前に、用途、動きの種類、表示時間、読みやすさ、多用の弊害、確認方法を順に整理する手順をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-640.svg
 translation_key: video-editing-text-animation-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 テロップ（画面に出す文字）にアニメーションを付けると、話の切り替わりや強調したい言葉に視線を集められます。一方で、動きの意味を決めずに付け足していくと、画面が忙しくなり、肝心の文字が読みにくくなることがあります。付け始める前に「何を伝えたいときに動かすか」を書き出しておくと、後の見直しが簡単になります。編集の学び方を整理したいなら[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、字幕の基礎は[動画編集の字幕チェックリスト](/sns-affiliate-loop/2026/12/12/video-editing-subtitles-checklist/)、書き出し前の注意は[動画編集の書き出し設定の確認](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。
 

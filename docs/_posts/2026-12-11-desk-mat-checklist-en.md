@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Desk mat before you buy — checking size and thickness"
+title: Desk mat before you buy — checking size and thickness
 description: "How to check your desk's size, mat size, thickness, surface glide, cleaning method, and pricing terms before introducing a desk mat."
 category: desk
 translation_key: desk-mat-checklist
 lang: en
 permalink: /en/2026/12/11/desk-mat-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-185.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 If you want to tidy the work surface of your desk, you may consider introducing a desk mat. Before placing one, it is important to check the size of your desk, the size of the mat, and its thickness. For tidying around the desk, also see the desk humidifier checklist, and for reconsidering placement, also see the laptop stand checklist. This English edition does not carry the Japanese edition's affiliate link.
 

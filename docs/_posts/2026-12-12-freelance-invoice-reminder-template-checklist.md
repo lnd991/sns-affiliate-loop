@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの入金リマインダー文面の前確認"
-description: "入金リマインダーを送る前に、送る時期、件名、金額と期日の示し方、丁寧さ、再送の間隔、記録の6項目を確認し、感情に流されず事実を正確に伝える文面を整える手順をまとめます。"
+title: フリーランスの入金リマインダー文面の前確認
+description: 入金リマインダーを送る前に、送る時期、件名、金額と期日の示し方、丁寧さ、再送の間隔、記録の6項目を確認し、感情に流されず事実を正確に伝える文面を整える手順をまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-981.svg
 translation_key: freelance-invoice-reminder-template-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 入金が遅れている相手にリマインダーを送るとき、いきなり強い言葉で書き始めると、その後のやり取りが難しくなることがあります。まずは請求書の控えと契約内容を手元に置き、伝えるべき事実を整理してから文面を作ります。督促の進め方は[入金督促の導入前チェック](/sns-affiliate-loop/2026/12/12/payment-reminder-checklist/)、遅延したときの扱いは[遅延損害金の確認](/sns-affiliate-loop/2026/12/12/invoice-late-fee-checklist/)、メールの型は[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)も参考にしてください。
 

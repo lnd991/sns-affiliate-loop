@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar dispositivos de casa inteligente — como integrá-los ao ambiente de trabalho em casa"
+title: Antes de instalar dispositivos de casa inteligente — como integrá-los ao ambiente de trabalho em casa
 description: "Passos para confirmar uso, método de comunicação, configurações de automação e gestão de energia ao instalar dispositivos de casa inteligente no ambiente de trabalho em casa."
 category: desk
 translation_key: smart-home-device-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/smart-home-device-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-160.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Os dispositivos de casa inteligente também podem ser integrados ao ambiente de trabalho em casa como meio de automatizar a operação de iluminação e eletrodomésticos. Definir antes da instalação o uso e a forma de configuração ajuda a evitar funcionamento incorreto e dificuldade de uso. Para escolher a iluminação, consulte também o guia de iluminação para trabalho em casa; para organizar a parte elétrica, consulte também o guia de gestão de energia para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

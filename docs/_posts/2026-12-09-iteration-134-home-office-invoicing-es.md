@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: es
 permalink: /es/2026/12/09/iteration-134-home-office-invoicing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-134.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Cuando aumentan las transacciones en un trabajo secundario, la correspondencia entre la emisión de facturas y la confirmación del pago tiende a quedar relegada. Descubrir un pago no recibido después de que haya pasado el vencimiento afecta no solo a la financiación, sino también a la relación con el cliente. Aquí se organiza un método para hacer el seguimiento de los pagos factura por factura y el flujo de contacto cuando el pago no llega. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

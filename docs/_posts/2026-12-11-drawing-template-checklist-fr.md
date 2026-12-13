@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gabarit de dessin avant l'achat — vérifiez les formes utilisées et la taille des trous"
+title: Gabarit de dessin avant l'achat — vérifiez les formes utilisées et la taille des trous
 description: "Avant d'acheter un gabarit de dessin, voici la procédure pour vérifier sur votre papier les formes à tracer et la taille des trous, la présence de graduations, la dureté du matériau, la compatibilité avec vos instruments d'écriture et les conditions de prix."
 category: learn
 translation_key: drawing-template-checklist
 lang: fr
 permalink: /fr/2026/12/11/drawing-template-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-438.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Un gabarit de dessin est un outil qui permet de tracer des cercles, des triangles, des carrés et d'autres formes en faisant passer un instrument d'écriture dans des trous puis en suivant le contour le long du bord. Il est plus facile de choisir si vous listez d'abord les formes à tracer, puis essayez sur papier si le corps du stylo passe dans le trou et si le trou n'est pas trop grand, ce qui ferait dévier le trait. Pour les outils de tracé de lignes droites et d'angles, consultez aussi la vérification avant l'achat d'une équerre à dessin et celle d'un rapporteur. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

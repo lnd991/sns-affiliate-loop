@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Berbagi file saat bekerja dari rumah — langkah memeriksa sebelum memakai penyimpanan cloud"
+title: Berbagi file saat bekerja dari rumah — langkah memeriksa sebelum memakai penyimpanan cloud
 description: "Langkah memeriksa cakupan berbagi, izin, cadangan, dan penanganan saat kontrak berakhir ketika berbagi file dengan penyimpanan cloud saat bekerja dari rumah."
 category: device
 translation_key: cloud-storage-sharing-checklist
 lang: id
 permalink: /id/2026/12/11/cloud-storage-sharing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-154.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat berbagi file untuk bekerja dari rumah, memeriksa cakupan berbagi dan pengaturan izin penyimpanan cloud membantu mencegah berbagi yang tidak perlu dan publikasi yang keliru. Di sini kami merangkum hal-hal yang perlu diperiksa sebelum digunakan serta langkah pemeriksaan saat operasional. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

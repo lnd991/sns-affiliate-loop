@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Bac à documents avant l'achat — vérifiez les documents et le nombre de niveaux"
+title: Bac à documents avant l'achat — vérifiez les documents et le nombre de niveaux
 description: "Avant d'installer un bac à documents, voici la procédure pour vérifier les documents à ranger, le nombre de niveaux, la profondeur d'un niveau, l'antidérapant, l'emplacement et les conditions de prix."
 category: business
 translation_key: document-tray-checklist
 lang: fr
 permalink: /fr/2026/12/11/document-tray-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-338.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Comme un bac à documents permet de ranger les documents séparés par niveau, il est plus facile de décider du nombre de niveaux si vous listez d'abord les types et la quantité de documents à ranger. Décidez ce que vous mettrez dans chaque niveau, puis comparez la profondeur et la présence d'un antidérapant pour choisir. Pour les solutions de rangement, consultez la vérification avant l'achat d'un rangement de tiroir ; si vous le posez sur le bureau, consultez aussi la [vérification avant l'achat d'un plateau de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-tray-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -6,9 +6,20 @@ category: business
 translation_key: payroll-outsourcing-checklist
 lang: es
 permalink: /es/2026/12/11/payroll-outsourcing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-173.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Cuando se contrata a empleados, el volumen de trabajo del cálculo de nómina puede aumentar. Si va a encargarlo a un tercero, es importante comprobar de antemano el alcance de los trabajos objeto de externalización y el método de intercambio de información. Como referencia, consulte el [procedimiento para presentar la notificación de apertura](/sns-affiliate-loop/es/2026/12/11/business-opening-notification-checklist/) para la preparación de la apertura del negocio y la contabilización de gastos y los trámites de facturación para trabajadores autónomos independientes para la organización de los gastos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

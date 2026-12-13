@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل شراء رف المكتب — تأكيد الأشياء المراد وضعها وطريقة التركيب"
-description: "خطوات تأكيد نطاق الأشياء المراد وضعها وطريقة التركيب والارتفاع والحجم وطريقة التجميع وشروط الأسعار قبل شراء رف المكتب."
+title: قبل شراء رف المكتب — تأكيد الأشياء المراد وضعها وطريقة التركيب
+description: خطوات تأكيد نطاق الأشياء المراد وضعها وطريقة التركيب والارتفاع والحجم وطريقة التجميع وشروط الأسعار قبل شراء رف المكتب.
 category: desk
 translation_key: desk-shelf-checklist
 lang: ar
 permalink: /ar/2026/12/11/desk-shelf-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-360.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 عندما تزداد الأشياء على المكتب، ترغب في إضافة رف وتخزينها عموديًا. تتغير سهولة استخدام المكتب مع رف المكتب بحسب توافق وزن الأشياء المراد وضعها مع طريقة التركيب. وللتخزين فوق المكتب، راجع أيضًا [تأكيد ما قبل شراء حامل الأقلام](/sns-affiliate-loop/ar/2026/12/11/pen-pot-checklist/)، ولارتفاع الشاشة [تأكيد ما قبل شراء منصة الشاشة](/sns-affiliate-loop/ar/2026/12/11/monitor-riser-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

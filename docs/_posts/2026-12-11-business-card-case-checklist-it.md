@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un portabiglietti da visita — verificare i biglietti da inserire e il luogo di conservazione"
+title: Controlli prima di introdurre un portabiglietti da visita — verificare i biglietti da inserire e il luogo di conservazione
 description: "Riassumiamo i passi per verificare l'ambito dei biglietti da inserire, le dimensioni, il luogo di conservazione, il modo di apertura e chiusura, il modo di estrazione e le condizioni di prezzo prima di introdurre un portabiglietti da visita."
 category: business
 translation_key: business-card-case-checklist
 lang: it
 permalink: /it/2026/12/11/business-card-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-252.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Prima di scegliere un portabiglietti da visita è importante verificare quali biglietti inserire e dove conservarli. Per l'ordine dei biglietti da visita consulta anche la procedura per ordinare biglietti da visita professionali, e per la conservazione dei documenti i controlli prima di introdurre una custodia per documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

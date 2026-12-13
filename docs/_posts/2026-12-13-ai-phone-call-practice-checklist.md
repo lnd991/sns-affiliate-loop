@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで仕事の電話対応を練習するチェックリスト"
-description: "仕事の電話対応をAIで練習するときに、場面、必要な情報、AIに渡してよい情報、受け答え、聞き取れないとき、用件のメモ、保留と折り返し、クレーム、録音、振り返りをまとめます。"
+title: AIで仕事の電話対応を練習するチェックリスト
+description: 仕事の電話対応をAIで練習するときに、場面、必要な情報、AIに渡してよい情報、受け答え、聞き取れないとき、用件のメモ、保留と折り返し、クレーム、録音、振り返りをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-9076.svg
 translation_key: ai-phone-call-practice-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 電話は相手の様子が見えず、聞き返しやメモが難しい手段です。AIに電話の相手役をしてもらい、落ち着いて話す練習ができます。実際の顧客情報は使わないでください。

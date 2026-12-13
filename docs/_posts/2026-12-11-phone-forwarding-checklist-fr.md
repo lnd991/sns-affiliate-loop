@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procédure d'utilisation du transfert d'appels — comment recevoir les appels professionnels et points à vérifier"
+title: Procédure d'utilisation du transfert d'appels — comment recevoir les appels professionnels et points à vérifier
 description: "Lorsque vous utilisez le transfert d'appels, organisez la procédure de vérification pour recevoir les appels professionnels : destination du transfert, heures de réception, enregistrement des messages, traitement des informations personnelles et conditions de prix."
 category: business
 translation_key: phone-forwarding-checklist
 lang: fr
 permalink: /fr/2026/12/11/phone-forwarding-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-167.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lorsque vous travaillez à domicile et que vous êtes concentré sur votre tâche, il peut arriver que la réponse aux appels professionnels passe après. Si vous utilisez le transfert d'appels, décider au préalable de la destination du transfert, des heures de réception et de la méthode d'enregistrement des messages permet d'éviter les oublis dans le traitement des appels. Pour la gestion des clients, reportez-vous aussi à la prise en charge des clients en télétravail, et pour l'ajustement des plannings, à [comment organiser les ajustements de planning](/sns-affiliate-loop/fr/2026/12/11/meeting-scheduling-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

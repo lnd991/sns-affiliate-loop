@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产"
-description: "整理副业中处理的信息与知识、以日后可用的形式保留下来的方法。介绍让记录易于检索的分类思路。"
+title: 远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产
+description: 整理副业中处理的信息与知识、以日后可用的形式保留下来的方法。介绍让记录易于检索的分类思路。
 category: learn
 translation_key: iteration-121-home-office-knowledge
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-121-home-office-knowledge/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-121.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 远程工作和副业中处理的信息与知识，随着时间积累会成为重要的资产。通过系统化的信息管理和知识管理，可以构建提高学习、业务和创造力的环境。本中文版不包含日文版的联盟广告链接。
 

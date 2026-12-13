@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Portable power station before you buy — checking what to charge and where to place it"
+title: Portable power station before you buy — checking what to charge and where to place it
 description: "Before introducing a portable power station, check the devices to charge, placement, charging method, cable routing, storage method, and pricing terms."
 category: device
 translation_key: portable-power-checklist
 lang: en
 permalink: /en/2026/12/11/portable-power-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-240.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When charging devices during a power outage or while out, you may consider introducing a portable power station. Before choosing one, it is important to check the devices you will charge and where you will place it. For organising power around your workspace, see Power and outlets for remote work, and for a portable option, see Checking a mobile battery before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

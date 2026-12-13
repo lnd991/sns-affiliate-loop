@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで自治体の子育て支援を調べるチェックリスト"
-description: "子育ての支援を調べるときに、困りごと、家族の状況、AIに渡してよい情報、自治体の窓口、支援の種類、条件と書類、期限、質問、AIの回答の確認、記録をまとめます。"
+title: AIで自治体の子育て支援を調べるチェックリスト
+description: 子育ての支援を調べるときに、困りごと、家族の状況、AIに渡してよい情報、自治体の窓口、支援の種類、条件と書類、期限、質問、AIの回答の確認、記録をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50020.svg
 translation_key: ai-childcare-support-research-checklist
+sponsor_unit: bizair300
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
 
 
 子育ての支援は、住んでいる市区町村によって名前も条件も違います。AIは「どんな制度があるか」の候補を出すのに便利ですが、条件・期限・必要書類は、自治体の窓口や公式サイトで確認してください。

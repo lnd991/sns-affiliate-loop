@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "工作站的复查 — 定期检查作业环境"
-description: "为在居家办公时定期检查作业环境，整理桌椅、显示器和外围设备的确认项目。"
+title: 工作站的复查 — 定期检查作业环境
+description: 为在居家办公时定期检查作业环境，整理桌椅、显示器和外围设备的确认项目。
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-110.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 作业环境并非整备一次就结束。椅子的坐感发生变化、增加显示器，或者因季节服装发生变化时，原本合适的设置就会变得不合适。这里整理定期检查时的确认项目。本中文版不包含日文版的联盟广告链接。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "WireGuardのEndpoint指定を変える前の確認"
-description: "WireGuardの接続先をIPv6で書くときの表記ルール、ポート番号、DDNSとの組み合わせ、動的アドレスの扱い、疎通確認と切り戻しの手順をまとめます。"
+title: WireGuardのEndpoint指定を変える前の確認
+description: WireGuardの接続先をIPv6で書くときの表記ルール、ポート番号、DDNSとの組み合わせ、動的アドレスの扱い、疎通確認と切り戻しの手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1151.svg
 translation_key: router-ipv6-wireguard-endpoint-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 WireGuardの接続先を決めるのが Endpoint です。IPv6ではアドレスにコロンが含まれるため、ポートを付けるときは `[2001:db8::1]:51820` のように角かっこで囲みます。基本の確認項目は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、待ち受ける側の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、接続関係は[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)にまとめています。
 

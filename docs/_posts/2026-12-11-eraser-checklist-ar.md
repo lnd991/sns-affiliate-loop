@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل إدخال الممحاة — تأكيد ما يُصحَّح ومكان الوضع"
-description: "خطوات تأكيد نطاق ما يُصحَّح ومكان الوضع وطريقة الاستخدام والحجم وطريقة التخزين وشروط الأسعار في الدليل قبل إدخال الممحاة."
+title: التحقق قبل إدخال الممحاة — تأكيد ما يُصحَّح ومكان الوضع
+description: خطوات تأكيد نطاق ما يُصحَّح ومكان الوضع وطريقة الاستخدام والحجم وطريقة التخزين وشروط الأسعار في الدليل قبل إدخال الممحاة.
 category: learn
 translation_key: eraser-checklist
 lang: ar
 permalink: /ar/2026/12/11/eraser-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-297.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 عند تصحيح الحروف أو الخطوط، قد تفكر في إدخال ممحاة. ومن المهم قبل الاختيار تأكيد نطاق ما يُصحَّح ومكان الوضع. راجع أيضًا التحقق المرتبط بذلك في «التحقق قبل إدخال الدفتر» و«التحقق قبل إدخال قلم التظليل». لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

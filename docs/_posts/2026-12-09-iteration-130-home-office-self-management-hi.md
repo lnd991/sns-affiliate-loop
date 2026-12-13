@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "घर से काम में स्व-प्रबंधन — आत्म-प्रबंधन और निरंतरता की व्यवस्था"
+title: घर से काम में स्व-प्रबंधन — आत्म-प्रबंधन और निरंतरता की व्यवस्था
 description: "घर से काम में आत्म-प्रबंधन बनाए रखने के लिए लक्ष्य, समय और शारीरिक स्थिति को व्यवस्थित करने का तरीका। अत्यधिक बोझ के बिना समीक्षा करने की आदत का परिचय।"
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: hi
 permalink: /hi/2026/12/09/iteration-130-home-office-self-management/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-130.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 घर से काम और साइड बिज़नेस में घर पर काम करते समय, आत्म-प्रबंधन और निरंतरता की क्षमता परिणाम को प्रभावित करती है। कार्यालय से अलग, आत्म-प्रबंधन पूरी तरह अपनी जिम्मेदारी बन जाता है, इसलिए स्व-प्रबंधन की व्यवस्था बनाना महत्वपूर्ण है। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

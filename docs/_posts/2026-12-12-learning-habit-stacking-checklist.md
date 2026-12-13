@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "習慣の積み重ねで学習を始める前の確認事項"
-description: "既存の習慣への結び付け方、きっかけの選び方、最初の量、記録、崩れたときの戻し方を、学習を習慣にする前に確認する手順として整理します。"
+title: 習慣の積み重ねで学習を始める前の確認事項
+description: 既存の習慣への結び付け方、きっかけの選び方、最初の量、記録、崩れたときの戻し方を、学習を習慣にする前に確認する手順として整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-906.svg
 translation_key: learning-habit-stacking-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 学習を続けるには、気力に頼るより、毎日の流れの中に学習の場所を作るほうが安定します。既にある習慣の直後に小さな学習を置く「習慣の積み重ね」は、そのための一つの方法です。ただし、結び付ける習慣ときっかけを決めずに始めると、忙しい日に流れが崩れたまま戻れなくなります。先に[学習を続ける仕組みを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-accountability-checklist/)で記録と見直しの方法を整え、[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)で1回の長さを決めておくと、組み合わせやすくなります。時間帯から決めたい場合は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)も参考にしてください。
 

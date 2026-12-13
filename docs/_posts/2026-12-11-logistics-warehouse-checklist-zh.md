@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "使用物流仓库前确认 — 保管与发货的处理方式"
-description: "在使用物流仓库之前，请确认要保管的商品种类、出入库流程、最低合同期限、价格条款和个人信息的处理方式。"
+title: 使用物流仓库前确认 — 保管与发货的处理方式
+description: 在使用物流仓库之前，请确认要保管的商品种类、出入库流程、最低合同期限、价格条款和个人信息的处理方式。
 category: business
 translation_key: logistics-warehouse-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/logistics-warehouse-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-177.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 销售商品的业务中，在家保管和发货可能会成为负担。如果考虑使用物流仓库，确认要保管的商品、出入库流程和合同条件很重要。店铺开设可参考网上商店开设的确认步骤，地址方面的准备可参考虚拟办公室的使用前确认。本中文版不包含日文版的联盟广告链接。
 

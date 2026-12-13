@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买秤前确认 — 称量物的重量与显示单位"
-description: "在购买秤之前，请确认称量物的重量范围、显示单位、放置位置、保养、刻度读法和价格条款。"
+title: 购买秤前确认 — 称量物的重量与显示单位
+description: 在购买秤之前，请确认称量物的重量范围、显示单位、放置位置、保养、刻度读法和价格条款。
 category: business
 translation_key: scale-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/scale-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-447.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 事先称好要寄的文件或包裹的重量，就能减少反复补贴邮票和邮费的麻烦。秤的易用性会因称量物的重量与显示单位是否匹配而不同，所以摆放前先写下要称什么。整理文件的方法可以参考信封的购买前确认，寄送易碎品的方法可以参考缓冲信封的购买前确认。本中文版不包含日文版的联盟广告链接。
 

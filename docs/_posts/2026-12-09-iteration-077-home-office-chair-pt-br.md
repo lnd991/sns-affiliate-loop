@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Cadeira para trabalho em casa — medidas de segurança para o ambiente da mesa"
+title: Cadeira para trabalho em casa — medidas de segurança para o ambiente da mesa
 description: "Ao passar longas horas sentado trabalhando em casa, a escolha e a configuração da cadeira afetam a saúde. Com base nas diretrizes do Ministério da Saúde, Trabalho e Bem-Estar do Japão para trabalhos com equipamentos de informação, organizamos como escolher e configurar a cadeira."
 category: desk
 translation_key: iteration-077-home-office-chair
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-077-home-office-chair/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-077.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao trabalhar em casa, longas horas sentado trazem risco de dor lombar e de postura desalinhada. Diferente de um escritório, onde há um administrador de instalações responsável pelos equipamentos, aqui o próprio usuário precisa escolher e configurar a cadeira. A seguir, organizamos a verificação e a configuração da cadeira com base nas diretrizes de gestão da saúde ocupacional em trabalhos com equipamentos de informação do Ministério da Saúde, Trabalho e Bem-Estar do Japão. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

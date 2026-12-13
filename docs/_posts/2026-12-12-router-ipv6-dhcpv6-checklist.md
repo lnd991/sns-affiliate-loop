@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターのDHCPv6を設定する前の確認チェックリスト"
-description: "DHCPv6の役割、ステートフルとステートレスの違い、RAのM/Oフラグとの関係、設定場所、影響する端末、元に戻す手順を確認するチェックリストです。"
+title: ルーターのDHCPv6を設定する前の確認チェックリスト
+description: DHCPv6の役割、ステートフルとステートレスの違い、RAのM/Oフラグとの関係、設定場所、影響する端末、元に戻す手順を確認するチェックリストです。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1041.svg
 translation_key: router-ipv6-dhcpv6-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 IPv6のアドレスやDNSを端末に配るとき、ルーター広告（RA）と並んで関係するのがDHCPv6です。どちらが何を配るのかを決めずに設定を変えると、端末によってアドレスが取れない、DNSだけ届かないといった差が出ます。RAの意味は[IPv6ルーター広告（RA）の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、DNSの配布方法は[IPv6用DNS設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、アドレス範囲の考え方は[自宅ネットワークのIPアドレス設計の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)もあわせて読むと、変更する場所が整理できます。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "মুখস্থ কার্ড বসানোর আগে যাচাই — মনে রাখার পরিসর ও সংরক্ষণ পদ্ধতির যাচাই"
+title: মুখস্থ কার্ড বসানোর আগে যাচাই — মনে রাখার পরিসর ও সংরক্ষণ পদ্ধতির যাচাই
 description: "মুখস্থ কার্ড ব্যবহারের আগে মনে রাখার পরিসর, আকার, ব্যবহারের পদ্ধতি, সংরক্ষণ পদ্ধতি, বহনের ধরন ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: learn
 translation_key: flash-card-checklist
 lang: bn
 permalink: /bn/2026/12/11/flash-card-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-274.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 শেখার জন্য মুখস্থ কার্ড ব্যবহারের কথা ভাবলে বেছে নেওয়ার আগে মনে রাখার পরিসর ও সংরক্ষণ পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। মনে রাখার পরিসর অনুযায়ী আকার ও বহনের ধরনও যাচাই করুন। খোঁজার উপায় হিসেবে [ইলেকট্রনিক অভিধান বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/electronic-dictionary-checklist/) ও [ডেস্কের হোয়াইটবোর্ড বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-whiteboard-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

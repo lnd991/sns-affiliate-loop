@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "取引先の初回対応の導入前確認"
-description: "新しい取引先との初回対応の前に、取引の範囲、窓口、請求情報、契約と秘密保持、共有する資料、料金条件を確認する手順を整理します。"
+title: 取引先の初回対応の導入前確認
+description: 新しい取引先との初回対応の前に、取引の範囲、窓口、請求情報、契約と秘密保持、共有する資料、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-475.svg
 translation_key: client-onboarding-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 新しい取引先との最初のやり取りは、あとからの行き違いを減らす大切な場面です。名刺を交換して終わりではなく、誰が何を決めるのか、請求はどこに出すのかを最初にそろえておくと、仕事が進んでから確認し直す回数が減ります。契約の保管は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、請求の準備は[請求書の実践の確認](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)も参考にしてください。
 

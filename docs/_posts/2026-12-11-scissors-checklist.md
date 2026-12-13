@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "はさみの導入前確認 — 切る物と置き場所の確認"
-description: "はさみを導入する前に、切る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する手順を整理します。"
+title: はさみの導入前確認 — 切る物と置き場所の確認
+description: はさみを導入する前に、切る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: scissors-checklist
 image: /assets/img/post-291.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 紙やテープを切る場合、はさみの導入を検討することがあります。選ぶ前に、切る物の範囲と置き場所を確認しておくことが大切です。まとめて切る方法は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)、テープを切る方法は[テープカッターの導入前確認](/sns-affiliate-loop/2026/12/11/tape-dispenser-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ডকুমেন্ট ট্রে বসানোর আগে যাচাই — রাখার কাগজপত্র ও স্তরের সংখ্যা"
+title: ডকুমেন্ট ট্রে বসানোর আগে যাচাই — রাখার কাগজপত্র ও স্তরের সংখ্যা
 description: "ডকুমেন্ট ট্রে বসানোর আগে রাখার কাগজপত্রের পরিসর, স্তরের সংখ্যা, এক স্তরের গভীরতা, নড়াচড়া রোধক, রাখার জায়গা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: document-tray-checklist
 lang: bn
 permalink: /bn/2026/12/11/document-tray-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-338.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 ডকুমেন্ট ট্রে প্রতিটি স্তরে আলাদা করে কাগজপত্র রাখা যায়, তাই রাখার কাগজপত্রের ধরন ও পরিমাণ আগে লিখে ফেললে স্তরের সংখ্যা ঠিক করা সহজ হয়। এক স্তরে কী রাখবেন তা ঠিক করার পরে, গভীরতা ও নড়াচড়া রোধক আছে কিনা মিলিয়ে বেছে নিন। সংরক্ষণের জায়গার সম্ভাব্য বিকল্প হিসেবে ড্রয়ারে গুছিয়ে রাখার আগে যাচাই, আর ডেস্কের ওপর রাখলে [ডেস্ক ট্রে বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-tray-checklist/)ও একসঙ্গে দেখে নিন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Werbepost-Versand beauftragen – Sendungen prüfen und richtig vorgehen"
+title: Werbepost-Versand beauftragen – Sendungen prüfen und richtig vorgehen
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Beauftragung eines Versanddienstleisters für Werbepost die Art der Sendungen, den Umgang mit Adressdaten, den Versandzeitpunkt, die Menge, die Preisbedingungen und den Umgang mit personenbezogenen Daten prüfen."
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: de
 permalink: /de/2026/12/11/direct-mail-shipping-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-178.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Wenn Sie Anschreiben und ähnliche Sendungen gebündelt versenden möchten, kann es sinnvoll sein, den Versand extern zu beauftragen. Vor der Bestellung ist es wichtig, die Art der Sendungen, den Umgang mit den Adressdaten und den Versandzeitpunkt festzulegen. Für Hinweise per E-Mail lesen Sie auch die Checks vor der Nutzung des E-Mail-Versands, und für Lagerung und Versand von Waren die Checks vor der Nutzung eines Logistiklagers. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

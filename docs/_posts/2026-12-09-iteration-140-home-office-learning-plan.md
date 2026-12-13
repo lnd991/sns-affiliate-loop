@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの学習計画 — スキルアップを続ける組み立て"
-description: "在宅ワークと副業の合間にスキルを伸ばすための、学習計画の立て方と見直し方を整理します。"
+title: 在宅ワークの学習計画 — スキルアップを続ける組み立て
+description: 在宅ワークと副業の合間にスキルを伸ばすための、学習計画の立て方と見直し方を整理します。
 category: learn
 translation_key: iteration-140-home-office-learning-plan
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-140.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_advertiser: CJ School
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワークや副業を続けながら新しいスキルを身につけるには、時間の確保と続け方の両方が必要です。学習の目標は立てても、忙しさで計画が崩れる人は少なくありません。ここでは、無理なく続く学習計画の立て方と、記録して見直す方法を整理します。
 

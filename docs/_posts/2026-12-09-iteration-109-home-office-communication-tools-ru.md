@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Инструменты для общения при работе из дома — как выбирать под задачу"
+title: Инструменты для общения при работе из дома — как выбирать под задачу
 description: "Что проверить, выбирая инструменты для видеоконференций, чата и управления проектами при работе из дома под задачу и размер команды."
 category: desk
 translation_key: iteration-109-home-office-communication-tools
 lang: ru
 permalink: /ru/2026/12/09/iteration-109-home-office-communication-tools/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-109.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 При работе из дома связь, встречи, обмен файлами и управление ходом работы ведутся через инструменты. Удобных инструментов много, но если внедрять их с размытой целью, переписка расползается по нескольким местам. Здесь собраны пункты, которые стоит проверить по каждой задаче. В этой русской версии нет партнёрской ссылки из японской версии.
 

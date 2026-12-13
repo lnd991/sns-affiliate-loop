@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のマルチキャストDNS（mDNS）を設定する前の確認チェックリスト"
+title: IPv6のマルチキャストDNS（mDNS）を設定する前の確認チェックリスト
 description: "プリンターやNASが見えないときに設定をいじる前に、mDNSと通常のDNSの違い、ff02::fbの届く範囲、ファイアウォールとMLDスヌーピングの見どころ、戻し方を順に確認します。"
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1303.svg
 translation_key: router-ipv6-multicast-dns-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 プリンターやNAS、スマートスピーカーが見つからないとき、IPv6を有効にした直後ならmDNS（マルチキャストDNS）の通信を疑う場面があります。ただし、いきなりルーターやファイアウォールの設定を変える前に、「mDNSは何をする仕組みで、どこまで届くのか」を押さえておくと、切り分けが早くなります。mDNSの基本的な確認項目は[IPv6環境でmDNSを設定する前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mdns-checklist/)、マルチキャスト制御は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、全体的な切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
 

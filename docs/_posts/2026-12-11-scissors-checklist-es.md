@@ -6,9 +6,20 @@ category: desk
 translation_key: scissors-checklist
 lang: es
 permalink: /es/2026/12/11/scissors-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-291.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Cuando se corta papel o cinta, a veces se plantea comprar unas tijeras. Antes de elegirlas, es importante comprobar el rango de materiales que se van a cortar y el lugar donde se guardarán. Para cortar en bloque, consulte también [Antes de comprar una guillotina](/sns-affiliate-loop/es/2026/12/11/paper-cutter-checklist/); para cortar cinta, el artículo «Antes de comprar un dispensador de cinta» puede servirle de referencia. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

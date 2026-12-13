@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "要約を書く学習の導入前確認"
-description: "教材を要約して学ぶ前に、読む範囲の区切り方、自分の言葉への言い換え、要点の取捨、原文との照合、書き直しの基準、記録の残し方を確認する手順を整理します。"
+title: 要約を書く学習の導入前確認
+description: 教材を要約して学ぶ前に、読む範囲の区切り方、自分の言葉への言い換え、要点の取捨、原文との照合、書き直しの基準、記録の残し方を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1001.svg
 translation_key: learning-summary-writing-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 要約を書いて学ぶとき、つい教材の文を短く切り貼りして満足してしまいがちです。要約は「短く写す」作業ではなく、読んだ内容から要点を選び、自分の言葉で組み直す学習なので、書き始める前に決めておくことがいくつかあります。読む段階の区切り方は[読解の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-reading-comprehension-checklist/)で、説明への言い換えは[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で、書いた要約の見直しは[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)で押さえておくと、この記事の確認項目がつながります。
 

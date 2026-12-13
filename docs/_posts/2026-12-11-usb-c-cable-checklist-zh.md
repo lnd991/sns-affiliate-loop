@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "USB-C 线缆导入前确认 — 长度与接口的选择方法"
-description: "在选用 USB-C 线缆之前，请确认使用设备、所需长度、接口方向、线缆走线和费用条件。"
+title: USB-C 线缆导入前确认 — 长度与接口的选择方法
+description: 在选用 USB-C 线缆之前，请确认使用设备、所需长度、接口方向、线缆走线和费用条件。
 category: device
 translation_key: usb-c-cable-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/usb-c-cable-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-194.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在连接设备或充电时，USB-C 线缆的长度和接口方向会影响使用便利性。在选用之前，请确认使用的设备与摆放位置之间的距离。连接环境的确认可参考 USB-C 集线器导入前确认，充电器的确认可参考 USB-C 充电器导入前确认。本中文版不包含日文版的联盟广告链接。
 

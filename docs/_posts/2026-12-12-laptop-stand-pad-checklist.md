@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPCスタンド用パッドの導入前確認"
-description: "ノートPCスタンドの底面に貼るパッドを選ぶ前に、底面との相性、滑り止め、傷防止、厚み、安定性、料金の6点を確認する手順を整理します。"
+title: ノートPCスタンド用パッドの導入前確認
+description: ノートPCスタンドの底面に貼るパッドを選ぶ前に、底面との相性、滑り止め、傷防止、厚み、安定性、料金の6点を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-556.svg
 translation_key: laptop-stand-pad-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 ノートPCスタンドは、机に置いたままでも使ううちに少しずつずれたり、底面が机やスタンドをこすって傷をつけたりすることがあります。パッドはその対策になる小さな部品ですが、形や厚みが合わないと、かえってスタンドがぐらつく原因になります。スタンド本体の選び方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、高さを足す部品は[高さ調整パーツの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-stand-riser-checklist/)、机の保護は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)も参考にしてください。購入前に6つの項目を書き出しておくと、届いてから貼れない、という行き違いを減らせます。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Liste de contrôle pour aménager l'espace de bureau à domicile — les 6 points à vérifier d'après les directives du ministère"
+title: Liste de contrôle pour aménager l'espace de bureau à domicile — les 6 points à vérifier d'après les directives du ministère
 description: "Vérifiez les 6 points — bureau, chaise, écran, éclairage, pauses et nettoyage — conformément aux directives du Ministère japonais de la Santé, du Travail et des Affaires sociales sur le travail avec les appareils informatiques."
 category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: fr
 permalink: /fr/2026/12/09/iteration-067-home-desk-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-067.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Contrairement au bureau de l'entreprise, l'environnement de bureau à domicile se choisit soi-même. En revanche, personne ne le vérifie à votre place. Les « directives pour la gestion de l'hygiène du travail sur les postes informatiques » du Ministère japonais de la Santé, du Travail et des Affaires sociales présentent la manière de penser pour aménager l'environnement et la méthode de travail sur ordinateur. Avant de remplacer votre chaise ou votre bureau, vérifiez votre environnement actuel selon ces 6 points. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

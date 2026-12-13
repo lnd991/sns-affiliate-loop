@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Before using a used PC for work — checking Windows 11 requirements and support deadlines"
+title: Before using a used PC for work — checking Windows 11 requirements and support deadlines
 description: "Before using a used PC for work, check the end of Windows 10 support and the Windows 11 minimum requirements."
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: en
 permalink: /en/2026/12/09/iteration-066-used-pc-windows11/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-066.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Even for the same model number, a used PC's usable period changes depending on its OS state and support status. Before deciding on price alone, check the OS deadline and the Windows 11 requirements. This English edition does not carry the Japanese edition's affiliate link.
 

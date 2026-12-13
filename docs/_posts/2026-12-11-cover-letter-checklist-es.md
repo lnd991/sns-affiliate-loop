@@ -6,9 +6,20 @@ category: business
 translation_key: cover-letter-checklist
 lang: es
 permalink: /es/2026/12/11/cover-letter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-412.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Cuando se envían documentos, una carta de presentación permite ver de un vistazo qué se ha enviado. Si primero confirma que el destinatario y los adjuntos coinciden, puede reducir las confusiones después del envío. Para la forma de envolver los documentos, consulte la comprobación previa del sobre; para organizar los documentos antes de enviarlos, la [comprobación previa del archivador transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

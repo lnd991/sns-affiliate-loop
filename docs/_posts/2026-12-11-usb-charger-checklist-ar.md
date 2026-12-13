@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التأكيد قبل إدخال شاحن USB-C — تأكيد الأجهزة المراد شحنها والكابل"
-description: "ننظم خطوات تأكيد الأجهزة المراد شحنها والكابلات اللازمة وموضع المقبس الكهربائي وسهولة الحمل وشروط الرسوم قبل إدخال شاحن USB-C."
+title: التأكيد قبل إدخال شاحن USB-C — تأكيد الأجهزة المراد شحنها والكابل
+description: ننظم خطوات تأكيد الأجهزة المراد شحنها والكابلات اللازمة وموضع المقبس الكهربائي وسهولة الحمل وشروط الرسوم قبل إدخال شاحن USB-C.
 category: device
 translation_key: usb-charger-checklist
 lang: ar
 permalink: /ar/2026/12/11/usb-charger-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-192.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 عند شحن هاتف ذكي أو جهاز لوحي، قد تفكر في إدخال شاحن USB-C. وقبل الاختيار، من المهم تأكيد الأجهزة المراد شحنها والكابلات اللازمة وموضع المقبس الكهربائي. يُرجى أيضًا الرجوع إلى التأكيد قبل إدخال بطارية متنقلة للشحن أثناء الخروج، و[التأكيد قبل إدخال موزّع USB-C](/sns-affiliate-loop/ar/2026/12/11/usb-c-hub-checklist/) لتأكيد بيئة التوصيل. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

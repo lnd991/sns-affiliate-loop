@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "モニタークリーナーの導入前確認 — 拭く画面と置き場所の確認"
-description: "モニタークリーナーを導入する前に、拭く画面の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する手順を整理します。"
+title: モニタークリーナーの導入前確認 — 拭く画面と置き場所の確認
+description: モニタークリーナーを導入する前に、拭く画面の範囲、置き場所、使い方、大きさ、保管方法、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-284.svg
 translation_key: monitor-cleaner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 モニターの画面を拭く場合、モニタークリーナーの導入を検討することがあります。選ぶ前に、拭く画面の範囲と置き場所を確認しておくことが大切です。身近な汚れの掃除は[ハンディクリーナーの導入前確認](/sns-affiliate-loop/2026/12/11/handheld-cleaner-checklist/)、画面を守る方法は[画面保護フィルムの導入前確認](/sns-affiliate-loop/2026/12/11/screen-film-checklist/)も参考にしてください。
 

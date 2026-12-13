@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "仕事のPDF書類を整理する — 名前・置き場所・共有前の確認"
-description: "在宅ワークで増えがちなPDFを、ファイル名の規則、フォルダ構成、結合・分割・OCR、パスワードとメタデータ、圧縮とバックアップの順に整理する手順をまとめます。"
+title: 仕事のPDF書類を整理する — 名前・置き場所・共有前の確認
+description: 在宅ワークで増えがちなPDFを、ファイル名の規則、フォルダ構成、結合・分割・OCR、パスワードとメタデータ、圧縮とバックアップの順に整理する手順をまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-878.svg
 translation_key: pdf-file-organization
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 仕事のPDFは「あとで探す」ことが前提で増えていきます。名前と置き場所の規則を先に決めれば、保存先でもメール添付でも迷いません。
 

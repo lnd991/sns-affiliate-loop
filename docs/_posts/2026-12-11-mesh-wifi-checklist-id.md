@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Memeriksa sebelum memakai mesh Wi-Fi — periksa tempat meletakkan dan perangkat yang tersambung"
+title: Memeriksa sebelum memakai mesh Wi-Fi — periksa tempat meletakkan dan perangkat yang tersambung
 description: "Langkah memeriksa tempat meletakkan, perangkat yang tersambung, jumlah unit yang dipasang, penataan kabel, cara mengambil daya, dan ketentuan harga sebelum memakai mesh Wi-Fi."
 category: network
 translation_key: mesh-wifi-checklist
 lang: id
 permalink: /id/2026/12/11/mesh-wifi-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-251.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Saat meninjau lingkungan komunikasi di rumah atau kantor, Anda mungkin mempertimbangkan mesh Wi-Fi. Sebelum memilih, penting memeriksa tempat meletakkan dan perangkat yang tersambung. Untuk cara menyambungkan perangkat di sekitar, lihat juga panduan memeriksa sebelum memakai hub switching; untuk sarana komunikasi saat di luar rumah, lihat juga [panduan memeriksa sebelum memakai router Wi-Fi seluler](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

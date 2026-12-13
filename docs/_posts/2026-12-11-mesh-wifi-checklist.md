@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "メッシュWi-Fiの導入前確認 — 置き場所と接続する機器の確認"
-description: "メッシュWi-Fiを導入する前に、置き場所、接続する機器、設置する台数、ケーブルの取り回し、電源の取り方、料金条件を確認する手順を整理します。"
+title: メッシュWi-Fiの導入前確認 — 置き場所と接続する機器の確認
+description: メッシュWi-Fiを導入する前に、置き場所、接続する機器、設置する台数、ケーブルの取り回し、電源の取り方、料金条件を確認する手順を整理します。
 category: network
 translation_key: mesh-wifi-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-251.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 自宅や職場で通信環境を見直す場合、メッシュWi-Fiの導入を検討することがあります。選ぶ前に、置き場所と接続する機器を確認しておくことが大切です。周辺機器のつなぎ方は[スイッチングハブの導入前確認](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)、外出先での通信手段は[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)も参考にしてください。
 

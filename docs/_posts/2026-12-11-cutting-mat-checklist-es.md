@@ -6,9 +6,20 @@ category: desk
 translation_key: cutting-mat-checklist
 lang: es
 permalink: /es/2026/12/11/cutting-mat-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-369.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Al cortar papel, es tranquilizador contar con una base que evite arañar el escritorio. En una alfombrilla de corte, la facilidad de uso cambia según si la posición de la graduación coincide con el tamaño de su trabajo. Para el útil de corte, consulte también las comprobaciones antes de comprar un cúter, y para el útil de trazar líneas, las comprobaciones antes de comprar una regla. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

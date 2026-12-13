@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "学習スキルの自己評価を始める前の確認事項"
-description: "学習スキルを自己評価する前に、評価する項目、できることの基準、苦手の見つけ方、次の学習へのつなげ方、記録、見直しの6点を決めておく手順を整理します。"
+title: 学習スキルの自己評価を始める前の確認事項
+description: 学習スキルを自己評価する前に、評価する項目、できることの基準、苦手の見つけ方、次の学習へのつなげ方、記録、見直しの6点を決めておく手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-914.svg
 translation_key: learning-skill-assessment-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 「自分の学習スキルを評価する」と言うと、なんとなく点数を付けることだと考えがちですが、目的は順位付けではなく、次に何を学ぶかを決めることにあります。評価の前に目標をどこに置くかは[学習目標を設定する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-goal-setting-checklist/)、つまずきの残し方は[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)、区切りでの振り返りは[学習マイルストーンを振り返る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-milestone-review-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Online-Englischunterricht dranbleiben – Lernablauf zwischen der Heimarbeit"
+title: Online-Englischunterricht dranbleiben – Lernablauf zwischen der Heimarbeit
 description: "Wir fassen die Schritte zusammen, um zwischen der Heimarbeit beim Online-Englischunterricht dranzubleiben: Wahl des Unterrichtszeitfensters, Prüfung der Audio-Umgebung, Vorbereitung und Nachbereitung."
 category: learn
 translation_key: online-english-conversation-habit
 lang: de
 permalink: /de/2026/12/11/online-english-conversation-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-152.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Wenn Sie zwischen der Heimarbeit beim Online-Englischunterricht dranbleiben möchten, fällt es leichter, den Lernfluss ohne Störung der Arbeit aufrechtzuerhalten, wenn Sie das Zeitfenster für den Unterricht und die Vorbereitungsschritte vorab festlegen. Hier fassen wir die Punkte zusammen, die Sie vor, während und nach dem Unterricht prüfen. Zur Gestaltung der Lernzeit siehe auch Lernplan für die Heimarbeit, und zu Lese- und Notizgewohnheiten auch mit E-Books kontinuierlich lernen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

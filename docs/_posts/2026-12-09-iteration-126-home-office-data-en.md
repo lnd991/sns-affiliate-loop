@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-126-home-office-data
 lang: en
 permalink: /en/2026/12/09/iteration-126-home-office-data/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-126.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 When working from home, including as a side job, business data tends to accumulate. Managing that data systematically helps maintain efficiency and quality at work. This English edition does not carry the Japanese edition's affiliate link.
 

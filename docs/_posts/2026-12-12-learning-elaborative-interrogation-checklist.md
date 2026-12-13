@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "精査的質問（なぜ・どうしてと問う復習）を始める前の確認事項"
-description: "精査的質問を始める前に、なぜを問う題材の選び方、答えを自分で探す手順、根拠の確かめ方、記録、続け方を確認するチェックリストです。"
+title: 精査的質問（なぜ・どうしてと問う復習）を始める前の確認事項
+description: 精査的質問を始める前に、なぜを問う題材の選び方、答えを自分で探す手順、根拠の確かめ方、記録、続け方を確認するチェックリストです。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-947.svg
 translation_key: learning-elaborative-interrogation-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 精査的質問は、覚えたい事実に対して「なぜそうなるのか」「どうして成り立つのか」を自分に問い、その答えを説明する学び方です。用語や年号を覚えるだけでは、聞き方を少し変えたときに答えられないことがありますが、理由まで説明できるようにしておくと、知識どうしがつながりやすくなります。始める前に、[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で自分の言葉に直す練習の形を押さえ、[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)で「なぜ」を深掘りする問い方を確認し、[想起練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)で思い出してから答え合わせをする流れを決めておくと、質問と確認が一続きになります。
 

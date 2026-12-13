@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de usar uma chave de segurança — confirme os serviços compatíveis e o método de conexão"
+title: Antes de usar uma chave de segurança — confirme os serviços compatíveis e o método de conexão
 description: "Passos para confirmar o serviço compatível, o método de conexão, o dispositivo usado, o local de armazenamento, a forma de verificação em caso de perda e as condições de preço antes de adotar uma chave de segurança."
 category: device
 translation_key: security-key-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/security-key-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-250.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao adicionar outro método de verificação no momento do login, você pode considerar a adoção de uma chave de segurança. Antes de escolher, é importante confirmar os serviços compatíveis e o método de conexão. Para a proteção do equipamento, veja também a verificação antes de usar um bloqueio para notebook; para a proteção da tela, veja também a [verificação antes de usar uma tampa de webcam](/sns-affiliate-loop/pt-br/2026/12/11/webcam-cover-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

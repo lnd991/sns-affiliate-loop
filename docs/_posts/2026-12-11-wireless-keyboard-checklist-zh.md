@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "无线键盘导入前的确认 — 连接方式与放置位置的确认"
-description: "在导入无线键盘之前，整理连接方式、放置位置、大小、电池处理、按键排列和收费条件的确认步骤。"
+title: 无线键盘导入前的确认 — 连接方式与放置位置的确认
+description: 在导入无线键盘之前，整理连接方式、放置位置、大小、电池处理、按键排列和收费条件的确认步骤。
 category: device
 translation_key: wireless-keyboard-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/wireless-keyboard-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-262.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 如果不想绕线管理键盘线缆，可以考虑导入无线键盘。在选择之前，确认连接方式和放置位置很重要。键盘托盘的摆放调整请参考键盘托盘导入前确认，键盘保护请参考[键盘盖导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-cover-checklist/)。本中文版不包含日文版的联盟广告链接。
 

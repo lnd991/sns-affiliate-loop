@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "إدارة الذات في العمل من المنزل — نظام للتحكم الذاتي والاستمرار"
-description: "تنظيم الأهداف والوقت والحالة الصحية للاستمرار في ضبط النفس أثناء العمل من المنزل، مع عادات مراجعة غير مُرهقة."
+title: إدارة الذات في العمل من المنزل — نظام للتحكم الذاتي والاستمرار
+description: تنظيم الأهداف والوقت والحالة الصحية للاستمرار في ضبط النفس أثناء العمل من المنزل، مع عادات مراجعة غير مُرهقة.
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: ar
 permalink: /ar/2026/12/09/iteration-130-home-office-self-management/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-130.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 في العمل من المنزل أو العمل الحر، يتأثر الإنجاز بقدرة الشخص على إدارة ذاته والاستمرار. وبخلاف المكتب، تقع مسؤولية التنظيم كلها على عاتقك، لذا من المهم بناء نظام لإدارة الذات. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

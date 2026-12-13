@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "自宅Wi-Fiのセキュリティを設定する — 5つの対策ポイント"
-description: "自宅Wi-Fiでも通信内容が傍受されうるため、暗号化と管理の対策を確認する。総務省が公表する自宅Wi-Fi利用者向けガイドラインの対策を整理します。"
+title: 自宅Wi-Fiのセキュリティを設定する — 5つの対策ポイント
+description: 自宅Wi-Fiでも通信内容が傍受されうるため、暗号化と管理の対策を確認する。総務省が公表する自宅Wi-Fi利用者向けガイドラインの対策を整理します。
 category: network
 translation_key: iteration-073-home-wifi-security
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
-date: 2026-12-09 00:00:00 +0900
+affiliate_advertiser: Amazon
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-073.svg
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 自宅でWi-Fiを利用して業務を行う場合、接続端末の管理と暗号化の設定を確認します。無線LANはケーブルの代わりに使う性質上、通信内容が傍受される危険性があります。企業のオフィスと違い、設備管理の担当者が点検してくれないため、利用者自身で設定を確認する実務になります。
 

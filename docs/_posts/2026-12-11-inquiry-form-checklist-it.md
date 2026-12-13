@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Preparare un modulo di contatto — voci e verifica dei dati personali"
+title: Preparare un modulo di contatto — voci e verifica dei dati personali
 description: "Riassumiamo la procedura per verificare campi di inserimento, trattamento dei dati personali, gestione delle risposte dopo l'invio, contromisure contro gli invii indesiderati e condizioni di prezzo quando si prepara un modulo di contatto."
 category: business
 translation_key: inquiry-form-checklist
 lang: it
 permalink: /it/2026/12/11/inquiry-form-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-172.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Nelle pagine web di un lavoro secondario o nelle pagine di presentazione delle attività, il modulo di contatto è usato come mezzo di comunicazione. Prima di installare il modulo è importante decidere le voci da raccogliere, il trattamento dei dati personali e come rispondere dopo l'invio. Per le verifiche prima dell'apertura di un sito web consulta anche cosa verificare prima di aprire un sito web per il lavoro secondario, e per la registrazione delle interazioni con i clienti la gestione dei clienti per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

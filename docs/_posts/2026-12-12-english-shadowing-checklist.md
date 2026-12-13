@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "英語シャドーイングの始め方の導入前確認"
-description: "英語シャドーイングを始める前に、目標、教材、練習時間、録音、聞き取れない部分の扱い、継続の6項目を確認する手順を整理します。"
+title: 英語シャドーイングの始め方の導入前確認
+description: 英語シャドーイングを始める前に、目標、教材、練習時間、録音、聞き取れない部分の扱い、継続の6項目を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-578.svg
 translation_key: english-shadowing-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 シャドーイングは、流れてくる英語の音声に少し遅れて声を重ねる練習です。目的と進め方を決めずに始めると、何となく音を追うだけになり、上達したかどうかも分かりにくくなります。英会話の受講と組み合わせるなら[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、学習全体の計画は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、練習記録の残し方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
 

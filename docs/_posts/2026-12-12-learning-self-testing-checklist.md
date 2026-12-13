@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "自己テスト学習を始める前の確認チェックリスト"
-description: "自己テスト学習を始める前に、テスト問題の作り方、答える前の考える時間、採点の仕方、間違いの扱い、間隔、記録を確認する手順を整理します。"
+title: 自己テスト学習を始める前の確認チェックリスト
+description: 自己テスト学習を始める前に、テスト問題の作り方、答える前の考える時間、採点の仕方、間違いの扱い、間隔、記録を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-996.svg
 translation_key: learning-self-testing-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 教材を読み返すだけでは、分かった気になったまま、いざ思い出そうとすると出てこないことがあります。自分にテストを出して答えを引き出す学習は、記憶の定着を確かめながら進められる方法です。ただし、問題の作り方や採点の基準を決めずに始めると、簡単すぎる問題ばかりになったり、間違えた問題を同じやり方でくり返したりしがちです。始める前に、次の点を決めておくと、後から記録を見比べて調整しやすくなります。問題の形を整えるなら[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、答えを見るタイミングは[想起練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)、出題をカードにまとめるなら[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考にしてください。
 

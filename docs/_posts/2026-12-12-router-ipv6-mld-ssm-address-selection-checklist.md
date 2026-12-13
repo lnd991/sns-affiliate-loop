@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2レポートの送信元アドレス選択を確認するチェックリスト"
-description: "MLDv2レポートのIPv6送信元アドレスがリンクローカルでなければならない理由と、RFC 6724の選択規則、複数アドレスがあるときの挙動、SSMへの影響、WiresharkやOSコマンドでの確認方法、設定を戻す手順を整理します。"
+title: MLDv2レポートの送信元アドレス選択を確認するチェックリスト
+description: MLDv2レポートのIPv6送信元アドレスがリンクローカルでなければならない理由と、RFC 6724の選択規則、複数アドレスがあるときの挙動、SSMへの影響、WiresharkやOSコマンドでの確認方法、設定を戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50145-router-ipv6-mld-ssm-address-selection-checklist.svg
 translation_key: router-ipv6-mld-ssm-address-selection-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 MLDv2のレポート（ICMPv6タイプ143）には、「送信元アドレス」と呼ばれる値が2か所に現れます。IPv6ヘッダの送信元アドレスは受信端末自身のアドレスで、マルチキャストアドレスレコードの中のSource AddressはSSMで受信したい配信元（S）です。前者がリンクローカルでないとルーターはレポートごと破棄するため、SSMの参加が届かず再生できない、という状態になります。基本用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMのレコードの読み方は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むと区別しやすくなります。
 

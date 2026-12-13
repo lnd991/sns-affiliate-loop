@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "副业网站制作与引流页面 — 信息发布据点的打造方法"
-description: "整理居家副业拥有网站时的目的梳理、页面构成，以及发布后的复核。"
+title: 副业网站制作与引流页面 — 信息发布据点的打造方法
+description: 整理居家副业拥有网站时的目的梳理、页面构成，以及发布后的复核。
 category: business
 translation_key: iteration-141-home-office-hp
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-141-home-office-hp/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-141.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 在居家副业中，网站会成为信息的发布据点。这里整理从决定目的和对象开始构思构成、发布后进行复核的流程。本中文版不包含日文版的联盟广告链接。
 

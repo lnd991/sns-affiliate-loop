@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIエージェントに作業を任せるときのチェックリスト"
-description: "AIエージェントに作業を任せるときに、任せる範囲、権限、確認ポイント、入力データ、ログ、費用、停止と復旧、出力の確認、見直しを整理します。"
+title: AIエージェントに作業を任せるときのチェックリスト
+description: AIエージェントに作業を任せるときに、任せる範囲、権限、確認ポイント、入力データ、ログ、費用、停止と復旧、出力の確認、見直しを整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1435.svg
 translation_key: ai-agent-delegation-checklist
+sponsor_unit: bizair300
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
 
 
 AIエージェントは、調べる、下書きする、ファイルを操作するなど、複数の手順をまとめて実行できます。便利な反面、誤った操作や情報の扱いに注意が必要です。任せる前に範囲と権限を決めてください。

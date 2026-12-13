@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで基本カード（表裏の一問一答）を作るときの確認"
-description: "AIに表裏の一問一答カードを作らせるときに、1問1答にする、答えを短くする、曖昧な問いを避ける、資料にない内容を足さない、表記を揃える、使う前に見直す、という六つの確認点を整理します。"
+title: AIで基本カード（表裏の一問一答）を作るときの確認
+description: AIに表裏の一問一答カードを作らせるときに、1問1答にする、答えを短くする、曖昧な問いを避ける、資料にない内容を足さない、表記を揃える、使う前に見直す、という六つの確認点を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50129-learning-ai-flashcard-basic-checklist.svg
 translation_key: learning-ai-flashcard-basic-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 AIは教材を渡すだけで、表に問い、裏に答えを並べた基本カードを短時間で作ります。ただ、そのまま覚えると、1枚に複数の問いが入ったり、答えが長すぎたり、資料にない説明が混ざったりします。作り始める前に[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の原則を、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で元資料の絞り方を押さえておくと、後から直す枚数が減ります。AIの答えを疑う姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

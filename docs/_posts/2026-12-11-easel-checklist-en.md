@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Easel before you buy — checking what you'll display and where you'll set it up"
+title: Easel before you buy — checking what you'll display and where you'll set it up
 description: "How to check what you'll display, setup location, angle, height, the weight it can hold, and pricing terms before buying an easel."
 category: desk
 translation_key: easel-checklist
 lang: en
 permalink: /en/2026/12/11/easel-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-341.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 When you want to stand up materials to show them, an easel saves you from holding them by hand. Whether the size of what you'll display matches the space where you'll set it up is the key to choosing one. For standing things up to read, see also the [book stand buying guide](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/); for display ideas, see also the name card stand buying guide. This English edition does not carry the Japanese edition's affiliate link.
 

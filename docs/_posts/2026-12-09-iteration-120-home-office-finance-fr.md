@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestion des recettes et des dépenses d'une activité secondaire et planification financière — la base de l'activité vue en chiffres"
-description: "Suivez les recettes et les dépenses de votre activité secondaire et organisez les éléments à enregistrer et la démarche pour établir un plan financier. Découvrez la procédure pour revoir chaque mois le bilan des recettes et des dépenses."
+title: Gestion des recettes et des dépenses d'une activité secondaire et planification financière — la base de l'activité vue en chiffres
+description: Suivez les recettes et les dépenses de votre activité secondaire et organisez les éléments à enregistrer et la démarche pour établir un plan financier. Découvrez la procédure pour revoir chaque mois le bilan des recettes et des dépenses.
 category: business
 translation_key: iteration-120-home-office-finance
 lang: fr
 permalink: /fr/2026/12/09/iteration-120-home-office-finance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-120.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Si vous tirez des recettes d'un télétravail et d'une activité secondaire, la gestion des recettes et des dépenses et la planification financière sont importantes pour protéger l'activité. Nous vous proposons une méthode pour établir la base économique de l'activité secondaire et viser une gestion durable. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

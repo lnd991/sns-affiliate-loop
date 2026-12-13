@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procedura di verifica per gli strumenti di scrittura di articoli con IA — controllo delle fonti e fact-checking delle bozze"
+title: Procedura di verifica per gli strumenti di scrittura di articoli con IA — controllo delle fonti e fact-checking delle bozze
 description: "Riassumiamo la procedura per controllare le fonti, verificare numeri e nomi propri e rivedere le espressioni quando si crea una bozza con uno strumento di scrittura di articoli basato sull'IA."
 category: business
 translation_key: ai-article-writing-checklist
 lang: it
 permalink: /it/2026/12/11/ai-article-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-161.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Anche quando si crea una bozza con uno strumento di scrittura di articoli basato sull'IA, la procedura di verifica prima della pubblicazione deve essere svolta da una persona. In particolare, per i numeri e i nomi propri è necessario controllare le fonti, e per le espressioni relative a indicazioni e condizioni bisogna verificare che non ci siano discrepanze con il contenuto reale. Per la pianificazione dei contenuti da pubblicare consulta anche come procedere con il content marketing, e per la verifica degli articoli che includono pubblicità anche la verifica di rappresentazione, contenuto e partnership prima di inserire un annuncio di affiliazione in un articolo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

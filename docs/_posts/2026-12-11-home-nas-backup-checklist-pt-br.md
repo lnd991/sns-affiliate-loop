@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Verificação antes de instalar um NAS doméstico — passos para avaliá-lo como destino de backup"
+title: Verificação antes de instalar um NAS doméstico — passos para avaliá-lo como destino de backup
 description: "Passos para confirmar o escopo dos dados a salvar, as permissões de acesso e o uso conjunto com outro destino antes de instalar um NAS doméstico como destino de backup."
 category: device
 translation_key: home-nas-backup-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/home-nas-backup-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-158.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 O NAS doméstico é considerado um destino de armazenamento para dados de backup dentro da mesma rede. Se você definir antes da instalação o escopo dos dados a salvar e a divisão de papéis com outro destino, fica mais fácil garantir meios de recuperação. Para o básico de backup, veja o guia de backup e recuperação do PC para trabalho em casa; para armazenamento na nuvem, consulte também o guia de compartilhamento de arquivos para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

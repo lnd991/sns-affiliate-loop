@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスのサービスメニューを作る前の確認"
-description: "サービスメニューを公開する前に、提供内容の整理、価格の付け方、含む範囲と含まない範囲、納期、表記、見直しの時期を順に確認する手順を整理します。"
+title: フリーランスのサービスメニューを作る前の確認
+description: サービスメニューを公開する前に、提供内容の整理、価格の付け方、含む範囲と含まない範囲、納期、表記、見直しの時期を順に確認する手順を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-874.svg
 translation_key: freelance-service-menu-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 サービスメニューは、できることを並べるだけの一覧ではなく、依頼する人が「何を、いくらで、いつまでに受け取れるか」を判断する材料です。作り始める前に、[単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)で自分の下限を出し、[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)で金額の見せ方を揃え、条件面は[契約の確認](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)と照らし合わせておくと、後から「これは含まれていたのか」で揉めにくくなります。
 

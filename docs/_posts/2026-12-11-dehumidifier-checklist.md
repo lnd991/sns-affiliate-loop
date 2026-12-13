@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "除湿機の導入前確認 — 置き場所とタンクの扱いの確認"
-description: "除湿機を導入する前に、置き場所、タンクの扱い、運転方法、電源の取り方、保管方法、料金条件を確認する手順を整理します。"
+title: 除湿機の導入前確認 — 置き場所とタンクの扱いの確認
+description: 除湿機を導入する前に、置き場所、タンクの扱い、運転方法、電源の取り方、保管方法、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: dehumidifier-checklist
 image: /assets/img/post-271.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G1TD8CTB/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 室内の湿度を下げる場合、除湿機の導入を検討することがあります。選ぶ前に、置き場所とタンクの扱いを確認しておくことが大切です。湿度を上げる家電は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)、空気まわりの家電は[小型空気清浄機の導入前確認](/sns-affiliate-loop/2026/12/11/air-purifier-checklist/)も参考にしてください。
 

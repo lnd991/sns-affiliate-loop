@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买桌面取暖器前确认 — 放置位置与电源"
-description: "在购买桌面取暖器之前，请确认放置位置、电源的取用方式、温度切换、是否有定时器、清洁方法和价格条款。"
+title: 购买桌面取暖器前确认 — 放置位置与电源
+description: 在购买桌面取暖器之前，请确认放置位置、电源的取用方式、温度切换、是否有定时器、清洁方法和价格条款。
 category: desk
 translation_key: desk-heater-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-heater-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-387.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 对于桌面取暖器，如果在选择之前先确定放置位置和电源的取用方式，到货后安装时就不会犹豫。请测量脚下空间和插座的位置，并从说明中确认温度切换和定时器的使用方法。如果想调整脚的放置方式，请参考[脚踏板的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)；如果想比较给脚部取暖的方法，请参考[暖脚器的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/foot-warmer-checklist/)。本中文版不包含日文版的联盟广告链接。
 

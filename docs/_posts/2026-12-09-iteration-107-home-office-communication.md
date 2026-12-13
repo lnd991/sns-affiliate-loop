@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "オンラインミーティングの進め方 — 準備・発話・フォローアップ"
-description: "在宅ワークのオンライン会議を円滑にするために、事前準備、話し方、会議後のフォローで意識する点を整理します。"
+title: オンラインミーティングの進め方 — 準備・発話・フォローアップ
+description: 在宅ワークのオンライン会議を円滑にするために、事前準備、話し方、会議後のフォローで意識する点を整理します。
 category: desk
 translation_key: iteration-107-home-office-communication
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-107.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 オンライン会議では、表情や間の取り方が対面と異なり、声が聞き取りにくい、話すタイミングが分からないといった問題が起きます。機材やツールの設定に加えて、進め方の工夫が必要です。ここでは、準備から会議後のフォローまでを整理します。
 

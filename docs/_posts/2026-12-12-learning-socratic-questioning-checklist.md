@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ソクラテス式問答で学ぶ前に確認しておくこと"
-description: "ソクラテス式問答で学ぶ前に、問いの立て方、答えを急がない姿勢、根拠の尋ね方、分からないときの戻り方、記録、続け方を確認する手順を整理します。"
+title: ソクラテス式問答で学ぶ前に確認しておくこと
+description: ソクラテス式問答で学ぶ前に、問いの立て方、答えを急がない姿勢、根拠の尋ね方、分からないときの戻り方、記録、続け方を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-818.svg
 translation_key: learning-socratic-questioning-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 ソクラテス式問答は、答えを教わるのではなく「なぜそう言えるのか」を問い返しながら、自分の理解の穴をあぶり出す学び方です。相手が講師でも友人でも、問いに答えるのは自分なので、準備をせずに始めると、雰囲気は良くても何が分かっていないのか残りません。まずは[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)のように自分の言葉で説明する練習を頭に置き、[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)で問答する相手との目的をすり合わせ、終わったら[学習の振り返りジャーナルを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-reflection-journal-checklist/)の形で記録を残すと、一問一答が次の学習につながります。
 

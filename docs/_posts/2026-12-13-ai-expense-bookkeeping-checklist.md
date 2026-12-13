@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで経費の仕訳と精算を整理するチェックリスト"
-description: "経費をAIで整理するときに、目的、記録する項目、AIに渡してよい情報、領収書の集め方、分類のルール、AIへの頼み方、人の確認、計算の照合、保存、税理士と公式情報への確認をまとめます。"
+title: AIで経費の仕訳と精算を整理するチェックリスト
+description: 経費をAIで整理するときに、目的、記録する項目、AIに渡してよい情報、領収書の集め方、分類のルール、AIへの頼み方、人の確認、計算の照合、保存、税理士と公式情報への確認をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-9061.svg
 translation_key: ai-expense-bookkeeping-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 
 確定申告の時期になると、領収書の山と向き合うことになります。AIは項目ごとの分類や説明文の整理に便利ですが、経費にできるかどうかの最終判断は、税理士や国税庁の情報で確認してください。

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "USB-C charger before you buy — checking the devices you charge and your cables"
+title: USB-C charger before you buy — checking the devices you charge and your cables
 description: "How to check the devices you charge, the cables you need, outlet placement, portability, and pricing terms before buying a USB-C charger."
 category: device
 translation_key: usb-charger-checklist
 lang: en
 permalink: /en/2026/12/11/usb-charger-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-192.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 If you want to charge a smartphone or tablet, you may consider a USB-C charger. Before choosing one, check the devices you charge, the cables you need, and outlet placement. For charging on the go, see also the mobile battery pre-purchase check, and for checking your connection setup, see also the [USB-C hub pre-purchase check](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

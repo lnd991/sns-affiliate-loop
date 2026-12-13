@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのセルフマネジメント — 自己管理と継続の仕組み"
-description: "在宅ワークで自己管理を続けるために、目標・時間・体調の整え方を整理します。無理のない振り返りの習慣を紹介します。"
+title: 在宅ワークのセルフマネジメント — 自己管理と継続の仕組み
+description: 在宅ワークで自己管理を続けるために、目標・時間・体調の整え方を整理します。無理のない振り返りの習慣を紹介します。
 category: desk
 translation_key: iteration-130-home-office-self-management
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-130.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワーク・副業における在宅作業では、自己管理と継続力が成果を左右します。オフィスと異なり自己管理がすべて自分の責任となるため、セルフマネジメントの仕組みを整えることが重要です。
 

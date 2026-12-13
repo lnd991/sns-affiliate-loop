@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar a unidade de DVD externa — confirme os discos a ler e o método de conexão"
+title: Antes de instalar a unidade de DVD externa — confirme os discos a ler e o método de conexão
 description: "Passos para confirmar tipos de disco, dispositivo de conexão, método de conexão, local de instalação, organização dos cabos e condições de preço antes de adquirir uma unidade de DVD externa."
 category: device
 translation_key: external-dvd-drive-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/external-dvd-drive-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-280.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao considerar a aquisição de uma unidade de DVD externa, é importante confirmar com antecedência os tipos de disco a ler e o método de conexão. Para a preparação da conexão, veja também o [guia da memória USB](/sns-affiliate-loop/pt-br/2026/12/11/usb-memory-checklist/); para a organização da leitura, veja também o [guia do leitor de cartões SD](/sns-affiliate-loop/pt-br/2026/12/11/sd-card-reader-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

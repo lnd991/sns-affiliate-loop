@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل شراء منظّم الأدراج — تأكيد الأشياء المراد وضعها ومكانها"
-description: "خطوات تأكيد نطاق الأشياء الصغيرة التي ستوضع ومكان الوضع والحجم وعدد الفواصل وطريقة الإخراج وشروط الأسعار قبل شراء منظّم الأدراج."
+title: قبل شراء منظّم الأدراج — تأكيد الأشياء المراد وضعها ومكانها
+description: خطوات تأكيد نطاق الأشياء الصغيرة التي ستوضع ومكان الوضع والحجم وعدد الفواصل وطريقة الإخراج وشروط الأسعار قبل شراء منظّم الأدراج.
 category: desk
 translation_key: drawer-organizer-checklist
 lang: ar
 permalink: /ar/2026/12/11/drawer-organizer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-300.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 عند تقسيم الأشياء الصغيرة داخل الدرج، قد تفكر في شراء منظّم أدراج. ومن المهم قبل الاختيار تأكيد نطاق الأشياء التي ستوضع ومكان وضعها. راجع أيضًا [قبل شراء صينية المكتب](/sns-affiliate-loop/ar/2026/12/11/desk-tray-checklist/) لطريقة وضع الأشياء الصغيرة، و[قبل شراء حافظة الأقلام](/sns-affiliate-loop/ar/2026/12/11/pen-case-checklist/) لتخزين أدوات الكتابة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

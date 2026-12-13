@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ワイヤレスポインターの導入前確認 — 接続方法と充電の確認"
-description: "ワイヤレスポインターを導入する前に、接続方法、充電の取り方、保管場所、ボタンの配置、大きさ、料金条件を確認する手順を整理します。"
+title: ワイヤレスポインターの導入前確認 — 接続方法と充電の確認
+description: ワイヤレスポインターを導入する前に、接続方法、充電の取り方、保管場所、ボタンの配置、大きさ、料金条件を確認する手順を整理します。
 category: device
 translation_key: wireless-pointer-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-236.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 作業中にポインターの接続が切れたり、充電が足りなくなったりすると作業が止まりやすくなります。選ぶ前に、接続方法と充電の取り方を確認しておくことが大切です。Web会議まわりの確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、カメラの設定は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
 

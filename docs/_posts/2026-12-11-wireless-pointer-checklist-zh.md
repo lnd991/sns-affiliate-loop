@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "导入无线指针设备前确认 — 连接方法与充电确认"
-description: "在导入无线指针设备之前，请确认连接方法、充电方式、存放地点、按键布局、大小和价格条款。"
+title: 导入无线指针设备前确认 — 连接方法与充电确认
+description: 在导入无线指针设备之前，请确认连接方法、充电方式、存放地点、按键布局、大小和价格条款。
 category: device
 translation_key: wireless-pointer-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/wireless-pointer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-236.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 工作过程中，如果指针设备断开连接或电量不足，工作更容易中断。在选择之前，请事先确认连接方法和充电方式，这一点很重要。关于网络会议方面的确认，请参考Web会议的音频检查，关于摄像头的设置，请参考居家工作的网络摄像头。本中文版不包含日文版的联盟广告链接。
 

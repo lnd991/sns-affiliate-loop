@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Learning with audiobooks — how to listen and take notes between remote-work tasks"
+title: Learning with audiobooks — how to listen and take notes between remote-work tasks
 description: "When learning with audiobooks, how to decide when to listen, how to take notes, and how to check the content, combined with a reading habit."
 category: learn
 translation_key: audiobook-learning-habit
 lang: en
 permalink: /en/2026/12/11/audiobook-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-159.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 An audiobook is a way to listen to the contents of a book while commuting or between tasks. To avoid simply finishing listening without retaining anything, deciding in advance when you will listen and how you will take notes makes it easier to apply the contents to your work. For paper and ebook reading habits, see Tips for continuing to learn with ebooks, and for a study plan, see the learning plan for working from home. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Persiapan formulir kontak — prosedur memeriksa kolom dan informasi pribadi"
+title: Persiapan formulir kontak — prosedur memeriksa kolom dan informasi pribadi
 description: "Prosedur memeriksa kolom isian, penanganan informasi pribadi, respons setelah dikirim, upaya terhadap pengiriman spam, dan ketentuan harga saat menyiapkan formulir kontak."
 category: business
 translation_key: inquiry-form-checklist
 lang: id
 permalink: /id/2026/12/11/inquiry-form-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-172.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Pada situs web untuk pekerjaan sampingan atau halaman informasi pekerjaan, formulir kontak digunakan sebagai sarana komunikasi. Sebelum memasang formulir, penting untuk menetapkan kolom yang dikumpulkan, penanganan informasi pribadi, dan respons setelah pengiriman. Untuk pemeriksaan sebelum membuka situs web, lihat juga hal yang perlu diperiksa sebelum membuka situs web untuk pekerjaan sampingan; untuk mencatat penanganan klien, lihat juga respons klien saat kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

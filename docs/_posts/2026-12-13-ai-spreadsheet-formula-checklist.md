@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで表計算の数式を作るチェックリスト"
-description: "AIに表計算の関数や数式を作ってもらうときに、目的、元データの形式、数式の説明、検算、エラーの確認、範囲指定、コピー時の注意、機密情報を整理します。"
+title: AIで表計算の数式を作るチェックリスト
+description: AIに表計算の関数や数式を作ってもらうときに、目的、元データの形式、数式の説明、検算、エラーの確認、範囲指定、コピー時の注意、機密情報を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1426.svg
 translation_key: ai-spreadsheet-formula-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 AIは、やりたい集計を伝えると関数や数式の候補を出してくれます。ただし、列の範囲や条件を間違えることがあります。数式は必ず小さな範囲で検算してください。

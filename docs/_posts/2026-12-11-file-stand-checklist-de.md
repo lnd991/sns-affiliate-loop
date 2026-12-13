@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Dateiständer vor der Anschaffung prüfen – Unterlagen und Größe"
+title: Dateiständer vor der Anschaffung prüfen – Unterlagen und Größe
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Dateiständers Größe der Unterlagen, Aufstellort, Stabilität, Anzahl der Fächer, Aufbewahrung und Preisbedingungen prüfen."
 category: desk
 translation_key: file-stand-checklist
 lang: de
 permalink: /de/2026/12/11/file-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-219.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Wenn Sie auf dem Schreibtisch Unterlagen aufrecht ordnen möchten, kann ein Dateiständer infrage kommen. Vor der Auswahl ist es wichtig, die Größe der abzulegenden Unterlagen und den Aufstellort zu prüfen. Zur Ordnung rund um den Schreibtisch lesen Sie auch die Schreibtischorganisation für die Arbeit von zu Hause, und zum aufrecht lesenden Gerät die [Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

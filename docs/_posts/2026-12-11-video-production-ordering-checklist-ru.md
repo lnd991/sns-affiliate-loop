@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Порядок заказа видеопроизводства — подготовьте цель и материалы"
+title: Порядок заказа видеопроизводства — подготовьте цель и материалы
 description: "Шаги проверки цели производства, необходимых материалов, хронометража и сроков, условий оплаты и проверки после публикации при заказе видеопроизводства."
 category: business
 translation_key: video-production-ordering-checklist
 lang: ru
 permalink: /ru/2026/12/11/video-production-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-189.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Если вы используете видео для рассказа о бизнесе или объяснений, производство нередко заказывают на стороне. Перед заказом важно определить цель, необходимые материалы, хронометраж и сроки. Об общем порядке работы с подрядчиками см. также «Порядок проверки при передаче работы на аутсорс», а о планировании публикаций — «Как вести контент-маркетинг». В этой русской версии нет партнёрской ссылки из японской версии.
 

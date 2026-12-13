@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Scales before you buy — checking what you weigh and the display units"
+title: Scales before you buy — checking what you weigh and the display units
 description: "How to check weight range, display units, placement, care, reading the display, and pricing terms before adding a scale."
 category: business
 translation_key: scale-checklist
 lang: en
 permalink: /en/2026/12/12/scale-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-447.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Weighing documents or parcels before you send them saves the trouble of adding extra stamps or postage later. With a scale, usability changes depending on whether what you weigh matches its range and display units, so before setting it down, write out what you plan to weigh. For organizing documents, see envelopes before you buy; for sending fragile items, see cushion envelopes before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

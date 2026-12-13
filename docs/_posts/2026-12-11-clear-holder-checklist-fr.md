@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'une chemise transparente — épaisseur des documents et transport"
+title: Vérification avant achat d'une chemise transparente — épaisseur des documents et transport
 description: "Avant d'adopter une chemise transparente : épaisseur des documents à insérer, rigidité de la couverture, présence d'un fermoir, sens de retrait, transport et conditions tarifaires, à vérifier dans la notice."
 category: business
 translation_key: clear-holder-checklist
 lang: fr
 permalink: /fr/2026/12/11/clear-holder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-329.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lorsqu'on veut transporter tel quel un document distribué, une chemise transparente évite que les feuilles ne se dispersent. Comme elle réunit plusieurs feuilles, l'épaisseur et la présence d'un fermoir influencent le confort d'utilisation. Pour séparer les documents un par un, consultez aussi la [vérification avant achat d'un fichier de documents](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/), et pour transporter les documents sans encombrement, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

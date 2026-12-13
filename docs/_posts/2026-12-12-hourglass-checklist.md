@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "砂時計の導入前確認 — 計れる時間と砂の量の見方"
-description: "砂時計を導入する前に、計れる時間、砂の量の見方、置き場所、扱い方、区切りの使い方、料金条件を確認する手順をまとめます。"
+title: 砂時計の導入前確認 — 計れる時間と砂の量の見方
+description: 砂時計を導入する前に、計れる時間、砂の量の見方、置き場所、扱い方、区切りの使い方、料金条件を確認する手順をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 translation_key: hourglass-checklist
 image: /assets/img/post-442.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A0%82%E6%99%82%E8%A8%88&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 集中の区切りを何分にするかを決めるときは、砂時計の砂が落ちきるまでの長さを目安にすると、残り時間を数字ではなく砂の減り方で見られます。砂時計は電池も音も使わず、ひっくり返せば同じ長さを繰り返せるので、机の上に一つ置いておくだけで区切りの合図になります。作業環境を整える話は[在宅ワークのデジタルデトックス](/sns-affiliate-loop/2026/12/09/iteration-137-home-office-digital-detox/)、一日の時間の組み立ては[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参考にしてください。
 

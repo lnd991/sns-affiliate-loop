@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "一致（マッチング）形式のフラッシュカードを作り始める前の確認事項"
-description: "一致形式のフラッシュカードを作る前に、向く題材、組の作り方、紛らわしい組み合わせ、時間制限、間違えたときの扱い、見直しを確認するチェックリストです。"
+title: 一致（マッチング）形式のフラッシュカードを作り始める前の確認事項
+description: 一致形式のフラッシュカードを作る前に、向く題材、組の作り方、紛らわしい組み合わせ、時間制限、間違えたときの扱い、見直しを確認するチェックリストです。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1095.svg
 translation_key: learning-flashcard-matching-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 一致形式のフラッシュカードは、左に用語、右に説明や意味を並べ、正しい組を線で結ぶか、順に選んでいく形式です。1問1答のカードと違い、同じ画面に複数の候補が並ぶため、似た用語どうしの区別を練習しやすい一方で、組の作り方を誤ると、消去法で当たったり、紛らわしい組み合わせに引っかかった理由が残りません。作り始める前に、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で出題の考え方を整理し、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、復習の間隔は[フラッシュカードの復習スケジュールの確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)を参考にしておくと、後から組を作り直す手間が減ります。
 

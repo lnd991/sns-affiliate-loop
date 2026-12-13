@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "副业开设主页之前确认事项 — 主页制作清单"
-description: "副业或个人事业开设主页、委托制作时，需要确认目的、体制、标示和个人信息。参考日本消费者厅和个人情报保护委员会的公开资料，整理开设前的确认清单。"
+title: 副业开设主页之前确认事项 — 主页制作清单
+description: 副业或个人事业开设主页、委托制作时，需要确认目的、体制、标示和个人信息。参考日本消费者厅和个人情报保护委员会的公开资料，整理开设前的确认清单。
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-080-home-office-website-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-080.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 副业或个人事业开设主页时，不只看设计，先整理为了什么、传达给谁、传达什么，可以减少制作和运营时的被动应对。本中文版不包含日文版的联盟广告链接。
 

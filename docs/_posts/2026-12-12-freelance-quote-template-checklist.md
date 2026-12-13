@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの見積書テンプレート導入前チェック"
-description: "見積書のテンプレートを使い始める前に、載せる項目、税の表示、有効期限、値引きの書き方、送付方法、料金を確認する手順を整理します。"
+title: フリーランスの見積書テンプレート導入前チェック
+description: 見積書のテンプレートを使い始める前に、載せる項目、税の表示、有効期限、値引きの書き方、送付方法、料金を確認する手順を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-562.svg
 translation_key: freelance-quote-template-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 見積書のテンプレートは、雛形を選んで終わりではなく、自分の仕事に合う項目と表記になっているかを先に確かめる必要があります。とくに消費税の表示と値引きの書き方は、合計金額の読み取りに直結するので、使い始める前に一度計算を突き合わせておきます。書く項目の基本は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、税の扱いは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、条件面の読み返しは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "计算器购买前确认 — 按键布局与显示确认"
-description: "在购买计算器之前，请确认按键布局、显示的可见性、电源方式、摆放位置和价格条款。"
+title: 计算器购买前确认 — 按键布局与显示确认
+description: 在购买计算器之前，请确认按键布局、显示的可见性、电源方式、摆放位置和价格条款。
 category: business
 translation_key: calculator-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/calculator-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-214.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在确认金额时，有时会使用计算器。在选择之前，确认按键布局和显示的可见性很重要。关于文件方面的确认，请参考账单与发票制度；关于桌面上的布局，请参考居家办公的桌面整理。本中文版不包含日文版的联盟广告链接。
 

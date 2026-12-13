@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPCのバッテリー残量表示を確かめるチェックリスト"
-description: "残量が急に減る、0%なのに使える、充電が止まるといった表示のずれを、使用履歴、充電の習慣、電源設定、劣化の確認、交換の判断で整理します。"
+title: ノートPCのバッテリー残量表示を確かめるチェックリスト
+description: 残量が急に減る、0%なのに使える、充電が止まるといった表示のずれを、使用履歴、充電の習慣、電源設定、劣化の確認、交換の判断で整理します。
 category: device
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1229.svg
 translation_key: laptop-battery-gauge-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 バッテリー残量の表示は、推定値です。使い方や温度で変わるため、1回の数値だけで劣化を判断せず、数日分の傾向を見ます。
 

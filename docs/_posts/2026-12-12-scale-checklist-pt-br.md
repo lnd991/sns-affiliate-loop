@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar uma balança — confirme o peso do que vai pesar e a unidade exibida"
+title: Antes de comprar uma balança — confirme o peso do que vai pesar e a unidade exibida
 description: "Confirme faixa de peso, unidade, local de uso, cuidados, leitura da escala e preço antes de comprar uma balança."
 category: business
 translation_key: scale-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/12/scale-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-447.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Pesar antes documentos e encomendas a enviar reduz o trabalho de colar vários selos ou pagar a taxa de envio várias vezes. Na balança, a facilidade de uso depende de o peso do que será medido combinar com a unidade exibida; por isso, antes de posicioná-la, anote o que você vai pesar. Para organizar documentos, consulte também o guia de envelopes; para enviar itens frágeis, o guia de envelope acolchoado. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

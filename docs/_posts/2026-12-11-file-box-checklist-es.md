@@ -6,9 +6,20 @@ category: business
 translation_key: file-box-checklist
 lang: es
 permalink: /es/2026/12/11/file-box-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-320.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Cuando se colocan documentos de pie al lado del escritorio, a veces se considera la posibilidad de introducir un archivador de pie. Antes de elegirlo, es importante confirmar el alcance de los documentos que se pondrán de pie y la profundidad del archivador. Para saber cómo separar documentos, consulte también la comprobación antes de introducir una funda transparente, y para leer documentos colocados de pie, la [comprobación antes de introducir un soporte vertical para archivos](/sns-affiliate-loop/es/2026/12/11/file-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

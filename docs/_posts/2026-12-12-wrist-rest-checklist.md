@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "マウス用の手首クッションの導入前確認"
-description: "マウス作業用の手首クッションを選ぶ前に、机とマウスの高さ、クッションの厚み、置く面積、素材、滑り止め、手入れ、料金条件を確認する手順を整理します。"
+title: マウス用の手首クッションの導入前確認
+description: マウス作業用の手首クッションを選ぶ前に、机とマウスの高さ、クッションの厚み、置く面積、素材、滑り止め、手入れ、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-485.svg
 translation_key: wrist-rest-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅作業でマウスを長く使うと、手首が机の角に当たったり、手首を反らせたまま操作したりしがちです。手首クッションはその負担をやわらげるために置く小さな台ですが、高さや硬さが合わないと、かえって手首が持ち上がってマウスを操作しにくくなります。買う前に、自分の机とマウスの高さ、マウスを動かす範囲を測っておくと選びやすくなります。机まわりの配置は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、キーボードの位置は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)も参考にしてください。
 

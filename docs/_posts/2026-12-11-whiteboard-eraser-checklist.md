@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ホワイトボードイレイサーの導入前確認 — 消す面と手入れの確認"
-description: "ホワイトボードイレイサーを導入する前に、消す面の素材、持ち手の形、厚み、貼り付け方、手入れの頻度、料金条件を確認する手順を整理します。"
+title: ホワイトボードイレイサーの導入前確認 — 消す面と手入れの確認
+description: ホワイトボードイレイサーを導入する前に、消す面の素材、持ち手の形、厚み、貼り付け方、手入れの頻度、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-323.svg
 translation_key: whiteboard-eraser-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%E3%82%A4%E3%83%AC%E3%82%A4%E3%82%B5%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ボードに書いた文字を消しても薄く残ると、次の書き込みが見づらくなります。イレイサーは、消す面の素材と持ち手の形が合っているかで使い勝手が変わります。ボードの準備は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)、書く道具は[ホワイトボードマーカーの導入前確認](/sns-affiliate-loop/2026/12/11/whiteboard-marker-checklist/)も参考にしてください。
 

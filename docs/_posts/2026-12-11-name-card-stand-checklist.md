@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "名札立ての導入前確認 — 差し込む名札と角度の確認"
-description: "名札立てを導入する前に、差し込む名札の範囲と厚み、差し込み口の幅、見やすい角度、設置場所、料金条件を案内で確認する手順を整理します。"
+title: 名札立ての導入前確認 — 差し込む名札と角度の確認
+description: 名札立てを導入する前に、差し込む名札の範囲と厚み、差し込み口の幅、見やすい角度、設置場所、料金条件を案内で確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-342.svg
 translation_key: name-card-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 名札立ては名札を差し込んで立てる形なので、先に差し込む名札の厚みと大きさを測っておくと選びやすくなります。差し込み口の幅に余裕があるか、座った位置から読める角度かを案内と照らし合わせて確認します。名刺をしまう側の確認は[名刺フォルダーの導入前確認](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/)、カードを立てる台は[カードスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/card-stand-checklist/)にまとめています。
 

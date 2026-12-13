@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "サイトが開かない・遅いときにDNS設定を確認する手順"
-description: "特定のサイトだけ開かない、Wi-Fiを変えたらつながらない、最初の表示だけ遅い。そんなときはDNSを疑い、現在値の記録、nslookupでの比較、キャッシュの消去、一時的なDNS変更と元に戻す手順を確認します。"
+title: サイトが開かない・遅いときにDNS設定を確認する手順
+description: 特定のサイトだけ開かない、Wi-Fiを変えたらつながらない、最初の表示だけ遅い。そんなときはDNSを疑い、現在値の記録、nslookupでの比較、キャッシュの消去、一時的なDNS変更と元に戻す手順を確認します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-926.svg
 translation_key: dns-settings-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 Webサイトが開かない、または遅いとき、いきなりDNSを変えるのは得策ではありません。DNSはドメイン名をIPアドレスに変換する仕組みです。原因がDNSか、回線か、サイト側かを先に切り分けます。
 

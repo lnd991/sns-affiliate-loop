@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "在宅ワークの情報セキュリティ対策 — 身につける最低限の対策"
-description: "在宅で仕事をする場合、家庭内の端末や通信を業務に使うため、情報セキュリティ対策を確認する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す最低限の対策を整理します。"
+title: 在宅ワークの情報セキュリティ対策 — 身につける最低限の対策
+description: 在宅で仕事をする場合、家庭内の端末や通信を業務に使うため、情報セキュリティ対策を確認する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す最低限の対策を整理します。
 category: network
 translation_key: iteration-075-home-office-security
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-075.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在宅で仕事をする場合、パソコンやスマートフォン、家庭内のWi-Fiを使って業務用の情報処理を行います。オフィスとは異なり、端末の管理や通信の保護を自分で行う必要があるため、情報セキュリティ対策を確認することが大切です。
 

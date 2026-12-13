@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-136-home-office-motivation
 lang: es
 permalink: /es/2026/12/09/iteration-136-home-office-motivation/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-136.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 En el trabajo desde casa y en los trabajos secundarios realizados desde casa, el mantenimiento de la motivación y la continuidad determinan los resultados. A diferencia de la oficina, como la autogestión es responsabilidad propia en su totalidad, es importante establecer mecanismos para mantener la motivación. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

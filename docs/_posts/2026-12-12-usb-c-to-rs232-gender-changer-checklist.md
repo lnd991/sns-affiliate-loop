@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RS-232ジェンダーチェンジャーの導入前確認"
-description: "USB-C→RS-232アダプターと機器のDB9の雄雌が合わないときに挟むジェンダーチェンジャーを買う前に、オス・メスの見分け方、ストレート変換とクロス変換、9番ピンの扱い、ネジ止め、変換チップが変わらない点、料金の6項目を確認する手順を整理します。"
+title: USB-C→RS-232ジェンダーチェンジャーの導入前確認
+description: USB-C→RS-232アダプターと機器のDB9の雄雌が合わないときに挟むジェンダーチェンジャーを買う前に、オス・メスの見分け方、ストレート変換とクロス変換、9番ピンの扱い、ネジ止め、変換チップが変わらない点、料金の6項目を確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50070-usb-c-to-rs232-gender-changer-checklist.svg
 translation_key: usb-c-to-rs232-gender-changer-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC%E3%83%81%E3%82%A7%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ルーターのコンソール操作、測定器のログ取り、UPSの状態監視など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターのDB9と、つなぐ機器のDB9がどちらも同じ雄雌だと、ケーブルを差せません。そこで挟むのがジェンダーチェンジャーですが、見た目が似た「ヌルモデム（クロス）」とは配線が違います。ケーブル側の雄雌は[USB-C→RS-232（DB9オス）ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-male-checklist/)と[USB-C→RS-232（DB9メス）ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-female-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-adapter-checklist/)、機器の役割は[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)も参考にしてください。
 

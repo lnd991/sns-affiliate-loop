@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "卓上時計の導入前確認 — 置き場所と表示の確認"
-description: "卓上時計を導入する前に、置き場所、表示の見え方、電源の取り方、時刻合わせの方法、料金条件を確認する手順を整理します。"
+title: 卓上時計の導入前確認 — 置き場所と表示の確認
+description: 卓上時計を導入する前に、置き場所、表示の見え方、電源の取り方、時刻合わせの方法、料金条件を確認する手順を整理します。
 category: desk
 translation_key: desk-clock-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-209.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 デスク上で時刻を確認する場合、卓上時計の導入を検討することがあります。選ぶ前に、置き場所と表示の見え方を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、メモの置き場所は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。
 

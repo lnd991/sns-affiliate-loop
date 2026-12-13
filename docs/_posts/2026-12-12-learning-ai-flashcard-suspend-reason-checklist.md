@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで作ったフラッシュカードを「停止」する理由を残すチェックリスト"
-description: "AIが作ったカードを停止するときに、停止と保留の違い、止める基準、理由の書き方、AIに理由を書かせる注意、再開の判断、見直しを整理します。"
+title: AIで作ったフラッシュカードを「停止」する理由を残すチェックリスト
+description: AIが作ったカードを停止するときに、停止と保留の違い、止める基準、理由の書き方、AIに理由を書かせる注意、再開の判断、見直しを整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50085-learning-ai-flashcard-suspend-reason-checklist.svg
 translation_key: learning-ai-flashcard-suspend-reason-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 AIに頼むと、フラッシュカードは短時間で何十枚も増えます。そのぶん、何度復習しても落とすカードや、内容が古くなったカードも混ざりやすくなります。止める操作そのものは数クリックで終わりますが、理由を残さないと、数週間後に自分でも「なぜ止めたのか」が分からなくなります。停止の基本は[AIで一時停止するフラッシュカードを見極めるときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)も参考にしてください。
 

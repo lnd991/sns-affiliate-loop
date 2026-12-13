@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランス・副業の国民年金ガイド — 第1号の手続き、免除・前納・ねんきんネット確認"
-description: "会社を辞めてフリーランス・副業になる人が行う国民年金第1号の加入手続き、扶養に入る第3号との違い、保険料の前納、免除・納付猶予、付加年金、ねんきんネットでの確認項目を整理します。"
+title: フリーランス・副業の国民年金ガイド — 第1号の手続き、免除・前納・ねんきんネット確認
+description: 会社を辞めてフリーランス・副業になる人が行う国民年金第1号の加入手続き、扶養に入る第3号との違い、保険料の前納、免除・納付猶予、付加年金、ねんきんネットでの確認項目を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-460.svg
 translation_key: freelance-national-pension-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 
 会社を辞めてフリーランスや副業中心になると、健康保険に加えて国民年金の切り替えも必要です。制度も窓口も別なので、片方だけ済ませないようにします。健康保険は[フリーランスの国民健康保険](/sns-affiliate-loop/2026/12/12/freelance-national-health-insurance/)にまとめ、ここでは年金の第1号手続きと保険料の確認方法を見ていきます。

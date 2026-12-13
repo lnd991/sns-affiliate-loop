@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "LAN cable before you buy — checking length and cable routing"
+title: LAN cable before you buy — checking length and cable routing
 description: "How to check devices to connect, required length, cable routing, cable management, and pricing terms before choosing a LAN cable."
 category: device
 translation_key: lan-cable-checklist
 lang: en
 permalink: /en/2026/12/11/lan-cable-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-205.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When you connect devices by wire, the length of a LAN cable and its routing affect usability. Before choosing one, it is important to check the distance between the devices you will connect and where you will place them. For checking your connection, please also refer to Home office line selection and Wi-Fi, and for other cables, [USB-C cable before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

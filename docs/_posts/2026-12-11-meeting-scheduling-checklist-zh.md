@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "日程调整的推进方法 — 会议候选日期的提出方式与确认项目"
-description: "在居家办公时协调会议日程时，整理候选日期时间的提出方式、所需时长与前后留白、回复期限，以及变更时的联系步骤。"
+title: 日程调整的推进方法 — 会议候选日期的提出方式与确认项目
+description: 在居家办公时协调会议日程时，整理候选日期时间的提出方式、所需时长与前后留白、回复期限，以及变更时的联系步骤。
 category: business
 translation_key: meeting-scheduling-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/meeting-scheduling-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-165.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在居家办公时，与客户或相关方协调会议日程可能需要花费时间。提前决定候选日期时间的提出方式和确认步骤，可以减少来回沟通的次数。关于一天的安排，可参考居家办公的时间管理，关于客户应对的记录，可参考居家办公的客户应对。本中文版不包含日文版的联盟广告链接。
 

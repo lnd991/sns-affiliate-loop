@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで書類を電子化するチェックリスト"
-description: "AIの読み取り（OCR）で紙の書類を電子化するときに、目的、個人情報、読み取り精度の確認、原本の保管、保存形式、検索、権限、バックアップ、廃棄を整理します。"
+title: AIで書類を電子化するチェックリスト
+description: AIの読み取り（OCR）で紙の書類を電子化するときに、目的、個人情報、読み取り精度の確認、原本の保管、保存形式、検索、権限、バックアップ、廃棄を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1344.svg
 translation_key: ai-document-digitization-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 紙の書類をAIで読み取り、データとして保存すると、検索や集計が楽になります。ただし、読み取りの誤りや個人情報の扱いに注意が必要です。原本と照合しながら進めてください。

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "契約書の保管前確認 — 署名欄と保管方法の確認"
-description: "契約書を保管する前に、署名欄や日付、控えの有無、保管場所、料金条件を確認し、保管後は目録で取り出せる状態にする手順を整理します。"
+title: 契約書の保管前確認 — 署名欄と保管方法の確認
+description: 契約書を保管する前に、署名欄や日付、控えの有無、保管場所、料金条件を確認し、保管後は目録で取り出せる状態にする手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: contract-checklist
 image: /assets/img/post-406.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 契約書は、結んだ内容を後から確かめるための書類なので、しまう前に「何に署名したか」と「どう残すか」を確認しておきます。署名欄と日付を見直し、相手に渡した分とは別に自分の控えが手元にあるかを確かめます。保管する箱や場所を決める前に、[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)と[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)で、書類の立て方と収め方を参考にしてください。
 

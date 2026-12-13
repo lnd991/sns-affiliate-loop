@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar uma régua — confirme o que vai medir e o local de uso"
+title: Antes de comprar uma régua — confirme o que vai medir e o local de uso
 description: "Passos para confirmar, nas informações do produto, o alcance do que será medido, o local de uso, a forma de uso, o tamanho, o método de armazenamento e as condições de preço antes de comprar uma régua."
 category: desk
 translation_key: ruler-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/ruler-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-296.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao medir objetos, você pode considerar a compra de uma régua. Antes de escolher, é importante confirmar o alcance do que vai medir e o local de uso. Para confirmações relacionadas, veja também [Antes de comprar a guilhotina de papel](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/) e [Antes de comprar um caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで家庭の薬と救急箱を管理するチェックリスト"
-description: "家庭の薬と救急箱をAIで整理するときに、目的、薬の一覧、記録する項目、AIに渡してよい情報、期限と保管、救急箱の中身、子どもの安全、お薬手帳、災害用の備え、家族での見直しをまとめます。"
+title: AIで家庭の薬と救急箱を管理するチェックリスト
+description: 家庭の薬と救急箱をAIで整理するときに、目的、薬の一覧、記録する項目、AIに渡してよい情報、期限と保管、救急箱の中身、子どもの安全、お薬手帳、災害用の備え、家族での見直しをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50013.svg
 translation_key: ai-home-medicine-cabinet-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2595%2591%25E6%2580%25A5%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 家の薬は、気づかないうちに期限が切れていたり、同じ種類が増えていたりします。AIは一覧の整理や質問の下書きに使えますが、飲み方ややめ方の判断は、医師や薬剤師に確認してください。

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPCスタンド一体型ハブの導入前確認"
-description: "ノートPCスタンドにハブ機能が付いた製品を買う前に、対応サイズ、接続端子、給電能力、放熱、安定性、料金の6項目を、使うPCと接続機器の説明書で突き合わせる手順を整理します。"
+title: ノートPCスタンド一体型ハブの導入前確認
+description: ノートPCスタンドにハブ機能が付いた製品を買う前に、対応サイズ、接続端子、給電能力、放熱、安定性、料金の6項目を、使うPCと接続機器の説明書で突き合わせる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1030.svg
 translation_key: desk-laptop-hub-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%8F%E3%83%96&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 ノートPCスタンドにハブ機能が付いた製品は、画面の高さを上げながらキーボードやモニターのケーブルをまとめられ、机の上がすっきりします。ただし「スタンド」と「ハブ」の両方の条件を満たす必要があり、片方だけを見て選ぶと、載せたPCがはみ出す、つないだ機器が動かない、充電が足りないといった食い違いが起きます。まず、使うノートPCの型番・画面サイズ・重さと、つなぎたい機器を全部書き出してから候補を絞りましょう。スタンド単体の選び方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、ハブ側の条件は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、複数機器をまとめる考え方は[ドッキングステーションの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/)も参考にしてください。
 

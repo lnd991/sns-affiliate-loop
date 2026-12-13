@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Apprentissage pour une qualification — choix du sujet d'étude et points à vérifier"
+title: Apprentissage pour une qualification — choix du sujet d'étude et points à vérifier
 description: "Lorsque vous commencez à étudier pour une qualification, organisez les points à vérifier concernant le choix du sujet d'étude, le temps d'étude hebdomadaire, la portée du matériel, les conditions de prix et la procédure de résiliation."
 category: learn
 translation_key: qualification-learning-habit
 lang: fr
 permalink: /fr/2026/12/11/qualification-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-182.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Si vous visez une qualification, il est important de décider d'abord quelle qualification viser et comment organiser le temps consacré à l'étude. Avant de vous inscrire, vérifiez le sujet d'étude, les conditions de prix et la procédure de résiliation. Pour les cours techniques à domicile, consultez [l'apprentissage par cours technique à domicile](/sns-affiliate-loop/fr/2026/12/11/technical-course-learning-habit/), et pour l'élaboration d'un plan d'étude, consultez également le plan d'apprentissage pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Panneau de séparation pour bureau avant l'installation — vérifiez l'emplacement et la taille"
+title: Panneau de séparation pour bureau avant l'installation — vérifiez l'emplacement et la taille
 description: "Avant d'installer un panneau de séparation pour bureau, vérifiez l'emplacement, la taille, la stabilité, la méthode de fixation, le rangement et les conditions de prix."
 category: desk
 translation_key: desk-partition-checklist
 lang: fr
 permalink: /fr/2026/12/11/desk-partition-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-233.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous souhaitez délimiter l'espace autour de votre bureau, vous pouvez envisager l'installation d'un panneau de séparation pour bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour la façon de délimiter votre environnement de travail, consultez aussi « La concentration en télétravail » et, pour la disposition sur le bureau, « L'organisation du bureau en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Soprador de ar antes da compra — confira onde soprar e o manuseio do bico"
+title: Soprador de ar antes da compra — confira onde soprar e o manuseio do bico
 description: "Confirme área de sopro, bico, direção do jato, armazenamento, dispersão e preço antes de comprar um soprador de ar."
 category: desk
 translation_key: air-duster-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/air-duster-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-359.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 A poeira acumulada nas frestas do teclado e nas saídas de ar pode ser difícil de remover apenas passando um pano. Com o soprador de ar, decidir onde soprar e a direção do bico antes de usar ajuda a evitar que a sujeira se espalhe ao redor. Para o manuseio do teclado, veja também a [verificação antes da compra da capa de teclado](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-cover-checklist/); para a limpeza ao redor da mesa, a verificação antes da compra do limpador de monitor. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

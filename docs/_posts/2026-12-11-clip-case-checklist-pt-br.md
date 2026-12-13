@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir o estojo de clipes — clipes a guardar e local de armazenamento"
+title: Confirmação antes de introduzir o estojo de clipes — clipes a guardar e local de armazenamento
 description: "Organiza os passos para confirmar, antes de introduzir o estojo de clipes, o escopo dos clipes a guardar, o local de armazenamento, o modo de retirada, o tamanho, o modo de abrir e fechar e as condições de preço."
 category: desk
 translation_key: clip-case-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/clip-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-301.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao guardar clipes juntos, pode-se considerar a introdução de um estojo de clipes. Antes de escolher, é importante confirmar o escopo dos clipes a guardar e o local de armazenamento. Para confirmações relacionadas, consulte também a [confirmação antes de introduzir o estojo de canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-case-checklist/) e a [confirmação antes de introduzir a bandeja de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

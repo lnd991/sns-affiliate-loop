@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemanfaatan alat kerja jarak jauh saat bekerja dari rumah — cara memilih sesuai tujuan dan membiasakannya"
+title: Pemanfaatan alat kerja jarak jauh saat bekerja dari rumah — cara memilih sesuai tujuan dan membiasakannya
 description: "Menyusun hal-hal yang perlu diperiksa untuk memilih dan membiasakan alat kerja jarak jauh saat bekerja dari rumah, dengan pembagian peran komunikasi, rapat, dan berbagi."
 category: desk
 translation_key: iteration-129-home-office-tool
 lang: id
 permalink: /id/2026/12/09/iteration-129-home-office-tool/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-129.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Dalam bekerja dari rumah, baik pekerjaan utama maupun sampingan, memanfaatkan alat untuk kerja jarak jauh dapat meningkatkan produktivitas dan efisiensi. Berikut cara memanfaatkan alat untuk kerja jarak jauh. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

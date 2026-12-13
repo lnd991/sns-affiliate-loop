@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de usar um escritório virtual — menção de endereço e redirecionamento de correspondência"
+title: Antes de usar um escritório virtual — menção de endereço e redirecionamento de correspondência
 description: "Organizamos os passos para confirmar, antes de contratar um escritório virtual, o escopo de uso do endereço, o redirecionamento de correspondência, o atendimento a visitantes e por telefone, e as condições de preço e cancelamento."
 category: business
 translation_key: virtual-office-address-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/virtual-office-address-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-166.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao trabalhar em home office, pode surgir hesitação em informar o endereço residencial a clientes e parceiros de trabalho. O escritório virtual é usado para a menção de endereço e o recebimento de correspondência, mas antes de contratar é importante confirmar o escopo de uso. Para o uso de salas de reunião, veja também o guia de verificação antes de usar escritório de aluguel e sala de reunião; para o registro do atendimento ao cliente, veja também o guia de atendimento a clientes no trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

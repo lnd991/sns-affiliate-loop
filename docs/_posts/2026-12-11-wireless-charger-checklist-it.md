@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Verifiche prima di introdurre la ricarica a induzione — controllare la posizione e i dispositivi compatibili"
+title: Verifiche prima di introdurre la ricarica a induzione — controllare la posizione e i dispositivi compatibili
 description: "Riassumiamo i passi per verificare dispositivi compatibili, posizione, alimentazione, gestione durante la ricarica e condizioni di prezzo prima di introdurre la ricarica a induzione."
 category: device
 translation_key: wireless-charger-checklist
 lang: it
 permalink: /it/2026/12/11/wireless-charger-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-193.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Se vuoi preparare un ambiente in cui lo smartphone si ricarica semplicemente appoggiandolo, è importante verificare i dispositivi compatibili e la posizione. Prima di introdurre la ricarica, controlla i dispositivi da ricaricare e come collegare l'alimentazione. Per la ricarica via cavo consulta anche le verifiche prima di introdurre un caricabatterie USB-C, e per la ricarica in mobilità le verifiche prima di introdurre un power bank. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

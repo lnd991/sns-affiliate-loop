@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "双面胶购买前确认 — 粘贴物与放置位置"
-description: "在购买双面胶之前，请确认粘贴物的范围、放置位置、裁剪方式、尺寸、使用后的处理方法和价格条款。"
+title: 双面胶购买前确认 — 粘贴物与放置位置
+description: 在购买双面胶之前，请确认粘贴物的范围、放置位置、裁剪方式、尺寸、使用后的处理方法和价格条款。
 category: desk
 translation_key: double-sided-tape-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/double-sided-tape-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-308.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 粘贴物体时，可能会考虑使用双面胶。选择之前，先确认粘贴物的范围和放置位置很重要。粘贴并做标记的方法请参考遮蔽胶带的购买前确认，涂抹粘贴的方法请参考[固体胶的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/glue-stick-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Contrat avant archivage — vérifier les signatures et la méthode de conservation"
+title: Contrat avant archivage — vérifier les signatures et la méthode de conservation
 description: "Avant d'archiver un contrat, vérifiez les signatures, la date, la présence d'un double, le lieu de conservation et les conditions tarifaires, puis, après archivage, tenez un inventaire pour pouvoir le retrouver."
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: contract-checklist
 lang: fr
 permalink: /fr/2026/12/11/contract-checklist/
 image: /assets/img/post-406.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Le contrat est un document qui permet de vérifier plus tard ce qui a été conclu ; avant de le ranger, on vérifie « ce qui a été signé » et « comment le conserver ». On revoit les signatures et la date, et l'on vérifie que l'on dispose de son propre double, distinct de celui remis à l'autre partie. Avant de choisir la boîte ou le lieu de conservation, voyez aussi la [vérification préalable de la boîte à dossiers](/sns-affiliate-loop/fr/2026/12/11/file-box-checklist/) et la [vérification préalable de la pochette de documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/) pour la façon de dresser et de ranger les documents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

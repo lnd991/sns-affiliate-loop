@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "Wi-FiのSSIDを変える前の確認チェックリスト"
-description: "Wi-FiのSSIDを付け直す前に、分かりやすい名前、個人情報の除外、周波数帯とゲスト用の区別、変更後の再接続、記録の残し方を確認する手順をまとめます。"
+title: Wi-FiのSSIDを変える前の確認チェックリスト
+description: Wi-FiのSSIDを付け直す前に、分かりやすい名前、個人情報の除外、周波数帯とゲスト用の区別、変更後の再接続、記録の残し方を確認する手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-954.svg
 translation_key: wifi-ssid-naming-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 SSIDは、近くにある機器から見えるネットワークの名前です。名前を変えると、家族のスマートフォンからプリンターまで、接続先を選び直す作業が一度に発生します。慌てないために、変更前に名前の案と再接続の段取りを決めておきます。SSIDを非表示にする設定は[SSIDを隠す設定の確認](/sns-affiliate-loop/2026/12/12/wifi-hidden-ssid-checklist/)、来客用の回線は[ゲストWi-Fiの設定確認](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、管理画面への入り方は[ルーターの管理画面の確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)にまとめています。
 

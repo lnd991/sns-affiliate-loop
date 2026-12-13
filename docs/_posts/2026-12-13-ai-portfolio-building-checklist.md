@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIでフリーランスのポートフォリオを作るチェックリスト"
-description: "AIで仕事の実績をまとめるときに、目的と相手、作品の選び方、事実の確認、守秘義務と許諾、AIに渡してよい情報、構成、説明文、数字の扱い、公開方法、更新を整理します。"
+title: AIでフリーランスのポートフォリオを作るチェックリスト
+description: AIで仕事の実績をまとめるときに、目的と相手、作品の選び方、事実の確認、守秘義務と許諾、AIに渡してよい情報、構成、説明文、数字の扱い、公開方法、更新を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1419.svg
 translation_key: ai-portfolio-building-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E"
-affiliate_advertiser: "ロリポップ！AIホームページ"
+affiliate_advertiser: ロリポップ！AIホームページ
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 ポートフォリオは、依頼する人に「この人に頼むとどうなるか」を伝える資料です。AIは文章の整理や構成の提案に役立ちますが、実績の誇張や顧客情報の公開には注意が必要です。

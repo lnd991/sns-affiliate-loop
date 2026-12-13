@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Coleta de informação e pesquisa de mercado no trabalho paralelo — ordem de investigação e avaliação das informações"
+title: Coleta de informação e pesquisa de mercado no trabalho paralelo — ordem de investigação e avaliação das informações
 description: "Organizamos a coleta de informação e a pesquisa de mercado usadas no planejamento de um trabalho paralelo, com a ordem de investigação e como avaliar as informações."
 category: learn
 translation_key: iteration-119-home-office-research
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-119-home-office-research/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-119.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao começar o trabalho remoto ou um trabalho paralelo, a coleta de informação e a pesquisa de mercado são a chave do sucesso. Propomos métodos de pesquisa para apoiar o trabalho paralelo iniciado em casa e o processo de decisão usando essas informações. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

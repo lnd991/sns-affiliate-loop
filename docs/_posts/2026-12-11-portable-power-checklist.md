@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ポータブル電源の導入前確認 — 充電する機器と置き場所の確認"
-description: "ポータブル電源を導入する前に、充電する機器、置き場所、充電の方法、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。"
+title: ポータブル電源の導入前確認 — 充電する機器と置き場所の確認
+description: ポータブル電源を導入する前に、充電する機器、置き場所、充電の方法、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。
 category: device
 translation_key: portable-power-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-240.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 停電時や外出先で機器を充電する場合、ポータブル電源の導入を検討することがあります。選ぶ前に、充電する機器と置き場所を確認しておくことが大切です。電源まわりの整え方は[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、携帯用の選択肢は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)も参考にしてください。
 

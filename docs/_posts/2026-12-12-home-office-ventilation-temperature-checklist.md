@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの換気と室温の整え方 — 作業環境を数値で確認する手順"
-description: "在宅ワークで換気と室温を整えるため、窓の開け方、温湿度計の見方、夏と冬の注意点、作業中の確認タイミングを手順として整理します。"
+title: 在宅ワークの換気と室温の整え方 — 作業環境を数値で確認する手順
+description: 在宅ワークで換気と室温を整えるため、窓の開け方、温湿度計の見方、夏と冬の注意点、作業中の確認タイミングを手順として整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-469.svg
 translation_key: home-office-ventilation-temperature-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25A8%2588%2520%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 
 在宅ワークでは、部屋の空気と温度を自分で管理します。厚生労働省のテレワークガイドラインには、自宅等で作業する際の作業環境を確認するための労働者用チェックリストが用意されています。まずはチェックリストに沿って、いまの環境を一度見直します。

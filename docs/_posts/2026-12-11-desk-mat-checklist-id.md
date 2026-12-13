@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memakai matras meja — cara memilih ukuran dan ketebalan"
+title: Pemeriksaan sebelum memakai matras meja — cara memilih ukuran dan ketebalan
 description: "Langkah memeriksa luas meja, ukuran, ketebalan, permukaan, cara membersihkan, dan ketentuan harga sebelum memakai matras meja."
 category: desk
 translation_key: desk-mat-checklist
 lang: id
 permalink: /id/2026/12/11/desk-mat-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-185.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat menata permukaan kerja meja, Anda mungkin mempertimbangkan untuk memakai matras meja. Sebelum meletakkannya, penting untuk memeriksa luas meja serta ukuran dan ketebalan matras. Untuk merapikan area sekitar meja, lihat juga panduan pelembap udara meja; untuk meninjau cara meletakkan, lihat juga panduan penopang laptop. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

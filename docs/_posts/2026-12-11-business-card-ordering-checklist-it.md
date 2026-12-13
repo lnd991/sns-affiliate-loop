@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procedura per ordinare i biglietti da visita di lavoro — verificare le informazioni e i dati di stampa"
+title: Procedura per ordinare i biglietti da visita di lavoro — verificare le informazioni e i dati di stampa
 description: "Organizziamo la procedura per verificare informazioni, dati di stampa, bozze e tempi di consegna quando si ordinano biglietti da visita di lavoro."
 category: business
 translation_key: business-card-ordering-checklist
 lang: it
 permalink: /it/2026/12/11/business-card-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-151.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Per i biglietti da visita di lavoro, un errore nelle informazioni o dati di stampa incompleti possono rendere necessaria la ristampa. Stabilire in anticipo le voci da controllare prima dell'ordine facilita la gestione delle bozze e dei tempi di consegna. La procedura per ordinare materiale stampato è trattata anche in [Controlli per la stampa dei biglietti di auguri di fine anno per il lavoro](/sns-affiliate-loop/it/2026/12/11/business-new-year-card-printing/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

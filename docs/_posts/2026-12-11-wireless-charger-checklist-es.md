@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Comprobaciones antes de introducir la carga inalámbrica por colocación — ubicación y dispositivos compatibles"
+title: Comprobaciones antes de introducir la carga inalámbrica por colocación — ubicación y dispositivos compatibles
 description: "Cómo organizar los pasos para confirmar los dispositivos compatibles, la ubicación, el suministro eléctrico, el manejo durante la carga y las condiciones de precio antes de introducir la carga inalámbrica por colocación."
 category: device
 translation_key: wireless-charger-checklist
 lang: es
 permalink: /es/2026/12/11/wireless-charger-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-193.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Cuando prepare un entorno en el que un teléfono inteligente pueda cargarse simplemente colocándolo, es importante comprobar los dispositivos compatibles y la ubicación. Antes de introducirlo, confirme el dispositivo que va a cargar y cómo se obtendrá la electricidad. Asimismo, consulte también Comprobaciones antes de introducir un cargador USB-C para la carga por cable y Comprobaciones antes de introducir una batería móvil para la carga cuando sale. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

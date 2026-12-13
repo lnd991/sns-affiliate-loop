@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Souris et clavier pour le télétravail — comment choisir en réduisant la charge sur les poignets et les épaules"
+title: Souris et clavier pour le télétravail — comment choisir en réduisant la charge sur les poignets et les épaules
 description: "Points à considérer pour choisir une souris et un clavier utilisés pendant de longues heures en télétravail, en tenant compte de l'angle du poignet et de la charge sur les épaules."
 category: device
 translation_key: iteration-088-home-office-input-devices
 lang: fr
 permalink: /fr/2026/12/09/iteration-088-home-office-input-devices/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-088.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 L'utilisation prolongée d'une souris et d'un clavier en télétravail peut fatiguer les poignets courbés et les épaules relevées. Il est important d'ajuster non seulement la forme de l'outil, mais aussi la hauteur du bureau et la façon de le placer. Voici les points à vérifier lors du choix. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

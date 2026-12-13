@@ -6,9 +6,20 @@ category: business
 translation_key: business-new-year-card-printing
 lang: id
 permalink: /id/2026/12/11/business-new-year-card-printing/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-147.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Kartu tahun baru untuk urusan bisnis biasanya disiapkan sekaligus pada masa sibuk akhir tahun. Saat memesan pencetakan ke pihak luar, kesalahan data atau tenggat yang terlewat bisa langsung memengaruhi kesan di mata penerima. Di sini kami rangkum langkah-langkah memeriksa alamat, isi, jumlah, dan tenggat sebelum memesan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

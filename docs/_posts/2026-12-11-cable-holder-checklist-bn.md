@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "কেবল হোল্ডার বসানোর আগে যাচাই — আটকানো কেবল ও জায়গার যাচাই"
+title: কেবল হোল্ডার বসানোর আগে যাচাই — আটকানো কেবল ও জায়গার যাচাই
 description: "কেবল হোল্ডার বসানোর আগে আটকানো কেবলের পরিসর, আটকানোর জায়গা, সংযোজন পদ্ধতি, কেবলের সংখ্যা, খোলার পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: cable-holder-checklist
 lang: bn
 permalink: /bn/2026/12/11/cable-holder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-242.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 ডেস্কের উপরে কেবল এলোমেলো হলে কেবল হোল্ডার বসানোর কথা ভাবা যায়। বেছে নেওয়ার আগে আটকানো কেবলের পরিসর ও জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। চার্জিং সংক্রান্ত ব্যবস্থার জন্য [চার্জিং স্টেশন বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/charging-station-checklist/), কেবল বাছাইয়ের জন্য [USB-C কেবল বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/usb-c-cable-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

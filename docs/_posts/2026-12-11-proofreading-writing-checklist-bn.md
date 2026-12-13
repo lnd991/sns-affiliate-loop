@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "লেখা সম্পাদনা ও প্রুফরিডিংয়ের ধাপ — কাজের লেখা গুছিয়ে তোলার যাচাইয়ের বিষয়গুলো"
+title: লেখা সম্পাদনা ও প্রুফরিডিংয়ের ধাপ — কাজের লেখা গুছিয়ে তোলার যাচাইয়ের বিষয়গুলো
 description: "কাজের লেখা সম্পাদনা ও প্রুফরিডিং করার সময় বানান ও পরিভাষার একরূপতা, টাইপো যাচাই, তথ্যসূত্রের মিল, পাঠকের উপযোগী করে পুনর্বাচন—এসব ধাপ গুছিয়ে দেওয়া হয়েছে।"
 category: business
 translation_key: proofreading-writing-checklist
 lang: bn
 permalink: /bn/2026/12/11/proofreading-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-162.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 কাজের লেখা লেখা শেষ হলে সম্পাদনা ও প্রুফরিডিং করলে ভুল ও দুর্বোধ্যতা এড়ানো যায়। যোগাযোগের কাজের লেখা হোক বা গ্রাহককে পাঠানো বার্তা হোক, একই যাচাইয়ের ধারা ব্যবহার করা যায়। প্রকাশের বিষয়বস্তুর পরিকল্পনার জন্য কনটেন্ট মার্কেটিংয়ের ধাপ, গ্রাহকসেবার জন্য বাড়ি থেকে কাজের গ্রাহকসেবা দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

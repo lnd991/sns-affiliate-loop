@@ -6,9 +6,20 @@ category: desk
 translation_key: desk-shelf-checklist
 lang: es
 permalink: /es/2026/12/11/desk-shelf-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-360.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Cuando aumentan los objetos sobre el escritorio, apetece añadir un estante para guardarlos en vertical. En un estante de escritorio, el peso de lo que se coloca y el método de instalación encajan o no, y eso cambia la comodidad de uso del escritorio. Para el almacenamiento sobre la mesa, consulte también [la revisión previa del lapicero](/sns-affiliate-loop/es/2026/12/11/pen-pot-checklist/) y, para la altura de la pantalla, [la revisión previa del alza-monitor](/sns-affiliate-loop/es/2026/12/11/monitor-riser-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

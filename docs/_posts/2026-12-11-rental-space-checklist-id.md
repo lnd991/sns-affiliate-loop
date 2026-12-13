@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum menggunakan ruang sewa — memilih tempat untuk pertemuan kecil"
+title: Pemeriksaan sebelum menggunakan ruang sewa — memilih tempat untuk pertemuan kecil
 description: "Langkah memeriksa jumlah orang, waktu penggunaan, fasilitas, ketentuan biaya, dan penanganan pembatalan sebelum menggunakan ruang sewa, lalu memilih tempat untuk pertemuan kecil."
 category: business
 translation_key: rental-space-checklist
 lang: id
 permalink: /id/2026/12/11/rental-space-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-179.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Untuk pertemuan kecil atau rapat, terkadang digunakan ruang sewa. Jika jumlah orang, waktu penggunaan, dan fasilitas diperiksa sebelum memesan, persiapan pada hari itu akan lebih mudah. Untuk penggunaan ruang rapat, pemeriksaan sebelum menggunakan ruang kantor sewa dan ruang rapat sewa; untuk persiapan seputar alamat, pemeriksaan sebelum menggunakan kantor virtual juga dapat dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

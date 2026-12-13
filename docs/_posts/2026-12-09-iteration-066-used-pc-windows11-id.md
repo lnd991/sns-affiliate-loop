@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum memakai PC bekas untuk pekerjaan — periksa persyaratan Windows 11 dan masa dukungannya"
-description: "Langkah memeriksa berakhirnya dukungan Windows 10 dan persyaratan minimum Windows 11 sebelum memakai PC bekas untuk bekerja."
+title: Sebelum memakai PC bekas untuk pekerjaan — periksa persyaratan Windows 11 dan masa dukungannya
+description: Langkah memeriksa berakhirnya dukungan Windows 10 dan persyaratan minimum Windows 11 sebelum memakai PC bekas untuk bekerja.
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: id
 permalink: /id/2026/12/09/iteration-066-used-pc-windows11/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-066.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 PC bekas dengan model yang sama pun bisa berbeda masa pakainya tergantung kondisi OS dan status dukungannya. Sebelum memutuskan hanya berdasarkan harga, periksa dulu masa berlaku OS dan persyaratan Windows 11. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

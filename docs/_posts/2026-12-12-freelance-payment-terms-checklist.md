@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの支払い条件と入金確認チェックリスト"
-description: "請求書の送付から入金まで、支払いサイト、検収、消込、遅延時の連絡、証拠の残し方を整理します。取引先との条件を契約時に確認するための項目です。"
+title: フリーランスの支払い条件と入金確認チェックリスト
+description: 請求書の送付から入金まで、支払いサイト、検収、消込、遅延時の連絡、証拠の残し方を整理します。取引先との条件を契約時に確認するための項目です。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-738.svg
 translation_key: freelance-payment-terms-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 仕事の成果と支払いが結びつかないまま進むと、入金の遅れや金額の食い違いが起きます。契約時・納品時・入金時の3つの場面で確認します。
 

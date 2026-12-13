@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "リングノートの導入前確認 — 書く内容と開き方の確認"
-description: "リングノートを導入する前に、書く内容の範囲、ページ数、開き方、紙の大きさ、置き場所、料金条件を確認する手順を整理します。"
+title: リングノートの導入前確認 — 書く内容と開き方の確認
+description: リングノートを導入する前に、書く内容の範囲、ページ数、開き方、紙の大きさ、置き場所、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-332.svg
 translation_key: ring-notebook-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0C32G33NM/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 ページを平らに開いて書きたいとき、リングノートが使いやすくなります。リングの位置と紙の大きさが合っているかで、書き心地が変わります。ノートの選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、差し替えられるノートは[ルーズリーフの導入前確認](/sns-affiliate-loop/2026/12/11/loose-leaf-checklist/)も参考にしてください。
 

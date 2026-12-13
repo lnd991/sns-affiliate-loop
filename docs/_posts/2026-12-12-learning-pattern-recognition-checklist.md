@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "パターン認識で学ぶときの導入前確認"
-description: "複数の例から共通する形を見つけてルールにし、例外で確かめ、練習問題で試すパターン認識の学習を始める前に、例の集め方、違いの見方、ルールの言葉化、例外の確認、練習、記録の6項目を整理します。"
+title: パターン認識で学ぶときの導入前確認
+description: 複数の例から共通する形を見つけてルールにし、例外で確かめ、練習問題で試すパターン認識の学習を始める前に、例の集め方、違いの見方、ルールの言葉化、例外の確認、練習、記録の6項目を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-979.svg
 translation_key: learning-pattern-recognition-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 数学の問題、英文法、動画編集の手順など、同じ形がくり返し出てくる分野では、一つずつ暗記するより、「この条件のときはこうなる」というパターンとして捉えるほうが、初めて見る問題にも当てはめやすくなります。パターン認識で学ぶとは、複数の例から共通する形を見つけ、ルールとして言葉にし、当てはまらない例で確かめることです。始める前に、[メンタルモデルとして学ぶための導入前確認](/sns-affiliate-loop/2026/12/12/learning-mental-model-checklist/)で「何が何に影響するか」を捉える練習を、[チャンク化で覚える学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-chunking-checklist/)で情報をまとまりに分ける方法を押さえておくと、パターンの単位を決めやすくなります。見つけたルールを試す場面では、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)の出題の作り方も参考にしてください。
 

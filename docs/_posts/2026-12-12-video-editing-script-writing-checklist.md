@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画の台本を作る前の確認項目"
-description: "動画の台本を書き始める前に、目的と尺、構成、話し言葉、テロップとの分担、読み上げ、保管の6項目を確認する手順を整理します。"
+title: 動画の台本を作る前の確認項目
+description: 動画の台本を書き始める前に、目的と尺、構成、話し言葉、テロップとの分担、読み上げ、保管の6項目を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-671.svg
 translation_key: video-editing-script-writing-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 台本は、セリフを思いついた順に並べるだけでは、収録時に尺が足りなくなったり、話す内容と画面の文字が重なったりします。書き始める前に「誰に、何を、どのくらいの長さで伝えるか」を決め、読み上げと保管の方法まで用意しておくと、後の修正が減ります。動画編集を学び始めたばかりなら[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、字幕やテロップの入れ方は[動画編集の字幕](/sns-affiliate-loop/2026/12/12/video-editing-subtitles-checklist/)、人前で話す準備は[プレゼン準備](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)も参考にしてください。
 

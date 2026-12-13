@@ -6,9 +6,20 @@ category: learn
 translation_key: iteration-069-video-school-checklist
 lang: id
 permalink: /id/2026/12/09/iteration-069-video-school-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-069.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ada berbagai cara untuk belajar editing video: belajar sendiri, buku, kursus daring, sekolah, dan lain-lain. Karena kursus mudah menimbulkan masalah terkait pembatalan atau pengembalian dana setelah pendaftaran, sebaiknya tentukan dulu hal-hal yang perlu diperiksa sebelum menekan tombol daftar. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

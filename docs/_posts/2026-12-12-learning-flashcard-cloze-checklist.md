@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "穴埋めカードを作り始める前の確認項目"
-description: "穴埋めカードを作る前に、隠す語の選び方、文脈の残し方、空所の数、答えが1つに決まるか、通常のカードとの使い分け、作った後の見直しを確認するチェックリストです。"
+title: 穴埋めカードを作り始める前の確認項目
+description: 穴埋めカードを作る前に、隠す語の選び方、文脈の残し方、空所の数、答えが1つに決まるか、通常のカードとの使い分け、作った後の見直しを確認するチェックリストです。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1059.svg
 translation_key: learning-flashcard-cloze-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 穴埋めカードは、短い文の一部を空所にして、前後の文脈から言葉を思い出す練習です。用語だけを問う表裏のカードと違い、文の中での使い方を覚えやすい一方で、空所の作り方を誤ると、文脈だけで答えが分かったり、手がかりが足りず答えられなくなります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を決めておくと、後から作り直す手間が減ります。
 

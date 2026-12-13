@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "سٹاپ واچ لگانے سے پہلے تصدیق — پیمائش کی اکائی اور ریکارڈ محفوظ کرنے کا طریقہ"
-description: "سٹاپ واچ سے پہلے پیمائش کی اکائی، لیپ، ڈسپلے، نتائج کا ریکارڈ، بیٹری اور قیمت کی شرائط کی تصدیق کے اقدامات۔"
+title: سٹاپ واچ لگانے سے پہلے تصدیق — پیمائش کی اکائی اور ریکارڈ محفوظ کرنے کا طریقہ
+description: سٹاپ واچ سے پہلے پیمائش کی اکائی، لیپ، ڈسپلے، نتائج کا ریکارڈ، بیٹری اور قیمت کی شرائط کی تصدیق کے اقدامات۔
 category: learn
 translation_key: stopwatch-checklist
 lang: ur
 permalink: /ur/2026/12/12/stopwatch-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-443.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 کسی ایک کام یا سیکھنے کے بلاک میں کتنا وقت لگا، یہ ختم ہونے تک واضح نہیں ہوتا۔ سٹاپ واچ سے شروع سے روکنے تک کا وقت ویسے ہی ناپا جا سکتا ہے، اور ہر حصے کا لیپ بھی محفوظ ہوتا ہے، اس لیے بعد میں اندازے اور اصل کے فرق کا جائزہ لیا جا سکتا ہے۔ ناپے گئے وقت کو عادت بنانے میں استعمال کرنا ہو تو [گھر سے کام اور ضمنی کام کے ساتھ سیکھنے کی عادت](/sns-affiliate-loop/ur/2026/12/09/iteration-114-home-office-learning/) اور [گھر سے کام میں وقت کا انتظام](/sns-affiliate-loop/ur/2026/12/09/iteration-108-home-office-scheduling/) کے ساتھ پڑھیں تو ریکارڈ کے استعمال کا فیصلہ آسان ہو جاتا ہے۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

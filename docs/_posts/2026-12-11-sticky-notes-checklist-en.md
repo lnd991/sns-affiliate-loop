@@ -6,9 +6,20 @@ category: learn
 translation_key: sticky-notes-checklist
 lang: en
 permalink: /en/2026/12/11/sticky-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-285.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When bringing in sticky notes, it is important to check where you will stick them and what size before choosing. If you also think ahead about the number you need and how you will store them, matching the place and size, they will be easier to use after you get them. For related ideas, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/) and Notebook before you buy as well. This English edition does not carry the Japanese edition's affiliate link.
 

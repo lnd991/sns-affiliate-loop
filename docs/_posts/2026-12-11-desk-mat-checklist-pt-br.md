@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar o tapete de mesa — como escolher tamanho e espessura"
+title: Antes de instalar o tapete de mesa — como escolher tamanho e espessura
 description: "Passos para confirmar a largura da mesa, o tamanho, a espessura, o deslizamento da superfície, o método de limpeza e as condições de preço antes de instalar um tapete de mesa."
 category: desk
 translation_key: desk-mat-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-mat-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-185.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao organizar a superfície de trabalho da mesa, pode-se considerar a instalação de um tapete de mesa. Antes de colocá-lo, é importante confirmar a largura da mesa, o tamanho e a espessura do tapete. Para organizar o espaço ao redor da mesa, veja também a verificação antes de instalar o umidificador de mesa; para revisar a disposição, veja a verificação antes de instalar o suporte para notebook. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

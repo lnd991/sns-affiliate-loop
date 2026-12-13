@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "কার্ড স্ট্যান্ড চালু করার আগে যাচাই — খাড়া রাখার কার্ড ও রাখার জায়গার যাচাই"
+title: কার্ড স্ট্যান্ড চালু করার আগে যাচাই — খাড়া রাখার কার্ড ও রাখার জায়গার যাচাই
 description: "কার্ড স্ট্যান্ড চালু করার আগে খাড়া রাখার কার্ডের পরিসর, রাখার জায়গা, কোণ, আকার, বসানোর পদ্ধতি ও মূল্যের শর্ত নির্দেশিকা থেকে যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: card-stand-checklist
 lang: bn
 permalink: /bn/2026/12/11/card-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-306.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 কার্ড খাড়া করে দেখানোর সময় কার্ড স্ট্যান্ড চালু করার কথা ভাবা হতে পারে। বাছাই করার আগে খাড়া রাখার কার্ডের পরিসর ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। সম্পর্কিত যাচাইয়ের জন্য [বুক স্ট্যান্ড চালু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/) বা [ফাইল স্ট্যান্ড চালু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-stand-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

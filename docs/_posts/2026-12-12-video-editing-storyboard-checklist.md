@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画の絵コンテ作成の導入前確認 — 目的とカット割りの粒度を先に決める"
-description: "動画編集に入る前に、絵コンテで目的、カット割りの粒度、構図のメモ、尺の見積り、素材との対応、保管方法を確認する手順を整理します。"
+title: 動画の絵コンテ作成の導入前確認 — 目的とカット割りの粒度を先に決める
+description: 動画編集に入る前に、絵コンテで目的、カット割りの粒度、構図のメモ、尺の見積り、素材との対応、保管方法を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-678.svg
 translation_key: video-editing-storyboard-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 動画編集はタイムラインに素材を並べてから迷いやすい作業です。撮影や編集を始める前に絵コンテを一枚作っておくと、どのカットが何のためにあるのかを後からでもたどれます。動画編集を学び始めるなら[動画編集スクールの申込前チェック](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)、学習の進め方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。紙に描く場合は[スケッチブックの導入前確認](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/)で紙の厚みを選んでおくと書きやすいです。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ホワイトボード学習の導入前確認：書き出す範囲と消すタイミング"
-description: "ホワイトボードで学ぶ前に、書き出す範囲、図と文字の使い分け、色の役割、消すタイミング、写真で残す方法、続け方の6項目を決めておくためのチェックリストです。"
+title: ホワイトボード学習の導入前確認：書き出す範囲と消すタイミング
+description: ホワイトボードで学ぶ前に、書き出す範囲、図と文字の使い分け、色の役割、消すタイミング、写真で残す方法、続け方の6項目を決めておくためのチェックリストです。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-992.svg
 translation_key: learning-whiteboard-study-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 ホワイトボードは、ノートと違って書いては消せるため、考えを広げながら整理する学習に向いています。一方で、消すのが簡単なぶん、残すべき内容まで消してしまったり、色や図が増えて読みにくくなったりしやすい道具でもあります。板書を整理する感覚で使う場合は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、覚えていることを書き出す学習に使う場合は[ブレインダンプ学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-brain-dump-checklist/)、書き出した内容を関係づけたい場合は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)も参考にしてください。
 

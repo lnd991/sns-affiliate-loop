@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスク天板の耐荷重と上置き家電チェックリスト"
-description: "デスクにモニターアームやプリンター、スピーカーを載せるときに、天板の耐荷重、脚の安定性、重量の偏り、固定方法、発熱する機器の配置を確認します。"
+title: デスク天板の耐荷重と上置き家電チェックリスト
+description: デスクにモニターアームやプリンター、スピーカーを載せるときに、天板の耐荷重、脚の安定性、重量の偏り、固定方法、発熱する機器の配置を確認します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-742.svg
 translation_key: desk-load-capacity-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E8%258D%25B7%25E9%2587%258D%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 デスクの上は「置けるか」より「支えられるか」で見る必要があります。モニターアームはクランプ部分に力が集中し、スピーカーやプリンターは振動します。
 

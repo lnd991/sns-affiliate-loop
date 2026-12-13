@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-143-work-start-check
 lang: ru
 permalink: /ru/2026/12/11/iteration-143-work-start-check/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-143.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 При работе из дома мелкая неполадка перед началом работы может остановить всю утреннюю работу. Плохой контакт кабеля питания, нестабильная линия, материалы, которые должны были открыться, но не находятся. Если разбираться с этим после работы, уходит много времени, поэтому несколько минут перед началом, потраченные на последовательную проверку, ускоряют поиск причины. Здесь мы разберём, как организовать пятиминутную проверку перед началом работы.
 

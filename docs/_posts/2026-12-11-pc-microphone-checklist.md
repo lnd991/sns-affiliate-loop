@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "PCマイクの導入前確認 — 置き場所と接続方法の確認"
-description: "PCマイクを導入する前に、置き場所、接続する機器、接続方法、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。"
+title: PCマイクの導入前確認 — 置き場所と接続方法の確認
+description: PCマイクを導入する前に、置き場所、接続する機器、接続方法、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。
 category: device
 translation_key: pc-microphone-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-256.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 Web会議や通話で使う場合、PCマイクの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。音声の試し方は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、あわせて使う機器は[ヘッドホンの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-checklist/)も参考にしてください。
 

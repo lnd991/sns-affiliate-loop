@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "自宅ネットワークの安全設定を導入前に確認するチェックリスト"
-description: "ルーターを新しく導入する前に、初期設定の管理画面、ファームウェア更新、Wi-Fiパスワード、不要な機能、来客用回線、費用の6点を確認する手順をまとめます。"
+title: 自宅ネットワークの安全設定を導入前に確認するチェックリスト
+description: ルーターを新しく導入する前に、初期設定の管理画面、ファームウェア更新、Wi-Fiパスワード、不要な機能、来客用回線、費用の6点を確認する手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-600.svg
 translation_key: home-network-security-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在宅ワークでは、自宅のネットワークが仕事用の通信経路になります。ルーターを買い替えたり、プロバイダの機器を新しくしたりする前に、安全設定をどうするか決めておくと、設置後の作業が減ります。機器を選ぶ段階では[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)を、置き場所は[Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)を、パスワードの管理は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)をあわせて参考にしてください。
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "画面クリーナーの導入前確認"
-description: "モニターやノートPCの画面を掃除する前に、画面のコーティング、使える洗浄液、拭き布、電源の扱い、液の付け方、料金と保証を確認する手順を整理します。"
+title: 画面クリーナーの導入前確認
+description: モニターやノートPCの画面を掃除する前に、画面のコーティング、使える洗浄液、拭き布、電源の扱い、液の付け方、料金と保証を確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-509.svg
 translation_key: screen-cleaner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B6%B2%E6%99%B6%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 画面には、ほこり、指紋、皮脂など性質の異なる汚れが付きます。何も確認せずに拭き始めると、ほこりを巻き込んで画面に傷を付けたり、コーティングに合わない洗浄液で変色したりするおそれがあります。まずは取扱説明書で、その画面に何を使ってよいかを確認しましょう。ほこりの除去は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)、キーボード周りの保護は[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)も参考にしてください。
 

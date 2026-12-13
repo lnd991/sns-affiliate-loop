@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "安全ピンの導入前確認 — 留める物と置き場所の確認"
-description: "安全ピンを導入する前に、留める物の範囲、置き場所、使い方、大きさ、開け閉めの方法、料金条件を案内で確認する手順を整理します。"
+title: 安全ピンの導入前確認 — 留める物と置き場所の確認
+description: 安全ピンを導入する前に、留める物の範囲、置き場所、使い方、大きさ、開け閉めの方法、料金条件を案内で確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-313.svg
 translation_key: safety-pin-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 書類や小物を留めるために、安全ピンの導入を検討することがあります。選ぶ前に、留める物の範囲と置き場所を確認しておくことが大切です。関連する確認は[押しピンの導入前確認](/sns-affiliate-loop/2026/12/11/push-pin-checklist/)や[マスキングテープの導入前確認](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "लिफ़ाफ़े से पहले की पुष्टि — रखे जाने वाले दस्तावेज़ और आकार की जाँच"
+title: लिफ़ाफ़े से पहले की पुष्टि — रखे जाने वाले दस्तावेज़ और आकार की जाँच
 description: "लिफ़ाफ़ा इस्तेमाल करने से पहले रखे जाने वाले दस्तावेज़ों की सीमा, आकार, गोंद की जगह, खिड़की है या नहीं, लिखने का तरीका और शुल्क शर्तों की पुष्टि करने की प्रक्रिया।"
 category: business
 translation_key: envelope-checklist
 lang: hi
 permalink: /hi/2026/12/11/envelope-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-366.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 लिफ़ाफ़ा चुनते समय पहले यह जाँच लें कि भेजे जाने वाले दस्तावेज़ ठीक से आ जाएँगे, तो सील बंद करने के बाद दोबारा डालना नहीं पड़ेगा। रखे जाने वाले दस्तावेज़ों के प्रकार और संख्या लिखें, और बिना मोड़कर रखना है या मोड़कर, यह तय करने के बाद लिफ़ाफ़े के नाप से मिलाएँ। दस्तावेज़ों को एकत्र करने के तरीके के लिए [क्लियर फ़ाइल से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/clear-file-checklist/), और दस्तावेज़ों को खड़ा रखकर संरक्षित करने के तरीके के लिए [दस्तावेज़ केस से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/document-case-checklist/) भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

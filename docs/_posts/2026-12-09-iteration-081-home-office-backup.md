@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのPCバックアップと復旧 — データを守り、急なトラブルに備える"
-description: "在宅ワークで使用するPCのデータを守るため、バックアップとシステム復旧の手順を整理します。Microsoftのバックアップ機能と復旧ツールに基づき、初期設定からトラブル時の対応までを解説します。"
+title: 在宅ワークのPCバックアップと復旧 — データを守り、急なトラブルに備える
+description: 在宅ワークで使用するPCのデータを守るため、バックアップとシステム復旧の手順を整理します。Microsoftのバックアップ機能と復旧ツールに基づき、初期設定からトラブル時の対応までを解説します。
 category: device
 translation_key: iteration-081-home-office-backup
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-081.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワークで使用するPCのデータを守るため、バックアップとシステム復旧の手順を整理します。Windows 11には、初期設定ですぐに使えるバックアップ機能が備わっています。ここではMicrosoftのガイドラインに基づき、事前のバックアップ設定と、システムトラブル時の復旧手順を整理します。
 

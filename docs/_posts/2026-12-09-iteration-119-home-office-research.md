@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "副業の情報収集と市場調査 — 調べる順序と情報の見極め"
-description: "副業の計画に使う情報収集と市場調査について、調べる順序と情報の見極め方を整理します。"
+title: 副業の情報収集と市場調査 — 調べる順序と情報の見極め
+description: 副業の計画に使う情報収集と市場調査について、調べる順序と情報の見極め方を整理します。
 category: learn
 translation_key: iteration-119-home-office-research
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-119.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate_advertiser: CJ School
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワーク・副業を始める場合、情報収集と市場調査が成功の鍵となります。自宅で始める副業を支えるための調査方法と、情報を活用した意思決定のプロセスを提案します。
 

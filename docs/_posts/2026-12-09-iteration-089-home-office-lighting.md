@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのデスク照明 — 目に優しい明るさと配置"
-description: "在宅ワークのデスク照明について、明るさ・色温度・まぶしさの避け方を整理します。画面と手元の明るさを分けて考える方法を紹介します。"
+title: 在宅ワークのデスク照明 — 目に優しい明るさと配置
+description: 在宅ワークのデスク照明について、明るさ・色温度・まぶしさの避け方を整理します。画面と手元の明るさを分けて考える方法を紹介します。
 category: device
 translation_key: iteration-089-home-office-lighting
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-089.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワークで長時間モニターを見ると、照明の明るさや向きによって目の疲れ方が変わります。明るすぎても暗すぎても負担になるため、作業内容と時間帯に合わせて調整します。ここでは、デスク照明の基本的な考え方を整理します。
 

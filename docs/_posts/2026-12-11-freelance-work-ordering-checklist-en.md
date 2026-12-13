@@ -6,9 +6,20 @@ category: business
 translation_key: freelance-work-ordering-checklist
 lang: en
 permalink: /en/2026/12/11/freelance-work-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-150.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 When outsourcing website production, design, writing, video production, and similar work, clarifying your requirements and terms before ordering can help prevent misunderstandings. Here, we organize the items to confirm when ordering and what to write in your request. This English edition does not carry the Japanese edition's affiliate link.
 

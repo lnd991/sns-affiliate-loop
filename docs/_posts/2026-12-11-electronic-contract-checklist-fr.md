@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérifications avant l'utilisation des contrats électroniques — déroulement des contrats et points à vérifier"
+title: Vérifications avant l'utilisation des contrats électroniques — déroulement des contrats et points à vérifier
 description: "Avant d'utiliser les contrats électroniques, nous organisons les points à vérifier concernant l'accord de la partie adverse, la méthode de confirmation, la conservation des documents et les procédures de modification ou de résiliation."
 category: business
 translation_key: electronic-contract-checklist
 lang: fr
 permalink: /fr/2026/12/11/electronic-contract-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-164.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Lorsqu'on travaille avec des clients en télétravail, l'envoi et l'échange de contrats entraînent des démarches. Même lorsqu'on utilise les contrats électroniques, il est important de vérifier avant la conclusion le contenu de l'accord avec la partie adverse, la méthode de vérification de l'identité et la méthode de conservation après la conclusion. Pour la conduite des relations avec les clients, reportez-vous aussi à « le traitement des clients en télétravail à domicile », et pour l'organisation des factures, à « la comptabilisation des frais et les procédures de facturation pour les freelances ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

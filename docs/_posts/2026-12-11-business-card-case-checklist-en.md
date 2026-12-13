@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Business card case before you buy — checking the cards to hold and the storage place"
+title: Business card case before you buy — checking the cards to hold and the storage place
 description: "How to check the range of business cards to hold, size, storage place, opening and closing method, retrieval method, and pricing terms before introducing a business card case."
 category: business
 translation_key: business-card-case-checklist
 lang: en
 permalink: /en/2026/12/11/business-card-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-252.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Before choosing a business card case, it is important to check the business cards it will hold and the storage place. For ordering business cards for work, see the ordering steps for business cards for work, and for storing documents, see the checks before introducing a document case. This English edition does not carry the Japanese edition's affiliate link.
 

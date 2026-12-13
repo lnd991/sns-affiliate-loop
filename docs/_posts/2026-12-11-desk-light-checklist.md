@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクライトの導入前確認 — 照らす範囲と置き場所の確認"
-description: "デスクライトを導入する前に、照らす範囲、置き場所、調光の方法、色温度の切り替え、電源の取り方、料金条件を確認する手順を整理します。"
+title: デスクライトの導入前確認 — 照らす範囲と置き場所の確認
+description: デスクライトを導入する前に、照らす範囲、置き場所、調光の方法、色温度の切り替え、電源の取り方、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: desk-light-checklist
 image: /assets/img/post-353.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 デスクライトは、作業する手元と資料をどこまで照らすかで、置き場所と選び方が変わります。まずは照らしたい範囲を机の上で確かめ、ライト本体を置く位置に十分な余白があるかを見ておきます。同じデスク照明でも、画面まわりは[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、手元の読書は[ブックライトの導入前確認](/sns-affiliate-loop/2026/12/11/book-light-checklist/)と用途が分かれます。
 

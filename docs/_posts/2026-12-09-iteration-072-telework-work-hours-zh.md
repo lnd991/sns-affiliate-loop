@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "远程办公的劳动时间管理与防止长时间劳动"
-description: "远程办公中难以直接确认，因此需要把握和管理劳动时间。本文依据日本厚生劳动省的远程办公指南，整理防止长时间劳动的确认事项。"
+title: 远程办公的劳动时间管理与防止长时间劳动
+description: 远程办公中难以直接确认，因此需要把握和管理劳动时间。本文依据日本厚生劳动省的远程办公指南，整理防止长时间劳动的确认事项。
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-072-telework-work-hours/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-072.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 引入远程办公后，如何在办公室与家中之间管理劳动时间成为课题。日本厚生劳动省公布了促进远程办公适当引进和实施的指南。
 

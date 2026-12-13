@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Avant d'acheter un chevalet — vérifier ce que l'on pose et l'emplacement"
+title: Avant d'acheter un chevalet — vérifier ce que l'on pose et l'emplacement
 description: "Avant d'acheter un chevalet, on récapitule la procédure : vérifier l'étendue de ce que l'on pose, l'emplacement, l'angle, la hauteur, le poids indicatif supporté et les conditions de prix."
 category: desk
 translation_key: easel-checklist
 lang: fr
 permalink: /fr/2026/12/11/easel-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-341.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque l'on veut présenter un document debout, un chevalet évite de le tenir à la main. La taille de ce que l'on pose et la surface de l'emplacement d'installation : leur adéquation est le critère décisif du choix. Pour la façon de lire en position verticale, consultez aussi la [vérification avant l'achat du support de livre](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/), et pour la présentation, la vérification avant l'achat du support pour inserts de nom. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

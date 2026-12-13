@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "キーボードのチルティングスタンドの導入前確認"
-description: "チルティングスタンドを買う前に、角度の調整幅、対応するキーボード、安定性、滑り止め、取り付け方法、料金条件を順に確かめる手順をまとめます。"
+title: キーボードのチルティングスタンドの導入前確認
+description: チルティングスタンドを買う前に、角度の調整幅、対応するキーボード、安定性、滑り止め、取り付け方法、料金条件を順に確かめる手順をまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1023.svg
 translation_key: keyboard-tenting-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%81%E3%83%AB%E3%83%88%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 キーボードの中央を高くしたり、左右を外側に傾けたりすると、手首の向きを変えられます。チルティングスタンドはその角度を作るための台ですが、対応サイズや安定性が合わないと、打鍵のたびにずれたり、かえって打ちにくくなったりします。手首の支えは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、小さな角度の調整は[キーボードの脚の導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-feet-checklist/)、高さを変える台は[キーボードスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-stand-checklist/)も参考にしてください。
 

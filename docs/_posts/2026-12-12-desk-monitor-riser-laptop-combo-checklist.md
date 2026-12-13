@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "モニター台とノートPCの併用｜導入前チェックリスト"
-description: "モニター台の上に外付けモニター、下にノートPCを置く併用構成を組む前に、設置の高さ・耐荷重・ノートPCの置き方・配線・視線の高さ・料金の6項目を実測値と商品表示で確かめる手順をまとめます。"
+title: モニター台とノートPCの併用｜導入前チェックリスト
+description: モニター台の上に外付けモニター、下にノートPCを置く併用構成を組む前に、設置の高さ・耐荷重・ノートPCの置き方・配線・視線の高さ・料金の6項目を実測値と商品表示で確かめる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1094.svg
 translation_key: desk-monitor-riser-laptop-combo-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 モニター台の下にキーボードをしまい、上に外付けモニターを載せると、デスクの上に画面が2つある状態を作れます。ノートPCを閉じて使うのか、開いたままサブ画面にするのかで必要な空間と配線が変わるため、買う前に寸法と置き方を決めておくのが大切です。画面を台の上に載せる基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ノートPC側の置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、画面の位置決めは[モニターの高さ調整の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/)も参考にしてください。
 

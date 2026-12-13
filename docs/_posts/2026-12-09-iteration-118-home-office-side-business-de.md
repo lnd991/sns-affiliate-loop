@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Nebenjob von zu Hause starten – Vorbereitung der Selbstständigkeit und der erste Schritt"
+title: Nebenjob von zu Hause starten – Vorbereitung der Selbstständigkeit und der erste Schritt
 description: "Wir ordnen, wie man einen Nebenjob von zu Hause beginnt: Ziel klären, Anmeldungen, Auswahl und Vorgehen bei der Arbeit. Auch wie man die Zeit mit dem Hauptberuf aufteilt, wird vorgestellt."
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: de
 permalink: /de/2026/12/09/iteration-118-home-office-side-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-118.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Viele Menschen verdienen im Homeoffice oder mit einem Nebenjob Geld, aber wenn man einen Nebenjob neu beginnt, sind Vorbereitung und das Einrichten der Umgebung wichtig. Wir zeigen den ersten Schritt zum Start eines Nebenjobs von zu Hause und die Grundlagen der Vorbereitung der Selbstständigkeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

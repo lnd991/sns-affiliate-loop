@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Marketing para el trabajo secundario en casa — cómo comunicar el valor que lleva a captar clientes"
-description: "Organizamos cómo comunicar el valor y cómo estructurar la difusión para atraer clientes con un trabajo secundario en casa. Presentamos el orden de decidir primero a quién y qué comunicar."
+title: Marketing para el trabajo secundario en casa — cómo comunicar el valor que lleva a captar clientes
+description: Organizamos cómo comunicar el valor y cómo estructurar la difusión para atraer clientes con un trabajo secundario en casa. Presentamos el orden de decidir primero a quién y qué comunicar.
 category: desk
 translation_key: iteration-128-home-office-marketing
 lang: es
 permalink: /es/2026/12/09/iteration-128-home-office-marketing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-128.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 El marketing y la captación de clientes en el trabajo en casa y el trabajo secundario son indispensables para el crecimiento del trabajo secundario. Proponemos métodos para ampliar un trabajo secundario iniciado en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

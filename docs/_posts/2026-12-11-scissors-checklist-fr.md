@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Ciseaux avant l'achat — ce qu'on coupe et où les ranger"
+title: Ciseaux avant l'achat — ce qu'on coupe et où les ranger
 description: "Avant d'acheter une paire de ciseaux, voici les points à vérifier : la nature de ce qu'on coupe, l'emplacement, l'utilisation, la taille, le rangement et les conditions de prix."
 category: desk
 translation_key: scissors-checklist
 lang: fr
 permalink: /fr/2026/12/11/scissors-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-291.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Pour couper du papier ou du ruban adhésif, on envisage parfois une paire de ciseaux. Avant de choisir, il est important de vérifier ce que l'on coupe et l'emplacement. Pour couper en lot, consultez aussi [la vérification avant l'achat d'un massicot](/sns-affiliate-loop/fr/2026/12/11/paper-cutter-checklist/), et pour couper du ruban adhésif, la vérification avant l'achat d'un dérouleur de ruban adhésif. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

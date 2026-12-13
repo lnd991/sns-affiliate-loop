@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "圆珠笔导入前确认 — 书写内容与放置位置的确认"
-description: "在导入圆珠笔之前，梳理书写内容的范围、放置位置、更换方法、尺寸、保管方法和价格条款的确认步骤。"
+title: 圆珠笔导入前确认 — 书写内容与放置位置的确认
+description: 在导入圆珠笔之前，梳理书写内容的范围、放置位置、更换方法、尺寸、保管方法和价格条款的确认步骤。
 category: learn
 translation_key: ballpoint-pen-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/ballpoint-pen-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-295.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 在笔记本或文件上书写时，有时会考虑导入圆珠笔。选择之前，确认书写内容的范围和放置位置非常重要。书写场所的准备可参考笔记本的导入前确认，笔记用具的收纳可参考笔袋的导入前确认。本中文版不包含日文版的联盟广告链接。
 

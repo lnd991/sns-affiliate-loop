@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Facturation et gestion des paiements d'une activité complémentaire — stabiliser l'encaissement"
+title: Facturation et gestion des paiements d'une activité complémentaire — stabiliser l'encaissement
 description: "De l'émission de la facture à la confirmation du paiement pour une activité complémentaire, voici les étapes pour stabiliser le recouvrement, avec la gestion des échéances et la démarche à suivre en cas de non-paiement."
 category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: fr
 permalink: /fr/2026/12/09/iteration-134-home-office-invoicing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-134.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Lorsque les transactions augmentent dans le cadre d'une activité complémentaire, le rapprochement entre l'émission des factures et la confirmation des paiements a tendance à être reporté. Un non-paiement découvert après l'échéance affecte non seulement la trésorerie, mais également la relation avec le client. Nous présentons ici comment suivre les paiements facture par facture ainsi que la démarche à suivre en cas de non-paiement. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di usare l'invio di email — come procedere con la newsletter e cosa verificare"
+title: Controlli prima di usare l'invio di email — come procedere con la newsletter e cosa verificare
 description: "Riassumiamo i passi per verificare la provenienza e il consenso della lista dei destinatari, la frequenza di invio, la procedura di disiscrizione, il trattamento dei dati personali e le condizioni di prezzo prima di usare l'invio di email."
 category: business
 translation_key: mail-delivery-checklist
 lang: it
 permalink: /it/2026/12/11/mail-delivery-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-168.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Nell'attività da casa o nel lavoro secondario può capitare di inviare comunicazioni a lettori e clienti via email. Prima di usare l'invio di email è importante verificare la provenienza della lista dei destinatari, come si raccoglie il consenso e la procedura di disiscrizione. Per la pianificazione delle comunicazioni consulta anche come procedere con il marketing dei contenuti, e per la registrazione delle risposte ai clienti la gestione dei clienti nel lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat de notes autocollantes — zone de collage et taille"
+title: Vérification avant achat de notes autocollantes — zone de collage et taille
 description: "Avant d'adopter des notes autocollantes : zone de collage, taille, usage, quantité, mode de conservation et conditions tarifaires."
 category: learn
 translation_key: sticky-notes-checklist
 lang: fr
 permalink: /fr/2026/12/11/sticky-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-285.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Lorsque vous adoptez des notes autocollantes, il est important de vérifier la zone de collage et la taille avant de choisir. En réfléchissant en même temps au nombre nécessaire et au mode de conservation en fonction de la zone et de la taille, l'usage sera plus facile après l'achat. Consultez aussi la [vérification avant achat d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/) et la vérification avant achat d'un carnet. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

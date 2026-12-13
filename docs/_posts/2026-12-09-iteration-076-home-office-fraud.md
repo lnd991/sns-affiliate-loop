@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのフィッシング対策 — 身をつけるための最低限の対策"
-description: "在宅で仕事をする場合、メールやWebサイトを装ったフィッシング詐欺の手口に対応する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す対策を整理します。"
+title: 在宅ワークのフィッシング対策 — 身をつけるための最低限の対策
+description: 在宅で仕事をする場合、メールやWebサイトを装ったフィッシング詐欺の手口に対応する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す対策を整理します。
 category: network
 translation_key: iteration-076-home-office-fraud
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
-date: 2026-12-09 00:00:00 +0900
+affiliate_advertiser: 楽天市場
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-076.svg
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅で仕事をする場合、家庭内の端末や通信を使って業務用の情報を扱います。このため、メールやWebサイトを装ったフィッシング詐欺の手口への対策を講じることが重要です。総務省が公表する「国民のためのサイバーセキュリティサイト」では、フィッシング詐欺や標的型攻撃への対策が示されています。
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ポート開放（ポートフォワーディング）を設定する前の確認チェックリスト"
-description: "自宅の機器を外部から使うためにルーターのポート開放を設定する前に、目的、必要なポート、固定IP、公開のリスク、設定手順、戻し方を確認するポイントを整理します。"
+title: ポート開放（ポートフォワーディング）を設定する前の確認チェックリスト
+description: 自宅の機器を外部から使うためにルーターのポート開放を設定する前に、目的、必要なポート、固定IP、公開のリスク、設定手順、戻し方を確認するポイントを整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-748.svg
 translation_key: port-forwarding-basics-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワークで自宅のNASやリモートデスクトップ、VPN、ゲーム機などを外出先から使いたいとき、ルーターのポート開放（ポートフォワーディング）を検討します。ポート開放は、インターネット側から届いた通信を、指定した1台の機器の決まったポートへ転送する設定です。まずは[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)と[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を読み、公開範囲が広い[DMZ設定の導入前確認](/sns-affiliate-loop/2026/12/12/router-dmz-checklist/)と比べて、必要な範囲だけを開ける方法かどうかを判断してください。
 

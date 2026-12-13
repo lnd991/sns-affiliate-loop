@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "LANケーブルの導入前確認 — 長さと配線の確認"
-description: "LANケーブルを選ぶ前に、接続する機器、必要な長さ、配線の通り道、取り回し、料金条件を確認する手順を整理します。"
+title: LANケーブルの導入前確認 — 長さと配線の確認
+description: LANケーブルを選ぶ前に、接続する機器、必要な長さ、配線の通り道、取り回し、料金条件を確認する手順を整理します。
 category: device
 translation_key: lan-cable-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-205.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 機器を有線で接続する場合、LANケーブルの長さと配線の通り道が使い勝手に影響します。選ぶ前に、接続する機器と置き場所の距離を確認しておくことが大切です。回線まわりの確認は[在宅ワークの回線選定とWi-Fi](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)、他のケーブルは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)も参考にしてください。
 

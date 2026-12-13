@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar um tripé para smartphone — confirme a posição e a altura"
+title: Antes de instalar um tripé para smartphone — confirme a posição e a altura
 description: "Passos para confirmar o local de instalação, o ajuste de altura e ângulo, a estabilidade, a organização do cabo de carregamento e as condições de preço antes de instalar um tripé para smartphone."
 category: device
 translation_key: smartphone-tripod-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/smartphone-tripod-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-208.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Para fotografia ou gravação de vídeo, você pode considerar a instalação de um tripé para smartphone. Antes de escolher, é importante confirmar a forma de posicionamento e o ajuste de altura. Para a posição sobre a mesa, consulte também o guia de [verificação antes de comprar um suporte para smartphone](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-stand-checklist/); para o ambiente de gravação, consulte também o guia de webcam para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

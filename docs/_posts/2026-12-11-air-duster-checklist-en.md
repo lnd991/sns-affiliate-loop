@@ -6,9 +6,20 @@ category: desk
 translation_key: air-duster-checklist
 lang: en
 permalink: /en/2026/12/11/air-duster-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-359.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Dust that has collected in the gaps of a keyboard or in vents can be hard to remove by wiping alone. With an air duster, deciding where you will spray and which way the nozzle points before you use it makes the dust less likely to scatter around. For keyboard care, see [keyboard cover before you buy](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/); for cleaning around your desk, a monitor cleaner before-you-buy check is also helpful. This English edition does not carry the Japanese edition's affiliate link.
 

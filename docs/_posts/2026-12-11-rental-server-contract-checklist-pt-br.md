@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Servidor de hospedagem para o site da atividade paralela — passos a confirmar antes do contrato"
+title: Servidor de hospedagem para o site da atividade paralela — passos a confirmar antes do contrato
 description: "Passos para confirmar finalidade, período de contrato, condições de renovação, integração de domínio e escopo de suporte ao contratar um servidor de hospedagem para o site de uma atividade paralela."
 category: business
 translation_key: rental-server-contract-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/rental-server-contract-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-153.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao abrir o site de uma atividade paralela, junto com a obtenção do domínio, confirme as condições de contrato do servidor de hospedagem onde o site será instalado. Para os itens a confirmar sobre o próprio site, veja o guia de verificação antes de abrir um site para atividade paralela; para os passos de obtenção de domínio, veja o guia de obtenção de domínio para o site da atividade paralela. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

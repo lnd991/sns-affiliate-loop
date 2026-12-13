@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Lektorat und Korrekturlesen von Texten – Prüfpunkte für geschäftliche Texte"
+title: Lektorat und Korrekturlesen von Texten – Prüfpunkte für geschäftliche Texte
 description: "Wir fassen die Schritte zum Lektorieren und Korrigieren geschäftlicher Texte zusammen: einheitliche Schreibweise, Rechtschreibprüfung, Abgleich der Belege und Überarbeitung für die Leserschaft."
 category: business
 translation_key: proofreading-writing-checklist
 lang: de
 permalink: /de/2026/12/11/proofreading-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-162.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Geschäftliche Texte lassen sich nach dem Schreiben durch Lektorat und Korrekturlesen von Fehlern und Unleserlichkeit befreien. Dieselbe Prüfkette nutzen Sie für Texte in der Öffentlichkeitsarbeit wie für die Kundenkommunikation. Für die Planung von Inhalten lesen Sie auch den Artikel über die Vorgehensweise beim Content-Marketing, für die Kundenbetreuung den Artikel über die Kundenkommunikation bei Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

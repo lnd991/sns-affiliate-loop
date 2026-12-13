@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画編集で字幕を入れる前の確認項目"
-description: "字幕を入れる前に、用途、文字起こしの方法、字幕の体裁、タイミング調整、表記ゆれ、書き出しの6項目を順に確認する手順を整理します。"
+title: 動画編集で字幕を入れる前の確認項目
+description: 字幕を入れる前に、用途、文字起こしの方法、字幕の体裁、タイミング調整、表記ゆれ、書き出しの6項目を順に確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-623.svg
 translation_key: video-editing-subtitles-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 字幕は、音声を聞けない人への情報保障だけでなく、音を出せない場所で見る人や、内容を早くつかみたい人にも役立ちます。先に「誰に、何のために見せるか」を決めると、必要な精度と作業量が変わります。動画編集を学び始めたばかりなら[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、操作を減らしたいなら[動画編集のショートカット](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/)、使うソフトは[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も参考にしてください。
 

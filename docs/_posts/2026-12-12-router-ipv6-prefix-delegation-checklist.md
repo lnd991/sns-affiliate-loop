@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト"
-description: "IPv6のプレフィックス委任を使う前に、仕組み、要求する長さ、下流ルーターへの配布、影響する機器、設定場所、元に戻す手順を確認する項目を整理します。"
+title: IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト
+description: IPv6のプレフィックス委任を使う前に、仕組み、要求する長さ、下流ルーターへの配布、影響する機器、設定場所、元に戻す手順を確認する項目を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-999.svg
 translation_key: router-ipv6-prefix-delegation-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6では、回線ごとにプロバイダーからアドレスの塊（プレフィックス）が割り当てられ、ルーターがそれを家庭内の複数のネットワークに分けて配ります。この仕組みをプレフィックス委任（PD、Prefix Delegation）と呼びます。PDを変えると、家中のIPv6アドレスがまとめて変わる可能性があるため、目的と戻し方を先に決めておくことが大切です。IPv6設定全体の確認は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、家庭内のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)、DNSの配布方法は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)もあわせて参考にしてください。
 

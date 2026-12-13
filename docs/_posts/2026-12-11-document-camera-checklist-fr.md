@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Caméras de documents avant l'achat — vérifier l'emplacement et la connexion"
+title: Caméras de documents avant l'achat — vérifier l'emplacement et la connexion
 description: "Avant d'adopter une caméra de documents, voici les étapes pour vérifier l'emplacement, les appareils à connecter, la méthode de connexion, l'utilisation, le passage du câble et les conditions tarifaires."
 category: device
 translation_key: document-camera-checklist
 lang: fr
 permalink: /fr/2026/12/11/document-camera-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-272.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Pour filmer des documents ou des objets vers l'écran, on envisage parfois une caméra de documents. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour le choix des appareils à connecter, consultez aussi « Webcam pour le télétravail », et pour préparer la lecture de documents, [Scanner avant l'achat](/sns-affiliate-loop/fr/2026/12/11/scanner-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

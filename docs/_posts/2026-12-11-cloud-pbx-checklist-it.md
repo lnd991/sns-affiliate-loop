@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un centralino PBX cloud — verifica di numeri ed interni"
+title: Controlli prima di introdurre un centralino PBX cloud — verifica di numeri ed interni
 description: "Prima di introdurre un centralino PBX cloud, riassumiamo i punti da verificare: numeri di telefono utilizzati, intervallo degli interni, flusso di chiamate in entrata e in uscita, condizioni di prezzo e procedura di disdetta."
 category: business
 translation_key: cloud-pbx-checklist
 lang: it
 permalink: /it/2026/12/11/cloud-pbx-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-190.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Il centralino PBX cloud è usato come sistema che permette di utilizzare i numeri di telefono aziendali indipendentemente dal luogo. Prima di introdurlo, è importante verificare i numeri utilizzati, l'intervallo degli interni e il flusso di chiamate in entrata e in uscita. Per il modo di ricevere le chiamate consulta anche la procedura per l'uso del trasferimento di chiamata, e per la registrazione della gestione dei clienti la gestione dei clienti nel lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

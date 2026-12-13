@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの電気代を見直すチェックリスト"
-description: "在宅時間が長くなると増えやすいPC・照明・エアコン・暖房の電気代を、使用量の記録から契約の見直し、機器ごとの節電、経費按分まで順に整理します。"
+title: 在宅ワークの電気代を見直すチェックリスト
+description: 在宅時間が長くなると増えやすいPC・照明・エアコン・暖房の電気代を、使用量の記録から契約の見直し、機器ごとの節電、経費按分まで順に整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-849.svg
 translation_key: home-office-electricity-cost-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25AF%2580%25E9%259B%25BB%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 
 在宅ワークでは通勤が減る一方、PC・モニター・照明・空調を自宅で長時間使うため、電気代が増えやすいものです。ここでは、感覚で節電するのではなく、数字を記録しながら見直す順番をまとめます。暑さや寒さを我慢するための記事ではありません。安全と快適さを保ったまま、無駄を減らすためのチェックリストです。

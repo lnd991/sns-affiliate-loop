@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de introduzir a bandeja de teclado — confirme o local de instalação e a altura"
+title: Antes de introduzir a bandeja de teclado — confirme o local de instalação e a altura
 description: "Passos para confirmar local de instalação, altura, tamanho, estabilidade, organização dos cabos e condições de preço antes de introduzir a bandeja de teclado."
 category: desk
 translation_key: keyboard-tray-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/keyboard-tray-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-225.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao colocar o teclado sob a mesa, você pode considerar a introdução de uma bandeja de teclado. Antes de escolher, é importante confirmar o local de instalação e a altura. Para a escolha dos dispositivos de entrada, veja também o guia de mouse e teclado para trabalho em casa; para verificar o ambiente da mesa, veja também a checklist para organizar o ambiente de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

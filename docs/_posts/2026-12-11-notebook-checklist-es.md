@@ -3,12 +3,23 @@ layout: post
 title: "Antes de comprar un cuaderno: qué va a escribir y de qué tamaño"
 description: "Pasos para comprobar el alcance de lo que va a escribir, el tamaño, la encuadernación, el lugar donde guardarlo, cómo transportarlo y las condiciones de precio antes de comprar un cuaderno."
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: notebook-checklist
 lang: es
 permalink: /es/2026/12/11/notebook-checklist/
 image: /assets/img/post-279.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Cuando organiza sus ideas escribiendo en papel, puede plantearse comprar un cuaderno. Antes de elegirlo, conviene comprobar el alcance de lo que va a escribir y el tamaño. Para escribir con un dispositivo electrónico, consulte también [Antes de comprar un bloc de notas electrónico](/sns-affiliate-loop/es/2026/12/11/electronic-memo-pad-checklist/); para archivar documentos, [Antes de comprar una carpeta de anillas](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

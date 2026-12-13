@@ -6,9 +6,20 @@ category: business
 translation_key: video-production-ordering-checklist
 lang: id
 permalink: /id/2026/12/11/video-production-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-189.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat menggunakan video untuk pengumuman atau penjelasan bisnis, produksi kadang dipercayakan ke pihak eksternal. Sebelum memesan, penting untuk menetapkan tujuan, materi yang diperlukan, durasi, dan tenggat waktu. Untuk cara umum melakukan outsourcing, lihat juga panduan pemeriksaan saat meng-outsource pekerjaan; untuk perencanaan penyampaian, lihat juga cara menjalankan pemasaran konten. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

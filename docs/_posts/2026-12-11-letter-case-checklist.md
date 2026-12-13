@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "レターケースの導入前確認 — 入れる郵便物と置き場所の確認"
-description: "レターケースを導入する前に、入れる郵便物の範囲、置き場所、大きさ、仕切りの数、取り出し方、料金条件を確認する手順を整理します。"
+title: レターケースの導入前確認 — 入れる郵便物と置き場所の確認
+description: レターケースを導入する前に、入れる郵便物の範囲、置き場所、大きさ、仕切りの数、取り出し方、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-276.svg
 translation_key: letter-case-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 郵便物や封筒をまとめて置く場合、レターケースの導入を検討することがあります。選ぶ前に、入れる郵便物の範囲と置き場所を確認しておくことが大切です。書類を立てる収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)、小物の置き場は[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)も参考にしてください。
 

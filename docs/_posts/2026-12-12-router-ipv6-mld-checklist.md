@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のMLDを確認するチェックリスト"
-description: "IPv6のマルチキャスト制御に使われるMLDの役割とスヌーピングの影響を整理し、設定前の確認項目、設定後の確認方法、元に戻す手順をまとめます。"
+title: IPv6のMLDを確認するチェックリスト
+description: IPv6のマルチキャスト制御に使われるMLDの役割とスヌーピングの影響を整理し、設定前の確認項目、設定後の確認方法、元に戻す手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1037.svg
 translation_key: router-ipv6-mld-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 IPv6では、アドレス解決やルーターの発見、DHCPv6のやり取りにもマルチキャストが使われます。MLD（Multicast Listener Discovery）は、端末が「このグループを受信したい」とルーターやスイッチに伝えるための仕組みで、IPv4のIGMPに相当します。MLDスヌーピングを有効にすると、スイッチは必要なポートにだけマルチキャストを転送しますが、設定を誤るとIPv6そのものがつながらなくなります。IPv4側の考え方は[IGMPスヌーピングの確認](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)、ルーター広告の設定は[IPv6ルーター広告の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、有線の機器構成は[ネットワークスイッチの選び方](/sns-affiliate-loop/2026/12/12/network-switch-selection-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Começar um trabalho paralelo em casa — preparação para abrir o negócio e o primeiro passo"
+title: Começar um trabalho paralelo em casa — preparação para abrir o negócio e o primeiro passo
 description: "Organizamos, para quem começa um trabalho paralelo em casa, a definição do objetivo, as notificações, a escolha e a condução do trabalho. Também apresentamos como decidir a divisão do tempo com o trabalho principal."
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-118-home-office-side-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-118.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Muitas pessoas obtêm renda com trabalho remoto e atividades paralelas, mas, ao começar um novo trabalho paralelo, a preparação e a construção do ambiente são importantes. Propomos o primeiro passo para começar um trabalho paralelo em casa e o básico da preparação para abrir o negócio. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

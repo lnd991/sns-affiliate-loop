@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'une pochette transparente — documents à insérer et méthode de retrait"
+title: Vérification avant achat d'une pochette transparente — documents à insérer et méthode de retrait
 description: "Avant d'adopter une pochette transparente : taille des documents à insérer, nombre de pochettes, façon de mettre les intercalaires, méthode de retrait, emplacement et conditions tarifaires, à vérifier dans la notice."
 category: business
 translation_key: clear-file-checklist
 lang: fr
 permalink: /fr/2026/12/11/clear-file-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-319.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lorsque vous transportez des documents en les séparant, vous pouvez envisager l'adoption d'une pochette transparente. Avant de choisir, il est important de vérifier la taille des documents à insérer et le nombre de pochettes. Pour la méthode de classement des documents, consultez aussi la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/), et pour ranger les documents debout, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

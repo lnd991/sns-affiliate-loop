@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AI画像生成を仕事で使うチェックリスト"
-description: "AIで画像を作って仕事に使うときに、用途、参照素材、出力の利用条件、実在人物やブランドとの類似、画像特有の仕上がり確認、表示、記録の残し方を整理します。"
+title: AI画像生成を仕事で使うチェックリスト
+description: AIで画像を作って仕事に使うときに、用途、参照素材、出力の利用条件、実在人物やブランドとの類似、画像特有の仕上がり確認、表示、記録の残し方を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1309.svg
 translation_key: ai-image-generation-work-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 AI画像生成は、資料の挿絵やSNS用の画像を短時間で作れます。文章と違って、見た目の不自然さや権利の問題が画像に現れるため、公開前の確認が重要です。画像ならではの観点を中心に整理します。

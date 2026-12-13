@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "HDMI کیبل لگانے سے پہلے تصدیق — ٹرمینل کی قسم اور لمبائی کی تصدیق"
-description: "HDMI کیبل منتخب کرنے سے پہلے منسلک کیا جانے والا آلہ، ٹرمینل کی قسم، درکار لمبائی، کیبل کی ترتیب، رکھنے کا طریقہ اور قیمت کی شرائط کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔"
+title: HDMI کیبل لگانے سے پہلے تصدیق — ٹرمینل کی قسم اور لمبائی کی تصدیق
+description: HDMI کیبل منتخب کرنے سے پہلے منسلک کیا جانے والا آلہ، ٹرمینل کی قسم، درکار لمبائی، کیبل کی ترتیب، رکھنے کا طریقہ اور قیمت کی شرائط کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔
 category: device
 translation_key: hdmi-cable-checklist
 lang: ur
 permalink: /ur/2026/12/11/hdmi-cable-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-202.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 آلات اور ڈسپلے کو منسلک کرتے وقت، HDMI کیبل کے ٹرمینل کی قسم اور لمبائی استعمال کی آسانی پر اثر انداز ہوتی ہے۔ انتخاب سے پہلے منسلک کیے جانے والے آلے اور رکھنے کی جگہ کے درمیان فاصلے کی تصدیق کر لینا اہم ہے۔ دیگر کیبلز کے لیے [USB-C کیبل لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/usb-c-cable-checklist/) اور رابطے کے ماحول کی تصدیق کے لیے [USB-C ہب لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/usb-c-hub-checklist/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

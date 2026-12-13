@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Langkah memeriksa pembukaan toko online — hal yang perlu dipastikan sebelum mulai berjualan produk"
+title: Langkah memeriksa pembukaan toko online — hal yang perlu dipastikan sebelum mulai berjualan produk
 description: "Langkah memeriksa produk yang dijual, metode pembayaran dan pengiriman, ketentuan harga, tampilan toko, dan penanganan data pribadi sebelum membuka toko online."
 category: business
 translation_key: online-shop-setup-checklist
 lang: id
 permalink: /id/2026/12/11/online-shop-setup-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-169.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat menjual produk sebagai pekerjaan sampingan, membuka toko online tidak hanya memerlukan pendaftaran produk, tetapi juga persiapan pembayaran, pengiriman, dan penanganan pertanyaan pelanggan. Dengan merangkum hal yang perlu diperiksa sebelum membuka toko, Anda dapat mencegah masalah setelah mulai berjualan. Untuk pendaftaran domain, lihat juga prosedur pendaftaran domain HP pekerjaan sampingan; untuk kontrak server, lihat juga prosedur pemeriksaan sebelum kontrak server sewa HP pekerjaan sampingan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

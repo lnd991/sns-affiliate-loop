@@ -6,9 +6,20 @@ category: desk
 translation_key: shredder-checklist
 lang: es
 permalink: /es/2026/12/11/shredder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-200.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Cuando trata en casa documentos que ya no necesita, puede plantearse instalar una destructora de documentos. Antes de elegirla, es importante comprobar el alcance de los documentos que va a triturar y el lugar de colocación. Consulte también Medidas de seguridad de la información en el trabajo en casa para el tratamiento de la información y Organización del escritorio en el trabajo en casa para la distribución sobre el escritorio. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

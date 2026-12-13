@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Kontaktformular vorbereiten – Eingabefelder und personenbezogene Daten prüfen"
+title: Kontaktformular vorbereiten – Eingabefelder und personenbezogene Daten prüfen
 description: "Wir fassen zusammen, was Sie beim Vorbereiten eines Kontaktformulars prüfen: Eingabefelder, Umgang mit personenbezogenen Daten, Antworten nach dem Absenden, Schutz vor Spam und Preisbedingungen."
 category: business
 translation_key: inquiry-form-checklist
 lang: de
 permalink: /de/2026/12/11/inquiry-form-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-172.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Auf der Website eines Nebenerwerbs und auf Seiten, die über Ihre Arbeit informieren, wird ein Kontaktformular als Kontaktmöglichkeit genutzt. Bevor Sie das Formular einrichten, ist es wichtig, die erhobenen Angaben, den Umgang mit personenbezogenen Daten und die Bearbeitung nach dem Absenden festzulegen. Zur Vorbereitung vor dem Start einer Website lesen Sie auch Was vor dem Eröffnen einer Website im Nebenerwerb zu prüfen ist, und zum Kundenkontakt die Notizen zu Kundenkontakt in der Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir o papel sulfite — uso e espessura do papel"
+title: Confirmação antes de introduzir o papel sulfite — uso e espessura do papel
 description: "Organiza os passos para confirmar, antes de introduzir o papel sulfite, a área de uso, a referência de espessura do papel, a compatibilidade com a impressão, o método de armazenamento, o local de guardar e as condições de preço."
 category: desk
 translation_key: copy-paper-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/copy-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-372.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Para o papel usado em impressão ou anotações, escolher fica mais fácil quando o uso está definido. No papel sulfite, a compatibilidade entre a situação de uso e a espessura do papel altera a facilidade de transparência no verso e de atolamento. Para a confirmação do equipamento de impressão, consulte também a confirmação antes de introduzir a impressora, e para a escolha do papel de escrita, a confirmação antes de introduzir o caderno. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

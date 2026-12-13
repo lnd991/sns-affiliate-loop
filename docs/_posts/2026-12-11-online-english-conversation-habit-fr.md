@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Astuces pour continuer les conversations en anglais en ligne — procédure d'apprentissage entre les tâches de télétravail"
+title: Astuces pour continuer les conversations en anglais en ligne — procédure d'apprentissage entre les tâches de télétravail
 description: "Lors de la poursuite de conversations en anglais en ligne entre les tâches de télétravail, procédure à suivre pour choisir l'horaire des cours, vérifier l'environnement sonore et organiser la préparation et la révision."
 category: learn
 translation_key: online-english-conversation-habit
 lang: fr
 permalink: /fr/2026/12/11/online-english-conversation-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-152.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lorsque vous poursuivez des conversations en anglais en ligne entre vos tâches de télétravail, décider à l'avance de l'horaire des cours et de la procédure de préparation facilite la poursuite de l'apprentissage sans perturber le déroulement du travail. Ici, nous organisons les points à vérifier avant, pendant et après le cours. Pour la façon d'organiser le temps d'apprentissage, veuillez aussi consulter « Plan d'apprentissage en télétravail », et pour les habitudes de lecture et de prise de notes, « Astuces pour continuer à apprendre avec des livres électroniques ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

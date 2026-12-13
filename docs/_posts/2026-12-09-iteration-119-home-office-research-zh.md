@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "副业的信息收集与市场调研 — 调查顺序与信息甄别"
-description: "整理副业计划所用的信息收集与市场调研，包括调查顺序和信息甄别方法。"
+title: 副业的信息收集与市场调研 — 调查顺序与信息甄别
+description: 整理副业计划所用的信息收集与市场调研，包括调查顺序和信息甄别方法。
 category: learn
 translation_key: iteration-119-home-office-research
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-119-home-office-research/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-119.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 开始在家工作或副业时，信息收集和市场调研是成功的关键。本文提出支持在家开始副业的调研方法，以及利用信息进行决策的过程。本中文版不包含日文版的联盟广告链接。
 

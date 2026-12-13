@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのノートPCとデスクトップPC — 用途別の選び方"
-description: "在宅で長時間作業をする場合は、ノートPCかデスクトップPCかで考える必要があります。OSの要件と作業内容に応じて選ぶポイントを整理します。"
+title: 在宅ワークのノートPCとデスクトップPC — 用途別の選び方
+description: 在宅で長時間作業をする場合は、ノートPCかデスクトップPCかで考える必要があります。OSの要件と作業内容に応じて選ぶポイントを整理します。
 category: device
 translation_key: iteration-078-home-office-pc-choice
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-078.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅で仕事をする場合、ノートPCかデスクトップPCのどちらを選ぶかは、作業内容によって変わります。モバイル性を求めるならノートPC、拡張性や性能を求めるならデスクトップPCが向いています。ここではOSの要件と作業内容に応じた判断のポイントを整理します。
 

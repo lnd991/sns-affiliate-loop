@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "副業の収支管理と資金計画 — 数字で見る事業の土台"
-description: "副業の収入と支出を把握し、資金計画を立てるときの記録項目と考え方を整理します。月ごとの収支を見直す手順を紹介します。"
+title: 副業の収支管理と資金計画 — 数字で見る事業の土台
+description: 副業の収入と支出を把握し、資金計画を立てるときの記録項目と考え方を整理します。月ごとの収支を見直す手順を紹介します。
 category: business
 translation_key: iteration-120-home-office-finance
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-120.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_advertiser: とくとくBB光 mini
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワーク・副業で収入を得ている場合、収支管理と資金計画は事業を守るために重要です。副業の経済的基盤を確立し、持続可能な経営を目指すための方法を提案します。
 

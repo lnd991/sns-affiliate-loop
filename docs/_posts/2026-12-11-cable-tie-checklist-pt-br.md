@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir a abraçadeira — cabos a agrupar e local de colocação"
+title: Confirmação antes de introduzir a abraçadeira — cabos a agrupar e local de colocação
 description: "Organiza os passos para confirmar, antes de introduzir a abraçadeira, o escopo dos cabos a agrupar, como escolher o comprimento, o local de colocação, o modo de apertar, o modo de cortar e as condições de preço."
 category: desk
 translation_key: cable-tie-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/cable-tie-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-315.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao agrupar os cabos atrás da mesa, pode-se considerar a introdução de abraçadeiras. Antes de escolher, é importante confirmar o escopo dos cabos a agrupar e como escolher o comprimento. Para saber como fixar os cabos, consulte também a [confirmação antes de introduzir o organizador de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-holder-checklist/); para guardar os cabos, consulte também a [confirmação antes de introduzir a caixa de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-box-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

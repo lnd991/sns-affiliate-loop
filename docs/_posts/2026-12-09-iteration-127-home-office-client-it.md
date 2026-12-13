@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia"
+title: Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia
 description: "Come organizzare comunicazione, conferme e registrazioni per mantenere la fiducia nella gestione dei clienti quando si lavora da casa."
 category: desk
 translation_key: iteration-127-home-office-client
 lang: it
 permalink: /it/2026/12/09/iteration-127-home-office-client/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-127.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando si gestiscono i clienti da casa, le registrazioni delle comunicazioni e delle conferme restano solo nella propria testa e diventa difficile accorgersi dei malintesi. La fiducia si mantiene non solo con un linguaggio cortese, ma con «il fatto che ciò che è stato concordato resti registrato». Qui organizziamo il metodo per strutturare comunicazione, conferme e registrazioni come un unico flusso. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

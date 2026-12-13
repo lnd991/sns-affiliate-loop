@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "スマホ用三脚の導入前確認 — 置き方と高さの確認"
-description: "スマホ用三脚を導入する前に、置き場所、高さや角度の調整、安定性、充電ケーブルの取り回し、料金条件を確認する手順を整理します。"
+title: スマホ用三脚の導入前確認 — 置き方と高さの確認
+description: スマホ用三脚を導入する前に、置き場所、高さや角度の調整、安定性、充電ケーブルの取り回し、料金条件を確認する手順を整理します。
 category: device
 translation_key: smartphone-tripod-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-208.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 撮影や録画のために、スマホ用三脚の導入を検討する場合があります。選ぶ前に、置き方と高さの調整を確認しておくことが大切です。机上の置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、撮影環境は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
 

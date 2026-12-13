@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "キッチンタイマーの導入前確認 — 計れる時間と操作音の確認"
-description: "キッチンタイマーを導入する前に、計れる時間の範囲、操作音の大きさ、置き場所、電池の扱い、操作のしやすさ、料金条件を確認する手順を整理します。"
+title: キッチンタイマーの導入前確認 — 計れる時間と操作音の確認
+description: キッチンタイマーを導入する前に、計れる時間の範囲、操作音の大きさ、置き場所、電池の扱い、操作のしやすさ、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 translation_key: kitchen-timer-checklist
 image: /assets/img/post-441.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 作業や休憩の区切りを決めるとき、時間を計る道具を一つ置いておくと切り替えがしやすくなります。キッチンタイマーは、計れる時間の長さと、鳴るときの音の大きさを先に確かめておくと、使う場所を選びません。時刻を常に見る道具は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、区切りの組み立て方は[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参考にしてください。
 

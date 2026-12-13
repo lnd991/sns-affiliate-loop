@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのファイル共有 — クラウドストレージ利用前の確認手順"
-description: "在宅ワークでクラウドストレージを使ってファイルを共有するときに、共有範囲・権限・バックアップ・契約終了時の扱いを確認する手順を整理します。"
+title: 在宅ワークのファイル共有 — クラウドストレージ利用前の確認手順
+description: 在宅ワークでクラウドストレージを使ってファイルを共有するときに、共有範囲・権限・バックアップ・契約終了時の扱いを確認する手順を整理します。
 category: device
 translation_key: cloud-storage-sharing-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-154.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_advertiser: XServerドライブ
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワークでファイルを共有するときは、クラウドストレージの共有範囲や権限の設定を確認しておくと、不要な共有や誤った公開を防ぐことができます。ここでは、利用前に確認する項目と、運用中の確認手順を整理します。
 

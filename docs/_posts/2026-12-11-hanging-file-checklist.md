@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "吊り下げファイルの導入前確認 — タブの位置と引き出しの組み合わせ"
-description: "吊り下げファイルを導入する前に、入れる書類の範囲、タブの位置、引き出しの内寸、レールの有無、取り出し方、料金条件を確認する手順を整理します。"
+title: 吊り下げファイルの導入前確認 — タブの位置と引き出しの組み合わせ
+description: 吊り下げファイルを導入する前に、入れる書類の範囲、タブの位置、引き出しの内寸、レールの有無、取り出し方、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: hanging-file-checklist
 image: /assets/img/post-343.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 吊り下げファイルは、書類をタブで仕切って引き出しに吊るす収納です。買う前に、タブがどこに付くかと、手持ちの引き出しにレールが合うかを確かめておくと、あとで入れ替えずに済みます。書類を立てて置く方法は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)、引き出しの中を分ける方法は[引き出し収納の導入前確認](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/)も参考にしてください。
 

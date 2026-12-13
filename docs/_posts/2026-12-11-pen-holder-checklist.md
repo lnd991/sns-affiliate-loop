@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ペン立ての導入前確認 — 置く物と大きさの確認"
-description: "ペン立てを導入する前に、置く物の範囲、置き場所、大きさ、安定性、収納方法、料金条件を確認する手順を整理します。"
+title: ペン立ての導入前確認 — 置く物と大きさの確認
+description: ペン立てを導入する前に、置く物の範囲、置き場所、大きさ、安定性、収納方法、料金条件を確認する手順を整理します。
 category: desk
 translation_key: pen-holder-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-226.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 筆記用具をデスク上でまとめる場合、ペン立ての導入を検討することがあります。選ぶ前に、置く物の範囲と置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、書類の収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 

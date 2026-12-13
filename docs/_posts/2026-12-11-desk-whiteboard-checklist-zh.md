@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "桌面白板引入前确认 — 摆放位置与书写工具的确认"
-description: "在引入桌面白板之前，请确认摆放位置、尺寸、书写工具、擦除方法、固定方法和价格条款。"
+title: 桌面白板引入前确认 — 摆放位置与书写工具的确认
+description: 在引入桌面白板之前，请确认摆放位置、尺寸、书写工具、擦除方法、固定方法和价格条款。
 category: desk
 translation_key: desk-whiteboard-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-whiteboard-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-207.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 在桌面上整理备忘录和日程时，可以考虑引入桌面白板。在选择之前确认摆放位置和书写工具很重要。关于桌面布局，请参考在宅工作的桌面整理；关于书写环境的整理，也请参考书立引入前确认。本中文版不包含日文版的联盟广告链接。
 

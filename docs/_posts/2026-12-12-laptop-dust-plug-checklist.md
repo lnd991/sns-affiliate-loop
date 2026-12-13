@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPC用ダストプラグの導入前確認"
-description: "ノートPCの使わない端子に差すダストプラグを選ぶ前に、端子の形と数、はめ込み、抜けやすさ、持ち運び、料金を実機と商品表示で確認する手順を整理します。"
+title: ノートPC用ダストプラグの導入前確認
+description: ノートPCの使わない端子に差すダストプラグを選ぶ前に、端子の形と数、はめ込み、抜けやすさ、持ち運び、料金を実機と商品表示で確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-552.svg
 translation_key: laptop-dust-plug-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%83%80%E3%82%B9%E3%83%88%E3%83%97%E3%83%A9%E3%82%B0&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ノートPCの側面には、日常的に使わない端子もいくつか残ります。そこにダストプラグを差しておくと、ほこりや小さなごみが入りにくくなります。ただし、形が合わない、すぐ抜ける、取り外しにくいといった失敗もあるため、買う前に自分の端子を書き出しておくことが大切です。端子全体を覆う部品は[ノートPCの端子カバーの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-port-cover-checklist/)、端子を増やしたいときは[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、持ち運びの保護は[ノートPCスリーブの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-sleeve-checklist/)も参考にしてください。
 

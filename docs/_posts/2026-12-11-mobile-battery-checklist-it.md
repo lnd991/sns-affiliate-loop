@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un power bank — come scegliere capacità e porte"
+title: Controlli prima di introdurre un power bank — come scegliere capacità e porte
 description: "Riassumiamo i passi per verificare come leggere la capacità, le porte usate per la ricarica, la facilità di trasporto, la necessità dei cavi e le condizioni di prezzo prima di introdurre un power bank."
 category: device
 translation_key: mobile-battery-checklist
 lang: it
 permalink: /it/2026/12/11/mobile-battery-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-191.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Quando si usa uno smartphone o un tablet fuori casa, può capitare di valutare l'introduzione di un power bank. Prima di scegliere è importante verificare come si legge la capacità, le porte usate per la ricarica e la facilità di trasporto. Per la verifica dell'ambiente di connessione consulta anche i controlli prima dell'acquisto di un hub USB-C, e per rivedere il modo di appoggiare il telefono l'articolo sui controlli prima dell'acquisto di un supporto per smartphone. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

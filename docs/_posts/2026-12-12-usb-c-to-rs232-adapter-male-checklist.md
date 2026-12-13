@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RS-232アダプター（DB9オス）の選び方の導入前確認"
-description: "USB-C端子からRS-232機器へつなぐDB9オス端子のアダプターを買う前に、アダプターとケーブルの違い、雄雄になる組み合わせ、ストレート/クロス、変換チップ、対応OS、料金の6項目を、機器の説明書と商品の仕様で突き合わせる手順を整理します。"
+title: USB-C→RS-232アダプター（DB9オス）の選び方の導入前確認
+description: USB-C端子からRS-232機器へつなぐDB9オス端子のアダプターを買う前に、アダプターとケーブルの違い、雄雄になる組み合わせ、ストレート/クロス、変換チップ、対応OS、料金の6項目を、機器の説明書と商品の仕様で突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9023.svg
 translation_key: usb-c-to-rs232-adapter-male-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%AA%E3%82%B9&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 ルーターのコンソール操作、UPSの状態監視、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。DB9オスのアダプターは、機器側のメス（穴）端子に差し込む形です。アダプター全般は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、DB9オスのケーブルは[USB-C→RS-232（DB9オス）ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-male-checklist/)、シリアル接続の基本は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "スタイラスペンの導入前確認 — 対応機器と充電の確認"
-description: "スタイラスペンを導入する前に、対応する機器、充電の取り方、保管場所、ペン先の扱い、大きさ、料金条件を確認する手順を整理します。"
+title: スタイラスペンの導入前確認 — 対応機器と充電の確認
+description: スタイラスペンを導入する前に、対応する機器、充電の取り方、保管場所、ペン先の扱い、大きさ、料金条件を確認する手順を整理します。
 category: device
 translation_key: stylus-pen-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-232.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 タブレットでメモや作業を行う場合、スタイラスペンの導入を検討することがあります。選ぶ前に、対応する機器の案内と充電の取り方を確認しておくことが大切です。タブレットの準備は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)、置き場所の配置は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。
 

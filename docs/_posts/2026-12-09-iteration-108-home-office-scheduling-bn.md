@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "বাড়ি থেকে কাজের সময় ব্যবস্থাপনা — দিন গোছানো ও মনোযোগ নিশ্চিত করা"
+title: বাড়ি থেকে কাজের সময় ব্যবস্থাপনা — দিন গোছানো ও মনোযোগ নিশ্চিত করা
 description: "বাড়ি থেকে কাজে সময় ভাগ করার জন্য অগ্রাধিকার ঠিক করার উপায়, দিনের রুটিন এবং মনোযোগে বাধা দেওয়া কারণ কমানোর উপায় সাজানো হয়েছে।"
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: bn
 permalink: /bn/2026/12/09/iteration-108-home-office-scheduling/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-108.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 বাড়ি থেকে কাজে যাতায়াত ও অফিস ছাড়ার কোনো সীমা না থাকায় সময় কীভাবে ব্যবহার করবেন তা আপনার ওপর নির্ভর করে। কাজের সূচি খুব ভরে ফেললেও, উল্টো কিছু নির্ধারণ না করলেও মনোযোগ টেকে না। এখানে দিন কীভাবে গোছাবেন এবং মনোযোগে বাধা দেওয়া কারণ কীভাবে কমাবেন তা সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

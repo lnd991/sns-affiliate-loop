@@ -6,9 +6,20 @@ category: desk
 translation_key: awl-checklist
 lang: es
 permalink: /es/2026/12/11/awl-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-381.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Para hacer pequeños agujeros o marcar pliegues en el papel se puede usar un punzón. Según si el grosor de la punta y el agarre están equilibrados, cambia la facilidad para acertar en la posición deseada. Para las herramientas con las que se hacen agujeros también puede consultar Antes de comprar un perforador, y para las de corte, Antes de comprar un cúter. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

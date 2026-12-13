@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "集中時間を守る通知の整理"
-description: "通知を重要度で棚卸しし、集中時間を先に予定へ入れ、連絡すべき相手だけを許可する手順を整理します。Windowsの応答不可と、iPhone・Macの集中モードの設定例付きです。"
+title: 集中時間を守る通知の整理
+description: 通知を重要度で棚卸しし、集中時間を先に予定へ入れ、連絡すべき相手だけを許可する手順を整理します。Windowsの応答不可と、iPhone・Macの集中モードの設定例付きです。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-964.svg
 translation_key: focus-notifications
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワークでは、通知が来るたびに集中が切れ、元の作業に戻るまで時間がかかります。通知を全部切るのではなく、「今すぐ見るもの」「決めた時刻に見るもの」「要らないもの」に分け、集中時間には必要な連絡だけを通すのが現実的です。日本語版Windowsでは「応答不可」、Apple製品では「集中モード」と呼ばれます。
 

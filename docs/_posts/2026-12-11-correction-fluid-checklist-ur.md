@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "کارکشن فلوئڈ لگانے سے پہلے تصدیق — لگانے اور خشک کرنے کے طریقے کی تصدیق"
-description: "کارکشن فلوئڈ لگانے سے پہلے درست کرنے کی حد، لگانے کا طریقہ، خشک کرنے کا طریقہ، برش کی دیکھ بھال، رکھنے کا طریقہ اور قیمت کی شرائط کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔"
+title: کارکشن فلوئڈ لگانے سے پہلے تصدیق — لگانے اور خشک کرنے کے طریقے کی تصدیق
+description: کارکشن فلوئڈ لگانے سے پہلے درست کرنے کی حد، لگانے کا طریقہ، خشک کرنے کا طریقہ، برش کی دیکھ بھال، رکھنے کا طریقہ اور قیمت کی شرائط کی تصدیق کے اقدامات ترتیب دیے گئے ہیں۔
 category: learn
 translation_key: correction-fluid-checklist
 lang: ur
 permalink: /ur/2026/12/11/correction-fluid-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-385.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 غلط لکھے گئے حرف کو مٹانے کے لیے اس پر لگانے کی صورت میں کارکشن فلوئڈ باریک حصوں کے لیے بھی موزوں ہے۔ لگانے اور خشک کرنے کا طریقہ پہلے سے طے کر لیں تو اوپر سے دوبارہ لکھتے وقت پھیلنے کا امکان کم ہو جاتا ہے۔ ٹیپ سے درست کرنے کے طریقے کے لیے [کارکشن ٹیپ لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/correction-tape-checklist/) اور لکھنے کے اوزار کے لیے [بال پین لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/ballpoint-pen-checklist/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

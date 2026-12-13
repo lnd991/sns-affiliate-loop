@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "互联网FAX的使用步骤 — 发送和接收前确认事项"
-description: "使用互联网FAX时，请确认获取号码、发送和接收的动作确认、接收数据的保存以及解约时的处理等步骤。"
+title: 互联网FAX的使用步骤 — 发送和接收前确认事项
+description: 使用互联网FAX时，请确认获取号码、发送和接收的动作确认、接收数据的保存以及解约时的处理等步骤。
 category: business
 translation_key: internet-fax-usage-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/internet-fax-usage-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-156.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 使用传真发送和接收文件时，在居家办公中可以使用互联网FAX。在开始使用之前，确认获取号码的方法和接收数据的处理方式，有助于稳定运行。发票等文件的管理还可参考副业的发票与付款管理。本中文版不包含日文版的联盟广告链接。
 

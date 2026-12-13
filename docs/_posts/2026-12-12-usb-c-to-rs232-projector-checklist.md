@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RS-232（プロジェクター制御）アダプターの選び方の導入前確認"
-description: "プロジェクターをUSB-CからRS-232Cで制御する前に、制御端子の種類と有効化設定、メーカー別のコマンド形式、ストレート/クロスの別、変換チップと対応OS、料金を説明書で突き合わせる手順を整理します。"
+title: USB-C→RS-232（プロジェクター制御）アダプターの選び方の導入前確認
+description: プロジェクターをUSB-CからRS-232Cで制御する前に、制御端子の種類と有効化設定、メーカー別のコマンド形式、ストレート/クロスの別、変換チップと対応OS、料金を説明書で突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50030-usb-c-to-rs232-projector-checklist.svg
 translation_key: usb-c-to-rs232-projector-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 プロジェクターの電源や入力切替をパソコンから操作するには、映像端子とは別の制御用シリアル端子を使います。端子の見分けは[モニターの接続端子の確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブルは[USB-C→RS-232ケーブルの確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、テレビ制御との違いは[USB-C→RS-232（テレビ制御）の確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-tv-checklist/)も参考にしてください。
 

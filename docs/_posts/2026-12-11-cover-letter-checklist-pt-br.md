@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de enviar uma carta de encaminhamento — confirme os anexos e o destinatário"
+title: Antes de enviar uma carta de encaminhamento — confirme os anexos e o destinatário
 description: "Passos para confirmar o escopo dos itens a escrever, o destinatário, os anexos, a forma de escrever a data, o método de envio e as condições de preço antes de escrever uma carta de encaminhamento."
 category: business
 translation_key: cover-letter-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/cover-letter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-412.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao enviar documentos, uma carta de encaminhamento permite ver de imediato o que foi enviado. Confirmar antes se o destinatário e os anexos coincidem reduz trocas de correspondência depois do envio. Para saber como embalar os documentos, consulte também o guia de verificação prévia do envelope; para organizar os documentos antes do envio, o [guia de verificação prévia da pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

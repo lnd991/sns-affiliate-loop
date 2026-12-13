@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期"
-description: "整理委托印制工作用年贺状时的流程，确认收件人面、文案、数量与交期显示。"
+title: 工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期
+description: 整理委托印制工作用年贺状时的流程，确认收件人面、文案、数量与交期显示。
 category: business
 translation_key: business-new-year-card-printing
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-new-year-card-printing/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-147.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 工作的年贺状需要在年末忙碌时期集中准备。委托印刷时，数据的错误或交期的遗漏会直接影响送达对象对您的印象。本文整理委托前确认收件人、文案、数量和交期的流程。本中文版不包含日文版的联盟广告链接。
 

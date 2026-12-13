@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Desk trash bin before you buy — checking size and placement"
+title: Desk trash bin before you buy — checking size and placement
 description: "How to check size, placement, trash bag use, lid, and pricing terms before buying a desk trash bin."
 category: desk
 translation_key: desk-trash-bin-checklist
 lang: en
 permalink: /en/2026/12/11/desk-trash-bin-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-204.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 If you want to collect trash around your desk, you may consider a desk trash bin. Before choosing one, it is important to check its size and placement. For desk arrangement, see also the work-from-home desk organization; for handling paper, see also the shredder pre-purchase check. This English edition does not carry the Japanese edition's affiliate link.
 

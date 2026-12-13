@@ -6,9 +6,20 @@ category: business
 translation_key: business-new-year-card-printing
 lang: en
 permalink: /en/2026/12/11/business-new-year-card-printing/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-147.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Business New Year cards are usually prepared all together during the busy year-end period. When you outsource printing, mistakes in your data or a missed delivery time directly affect the impression you make on the recipient. This article organises the steps for checking addresses, wording, quantity, and delivery times before outsourcing. This English edition does not carry the Japanese edition's affiliate link.
 

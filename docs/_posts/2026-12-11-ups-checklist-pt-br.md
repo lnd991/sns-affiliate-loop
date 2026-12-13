@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar um UPS — confirme os dispositivos a conectar e o local de instalação"
+title: Antes de instalar um UPS — confirme os dispositivos a conectar e o local de instalação
 description: "Passos para confirmar os dispositivos a conectar, o local de instalação, o método de conexão, o método de recarga, o armazenamento e as condições de preço antes de instalar um UPS."
 category: device
 translation_key: ups-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/ups-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-254.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao querer evitar que os dispositivos parem durante uma queda de energia, você pode considerar a instalação de um UPS. Antes de escolher, é importante confirmar os dispositivos a conectar e o local de instalação. Para verificações gerais sobre energia elétrica, consulte também o guia de energia e tomadas para trabalho em casa; para outra forma de posicionar a fonte de energia, consulte também o guia de verificação antes de instalar uma fonte de energia portátil. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

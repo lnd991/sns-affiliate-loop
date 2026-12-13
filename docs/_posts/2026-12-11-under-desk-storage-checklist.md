@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスク下収納の導入前確認 — 脚との干渉と引き出し方の確認"
-description: "デスク下収納を導入する前に、脚との干渉、設置する高さ、引き出し方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
+title: デスク下収納の導入前確認 — 脚との干渉と引き出し方の確認
+description: デスク下収納を導入する前に、脚との干渉、設置する高さ、引き出し方、ケーブルの取り回し、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-427.svg
 translation_key: under-desk-storage-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 デスク下は、椅子の座面や膝の動きと、引き出しの開閉が重なりやすい場所です。収納を置く前に、脚の内側にどれだけ空きがあるかと、引き出しを引いたときに手前へどれだけ出るかを測っておくと、置き場所で迷いません。引き出しの中の整理は[引き出し収納の導入前確認](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/)、配線のまとめ方は[ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/)も参考にしてください。
 

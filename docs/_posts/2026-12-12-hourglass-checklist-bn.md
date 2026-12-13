@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "বালিঘড়ি ব্যবহার শুরুর আগে যাচাই — মাপার সময় ও বালির পরিমাণ দেখার উপায়"
+title: বালিঘড়ি ব্যবহার শুরুর আগে যাচাই — মাপার সময় ও বালির পরিমাণ দেখার উপায়
 description: "বালিঘড়ি কেনার আগে মাপার সময়, বালির পরিমাণ, রাখার জায়গা, ব্যবহারের নিয়ম, বিরতি ও মূল্যের শর্ত যাচাই।"
 category: learn
 translation_key: hourglass-checklist
 lang: bn
 permalink: /bn/2026/12/12/hourglass-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-442.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 মনোযোগের বিরতি কত মিনিট হবে ঠিক করার সময় বালিঘড়ির বালি শেষ হওয়ার সময়কে মাপকাঠি ধরলে বাকি সময় সংখ্যায় নয়, বালির কমার ধরনে দেখা যায়। বালিঘড়িতে ব্যাটারি বা শব্দ লাগে না, উল্টে দিলে একই সময় আবার চলে, তাই ডেস্কে একটি রাখলেই বিরতির সংকেত পাওয়া যায়। কাজের পরিবেশ সাজানোর কথা [বাড়ি থেকে কাজের ডিজিটাল ডিটক্স](/sns-affiliate-loop/bn/2026/12/09/iteration-137-home-office-digital-detox/), আর দিনের সময় সাজানোর কথা [বাড়ি থেকে কাজের সময় ব্যবস্থাপনা](/sns-affiliate-loop/bn/2026/12/09/iteration-108-home-office-scheduling/)তে দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

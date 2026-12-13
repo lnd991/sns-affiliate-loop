@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Plano de estudos no trabalho remoto — uma estrutura para continuar se qualificando"
-description: "Organizamos como montar e revisar um plano de estudos para desenvolver habilidades nas brechas entre o trabalho remoto e a renda extra."
+title: Plano de estudos no trabalho remoto — uma estrutura para continuar se qualificando
+description: Organizamos como montar e revisar um plano de estudos para desenvolver habilidades nas brechas entre o trabalho remoto e a renda extra.
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-140-home-office-learning-plan/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-140.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Para adquirir novas habilidades enquanto se continua o trabalho remoto ou a renda extra, são necessários tanto tempo disponível quanto uma forma de manter a constância. Mesmo quem define metas de estudo muitas vezes vê o plano desmoronar por causa da correria. Aqui organizamos como montar um plano de estudos sustentável e como registrá-lo e revisá-lo. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

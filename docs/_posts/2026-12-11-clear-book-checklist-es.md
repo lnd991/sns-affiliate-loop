@@ -6,9 +6,20 @@ category: business
 translation_key: clear-book-checklist
 lang: es
 permalink: /es/2026/12/11/clear-book-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-333.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 El libro de fundas transparentes permite separar documentos con varias fundas reunidas en un solo volumen, así que resulta cómodo cuando se llevan muchos documentos encima. Si antes de comprarlo se comprueba que encajan el conjunto de documentos que se guardarán y el número de fundas, no hará falta cambiarlo después. Para separar documentos uno a uno, consulte también la [comprobación antes de introducir una carpeta transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/); para guardar documentos de pie, la [comprobación antes de introducir una caja de archivos](/sns-affiliate-loop/es/2026/12/11/file-box-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

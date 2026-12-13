@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "آڈیو انٹرفیس لگانے سے پہلے تصدیق — ان پٹ ٹرمینل اور رکھنے کی جگہ کی تصدیق"
-description: "آڈیو انٹرفیس لگانے سے پہلے آلات، ٹرمینل، جگہ، بجلی اور قیمت کی شرائط کی تصدیق کریں۔"
+title: آڈیو انٹرفیس لگانے سے پہلے تصدیق — ان پٹ ٹرمینل اور رکھنے کی جگہ کی تصدیق
+description: آڈیو انٹرفیس لگانے سے پہلے آلات، ٹرمینل، جگہ، بجلی اور قیمت کی شرائط کی تصدیق کریں۔
 category: device
 translation_key: audio-interface-checklist
 lang: ur
 permalink: /ur/2026/12/11/audio-interface-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-430.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 آڈیو انٹرفیس خریدنے سے پہلے، سب سے پہلے لکھیں کہ کیا جوڑنا ہے۔ مائیک اور ساز ان پٹ ٹرمینل سے، اسپیکر اور ہیڈ فون آؤٹ پٹ ٹرمینل سے جوڑنے کے تصور کے ساتھ، ٹرمینلز کی تعداد اور شکل کافی ہے یا نہیں، اس کی تصدیق کر لینے سے انتخاب آسان ہو جاتا ہے۔ ان پٹ کی بنیادی باتیں [PC مائیک لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/pc-microphone-checklist/)، اور کان کے قریب تصدیق کے لیے ائیر فون لگانے سے پہلے تصدیق بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

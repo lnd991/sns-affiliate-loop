@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ペン立てを下に置けるモニター台の導入前確認"
-description: "モニター台の下にペン立てを収める前に、ペン立ての寸法、台の耐荷重、出し入れのしやすさ、放熱、サイズ、料金を自分の机と道具の実測値で確かめる手順を整理します。"
+title: ペン立てを下に置けるモニター台の導入前確認
+description: モニター台の下にペン立てを収める前に、ペン立ての寸法、台の耐荷重、出し入れのしやすさ、放熱、サイズ、料金を自分の机と道具の実測値で確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1300.svg
 translation_key: desk-monitor-riser-pen-holder-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 モニター台は画面を持ち上げ、下にキーボードや小物を置く空間を作る道具です。その下にペン立てを収めれば、机の上が広く使えますが、高さが足りずにペンが当たったり、出し入れのたびに手が届きにくかったりします。購入前に、ペン立てと台の内寸を測り合わせておくと、届いてからの行き違いを減らせます。画面を載せる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ペン立て単体の選び方は[ペンホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-pen-holder-checklist/)、筆記具をまとめる器は[ペンカップの導入前確認](/sns-affiliate-loop/2026/12/12/desk-pencil-cup-checklist/)も参考にしてください。
 

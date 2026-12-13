@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérifications avant l'installation d'un bras de microphone — emplacement de fixation et informations sur le microphone compatible"
+title: Vérifications avant l'installation d'un bras de microphone — emplacement de fixation et informations sur le microphone compatible
 description: "Avant d'installer un bras de microphone, organisez la procédure pour vérifier l'emplacement de fixation, le microphone compatible, la méthode de fixation, la méthode d'ajustement de la position, le routage du câble et les conditions de prix."
 category: device
 translation_key: microphone-arm-checklist
 lang: fr
 permalink: /fr/2026/12/11/microphone-arm-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-261.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Si vous placez un microphone sur le bureau, vous pouvez envisager l'installation d'un bras de microphone. Avant de choisir, il est important de vérifier l'emplacement de fixation et le microphone compatible. Pour vérifier le microphone lui-même, consultez également [Vérifications avant l'installation d'un microphone pour PC](/sns-affiliate-loop/fr/2026/12/11/pc-microphone-checklist/), et pour vérifier l'ensemble du son, « Vérification audio d'une réunion en ligne ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Verifiche prima di introdurre una ciabatta elettrica (presa multipla) — controllo dei dispositivi da collegare e del luogo di collocazione"
+title: Verifiche prima di introdurre una ciabatta elettrica (presa multipla) — controllo dei dispositivi da collegare e del luogo di collocazione
 description: "Riassumiamo i passaggi per verificare dispositivi da collegare, luogo di collocazione, lunghezza del cavo, numero di prese, presenza di interruttore e condizioni economiche prima di introdurre una ciabatta elettrica (presa multipla)."
 category: desk
 translation_key: power-tap-checklist
 lang: it
 permalink: /it/2026/12/11/power-tap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-243.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Quando si usa una ciabatta elettrica (presa multipla) attorno alla scrivania, è importante verificare prima i dispositivi da collegare e il luogo di collocazione, e poi scegliere. Organizzare tipi e numero dei dispositivi da collegare e lo spazio disponibile nel luogo di collocazione rende più facile la scelta. Per il concetto generale del cablaggio consulta anche alimentazione e prese elettriche per il lavoro da casa, e per un altro tema legato all'alimentazione le [verifiche prima di introdurre un alimentatore portatile](/sns-affiliate-loop/it/2026/12/11/portable-power-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

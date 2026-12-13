@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买美纹纸胶带前确认 — 粘贴位置与尺寸"
-description: "在购买美纹纸胶带之前，根据说明确认粘贴位置范围、尺寸、撕下方式、使用方法、保管方法以及价格条款的步骤。"
+title: 购买美纹纸胶带前确认 — 粘贴位置与尺寸
+description: 在购买美纹纸胶带之前，根据说明确认粘贴位置范围、尺寸、撕下方式、使用方法、保管方法以及价格条款的步骤。
 category: learn
 translation_key: masking-tape-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/masking-tape-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-290.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 临时固定便条或文件时，可能会考虑购买美纹纸胶带。选择之前，确认粘贴位置和尺寸很重要。相关确认可参考[购买便利贴前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)和[购买笔记本前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本中文版不包含日文版的联盟广告链接。
 

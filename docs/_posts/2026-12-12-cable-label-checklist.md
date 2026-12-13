@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ケーブルラベルの導入前確認"
-description: "ケーブルにラベルを貼る前に、ラベルの種類、貼る位置、はがれにくさ、文字の見やすさ、整理後の確認、料金の6点を確かめる手順をまとめます。"
+title: ケーブルラベルの導入前確認
+description: ケーブルにラベルを貼る前に、ラベルの種類、貼る位置、はがれにくさ、文字の見やすさ、整理後の確認、料金の6点を確かめる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-522.svg
 translation_key: cable-label-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 デスクの裏でケーブルが絡まると、差し替えのたびにどれがどれか分からず、間違って抜いてしまうことがあります。ラベルを貼っておけば、充電器なのかモニターなのかをひと目で見分けられます。ただし、貼る位置や素材を考えずに付けると、すぐ剥がれたり、文字が小さくて読めなかったりします。配線をまとめる前に[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、机の上の配線を隠すなら[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)、電源まわりは[電源タップの導入前確認](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)も参考にしてください。
 

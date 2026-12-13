@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "PC backup and recovery for home-office work — protect your data and prepare for sudden trouble"
+title: PC backup and recovery for home-office work — protect your data and prepare for sudden trouble
 description: "To protect the data on the PC used for home-office work, this article sets out backup and system-recovery steps based on Microsoft's backup features and recovery tools, from initial setup to responding to trouble."
 category: device
 translation_key: iteration-081-home-office-backup
 lang: en
 permalink: /en/2026/12/09/iteration-081-home-office-backup/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-081.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 To protect the data on the PC used for home-office work, this article sets out backup and system-recovery steps. Windows 11 includes backup features that are ready to use right after initial setup. Based on Microsoft's guidelines, this article covers backup settings made in advance and recovery procedures for system trouble. This English edition does not carry the Japanese edition's affiliate link.
 

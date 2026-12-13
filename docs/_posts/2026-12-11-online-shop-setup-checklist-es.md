@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procedimiento de comprobación para abrir una tienda en línea — comprobaciones antes de empezar a vender productos"
+title: Procedimiento de comprobación para abrir una tienda en línea — comprobaciones antes de empezar a vender productos
 description: "Cómo organizar los procedimientos para comprobar, antes de abrir una tienda en línea, los productos que se van a vender, los métodos de pago y envío, las condiciones de precio, la indicación de la tienda y el tratamiento de la información personal."
 category: business
 translation_key: online-shop-setup-checklist
 lang: es
 permalink: /es/2026/12/11/online-shop-setup-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-169.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Si va a vender productos con un trabajo secundario, para abrir una tienda en línea no solo necesita registrar los productos, sino también preparar el pago, el envío y la atención de consultas. Si organiza los puntos a comprobar antes de abrirla, podrá evitar problemas después de empezar a vender. Consulte también el procedimiento para adquirir un dominio para un sitio web de un trabajo secundario y el procedimiento de comprobación antes de contratar un servidor de alquiler para un sitio web de un trabajo secundario. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

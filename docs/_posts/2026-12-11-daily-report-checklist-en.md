@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Before writing a daily report — end-of-day notes and how to record carryovers"
+title: Before writing a daily report — end-of-day notes and how to record carryovers
 description: "Steps for checking the time you record, how you divide your work, how you write numbers, how you write carryovers, the recipient, and cost terms before writing a daily report."
 category: business
 translation_key: daily-report-checklist
 lang: en
 permalink: /en/2026/12/11/daily-report-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-408.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Leaving a short record at the end of the day makes it easier to plan the next morning. A daily report lasts longer when you decide at what point you write what, and what you carry over. For summarizing by the week, see the weekly report before you buy, and for meeting notes, see also the minutes before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

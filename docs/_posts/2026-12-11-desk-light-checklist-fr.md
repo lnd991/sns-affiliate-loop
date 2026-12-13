@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Lampe de bureau avant l'achat — vérifiez la zone éclairée et l'emplacement"
+title: Lampe de bureau avant l'achat — vérifiez la zone éclairée et l'emplacement
 description: "Avant d'installer une lampe de bureau, voici la procédure pour vérifier la zone éclairée, l'emplacement, la méthode de gradation, le changement de température de couleur, l'alimentation et les conditions de prix."
 category: desk
 translation_key: desk-light-checklist
 lang: fr
 permalink: /fr/2026/12/11/desk-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-353.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Pour une lampe de bureau, l'emplacement et le choix dépendent de la zone que vous voulez éclairer : vos mains pendant le travail et vos documents. Vérifiez d'abord sur le bureau la zone à éclairer, puis assurez-vous qu'il y a assez d'espace à l'endroit où poser la lampe. Même pour l'éclairage de bureau, les usages diffèrent : autour de l'écran, consultez la [vérification avant l'achat d'une barre lumineuse de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-light-bar-checklist/) ; pour la lecture à portée de main, la [vérification avant l'achat d'une lampe de lecture](/sns-affiliate-loop/fr/2026/12/11/book-light-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

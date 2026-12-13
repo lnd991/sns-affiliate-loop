@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "トレーシングペーパーの導入前確認 — 写す範囲と紙の大きさの確認"
-description: "トレーシングペーパーを導入する前に、写す範囲と紙の大きさ、透け方、書き込みやすさ、保管方法、料金条件を確認する手順を整理します。"
+title: トレーシングペーパーの導入前確認 — 写す範囲と紙の大きさの確認
+description: トレーシングペーパーを導入する前に、写す範囲と紙の大きさ、透け方、書き込みやすさ、保管方法、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-371.svg
 translation_key: tracing-paper-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 トレーシングペーパーは、下の図や文字を写す用途によって必要な大きさが変わります。使い始める前に、写す範囲と紙の大きさを測っておくと、途中で足りなくなったり、はみ出したりする失敗を減らせます。写す量の見積もりは[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、線を引く道具は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)も参考にしてください。
 

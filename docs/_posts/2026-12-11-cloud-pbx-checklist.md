@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "クラウドPBXの導入前確認 — 番号と内線の確認手順"
-description: "クラウドPBXを導入する前に、利用する電話番号、内線の範囲、発着信の流れ、料金条件、解約の手順を確認する項目を整理します。"
+title: クラウドPBXの導入前確認 — 番号と内線の確認手順
+description: クラウドPBXを導入する前に、利用する電話番号、内線の範囲、発着信の流れ、料金条件、解約の手順を確認する項目を整理します。
 category: business
 translation_key: cloud-pbx-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-190.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
-affiliate_advertiser: "ナイセンクラウド"
+affiliate_advertiser: ナイセンクラウド
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 業務電話の番号を、場所を問わず利用できる仕組みとしてクラウドPBXが使われます。導入する前に、利用する番号と内線の範囲、発着信の流れを確認しておくことが大切です。電話の受け方は[転送電話の利用手順](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 

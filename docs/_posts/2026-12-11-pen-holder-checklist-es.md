@@ -6,9 +6,20 @@ category: desk
 translation_key: pen-holder-checklist
 lang: es
 permalink: /es/2026/12/11/pen-holder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-226.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Si quiere reunir los instrumentos de escritura sobre el escritorio, puede plantearse instalar un portalápices. Antes de elegirlo, es importante confirmar de antemano el alcance de lo que se guardará y la ubicación. Como referencia para la disposición en el escritorio, consulte Organización del escritorio en el trabajo desde casa, y para el almacenamiento de documentos, consulte Comprobaciones antes de instalar un soporte para archivos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

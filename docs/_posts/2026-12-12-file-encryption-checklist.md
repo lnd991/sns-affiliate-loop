@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "仕事のファイルと端末の暗号化を確認する"
-description: "ノートPCやUSBメモリを紛失しても中身を読まれにくくするため、端末全体とファイル単位の暗号化、回復キーの保管、クライアントへの送り方、暗号化で防げないことを順に確認します。"
+title: 仕事のファイルと端末の暗号化を確認する
+description: ノートPCやUSBメモリを紛失しても中身を読まれにくくするため、端末全体とファイル単位の暗号化、回復キーの保管、クライアントへの送り方、暗号化で防げないことを順に確認します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-845.svg
 translation_key: file-encryption-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9A%97%E5%8F%B7%E5%8C%96%20USB%E3%83%A1%E3%83%A2%E3%83%AA&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワークや副業では、顧客の資料、請求書、作業中のプロジェクトファイルが1台のノートPCやUSBメモリに集中しがちです。端末を紛失・盗難されたときに中身を守るのが暗号化ですが、バックアップや共有前の確認の代わりにはなりません。
 

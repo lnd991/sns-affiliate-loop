@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Envelopes before you use them — checking the documents inside and the size"
+title: Envelopes before you use them — checking the documents inside and the size
 description: "Before using an envelope, check the scope of documents to enclose, the size, the glue margin, whether there is a window, how to write, and pricing terms."
 category: business
 translation_key: envelope-checklist
 lang: en
 permalink: /en/2026/12/11/envelope-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-366.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 When choosing an envelope, checking in advance whether the documents you send fit properly saves you from having to reinsert them after sealing. Write out the types and number of documents you want to enclose, decide whether they go in unfolded or folded, and then compare with the envelope's dimensions. For how to organize documents, see also [the clear file pre-use check](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/), and for how to store documents upright, [the document case pre-use check](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

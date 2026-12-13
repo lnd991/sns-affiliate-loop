@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل إدخال الملف الشفاف — تأكيد المستندات المراد وضعها وطريقة الإخراج"
-description: "خطوات تأكيد حجم المستندات المراد وضعها وعدد الجيوب وطريقة تسمية العناوين وطريقة الإخراج ومكان الوضع وشروط الأسعار قبل إدخال الملف الشفاف."
+title: التحقق قبل إدخال الملف الشفاف — تأكيد المستندات المراد وضعها وطريقة الإخراج
+description: خطوات تأكيد حجم المستندات المراد وضعها وعدد الجيوب وطريقة تسمية العناوين وطريقة الإخراج ومكان الوضع وشروط الأسعار قبل إدخال الملف الشفاف.
 category: business
 translation_key: clear-file-checklist
 lang: ar
 permalink: /ar/2026/12/11/clear-file-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-319.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 عند فصل المستندات وحملها، قد يفكر المرء في إدخال الملف الشفاف. قبل الاختيار، من المهم تأكيد حجم المستندات المراد وضعها وعدد الجيوب. وللتحقق المتعلق بذلك، راجع أيضًا [التحقق قبل إدخال المجلد](/sns-affiliate-loop/ar/2026/12/11/binder-checklist/) و[التحقق قبل إدخال حامل الملفات](/sns-affiliate-loop/ar/2026/12/11/file-stand-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

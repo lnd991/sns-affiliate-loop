@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Hábito de aprendizado em trabalho remoto e atividades paralelas — como criar tempo para continuar aprendendo"
-description: "Organizamos ideias para garantir tempo e manter o hábito de estudo enquanto se continua o trabalho remoto e as atividades paralelas."
+title: Hábito de aprendizado em trabalho remoto e atividades paralelas — como criar tempo para continuar aprendendo
+description: Organizamos ideias para garantir tempo e manter o hábito de estudo enquanto se continua o trabalho remoto e as atividades paralelas.
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-114-home-office-learning/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-114.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Continuar aprendendo novas habilidades no trabalho remoto e nas atividades paralelas é uma fonte de crescimento. Porém, sem o hábito de estudar continuamente, muitas vezes o aprendizado fica limitado ao curto prazo. Propomos desenhar um hábito de aprendizado contínuo e avançar o desenvolvimento pessoal de forma eficaz. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

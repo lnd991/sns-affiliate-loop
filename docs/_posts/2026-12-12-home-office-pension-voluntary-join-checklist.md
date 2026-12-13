@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの国民年金の任意加入チェックリスト"
-description: "60歳以降に国民年金へ任意加入して老齢基礎年金を増やす制度について、加入できる条件、手続きの窓口、持ち物、加入中にできないこと、年金額への効果を整理します。"
+title: フリーランスの国民年金の任意加入チェックリスト
+description: 60歳以降に国民年金へ任意加入して老齢基礎年金を増やす制度について、加入できる条件、手続きの窓口、持ち物、加入中にできないこと、年金額への効果を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-898.svg
 translation_key: home-office-pension-voluntary-join-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 
 フリーランスや個人事業主は国民年金の第1号被保険者として、60歳まで保険料を納めます。しかし、未納期間や免除期間があると、40年（480月）の納付済期間を満たせず、老齢基礎年金が満額にならないことがあります。この場合、60歳以降も任意加入して、年金額を増やせます。

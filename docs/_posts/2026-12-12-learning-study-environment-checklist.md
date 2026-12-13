@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "学習環境の整え方の導入前確認"
-description: "学習を始める前に、机の広さ、椅子、照明、騒音、スマホの扱い、集中を途切れさせない工夫を順に確認する手順を整理します。"
+title: 学習環境の整え方の導入前確認
+description: 学習を始める前に、机の広さ、椅子、照明、騒音、スマホの扱い、集中を途切れさせない工夫を順に確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-862.svg
 translation_key: learning-study-environment-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 学習に集中できない原因は、意志の弱さより環境にあることが多いものです。机の上に物が散らかっていたり、椅子が合わずに姿勢を変え続けたりすると、注意力は学習ではなく環境の調整に使われます。学習を始める前に作業場所を見直しておくと、始めたあとの中断が減ります。机まわりの照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、椅子の腰まわりは[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、学習時間の区切り方は[ポモドーロ式学習の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)も参考にしてください。
 

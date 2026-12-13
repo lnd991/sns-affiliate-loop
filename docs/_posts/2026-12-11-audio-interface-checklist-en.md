@@ -6,9 +6,20 @@ category: device
 translation_key: audio-interface-checklist
 lang: en
 permalink: /en/2026/12/11/audio-interface-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-430.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Before you buy an audio interface, first write out what you will connect. Assuming that microphones and instruments go into input jacks and that speakers and headphones go into output jacks, checking whether you have enough jacks in the right shapes makes the choice easier. For microphone basics, see [PC microphone before you buy](/sns-affiliate-loop/en/2026/12/11/pc-microphone-checklist/); for checking at your ears, an earphone before-you-buy check is also helpful. This English edition does not carry the Japanese edition's affiliate link.
 

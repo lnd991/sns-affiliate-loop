@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "DHCPv6ステートレスを設定する前の確認チェックリスト"
-description: "ステートレスDHCPv6とステートフルの違い、RAのM/Oフラグとの役割分担、DNSだけ配る場面の判断、設定後の確認と戻し方を整理します。"
+title: DHCPv6ステートレスを設定する前の確認チェックリスト
+description: ステートレスDHCPv6とステートフルの違い、RAのM/Oフラグとの役割分担、DNSだけ配る場面の判断、設定後の確認と戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1289.svg
 translation_key: router-ipv6-dhcpv6-stateless-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 IPv6でアドレスは自動設定のまま、DNSや検索ドメインだけを配りたいときに候補になるのがステートレスDHCPv6です。アドレスはSLAAC、その他の設定はDHCPv6という分担になりますが、RAのM/Oフラグとサーバー側の設定がかみ合わないと、端末によって受け取ったり受け取らなかったりします。DHCPv6全体の項目は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、RAでDNSを配る方法は[IPv6のRAでDNSを配る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ra-dns-checklist/)、アドレスの自動設定は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)もあわせて確認してください。
 

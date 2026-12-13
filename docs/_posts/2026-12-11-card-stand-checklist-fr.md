@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un support à cartes — cartes à présenter et emplacement"
+title: Vérification avant achat d'un support à cartes — cartes à présenter et emplacement
 description: "Avant d'adopter un support à cartes : cartes à présenter, emplacement, angle, dimensions, méthode de fixation et conditions tarifaires, à vérifier dans la notice."
 category: desk
 translation_key: card-stand-checklist
 lang: fr
 permalink: /fr/2026/12/11/card-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-306.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Pour présenter des cartes debout, on envisage parfois d'adopter un support à cartes. Avant de choisir, il est important de vérifier les cartes à présenter et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'un porte-livres](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/) et le [porte-documents avant l'achat](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "選択式フラッシュカードを作り始める前の確認事項"
-description: "選択式フラッシュカードを作る前に、選択肢の作り方、正解の位置、紛らわしい誤答、選んだ後の扱い、通常カードとの使い分け、見直しを確認するチェックリストです。"
+title: 選択式フラッシュカードを作り始める前の確認事項
+description: 選択式フラッシュカードを作る前に、選択肢の作り方、正解の位置、紛らわしい誤答、選んだ後の扱い、通常カードとの使い分け、見直しを確認するチェックリストです。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1091.svg
 translation_key: learning-flashcard-multiple-choice-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 選択式フラッシュカードは、表に問いを出し、いくつかの選択肢から答えを選ぶ形式です。思い出しながら自分の迷いを記録しやすい一方で、選択肢の作り方を誤ると、消去法だけで当たったり、紛らわしい誤答に引っかかった理由が残りません。作り始める前に、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で出題の形を整理し、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)でカードの役割の分け方を押さえ、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を確認しておくと、後から作り直す手間が減ります。
 

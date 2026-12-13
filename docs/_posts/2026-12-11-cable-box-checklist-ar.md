@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل إدخال صندوق الكابلات — تأكيد الكابلات المراد وضعها ومكان الوضع"
-description: "خطوات تأكيد نطاق الكابلات المراد وضعها ومكان الوضع والحجم وطريقة الإخراج وترتيب الكابلات وشروط الأسعار قبل إدخال صندوق الكابلات."
+title: التحقق قبل إدخال صندوق الكابلات — تأكيد الكابلات المراد وضعها ومكان الوضع
+description: خطوات تأكيد نطاق الكابلات المراد وضعها ومكان الوضع والحجم وطريقة الإخراج وترتيب الكابلات وشروط الأسعار قبل إدخال صندوق الكابلات.
 category: desk
 translation_key: cable-box-checklist
 lang: ar
 permalink: /ar/2026/12/11/cable-box-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-287.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 عند تجميع الكابلات حول المكتب، قد يفكر المرء في إدخال صندوق الكابلات. قبل الاختيار، من المهم تأكيد نطاق الكابلات المراد وضعها ومكان وضعها. وللتحقق المتعلق بذلك، راجع أيضًا [التحقق قبل إدخال حامل الكابلات](/sns-affiliate-loop/ar/2026/12/11/cable-holder-checklist/) و[التحقق قبل إدخال مشترك الكهرباء](/sns-affiliate-loop/ar/2026/12/11/power-tap-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

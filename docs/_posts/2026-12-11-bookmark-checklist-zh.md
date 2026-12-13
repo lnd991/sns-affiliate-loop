@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "书签的导入前确认 — 夹入的书本与放置位置的确认"
-description: "在引入书签之前，梳理要夹入的书本范围、尺寸、放置位置、张数、保管方法和价格条款的确认步骤。"
+title: 书签的导入前确认 — 夹入的书本与放置位置的确认
+description: 在引入书签之前，梳理要夹入的书本范围、尺寸、放置位置、张数、保管方法和价格条款的确认步骤。
 category: learn
 translation_key: bookmark-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/bookmark-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-303.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在需要分辨书本阅读位置时，有时会考虑引入书签。选择之前，先确认要夹入的书本范围和放置位置很重要。书写位置的准备可参考笔记本的导入前确认，把书立起来阅读的方法也可参考[读书架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التوازن بين العمل والحياة في العمل عن بُعد — فصل وقت العمل عن وقت العائلة"
-description: "ننظّم طرق الفصل بين العمل والحياة الشخصية في العمل عن بُعد، وتأمين وقت للعائلة ومعالجتها."
+title: التوازن بين العمل والحياة في العمل عن بُعد — فصل وقت العمل عن وقت العائلة
+description: ننظّم طرق الفصل بين العمل والحياة الشخصية في العمل عن بُعد، وتأمين وقت للعائلة ومعالجتها.
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: ar
 permalink: /ar/2026/12/09/iteration-113-home-office-work-life-balance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-113.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 مع ترسّخ العمل عن بُعد، أصبحت الحدود بين العمل والحياة الشخصية عرضة للضبابية. ولا يقتصر الأمر على تثبيت المكتب مكانًا للعمل، بل نبني بيئة نحافظ فيها على تركيز العمل وعلاقة جيدة مع العائلة من خلال تنظيم طريقة قضاء الوقت مع العائلة وإدارة الوقت. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

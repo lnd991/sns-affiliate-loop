@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "Webカメラ用NDフィルターの選び方の導入前確認"
-description: "NDフィルターをWebカメラに付ける前に、目的、レンズ径との対応、減光の段階、取り付け方法、色味への影響、料金を順に確かめる手順を整理します。"
+title: Webカメラ用NDフィルターの選び方の導入前確認
+description: NDフィルターをWebカメラに付ける前に、目的、レンズ径との対応、減光の段階、取り付け方法、色味への影響、料金を順に確かめる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-972.svg
 translation_key: webcam-neutral-density-filter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ND%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 リングライトや窓からの光で顔が白く飛ぶとき、NDフィルターはレンズに入る光を減らす道具になります。ただし、Webカメラはレンズが小さく、フィルター用のねじ山がない機種もあるため、目的と取り付け方法を先に決めておきます。カメラ本体は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、照明は[Webカメラ用リングライトの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-ring-light-checklist/)、背景の明るさは[Web会議の背景の整え方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-background-checklist/)も参考にしてください。
 

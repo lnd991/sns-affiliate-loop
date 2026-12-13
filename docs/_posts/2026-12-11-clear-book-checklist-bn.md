@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ক্লিয়ার বুক কেনার আগে যাচাই — যে কাগজপত্র রাখবেন ও পকেটের যাচাই"
+title: ক্লিয়ার বুক কেনার আগে যাচাই — যে কাগজপত্র রাখবেন ও পকেটের যাচাই
 description: "ক্লিয়ার বুক কেনার আগে রাখার কাগজপত্রের পরিধি, পকেটের সংখ্যা, এক পকেটের পুরুত্ব, মলাটের শক্ততা, রাখার জায়গা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: clear-book-checklist
 lang: bn
 permalink: /bn/2026/12/11/clear-book-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-333.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 ক্লিয়ার বুকে একাধিক পকেট এক মলাটের ভেতরে বাঁধা থাকে, তাই কাগজপত্র আলাদা করে রাখা যায়; অনেক কাগজপত্র হাতে বহন করতে হলে এটি সুবিধাজনক সরঞ্জাম। কেনার আগে রাখার কাগজপত্রের পরিধি আর পকেটের সংখ্যা মিলছে কিনা যাচাই করে নিলে পরে আর বদলাতে হবে না। একটি একটি করে কাগজ আলাদা করার পদ্ধতির জন্য [ক্লিয়ার ফাইলের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/clear-file-checklist/), আর কাগজপত্র খাড়া করে রাখার পদ্ধতির জন্য [ফাইল বক্সের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-box-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

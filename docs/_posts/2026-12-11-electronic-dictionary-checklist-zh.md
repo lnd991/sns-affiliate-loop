@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "电子词典导入前确认 — 查询的词语与放置位置"
-description: "在导入电子词典之前，整理确认查询词语的范围、放置位置、充电方式、文字大小、收纳盒的处理方法和收费条件的步骤。"
+title: 电子词典导入前确认 — 查询的词语与放置位置
+description: 在导入电子词典之前，整理确认查询词语的范围、放置位置、充电方式、文字大小、收纳盒的处理方法和收费条件的步骤。
 category: learn
 translation_key: electronic-dictionary-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/electronic-dictionary-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-224.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 在学习或工作中需要查询词语时，可能会考虑导入电子词典。在选择之前，确认查询词语的范围和放置位置很重要。学习推进方式可参考居家办公与副业的学习习惯，放置环境的整理方法可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

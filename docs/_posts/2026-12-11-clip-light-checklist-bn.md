@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ক্লিপ লাইট বসানোর আগে যাচাই — আটকানোর জায়গা ও আলোর পরিসরের যাচাই"
+title: ক্লিপ লাইট বসানোর আগে যাচাই — আটকানোর জায়গা ও আলোর পরিসরের যাচাই
 description: "ক্লিপ লাইট বসানোর আগে আটকানোর জায়গা, আলোর পরিসর, কোণ, উজ্জ্বলতার সমন্বয়, বিদ্যুৎ সংযোগের উপায় ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: clip-light-checklist
 lang: bn
 permalink: /bn/2026/12/11/clip-light-checklist/
 image: /assets/img/post-361.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 বই বা শুধু হাতের কাছের জায়গা আলোকিত করতে চাইলে ক্লিপ লাইট জায়গা না নিয়েই ব্যবহার করা যায়। আটকানোর জায়গার পুরুত্ব ও আলোর পরিসর মিলছে কিনা আগে যাচাই করলে এটি ব্যবহার করা সহজ হয়। পুরো ডেস্কের আলোর জন্য ডেস্ক লাইট বসানোর আগে যাচাই, আর স্ক্রিনের আশপাশের আলোর জন্য [মনিটর লাইট বার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/monitor-light-bar-checklist/) দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

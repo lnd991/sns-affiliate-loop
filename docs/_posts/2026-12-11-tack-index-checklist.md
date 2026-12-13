@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "タックインデックスの導入前確認 — 付ける順番と貼る高さの確認"
-description: "タックインデックスを導入する前に、付けるページの順番、貼る高さ、見出しの文字数、めくりやすさ、貼り直し、料金条件を確認する手順を整理します。"
+title: タックインデックスの導入前確認 — 付ける順番と貼る高さの確認
+description: タックインデックスを導入する前に、付けるページの順番、貼る高さ、見出しの文字数、めくりやすさ、貼り直し、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-335.svg
 translation_key: tack-index-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%83%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 分厚い資料をめくるとき、どの章がどこにあるか分かると探す時間が短くなります。タックインデックスは、付ける順番と高さがそろっているかでめくりやすさが変わります。書類を分ける方法は[インデックスの導入前確認](/sns-affiliate-loop/2026/12/11/index-tab-checklist/)、綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 

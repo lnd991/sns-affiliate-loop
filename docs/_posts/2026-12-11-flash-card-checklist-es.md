@@ -6,9 +6,20 @@ category: learn
 translation_key: flash-card-checklist
 lang: es
 permalink: /es/2026/12/11/flash-card-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-274.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Si está pensando en usar tarjetas de memorización para estudiar, conviene comprobar antes de elegirlas el alcance de lo que desea memorizar y cómo guardarlas. Ajuste también el tamaño y la forma de transporte al alcance del contenido. Como método de consulta, puede ver también [Antes de comprar un diccionario electrónico](/sns-affiliate-loop/es/2026/12/11/electronic-dictionary-checklist/) y [Antes de comprar una pizarra blanca de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

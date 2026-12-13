@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "製図ペンの導入前確認 — 線の太さとインクの補充"
-description: "製図ペンを導入する前に、必要な線の太さの範囲、インクの種類と補充の方法、先端の扱い、乾燥のしやすさ、料金条件を順に確認する手順を整理します。"
+title: 製図ペンの導入前確認 — 線の太さとインクの補充
+description: 製図ペンを導入する前に、必要な線の太さの範囲、インクの種類と補充の方法、先端の扱い、乾燥のしやすさ、料金条件を順に確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: drafting-pen-checklist
 image: /assets/img/post-439.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 製図ペンは一本の線を引き分ける道具なので、細線から太線までどの太さが必要かを先に書き出しておきます。インクを補充して長く使うものも多いため、種類と補充の手順を確かめておくと、途中で線がかすれても慌てません。線をまっすぐ引く土台は[製図の基本は定規](/sns-affiliate-loop/2026/12/11/ruler-checklist/)で、平行線を引くときは[平行線は三角定規](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/)もあわせて読むと、太さの選び方が決めやすくなります。
 

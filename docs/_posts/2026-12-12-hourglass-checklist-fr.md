@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sablier avant l'achat — vérifiez la durée mesurable et la lecture du sable"
+title: Sablier avant l'achat — vérifiez la durée mesurable et la lecture du sable
 description: "Avant d'acheter un sablier, vérifiez la durée, le sable, l'emplacement, la manipulation, les séquences et le prix."
 category: learn
 translation_key: hourglass-checklist
 lang: fr
 permalink: /fr/2026/12/12/hourglass-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-442.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Pour décider combien de minutes doit durer une séquence de concentration, la durée que met le sable à s'écouler donne un repère : vous suivez le temps restant non pas en chiffres, mais à la façon dont le sable diminue. Le sablier n'utilise ni pile ni son, et il suffit de le retourner pour répéter la même durée : posé sur le bureau, il devient un signal de séquence. Pour aménager votre environnement de travail, consultez aussi [Détox numérique en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-137-home-office-digital-detox/), et pour organiser votre journée, [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

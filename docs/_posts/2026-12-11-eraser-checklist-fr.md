@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'une gomme — ce qu'il faut corriger et emplacement"
+title: Vérification avant achat d'une gomme — ce qu'il faut corriger et emplacement
 description: "Avant d'acheter une gomme : étendue de ce qu'il faut corriger, emplacement, utilisation, taille, rangement et conditions tarifaires, à vérifier dans la notice."
 category: learn
 translation_key: eraser-checklist
 lang: fr
 permalink: /fr/2026/12/11/eraser-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-297.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lorsque vous corrigez des lettres ou des lignes, vous pouvez envisager l'achat d'une gomme. Avant de choisir, il est important de vérifier l'étendue de ce qu'il faut corriger et l'emplacement. Pour les vérifications associées, consultez aussi la vérification avant achat d'un carnet et la vérification avant achat d'un surligneur. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

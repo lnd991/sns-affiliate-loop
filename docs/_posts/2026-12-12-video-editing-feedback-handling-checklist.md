@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画編集の修正依頼への対応前チェック — 指摘の整理から納品まで"
-description: "動画編集の修正依頼を受けたときに、指摘の整理、優先順位、確認の返信、修正の範囲、版の管理、納品の6点を始める前に確認する手順をまとめます。"
+title: 動画編集の修正依頼への対応前チェック — 指摘の整理から納品まで
+description: 動画編集の修正依頼を受けたときに、指摘の整理、優先順位、確認の返信、修正の範囲、版の管理、納品の6点を始める前に確認する手順をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-701.svg
 translation_key: video-editing-feedback-handling-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 修正依頼は、短い一言で届くことが少なくありません。「ここを直して」という指摘でも、対象のカット、時間位置、画面や音声のどこを指すのかは人によって違います。そのまま作業を始めると、直したつもりでも意図とずれていたり、古い版を納品してしまったりします。受け取った時点で一度立ち止まり、作業に入る前の確認をそろえておきます。プロジェクト全体の保管ルールは[動画編集プロジェクト管理の導入前確認](/sns-affiliate-loop/2026/12/12/video-editing-project-management-checklist/)、打ち合わせの記録は[オンライン会議メモの確認項目](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)、納品前の書き出しは[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。
 

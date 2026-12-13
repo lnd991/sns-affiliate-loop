@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "文章の推敲と校正の手順 — 仕事の文章を整える確認項目"
-description: "仕事の文章を推敲・校正するときに、表記統一、誤字の確認、根拠の照合、読み手に合わせた見直し手順を整理します。"
+title: 文章の推敲と校正の手順 — 仕事の文章を整える確認項目
+description: 仕事の文章を推敲・校正するときに、表記統一、誤字の確認、根拠の照合、読み手に合わせた見直し手順を整理します。
 category: business
 translation_key: proofreading-writing-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-162.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_advertiser: 文賢
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 仕事の文章は、書き上げた後に推敲と校正を行うことで、誤りや読みにくさを防ぐことができます。発信業務の文章でも、顧客への連絡でも、同じ確認の流れが使えます。発信内容の企画は[コンテンツマーケティングの進め方](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)、顧客対応は[在宅ワークの顧客対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 

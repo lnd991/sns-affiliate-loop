@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التسمّم الرقمي في العمل عن بُعد — التوازن بين وقت الشاشة والراحة"
-description: "نرتّب أفكارًا لإعادة النظر في وقت النظر إلى الشاشة وتحقيق التوازن بين الراحة والتركيز. نعرض أيضًا كيفية التعامل مع الإشعارات وتقسيم وقت العمل."
+title: التسمّم الرقمي في العمل عن بُعد — التوازن بين وقت الشاشة والراحة
+description: نرتّب أفكارًا لإعادة النظر في وقت النظر إلى الشاشة وتحقيق التوازن بين الراحة والتركيز. نعرض أيضًا كيفية التعامل مع الإشعارات وتقسيم وقت العمل.
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: ar
 permalink: /ar/2026/12/09/iteration-137-home-office-digital-detox/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-137.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 في العمل من المنزل والعمل الجانبي، يميل وقت النظر إلى الشاشة إلى الطول. نقترح هنا التسمّم الرقمي وطريقة تحقيق التوازن، ونرتّب علاقة صحية مع الشاشة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

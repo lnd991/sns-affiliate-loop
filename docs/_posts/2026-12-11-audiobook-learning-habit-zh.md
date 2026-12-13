@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记"
-description: "用有声书学习时，如何决定收听时间、记录笔记以及确认内容，并将其与阅读习惯结合的方法进行整理。"
+title: 通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记
+description: 用有声书学习时，如何决定收听时间、记录笔记以及确认内容，并将其与阅读习惯结合的方法进行整理。
 category: learn
 translation_key: audiobook-learning-habit
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/audiobook-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-159.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 有声书是利用移动时间或工作间隙收听书籍内容的一种方法。为了不只是听完就结束，事先决定收听时间和笔记记录方法，就更容易将内容运用到工作中。关于纸质书和电子书的阅读习惯，请参考持续用电子书坚持学习的诀窍；关于学习计划，请参考居家办公的学习计划。本中文版不包含日文版的联盟广告链接。
 

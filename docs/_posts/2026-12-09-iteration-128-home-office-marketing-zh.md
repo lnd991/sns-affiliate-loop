@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家副业的营销 — 如何传递价值以吸引客户"
-description: "整理在居家副业中推进获客的价值传递与信息发布思路。介绍先决定向谁传达什么内容的顺序。"
+title: 居家副业的营销 — 如何传递价值以吸引客户
+description: 整理在居家副业中推进获客的价值传递与信息发布思路。介绍先决定向谁传达什么内容的顺序。
 category: desk
 translation_key: iteration-128-home-office-marketing
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-128-home-office-marketing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-128.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 居家办公和副业中的居家作业营销与获客，是副业成长不可或缺的一部分。本文提出扩大在家开始的副业的方法。本中文版不包含日文版的联盟广告链接。
 

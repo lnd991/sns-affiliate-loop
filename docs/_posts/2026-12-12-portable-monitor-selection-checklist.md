@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ポータブルモニターの選び方の導入前確認"
-description: "ポータブルモニターを買う前に、画面サイズ、解像度、接続端子、給電方式、スタンド、料金の6項目を、持ち運ぶ場面とPCの仕様に照らし合わせる手順を整理します。"
+title: ポータブルモニターの選び方の導入前確認
+description: ポータブルモニターを買う前に、画面サイズ、解像度、接続端子、給電方式、スタンド、料金の6項目を、持ち運ぶ場面とPCの仕様に照らし合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-628.svg
 translation_key: portable-monitor-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 出張先やカフェ、自宅の別の部屋など、決まったデスク以外でも画面を広げたいときに便利なのがポータブルモニターです。薄くて軽い代わりに、端子や給電の組み合わせが合わないと、ケーブルを何本も持ち歩くことになります。据え置きの画面の基本は[外部モニターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/)、端子をまとめる方法は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、置き方の高さは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
 

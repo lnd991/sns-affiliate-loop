@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "DFSチャンネルの利用前確認"
-description: "5GHz帯のDFSチャンネルで起きるレーダー検出による切断の仕組み、使う条件、管理画面での確認方法、固定チャンネルとの比較、元の設定に戻す手順を整理します。"
+title: DFSチャンネルの利用前確認
+description: 5GHz帯のDFSチャンネルで起きるレーダー検出による切断の仕組み、使う条件、管理画面での確認方法、固定チャンネルとの比較、元の設定に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-940.svg
 translation_key: wifi-dfs-channel-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 5GHz帯のWi-Fiが、決まった時間帯だけ突然切れ、しばらくすると別のチャンネルで復帰することがあります。故障ではなく、DFS（Dynamic Frequency Selection）がレーダー波を検出してチャンネルを退避した可能性があります。設定を触る前に、まず[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で他の原因を切り分け、帯域幅を広げる予定なら[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)、複数の機器を切り替えて使うなら[Wi-Fiローミングの設定前確認](/sns-affiliate-loop/2026/12/12/wifi-roaming-checklist/)もあわせて読んでください。
 

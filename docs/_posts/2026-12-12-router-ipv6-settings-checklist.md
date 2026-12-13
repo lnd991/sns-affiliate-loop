@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターのIPv6設定を変える前の確認チェックリスト"
-description: "ルーターのIPv6設定を触る前に、使う目的、契約側の対応、設定方式、使う機器、ファイアウォール、元に戻す手順を確認する項目を整理します。"
+title: ルーターのIPv6設定を変える前の確認チェックリスト
+description: ルーターのIPv6設定を触る前に、使う目的、契約側の対応、設定方式、使う機器、ファイアウォール、元に戻す手順を確認する項目を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-829.svg
 translation_key: router-ipv6-settings-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6は「対応している」だけで自動的に快適になるわけではなく、契約の方式、ルーターの設定、端末側の対応がそろって初めて使えます。設定を変える前に目的と戻し方を決めておくと、つながらなくなったときの切り分けが楽になります。実際にIPv6で通信しているかの確かめ方は[IPv6接続になっているか確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ipv6-connection-checklist/)、管理画面の基本的な見直しは[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、安全設定の全体は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて参考にしてください。
 

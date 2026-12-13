@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar a bandeja de documentos — confirme os documentos e o número de níveis"
+title: Antes de instalar a bandeja de documentos — confirme os documentos e o número de níveis
 description: "Passos para confirmar o escopo dos documentos, o número de níveis, a profundidade de cada nível, o antiderrapante, o local de instalação e as condições de preço antes de instalar a bandeja de documentos."
 category: business
 translation_key: document-tray-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/document-tray-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-338.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Como a bandeja de documentos permite separar os documentos por nível, anotar antes os tipos e a quantidade do que vai guardar facilita decidir o número de níveis. Depois de decidir o que vai em cada nível, compare a profundidade e a presença de antiderrapante ao escolher. Para locais de armazenamento, veja o guia do organizador de gavetas; se for colocar sobre a mesa, veja também o [guia da bandeja de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

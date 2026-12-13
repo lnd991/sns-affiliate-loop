@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "የውጪ ሃርድ ዲስክ ከመግጠም በፊት ማረጋገጫ — የሚቀመጡ መረጃዎችንና የግንኙነት ዘዴን ማረጋገጥ"
-description: "የውጪ ሃርድ ዲስክ ከመግጠም በፊት የሚቀመጡ መረጃዎችን ስፋት፣ የግንኙነት ዘዴ፣ የማስቀመጫ ቦታ፣ የኬብል አስተዳደር፣ የማከማቻ ዘዴና የዋጋ ውሎችን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።"
+title: የውጪ ሃርድ ዲስክ ከመግጠም በፊት ማረጋገጫ — የሚቀመጡ መረጃዎችንና የግንኙነት ዘዴን ማረጋገጥ
+description: የውጪ ሃርድ ዲስክ ከመግጠም በፊት የሚቀመጡ መረጃዎችን ስፋት፣ የግንኙነት ዘዴ፣ የማስቀመጫ ቦታ፣ የኬብል አስተዳደር፣ የማከማቻ ዘዴና የዋጋ ውሎችን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።
 category: device
 translation_key: external-hdd-checklist
 lang: am
 permalink: /am/2026/12/11/external-hdd-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-244.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 ፎቶዎችና ሰነዶች የመሳሰሉ መረጃዎችን ለማስቀመጥ የውጪ ሃርድ ዲስክ ማስተዋወቅን ልታስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚቀመጡ መረጃዎች ስፋትና የግንኙነት ዘዴን ማረጋገጥ አስፈላጊ ነው። የውጪ ማከማቻዎችን ማነጻጸር በውጪ ኤስኤስዲ ከመግጠም በፊት ማረጋገጫ፣ በኮምፒውተር ውስጥ ያሉ መረጃዎችን አያያዝ በቤት የሥራ ፒሲ ምትኬ ማሳያም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

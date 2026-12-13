@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Memeriksa sebelum memakai stasiun pengisian daya — periksa perangkat yang diisi daya dan tempat meletakkannya"
+title: Memeriksa sebelum memakai stasiun pengisian daya — periksa perangkat yang diisi daya dan tempat meletakkannya
 description: "Langkah memeriksa perangkat yang diisi daya, tempat meletakkan, cara mengambil daya, kebutuhan pengisian daya bersamaan, dan ketentuan harga sebelum memakai stasiun pengisian daya."
 category: device
 translation_key: charging-station-checklist
 lang: id
 permalink: /id/2026/12/11/charging-station-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-221.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat mengisi daya beberapa perangkat sekaligus, Anda mungkin mempertimbangkan stasiun pengisian daya. Sebelum memilih, penting memeriksa perangkat yang akan diisi daya dan tempat meletakkannya. Untuk pengisian daya lewat kabel, lihat juga panduan memeriksa sebelum memakai pengisi daya USB-C; untuk pengisian daya tanpa kabel, lihat juga [panduan memeriksa sebelum memakai pengisian daya nirkabel](/sns-affiliate-loop/id/2026/12/11/wireless-charger-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

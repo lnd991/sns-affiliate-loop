@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "የኩባያ ማሞቂያ ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታና የኃይል ማረጋገጥ"
-description: "የኩባያ ማሞቂያ ከመግዛት በፊት የማስቀመጫ ቦታን፣ የኃይል አሰጣጥን፣ ተስማሚ ዕቃዎችን፣ የኬብል አስተዳደርንና የዋጋ ውሎችን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።"
+title: የኩባያ ማሞቂያ ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታና የኃይል ማረጋገጥ
+description: የኩባያ ማሞቂያ ከመግዛት በፊት የማስቀመጫ ቦታን፣ የኃይል አሰጣጥን፣ ተስማሚ ዕቃዎችን፣ የኬብል አስተዳደርንና የዋጋ ውሎችን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።
 category: desk
 translation_key: cup-warmer-checklist
 lang: am
 permalink: /am/2026/12/11/cup-warmer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-234.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 መጠጦችን በዴስክ ላይ ማስቀመጥ ሲፈልጉ የኩባያ ማሞቂያ ለመግዛት ሊያስቡ ይችላሉ። ከመምረጥዎ በፊት የማስቀመጫ ቦታንና የኃይል አሰጣጥን ማረጋገጥ አስፈላጊ ነው። በዴስክ ዙሪያ ያሉ መሣሪያዎች [የዴስክ እርጥበት ማስተካከያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/desk-humidifier-checklist/)፣ በዴስክ ላይ ያለው አቀማመጥ የቤት ውስጥ ሥራ ዴስክ ማደራጀት የሚለውንም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

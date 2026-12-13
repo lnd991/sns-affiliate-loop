@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Concentración en el teletrabajo — cómo crear un entorno que evite la multitarea"
+title: Concentración en el teletrabajo — cómo crear un entorno que evite la multitarea
 description: "Para mantener la concentración en el teletrabajo, se ordenan los métodos para evitar la multitarea y organizar el entorno y la delimitación del trabajo."
 category: desk
 translation_key: iteration-117-home-office-focus
 lang: es
 permalink: /es/2026/12/09/iteration-117-home-office-focus/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-117.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 La transición al teletrabajo ha eliminado la contención de la concentración que antes ejercía el entorno físico de la oficina. Sin embargo, precisamente por ello, controlar la concentración por uno mismo se vuelve más importante. Se proponen un entorno y unos hábitos para aumentar la concentración y evitar la multitarea. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

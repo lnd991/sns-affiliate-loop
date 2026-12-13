@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Energia e tomadas no trabalho em casa — cabeamento e escolha de equipamentos para continuar trabalhando com segurança"
+title: Energia e tomadas no trabalho em casa — cabeamento e escolha de equipamentos para continuar trabalhando com segurança
 description: "Organizo como escolher fontes de energia e tomadas para PC, monitor e periféricos usados no trabalho em casa, além de pontos para um cabeamento seguro. Com base em diretrizes de segurança elétrica e na prática real de cabeamento, apresento uma lista de verificação para prevenir risco de incêndio e problemas com equipamentos."
 category: network
 translation_key: iteration-083-home-office-power
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-083-home-office-power/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-083.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Organizo como escolher fontes de energia e tomadas para PC, monitor, impressora e outros periféricos usados no trabalho em casa, além de pontos para um cabeamento seguro. Conectar equipamentos que excedem a capacidade de uma tomada residencial traz risco de superaquecimento e incêndio. Aqui apresento noções básicas de segurança elétrica e como escolher equipamentos de cabeamento adequados a um escritório em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

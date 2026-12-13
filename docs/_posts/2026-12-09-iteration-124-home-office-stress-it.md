@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestione dello stress nel lavoro da casa — come mantenersi in salute fisica e mentale"
+title: Gestione dello stress nel lavoro da casa — come mantenersi in salute fisica e mentale
 description: "Riassumiamo come prendere pause, fare movimento e mantenere i contatti con gli altri per non accumulare stress nel lavoro da casa."
 category: desk
 translation_key: iteration-124-home-office-stress
 lang: it
 permalink: /it/2026/12/09/iteration-124-home-office-stress/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-124.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Nel lavoro da casa e nel lavoro secondario svolto da casa, i fattori di stress possono essere diversi rispetto a quelli di un ufficio. Lavorare a lungo davanti allo schermo, la sensazione di solitudine, un senso di responsabilità eccessivo e i fattori legati all'ambiente possono generare stress o malessere fisico e mentale: per questo servono una gestione e un miglioramento del benessere. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

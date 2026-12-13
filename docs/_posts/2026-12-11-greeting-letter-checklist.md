@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "挨拶状の導入前確認 — 書く内容と出す時期の確認"
-description: "挨拶状を出す前に、書く内容の範囲、宛名、出す時期、印刷、送付方法、料金条件を確かめ、送付前には日付と宛名を読み返す手順を整理します。"
+title: 挨拶状の導入前確認 — 書く内容と出す時期の確認
+description: 挨拶状を出す前に、書く内容の範囲、宛名、出す時期、印刷、送付方法、料金条件を確かめ、送付前には日付と宛名を読み返す手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: greeting-letter-checklist
 image: /assets/img/post-413.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 挨拶状は、季節の言葉と相手への敬意を短い文面にまとめて送る書類です。書き始める前に、何を書くかと、いつ出すかを決めておくと、文面と時期がかみ合います。文面の組み立ては[お礼状の導入前確認](/sns-affiliate-loop/2026/12/11/thank-you-letter-checklist/)、案内の要素は[案内状の導入前確認](/sns-affiliate-loop/2026/12/11/notice-letter-checklist/)も参考にしてください。
 

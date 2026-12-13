@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un orologio da tavolo — verificare la posizione e la leggibilità del display"
+title: Controlli prima di acquistare un orologio da tavolo — verificare la posizione e la leggibilità del display
 description: "Riassumiamo i passi per verificare posizione, leggibilità del display, alimentazione, regolazione dell'ora, stabilità e condizioni di prezzo prima di acquistare un orologio da tavolo."
 category: desk
 translation_key: desk-clock-checklist
 lang: it
 permalink: /it/2026/12/11/desk-clock-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-209.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Se controlli l'ora sulla scrivania, può essere utile valutare l'acquisto di un orologio da tavolo. Prima della scelta è importante verificare la posizione e la leggibilità del display. Per la disposizione sulla scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per dove mettere i memo anche i controlli prima dell'acquisto di una lavagna bianca da scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "उप-कार्य की जानकारी एकत्र करना और बाज़ार शोध — शोध का क्रम और जानकारी की पहचान"
+title: उप-कार्य की जानकारी एकत्र करना और बाज़ार शोध — शोध का क्रम और जानकारी की पहचान
 description: "उप-कार्य की योजना के लिए उपयोग की जाने वाली जानकारी एकत्र करने और बाज़ार शोध के बारे में, शोध का क्रम और जानकारी की पहचान करने की विधि का सार प्रस्तुत करता है।"
 category: learn
 translation_key: iteration-119-home-office-research
 lang: hi
 permalink: /hi/2026/12/09/iteration-119-home-office-research/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-119.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 घर से काम या उप-कार्य शुरू करने के मामले में, जानकारी एकत्र करना और बाज़ार शोध सफलता की कुंजी बनते हैं। यहाँ घर पर शुरू किए जाने वाले उप-कार्य का समर्थन करने के लिए शोध की विधि और जानकारी का उपयोग करके निर्णय लेने की प्रक्रिया प्रस्तावित की गई है। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "スパニングツリー（STP）を設定する前の確認チェックリスト"
-description: "スパニングツリー（STP）を有効化・設定する前に、ループが起きる場所、STPが防ぐものと防がないもの、有効化による一時的な切断、確認方法、設定する機器、戻し方を整理します。"
+title: スパニングツリー（STP）を設定する前の確認チェックリスト
+description: スパニングツリー（STP）を有効化・設定する前に、ループが起きる場所、STPが防ぐものと防がないもの、有効化による一時的な切断、確認方法、設定する機器、戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-975.svg
 translation_key: router-spanning-tree-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 有線のスイッチを2台つないだり、同じ機器にケーブルを2本差したりすると、フレームが経路を回り続ける「ループ」が起きることがあります。一度ループができると、数秒で通信が極端に遅くなり、全体が止まることもあります。STP（スパニングツリー）は、スイッチ同士の経路の一部を自動的に止めて、こうしたループを防ぐ仕組みです。
 

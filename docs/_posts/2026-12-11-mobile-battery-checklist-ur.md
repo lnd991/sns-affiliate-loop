@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "موبائل بیٹری استعمال کرنے سے پہلے تصدیق — صلاحیت اور پورٹس کا انتخاب"
-description: "موبائل بیٹری استعمال کرنے سے پہلے صلاحیت کو سمجھنے، چارجنگ کے پورٹس، ساتھ لے جانے کی سہولت، کیبل کی ضرورت اور قیمت کی شرائط کی تصدیق کے مراحل ترتیب دیے گئے ہیں۔"
+title: موبائل بیٹری استعمال کرنے سے پہلے تصدیق — صلاحیت اور پورٹس کا انتخاب
+description: موبائل بیٹری استعمال کرنے سے پہلے صلاحیت کو سمجھنے، چارجنگ کے پورٹس، ساتھ لے جانے کی سہولت، کیبل کی ضرورت اور قیمت کی شرائط کی تصدیق کے مراحل ترتیب دیے گئے ہیں۔
 category: device
 translation_key: mobile-battery-checklist
 lang: ur
 permalink: /ur/2026/12/11/mobile-battery-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-191.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 باہر نکلنے پر اسمارٹ فون یا ٹیبلٹ استعمال کرتے وقت موبائل بیٹری لینے کا خیال آ سکتا ہے۔ انتخاب سے پہلے صلاحیت کو سمجھنے، چارجنگ کے پورٹس اور ساتھ لے جانے کی سہولت کی تصدیق کر لینا اہم ہے۔ کنکشن کے ماحول کی تصدیق کے لیے [USB-C ہَب خریدنے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/usb-c-hub-checklist/)، اور رکھنے کے طریقے کی نظرثانی کے لیے [اسمارٹ فون اسٹینڈ خریدنے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/smartphone-stand-checklist/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

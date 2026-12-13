@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de adquirir um fichário — confirme os documentos a arquivar e o tamanho"
+title: Antes de adquirir um fichário — confirme os documentos a arquivar e o tamanho
 description: "Passos para confirmar o escopo dos documentos a arquivar, o tamanho, o modo de encadernação, o local de armazenamento, como remover os documentos e as condições de preço antes de adquirir um fichário."
 category: business
 translation_key: binder-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/binder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-270.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando você guarda documentos encadernados, pode considerar adquirir um fichário. Antes de escolher, é importante confirmar o escopo e o tamanho dos documentos a arquivar. Para o armazenamento de documentos, veja também a verificação antes de adquirir uma caixa para documentos; para guardar documentos em pé, veja também a verificação antes de adquirir um suporte para arquivos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

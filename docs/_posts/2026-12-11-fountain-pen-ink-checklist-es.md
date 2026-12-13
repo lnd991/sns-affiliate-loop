@@ -6,9 +6,20 @@ category: learn
 translation_key: fountain-pen-ink-checklist
 lang: es
 permalink: /es/2026/12/11/fountain-pen-ink-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-389.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Al elegir tinta para pluma estilográfica, conviene confirmar de antemano el alcance de la tinta que se usará y cómo se recargará desde el frasco. También se deciden los pasos para lavar el plumín y la forma de conservarla. Para el concepto de recargas, puede consultar [Antes de comprar una recarga de bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-refill-checklist/), y para el método de recarga de tinta, también las comprobaciones antes de comprar tinta para sellos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

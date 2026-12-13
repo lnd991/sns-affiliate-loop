@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "标签打印机引入前确认 — 待打印物品与胶带确认"
-description: "在引入标签打印机之前，整理确认待打印物品、胶带种类、摆放位置、电源获取方式、文字大小和收费条件的步骤。"
+title: 标签打印机引入前确认 — 待打印物品与胶带确认
+description: 在引入标签打印机之前，整理确认待打印物品、胶带种类、摆放位置、电源获取方式、文字大小和收费条件的步骤。
 category: desk
 translation_key: label-printer-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/label-printer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-216.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 如果您想制作标签并进行整理，可能会考虑引入标签打印机。在选择之前，确认待打印物品和胶带种类很重要。关于桌面周围的整理，请参考居家办公的桌面整理，关于纸类整理，也请参考[碎纸机引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)。本中文版不包含日文版的联盟广告链接。
 

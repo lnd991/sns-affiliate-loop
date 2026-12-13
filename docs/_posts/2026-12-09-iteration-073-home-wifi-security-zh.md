@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "设置家庭Wi-Fi安全 — 五项对策要点"
-description: "家庭Wi-Fi的通信内容也可能被窃听，因此请确认加密和管理对策。本文整理日本总务省发布的面向家庭Wi-Fi使用者的指南中提出的对策。"
+title: 设置家庭Wi-Fi安全 — 五项对策要点
+description: 家庭Wi-Fi的通信内容也可能被窃听，因此请确认加密和管理对策。本文整理日本总务省发布的面向家庭Wi-Fi使用者的指南中提出的对策。
 category: network
 translation_key: iteration-073-home-wifi-security
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-073-home-wifi-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-073.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在家使用Wi-Fi开展业务时，请确认连接终端的管理和加密设置。无线LAN由于可代替有线LAN使用，通信内容有被窃听的危险。与企业办公室不同，没有设备管理人员负责检查，因此需要由使用者自行确认设置，这是一项实际工作。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターの再起動の判断と手順チェックリスト"
-description: "Wi-Fiの不調や接続の詰まりを感じたときに、再起動すべき症状かどうかを判断し、設定を失わない確認、電源の切り方、再起動後の確認を整理します。"
+title: ルーターの再起動の判断と手順チェックリスト
+description: Wi-Fiの不調や接続の詰まりを感じたときに、再起動すべき症状かどうかを判断し、設定を失わない確認、電源の切り方、再起動後の確認を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-769.svg
 translation_key: router-reboot-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在宅ワーク中にWeb会議が途切れる、スマートフォンだけWi-Fiにつながらない、といったとき、まずルーターの再起動が思い浮かびます。ただし、原因が回線の混雑や電波干渉、ファームウェアの古さにある場合は、繰り返すだけで解決しません。症状の範囲を確かめ、再起動が必要かを決めてから作業します。回線速度の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、管理画面の基本設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、更新の判断は[ルーターのファームウェア更新前チェックリスト](/sns-affiliate-loop/2026/12/12/router-firmware-update-checklist/)も参考にしてください。
 

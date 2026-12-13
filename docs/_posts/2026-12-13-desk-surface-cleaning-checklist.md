@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクの上を拭く・消毒するチェックリスト"
-description: "毎日触れる天板、キーボード、マウス、スマートフォンを、傷めずに清潔に保つために、拭く頻度、洗剤、布、順番、乾燥、換気を整理します。"
+title: デスクの上を拭く・消毒するチェックリスト
+description: 毎日触れる天板、キーボード、マウス、スマートフォンを、傷めずに清潔に保つために、拭く頻度、洗剤、布、順番、乾燥、換気を整理します。
 category: desk
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1236.svg
 translation_key: desk-surface-cleaning-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 デスクの上は、手・食べ物・ほこりが集まる場所です。強い洗剤や濡れた布は、天板や機器を傷めることがあります。素材ごとに方法を変えます。
 

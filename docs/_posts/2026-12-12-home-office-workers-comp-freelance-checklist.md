@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの労災保険特別加入チェックリスト"
-description: "フリーランスが労災保険に特別加入するときに確認したい、対象になる人・ならない人、加入団体、手続き、給付基礎日額、保険料、加入後の研修や書類管理を整理します。"
+title: フリーランスの労災保険特別加入チェックリスト
+description: フリーランスが労災保険に特別加入するときに確認したい、対象になる人・ならない人、加入団体、手続き、給付基礎日額、保険料、加入後の研修や書類管理を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-909.svg
 translation_key: home-office-workers-comp-freelance-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 
 フリーランスは労働者ではないため、労災保険に当然に加入する立場ではありません。しかし、特別加入の制度を使えば、仕事中や通勤中のケガや病気、死亡に対して補償を受けられます。2024年11月1日からは、企業等から業務委託を受けるフリーランスも、業種・職種を問わず対象になりました（[厚生労働省](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/kanyu_r3.4.1_00010.html)）。

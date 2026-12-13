@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "自宅Wi-Fiルーターの設置場所を決める前の確認チェックリスト"
-description: "Wi-Fiルーターを置く前に、電波の届く範囲、障害物、高さ、熱、ケーブルと電源、料金を確認する手順と、購入後の見直し方をまとめます。"
+title: 自宅Wi-Fiルーターの設置場所を決める前の確認チェックリスト
+description: Wi-Fiルーターを置く前に、電波の届く範囲、障害物、高さ、熱、ケーブルと電源、料金を確認する手順と、購入後の見直し方をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-563.svg
 translation_key: home-wifi-router-placement-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 自宅で在宅ワークをするなら、Wi-Fiルーターの置き場所は作業の快適さに直結します。置きたい場所ではなく、実際に使うデスクから逆算して決めると、後から配線をやり直さずに済みます。複数の部屋をカバーしたい場合は[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、有線部分は[LANケーブルの確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)、外出先の通信と迷ったら[モバイルWi-Fiルーターの確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)も参考にしてください。
 

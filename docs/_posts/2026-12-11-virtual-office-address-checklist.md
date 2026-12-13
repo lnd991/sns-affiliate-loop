@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "バーチャルオフィスの利用前確認 — 住所表記と郵便転送の確認手順"
-description: "バーチャルオフィスを利用する前に、住所を利用できる範囲、郵便物の転送、来客・電話対応、料金と解約の条件を確認する手順を整理します。"
+title: バーチャルオフィスの利用前確認 — 住所表記と郵便転送の確認手順
+description: バーチャルオフィスを利用する前に、住所を利用できる範囲、郵便物の転送、来客・電話対応、料金と解約の条件を確認する手順を整理します。
 category: business
 translation_key: virtual-office-address-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-166.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
-affiliate_advertiser: "Karigoバーチャルオフィス"
+affiliate_advertiser: Karigoバーチャルオフィス
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワークで仕事をしていると、自宅住所を仕事先へ案内することにためらいが生じる場合があります。バーチャルオフィスは住所表記や郵便物の受け取りに使われますが、申し込む前に利用できる範囲を確認しておくことが大切です。会議室の利用は[レンタルオフィスと貸会議室の利用前確認](/sns-affiliate-loop/2026/12/11/rental-office-meeting-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 

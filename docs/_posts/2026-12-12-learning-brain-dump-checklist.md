@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ブレインダンプ学習の始め方の導入前確認"
-description: "ブレインダンプ学習を始める前に、書き出す量、時間、分類の仕方、分からないことの印、教材への戻り方、復習へのつなげ方の6項目を確認する手順を整理します。"
+title: ブレインダンプ学習の始め方の導入前確認
+description: ブレインダンプ学習を始める前に、書き出す量、時間、分類の仕方、分からないことの印、教材への戻り方、復習へのつなげ方の6項目を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-825.svg
 translation_key: learning-brain-dump-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 ブレインダンプは、あるテーマについて覚えていることを、教材を見ずに紙や画面へ書き出す学習法です。書き出すと、理解しているつもりだった部分と、実は抜けている部分がはっきり分かれます。書いた内容を図で関係づけたいときは[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、抜けた部分を自分の言葉で説明し直したいときは[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)、書き出したメモを残して見返したいときは[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
 

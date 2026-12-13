@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ホットスワップ対応キーボード基板の確認"
-description: "ホットスワップ対応のキーボード基板を選ぶ前に、ソケット規格、対応するピン形状、スイッチとの互換性、抜き差しの注意点、静電気対策、料金の6項目を確かめる手順を整理します。"
+title: ホットスワップ対応キーボード基板の確認
+description: ホットスワップ対応のキーボード基板を選ぶ前に、ソケット規格、対応するピン形状、スイッチとの互換性、抜き差しの注意点、静電気対策、料金の6項目を確かめる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1016.svg
 translation_key: keyboard-pcb-hotswap-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%88%E3%82%B9%E3%83%AF%E3%83%83%E3%83%97%20%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 キースイッチをはんだ付けなしで交換できるホットスワップ基板は、スイッチの打鍵感を試しながら自分好みに変えたい人に向いています。ただし、どのスイッチでもそのまま挿せるわけではなく、基板側のソケットとスイッチのピンの組み合わせを確認する必要があります。交換用スイッチの選び方は[キーボードスイッチの選び方の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)で、実際に抜き差しする道具は[スイッチプラーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-puller-checklist/)で押さえてから、基板を選ぶと判断しやすくなります。
 

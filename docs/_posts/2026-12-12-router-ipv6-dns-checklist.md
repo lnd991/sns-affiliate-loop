@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターのIPv6用DNS設定を変える前の確認チェックリスト"
-description: "IPv6のDNS設定を触る前に、DNSの役割、配布方法、現在値、設定場所、名前解決や速度への影響、戻し方を確認する項目を整理します。"
+title: ルーターのIPv6用DNS設定を変える前の確認チェックリスト
+description: IPv6のDNS設定を触る前に、DNSの役割、配布方法、現在値、設定場所、名前解決や速度への影響、戻し方を確認する項目を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-997.svg
 translation_key: router-ipv6-dns-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 IPv6を有効にすると、IPv4とは別の経路でDNSの情報が端末に配られることがあります。値を変える前に、何がどこで配られているかを把握しておくと、つながらなくなったときの切り分けが楽になります。IPv6自体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、DNS全般の考え方は[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)、変更後の速度の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)もあわせて参考にしてください。
 

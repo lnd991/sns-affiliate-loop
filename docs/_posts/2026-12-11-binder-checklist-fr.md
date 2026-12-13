@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Classeur avant l'achat — vérifiez les documents à classer et la taille"
+title: Classeur avant l'achat — vérifiez les documents à classer et la taille
 description: "Avant d'acheter un classeur, vérifiez l'étendue des documents à classer, la taille, la méthode de reliure, le lieu de rangement, la méthode de retrait et les conditions de prix."
 category: business
 translation_key: binder-checklist
 lang: fr
 permalink: /fr/2026/12/11/binder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-270.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous classez et conservez des documents, vous pouvez envisager d'installer un classeur. Avant de choisir, il est important de vérifier l'étendue des documents à classer et la taille. Pour la conservation des documents, consultez aussi la vérification avant l'achat d'un porte-documents, et pour le rangement vertical des documents, la vérification avant l'achat d'un porte-fichiers. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→VGA変換アダプターの選び方の導入前確認"
-description: "USB-C端子からVGA入力のプロジェクターやモニターへ映像を出す前に、映像出力の対応、解像度、音声、給電、機器との相性、料金の6点を仕様表で確かめる手順をまとめます。"
+title: USB-C→VGA変換アダプターの選び方の導入前確認
+description: USB-C端子からVGA入力のプロジェクターやモニターへ映像を出す前に、映像出力の対応、解像度、音声、給電、機器との相性、料金の6点を仕様表で確かめる手順をまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-801.svg
 translation_key: usb-c-to-vga-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20VGA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 ノートPCのUSB-C端子から、VGA入力しかないプロジェクターや古いモニターへ画面を映したい場面は、会議室や出先でよくあります。ただしUSB-Cは形が同じでも中身が一律ではなく、映像を出せる端子と、充電やデータ転送だけの端子があります。まずPC側の端子の見分け方は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、VGA側の変換の考え方は[VGA→HDMI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/vga-to-hdmi-adapter-checklist/)を参考にしてください。当日の機材確認は[プレゼン準備の導入前確認](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)とあわせて進めると漏れが減ります。
 

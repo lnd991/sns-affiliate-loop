@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで発表の想定質問を準備するチェックリスト"
-description: "発表や提案の前に、AIで想定質問を出すときの使い方と、質問の種類、回答の根拠、長さ、難しい質問、情報の線引き、リハーサルを整理します。"
+title: AIで発表の想定質問を準備するチェックリスト
+description: 発表や提案の前に、AIで想定質問を出すときの使い方と、質問の種類、回答の根拠、長さ、難しい質問、情報の線引き、リハーサルを整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1420.svg
 translation_key: ai-presentation-qa-checklist
+sponsor_unit: bizair300
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
 
 
 想定質問を事前に考えると、発表が落ち着きます。AIは質問を大量に出すのが得意ですが、回答の根拠は自分で確認してください。

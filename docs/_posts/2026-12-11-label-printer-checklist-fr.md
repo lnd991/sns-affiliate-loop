@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Étiqueteuse avant l'achat — vérifiez ce qu'il faut imprimer et le type de bande"
+title: Étiqueteuse avant l'achat — vérifiez ce qu'il faut imprimer et le type de bande
 description: "Avant d'installer une étiqueteuse, vérifiez ce qu'il faut imprimer, le type de bande, l'emplacement, l'alimentation, la taille des caractères et les conditions de prix."
 category: desk
 translation_key: label-printer-checklist
 lang: fr
 permalink: /fr/2026/12/11/label-printer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-216.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Si vous souhaitez créer des étiquettes pour vous organiser, vous pouvez envisager d'installer une étiqueteuse. Avant de choisir, il est important de vérifier ce qu'il faut imprimer et le type de bande. Pour l'organisation autour du bureau en télétravail, consultez l'organisation du bureau en télétravail, et pour l'organisation des documents papier, consultez aussi les [vérifications avant l'achat d'une déchiqueteuse](/sns-affiliate-loop/fr/2026/12/11/shredder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

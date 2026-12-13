@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "引入笔筒前的确认事项 — 存放物品与尺寸的确认"
-description: "在引入笔筒之前，请确认存放物品的范围、放置位置、尺寸、稳定性、收纳方法和价格条款。"
+title: 引入笔筒前的确认事项 — 存放物品与尺寸的确认
+description: 在引入笔筒之前，请确认存放物品的范围、放置位置、尺寸、稳定性、收纳方法和价格条款。
 category: desk
 translation_key: pen-holder-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pen-holder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-226.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 把书写工具集中放在桌面上时，可以考虑引入笔筒。在选择之前，先确认存放物品的范围和放置位置很重要。桌面布局可参考居家办公的桌面整理，文件收纳可参考文件架引入前确认。本中文版不包含日文版的联盟广告链接。
 

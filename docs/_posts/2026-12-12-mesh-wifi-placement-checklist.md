@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "メッシュWi-Fiの子機を置く前の確認チェックリスト"
-description: "メッシュWi-Fiの子機を設置する前に、親機との距離、階数、障害物、有線バックホールの可否、必要台数、測定方法を整理する手順をまとめます。"
+title: メッシュWi-Fiの子機を置く前の確認チェックリスト
+description: メッシュWi-Fiの子機を設置する前に、親機との距離、階数、障害物、有線バックホールの可否、必要台数、測定方法を整理する手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-639.svg
 translation_key: mesh-wifi-placement-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 メッシュWi-Fiは、親機と複数の子機を組み合わせて家中に電波を広げる仕組みです。子機は「電波が弱い場所に置けばよい」と考えると、親機と子機の間で通信が途切れて逆効果になることがあります。導入の全体像は[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、親機の置き場所は[自宅Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)でまとめています。子機の位置を決める前に、[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)もあわせて読むと、置き場所の問題と干渉の問題を切り分けやすくなります。
 

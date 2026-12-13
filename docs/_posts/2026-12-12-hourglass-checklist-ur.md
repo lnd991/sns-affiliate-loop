@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ریت گھڑی لگانے سے پہلے تصدیق — وقت کی پیمائش اور ریت کی مقدار کا اندازہ"
-description: "ریت گھڑی لگانے سے پہلے وقت، ریت کی مقدار، رکھنے کی جگہ، استعمال، وقفوں کا استعمال اور قیمت کی شرائط کی تصدیق کے اقدامات۔"
+title: ریت گھڑی لگانے سے پہلے تصدیق — وقت کی پیمائش اور ریت کی مقدار کا اندازہ
+description: ریت گھڑی لگانے سے پہلے وقت، ریت کی مقدار، رکھنے کی جگہ، استعمال، وقفوں کا استعمال اور قیمت کی شرائط کی تصدیق کے اقدامات۔
 category: learn
 translation_key: hourglass-checklist
 lang: ur
 permalink: /ur/2026/12/12/hourglass-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-442.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 توجہ کے وقفے کتنے منٹ کے ہوں یہ طے کرتے وقت، ریت گھڑی کی ریت گرنے کی مدت کو معیار بنایا جائے تو باقی وقت اعداد کی بجائے ریت کم ہونے سے دیکھا جا سکتا ہے۔ ریت گھڑی نہ بیٹری استعمال کرتی ہے نہ آواز، اور پلٹنے سے وہی مدت دہرائی جا سکتی ہے، اس لیے میز پر رکھی ایک ہی گھڑی وقفے کا اشارہ بن جاتی ہے۔ کام کے ماحول کو بہتر بنانے کی بات کے لیے [گھر سے کام کا ڈیجیٹل ڈیٹاکس](/sns-affiliate-loop/ur/2026/12/09/iteration-137-home-office-digital-detox/)، اور دن کے وقت کی ترتیب کے لیے [گھر سے کام میں وقت کا انتظام](/sns-affiliate-loop/ur/2026/12/09/iteration-108-home-office-scheduling/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

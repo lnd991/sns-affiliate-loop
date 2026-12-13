@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "বাড়ি থেকে কাজে তথ্য নিরাপত্তা ব্যবস্থা — ন্যূনতম যা মেনে চলা দরকার"
+title: বাড়ি থেকে কাজে তথ্য নিরাপত্তা ব্যবস্থা — ন্যূনতম যা মেনে চলা দরকার
 description: "বাড়িতে কাজ করলে পরিবারের ডিভাইস ও নেটওয়ার্ক অফিসের কাজে ব্যবহার হয়, তাই তথ্য নিরাপত্তা ব্যবস্থা যাচাই করা প্রয়োজন। জাপানের অভ্যন্তরীণ বিষয়ক ও যোগাযোগ মন্ত্রণালয়ের নাগরিকদের জন্য সাইবার নিরাপত্তা সাইটে দেখানো ন্যূনতম ব্যবস্থাগুলো সাজানো হয়েছে।"
 category: network
 translation_key: iteration-075-home-office-security
 lang: bn
 permalink: /bn/2026/12/09/iteration-075-home-office-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-075.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 বাড়িতে কাজ করলে কম্পিউটার, স্মার্টফোন ও বাড়ির ওয়াই-ফাই ব্যবহার করে অফিসের কাজের তথ্য প্রক্রিয়া করা হয়। অফিসের থেকে আলাদা, এখানে ডিভাইসের ব্যবস্থাপনা ও যোগাযোগের সুরক্ষা নিজেকেই করতে হয়, তাই তথ্য নিরাপত্তা ব্যবস্থা যাচাই করা জরুরি।
 

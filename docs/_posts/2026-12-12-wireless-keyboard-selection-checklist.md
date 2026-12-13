@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ワイヤレスキーボードの選び方の導入前確認"
-description: "ワイヤレスキーボードを選ぶ前に、接続方式、バッテリー、キー配列、打鍵感、遅延、料金の6項目を、使うPCと入力内容に照らして確認する手順を整理します。"
+title: ワイヤレスキーボードの選び方の導入前確認
+description: ワイヤレスキーボードを選ぶ前に、接続方式、バッテリー、キー配列、打鍵感、遅延、料金の6項目を、使うPCと入力内容に照らして確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-880.svg
 translation_key: wireless-keyboard-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 デスクの配線を減らしたい、ノートPCを複数の場所で使いたい、といった理由でワイヤレスキーボードを検討するとき、見た目や価格だけで選ぶと、つながらない、電池がすぐ切れる、打ち間違いが増えるといった食い違いが起きます。接続方式の基本は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)、配列の考え方は[キーボードの配列選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-layout-selection-checklist/)、Bluetoothのつなぎ方で迷うときは[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)も参考にしてください。ここでは、候補を絞る前に確かめたい6項目を順に見ていきます。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un porte-mine — épaisseur de mine et avancement"
+title: Vérification avant achat d'un porte-mine — épaisseur de mine et avancement
 description: "Avant d'acheter un porte-mine : épaisseur de mine compatible, quantité avancée par pression, chargement de la mine, manipulation du clip, emplacement et conditions tarifaires."
 category: learn
 translation_key: mechanical-pencil-checklist
 lang: fr
 permalink: /fr/2026/12/11/mechanical-pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-316.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Lorsque vous écrivez des caractères fins ou dessinez des schémas, vous pouvez envisager l'achat d'un porte-mine. Avant de choisir, il est important de vérifier l'épaisseur de mine compatible et la quantité de mine avancée à chaque pression. Pour un crayon ordinaire, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour préparer le lieu d'écriture, la vérification avant achat d'un carnet. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

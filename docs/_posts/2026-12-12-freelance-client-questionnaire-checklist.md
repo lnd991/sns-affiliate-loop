@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの初回ヒアリングシートの導入前確認"
-description: "初回ヒアリングシートを送る前に、聞く項目、質問の順番、相手の負担を減らす工夫、回答の残し方、見積もりへのつなげ方、共有範囲の6項目を確認する手順を整理します。"
+title: フリーランスの初回ヒアリングシートの導入前確認
+description: 初回ヒアリングシートを送る前に、聞く項目、質問の順番、相手の負担を減らす工夫、回答の残し方、見積もりへのつなげ方、共有範囲の6項目を確認する手順を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-803.svg
 translation_key: freelance-client-questionnaire-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 初回のヒアリングは、案件の全体像を一度でつかむ場です。しかし質問を思いつく順に並べただけのシートでは、相手は答えに詰まり、こちらも後から同じことを聞き直すことになります。シートを作る前に、何を聞き、どの順で聞き、回答をどう残すかを決めておくと、やり取りの回数を減らせます。条件面のすり合わせは[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、打ち合わせの記録の取り方は[取引先との打ち合わせメモの導入前確認](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)、見積もりを送った後の追いかけ方は[見積書フォローの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)も参考にしてください。
 

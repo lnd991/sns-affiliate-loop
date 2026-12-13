@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→Thunderboltドックの選び方の導入前確認"
-description: "USB-C接続のThunderbolt／USB4ドックを買う前に、端子の規格の見分け方、同時に使える画面数、ノートPCへの給電、対応PC、ケーブルの相性、料金の6項目を、PCとドックの仕様表で突き合わせる手順を整理します。"
+title: USB-C→Thunderboltドックの選び方の導入前確認
+description: USB-C接続のThunderbolt／USB4ドックを買う前に、端子の規格の見分け方、同時に使える画面数、ノートPCへの給電、対応PC、ケーブルの相性、料金の6項目を、PCとドックの仕様表で突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1247.svg
 translation_key: usb-c-to-thunderbolt-dock-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FThunderbolt%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 ノートPCのUSB-C端子1本で、モニター、有線LAN、外付けストレージ、充電をまとめたいときに候補になるのがThunderbolt／USB4ドックです。端子の形が同じでも、規格の世代や給電能力、対応する画面の数は製品ごとに違い、PC側の端子との組み合わせで使える機能が変わります。買う前に、自分のPCの端子とつなぎたい機器を書き出しておきましょう。ドック全体の確認項目は[ドッキングステーションの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/)、USB接続の基本は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、複数画面の接続は[モニターのデイジーチェーン接続の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-daisy-chain-checklist/)、ケーブルは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "የቤት ሥራና የጎን ሥራ የመማሪያ ልማድ — መማሩን ለመቀጠል ጊዜ የሚዘጋጅበት መንገድ"
-description: "ቤት ሠርተውና ጎን ሥራ እየሠሩ መማሩን ልማድ ለማድረግ ጊዜ የሚመድቡበትንና የሚቀጥሉበትን ዘዴ ያብራራል።"
+title: የቤት ሥራና የጎን ሥራ የመማሪያ ልማድ — መማሩን ለመቀጠል ጊዜ የሚዘጋጅበት መንገድ
+description: ቤት ሠርተውና ጎን ሥራ እየሠሩ መማሩን ልማድ ለማድረግ ጊዜ የሚመድቡበትንና የሚቀጥሉበትን ዘዴ ያብራራል።
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: am
 permalink: /am/2026/12/09/iteration-114-home-office-learning/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-114.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 በቤት ሥራና በጎን ሥራ አዲስ ክህሎት መማሩን መቀጠል የማደግ ምንጭ ነው። ሆኖም የመማሪያ ልማድ ከሌለ፣ መማሩ ብዙ ጊዜ በአጭር ጊዜ ውስጥ ያበቃል። ቀጣይ የመማሪያ ልማድን እንዴት ማቀድና ራስን ማሳደግን በብቃት እንዴት ማስኬድ እንደሚቻል እናቀርባለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

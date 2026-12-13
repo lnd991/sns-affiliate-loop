@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérifications avant l'adoption d'une batterie externe — choisir la capacité et la borne"
+title: Vérifications avant l'adoption d'une batterie externe — choisir la capacité et la borne
 description: "Avant d'adopter une batterie externe, organisez la procédure de vérification : lecture de la capacité, borne utilisée pour la recharge, facilité de transport, nécessité d'un câble et conditions de prix."
 category: device
 translation_key: mobile-battery-checklist
 lang: fr
 permalink: /fr/2026/12/11/mobile-battery-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-191.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsqu'on utilise un smartphone ou une tablette en déplacement, on est parfois amené à envisager l'adoption d'une batterie externe. Avant de choisir, il est important de vérifier la lecture de la capacité, la borne utilisée pour la recharge et la facilité de transport. Pour la vérification de l'environnement de connexion, consultez aussi [les vérifications avant l'adoption d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/), et pour revoir la manière de poser, [les vérifications avant l'adoption d'un support pour smartphone](/sns-affiliate-loop/fr/2026/12/11/smartphone-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

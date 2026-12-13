@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Rental space before you book — choosing a venue for a small gathering"
+title: Rental space before you book — choosing a venue for a small gathering
 description: "How to check group size, time available, facilities, pricing terms, and cancellation handling before using a rental space, and decide on a venue for a small gathering."
 category: business
 translation_key: rental-space-checklist
 lang: en
 permalink: /en/2026/12/11/rental-space-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-179.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 You may use a rental space as a venue for a small gathering or meeting. Before booking, checking the group size, time available, and facilities makes it easier to prepare for the day. For meeting room use, also refer to the rental office and rental meeting room pre-use checklist, and for address-related preparations, the virtual office pre-use checklist. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率"
-description: "整理居家办公时显示器支架的选择方法，以及通过调整屏幕高度和距离来减少颈部和肩部负担的思路。"
+title: 居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率
+description: 整理居家办公时显示器支架的选择方法，以及通过调整屏幕高度和距离来减少颈部和肩部负担的思路。
 category: device
 translation_key: iteration-086-home-office-monitor-arm
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-086.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 居家办公时的长时间工作容易给视力带来负担并导致姿势紊乱，从而成为降低工作效率的原因。通过引入显示器支架并设置桌面周边的人体工学环境，可以优化视线高度，减轻肩部和颈部的负担。这里整理提升工作效率的设置要点。本中文版不包含日文版的联盟广告链接。
 

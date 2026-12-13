@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで家庭の防犯対策を家族で見直すチェックリスト"
-description: "家と家族を守るために、玄関・窓・鍵、留守の見せ方、宅配と訪問、電話やメールの詐欺、家族の役割、AIに渡してよい情報、緊急時の連絡先、見直しの周期をまとめます。"
+title: AIで家庭の防犯対策を家族で見直すチェックリスト
+description: 家と家族を守るために、玄関・窓・鍵、留守の見せ方、宅配と訪問、電話やメールの詐欺、家族の役割、AIに渡してよい情報、緊急時の連絡先、見直しの周期をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50029.svg
 translation_key: ai-home-security-family-review-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%258A%25AF%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 
 防犯は、高い機器を買うよりも、当たり前のことを家族で続ける方が効果的です。AIは対策の抜けの整理に使えますが、緊急時は警察に連絡してください。

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPCバッグの導入前確認 — 収まる大きさと持ち運び方の確認"
-description: "ノートPCバッグを選ぶ前に、収まるノートPCの大きさ、ポケットの数、肩掛けの方法、防水の表示、置き場所、料金条件を確認する手順を整理します。"
+title: ノートPCバッグの導入前確認 — 収まる大きさと持ち運び方の確認
+description: ノートPCバッグを選ぶ前に、収まるノートPCの大きさ、ポケットの数、肩掛けの方法、防水の表示、置き場所、料金条件を確認する手順を整理します。
 category: device
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-398.svg
 translation_key: laptop-bag-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BLNHG168/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 持ち運ぶノートPCに合わせてバッグを選ぶときは、まず本体が収まる大きさと、肩掛け・手提げのどちらで運ぶのかを先に決めておきます。大きさの確認は[ノートPCの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-checklist/)で、持ち運び先での置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)と合わせて読むと、必要な条件を絞りやすくなります。
 

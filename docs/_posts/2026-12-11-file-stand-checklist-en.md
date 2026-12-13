@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "File stand before you buy — checking the documents you will store and their size"
+title: File stand before you buy — checking the documents you will store and their size
 description: "Steps to check, before introducing a file stand, the size of the documents you will store, placement, stability, number of dividers, storage method, and pricing terms."
 category: desk
 translation_key: file-stand-checklist
 lang: en
 permalink: /en/2026/12/11/file-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-219.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When organizing documents standing upright at your desk, you may consider introducing a file stand. Before choosing one, it is important to check the size of the documents you will store and where you will place it. For organizing around your desk, see desk organization when working from home, and for devices you read standing upright, see [checks before buying a book stand](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

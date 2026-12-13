@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "画像穴埋めカードを作る前の確認項目"
-description: "画像穴埋めカードを作る前に、使う場面、画像の出典と権利、隠す範囲、答えの作り方、見やすさ、見直しの6項目を確認する手順を整理します。"
+title: 画像穴埋めカードを作る前の確認項目
+description: 画像穴埋めカードを作る前に、使う場面、画像の出典と権利、隠す範囲、答えの作り方、見やすさ、見直しの6項目を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1079.svg
 translation_key: learning-flashcard-image-occlusion-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 画像穴埋めカードは、図や写真の一部を隠し、隠れた部分の名称や位置を答えるカードです。解剖図の器官名、地図の地名、機器の差し込み口など、言葉だけでは対応が取りにくい内容に向きます。ただし、隠し方を誤ると、答えが推測できたり、逆に手がかりが足りず答えられなくなります。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像の扱いを押さえ、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の絞り方を確認し、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を決めておくと、後から作り直す手間が減ります。
 

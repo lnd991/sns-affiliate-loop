@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memasang LAN tester — kabel yang diperiksa dan cara menyambungkan"
+title: Pemeriksaan sebelum memasang LAN tester — kabel yang diperiksa dan cara menyambungkan
 description: "Langkah memeriksa cakupan kabel yang diperiksa, cara menyambungkan, tempat meletakkan, penanganan baterai, cara menyimpan, dan ketentuan harga sebelum memasang LAN tester."
 category: network
 translation_key: lan-tester-checklist
 lang: id
 permalink: /id/2026/12/11/lan-tester-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-257.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Saat memeriksa sambungan kabel LAN, Anda mungkin mempertimbangkan memasang LAN tester. Sebelum memilih, penting untuk memeriksa cakupan kabel yang diperiksa dan cara menyambungkannya. Untuk menyiapkan kabel, lihat juga panduan kabel LAN; untuk merapikan sekitar sambungan, lihat juga panduan switching hub. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

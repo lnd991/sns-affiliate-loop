@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "コルクボードの導入前確認 — 留める物と表面の手入れの確認"
-description: "コルクボードを導入する前に、留める物の範囲、画鋲の種類、置き場所、大きさ、表面の手入れ、料金条件を確認する手順を整理します。"
+title: コルクボードの導入前確認 — 留める物と表面の手入れの確認
+description: コルクボードを導入する前に、留める物の範囲、画鋲の種類、置き場所、大きさ、表面の手入れ、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: cork-board-checklist
 image: /assets/img/post-339.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 メモや予定表を壁に貼り出しておくと、目に入る回数が増えます。コルクボードは、留める物の重さと画鋲の種類が合っているかで使い心地が変わります。押しピンの選び方は[押しピンの導入前確認](/sns-affiliate-loop/2026/12/11/push-pin-checklist/)、貼るメモの工夫は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。
 

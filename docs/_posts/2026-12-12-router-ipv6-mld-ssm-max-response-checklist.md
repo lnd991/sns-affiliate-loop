@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2の最大応答コードとSSM応答を確認するチェックリスト"
-description: "MLDv2クエリの最大応答コード（MRC）の意味と計算式、SSMの送信元固有クエリで使われるLLQI、QRVとの関係、応答がどう統合されるか、Wiresharkでの確認手順と設定の戻し方を整理します。"
+title: MLDv2の最大応答コードとSSM応答を確認するチェックリスト
+description: MLDv2クエリの最大応答コード（MRC）の意味と計算式、SSMの送信元固有クエリで使われるLLQI、QRVとの関係、応答がどう統合されるか、Wiresharkでの確認手順と設定の戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50098-router-ipv6-mld-ssm-max-response-checklist.svg
 translation_key: router-ipv6-mld-ssm-max-response-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 SSMで映像を止めたのに（S,G）が残る、といった症状は、MLDv2クエリの最大応答コード（MRC）と端末の待ち時間の関係で説明できることがあります。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリの読み方は[MLDv2クエリを受けたときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、タイマーは[MLDv2のSSMでMALIとLLQIのタイマーを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-timer-checklist/)と合わせて読むとつながります。
 

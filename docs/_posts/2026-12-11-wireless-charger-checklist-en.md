@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Place-to-charge wireless charger before you buy — checking placement and supported devices"
+title: Place-to-charge wireless charger before you buy — checking placement and supported devices
 description: "How to check supported devices, placement, how to obtain power, handling while charging, and pricing terms before introducing place-to-charge wireless charging."
 category: device
 translation_key: wireless-charger-checklist
 lang: en
 permalink: /en/2026/12/11/wireless-charger-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-193.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 If you want to set up an environment where you can charge your smartphone just by placing it down, it is important to check supported devices and placement. Before introducing it, check the device to charge and how to obtain power. For cable charging, see USB-C charger checklist, and for charging when out, also refer to mobile battery checklist. This English edition does not carry the Japanese edition's affiliate link.
 

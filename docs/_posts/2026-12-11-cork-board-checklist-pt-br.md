@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir o quadro de cortiça — o que fixar e cuidado com a superfície"
+title: Confirmação antes de introduzir o quadro de cortiça — o que fixar e cuidado com a superfície
 description: "Organiza os passos para confirmar, antes de introduzir o quadro de cortiça, a área do que será fixado, o tipo de tachinha, o local de instalação, o tamanho, o cuidado com a superfície e as condições de preço."
 category: desk
 translation_key: cork-board-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/cork-board-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-339.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando se expõe na parede bilhetes e quadros de horário, aumenta o número de vezes que os olhos passam por eles. No quadro de cortiça, a sensação de uso muda conforme a compatibilidade entre o peso do que será fixado e o tipo de tachinha. Para a escolha da tachinha, consulte também a confirmação antes de introduzir o pino de pressão, e para ideias de bilhetes, a [confirmação antes de introduzir o post-it](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

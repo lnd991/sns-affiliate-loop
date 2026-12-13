@@ -6,9 +6,20 @@ category: learn
 translation_key: colored-pencil-checklist
 lang: es
 permalink: /es/2026/12/12/colored-pencil-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-444.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Al usar lápices de colores para distinguir notas o colorear diagramas, puede separar los significados por color y así repasar el contenido más fácilmente más adelante. Si tiene demasiados colores también dudará al elegir, así que primero decida qué colores usará y luego los reúne. Para las herramientas de afilar la mina, consulte también Antes de introducir un sacapuntas, y para las de corregir, Antes de introducir una goma de borrar. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

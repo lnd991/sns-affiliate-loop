@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Taschenrechner vor der Anschaffung prüfen – Tastenanordnung und Anzeige"
+title: Taschenrechner vor der Anschaffung prüfen – Tastenanordnung und Anzeige
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Taschenrechners Tastenanordnung, Ablesbarkeit der Anzeige, Stromversorgung, Aufstellort, Stellenzahl und Preisbedingungen prüfen."
 category: business
 translation_key: calculator-checklist
 lang: de
 permalink: /de/2026/12/11/calculator-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-214.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Für die Prüfung von Beträgen wird manchmal ein Taschenrechner verwendet. Vor der Auswahl ist es wichtig, Tastenanordnung und Ablesbarkeit der Anzeige zu prüfen. Zur Prüfung von Unterlagen lesen Sie auch den Artikel über Rechnungen und das Invoice-System, und zur Anordnung auf dem Schreibtisch den Artikel über die Schreibtischorganisation bei der Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

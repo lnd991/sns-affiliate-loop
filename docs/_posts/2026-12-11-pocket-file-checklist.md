@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ポケットファイルの導入前確認 — ポケット数と取り出し方の確認"
-description: "ポケットファイルを導入する前に、入れる書類の範囲、ポケット数と向き、1枚ずつの取り出し方、置き場所、料金条件を確認する手順を整理します。"
+title: ポケットファイルの導入前確認 — ポケット数と取り出し方の確認
+description: ポケットファイルを導入する前に、入れる書類の範囲、ポケット数と向き、1枚ずつの取り出し方、置き場所、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-350.svg
 translation_key: pocket-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 ポケットファイルは、1つのポケットに1枚ずつ書類を入れておくことで、必要な1枚をすぐに取り出せるようにする道具です。買う前に、分けたい書類の数に対してポケット数が足りるか、書類がどの向きで出てくるかを確かめておくと、使い始めてから迷いません。書類をまとめてとじる方法は[クリアブックの導入前確認](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)、1枚ずつ分けて持ち歩く方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)も参考にしてください。
 

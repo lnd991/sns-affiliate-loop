@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "昇降デスクコンバーターの導入前確認"
-description: "昇降デスクコンバーターを導入する前に、載せる機器の重さ、天板の広さ、昇降範囲、安定性、配線、料金条件を確認する手順を整理します。"
+title: 昇降デスクコンバーターの導入前確認
+description: 昇降デスクコンバーターを導入する前に、載せる機器の重さ、天板の広さ、昇降範囲、安定性、配線、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-478.svg
 translation_key: standing-desk-converter-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2598%2587%25E9%2599%258D%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 座ったままの作業で肩や腰に疲れを感じたとき、今ある机を買い替えずに立ち作業を取り入れる方法として、昇降デスクコンバーターを検討することがあります。買う前に、載せる物の重さと、立ったときに使う高さを決めておくと、あとから選び直す手間を減らせます。机の上の整理は[デスクシェルフの導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、画面の高さは[モニターライザーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)も参考にしてください。
 

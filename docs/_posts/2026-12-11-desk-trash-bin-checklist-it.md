@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un cestino per la scrivania — verificare dimensioni e posizione"
+title: Controlli prima di acquistare un cestino per la scrivania — verificare dimensioni e posizione
 description: "Riassumiamo i passi per verificare dimensioni, posizione, gestione dei sacchetti, presenza del coperchio e condizioni di prezzo prima di acquistare un cestino per la scrivania."
 category: desk
 translation_key: desk-trash-bin-checklist
 lang: it
 permalink: /it/2026/12/11/desk-trash-bin-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-204.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Quando si vogliono raccogliere i rifiuti intorno alla scrivania, può capitare di valutare l'acquisto di un cestino per la scrivania. Prima di scegliere è importante verificare dimensioni e posizione. Per la disposizione sulla scrivania consulta anche l'organizzazione della scrivania per il lavoro da casa, e per la gestione della carta i controlli prima dell'acquisto di un distruggidocumenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

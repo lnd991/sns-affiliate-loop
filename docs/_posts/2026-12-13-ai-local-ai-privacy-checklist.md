@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIをローカル（オフライン）で使うチェックリスト"
-description: "機密性の高い仕事でローカルAIを使うときに、目的、モデルの入手元とライセンス、PCの性能、保存場所、バックアップ、更新、出力の確認を整理します。"
+title: AIをローカル（オフライン）で使うチェックリスト
+description: 機密性の高い仕事でローカルAIを使うときに、目的、モデルの入手元とライセンス、PCの性能、保存場所、バックアップ、更新、出力の確認を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1350.svg
 translation_key: ai-local-ai-privacy-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 クラウドのAIに送れない資料を扱うとき、自分のPCで動くローカルAIが選択肢になります。ただし、性能や安全性はモデルと設定に左右されます。導入前に確認してください。

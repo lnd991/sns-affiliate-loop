@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの取引終了時チェックリスト — 最終納品からアクセス権の返却まで"
-description: "取引が終わる前に、最終納品物、未請求の金額、ファイルの受け渡し、アクセス権の返却、お礼の連絡、控えの保管を順に確認する手順を整理します。"
+title: フリーランスの取引終了時チェックリスト — 最終納品からアクセス権の返却まで
+description: 取引が終わる前に、最終納品物、未請求の金額、ファイルの受け渡し、アクセス権の返却、お礼の連絡、控えの保管を順に確認する手順を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-891.svg
 translation_key: freelance-client-offboarding-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 取引の終わりは、納品物を送って終わりではありません。最終の成果物、請求の残り、借りたアカウント、次の連絡までを一度に片付けると、後から探し直す手間が減ります。契約時の条件は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、請求前の項目は[請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、やり取りの記録は[取引先との打ち合わせメモ](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)と照合しながら進めます。
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの騒音対策ガイド — 通話・録音・集中作業のための順番"
-description: "在宅ワークで通話・録音・集中作業に支障が出るときに、発生源の切り分けからマイク設定、吸音・遮音、住まいへの配慮までを、費用のかからない順に整理します。"
+title: 在宅ワークの騒音対策ガイド — 通話・録音・集中作業のための順番
+description: 在宅ワークで通話・録音・集中作業に支障が出るときに、発生源の切り分けからマイク設定、吸音・遮音、住まいへの配慮までを、費用のかからない順に整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-468.svg
 translation_key: home-office-noise-control
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%25BC%25E3%2583%259E%25E3%2583%2595%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 
 在宅ワークの騒音対策は、商品を買う前に発生源と伝わり方を確認するほうが効率的です。東京都環境局の「生活騒音」によると、音は壁で反射・吸音・透過し、すき間や天井裏を通る「側路伝搬」もあります。基本は発生源、距離、遮へいです。

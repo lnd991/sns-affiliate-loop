@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "方眼紙の導入前確認 — 目の間隔と書く内容の確認"
-description: "方眼紙を導入する前に、目の間隔と紙の大きさ、書く内容の範囲、使う筆記具、保管方法、料金条件を確認する手順を整理します。"
+title: 方眼紙の導入前確認 — 目の間隔と書く内容の確認
+description: 方眼紙を導入する前に、目の間隔と紙の大きさ、書く内容の範囲、使う筆記具、保管方法、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: graph-paper-checklist
 image: /assets/img/post-373.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 方眼紙は、目盛りの間隔がそのまま図や表の寸法の基準になるため、何をどのくらいの精度で書くかを先に決めておくと、あとから書き直す手間が減ります。まずは目の間隔を測り、書く内容が1マスに収まるか、何マス使うかを下書きで確かめてから選ぶと安心です。方眼の使い分けは[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、寸法の読み取りは[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)も参考にしてください。
 

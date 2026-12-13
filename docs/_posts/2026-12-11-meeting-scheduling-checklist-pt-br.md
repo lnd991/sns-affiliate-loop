@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Como conduzir o ajuste de agenda — datas candidatas para reuniões e itens a confirmar"
+title: Como conduzir o ajuste de agenda — datas candidatas para reuniões e itens a confirmar
 description: "Ao ajustar a agenda de reuniões no trabalho remoto, organize como apresentar datas e horários candidatos, duração e margem antes e depois, prazo de resposta e procedimento de contato em caso de alteração."
 category: business
 translation_key: meeting-scheduling-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/meeting-scheduling-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-165.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 No trabalho remoto, o ajuste de agenda de reuniões com clientes e pessoas envolvidas pode levar tempo. Se você definir com antecedência como apresentar datas candidatas e os passos de confirmação, é possível reduzir o número de trocas de mensagens. Para organizar o dia, veja também o guia de gestão de tempo no trabalho remoto; para o registro do atendimento a clientes, veja também o guia de atendimento a clientes no trabalho remoto. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

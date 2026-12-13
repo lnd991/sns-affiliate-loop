@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Matras meja dan sandaran pergelangan tangan — cara memilih alat penopang pergelangan tangan"
-description: "Merangkum cara memilih matras meja dan sandaran pergelangan tangan agar pergelangan tangan tidak terbebani saat mengetik lama dalam kerja dari rumah."
+title: Matras meja dan sandaran pergelangan tangan — cara memilih alat penopang pergelangan tangan
+description: Merangkum cara memilih matras meja dan sandaran pergelangan tangan agar pergelangan tangan tidak terbebani saat mengetik lama dalam kerja dari rumah.
 category: device
 translation_key: iteration-093-home-office-wrist-rest
 lang: id
 permalink: /id/2026/12/09/iteration-093-home-office-wrist-rest/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-093.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Saat mengetik lama dalam kerja dari rumah, pergelangan tangan dan lengan bawah bisa terbebani. Matras meja dan sandaran pergelangan tangan adalah alat untuk menopang pergelangan tangan serta mencegah goresan dan pergeseran pada permukaan meja. Namun, jika cara pemakaiannya salah, beban justru bisa bertambah. Di sini saya merangkum cara memilih dan cara memakainya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

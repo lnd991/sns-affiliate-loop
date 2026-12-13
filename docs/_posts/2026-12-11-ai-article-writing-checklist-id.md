@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Prosedur pemeriksaan alat penulisan artikel AI — verifikasi sumber dan pemeriksaan fakta draf"
+title: Prosedur pemeriksaan alat penulisan artikel AI — verifikasi sumber dan pemeriksaan fakta draf
 description: "Langkah-langkah memeriksa sumber, memverifikasi angka dan nama diri, serta meninjau ungkapan saat membuat draf dengan alat penulisan artikel AI."
 category: business
 translation_key: ai-article-writing-checklist
 lang: id
 permalink: /id/2026/12/11/ai-article-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-161.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Bahkan saat membuat draf dengan alat penulisan artikel AI, prosedur pemeriksaan sebelum publikasi tetap harus dilakukan manusia. Khususnya, periksa dasar untuk angka dan nama diri, lalu tinjau apakah ungkapan tampilan dan syarat tidak bertentangan dengan isi sebenarnya. Untuk perencanaan isi yang disampaikan, lihat juga cara menjalankan pemasaran konten; untuk pemeriksaan artikel yang memuat iklan, lihat juga pemeriksaan tampilan, isi, dan kemitraan sebelum memasukkan iklan afiliasi ke dalam artikel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv4/IPv6デュアルスタックの前確認チェックリスト"
-description: "デュアルスタック環境でIPv4とIPv6のどちらが使われるかを知り、Happy Eyeballsの動き、片方だけ失敗するときの切り分け、確認コマンド、元に戻す手順をまとめます。"
+title: IPv4/IPv6デュアルスタックの前確認チェックリスト
+description: デュアルスタック環境でIPv4とIPv6のどちらが使われるかを知り、Happy Eyeballsの動き、片方だけ失敗するときの切り分け、確認コマンド、元に戻す手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1334.svg
 translation_key: router-ipv6-dual-stack-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv4とIPv6を同時に使える状態を「デュアルスタック」と呼びます。自宅の回線がIPv6に対応していると、PCやスマートフォンは多くの場合、両方のアドレスを持ちます。ただし両方が使えるからといって常に安定するとは限らず、片方だけが失敗すると「サイトによってつながる・つながらない」という分かりにくい症状になります。IPv6自体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、名前解決の確認は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、全般的な切り分けは[自宅ネットワークのトラブル切り分けチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
 

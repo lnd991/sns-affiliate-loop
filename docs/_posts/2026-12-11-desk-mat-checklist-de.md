@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Checks vor der Anschaffung einer Schreibtischmatte – Größe und Dicke wählen"
+title: Checks vor der Anschaffung einer Schreibtischmatte – Größe und Dicke wählen
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung einer Schreibtischmatte Schreibtischgröße, Größe, Dicke, Oberflächengleitverhalten, Reinigung und Preisbedingungen prüfen."
 category: desk
 translation_key: desk-mat-checklist
 lang: de
 permalink: /de/2026/12/11/desk-mat-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-185.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Wenn Sie die Arbeitsfläche Ihres Schreibtischs ordnen möchten, kann die Anschaffung einer Schreibtischmatte infrage kommen. Vor dem Auflegen ist es wichtig, die Schreibtischgröße sowie Größe und Dicke der Matte zu prüfen. Zum Ordnen rund um den Schreibtisch lesen Sie auch die Checks vor der Anschaffung eines Tischluftbefeuchters, und zur Überprüfung der Platzierung die Checks vor der Anschaffung eines Notebook-Ständers. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

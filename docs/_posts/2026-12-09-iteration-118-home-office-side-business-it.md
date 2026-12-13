@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Iniziare un'attività secondaria da casa — preparativi per l'avvio e primi passi"
+title: Iniziare un'attività secondaria da casa — preparativi per l'avvio e primi passi
 description: "Riassumiamo come chiarire lo scopo, gestire le comunicazioni, scegliere e portare avanti il lavoro quando si avvia un'attività secondaria da casa. Spieghiamo anche come decidere la ripartizione del tempo rispetto al lavoro principale."
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: it
 permalink: /it/2026/12/09/iteration-118-home-office-side-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-118.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Molte persone guadagnano lavorando da casa o svolgendo attività secondarie, ma quando se ne inizia una nuova sono importanti la preparazione e la creazione dell'ambiente. Ecco i primi passi per iniziare un'attività secondaria da casa e le basi della preparazione all'avvio. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

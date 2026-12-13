@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "咨询表单的准备 — 项目与个人信息确认步骤"
-description: "准备咨询表单时，请确认输入项目、个人信息的处理、提交后的回复应对、骚扰发送对策和收费条件。"
+title: 咨询表单的准备 — 项目与个人信息确认步骤
+description: 准备咨询表单时，请确认输入项目、个人信息的处理、提交后的回复应对、骚扰发送对策和收费条件。
 category: business
 translation_key: inquiry-form-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/inquiry-form-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-172.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在副业主页或工作介绍页面中，咨询表单被用作联系方式。在设置表单之前，决定收集的项目、个人信息的处理方式以及提交后的回复应对非常重要。主页开设前的确认请参考副业开设主页前需确认的事项，顾客应对的记录请参考居家工作的客户应对。本中文版不包含日文版的联盟广告链接。
 

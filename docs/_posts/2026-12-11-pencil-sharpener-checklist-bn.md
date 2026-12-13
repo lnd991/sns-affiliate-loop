@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "পেনসিল শার্পনার কেনার আগে যাচাই — ছাঁটার পেনসিল ও রাখার জায়গা যাচাই"
+title: পেনসিল শার্পনার কেনার আগে যাচাই — ছাঁটার পেনসিল ও রাখার জায়গা যাচাই
 description: "পেনসিল শার্পনার কেনার আগে ছাঁটার পেনসিলের পরিধি, রাখার জায়গা, ছাঁটার পদ্ধতি, ছাঁটার ময়লার ব্যবস্থাপনা, ব্লেড সংরক্ষণ ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: pencil-sharpener-checklist
 lang: bn
 permalink: /bn/2026/12/11/pencil-sharpener-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-317.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 পেনসিল ছাঁটার সুযোগ বেশি থাকলে বাছাইয়ের আগে ছাঁটার পেনসিল ও রাখার জায়গা যাচাই করে নিলে কাজ সহজ হয়। পেনসিলের শিস ও কাঠের ব্যবহার দেখুন [পেনসিল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-checklist/), আর লেখার ভুল মোছার সরঞ্জামের জন্য [ইরেজার কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/eraser-checklist/)ও দেখে নিতে পারেন। ছাঁটার ময়লা সহজে পড়ে এমন জায়গা কিনা সেটিও 함께 দেখে নিন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

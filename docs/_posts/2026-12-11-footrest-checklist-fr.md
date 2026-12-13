@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Repose-pieds avant l'installation — comment choisir la hauteur et l'angle"
+title: Repose-pieds avant l'installation — comment choisir la hauteur et l'angle
 description: "Avant d'installer un repose-pieds, vérifiez la hauteur de la chaise, la façon de placer les pieds, le réglage de l'angle, le matériau du sol et les conditions tarifaires."
 category: desk
 translation_key: footrest-checklist
 lang: fr
 permalink: /fr/2026/12/11/footrest-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-186.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Si vous travaillez longtemps à un bureau, vous pouvez envisager l'installation d'un repose-pieds afin d'aménager l'emplacement de vos pieds. Avant de le placer, il est important de vérifier la hauteur de la chaise, la façon de placer les pieds et la méthode de réglage de l'angle. Pour le choix de la chaise, consultez également Chaise pour le télétravail et, pour revoir votre posture, Posture en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

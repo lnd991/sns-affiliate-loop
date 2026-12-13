@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Ordering business cards for work — checking the printed information and your print-ready data"
+title: Ordering business cards for work — checking the printed information and your print-ready data
 description: "Steps for checking the printed information, print-ready data, proofs, and delivery dates when ordering business cards for work."
 category: business
 translation_key: business-card-ordering-checklist
 lang: en
 permalink: /en/2026/12/11/business-card-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-151.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 If business cards contain errors in the printed information or deficiencies in the print-ready data, they will need to be remade. Deciding what to check before ordering makes proofing and delivery-date management easier. The ordering procedure for printed items is also covered in [Steps for checking business New Year card printing](/sns-affiliate-loop/en/2026/12/11/business-new-year-card-printing/). This English edition does not carry the Japanese edition's affiliate link.
 

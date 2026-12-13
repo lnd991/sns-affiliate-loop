@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "خطة التعلّم في العمل عن بُعد — تنظيم لمواصلة تطوير المهارات"
-description: "ننظّم طريقة وضع خطة التعلّم ومراجعتها لتنمية المهارات أثناء العمل عن بُعد والعمل الإضافي."
+title: خطة التعلّم في العمل عن بُعد — تنظيم لمواصلة تطوير المهارات
+description: ننظّم طريقة وضع خطة التعلّم ومراجعتها لتنمية المهارات أثناء العمل عن بُعد والعمل الإضافي.
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: ar
 permalink: /ar/2026/12/09/iteration-140-home-office-learning-plan/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-140.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 لاكتساب مهارات جديدة أثناء مواصلة العمل عن بُعد والعمل الإضافي، تحتاج إلى أمرين معًا: تأمين الوقت وطريقة الاستمرار. فكثيرون يضعون أهدافًا للتعلّم، لكن انشغالهم يُفسد الخطة. وننظّم هنا طريقة وضع خطة تعلّم يمكن مواصلتها دون إجهاد، وطريقة تسجيلها ومراجعتها. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

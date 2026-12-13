@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フラッシュカードのタグ付けを始める前の確認チェックリスト"
-description: "フラッシュカードにタグを付ける前に、タグの単位、デッキとの使い分け、付けすぎを防ぐ基準、検索や絞り込みでの使い方、見直しとバックアップの手順を整理します。"
+title: フラッシュカードのタグ付けを始める前の確認チェックリスト
+description: フラッシュカードにタグを付ける前に、タグの単位、デッキとの使い分け、付けすぎを防ぐ基準、検索や絞り込みでの使い方、見直しとバックアップの手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1027.svg
 translation_key: learning-flashcard-tagging-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 カードが増えてくると、同じ内容を別のデッキでも復習したい、苦手な項目だけを集めて見たい、といった場面が出てきます。タグは、カードを1か所に置いたまま、別の切り口でまとめ直せる仕組みです。ただし、付ける前に決めておかないと、似たタグが散らばって、結局絞り込みに使えなくなります。まずは[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で、検索や絞り込みができるアプリかを確認し、[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の間隔の考え方を押さえておくと、タグに何を任せるかが決めやすくなります。紙のカードを併用する場合は[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)も参考にしてください。
 

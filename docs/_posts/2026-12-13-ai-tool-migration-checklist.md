@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで仕事のツールを乗り換えるチェックリスト"
-description: "仕事で使うツールを乗り換えるときに、目的、データの書き出し、AIに渡してよい情報、バックアップ、権限、連携、試用、チームへの周知、旧ツールの解約、記録をまとめます。"
+title: AIで仕事のツールを乗り換えるチェックリスト
+description: 仕事で使うツールを乗り換えるときに、目的、データの書き出し、AIに渡してよい情報、バックアップ、権限、連携、試用、チームへの周知、旧ツールの解約、記録をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-9086.svg
 translation_key: ai-tool-migration-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 ツールの乗り換えは、新しい機能よりも「データと設定を失わないこと」が大事です。AIは移行手順の整理やデータの比較に使えますが、顧客情報や認証情報は渡さないでください。

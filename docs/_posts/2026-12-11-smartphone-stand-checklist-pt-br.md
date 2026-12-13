@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de adotar um suporte de smartphone — posicionamento e passagem do cabo de carregamento"
+title: Antes de adotar um suporte de smartphone — posicionamento e passagem do cabo de carregamento
 description: "Passos para confirmar o tipo de posicionamento, o ajuste de ângulo, a passagem do cabo de carregamento, a base antiderrapante e as condições de preço antes de adotar um suporte de smartphone."
 category: desk
 translation_key: smartphone-stand-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/smartphone-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-188.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao usar o smartphone em videochamadas ou gravações, pode-se considerar a adoção de um suporte. Antes de posicioná-lo, é importante confirmar o tipo de posicionamento e a passagem do cabo de carregamento. Para a escolha da câmera, veja também o guia de webcam para trabalho em casa; para a verificação do áudio, o guia de verificação de áudio em videochamadas. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

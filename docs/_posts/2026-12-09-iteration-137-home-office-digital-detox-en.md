@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Digital detox for working from home — balancing screen time and rest"
+title: Digital detox for working from home — balancing screen time and rest
 description: "How to reconsider time spent facing a screen and find a balance between rest and concentration, including how to set boundaries for notifications and working hours."
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: en
 permalink: /en/2026/12/09/iteration-137-home-office-digital-detox/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-137.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When working from home, including side work done at home, time spent looking at a screen tends to become long. This article offers suggestions for a digital detox and for finding balance, so you can build a healthier relationship with your screen. This English edition does not carry the Japanese edition's affiliate link.
 

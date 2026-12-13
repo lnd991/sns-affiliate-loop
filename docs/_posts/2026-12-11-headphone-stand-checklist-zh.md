@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "耳机支架导入前确认 — 摆放位置与尺寸的确认"
-description: "在导入耳机支架之前，请确认摆放位置、尺寸、稳定性说明、线缆走线、收纳方法和费用条件。"
+title: 耳机支架导入前确认 — 摆放位置与尺寸的确认
+description: 在导入耳机支架之前，请确认摆放位置、尺寸、稳定性说明、线缆走线、收纳方法和费用条件。
 category: desk
 translation_key: headphone-stand-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/headphone-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-212.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 在书桌上使用耳机时，可能会考虑导入耳机支架。在选择之前，确认摆放位置和尺寸很重要。关于耳机的处理，请参考居家办公耳机选择；关于桌面周围的设备，请参考[PC 音箱导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-speaker-checklist/)。本中文版不包含日文版的联盟广告链接。
 

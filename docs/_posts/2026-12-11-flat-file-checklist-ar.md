@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل شراء الملف المسطح — تأكيد المستندات المراد تجليدها وأداة التجليد"
-description: "خطوات تأكيد نطاق المستندات المراد تجليدها وأداة التجليد وصلابة الغلاف وعرض الكعب ومكان الوضع وشروط الأسعار قبل شراء الملف المسطح."
+title: قبل شراء الملف المسطح — تأكيد المستندات المراد تجليدها وأداة التجليد
+description: خطوات تأكيد نطاق المستندات المراد تجليدها وأداة التجليد وصلابة الغلاف وعرض الكعب ومكان الوضع وشروط الأسعار قبل شراء الملف المسطح.
 category: business
 translation_key: flat-file-checklist
 lang: ar
 permalink: /ar/2026/12/11/flat-file-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-334.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 إذا كنت ستحفظ المستندات كحزمة سميكة، فإن النظر مسبقًا في أداة تجليد الملف المسطح وصلابة غلافه يسهّل الاختيار. فأداة التجليد المسطحة تُمسك المستندات وهي متراكمة، لذا حدّد أولًا سماكة المستندات المراد تجليدها ونطاقها ثم ابحث عن المناسب. التأكيدات ذات الصلة مجمّعة أيضًا في [قبل شراء الملف ذي الحلقات](/sns-affiliate-loop/ar/2026/12/11/binder-checklist/) و[قبل شراء الكتاب الشفاف](/sns-affiliate-loop/ar/2026/12/11/clear-book-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

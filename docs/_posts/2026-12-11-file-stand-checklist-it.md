@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un porta-documenti — verificare i documenti da riporre e le dimensioni"
+title: Controlli prima di introdurre un porta-documenti — verificare i documenti da riporre e le dimensioni
 description: "Riassumiamo i passi per verificare dimensioni dei documenti da riporre, luogo di collocamento, stabilità, numero di divisori, metodo di conservazione e condizioni di prezzo prima di introdurre un porta-documenti."
 category: desk
 translation_key: file-stand-checklist
 lang: it
 permalink: /it/2026/12/11/file-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-219.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Quando sulla scrivania si vogliono tenere i documenti in verticale per organizzarli, può essere utile valutare l'introduzione di un porta-documenti. Prima della scelta è importante verificare le dimensioni dei documenti da riporre e il luogo in cui collocarlo. Per l'ordine attorno alla scrivania vedi anche l'organizzazione della scrivania per il lavoro da casa, e per i dispositivi da leggere in verticale i [controlli prima di introdurre un reggilibri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "出差报告书的导入前确认 — 行程与经费的核对"
-description: "在整理出差报告书之前，梳理要写的项目范围、行程的整理、与经费的核对、收据的有无、提交对象、价格条款等确认步骤。"
+title: 出差报告书的导入前确认 — 行程与经费的核对
+description: 在整理出差报告书之前，梳理要写的项目范围、行程的整理、与经费的核对、收据的有无、提交对象、价格条款等确认步骤。
 category: business
 translation_key: business-trip-report-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-trip-report-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-434.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 出差回来后，把行程表和手头的经费并排放好，使自己去过的地方、日期、花费的金额都处于可以说明的状态。报告书中，如果移动的记录和支出的记录能按同样的顺序追踪，阅读的人就更容易确认。旅费的汇总可参考经费报销单的导入前确认，收据的整理可参考收据文件的导入前确认。本中文版不包含日文版的联盟广告链接。
 

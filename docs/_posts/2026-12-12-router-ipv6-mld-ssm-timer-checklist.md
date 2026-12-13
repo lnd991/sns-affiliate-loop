@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2のSSMでMALIとLLQIのタイマーを確認するチェックリスト"
-description: "MLDv2のSSMで状態の寿命を決めるMALIとLLQIの意味、既定値、QRVとの関係、タイマーが更新される条件、期限切れで何が消えるか、確認方法と戻し方を整理します。"
+title: MLDv2のSSMでMALIとLLQIのタイマーを確認するチェックリスト
+description: MLDv2のSSMで状態の寿命を決めるMALIとLLQIの意味、既定値、QRVとの関係、タイマーが更新される条件、期限切れで何が消えるか、確認方法と戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50086-router-ipv6-mld-ssm-timer-checklist.svg
 translation_key: router-ipv6-mld-ssm-timer-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 SSMでチャンネルを切り替えたのに前の映像が残る、視聴をやめたのに（S,G）がなかなか消えない、といった症状は、MLDv2の2種類のタイマーのどちらが効いているかで見方が変わります。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、状態が作られ消える流れは[MLDv2のSSMで（S,G）状態を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-state-checklist/)、ロバストネス変数の詳細は[MLDv2のロバストネス変数とSSMの状態保持を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-robustness-checklist/)とあわせて読むとつながります。
 

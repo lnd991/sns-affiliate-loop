@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'une bibliothèque — livres à ranger et emplacement"
+title: Vérification avant achat d'une bibliothèque — livres à ranger et emplacement
 description: "Avant d'adopter une bibliothèque : étendue des livres à ranger, emplacement, dimensions, nombre d'étagères, méthode de montage et conditions tarifaires, à vérifier dans la notice."
 category: desk
 translation_key: bookshelf-checklist
 lang: fr
 permalink: /fr/2026/12/11/bookshelf-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-283.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Lorsque vous rangez vos livres ensemble, vous pouvez envisager l'adoption d'une bibliothèque. Avant de choisir, il est important de vérifier l'étendue des livres à ranger et l'emplacement. Pour les accessoires qui maintiennent les livres debout, consultez aussi la [vérification avant achat d'un serre-livres](/sns-affiliate-loop/fr/2026/12/11/bookend-checklist/), et pour le rangement des documents debout, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de preparar o relatório de viagem a negócios — concilie o itinerário e as despesas"
+title: Antes de preparar o relatório de viagem a negócios — concilie o itinerário e as despesas
 description: "Passos para confirmar o escopo dos itens a escrever, a organização do itinerário, a conciliação com as despesas, a presença dos recibos, o destino de entrega e as condições de preço antes de preparar o relatório de viagem."
 category: business
 translation_key: business-trip-report-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/business-trip-report-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-434.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao voltar de uma viagem a negócios, coloque lado a lado o itinerário e as despesas que tem em mãos, de modo a poder explicar os lugares por onde passou, as datas e os valores gastos. No relatório, quando o registro dos deslocamentos e o das despesas podem ser acompanhados na mesma ordem, fica mais fácil para quem lê conferir. Para o cálculo das despesas de viagem, consulte também o guia de verificação prévia da planilha de prestação de contas; para organizar os recibos, o guia de verificação prévia do arquivo de recibos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

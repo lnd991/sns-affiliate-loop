@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "メッシュWi-Fiの機器を組み合わせる前の確認チェックリスト"
-description: "メッシュWi-Fiを追加・買い替えする前に、メーカーとシリーズ、世代の互換性、中継機の対応、ファームウェア、設定の引き継ぎ、費用の6項目を確認する手順をまとめます。"
+title: メッシュWi-Fiの機器を組み合わせる前の確認チェックリスト
+description: メッシュWi-Fiを追加・買い替えする前に、メーカーとシリーズ、世代の互換性、中継機の対応、ファームウェア、設定の引き継ぎ、費用の6項目を確認する手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-718.svg
 translation_key: mesh-compatibility-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5Wi-Fi%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 メッシュWi-Fiは親機と子機を組み合わせて使うため、後から機器を足すときは「同じメーカーの製品なら大丈夫」と決めつけないことが大切です。子機の置き場所は[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、親機と子機のつなぎ方は[メッシュWi-Fiのバックホールの確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-backhaul-checklist/)、ルーター本体の選び方は[自宅Wi-Fiルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)で整理しています。ここでは、複数の機器を組み合わせる場面に絞って確認項目をまとめます。
 

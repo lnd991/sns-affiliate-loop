@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Chronomètre avant l'achat — vérifiez l'unité de mesure et la conservation des relevés"
+title: Chronomètre avant l'achat — vérifiez l'unité de mesure et la conservation des relevés
 description: "Avant d'acheter un chronomètre, vérifiez l'unité, l'affichage, les relevés, les piles et le prix."
 category: learn
 translation_key: stopwatch-checklist
 lang: fr
 permalink: /fr/2026/12/12/stopwatch-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-443.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Le temps réellement consacré à une tâche ou à un bloc d'apprentissage est difficile à évaluer avant d'avoir terminé. Avec un chronomètre, vous mesurez tel quel l'intervalle entre le départ et l'arrêt, et vous pouvez enregistrer des temps intermédiaires par section : vous pourrez ensuite comparer l'estimation et le réalisé. Pour mettre à profit le temps mesuré dans vos habitudes, lisez aussi [Habitudes d'apprentissage pour le télétravail et les activités secondaires](/sns-affiliate-loop/fr/2026/12/09/iteration-114-home-office-learning/) et [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/) : vous définirez plus facilement l'usage de vos relevés. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -6,9 +6,20 @@ category: learn
 translation_key: drawing-template-checklist
 lang: es
 permalink: /es/2026/12/11/drawing-template-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-438.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 La plantilla de figuras es una herramienta con orificios de círculo, triángulo, cuadrado, etc., por los que se pasa el instrumento de escritura y se traza el contorno a lo largo del borde. Si escribe primero las figuras que quiere dibujar y prueba en papel si el cuerpo del bolígrafo pasa por el orificio y si este es demasiado grande y la línea se mueve, le resultará más fácil elegir. Para instrumentos de medición de rectas y ángulos, consulte también la revisión previa de la escuadra de dibujo y la revisión previa del transportador. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

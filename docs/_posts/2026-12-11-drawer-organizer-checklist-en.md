@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Drawer organizer before you buy — what it holds and where it goes"
+title: Drawer organizer before you buy — what it holds and where it goes
 description: "How to check the range of small items to store, the placement, the size, the number of dividers, how to take items out, and pricing terms before introducing a drawer organizer."
 category: desk
 translation_key: drawer-organizer-checklist
 lang: en
 permalink: /en/2026/12/11/drawer-organizer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-300.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When you want to separate small items inside a drawer, you may consider a drawer organizer. Before choosing one, it is important to check the range of small items you will store and where it will go. For ways to place small items, see the [desk tray buying guide](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/); for storing writing tools, the [pen case buying guide](/sns-affiliate-loop/en/2026/12/11/pen-case-checklist/) is also helpful. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランス・副業の年間税務スケジュール"
-description: "確定申告・予定納税・住民税・消費税/インボイス・源泉徴収を1年の月順に整理。各時期に準備するものと、記録の残し方をチェックリストでまとめます。"
+title: フリーランス・副業の年間税務スケジュール
+description: 確定申告・予定納税・住民税・消費税/インボイス・源泉徴収を1年の月順に整理。各時期に準備するものと、記録の残し方をチェックリストでまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-457.svg
 translation_key: freelance-annual-tax-schedule
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 
 フリーランスや副業の税務は、申告の時期だけに集中すると、通知や納付の抜けが起きやすくなります。1年を「記録する→通知を確認する→申告・納付する」の繰り返しとして捉え、月ごとの予定に入れておくと動きやすくなります。制度の適用や金額の判断は、税務署や税理士などの専門家に確認してください。

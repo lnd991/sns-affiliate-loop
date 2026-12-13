@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "Wi-Fi中継器の導入前確認 — 置き場所と接続する機器の確認"
-description: "Wi-Fi中継器を導入する前に、置き場所、接続する機器、接続方法、電源の取り方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
+title: Wi-Fi中継器の導入前確認 — 置き場所と接続する機器の確認
+description: Wi-Fi中継器を導入する前に、置き場所、接続する機器、接続方法、電源の取り方、ケーブルの取り回し、料金条件を確認する手順を整理します。
 category: network
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-282.svg
 translation_key: wifi-repeater-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 自宅や職場で無線通信の範囲を見直す場合、Wi-Fi中継器の導入を検討することがあります。選ぶ前に、置き場所と接続する機器を確認しておくことが大切です。あわせて[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)と[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)も参考にしてください。
 

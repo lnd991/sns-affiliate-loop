@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Empezar un trabajo secundario desde casa — preparación para iniciar un negocio y primer paso"
+title: Empezar un trabajo secundario desde casa — preparación para iniciar un negocio y primer paso
 description: "Al empezar un trabajo secundario desde casa, se organizan la aclaración del objetivo, las notificaciones, la elección del trabajo y la forma de llevarlo adelante. También se presenta cómo decidir el reparto del tiempo con el trabajo principal."
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: es
 permalink: /es/2026/12/09/iteration-118-home-office-side-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-118.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Hay muchas personas que obtienen ingresos con el teletrabajo o trabajos secundarios, pero, al empezar un trabajo secundario nuevo, la preparación y la creación del entorno son importantes. Se propone el primer paso para empezar un trabajo secundario desde casa y los fundamentos de la preparación para iniciar un negocio. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

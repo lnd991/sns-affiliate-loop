@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "バックアップの復旧訓練チェックリスト"
-description: "PCやクラウドのデータを守るため、バックアップの対象、保存先、頻度、世代、復旧試験、鍵、記録、失敗時の改善を確認します。"
+title: バックアップの復旧訓練チェックリスト
+description: PCやクラウドのデータを守るため、バックアップの対象、保存先、頻度、世代、復旧試験、鍵、記録、失敗時の改善を確認します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 translation_key: backup-restore-drill-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
 image: /assets/img/post-452.svg
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 バックアップの設定があることと、必要なデータへ戻れることは別です。復旧訓練では、現在のデータを壊さず、別の場所へ戻して、ファイルを開き、内容と権限を確認します。
 

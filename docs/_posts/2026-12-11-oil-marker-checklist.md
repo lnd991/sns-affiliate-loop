@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "油性マーカーの導入前確認 — 印を付ける物と置き場所の確認"
-description: "油性マーカーを導入する前に、印を付ける物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
+title: 油性マーカーの導入前確認 — 印を付ける物と置き場所の確認
+description: 油性マーカーを導入する前に、印を付ける物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: oil-marker-checklist
 image: /assets/img/post-314.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 書類や道具に印を付けるために、油性マーカーの導入を検討することがあります。選ぶ前に、印を付ける物の範囲と置き場所を確認しておくことが大切です。関連する確認は[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)や[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。
 

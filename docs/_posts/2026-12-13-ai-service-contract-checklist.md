@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIサービスを仕事で契約するチェックリスト"
-description: "AIサービスを業務で契約するときに、契約者とアカウント、データの扱い、出力の権利、セキュリティ、料金、解約と移行、サポート、規約の変更、社内ルールを整理します。"
+title: AIサービスを仕事で契約するチェックリスト
+description: AIサービスを業務で契約するときに、契約者とアカウント、データの扱い、出力の権利、セキュリティ、料金、解約と移行、サポート、規約の変更、社内ルールを整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1336.svg
 translation_key: ai-service-contract-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%25B0%25E9%2591%2591%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 
 AIサービスは、個人向けの無料プランから法人向けの契約まで条件が異なります。仕事で使う場合は、機能より先に「データをどう扱うか」「誰が契約するか」を確認してください。

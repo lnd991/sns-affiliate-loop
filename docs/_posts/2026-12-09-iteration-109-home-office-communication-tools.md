@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのコミュニケーションツール — 目的別の選び方"
-description: "在宅ワークで使うビデオ会議・チャット・プロジェクト管理ツールを、目的とチームの規模に合わせて選ぶ際の確認点を整理します。"
+title: 在宅ワークのコミュニケーションツール — 目的別の選び方
+description: 在宅ワークで使うビデオ会議・チャット・プロジェクト管理ツールを、目的とチームの規模に合わせて選ぶ際の確認点を整理します。
 category: desk
 translation_key: iteration-109-home-office-communication-tools
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-109.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワークでは、連絡、会議、ファイル共有、進捗管理をツールで行います。便利なツールは多くありますが、目的が曖昧なまま導入すると、連絡が複数の場所に散らばります。ここでは、目的別に確認したい点を整理します。
 

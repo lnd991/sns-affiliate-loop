@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Equilibrio tra lavoro e vita privata nel lavoro da casa — separare il tempo per il lavoro e quello per la famiglia"
-description: "Organizziamo i modi per creare un confine tra lavoro e vita privata nel lavoro da casa e per garantire il tempo da passare con la famiglia."
+title: Equilibrio tra lavoro e vita privata nel lavoro da casa — separare il tempo per il lavoro e quello per la famiglia
+description: Organizziamo i modi per creare un confine tra lavoro e vita privata nel lavoro da casa e per garantire il tempo da passare con la famiglia.
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: it
 permalink: /it/2026/12/09/iteration-113-home-office-work-life-balance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-113.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Con il diffondersi del lavoro da casa, il confine tra lavoro e vita privata tende a diventare sfumato. Non si tratta solo di fissare la scrivania come posto di lavoro: sistemando il modo di passare il tempo con la famiglia e la gestione delle ore si crea un ambiente che mantiene la concentrazione sul lavoro e, allo stesso tempo, buoni rapporti familiari. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

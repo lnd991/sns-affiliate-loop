@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "裁断機の導入前確認 — 切る用紙と置き場所の確認"
-description: "裁断機を導入する前に、切る用紙の範囲、置き場所、切り方、大きさ、替刃の扱い、料金条件を確認する手順を整理します。"
+title: 裁断機の導入前確認 — 切る用紙と置き場所の確認
+description: 裁断機を導入する前に、切る用紙の範囲、置き場所、切り方、大きさ、替刃の扱い、料金条件を確認する手順を整理します。
 category: business
 translation_key: paper-cutter-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-253.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 用紙をそろえて切る場合、裁断機の導入を検討することがあります。選ぶ前に、切る用紙の範囲と置き場所を確認しておくことが大切です。不要な書類の扱いは[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)、書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。
 

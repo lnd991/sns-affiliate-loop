@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで障害・クレーム時の連絡文を作るチェックリスト"
-description: "障害やクレーム、情報漏えいの疑いがあるときに、AIで連絡文の下書きを作る前後の確認事項を、事実確認、任せる範囲、禁止情報、謝罪と説明、法的確認、承認、訂正、記録に分けて整理します。"
+title: AIで障害・クレーム時の連絡文を作るチェックリスト
+description: 障害やクレーム、情報漏えいの疑いがあるときに、AIで連絡文の下書きを作る前後の確認事項を、事実確認、任せる範囲、禁止情報、謝罪と説明、法的確認、承認、訂正、記録に分けて整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1412.svg
 translation_key: ai-incident-communication-checklist
+sponsor_unit: bizair300
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
 
 
 障害やクレームの連絡文は、速さと正確さの両方が必要です。AIは下書きや言い換えに使えますが、事実確認と最終判断は人が行ってください。

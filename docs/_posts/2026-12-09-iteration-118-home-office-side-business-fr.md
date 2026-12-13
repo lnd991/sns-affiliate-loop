@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Commencer une activité secondaire à domicile — préparation de l'ouverture et premiers pas"
+title: Commencer une activité secondaire à domicile — préparation de l'ouverture et premiers pas
 description: "Lorsque vous commencez une activité secondaire à domicile, organisez l'objectif, les déclarations, le choix du travail et sa progression. Nous présentons aussi comment répartir le temps entre l'activité principale et l'activité secondaire."
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: fr
 permalink: /fr/2026/12/09/iteration-118-home-office-side-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-118.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Beaucoup de personnes tirent un revenu du travail à domicile ou d'une activité secondaire, mais lorsque vous commencez une nouvelle activité secondaire, la préparation et l'aménagement de l'environnement sont importants. Nous vous proposons les premiers pas pour commencer une activité secondaire à domicile et les bases de la préparation de l'ouverture. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

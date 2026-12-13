@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のMLDクエリアを確認するチェックリスト"
-description: "MLDクエリアの役割、ルーターとスイッチのどちらが担うか、複数ある場合の選出、スヌーピングとの組み合わせ、確認方法、元に戻す手順を整理します。"
+title: IPv6のMLDクエリアを確認するチェックリスト
+description: MLDクエリアの役割、ルーターとスイッチのどちらが担うか、複数ある場合の選出、スヌーピングとの組み合わせ、確認方法、元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1386.svg
 translation_key: router-ipv6-mld-querier-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 IPv6のマルチキャストでは、受信したい端末がまだいるかを定期的に問い合わせる機器が必要です。この役割がMLDクエリアで、スヌーピングを有効にしたスイッチと組み合わせて初めて、参加情報が正しく維持されます。ここでは、クエリアの役割、ルーターとスイッチのどちらが担うか、複数あるときの選出、スヌーピングとの関係、確認方法、元に戻す手順を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、スイッチ側の設定は[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)、IPv4側の考え方は[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)も参考にしてください。
 

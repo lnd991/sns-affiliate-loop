@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "タッチタイピング練習の導入前確認"
-description: "タッチタイピングを始める前に、目標、練習時間、教材、キーボード、姿勢、記録の6項目を書き出し、続けられる練習の形を決める手順を整理します。"
+title: タッチタイピング練習の導入前確認
+description: タッチタイピングを始める前に、目標、練習時間、教材、キーボード、姿勢、記録の6項目を書き出し、続けられる練習の形を決める手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-574.svg
 translation_key: typing-practice-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 タッチタイピングは、キーを見ずに入力できるようになるための練習です。始める前に、何を目指すのか、どれだけ時間を取れるのか、どの教材を使うのかを決めておくと、途中で迷いにくくなります。キーボードの選び方は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)、手首の負担は[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、学習を続けるコツは[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで一時停止するフラッシュカードを見極めるときの確認"
-description: "AIに「止めるカード」を選ばせる前に、停止の基準、何度も落とすカードの分け方、内容の分割し直し、理由の記録、再開の条件、定期の見直しという六つの手順を整理します。"
+title: AIで一時停止するフラッシュカードを見極めるときの確認
+description: AIに「止めるカード」を選ばせる前に、停止の基準、何度も落とすカードの分け方、内容の分割し直し、理由の記録、再開の条件、定期の見直しという六つの手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1383.svg
 translation_key: learning-ai-flashcard-suspend-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 フラッシュカードを続けていると、何度復習しても頭に入らないカードや、内容が古くなったカードが出てきます。学習履歴をAIに渡して「止めたほうがいいカードを選んで」と頼むと、それらしい一覧が返ってきますが、AIはなぜそのカードで間違えるのかまでは知りません。最後の判断は自分でする必要があります。停止の基本操作は[フラッシュカードを一時停止する前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-suspend-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、AIとの役割分担は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

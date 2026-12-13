@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "画用紙の導入前確認 — 描く内容と紙の厚さの確認"
-description: "画用紙を導入する前に、描く内容の範囲と紙の厚さ、紙の大きさ、使う画材、乾燥と保存方法、料金条件を順に確認する手順を整理します。"
+title: 画用紙の導入前確認 — 描く内容と紙の厚さの確認
+description: 画用紙を導入する前に、描く内容の範囲と紙の厚さ、紙の大きさ、使う画材、乾燥と保存方法、料金条件を順に確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: drawing-paper-checklist
 image: /assets/img/post-374.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 画用紙は、描く内容と使う画材によって必要な厚さが変わるため、先に何を描くかを決めておくと選びやすくなります。紙の厚さは重ね塗りや消しゴムの使い方にも影響するので、試し書きをしてから必要な量を決めると安心です。紙の透け方や写し方は[トレーシングペーパーの導入前確認](/sns-affiliate-loop/2026/12/11/tracing-paper-checklist/)、色分けや印の付け方は[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)も参考にしてください。
 

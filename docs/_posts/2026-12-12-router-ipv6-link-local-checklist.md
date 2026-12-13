@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のリンクローカルアドレスを確認するチェックリスト"
+title: IPv6のリンクローカルアドレスを確認するチェックリスト
 description: "fe80::/10のリンクローカルアドレスの意味、ゾーンIDが必要な理由、RAとNDPでの役割、変わりやすいタイミング、pingでの確認手順と注意点を整理します。"
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1364.svg
 translation_key: router-ipv6-link-local-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 IPv6には、インターネットに出なくても同じ回線内だけで使える「リンクローカルアドレス」があります。ルーターの管理画面や端末のアドレス一覧に `fe80::` で始まる行が並び、確認や設定のときに戸惑うことがあります。IPv6全体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、アドレスの自動生成は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)、近隣キャッシュの見方は[IPv6のNDPキャッシュを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ndp-cache-checklist/)で整理しています。
 

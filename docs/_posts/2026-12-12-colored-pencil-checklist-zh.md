@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度"
-description: "在购买彩色铅笔之前，请确认使用的颜色数量、笔芯硬度、削法、叠涂、保管方法和价格条款。"
+title: 购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度
+description: 在购买彩色铅笔之前，请确认使用的颜色数量、笔芯硬度、削法、叠涂、保管方法和价格条款。
 category: learn
 translation_key: colored-pencil-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/colored-pencil-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-444.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 用彩色铅笔在笔记本上区分书写内容或为图表上色时，可以按颜色区分含义，日后回看时也更容易跟上内容。颜色太多反而难以选择，所以先确定要使用的颜色，再逐步配齐。整理笔芯的工具可以参考卷笔刀的购买前确认，重写的工具可以参考橡皮的购买前确认。本中文版不包含日文版的联盟广告链接。
 

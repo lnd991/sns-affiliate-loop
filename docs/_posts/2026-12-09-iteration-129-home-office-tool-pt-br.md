@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Uso de ferramentas remotas no home office — como escolher por objetivo e consolidar o uso"
+title: Uso de ferramentas remotas no home office — como escolher por objetivo e consolidar o uso
 description: "Organizamos os pontos de verificação para escolher e consolidar ferramentas remotas de home office conforme o objetivo. Apresentamos a divisão de papéis entre comunicação, reuniões e compartilhamento."
 category: desk
 translation_key: iteration-129-home-office-tool
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-129-home-office-tool/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-129.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 No trabalho em casa, inclusive no home office e em atividades paralelas, o uso de ferramentas voltadas ao trabalho remoto pode aumentar a produtividade e a eficiência. Propomos formas de aproveitar essas ferramentas.
 

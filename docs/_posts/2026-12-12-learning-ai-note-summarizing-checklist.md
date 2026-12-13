@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIでノートを要約するときの確認チェックリスト"
-description: "AIにノートの要約を任せるときに、元ノートの渡し方、要約の粒度の指定、原文との照合、抜けの補い方、自分の言葉への直し方、元ノートの保存を確認する手順を整理します。"
+title: AIでノートを要約するときの確認チェックリスト
+description: AIにノートの要約を任せるときに、元ノートの渡し方、要約の粒度の指定、原文との照合、抜けの補い方、自分の言葉への直し方、元ノートの保存を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1262.svg
 translation_key: learning-ai-note-summarizing-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 ノートの要約は、AIがいちばん速くこなしてくれる作業のひとつです。ただし、出てきた要約を読んで「分かったつもり」になるのが一番の落とし穴で、要約は短く写す作業ではなく、要点を選んで自分の言葉で組み直す学習です。[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)で扱った「範囲を区切って自分の言葉で書く」手順は、AIに任せる場合もそのまま必要になります。AI学習アシスタントの使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で、ノートの整え方は[学習ノートの書式を揃える前の確認](/sns-affiliate-loop/2026/12/12/learning-note-format-checklist/)も参考にしてください。
 

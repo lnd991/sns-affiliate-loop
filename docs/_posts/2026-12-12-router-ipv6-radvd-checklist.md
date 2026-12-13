@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターのIPv6ルーター広告（RA）を確認するチェックリスト"
-description: "IPv6のルーター広告（RA）が端末に配る情報、Mフラグ・Oフラグの意味、プレフィックスの配布範囲、影響する端末、設定場所、元に戻す手順を確認するチェックリストです。"
+title: ルーターのIPv6ルーター広告（RA）を確認するチェックリスト
+description: IPv6のルーター広告（RA）が端末に配る情報、Mフラグ・Oフラグの意味、プレフィックスの配布範囲、影響する端末、設定場所、元に戻す手順を確認するチェックリストです。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1025.svg
 translation_key: router-ipv6-radvd-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6で端末がアドレスを自動設定するときの中心が、ルーター広告（RA）です。RAを変えると、スマートフォンや仕事用PC、IoT機器のつながり方がまとめて変わります。IPv6全体の設定は[IPv6設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、DNSは[DNS設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、上流のプレフィックスは[プレフィックス委任の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "理线盒的导入前确认 — 装入电缆与放置位置的确认"
-description: "在引入理线盒之前，梳理装入电缆的范围、放置位置、大小、取出方式、电缆走线、价格条款的确认步骤。"
+title: 理线盒的导入前确认 — 装入电缆与放置位置的确认
+description: 在引入理线盒之前，梳理装入电缆的范围、放置位置、大小、取出方式、电缆走线、价格条款的确认步骤。
 category: desk
 translation_key: cable-box-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cable-box-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-287.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 需要整理桌面周围的电缆时，有时会考虑引入理线盒。选择之前，先确认装入电缆的范围和放置位置很重要。固定电缆的方法可参考[电缆固定架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-holder-checklist/)，电源的接入方式可参考[电源接线板的引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/power-tap-checklist/)。本中文版不包含日文版的联盟广告链接。
 

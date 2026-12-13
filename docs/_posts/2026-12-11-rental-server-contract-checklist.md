@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "副業HPのレンタルサーバー — 契約前に確認する手順"
-description: "副業ホームページ用にレンタルサーバーを契約するときに、用途・契約期間・更新条件・ドメイン連携・サポート範囲を確認する手順を整理します。"
+title: 副業HPのレンタルサーバー — 契約前に確認する手順
+description: 副業ホームページ用にレンタルサーバーを契約するときに、用途・契約期間・更新条件・ドメイン連携・サポート範囲を確認する手順を整理します。
 category: business
 translation_key: rental-server-contract-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-153.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
-affiliate_advertiser: "シンレンタルサーバー"
+affiliate_advertiser: シンレンタルサーバー
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 副業ホームページを開設するときは、ドメインの取得とあわせて、設置先となるレンタルサーバーの契約条件を確認しておきます。ホームページ自体の確認事項は[副業でHPを開設する前に確認すること](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)、ドメイン取得の手順は[副業HPのドメイン取得](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)にまとめています。
 

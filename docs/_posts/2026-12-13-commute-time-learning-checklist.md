@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "移動時間を学習に変えるチェックリスト"
-description: "通勤・移動・待ち時間を、音声、読書、復習カード、メモで学習に変える方法を、準備、集中、記録、疲れの管理まで整理します。"
+title: 移動時間を学習に変えるチェックリスト
+description: 通勤・移動・待ち時間を、音声、読書、復習カード、メモで学習に変える方法を、準備、集中、記録、疲れの管理まで整理します。
 category: learn
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1232.svg
 translation_key: commute-time-learning-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 移動時間は、まとまった勉強には向きませんが、復習や耳からの学習には向いています。何を学ぶかを、移動の種類ごとに決めておきます。
 

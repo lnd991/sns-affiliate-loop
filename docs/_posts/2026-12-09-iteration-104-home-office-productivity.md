@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの作業習慣 — 始め方と終わり方のルーチン"
-description: "在宅ワークで集中を保ちやすいように、作業開始前・作業中・終了後のルーチンと記録の残し方を整理します。"
+title: 在宅ワークの作業習慣 — 始め方と終わり方のルーチン
+description: 在宅ワークで集中を保ちやすいように、作業開始前・作業中・終了後のルーチンと記録の残し方を整理します。
 category: device
 translation_key: iteration-104-home-office-productivity
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-104.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワークでは、始業と終業の区切りが曖昧になりがちです。作業の始め方と終わり方を決めておくと、集中の切り替えがしやすくなり、だらだらと続ける時間を減らせます。ここでは、無理なく続けられる習慣を整理します。
 

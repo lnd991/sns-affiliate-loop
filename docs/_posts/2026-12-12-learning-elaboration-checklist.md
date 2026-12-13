@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項"
-description: "精緻化リハーサルを始める前に、説明する相手、例え話の作り方、穴が見つかったときの戻り方、記録、続け方を確認する手順を整理します。"
+title: 精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項
+description: 精緻化リハーサルを始める前に、説明する相手、例え話の作り方、穴が見つかったときの戻り方、記録、続け方を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-799.svg
 translation_key: learning-elaboration-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 精緻化リハーサルは、覚えたい内容をただ読み返すのではなく、自分の言葉で説明し直す復習方法です。説明しようとすると、理解が浅い部分や言い淀む箇所がはっきりするので、暗記だけでは抜けやすい「なぜそうなるのか」を確かめやすくなります。始める前に、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で思い出す練習の形を決め、[間隔反復を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の間隔を決めておくと、説明する日が自然に予定に入ります。説明を人に見てもらう場合は、[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)で依頼の仕方を整理しておくと、指摘が具体的になります。
 

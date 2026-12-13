@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "Wi-Fiの端末間通信を分離する前に確認するチェックリスト"
-description: "Wi-Fiの端末間通信の分離（クライアント分離）を設定する前に、分離する目的、影響を受ける機器、プリンターやNASの扱い、ゲスト回線との違い、設定方法、戻し方を確認する手順をまとめます。"
+title: Wi-Fiの端末間通信を分離する前に確認するチェックリスト
+description: Wi-Fiの端末間通信の分離（クライアント分離）を設定する前に、分離する目的、影響を受ける機器、プリンターやNASの扱い、ゲスト回線との違い、設定方法、戻し方を確認する手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-809.svg
 translation_key: wifi-client-isolation-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 在宅ワークの仕事用PCと家族の端末、スマート家電が同じWi-Fiにつながっていると、端末どうしが見えてしまう範囲が広がります。端末間通信の分離（クライアント分離、APアイソレーションなど）は、同じWi-Fiの端末どうしの通信を遮断する設定です。来客用の回線を分ける方法は[自宅のゲストWi-Fiを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、ルーターの安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、管理画面の操作は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
 

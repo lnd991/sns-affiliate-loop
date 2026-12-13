@@ -1,14 +1,25 @@
 ---
 layout: post
 title: "Gestión financiera y planificación de fondos del trabajo secundario: la base del negocio vista en cifras"
-description: "Organizamos los registros y los conceptos a tener en cuenta al controlar los ingresos y gastos del trabajo secundario y elaborar un plan de financiación. Presentamos el procedimiento para revisar el balance mensual."
+description: Organizamos los registros y los conceptos a tener en cuenta al controlar los ingresos y gastos del trabajo secundario y elaborar un plan de financiación. Presentamos el procedimiento para revisar el balance mensual.
 category: business
 translation_key: iteration-120-home-office-finance
 lang: es
 permalink: /es/2026/12/09/iteration-120-home-office-finance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-120.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Cuando obtiene ingresos con el teletrabajo y un trabajo secundario, la gestión de ingresos y gastos y la planificación de fondos son importantes para proteger el negocio. Proponemos un método para establecer la base económica del trabajo secundario y aspirar a una gestión sostenible. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

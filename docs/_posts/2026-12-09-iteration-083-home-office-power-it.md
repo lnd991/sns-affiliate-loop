@@ -6,9 +6,20 @@ category: network
 translation_key: iteration-083-home-office-power
 lang: it
 permalink: /it/2026/12/09/iteration-083-home-office-power/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-083.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Riassumiamo come scegliere alimentazione e prese per PC, monitor, stampanti e altre periferiche usate nel lavoro da casa, e i punti per un cablaggio sicuro. Collegare apparecchiature che superano la capacità di una presa domestica comporta rischi di surriscaldamento e incendio. Qui presentiamo le nozioni di base sulla sicurezza elettrica e come scegliere le apparecchiature di cablaggio adatte a un ufficio in casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "打孔锥导入前确认 — 使用场景与尖端处理的确认"
-description: "在导入打孔锥之前，请确认使用场景范围、握持方式、尖端的处理、开孔位置、保管方法和价格条款。"
+title: 打孔锥导入前确认 — 使用场景与尖端处理的确认
+description: 在导入打孔锥之前，请确认使用场景范围、握持方式、尖端的处理、开孔位置、保管方法和价格条款。
 category: desk
 translation_key: awl-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/awl-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-381.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在纸上开小孔或压折痕时，可以使用打孔锥。尖端的粗细与握持方式的平衡是否合适，会影响对准目标位置的容易程度。关于开孔的工具，也可以参考打孔器的导入前确认，切割的工具可以参考美工刀的导入前确认。本中文版不包含日文版的联盟广告链接。
 

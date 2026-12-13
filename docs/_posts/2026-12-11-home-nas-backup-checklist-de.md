@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vor der Anschaffung eines Heim-NAS – Prüfschritte zur Nutzung als Backup-Ziel"
+title: Vor der Anschaffung eines Heim-NAS – Prüfschritte zur Nutzung als Backup-Ziel
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines Heim-NAS als Backup-Ziel den Umfang der zu speichernden Daten, die Zugriffsrechte und die Kombination mit einem weiteren Speicherort prüfen."
 category: device
 translation_key: home-nas-backup-checklist
 lang: de
 permalink: /de/2026/12/11/home-nas-backup-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-158.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ein Heim-NAS wird als Speicherort erwogen, um Backup-Daten im selben Netzwerk abzulegen. Wenn Sie vor der Anschaffung den Umfang der zu speichernden Daten und die Aufteilung der Rollen mit einem weiteren Speicherort festlegen, wird es leichter, ein Wiederherstellungsmittel sicherzustellen. Die Grundlagen zum Backup finden Sie in PC-Backup und Wiederherstellung für die Heimarbeit, und zur Speicherung in der Cloud auch in Dateifreigabe für die Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

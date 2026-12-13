@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "فری لانسنگ کا انوائس نظام اور اخراجات — ٹیکس سے متعلق تصدیقی امور"
-description: "فری لانسنگ کے انوائس نظام اور اخراجات کی کارروائی کے بارے میں وہ عملی نکات ترتیب دیے گئے ہیں جن کی پہلے تصدیق کر لینا مناسب ہے۔"
+title: فری لانسنگ کا انوائس نظام اور اخراجات — ٹیکس سے متعلق تصدیقی امور
+description: فری لانسنگ کے انوائس نظام اور اخراجات کی کارروائی کے بارے میں وہ عملی نکات ترتیب دیے گئے ہیں جن کی پہلے تصدیق کر لینا مناسب ہے۔
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: ur
 permalink: /ur/2026/12/09/iteration-133-home-office-invoice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-133.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 گھر سے کام اور فری لانسنگ کے دوران، انوائس نظام اور اخراجات کی کارروائی اہم ہے۔ ٹیکس سے متعلق تصدیقی امور تجویز کیے جا رہے ہیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

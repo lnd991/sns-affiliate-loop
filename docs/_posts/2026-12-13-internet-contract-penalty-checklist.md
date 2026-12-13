@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "回線乗り換えの違約金・解約金チェックリスト"
-description: "光回線やプロバイダを乗り換える前に、契約期間、違約金、工事費の残債、端末代、キャンペーン条件、解約の申込期限を確認する手順です。"
+title: 回線乗り換えの違約金・解約金チェックリスト
+description: 光回線やプロバイダを乗り換える前に、契約期間、違約金、工事費の残債、端末代、キャンペーン条件、解約の申込期限を確認する手順です。
 category: network
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1222.svg
 translation_key: internet-contract-penalty-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 乗り換えの損得は、月額の差だけで決まりません。違約金・工事費の残り・端末代・キャンペーンの返還が重なると、数万円単位で変わります。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "学習のエラーログを始める前の確認項目"
-description: "学習中の間違いを記録に残す前に、記録する項目、間違いの分類、原因の見方、見返すタイミング、改善の確認、続け方を決めておくための確認事項を整理します。"
+title: 学習のエラーログを始める前の確認項目
+description: 学習中の間違いを記録に残す前に、記録する項目、間違いの分類、原因の見方、見返すタイミング、改善の確認、続け方を決めておくための確認事項を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-893.svg
 translation_key: learning-error-log-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 間違いをメモしても、あとから読んで「なぜ間違えたのか」が分からなければ、同じつまずきをくり返してしまいます。エラーログは、間違いを責めるためではなく、原因を見つけて次の練習に変えるための記録です。始める前に、何を残し、どう分類し、いつ見返すかを決めておくと、記録が行動につながります。復習の間隔は[想起練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)、振り返りの習慣は[学習の振り返りジャーナルを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-reflection-journal-checklist/)、区切りの見直しは[学習マイルストーンを振り返る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-milestone-review-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Kebiasaan kerja saat bekerja dari rumah — rutinitas memulai dan mengakhiri"
+title: Kebiasaan kerja saat bekerja dari rumah — rutinitas memulai dan mengakhiri
 description: "Rutinitas sebelum mulai bekerja, saat bekerja, dan setelah selesai, serta cara mencatatnya, agar lebih mudah menjaga fokus saat bekerja dari rumah."
 category: device
 translation_key: iteration-104-home-office-productivity
 lang: id
 permalink: /id/2026/12/09/iteration-104-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-104.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Saat bekerja dari rumah, batas antara mulainya dan selesainya kerja sering menjadi kabur. Dengan menentukan cara memulai dan mengakhiri pekerjaan, Anda lebih mudah berpindah fokus dan mengurangi waktu yang berlarut-larut. Berikut ini kebiasaan yang bisa dijalankan tanpa memaksakan diri. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

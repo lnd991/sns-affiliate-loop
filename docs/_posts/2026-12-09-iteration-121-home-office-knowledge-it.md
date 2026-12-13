@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestione delle informazioni e delle conoscenze nel lavoro da casa — trasformare ciò che si studia in un patrimonio"
-description: "Riassumiamo come organizzare informazioni e conoscenze trattate nel lavoro secondario da casa per conservarle in una forma riutilizzabile. Introduciamo un criterio di classificazione che rende le note più facili da cercare."
+title: Gestione delle informazioni e delle conoscenze nel lavoro da casa — trasformare ciò che si studia in un patrimonio
+description: Riassumiamo come organizzare informazioni e conoscenze trattate nel lavoro secondario da casa per conservarle in una forma riutilizzabile. Introduciamo un criterio di classificazione che rende le note più facili da cercare.
 category: learn
 translation_key: iteration-121-home-office-knowledge
 lang: it
 permalink: /it/2026/12/09/iteration-121-home-office-knowledge/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-121.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Le informazioni e le conoscenze trattate nel lavoro da casa e nel lavoro secondario sono un patrimonio importante che si accumula nel tempo. Con una gestione sistematica delle informazioni e della conoscenza si crea un ambiente che migliora l'apprendimento, il lavoro e la creatività. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

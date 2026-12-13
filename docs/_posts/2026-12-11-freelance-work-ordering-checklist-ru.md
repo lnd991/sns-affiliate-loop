@@ -6,9 +6,20 @@ category: business
 translation_key: freelance-work-ordering-checklist
 lang: ru
 permalink: /ru/2026/12/11/freelance-work-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-150.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Когда вы заказываете на стороне создание сайтов, дизайн, написание текстов, видеопроизводство и т. п., предварительная проработка требований и условий помогает избежать расхождений в понимании. Здесь собраны пункты для проверки при заказе и то, что стоит записать в текст заявки. В этой русской версии нет партнёрской ссылки из японской версии.
 

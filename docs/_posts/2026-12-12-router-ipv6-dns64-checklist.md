@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "DNS64/NAT64を設定する前の確認チェックリスト"
-description: "IPv6のみの回線でIPv4のみのサイトを開くために使うDNS64とNAT64について、仕組み、対応機器、設定場所、速度や互換性への影響、戻し方を確認する項目を整理します。"
+title: DNS64/NAT64を設定する前の確認チェックリスト
+description: IPv6のみの回線でIPv4のみのサイトを開くために使うDNS64とNAT64について、仕組み、対応機器、設定場所、速度や互換性への影響、戻し方を確認する項目を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1072.svg
 translation_key: router-ipv6-dns64-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6のみの回線では、IPv4のアドレスしか持たないサイトにそのままでは届きません。そこで名前解決を補うDNS64と、通信を変換するNAT64が使われます。設定前に、何が変換され、何がされないかを把握しておくと、一部のアプリだけつながらないときに慌てずに済みます。IPv6自体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、DNSの配布方法は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、不調時の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
 

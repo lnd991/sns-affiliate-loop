@@ -1,14 +1,19 @@
 ---
 layout: post
-title: "在文章中加入联盟广告前的标示、内容与合作条件确认"
-description: "副业、在家工作信息发信中使用联盟广告时，整理广告标示、事实与推荐的分离、合作条件、来源与确认日期。不推荐特定商品。"
+title: 在文章中加入联盟广告前的标示、内容与合作条件确认
+description: 副业、在家工作信息发信中使用联盟广告时，整理广告标示、事实与推荐的分离、合作条件、来源与确认日期。不推荐特定商品。
 category: business
 translation_key: iteration-142-affiliate-advertising-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/10/iteration-142-affiliate-advertising-checklist/
-date: 2026-12-10 00:00:00 +0900
+date: "2026-12-10 00:00:00 +0900"
 image: /assets/img/post-142.svg
+sponsor_unit: easyfactor300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 联盟广告很重要的一点，是保持读者能够自主、合理选择的状态。把文章中存在广告、已确认事实的范围、推荐的依据、未确认的条件分别标明。这里不推荐特定的商品或服务，整理发布前的确认顺序。如果本文本身也显示广告，请把该广告与文章的判断分开阅读。
 

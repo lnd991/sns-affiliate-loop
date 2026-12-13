@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "桌面隔板导入前确认 — 放置位置与尺寸确认"
-description: "在导入桌面隔板之前，请确认放置位置、尺寸、稳定性、安装方法、收纳方法和费用条款。"
+title: 桌面隔板导入前确认 — 放置位置与尺寸确认
+description: 在导入桌面隔板之前，请确认放置位置、尺寸、稳定性、安装方法、收纳方法和费用条款。
 category: desk
 translation_key: desk-partition-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-partition-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-233.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 如果需要将桌面周围分隔开，可以考虑引入桌面隔板。在选择之前，确认放置位置和尺寸很重要。工作环境的划分方式可参考在宅工作的专注力，桌面上的布局可参考在宅工作的桌面整理。本中文版不包含日文版的联盟广告链接。
 

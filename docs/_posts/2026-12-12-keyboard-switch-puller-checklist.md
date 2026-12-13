@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "キーボードのスイッチプラーの導入前確認"
-description: "スイッチプラーを買う前に、対応する基板方式、引き抜きやすさ、ピンへの負担、スイッチの種類、必要な道具、料金の6項目を確かめる手順を整理します。"
+title: キーボードのスイッチプラーの導入前確認
+description: スイッチプラーを買う前に、対応する基板方式、引き抜きやすさ、ピンへの負担、スイッチの種類、必要な道具、料金の6項目を確かめる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-998.svg
 translation_key: keyboard-switch-puller-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%97%E3%83%A9%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 キースイッチを交換したり、潤滑のために一度外したりするとき、スイッチを基板から引き抜く道具がスイッチプラーです。キーキャップを外す[キーキャッププラーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-keycap-puller-checklist/)のあとに使う場面が多く、スイッチを開ける作業は[スイッチオープナーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-opener-checklist/)、交換用スイッチの選び方は[キーボードのスイッチ選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)もあわせて読むと、作業の流れがつながります。
 

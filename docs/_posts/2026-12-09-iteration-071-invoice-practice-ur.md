@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "انوائس اور انوائس نظام — فری لانسر کے عملی کام کی چیک لسٹ"
-description: "2023 اکتوبر سے سیلز ٹیکس کا انوائس نظام شروع ہوا اور ان پٹ ٹیکس کریڈٹ استعمال کرنے کے لیے انوائس محفوظ رکھنا شرط ہے۔ انوائس پر درکار تفصیلات اور محفوظ کرنے کے طریقے کو ترتیب دیا گیا ہے۔"
+title: انوائس اور انوائس نظام — فری لانسر کے عملی کام کی چیک لسٹ
+description: 2023 اکتوبر سے سیلز ٹیکس کا انوائس نظام شروع ہوا اور ان پٹ ٹیکس کریڈٹ استعمال کرنے کے لیے انوائس محفوظ رکھنا شرط ہے۔ انوائس پر درکار تفصیلات اور محفوظ کرنے کے طریقے کو ترتیب دیا گیا ہے۔
 category: business
 translation_key: iteration-071-invoice-practice
 lang: ur
 permalink: /ur/2026/12/09/iteration-071-invoice-practice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-071.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 فری لانسر جب انوائس جاری اور وصول کرنے لگتے ہیں تو انوائس نظام سے نمٹنے کی تصدیق کا وقت آ جاتا ہے۔ 1 اکتوبر 2023 سے سیلز ٹیکس کا انوائس نظام شروع ہوا۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

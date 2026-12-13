@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクの引き出し整理 — 使用頻度で決める収納のルール"
-description: "在宅ワークのデスク引き出しを、使用頻度と作業の流れに合わせて整理する手順と、維持するためのルールを整理します。"
+title: デスクの引き出し整理 — 使用頻度で決める収納のルール
+description: 在宅ワークのデスク引き出しを、使用頻度と作業の流れに合わせて整理する手順と、維持するためのルールを整理します。
 category: device
 translation_key: iteration-103-home-office-drawer-organization
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-103.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 デスクの上を広く保つには、引き出しの使い方が影響します。何でもしまい込むと必要なものが見つからず、逆に収納を増やしすぎると、かえって探す時間が長くなります。ここでは、引き出しを整理する手順と、維持するためのルールを整理します。
 

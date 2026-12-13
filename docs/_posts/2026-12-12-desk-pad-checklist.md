@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクパッドの導入前確認"
-description: "大きなデスクパッドをキーボードとマウスの下に敷く前に、天板の寸法、表面の質感、滑り止め、厚み、配線、手入れのしやすさを確認する手順を整理します。"
+title: デスクパッドの導入前確認
+description: 大きなデスクパッドをキーボードとマウスの下に敷く前に、天板の寸法、表面の質感、滑り止め、厚み、配線、手入れのしやすさを確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-495.svg
 translation_key: desk-pad-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 デスクパッドは、キーボードとマウスを同じ面で使いたいときに検討するアイテムです。大きい一枚を敷くと見た目は整いますが、天板の使い勝手や掃除のしやすさも変わります。購入前に、自分のデスクと使い方に合うかを確認しておきましょう。マットとの違いは[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、キーボードの高さは[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)も参考にしてください。
 

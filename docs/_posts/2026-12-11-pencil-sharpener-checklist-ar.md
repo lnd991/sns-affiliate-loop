@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل إدخال مبراة الأقلام — تأكيد الأقلام المراد بريها ومكان الوضع"
-description: "خطوات تأكيد نطاق الأقلام المراد بريها ومكان الوضع وطريقة البري والتعامل مع نشارة البري وتخزين الشفرة وشروط الأسعار قبل إدخال مبراة الأقلام."
+title: التحقق قبل إدخال مبراة الأقلام — تأكيد الأقلام المراد بريها ومكان الوضع
+description: خطوات تأكيد نطاق الأقلام المراد بريها ومكان الوضع وطريقة البري والتعامل مع نشارة البري وتخزين الشفرة وشروط الأسعار قبل إدخال مبراة الأقلام.
 category: learn
 translation_key: pencil-sharpener-checklist
 lang: ar
 permalink: /ar/2026/12/11/pencil-sharpener-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-317.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 إذا كانت فرص بري الأقلام متكررة، فإن تأكيد الأقلام المراد بريها ومكان الوضع قبل الاختيار يسهّل إنجاز العمل. راجع أيضًا التعامل مع سن القلم وجسمه في [«التحقق قبل إدخال قلم الرصاص»](/sns-affiliate-loop/ar/2026/12/11/pencil-checklist/)، وأداة مسح الأخطاء الكتابية في [«التحقق قبل إدخال الممحاة»](/sns-affiliate-loop/ar/2026/12/11/eraser-checklist/). وانظر كذلك إن كان المكان مما يسهل فيه تساقط نشارة البري. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

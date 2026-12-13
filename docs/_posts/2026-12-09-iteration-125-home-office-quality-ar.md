@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "إدارة الجودة في العمل من المنزل — معايير تحمي المخرجات وخطوات التحقق"
-description: "نرتب طريقة تحديد معايير الجودة وخطوات الفحص لحماية مخرجات العمل من المنزل، ونعرض كيفية توحيد عناصر التحقق قبل التسليم."
+title: إدارة الجودة في العمل من المنزل — معايير تحمي المخرجات وخطوات التحقق
+description: نرتب طريقة تحديد معايير الجودة وخطوات الفحص لحماية مخرجات العمل من المنزل، ونعرض كيفية توحيد عناصر التحقق قبل التسليم.
 category: desk
 translation_key: iteration-125-home-office-quality
 lang: ar
 permalink: /ar/2026/12/09/iteration-125-home-office-quality/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-125.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 تُعد إدارة الجودة مهمة في العمل من المنزل، سواء في العمل الحر الجانبي أو غيره. نقدم هنا طرقًا لإدارة الجودة تحمي نتائج العمل. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

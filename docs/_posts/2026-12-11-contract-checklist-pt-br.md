@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de guardar contratos — confirme as assinaturas e o método de armazenamento"
+title: Antes de guardar contratos — confirme as assinaturas e o método de armazenamento
 description: "Passos para confirmar as assinaturas e datas, a existência de cópias, o local de armazenamento e as condições de preço antes de guardar contratos, e mantê-los recuperáveis por um índice após o armazenamento."
 category: business
 translation_key: contract-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/contract-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-406.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 O contrato é um documento para conferir depois o que foi acordado; por isso, antes de guardá-lo, confirme «o que foi assinado» e «como será conservado». Revise as assinaturas e as datas e verifique se você tem em mãos a sua via, separada da via entregue à outra parte. Antes de decidir a caixa e o local de armazenamento, consulte o [guia de verificação prévia da caixa de arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/) e o [guia de verificação prévia do estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/) para ver como organizar e guardar os documentos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

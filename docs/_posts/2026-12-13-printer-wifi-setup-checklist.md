@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "プリンターをWi-Fiにつなぐチェックリスト"
-description: "印刷できないときに、プリンター側のWi-Fi設定、ルーターの周波数、PCのプリンター登録、IPアドレス、ドライバー、セキュリティ設定の順で確認します。"
+title: プリンターをWi-Fiにつなぐチェックリスト
+description: 印刷できないときに、プリンター側のWi-Fi設定、ルーターの周波数、PCのプリンター登録、IPアドレス、ドライバー、セキュリティ設定の順で確認します。
 category: device
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1230.svg
 translation_key: printer-wifi-setup-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 プリンターのWi-Fiは、一度つながっても、ルーターの変更やパスワード更新で切れることがあります。印刷できないときは、上流から順に確認します。
 

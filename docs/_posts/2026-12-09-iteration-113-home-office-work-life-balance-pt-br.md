@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Equilíbrio entre vida profissional e pessoal no trabalho em casa — separar o tempo de trabalho e o de família"
+title: Equilíbrio entre vida profissional e pessoal no trabalho em casa — separar o tempo de trabalho e o de família
 description: "Como criar limites entre trabalho e vida pessoal no trabalho em casa e garantir tempo com a família, organizando as formas de separação."
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-113-home-office-work-life-balance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-113.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Com a consolidação do trabalho em casa, a fronteira entre trabalho e vida pessoal tende a ficar indefinida. Além de fixar a mesa como local de trabalho, organizar a convivência com a família e o uso do tempo constrói um ambiente que mantém o foco no trabalho e também boas relações familiares. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

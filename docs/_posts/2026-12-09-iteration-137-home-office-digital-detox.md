@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのデジタルデトックス — 画面と休む時間のバランス"
-description: "画面に向き合う時間を見直し、休息と集中のバランスを取るための工夫を整理します。通知と作業時間の区切り方を紹介します。"
+title: 在宅ワークのデジタルデトックス — 画面と休む時間のバランス
+description: 画面に向き合う時間を見直し、休息と集中のバランスを取るための工夫を整理します。通知と作業時間の区切り方を紹介します。
 category: desk
 translation_key: iteration-137-home-office-digital-detox
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-137.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅ワーク・副業における在宅作業では、画面を見る時間が長くなりがちです。デジタルデトックスとバランスの取り方を提案し、画面との健康的な付き合い方を整えます。
 

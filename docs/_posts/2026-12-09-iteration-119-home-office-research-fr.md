@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Collecte d'information et étude de marché pour une activité complémentaire — ordre des recherches et évaluation des informations"
+title: Collecte d'information et étude de marché pour une activité complémentaire — ordre des recherches et évaluation des informations
 description: "Pour la collecte d'information et l'étude de marché utilisées dans la planification d'une activité complémentaire, nous organisons l'ordre des recherches et la manière d'évaluer les informations."
 category: learn
 translation_key: iteration-119-home-office-research
 lang: fr
 permalink: /fr/2026/12/09/iteration-119-home-office-research/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-119.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Si vous commencez un travail à domicile ou une activité complémentaire, la collecte d'information et l'étude de marché sont la clé du succès. Nous proposons une méthode d'enquête pour soutenir une activité complémentaire commencée à domicile, ainsi qu'un processus de prise de décision utilisant les informations. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

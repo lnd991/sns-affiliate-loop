@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar o braço de microfone — local de fixação e informações do microfone"
+title: Antes de instalar o braço de microfone — local de fixação e informações do microfone
 description: "Passos para confirmar, antes de instalar um braço de microfone: local de fixação, microfones compatíveis, método de instalação, ajuste de posição, organização do cabo e condições de preço."
 category: device
 translation_key: microphone-arm-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/microphone-arm-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-261.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao colocar o microfone sobre a mesa, é comum considerar a instalação de um braço de microfone. Antes de escolher, é importante confirmar o local de fixação e os microfones compatíveis. Para verificar o próprio microfone, consulte também a [verificação antes de instalar o microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para verificar o áudio como um todo, consulte também a verificação de áudio para reuniões online. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

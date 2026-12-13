@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum membeli headphone — cara memakai dan perangkat yang didukung"
+title: Pemeriksaan sebelum membeli headphone — cara memakai dan perangkat yang didukung
 description: "Langkah memeriksa cara memakai, perangkat yang didukung, cara menghubungkan, penataan kabel, cara menyimpan, dan ketentuan harga sebelum membeli headphone."
 category: device
 translation_key: headphone-checklist
 lang: id
 permalink: /id/2026/12/11/headphone-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-249.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat mendengarkan suara untuk rapat daring atau memutar musik, Anda mungkin mempertimbangkan membeli headphone. Sebelum memilih, penting untuk memeriksa cara memakai dan perangkat yang didukung. Untuk tempat meletakkannya, lihat juga pemeriksaan sebelum membeli stand headphone; untuk cara mengeluarkan suara, lihat juga pemeriksaan sebelum membeli speaker PC. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

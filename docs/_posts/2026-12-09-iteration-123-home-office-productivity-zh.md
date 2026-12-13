@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "远程办公的生产力与质量 — 面向成果的工作设计"
-description: "为了在远程办公中取得成果，整理如何结合工作设计与质量确认。"
+title: 远程办公的生产力与质量 — 面向成果的工作设计
+description: 为了在远程办公中取得成果，整理如何结合工作设计与质量确认。
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-123-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-123.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 在远程办公和副业中，为了兼顾生产力与质量，工作本身的设计很重要。下面提出提高远程工作生产力与质量的方法。本中文版不包含日文版的联盟广告链接。
 

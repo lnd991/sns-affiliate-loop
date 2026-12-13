@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "持续在线英语会话的诀窍 — 远程办公间隙的学习步骤"
-description: "在远程办公的间隙持续在线英语会话时，整理决定上课时间段、确认音频环境以及预习和复习的步骤。"
+title: 持续在线英语会话的诀窍 — 远程办公间隙的学习步骤
+description: 在远程办公的间隙持续在线英语会话时，整理决定上课时间段、确认音频环境以及预习和复习的步骤。
 category: learn
 translation_key: online-english-conversation-habit
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/online-english-conversation-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-152.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在远程办公的间隙持续在线英语会话时，事先决定上课的时间段和准备步骤，就更容易在不打乱工作节奏的情况下坚持学习。这里整理上课前、上课中和上课后要确认的项目。关于学习时间的安排，请参考远程办公的学习计划；关于阅读和记笔记的习惯，请参考持续用电子书坚持学习的诀窍。本中文版不包含日文版的联盟广告链接。
 

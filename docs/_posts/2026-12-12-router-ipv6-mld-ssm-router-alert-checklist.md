@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2のSSMでRouter Alertを確認するチェックリスト"
-description: "MLDv2のSSMクエリとレポートに付くRouter Alertの意味、ホップリミット1との関係、ファイアウォールやスイッチで落とされたときの症状、Wiresharkでの確認と設定を戻す手順をまとめます。"
+title: MLDv2のSSMでRouter Alertを確認するチェックリスト
+description: MLDv2のSSMクエリとレポートに付くRouter Alertの意味、ホップリミット1との関係、ファイアウォールやスイッチで落とされたときの症状、Wiresharkでの確認と設定を戻す手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50163-router-ipv6-mld-ssm-router-alert-checklist.svg
 translation_key: router-ipv6-mld-ssm-router-alert-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 SSM（送信元指定マルチキャスト）の映像が急に止まる、端末は参加しているのにルーターの一覧に出ない、といったとき、ホップリミットや送信元アドレスばかりを見てRouter Alertを見落とすことがあります。MLD全体は[IPv6のMLD確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMの基本は[MLDv2のSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ホップリミットとの関係は[MLDv2のホップリミット確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-hop-limit-checklist/)、拡張ヘッダー全体は[IPv6のHop-by-Hop確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-by-hop-checklist/)で扱っています。
 

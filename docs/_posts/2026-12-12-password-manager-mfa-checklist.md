@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "パスワードマネージャーと多要素認証の安全確認"
-description: "在宅ワーク・副業のアカウントを守るため、パスワードの使い分け、多要素認証、復旧手段、共有範囲を確認する手順を整理します。"
+title: パスワードマネージャーと多要素認証の安全確認
+description: 在宅ワーク・副業のアカウントを守るため、パスワードの使い分け、多要素認証、復旧手段、共有範囲を確認する手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 translation_key: password-manager-mfa-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
 image: /assets/img/post-448.svg
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 アカウントを守る準備では、難しいパスワードを1つ作るだけでは不十分です。サービスごとに違うパスワードを保管し、提供されている多要素認証を使い、自分が復旧手段を失わないようにします。業務に使うアカウントでは、所属先の規程を先に確認してください。
 

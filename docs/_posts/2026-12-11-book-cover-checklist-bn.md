@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "বুক কভার ব্যবহার শুরু করার আগে যাচাই — মোড়ানোর বই ও লাগানো-খোলার যাচাই"
+title: বুক কভার ব্যবহার শুরু করার আগে যাচাই — মোড়ানোর বই ও লাগানো-খোলার যাচাই
 description: "বুক কভার ব্যবহার শুরু করার আগে মোড়ানোর বইয়ের পরিধি, আকার, লাগানো-খোলা, কাগজের মান, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: book-cover-checklist
 lang: bn
 permalink: /bn/2026/12/11/book-cover-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-416.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 সঙ্গে নিয়ে চলার বইয়ের প্রচ্ছদ রক্ষা করতে চাইলে বুক কভার থাকলে সহজে ক্ষতি হয় না। মোড়ানোর বইয়ের আকার ও কভারের মাপ মিললে লাগানোর সুবিধা বদলে যায়। বই খাড়া করে পড়ার পদ্ধতির জন্য [বুক স্ট্যান্ড ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/), আর পড়ার জায়গা চিহ্নিত করার পদ্ধতির জন্য [পেজ মার্কার ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/page-marker-checklist/) দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

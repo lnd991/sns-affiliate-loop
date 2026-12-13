@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Habitudes d'apprentissage pour le télétravail et les activités secondaires — comment se réserver du temps pour continuer à apprendre"
-description: "Organiser les moyens de se réserver du temps et de persévérer pour faire de l'apprentissage une habitude tout en continuant le télétravail et les activités secondaires."
+title: Habitudes d'apprentissage pour le télétravail et les activités secondaires — comment se réserver du temps pour continuer à apprendre
+description: Organiser les moyens de se réserver du temps et de persévérer pour faire de l'apprentissage une habitude tout en continuant le télétravail et les activités secondaires.
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: fr
 permalink: /fr/2026/12/09/iteration-114-home-office-learning/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-114.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Continuer à acquérir de nouvelles compétences en télétravail ou dans une activité secondaire est une source de progrès. Cependant, sans habitude d'apprentissage durable, on n'apprend souvent que sur le court terme. Voici comment concevoir une habitude d'apprentissage continue et progresser efficacement dans son développement personnel. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

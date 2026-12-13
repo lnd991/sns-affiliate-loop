@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Avant d'utiliser un PC d'occasion pour le travail — vérifiez les exigences et la fin du support de Windows 11"
+title: Avant d'utiliser un PC d'occasion pour le travail — vérifiez les exigences et la fin du support de Windows 11
 description: "Avant d'utiliser un PC d'occasion pour le travail, organisons la procédure de vérification de la fin du support de Windows 10 et des exigences minimales de Windows 11."
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: fr
 permalink: /fr/2026/12/09/iteration-066-used-pc-windows11/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-066.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Pour un même modèle de PC d'occasion, la durée d'utilisation possible varie selon l'état du système d'exploitation et la situation du support. Avant de décider sur le seul prix, vérifiez le délai du système d'exploitation et les exigences de Windows 11. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

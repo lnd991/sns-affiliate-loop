@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "इनवॉइस और इनवॉइस प्रणाली — फ़्रीलांस के लिए व्यावहारिक चेकलिस्ट"
+title: इनवॉइस और इनवॉइस प्रणाली — फ़्रीलांस के लिए व्यावहारिक चेकलिस्ट
 description: "अक्टूबर 2023 से उपभोग कर की इनवॉइस प्रणाली शुरू हुई, और खरीद कर क्रेडिट का उपयोग करने पर इनवॉइस का संरक्षण शर्त बनता है। इनवॉइस में आवश्यक विवरण और संरक्षण विधि को व्यवस्थित करता है।"
 category: business
 translation_key: iteration-071-invoice-practice
 lang: hi
 permalink: /hi/2026/12/09/iteration-071-invoice-practice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-071.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 फ़्रीलांस इनवॉइस जारी करने और प्राप्त करने लगने पर, इनवॉइस प्रणाली के प्रति प्रतिक्रिया की पुष्टि करने का समय आता है। 1 अक्टूबर 2023 से उपभोग कर की इनवॉइस प्रणाली शुरू हुई। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

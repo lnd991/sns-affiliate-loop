@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-131-home-office-collaboration
 lang: id
 permalink: /id/2026/12/09/iteration-131-home-office-collaboration/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-131.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Dalam bekerja dari rumah, baik untuk pekerjaan kantor maupun pekerjaan sampingan, kolaborasi jarak jauh dengan anggota tim dan klien menjadi penting. Berikut kami usulkan cara berkolaborasi dalam tim. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

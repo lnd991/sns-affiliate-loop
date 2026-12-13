@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Desk humidifier before you buy — placement around your desk and care"
+title: Desk humidifier before you buy — placement around your desk and care
 description: "How to check placement, refilling method, care frequency, operating sound, size, and pricing terms around your desk before bringing in a desk humidifier."
 category: desk
 translation_key: desk-humidifier-checklist
 lang: en
 permalink: /en/2026/12/11/desk-humidifier-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-181.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 When working from home around a desk, you may consider bringing in a desk humidifier. Before placing one, it is important to check the placement, refilling method, and care frequency. For lighting arrangement, see home-office lighting, and for assembling your overall work environment, see the comprehensive design for a home-office work environment. This English edition does not carry the Japanese edition's affiliate link.
 

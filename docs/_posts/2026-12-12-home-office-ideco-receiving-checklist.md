@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスのiDeCo受け取りチェックリスト"
-description: "iDeCoの老齢給付金を受け取るときに確認したい、60歳と10年ルール、繰り下げ受給、一時金・年金・併用の選び方、75歳の期限、障害給付金・死亡一時金・脱退一時金の条件を整理します。"
+title: フリーランスのiDeCo受け取りチェックリスト
+description: iDeCoの老齢給付金を受け取るときに確認したい、60歳と10年ルール、繰り下げ受給、一時金・年金・併用の選び方、75歳の期限、障害給付金・死亡一時金・脱退一時金の条件を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-922.svg
 translation_key: home-office-ideco-receiving-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 
 iDeCoは、掛け金を積み立てて老後に受け取る制度です。受け取りを始める前に、いつから、どの方法で受け取るかを確認しておきます。ただし、原則として中途解約はできません。生活費の見通しと、受け取り時期の税の扱いを考えて決めてください。

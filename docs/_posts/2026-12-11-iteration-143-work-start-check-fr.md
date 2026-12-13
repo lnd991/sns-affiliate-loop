@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-143-work-start-check
 lang: fr
 permalink: /fr/2026/12/11/iteration-143-work-start-check/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-143.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 En télétravail, un petit dysfonctionnement au moment de commencer peut bloquer le travail de toute la matinée. Un câble d'alimentation mal connecté, une ligne instable, un document qui devrait s'ouvrir introuvable. Si vous cherchez après coup, tout en une fois, la cause de ces problèmes, cela prend du temps ; les vérifier en quelques minutes, dans l'ordre, avant de commencer permet d'isoler la cause plus vite. Voici comment organiser une vérification avant le début de journée qui se termine chaque jour en 5 minutes.
 

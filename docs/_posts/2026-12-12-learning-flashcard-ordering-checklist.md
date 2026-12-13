@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "順序を覚えるフラッシュカードを作る前の確認事項"
-description: "手順や年表など順番を覚えるフラッシュカードを作る前に、手がかりの置き方、前後の関係、まとまり、紛らわしい順序、見直し、枚数を確認する手順を整理します。"
+title: 順序を覚えるフラッシュカードを作る前の確認事項
+description: 手順や年表など順番を覚えるフラッシュカードを作る前に、手がかりの置き方、前後の関係、まとまり、紛らわしい順序、見直し、枚数を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1099.svg
 translation_key: learning-flashcard-ordering-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 歴史の年表、作業の手順、条文の並びなど、順序そのものを覚えたい場面があります。このとき、項目を一枚ずつ独立したカードにすると、一つひとつは言えても「次はどれか」で詰まることがあります。順序を覚えるカードは、前後のつながりを問いの中に入れるのが出発点です。長い列を覚えるときのまとまりの作り方は[チャンク化で覚える学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-chunking-checklist/)、自己テストの形は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、復習の間隔は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で押さえておくと、作ったカードが続きやすくなります。
 

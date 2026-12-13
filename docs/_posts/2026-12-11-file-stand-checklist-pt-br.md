@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar um suporte para arquivos — confirme os documentos e o tamanho"
+title: Antes de comprar um suporte para arquivos — confirme os documentos e o tamanho
 description: "Passos para confirmar o tamanho dos documentos, o local de instalação, a estabilidade, o número de divisórias, o modo de armazenamento e as condições de preço antes de comprar um suporte para arquivos."
 category: desk
 translation_key: file-stand-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/file-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-219.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao organizar documentos em pé na mesa, você pode considerar a compra de um suporte para arquivos. Antes de escolher, é importante confirmar o tamanho dos documentos que serão colocados e o local de instalação. Para a organização ao redor da mesa, veja também o guia de organização de mesa para trabalho em casa; para equipamentos que você lê em pé, veja também o [guia de verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

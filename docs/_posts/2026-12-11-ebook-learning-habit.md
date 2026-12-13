@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "電子書籍で学びを続ける工夫 — 在宅ワークの読書とメモ"
-description: "在宅ワークの合間に電子書籍で学ぶときの本の選び方、メモの残し方、無料体験の条件確認の手順を整理します。"
+title: 電子書籍で学びを続ける工夫 — 在宅ワークの読書とメモ
+description: 在宅ワークの合間に電子書籍で学ぶときの本の選び方、メモの残し方、無料体験の条件確認の手順を整理します。
 category: learn
 translation_key: ebook-learning-habit
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-146.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_advertiser: いつでも書店
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅ワークの合間の学習には、電子書籍が手軽です。ただし、読むだけで終わると記憶に残りにくく、時間だけが過ぎてしまいます。ここでは、本の選び方からメモの残し方まで、学びが仕事に残る使い方を整理します。
 

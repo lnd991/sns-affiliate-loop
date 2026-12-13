@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "スペルを覚えるフラッシュカードの導入前確認"
-description: "スペルを覚えるフラッシュカードを作る前に、出題形式、ヒントの順番、間違えたときの処理、発音との組み合わせ、見直し、1回の量を決めておくためのチェックリストです。"
+title: スペルを覚えるフラッシュカードの導入前確認
+description: スペルを覚えるフラッシュカードを作る前に、出題形式、ヒントの順番、間違えたときの処理、発音との組み合わせ、見直し、1回の量を決めておくためのチェックリストです。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1069.svg
 translation_key: learning-flashcard-spelling-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 スペルを覚えるフラッシュカードは、意味や音を見て綴りを自分で思い出す練習になるように作ります。答えを選択肢から選ぶだけにすると、正しい綴りを書く力がつきにくいため、何を問われているのかを先に決めておきます。カードの基本の作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、保存先は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、音と綴りの結びつけは[英語発音練習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)を参考にしてください。
 

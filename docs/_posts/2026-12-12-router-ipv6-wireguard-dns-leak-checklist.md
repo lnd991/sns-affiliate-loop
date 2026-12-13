@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "WireGuard接続時のDNS漏えいを確認するチェックリスト"
-description: "WireGuardで接続したときにDNSの問い合わせがトンネルの外へ出る仕組みと、接続前後の確認方法、漏えいを防ぐ設定、自宅DNSと外部DNSの使い分け、確認後の見直しを整理します。"
+title: WireGuard接続時のDNS漏えいを確認するチェックリスト
+description: WireGuardで接続したときにDNSの問い合わせがトンネルの外へ出る仕組みと、接続前後の確認方法、漏えいを防ぐ設定、自宅DNSと外部DNSの使い分け、確認後の見直しを整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1176.svg
 translation_key: router-ipv6-wireguard-dns-leak-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 WireGuardでトンネルを張れていても、DNSの問い合わせだけがトンネルの外へ出ることがあります。これをDNS漏えいと呼び、名前解決に使われたサーバーが意図したものと違う状態です。接続前にDNSの指定場所を整理するなら[WireGuard接続時のDNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-checklist/)、ルーター側の変更は[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)、回線全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)をあわせて参考にしてください。
 

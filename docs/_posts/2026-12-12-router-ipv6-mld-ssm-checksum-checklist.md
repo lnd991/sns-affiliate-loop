@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2メッセージのチェックサムを確認するチェックリスト"
-description: "MLDv2（ICMPv6タイプ143/130）のチェックサムが何を対象に計算されるか、Wiresharkで不正と表示されるときのオフロードの見分け方、壊れていた場合の症状、確認手順と設定の戻し方を整理します。"
+title: MLDv2メッセージのチェックサムを確認するチェックリスト
+description: MLDv2（ICMPv6タイプ143/130）のチェックサムが何を対象に計算されるか、Wiresharkで不正と表示されるときのオフロードの見分け方、壊れていた場合の症状、確認手順と設定の戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50168-router-ipv6-mld-ssm-checksum-checklist.svg
 translation_key: router-ipv6-mld-ssm-checksum-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 マルチキャストの映像が数分で止まる、ルーターのグループ一覧に端末が出ない、といった症状は、MLDv2メッセージのチェックサム不正が原因のことがあります。MLDv2の基本は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDの確認項目](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、snoopingは[MLD snooping](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)も参照してください。
 

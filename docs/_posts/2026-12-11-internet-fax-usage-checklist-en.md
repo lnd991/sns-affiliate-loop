@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Internet fax usage steps — items to check before sending and receiving"
+title: Internet fax usage steps — items to check before sending and receiving
 description: "When using an internet fax service, check how to obtain a number, test sending and receiving, store received data, and handle cancellation."
 category: business
 translation_key: internet-fax-usage-checklist
 lang: en
 permalink: /en/2026/12/11/internet-fax-usage-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-156.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 If you use a fax to send and receive documents, there is a way to use an internet fax service when working from home. Before you start using it, checking how to obtain a number and how received data is handled will help keep operations stable. For document management such as invoices, see also side-job invoicing and payment management. This English edition does not carry the Japanese edition's affiliate link.
 

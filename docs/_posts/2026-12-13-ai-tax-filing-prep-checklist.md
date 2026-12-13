@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで確定申告の準備をするチェックリスト"
-description: "AIを確定申告の準備に使うときに、渡してよい情報、書類の整理、収支の集計、経費の確認、控除の確認、申告方法、税務署への相談、提出前の確認、保存を整理します。"
+title: AIで確定申告の準備をするチェックリスト
+description: AIを確定申告の準備に使うときに、渡してよい情報、書類の整理、収支の集計、経費の確認、控除の確認、申告方法、税務署への相談、提出前の確認、保存を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1429.svg
 translation_key: ai-tax-filing-prep-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 
 AIは、書類の分類、集計の下書き、分からない用語の整理に使えます。ただし、税額の計算や申告の判断はAIに任せず、国税庁の公式情報や税理士・税務署で確認してください。マイナンバーや口座番号はAIに入れないでください。

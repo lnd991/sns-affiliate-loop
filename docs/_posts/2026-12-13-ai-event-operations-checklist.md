@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIでセミナー・イベントの運営を効率化するチェックリスト"
-description: "セミナーやイベントの運営で、企画、告知、申込、参加者情報、資料、当日の進行、記録、フォローをAIで整理するときの確認事項をまとめます。"
+title: AIでセミナー・イベントの運営を効率化するチェックリスト
+description: セミナーやイベントの運営で、企画、告知、申込、参加者情報、資料、当日の進行、記録、フォローをAIで整理するときの確認事項をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1410.svg
 translation_key: ai-event-operations-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%2599%25E3%2583%25B3%25E3%2583%2588%25E7%2594%25A8%25E5%2593%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 セミナーの運営は、地道な作業が多い仕事です。AIは文章の作成、参加者への案内、記録の整理に使えますが、参加者の個人情報と最終確認は人が扱います。

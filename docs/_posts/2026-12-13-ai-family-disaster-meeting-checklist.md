@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで家族の防災会議をするチェックリスト"
-description: "家族で防災の話し合いをするときに、目的、家族の状況、AIに渡してよい情報、起こりうる災害、避難先と集合場所、連絡方法、持ち出し袋、役割分担、訓練、見直しをまとめます。"
+title: AIで家族の防災会議をするチェックリスト
+description: 家族で防災の話し合いをするときに、目的、家族の状況、AIに渡してよい情報、起こりうる災害、避難先と集合場所、連絡方法、持ち出し袋、役割分担、訓練、見直しをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50024.svg
 translation_key: ai-family-disaster-meeting-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%2581%25BD%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 
 防災は、道具をそろえるだけでなく、家族で「そのときどうするか」を話しておくことが大切です。AIは議題の整理や、抜けている観点の指摘に使えます。ただし、実際の避難先や連絡先は、自治体の情報や家族の話し合いで決めてください。

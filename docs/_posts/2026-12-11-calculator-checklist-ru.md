@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Проверка перед покупкой калькулятора — расположение клавиш и дисплей"
+title: Проверка перед покупкой калькулятора — расположение клавиш и дисплей
 description: "Порядок проверки расположения клавиш, читаемости дисплея, питания, места установки и условий оплаты перед покупкой калькулятора."
 category: business
 translation_key: calculator-checklist
 lang: ru
 permalink: /ru/2026/12/11/calculator-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-214.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 При сверке сумм иногда пользуются калькулятором. Перед выбором важно проверить расположение клавиш и то, насколько хорошо виден дисплей. По проверке документов см. также материал о счетах-фактурах и системе инвойсов, а по размещению на столе — материал об организации рабочего стола для работы из дома. В этой русской версии нет партнёрской ссылки из японской версии.
 

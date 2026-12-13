@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスク引き出し用ロックの導入前確認"
-description: "デスクの引き出しにロックを取り付ける前に、取り付け方法、対応する板厚、鍵の種類、締まり具合、取り外しやすさ、料金の見方を確認する手順を整理します。"
+title: デスク引き出し用ロックの導入前確認
+description: デスクの引き出しにロックを取り付ける前に、取り付け方法、対応する板厚、鍵の種類、締まり具合、取り外しやすさ、料金の見方を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-771.svg
 translation_key: desk-drawer-lock-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅で仕事をしていると、書類や小物、外部メディアを引き出しにしまったまま席を離れることがあります。引き出し用ロックは、そうした収納を簡易的に守るための道具です。ただし、買ってから「板が薄くて固定できない」「鍵が回らない」「引き出しが閉まらない」と気づくと、穴を開けた後の対応が大変になります。まずは取り付ける引き出しを決め、寸法と構造を測ってから選びます。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "PLC（電力線通信）アダプターを導入する前の確認"
-description: "PLCアダプターを買う前に、仕組み、同じ配電盤内で使えるか、速度の目安、コンセントの条件、セキュリティ設定、料金の6項目を順に確認する手順を整理します。"
+title: PLC（電力線通信）アダプターを導入する前の確認
+description: PLCアダプターを買う前に、仕組み、同じ配電盤内で使えるか、速度の目安、コンセントの条件、セキュリティ設定、料金の6項目を順に確認する手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-693.svg
 translation_key: powerline-adapter-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Wi-Fiが届きにくい部屋へ有線を引きたいが、壁に穴を開けるのは避けたい。そんなときに候補になるのが、家中のコンセント配線を使ってデータを送るPLC（電力線通信）アダプターです。ただし、電気の配線は建物ごとに分かれているため、使えるかどうかは住まいの配電の構成に左右されます。導入前に、[Wi-Fi中継機を買い足す前の確認](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/)、[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)も読み、無線の延長・有線化・構成の整理という選択肢を並べてから決めるとよいです。
 

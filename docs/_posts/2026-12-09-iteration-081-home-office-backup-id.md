@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Backup dan pemulihan PC untuk kerja dari rumah — melindungi data dan bersiap menghadapi masalah mendadak"
+title: Backup dan pemulihan PC untuk kerja dari rumah — melindungi data dan bersiap menghadapi masalah mendadak
 description: "Rangkuman langkah backup dan pemulihan sistem untuk melindungi data PC yang dipakai saat kerja dari rumah. Berdasarkan fitur backup dan alat pemulihan Microsoft, dari pengaturan awal sampai penanganan saat terjadi masalah."
 category: device
 translation_key: iteration-081-home-office-backup
 lang: id
 permalink: /id/2026/12/09/iteration-081-home-office-backup/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-081.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Untuk melindungi data PC yang dipakai saat kerja dari rumah, berikut rangkuman langkah backup dan pemulihan sistem. Windows 11 memiliki fitur backup yang bisa langsung dipakai sejak pengaturan awal. Di sini, berdasarkan panduan Microsoft, diuraikan pengaturan backup sebelumnya dan prosedur pemulihan saat terjadi masalah sistem. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

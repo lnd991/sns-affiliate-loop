@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "USB-C→RS-232アダプターの電源確認チェックリスト"
-description: "USB-CからRS-232機器へつなぐアダプターの電源を、バスパワーの仕組み、USB-Cの給電能力、外部電源が必要な場面、RS-232側の電圧、過電流と発熱、対応OS、料金の順に、機器とアダプターの資料で確かめる手順をまとめます。"
+title: USB-C→RS-232アダプターの電源確認チェックリスト
+description: USB-CからRS-232機器へつなぐアダプターの電源を、バスパワーの仕組み、USB-Cの給電能力、外部電源が必要な場面、RS-232側の電圧、過電流と発熱、対応OS、料金の順に、機器とアダプターの資料で確かめる手順をまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50139-usb-c-to-rs232-adapter-power-checklist.svg
 translation_key: usb-c-to-rs232-adapter-power-checklist
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 ルーターのコンソール、測定器のログ取り、古い工作機械の制御など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは挿すだけで動くように見えますが、電源の取り方と容量を確認しておかないと、通信が切れたり、ポートが落ちたりします。接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、絶縁の考え方は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)も参考にしてください。
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "IMEの単語登録で定型文をすぐ入力する — 読み方・整理・バックアップの手順"
-description: "メールアドレスや署名、請求書の定型文、お礼の返信をIMEのユーザー辞書に登録し、誤変換を避ける読み方、個人辞書と共有の考え方、編集・バックアップ・端末移行、登録後の確認までをMicrosoft IMEとGoogle日本語入力を例に整理します。"
+title: IMEの単語登録で定型文をすぐ入力する — 読み方・整理・バックアップの手順
+description: メールアドレスや署名、請求書の定型文、お礼の返信をIMEのユーザー辞書に登録し、誤変換を避ける読み方、個人辞書と共有の考え方、編集・バックアップ・端末移行、登録後の確認までをMicrosoft IMEとGoogle日本語入力を例に整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-951.svg
 translation_key: ime-dictionary-snippets
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 同じ文面を毎回打ち直すのは、時間だけでなく注意力も使います。IMEの単語登録（ユーザー辞書）に定型文を入れておけば、短い読みから候補を出してまとめて入力できます。まずは、本当に繰り返し使うものだけを登録します。
 

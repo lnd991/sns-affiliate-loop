@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "液タブ用スタンドの導入前確認"
-description: "液タブ（ペンタブレット）用スタンドを買う前に、対応サイズ、角度調整、安定性、放熱、ケーブルの取り回し、料金の6点を確認する手順を整理した。"
+title: 液タブ用スタンドの導入前確認
+description: 液タブ（ペンタブレット）用スタンドを買う前に、対応サイズ、角度調整、安定性、放熱、ケーブルの取り回し、料金の6点を確認する手順を整理した。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-816.svg
 translation_key: desk-drawing-tablet-stand-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%2596%2520%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 液タブ（ペンタブレット）をデスクで使うとき、本体を平らに置いたままだと、描く姿勢が前のめりになりがちです。画面を立てられるスタンドを検討する前に、自分の機種と机の環境で何を確かめるべきかを整理しておくと、届いてからの行き違いを減らせます。タブレットを立てる道具の基本は[タブレットスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/)、PCの画面を上げる考え方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、机の上の置き方は[デスクのタブレットホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-tablet-holder-checklist/)も参考にしてください。
 

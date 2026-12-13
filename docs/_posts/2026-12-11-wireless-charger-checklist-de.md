@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vor der Anschaffung eines induktiven Ladegeräts – Aufstellort und kompatible Geräte prüfen"
+title: Vor der Anschaffung eines induktiven Ladegeräts – Aufstellort und kompatible Geräte prüfen
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung eines induktiven Ladegeräts kompatible Geräte, Aufstellort, Stromversorgung, Umgang während des Ladens und Preisbedingungen prüfen."
 category: device
 translation_key: wireless-charger-checklist
 lang: de
 permalink: /de/2026/12/11/wireless-charger-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-193.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Wenn Sie eine Umgebung einrichten möchten, in der sich das Smartphone durch bloßes Auflegen laden lässt, ist die Prüfung der kompatiblen Geräte und des Aufstellorts wichtig. Vor der Anschaffung prüfen Sie die zu ladenden Geräte und die Art der Stromversorgung. Zum Laden per Kabel lesen Sie auch die Checks vor der Anschaffung eines USB-C-Ladegeräts, und zum Laden unterwegs die Checks vor der Anschaffung einer mobilen Powerbank. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

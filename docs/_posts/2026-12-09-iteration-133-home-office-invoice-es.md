@@ -1,14 +1,25 @@
 ---
 layout: post
 title: "El sistema de facturas cualificadas y los gastos de un trabajo secundario: puntos fiscales a comprobar"
-description: "Cómo organizar los puntos prácticos a comprobar sobre el sistema de facturas cualificadas y el tratamiento de los gastos en un trabajo secundario."
+description: Cómo organizar los puntos prácticos a comprobar sobre el sistema de facturas cualificadas y el tratamiento de los gastos en un trabajo secundario.
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: es
 permalink: /es/2026/12/09/iteration-133-home-office-invoice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-133.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 En el trabajo desde casa y en los trabajos secundarios, el sistema de facturas cualificadas y el tratamiento de los gastos son importantes. Este artículo expone los puntos fiscales a comprobar. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

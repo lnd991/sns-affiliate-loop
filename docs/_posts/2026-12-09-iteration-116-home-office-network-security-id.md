@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Keamanan jaringan kerja dari rumah — cara melindungi VPN dan saluran internet rumah"
+title: Keamanan jaringan kerja dari rumah — cara melindungi VPN dan saluran internet rumah
 description: "Merangkum hal yang perlu diperiksa dalam pengaturan router, VPN, dan pengelolaan perangkat untuk melindungi jaringan rumah."
 category: network
 translation_key: iteration-116-home-office-network-security
 lang: id
 permalink: /id/2026/12/09/iteration-116-home-office-network-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-116.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Dengan makin lazimnya kerja dari rumah, lingkungan jaringan rumah menjadi fondasi pekerjaan. Dengan langkah keamanan yang tepat dan pemanfaatan VPN, kami membangun perlindungan data kerja dan lingkungan akses jarak jauh yang aman. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "በቤት ውስጥ ሥራ የመረጃ ደኅንነት እርምጃዎች — ማካተት ያለባቸው አነስተኛ እርምጃዎች"
-description: "በቤት ውስጥ ሲሠሩ በቤት ውስጥ ያሉ መሣሪያዎችንና ግንኙነትን ለሥራ ስለሚጠቀሙ የመረጃ ደኅንነት እርምጃዎችን ማረጋገጥ ያስፈልጋል። የጃፓን የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «ለዜጎች የሳይበር ደኅንነት ጣቢያ» የሚያሳያቸውን አነስተኛ እርምጃዎች እናጠቃልላለን።"
+title: በቤት ውስጥ ሥራ የመረጃ ደኅንነት እርምጃዎች — ማካተት ያለባቸው አነስተኛ እርምጃዎች
+description: በቤት ውስጥ ሲሠሩ በቤት ውስጥ ያሉ መሣሪያዎችንና ግንኙነትን ለሥራ ስለሚጠቀሙ የመረጃ ደኅንነት እርምጃዎችን ማረጋገጥ ያስፈልጋል። የጃፓን የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «ለዜጎች የሳይበር ደኅንነት ጣቢያ» የሚያሳያቸውን አነስተኛ እርምጃዎች እናጠቃልላለን።
 category: network
 translation_key: iteration-075-home-office-security
 lang: am
 permalink: /am/2026/12/09/iteration-075-home-office-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-075.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 በቤት ውስጥ ሲሠሩ ኮምፒውተር፣ ስማርት ስልክና በቤት ውስጥ ያለውን ዋይፋይ በመጠቀም የሥራ መረጃን ያቀናብራሉ። ከቢሮ በተለየ መሣሪያዎችን ማስተዳደርና ግንኙነትን መጠበቅ ራስዎ ስለሚጠበቅብዎ የመረጃ ደኅንነት እርምጃዎችን ማረጋገጥ ወሳኝ ነው።
 

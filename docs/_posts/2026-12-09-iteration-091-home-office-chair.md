@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのデスクチェアとエルゴノミクス — 座り心地と身体への配慮"
-description: "在宅ワークのデスクチェアについて、座面・背もたれ・アームレストの調整点と選び方を整理します。"
+title: 在宅ワークのデスクチェアとエルゴノミクス — 座り心地と身体への配慮
+description: 在宅ワークのデスクチェアについて、座面・背もたれ・アームレストの調整点と選び方を整理します。
 category: device
 translation_key: iteration-091-home-office-chair
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-091.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワークでの長時間座作業は、腰痛や肩こり、血行不良の原因となります。適切なデスクチェアを選び、エルゴノミクス的な座り方を実践することで、身体への負担を軽減、作業効率を高めるツールと方法を整理します。
 

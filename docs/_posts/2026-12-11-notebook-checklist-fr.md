@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Carnet avant l'achat — vérifiez ce que vous allez écrire et le format"
+title: Carnet avant l'achat — vérifiez ce que vous allez écrire et le format
 description: "Avant d'acheter un carnet, vérifiez l'étendue de ce que vous allez écrire, le format, la reliure, l'emplacement, le transport et les conditions de prix."
 category: learn
 translation_key: notebook-checklist
 lang: fr
 permalink: /fr/2026/12/11/notebook-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-279.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Si vous organisez vos idées sur papier, vous pouvez envisager l'achat d'un carnet. Avant de choisir, il est important de vérifier l'étendue de ce que vous allez écrire et le format. Pour écrire avec un appareil électronique, consultez aussi [vérification avant l'achat d'un bloc-notes électronique](/sns-affiliate-loop/fr/2026/12/11/electronic-memo-pad-checklist/), et pour classer des documents, [vérification avant l'achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

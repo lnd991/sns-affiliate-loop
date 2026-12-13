@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Ventilateur de bureau avant l'installation — vérifiez l'emplacement et l'orientation du flux d'air"
+title: Ventilateur de bureau avant l'installation — vérifiez l'emplacement et l'orientation du flux d'air
 description: "Avant d'installer un ventilateur de bureau, vérifiez l'emplacement, l'ajustement de l'orientation du flux d'air, le mode d'alimentation électrique, le passage des câbles, le mode de rangement et les conditions de prix."
 category: desk
 translation_key: desk-fan-checklist
 lang: fr
 permalink: /fr/2026/12/11/desk-fan-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-211.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Si vous travaillez à votre bureau pendant une période chaude, vous pouvez envisager d'installer un ventilateur de bureau. Avant de choisir, il est important de vérifier l'emplacement et l'orientation du flux d'air. Pour les appareils autour du bureau, consultez également la vérification avant l'achat d'un humidificateur de bureau, et pour les appareils situés à vos pieds, la [vérification avant l'achat d'un chauffe-pieds](/sns-affiliate-loop/fr/2026/12/11/foot-warmer-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

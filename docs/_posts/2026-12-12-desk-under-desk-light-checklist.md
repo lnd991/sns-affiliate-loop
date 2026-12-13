@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "机下ライトの導入前確認"
-description: "机下ライトを取り付ける前に、取り付け方法、明るさ、色温度、配線、影の出方、料金を自分の机と作業内容に合わせて確かめる手順を整理します。"
+title: 机下ライトの導入前確認
+description: 机下ライトを取り付ける前に、取り付け方法、明るさ、色温度、配線、影の出方、料金を自分の机と作業内容に合わせて確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-973.svg
 translation_key: desk-under-desk-light-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLED%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 机下ライトは、天板の裏や棚の下に取り付けて、手元や足元、キーボードまわりを照らす小さな照明です。天板の上に置くタイプと違い、設置場所そのものを机の構造から決めるため、買う前の確認は「どのくらい明るいか」より「どこに、どう付くか」から始めたほうが失敗が少なくなります。机の裏への取り付けは[机下マウントの導入前確認](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/)、天板の端を挟む照明は[クランプ式デスクライトの導入前確認](/sns-affiliate-loop/2026/12/12/desk-lamp-clamp-checklist/)、デスク照明全体の選び方は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)も参考にしてください。
 

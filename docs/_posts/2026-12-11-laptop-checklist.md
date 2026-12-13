@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPCの導入前確認 — 使う用途と持ち運び方の確認"
-description: "ノートPCを導入する前に、使う用途、画面の大きさ、端子の種類、重さの目安、充電方法、料金条件を確認し、持ち運び方に合わせて選ぶ手順を整理します。"
+title: ノートPCの導入前確認 — 使う用途と持ち運び方の確認
+description: ノートPCを導入する前に、使う用途、画面の大きさ、端子の種類、重さの目安、充電方法、料金条件を確認し、持ち運び方に合わせて選ぶ手順を整理します。
 category: device
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-395.svg
 translation_key: laptop-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ノートPCを選ぶときは、何に使うのかと、どこへ持ち運ぶのかを先に書き出しておくと、必要な条件が絞りやすくなります。使う用途によって画面の大きさや端子の種類が変わり、持ち運ぶ頻度によって重さと充電方法の優先度も変わります。机上の配置は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、長時間使用時の置き方は[冷却台の導入前確認](/sns-affiliate-loop/2026/12/11/laptop-cooling-pad-checklist/)も参考にしてください。
 

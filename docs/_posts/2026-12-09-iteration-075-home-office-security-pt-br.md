@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Segurança da informação no trabalho remoto — medidas mínimas essenciais"
+title: Segurança da informação no trabalho remoto — medidas mínimas essenciais
 description: "Ao trabalhar em casa, usamos os dispositivos e a conexão da própria residência para o trabalho, por isso é necessário verificar as medidas de segurança da informação. Organizo as medidas mínimas apresentadas pelo site de cibersegurança do Ministério de Assuntos Internos e Comunicações do Japão."
 category: network
 translation_key: iteration-075-home-office-security
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-075-home-office-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-075.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao trabalhar em casa, processamos informações de trabalho usando o computador, o smartphone e o Wi-Fi da residência. Diferente do escritório, é preciso cuidar da gestão dos dispositivos e da proteção da comunicação por conta própria, por isso é importante verificar as medidas de segurança da informação.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "とじ込み式ファイルの導入前確認 — とじ紐と出し入れの確認"
-description: "とじ込み式ファイルを導入する前に、綴じる書類の範囲、とじ紐の扱い、出し入れの向き、表紙の硬さ、置き場所、料金条件を確認する手順を整理します。"
+title: とじ込み式ファイルの導入前確認 — とじ紐と出し入れの確認
+description: とじ込み式ファイルを導入する前に、綴じる書類の範囲、とじ紐の扱い、出し入れの向き、表紙の硬さ、置き場所、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-349.svg
 translation_key: string-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%A8%E3%81%98%E8%BE%BC%E3%81%BF%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 保管用の書類を、開閉せずにまとめておきたい場面があります。とじ込み式ファイルは、とじ紐の扱いと出し入れの向きが合っているかで、書類を傷めにくさが変わります。留め具のある形式は[ケースファイルの導入前確認](/sns-affiliate-loop/2026/12/11/case-file-checklist/)、書類を細かく分ける方法は[インデックスの導入前確認](/sns-affiliate-loop/2026/12/11/index-tab-checklist/)も参考にしてください。
 

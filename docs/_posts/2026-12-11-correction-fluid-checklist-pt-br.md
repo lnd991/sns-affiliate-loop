@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de adotar o corretivo líquido — como aplicar e como secar"
+title: Antes de adotar o corretivo líquido — como aplicar e como secar
 description: "Passos para confirmar a área a corrigir, como aplicar, como secar, o cuidado com o pincel, o armazenamento e as condições de preço antes de adotar o corretivo líquido."
 category: learn
 translation_key: correction-fluid-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/correction-fluid-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-385.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao cobrir e apagar uma letra escrita errada, o corretivo líquido também serve para áreas estreitas. Se você definir antes como aplicar e como secar, fica mais difícil borrar ao reescrever por cima. Para corrigir com fita, consulte também a [verificação antes de adotar a fita corretiva](/sns-affiliate-loop/pt-br/2026/12/11/correction-tape-checklist/); para o instrumento de escrita, consulte também a [verificação antes de adotar a caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

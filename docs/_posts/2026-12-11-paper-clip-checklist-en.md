@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Paper clips before you buy — checking the documents you'll bundle and where you'll keep them"
+title: Paper clips before you buy — checking the documents you'll bundle and where you'll keep them
 description: "How to check the shape types, how many sheets you'll fasten, the direction you insert them, how to bend them to remove, handling tangles, and storage before getting paper clips."
 category: desk
 translation_key: paper-clip-checklist
 lang: en
 permalink: /en/2026/12/11/paper-clip-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-311.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When you bundle a thin stack of documents, you may consider getting paper clips. Before choosing, it helps to check the shape types and how many sheets you'll fasten. For larger clips, see [Binder clip before you buy](/sns-affiliate-loop/en/2026/12/11/binder-clip-checklist/); for storing clips, see [Clip case before you buy](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

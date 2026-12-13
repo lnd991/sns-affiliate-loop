@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "卓上ミラーの導入前確認 — 置き場所と大きさの確認"
-description: "卓上ミラーを導入する前に、置き場所、大きさ、角度の調整、安定性、料金条件を確認する手順を整理します。"
+title: 卓上ミラーの導入前確認 — 置き場所と大きさの確認
+description: 卓上ミラーを導入する前に、置き場所、大きさ、角度の調整、安定性、料金条件を確認する手順を整理します。
 category: desk
 translation_key: desk-mirror-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-222.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 通話の前に身だしなみを確認する場合、卓上ミラーの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。カメラまわりの確認は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
 

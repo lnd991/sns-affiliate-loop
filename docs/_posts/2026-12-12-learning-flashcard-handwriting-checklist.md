@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "手書きでフラッシュカードを作る前の確認項目"
-description: "手書きのフラッシュカードを作る前に、書く量、読みやすさ、書く時間とのバランス、デジタルとの使い分け、整理、見直しの6項目を確認する手順を整理します。"
+title: 手書きでフラッシュカードを作る前の確認項目
+description: 手書きのフラッシュカードを作る前に、書く量、読みやすさ、書く時間とのバランス、デジタルとの使い分け、整理、見直しの6項目を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1111.svg
 translation_key: learning-flashcard-handwriting-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 手書きのフラッシュカードは、覚えたい言葉を自分の字で書けるため、後から読み返したときに内容を思い出しやすいのが利点です。一方で、丁寧に書こうとするほど時間がかかり、作った枚数だけ増えて復習がおろそかになることもあります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)で書いた内容の残し方を確認し、図を添えたい場合は[手書き・イラスト付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-drawing-checklist/)も参考にすると、後から書き直す手間が減ります。
 

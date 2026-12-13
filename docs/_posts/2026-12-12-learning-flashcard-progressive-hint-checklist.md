@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "段階的なヒント付きカードを作る前の確認項目"
-description: "段階的にヒントを出すカードを作る前に、段の分け方、最初のヒントの弱さ、答えまでの順番、段の上限、使った後の扱い、見直しの6点を確認する手順を整理します。"
+title: 段階的なヒント付きカードを作る前の確認項目
+description: 段階的にヒントを出すカードを作る前に、段の分け方、最初のヒントの弱さ、答えまでの順番、段の上限、使った後の扱い、見直しの6点を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1243.svg
 translation_key: learning-flashcard-progressive-hint-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 答えが浮かばないときに少しずつ手がかりを出す「段階的なヒント」は、最後まで自分で答えを言い切るための助走です。ヒントを一度にまとめて出したり、最初から答えに近い情報を見せたりすると、思い出す練習になりません。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-fill-in-blank-checklist/)で空欄と文脈の残し方を、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の基本を押さえておくと、段の設計を後から作り直さずに済みます。
 

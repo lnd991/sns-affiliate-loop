@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "のりの導入前確認 — 塗る範囲と乾かし方の確認"
-description: "液体ののりを導入する前に、貼る物の範囲、塗る量、塗り方、乾かし方、保管方法、料金条件を確認する手順を整理します。"
+title: のりの導入前確認 — 塗る範囲と乾かし方の確認
+description: 液体ののりを導入する前に、貼る物の範囲、塗る量、塗り方、乾かし方、保管方法、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-386.svg
 translation_key: liquid-glue-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GYB96D9J/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 液体ののりは、刷毛で塗る範囲と量を先に決めておくと、はみ出しや乾きむらを減らせます。貼る物の材質と大きさを確かめ、塗る面を広げすぎずに少しずつ付けていきます。刷毛付きの容器を使うときは[グルースティックの導入前確認](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)、木の板を接ぐ場面は[木工用ボンドの導入前確認](/sns-affiliate-loop/2026/12/11/wood-glue-checklist/)も合わせて読むと、塗り方の違いが分かりやすいです。
 

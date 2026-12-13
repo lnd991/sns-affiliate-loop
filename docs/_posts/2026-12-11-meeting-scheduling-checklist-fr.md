@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Coordination des dates de réunion — comment proposer des dates candidates et points à vérifier"
+title: Coordination des dates de réunion — comment proposer des dates candidates et points à vérifier
 description: "Lorsque vous coordonnez les dates d'une réunion en télétravail, organisez la présentation des dates et heures candidates, la durée prévue et les marges avant et après, le délai de réponse et la procédure de contact en cas de changement."
 category: business
 translation_key: meeting-scheduling-checklist
 lang: fr
 permalink: /fr/2026/12/11/meeting-scheduling-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-165.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 En télétravail, la coordination des dates d'une réunion avec des clients ou des parties prenantes peut prendre du temps. Si vous définissez à l'avance comment proposer les dates et heures candidates et la procédure de confirmation, vous pouvez réduire le nombre d'échanges. Pour l'organisation d'une journée, consultez également la gestion du temps en télétravail à domicile ; pour l'enregistrement du suivi client, consultez également le suivi client en télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

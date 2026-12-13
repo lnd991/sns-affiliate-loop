@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "生成AIを使った仕事の著作権チェックリスト"
-description: "生成AIで文章や画像を作るときに、入力する素材の権利、出力の利用条件、既存作品との類似、納品時の確認、記録の残し方を整理します。"
+title: 生成AIを使った仕事の著作権チェックリスト
+description: 生成AIで文章や画像を作るときに、入力する素材の権利、出力の利用条件、既存作品との類似、納品時の確認、記録の残し方を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1406.svg
 translation_key: ai-copyright-work-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_advertiser: 文賢
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 生成AIで作った文章や画像を仕事で使うときは、著作権の確認が必要です。文化庁は2024年3月に「AIと著作権に関する考え方について」を取りまとめ、2024年7月にはチェックリスト＆ガイダンスを公表しています。入力する素材と出力される成果物は、別々に考えると整理しやすくなります。

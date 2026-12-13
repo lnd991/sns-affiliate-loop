@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestión de la jornada laboral en el teletrabajo y prevención de horarios prolongados"
+title: Gestión de la jornada laboral en el teletrabajo y prevención de horarios prolongados
 description: "En el teletrabajo resulta difícil la observación directa, por lo que es necesario conocer y gestionar la jornada laboral. A partir de la guía de teletrabajo del Ministerio de Salud, Trabajo y Bienestar de Japón, se resumen los aspectos que deben comprobarse para evitar las jornadas prolongadas."
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: es
 permalink: /es/2026/12/09/iteration-072-telework-work-hours/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-072.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Al introducir el teletrabajo, surge el problema de cómo gestionar la jornada laboral entre la oficina y el domicilio. El Ministerio de Salud, Trabajo y Bienestar de Japón ha publicado una guía para promover la introducción y aplicación adecuadas del teletrabajo.
 

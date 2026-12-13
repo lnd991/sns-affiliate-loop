@@ -6,9 +6,20 @@ category: business
 translation_key: cloud-pbx-checklist
 lang: es
 permalink: /es/2026/12/11/cloud-pbx-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-190.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 La PBX en la nube se utiliza como mecanismo que permite usar los números de teléfono del trabajo independientemente del lugar. Antes de adoptarla, es importante confirmar el número que se utilizará, el alcance de las extensiones y el flujo de llamadas entrantes y salientes. Consulte también el procedimiento de uso de la transferencia de llamadas y la atención al cliente en el trabajo desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

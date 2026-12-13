@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "便签的导入前确认 — 粘贴位置与大小的确认"
-description: "在导入便签之前，梳理粘贴位置、大小、用法、张数、保管方法和价格条款的确认步骤。"
+title: 便签的导入前确认 — 粘贴位置与大小的确认
+description: 在导入便签之前，梳理粘贴位置、大小、用法、张数、保管方法和价格条款的确认步骤。
 category: learn
 translation_key: sticky-notes-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/sticky-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-285.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 导入便签时，选择之前先确认粘贴位置和大小很重要。根据粘贴位置和大小，一并考虑需要的张数和保管方式，导入后会更方便使用。也可参考[桌面白板引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)和笔记本的导入前确认。本中文版不包含日文版的联盟广告链接。
 

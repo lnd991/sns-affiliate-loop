@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIを討論相手に使うときの確認項目"
-description: "AIを討論相手にするときに、立場の指定、根拠の要求、反論の想定、事実と意見の切り分け、結論の書き直し、見直しの六つの観点で確認する手順を整理します。"
+title: AIを討論相手に使うときの確認項目
+description: AIを討論相手にするときに、立場の指定、根拠の要求、反論の想定、事実と意見の切り分け、結論の書き直し、見直しの六つの観点で確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1285.svg
 translation_key: learning-ai-debate-partner-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 AIを討論相手にすると、一人では思いつかない反論や別の観点を出してくれるので、考えを鍛える相手になります。ただし、曖昧に「どう思う？」と聞くだけでは、もっともらしい賛同が返ってきて終わりがちです。問いの立て方を[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)で練習し、返ってきた指摘の扱い方は[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)に沿い、会話の記録と要約は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)の手順で残すと、討論がその場限りにならずに済みます。
 

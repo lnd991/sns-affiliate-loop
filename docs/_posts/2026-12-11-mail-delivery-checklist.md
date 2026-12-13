@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "メール配信の利用前確認 — メルマガ配信の進め方と確認項目"
-description: "メール配信を利用する前に、配信先リストの入手経路と同意、配信頻度、配信停止の手続き、個人情報の扱い、料金条件を確認する手順を整理します。"
+title: メール配信の利用前確認 — メルマガ配信の進め方と確認項目
+description: メール配信を利用する前に、配信先リストの入手経路と同意、配信頻度、配信停止の手続き、個人情報の扱い、料金条件を確認する手順を整理します。
 category: business
 translation_key: mail-delivery-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-168.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
-affiliate_advertiser: "める配くん"
+affiliate_advertiser: める配くん
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワークや副業の発信では、読者や顧客への案内をメールで届ける場合があります。メール配信を利用する前に、配信先リストの入手経路と同意の取り方、配信停止の手続きを確認しておくことが大切です。発信の企画は[コンテンツマーケティングの進め方](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
 

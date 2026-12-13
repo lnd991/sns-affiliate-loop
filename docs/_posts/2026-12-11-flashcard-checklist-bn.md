@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "শব্দ কার্ড বসানোর আগে যাচাই — লেখার বিষয়বস্তু ও বাঁধাই পদ্ধতির যাচাই"
+title: শব্দ কার্ড বসানোর আগে যাচাই — লেখার বিষয়বস্তু ও বাঁধাই পদ্ধতির যাচাই
 description: "শব্দ কার্ড ব্যবহারের আগে লেখার বিষয়বস্তুর পরিসর, সংখ্যা, বাঁধাই পদ্ধতি, সামনে-পেছনের ব্যবহার, রাখার জায়গা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: learn
 translation_key: flashcard-checklist
 lang: bn
 permalink: /bn/2026/12/11/flashcard-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-331.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 যা মনে রাখতে চান তা ছোট ছোট কার্ডে ভাগ করে রাখলে বহন করে আবার দেখা সহজ হয়। শব্দ কার্ডে এক পাতায় কত লেখা হবে ও কীভাবে বাঁধা হবে তা ঠিক থাকলে ব্যবহারের সুবিধা বদলে যায়। নোটে গুছিয়ে রাখার পদ্ধতির জন্য নোটবুক বসানোর আগে যাচাই, আর দাগ দিয়ে আবার দেখার পদ্ধতির জন্য [হাইলাইটার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/highlighter-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

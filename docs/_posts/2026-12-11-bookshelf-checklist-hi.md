@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "बुकशेल्फ़ लेने से पहले की पुष्टि — रखने वाली किताबें और रखने की जगह की जाँच"
+title: बुकशेल्फ़ लेने से पहले की पुष्टि — रखने वाली किताबें और रखने की जगह की जाँच
 description: "बुकशेल्फ़ लेने से पहले, रखने वाली किताबों का दायरा, रखने की जगह, आकार, शेल्फ़ों की संख्या, जोड़ने का तरीका और शुल्क की शर्तों की पुष्टि करने की प्रक्रिया यहाँ संक्षेप में दी गई है।"
 category: desk
 translation_key: bookshelf-checklist
 lang: hi
 permalink: /hi/2026/12/11/bookshelf-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-283.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 किताबों को एक साथ रखने के मामले में बुकशेल्फ़ लेने पर विचार किया जा सकता है। चुनने से पहले रखने वाली किताबों का दायरा और रखने की जगह की पुष्टि कर लेना ज़रूरी है। किताबों को खड़ा रखने का साधन [बुकएंड लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/bookend-checklist/) में, और दस्तावेज़ों को खड़ा रखकर सहेजने का भंडारण [फ़ाइल स्टैंड लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/file-stand-checklist/) में भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

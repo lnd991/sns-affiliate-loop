@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar o aparador de livros — confirme o tamanho dos livros e o local de instalação"
+title: Antes de comprar o aparador de livros — confirme o tamanho dos livros e o local de instalação
 description: "Passos para confirmar o tamanho dos livros, o local de instalação, a estabilidade, o método de instalação e as condições de preço antes de adquirir um aparador de livros."
 category: desk
 translation_key: bookend-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/bookend-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-235.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao reorganizar livros na estante ou sobre a mesa, você pode considerar a compra de um aparador de livros. Antes de escolher, é importante confirmar o tamanho dos livros e o local onde eles serão colocados. Consulte também o guia de verificação antes de adquirir um suporte para livros e o guia de verificação antes de adquirir um organizador de arquivos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

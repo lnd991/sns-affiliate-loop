@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "制图笔的导入前确认 — 线条粗细与墨水补充"
-description: "在导入制图笔之前，依次确认所需线条粗细的范围、墨水种类与补充方法、笔尖的处理、干燥难易和价格条款的步骤。"
+title: 制图笔的导入前确认 — 线条粗细与墨水补充
+description: 在导入制图笔之前，依次确认所需线条粗细的范围、墨水种类与补充方法、笔尖的处理、干燥难易和价格条款的步骤。
 category: learn
 translation_key: drafting-pen-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/drafting-pen-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-439.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 制图笔是一支笔画出不同线条的工具，所以先写出从细线到粗线需要哪些粗细。很多制图笔可以补充墨水长期使用，因此先确认墨水种类和补充步骤，即使中途线条变淡也不会慌张。画直线的底座可参考制图的基础是直尺，画平行线时也可以一起阅读平行线用三角尺，这样更容易决定粗细的选择。本中文版不包含日文版的联盟广告链接。
 

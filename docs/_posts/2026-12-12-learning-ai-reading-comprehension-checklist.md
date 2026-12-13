@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで読解を助けるときの確認チェックリスト"
-description: "AIに本文を読ませて理解を助けてもらうときに、本文の渡し方、主張と根拠の分け方、要約と原文の照合、分からない語の聞き方、自分の言葉での説明し直し、誤りの見分けを確認する手順を整理します。"
+title: AIで読解を助けるときの確認チェックリスト
+description: AIに本文を読ませて理解を助けてもらうときに、本文の渡し方、主張と根拠の分け方、要約と原文の照合、分からない語の聞き方、自分の言葉での説明し直し、誤りの見分けを確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1277.svg
 translation_key: learning-ai-reading-comprehension-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 読解の途中でAIに頼ると、分からない文の言い換えや要約がすぐ手に入ります。ただし、読んだ気になるだけで終わりやすいのもこの使い方です。読む目的と精読の仕方は[読解の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-reading-comprehension-checklist/)、要約の書き方は[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で整理しています。ここでは、本文を読ませるときに確かめたい6点をまとめます。
 

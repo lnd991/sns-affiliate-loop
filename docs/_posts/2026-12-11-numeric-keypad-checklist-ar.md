@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل إضافة لوحة الأرقام — تأكيد ترتيب المفاتيح والاتصال"
-description: "خطوات تأكيد ترتيب المفاتيح وطريقة الاتصال ومكان الوضع وطريقة الحصول على الطاقة وشروط الأسعار قبل إضافة لوحة أرقام."
+title: قبل إضافة لوحة الأرقام — تأكيد ترتيب المفاتيح والاتصال
+description: خطوات تأكيد ترتيب المفاتيح وطريقة الاتصال ومكان الوضع وطريقة الحصول على الطاقة وشروط الأسعار قبل إضافة لوحة أرقام.
 category: device
 translation_key: numeric-keypad-checklist
 lang: ar
 permalink: /ar/2026/12/11/numeric-keypad-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-218.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 عند كثرة أعمال إدخال الأرقام، قد تفكر في إضافة لوحة أرقام. ومن المهم قبل الاختيار تأكيد ترتيب المفاتيح وطريقة الاتصال. بالنسبة إلى تأكيد المبالغ، يُرجى الرجوع أيضاً إلى [التأكد قبل إضافة الآلة الحاسبة](/sns-affiliate-loop/ar/2026/12/11/calculator-checklist/)، وبالنسبة إلى اختيار أجهزة الإدخال، يُرجى الرجوع أيضاً إلى الماوس ولوحة المفاتيح في العمل من المنزل. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

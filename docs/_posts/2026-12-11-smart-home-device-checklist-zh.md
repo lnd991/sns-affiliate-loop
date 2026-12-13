@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "智能家居设备导入前确认 — 如何纳入居家办公环境"
-description: "在将智能家居设备导入居家办公环境时，整理确认用途、通信方式、自动化设置和电源管理的步骤。"
+title: 智能家居设备导入前确认 — 如何纳入居家办公环境
+description: 在将智能家居设备导入居家办公环境时，整理确认用途、通信方式、自动化设置和电源管理的步骤。
 category: desk
 translation_key: smart-home-device-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/smart-home-device-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-160.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 智能家居设备可以作为照明和家电操作自动化的手段，纳入居家办公环境。导入前如果先确定用途和设置的思路，可以避免误动作和用起来不便。关于照明的选择，请参考居家办公的照明；关于电源周边的整理，请参考居家办公的电源管理。本中文版不包含日文版的联盟广告链接。
 

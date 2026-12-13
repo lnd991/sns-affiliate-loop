@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "学習目標を設定する前の確認事項"
-description: "学習目標を立てる前に、ゴールの書き方、期限、測定できる形、小さな中間目標、見直しのタイミング、続け方の6点を確認する手順を整理します。"
+title: 学習目標を設定する前の確認事項
+description: 学習目標を立てる前に、ゴールの書き方、期限、測定できる形、小さな中間目標、見直しのタイミング、続け方の6点を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-834.svg
 translation_key: learning-goal-setting-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 学習を始めるとき、「英語を頑張る」「動画編集を覚える」のような目標を立てると、何から手を付けるかが決まらず、途中で止まりがちです。目標は、後から「できたかどうか」を自分で判断できる形にしておくと、学習の進め方が見えやすくなります。計画の組み立ては[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、学んだ後の振り返りは[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)、動画編集の例は[動画編集の学習計画を立てる前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)も参考にしてください。
 

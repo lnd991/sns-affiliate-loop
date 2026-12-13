@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Kursi kerja dari rumah — langkah aman untuk lingkungan meja"
+title: Kursi kerja dari rumah — langkah aman untuk lingkungan meja
 description: "Saat duduk lama untuk kerja dari rumah, cara memilih dan menyetel kursi memengaruhi kesehatan. Berdasarkan pedoman kerja dengan perangkat informasi dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, kami merangkum cara memilih dan menyetel kursi."
 category: desk
 translation_key: iteration-077-home-office-chair
 lang: id
 permalink: /id/2026/12/09/iteration-077-home-office-chair/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-077.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat bekerja dari rumah, duduk dalam waktu lama berisiko menimbulkan nyeri pinggang dan postur yang buruk. Berbeda dengan kantor, tidak ada pengelola fasilitas yang menyiapkan kursi, sehingga Anda sendiri perlu memilih dan menyetelnya. Di sini, kami merangkum pemeriksaan dan penyetelan kursi berdasarkan pedoman higiene kerja untuk pekerjaan dengan perangkat informasi dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

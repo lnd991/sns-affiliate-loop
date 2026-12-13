@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "የኃይል ተሰኪ ከመግጠም በፊት ማረጋገጫ — የሚሰኩ መሣሪያዎችንና የማስቀመጫ ቦታን ማረጋገጥ"
-description: "የኃይል ተሰኪ ከመግጠምዎ በፊት የሚሰኩ መሣሪያዎችን፣ የማስቀመጫ ቦታን፣ የኬብል ርዝመትን፣ የመሰኪያ ቁጥርን፣ ስዊች መኖሩንና የዋጋ ውሎችን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።"
+title: የኃይል ተሰኪ ከመግጠም በፊት ማረጋገጫ — የሚሰኩ መሣሪያዎችንና የማስቀመጫ ቦታን ማረጋገጥ
+description: የኃይል ተሰኪ ከመግጠምዎ በፊት የሚሰኩ መሣሪያዎችን፣ የማስቀመጫ ቦታን፣ የኬብል ርዝመትን፣ የመሰኪያ ቁጥርን፣ ስዊች መኖሩንና የዋጋ ውሎችን ለማረጋገጥ የሚያስፈልጉትን እርምጃዎች ያብራራል።
 category: desk
 translation_key: power-tap-checklist
 lang: am
 permalink: /am/2026/12/11/power-tap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-243.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 በዴስክ ዙሪያ የኃይል ተሰኪ ሲጠቀሙ፣ በመጀመሪያ የሚሰኩ መሣሪያዎችንና የማስቀመጫ ቦታን ማረጋገጥ ከመምረጥ በፊት ወሳኝ ነው። የሚሰኩ መሣሪያዎችን ዓይነትና ብዛት፣ እንዲሁም የሚቀመጥበትን ቦታ በቂነት ማዘጋጀት ምርጫውን ያቀላል። ስለ አጠቃላይ የሽቦ አቀራረብ አስተሳሰብ የቤት ሥራ ኃይልና ተሰኪ ማረጋገጫ፣ ስለ ሌላ የኃይል አቀራረብ ደግሞ [ተንቀሳቃሽ የኃይል ምንጭ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/portable-power-checklist/) ንም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

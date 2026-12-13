@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "সাইড বিজনেসে ওয়েবসাইট চালু করার আগে যা যাচাই করবেন — হোমপেজ তৈরির চেকলিস্ট"
+title: সাইড বিজনেসে ওয়েবসাইট চালু করার আগে যা যাচাই করবেন — হোমপেজ তৈরির চেকলিস্ট
 description: "সাইড বিজনেস বা ব্যক্তিগত ব্যবসায় হোমপেজ চালু বা তৈরির কাজ দিলে উদ্দেশ্য, কাঠামো, প্রদর্শন ও ব্যক্তিগত তথ্যের যাচাই দরকার। জাপান সরকারের ভোক্তা বিষয়ক সংস্থা ও ব্যক্তিগত তথ্য সুরক্ষা কমিশনের প্রকাশিত নথি দেখে চালু করার আগের যাচাই তালিকা সাজানো হয়েছে।"
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: bn
 permalink: /bn/2026/12/09/iteration-080-home-office-website-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-080.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 সাইড বিজনেস বা ব্যক্তিগত ব্যবসায় হোমপেজ চালু করার সময় ডিজাইনের পাশাপাশি কী উদ্দেশ্যে, কাকে, কী জানানো হবে তা আগে গুছিয়ে নিলে তৈরি ও পরিচালনায় পরে পিছিয়ে পড়ার ঝুঁকি কমে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

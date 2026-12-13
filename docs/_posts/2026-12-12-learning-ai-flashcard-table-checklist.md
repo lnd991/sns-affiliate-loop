@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで表形式のフラッシュカードを作るときの確認項目"
-description: "AIに表形式のフラッシュカードを作らせる前に、比較する列の絞り方、セルの短さ、空欄の意味、元の内容との照合、表が崩れない形式、使った後の見直しを確認する手順をまとめます。"
+title: AIで表形式のフラッシュカードを作るときの確認項目
+description: AIに表形式のフラッシュカードを作らせる前に、比較する列の絞り方、セルの短さ、空欄の意味、元の内容との照合、表が崩れない形式、使った後の見直しを確認する手順をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1361.svg
 translation_key: learning-ai-flashcard-table-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 AIに表形式のフラッシュカードを作らせると、行と列がそろった表がすぐに出てきます。ただし、列が多すぎたり、1マスに説明を詰め込んだりすると、どこを見るカードなのか分からなくなります。まず[表形式で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-table-checklist/)で行と列の基本を、[比較で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-comparison-checklist/)で比べる軸の絞り方を、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIの答えを確かめる順番を押さえておくと、後から直す手間が減ります。
 

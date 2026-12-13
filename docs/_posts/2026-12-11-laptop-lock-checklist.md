@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPC用ロックの導入前確認 — 接続口の位置とケーブルの確認"
-description: "ノートPC用ロックを導入する前に、接続口の位置とケーブルの長さ、取り回し、固定する場所、鍵の保管方法、料金条件を確認する手順を整理します。"
+title: ノートPC用ロックの導入前確認 — 接続口の位置とケーブルの確認
+description: ノートPC用ロックを導入する前に、接続口の位置とケーブルの長さ、取り回し、固定する場所、鍵の保管方法、料金条件を確認する手順を整理します。
 category: device
 translation_key: laptop-lock-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-228.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0042IQRD0/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ノートPCを置く場所を決める場合、ノートPC用ロックの導入を検討することがあります。選ぶ前に、接続口の位置とケーブルの長さを確認しておくことが大切です。[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)や[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)も参考にしてください。
 

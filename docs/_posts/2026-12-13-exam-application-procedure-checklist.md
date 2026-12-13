@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "資格試験の申込手続きチェックリスト"
-description: "資格試験の受験申込で、日程、受験資格、写真、支払い、会場・方式、必要書類、申込後の確認を、締め切り前に見落とさないように整理します。"
+title: 資格試験の申込手続きチェックリスト
+description: 資格試験の受験申込で、日程、受験資格、写真、支払い、会場・方式、必要書類、申込後の確認を、締め切り前に見落とさないように整理します。
 category: learn
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1233.svg
 translation_key: exam-application-procedure-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 申込は試験日より前に締め切られます。人気の試験は定員や会場が早く埋まるため、日程を先に決めて逆算します。
 

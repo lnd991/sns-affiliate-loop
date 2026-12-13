@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Creación de una página web y páginas de captación para un trabajo secundario desde casa — Cómo crear su base de publicación"
+title: Creación de una página web y páginas de captación para un trabajo secundario desde casa — Cómo crear su base de publicación
 description: "Cómo organizar el objetivo, la estructura de las páginas y la revisión posterior a la publicación al mantener una página web para un trabajo secundario desde casa."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: es
 permalink: /es/2026/12/09/iteration-141-home-office-hp/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-141.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 En un trabajo secundario desde casa, una página web se convierte en la base de publicación de la información. Aquí organizamos el flujo que va desde decidir el objetivo y el destinatario, pensar la estructura de la página, hasta revisarla después de la publicación. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

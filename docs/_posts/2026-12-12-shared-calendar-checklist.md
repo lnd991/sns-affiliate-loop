@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "家族・チームで予定を共有するカレンダー設定"
-description: "共有カレンダーを「何のために、誰に、どこまで見せるか」で分け、権限・命名・通知・退出ルールまで決める手順を整理します。Google カレンダーと Outlook の設定チェック付きです。"
+title: 家族・チームで予定を共有するカレンダー設定
+description: 共有カレンダーを「何のために、誰に、どこまで見せるか」で分け、権限・命名・通知・退出ルールまで決める手順を整理します。Google カレンダーと Outlook の設定チェック付きです。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-916.svg
 translation_key: shared-calendar-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 家族の用事と仕事の締切が同じカレンダーに混ざると、見落としや二重予約が起きます。共有は「全部を一つに入れる」のではなく、用途ごとに分けて権限を絞るのが基本です。日程調整は[日程調整の進め方](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/)、チームの共有ルールは[リモートチームのコラボレーション](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)も参考になります。
 

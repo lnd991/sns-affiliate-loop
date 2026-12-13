@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの経費の科目分けの前確認"
-description: "経費を勘定科目に分ける前に、科目の選び方、迷いやすい支出、私用との線引き、領収書との紐付け、会計ソフトの設定、税理士に相談するタイミングを整理します。"
+title: フリーランスの経費の科目分けの前確認
+description: 経費を勘定科目に分ける前に、科目の選び方、迷いやすい支出、私用との線引き、領収書との紐付け、会計ソフトの設定、税理士に相談するタイミングを整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-846.svg
 translation_key: freelance-expense-categorization-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 確定申告の準備で経費の整理を始めると、同じ買い物をどの科目に入れるかで手が止まりがちです。科目分けは一度決めて終わりではなく、翌年も同じ判断を繰り返せるように、決めた理由を残しておくことが大切です。領収書の保管方法は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。売上と経費から税金の見当をつける方法は、フリーランスの税金シミュレーションの記事で扱っています。
 

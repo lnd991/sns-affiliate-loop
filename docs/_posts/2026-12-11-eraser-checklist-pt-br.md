@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar uma borracha — confira o que vai corrigir e o lugar onde vai ficar"
+title: Antes de comprar uma borracha — confira o que vai corrigir e o lugar onde vai ficar
 description: "Confirme o que vai corrigir, o lugar onde vai ficar, o modo de usar, o tamanho, a forma de guardar e as condições de preço antes de comprar uma borracha."
 category: learn
 translation_key: eraser-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/eraser-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-297.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao corrigir letras ou linhas, pode-se considerar a compra de uma borracha. Antes de escolher, é importante confirmar o escopo do que vai corrigir e o lugar onde vai ficar. Para verificações relacionadas, consulte também o guia do caderno e o guia do marca-texto. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

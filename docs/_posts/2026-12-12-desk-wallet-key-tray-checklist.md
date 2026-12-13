@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクの小物トレーの導入前確認"
-description: "デスクの小物トレーを買う前に、収納する物、サイズ、仕切り、滑り止め、置き場所、手入れと料金の6項目を順に確かめる手順をまとめます。"
+title: デスクの小物トレーの導入前確認
+description: デスクの小物トレーを買う前に、収納する物、サイズ、仕切り、滑り止め、置き場所、手入れと料金の6項目を順に確かめる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-986.svg
 translation_key: desk-wallet-key-tray-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 財布、鍵、名刺、イヤホン、USBメモリ。作業中に机へ置く小物は、思っているより多くあります。小物トレーはそれらに定位置を与える道具ですが、深さや区画が合わないと、物が混ざったり端から落ちたりして、かえって散らかりの原因になります。買う前に、何を載せ、どこに置くのかを決めておくと、届いてからの行き違いを減らせます。机の上の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、付箋の収納は[付箋ホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-sticky-note-holder-checklist/)、紙くずの処理は[デスク用ゴミ箱の導入前確認](/sns-affiliate-loop/2026/12/12/desk-waste-bin-checklist/)も参考にしてください。
 

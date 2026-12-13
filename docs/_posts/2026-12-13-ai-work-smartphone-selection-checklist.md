@@ -1,14 +1,15 @@
 ---
 layout: post
-title: "ai-work-smartphone-selection-checklist"
-description: "仕事用のスマホを選ぶために、使う場面、仕事と私用を分けるか、OS と更新、容量、バッテリー、カメラと音声、セキュリティ、料金、家族と使う場合、AIに頼めること、AIに渡さない情報、半年ごとの見直しをまとめます。"
+title: ai-work-smartphone-selection-checklist
+description: 仕事用のスマホを選ぶために、使う場面、仕事と私用を分けるか、OS と更新、容量、バッテリー、カメラと音声、セキュリティ、料金、家族と使う場合、AIに頼めること、AIに渡さない情報、半年ごとの見直しをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
-
-
-
-
+date: "2026-12-13 00:00:00 +0900"
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 仕事用のスマホは、性能より「長く安全に使えるか」が大切です。AIは用途の整理に使えますが、契約とセキュリティの設定は自分で確認してください。

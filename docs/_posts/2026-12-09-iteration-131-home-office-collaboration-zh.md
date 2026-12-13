@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "远程团队协作 — 联系、共享与会议规则"
-description: "整理有助于顺畅进行远程团队协作的联系、共享和会议规则。介绍统一信息存放位置的思路。"
+title: 远程团队协作 — 联系、共享与会议规则
+description: 整理有助于顺畅进行远程团队协作的联系、共享和会议规则。介绍统一信息存放位置的思路。
 category: desk
 translation_key: iteration-131-home-office-collaboration
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-131-home-office-collaboration/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-131.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 在居家办公、副业的居家作业中，与团队成员和客户的远程协作很重要。现提出团队协作的方法。本中文版不包含日文版的联盟广告链接。
 

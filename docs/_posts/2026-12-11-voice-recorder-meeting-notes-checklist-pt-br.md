@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Notas e registros de reuniões online — procedimento de verificação antes de usar um gravador de voz"
+title: Notas e registros de reuniões online — procedimento de verificação antes de usar um gravador de voz
 description: "Organizamos os procedimentos de verificação antes da gravação, local de armazenamento e conferência do resultado da transcrição ao usar um gravador de voz para notas e registros de reuniões online."
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/voice-recorder-meeting-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-157.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao registrar o conteúdo de uma reunião online, definir previamente como anotar e como tratar o registro facilita a conferência do conteúdo depois. Para o procedimento de verificação do áudio, veja também a verificação de áudio em reuniões online. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

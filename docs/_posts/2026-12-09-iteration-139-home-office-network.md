@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの回線選定とWi-Fi — 安定と安全を両立する"
-description: "在宅ワークの回線選定とWi-Fi環境について、安定性とセキュリティの確認点を整理します。"
+title: 在宅ワークの回線選定とWi-Fi — 安定と安全を両立する
+description: 在宅ワークの回線選定とWi-Fi環境について、安定性とセキュリティの確認点を整理します。
 category: network
 translation_key: iteration-139-home-office-network
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-139.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "とくとくBB光 mini"
+affiliate_advertiser: とくとくBB光 mini
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワークでは、回線の不具合はそのまま仕事の停止につながります。動画会議やファイル共有が中心になるため、最高速度よりも「途切れないこと」と「設定を自分で確認できること」が選定の軸になります。ここでは、回線の選び方と、症状が出たときの切り分け手順を整理します。
 

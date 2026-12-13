@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "外置HDD引入前确认 — 要保存的数据与连接方式"
-description: "在引入外置HDD之前，请确认要保存的数据范围、连接方式、放置位置、线缆走线、保管方法和收费条件。"
+title: 外置HDD引入前确认 — 要保存的数据与连接方式
+description: 在引入外置HDD之前，请确认要保存的数据范围、连接方式、放置位置、线缆走线、保管方法和收费条件。
 category: device
 translation_key: external-hdd-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/external-hdd-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-244.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在保存照片、文档等数据时，有时会考虑引入外置HDD。在选择之前，确认要保存的数据范围和连接方式很重要。关于外置存储的比较，请参考外置SSD引入前确认；关于电脑内数据的处理，请参考居家工作的PC备份。本中文版不包含日文版的联盟广告链接。
 

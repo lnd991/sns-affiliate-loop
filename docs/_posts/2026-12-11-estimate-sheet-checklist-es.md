@@ -3,12 +3,23 @@ layout: post
 title: "Antes de emitir un presupuesto: qué incluir y cómo fijar la validez"
 description: "Antes de preparar un presupuesto, revise el alcance de los datos, el desglose de importes, la fecha de validez, el destinatario, el método de envío y las condiciones de precio."
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: estimate-sheet-checklist
 lang: es
 permalink: /es/2026/12/11/estimate-sheet-checklist/
 image: /assets/img/post-403.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Un presupuesto es un documento que comunica en una sola hoja el desglose y los importes por concepto, el destinatario y la fecha de validez. Si decide de antemano qué datos incluir, reduce las omisiones en el desglose y el olvido de la fecha límite. Conviene decidir si la validez se escribirá en días contados desde la fecha de emisión o como fecha límite directa. Para la forma de expresar importes, consulte también Facturas y el sistema de facturación, y para organizar los documentos recibidos, Antes de usar una carpeta de recibos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

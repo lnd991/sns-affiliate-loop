@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで職務経歴書・応募書類を作るチェックリスト"
-description: "AIで職務経歴書や応募書類を作るときに、事実の整理、数字の裏付け、誇張の削除、個人情報と機密、応募先への調整、面接で説明できるか、提出前の確認を整理します。"
+title: AIで職務経歴書・応募書類を作るチェックリスト
+description: AIで職務経歴書や応募書類を作るときに、事実の整理、数字の裏付け、誇張の削除、個人情報と機密、応募先への調整、面接で説明できるか、提出前の確認を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1424.svg
 translation_key: ai-resume-application-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B1%25A5%25E6%25AD%25B4%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 
 AIは、職歴のメモを読みやすい文章に整えるのに役立ちます。一方で、実際より立派な表現を足したり、曖昧な数字を作ったりします。事実を先に固め、AIは整形に使ってください。

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل إدخال محطة الشحن — تأكيد الأجهزة المراد شحنها ومكان الوضع"
-description: "خطوات تأكيد الأجهزة المراد شحنها ومكان الوضع وطريقة الحصول على الطاقة وترتيب الكابلات والحاجة إلى الشحن المتزامن وشروط الأسعار قبل إدخال محطة الشحن."
+title: التحقق قبل إدخال محطة الشحن — تأكيد الأجهزة المراد شحنها ومكان الوضع
+description: خطوات تأكيد الأجهزة المراد شحنها ومكان الوضع وطريقة الحصول على الطاقة وترتيب الكابلات والحاجة إلى الشحن المتزامن وشروط الأسعار قبل إدخال محطة الشحن.
 category: device
 translation_key: charging-station-checklist
 lang: ar
 permalink: /ar/2026/12/11/charging-station-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-221.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 عند شحن أجهزة متعددة معًا، قد تفكر في إدخال محطة شحن. ومن المهم قبل الاختيار تأكيد الأجهزة المراد شحنها ومكان الوضع. يُرجى أيضًا الرجوع إلى [التحقق قبل إدخال شاحن USB-C](/sns-affiliate-loop/ar/2026/12/11/usb-charger-checklist/) بشأن الشحن بالكابل، وإلى [التحقق قبل إدخال الشحن بمجرد الوضع](/sns-affiliate-loop/ar/2026/12/11/wireless-charger-checklist/) بشأن الشحن بمجرد الوضع. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

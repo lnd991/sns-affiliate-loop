@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "エルゴノミクスアクセサリー — 何から揃えるかを決める"
-description: "在宅ワークの作業環境を整えるときに、キーボード・マウス・モニターアーム・チェア周りの道具をどの順に検討するかを整理します。"
+title: エルゴノミクスアクセサリー — 何から揃えるかを決める
+description: 在宅ワークの作業環境を整えるときに、キーボード・マウス・モニターアーム・チェア周りの道具をどの順に検討するかを整理します。
 category: device
 translation_key: iteration-112-home-office-ergonomics-accessories
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-112.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 作業環境を整えようとすると、さまざまな道具が目に入ります。ただし、道具を増やすほど快適になるわけではありません。まず高さと位置を調整し、それでも足りない部分を道具で補う順番が現実的です。ここでは、検討する順番と確認点を整理します。
 

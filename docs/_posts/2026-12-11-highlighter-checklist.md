@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "蛍光ペンの導入前確認 — 印を付ける範囲と置き場所の確認"
-description: "蛍光ペンを導入する前に、印を付ける範囲、色の使い方、置き場所、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
+title: 蛍光ペンの導入前確認 — 印を付ける範囲と置き場所の確認
+description: 蛍光ペンを導入する前に、印を付ける範囲、色の使い方、置き場所、大きさ、保管方法、料金条件を案内で確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: highlighter-checklist
 image: /assets/img/post-294.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 書類やノートに印を付けるとき、蛍光ペンの導入を検討することがあります。選ぶ前に、印を付ける範囲と置き場所を確認しておくことが大切です。関連する確認は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)や[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。
 

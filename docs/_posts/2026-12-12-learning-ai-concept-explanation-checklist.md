@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIに概念の説明を求めるときの確認チェックリスト"
-description: "AIに概念の説明を求めるときに、理解のレベル指定、例えとその限界、反例、元資料との照合、自分の言葉での説明し直し、誤りの見分け方を順に確認する手順を整理します。"
+title: AIに概念の説明を求めるときの確認チェックリスト
+description: AIに概念の説明を求めるときに、理解のレベル指定、例えとその限界、反例、元資料との照合、自分の言葉での説明し直し、誤りの見分け方を順に確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1274.svg
 translation_key: learning-ai-concept-explanation-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 AIは概念の説明を、長所も短所も同じ形で返してくれます。読みやすく筋の通った説明でも、細部が違っていたり、用語を別の言い方に置き換えただけだったりします。説明を受ける前に、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIとの付き合い方の基本を押さえ、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)と[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)の「説明し直す」手順を組み合わせると、読むだけで終わりにくくなります。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "এক্সটার্নাল ডিভিডি ড্রাইভ বসানোর আগে যাচাই — পড়ার ডিস্ক ও সংযোগ পদ্ধতির যাচাই"
+title: এক্সটার্নাল ডিভিডি ড্রাইভ বসানোর আগে যাচাই — পড়ার ডিস্ক ও সংযোগ পদ্ধতির যাচাই
 description: "এক্সটার্নাল ডিভিডি ড্রাইভ বসানোর আগে পড়ার ডিস্কের ধরন, সংযোগ করার যন্ত্র, সংযোগ পদ্ধতি, রাখার জায়গা, কেবলের ব্যবস্থাপনা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: external-dvd-drive-checklist
 lang: bn
 permalink: /bn/2026/12/11/external-dvd-drive-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-280.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 এক্সটার্নাল ডিভিডি ড্রাইভ বসানোর কথা ভাবলে পড়ার ডিস্কের ধরন ও সংযোগ পদ্ধতি আগেই যাচাই করে নেওয়া গুরুত্বপূর্ণ। সংযোগ-সংক্রান্ত প্রস্তুতির জন্য [ইউএসবি মেমোরি বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/usb-memory-checklist/), আর পড়া-সংক্রান্ত গোছানোর জন্য [এসডি কার্ড রিডার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/sd-card-reader-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

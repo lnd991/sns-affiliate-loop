@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "副业网站的域名取得 — 注册与续期确认步骤"
-description: "整理拥有副业或个人事业网站时所需的域名取得、注册信息和续期管理确认步骤。"
+title: 副业网站的域名取得 — 注册与续期确认步骤
+description: 整理拥有副业或个人事业网站时所需的域名取得、注册信息和续期管理确认步骤。
 category: business
 translation_key: domain-registration-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/domain-registration-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-145.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 拥有副业或个人事业网站时，域名取得需要在早期阶段决定。取得本身很简单，但如果注册者信息的公开范围或续期期限管理不当，后续手续会很耗时。这里整理注册时和之后管理中需要确认的步骤。本中文版不包含日文版的联盟广告链接。
 

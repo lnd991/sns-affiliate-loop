@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "বলপয়েন্ট পেনের রিফিল কেনার আগে যাচাই — মূল দেহের সাথে সামঞ্জস্য ও বদলানোর পদ্ধতি"
+title: বলপয়েন্ট পেনের রিফিল কেনার আগে যাচাই — মূল দেহের সাথে সামঞ্জস্য ও বদলানোর পদ্ধতি
 description: "বলপয়েন্ট পেনের রিফিল কেনার আগে বদলানোর রিফিলের পরিধি, মূল দেহের সাথে সামঞ্জস্য, রিফিলের দৈর্ঘ্য, বদলানোর পদ্ধতি, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: ballpoint-refill-checklist
 lang: bn
 permalink: /bn/2026/12/11/ballpoint-refill-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-388.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 লিখতে লিখতে কালি হালকা হয়ে গেলে মূল দেহ না বদলে শুধু রিফিল বদলানোর উপায় আছে। রিফিল মূল দেহের মডেল ও রিফিলের দৈর্ঘ্য মিলে যায় কিনা তার ওপর ঠিকভাবে বসে কিনা নির্ভর করে। মূল দেহ বাছাই করার জন্য [বলপয়েন্ট পেন কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/ballpoint-pen-checklist/), কালি ভরার জন্য ফাউন্টেন পেনের কালি কেনার আগে যাচাইও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ডেস্ক ট্রে কেনার আগে যাচাই — রাখার জিনিস ও আকারের যাচাই"
+title: ডেস্ক ট্রে কেনার আগে যাচাই — রাখার জিনিস ও আকারের যাচাই
 description: "ডেস্ক ট্রে কেনার আগে রাখার জিনিসের পরিসর, রাখার জায়গা, আকার, স্থিতিশীলতা, সংরক্ষণের উপায় ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: desk-tray-checklist
 lang: bn
 permalink: /bn/2026/12/11/desk-tray-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-237.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 ছোট জিনিস ডেস্কে একসঙ্গে গুছিয়ে রাখার সময় ডেস্ক ট্রে কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার জিনিসের পরিসর ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কে বসানোর জন্য বাড়ি থেকে কাজের ডেস্ক গোছানো, লেখার উপকরণ রাখার জন্য [পেন হোল্ডার বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pen-holder-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "স্কেল ব্যবহার শুরু করার আগে যাচাই — মাপার বস্তু ও রাখার জায়গার যাচাই"
+title: স্কেল ব্যবহার শুরু করার আগে যাচাই — মাপার বস্তু ও রাখার জায়গার যাচাই
 description: "স্কেল ব্যবহার শুরু করার আগে মাপার বস্তুর পরিসর, রাখার জায়গা, ব্যবহারের উপায়, আকার, সংরক্ষণের উপায় ও মূল্যের শর্ত নির্দেশনায় যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: ruler-checklist
 lang: bn
 permalink: /bn/2026/12/11/ruler-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-296.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 কোনো বস্তু মাপার সময় স্কেল ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে মাপার বস্তুর পরিসর ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। সম্পর্কিত যাচাইয়ের জন্য [কাগজ কাটার যন্ত্র ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/paper-cutter-checklist/) এবং [নোটবুক ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/notebook-checklist/)ও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

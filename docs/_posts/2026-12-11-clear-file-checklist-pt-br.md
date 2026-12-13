@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir a pasta transparente — documentos a inserir e modo de retirada"
+title: Confirmação antes de introduzir a pasta transparente — documentos a inserir e modo de retirada
 description: "Organiza os passos para confirmar, antes de introduzir a pasta transparente, o tamanho dos documentos a inserir, o número de bolsos, como fazer os índices, o modo de retirada, o local de armazenamento e as condições de preço."
 category: business
 translation_key: clear-file-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/clear-file-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-319.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao transportar documentos separados, pode-se considerar a introdução de uma pasta transparente. Antes de escolher, é importante confirmar o tamanho dos documentos a inserir e o número de bolsos. Para métodos de encadernar documentos, consulte também o [fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/); para guardar documentos em pé, consulte também o [suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

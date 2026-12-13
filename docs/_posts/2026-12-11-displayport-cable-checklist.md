@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "DisplayPortケーブルの導入前確認 — 端子の形と長さの確認"
-description: "DisplayPortケーブルを導入する前に、つなぐ機器、端子の形、長さ、ロックの有無、取り回し、料金条件を確認する手順を整理します。"
+title: DisplayPortケーブルの導入前確認 — 端子の形と長さの確認
+description: DisplayPortケーブルを導入する前に、つなぐ機器、端子の形、長さ、ロックの有無、取り回し、料金条件を確認する手順を整理します。
 category: device
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: displayport-cable-checklist
 image: /assets/img/post-428.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 モニターとPCをつなぐとき、端子の形が合っているかで映るかどうかが決まります。DisplayPortケーブルは、端子の形とケーブルの長さが設置場所に合っているかを先に確かめておくと安心です。別の端子のケーブルは[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)、古いモニターは[VGAケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/vga-cable-checklist/)も参考にしてください。
 

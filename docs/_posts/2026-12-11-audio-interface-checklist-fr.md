@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Interface audio avant achat — vérifiez les entrées et l'emplacement"
+title: Interface audio avant achat — vérifiez les entrées et l'emplacement
 description: "Avant d'acheter une interface audio : appareils, entrées et sorties, emplacement, alimentation et prix à vérifier."
 category: device
 translation_key: audio-interface-checklist
 lang: fr
 permalink: /fr/2026/12/11/audio-interface-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-430.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Avant d'acheter une interface audio, commencez par noter ce que vous allez connecter. En supposant que les micros et les instruments se branchent sur les entrées, et les enceintes et le casque sur les sorties, il est plus facile de choisir si vous vérifiez d'abord que le nombre et la forme des connecteurs suffisent. Pour les bases de l'entrée, consultez aussi la [vérification avant achat d'un micro PC](/sns-affiliate-loop/fr/2026/12/11/pc-microphone-checklist/), et pour le contrôle au niveau de l'oreille, la vérification avant achat d'écouteurs. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

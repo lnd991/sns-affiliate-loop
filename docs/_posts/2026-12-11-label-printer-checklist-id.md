@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum memasang label printer — periksa benda yang dicetak dan pita"
+title: Sebelum memasang label printer — periksa benda yang dicetak dan pita
 description: "Langkah memeriksa benda yang dicetak, jenis pita, tempat meletakkan, cara mengambil daya, ukuran huruf, dan ketentuan harga sebelum memasang label printer."
 category: desk
 translation_key: label-printer-checklist
 lang: id
 permalink: /id/2026/12/11/label-printer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-216.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Saat membuat label untuk merapikan, Anda mungkin mempertimbangkan memasang label printer. Sebelum memilih, penting untuk memeriksa benda yang akan dicetak dan jenis pita. Untuk merapikan sekitar meja, lihat juga panduan merapikan meja kerja dari rumah; untuk merapikan dokumen kertas, lihat juga [panduan mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

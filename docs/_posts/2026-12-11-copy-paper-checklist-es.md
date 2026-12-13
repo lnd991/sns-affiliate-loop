@@ -6,9 +6,20 @@ category: desk
 translation_key: copy-paper-checklist
 lang: es
 permalink: /es/2026/12/11/copy-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-372.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 El papel que se usa para imprimir o para tomar notas se elige con más facilidad cuando el uso está decidido. Con el papel de copia, la transparencia del reverso y la facilidad con que se atasca la impresora cambian según si el uso y el grosor del papel encajan. Para la comprobación del equipo con el que se imprime, consulte también la comprobación antes de introducir una impresora; para elegir el papel en el que se escribe, la comprobación antes de introducir cuadernos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

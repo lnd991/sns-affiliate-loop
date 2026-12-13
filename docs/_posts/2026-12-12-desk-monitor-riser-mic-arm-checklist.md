@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "マイクアームを下に置けるモニター台の導入前確認"
-description: "モニター台にマイクアームをクランプして下へ収める前に、アームの寸法と重さ、耐荷重、クランプの厚み、配線、台のサイズ、料金を実測値で確かめる手順をまとめます。"
+title: マイクアームを下に置けるモニター台の導入前確認
+description: モニター台にマイクアームをクランプして下へ収める前に、アームの寸法と重さ、耐荷重、クランプの厚み、配線、台のサイズ、料金を実測値で確かめる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1377.svg
 translation_key: desk-monitor-riser-mic-arm-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 マイクアームをモニター台に固定すると、天板を傷つけずにマイクを口元へ寄せられます。ただしアームは先端にマイクを載せた「てこの棒」で、台の上に物を置くのとは違う力がクランプと天板にかかります。台は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームは[マイクアームの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/microphone-arm-selection-checklist/)、置き型は[マイクスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/)も参考にしてください。
 

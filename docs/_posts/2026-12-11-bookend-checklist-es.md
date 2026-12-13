@@ -6,9 +6,20 @@ category: desk
 translation_key: bookend-checklist
 lang: es
 permalink: /es/2026/12/11/bookend-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-235.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Al reordenar libros en una estantería o sobre el escritorio, puede plantearse introducir un sujetalibros. Antes de elegirlo, es importante comprobar el tamaño de los libros a colocar y el lugar de colocación. Consulte también, como referencia, la comprobación previa a la introducción del soporte para libros y la comprobación previa a la introducción del archivador vertical. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

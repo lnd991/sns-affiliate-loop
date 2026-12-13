@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ক্লিয়ার ফাইল আনার আগে যাচাই — রাখার নথি ও বের করার পদ্ধতির যাচাই"
+title: ক্লিয়ার ফাইল আনার আগে যাচাই — রাখার নথি ও বের করার পদ্ধতির যাচাই
 description: "ক্লিয়ার ফাইল আনার আগে রাখার নথির আকার, পকেটের সংখ্যা, লেবেল লাগানোর পদ্ধতি, বের করার পদ্ধতি, রাখার জায়গা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: business
 translation_key: clear-file-checklist
 lang: bn
 permalink: /bn/2026/12/11/clear-file-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-319.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 নথি আলাদা করে বহন করার সময় ক্লিয়ার ফাইল আনার কথা ভাবা হতে পারে। বেছে নেওয়ার আগে রাখার নথির আকার ও পকেটের সংখ্যা যাচাই করে নেওয়া জরুরি। নথি বাঁধাইয়ের পদ্ধতির জন্য [বাইন্ডার ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/), নথি খাড়া করে রাখার জন্য [ফাইল স্ট্যান্ড ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-stand-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "タブレットを下に置けるモニター台の導入前確認"
-description: "モニター台の下にタブレットを置いて作業する前に、ケースとケーブル込みの寸法、モニターを含めた耐荷重、充電中の放熱、画面の角度、台と机のサイズ、送料込みの料金という6点を、自分の机と機器の実測値で確かめる手順を整理します。"
+title: タブレットを下に置けるモニター台の導入前確認
+description: モニター台の下にタブレットを置いて作業する前に、ケースとケーブル込みの寸法、モニターを含めた耐荷重、充電中の放熱、画面の角度、台と机のサイズ、送料込みの料金という6点を、自分の机と機器の実測値で確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1264.svg
 translation_key: desk-monitor-riser-tablet-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 モニター台の下にタブレットを置くと、マニュアルやチャットを手元に置けてデスクが広く使えます。ただし天板の下は思ったより高さがなく、充電中は熱がこもりやすい場所です。買う前に、下に置くタブレットとモニターの実測値を突き合わせておくと、届いてからのやり直しを減らせます。画面の高さは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、固定方法は[タブレットホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/tablet-holder-checklist/)と[デスクのタブレットホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-tablet-holder-checklist/)も参考にしてください。
 

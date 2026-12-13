@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "文件盒的导入前确认 — 竖放的文件与放置位置的确认"
-description: "在引入文件盒之前，梳理竖放的文件范围、深度、是否分隔、放置位置、取出方法、价格条款的确认步骤。"
+title: 文件盒的导入前确认 — 竖放的文件与放置位置的确认
+description: 在引入文件盒之前，梳理竖放的文件范围、深度、是否分隔、放置位置、取出方法、价格条款的确认步骤。
 category: business
 translation_key: file-box-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/file-box-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-320.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 要把文件立起来收纳在桌旁时，有时会考虑引入文件盒。选择之前，先确认要竖放的文件范围和盒子的深度很重要。分类文件的方法可参考透明文件夹的导入前确认，竖着阅读文件的方法可参考[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

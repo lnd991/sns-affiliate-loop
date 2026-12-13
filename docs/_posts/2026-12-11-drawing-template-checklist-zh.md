@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买绘图模板前确认 — 使用的图形与孔径"
-description: "在购买图形模板之前，用手中的纸张确认要画的图形范围与孔径、有无刻度、材质硬度、与书写工具的搭配以及价格条款的步骤。"
+title: 购买绘图模板前确认 — 使用的图形与孔径
+description: 在购买图形模板之前，用手中的纸张确认要画的图形范围与孔径、有无刻度、材质硬度、与书写工具的搭配以及价格条款的步骤。
 category: learn
 translation_key: drawing-template-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/drawing-template-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-438.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 图形模板是一种把书写工具穿进圆形、三角形、方形等孔洞，沿着边缘描出轮廓的工具。先把想画的图形列出来，并在纸上试一下所用笔的笔杆能否穿过孔洞、孔洞是否过大导致线条偏移，就更容易挑选。测量直线和角度的工具，也可参考三角尺的购入前确认和量角器的购入前确认。本中文版不包含日文版的联盟广告链接。
 

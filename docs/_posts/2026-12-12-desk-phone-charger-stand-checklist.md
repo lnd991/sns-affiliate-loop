@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "スマホ充電スタンドの導入前確認"
-description: "スマホ充電スタンドを買う前に、対応機種、充電方式、出力、画面の角度、ケーブルの干渉、料金の6点を手元の端末と机で確かめる手順を整理します。"
+title: スマホ充電スタンドの導入前確認
+description: スマホ充電スタンドを買う前に、対応機種、充電方式、出力、画面の角度、ケーブルの干渉、料金の6点を手元の端末と机で確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1000.svg
 translation_key: desk-phone-charger-stand-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 机の上でスマホを充電しながら画面を見たり、通知やカレンダーを確認したりするなら、充電スタンドはケーブルを散らかさずに置き場所を決める道具になります。ただし「載せれば充電できる」とは限らず、端末のサイズや充電口の位置、使うケーブルによっては載せにくいこともあります。まずは手元の端末で、[デスクのスマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-stand-checklist/)の角度と安定性の考え方、[スマートフォンの充電習慣の導入前確認](/sns-affiliate-loop/2026/12/12/smartphone-battery-charging-checklist/)の充電器とケーブルの確かめ方を押さえておくと、選ぶ基準がぶれません。置くだけで充電したい場合は[デスクのワイヤレス充電器の導入前確認](/sns-affiliate-loop/2026/12/12/desk-wireless-charger-checklist/)も合わせて読んでください。
 

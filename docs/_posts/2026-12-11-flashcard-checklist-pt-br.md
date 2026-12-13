@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de adquirir os cartões de vocabulário — confirme o conteúdo a escrever e a forma de encadernar"
+title: Antes de adquirir os cartões de vocabulário — confirme o conteúdo a escrever e a forma de encadernar
 description: "Passos para confirmar o conteúdo a escrever, a quantidade de cartões, a forma de encadernar, o uso da frente e do verso, o local de armazenamento e as condições de preço antes de adquirir cartões de vocabulário."
 category: learn
 translation_key: flashcard-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/flashcard-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-331.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Separar o conteúdo a memorizar em pequenos cartões facilita o transporte e a revisão. Nos cartões de vocabulário, a facilidade de uso depende da quantidade escrita em cada cartão e da forma de encadernar definida. Para organizar em caderno, veja também o guia do caderno; para revisar com marcações, veja também o [guia do marca-texto](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

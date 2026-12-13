@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのデスク整理 — 机の上を保つ収納と配置"
-description: "在宅ワークのデスク上に広がるPC・文具・資料を、使用頻度で分けて収納する方法を整理します。"
+title: 在宅ワークのデスク整理 — 机の上を保つ収納と配置
+description: 在宅ワークのデスク上に広がるPC・文具・資料を、使用頻度で分けて収納する方法を整理します。
 category: device
 translation_key: iteration-087-home-office-desk-organization
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-087.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワークでは、PC、モニター、文具、資料などがデスクの上に広がりやすくなります。作業スペースが狭くなると、書類を探す時間が増え、集中も途切れやすくなります。ここでは、使用頻度を基準にデスク上を整理する方法を整理します。
 

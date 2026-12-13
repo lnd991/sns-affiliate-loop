@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل تركيب موزّع HDMI — التحقق من الأجهزة المتصلة ووجهات الإخراج"
-description: "خطوات تأكيد الأجهزة المتصلة وعدد وجهات الإخراج وطريقة الاتصال وتوجيه الكابلات ومكان التركيب وشروط الأسعار قبل تركيب موزّع HDMI."
+title: قبل تركيب موزّع HDMI — التحقق من الأجهزة المتصلة ووجهات الإخراج
+description: خطوات تأكيد الأجهزة المتصلة وعدد وجهات الإخراج وطريقة الاتصال وتوجيه الكابلات ومكان التركيب وشروط الأسعار قبل تركيب موزّع HDMI.
 category: device
 translation_key: hdmi-splitter-checklist
 lang: ar
 permalink: /ar/2026/12/11/hdmi-splitter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-260.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 عند زيادة الأجهزة التي تُخرج إلى الشاشة، قد تفكر في تركيب موزّع HDMI. ومن المهم قبل الاختيار تأكيد الأجهزة المتصلة وعدد وجهات الإخراج أولًا. ولتجهيز الكابلات راجع التحقق قبل تركيب كابل HDMI، ولطريقة تبديل الأجهزة راجع التحقق قبل تركيب مفتاح KVM. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

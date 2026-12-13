@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "確定申告の準備の確認 — 集める書類と保管方法"
-description: "確定申告の準備として、集める書類の範囲、収入と経費の記録、保管方法、提出前の確認、料金条件を整理する手順です。"
+title: 確定申告の準備の確認 — 集める書類と保管方法
+description: 確定申告の準備として、集める書類の範囲、収入と経費の記録、保管方法、提出前の確認、料金条件を整理する手順です。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-402.svg
 translation_key: tax-return-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 確定申告の準備は、書類を思いついたときに集めるだけでは、抜けや重複が残りやすくなります。まず一年分の書類を集めきり、収入と経費の記録と突き合わせてから、まとめて保管する場所を決めると進めやすくなります。領収書の整理は[領収書ファイルの導入前確認](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)、請求書の扱いは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)も参考にしてください。
 

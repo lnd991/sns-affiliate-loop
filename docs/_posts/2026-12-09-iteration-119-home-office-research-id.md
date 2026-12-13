@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pengumpulan informasi dan riset pasar untuk pekerjaan sampingan — urutan meneliti dan menilai informasi"
+title: Pengumpulan informasi dan riset pasar untuk pekerjaan sampingan — urutan meneliti dan menilai informasi
 description: "Mengenai pengumpulan informasi dan riset pasar yang dipakai untuk merencanakan pekerjaan sampingan, kami merangkum urutan meneliti dan cara menilai informasi."
 category: learn
 translation_key: iteration-119-home-office-research
 lang: id
 permalink: /id/2026/12/09/iteration-119-home-office-research/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-119.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Saat memulai kerja jarak jauh atau pekerjaan sampingan, pengumpulan informasi dan riset pasar menjadi kunci keberhasilan. Kami mengusulkan metode riset untuk mendukung pekerjaan sampingan yang dimulai dari rumah, serta proses pengambilan keputusan dengan memanfaatkan informasi. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

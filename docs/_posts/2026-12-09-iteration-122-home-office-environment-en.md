@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Designing your remote-work environment as a whole — a place that balances focus and creativity"
+title: Designing your remote-work environment as a whole — a place that balances focus and creativity
 description: "How to design a remote-work space around balancing focus and rest, including layout ideas that create clear breaks between work sessions."
 category: desk
 translation_key: iteration-122-home-office-environment
 lang: en
 permalink: /en/2026/12/09/iteration-122-home-office-environment/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-122.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 In remote work and side work, balancing focus and creativity in a single place shows the importance of environment design. Designing your home work environment as a whole can raise productivity and creativity. This English edition does not carry the Japanese edition's affiliate link.
 

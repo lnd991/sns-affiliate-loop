@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Учёт доходов и расходов и финансовый план подработки — основа дела в цифрах"
+title: Учёт доходов и расходов и финансовый план подработки — основа дела в цифрах
 description: "Что записывать и как планировать финансы, когда нужно понимать доходы и расходы подработки. Порядок ежемесячного пересмотра."
 category: business
 translation_key: iteration-120-home-office-finance
 lang: ru
 permalink: /ru/2026/12/09/iteration-120-home-office-finance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-120.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Если вы получаете доход от работы из дома или подработки, учёт доходов и расходов и финансовый план важны для сохранения дела. Предлагаем способы укрепить экономическую базу подработки и вести устойчивое дело. В этой русской версии нет партнёрской ссылки из японской версии.
 

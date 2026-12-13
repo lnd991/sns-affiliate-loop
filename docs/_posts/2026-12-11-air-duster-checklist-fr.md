@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Bombe d'air dépoussiérante avant achat — vérifiez les zones à souffler et l'usage de l'embout"
+title: Bombe d'air dépoussiérante avant achat — vérifiez les zones à souffler et l'usage de l'embout
 description: "Avant d'acheter une bombe d'air : zones à souffler, embout, sens du jet, rangement, saletés et prix à vérifier."
 category: desk
 translation_key: air-duster-checklist
 lang: fr
 permalink: /fr/2026/12/11/air-duster-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-359.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 La poussière accumulée dans les interstices d'un clavier ou les grilles d'aération peut être difficile à retirer en essuyant seulement. Avec une bombe d'air, si vous décidez d'abord des zones à souffler et de l'orientation de l'embout, les saletés se dispersent moins autour. Pour la manipulation du clavier, consultez aussi la [vérification avant achat d'une housse de clavier](/sns-affiliate-loop/fr/2026/12/11/keyboard-cover-checklist/), et pour le nettoyage autour du bureau, la vérification avant achat d'un nettoyant pour écran. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

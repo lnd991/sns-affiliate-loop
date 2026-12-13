@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "記憶の宮殿（場所法）を始める前の確認チェックリスト"
-description: "記憶の宮殿（場所法）を始める前に、覚えたい情報の整理、場所の選び方、イメージの置き方、思い出す練習、記録、続け方を確認する手順を整理します。"
+title: 記憶の宮殿（場所法）を始める前の確認チェックリスト
+description: 記憶の宮殿（場所法）を始める前に、覚えたい情報の整理、場所の選び方、イメージの置き方、思い出す練習、記録、続け方を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-935.svg
 translation_key: learning-mind-palace-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 買い物リストや用語の一覧のように、順番のある情報は、頭の中の「場所」に置いてたどる方法（記憶の宮殿・場所法）で思い出しやすくなります。家の中の見慣れた道のりを歩くように、玄関、廊下、机の上といった地点に覚えたい内容を置いていくイメージです。特別な道具は要りませんが、覚える内容があいまいなまま場所だけを決めると、たどれても中身が出てこないことがあります。まずは[記憶術（ニーモニック）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で覚えたい情報を短い単位に分け、[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)と組み合わせて思い出す日を決めておくと続けやすくなります。覚える前の頭の整理には[ブレインダンプの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-brain-dump-checklist/)も役立ちます。
 

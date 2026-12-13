@@ -6,9 +6,20 @@ category: business
 translation_key: box-file-checklist
 lang: es
 permalink: /es/2026/12/11/box-file-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-344.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Al reunir documentos en una caja y guardarlos en un estante, se ocupa menos espacio que dejándolos planos. En el archivador de caja, la facilidad de uso cambia según si las dimensiones una vez montado encajan en el lugar donde se colocará. Para saber cómo guardar de pie, consulte también la comprobación antes de introducir una caja de archivo, y para saber cómo encuadernar documentos, la [comprobación antes de introducir un archivador de anillas](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

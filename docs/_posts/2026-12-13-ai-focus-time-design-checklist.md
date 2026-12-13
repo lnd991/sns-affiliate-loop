@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで在宅ワークの集中時間を設計するチェックリスト"
-description: "在宅ワークで集中できる時間を増やすために、仕事の種類分け、集中しやすい時間帯、時間ブロック、通知の管理、休憩、作業環境、AIに頼むこと、家族との調整、1週間の計測と見直しをまとめます。"
+title: AIで在宅ワークの集中時間を設計するチェックリスト
+description: 在宅ワークで集中できる時間を増やすために、仕事の種類分け、集中しやすい時間帯、時間ブロック、通知の管理、休憩、作業環境、AIに頼むこと、家族との調整、1週間の計測と見直しをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50025.svg
 translation_key: ai-focus-time-design-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 
 在宅ワークでは、会議と作業が同じ場所で混ざりやすくなります。AIは予定の整理や作業の分解に使えますが、集中の仕方は人によって違うため、1週間試して自分に合う形に調整してください。

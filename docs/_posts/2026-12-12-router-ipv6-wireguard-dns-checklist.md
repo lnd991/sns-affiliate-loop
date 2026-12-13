@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "WireGuard接続時のDNS設定を変える前の確認"
-description: "WireGuardで接続する前に、DNSをどこで指定するか、トンネル内を通るか、漏えいをどう確かめるか、自宅DNSと外部DNSをどう使い分けるか、元に戻す手順までを整理します。"
+title: WireGuard接続時のDNS設定を変える前の確認
+description: WireGuardで接続する前に、DNSをどこで指定するか、トンネル内を通るか、漏えいをどう確かめるか、自宅DNSと外部DNSをどう使い分けるか、元に戻す手順までを整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1128.svg
 translation_key: router-ipv6-wireguard-dns-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 WireGuardで自宅や拠点のネットワークにつなぐとき、DNSの設定は「つながるかどうか」だけでなく「名前解決がどこで行われているか」を左右します。トンネルが上がっていてもDNSの問い合わせが外に出てしまうと、社内や自宅の機器名が引けなかったり、意図したのとは別のリゾルバを使ったりします。接続そのものの確認は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、DNSを切り替える目的と戻し方は[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)にまとめています。ここでは、接続の前後でDNSをどう確かめるかに絞って整理します。
 

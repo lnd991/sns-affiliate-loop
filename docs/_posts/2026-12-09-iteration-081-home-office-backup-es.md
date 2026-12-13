@@ -6,9 +6,20 @@ category: device
 translation_key: iteration-081-home-office-backup
 lang: es
 permalink: /es/2026/12/09/iteration-081-home-office-backup/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-081.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Para proteger los datos del PC utilizado en el teletrabajo, se ordenan los procedimientos de copia de seguridad y recuperación del sistema. Windows 11 incluye una función de copia de seguridad que puede utilizarse de inmediato con la configuración inicial. Aquí, a partir de las directrices de Microsoft, se ordenan la configuración previa de la copia de seguridad y los procedimientos de recuperación en caso de problemas del sistema. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

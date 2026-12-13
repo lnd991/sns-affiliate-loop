@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Colored pencils before you buy — checking color count and lead hardness"
+title: Colored pencils before you buy — checking color count and lead hardness
 description: "How to check color count, lead hardness, sharpening, layering, storage, and pricing terms before adding colored pencils."
 category: learn
 translation_key: colored-pencil-checklist
 lang: en
 permalink: /en/2026/12/12/colored-pencil-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-444.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Using colored pencils to separate notes or color in diagrams lets you assign meaning by color, which makes the content easier to follow when you look back later. Too many colors can also make choosing harder, so decide which colors you will use first, then build your set. For tools to keep the lead in shape, see pencil sharpener before you buy; for tools to rewrite, see eraser before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

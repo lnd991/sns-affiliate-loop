@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画編集の学習計画を立てる前の確認項目"
-description: "動画編集を学び始める前に、目標、使うソフト、学習時間、練習素材、成果物、料金の6項目を順に確認する手順を整理します。"
+title: 動画編集の学習計画を立てる前の確認項目
+description: 動画編集を学び始める前に、目標、使うソフト、学習時間、練習素材、成果物、料金の6項目を順に確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-565.svg
 translation_key: video-editing-learning-plan-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 動画編集を学ぶときは、編集ソフトを入れてから何となく触り始めるより、先に「何を作れるようになりたいか」「いつ練習するか」を書き出しておくほうが続きやすくなります。使うPCの確認は[動画編集用のPC](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)、スクールに申し込むか迷っている場合は[動画編集スクールの導入前確認](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)、学習時間の組み立ては[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
 

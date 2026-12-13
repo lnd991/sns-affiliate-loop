@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memakai power bank — cara memilih kapasitas dan terminal"
+title: Pemeriksaan sebelum memakai power bank — cara memilih kapasitas dan terminal
 description: "Langkah memeriksa cara membaca kapasitas, terminal untuk mengisi daya, kemudahan dibawa, kebutuhan kabel, dan ketentuan harga sebelum memakai power bank."
 category: device
 translation_key: mobile-battery-checklist
 lang: id
 permalink: /id/2026/12/11/mobile-battery-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-191.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Saat menggunakan ponsel cerdas atau tablet di luar rumah, Anda mungkin mempertimbangkan memakai power bank. Sebelum memilih, penting untuk memeriksa cara membaca kapasitas, terminal yang dipakai untuk mengisi daya, dan kemudahan membawanya. Untuk memeriksa lingkungan koneksi, lihat juga [Pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); untuk meninjau cara meletakkan perangkat, lihat juga [Pemeriksaan sebelum memakai penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

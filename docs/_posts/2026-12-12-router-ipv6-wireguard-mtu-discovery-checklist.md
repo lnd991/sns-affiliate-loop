@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "WireGuardの経路上のMTU探索を確認するチェックリスト"
-description: "WireGuardのトンネル越しに大きい通信だけ止まるとき、PMTUDとICMPv6のPacket Too Bigがどこで途切れているか、分割禁止のpingで境目を測る方法、MSSクランプとの違い、元に戻す手順を整理します。"
+title: WireGuardの経路上のMTU探索を確認するチェックリスト
+description: WireGuardのトンネル越しに大きい通信だけ止まるとき、PMTUDとICMPv6のPacket Too Bigがどこで途切れているか、分割禁止のpingで境目を測る方法、MSSクランプとの違い、元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1185.svg
 translation_key: router-ipv6-wireguard-mtu-discovery-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 WireGuardは内側のパケットを暗号化して、外側のIPパケットで包んで送ります。包んだ後のパケットが経路上のMTUを超えると、通信はそこで止まります。IPv6では途中のルーターがパケットを分割しないため、経路の最小MTUを知らせるPMTUD（経路MTU探索）とICMPv6の「Packet Too Big」が重要な役割を持ちます。トンネルのMTU値そのものは[WireGuardのMTUを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-mtu-checklist/)、IPv6全体のMTUとMSSは[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、不調の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)と合わせて読むと整理しやすいです。
 

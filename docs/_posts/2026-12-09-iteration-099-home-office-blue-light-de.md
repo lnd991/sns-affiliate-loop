@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Augenbelastung bei Heimarbeit – Blaulichtfilter und richtige Bildschirmnutzung"
+title: Augenbelastung bei Heimarbeit – Blaulichtfilter und richtige Bildschirmnutzung
 description: "Wenn bei der Heimarbeit die Zeit vor dem Bildschirm lang wird, fassen wir zusammen, wie man Blaulichtfilter-Brillen auswählt und die Augen mit Pausen entlastet."
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: de
 permalink: /de/2026/12/09/iteration-099-home-office-blue-light/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-099.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Bei der Heimarbeit verbringt man viel Zeit vor dem Bildschirm, und die Augen ermüden oder trocknen leichter. Eine Blaulichtfilter-Brille ist eine Option, doch Abstand zum Bildschirm und regelmäßige Pausen haben oft den größeren Einfluss. Hier fassen wir Methoden zusammen, die sich ohne Überforderung fortsetzen lassen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

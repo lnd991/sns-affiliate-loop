@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Éclairage de bureau en télétravail — luminosité douce pour les yeux et disposition"
+title: Éclairage de bureau en télétravail — luminosité douce pour les yeux et disposition
 description: "À propos de l'éclairage de bureau en télétravail, nous organisons la luminosité, la température de couleur et la manière d'éviter l'éblouissement. Découvrez comment réfléchir en séparant la luminosité de l'écran et celle de la zone de travail."
 category: device
 translation_key: iteration-089-home-office-lighting
 lang: fr
 permalink: /fr/2026/12/09/iteration-089-home-office-lighting/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-089.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous regardez un moniteur pendant de longues heures en télétravail, la fatigue oculaire varie selon la luminosité et l'orientation de l'éclairage. Un éclairage trop fort comme trop faible peut imposer une charge, il convient donc de l'ajuster selon le contenu du travail et le moment de la journée. Nous présentons ici la démarche de base concernant l'éclairage de bureau. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

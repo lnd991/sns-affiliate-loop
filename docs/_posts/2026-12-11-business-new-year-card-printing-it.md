@@ -6,9 +6,20 @@ category: business
 translation_key: business-new-year-card-printing
 lang: it
 permalink: /it/2026/12/11/business-new-year-card-printing/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-147.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 I biglietti di auguri di Capodanno per il lavoro si preparano tutti insieme nel periodo più intenso di fine anno. Quando si affida la stampa a terzi, errori nei dati o tempi di consegna trascurati influiscono direttamente sull'impressione che si dà ai destinatari. Qui riassumiamo i passi per verificare indirizzi, testo, numero di copie e tempi di consegna prima di affidare l'ordine a terzi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

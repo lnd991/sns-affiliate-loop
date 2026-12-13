@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Merapikan meja kerja dari rumah — penyimpanan dan penempatan agar meja tetap rapi"
+title: Merapikan meja kerja dari rumah — penyimpanan dan penempatan agar meja tetap rapi
 description: "Cara menata PC, alat tulis, dan dokumen yang berserakan di meja kerja dari rumah dengan membaginya berdasarkan frekuensi penggunaan."
 category: device
 translation_key: iteration-087-home-office-desk-organization
 lang: id
 permalink: /id/2026/12/09/iteration-087-home-office-desk-organization/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-087.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Saat bekerja dari rumah, PC, monitor, alat tulis, dan dokumen cenderung berserakan di atas meja. Ketika ruang kerja menyempit, waktu untuk mencari berkas bertambah dan konsentrasi mudah terputus. Di sini, kami merangkum cara menata meja berdasarkan frekuensi penggunaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPCのクリーンアップ前確認 — 容量・消してよいファイル・バックアップ・実行順"
-description: "ノートPCの空き容量を増やす前に、容量の内訳、消してよいファイルの見分け方、バックアップ、アプリの整理、実行する順番、かかる費用を確認する手順を整理します。"
+title: ノートPCのクリーンアップ前確認 — 容量・消してよいファイル・バックアップ・実行順
+description: ノートPCの空き容量を増やす前に、容量の内訳、消してよいファイルの見分け方、バックアップ、アプリの整理、実行する順番、かかる費用を確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-597.svg
 translation_key: pc-cleanup-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ノートPCの空き容量が減ると、更新の失敗や動作の重さとして現れます。ただし、思いつきでフォルダを削除すると、仕事のデータや設定まで失うことがあります。クリーンアップは「何が容量を使っているか」を把握するところから始め、消す前にバックアップと戻し方を確認します。日々の熱やファンの手入れは[ノートPCの熱とファンの確認](/sns-affiliate-loop/2026/12/12/laptop-overheating-maintenance/)、データの守り方は[バックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)、保存先の整理は[オンラインストレージの選び方](/sns-affiliate-loop/2026/12/12/online-storage-selection-checklist/)も参考にしてください。
 

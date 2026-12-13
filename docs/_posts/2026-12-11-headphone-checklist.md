@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ヘッドホンの導入前確認 — 装着方法と対応する機器の確認"
-description: "ヘッドホンを導入する前に、装着方法、対応する機器、接続方法、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。"
+title: ヘッドホンの導入前確認 — 装着方法と対応する機器の確認
+description: ヘッドホンを導入する前に、装着方法、対応する機器、接続方法、ケーブルの取り回し、保管方法、料金条件を確認する手順を整理します。
 category: device
 translation_key: headphone-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-249.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 Web会議や音楽の再生で音を聞く場合、ヘッドホンの導入を検討することがあります。選ぶ前に、装着方法と対応する機器を確認しておくことが大切です。置き場所の確認は[ヘッドホンスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/)、音の出し方は[PCスピーカーの導入前確認](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ملاحظات اجتماعات الويب وسجلاتها — خطوات التأكد قبل استخدام مسجل الصوت"
-description: "ننظّم خطوات التأكد قبل التسجيل، ومكان الحفظ، ومراجعة نتائج التفريغ النصي عند استخدام مسجل صوت أو نحوه لتدوين ملاحظات اجتماعات الويب وسجلاتها."
+title: ملاحظات اجتماعات الويب وسجلاتها — خطوات التأكد قبل استخدام مسجل الصوت
+description: ننظّم خطوات التأكد قبل التسجيل، ومكان الحفظ، ومراجعة نتائج التفريغ النصي عند استخدام مسجل صوت أو نحوه لتدوين ملاحظات اجتماعات الويب وسجلاتها.
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: ar
 permalink: /ar/2026/12/11/voice-recorder-meeting-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-157.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 عند تسجيل محتوى اجتماع عبر الويب، فإن تحديد طريقة تدوين الملاحظات وكيفية التعامل مع السجل مسبقًا يسهّل مراجعة المحتوى لاحقًا. راجع أيضًا إجراءات فحص الصوت في «فحص صوت اجتماعات الويب». لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

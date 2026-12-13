@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "SLAACを有効にする前に確認するチェックリスト"
-description: "SLAACの仕組みとRAのAフラグ、プライバシーアドレス、固定アドレスとの使い分け、設定場所、元に戻す手順を整理します。"
+title: SLAACを有効にする前に確認するチェックリスト
+description: SLAACの仕組みとRAのAフラグ、プライバシーアドレス、固定アドレスとの使い分け、設定場所、元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1045.svg
 translation_key: router-ipv6-slaac-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 SLAACは、IPv6で端末がルーターの広告するプレフィックスから自分のアドレスを自動で作る仕組みです。配布サーバーなしでつながる反面、広告と端末設定がかみ合わないと通信できません。触る前に[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で全体像を、[IPv6接続になっているか確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ipv6-connection-checklist/)で現状を確認し、固定割り当ては[ルーターのDHCP固定割り当ての確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)も見ておきます。
 

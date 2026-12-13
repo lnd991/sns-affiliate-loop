@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di installare uno switch di rete (hub) — verificare i dispositivi da collegare e la posizione"
+title: Controlli prima di installare uno switch di rete (hub) — verificare i dispositivi da collegare e la posizione
 description: "Riassumiamo i passi per verificare il numero di dispositivi da collegare, la posizione, il metodo di connessione, l'alimentazione, la gestione dei cavi e le condizioni di prezzo prima di installare uno switch di rete (hub)."
 category: network
 translation_key: switching-hub-checklist
 lang: it
 permalink: /it/2026/12/11/switching-hub-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-246.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando aumentano i dispositivi collegati in LAN via cavo, si può valutare l'installazione di uno switch di rete (hub). Prima della scelta è importante verificare il numero di dispositivi da collegare e la posizione. Per la preparazione dei cavi consulta anche i [controlli prima dell'acquisto di un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/), e per l'organizzazione dei collegamenti i [controlli prima dell'acquisto di un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

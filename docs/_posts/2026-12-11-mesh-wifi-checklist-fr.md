@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Wi-Fi maillé avant l'installation — vérifiez l'emplacement et les appareils à connecter"
+title: Wi-Fi maillé avant l'installation — vérifiez l'emplacement et les appareils à connecter
 description: "Avant d'installer un réseau Wi-Fi maillé, organisez les étapes de vérification de l'emplacement, des appareils à connecter, du nombre d'unités à installer, du passage des câbles, de l'alimentation électrique et des conditions de prix."
 category: network
 translation_key: mesh-wifi-checklist
 lang: fr
 permalink: /fr/2026/12/11/mesh-wifi-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-251.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Si vous souhaitez revoir votre environnement de communication à domicile ou au travail, vous pouvez envisager l'installation d'un réseau Wi-Fi maillé. Avant de choisir, il est important de vérifier l'emplacement et les appareils à connecter. Pour le raccordement des périphériques, consultez les points à vérifier avant d'installer un commutateur réseau, et pour le moyen de communication en déplacement, consultez aussi les [points à vérifier avant d'installer un routeur Wi-Fi mobile](/sns-affiliate-loop/fr/2026/12/11/mobile-wifi-router-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

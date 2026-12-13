@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "在家办公 PC 的更新与维护 — 操作系统与软件的定期更新"
-description: "在家使用办公用 PC 时，需要定期确认操作系统和软件的更新。基于 Microsoft 的支持情况和更新方针，整理更新步骤。"
+title: 在家办公 PC 的更新与维护 — 操作系统与软件的定期更新
+description: 在家使用办公用 PC 时，需要定期确认操作系统和软件的更新。基于 Microsoft 的支持情况和更新方针，整理更新步骤。
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-079.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在家使用办公用 PC 时，操作系统和软件的更新是安全对策的重要一环。尤其是 Windows 10 支持终止后，需要迁移到 Windows 11 并确认更新。这里基于 Microsoft 的支持情况和更新方针，整理在家办公时 PC 更新的步骤。本中文版不包含日文版的联盟广告链接。
 

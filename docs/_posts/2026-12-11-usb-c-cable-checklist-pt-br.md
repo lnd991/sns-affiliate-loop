@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar um cabo USB-C — como escolher comprimento e conector"
+title: Antes de comprar um cabo USB-C — como escolher comprimento e conector
 description: "Passos para confirmar dispositivo usado, comprimento necessário, orientação do conector, organização do cabo e condições de preço antes de escolher um cabo USB-C."
 category: device
 translation_key: usb-c-cable-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/usb-c-cable-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-194.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Na conexão e no carregamento de dispositivos, o comprimento do cabo USB-C e a orientação do conector influenciam a praticidade. Antes de escolher, é importante confirmar a distância entre o dispositivo usado e o local de instalação. Para verificar o ambiente de conexão, consulte também a verificação prévia do hub USB-C; para carregadores, consulte a verificação prévia do carregador USB-C. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターのIPv6ファイアウォール設定を変える前の確認"
-description: "IPv6では機器ごとにグローバルアドレスが付き、ルーターのファイアウォールが実質的な入口になります。変更前に現状の記録、必要な許可、確認方法、戻し方を決めておく手順を整理します。"
+title: ルーターのIPv6ファイアウォール設定を変える前の確認
+description: IPv6では機器ごとにグローバルアドレスが付き、ルーターのファイアウォールが実質的な入口になります。変更前に現状の記録、必要な許可、確認方法、戻し方を決めておく手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-983.svg
 translation_key: router-ipv6-firewall-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 IPv6を有効にすると、IPv4のようにルーターが住所を変換して中継する場面が減り、PCやスマートフォンなどの機器がそれぞれグローバルアドレスを持つことがあります。外から到達できる住所が機器に直接割り当たるため、「何を通すか」を決めるファイアウォールの役割が大きくなります。IPv6自体の設定項目は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、ルール全般の考え方は[ルーターのファイアウォール設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-firewall-rules-checklist/)、自宅全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)で整理しています。
 

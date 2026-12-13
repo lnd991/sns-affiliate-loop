@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un poggiapiedi — come scegliere altezza e angolo"
+title: Controlli prima di introdurre un poggiapiedi — come scegliere altezza e angolo
 description: "Riassumiamo i passi per verificare altezza della sedia, appoggio dei piedi, regolazione dell'angolo, materiale del pavimento e condizioni di prezzo prima di introdurre un poggiapiedi."
 category: desk
 translation_key: footrest-checklist
 lang: it
 permalink: /it/2026/12/11/footrest-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-186.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando si lavora a lungo alla scrivania, può capitare di valutare l'introduzione di un poggiapiedi per sistemare l'appoggio dei piedi. Prima di posizionarlo è importante verificare l'altezza della sedia, come appoggiare i piedi e come regolare l'angolo. Per la scelta della sedia consulta anche la sedia per il lavoro da casa, e per rivedere la postura la postura per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

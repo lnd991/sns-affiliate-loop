@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Desk clock before you buy — checking placement and the display"
+title: Desk clock before you buy — checking placement and the display
 description: "How to check placement, display visibility, power options, how to set the time, stability, and pricing terms before bringing in a desk clock."
 category: desk
 translation_key: desk-clock-checklist
 lang: en
 permalink: /en/2026/12/11/desk-clock-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-209.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 If you want to check the time at your desk, you may consider bringing in a desk clock. Before choosing one, it is important to check where it will go and how well the display can be seen. For desk arrangement when working from home, see home office desk organization, and for where to place notes, see [checking a desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

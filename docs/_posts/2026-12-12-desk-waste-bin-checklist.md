@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスク用ゴミ箱の導入前確認 — 容量・フタ・分別・袋・料金"
-description: "デスク用のゴミ箱を買う前に、容量、フタの方式、分別、置き場所、袋のサイズ、料金の6項目を確認する手順をまとめました。"
+title: デスク用ゴミ箱の導入前確認 — 容量・フタ・分別・袋・料金
+description: デスク用のゴミ箱を買う前に、容量、フタの方式、分別、置き場所、袋のサイズ、料金の6項目を確認する手順をまとめました。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-691.svg
 translation_key: desk-waste-bin-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B4%25E3%2583%259F%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 デスクの横にゴミ箱を置くと、紙くずや包み紙がその場で捨てられ、机の上が散らかりにくくなります。ただし、容量やフタの方式が合わないと、すぐにあふれたり、開け閉めが面倒になりがちです。机の上は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、収納は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、作業面は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)も参考にしてください。
 

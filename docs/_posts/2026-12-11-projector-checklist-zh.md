@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "投影仪引入前确认 — 放置位置与连接方式"
-description: "在引入投影仪之前，确认放置位置、要连接的设备、连接方式、画面尺寸、电源接法和费用条件的操作步骤。"
+title: 投影仪引入前确认 — 放置位置与连接方式
+description: 在引入投影仪之前，确认放置位置、要连接的设备、连接方式、画面尺寸、电源接法和费用条件的操作步骤。
 category: device
 translation_key: projector-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/projector-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-266.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 如果您考虑引入投影仪，在选购之前确认放置位置和连接方式很重要。画面方面的准备请参考移动显示器引入前确认，连接方面的准备请参考 HDMI 线缆引入前确认。本中文版不包含日文版的联盟广告链接。
 

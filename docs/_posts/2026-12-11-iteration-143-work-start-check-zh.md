@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "在家办公上班前检查 — 5分钟确认电源、通信和资料"
-description: "整理在家办公上班前5分钟想要确认的电源与充电、通信、输入设备、资料和姿势，并按顺序检查的步骤。"
+title: 在家办公上班前检查 — 5分钟确认电源、通信和资料
+description: 整理在家办公上班前5分钟想要确认的电源与充电、通信、输入设备、资料和姿势，并按顺序检查的步骤。
 category: desk
 translation_key: iteration-143-work-start-check
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/iteration-143-work-start-check/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-143.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 在家办公时，上班前的小故障有时会让上午的工作停滞。电源线接触不良、线路不稳定、应该能打开的资料却找不到。如果工作开始后再一起排查会花费时间，因此最好在上班前的几分钟内按顺序确认，以便快速缩小问题范围。这里整理每天用5分钟完成的上班前检查的组成方法。
 

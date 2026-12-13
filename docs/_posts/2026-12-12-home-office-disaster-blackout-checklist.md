@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの停電・災害対策チェックリスト"
-description: "停電や災害が起きたときに、在宅ワーカーが「安全の確保」「連絡」「最低限の仕事の継続」「復旧後の再開」を順番に判断するための確認項目を整理します。"
+title: 在宅ワークの停電・災害対策チェックリスト
+description: 停電や災害が起きたときに、在宅ワーカーが「安全の確保」「連絡」「最低限の仕事の継続」「復旧後の再開」を順番に判断するための確認項目を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-848.svg
 translation_key: home-office-disaster-blackout-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%2581%25BD%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 
 停電や災害のとき、在宅ワークで大切なのは作業を止めないことではなく、安全と連絡を優先することです。起きたときの動きに絞って整理します。電源まわりは[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、[UPSの導入前確認](/sns-affiliate-loop/2026/12/11/ups-checklist/)も参照してください。

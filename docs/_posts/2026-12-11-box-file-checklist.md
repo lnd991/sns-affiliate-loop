@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ボックスファイルの導入前確認 — 組み立て方と置き場所の確認"
-description: "ボックスファイルを導入する前に、入れる書類の範囲、組み立て方、大きさ、置き場所、取り出し方、料金条件を確認する手順を整理します。"
+title: ボックスファイルの導入前確認 — 組み立て方と置き場所の確認
+description: ボックスファイルを導入する前に、入れる書類の範囲、組み立て方、大きさ、置き場所、取り出し方、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: box-file-checklist
 image: /assets/img/post-344.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 書類を箱にまとめて棚に収めると、平置きよりも場所を取りません。ボックスファイルは、組み立てたときの寸法が置き場所に合うかで使いやすさが変わります。立てて収める方法は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家办公的光纤线路更换与事务手续 — 运营商变更清单"
-description: "为了维持和提高居家办公的通信质量，整理光纤线路更换时的事务手续与应确认的要点。根据日本总务省与运营商官方网站的信息，总结手续与注意事项。"
+title: 居家办公的光纤线路更换与事务手续 — 运营商变更清单
+description: 为了维持和提高居家办公的通信质量，整理光纤线路更换时的事务手续与应确认的要点。根据日本总务省与运营商官方网站的信息，总结手续与注意事项。
 category: network
 translation_key: iteration-082-home-office-line-switch
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-082-home-office-line-switch/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-082.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 为了维持和提高居家办公的通信质量，这里整理光纤线路更换时的事务手续与应确认的要点。从当前提供商更换到新的提供商时，如果手续办理错误，线路会暂时无法使用，因此事前准备很重要。本中文版不包含日文版的联盟广告链接。
 

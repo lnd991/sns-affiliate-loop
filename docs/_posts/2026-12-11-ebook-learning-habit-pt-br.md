@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Como continuar aprendendo com e-books — leitura e anotações no trabalho em casa"
+title: Como continuar aprendendo com e-books — leitura e anotações no trabalho em casa
 description: "Organizamos como escolher livros, registrar anotações e verificar as condições do teste gratuito ao aprender com e-books nos intervalos do trabalho em casa."
 category: learn
 translation_key: ebook-learning-habit
 lang: pt-BR
 permalink: /pt-br/2026/12/11/ebook-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-146.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Para aprender nos intervalos do trabalho em casa, os e-books são práticos. No entanto, se a leitura termina em si mesma, é difícil reter o conteúdo e o tempo passa sem proveito. Aqui organizamos, da escolha do livro ao registro das anotações, formas de usar o aprendizado para que ele permaneça no trabalho. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

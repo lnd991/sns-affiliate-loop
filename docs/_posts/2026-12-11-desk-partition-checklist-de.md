@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Checks vor der Anschaffung einer Schreibtisch-Trennwand – Aufstellort und Größe prüfen"
+title: Checks vor der Anschaffung einer Schreibtisch-Trennwand – Aufstellort und Größe prüfen
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung einer Schreibtisch-Trennwand Aufstellort, Größe, Stabilität, Befestigung, Aufbewahrung und Preisbedingungen prüfen."
 category: desk
 translation_key: desk-partition-checklist
 lang: de
 permalink: /de/2026/12/11/desk-partition-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-233.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Wenn Sie den Arbeitsplatz am Schreibtisch abgrenzen möchten, kann eine Schreibtisch-Trennwand infrage kommen. Vor der Auswahl ist es wichtig, Aufstellort und Größe zu prüfen. Zur Strukturierung der Arbeitsumgebung lesen Sie auch die Checks zum Fokus bei der Arbeit von zu Hause, und zur Anordnung auf dem Schreibtisch die Checks zur Schreibtisch-Organisation für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

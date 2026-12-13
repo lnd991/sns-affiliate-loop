@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de adotar a fita dupla-face — confirmar o que colar e onde guardar"
+title: Antes de adotar a fita dupla-face — confirmar o que colar e onde guardar
 description: "Passos para confirmar a área do que será colado, o local de armazenamento, como cortar, o tamanho, o manuseio após o uso e as condições de preço antes de adotar a fita dupla-face."
 category: desk
 translation_key: double-sided-tape-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/double-sided-tape-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-308.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao colar objetos, pode-se considerar a adoção da fita dupla-face. Antes de escolher, é importante confirmar a área do que será colado e o local de armazenamento. Para o método de colar e marcar, consulte também a verificação antes de adotar a fita crepe; para o método de aplicar e colar, consulte também a [verificação antes de adotar o bastão de cola](/sns-affiliate-loop/pt-br/2026/12/11/glue-stick-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

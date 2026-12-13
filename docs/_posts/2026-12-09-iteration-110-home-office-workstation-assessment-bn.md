@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ওয়ার্কস্টেশনের পুনর্মূল্যায়ন — নিয়মিত কাজের পরিবেশ পরীক্ষা করা"
+title: ওয়ার্কস্টেশনের পুনর্মূল্যায়ন — নিয়মিত কাজের পরিবেশ পরীক্ষা করা
 description: "হোম ওয়ার্কের কাজের পরিবেশ নিয়মিত পরীক্ষা করার জন্য ডেস্ক, চেয়ার, মনিটর ও পেরিফেরাল যন্ত্রের যাচাইয়ের বিষয়গুলো সাজানো হয়েছে।"
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: bn
 permalink: /bn/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-110.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 কাজের পরিবেশ একবার সাজিয়ে দিলেই শেষ নয়। চেয়ারের বসার আরাম বদলে গেলে, মনিটর বাড়ালে বা ঋতু অনুযায়ী পোশাক বদলালে আগে যে সেটিংস ঠিক ছিল তা আর ঠিক থাকে না। এখানে নিয়মিত পরীক্ষা করার সময় যাচাইয়ের বিষয়গুলো সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

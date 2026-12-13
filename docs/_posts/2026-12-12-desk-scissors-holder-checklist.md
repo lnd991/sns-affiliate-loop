@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクのはさみホルダーの導入前確認"
-description: "デスクではさみを立てて収納する前に、収納本数、差し込みの深さ、安定性、刃の保護、置き場所、料金を確認する手順をまとめます。"
+title: デスクのはさみホルダーの導入前確認
+description: デスクではさみを立てて収納する前に、収納本数、差し込みの深さ、安定性、刃の保護、置き場所、料金を確認する手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-753.svg
 translation_key: desk-scissors-holder-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%25AF%25E3%2581%2595%25E3%2581%25BF%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 はさみはデスク作業でよく使う道具ですが、そのまま置いておくと刃が机や書類に触れ、使うたびに探す手間も増えます。はさみホルダーは刃先を保護しながら決まった場所に収める道具ですが、サイズや置き場所が合わないと「入らない」「倒れる」「かえって出しにくい」といった不満につながります。導入前に、収納したいはさみと置き場所を具体的に決めておくことが、選び間違いを減らす近道です。
 

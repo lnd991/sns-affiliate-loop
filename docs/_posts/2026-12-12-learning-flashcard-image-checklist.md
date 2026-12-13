@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "画像付きフラッシュカードを作る前の確認項目"
-description: "画像付きフラッシュカードを作る前に、画像を使う場面、出典と権利、画像の大きさ、文字との組合せ、見やすさ、保管の6項目を確認する手順を整理します。"
+title: 画像付きフラッシュカードを作る前の確認項目
+description: 画像付きフラッシュカードを作る前に、画像を使う場面、出典と権利、画像の大きさ、文字との組合せ、見やすさ、保管の6項目を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1063.svg
 translation_key: learning-flashcard-image-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 フラッシュカードに画像を添えると、形や配置のように言葉だけでは思い出しにくい内容を、一目で区別できるようになります。ただし、画像を入れれば覚えやすくなるわけではありません。文字と画像が同じことを二重に示していたり、画像が大きすぎて読み込みに時間がかかったりすると、かえって復習の流れが止まります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[学習の図解の使い方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-visual-aids-checklist/)で図と言葉の組み合わせ方を確認し、保存先は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)を参考に決めておくと、後から作り直す手間が減ります。
 

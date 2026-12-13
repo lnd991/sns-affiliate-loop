@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のMLDと重複アドレス検出（DAD）を確認するチェックリスト"
-description: "IPv6の重複アドレス検出（DAD）の仕組みを整理し、要請ノードマルチキャストとMLDスヌーピングの関係、DADが失敗・誤判定するときの見分け方、端末とルーターでの確認方法、設定を戻す手順をまとめます。"
+title: IPv6のMLDと重複アドレス検出（DAD）を確認するチェックリスト
+description: IPv6の重複アドレス検出（DAD）の仕組みを整理し、要請ノードマルチキャストとMLDスヌーピングの関係、DADが失敗・誤判定するときの見分け方、端末とルーターでの確認方法、設定を戻す手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9046.svg
 translation_key: router-ipv6-mld-dad-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6では、アドレスを使い始める前に「同じアドレスが他にないか」を確かめる重複アドレス検出（DAD）が動きます。DADが止まると、アドレスが付かない、または重複したまま通信が不安定になるため、マルチキャストの設定を変えたときは合わせて確認したい項目です。MLDの基本は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、近隣テーブルは[IPv6のNDPキャッシュを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ndp-cache-checklist/)、アドレスの自動生成は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)も参考にしてください。
 

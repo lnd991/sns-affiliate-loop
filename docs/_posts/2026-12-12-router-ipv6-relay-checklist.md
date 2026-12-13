@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "DHCPv6リレーを設定する前の確認チェックリスト"
-description: "DHCPv6リレーの役割、サーバーが別にある構成、インターフェースの指定、optionの扱い、2台上がったときの注意、元に戻す手順を整理します。"
+title: DHCPv6リレーを設定する前の確認チェックリスト
+description: DHCPv6リレーの役割、サーバーが別にある構成、インターフェースの指定、optionの扱い、2台上がったときの注意、元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1322.svg
 translation_key: router-ipv6-relay-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 端末とDHCPv6サーバーが別のネットワークにあるとき、間で転送するのがリレーです。設定を誤ると、端末だけアドレスが取れない、別のサブネットのアドレスが配られることがあります。基礎は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)で確認できます。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Buchstützen vor der Anschaffung prüfen – Größe der Bücher und Aufstellort"
+title: Buchstützen vor der Anschaffung prüfen – Größe der Bücher und Aufstellort
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung einer Buchstütze Größe der Bücher, Aufstellort, Stabilität, Montage und Preisbedingungen prüfen."
 category: desk
 translation_key: bookend-checklist
 lang: de
 permalink: /de/2026/12/11/bookend-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-235.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Wenn Sie Bücher im Regal oder auf dem Schreibtisch neu ordnen, kann die Anschaffung einer Buchstütze infrage kommen. Vor der Auswahl ist es wichtig, die Größe der Bücher und den Aufstellort zu prüfen. Lesen Sie dazu auch die Checks vor der Anschaffung eines Buchständers und die Checks vor der Anschaffung eines Aktenständers. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

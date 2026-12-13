@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "开业届提交手续 — 个人事业主的开业准备"
-description: "在提交开业届之前，请确认事业内容、开业日、纳税地、提交对象、副本保管等个人事业主开业准备的确认步骤。"
+title: 开业届提交手续 — 个人事业主的开业准备
+description: 在提交开业届之前，请确认事业内容、开业日、纳税地、提交对象、副本保管等个人事业主开业准备的确认步骤。
 category: business
 translation_key: business-opening-notification-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-opening-notification-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-171.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 以个人事业主身份开始工作时，需要准备伴随开业的申报手续。在提交之前，确认要填写的项目、提交对象和副本保管方法，会让手续更容易推进。在家做副业的开始方法可参考“在家做副业”，单据方面的整理可参考“自由职业者的费用入账与请款手续”。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un tappetino per sedia — verificare dimensioni e tipo di pavimento"
+title: Controlli prima di acquistare un tappetino per sedia — verificare dimensioni e tipo di pavimento
 description: "Riassumiamo i passi per verificare dimensioni, tipo di pavimento, movimento della sedia, posizione e condizioni di prezzo prima di acquistare un tappetino per sedia."
 category: desk
 translation_key: chair-mat-checklist
 lang: it
 permalink: /it/2026/12/11/chair-mat-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-210.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Se il pavimento deve adattarsi al movimento della sedia, può essere utile valutare un tappetino per sedia. Prima della scelta è importante controllare le dimensioni e il tipo di pavimento. Per l'appoggio dei piedi consulta anche i controlli prima dell'acquisto di un poggiapiedi, e per la scelta della sedia l'articolo sulla sedia per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

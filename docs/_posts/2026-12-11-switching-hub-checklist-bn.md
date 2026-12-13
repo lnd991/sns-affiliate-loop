@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "সুইচিং হাব কেনার আগে যাচাই — সংযোগ দেওয়া ডিভাইস ও রাখার জায়গার যাচাই"
+title: সুইচিং হাব কেনার আগে যাচাই — সংযোগ দেওয়া ডিভাইস ও রাখার জায়গার যাচাই
 description: "সুইচিং হাব কেনার আগে সংযোগ দেওয়া ডিভাইসের সংখ্যা, রাখার জায়গা, সংযোগের পদ্ধতি, বিদ্যুৎ সংযোগের উপায়, কেবল ব্যবস্থাপনা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: network
 translation_key: switching-hub-checklist
 lang: bn
 permalink: /bn/2026/12/11/switching-hub-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-246.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 তারযুক্ত LAN-এ সংযোগ দেওয়া ডিভাইস বাড়লে সুইচিং হাব কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে সংযোগ দেওয়া ডিভাইসের সংখ্যা ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। কেবলের প্রস্তুতির জন্য [LAN কেবল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/lan-cable-checklist/), এবং সংযোগসংক্রান্ত গোছানোর জন্য [USB-C হাব কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/usb-c-hub-checklist/) দেখতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

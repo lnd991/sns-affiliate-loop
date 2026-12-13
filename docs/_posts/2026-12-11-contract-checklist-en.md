@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Before storing a contract — checking the signature fields and how to keep it"
+title: Before storing a contract — checking the signature fields and how to keep it
 description: "Steps for checking the signature fields and dates, whether you have your own copy, where to store it, and cost terms before storing a contract, and for keeping a register so you can find it afterward."
 category: business
 translation_key: contract-checklist
 lang: en
 permalink: /en/2026/12/11/contract-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-406.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 A contract is a document for confirming later what was agreed, so before you file it away, check what you signed and how you will keep it. Review the signature fields and dates, and confirm that you have your own copy separate from the one you gave the other party. Before deciding on a box or place to store it, see the [file box before you buy](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) and the [document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/) for how to stand up and hold documents. This English edition does not carry the Japanese edition's affiliate link.
 

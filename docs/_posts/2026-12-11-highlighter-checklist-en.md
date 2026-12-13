@@ -6,9 +6,20 @@ category: learn
 translation_key: highlighter-checklist
 lang: en
 permalink: /en/2026/12/11/highlighter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-294.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When marking documents or notebooks, you may consider getting a highlighter. Before choosing one, it helps to check the range you will mark and where you will keep it. For related checks, see Notebook before you buy and Sticky notes before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

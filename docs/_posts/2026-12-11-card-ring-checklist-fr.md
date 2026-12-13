@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un anneau à cartes — cartes à regrouper et diamètre"
+title: Vérification avant achat d'un anneau à cartes — cartes à regrouper et diamètre
 description: "Avant d'adopter un anneau à cartes : cartes à regrouper, diamètre, nombre de cartes, facilité d'ouverture, position des trous et conditions tarifaires, à vérifier."
 category: desk
 translation_key: card-ring-checklist
 lang: fr
 permalink: /fr/2026/12/11/card-ring-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-328.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Pour emporter un lot de cartes, les enfiler sur un anneau à cartes est une solution possible pour les regrouper. Avant l'achat, vérifiez si la taille des trous des cartes à regrouper correspond au diamètre de l'anneau. Pour ranger des trombones ou de petits objets, voyez la [vérification avant achat d'un boîtier à trombones](/sns-affiliate-loop/fr/2026/12/11/clip-case-checklist/), et pour serrer des liasses de papier, la [vérification avant adoption d'une pince double](/sns-affiliate-loop/fr/2026/12/11/binder-clip-checklist/) : la méthode de regroupement diffère. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

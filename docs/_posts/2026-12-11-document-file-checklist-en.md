@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Document file before you buy — checking the fastener and how you take documents out"
+title: Document file before you buy — checking the fastener and how you take documents out
 description: "How to check the documents you'll store, the fastener type, cover material, how you take documents out, where you'll keep it, and pricing terms before buying a document file."
 category: business
 translation_key: document-file-checklist
 lang: en
 permalink: /en/2026/12/11/document-file-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-345.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Keeping documents together in one file and lining them up on a shelf makes them easier to find when you need them. With a document file, how easy it is to take documents in and out day to day depends on whether the fastener type and the way you remove documents suit you. Once you know how many documents you'll store, check beforehand the steps for opening and closing the fastener and the direction for inserting and removing documents. Related checks are also collected in the flat file buying guide and the [case file buying guide](/sns-affiliate-loop/en/2026/12/11/case-file-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

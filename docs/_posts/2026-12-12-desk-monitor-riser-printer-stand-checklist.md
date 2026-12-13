@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "プリンターを下に置けるモニター台の導入前確認"
-description: "プリンターをモニター台の下に収める前に、本体の寸法と給排紙の逃げ、振動、放熱、耐荷重、天板のサイズ、料金を実測で確かめる順番を整理します。"
+title: プリンターを下に置けるモニター台の導入前確認
+description: プリンターをモニター台の下に収める前に、本体の寸法と給排紙の逃げ、振動、放熱、耐荷重、天板のサイズ、料金を実測で確かめる順番を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50110-desk-monitor-riser-printer-stand-checklist.svg
 translation_key: desk-monitor-riser-printer-stand-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 モニター台の下にプリンターを置くと、机の上が広く使えます。ただしプリンターは給紙トレイを開くと前後に伸び、印刷中は振動し、動作中は熱を出します。台の上に載るモニターの重さと、下に入れるプリンターの寸法・動きを、購入前に両方測っておくと、届いてから置けないという失敗を避けられます。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、下まわりの配線は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、プリンター本体の比較は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
 

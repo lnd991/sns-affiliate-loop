@@ -6,9 +6,20 @@ category: device
 translation_key: document-camera-checklist
 lang: es
 permalink: /es/2026/12/11/document-camera-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-272.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Cuando se quieren mostrar documentos u objetos en pantalla, a veces se plantea introducir una cámara de documentos. Antes de elegirla, es importante comprobar el lugar de colocación y el método de conexión. Para saber cómo elegir el dispositivo al que se conecta, consulte la guía sobre la cámara web para el trabajo desde casa; para preparar la lectura de documentos, la [comprobación previa a la introducción de un escáner](/sns-affiliate-loop/es/2026/12/11/scanner-checklist/) también puede servirle de referencia. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

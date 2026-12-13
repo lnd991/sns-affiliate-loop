@@ -6,9 +6,20 @@ category: business
 translation_key: iteration-070-home-office-expenses
 lang: bn
 permalink: /bn/2026/12/09/iteration-070-home-office-expenses/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-070.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 বাড়ি থেকে কাজের খরচ নির্ধারিত হয় «কাজের জন্য প্রয়োজন ছিল কিনা» দিয়ে। তবে বাড়ির খরচে জীবন ও কাজ মিশে যায়। জাপানের জাতীয় কর সংস্থার তথ্যের ভিত্তিতে পিসি, ডেস্ক ও যোগাযোগ খরচের ব্যবহার কীভাবে হবে তা সাজানো হলো। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Marketing de contenu pour une activité complémentaire à domicile — structurer la diffusion d'informations"
-description: "Organisez le choix des thèmes et la procédure de diffusion pour poursuivre la diffusion d'informations dans le cadre d'une activité complémentaire à domicile. Découvrez comment établir un plan de mise à jour sans contrainte excessive."
+title: Marketing de contenu pour une activité complémentaire à domicile — structurer la diffusion d'informations
+description: Organisez le choix des thèmes et la procédure de diffusion pour poursuivre la diffusion d'informations dans le cadre d'une activité complémentaire à domicile. Découvrez comment établir un plan de mise à jour sans contrainte excessive.
 category: desk
 translation_key: iteration-132-home-office-content-marketing
 lang: fr
 permalink: /fr/2026/12/09/iteration-132-home-office-content-marketing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-132.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 La diffusion d'informations pour une activité complémentaire a plus de chances de durer si, plutôt que le volume publié, on cible « à qui répondre et à quel problème répondre ». Si le thème reste vague, la recherche d'idées à chaque fois devient épuisante. Ici, nous organisons comment tirer des thèmes de diffusion de vos relevés de travail et les traduire en un plan de mise à jour réaliste. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

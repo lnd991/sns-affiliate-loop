@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Langkah melindungi diri dari phishing saat bekerja dari rumah"
+title: Langkah melindungi diri dari phishing saat bekerja dari rumah
 description: "Saat bekerja dari rumah, Anda perlu mengantisipasi modus penipuan phishing yang menyamar sebagai email atau situs web. Berikut ringkasan langkah yang disarankan Situs Keamanan Siber untuk Masyarakat dari Kementerian Dalam Negeri dan Komunikasi Jepang."
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: id
 permalink: /id/2026/12/09/iteration-076-home-office-fraud/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-076.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat bekerja dari rumah, Anda menggunakan perangkat dan koneksi internet rumah untuk menangani informasi pekerjaan. Karena itu, penting untuk mengambil langkah antisipasi terhadap modus penipuan phishing yang menyamar sebagai email atau situs web. «Situs Keamanan Siber untuk Masyarakat» yang dipublikasikan Kementerian Dalam Negeri dan Komunikasi Jepang memuat langkah-langkah terhadap penipuan phishing dan serangan tertarget.
 

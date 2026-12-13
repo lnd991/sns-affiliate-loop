@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Avant d'acheter du papier à dessin — vérifier le contenu du dessin et l'épaisseur du papier"
+title: Avant d'acheter du papier à dessin — vérifier le contenu du dessin et l'épaisseur du papier
 description: "Avant d'acheter du papier à dessin, on récapitule la procédure : vérifier l'étendue de ce que l'on dessine, l'épaisseur du papier, son format, le matériel utilisé, le séchage et la conservation, puis les conditions de prix."
 category: learn
 translation_key: drawing-paper-checklist
 lang: fr
 permalink: /fr/2026/12/11/drawing-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-374.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Pour le papier à dessin, l'épaisseur nécessaire varie selon ce que l'on dessine et le matériel utilisé ; il est donc plus facile de choisir si l'on décide d'abord de ce que l'on va dessiner. L'épaisseur du papier influence aussi les superpositions de couleur et l'usage de la gomme ; il est donc rassurant de faire un essai avant de déterminer la quantité nécessaire. Pour la transparence du papier et le décalquage, voir la vérification avant l'achat du papier calque, et pour distinguer les couleurs et poser des repères, la [vérification avant l'achat du surligneur](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

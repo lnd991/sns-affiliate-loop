@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RS-232アダプターとケーブルの使い分けの導入前確認"
-description: "USB-CからRS-232へ変換するアダプター型とケーブル型を買う前に、形状、コネクタの種類、変換チップの内蔵位置、長さと信号品質、対応OS、料金の6項目で比べ、機器と用途に合う方を選ぶ手順を整理します。"
+title: USB-C→RS-232アダプターとケーブルの使い分けの導入前確認
+description: USB-CからRS-232へ変換するアダプター型とケーブル型を買う前に、形状、コネクタの種類、変換チップの内蔵位置、長さと信号品質、対応OS、料金の6項目で比べ、機器と用途に合う方を選ぶ手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50087-usb-c-to-rs232-adapter-vs-cable-checklist.svg
 translation_key: usb-c-to-rs232-adapter-vs-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でもまだ使われます。USB-CからRS-232へ変換する製品には、コネクタ一体の「アダプター型」と、ケーブルの途中に変換部がある「ケーブル型」があり、どちらも同じように見えて中身の構成が違います。ケーブル型の詳細は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ピン配置の読み方は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
 

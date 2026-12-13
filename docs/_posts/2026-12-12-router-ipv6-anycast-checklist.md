@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のエニーキャストを自宅で使う前に確認するチェックリスト"
-description: "エニーキャストがユニキャスト・マルチキャストとどう違うのか、よく使われる例、自宅で関わる場面、確認コマンド、同じアドレスを複数機器に付けてはいけない理由を整理します。"
+title: IPv6のエニーキャストを自宅で使う前に確認するチェックリスト
+description: エニーキャストがユニキャスト・マルチキャストとどう違うのか、よく使われる例、自宅で関わる場面、確認コマンド、同じアドレスを複数機器に付けてはいけない理由を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1298.svg
 translation_key: router-ipv6-anycast-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6のアドレスにはユニキャスト、マルチキャスト、エニーキャストの3つの使い方があります。エニーキャストは「同じアドレスを複数の機器に割り当て、経路が近い1台に届ける」仕組みで、自宅では公開DNSやCDNを通じて間接的に関わります。設定を触る前に押さえたい違いと確認方法を整理します。[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、[ルーターのIPv6設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、[自宅ネットワークの不調時の切り分け](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)もあわせてどうぞ。
 

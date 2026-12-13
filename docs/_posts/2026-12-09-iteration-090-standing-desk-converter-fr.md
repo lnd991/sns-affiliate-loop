@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Convertisseur de bureau assis-debout — alterner sans effort la position assise et la position debout"
+title: Convertisseur de bureau assis-debout — alterner sans effort la position assise et la position debout
 description: "Comment choisir un convertisseur de bureau assis-debout à poser sur un bureau existant, et points d'attention lorsque l'on passe de la position assise à la position debout."
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: fr
 permalink: /fr/2026/12/09/iteration-090-standing-desk-converter/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-090.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Un convertisseur de bureau assis-debout est un dispositif que l'on pose sur un bureau existant pour en modifier la hauteur. Il permet d'alterner entre la position assise et la position debout sans acheter un nouveau bureau, mais son objectif n'est pas de rester debout pendant de longues périodes. Ici, nous présentons comment le choisir et les points d'attention pour alterner entre ces positions. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

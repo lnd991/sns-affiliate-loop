@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "スマートホーム機器の導入前確認 — 在宅ワーク環境への組み込み方"
-description: "スマートホーム機器を在宅ワーク環境に導入するときに、用途、通信方式、自動化設定、電源管理を確認する手順を整理します。"
+title: スマートホーム機器の導入前確認 — 在宅ワーク環境への組み込み方
+description: スマートホーム機器を在宅ワーク環境に導入するときに、用途、通信方式、自動化設定、電源管理を確認する手順を整理します。
 category: desk
 translation_key: smart-home-device-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-160.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
-affiliate_advertiser: "SwitchBot"
+affiliate_advertiser: SwitchBot
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 スマートホーム機器は、照明や家電の操作を自動化する手段として在宅ワーク環境にも組み込めます。導入前に用途と設定の考え方を決めておくと、誤作動や使いにくさを防ぐことができます。照明の選び方は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、電源まわりの整理は[在宅ワークの電源管理](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)も参考にしてください。
 

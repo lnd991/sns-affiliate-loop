@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: bn
 permalink: /bn/2026/12/09/iteration-067-home-desk-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-067.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 কোম্পানির অফিসের মতো নয়, বাড়ির ডেস্ক পরিবেশ নিজেই ঠিক করতে হয়। উল্টো দিকে, কেউ তা যাচাইও করে না। জাপানের স্বাস্থ্য, শ্রম ও কল্যাণ মন্ত্রণালয়ের «তথ্য-যন্ত্র কাজে পেশাগত স্বাস্থ্য ব্যবস্থাপনার নির্দেশিকা» কম্পিউটারে কাজ করার পরিবেশ ও কাজের পদ্ধতি গোছানোর ধারণা দেয়। চেয়ার বা ডেস্ক কেনার আগে বর্তমান পরিবেশ 6টি বিষয়ে যাচাই করুন।
 

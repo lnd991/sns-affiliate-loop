@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスク棚ブラケットの導入前確認"
-description: "デスク棚をブラケットで取り付ける前に、天板の厚み、ネジの長さ、耐荷重、取り付け位置、工具、料金を確認する手順を整理します。"
+title: デスク棚ブラケットの導入前確認
+description: デスク棚をブラケットで取り付ける前に、天板の厚み、ネジの長さ、耐荷重、取り付け位置、工具、料金を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-558.svg
 translation_key: desk-shelf-bracket-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 デスクの上に棚を足すとき、棚板を支えるブラケット（金具）の選び方で、取り付け後の安定性が変わります。ブラケットには、天板の端に挟む形、天板の下から支える形、壁や支柱に固定して棚板を受ける形などがあり、どれも「天板にどう固定するか」が最初の分かれ目です。棚そのものの選び方は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、棚の高さを変えたい場合は[デスク棚ライザーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-shelf-riser-checklist/)、天板の下に付けるなら[机下マウントの導入前確認](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/)も参考にしてください。
 

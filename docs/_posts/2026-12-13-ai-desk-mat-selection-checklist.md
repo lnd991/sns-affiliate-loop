@@ -1,14 +1,15 @@
 ---
 layout: post
-title: "ai-desk-mat-selection-checklist"
-description: "机と床を守りながら作業しやすくするために、デスクマットの用途、大きさ、素材、滑り止め、掃除、椅子のキャスター、冬の寒さ、配線との関係、AIに頼めること、AIに渡さない情報、1か月後の見直しをまとめます。"
+title: ai-desk-mat-selection-checklist
+description: 机と床を守りながら作業しやすくするために、デスクマットの用途、大きさ、素材、滑り止め、掃除、椅子のキャスター、冬の寒さ、配線との関係、AIに頼めること、AIに渡さない情報、1か月後の見直しをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
-
-
-
-
+date: "2026-12-13 00:00:00 +0900"
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 デスクマットは、机の傷やマウスの動き、床の保護に役立ちます。小さな物ですが、大きさと素材を間違えると使いにくくなるので、置く場所を測ってから選んでください。

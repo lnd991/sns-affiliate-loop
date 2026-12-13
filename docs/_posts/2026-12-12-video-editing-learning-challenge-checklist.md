@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画編集の学習チャレンジを設計する前の確認項目"
-description: "動画編集の学習を小さな課題に分けて続けるために、課題の大きさ、難易度、期限、振り返り、次の課題、続け方を始める前に確認する手順を整理します。"
+title: 動画編集の学習チャレンジを設計する前の確認項目
+description: 動画編集の学習を小さな課題に分けて続けるために、課題の大きさ、難易度、期限、振り返り、次の課題、続け方を始める前に確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-714.svg
 translation_key: video-editing-learning-challenge-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 動画編集は、機能の数が多いぶん「何から手をつけるか」で迷いやすい学習です。一度に大きな作品を作ろうとすると途中で止まりやすいので、小さな課題を1つずつ終わらせるほうが進みます。学習全体の組み立ては[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、練習の記録は[動画編集の学習ログの確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/)、教材の選び方は[動画編集の学習教材の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/)も参考にしてください。
 

@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで事業計画の下書きを作るチェックリスト"
-description: "AIで事業計画をまとめるときに、目的と読み手、AIに渡してよい情報、提供する価値、市場と競合、売上と費用、資金繰り、スケジュール、リスク、数字の検算、提出前の確認を整理します。"
+title: AIで事業計画の下書きを作るチェックリスト
+description: AIで事業計画をまとめるときに、目的と読み手、AIに渡してよい情報、提供する価値、市場と競合、売上と費用、資金繰り、スケジュール、リスク、数字の検算、提出前の確認を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1403.svg
 translation_key: ai-business-plan-drafting-checklist
+sponsor_unit: bizair300
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
 
 
 事業計画は、補助金の申請、融資、創業の準備、自分の整理に使います。AIは構成の抜けを指摘したり文章を整えたりできますが、売上の見込みや資金の数字は自分で根拠を確かめてください。

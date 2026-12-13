@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "የቤት ሥራ የመማሪያ እቅድ — ክህሎትን ማሻሻልን ለመቀጠል የሚያገለግል አወቃቀር"
-description: "በቤት ሥራና በተጨማሪ ሥራ መካከል ክህሎትን ለማሳደግ የመማሪያ እቅድ እንዴት እንደሚዘጋጅና እንደሚገመገም ያብራራል።"
+title: የቤት ሥራ የመማሪያ እቅድ — ክህሎትን ማሻሻልን ለመቀጠል የሚያገለግል አወቃቀር
+description: በቤት ሥራና በተጨማሪ ሥራ መካከል ክህሎትን ለማሳደግ የመማሪያ እቅድ እንዴት እንደሚዘጋጅና እንደሚገመገም ያብራራል።
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: am
 permalink: /am/2026/12/09/iteration-140-home-office-learning-plan/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-140.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 በቤት ሥራ ወይም በተጨማሪ ሥራ እየተሠሩ አዲስ ክህሎት ለመቀስቀስ ጊዜ ማግኘትም ሆነ መቀጠል ሁለቱም ያስፈልጋሉ። የመማሪያ ግብ ቢያወጡም በሥራ መበዛት እቅዳቸው የሚፈርስ ሰዎች ብዙ አይደሉም። እዚህ ላይ ያለ መግፋት የሚቀጥል የመማሪያ እቅድ እንዴት እንደሚዘጋጅና በመመዝገብ እንደሚገመገም እናብራራለን። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
 

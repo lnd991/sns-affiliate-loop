@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "テンプレートの導入前確認 — 使う図形と穴の大きさの確認"
-description: "図形テンプレートを導入する前に、描く図形の範囲と穴の大きさ、目盛りの有無、素材の硬さ、筆記具との組み合わせ、料金条件を手元の紙で確かめる手順を整理します。"
+title: テンプレートの導入前確認 — 使う図形と穴の大きさの確認
+description: 図形テンプレートを導入する前に、描く図形の範囲と穴の大きさ、目盛りの有無、素材の硬さ、筆記具との組み合わせ、料金条件を手元の紙で確かめる手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: drawing-template-checklist
 image: /assets/img/post-438.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 図形テンプレートは、丸や三角、四角などの穴に筆記具を通し、縁に沿って輪郭をなぞる道具です。描きたい図形を先に書き出し、使うペンの軸が穴を通るか、穴が大きすぎて線がぶれないかを紙の上で試しておくと選びやすくなります。直線や角度を測る道具は[三角定規の導入前確認](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/)と[分度器の導入前確認](/sns-affiliate-loop/2026/12/11/protractor-checklist/)も参考にしてください。
 

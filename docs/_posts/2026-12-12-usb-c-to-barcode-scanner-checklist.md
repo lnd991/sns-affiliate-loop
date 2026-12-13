@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→バーコードスキャナーの導入前確認"
-description: "バーコードスキャナーをUSB-Cポートにつなぐ前に、読み取るコードの種類、有線か無線か、キーボード入力かシリアルか、対応OS、給電、料金の6点を照合する手順を整理します。"
+title: USB-C→バーコードスキャナーの導入前確認
+description: バーコードスキャナーをUSB-Cポートにつなぐ前に、読み取るコードの種類、有線か無線か、キーボード入力かシリアルか、対応OS、給電、料金の6点を照合する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1318.svg
 translation_key: usb-c-to-barcode-scanner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 バーコードスキャナーをノートPCやタブレットのUSB-Cポートで使うとき、端子の形が合うだけでは決められません。スキャナー側がUSB-AかUSB-Cか、受け側のUSB-Cポートがデータ通信に対応しているか、読み取った文字をどの入力方式でアプリへ渡すかを先に確認します。USB-Cは向きを気にせず挿せる共通の端子ですが、対応するデータ通信と給電の能力は機器ごとに異なります。変換アダプターの向きとOTGの考え方は[USB-C→USB-A変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-adapter-checklist/)、読み取った領収書の整理は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)も参考にしてください。
 

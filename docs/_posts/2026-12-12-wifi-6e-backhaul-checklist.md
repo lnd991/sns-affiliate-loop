@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "Wi-Fi 6Eをバックホールに使う前の確認チェックリスト"
-description: "Wi-Fi 6Eの6GHz帯をメッシュWi-Fiのバックホールに使う場合に、対応機器、距離と障害物、帯域幅、設定、測定方法を導入前に確認する手順をまとめます。"
+title: Wi-Fi 6Eをバックホールに使う前の確認チェックリスト
+description: Wi-Fi 6Eの6GHz帯をメッシュWi-Fiのバックホールに使う場合に、対応機器、距離と障害物、帯域幅、設定、測定方法を導入前に確認する手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1006.svg
 translation_key: wifi-6e-backhaul-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 メッシュWi-Fiの親機と子機をつなぐ区間をバックホールと呼びます。Wi-Fi 6EはWi-Fi 6を6GHz帯に広げた規格で、この帯域をバックホールに使えると、混雑の少ない広いチャネルを確保しやすくなる一方、距離や障害物に弱いという性質があります。買い替え前の端末確認は[Wi-Fi 6E/7への買い替え前確認](/sns-affiliate-loop/2026/12/12/wifi-6e-compatibility-checklist/)、子機の置き場所は[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、無線と有線の違いは[メッシュWi-Fiのバックホール確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-backhaul-checklist/)で整理しています。
 

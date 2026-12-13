@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买台灯前确认 — 照亮范围与摆放位置"
-description: "在购买台灯之前，确认照亮范围、摆放位置、调光方式、色温切换、供电方式和价格条款的步骤。"
+title: 购买台灯前确认 — 照亮范围与摆放位置
+description: 在购买台灯之前，确认照亮范围、摆放位置、调光方式、色温切换、供电方式和价格条款的步骤。
 category: desk
 translation_key: desk-light-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-353.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 台灯会根据需要照亮的手边和资料范围，改变摆放位置和选购方式。请先在桌面上确认想要照亮的范围，再看看放置灯具本体的位置是否有足够的空间。同样属于桌面照明，屏幕周边可参考[显示器灯条的购入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-light-bar-checklist/)，手边阅读则可参考[阅读灯的购入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-light-checklist/)，用途各有分工。本中文版不包含日文版的联盟广告链接。
 

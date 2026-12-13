@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Les habitudes de travail en télétravail — des routines pour commencer et terminer sa journée"
+title: Les habitudes de travail en télétravail — des routines pour commencer et terminer sa journée
 description: "Pour rester concentré plus facilement en télétravail, voici comment organiser vos routines avant de commencer, pendant le travail et après, ainsi que la façon de conserver une trace de votre activité."
 category: device
 translation_key: iteration-104-home-office-productivity
 lang: fr
 permalink: /fr/2026/12/09/iteration-104-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-104.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 En télétravail, la frontière entre le début et la fin de la journée a tendance à devenir floue. Décider à l'avance comment commencer et comment terminer son travail facilite le basculement de la concentration et réduit le temps passé à traîner. Voici des habitudes que vous pouvez tenir sans forcer. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

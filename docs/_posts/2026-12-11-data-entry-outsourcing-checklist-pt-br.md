@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Como solicitar serviços de entrada de dados — confirmar o escopo e conduzir o pedido"
+title: Como solicitar serviços de entrada de dados — confirmar o escopo e conduzir o pedido
 description: "Passos para confirmar o escopo do trabalho, o formato de entrada, o método de verificação, o tratamento de dados pessoais e as condições de preço ao solicitar serviços de entrada de dados."
 category: business
 translation_key: data-entry-outsourcing-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/data-entry-outsourcing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-175.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando o trabalho de digitação de documentos aumenta, você pode considerar solicitá-lo a um serviço externo. Antes de fazer o pedido, é importante definir o escopo do trabalho, o formato de entrada e o método de verificação. Para uma visão geral de como conduzir a terceirização, consulte também os passos de verificação ao terceirizar um trabalho; para organizar os dados, consulte também a gestão de dados em trabalho em home office. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

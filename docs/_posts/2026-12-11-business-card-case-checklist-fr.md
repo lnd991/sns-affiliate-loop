@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Porte-cartes de visite avant l'achat — vérifiez les cartes à ranger et le lieu de conservation"
+title: Porte-cartes de visite avant l'achat — vérifiez les cartes à ranger et le lieu de conservation
 description: "Avant d'acheter un porte-cartes de visite, vérifiez l'étendue des cartes à ranger, la taille, le lieu de conservation, la méthode d'ouverture et de fermeture, la façon de les retirer et les conditions de prix."
 category: business
 translation_key: business-card-case-checklist
 lang: fr
 permalink: /fr/2026/12/11/business-card-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-252.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Avant de choisir un porte-cartes de visite, il est important de vérifier les cartes à ranger et le lieu de conservation. Pour la commande de cartes de visite, consultez également la procédure de commande de cartes de visite professionnelles, et pour la conservation des documents, la vérification avant l'achat d'un porte-documents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

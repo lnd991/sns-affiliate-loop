@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Trackball before you buy — checking placement and connection method"
+title: Trackball before you buy — checking placement and connection method
 description: "How to check placement, connection method, size, battery handling, button layout, and pricing terms before introducing a trackball."
 category: device
 translation_key: trackball-checklist
 lang: en
 permalink: /en/2026/12/11/trackball-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-263.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 If you are considering introducing a trackball for computer operation, it is important to check the placement and connection method before choosing one. Also see the wireless pointer checklist and the PC microphone checklist. Check the following items in order, according to your desk space and connection environment. This English edition does not carry the Japanese edition's affiliate link.
 

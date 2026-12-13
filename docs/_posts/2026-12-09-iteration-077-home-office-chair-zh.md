@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家办公的椅子 — 桌面环境的安全措施"
-description: "居家办公长时间坐着时，椅子的选购方法和设置会影响健康。本文根据日本厚生劳动省的信息设备作业指南，整理如何选椅子和如何设置。"
+title: 居家办公的椅子 — 桌面环境的安全措施
+description: 居家办公长时间坐着时，椅子的选购方法和设置会影响健康。本文根据日本厚生劳动省的信息设备作业指南，整理如何选椅子和如何设置。
 category: desk
 translation_key: iteration-077-home-office-chair
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-077-home-office-chair/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-077.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在家工作时，长时间坐着会带来腰痛和姿势紊乱的风险。与办公室不同，由于没有设备管理人员来准备，需要使用者自己选择和设置椅子。这里根据日本厚生劳动省的信息设备作业劳动卫生指南，整理椅子的确认和设置方法。本中文版不包含日文版的联盟广告链接。
 

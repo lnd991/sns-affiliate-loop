@@ -6,9 +6,20 @@ category: business
 translation_key: rental-space-checklist
 lang: es
 permalink: /es/2026/12/11/rental-space-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-179.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Para una reunión pequeña o una sesión de trabajo, puede utilizarse un espacio de alquiler. Antes de reservar, conviene comprobar el número de participantes, el horario de uso y el equipamiento, para facilitar la preparación del día. Para la utilización de salas de reuniones, consulte también «Comprobaciones antes de utilizar una oficina de alquiler y una sala de reuniones» y, para la preparación relacionada con la dirección, «Comprobaciones antes de utilizar una oficina virtual». Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

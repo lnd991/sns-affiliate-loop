@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "الحصول على نطاق لموقع العمل الجانبي — خطوات تأكيد التسجيل والتجديد"
-description: "خطوات تأكيد الحصول على النطاق ومعلومات التسجيل وإدارة التجديد عند امتلاك موقع إلكتروني لعمل جانبي أو مشروع فردي."
+title: الحصول على نطاق لموقع العمل الجانبي — خطوات تأكيد التسجيل والتجديد
+description: خطوات تأكيد الحصول على النطاق ومعلومات التسجيل وإدارة التجديد عند امتلاك موقع إلكتروني لعمل جانبي أو مشروع فردي.
 category: business
 translation_key: domain-registration-checklist
 lang: ar
 permalink: /ar/2026/12/11/domain-registration-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-145.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 عند امتلاك موقع إلكتروني لعمل جانبي أو مشروع فردي، يلزم حسم أمر الحصول على النطاق في مرحلة مبكرة. فرغم أن الحصول عليه بحد ذاته سهل، فإن الخطأ في إدارة نطاق نشر معلومات المسجّل أو موعد التجديد قد يجعل الإجراءات متعبة لاحقًا. فيما يلي تنظيم للخطوات التي يُستحسن تأكيدها عند التسجيل وما بعده من إدارة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

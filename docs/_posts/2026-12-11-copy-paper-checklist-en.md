@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Before you buy copy paper — checking what you use it for and the paper thickness"
+title: Before you buy copy paper — checking what you use it for and the paper thickness
 description: "A step-by-step guide to checking the range of uses, the target paper thickness, compatibility with printing, how to store it, where to keep it, and pricing terms before introducing copy paper."
 category: desk
 translation_key: copy-paper-checklist
 lang: en
 permalink: /en/2026/12/11/copy-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-372.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Paper used for printing and notes is easier to choose when you have decided what you will use it for. With copy paper, whether the thickness matches the situation you use it in changes how likely show-through and jams are. For checking the device you print with, the printer check before buying and, for choosing paper to write on, the notebook check before buying are also worth a look. This English edition does not carry the Japanese edition's affiliate link.
 

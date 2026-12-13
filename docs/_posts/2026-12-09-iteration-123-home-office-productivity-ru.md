@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-123-home-office-productivity
 lang: ru
 permalink: /ru/2026/12/09/iteration-123-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-123.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 При удалённой работе и подработке, чтобы совмещать производительность и качество, важна организация самого труда. Здесь предложены способы повысить производительность и качество удалённой работы. В этой русской версии нет партнёрской ссылки из японской версии.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Practicing speaking with an English conversation app — checking steps to keep going"
+title: Practicing speaking with an English conversation app — checking steps to keep going
 description: "How to check practice time, how to review, pricing terms, and cancellation steps when practicing speaking with an English conversation app."
 category: learn
 translation_key: english-app-practice-habit
 lang: en
 permalink: /en/2026/12/11/english-app-practice-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-174.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 An English conversation app is used when you want to practice speaking for a short time between work tasks. To keep going, it is important to decide when you will practice and how you will review. For lesson-style learning, see tips for keeping up online English conversation, and for learning by listening, see [tips for learning with audiobooks](/sns-affiliate-loop/en/2026/12/11/audiobook-learning-habit/). This English edition does not carry the Japanese edition's affiliate link.
 

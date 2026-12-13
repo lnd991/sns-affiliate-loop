@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RS-232 Yケーブル（分岐）の選び方の導入前確認"
-description: "USB-CからRS-232を2つの端子に分けるYケーブルを買う前に、分岐がパッシブか2ポートか、2台を同時に使えるか、TXやRTSが衝突しないか、片側だけ使う場面、変換チップ、料金の6項目を、つなぐ機器の説明書と商品の仕様で突き合わせる手順を整理します。"
+title: USB-C→RS-232 Yケーブル（分岐）の選び方の導入前確認
+description: USB-CからRS-232を2つの端子に分けるYケーブルを買う前に、分岐がパッシブか2ポートか、2台を同時に使えるか、TXやRTSが衝突しないか、片側だけ使う場面、変換チップ、料金の6項目を、つなぐ機器の説明書と商品の仕様で突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9055.svg
 translation_key: usb-c-to-rs232-y-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20Y%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 RS-232の機器は、ルーターのコンソール、測定器のログ、PLCの保守など在宅の作業でも使います。USB-CからRS-232へ変換するYケーブルは1つの端子を2つに分けますが、中身は「1つの変換チップの信号を2つのコネクタへ並列に出すもの」と「2つの独立したシリアルポートを持つもの」に分かれます。まず何を同時に使うかを決めます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-checklist/)、変換アダプターは[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
 

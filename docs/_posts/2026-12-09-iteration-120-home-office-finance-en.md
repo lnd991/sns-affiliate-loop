@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Side-job income and expense management and funding plans — seeing the foundation of your business in numbers"
+title: Side-job income and expense management and funding plans — seeing the foundation of your business in numbers
 description: "How to track side-job income and expenses and make a funding plan, organizing the recording items and thinking involved, and how to review monthly income and expenses."
 category: business
 translation_key: iteration-120-home-office-finance
 lang: en
 permalink: /en/2026/12/09/iteration-120-home-office-finance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-120.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 If you earn income from working from home or a side job, income and expense management and funding plans are important for protecting your business. This article proposes ways to establish an economic foundation for your side job and aim for sustainable management. This English edition does not carry the Japanese edition's affiliate link.
 

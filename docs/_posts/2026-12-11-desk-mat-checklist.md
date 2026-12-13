@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクマットの導入前確認 — サイズと厚みの選び方"
-description: "デスクマットを導入する前に、デスクの広さ、サイズ、厚み、表面の滑り、清掃方法、料金条件を確認する手順を整理します。"
+title: デスクマットの導入前確認 — サイズと厚みの選び方
+description: デスクマットを導入する前に、デスクの広さ、サイズ、厚み、表面の滑り、清掃方法、料金条件を確認する手順を整理します。
 category: desk
 translation_key: desk-mat-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-185.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 デスクの作業面を整える場合、デスクマットの導入を検討することがあります。置く前に、デスクの広さとマットのサイズ、厚みの確認をしておくことが大切です。デスク周りの整理は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)、置き方の見直しは[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)も参考にしてください。
 

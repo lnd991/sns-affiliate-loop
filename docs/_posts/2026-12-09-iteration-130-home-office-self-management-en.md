@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Home-office self-management — managing yourself and building systems to keep going"
+title: Home-office self-management — managing yourself and building systems to keep going
 description: "To keep up self-management when working from home, this article organizes how to set goals, manage time, and look after your condition. It introduces a review habit that is not too demanding."
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: en
 permalink: /en/2026/12/09/iteration-130-home-office-self-management/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-130.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When working from home, including as a side job, self-management and the ability to keep going determine the results. Unlike in an office, where self-management is entirely your own responsibility, it is important to put self-management systems in place. This English edition does not carry the Japanese edition's affiliate link.
 

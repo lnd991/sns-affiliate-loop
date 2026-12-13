@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum memakai keypad angka — periksa tata letak tombol dan koneksi"
+title: Sebelum memakai keypad angka — periksa tata letak tombol dan koneksi
 description: "Langkah memeriksa tata letak tombol, cara koneksi, tempat meletakkan, cara mengambil daya, dan ketentuan harga sebelum memakai keypad angka."
 category: device
 translation_key: numeric-keypad-checklist
 lang: id
 permalink: /id/2026/12/11/numeric-keypad-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-218.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Jika banyak pekerjaan memasukkan angka, Anda mungkin mempertimbangkan memakai keypad angka. Sebelum memilih, penting untuk memeriksa tata letak tombol dan cara koneksinya. Untuk memeriksa jumlah uang, lihat juga [panduan sebelum memakai kalkulator](/sns-affiliate-loop/id/2026/12/11/calculator-checklist/); untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja di rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

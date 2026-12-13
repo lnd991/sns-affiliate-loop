@@ -6,9 +6,20 @@ category: business
 translation_key: ai-article-writing-checklist
 lang: en
 permalink: /en/2026/12/11/ai-article-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-161.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Even when you draft with an AI article-writing tool, a person still needs to carry out the pre-publication checks. In particular, confirm the basis for numbers and proper nouns, and review whether wording about displays and conditions matches the actual details. For planning what to publish, see also how to proceed with content marketing, and for articles that include advertising, see also checking display, content, and partnership terms before adding affiliate advertising to an article. This English edition does not carry the Japanese edition's affiliate link.
 

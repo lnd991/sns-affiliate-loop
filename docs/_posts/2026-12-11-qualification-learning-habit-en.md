@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "How to proceed with qualification study — choosing what to study and items to check"
+title: How to proceed with qualification study — choosing what to study and items to check
 description: "When starting qualification study, this organizes the items to check: how to choose what to study, weekly study time, materials, pricing terms, and cancellation procedures."
 category: learn
 translation_key: qualification-learning-habit
 lang: en
 permalink: /en/2026/12/11/qualification-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-182.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 If you are aiming to obtain a qualification, it is important to decide in advance which qualification to target and how you will make time to keep studying. Before enrolling, check the subject of study, the pricing terms, and the cancellation procedure. For technical courses, also see [Learning a technical course from home](/sns-affiliate-loop/en/2026/12/11/technical-course-learning-habit/), and for structuring a study plan, see Home-office learning plan. This English edition does not carry the Japanese edition's affiliate link.
 

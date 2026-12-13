@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un SSD esterno — connettore e ambito dei dati da salvare"
+title: Controlli prima di introdurre un SSD esterno — connettore e ambito dei dati da salvare
 description: "Riassumiamo i passi per verificare il connettore da usare, l'ambito dei dati da salvare, come stimare la capacità, il luogo di custodia e le condizioni di prezzo prima di introdurre un SSD esterno."
 category: device
 translation_key: external-ssd-checklist
 lang: it
 permalink: /it/2026/12/11/external-ssd-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-197.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Se si prepara una destinazione per salvare i dati di lavoro, può capitare di valutare l'introduzione di un SSD esterno. Prima della scelta è importante verificare il connettore da usare e l'ambito dei dati da salvare. Per la procedura di backup consulta anche i controlli su backup e ripristino del PC, e per una destinazione di rete i controlli prima di introdurre un NAS domestico. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "想起練習を始める前の確認事項"
-description: "想起練習を始める前に、思い出す問題の作り方、答えを見るタイミング、間違えたときの戻り方、間隔、記録、続け方を確認する手順を整理します。"
+title: 想起練習を始める前の確認事項
+description: 想起練習を始める前に、思い出す問題の作り方、答えを見るタイミング、間違えたときの戻り方、間隔、記録、続け方を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-877.svg
 translation_key: learning-retrieval-practice-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 覚えた内容を読み返すだけでは、分かった気になりやすく、いざ思い出そうとすると出てこないことがあります。答えを隠して自分に問いかけ、思い出してから答え合わせをする復習は、記憶に残りやすい方法として知られています。ただし、問題の作り方や答えを見るタイミングを決めずに始めると、すぐ答えを開いてしまったり、間違えた問題を同じやり方でくり返したりしがちです。始める前に、次の点を決めておくと、後から記録を見比べて調整しやすくなります。出題の形を整えるなら[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、復習の間隔は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)、問題をカードにする方法は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考にしてください。
 

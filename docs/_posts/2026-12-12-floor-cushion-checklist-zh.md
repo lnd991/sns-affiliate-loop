@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买坐垫前确认 — 座面硬度与尺寸"
-description: "在购买坐垫之前，请确认座面硬度、尺寸、防滑、保养、放置位置和价格条款。"
+title: 购买坐垫前确认 — 座面硬度与尺寸
+description: 在购买坐垫之前，请确认座面硬度、尺寸、防滑、保养、放置位置和价格条款。
 category: desk
 translation_key: floor-cushion-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/floor-cushion-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-446.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 长时间坐着工作时，座面高度哪怕略有差异，腰部和膝盖的感觉也会不同。加一张坐垫会抬高座面，所以最好先看一下与桌子高度的组合。整理脚下的工具可以参考[脚踏的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)，手边的支撑还可以参考[桌垫与腕托](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)。本中文版不包含日文版的联盟广告链接。
 

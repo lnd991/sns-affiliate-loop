@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "LAN线缆导入前确认 — 长度与布线确认"
-description: "在选择LAN线缆之前，请确认连接设备、所需长度、布线通道、走线方式和价格条款，并整理确认步骤。"
+title: LAN线缆导入前确认 — 长度与布线确认
+description: 在选择LAN线缆之前，请确认连接设备、所需长度、布线通道、走线方式和价格条款，并整理确认步骤。
 category: device
 translation_key: lan-cable-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/lan-cable-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-205.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 以有线方式连接设备时，LAN线缆的长度和布线通道会影响使用便利性。在选择之前，请确认连接设备与存放位置之间的距离。关于线路周边的确认，请参考居家办公的线路选定与Wi-Fi；其他线缆方面，请参考[USB-C线缆导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-cable-checklist/)。本中文版不包含日文版的联盟广告链接。
 

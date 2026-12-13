@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Relation client en télétravail — communication et enregistrement pour préserver la confiance"
+title: Relation client en télétravail — communication et enregistrement pour préserver la confiance
 description: "Pour la relation client en télétravail, organisez la communication, les confirmations et l'enregistrement afin de préserver la confiance."
 category: desk
 translation_key: iteration-127-home-office-client
 lang: fr
 permalink: /fr/2026/12/09/iteration-127-home-office-client/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-127.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lorsqu'on assure la relation client depuis son domicile, les échanges et les confirmations ne restent que dans la tête, et il devient difficile de remarquer un décalage dans la compréhension. La confiance se maintient non seulement par des mots courtois, mais aussi parce que « ce dont on est convenu reste dans les enregistrements ». Voici comment organiser la communication, la confirmation et l'enregistrement dans un même flux. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

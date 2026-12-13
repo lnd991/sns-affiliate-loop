@@ -6,9 +6,20 @@ category: desk
 translation_key: double-sided-tape-checklist
 lang: es
 permalink: /es/2026/12/11/double-sided-tape-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-308.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Cuando se trata de unir objetos, a veces se plantea la compra de cinta adhesiva de doble cara. Antes de elegirla, es importante comprobar la superficie a pegar y el lugar donde la va a guardar. Para pegar y marcar, consulte también las comprobaciones antes de comprar cinta de enmascarar; para pegar aplicando, [Comprobaciones antes de comprar una barra de pegamento](/sns-affiliate-loop/es/2026/12/11/glue-stick-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

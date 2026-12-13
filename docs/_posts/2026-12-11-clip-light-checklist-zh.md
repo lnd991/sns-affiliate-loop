@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "夹式灯购买前确认 — 夹持位置与照射范围"
-description: "在购买夹式灯之前，请确认夹持位置、照射范围、角度、亮度调节、供电方式和价格条款。"
+title: 夹式灯购买前确认 — 夹持位置与照射范围
+description: 在购买夹式灯之前，请确认夹持位置、照射范围、角度、亮度调节、供电方式和价格条款。
 category: desk
 translation_key: clip-light-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/clip-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-361.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 只想照亮书本或手边时，夹式灯无需占用桌面空间即可使用。事先确认夹持位置的厚度与照射范围是否匹配，使用起来会更方便。桌面整体照明请参考桌面灯的购买前确认，屏幕周围的照明请参考[显示器灯条的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-light-bar-checklist/)。本中文版不包含日文版的联盟广告链接。
 

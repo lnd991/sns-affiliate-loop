@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで契約書を確認するチェックリスト"
-description: "AIで契約書を読むときに、目的、機密情報、任せてはいけない判断、要点の抽出、原文との照合、抜けや矛盾の確認、専門家への相談、記録を整理します。"
+title: AIで契約書を確認するチェックリスト
+description: AIで契約書を読むときに、目的、機密情報、任せてはいけない判断、要点の抽出、原文との照合、抜けや矛盾の確認、専門家への相談、記録を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1328.svg
 translation_key: ai-contract-review-work-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 
 AIは、長い契約書の要点を拾い出し、確認する点を整理するのに役立ちます。ただし、法的な判断を任せることはできません。AIは補助として使い、最終判断は人と専門家が行います。

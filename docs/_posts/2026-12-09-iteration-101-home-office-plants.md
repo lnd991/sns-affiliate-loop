@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのデスクに観葉植物を置く — 選び方と手入れ"
-description: "在宅ワークの作業スペースに観葉植物を取り入れるときの、置き場所・水やり・手入れの考え方を整理します。"
+title: 在宅ワークのデスクに観葉植物を置く — 選び方と手入れ
+description: 在宅ワークの作業スペースに観葉植物を取り入れるときの、置き場所・水やり・手入れの考え方を整理します。
 category: desk
 translation_key: iteration-101-home-office-plants
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-101.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 デスクに緑があると、画面から視線を外したときに気分を切り替えやすくなります。一方で、置き場所や水やりの管理を誤ると、葉が傷んだり、土や水でデスクを汚したりします。ここでは、在宅ワークのデスクに植物を置くときの考え方を整理します。
 

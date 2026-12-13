@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "মেকানিক্যাল পেন্সিল কেনার আগে যাচাই — শিষের পুরুত্ব ও বের করার পদ্ধতির যাচাই"
+title: মেকানিক্যাল পেন্সিল কেনার আগে যাচাই — শিষের পুরুত্ব ও বের করার পদ্ধতির যাচাই
 description: "মেকানিক্যাল পেন্সিল কেনার আগে সামঞ্জস্যপূর্ণ শিষের পুরুত্ব, নকের পর বের হওয়ার পরিমাণ, শিষ ভরানোর পদ্ধতি, ক্লিপের ব্যবহার, রাখার জায়গা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: mechanical-pencil-checklist
 lang: bn
 permalink: /bn/2026/12/11/mechanical-pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-316.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 সূক্ষ্ম অক্ষর বা চিত্র আঁকার সময় মেকানিক্যাল পেন্সিল কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে সামঞ্জস্যপূর্ণ শিষের পুরুত্ব ও নকের পর শিষ বের হওয়ার পরিমাণ যাচাই করে নেওয়া গুরুত্বপূর্ণ। সাধারণ পেন্সিলের জন্য [পেন্সিল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-checklist/), আর লেখার জায়গা প্রস্তুত করার জন্য নোটবুক কেনার আগে যাচাইও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家办公的沟通工具 — 按用途选择的方法"
-description: "整理根据用途和团队规模选择居家办公时使用的视频会议、聊天和项目管理工具时的确认要点。"
+title: 居家办公的沟通工具 — 按用途选择的方法
+description: 整理根据用途和团队规模选择居家办公时使用的视频会议、聊天和项目管理工具时的确认要点。
 category: desk
 translation_key: iteration-109-home-office-communication-tools
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-109-home-office-communication-tools/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-109.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 居家办公时，联系、会议、文件共享和进度管理都通过工具进行。方便的工具很多，但如果在用途不明确的情况下引入，联系会分散到多个地方。本文按用途整理需要确认的要点。本中文版不包含日文版的联盟广告链接。
 

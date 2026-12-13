@@ -6,9 +6,20 @@ category: business
 translation_key: freelance-work-ordering-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/freelance-work-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-150.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando você terceiriza a criação de sites, design, redação, produção de vídeo etc., organizar os requisitos e as condições antes de fazer a solicitação ajuda a evitar divergências de entendimento. Aqui, organizamos os itens a confirmar no momento da solicitação e o que deve ser escrito no texto do pedido. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

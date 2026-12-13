@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家办公的动力维持 — 保持意愿的机制"
-description: "为在居家办公中保持意愿，整理目标设定与记录、休息方式。汇总易于持续的小办法。"
+title: 居家办公的动力维持 — 保持意愿的机制
+description: 为在居家办公中保持意愿，整理目标设定与记录、休息方式。汇总易于持续的小办法。
 category: desk
 translation_key: iteration-136-home-office-motivation
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-136-home-office-motivation/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-136.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 在居家办公、副业中的居家作业中，动力的维持与持续决定了成果。与办公室不同，自我管理全部由自己负责，因此整备动力维持的机制至关重要。本中文版不包含日文版的联盟广告链接。
 

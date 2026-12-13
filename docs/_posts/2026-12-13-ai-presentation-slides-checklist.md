@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIでプレゼン資料を作るチェックリスト"
-description: "AIでプレゼン資料を作るときに、目的と聴衆、構成、数字と根拠、図や画像、デザイン、発表前の確認を整理します。"
+title: AIでプレゼン資料を作るチェックリスト
+description: AIでプレゼン資料を作るときに、目的と聴衆、構成、数字と根拠、図や画像、デザイン、発表前の確認を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1323.svg
 translation_key: ai-presentation-slides-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 AIは、スライドの構成案や文章、図の説明を短時間で作れます。ただし、数字や出典が正しいとは限りません。作る順番と確認事項を決めておくと、手戻りが減ります。

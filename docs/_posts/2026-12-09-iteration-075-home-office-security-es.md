@@ -6,9 +6,20 @@ category: network
 translation_key: iteration-075-home-office-security
 lang: es
 permalink: /es/2026/12/09/iteration-075-home-office-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-075.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Al trabajar desde casa, se procesa información laboral con el ordenador, el teléfono inteligente y el Wi-Fi doméstico. A diferencia de la oficina, la gestión de los dispositivos y la protección de las comunicaciones deben hacerse por cuenta propia, por lo que es importante comprobar las medidas de seguridad de la información.
 

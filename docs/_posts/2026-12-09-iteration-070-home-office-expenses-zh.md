@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "在家办公的经费 — PC、办公桌和通信费到什么程度可以计入"
-description: "围绕必要经费、家庭相关费用分摊、小额资产和发票制度这4个要点，整理在家办公使用的PC、办公桌和通信费的经费处理。"
+title: 在家办公的经费 — PC、办公桌和通信费到什么程度可以计入
+description: 围绕必要经费、家庭相关费用分摊、小额资产和发票制度这4个要点，整理在家办公使用的PC、办公桌和通信费的经费处理。
 category: business
 translation_key: iteration-070-home-office-expenses
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-070-home-office-expenses/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-070.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 在家办公的经费，以“是否为业务所必需”来判断。不过，自家产生的费用往往混杂着生活和工作。本文依据日本国税厅的信息，整理PC、办公桌和通信费的处理方式。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar o umidificador de mesa — onde colocar e como cuidar na mesa de trabalho"
+title: Antes de instalar o umidificador de mesa — onde colocar e como cuidar na mesa de trabalho
 description: "Itens a confirmar antes de instalar um umidificador de mesa: onde colocar, como abastecer, frequência de manutenção, ruído de operação e condições de preço."
 category: desk
 translation_key: desk-humidifier-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-humidifier-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-181.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 No trabalho em casa, é comum considerar a instalação de um umidificador de mesa. Antes de colocá-lo, é importante confirmar onde vai ficar, como abastecer com água e com que frequência fazer a manutenção. Para a disposição da iluminação, consulte também o guia de iluminação para trabalho em casa; para montar o ambiente de trabalho como um todo, consulte também o guia de design geral do ambiente de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

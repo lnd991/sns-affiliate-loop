@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "スマートフォンを下に置けるモニター台の導入前確認"
-description: "モニター台の下にスマホを置く前に、端末の寸法、耐荷重、充電中の放熱、画面の見え方、設置サイズ、料金を実測して確かめる手順をまとめます。"
+title: スマートフォンを下に置けるモニター台の導入前確認
+description: モニター台の下にスマホを置く前に、端末の寸法、耐荷重、充電中の放熱、画面の見え方、設置サイズ、料金を実測して確かめる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1273.svg
 translation_key: desk-monitor-riser-phone-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 モニター台の下にスマートフォンを収めると、机の上を広く使えて、通知やカレンダーを目線の近くで確認できます。ただし、台の下の高さが足りなかったり、充電中の熱がこもったりすると、置き場所として使いにくくなります。買う前に、手持ちのスマホとモニター、机の寸法を測り、商品の表示と突き合わせておきましょう。画面を上げる高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スマホを立てて使うなら[デスクのスマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-stand-checklist/)、充電しながら置くなら[スマホ充電スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-charger-stand-checklist/)も参考にしてください。
 

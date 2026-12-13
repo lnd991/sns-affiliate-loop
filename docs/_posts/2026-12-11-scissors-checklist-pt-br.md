@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar a tesoura — confirme o que vai cortar e onde guardar"
+title: Antes de comprar a tesoura — confirme o que vai cortar e onde guardar
 description: "Passos para confirmar o intervalo do que se corta, o local de guarda, o modo de uso, o tamanho, o método de armazenamento e as condições de preço antes de comprar a tesoura."
 category: desk
 translation_key: scissors-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/scissors-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-291.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao cortar papel ou fita, você pode considerar comprar uma tesoura. Antes de escolher, é importante confirmar o intervalo do que se corta e o local onde ela ficará. Para cortar em lote, veja também [Antes de comprar a guilhotina](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/); para cortar fita, veja também o guia de cortador de fita. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

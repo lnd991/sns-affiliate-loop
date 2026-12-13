@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "レポート執筆の文献管理 — 出典を集め、引用し、提出前に確かめる手順"
-description: "レポートの文献管理を、読んだ時点での出典記録、キーの統一、引用と要約の区別、ライブラリのバックアップ、BibTeX/RISの書き出し、提出前のリンク確認まで順に整理します。"
+title: レポート執筆の文献管理 — 出典を集め、引用し、提出前に確かめる手順
+description: レポートの文献管理を、読んだ時点での出典記録、キーの統一、引用と要約の区別、ライブラリのバックアップ、BibTeX/RISの書き出し、提出前のリンク確認まで順に整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-932.svg
 translation_key: citation-manager
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 レポートでは、主張の数だけ出典が増えます。書き終えてから参考文献を集め直すと、どの主張がどの資料に基づくのか分からなくなります。読んだ時点で記録し、引用するときに元の資料へ戻れる状態を作っておくのが基本です。
 

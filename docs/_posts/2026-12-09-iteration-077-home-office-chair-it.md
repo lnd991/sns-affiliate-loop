@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-077-home-office-chair
 lang: it
 permalink: /it/2026/12/09/iteration-077-home-office-chair/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-077.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando si lavora da casa, stare seduti a lungo aumenta il rischio di mal di schiena e di posture scorrette. A differenza dell'ufficio, non c'è un responsabile delle strutture che prepara l'attrezzatura: è l'utente stesso a dover scegliere e regolare la sedia. Qui organizziamo la verifica e la regolazione della sedia sulla base delle linee guida del Ministero giapponese della salute, del lavoro e del welfare per l'igiene del lavoro nel lavoro con dispositivi informatici. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

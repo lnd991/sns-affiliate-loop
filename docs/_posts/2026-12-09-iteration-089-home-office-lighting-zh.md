@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家办公的桌面照明 — 护眼的亮度与摆放"
-description: "整理居家办公桌面照明的亮度、色温以及避免眩光的方法。介绍将屏幕亮度与手边亮度分开考虑的方法。"
+title: 居家办公的桌面照明 — 护眼的亮度与摆放
+description: 整理居家办公桌面照明的亮度、色温以及避免眩光的方法。介绍将屏幕亮度与手边亮度分开考虑的方法。
 category: device
 translation_key: iteration-089-home-office-lighting
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-089-home-office-lighting/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-089.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在居家办公时长时间看显示器，照明的亮度或朝向会影响眼睛的疲劳程度。过亮或过暗都会增加负担，因此要根据作业内容和时间段进行调整。这里整理桌面照明的基本思路。本中文版不包含日文版的联盟广告链接。
 

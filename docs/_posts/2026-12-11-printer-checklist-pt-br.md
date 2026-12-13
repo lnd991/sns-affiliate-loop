@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de instalar a impressora — confirme o local e o método de conexão"
+title: Antes de instalar a impressora — confirme o local e o método de conexão
 description: "Passos para confirmar o local de instalação, o método de conexão, o tipo de papel, o tamanho, a fonte de alimentação e as condições de preço antes de instalar uma impressora."
 category: business
 translation_key: printer-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/printer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-273.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao imprimir documentos, você pode considerar a instalação de uma impressora. Antes de escolher, é importante confirmar o local de instalação e o método de conexão. Para preparar o local, veja também [Antes de instalar o suporte para impressora](/sns-affiliate-loop/pt-br/2026/12/11/printer-stand-checklist/); para trabalhos com papel, veja também [Antes de adquirir uma plastificadora](/sns-affiliate-loop/pt-br/2026/12/11/laminator-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

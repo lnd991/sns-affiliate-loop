@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Phishing protection when working from home — the minimum measures to take"
+title: Phishing protection when working from home — the minimum measures to take
 description: "When you work from home, you need to deal with phishing scams that impersonate email and websites. This article sets out the measures shown on the Ministry of Internal Affairs and Communications' Cybersecurity Site for the Public."
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: en
 permalink: /en/2026/12/09/iteration-076-home-office-fraud/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-076.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 When you work from home, you handle work information using devices and networks at home. For that reason, it is important to take measures against phishing scams that impersonate email and websites. On the Ministry of Internal Affairs and Communications' "Cybersecurity Site for the Public," measures against phishing scams and targeted attacks are set out.
 

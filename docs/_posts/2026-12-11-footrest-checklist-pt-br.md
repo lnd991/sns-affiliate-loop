@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir o apoio para os pés — como escolher altura e ângulo"
+title: Confirmação antes de introduzir o apoio para os pés — como escolher altura e ângulo
 description: "Passos para confirmar a altura da cadeira, a posição dos pés, o ajuste do ângulo, o material do piso e as condições de preço antes de introduzir um apoio para os pés."
 category: desk
 translation_key: footrest-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/footrest-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-186.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao trabalhar por longos períodos na mesa, pode-se considerar a introdução de um apoio para os pés para organizar onde os pés ficam. Antes de colocá-lo, é importante confirmar a altura da cadeira, a posição dos pés e o método de ajuste do ângulo. Para a escolha da cadeira, veja também a cadeira para trabalho em casa; para revisar a postura, veja também a postura para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

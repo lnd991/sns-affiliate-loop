@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "口頭試問・面接形式の試験対策を始める前の確認事項"
-description: "口頭試問や面接形式の試験に備え、質問の洗い出し、自分の言葉で答える練習、時間配分、録音での見直し、根拠の添え方、本番の準備を順に確認する手順をまとめました。"
+title: 口頭試問・面接形式の試験対策を始める前の確認事項
+description: 口頭試問や面接形式の試験に備え、質問の洗い出し、自分の言葉で答える練習、時間配分、録音での見直し、根拠の添え方、本番の準備を順に確認する手順をまとめました。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1007.svg
 translation_key: learning-oral-exam-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 口頭試問や面接形式の試験は、知識の量だけでなく、質問を聞いてから答えるまでの組み立て方で結果が変わります。対策の前に準備する範囲を決めておくと、練習で見直す点が絞れます。話の構成は[プレゼン準備の導入前確認](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)、説明の練習は[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)、オンラインなら[オンライン面接の環境準備](/sns-affiliate-loop/2026/12/12/online-interview-preparation/)も参考にしてください。
 

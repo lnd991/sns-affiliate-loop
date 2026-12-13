@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Cara terus belajar dengan e-book — membaca dan mencatat saat kerja dari rumah"
+title: Cara terus belajar dengan e-book — membaca dan mencatat saat kerja dari rumah
 description: "Ringkasan cara memilih buku, cara menyimpan catatan, dan langkah memeriksa ketentuan uji coba gratis saat belajar dengan e-book di sela kerja dari rumah."
 category: learn
 translation_key: ebook-learning-habit
 lang: id
 permalink: /id/2026/12/11/ebook-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-146.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Untuk belajar di sela kerja dari rumah, e-book sangat praktis. Namun, jika berhenti hanya pada membaca, isinya sulit diingat dan waktu saja yang berlalu. Di sini kami merangkum cara menggunakan e-book agar hasil belajar tetap berguna untuk pekerjaan, mulai dari cara memilih buku hingga cara menyimpan catatan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

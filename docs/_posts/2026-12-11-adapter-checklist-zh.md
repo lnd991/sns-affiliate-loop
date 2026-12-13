@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "转换适配器导入前确认 — 要连接的端子与对应设备的确认"
-description: "在导入转换适配器之前，请确认要连接的端子种类、对应设备、连接方法、尺寸、保管方法和价格条款。"
+title: 转换适配器导入前确认 — 要连接的端子与对应设备的确认
+description: 在导入转换适配器之前，请确认要连接的端子种类、对应设备、连接方法、尺寸、保管方法和价格条款。
 category: device
 translation_key: adapter-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/adapter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-278.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 连接电脑或周边设备时，有时会考虑导入转换适配器。在选择之前，确认要连接的端子种类和对应设备非常重要。关于连接周边的确认，也可以参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)，视频连接可以参考[HDMI 线缆的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-cable-checklist/)。本中文版不包含日文版的联盟广告链接。
 

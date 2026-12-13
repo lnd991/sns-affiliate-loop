@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターの静的ルートを設定する前の確認チェックリスト"
-description: "静的ルートを追加する前に、宛先ネットワーク、向き先のゲートウェイ、メトリック、既存ルートとの重複、設定の控え、戻し方を確認する手順を整理します。"
+title: ルーターの静的ルートを設定する前の確認チェックリスト
+description: 静的ルートを追加する前に、宛先ネットワーク、向き先のゲートウェイ、メトリック、既存ルートとの重複、設定の控え、戻し方を確認する手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-925.svg
 translation_key: router-static-route-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 静的ルートは、決まった宛先への通信を、指定した機器へ向けるための設定です。2台目のルーターやNAS、VPN、来客用の機器を自宅のネットワークにつなぐときに使いますが、既存の経路と宛先が重なると、つながらない・遅いといった原因になります。作業の前にアドレスの割り振りを[自宅ネットワークのIPアドレス設計の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で整理し、管理画面の入口は[ルーターの管理画面の初期設定チェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、固定アドレスの整理は[ルーターのDHCP固定割り当ての確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)とあわせて読むと、値の食い違いを減らせます。
 

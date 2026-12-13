@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Drawing paper before you buy — checking what you'll draw and paper thickness"
+title: Drawing paper before you buy — checking what you'll draw and paper thickness
 description: "How to check the scope of what you'll draw, paper thickness, paper size, the art materials you'll use, drying and storage, and pricing terms before buying drawing paper."
 category: learn
 translation_key: drawing-paper-checklist
 lang: en
 permalink: /en/2026/12/11/drawing-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-374.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 The thickness of drawing paper you need depends on what you'll draw and which art materials you'll use, so deciding what you'll draw first makes it easier to choose. Paper thickness also affects layering color and how you use an eraser, so it is reassuring to do a test drawing before deciding how much you need. For how paper shows through or how to trace, see also the tracing paper buying guide; for color-coding and marking, see also the [highlighter buying guide](/sns-affiliate-loop/en/2026/12/11/highlighter-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

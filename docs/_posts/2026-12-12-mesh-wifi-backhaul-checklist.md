@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "メッシュWi-Fiのバックホールを確認するチェックリスト"
-description: "メッシュWi-Fiの親機と子機をつなぐバックホールについて、無線と有線の違い、対応機種、配線の経路、速度への影響、設定、費用を導入前に確認する手順をまとめます。"
+title: メッシュWi-Fiのバックホールを確認するチェックリスト
+description: メッシュWi-Fiの親機と子機をつなぐバックホールについて、無線と有線の違い、対応機種、配線の経路、速度への影響、設定、費用を導入前に確認する手順をまとめます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-709.svg
 translation_key: mesh-wifi-backhaul-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 メッシュWi-Fiでは、親機と子機の間をつなぐ通信経路をバックホールと呼びます。子機が親機とやり取りするこの区間が細いと、子機の近くで電波が強く見えても速度が出ないことがあります。構成の全体像は[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、子機の置き場所は[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、機器のつながりは[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)で整理しています。ここではバックホールに絞って、購入前に決めておきたいことを確認します。
 

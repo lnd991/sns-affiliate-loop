@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6マルチキャストルーティングを設定する前の確認チェックリスト"
-description: "IPv6でマルチキャストを別セグメントへ転送する前に、PIM-SMとSSMの違い、MLDとの役割分担、RPの設定、必要な場面、確認方法、戻し方を整理します。"
+title: IPv6マルチキャストルーティングを設定する前の確認チェックリスト
+description: IPv6でマルチキャストを別セグメントへ転送する前に、PIM-SMとSSMの違い、MLDとの役割分担、RPの設定、必要な場面、確認方法、戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1294.svg
 translation_key: router-ipv6-multicast-routing-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 IPv6のマルチキャストは、ff02::のリンクローカルな通信であればスイッチ内で完結し、ルーターをまたぐ必要はありません。しかし、VLANや別のサブネットを越えて映像配信を届けたい、離れたセグメントの端末検出を中継したい、といった場面では、ルーター側でマルチキャストルーティングを動かす必要が出てきます。ここでは、設定前後に確認したい項目を、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IGMP/MLDプロキシの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-igmp-proxy-checklist/)、[IGMPスヌーピングの確認](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)と合わせて整理します。
 

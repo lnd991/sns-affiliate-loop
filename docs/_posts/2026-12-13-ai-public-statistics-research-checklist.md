@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで公的統計データを探すチェックリスト"
-description: "市場や働き方の数字を調べるときに、目的、公式の統計サイト、AIに渡してよい情報、キーワード、統計表の探し方、定義と調査年、数字の読み方、AIによる要約、引用と出典、記録をまとめます。"
+title: AIで公的統計データを探すチェックリスト
+description: 市場や働き方の数字を調べるときに、目的、公式の統計サイト、AIに渡してよい情報、キーワード、統計表の探し方、定義と調査年、数字の読み方、AIによる要約、引用と出典、記録をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-9079.svg
 translation_key: ai-public-statistics-research-checklist
+sponsor_unit: bizair300
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
 
 
 統計は、記事や提案書の根拠になります。AIは用語の整理や表の説明に役立ちますが、数字そのものは公式の統計サイトで確認してください。

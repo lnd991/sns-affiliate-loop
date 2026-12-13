@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum menggunakan colokan listrik (power strip) — periksa perangkat yang dicolokkan dan tempat meletakkannya"
+title: Pemeriksaan sebelum menggunakan colokan listrik (power strip) — periksa perangkat yang dicolokkan dan tempat meletakkannya
 description: "Langkah memeriksa perangkat yang akan dicolokkan, tempat meletakkan, panjang kabel, jumlah lubang colokan, ada tidaknya sakelar, dan ketentuan harga sebelum menggunakan colokan listrik."
 category: desk
 translation_key: power-tap-checklist
 lang: id
 permalink: /id/2026/12/11/power-tap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-243.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Saat menggunakan colokan listrik di sekitar meja, penting untuk memastikan dulu perangkat yang akan dicolokkan dan tempat meletakkannya sebelum memilih. Jika Anda sudah merapikan jenis dan jumlah perangkat yang akan dicolokkan serta ruang yang tersedia di tempat meletakkannya, akan lebih mudah memilihnya. Untuk gambaran keseluruhan pengkabelan, lihat juga sumber daya listrik dan stopkontak untuk kerja dari rumah; untuk urusan listrik lainnya, lihat juga [pemeriksaan sebelum menggunakan pembangkit listrik portabel](/sns-affiliate-loop/id/2026/12/11/portable-power-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

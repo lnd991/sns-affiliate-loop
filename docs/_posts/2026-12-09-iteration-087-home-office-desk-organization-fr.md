@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Organisation du bureau en télétravail — rangement et disposition pour garder le bureau dégagé"
+title: Organisation du bureau en télétravail — rangement et disposition pour garder le bureau dégagé
 description: "Nous organisons comment ranger, selon leur fréquence d'utilisation, le PC, les fournitures de bureau et les documents qui s'étalent sur le bureau en télétravail."
 category: device
 translation_key: iteration-087-home-office-desk-organization
 lang: fr
 permalink: /fr/2026/12/09/iteration-087-home-office-desk-organization/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-087.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 En télétravail, le PC, le moniteur, les fournitures de bureau, les documents et autres objets ont tendance à s'étaler sur le bureau. Lorsque l'espace de travail se réduit, le temps passé à chercher des documents augmente et la concentration est plus facilement interrompue. Nous présentons ici comment organiser le bureau selon la fréquence d'utilisation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

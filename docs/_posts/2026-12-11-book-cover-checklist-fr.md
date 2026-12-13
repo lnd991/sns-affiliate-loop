@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant adoption d'une couverture de livre — livres à couvrir et mise en place"
+title: Vérification avant adoption d'une couverture de livre — livres à couvrir et mise en place
 description: "Avant d'adopter une couverture de livre, cette procédure récapitule les points à vérifier : étendue des livres à couvrir, taille, mise en place et retrait, qualité du papier, méthode de conservation et conditions tarifaires."
 category: learn
 translation_key: book-cover-checklist
 lang: fr
 permalink: /fr/2026/12/11/book-cover-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-416.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Lorsqu'on veut protéger la couverture d'un livre qu'on transporte, une couverture de livre permet de limiter les dommages. La facilité de mise en place dépend de l'adéquation entre la taille du livre à couvrir et les dimensions de la couverture. Pour la façon de lire un livre posé debout, consultez aussi [la vérification avant adoption d'un support de livre](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/), et pour la façon de marquer l'endroit de lecture, [la vérification avant adoption d'un marqueur de page](/sns-affiliate-loop/fr/2026/12/11/page-marker-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

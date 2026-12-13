@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フラッシュカードのデッキ整理を始める前の確認項目"
-description: "フラッシュカードのデッキを整理する前に、分け方の単位、タグとの役割分担、重複カードの扱い、復習の順番、更新のタイミング、バックアップの6点を確認する手順をまとめました。"
+title: フラッシュカードのデッキ整理を始める前の確認項目
+description: フラッシュカードのデッキを整理する前に、分け方の単位、タグとの役割分担、重複カードの扱い、復習の順番、更新のタイミング、バックアップの6点を確認する手順をまとめました。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1024.svg
 translation_key: learning-flashcard-deck-organization-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 カードが増えると、どのデッキに何が入っているか分からなくなったり、同じ内容が重複したりします。整理の前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で書き出しと同期の手段を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で「1枚に1問」の原則を確かめておくと、分けるかどうかの判断がぶれません。復習の順番は[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)と合わせて決めます。
 

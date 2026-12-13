@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家副业的内容营销 — 信息发布的构思"
-description: "整理居家副业中持续进行信息发布的主题选定方法和发布步骤。介绍不过度勉强的更新计划的制定方法。"
+title: 居家副业的内容营销 — 信息发布的构思
+description: 整理居家副业中持续进行信息发布的主题选定方法和发布步骤。介绍不过度勉强的更新计划的制定方法。
 category: desk
 translation_key: iteration-132-home-office-content-marketing
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-132-home-office-content-marketing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-132.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 副业的信息发布，与其在意发布量，不如先缩小“回答谁的、哪方面的烦恼”，这样更容易持续下去。如果主题模糊不清，每次寻找题材都会让人疲惫。这里整理从实务记录中选取发布主题，并落实为不过度勉强的更新计划的方法。本中文版不包含日文版的联盟广告链接。
 

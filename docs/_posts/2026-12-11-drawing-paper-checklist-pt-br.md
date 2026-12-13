@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar papel de desenho — confirme o que vai desenhar e a espessura do papel"
+title: Antes de comprar papel de desenho — confirme o que vai desenhar e a espessura do papel
 description: "Antes de comprar papel de desenho, organize os passos para confirmar, em ordem, o escopo do que vai desenhar e a espessura do papel, o tamanho da folha, os materiais usados, a secagem e o armazenamento e as condições de preço."
 category: learn
 translation_key: drawing-paper-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/drawing-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-374.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 No papel de desenho, a espessura necessária varia conforme o que você desenha e os materiais que usa; por isso, decidir antes o que vai desenhar facilita a escolha. A espessura do papel também influencia as camadas de tinta e o uso da borracha, então é mais seguro fazer um teste de desenho antes de decidir a quantidade necessária. Para a transparência e a forma de copiar o papel, veja também a verificação antes de comprar papel de decalque; para separar por cores e fazer marcações, veja também [verificação antes de comprar marca-texto](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

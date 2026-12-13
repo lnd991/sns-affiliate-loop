@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de adquirir o cronômetro — confirme a unidade de medição e como guardar os registros"
+title: Antes de adquirir o cronômetro — confirme a unidade de medição e como guardar os registros
 description: "Verifique unidade de medição, lap, visor, registro, bateria e preço antes de comprar o cronômetro."
 category: learn
 translation_key: stopwatch-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/12/stopwatch-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-443.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Quanto tempo levou uma tarefa ou um bloco de estudo costuma ser difícil de saber antes de terminar. Com um cronômetro, é possível medir exatamente do início até a parada e também registrar laps de cada trecho, o que permite revisar depois a diferença entre estimativa e resultado real. Para usar o tempo medido na criação de hábitos, leia também os guias de [hábito de aprendizado em trabalho remoto e atividades paralelas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/) e de [gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/); juntos eles ajudam a decidir como usar os registros. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

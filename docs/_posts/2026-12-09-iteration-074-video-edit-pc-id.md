@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Memeriksa kebutuhan PC untuk pengeditan video — menilai dari persyaratan sistem resmi"
-description: "PC untuk pengeditan video harus dipilih setelah memeriksa persyaratan sistem resmi perangkat lunak pengeditan dan status dukungan OS. Berikut langkah-langkah memeriksa persyaratannya."
+title: Memeriksa kebutuhan PC untuk pengeditan video — menilai dari persyaratan sistem resmi
+description: PC untuk pengeditan video harus dipilih setelah memeriksa persyaratan sistem resmi perangkat lunak pengeditan dan status dukungan OS. Berikut langkah-langkah memeriksa persyaratannya.
 category: device
 translation_key: iteration-074-video-edit-pc
 lang: id
 permalink: /id/2026/12/09/iteration-074-video-edit-pc/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-074.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 PC untuk pengeditan video perlu diputuskan pembeliannya setelah memeriksa persyaratan kerja perangkat lunak pengeditan. Di sini, saya rangkum dari sudut pandang memeriksa status dukungan OS dan persyaratan sistem perangkat lunak pengeditan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

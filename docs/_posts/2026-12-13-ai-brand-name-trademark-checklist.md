@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで商品名・屋号を考えるときの商標確認チェックリスト"
-description: "AIで屋号や商品名の候補を出すときに、候補の絞り込み、読みと表記、商標の検索、区分、ドメインとSNSアカウント、既存店との類似、ネガティブな意味、専門家への相談を整理します。"
+title: AIで商品名・屋号を考えるときの商標確認チェックリスト
+description: AIで屋号や商品名の候補を出すときに、候補の絞り込み、読みと表記、商標の検索、区分、ドメインとSNSアカウント、既存店との類似、ネガティブな意味、専門家への相談を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1401.svg
 translation_key: ai-brand-name-trademark-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 AIは、屋号や商品名の候補をたくさん出せます。ただし、既存の商標や店名と似ていると、後から変更が必要になることがあります。候補を出した後に、必ず検索と確認をしてください。

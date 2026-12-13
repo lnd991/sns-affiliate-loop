@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "Wi-FiのSSID非表示を設定する前の確認チェックリスト"
-description: "SSID非表示はネットワーク名を周囲に見せなくする設定です。本当に必要なのか、端末の手動接続や来客への影響、実際の安全性、元に戻す方法を確認してから切り替えます。"
+title: Wi-FiのSSID非表示を設定する前の確認チェックリスト
+description: SSID非表示はネットワーク名を周囲に見せなくする設定です。本当に必要なのか、端末の手動接続や来客への影響、実際の安全性、元に戻す方法を確認してから切り替えます。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-725.svg
 translation_key: wifi-hidden-ssid-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 SSID非表示は、ルーターが自分のネットワーク名を周囲に知らせないようにする設定です。管理画面から切り替えられますが、「名前が見えなくなる」ことと「安全になる」ことは別なので、切り替える前に目的と副作用を整理しておきます。ルーター管理画面の基本は[ルーター管理画面の初期設定チェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、来客用の回線は[ゲストWi-Fi設定前の確認](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、家全体の守り方は[自宅ネットワークの安全設定](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。
 

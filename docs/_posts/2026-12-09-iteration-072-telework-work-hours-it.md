@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestione dell'orario di lavoro nel telelavoro e prevenzione del lavoro straordinario prolungato"
+title: Gestione dell'orario di lavoro nel telelavoro e prevenzione del lavoro straordinario prolungato
 description: "Nel telelavoro è difficile la verifica diretta, perciò è necessario rilevare e gestire l'orario di lavoro. Sulla base delle linee guida sul telelavoro del Ministero giapponese della salute, del lavoro e del welfare, riassumiamo i punti da verificare per prevenire il lavoro straordinario prolungato."
 category: business
 translation_key: iteration-072-telework-work-hours
 lang: it
 permalink: /it/2026/12/09/iteration-072-telework-work-hours/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-072.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Con l'introduzione del telelavoro, diventa un problema come gestire l'orario di lavoro tra ufficio e casa. Il Ministero giapponese della salute, del lavoro e del welfare ha pubblicato linee guida per la corretta introduzione e attuazione del telelavoro.
 

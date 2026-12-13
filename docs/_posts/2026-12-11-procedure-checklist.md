@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "手順書の導入前確認 — 書く手順と確認項目の入れ方"
-description: "手順書を書く前に、扱う作業の範囲、手順の順番、確認項目の入れ方、失敗時の書き方、更新の方法、料金条件を確かめる進め方を整理します。"
+title: 手順書の導入前確認 — 書く手順と確認項目の入れ方
+description: 手順書を書く前に、扱う作業の範囲、手順の順番、確認項目の入れ方、失敗時の書き方、更新の方法、料金条件を確かめる進め方を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-411.svg
 translation_key: procedure-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 同じ作業を何度も繰り返すなら、手順書に残しておくと、担当が変わっても同じ結果を再現しやすくなります。書き始める前に、どの作業までを1本の手順として書くのか、どこに確認のタイミングを挟むのかを決めておくと、後から直す手間が減ります。日々の記録の整え方は[日報の導入前確認](/sns-affiliate-loop/2026/12/11/daily-report-checklist/)、伝える順番の組み立ては[報告書の導入前確認](/sns-affiliate-loop/2026/12/11/report-checklist/)も参考にしてください。
 

@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-143-work-start-check
 lang: it
 permalink: /it/2026/12/11/iteration-143-work-start-check/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-143.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Nel lavoro da casa, piccoli malfunzionamenti prima di iniziare possono bloccare la mattinata. Un cavo di alimentazione con un contatto difettoso, una linea instabile, un documento che non si trova. Se li si indaga tutti insieme dopo il lavoro, si perde tempo; controllarli in pochi minuti prima dell'inizio, in un ordine fisso, rende più rapida l'identificazione della causa. Qui riassumiamo come organizzare un controllo pre-inizio da completare in 5 minuti ogni giorno.
 

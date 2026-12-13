@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "সেকেন্ড-হ্যান্ড পিসি কাজে ব্যবহারের আগে — Windows 11-এর প্রয়োজনীয়তা ও সমর্থনকাল যাচাই"
-description: "সেকেন্ড-হ্যান্ড পিসি কাজে ব্যবহারের আগে Windows 10-এর সমর্থন শেষ এবং Windows 11-এর সর্বনিম্ন প্রয়োজনীয়তা যাচাইয়ের ধাপগুলো গুছিয়ে দেওয়া হয়েছে।"
+title: সেকেন্ড-হ্যান্ড পিসি কাজে ব্যবহারের আগে — Windows 11-এর প্রয়োজনীয়তা ও সমর্থনকাল যাচাই
+description: সেকেন্ড-হ্যান্ড পিসি কাজে ব্যবহারের আগে Windows 10-এর সমর্থন শেষ এবং Windows 11-এর সর্বনিম্ন প্রয়োজনীয়তা যাচাইয়ের ধাপগুলো গুছিয়ে দেওয়া হয়েছে।
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: bn
 permalink: /bn/2026/12/09/iteration-066-used-pc-windows11/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-066.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 সেকেন্ড-হ্যান্ড পিসি একই মডেল নম্বর হলেও OS-এর অবস্থা ও সমর্থন পরিস্থিতির কারণে ব্যবহারযোগ্য সময়কাল ভিন্ন হয়। শুধু দাম দেখে সিদ্ধান্ত নেওয়ার আগে OS-এর মেয়াদ ও Windows 11-এর প্রয়োজনীয়তা যাচাই করুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

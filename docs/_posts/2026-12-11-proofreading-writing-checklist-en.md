@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Proofreading and editing work writing — checking points for putting work writing in order"
+title: Proofreading and editing work writing — checking points for putting work writing in order
 description: "How to organise the review procedure when proofreading and editing work writing, covering consistent notation, checking typos, verifying sources, and adapting it to the reader."
 category: business
 translation_key: proofreading-writing-checklist
 lang: en
 permalink: /en/2026/12/11/proofreading-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-162.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Work writing can avoid errors and passages that are hard to read by proofreading and editing it after it is written. The same checking flow can be used for writing for publication and for contacting customers. For planning published content, see how to proceed with content marketing, and for customer handling, see client handling when working from home. This English edition does not carry the Japanese edition's affiliate link.
 

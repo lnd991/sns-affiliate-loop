@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "防犯カメラの導入前確認 — 置き場所と接続方法の確認"
-description: "防犯カメラを選ぶ前に、置き場所、接続する機器、接続方法、電源の取り方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
+title: 防犯カメラの導入前確認 — 置き場所と接続方法の確認
+description: 防犯カメラを選ぶ前に、置き場所、接続する機器、接続方法、電源の取り方、ケーブルの取り回し、料金条件を確認する手順を整理します。
 category: device
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-277.svg
 translation_key: security-camera-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07YG7RNF2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 防犯カメラの導入を検討する場合、選ぶ前に置き場所と接続方法を確認しておくことが大切です。室内のウェブカメラまわりは[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)、仕事で使うカメラは[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
 

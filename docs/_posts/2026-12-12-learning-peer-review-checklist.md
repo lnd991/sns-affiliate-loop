@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "学習の相互レビューを始める前の確認項目"
-description: "学習の相互レビューを始める前に、目的の決め方、見てもらう範囲、依頼の仕方、返す側の書き方、指摘の反映、続け方を順に確認する手順をまとめました。"
+title: 学習の相互レビューを始める前の確認項目
+description: 学習の相互レビューを始める前に、目的の決め方、見てもらう範囲、依頼の仕方、返す側の書き方、指摘の反映、続け方を順に確認する手順をまとめました。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-726.svg
 translation_key: learning-peer-review-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 相互レビューは、同じ教材や課題に取り組む相手と作品や記録を見せ合い、指摘を返し合う学習方法です。一人で読み返すだけでは気づきにくい、説明の分かりにくさや前提の抜けを見つけやすい一方で、目的や範囲を決めずに始めると、感想の交換で終わったり、指摘が多すぎて手が止まったりします。始める前に、何のために見てもらうのか、どこまで見てもらうのかを決めておくと、もらった言葉を次の行動に変えやすくなります。学びを続ける土台は[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)、一緒に学ぶ相手の探し方は[学習コミュニティの選び方](/sns-affiliate-loop/2026/12/12/learning-community-selection-checklist/)、もらった指摘の整理は[動画編集の修正依頼への対応前チェック](/sns-affiliate-loop/2026/12/12/video-editing-feedback-handling-checklist/)も参考にしてください。
 

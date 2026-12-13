@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de adquirir um relógio de mesa — confirme o local de instalação e o visor"
+title: Antes de adquirir um relógio de mesa — confirme o local de instalação e o visor
 description: "Passos para confirmar o local de instalação, a visibilidade do visor, a forma de alimentação, o ajuste de hora e as condições de preço antes de adquirir um relógio de mesa."
 category: desk
 translation_key: desk-clock-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-clock-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-209.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao conferir as horas sobre a mesa, pode-se considerar a aquisição de um relógio de mesa. Antes de escolher, é importante confirmar o local de instalação e a visibilidade do visor. Para a organização sobre a mesa, veja também a organização da mesa para trabalho em casa; para o local de colocar anotações, veja também a [confirmação antes de adquirir um quadro branco para mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "見積書フォローの導入前チェックリスト"
-description: "見積書を送ったあとにいつ連絡するか、何を書くか、返事をどう記録するか、期限切れや改訂のときにどう扱うか、控えをどこに残すかを決めておくための確認項目をまとめます。"
+title: 見積書フォローの導入前チェックリスト
+description: 見積書を送ったあとにいつ連絡するか、何を書くか、返事をどう記録するか、期限切れや改訂のときにどう扱うか、控えをどこに残すかを決めておくための確認項目をまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-680.svg
 translation_key: estimate-followup-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 見積書は送った時点で終わりではなく、相手が検討している間にどう連絡し、返事をどう記録するかで、次の受注や改訂の判断が変わります。フォロー（送付後の連絡）の文面を考える前に、[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)で件名や宛名の基本を整えておくと、連絡のたびに書き直す手間が減ります。条件が変わりそうなら[見積書を改訂して再送する前のチェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)、元の見積書に載せる項目は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "モニターライトバーの設置前確認"
-description: "モニターライトバーを取り付ける前に、モニターの厚み、カメラとの干渉、光の向き、画面の反射、クランプの安定性、料金を順に確認する手順を整理します。"
+title: モニターライトバーの設置前確認
+description: モニターライトバーを取り付ける前に、モニターの厚み、カメラとの干渉、光の向き、画面の反射、クランプの安定性、料金を順に確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-642.svg
 translation_key: monitor-light-bar-placement-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 モニターライトバーは画面の上に載せる照明です。明るさや色温度の選び方は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)にまとめているので、ここではモニターの厚み、カメラとの干渉、光の向き、反射、クランプの安定性、料金の順に見ていきます。Web会議での見え方は[Web会議の照明の整え方](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/)、手元の明かりは[デスクライトの電球選び](/sns-affiliate-loop/2026/12/12/desk-lamp-bulb-checklist/)も参考にしてください。
 

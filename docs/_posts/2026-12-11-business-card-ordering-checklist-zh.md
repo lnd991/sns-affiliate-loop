@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "工作用名片的订购流程 — 确认记载信息与入稿数据"
-description: "整理工作用名片订购时确认记载信息、入稿数据、校对与交货期的流程。"
+title: 工作用名片的订购流程 — 确认记载信息与入稿数据
+description: 整理工作用名片订购时确认记载信息、入稿数据、校对与交货期的流程。
 category: business
 translation_key: business-card-ordering-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-card-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-151.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 工作用名片如果记载信息有误或入稿数据不完整，需要重新制作。提前确定订购前确认的项目，就更容易管理校对和交货期。印刷品的订购流程也在工作用新年贺卡印刷的确认流程中进行了介绍。本中文版不包含日文版的联盟广告链接。
 

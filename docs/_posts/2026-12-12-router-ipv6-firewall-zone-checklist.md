@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6ファイアウォールのゾーン設定を変える前の確認チェックリスト"
-description: "IPv6のファイアウォールでゾーンを分け、LAN・WAN・Guestを割り当てる前に、ゾーンの考え方、既定ポリシー、許可ルールの絞り方、変更後の確認方法と戻し方を整理します。"
+title: IPv6ファイアウォールのゾーン設定を変える前の確認チェックリスト
+description: IPv6のファイアウォールでゾーンを分け、LAN・WAN・Guestを割り当てる前に、ゾーンの考え方、既定ポリシー、許可ルールの絞り方、変更後の確認方法と戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1188.svg
 translation_key: router-ipv6-firewall-zone-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 IPv6ではNATによる住所変換が減り、PCやスマートフォンなどの機器がそれぞれグローバルアドレスを持つことがあります。住所が機器に直接届くぶん、どのネットワークからどこへ通信を通すかを決めるファイアウォールの役割が大きくなります。ゾーンは、インターフェースを「同じ扱いをするまとまり」に分けたもので、ゾーンとゾーンの間を通信が通れるかどうかをルールで決めます。IPv6側の入口の考え方は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、ルールの読み方は[ルーターのファイアウォール設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-firewall-rules-checklist/)、宅内全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて参考にしてください。
 

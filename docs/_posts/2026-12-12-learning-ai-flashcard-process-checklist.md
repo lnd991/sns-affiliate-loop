@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで手順のフラッシュカードを作るときの確認項目"
-description: "AIに手順書を渡して順番カードを作らせるときに、手順の渡し方、1枚1ステップの分け方、前後関係の問い方、抜けや順番の入れ替わりの照合、例外の書き方、見直しの順に確認する項目を整理します。"
+title: AIで手順のフラッシュカードを作るときの確認項目
+description: AIに手順書を渡して順番カードを作らせるときに、手順の渡し方、1枚1ステップの分け方、前後関係の問い方、抜けや順番の入れ替わりの照合、例外の書き方、見直しの順に確認する項目を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50006.svg
 translation_key: learning-ai-flashcard-process-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 設定作業、請求書の作成、動画の書き出しなど、覚えたい手順は身近にあります。AIに手順書を渡せば、順番を問うカードをすぐに作ってくれますが、出来上がりをそのまま覚えると、実際の作業で使えない暗記になります。前に[手順・プロセスを覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)でステップの分け方を、[順序を覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)で順序の手がかりを押さえておくと、AIへの指示が具体的になります。AIの答えを確かめる順番は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "在宅ワークでAI利用ルールを決めるチェックリスト"
-description: "チームや個人事業でAIを使うときのルールを作るために、目的と対象、使ってよいツール、入力禁止情報、出力の責任、記録、共有、事故対応、見直しを整理します。"
+title: 在宅ワークでAI利用ルールを決めるチェックリスト
+description: チームや個人事業でAIを使うときのルールを作るために、目的と対象、使ってよいツール、入力禁止情報、出力の責任、記録、共有、事故対応、見直しを整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1311.svg
 translation_key: ai-workplace-rules-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 AIツールを業務で使うと、便利さの一方で「誰が何を入力したか」「出力の責任を誰が負うか」が曖昧になりがちです。小さなチームでも、次の項目を決めておくと判断がぶれません。

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "线上会议的推进方法 — 会前准备、发言与会后跟进"
-description: "为使居家工作的线上会议顺利进行，本文整理事前准备、发言方式和会后跟进中需要注意的要点。"
+title: 线上会议的推进方法 — 会前准备、发言与会后跟进
+description: 为使居家工作的线上会议顺利进行，本文整理事前准备、发言方式和会后跟进中需要注意的要点。
 category: desk
 translation_key: iteration-107-home-office-communication
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-107-home-office-communication/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-107.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 在线会议中，表情和停顿方式与面对面交流不同，容易出现声音难以听清、不知道何时发言等问题。除了机材和工具的设置外，还需要在推进方式上下功夫。本文整理从会前准备到会后跟进的要点。本中文版不包含日文版的联盟广告链接。
 

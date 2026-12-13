@@ -6,9 +6,20 @@ category: business
 translation_key: business-card-folder-checklist
 lang: es
 permalink: /es/2026/12/11/business-card-folder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-324.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Las tarjetas de visita que recibe de clientes y socios conviene organizarlas para poder encontrarlas después. Al elegir una carpeta de tarjetas de visita, además de comprobar si caben las tarjetas y si hay suficientes niveles, decidir de antemano el orden en que se añadirán evita dudas. Para saber cómo sacar las tarjetas de inmediato, consulte también la [comprobación antes de introducir un estuche para tarjetas de visita](/sns-affiliate-loop/es/2026/12/11/business-card-case-checklist/); para guardar documentos junto con ellas, la [comprobación antes de introducir una funda transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

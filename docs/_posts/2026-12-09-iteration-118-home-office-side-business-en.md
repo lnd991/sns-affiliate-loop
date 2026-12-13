@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Starting a side job from home — preparing to start and your first steps"
+title: Starting a side job from home — preparing to start and your first steps
 description: "How to clarify your purpose, handle notifications, and choose and proceed with work when starting a side job from home, including how to divide your time with your main job."
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: en
 permalink: /en/2026/12/09/iteration-118-home-office-side-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-118.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Many people earn income through work from home or a side job, but if you are starting a side job from scratch, preparation and setting up your environment are important. This article proposes a first step toward starting a side job from home and the basics of preparing to start. This English edition does not carry the Japanese edition's affiliate link.
 

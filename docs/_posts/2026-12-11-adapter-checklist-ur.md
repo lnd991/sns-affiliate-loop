@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "تبدیلی اڈاپٹر لگانے سے پہلے تصدیق — جوڑنے والے ٹرمینل اور موافق آلات کی تصدیق"
-description: "اڈاپٹر لگانے سے پہلے ٹرمینل، موافق آلات، جوڑنے کا طریقہ، سائز، رکھنے کی جگہ اور قیمت کی شرائط کی تصدیق کریں۔"
+title: تبدیلی اڈاپٹر لگانے سے پہلے تصدیق — جوڑنے والے ٹرمینل اور موافق آلات کی تصدیق
+description: اڈاپٹر لگانے سے پہلے ٹرمینل، موافق آلات، جوڑنے کا طریقہ، سائز، رکھنے کی جگہ اور قیمت کی شرائط کی تصدیق کریں۔
 category: device
 translation_key: adapter-checklist
 lang: ur
 permalink: /ur/2026/12/11/adapter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-278.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 کمپیوٹر یا پیریفیرل آلات جوڑتے وقت، تبدیلی اڈاپٹر لگانے پر غور کیا جا سکتا ہے۔ انتخاب سے پہلے، جوڑنے والے ٹرمینل کی قسم اور موافق آلات کی تصدیق کر لینا اہم ہے۔ کنکشن سے متعلق تصدیق کے لیے [USB-C ہب لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/usb-c-hub-checklist/)، اور ویڈیو کنکشن کے لیے [HDMI کیبل لگانے سے پہلے تصدیق](/sns-affiliate-loop/ur/2026/12/11/hdmi-cable-checklist/) بھی دیکھیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

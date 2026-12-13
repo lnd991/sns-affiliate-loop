@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ルーターのファームウェア更新前チェックリスト"
-description: "ルーターのファームウェアを更新する前に、現在のバージョン、更新方法、設定のバックアップ、更新中の注意、更新後の確認、元に戻せない場合の備えを順に確認する手順を整理します。"
+title: ルーターのファームウェア更新前チェックリスト
+description: ルーターのファームウェアを更新する前に、現在のバージョン、更新方法、設定のバックアップ、更新中の注意、更新後の確認、元に戻せない場合の備えを順に確認する手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-666.svg
 translation_key: router-firmware-update-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅ワーク中にWi-Fiが不安定になったときや、ルーターの管理画面に更新のお知らせが出たときは、ファームウェアの更新を検討します。更新には不具合の修正や安全性の改善が含まれることがありますが、手順を誤ると設定が消えたり、一時的につながらなくなったりします。作業を始める前に、今の状態と戻し方を控えておくと、トラブルになっても落ち着いて対処できます。ルーターそのものの買い替えを考えている場合は[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、日々の安全設定は[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、電波の届き方が気になる場合は[Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)もあわせて参考にしてください。
 

@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで新規顧客の受け入れを効率化するチェックリスト"
-description: "新規顧客の受け入れ（オンボーディング）で、AIを使ってヒアリング項目、契約前後の確認、必要資料、キックオフ、連絡ルール、進行表、記録を整理する方法をまとめます。"
+title: AIで新規顧客の受け入れを効率化するチェックリスト
+description: 新規顧客の受け入れ（オンボーディング）で、AIを使ってヒアリング項目、契約前後の確認、必要資料、キックオフ、連絡ルール、進行表、記録を整理する方法をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1404.svg
 translation_key: ai-client-onboarding-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 新規顧客の受け入れは、初回のやり取りで信頼が決まります。AIは、ヒアリング項目の抜けを確認したり、案内文を整えたりするのに使えます。顧客情報の扱いと最終確認は人が行ってください。

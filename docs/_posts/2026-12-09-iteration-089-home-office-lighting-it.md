@@ -6,9 +6,20 @@ category: device
 translation_key: iteration-089-home-office-lighting
 lang: it
 permalink: /it/2026/12/09/iteration-089-home-office-lighting/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-089.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando si passa molto tempo davanti al monitor lavorando da casa, l'affaticamento degli occhi cambia in base alla luminosità e all'orientamento dell'illuminazione. Sia una luce troppo forte sia una troppo debole affaticano, quindi si regola in base al tipo di lavoro e all'ora del giorno. Qui riassumiamo i criteri di base per l'illuminazione della scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

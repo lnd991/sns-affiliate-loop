@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "外付けドライブを安全に取り外すチェックリスト"
-description: "外付けSSD・HDD・USBメモリを、書き込み中の抜去やデータ破損を避けて取り外すために、使用中の確認、取り出し操作、電源、再接続の手順を整理します。"
+title: 外付けドライブを安全に取り外すチェックリスト
+description: 外付けSSD・HDD・USBメモリを、書き込み中の抜去やデータ破損を避けて取り外すために、使用中の確認、取り出し操作、電源、再接続の手順を整理します。
 category: device
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1238.svg
 translation_key: external-drive-safe-removal-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 外付けドライブは、書き込み中に抜くとデータが壊れることがあります。ランプやアイコンだけで判断せず、OSの取り出し操作を使います。
 

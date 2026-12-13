@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Concentração no trabalho em casa — criar um ambiente que evita a multitarefa"
+title: Concentração no trabalho em casa — criar um ambiente que evita a multitarefa
 description: "Para manter a concentração no trabalho em casa, organizamos como evitar a multitarefa e ajustar o ambiente e as divisões das tarefas."
 category: desk
 translation_key: iteration-117-home-office-focus
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-117-home-office-focus/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-117.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Com a migração para o trabalho em casa, deixou de existir a contenção da concentração causada pelo ambiente físico, como no escritório. Em contrapartida, o controle da própria concentração se torna mais importante. Propomos um ambiente e hábitos para aumentar a concentração e evitar a multitarefa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

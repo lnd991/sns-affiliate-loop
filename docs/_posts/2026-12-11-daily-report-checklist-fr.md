@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Rapport journalier avant rédaction — consigner en fin de journée et rédiger le report"
+title: Rapport journalier avant rédaction — consigner en fin de journée et rédiger le report
 description: "Avant de rédiger un rapport journalier, voici la marche à suivre pour vérifier l'heure de consignation, les étapes du travail, l'écriture des chiffres, la rédaction du report, le destinataire et les conditions tarifaires."
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: daily-report-checklist
 lang: fr
 permalink: /fr/2026/12/11/daily-report-checklist/
 image: /assets/img/post-408.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Consigner brièvement en fin de journée facilite la préparation du lendemain matin. Un rapport journalier dure plus longtemps si l'on décide à quel moment écrire quoi et ce qui est reporté. Pour la synthèse à l'échelle de la semaine, voir aussi la vérification préalable du rapport hebdomadaire ; pour le compte rendu des réunions, voir aussi la vérification préalable du procès-verbal. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

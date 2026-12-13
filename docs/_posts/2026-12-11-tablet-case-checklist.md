@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "タブレットケースの導入前確認 — 対応する大きさと入れ方の確認"
-description: "タブレットケースを導入する前に、対応するタブレットの大きさ、入れ方、置き場所、蓋の開閉方法、取り外し方、料金条件を確認する手順を整理します。"
+title: タブレットケースの導入前確認 — 対応する大きさと入れ方の確認
+description: タブレットケースを導入する前に、対応するタブレットの大きさ、入れ方、置き場所、蓋の開閉方法、取り外し方、料金条件を確認する手順を整理します。
 category: device
 translation_key: tablet-case-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-245.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 タブレットをケースに入れて保管する場合、タブレットケースの導入を検討することがあります。選ぶ前に、対応するタブレットの大きさと入れ方を確認しておくことが大切です。タブレットの選び方は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)、置き方の確認は[タブレットスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/)も参考にしてください。
 

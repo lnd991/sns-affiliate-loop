@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procedura per usare la deviazione di chiamata — come ricevere le telefonate di lavoro e voci da verificare"
+title: Procedura per usare la deviazione di chiamata — come ricevere le telefonate di lavoro e voci da verificare
 description: "Riassumiamo i passaggi per verificare destinazione, orari di ricezione, registrazione dei messaggi, trattamento dei dati personali e condizioni di prezzo quando si usa la deviazione di chiamata per le telefonate di lavoro."
 category: business
 translation_key: phone-forwarding-checklist
 lang: it
 permalink: /it/2026/12/11/phone-forwarding-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-167.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Quando ci si concentra sul lavoro da remoto, può capitare di rimandare la risposta alle telefonate di lavoro. Se si usa la deviazione di chiamata, decidere in anticipo la destinazione, gli orari di ricezione e il metodo di registrazione dei messaggi aiuta a evitare risposte mancate. Per come procedere nella gestione dei clienti consulta anche la gestione dei clienti nel lavoro da remoto, e per l'organizzazione degli appuntamenti i [passaggi per l'organizzazione degli appuntamenti](/sns-affiliate-loop/it/2026/12/11/meeting-scheduling-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

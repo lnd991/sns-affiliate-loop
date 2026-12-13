@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Before you buy a cork board — checking what you pin up and caring for the surface"
+title: Before you buy a cork board — checking what you pin up and caring for the surface
 description: "A step-by-step guide to checking the range of things you pin up, the type of pushpins, where to put it, its size, surface care, and pricing terms before introducing a cork board."
 category: desk
 translation_key: cork-board-checklist
 lang: en
 permalink: /en/2026/12/11/cork-board-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-339.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Putting notes and schedules up on the wall increases how often they catch your eye. With a cork board, whether the weight of what you pin up matches the type of pushpin changes how comfortable it is to use. For choosing pushpins, the pushpin check before buying and, for ideas on the notes you stick up, the [sticky notes check before buying](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/) are also worth a look. This English edition does not carry the Japanese edition's affiliate link.
 

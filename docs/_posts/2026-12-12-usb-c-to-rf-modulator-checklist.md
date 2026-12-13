@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RFモジュレーター変換の導入前確認"
-description: "USB-Cの映像・音声をRFモジュレーター経由で古いテレビのアンテナ入力に出す前に、出力形式、対応解像度、音声の扱い、給電、テレビとの相性、料金の6点を仕様表と説明書で確かめる手順をまとめます。"
+title: USB-C→RFモジュレーター変換の導入前確認
+description: USB-Cの映像・音声をRFモジュレーター経由で古いテレビのアンテナ入力に出す前に、出力形式、対応解像度、音声の扱い、給電、テレビとの相性、料金の6点を仕様表と説明書で確かめる手順をまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1246.svg
 translation_key: usb-c-to-rf-modulator-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RF%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 古いテレビのアンテナ入力に、USB-Cしか映像出力を持たないノートPCの画面を映したいとき、RFモジュレーターという機器を思い浮かべます。ただしRFモジュレーターは、映像と音声をアンテナ用のRF信号に変換する装置で、USB-Cから直接RFが出る製品ばかりではありません。USB-C→HDMIやUSB-C→コンポジットの変換を組み合わせる構成が多いため、まずPC側の端子を[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)で確かめ、アナログ映像の扱いは[USB-C→RCA変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rca-adapter-checklist/)も参考にしてください。RFは古い機器向けの規格なので、商品ページの写真より仕様表と説明書の記載を優先して読みます。
 

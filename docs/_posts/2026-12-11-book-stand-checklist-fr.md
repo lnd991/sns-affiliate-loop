@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérifications avant l'installation d'un porte-livres — documents à poser et angle de lecture"
+title: Vérifications avant l'installation d'un porte-livres — documents à poser et angle de lecture
 description: "Avant d'installer un porte-livres, organisez la procédure de vérification de la taille des documents à poser, de l'emplacement, de la méthode d'ajustement de l'angle, de la stabilité et des conditions de prix."
 category: desk
 translation_key: book-stand-checklist
 lang: fr
 permalink: /fr/2026/12/11/book-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-196.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Si vous travaillez avec des livres ou des documents ouverts, vous pouvez envisager l'installation d'un porte-livres. Avant de choisir, il est important de vérifier la taille des documents à poser et l'emplacement sur le bureau. Pour l'agencement autour de l'écran, consultez également les vérifications avant l'installation d'un support pour smartphone, et pour la progression de l'apprentissage, les habitudes d'apprentissage dans le télétravail et les activités secondaires. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

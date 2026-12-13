@@ -6,9 +6,20 @@ category: desk
 translation_key: awl-checklist
 lang: en
 permalink: /en/2026/12/11/awl-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-381.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 An awl is useful when you want to make small holes in paper or add fold lines. Whether the thinness of the tip and your grip are well balanced changes how easily you can hit the spot you aim for. For tools that make holes, a hole punch before-you-buy check is helpful; for cutting tools, a utility knife before-you-buy check is helpful too. This English edition does not carry the Japanese edition's affiliate link.
 

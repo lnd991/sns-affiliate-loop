@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Fadiga ocular no trabalho em casa — corte de luz azul e como olhar para a tela"
+title: Fadiga ocular no trabalho em casa — corte de luz azul e como olhar para a tela
 description: "Quando o tempo em frente à tela aumenta no trabalho em casa, organizamos como escolher óculos com corte de luz azul e hábitos para descansar os olhos."
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-099-home-office-blue-light/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-099.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 No trabalho em casa, o tempo em frente à tela aumenta e a fadiga ou o ressecamento dos olhos se tornam mais comuns. Óculos com corte de luz azul são uma opção, mas a distância até a tela e a forma de fazer pausas muitas vezes têm mais influência. Aqui organizamos métodos que você consegue manter sem esforço excessivo. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

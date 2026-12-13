@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Marketing d'une activité secondaire à domicile — présenter une valeur qui attire des clients"
-description: "Organiser la présentation de la valeur et la construction de la communication pour attirer des clients avec une activité secondaire à domicile. Voici l'ordre qui consiste à décider d'abord à qui transmettre quoi."
+title: Marketing d'une activité secondaire à domicile — présenter une valeur qui attire des clients
+description: Organiser la présentation de la valeur et la construction de la communication pour attirer des clients avec une activité secondaire à domicile. Voici l'ordre qui consiste à décider d'abord à qui transmettre quoi.
 category: desk
 translation_key: iteration-128-home-office-marketing
 lang: fr
 permalink: /fr/2026/12/09/iteration-128-home-office-marketing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-128.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Le marketing et l'acquisition de clients dans le cadre du travail à domicile, pour une activité secondaire, sont indispensables à la croissance de cette activité. Voici des méthodes pour développer une activité secondaire commencée à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

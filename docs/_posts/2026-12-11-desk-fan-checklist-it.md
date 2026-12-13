@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un ventilatore da scrivania — posizione e direzione del flusso d'aria"
+title: Controlli prima di introdurre un ventilatore da scrivania — posizione e direzione del flusso d'aria
 description: "Riassumiamo i passi per verificare posizione, regolazione della direzione dell'aria, alimentazione, gestione dei cavi, modalità di conservazione e condizioni di prezzo prima di introdurre un ventilatore da scrivania."
 category: desk
 translation_key: desk-fan-checklist
 lang: it
 permalink: /it/2026/12/11/desk-fan-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-211.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Se durante la stagione calda si lavora alla scrivania, può capitare di valutare l'introduzione di un ventilatore da scrivania. Prima della scelta è importante controllare la posizione e la direzione del flusso d'aria. Per i dispositivi intorno alla scrivania consulta anche i [controlli prima dell'acquisto di un umidificatore da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-humidifier-checklist/), e per i dispositivi per i piedi i [controlli prima dell'acquisto di uno scaldapiedi](/sns-affiliate-loop/it/2026/12/11/foot-warmer-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

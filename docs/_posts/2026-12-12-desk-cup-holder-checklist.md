@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスクのカップホルダーの導入前確認"
-description: "デスク用カップホルダーを買う前に、対応カップ径、取り付け方法、耐荷重、こぼれ対策、設置位置、料金の6点を確認する手順をまとめます。"
+title: デスクのカップホルダーの導入前確認
+description: デスク用カップホルダーを買う前に、対応カップ径、取り付け方法、耐荷重、こぼれ対策、設置位置、料金の6点を確認する手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-821.svg
 translation_key: desk-cup-holder-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2597%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅作業中に飲み物をこまめに口にしたいとき、マグを直に置くと書類やキーボードに近づき、倒したときの被害が大きくなります。デスク用カップホルダーはマグを机から少し浮かせて固定する小物ですが、カップが入らない、グラつく、取り付けられないといった失敗が多いのも事実です。机まわりを整える前に、[デスクオーガナイザーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)で置く物と場所を整理し、温かい飲み物中心なら[マグウォーマーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-mug-warmer-checklist/)、机の保護は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)もあわせて参考にしてください。
 

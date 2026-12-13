@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの始業前チェック — 5分で確認する電源・通信・資料"
-description: "在宅ワークの始業前に5分で確認したい電源・充電、通信、入力機器、資料と姿勢を、順番に点検する手順を整理します。"
+title: 在宅ワークの始業前チェック — 5分で確認する電源・通信・資料
+description: 在宅ワークの始業前に5分で確認したい電源・充電、通信、入力機器、資料と姿勢を、順番に点検する手順を整理します。
 category: desk
 translation_key: iteration-143-work-start-check
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
-date: 2026-12-11 00:00:00 +0900
+affiliate_advertiser: 楽天市場
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-143.svg
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワークでは、仕事を始める前の小さな不具合が午前中の作業を止めてしまうことがあります。電源ケーブルの接触不良、回線の不安定さ、開くはずの資料が見つからない。これらは仕事の後にまとめて調べると時間がかかるため、始業前の数分で順番に確認しておくと切り分けが速くなります。ここでは、毎日5分で終える始業前チェックの組み立て方を整理します。
 

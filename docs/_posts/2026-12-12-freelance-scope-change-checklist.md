@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "フリーランスの仕様変更・追加依頼の契約確認"
-description: "着手後の追加要望・仕様変更・納期変更を、変更内容、対象外、追加費用、修正回数、承認、納期、受入条件で確認します。"
+title: フリーランスの仕様変更・追加依頼の契約確認
+description: 着手後の追加要望・仕様変更・納期変更を、変更内容、対象外、追加費用、修正回数、承認、納期、受入条件で確認します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 translation_key: freelance-scope-change-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
 image: /assets/img/post-454.svg
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 仕事が始まったあとの「ついでに」「少しだけ」「やっぱり」は、契約の境界を変えることがあります。依頼者の意図と受注者の負担がずれないよう、変更を書面または確認できる記録で合意します。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ऑयल मार्कर लेने से पहले की पुष्टि — निशान लगाने वाली वस्तु और रखने की जगह की जाँच"
+title: ऑयल मार्कर लेने से पहले की पुष्टि — निशान लगाने वाली वस्तु और रखने की जगह की जाँच
 description: "ऑयल मार्कर लेने से पहले, निशान लगाने वाली वस्तुओं की सीमा, रखने की जगह, उपयोग का तरीका, आकार, भंडारण का तरीका और मूल्य शर्तों की पुष्टि कैसे करें, यह प्रक्रिया यहाँ संक्षेप में दी गई है।"
 category: learn
 translation_key: oil-marker-checklist
 lang: hi
 permalink: /hi/2026/12/11/oil-marker-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-314.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 दस्तावेज़ों या औज़ारों पर निशान लगाने के लिए ऑयल मार्कर लेने पर विचार करना पड़ सकता है। चुनने से पहले यह तय कर लेना ज़रूरी है कि किन वस्तुओं पर निशान लगाने हैं और मार्कर कहाँ रखा जाएगा। संबंधित जाँच के लिए [हाइलाइटर लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/highlighter-checklist/) और [बॉलपेन लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/ballpoint-pen-checklist/) भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

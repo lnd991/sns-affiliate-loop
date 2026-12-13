@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "副業・フリーランスの住民税 — 普通徴収と特別徴収、納付書が届いた後の確認"
-description: "個人住民税の普通徴収と特別徴収の違い、確定申告との関係、納付書が届く仕組み、口座振替と窓口確認、納め忘れを防ぐチェック手順を整理します。"
+title: 副業・フリーランスの住民税 — 普通徴収と特別徴収、納付書が届いた後の確認
+description: 個人住民税の普通徴収と特別徴収の違い、確定申告との関係、納付書が届く仕組み、口座振替と窓口確認、納め忘れを防ぐチェック手順を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-461.svg
 translation_key: freelance-resident-tax-payment
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 
 個人住民税は、前年の所得をもとに、1月1日時点で住んでいる市区町村が課税・徴収する税金です。所得税とは別に納める必要があるため、副業やフリーランスでは「いつ、どこから、何が届くのか」を把握しておくことが納め忘れ防止につながります。

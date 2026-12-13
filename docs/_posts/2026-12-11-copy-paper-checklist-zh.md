@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "复印纸的导入前确认 — 用途与纸张厚度的确认"
-description: "在导入复印纸之前，整理确认使用用途的范围、纸张厚度的参考、与打印的适配性、保管方法、放置位置、价格条款的步骤。"
+title: 复印纸的导入前确认 — 用途与纸张厚度的确认
+description: 在导入复印纸之前，整理确认使用用途的范围、纸张厚度的参考、与打印的适配性、保管方法、放置位置、价格条款的步骤。
 category: desk
 translation_key: copy-paper-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/copy-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-372.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 用于打印或记笔记的纸，用途确定后更容易选择。复印纸会因使用场景与纸张厚度是否匹配，而影响透印和卡纸的难易程度。打印设备的确认，可参考打印机的导入前确认；书写用纸的选择，可参考笔记本的导入前确认。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Alimentation électrique et prises en télétravail — câblage et choix d'équipement pour travailler en sécurité"
+title: Alimentation électrique et prises en télétravail — câblage et choix d'équipement pour travailler en sécurité
 description: "Nous organisons comment choisir l'alimentation électrique et les prises pour les PC, moniteurs et périphériques utilisés en télétravail, ainsi que les points de câblage sûr. Sur la base des lignes directrices de sécurité électrique et de la pratique réelle du câblage, nous présentons une liste de contrôle pour prévenir les risques d'incendie et les problèmes d'équipement."
 category: network
 translation_key: iteration-083-home-office-power
 lang: fr
 permalink: /fr/2026/12/09/iteration-083-home-office-power/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-083.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Nous organisons comment choisir l'alimentation électrique et les prises pour les PC, moniteurs, imprimantes et autres périphériques utilisés en télétravail, ainsi que les points de câblage sûr. Brancher des appareils dépassant la capacité d'une prise domestique comporte un risque de surchauffe et d'incendie. Nous présentons ici les connaissances de base sur la sécurité électrique et la manière de choisir un équipement de câblage adapté au bureau à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

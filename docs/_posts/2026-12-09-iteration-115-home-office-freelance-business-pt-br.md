@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Contabilização de despesas e procedimentos de cobrança para freelancers — a prática que protege a sua receita"
-description: "Organiza os pontos de verificação práticos ao registrar despesas e conduzir os procedimentos de cobrança como freelancer."
+title: Contabilização de despesas e procedimentos de cobrança para freelancers — a prática que protege a sua receita
+description: Organiza os pontos de verificação práticos ao registrar despesas e conduzir os procedimentos de cobrança como freelancer.
 category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-115-home-office-freelance-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-115.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Para freelancers que obtêm renda com trabalho em casa ou atividades paralelas, o registro de despesas e o procedimento de cobrança são tarefas importantes para proteger o negócio. O registro adequado das despesas e um fluxo de cobrança ágil evitam problemas fiscais e confusões na operação do negócio. Propomos aqui a prática de gestão de despesas e de cobrança no trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

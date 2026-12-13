@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家工作的电源与插座 — 安全持续工作的布线与设备选择"
-description: "整理居家工作中使用的 PC 和显示器、周边设备的电源与插座选择方法、安全布线要点。基于电气安全指南和实际布线实务，提示防止火灾风险和设备故障的检查表。"
+title: 居家工作的电源与插座 — 安全持续工作的布线与设备选择
+description: 整理居家工作中使用的 PC 和显示器、周边设备的电源与插座选择方法、安全布线要点。基于电气安全指南和实际布线实务，提示防止火灾风险和设备故障的检查表。
 category: network
 translation_key: iteration-083-home-office-power
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-083-home-office-power/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-083.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 整理居家工作中使用的 PC 和显示器、打印机等周边设备的电源与插座选择方法、安全布线要点。连接超过家用插座容量的设备存在过热、火灾的风险。这里提示电气安全的基础知识，以及适合居家办公室的布线设备的选择方法。本中文版不包含日文版的联盟广告链接。
 

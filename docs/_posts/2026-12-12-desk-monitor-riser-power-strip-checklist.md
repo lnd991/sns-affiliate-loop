@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "電源タップを下に置けるモニター台の導入前確認"
-description: "電源タップを下に収めるモニター台を買う前に、タップの寸法・耐荷重・コードの取り回し・放熱・台のサイズ・料金の6点を、自分の机と機器の実測値で確かめる手順をまとめます。"
+title: 電源タップを下に置けるモニター台の導入前確認
+description: 電源タップを下に収めるモニター台を買う前に、タップの寸法・耐荷重・コードの取り回し・放熱・台のサイズ・料金の6点を、自分の机と機器の実測値で確かめる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1290.svg
 translation_key: desk-monitor-riser-power-strip-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=OA%E3%82%BF%E3%83%83%E3%83%97&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 電源タップをモニター台の下に置けると、机の上に散らばるコンセントとケーブルを1か所にまとめられます。ただし、台の内側は思ったより狭く、タップの厚みや差込口の向きによっては入らなかったり、コードが挟まったりします。発熱する機器を密閉に近い空間へ入れることになるため、収納先として見た目だけで選ぶのは避けたいところです。画面を支える台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、タップ自体の安全性は[電源タップカバーの導入前確認](/sns-affiliate-loop/2026/12/12/power-strip-cover-checklist/)、配線のまとめ方は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)も参考にしてください。
 

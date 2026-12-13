@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل إدخال لوح الكتابة المشبكي — تأكيد المستندات المراد تثبيتها والحجم"
-description: "خطوات تأكيد نطاق المستندات المراد تثبيتها والحجم وطريقة التثبيت ومكان الحفظ وطريقة الإزالة وشروط الأسعار قبل إدخال لوح الكتابة المشبكي."
+title: التحقق قبل إدخال لوح الكتابة المشبكي — تأكيد المستندات المراد تثبيتها والحجم
+description: خطوات تأكيد نطاق المستندات المراد تثبيتها والحجم وطريقة التثبيت ومكان الحفظ وطريقة الإزالة وشروط الأسعار قبل إدخال لوح الكتابة المشبكي.
 category: business
 translation_key: clipboard-checklist
 lang: ar
 permalink: /ar/2026/12/11/clipboard-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-275.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 عند التعامل مع المستندات بتثبيتها، قد تفكر في إدخال لوح الكتابة المشبكي. وقبل الاختيار، من المهم تأكيد نطاق المستندات المراد تثبيتها وحجمها. راجع أيضًا [التحقق قبل إدخال حافظة المستندات](/sns-affiliate-loop/ar/2026/12/11/document-case-checklist/) لحفظ المستندات، و[التحقق قبل إدخال حافظة الأوراق](/sns-affiliate-loop/ar/2026/12/11/binder-checklist/) لطريقة تجليد المستندات. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画編集のプロジェクト管理を始める前の確認項目"
-description: "動画編集のプロジェクトを始める前に、フォルダ構成、ファイル命名、素材の保管、バックアップ、版の管理、書き出しの整理の6項目を決めておく手順をまとめます。"
+title: 動画編集のプロジェクト管理を始める前の確認項目
+description: 動画編集のプロジェクトを始める前に、フォルダ構成、ファイル命名、素材の保管、バックアップ、版の管理、書き出しの整理の6項目を決めておく手順をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-659.svg
 translation_key: video-editing-project-management-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 動画編集は、撮影素材、音声、テロップ、書き出したファイルが増えるほど、どれが最新か分からなくなります。作業を始める前に保存のルールを決めておくと、後からの探し直しや上書きを減らせます。編集の全体像は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、書き出しの数値は[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)、保存先の選び方は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)も参考にしてください。
 

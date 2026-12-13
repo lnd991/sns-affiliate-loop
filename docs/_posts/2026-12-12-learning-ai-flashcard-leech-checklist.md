@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIでリーチカードを直すときの確認項目"
-description: "何度も間違えるリーチカードをAIで直す前に、リーチの見分け方、間違いの原因の分け方、カードの分割、問いの書き直し、内容を捨てる判断、直した後の見直しを順に確認します。"
+title: AIでリーチカードを直すときの確認項目
+description: 何度も間違えるリーチカードをAIで直す前に、リーチの見分け方、間違いの原因の分け方、カードの分割、問いの書き直し、内容を捨てる判断、直した後の見直しを順に確認します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50069-learning-ai-flashcard-leech-checklist.svg
 translation_key: learning-ai-flashcard-leech-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 何度復習しても間違えるカードは「リーチ」と呼ばれ、復習の時間を吸い取り、学習全体のテンポを重くします。AIは問いの書き直しや分割の下書きを速く作れますが、意味を取り違えたまま整った文章を返すこともあります。AIに渡す前に、リーチの扱い方は[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を押さえておくと、自分で直す範囲と任せる範囲が分かれます。
 

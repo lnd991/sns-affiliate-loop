@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Laptop atau PC desktop untuk kerja jarak jauh — cara memilih sesuai tujuan penggunaan"
+title: Laptop atau PC desktop untuk kerja jarak jauh — cara memilih sesuai tujuan penggunaan
 description: "Saat bekerja lama dari rumah, Anda perlu mempertimbangkan apakah laptop atau PC desktop lebih cocok. Kami merangkum poin pemilihan berdasarkan persyaratan OS dan jenis pekerjaan."
 category: device
 translation_key: iteration-078-home-office-pc-choice
 lang: id
 permalink: /id/2026/12/09/iteration-078-home-office-pc-choice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-078.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Jika bekerja dari rumah, pilihan antara laptop dan PC desktop bergantung pada jenis pekerjaan. Jika mengutamakan mobilitas, laptop lebih cocok; jika mengutamakan kemampuan ekspansi dan performa, PC desktop lebih tepat. Berikut kami rangkum poin-poin pertimbangan berdasarkan persyaratan OS dan jenis pekerjaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

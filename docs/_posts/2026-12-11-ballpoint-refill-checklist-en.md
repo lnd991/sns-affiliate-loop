@@ -6,9 +6,20 @@ category: learn
 translation_key: ballpoint-refill-checklist
 lang: en
 permalink: /en/2026/12/11/ballpoint-refill-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-388.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 When the ink runs faint as you keep writing, there is a way to replace only the refill without changing the body. Whether a refill fits properly depends on matching the body's model and the refill length. For choosing a body, see [Ballpoint pen before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-pen-checklist/); for refilling ink, see Fountain pen ink before you buy. This English edition does not carry the Japanese edition's affiliate link.
 

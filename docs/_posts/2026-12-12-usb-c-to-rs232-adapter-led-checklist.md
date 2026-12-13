@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "USB-C→RS-232アダプターのLED表示の導入前確認"
-description: "USB-C→RS-232アダプターのTX・RX・PWRのLEDが何を表し、点滅から分かることと分からないことを、RS-232の負論理、対応OS、料金とあわせて整理します。"
+title: USB-C→RS-232アダプターのLED表示の導入前確認
+description: USB-C→RS-232アダプターのTX・RX・PWRのLEDが何を表し、点滅から分かることと分からないことを、RS-232の負論理、対応OS、料金とあわせて整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50169-usb-c-to-rs232-adapter-led-checklist.svg
 translation_key: usb-c-to-rs232-adapter-led-checklist
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 USB-C→RS-232アダプターのLEDは、ルーターのコンソールや測定器のログ取りの切り分けに役立ちますが、「通信できている」証明にはなりません。ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ループバックは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-loopback-checklist/)も参考にしてください。
 

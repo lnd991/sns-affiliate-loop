@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Web meeting notes and recording — steps to check before using a voice recorder"
+title: Web meeting notes and recording — steps to check before using a voice recorder
 description: "When using a voice recorder or similar for web meeting notes or recording, this organizes the checks before recording, where to store recordings, and how to check transcription results."
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: en
 permalink: /en/2026/12/11/voice-recorder-meeting-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-157.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When recording the content of a web meeting, deciding in advance how to take notes and how to handle the recording makes it easier to check the content later. For audio checks for web meetings, see also Web meeting audio check. This English edition does not carry the Japanese edition's affiliate link.
 

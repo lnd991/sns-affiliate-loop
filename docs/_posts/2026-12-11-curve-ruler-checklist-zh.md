@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "曲线尺购买前确认 — 贴合方式与保养"
-description: "在购买曲线尺之前，请确认需要绘制的曲线范围、贴合顺序、曲线种类、材质的柔韧性、保养方法和价格条款。"
+title: 曲线尺购买前确认 — 贴合方式与保养
+description: 在购买曲线尺之前，请确认需要绘制的曲线范围、贴合顺序、曲线种类、材质的柔韧性、保养方法和价格条款。
 category: learn
 translation_key: curve-ruler-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/curve-ruler-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-437.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 像地图或图表那样，有时需要手绘无法用直线画出的曲线。使用曲线尺时，先确定贴合位置再画线，接缝会更平滑。画直线的工具请参考直线尺的购买前确认，确认角度的工具请参考三角尺的购买前确认。本中文版不包含日文版的联盟广告链接。
 

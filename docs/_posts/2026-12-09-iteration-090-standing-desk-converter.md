@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "スタンディングデスクコンバーター — 座位と立位を無理なく使い分ける"
-description: "既存のデスクに載せるスタンディングデスクコンバーターの選び方と、座位・立位を切り替えるときの注意点を整理します。"
+title: スタンディングデスクコンバーター — 座位と立位を無理なく使い分ける
+description: 既存のデスクに載せるスタンディングデスクコンバーターの選び方と、座位・立位を切り替えるときの注意点を整理します。
 category: device
 translation_key: iteration-090-standing-desk-converter
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-090.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 スタンディングデスクコンバーターは、既存のデスクの上に置いて高さを変える器具です。新しいデスクを買わずに座位と立位を切り替えられますが、長時間立ち続けることが目的ではありません。ここでは、選び方と使い分けの注意点を整理します。
 

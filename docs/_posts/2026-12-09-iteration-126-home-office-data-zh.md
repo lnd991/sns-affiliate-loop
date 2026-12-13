@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "远程办公的数据管理 — 保管、共享与废弃的整理"
-description: "总结按保管、共享与废弃等场景整理远程办公业务数据的方法。介绍区分保存位置与共享范围的步骤。"
+title: 远程办公的数据管理 — 保管、共享与废弃的整理
+description: 总结按保管、共享与废弃等场景整理远程办公业务数据的方法。介绍区分保存位置与共享范围的步骤。
 category: desk
 translation_key: iteration-126-home-office-data
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-126-home-office-data/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-126.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在远程办公、副业的居家作业中，业务数据容易增加。通过系统管理数据，可以保持工作的效率和质量。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "পড়ার লাইট ব্যবহারের আগে যাচাই — লাগানোর জায়গা ও উজ্জ্বলতার যাচাই"
+title: পড়ার লাইট ব্যবহারের আগে যাচাই — লাগানোর জায়গা ও উজ্জ্বলতার যাচাই
 description: "পড়ার লাইট ব্যবহারের আগে লাগানোর জায়গা, উজ্জ্বলতা সমন্বয়, বিদ্যুৎ সংযোগের উপায়, রাখার জায়গা ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: book-light-checklist
 lang: bn
 permalink: /bn/2026/12/11/book-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-227.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 পড়ার লাইট ব্যবহারের কথা ভাবলে, বেছে নেওয়ার আগে লাগানোর জায়গা ও উজ্জ্বলতার সমন্বয় যাচাই করে নেওয়া গুরুত্বপূর্ণ। বই রাখার জায়গার সঙ্গে মিলিয়ে [বুক স্ট্যান্ড ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/book-stand-checklist/)ও দেখুন। ডেস্কের সামগ্রিক আলোর পরিকল্পনার জন্য বাড়ি থেকে কাজের ডেস্কের আলোও দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

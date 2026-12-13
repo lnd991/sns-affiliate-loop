@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "PCのスリープ・電源設定チェックリスト"
-description: "作業中の自動スリープ、更新後の再起動、バッテリーの持ち、外部モニターや外付け機器の接続が切れる問題を、電源設定の項目ごとに整理します。"
+title: PCのスリープ・電源設定チェックリスト
+description: 作業中の自動スリープ、更新後の再起動、バッテリーの持ち、外部モニターや外付け機器の接続が切れる問題を、電源設定の項目ごとに整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-744.svg
 translation_key: pc-sleep-settings-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=UPS&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 作業中に画面が消える、外付け機器が切れる、朝に電源が入らない。これらは電源設定の1項目で直ることがあります。まず何分後に何が起きるかを確認します。
 

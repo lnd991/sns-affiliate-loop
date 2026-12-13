@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ハンディクリーナーの導入前確認 — 吸う範囲と置き場所の確認"
-description: "ハンディクリーナーを導入する前に、吸う範囲、置き場所、充電の取り方、ごみの扱い、収納方法、料金条件を確認する手順を整理します。"
+title: ハンディクリーナーの導入前確認 — 吸う範囲と置き場所の確認
+description: ハンディクリーナーを導入する前に、吸う範囲、置き場所、充電の取り方、ごみの扱い、収納方法、料金条件を確認する手順を整理します。
 category: desk
 translation_key: handheld-cleaner-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-223.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 デスク周りに落ちた細かいごみを片付ける場合、ハンディクリーナーの導入を検討することがあります。選ぶ前に、吸う範囲と置き場所を確認しておくことが大切です。デスク周りの整理は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、紙類の管理は[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
 

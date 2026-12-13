@@ -6,9 +6,20 @@ category: business
 translation_key: iteration-071-invoice-practice
 lang: es
 permalink: /es/2026/12/09/iteration-071-invoice-practice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-071.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Cuando un autónomo empieza a emitir y recibir facturas, llega el momento de comprobar la adaptación al sistema de facturas. El sistema de facturas del impuesto al consumo comenzó el 1 de octubre de 2023. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

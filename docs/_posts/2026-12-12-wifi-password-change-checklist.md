@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "Wi-Fiパスワード変更前後の確認チェックリスト"
-description: "Wi-Fiのパスワードを変える前に控えておく設定、変更後に再接続する機器、ゲスト回線やスマート家電への影響、元に戻せないときの備えを順に整理します。"
+title: Wi-Fiパスワード変更前後の確認チェックリスト
+description: Wi-Fiのパスワードを変える前に控えておく設定、変更後に再接続する機器、ゲスト回線やスマート家電への影響、元に戻せないときの備えを順に整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-765.svg
 translation_key: wifi-password-change-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワーク中にWi-Fiのパスワードを変えると、作業中のPCやスマートフォンが切断され、家族の端末や家電もまとめてつながらなくなることがあります。変更そのものは数分で終わりますが、「どの機器がつながらないのか」をあとから追う作業が一番時間を取ります。管理画面の場所とログイン方法は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、日々の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、新しいパスワードの保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)もあわせて参考にしてください。
 

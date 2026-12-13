@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat de papier pour copie — usage et épaisseur du papier"
+title: Vérification avant achat de papier pour copie — usage et épaisseur du papier
 description: "Avant d'adopter du papier pour copie : étendue des usages prévus, épaisseur indicative du papier, compatibilité avec l'impression, méthode de conservation, emplacement et conditions tarifaires, à vérifier dans la notice."
 category: desk
 translation_key: copy-paper-checklist
 lang: fr
 permalink: /fr/2026/12/11/copy-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-372.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Le papier destiné à l'impression ou aux notes se choisit plus facilement lorsque l'usage est déterminé. Pour le papier pour copie, la concordance entre le contexte d'utilisation et l'épaisseur du papier change la transparence et la facilité de bourrage. Pour la vérification de l'appareil d'impression, consultez aussi la vérification avant achat d'une imprimante, et pour le choix du papier d'écriture, la vérification avant achat d'un cahier. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

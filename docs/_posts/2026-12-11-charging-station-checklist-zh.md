@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "充电站导入前确认 — 要充电的设备与摆放位置确认"
-description: "在导入充电站之前，整理确认要充电的设备、摆放位置、电源的取法、是否需要同时充电和价格条款的步骤。"
+title: 充电站导入前确认 — 要充电的设备与摆放位置确认
+description: 在导入充电站之前，整理确认要充电的设备、摆放位置、电源的取法、是否需要同时充电和价格条款的步骤。
 category: device
 translation_key: charging-station-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/charging-station-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-221.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 如果要为多台设备集中充电，有时可以考虑导入充电站。在选择之前，确认要充电的设备和摆放位置很重要。线缆充电请参考[USB-C 充电器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-charger-checklist/)，放置式充电请参考[放置式充电导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-charger-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procedura di ordine per la stampa online — preparazione e controlli dei dati del manoscritto"
+title: Procedura di ordine per la stampa online — preparazione e controlli dei dati del manoscritto
 description: "Riassumiamo le procedure per preparare i dati del manoscritto, il formato finito, le copie e i tempi di consegna, le condizioni di prezzo e la verifica delle bozze quando si ordina una stampa online."
 category: business
 translation_key: online-printing-checklist
 lang: it
 permalink: /it/2026/12/11/online-printing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-180.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Quando si ordinano stampe come volantini, a volte si usa la stampa online. Prima di ordinare è importante decidere come preparare i dati del manoscritto e come verificare il risultato finito. Per la stampa dei biglietti di auguri di fine anno consulta anche i controlli per la stampa dei biglietti di auguri di fine anno per il lavoro, e per l'ordine dei biglietti da visita la procedura di ordine dei biglietti da visita per il lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

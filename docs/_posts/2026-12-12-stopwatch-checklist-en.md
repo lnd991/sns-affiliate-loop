@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Stopwatch before you buy — checking measurement units and how you keep records"
+title: Stopwatch before you buy — checking measurement units and how you keep records
 description: "How to check a stopwatch's measurement unit, lap operation, display reading, record keeping, battery, and pricing terms."
 category: learn
 translation_key: stopwatch-checklist
 lang: en
 permalink: /en/2026/12/12/stopwatch-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-443.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 It is hard to know how long a single task or study block took until it is over. A stopwatch times exactly from start to stop and also records laps for each segment, so you can look back later at the gap between estimate and actual. If you want to use the time you measure to build habits, reading this together with [learning habits for working from home and side work](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/) and [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/) makes it easier to decide what to do with the records. This English edition does not carry the Japanese edition's affiliate link.
 

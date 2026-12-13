@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "パンチの導入前確認 — 穴の位置とごみの扱いの確認"
-description: "パンチを導入する前に、穴を開ける書類の範囲、穴の位置、一度に開ける枚数、ごみの扱い、置き場所、料金条件を確認する手順を整理します。"
+title: パンチの導入前確認 — 穴の位置とごみの扱いの確認
+description: パンチを導入する前に、穴を開ける書類の範囲、穴の位置、一度に開ける枚数、ごみの扱い、置き場所、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: hole-punch-checklist
 image: /assets/img/post-376.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 書類をファイルに綴じるために、穴を開ける場面があります。パンチは、穴の位置と開ける枚数が書類に合っているかで、きれいに開くかどうかが変わります。綴じる道具は[リングファイルの導入前確認](/sns-affiliate-loop/2026/12/11/ring-file-checklist/)、穴あきの書類をまとめる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 

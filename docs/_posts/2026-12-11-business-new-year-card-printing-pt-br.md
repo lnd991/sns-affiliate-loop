@@ -6,9 +6,20 @@ category: business
 translation_key: business-new-year-card-printing
 lang: pt-BR
 permalink: /pt-br/2026/12/11/business-new-year-card-printing/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-147.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Os cartões de Ano-Novo para o trabalho costumam ser preparados de uma vez, no período atribulado do fim do ano. Quando a impressão é terceirizada, erros nos dados ou prazos ignorados afetam diretamente a impressão causada ao destinatário. Aqui organizamos o procedimento de conferir endereços, texto, quantidade e prazo antes de terceirizar. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

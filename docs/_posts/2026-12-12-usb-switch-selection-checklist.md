@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB切替器の選び方の導入前確認 — 切り替える機器・端子形状・キーボードマウス対応・給電・速度・料金"
-description: "USB切替器を選ぶ前に、切り替えたい機器、端子形状、キーボードとマウスの対応、給電、速度、料金の6項目を説明書と突き合わせる手順を整理します。"
+title: USB切替器の選び方の導入前確認 — 切り替える機器・端子形状・キーボードマウス対応・給電・速度・料金
+description: USB切替器を選ぶ前に、切り替えたい機器、端子形状、キーボードとマウスの対応、給電、速度、料金の6項目を説明書と突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-670.svg
 translation_key: usb-switch-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB%E5%88%87%E6%9B%BF%E5%99%A8&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワークで会社のPCと自分のPCを並べて使うと、キーボードとマウスをその都度抜き差しする手間が増えます。USB切替器は、1組の周辺機器を複数のPCで共有するための機器ですが、端子の数だけで選ぶと、切り替えた先でキーボードが反応しない、外付けストレージの転送が遅い、給電が足りないといった食い違いが起きます。買う前に、切り替えたい機器とPCを書き出し、何を優先するかを決めておきましょう。USB接続の基本は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、複数の機器をまとめる方法は[ドッキングステーションの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/)、共有する入力機器は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)も参考にしてください。
 

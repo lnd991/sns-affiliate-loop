@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Creare un sito web per il lavoro secondario e una pagina di acquisizione clienti — come costruire la propria base di comunicazione"
+title: Creare un sito web per il lavoro secondario e una pagina di acquisizione clienti — come costruire la propria base di comunicazione
 description: "Riassumiamo come organizzare gli obiettivi, la struttura delle pagine e le revisioni dopo la pubblicazione quando si gestisce un sito web per un lavoro secondario da casa."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: it
 permalink: /it/2026/12/09/iteration-141-home-office-hp/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-141.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Nel lavoro secondario da casa, un sito web diventa la base da cui diffondere le informazioni. Qui riassumiamo il percorso che va dalla definizione di obiettivi e destinatari alla struttura delle pagine, fino alle revisioni dopo la pubblicazione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

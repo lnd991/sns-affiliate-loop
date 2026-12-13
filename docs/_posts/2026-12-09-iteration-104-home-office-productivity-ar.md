@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "عادات العمل في العمل من المنزل — روتين البدء والانتهاء"
-description: "نرتّب روتين ما قبل بدء العمل وأثناءه وبعد الانتهاء، وطريقة تدوين السجلات، للحفاظ على التركيز أثناء العمل من المنزل."
+title: عادات العمل في العمل من المنزل — روتين البدء والانتهاء
+description: نرتّب روتين ما قبل بدء العمل وأثناءه وبعد الانتهاء، وطريقة تدوين السجلات، للحفاظ على التركيز أثناء العمل من المنزل.
 category: device
 translation_key: iteration-104-home-office-productivity
 lang: ar
 permalink: /ar/2026/12/09/iteration-104-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-104.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 في العمل من المنزل، غالبًا ما يضيع الحد الفاصل بين بداية يوم العمل ونهايته. وإذا حددت طريقة بدء العمل وإنهائه، صار التحول بين حالات التركيز أسهل، وقلّ الوقت الذي يمضي بلا هدف. نرتّب هنا عادات يمكن المداومة عليها دون مشقة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Working habits when working from home — routines for starting and finishing work"
+title: Working habits when working from home — routines for starting and finishing work
 description: "How to organize routines before, during, and after work, and how to keep records, so you can stay focused when working from home."
 category: device
 translation_key: iteration-104-home-office-productivity
 lang: en
 permalink: /en/2026/12/09/iteration-104-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-104.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 When working from home, the boundaries between starting and finishing work can easily become vague. Deciding how you will start and finish your work makes it easier to switch into focus, and reduces the time spent drifting on without a clear break. Below are habits you can continue without putting strain on yourself. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Checks vor der Anschaffung einer Dokumentenbox – Unterlagen und Größe prüfen"
+title: Checks vor der Anschaffung einer Dokumentenbox – Unterlagen und Größe prüfen
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung einer Dokumentenbox den Umfang der Unterlagen, die Größe, den Aufbewahrungsort, die Anzahl der Trennwände, das Öffnen und Schließen sowie die Preisbedingungen prüfen."
 category: business
 translation_key: document-case-checklist
 lang: de
 permalink: /de/2026/12/11/document-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-238.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Wenn Sie Dokumente gesammelt aufbewahren möchten, kann eine Dokumentenbox infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der Unterlagen und die Größe zu prüfen. Zur stehenden Aufbewahrung von Dokumenten lesen Sie auch die Checks vor der Anschaffung eines Aktenständers, und zum Umgang mit unnötigen Dokumenten die Checks vor der Anschaffung eines Aktenvernichters. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

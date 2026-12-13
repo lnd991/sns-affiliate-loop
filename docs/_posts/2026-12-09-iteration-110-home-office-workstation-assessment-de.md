@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Arbeitsplatz überprüfen – die Arbeitsumgebung regelmäßig kontrollieren"
+title: Arbeitsplatz überprüfen – die Arbeitsumgebung regelmäßig kontrollieren
 description: "Um die Arbeitsumgebung bei der Heimarbeit regelmäßig zu kontrollieren, fassen wir Prüfpunkte für Schreibtisch, Stuhl, Monitor und Peripheriegeräte zusammen."
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: de
 permalink: /de/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-110.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Die Arbeitsumgebung ist nicht mit einer einmaligen Einrichtung erledigt. Wenn sich der Sitzkomfort des Stuhls ändert, ein Monitor hinzukommt oder sich die Kleidung je nach Jahreszeit ändert, passen bereits stimmige Einstellungen nicht mehr. Hier fassen wir Prüfpunkte für die regelmäßige Kontrolle zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

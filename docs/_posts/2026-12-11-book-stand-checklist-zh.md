@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "书立导入前确认 — 放置资料与角度的确认"
-description: "导入书立之前，请确认要放置资料的大小、放置位置、角度调整的方法、稳定性和费用条件等步骤。"
+title: 书立导入前确认 — 放置资料与角度的确认
+description: 导入书立之前，请确认要放置资料的大小、放置位置、角度调整的方法、稳定性和费用条件等步骤。
 category: desk
 translation_key: book-stand-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/book-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-196.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 打开书籍或资料进行作业时，可能会考虑导入书立。在选择之前，确认要放置的资料的大小和桌面上的放置位置很重要。屏幕周围的摆放方式还可参考智能手机支架导入前确认，学习的推进方式还可参考居家办公与副业的学习习惯。本中文版不包含日文版的联盟广告链接。
 

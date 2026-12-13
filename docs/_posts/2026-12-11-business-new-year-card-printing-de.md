@@ -6,9 +6,20 @@ category: business
 translation_key: business-new-year-card-printing
 lang: de
 permalink: /de/2026/12/11/business-new-year-card-printing/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-147.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Berufliche Neujahrskarten bereitet man in der hektischen Zeit zum Jahresende in einem Rutsch vor. Bei einer externen Druckvergabe wirken sich Datenfehler oder übersehene Liefertermine unmittelbar auf den Eindruck beim Empfänger aus. Hier fassen wir die Schritte zusammen, mit denen Sie vor der Vergabe Adressen, Text, Auflage und Liefertermin prüfen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

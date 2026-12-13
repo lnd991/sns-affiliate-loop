@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: ru
 permalink: /ru/2026/12/09/iteration-067-home-desk-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-067.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 В отличие от офиса компании, рабочее место дома вы настраиваете сами. Зато никто, кроме вас, его не проверяет. Руководство Министерства здравоохранения, труда и благосостояния Японии «Об управлении охраной труда при работе с информационным оборудованием» описывает подход к организации среды и методов работы за компьютером. Прежде чем менять стул или стол, проверьте нынешнюю обстановку по 6 пунктам. В этой русской версии нет партнёрской ссылки из японской версии.
 

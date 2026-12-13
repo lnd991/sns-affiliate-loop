@@ -3,12 +3,23 @@ layout: post
 title: "Antes de comprar una regla: qué medir y dónde guardarla"
 description: "Pasos para comprobar el alcance de lo que va a medir, el lugar donde guardarla, el uso, el tamaño, la forma de conservarla y las condiciones de precio antes de comprar una regla."
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: ruler-checklist
 lang: es
 permalink: /es/2026/12/11/ruler-checklist/
 image: /assets/img/post-296.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Cuando necesita medir objetos, puede plantearse comprar una regla. Antes de elegirla, conviene comprobar el alcance de lo que va a medir y el lugar donde la guardará. Para otras comprobaciones relacionadas, consulte también [Antes de comprar una cortadora de papel](/sns-affiliate-loop/es/2026/12/11/paper-cutter-checklist/) y [Antes de comprar un cuaderno](/sns-affiliate-loop/es/2026/12/11/notebook-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

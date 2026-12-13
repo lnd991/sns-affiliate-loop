@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで推薦状・紹介文を依頼するチェックリスト"
-description: "仕事や応募で推薦状や紹介文を頼むときに、必要な場面、頼む相手、AIに渡してよい情報、依頼メール、伝える材料、相手の負担を減らす工夫、下書き、事実確認、お礼、保存をまとめます。"
+title: AIで推薦状・紹介文を依頼するチェックリスト
+description: 仕事や応募で推薦状や紹介文を頼むときに、必要な場面、頼む相手、AIに渡してよい情報、依頼メール、伝える材料、相手の負担を減らす工夫、下書き、事実確認、お礼、保存をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-9081.svg
 translation_key: ai-recommendation-letter-request-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 推薦状は、自分では書けない第三者の評価です。AIは依頼文や材料の整理、下書きに使えますが、最終的な内容は推薦者が自分の言葉で確認・署名するものです。

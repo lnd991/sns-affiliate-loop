@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "オンライン面接の環境準備 — カメラ・照明・音声・回線を直前までに整える"
-description: "オンライン面接で映り方・聞こえ方・接続の不安を減らすため、カメラの高さと目線、照明と背景、マイクとエコー対策、回線テストと予備手段、アプリの更新と表示名、手元資料、姿勢、ミュート操作、接続が切れたときの動き、お礼メールまでをチェックリスト形式でまとめます。"
+title: オンライン面接の環境準備 — カメラ・照明・音声・回線を直前までに整える
+description: オンライン面接で映り方・聞こえ方・接続の不安を減らすため、カメラの高さと目線、照明と背景、マイクとエコー対策、回線テストと予備手段、アプリの更新と表示名、手元資料、姿勢、ミュート操作、接続が切れたときの動き、お礼メールまでをチェックリスト形式でまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-867.svg
 translation_key: online-interview-preparation
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 オンライン面接は、話す内容に加えて映り方・聞こえ方・接続の安定で印象が変わります。前日までに決めることと当日に確認することを分けて準備しましょう。面接の受け答えやマナーは、[新卒応援ハローワーク](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000132220.html)で相談できます。
 

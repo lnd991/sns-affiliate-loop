@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで1on1面談の準備をするチェックリスト"
-description: "上司やフリーランスが1on1面談を準備するときに、目的、相手との関係、AIに渡してよい情報、前回のおさらい、話題の集め方、質問の作り方、フィードバック、聞き方、記録とフォローをまとめます。"
+title: AIで1on1面談の準備をするチェックリスト
+description: 上司やフリーランスが1on1面談を準備するときに、目的、相手との関係、AIに渡してよい情報、前回のおさらい、話題の集め方、質問の作り方、フィードバック、聞き方、記録とフォローをまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-9074.svg
 translation_key: ai-one-on-one-meeting-prep-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 1on1は、評価の場というより、相手が話しやすい場を作るための時間です。AIは論点の整理や質問の下書きに使えますが、個人の評価や悩みの内容をそのまま渡すのは避けてください。

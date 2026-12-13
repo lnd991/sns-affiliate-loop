@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-127-home-office-client
 lang: ru
 permalink: /ru/2026/12/09/iteration-127-home-office-client/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-127.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Когда вы работаете с клиентами из дома, записи о переписке и подтверждениях остаются только в голове, и расхождения в понимании заметить труднее. Доверие держится не только на вежливых формулировках, но и на том, что «договорённое зафиксировано в записях». Здесь мы разберём, как выстроить переписку, подтверждения и записи в единый поток. В этой русской версии нет партнёрской ссылки из японской версии.
 

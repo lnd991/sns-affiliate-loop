@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ہوم آفس میں کام اور زندگی کا توازن — کام اور خاندان کے وقت کو الگ کرنا"
-description: "ہوم آفس میں کام اور ذاتی زندگی کے درمیان حد بندی بنا کر خاندان کے ساتھ وقت کو یقینی بنانے کا طریقہ ترتیب دیا گیا ہے۔"
+title: ہوم آفس میں کام اور زندگی کا توازن — کام اور خاندان کے وقت کو الگ کرنا
+description: ہوم آفس میں کام اور ذاتی زندگی کے درمیان حد بندی بنا کر خاندان کے ساتھ وقت کو یقینی بنانے کا طریقہ ترتیب دیا گیا ہے۔
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: ur
 permalink: /ur/2026/12/09/iteration-113-home-office-work-life-balance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-113.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 ہوم آفس کے رائج ہونے سے کام اور ذاتی زندگی کے درمیان حد بندی مبہم ہوتی جا رہی ہے۔ ڈیسک کو صرف کام کی جگہ تک محدود نہ رکھیں، بلکہ خاندان کے ساتھ وقت گزارنے اور وقت کے استعمال کو بھی ترتیب دیں تاکہ کام پر توجہ برقرار رہے اور خاندان کے ساتھ تعلقات بھی اچھے رہیں۔ اس اردو نسخے میں جاپانی نسخے کا ملحق لنک شامل نہیں ہے۔
 

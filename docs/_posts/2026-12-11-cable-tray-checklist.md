@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ケーブルトレーの導入前確認 — 取り付け方と通すケーブルの確認"
-description: "ケーブルトレーをデスク下に取り付ける前に、通すケーブルの範囲、取り付け方、天板の厚み、大きさ、掃除のしやすさ、料金条件を確認する手順を整理します。"
+title: ケーブルトレーの導入前確認 — 取り付け方と通すケーブルの確認
+description: ケーブルトレーをデスク下に取り付ける前に、通すケーブルの範囲、取り付け方、天板の厚み、大きさ、掃除のしやすさ、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: cable-tray-checklist
 image: /assets/img/post-352.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FT3NG4TC/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 デスク下のケーブルをまとめるなら、トレーをどこにどう取り付けるかを先に決めておくと選びやすくなります。天板の裏に固定する方法と、通すケーブルの太さや本数を確認してから、大きさを比べます。机まわりの収納は[ケーブルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)、ケーブルを束ねる方法は[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)も参考にしてください。
 

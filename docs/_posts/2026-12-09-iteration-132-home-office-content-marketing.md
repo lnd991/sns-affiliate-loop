@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅の副業のコンテンツマーケティング — 情報発信の組み立て"
-description: "在宅の副業で情報発信を続けるための、テーマの決め方と発信の手順を整理します。無理のない更新計画の立て方を紹介します。"
+title: 在宅の副業のコンテンツマーケティング — 情報発信の組み立て
+description: 在宅の副業で情報発信を続けるための、テーマの決め方と発信の手順を整理します。無理のない更新計画の立て方を紹介します。
 category: desk
 translation_key: iteration-132-home-office-content-marketing
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-132.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 副業の情報発信は、発信量よりも「誰の、どの悩みに答えるか」を絞ることが続きやすさにつながります。テーマがぼんやりしていると、毎回のネタ探しで疲れます。ここでは、実務の記録から発信テーマを拾い、無理のない更新計画に落とす方法を整理します。
 

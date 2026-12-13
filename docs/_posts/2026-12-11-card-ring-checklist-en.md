@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Before you buy card rings — checking the cards you bundle and the diameter"
+title: Before you buy card rings — checking the cards you bundle and the diameter
 description: "A step-by-step guide to checking the range of cards to bundle, the diameter, number of cards, ease of opening and closing, hole positions, and pricing terms before introducing card rings."
 category: desk
 translation_key: card-ring-checklist
 lang: en
 permalink: /en/2026/12/11/card-ring-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-328.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When carrying a bundle of cards, threading them onto a card ring is one option. Before buying, check whether the hole size of the cards you want to bundle matches the ring diameter. For storing clips and small items, see the [clip case check before buying](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/); for clamping a stack of paper, the [binder clip check before buying](/sns-affiliate-loop/en/2026/12/11/binder-clip-checklist/) uses a different way of bundling. This English edition does not carry the Japanese edition's affiliate link.
 

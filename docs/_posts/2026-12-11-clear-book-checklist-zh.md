@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "透明资料册的导入前确认 — 放入文件与口袋的确认"
-description: "在导入透明资料册之前，整理确认放入文件的范围、口袋数量、单个口袋的厚度、封面的硬度、放置位置、价格条款的步骤。"
+title: 透明资料册的导入前确认 — 放入文件与口袋的确认
+description: 在导入透明资料册之前，整理确认放入文件的范围、口袋数量、单个口袋的厚度、封面的硬度、放置位置、价格条款的步骤。
 category: business
 translation_key: clear-book-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/clear-book-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-333.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 透明资料册把多个口袋装订在一册里，可以分开存放文件，携带文件较多时很好用。购买之前，确认放入文件的范围和口袋数量是否合适，可以避免之后重新更换。将文件逐张分开的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)，将文件竖立收纳的方法可参考[文件盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-box-checklist/)。本中文版不包含日文版的联盟广告链接。
 

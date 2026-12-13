@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Desk calendar before you buy — checking placement and the display"
+title: Desk calendar before you buy — checking placement and the display
 description: "How to check placement, display readability, how to turn pages, size, whether you can write on it, and pricing terms before buying a desk calendar."
 category: desk
 translation_key: desk-calendar-checklist
 lang: en
 permalink: /en/2026/12/11/desk-calendar-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-220.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 If you check the date at your desk, you may consider introducing a desk calendar. Before choosing one, it is important to check the placement and the size of the display. For devices to check the time, see [Desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/), and for organizing around your desk, see home-office desk organization. This English edition does not carry the Japanese edition's affiliate link.
 

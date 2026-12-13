@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "コンセントカバーの導入前確認 — 覆う差し込み口と開閉の確認"
-description: "コンセントカバーを導入する前に、覆う差し込み口の範囲、取り付け方、開閉方法、抜け止めの有無、取り外し方、料金条件を確認する手順を整理します。"
+title: コンセントカバーの導入前確認 — 覆う差し込み口と開閉の確認
+description: コンセントカバーを導入する前に、覆う差し込み口の範囲、取り付け方、開閉方法、抜け止めの有無、取り外し方、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-425.svg
 translation_key: outlet-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 子どもやペットがいる環境では、使っていない差し込み口をふさぎたくなります。コンセントカバーは、覆う口の形と開閉のしやすさが合っているかを先に確かめると選びやすくなります。電源まわりの整理は[電源タップの導入前確認](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)、配線の整理は[配線カバーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-cover-checklist/)も参考にしてください。
 

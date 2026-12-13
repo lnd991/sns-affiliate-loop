@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Laptop or desktop PC for working from home — choosing by use case"
+title: Laptop or desktop PC for working from home — choosing by use case
 description: "When working from home for long hours, you need to decide between a laptop and a desktop PC. Organizes the points to check against OS requirements and your work."
 category: device
 translation_key: iteration-078-home-office-pc-choice
 lang: en
 permalink: /en/2026/12/09/iteration-078-home-office-pc-choice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-078.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When working from home, whether you choose a laptop or a desktop PC depends on the work you do. If you need mobility, a laptop suits you; if you need expandability or performance, a desktop PC suits you. This article organizes the points for deciding based on OS requirements and your work. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "木工用ボンドの導入前確認 — 塗り方と乾かし方の確認"
-description: "木工用ボンドを使う前に、接ぐ物の範囲、塗り方、圧着、乾かし方、保管方法、料金条件を確認する手順を整理します。"
+title: 木工用ボンドの導入前確認 — 塗り方と乾かし方の確認
+description: 木工用ボンドを使う前に、接ぐ物の範囲、塗り方、圧着、乾かし方、保管方法、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-383.svg
 translation_key: wood-glue-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%A8%E5%B7%A5%E7%94%A8%E3%83%9C%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 木の板や角材を接ぎ合わせる場面では、何を貼るのかと、どこにどう塗るのかを先に決めておくと作業がぶれません。塗る範囲や押さえ方の確認は[グルースティックの導入前確認](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)、貼り合わせる位置を仮止めする方法は[両面テープの導入前確認](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/)も参考にしてください。ボンドは塗ってから固定するまでの段取りで仕上がりが変わるため、乾かす時間と道具の手入れも含めて見ておきます。
 

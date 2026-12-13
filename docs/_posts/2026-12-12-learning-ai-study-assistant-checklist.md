@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AI学習アシスタントを学習に使う前に確認しておくこと"
-description: "AI学習アシスタントに任せきりにせず、自分から答えを出しておく、問いを返してもらう、説明を求める、誤りを一次情報で確かめる、自分の言葉でまとめる、後日見直す、という六つの観点から使い方を確認する手順を整理します。"
+title: AI学習アシスタントを学習に使う前に確認しておくこと
+description: AI学習アシスタントに任せきりにせず、自分から答えを出しておく、問いを返してもらう、説明を求める、誤りを一次情報で確かめる、自分の言葉でまとめる、後日見直す、という六つの観点から使い方を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1248.svg
 translation_key: learning-ai-study-assistant-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 AI学習アシスタントは、分からない用語をその場で説明してくれたり、練習問題を作ってくれたりするので、学習の入口をとても軽くしてくれます。一方で、出てきた答えを読んで「分かったつもり」になるだけでは、自分で思い出す力は育ちません。まず[自己テスト（思い出して確かめる復習）を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-self-testing-checklist/)で手を動かす復習の基本を押さえ、[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)のように問いを立てる形を頭に置き、[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)で説明するつもりで理解を確かめると、AIとのやり取りを学習に変えやすくなります。
 

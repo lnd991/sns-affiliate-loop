@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Client communication for remote work — keeping trust through contact and records"
+title: Client communication for remote work — keeping trust through contact and records
 description: "How to handle contact, confirmation, and records in client communication for remote work so that trust is maintained."
 category: desk
 translation_key: iteration-127-home-office-client
 lang: en
 permalink: /en/2026/12/09/iteration-127-home-office-client/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-127.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 When handling clients from home, records of contact and confirmation tend to remain only in your head, making it harder to notice a gap in understanding. Trust is maintained not only through polite wording, but also by what has been agreed remaining on record. Here, we organise a way to treat contact, confirmation, and records as a single flow. This English edition does not carry the Japanese edition's affiliate link.
 

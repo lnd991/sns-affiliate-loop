@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターをブリッジモード（APモード）にする前の確認チェックリスト"
-description: "ルーターをブリッジモード（APモード）に切り替える前に、用途、ルーターとの違い、IPアドレスの扱い、設定の引き継ぎ、管理画面への入り方、戻し方を確認する手順を整理します。"
+title: ルーターをブリッジモード（APモード）にする前の確認チェックリスト
+description: ルーターをブリッジモード（APモード）に切り替える前に、用途、ルーターとの違い、IPアドレスの扱い、設定の引き継ぎ、管理画面への入り方、戻し方を確認する手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1011.svg
 translation_key: router-bridge-mode-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 既存のルーターや回線終端装置の下にWi-Fiを増やしたいとき、追加の機器を「ブリッジモード（APモード）」で使うと、ネットワークを二重にせず電波だけを広げられます。ただし、切り替えた瞬間に管理画面へ入れなくなることがあるため、作業前の控えが大切です。子機を置く位置の考え方は[メッシュWi-Fiの子機を置く前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、アドレスの整理は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)、管理画面の基本操作は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)でまとめています。
 

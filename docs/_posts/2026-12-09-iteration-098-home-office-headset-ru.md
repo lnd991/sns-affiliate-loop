@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Выбор гарнитуры для работы из дома — настраиваем звук для онлайн-встреч"
+title: Выбор гарнитуры для работы из дома — настраиваем звук для онлайн-встреч
 description: "Как выбрать гарнитуру, чтобы голос был хорошо слышен на онлайн-встречах при работе из дома, и что проверить в настройках."
 category: device
 translation_key: iteration-098-home-office-headset
 lang: ru
 permalink: /ru/2026/12/09/iteration-098-home-office-headset/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-098.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 На онлайн-встречах при работе из дома то, насколько разборчиво слышно голос, определяет, как вас воспримут. Хочется избежать и фоновых звуков, характерных для дома: шума кондиционера, звуков транспорта, разговоров домочадцев. Здесь мы разберём выбор гарнитуры и что проверить перед встречей. В этой русской версии нет партнёрской ссылки из японской версии.
 

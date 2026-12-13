@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar a bandeja de mesa — confirme o que vai colocar e o tamanho"
+title: Antes de comprar a bandeja de mesa — confirme o que vai colocar e o tamanho
 description: "Passos para confirmar o escopo dos objetos a colocar, o local de colocação, o tamanho, a estabilidade, o método de armazenamento e as condições de preço antes de comprar uma bandeja de mesa."
 category: desk
 translation_key: desk-tray-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-tray-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-237.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando você quer reunir pequenos objetos sobre a mesa, pode considerar a compra de uma bandeja de mesa. Antes de escolher, é importante confirmar o escopo dos objetos que vai colocar e o local onde ela ficará. Para a organização da mesa, veja também o guia de organização da mesa para trabalho em casa; para guardar materiais de escrita, veja o guia de porta-canetas. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

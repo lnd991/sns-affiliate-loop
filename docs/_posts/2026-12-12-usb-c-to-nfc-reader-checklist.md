@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→NFCリーダーの選び方の導入前確認（対応規格・読み書きの可否・対応OSとドライバー・用途・セキュリティ・料金）"
-description: "USB-CでつなぐNFCリーダーを買う前に、対応する規格とカード、読み取り専用か読み書き両対応か、OSとドライバー、使う場面、暗証番号やタグの扱い、支払総額の6点を確認する手順をまとめます。"
+title: USB-C→NFCリーダーの選び方の導入前確認（対応規格・読み書きの可否・対応OSとドライバー・用途・セキュリティ・料金）
+description: USB-CでつなぐNFCリーダーを買う前に、対応する規格とカード、読み取り専用か読み書き両対応か、OSとドライバー、使う場面、暗証番号やタグの扱い、支払総額の6点を確認する手順をまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1340.svg
 translation_key: usb-c-to-nfc-reader-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20NFC%20%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 NFCは13.56MHzの非接触通信で、カードやタグを数cm以内にかざして読み書きします。対応規格はISO/IEC 14443 Type A/B、ISO/IEC 15693、ISO/IEC 18092、JIS X 6319-4（FeliCa）など複数あり、機器によって範囲が異なります。USB-C接続のNFCリーダーを買う前に、対応規格、読み書きの可否、OSとドライバー、用途、セキュリティ、料金の6点を確認しておくと、届いてからの行き違いを避けられます。
 

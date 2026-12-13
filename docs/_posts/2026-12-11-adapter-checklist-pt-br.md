@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Adaptador de conversão antes da compra — confira conectores e aparelhos compatíveis"
+title: Adaptador de conversão antes da compra — confira conectores e aparelhos compatíveis
 description: "Confirme conectores, aparelhos compatíveis, conexão, tamanho, armazenamento e preço antes de comprar um adaptador."
 category: device
 translation_key: adapter-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/adapter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-278.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao conectar um computador ou periféricos, pode-se considerar a compra de um adaptador de conversão. Antes de escolher, é importante confirmar o tipo de conector e os aparelhos compatíveis. Para verificações sobre conexões, veja também o [guia do hub USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-hub-checklist/); para conexões de vídeo, o [guia do cabo HDMI](/sns-affiliate-loop/pt-br/2026/12/11/hdmi-cable-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

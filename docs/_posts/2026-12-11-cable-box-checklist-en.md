@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Cable box before you buy — checking the cables to insert and where to put it"
+title: Cable box before you buy — checking the cables to insert and where to put it
 description: "A step-by-step guide to checking the scope of cables, placement, size, removal method, cable routing, and pricing terms before introducing a cable box."
 category: desk
 translation_key: cable-box-checklist
 lang: en
 permalink: /en/2026/12/11/cable-box-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-287.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When tidying cables around the desk, you may consider introducing a cable box. Before choosing, it is important to check the scope of cables you will put in and where you will place it. For how to fix cables, see the [cable holder check before buying](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); for how to draw power, see the [power strip check before buying](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

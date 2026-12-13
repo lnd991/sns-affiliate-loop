@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2のクエリア選出とSSMを確認するチェックリスト"
-description: "MLDv2のクエリアの役割、リンクローカルアドレスによる選出の規則、クエリの送信、QRVの決まり、複数クエリアやMLDv1機器が混在するときの注意、確認方法と戻し方を整理します。"
+title: MLDv2のクエリア選出とSSMを確認するチェックリスト
+description: MLDv2のクエリアの役割、リンクローカルアドレスによる選出の規則、クエリの送信、QRVの決まり、複数クエリアやMLDv1機器が混在するときの注意、確認方法と戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50111-router-ipv6-mld-ssm-querier-checklist.svg
 translation_key: router-ipv6-mld-ssm-querier-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 SSMの映像が急に止まる、または（S,G）が消えるときは、クエリアが1台に定まっているかを疑います。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDv2クエリとSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)です。
 

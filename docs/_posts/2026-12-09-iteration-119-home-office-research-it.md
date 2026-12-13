@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Raccolta di informazioni e ricerca di mercato per il lavoro secondario — ordine di ricerca e valutazione delle fonti"
-description: "Riassumiamo l'ordine di ricerca e come valutare le informazioni nella raccolta di dati e nella ricerca di mercato usate per pianificare un lavoro secondario."
+title: Raccolta di informazioni e ricerca di mercato per il lavoro secondario — ordine di ricerca e valutazione delle fonti
+description: Riassumiamo l'ordine di ricerca e come valutare le informazioni nella raccolta di dati e nella ricerca di mercato usate per pianificare un lavoro secondario.
 category: learn
 translation_key: iteration-119-home-office-research
 lang: it
 permalink: /it/2026/12/09/iteration-119-home-office-research/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-119.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Quando si inizia un lavoro da casa o un lavoro secondario, la raccolta di informazioni e la ricerca di mercato sono la chiave del successo. Proponiamo metodi di ricerca a sostegno del lavoro secondario iniziato da casa e il processo decisionale basato sulle informazioni. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

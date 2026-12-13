@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Smartphone stand before you buy — placement and charging cable routing"
+title: Smartphone stand before you buy — placement and charging cable routing
 description: "How to organize the steps for checking stand type, angle adjustment, charging cable routing, slip resistance, and pricing terms before introducing a smartphone stand."
 category: desk
 translation_key: smartphone-stand-checklist
 lang: en
 permalink: /en/2026/12/11/smartphone-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-188.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 If you use a smartphone for web meetings or filming, you may consider introducing a stand. Before placing your phone, it is important to check the type of stand and how the charging cable is routed. For choosing a camera, also refer to Webcam for remote work, and for checking audio, also refer to Web meeting audio check. This English edition does not carry the Japanese edition's affiliate link.
 

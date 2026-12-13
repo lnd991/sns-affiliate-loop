@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Glue stick before you buy — checking what you'll glue and where you'll keep it"
+title: Glue stick before you buy — checking what you'll glue and where you'll keep it
 description: "A step-by-step check of the range of items you'll glue, placement, how to use it, size, storage, and pricing terms before you buy a glue stick."
 category: desk
 translation_key: glue-stick-checklist
 lang: en
 permalink: /en/2026/12/11/glue-stick-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-292.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 When you glue paper together, you may consider buying a glue stick. Before choosing one, it helps to check what you'll be gluing and where you'll keep it. For a way to stick and mark things, see also the masking tape before-you-buy checklist, and for sticky note methods, the [sticky notes before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

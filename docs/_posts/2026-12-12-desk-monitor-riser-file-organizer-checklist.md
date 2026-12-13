@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ファイルオーガナイザーを下に置けるモニター台の導入前確認"
-description: "ファイルオーガナイザーをモニター台の下に置く前に、トレーの内寸、耐荷重、書類の出し入れ、仕切り、設置サイズ、料金の6点を、手持ちの書類と机の実測値で確かめる手順をまとめます。"
+title: ファイルオーガナイザーを下に置けるモニター台の導入前確認
+description: ファイルオーガナイザーをモニター台の下に置く前に、トレーの内寸、耐荷重、書類の出し入れ、仕切り、設置サイズ、料金の6点を、手持ちの書類と机の実測値で確かめる手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9004.svg
 translation_key: desk-monitor-riser-file-organizer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 モニター台の下のすき間にファイルオーガナイザーを入れると、画面を上げながら書類を手元にまとめられます。ただし台の下は「入ったかどうか」だけで決めると、出し入れのたびに台を持ち上げるはめになったり、書類の重さで台が傾いたりします。買う前に、しまいたい書類とオーガナイザーを実際に測り、台の仕様と突き合わせておきます。台そのものの基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、書類の整理は[書類トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-paper-organizer-checklist/)、フォルダーの選び方は[書類フォルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-file-holder-checklist/)も参考にしてください。
 

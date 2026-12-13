@@ -6,9 +6,20 @@ category: desk
 translation_key: cup-warmer-checklist
 lang: es
 permalink: /es/2026/12/11/cup-warmer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-234.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Si va a dejar una bebida sobre el escritorio, puede plantearse instalar un calentador de tazas. Antes de elegirlo, es importante comprobar el lugar de colocación y cómo obtener alimentación. Para los equipos alrededor del escritorio, consulte también [Comprobaciones antes de instalar un humidificador de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-humidifier-checklist/); para la disposición sobre el escritorio, consulte también Organización del escritorio para el trabajo en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

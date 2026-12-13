@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→Art-Net変換アダプターの選び方の導入前確認"
-description: "USB-CからArt-Netへ変換するアダプターを買う前に、出力数、端子形状、対応プロトコル、ネットワーク設定、対応照明機器、料金の6項目を、PCと照明機器の説明書で突き合わせる手順を整理します。"
+title: USB-C→Art-Net変換アダプターの選び方の導入前確認
+description: USB-CからArt-Netへ変換するアダプターを買う前に、出力数、端子形状、対応プロトコル、ネットワーク設定、対応照明機器、料金の6項目を、PCと照明機器の説明書で突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1137.svg
 translation_key: usb-c-to-artnet-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20Art-Net%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 副業やイベント案件で、舞台照明をノートPCから制御したいとき、候補になるのがUSB-C→Art-Net変換アダプターです。Art-NetはLAN（Ethernet）上で照明制御の信号を送る方式で、USB端子から直接DMX信号を出す機器とは用意する機材も設定も変わります。ただし「Art-Net対応」だけで選ぶと、出力が足りない、端子が合わない、ネットワークが通らない、照明機器が反応しないといった食い違いが起きます。
 

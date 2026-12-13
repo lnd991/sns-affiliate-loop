@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Wall clock before you buy — checking mounting position and display"
+title: Wall clock before you buy — checking mounting position and display
 description: "How to check a wall clock's mounting position, display visibility, battery, time setting, dial size, and pricing terms."
 category: desk
 translation_key: wall-clock-checklist
 lang: en
 permalink: /en/2026/12/12/wall-clock-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-440.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 A wall clock lets you check the time just by looking up while you work, so it suits people who want to keep their desk space clear. However, if you don't decide the mounting height and orientation beforehand, light can reflect off it and make it hard to read. For a device to check the time at hand, see [desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This English edition does not carry the Japanese edition's affiliate link.
 

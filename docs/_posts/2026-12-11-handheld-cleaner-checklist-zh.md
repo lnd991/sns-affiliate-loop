@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认"
-description: "在引入手持吸尘器之前，整理确认吸尘范围、放置位置、充电方式、垃圾处理、收纳方法和收费条件等流程。"
+title: 引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认
+description: 在引入手持吸尘器之前，整理确认吸尘范围、放置位置、充电方式、垃圾处理、收纳方法和收费条件等流程。
 category: desk
 translation_key: handheld-cleaner-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/handheld-cleaner-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-223.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 在清理掉落在桌面周围的细小垃圾时，有时会考虑引入手持吸尘器。在选择之前，确认吸尘范围和放置位置很重要。桌面周围的整理请参考居家工作的桌面整理，纸类管理请参考[引入碎纸机前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -6,9 +6,20 @@ category: learn
 translation_key: book-cover-checklist
 lang: es
 permalink: /es/2026/12/11/book-cover-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-416.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Cuando se quiere proteger la portada de los libros que se llevan consigo, una funda para libros ayuda a que se dañen menos. La facilidad para ponerla cambia según si el tamaño del libro que se forrará coincide con las dimensiones de la funda. Para saber cómo leer un libro colocado de pie, consulte también la [comprobación antes de introducir un soporte para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/), y para marcar el punto de lectura, la [comprobación antes de introducir un marcapáginas](/sns-affiliate-loop/es/2026/12/11/page-marker-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

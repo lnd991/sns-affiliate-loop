@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "副业主页的租赁服务器 — 签约前确认流程"
-description: "整理签约用于副业主页的租赁服务器时的流程：确认用途、签约期间、续约条件、域名关联和支持范围。"
+title: 副业主页的租赁服务器 — 签约前确认流程
+description: 整理签约用于副业主页的租赁服务器时的流程：确认用途、签约期间、续约条件、域名关联和支持范围。
 category: business
 translation_key: rental-server-contract-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/rental-server-contract-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-153.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 开设副业主页时，除了取得域名，还应确认作为安装地点的租赁服务器的签约条件。主页本身的确认事项已整理在开设副业主页前要确认的事项中，域名取得流程已整理在副业主页的域名取得中。本中文版不包含日文版的联盟广告链接。
 

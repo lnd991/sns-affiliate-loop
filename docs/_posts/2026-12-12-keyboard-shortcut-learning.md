@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ショートカットキーの覚え方 ― デスク作業で無理なく身につける手順"
-description: "毎日使う5つのショートカットを選び、1つずつ練習して小さな早見表に残す覚え方をまとめました。OSやアプリでキーが違うときの確認方法と、無理に使わない方がいい場面も整理します。"
+title: ショートカットキーの覚え方 ― デスク作業で無理なく身につける手順
+description: 毎日使う5つのショートカットを選び、1つずつ練習して小さな早見表に残す覚え方をまとめました。OSやアプリでキーが違うときの確認方法と、無理に使わない方がいい場面も整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-861.svg
 translation_key: keyboard-shortcut-learning
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 ショートカットキーは、一覧を丸暗記しようとすると続きません。毎日の作業で何度も繰り返す操作から、1つずつ覚えるのが現実的です。ここでは、在宅ワークのデスク作業を例に、選び方、練習の順番、早見表の作り方、OSやアプリによる違いの確認までをまとめます。
 

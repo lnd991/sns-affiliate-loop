@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フラッシュカードの復習スケジュールを始める前の確認チェックリスト"
-description: "フラッシュカードの復習を始める前に、復習の間隔、1日の枚数、苦手カードの扱い、時間帯、間違えたときの処理、記録の6点を決めておく手順をまとめました。"
+title: フラッシュカードの復習スケジュールを始める前の確認チェックリスト
+description: フラッシュカードの復習を始める前に、復習の間隔、1日の枚数、苦手カードの扱い、時間帯、間違えたときの処理、記録の6点を決めておく手順をまとめました。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1039.svg
 translation_key: learning-flashcard-review-schedule-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 フラッシュカードは、作った枚数が増えるほど「今日はどれを復習するか」の判断が難しくなります。アプリを選ぶ段階では[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)を確認し、復習の考え方は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)にまとめています。クイズのように自分へ問いかける形式と組み合わせるなら[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)も参考にしてください。
 

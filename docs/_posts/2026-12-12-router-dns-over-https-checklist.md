@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "DNS over HTTPS（DoH）を設定する前の確認チェックリスト"
-description: "ルーターや端末でDNS over HTTPSを有効にする前に、仕組み、対応状況、設定する場所、速度と互換性への影響、プライバシー、戻し方を確認する項目を整理します。"
+title: DNS over HTTPS（DoH）を設定する前の確認チェックリスト
+description: ルーターや端末でDNS over HTTPSを有効にする前に、仕組み、対応状況、設定する場所、速度と互換性への影響、プライバシー、戻し方を確認する項目を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-945.svg
 translation_key: router-dns-over-https-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 DNS over HTTPS（DoH）は、Webサイトの名前を住所に変換するDNSの問い合わせを、HTTPSの通信に包んで送る仕組みです。通常のDNSは問い合わせが平文で流れ、同じ回線を使う人や途中の経路から中身が見える可能性があります。DoHでは内容が暗号化されますが、何もかも匿名になるわけではなく、問い合わせを受け取るDNS提供元には名前が届きます。有効にする前に、何が変わり、どこで設定し、どう戻すのかを決めておきます。変更前の基本は[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)、管理画面の見直しは[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、日々の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)を参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Memeriksa sebelum memasang penghangat cangkir — tempat meletakkan dan sumber daya"
+title: Memeriksa sebelum memasang penghangat cangkir — tempat meletakkan dan sumber daya
 description: "Langkah memeriksa tempat meletakkan, cara penyambungan daya, wadah yang cocok, penataan kabel, dan ketentuan harga sebelum memasang penghangat cangkir."
 category: desk
 translation_key: cup-warmer-checklist
 lang: id
 permalink: /id/2026/12/11/cup-warmer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-234.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Jika Anda membiarkan minuman di atas meja, Anda mungkin mempertimbangkan memasang penghangat cangkir. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara penyambungan daya. Untuk perangkat di sekitar meja, lihat juga pemeriksaan sebelum memasang pelembap udara meja; untuk penataan di atas meja, lihat juga penataan meja kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

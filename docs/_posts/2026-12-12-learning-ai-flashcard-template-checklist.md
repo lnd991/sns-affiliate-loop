@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIでカードのひな形（テンプレート）を作るときの確認チェックリスト"
-description: "AIにカードのひな形を作らせる前に、入れる項目、問いと答えの分け方、出典欄とタグ、AIに守らせる制約、見直しの手順を整理します。"
+title: AIでカードのひな形（テンプレート）を作るときの確認チェックリスト
+description: AIにカードのひな形を作らせる前に、入れる項目、問いと答えの分け方、出典欄とタグ、AIに守らせる制約、見直しの手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50106-learning-ai-flashcard-template-checklist.svg
 translation_key: learning-ai-flashcard-template-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 カードのひな形を一度決めれば、以後は同じ形で作れて、タグや出典の抜けも減ります。AIに作らせる場合も、渡す情報と守らせる約束を先に決めることが大切です。作り方は[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)、頼み方の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

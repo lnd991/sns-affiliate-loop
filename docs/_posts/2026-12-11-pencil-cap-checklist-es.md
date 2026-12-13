@@ -6,9 +6,20 @@ category: learn
 translation_key: pencil-cap-checklist
 lang: es
 permalink: /es/2026/12/11/pencil-cap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-390.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Al guardar en el estuche un lápiz afilado, la mina puede romperse o ensuciarse. En un capuchón de lápiz, la sujeción varía según si coincide con el grosor del lápiz. Para elegir el lápiz, consulte también [Antes de comprar un lápiz](/sns-affiliate-loop/es/2026/12/11/pencil-checklist/); para la herramienta de afilar, [Antes de comprar un sacapuntas](/sns-affiliate-loop/es/2026/12/11/pencil-sharpener-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

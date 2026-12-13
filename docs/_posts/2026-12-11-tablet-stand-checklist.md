@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "タブレットスタンドの導入前確認 — 大きさと置き場所の確認"
-description: "タブレットスタンドを導入する前に、タブレットの大きさ、置き場所、角度調整、充電ケーブルの取り回し、料金条件を確認する手順を整理します。"
+title: タブレットスタンドの導入前確認 — 大きさと置き場所の確認
+description: タブレットスタンドを導入する前に、タブレットの大きさ、置き場所、角度調整、充電ケーブルの取り回し、料金条件を確認する手順を整理します。
 category: desk
 translation_key: tablet-stand-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-198.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 タブレットを置いて作業や視聴をする場合、タブレットスタンドの導入を検討することがあります。選ぶ前に、タブレットの大きさと置き場所を確認しておくことが大切です。小さな機器の置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、資料の置き方は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。
 

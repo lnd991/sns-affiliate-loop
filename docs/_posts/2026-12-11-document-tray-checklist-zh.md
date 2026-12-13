@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买文件托盘前确认 — 放置的文件与层数"
-description: "在购买文件托盘之前，确认放置文件的范围、层数、每层深度、防滑、放置位置和价格条款的步骤。"
+title: 购买文件托盘前确认 — 放置的文件与层数
+description: 在购买文件托盘之前，确认放置文件的范围、层数、每层深度、防滑、放置位置和价格条款的步骤。
 category: business
 translation_key: document-tray-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/document-tray-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-338.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 文件托盘可以按层分开放置文件，因此先把要放置的文件种类和数量列出来，会更容易确定层数。先决定每层放什么，再对照深度和有无防滑来挑选。收纳位置的候选可参考抽屉收纳的购入前确认，放在桌面上时，也请一并确认桌面托盘的购入前确认。本中文版不包含日文版的联盟广告链接。
 

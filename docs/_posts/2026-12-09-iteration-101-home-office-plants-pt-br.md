@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Plantas na mesa de trabalho em home office — como escolher e cuidar"
+title: Plantas na mesa de trabalho em home office — como escolher e cuidar
 description: "Organizamos como pensar o local, a rega e os cuidados ao trazer plantas para o espaço de trabalho em home office."
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-101-home-office-plants/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-101.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ter um pouco de verde na mesa ajuda a mudar o ânimo quando você desvia o olhar da tela. Por outro lado, se o local de colocação ou o controle da rega estiverem errados, as folhas podem se danificar, e a terra ou a água podem sujar a mesa. Aqui organizamos como pensar ao colocar plantas na mesa de trabalho em home office. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

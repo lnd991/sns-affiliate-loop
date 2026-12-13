@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のMLDv2クエリ（Listener Query）を確認するチェックリスト"
-description: "MLDv2のListener Queryについて、一般クエリと特定クエリの違い、送信元を指定するクエリ、Sフラグの意味、Wiresharkや端末での確認方法、元に戻す手順を整理します。"
+title: IPv6のMLDv2クエリ（Listener Query）を確認するチェックリスト
+description: MLDv2のListener Queryについて、一般クエリと特定クエリの違い、送信元を指定するクエリ、Sフラグの意味、Wiresharkや端末での確認方法、元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9024.svg
 translation_key: router-ipv6-mld-listener-query-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6のマルチキャストでは、ルーター（クエリア）が「誰がどのグループを受けているか」を問い合わせ、端末がレポートで応答します。この問い合わせがMLDv2のListener Query（ICMPv6タイプ130）で、全体に聞く一般クエリと、グループや送信元を絞った特定クエリがあります。ここでは、クエリの種類、送信元指定、Sフラグ、確認方法、元に戻す手順を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、応答時間は[IPv6のMLD最大応答時間を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-max-response-checklist/)、再送回数は[IPv6のMLDロバストネス変数を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-robustness-checklist/)、バージョン判定は[IPv6のMLDバージョンを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-version-checklist/)も参考にしてください。
 

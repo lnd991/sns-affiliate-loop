@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum memakai book stand — periksa bahan yang diletakkan dan sudutnya"
+title: Sebelum memakai book stand — periksa bahan yang diletakkan dan sudutnya
 description: "Langkah memeriksa ukuran bahan yang diletakkan, tempat meletakkan, cara mengatur sudut, kestabilan, penanganan halaman, dan ketentuan harga sebelum memakai book stand."
 category: desk
 translation_key: book-stand-checklist
 lang: id
 permalink: /id/2026/12/11/book-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-196.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat membuka buku atau bahan bacaan untuk bekerja, Anda mungkin mempertimbangkan untuk memakai book stand. Sebelum memilih, penting untuk memeriksa ukuran bahan yang akan diletakkan dan tempatnya di atas meja. Untuk penempatan di sekitar layar, Anda bisa merujuk ke panduan penyangga ponsel; untuk cara belajar, ke kebiasaan belajar untuk kerja jarak jauh dan pekerjaan sampingan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

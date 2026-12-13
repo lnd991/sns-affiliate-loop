@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AI議事録を仕事で使うチェックリスト"
-description: "AIで会議の文字起こしや議事録を作るときに、録音の同意、入力データの扱い、文字起こしの誤り確認、決定事項とToDoの整理、配布前の確認、保存と共有を整理します。"
+title: AI議事録を仕事で使うチェックリスト
+description: AIで会議の文字起こしや議事録を作るときに、録音の同意、入力データの扱い、文字起こしの誤り確認、決定事項とToDoの整理、配布前の確認、保存と共有を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1310.svg
 translation_key: ai-meeting-minutes-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM"
-affiliate_advertiser: "Notta"
+affiliate_advertiser: Notta
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 AIの文字起こし・要約は、会議の記録を短時間で作れます。ただし、録音や発言には個人情報や機密情報が含まれます。会議の前・最中・後で、次の項目を確認してください。

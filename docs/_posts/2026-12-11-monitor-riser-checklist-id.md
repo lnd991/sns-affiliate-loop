@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memakai penopang monitor — periksa tinggi dan tempat meletakkan"
+title: Pemeriksaan sebelum memakai penopang monitor — periksa tinggi dan tempat meletakkan
 description: "Langkah memeriksa tinggi, tempat meletakkan, ukuran monitor, kestabilan, dan ketentuan harga sebelum memakai penopang monitor."
 category: desk
 translation_key: monitor-riser-checklist
 lang: id
 permalink: /id/2026/12/11/monitor-riser-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-213.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Saat menyesuaikan tinggi tempat meletakkan monitor, Anda mungkin mempertimbangkan memakai penopang monitor. Sebelum memilih, penting untuk memeriksa tinggi dan tempat meletakkan. Untuk tata letak di sekitar layar, lihat juga ergonomi monitor dan sekitar meja untuk kerja dari rumah; untuk cara meletakkan laptop, lihat juga pemeriksaan sebelum memasang penopang laptop. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

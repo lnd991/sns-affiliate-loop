@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "HDMI splitter pre-install checklist — checking devices to connect and outputs"
+title: HDMI splitter pre-install checklist — checking devices to connect and outputs
 description: "How to check devices to connect, the number of outputs, connection method, cable routing, placement, and pricing terms before introducing an HDMI splitter."
 category: device
 translation_key: hdmi-splitter-checklist
 lang: en
 permalink: /en/2026/12/11/hdmi-splitter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-260.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 If you want to increase the devices outputting to a screen, you may consider introducing an HDMI splitter. Before choosing one, it is important to check the devices you will connect and the number of outputs first. For preparing cables, also refer to the HDMI cable pre-install checklist, and for how to switch devices, also refer to the KVM switch pre-install checklist. This English edition does not carry the Japanese edition's affiliate link.
 

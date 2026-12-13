@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Prosedur menyunting dan mengoreksi tulisan — item pemeriksaan untuk merapikan tulisan kerja"
+title: Prosedur menyunting dan mengoreksi tulisan — item pemeriksaan untuk merapikan tulisan kerja
 description: "Mengorganisasi prosedur peninjauan saat menyunting dan mengoreksi tulisan kerja, mencakup keseragaman penulisan, pemeriksaan salah ketik, pencocokan sumber, dan penyesuaian dengan pembaca."
 category: business
 translation_key: proofreading-writing-checklist
 lang: id
 permalink: /id/2026/12/11/proofreading-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-162.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Tulisan kerja dapat terhindar dari kesalahan dan bagian yang sulit dibaca dengan menyunting dan mengoreksinya setelah selesai ditulis. Alur pemeriksaan yang sama dapat digunakan untuk tulisan dalam pekerjaan publikasi maupun untuk komunikasi dengan pelanggan. Untuk perencanaan isi yang dipublikasikan, lihat cara menjalankan pemasaran konten; untuk penanganan pelanggan, lihat juga pelayanan pelanggan saat bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

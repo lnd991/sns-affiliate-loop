@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "椅子のキャスター交換前チェック"
-description: "椅子のキャスターを交換する前に、軸の径・差し込みの深さ・車輪の径・床材との相性・ロックの有無・料金を順に確認する手順を整理します。"
+title: 椅子のキャスター交換前チェック
+description: 椅子のキャスターを交換する前に、軸の径・差し込みの深さ・車輪の径・床材との相性・ロックの有無・料金を順に確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-610.svg
 translation_key: chair-caster-wheels-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25A2%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 椅子のキャスターが動きにくくなったり、移動のたびに床へ傷が付いたりするとき、キャスターの交換を検討します。ただし、軸の太さや差し込みの深さが合わないと、届いても椅子に取り付けられません。まずは今付いているキャスターを1個外し、寸法を測って条件を書き出しておきましょう。椅子の下の床を保護するなら[チェアマットの導入前確認](/sns-affiliate-loop/2026/12/11/chair-mat-checklist/)、デスク面の傷が気になるなら[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、座り心地を見直すなら[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)もあわせて参考にしてください。
 

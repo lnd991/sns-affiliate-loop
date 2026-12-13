@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Terminabstimmung Schritt für Schritt – mögliche Termine vorschlagen und prüfen"
+title: Terminabstimmung Schritt für Schritt – mögliche Termine vorschlagen und prüfen
 description: "Wir fassen zusammen, wie Sie in der Heimarbeit Meeting-Termine abstimmen: mögliche Termine mit Dauer und Puffer, Antwortfristen und die Reihenfolge der Kommunikation bei Änderungen."
 category: business
 translation_key: meeting-scheduling-checklist
 lang: de
 permalink: /de/2026/12/11/meeting-scheduling-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-165.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 In der Heimarbeit kann die Terminabstimmung für Meetings mit Kundinnen, Kunden und Beteiligten zeitaufwendig sein. Wenn Sie vorab festlegen, wie Sie mögliche Termine vorschlagen und prüfen, können Sie die Zahl der Rückfragen verringern. Zur Tagesplanung lesen Sie auch Zeitmanagement in der Heimarbeit, und zum Umgang mit Kundinnen und Kunden die Notizen zu Kundenkontakt in der Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

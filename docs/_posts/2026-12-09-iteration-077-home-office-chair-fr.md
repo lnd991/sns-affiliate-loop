@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Chaise de télétravail — mesures de sécurité pour l'environnement de bureau"
+title: Chaise de télétravail — mesures de sécurité pour l'environnement de bureau
 description: "Lorsque vous travaillez longtemps assis à domicile, le choix et le réglage de la chaise influent sur votre santé. À partir des lignes directrices relatives au travail sur équipements d'information du Ministère japonais de la Santé, du Travail et des Affaires sociales, voici comment choisir et régler une chaise."
 category: desk
 translation_key: iteration-077-home-office-chair
 lang: fr
 permalink: /fr/2026/12/09/iteration-077-home-office-chair/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-077.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lorsque vous travaillez à domicile, une position assise prolongée comporte un risque de douleurs lombaires et de dégradation de la posture. Contrairement au bureau, aucun gestionnaire d'équipement ne fournit la chaise : vous devez donc choisir et régler vous-même votre chaise. Cet article présente la vérification et le réglage de la chaise à partir des lignes directrices pour l'hygiène du travail lors des travaux sur équipements d'information du Ministère japonais de la Santé, du Travail et des Affaires sociales. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

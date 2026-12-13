@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "穴埋め（穴あき）フラッシュカードを作る前の確認項目"
-description: "穴あきカードを作る前に、穴の位置、前後の文脈、空欄の数、答えの候補、ヒントの出し方、見直しの6点を確認する手順を整理します。"
+title: 穴埋め（穴あき）フラッシュカードを作る前の確認項目
+description: 穴あきカードを作る前に、穴の位置、前後の文脈、空欄の数、答えの候補、ヒントの出し方、見直しの6点を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1175.svg
 translation_key: learning-flashcard-fill-in-blank-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 穴あきカード（fill-in-the-blank）は、短い文や問いの一部を空欄にして、入る語を思い出す練習です。用語だけを問う表裏のカードと違い、文の中での使い方や条件まで一緒に覚えられます。ただし、穴の位置や文脈の残し方を誤ると、文脈だけで答えが分かったり、逆に手がかりが足りず答えられなくなったりします。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の基本を押さえ、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を決めておくと、後から作り直す手間が減ります。1枚に1問という原則は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考になります。
 

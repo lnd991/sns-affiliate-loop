@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Schreibtischbeleuchtung bei der Heimarbeit – augenschonende Helligkeit und Anordnung"
+title: Schreibtischbeleuchtung bei der Heimarbeit – augenschonende Helligkeit und Anordnung
 description: "Zur Schreibtischbeleuchtung bei der Heimarbeit fassen wir Helligkeit, Farbtemperatur und das Vermeiden von Blendung zusammen. Wir zeigen, wie Sie die Helligkeit von Bildschirm und Arbeitsfläche getrennt betrachten."
 category: device
 translation_key: iteration-089-home-office-lighting
 lang: de
 permalink: /de/2026/12/09/iteration-089-home-office-lighting/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-089.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Wenn Sie bei der Heimarbeit lange auf den Monitor schauen, hängt die Ermüdung der Augen von Helligkeit und Ausrichtung der Beleuchtung ab. Zu hell wie zu dunkel belastet, daher passen Sie die Beleuchtung an Inhalt und Tageszeit an. Hier fassen wir die grundlegenden Überlegungen zur Schreibtischbeleuchtung zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

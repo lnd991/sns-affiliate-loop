@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "椅子のヘッドレスト導入前確認"
-description: "椅子にヘッドレストを付ける前に、取り付け方法、高さと角度、対応する椅子、座面とのバランス、長時間使用、料金の6点を確かめる手順を整理します。"
+title: 椅子のヘッドレスト導入前確認
+description: 椅子にヘッドレストを付ける前に、取り付け方法、高さと角度、対応する椅子、座面とのバランス、長時間使用、料金の6点を確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-625.svg
 translation_key: chair-headrest-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅作業で椅子に長く座っていると、首や後頭部が疲れて、ヘッドレストの導入を検討することがあります。ただし、ヘッドレストは背もたれに固定する部品なので、形や寸法が合わないと取り付けられなかったり、座ったときに頭を押し出したりします。買う前に、自分の椅子の背もたれを測り、座った姿勢で頭の位置を確かめておきましょう。椅子本体の選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、腰の支えは[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、足元の高さは[フットレストの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)も参考にしてください。
 

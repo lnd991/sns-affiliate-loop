@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "例文で覚えるフラッシュカードの作り方の導入前確認"
-description: "例文で覚えるフラッシュカードを作る前に、例文の選び方、空所の作り方、文脈の残し方、訳の付け方、見直し、量を確認する手順を整理します。"
+title: 例文で覚えるフラッシュカードの作り方の導入前確認
+description: 例文で覚えるフラッシュカードを作る前に、例文の選び方、空所の作り方、文脈の残し方、訳の付け方、見直し、量を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1075.svg
 translation_key: learning-flashcard-sentence-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 例文で覚えるフラッシュカードは、語が文の中でどう使われるかを覚える方法です。作り始める前に、[穴埋めカードの確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の基本を、[フラッシュカードの確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえると、作り直す手間が減ります。音読と組み合わせるなら[英語シャドーイングの確認項目](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)も参考になります。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Marketing for a home-based side job — how to communicate value that leads to attracting customers"
-description: "How to convey value and structure your outreach to attract customers for a home-based side job. This explains the order of deciding first who to reach and what to tell them."
+title: Marketing for a home-based side job — how to communicate value that leads to attracting customers
+description: How to convey value and structure your outreach to attract customers for a home-based side job. This explains the order of deciding first who to reach and what to tell them.
 category: desk
 translation_key: iteration-128-home-office-marketing
 lang: en
 permalink: /en/2026/12/09/iteration-128-home-office-marketing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-128.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Marketing and attracting customers while working at home in home work and side jobs is essential for a side job to grow. This article proposes ways to expand a side job you start at home. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar um gimbal para smartphone — confirme o aparelho e o método de conexão"
+title: Antes de comprar um gimbal para smartphone — confirme o aparelho e o método de conexão
 description: "Passos para confirmar o tamanho do smartphone a ser acoplado, o método de conexão, o uso, o manuseio da bateria, o armazenamento e as condições de preço antes de adquirir um gimbal para smartphone."
 category: device
 translation_key: smartphone-gimbal-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/smartphone-gimbal-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-268.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao usar o smartphone para gravação de vídeos ou transmissões, pode-se considerar a aquisição de um gimbal para smartphone. Antes de escolher, é importante confirmar o tamanho do smartphone a ser acoplado e o método de conexão. Para formas de fixar e gravar, veja também [antes de comprar um tripé para smartphone](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-tripod-checklist/); para um ambiente de gravação com computador, veja também a webcam para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

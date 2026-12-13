@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir o grampeador — documentos a grampear e local de armazenamento"
+title: Confirmação antes de introduzir o grampeador — documentos a grampear e local de armazenamento
 description: "Organiza os passos para confirmar, antes de introduzir o grampeador, o escopo dos documentos a grampear, o local de armazenamento, o modo de colocar os grampos, o tamanho, o modo de uso e as condições de preço."
 category: desk
 translation_key: stapler-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/stapler-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-288.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao juntar e grampear documentos, pode-se considerar a introdução de um grampeador. Antes de escolher, é importante confirmar o escopo dos documentos a grampear e o local de armazenamento. Para o modo de encadernar documentos, consulte também a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/); para o modo de alinhar documentos, a [confirmação antes de introduzir a guilhotina de papel](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

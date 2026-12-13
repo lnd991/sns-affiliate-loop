@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDスヌーピングの転送テーブルを確認するチェックリスト"
-description: "MLDスヌーピングの転送テーブルの見方、ポートとグループの対応、エイジング、テーブルが埋まる原因、確認コマンド、クリア時の注意を整理します。"
+title: MLDスヌーピングの転送テーブルを確認するチェックリスト
+description: MLDスヌーピングの転送テーブルの見方、ポートとグループの対応、エイジング、テーブルが埋まる原因、確認コマンド、クリア時の注意を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9058.svg
 translation_key: router-ipv6-mld-snooping-table-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 MLDスヌーピングを有効にすると、スイッチはグループごとに「どのポートへ流すか」をテーブルで管理します。映像が途中で止まる、端末が見つからない、といった症状は、このテーブルの中身で切り分けられます。仕組みの前提は[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)、クエリアの確認は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、IPv4側は[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)も参考にしてください。
 

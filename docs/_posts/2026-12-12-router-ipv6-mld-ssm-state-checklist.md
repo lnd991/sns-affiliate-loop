@@ -3,10 +3,21 @@ layout: post
 title: "MLDv2のSSMで（S,G）状態がどう作られ消えるかを確認するチェックリスト"
 description: "SSMの（S,G）状態がホスト・スイッチ・ルーター・PIMのどこに作られ、レポートで作られクエリと応答で保持され、どのタイマーで消えるのかを整理します。確認コマンドと戻し方もまとめます。"
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50079-router-ipv6-mld-ssm-state-checklist.svg
 translation_key: router-ipv6-mld-ssm-state-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 SSM（Source-Specific Multicast）で映像が急に止まる、または視聴をやめたのにルーターの転送がしばらく続く、といった症状は「（S,G）の状態がどの層で作られ、いつ消えるか」を知ると切り分けやすくなります。基本用語は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、送信元の指定は[MLDv2のSSM送信元指定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
 

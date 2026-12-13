@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Work-Life-Balance im Homeoffice – Arbeitszeit und Familienzeit trennen"
+title: Work-Life-Balance im Homeoffice – Arbeitszeit und Familienzeit trennen
 description: "Wir fassen zusammen, wie Sie im Homeoffice eine Grenze zwischen Arbeit und Privatleben ziehen und Zeit mit der Familie sicherstellen."
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
 lang: de
 permalink: /de/2026/12/09/iteration-113-home-office-work-life-balance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-113.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Mit der Verbreitung von Homeoffice verschwimmen die Grenzen zwischen Arbeit und Privatleben leicht. Indem Sie nicht nur den Schreibtisch als Arbeitsplatz festlegen, sondern auch den Umgang mit der Familie und die Zeiteinteilung ordnen, schaffen Sie eine Umgebung, in der Sie konzentriert arbeiten und zugleich gute Beziehungen zur Familie pflegen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

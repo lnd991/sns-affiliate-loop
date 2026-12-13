@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで会議メモを作る前の確認"
-description: "AIで会議メモを作るときに、録音・文字起こしの同意、話者の分け方、決定事項とToDoの抜き出し、人名や数字の照合、共有前のマスキング、最後の見直しの6点を確認する手順を整理します。"
+title: AIで会議メモを作る前の確認
+description: AIで会議メモを作るときに、録音・文字起こしの同意、話者の分け方、決定事項とToDoの抜き出し、人名や数字の照合、共有前のマスキング、最後の見直しの6点を確認する手順を整理します。
 category: ai
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1305.svg
 translation_key: ai-meeting-notes-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 AIに会議の録音や文字起こしを渡すと、メモの下書きを短時間で作れます。一方で、同意を得ずに録音したり、文字起こしの誤りをそのまま共有したりすると、後で訂正の手間や情報漏えいの原因になります。AIは下書きを作る係と決めて、次の6点を人側で確認します。
 

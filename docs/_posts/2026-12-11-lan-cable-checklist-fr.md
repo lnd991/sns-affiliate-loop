@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Câble LAN avant l'achat — vérifiez la longueur et le passage du câble"
+title: Câble LAN avant l'achat — vérifiez la longueur et le passage du câble
 description: "Avant de choisir un câble LAN, voici la procédure pour vérifier les appareils à connecter, la longueur nécessaire, le passage du câble, son installation et les conditions de prix."
 category: device
 translation_key: lan-cable-checklist
 lang: fr
 permalink: /fr/2026/12/11/lan-cable-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-205.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Lorsque vous connectez des appareils en réseau filaire, la longueur du câble LAN et son passage influent sur la facilité d'utilisation. Avant de choisir, il est important de vérifier les appareils à connecter et la distance jusqu'à leur emplacement. Pour vérifier la connexion, reportez-vous à la sélection de la ligne et au Wi-Fi au télétravail, et pour les autres câbles, aux [points à vérifier avant l'achat d'un câble USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

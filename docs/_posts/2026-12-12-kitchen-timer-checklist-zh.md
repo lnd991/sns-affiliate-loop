@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买厨房计时器前确认 — 计时范围与提示音的确认"
-description: "在购买厨房计时器之前，请确认可计时的范围、提示音的音量、放置位置、电池处理、操作便利性和价格条款。"
+title: 购买厨房计时器前确认 — 计时范围与提示音的确认
+description: 在购买厨房计时器之前，请确认可计时的范围、提示音的音量、放置位置、电池处理、操作便利性和价格条款。
 category: desk
 translation_key: kitchen-timer-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/kitchen-timer-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-441.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在划分工作与休息的节点时，手边放一件计时工具会让切换更顺畅。厨房计时器如果事先确认好可计时的长度和响铃时的音量，就不必挑使用地点。想随时查看时间的工具，可参考[购买桌面时钟前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/)；如何安排节奏，也可参考[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Steh-Schreibtisch-Konverter – mühelos zwischen Sitzen und Stehen wechseln"
+title: Steh-Schreibtisch-Konverter – mühelos zwischen Sitzen und Stehen wechseln
 description: "Wir fassen zusammen, worauf Sie bei der Auswahl eines Steh-Schreibtisch-Konverters für den vorhandenen Schreibtisch achten sollten und was beim Wechsel zwischen Sitzen und Stehen zu beachten ist."
 category: device
 translation_key: iteration-090-standing-desk-converter
 lang: de
 permalink: /de/2026/12/09/iteration-090-standing-desk-converter/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-090.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ein Steh-Schreibtisch-Konverter ist ein Gerät, das Sie auf den vorhandenen Schreibtisch stellen und damit die Höhe verändern. So können Sie zwischen Sitzen und Stehen wechseln, ohne einen neuen Schreibtisch zu kaufen – es geht aber nicht darum, lange Zeit durchgehend zu stehen. Hier fassen wir die Auswahl und die Hinweise zum Wechsel zwischen beiden Haltungen zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

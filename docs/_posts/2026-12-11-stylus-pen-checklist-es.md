@@ -6,9 +6,20 @@ category: device
 translation_key: stylus-pen-checklist
 lang: es
 permalink: /es/2026/12/11/stylus-pen-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-232.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Si utiliza una tableta para tomar notas o realizar tareas, es posible que se plantee introducir un lápiz óptico. Antes de elegirlo, es importante comprobar la información sobre los dispositivos compatibles y el método de carga. En cuanto a la preparación de la tableta, consulte también las [Comprobaciones antes de introducir una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/) y, en cuanto a la colocación, las comprobaciones antes de introducir un soporte para libros. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

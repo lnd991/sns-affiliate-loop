@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスク用空気清浄機の導入前確認 — 適用畳数・騒音・フィルター・消費電力・置き場所・料金"
-description: "デスク用の空気清浄機を買う前に、適用畳数、運転音、フィルター、消費電力、置き場所、料金の6点を確認する手順をまとめます。"
+title: デスク用空気清浄機の導入前確認 — 適用畳数・騒音・フィルター・消費電力・置き場所・料金
+description: デスク用の空気清浄機を買う前に、適用畳数、運転音、フィルター、消費電力、置き場所、料金の6点を確認する手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-687.svg
 translation_key: desk-air-purifier-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A9%25BA%25E6%25B0%2597%25E6%25B8%2585%25E6%25B5%2584%25E6%25A9%259F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 作業中にほこりやにおいが気になると、デスク用の空気清浄機を検討したくなります。ただ、小型の商品は適用畳数や運転音の表示が分かりにくく、置き場所を決めないまま買うと机の上が狭くなりがちです。買う前に、自分の部屋の広さと机の寸法、電源の位置を確認しておくと、届いてからの行き違いを減らせます。デスク周りの風の対策は[デスクファンの導入前確認](/sns-affiliate-loop/2026/12/12/desk-fan-selection-checklist/)、冬場の暖房は[デスク用ヒーターの導入前確認](/sns-affiliate-loop/2026/12/12/desk-heater-selection-checklist/)、机の上の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)もあわせて参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Dateifreigabe im Homeoffice – Checks vor der Nutzung von Cloud-Speicher"
+title: Dateifreigabe im Homeoffice – Checks vor der Nutzung von Cloud-Speicher
 description: "Wenn Sie im Homeoffice Dateien über Cloud-Speicher teilen, lassen sich unnötige Freigaben und versehentliche Veröffentlichungen vermeiden, indem Sie Freigabebereich, Berechtigungen, Backup und den Umgang bei Vertragsende vorab prüfen."
 category: device
 translation_key: cloud-storage-sharing-checklist
 lang: de
 permalink: /de/2026/12/11/cloud-storage-sharing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-154.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Wenn Sie im Homeoffice Dateien teilen, können Sie unnötige Freigaben und versehentliche Veröffentlichungen vermeiden, indem Sie Freigabebereich und Berechtigungen des Cloud-Speichers vorab prüfen. Hier fassen wir die Punkte zusammen, die vor der Nutzung zu prüfen sind, sowie die Prüfschritte im laufenden Betrieb. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

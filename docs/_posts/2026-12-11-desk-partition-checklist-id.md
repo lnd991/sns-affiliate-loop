@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memakai partisi meja — cek tempat dan ukuran"
+title: Pemeriksaan sebelum memakai partisi meja — cek tempat dan ukuran
 description: "Langkah memeriksa tempat, ukuran, kestabilan, cara memasang, cara menyimpan, dan ketentuan harga sebelum memakai partisi meja."
 category: desk
 translation_key: desk-partition-checklist
 lang: id
 permalink: /id/2026/12/11/desk-partition-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-233.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Saat membatasi area di sekitar meja, Anda mungkin mempertimbangkan partisi meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk cara membatasi lingkungan kerja, lihat juga panduan konsentrasi kerja jarak jauh; untuk penataan di atas meja, lihat juga panduan merapikan meja kerja jarak jauh. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

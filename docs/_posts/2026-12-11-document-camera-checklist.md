@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ドキュメントカメラの導入前確認 — 置き場所と接続方法の確認"
-description: "ドキュメントカメラを導入する前に、置き場所、接続する機器、接続方法、使い方、ケーブルの取り回し、料金条件を確認する手順を整理します。"
+title: ドキュメントカメラの導入前確認 — 置き場所と接続方法の確認
+description: ドキュメントカメラを導入する前に、置き場所、接続する機器、接続方法、使い方、ケーブルの取り回し、料金条件を確認する手順を整理します。
 category: device
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: document-camera-checklist
 image: /assets/img/post-272.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 書類や物を画面に写す場合、ドキュメントカメラの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。接続する機器の選び方は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、書類を読み取る準備は[スキャナーの導入前確認](/sns-affiliate-loop/2026/12/11/scanner-checklist/)も参考にしてください。
 

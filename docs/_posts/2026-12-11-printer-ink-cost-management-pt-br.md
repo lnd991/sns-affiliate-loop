@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestão dos custos de impressão no home office — como escolher a tinta e o que verificar"
+title: Gestão dos custos de impressão no home office — como escolher a tinta e o que verificar
 description: "Como acompanhar o volume de impressão ao usar a impressora no home office, como escolher a tinta e o que verificar sobre modelos compatíveis e custos."
 category: device
 translation_key: printer-ink-cost-management
 lang: pt-BR
 permalink: /pt-br/2026/12/11/printer-ink-cost-management/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-148.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao trabalhar em casa, imprimir documentos não é raro, mas a tinta é um consumível: se você esquecer de comprar, o trabalho para. Aqui organizamos como acompanhar o volume de impressão, os itens a verificar ao escolher a tinta e o procedimento para visualizar os custos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

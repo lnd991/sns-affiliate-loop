@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで短文の空欄補充カードを作るときの確認項目"
-description: "AIに短文の空欄補充カードを作らせるときに、文脈を残す、空欄を1つにする、答えが一意か確かめる、前後の文と照合する、長すぎる文を避ける、作った後に見直す、という六つの確認手順を整理します。"
+title: AIで短文の空欄補充カードを作るときの確認項目
+description: AIに短文の空欄補充カードを作らせるときに、文脈を残す、空欄を1つにする、答えが一意か確かめる、前後の文と照合する、長すぎる文を避ける、作った後に見直す、という六つの確認手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50167-learning-ai-flashcard-fill-blank-checklist.svg
 translation_key: learning-ai-flashcard-fill-blank-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 AIは、渡した短文の一部を隠して空欄補充カードにする作業をすぐにこなします。ただし、出来上がった空欄をそのまま覚えると、文脈を消しすぎて答えられないカードや、複数の語が入る曖昧なカードが混ざりやすくなります。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空欄の基本を押さえ、[AIで穴埋め（cloze）カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-cloze-deletion-checklist/)と見比べておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6環境でmDNSを設定する前に確認するチェックリスト"
-description: "プリンターやNASが見つからないとき、IPv6を有効にした前後で何を確認すべきかを整理します。mDNSの仕組み、マルチキャストの許可、ファイアウォールとの関係、見えないときの切り分け、設定の戻し方までを順にまとめました。"
+title: IPv6環境でmDNSを設定する前に確認するチェックリスト
+description: プリンターやNASが見つからないとき、IPv6を有効にした前後で何を確認すべきかを整理します。mDNSの仕組み、マルチキャストの許可、ファイアウォールとの関係、見えないときの切り分け、設定の戻し方までを順にまとめました。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1249.svg
 translation_key: router-ipv6-mdns-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 プリンターやNAS、スマート家電が見つからないとき、IPv6を有効にした直後なら、mDNS（マルチキャストDNS）の通信が止まっている可能性があります。mDNSは同じネットワーク内で機器の名前を解決する仕組みで、インターネット接続そのものとは別です。IPv6のマルチキャスト設定は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、ルーター側の入口は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、全体の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
 

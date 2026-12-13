@@ -6,9 +6,20 @@ category: business
 translation_key: hole-punch-checklist
 lang: es
 permalink: /es/2026/12/11/hole-punch-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-376.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Al encuadernar documentos en un archivo, hay ocasiones en que se perforan agujeros. Con una perforadora, que los agujeros queden limpios depende de si la posición de los agujeros y el número de hojas a perforar son adecuados para los documentos. Para las herramientas de encuadernación, consulte también la comprobación antes de introducir un archivo de anillas, y para agrupar documentos perforados, la [comprobación antes de introducir una carpeta archivadora](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

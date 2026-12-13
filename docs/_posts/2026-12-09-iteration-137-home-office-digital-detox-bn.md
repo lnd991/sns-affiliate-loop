@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "বাড়ি থেকে কাজে ডিজিটাল ডিটক্স — স্ক্রিন ও বিশ্রামের সময়ের ভারসাম্য"
+title: বাড়ি থেকে কাজে ডিজিটাল ডিটক্স — স্ক্রিন ও বিশ্রামের সময়ের ভারসাম্য
 description: "স্ক্রিনের দিকে তাকিয়ে থাকার সময় আবার দেখে নিয়ে, বিশ্রাম ও মনোযোগের ভারসাম্য রাখার উপায়গুলো সাজানো হয়েছে। নোটিফিকেশন ও কাজের সময় ভাগ করার পদ্ধতি তুলে ধরা হয়েছে।"
 category: desk
 translation_key: iteration-137-home-office-digital-detox
 lang: bn
 permalink: /bn/2026/12/09/iteration-137-home-office-digital-detox/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-137.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 বাড়ি থেকে কাজ ও পাশের কাজে ঘরে বসে কাজ করার সময় স্ক্রিন দেখার সময় দীর্ঘ হয়ে যায়। ডিজিটাল ডিটক্স ও ভারসাম্য রাখার উপায় প্রস্তাব করা হয়েছে, যাতে স্ক্রিনের সঙ্গে স্বাস্থ্যকর সম্পর্ক ঠিক রাখা যায়।
 

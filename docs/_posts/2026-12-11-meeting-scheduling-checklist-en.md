@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "How to schedule meetings — proposing candidate times and what to check"
+title: How to schedule meetings — proposing candidate times and what to check
 description: "How to propose candidate meeting times when working from home, including duration and buffer time before and after, reply deadlines, and how to notify participants of changes."
 category: business
 translation_key: meeting-scheduling-checklist
 lang: en
 permalink: /en/2026/12/11/meeting-scheduling-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-165.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 When working from home, scheduling meetings with clients and other stakeholders can take time. Deciding how to propose candidate times and the confirmation steps in advance can reduce the number of exchanges. For structuring your day, see the article on time management for working from home, and for recording client interactions, see the article on client communication for working from home. This English edition does not carry the Japanese edition's affiliate link.
 

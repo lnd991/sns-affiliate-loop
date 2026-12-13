@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Как начать подработку из дома — подготовка к старту и первый шаг"
+title: Как начать подработку из дома — подготовка к старту и первый шаг
 description: "Как начать подработку из дома: постановка цели, уведомления, выбор работы и порядок действий. Также о том, как распределять время между подработкой и основной работой."
 category: business
 translation_key: iteration-118-home-office-side-business
 lang: ru
 permalink: /ru/2026/12/09/iteration-118-home-office-side-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-118.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Многие получают доход от удалённой работы и подработки, но если вы только начинаете подработку, важны подготовка и организация среды. Здесь собраны первый шаг к подработке из дома и основы подготовки к старту. В этой русской версии нет партнёрской ссылки из японской версии.
 

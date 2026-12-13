@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Mouse dan keyboard untuk bekerja dari rumah — cara memilih untuk mengurangi beban pergelangan tangan dan bahu"
+title: Mouse dan keyboard untuk bekerja dari rumah — cara memilih untuk mengurangi beban pergelangan tangan dan bahu
 description: "Poin memilih mouse dan keyboard yang dipakai lama saat bekerja dari rumah, dengan mempertimbangkan sudut pergelangan tangan dan beban bahu."
 category: device
 translation_key: iteration-088-home-office-input-devices
 lang: id
 permalink: /id/2026/12/09/iteration-088-home-office-input-devices/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-088.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Saat menggunakan mouse dan keyboard dalam waktu lama untuk bekerja dari rumah, pergelangan tangan yang menekuk dan bahu yang terangkat menjadi beban. Penting untuk menyesuaikan tidak hanya bentuk perangkat, tetapi juga tinggi meja dan cara meletakkannya. Berikut poin-poin yang perlu diperiksa saat memilih. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

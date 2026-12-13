@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "試験の配点から学習の優先順位を決めるチェックリスト"
-description: "資格試験の配点・出題数・合格点を読み、点を取りやすい分野、時間のかかる分野、捨てる範囲を分けて、学習の順番を決める手順です。"
+title: 試験の配点から学習の優先順位を決めるチェックリスト
+description: 資格試験の配点・出題数・合格点を読み、点を取りやすい分野、時間のかかる分野、捨てる範囲を分けて、学習の順番を決める手順です。
 category: learn
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1241.svg
 translation_key: exam-score-weighting-study-priority-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 同じ1時間の学習でも、配点の高い分野と低い分野では、合格への影響が違います。ただし、配点だけで決めると、基礎が抜けます。
 

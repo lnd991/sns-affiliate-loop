@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "打孔机的导入前确认 — 孔的位置与纸屑处理的确认"
-description: "在引入打孔机之前，梳理要打孔的文件范围、孔的位置、一次可打的页数、纸屑处理、放置位置、价格条款的确认步骤。"
+title: 打孔机的导入前确认 — 孔的位置与纸屑处理的确认
+description: 在引入打孔机之前，梳理要打孔的文件范围、孔的位置、一次可打的页数、纸屑处理、放置位置、价格条款的确认步骤。
 category: business
 translation_key: hole-punch-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/hole-punch-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-376.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 为了把文件装订进文件夹，有时需要打孔。打孔机的孔位置和可打页数是否与文件匹配，会影响打出的孔是否整齐。装订工具可参考环形文件夹的导入前确认，整理已打孔文件的方法可参考[活页夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本中文版不包含日文版的联盟广告链接。
 

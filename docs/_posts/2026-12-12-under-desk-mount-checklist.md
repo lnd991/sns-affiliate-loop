@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "机下マウントの導入前確認"
-description: "机下マウントを取り付ける前に、天板の材質と厚み、取り付け方式、耐荷重、膝との干渉、配線、取り外しやすさを確認する手順を整理します。"
+title: 机下マウントの導入前確認
+description: 机下マウントを取り付ける前に、天板の材質と厚み、取り付け方式、耐荷重、膝との干渉、配線、取り外しやすさを確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-513.svg
 translation_key: under-desk-mount-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E4%25B8%258B%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 机下マウントは、デスクの天板裏にトレーや機器を取り付けて、天板の上を空けるための方法です。取り付けてから「天板が薄くて固定できない」「座ると膝に当たる」と気づくと、位置を変える手間が大きくなります。とくにねじ止めは、開けた穴を元に戻せません。取り付ける前に、天板と使う場所を測っておきましょう。配線をまとめる前に[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、電源の確保は[電源タップの導入前確認](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)、机下周りの配線は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)も参考にしてください。
 

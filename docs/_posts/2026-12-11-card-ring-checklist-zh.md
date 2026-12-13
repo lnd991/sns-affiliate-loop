@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "卡片环的导入前确认 — 要归拢的卡片与直径的确认"
-description: "在引入卡片环之前，梳理要归拢的卡片范围、直径、张数、开合难易程度、孔的位置、价格条款的确认步骤。"
+title: 卡片环的导入前确认 — 要归拢的卡片与直径的确认
+description: 在引入卡片环之前，梳理要归拢的卡片范围、直径、张数、开合难易程度、孔的位置、价格条款的确认步骤。
 category: desk
 translation_key: card-ring-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/card-ring-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-328.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 想把卡片叠在一起随身携带时，穿在卡片环上归拢的方法可以作为候选。购买之前，先确认想归拢的卡片的孔的大小与环的直径是否合适。如果要收纳夹子或小物件，可参考[夹子盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clip-case-checklist/)；如果要夹住纸张，[双夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-clip-checklist/)的归拢方式则不同。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Handheld cleaner before you buy — checking the cleaning range and placement"
+title: Handheld cleaner before you buy — checking the cleaning range and placement
 description: "How to check the cleaning range, placement, charging method, handling of dust, storage, and pricing terms before introducing a handheld cleaner."
 category: desk
 translation_key: handheld-cleaner-checklist
 lang: en
 permalink: /en/2026/12/11/handheld-cleaner-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-223.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When clearing up small debris that has fallen around your desk, you may consider introducing a handheld cleaner. Before choosing one, it is important to check the cleaning range and placement. For organizing around your desk, also refer to home-office desk organization, and for managing paper documents, see also [shredder before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Rechnungen und Zahlungsverwaltung bei Nebentätigkeit – den Eingang stabil gestalten"
+title: Rechnungen und Zahlungsverwaltung bei Nebentätigkeit – den Eingang stabil gestalten
 description: "Wir fassen die Schritte zusammen, mit denen Sie den Eingang von der Rechnungsstellung bis zur Zahlungsbestätigung bei Nebentätigkeit stabilisieren. Fristverwaltung und der Ablauf bei ausbleibender Zahlung werden vorgestellt."
 category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: de
 permalink: /de/2026/12/09/iteration-134-home-office-invoicing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-134.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Wenn die Geschäfte in einer Nebentätigkeit zunehmen, geraten die Zuordnung von Rechnungsstellung und Zahlungsbestätigung leicht in den Hintergrund. Ausbleibende Zahlungen, die erst nach Ablauf der Frist bemerkt werden, wirken sich nicht nur auf die Liquidität aus, sondern auch auf die Beziehung zu den Geschäftspartnern. Hier fassen wir zusammen, wie Sie Zahlungen pro Rechnung verfolgen und wie der Ablauf bei ausbleibender Zahlung aussieht. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

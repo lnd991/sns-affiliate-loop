@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "2段階認証の復旧手段を準備する — スマホ紛失・機種変更に備える手順"
-description: "認証アプリや電話番号だけに頼らず、バックアップコードと予備の認証方法を用意し、紛失・機種変更のときにアカウントへ戻れるようにする確認手順をまとめます。"
+title: 2段階認証の復旧手段を準備する — スマホ紛失・機種変更に備える手順
+description: 認証アプリや電話番号だけに頼らず、バックアップコードと予備の認証方法を用意し、紛失・機種変更のときにアカウントへ戻れるようにする確認手順をまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-879.svg
 translation_key: two-factor-recovery
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 2段階認証（多要素認証）は、パスワードが漏れても不正ログインを防ぐ有効な対策です。ただし2つ目の手段を1台のスマホだけに置くと、端末をなくした時点でログインできなくなります。復旧手段は平常時に用意します。
 

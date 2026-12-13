@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "PC-Backup und Wiederherstellung im Homeoffice – Daten schützen und auf plötzliche Störungen vorbereitet sein"
-description: "Zum Schutz der Daten des PCs im Homeoffice fassen wir die Schritte für Backup und Systemwiederherstellung zusammen. Auf Basis der Backup-Funktionen und Wiederherstellungswerkzeuge von Microsoft geht es von der Ersteinrichtung bis zum Vorgehen bei Problemen."
+title: PC-Backup und Wiederherstellung im Homeoffice – Daten schützen und auf plötzliche Störungen vorbereitet sein
+description: Zum Schutz der Daten des PCs im Homeoffice fassen wir die Schritte für Backup und Systemwiederherstellung zusammen. Auf Basis der Backup-Funktionen und Wiederherstellungswerkzeuge von Microsoft geht es von der Ersteinrichtung bis zum Vorgehen bei Problemen.
 category: device
 translation_key: iteration-081-home-office-backup
 lang: de
 permalink: /de/2026/12/09/iteration-081-home-office-backup/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-081.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Um die Daten des PCs zu schützen, den Sie im Homeoffice nutzen, fassen wir hier die Schritte für Backup und Systemwiederherstellung zusammen. Windows 11 bringt Backup-Funktionen mit, die Sie nach der Ersteinrichtung sofort nutzen können. Hier fassen wir auf Basis der Microsoft-Leitlinien die vorbereitende Backup-Einrichtung und das Vorgehen zur Wiederherstellung bei Systemstörungen zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

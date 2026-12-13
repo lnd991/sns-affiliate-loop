@@ -6,9 +6,20 @@ category: learn
 translation_key: mechanical-pencil-checklist
 lang: es
 permalink: /es/2026/12/11/mechanical-pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-316.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Para escribir letras o dibujos pequeños, puede plantearse usar un portaminas. Antes de elegirlo, es importante comprobar el grosor de mina compatible y la cantidad que avanza al pulsar. Para un lápiz normal puede consultar [Antes de comprar un lápiz](/sns-affiliate-loop/es/2026/12/11/pencil-checklist/), y para preparar el lugar donde escribir, Antes de comprar un cuaderno. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "WireGuardで複数ピアを管理する前の確認"
-description: "WireGuardで複数の端末や拠点をつなぐ前に、ピアごとの鍵、AllowedIPsの重複、ハブ＆スポーク構成、設定の分割、追加時の確認、戻し方を整理します。"
+title: WireGuardで複数ピアを管理する前の確認
+description: WireGuardで複数の端末や拠点をつなぐ前に、ピアごとの鍵、AllowedIPsの重複、ハブ＆スポーク構成、設定の分割、追加時の確認、戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1156.svg
 translation_key: router-ipv6-wireguard-multiple-peers-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 1台の端末をつなぐだけなら設定は短く済みますが、ノートPC、スマホ、事務所のルーターと相手が増えると、どのピアに何を書いたか分からなくなりがちです。基本は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)、拠点をまたぐ場合は[拠点間接続を組む前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-site-to-site-checklist/)で整理しています。
 

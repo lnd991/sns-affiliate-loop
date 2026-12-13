@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar a base de corte — a escala e o tamanho"
+title: Antes de comprar a base de corte — a escala e o tamanho
 description: "Antes de introduzir a base de corte, organize os passos para confirmar a extensão do que será cortado, o tamanho, o uso da escala, a espessura da base, o método de armazenamento e as condições de preço."
 category: desk
 translation_key: cutting-mat-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/cutting-mat-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-369.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao cortar papel, é mais seguro ter uma base para não riscar a mesa. Na base de corte, a facilidade de uso muda conforme a posição da escala e o tamanho do seu trabalho combinam. Para o instrumento de corte, veja também o guia do estilete; para o instrumento de traçar linhas, veja também o guia da régua. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

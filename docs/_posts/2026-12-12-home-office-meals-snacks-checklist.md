@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの食事と間食の管理 — 昼食・間食・水分・デスク飲食のチェック項目"
-description: "在宅ワーク中の昼食の量と眠気の調整、間食の置き場所、水分の目安、デスクでの飲食の衛生、買い置きと準備時間の短縮を、記録とチェックリストで整理します。"
+title: 在宅ワークの食事と間食の管理 — 昼食・間食・水分・デスク飲食のチェック項目
+description: 在宅ワーク中の昼食の量と眠気の調整、間食の置き場所、水分の目安、デスクでの飲食の衛生、買い置きと準備時間の短縮を、記録とチェックリストで整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-467.svg
 translation_key: home-office-meals-snacks-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%25AD%2598%25E5%25AE%25B9%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 
 在宅ワークでは食事の量も時間も自分で決められます。食べる量・間食・水分・デスクの衛生・準備時間に絞ってまとめます。

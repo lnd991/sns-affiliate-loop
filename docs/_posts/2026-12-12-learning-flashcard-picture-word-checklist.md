@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "絵と単語を組み合わせるフラッシュカードの作り方の導入前確認"
-description: "絵と単語を組み合わせたフラッシュカードを作る前に、絵の選び方、意味が伝わるか、文字との配置、紛らわしい絵、作る量、見直しの6項目を確認する手順を整理します。"
+title: 絵と単語を組み合わせるフラッシュカードの作り方の導入前確認
+description: 絵と単語を組み合わせたフラッシュカードを作る前に、絵の選び方、意味が伝わるか、文字との配置、紛らわしい絵、作る量、見直しの6項目を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1115.svg
 translation_key: learning-flashcard-picture-word-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 絵と単語を組み合わせたフラッシュカードは、形や場面を思い出しながら語彙を定着させるのに向いています。ただし目立つ絵ほど覚えやすいわけではなく、絵が意味を1つに絞って示しているかで復習のしやすさが変わります。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像と文字の役割分担を、[手書き・イラスト付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-drawing-checklist/)で描く手間の見積もりを、[学習の図解の使い方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-visual-aids-checklist/)で図を単純に保つコツを確認しておきます。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Rapport de déplacement professionnel avant rédaction — recouper l'itinéraire et les frais"
+title: Rapport de déplacement professionnel avant rédaction — recouper l'itinéraire et les frais
 description: "Avant de rédiger un rapport de déplacement, voici la marche à suivre pour vérifier l'étendue des rubriques, l'organisation de l'itinéraire, le rapprochement avec les frais, la présence des justificatifs, le destinataire et les conditions tarifaires."
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: business-trip-report-checklist
 lang: fr
 permalink: /fr/2026/12/11/business-trip-report-checklist/
 image: /assets/img/post-434.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Au retour d'un déplacement, on aligne le programme du voyage et les frais en main, de façon à pouvoir expliquer les lieux visités, les dates et les sommes dépensées. Un rapport où les déplacements et les dépenses se suivent dans le même ordre est plus facile à vérifier pour le lecteur. Pour le total des frais de voyage, voir aussi la vérification préalable de la note de frais ; pour le classement des justificatifs, voir la vérification préalable du classeur de reçus. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

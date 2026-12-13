@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "एयर डस्टर लगाने से पहले की पुष्टि — फूँकने की जगह और नोज़ल के उपयोग की जाँच"
+title: एयर डस्टर लगाने से पहले की पुष्टि — फूँकने की जगह और नोज़ल के उपयोग की जाँच
 description: "एयर डस्टर लेने से पहले फूँकने की जगह, नोज़ल, फुहार की दिशा, भंडारण, कचरे और मूल्य शर्तों की पुष्टि।"
 category: desk
 translation_key: air-duster-checklist
 lang: hi
 permalink: /hi/2026/12/11/air-duster-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-359.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 कीबोर्ड के खाली स्थानों या वायु छिद्रों में जमी धूल को केवल पोंछकर हटाना कठिन हो सकता है। एयर डस्टर का उपयोग फूँकने की जगह और नोज़ल की दिशा तय करके करने से आसपास बिखरना कम होता है। कीबोर्ड के उपयोग के लिए [कीबोर्ड कवर खरीदने से पहले की जाँच](/sns-affiliate-loop/hi/2026/12/11/keyboard-cover-checklist/) भी देखें, और डेस्क के आसपास की सफ़ाई के लिए मॉनिटर क्लीनर खरीदने से पहले की जाँच भी। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

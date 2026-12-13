@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "透明资料夹的导入前确认 — 文件厚度与携带方式的确认"
-description: "在导入透明资料夹之前，整理确认放入文件的厚度、封面的硬度、有无扣件、取出方向、携带方式、价格条款的步骤。"
+title: 透明资料夹的导入前确认 — 文件厚度与携带方式的确认
+description: 在导入透明资料夹之前，整理确认放入文件的厚度、封面的硬度、有无扣件、取出方向、携带方式、价格条款的步骤。
 category: business
 translation_key: clear-holder-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/clear-holder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-329.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 想直接携带分发的资料时，有了透明资料夹，文件就不容易散开。由于要把多张文件汇总在一起，厚度和有无扣件会影响使用是否方便。将文件逐张分开的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)，不占空间携带文件的方法可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本中文版不包含日文版的联盟广告链接。
 

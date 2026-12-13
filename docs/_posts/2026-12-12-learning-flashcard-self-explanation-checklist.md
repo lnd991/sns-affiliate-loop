@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "自己説明を使うフラッシュカードの作り方の導入前確認"
-description: "フラッシュカードに「説明を書く欄」を用意し、なぜを問う形で自分の言葉の説明を書く手順と、穴が見つかったときに戻る目安、作った後の見直しを確認するチェックリストです。"
+title: 自己説明を使うフラッシュカードの作り方の導入前確認
+description: フラッシュカードに「説明を書く欄」を用意し、なぜを問う形で自分の言葉の説明を書く手順と、穴が見つかったときに戻る目安、作った後の見直しを確認するチェックリストです。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1187.svg
 translation_key: learning-flashcard-self-explanation-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 カードの裏に答えだけを書くと、正誤は分かっても「なぜそうなるのか」は残りません。表に問い、裏に答え、さらに自分の言葉での説明を書く欄を足すと、覚えたかどうかを確かめるだけでなく、説明できるかどうかを試せます。この記事では、自己説明を使うカードを作り始める前に確認したい点を整理します。まず[精緻化の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で、覚える内容をどう言い換えるかを決めておくと、説明欄が空のままになりにくくなります。説明を短くまとめる練習は[フェインマン法の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)が参考になります。カードの基本の形は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で先に整えておくと、あとから欄を増やしたときに困りません。
 

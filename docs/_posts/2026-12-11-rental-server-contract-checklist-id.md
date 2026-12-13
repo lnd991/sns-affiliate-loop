@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Server sewa untuk situs web sampingan — langkah memeriksa sebelum kontrak"
+title: Server sewa untuk situs web sampingan — langkah memeriksa sebelum kontrak
 description: "Langkah memeriksa tujuan, jangka waktu kontrak, ketentuan perpanjangan, integrasi domain, dan cakupan dukungan saat mengontrak server sewa untuk situs web sampingan."
 category: business
 translation_key: rental-server-contract-checklist
 lang: id
 permalink: /id/2026/12/11/rental-server-contract-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-153.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Saat membuka situs web sampingan, bersama dengan pengadaan domain, periksa juga ketentuan kontrak server sewa yang menjadi tempat pemasangannya. Untuk hal yang perlu diperiksa pada situs web itu sendiri, lihat juga hal yang perlu diperiksa sebelum membuka situs web sampingan; untuk langkah pengadaan domain, lihat juga pengadaan domain untuk situs web sampingan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

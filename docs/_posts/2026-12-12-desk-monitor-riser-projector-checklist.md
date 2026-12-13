@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "プロジェクターを下に置けるモニター台の導入前確認"
-description: "モニター台の下にプロジェクターを収める前に、本体の寸法と重さ、台の耐荷重、放熱のすき間、振動、机とのサイズ、料金の6点を実測値で確かめる手順を整理します。"
+title: プロジェクターを下に置けるモニター台の導入前確認
+description: モニター台の下にプロジェクターを収める前に、本体の寸法と重さ、台の耐荷重、放熱のすき間、振動、机とのサイズ、料金の6点を実測値で確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1186.svg
 translation_key: desk-monitor-riser-projector-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 モニター台の下の空間にプロジェクターを置くと、机の上が広く使えますが、本体が入らない、熱がこもる、ファンの振動で映像が揺れるといった問題が起きやすいです。買う前に、台の内寸とプロジェクターの実測値、置く場所の空気の通り道を突き合わせておくと、設置後のやり直しを減らせます。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、排熱の考え方は[通気孔付きモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-ventilated-checklist/)、幅の測り方は[ワイドモニター用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wide-checklist/)も参考にしてください。
 

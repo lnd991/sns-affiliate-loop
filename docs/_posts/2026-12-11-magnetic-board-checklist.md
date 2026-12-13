@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "マグネットボードの導入前確認 — 留める物と取り付け方の確認"
-description: "マグネットボードを導入する前に、留める物の範囲、取り付け方、置き場所、大きさ、表面の手入れ、料金条件を順に確認する手順を整理します。"
+title: マグネットボードの導入前確認 — 留める物と取り付け方の確認
+description: マグネットボードを導入する前に、留める物の範囲、取り付け方、置き場所、大きさ、表面の手入れ、料金条件を順に確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-340.svg
 translation_key: magnetic-board-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G1Z6H4X5/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 マグネットボードは、留めたい物を先に決めておくと、必要な面の広さと取り付け方が絞りやすくなります。壁に付けるかデスクの脇に立てるかを決める前に、ボードを支えられる場所か、留める物の重さに見合う使い方かを確かめておきましょう。近い用途の整理は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)と[マグネットの導入前確認](/sns-affiliate-loop/2026/12/11/magnet-checklist/)にまとめています。
 

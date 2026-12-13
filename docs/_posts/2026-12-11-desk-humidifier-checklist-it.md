@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un umidificatore da scrivania — posizione e manutenzione intorno alla postazione"
+title: Controlli prima di introdurre un umidificatore da scrivania — posizione e manutenzione intorno alla postazione
 description: "Riassumiamo i controlli da fare intorno alla scrivania prima di introdurre un umidificatore da scrivania: posizione, metodo di riempimento, frequenza di manutenzione, rumore di funzionamento e condizioni di prezzo."
 category: desk
 translation_key: desk-humidifier-checklist
 lang: it
 permalink: /it/2026/12/11/desk-humidifier-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-181.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Nel lavoro da casa può capitare di valutare l'introduzione di un umidificatore da scrivania. Prima di posizionarlo è importante verificare la posizione, il metodo di riempimento e la frequenza di manutenzione. Per il posizionamento dell'illuminazione consulta anche l'articolo sull'illuminazione per il lavoro da casa, e per l'allestimento complessivo dell'ambiente di lavoro l'articolo sulla progettazione complessiva dell'ambiente di lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

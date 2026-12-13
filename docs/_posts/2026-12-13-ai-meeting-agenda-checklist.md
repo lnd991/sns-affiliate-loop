@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで会議のアジェンダを作るチェックリスト"
-description: "AIで会議のアジェンダを作るときに、目的と種類、参加者、時間配分、議題の書き方、事前資料、決定事項、オンライン設定、議事録への引き継ぎを整理します。"
+title: AIで会議のアジェンダを作るチェックリスト
+description: AIで会議のアジェンダを作るときに、目的と種類、参加者、時間配分、議題の書き方、事前資料、決定事項、オンライン設定、議事録への引き継ぎを整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1415.svg
 translation_key: ai-meeting-agenda-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 アジェンダは、会議で何を決めるかを示す設計図です。AIは、議題の抜けを確認したり、短い文に整えたりするのに使えます。最後は主催者が確認してください。

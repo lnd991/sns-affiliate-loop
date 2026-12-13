@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar o tapete de cadeira — confirme o tamanho e o material do piso"
+title: Antes de comprar o tapete de cadeira — confirme o tamanho e o material do piso
 description: "Passos para confirmar tamanho, material do piso, movimento da cadeira, local de instalação e condições de preço antes de comprar o tapete de cadeira."
 category: desk
 translation_key: chair-mat-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/chair-mat-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-210.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao ajustar o piso para acompanhar o movimento da cadeira, você pode considerar a compra de um tapete de cadeira. Antes de escolher, é importante confirmar o tamanho e o material do piso. Para a posição dos pés, veja também o guia de apoio para os pés; para a escolha da cadeira, veja o guia de cadeira para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

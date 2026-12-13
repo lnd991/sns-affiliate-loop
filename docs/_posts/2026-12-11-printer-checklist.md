@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "プリンターの導入前確認 — 置き場所と接続方法の確認"
-description: "プリンターを導入する前に、置き場所、接続方法、用紙の種類、大きさ、電源の取り方、料金条件を確認する手順を整理します。"
+title: プリンターの導入前確認 — 置き場所と接続方法の確認
+description: プリンターを導入する前に、置き場所、接続方法、用紙の種類、大きさ、電源の取り方、料金条件を確認する手順を整理します。
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: printer-checklist
 image: /assets/img/post-273.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 書類を印刷する場合、プリンターの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。置き場所の準備は[プリンタースタンドの導入前確認](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/)、紙まわりの作業は[ラミネーターの導入前確認](/sns-affiliate-loop/2026/12/11/laminator-checklist/)も参考にしてください。
 

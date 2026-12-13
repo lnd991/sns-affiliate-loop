@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "マグネットクリップの導入前確認 — 留める物と貼る面の確認"
-description: "マグネットクリップを導入する前に、留める物の範囲と貼る面の金属かどうか、はさむ厚み、大きさ、取り外し方、料金条件を確認する手順を整理します。"
+title: マグネットクリップの導入前確認 — 留める物と貼る面の確認
+description: マグネットクリップを導入する前に、留める物の範囲と貼る面の金属かどうか、はさむ厚み、大きさ、取り外し方、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-326.svg
 translation_key: magnetic-clip-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 マグネットクリップは、書類や小物をはさみ、金属の面に貼って使います。選ぶ前に、留める物の厚みと、貼る面が金属かどうかを確かめておくと選びやすくなります。磁石だけで留める方法は[マグネットの導入前確認](/sns-affiliate-loop/2026/12/11/magnet-checklist/)、はさむだけの方法は[ダブルクリップの導入前確認](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/)も参考にしてください。
 

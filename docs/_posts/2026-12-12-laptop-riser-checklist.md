@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートPCライザーの導入前確認 — 画面の高さと手元を整える"
-description: "ノートPCライザーで画面を上げる前に、画面の高さ、外付けキーボード、耐荷重と大きさ、安定性、通気、ケーブルの6項目を確認する手順を整理します。"
+title: ノートPCライザーの導入前確認 — 画面の高さと手元を整える
+description: ノートPCライザーで画面を上げる前に、画面の高さ、外付けキーボード、耐荷重と大きさ、安定性、通気、ケーブルの6項目を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-487.svg
 translation_key: laptop-riser-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%83%A9%E3%82%A4%E3%82%B6%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 ノートPCをデスクで長時間使うと、画面を見下ろす姿勢になりがちです。ライザーで本体を上げると画面が目の高さに近づきますが、そのままではキーボードが打ちにくくなります。導入前に、画面と手元の両方を確認しておくことが大切です。スタンドの選び方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、入力機器の配置は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)も参考にしてください。
 

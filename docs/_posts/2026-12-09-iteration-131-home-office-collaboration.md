@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "リモートチームのコラボレーション — 連絡・共有・会議のルール"
-description: "リモートでのチーム協働を円滑にするための、連絡・共有・会議のルールを整理します。情報の置き場所を統一する考え方を紹介します。"
+title: リモートチームのコラボレーション — 連絡・共有・会議のルール
+description: リモートでのチーム協働を円滑にするための、連絡・共有・会議のルールを整理します。情報の置き場所を統一する考え方を紹介します。
 category: desk
 translation_key: iteration-131-home-office-collaboration
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-131.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅ワーク・副業における在宅作業では、チームメンバーやクライアントとのリモート協働が重要です。チームコラボレーションの方法を提案します。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Mouse e teclado para trabalho em casa — como escolher para reduzir a sobrecarga no pulso e nos ombros"
+title: Mouse e teclado para trabalho em casa — como escolher para reduzir a sobrecarga no pulso e nos ombros
 description: "Organizo os pontos para escolher o mouse e o teclado usados por muito tempo no trabalho em casa, considerando o ângulo do pulso e a sobrecarga nos ombros."
 category: device
 translation_key: iteration-088-home-office-input-devices
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-088-home-office-input-devices/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-088.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Usar o mouse e o teclado por muito tempo no trabalho em casa faz com que a curvatura do pulso e a tensão nos ombros se tornem uma sobrecarga. É importante ajustar não só o formato dos equipamentos, mas também a altura da mesa e a forma de posicioná-los. Aqui organizo os pontos a confirmar na escolha. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

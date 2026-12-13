@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "セキュリティキーの導入前確認 — 対応するサービスと接続方法の確認"
-description: "セキュリティキーを導入する前に、対応するサービス、接続する方法、使う機器、保管場所、紛失時の確認方法、料金条件を確認する手順を整理します。"
+title: セキュリティキーの導入前確認 — 対応するサービスと接続方法の確認
+description: セキュリティキーを導入する前に、対応するサービス、接続する方法、使う機器、保管場所、紛失時の確認方法、料金条件を確認する手順を整理します。
 category: device
 translation_key: security-key-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-250.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 ログイン時に別の確認方法を加える場合、セキュリティキーの導入を検討することがあります。選ぶ前に、対応するサービスと接続する方法を確認しておくことが大切です。機器の保護は[ノートPC用ロックの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/)、画面の確認は[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)も参考にしてください。
 

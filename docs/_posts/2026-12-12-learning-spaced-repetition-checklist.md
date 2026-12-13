@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "間隔を空けた復習を始める前の確認チェックリスト"
-description: "間隔を空けた復習を始める前に、復習の間隔、覚えたかどうかの判断、苦手だけ残す方法、記録、負担を増やさない続け方を確認する手順を整理します。"
+title: 間隔を空けた復習を始める前の確認チェックリスト
+description: 間隔を空けた復習を始める前に、復習の間隔、覚えたかどうかの判断、苦手だけ残す方法、記録、負担を増やさない続け方を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-754.svg
 translation_key: learning-spaced-repetition-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 一度覚えた内容も、時間が経つと忘れていきます。忘れかけたころに思い出すと記憶に残りやすいので、同じ内容を何度も続けて読むより、間隔を空けて復習するほうが効率よく感じられます。復習を始める前に、[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)でカードに何を書くかを整理し、[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で復習の日を予定に入れておくと、途中で止まりにくくなります。
 

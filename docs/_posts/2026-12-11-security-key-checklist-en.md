@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Security key before you buy — checking supported services and connection method"
+title: Security key before you buy — checking supported services and connection method
 description: "How to check supported services, connection methods, the device you will use, storage location, what to confirm if it is lost, and pricing terms before introducing a security key."
 category: device
 translation_key: security-key-checklist
 lang: en
 permalink: /en/2026/12/11/security-key-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-250.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 If you want to add another way to confirm your identity when logging in, you may consider introducing a security key. Before choosing one, it is important to check the services it supports and how it connects. For protecting your device, see also [the pre-purchase check for a laptop lock](/sns-affiliate-loop/en/2026/12/11/laptop-lock-checklist/), and for checking the screen, [the pre-purchase check for a webcam cover](/sns-affiliate-loop/en/2026/12/11/webcam-cover-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

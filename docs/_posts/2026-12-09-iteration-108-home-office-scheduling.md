@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの時間管理 — 1日の組み立てと集中の確保"
-description: "在宅ワークで時間の区切りを作るために、優先順位の決め方、1日のルーチン、集中を妨げる要因の減らし方を整理します。"
+title: 在宅ワークの時間管理 — 1日の組み立てと集中の確保
+description: 在宅ワークで時間の区切りを作るために、優先順位の決め方、1日のルーチン、集中を妨げる要因の減らし方を整理します。
 category: device
 translation_key: iteration-108-home-office-scheduling
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-108.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅ワークでは、通勤や退勤の区切りがないぶん、時間の使い方が自分に委ねられます。予定を詰め込みすぎても、逆に何も決めなくても集中は続きません。ここでは、1日の組み立て方と、集中を妨げる要因の減らし方を整理します。
 

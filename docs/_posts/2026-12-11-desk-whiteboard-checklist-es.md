@@ -6,9 +6,20 @@ category: desk
 translation_key: desk-whiteboard-checklist
 lang: es
 permalink: /es/2026/12/11/desk-whiteboard-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-207.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Si quiere organizar notas o su agenda sobre el escritorio, puede plantearse instalar una pizarra blanca de escritorio. Antes de elegirla, es importante comprobar la ubicación y el material de escritura. Para la disposición sobre el escritorio, consulte Organización del escritorio para el teletrabajo; para organizar el entorno de escritura, consulte también Comprobaciones antes de comprar un soporte para libros. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

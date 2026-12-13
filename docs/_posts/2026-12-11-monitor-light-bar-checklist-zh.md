@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "显示器灯条导入前确认 — 安装位置与亮度调节"
-description: "在导入显示器灯条之前，整理确认安装位置、亮度调节、电源接法、与显示器的组合及收费条件等步骤。"
+title: 显示器灯条导入前确认 — 安装位置与亮度调节
+description: 在导入显示器灯条之前，整理确认安装位置、亮度调节、电源接法、与显示器的组合及收费条件等步骤。
 category: desk
 translation_key: monitor-light-bar-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/monitor-light-bar-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-187.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 如果要导入安装在显示器上方的灯条，确认安装位置和亮度调节是很重要的。安装之前，请确认与显示器的组合以及电源接法。关于照明整体的布置，请参考在宅工作的照明；关于脚边环境，请参考[脚踏板使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)。本中文版不包含日文版的联盟广告链接。
 

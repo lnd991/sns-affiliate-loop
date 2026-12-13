@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买三角尺前确认 — 直角的对位与刻度的确认"
-description: "在购买三角尺之前，整理确认要画线条的角度、直角的对位方法、刻度的读法、两把的组合、保管方式和价格条款的步骤。"
+title: 购买三角尺前确认 — 直角的对位与刻度的确认
+description: 在购买三角尺之前，整理确认要画线条的角度、直角的对位方法、刻度的读法、两把的组合、保管方式和价格条款的步骤。
 category: learn
 translation_key: triangle-ruler-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/triangle-ruler-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-436.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 绘制图形时，能否笔直地画出直角或平行线，取决于工具的摆放方式。三角尺是否易用，会因刻度是否易读、两把组合时角度是否吻合而不同。直线测量工具可参考[直尺购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)，角度测量工具可参考量角器购买前确认。本中文版不包含日文版的联盟广告链接。
 

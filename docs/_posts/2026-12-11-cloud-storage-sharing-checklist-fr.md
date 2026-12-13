@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Partage de fichiers en télétravail — procédure de vérification avant l'utilisation du stockage en nuage"
+title: Partage de fichiers en télétravail — procédure de vérification avant l'utilisation du stockage en nuage
 description: "Lors du partage de fichiers au moyen du stockage en nuage dans le télétravail, procédure à suivre pour vérifier la portée du partage, les autorisations, la sauvegarde et le traitement à la fin du contrat."
 category: device
 translation_key: cloud-storage-sharing-checklist
 lang: fr
 permalink: /fr/2026/12/11/cloud-storage-sharing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-154.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous partagez des fichiers en télétravail, vérifier les paramètres de portée de partage et d'autorisations du stockage en nuage permet d'éviter les partages inutiles et les publications par erreur. Ici, nous organisons les points à vérifier avant l'utilisation et la procédure de vérification pendant l'exploitation. Concernant la sauvegarde côté terminal, veuillez aussi consulter « Sauvegarde et restauration du PC en télétravail », et pour la gestion de l'ensemble des données, « Gestion des données en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

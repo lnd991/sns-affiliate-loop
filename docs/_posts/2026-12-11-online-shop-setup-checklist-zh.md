@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "开设网店的确认步骤 — 开始销售商品前的确认事项"
-description: "整理开设网店前确认销售商品、结算与配送方式、收费条件、店铺显示和个人信息处理方式的步骤。"
+title: 开设网店的确认步骤 — 开始销售商品前的确认事项
+description: 整理开设网店前确认销售商品、结算与配送方式、收费条件、店铺显示和个人信息处理方式的步骤。
 category: business
 translation_key: online-shop-setup-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/online-shop-setup-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-169.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 如果从事副业销售商品，开设网店不仅需要登记商品，还需要准备结算、配送和咨询应对。开设前整理好确认事项，可以防止销售开始后出现问题。域名取得请参考副业网站的域名取得步骤，服务器签约请参考副业网站的租用服务器签约前确认步骤。本中文版不包含日文版的联盟广告链接。
 

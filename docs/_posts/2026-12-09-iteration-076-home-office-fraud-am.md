@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "በቤት ውስጥ ሥራ የፊሺንግ መከላከያ — ራስን ለመጠበቅ አነስተኛ እርምጃዎች"
-description: "በቤት ውስጥ ሲሠሩ ኢሜይልን ወይም ድረ-ገጽን መስለው የሚመጡ የፊሺንግ ማጭበርበር ዘዴዎችን መቋቋም ያስፈልጋል። የጃፓን የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «ለዜጎች የሳይበር ደኅንነት ጣቢያ» የሚያሳያቸውን እርምጃዎች እናጠቃልላለን።"
+title: በቤት ውስጥ ሥራ የፊሺንግ መከላከያ — ራስን ለመጠበቅ አነስተኛ እርምጃዎች
+description: በቤት ውስጥ ሲሠሩ ኢሜይልን ወይም ድረ-ገጽን መስለው የሚመጡ የፊሺንግ ማጭበርበር ዘዴዎችን መቋቋም ያስፈልጋል። የጃፓን የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «ለዜጎች የሳይበር ደኅንነት ጣቢያ» የሚያሳያቸውን እርምጃዎች እናጠቃልላለን።
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: am
 permalink: /am/2026/12/09/iteration-076-home-office-fraud/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-076.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 በቤት ውስጥ ሲሠሩ በቤት ውስጥ ያሉ መሣሪያዎችንና ግንኙነትን በመጠቀም የሥራ መረጃን ያቀናብራሉ። ስለዚህ ኢሜይልን ወይም ድረ-ገጽን መስለው የሚመጡ የፊሺንግ ማጭበርበር ዘዴዎችን ለመቋቋም እርምጃ መውሰድ ወሳኝ ነው። የጃፓን የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር ያቀረበው «ለዜጎች የሳይበር ደኅንነት ጣቢያ» የፊሺንግ ማጭበርበርና የታለሙ ጥቃቶች መከላከያ እርምጃዎችን ያሳያል።
 

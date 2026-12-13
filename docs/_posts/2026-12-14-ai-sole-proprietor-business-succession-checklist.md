@@ -1,14 +1,15 @@
 ---
 layout: post
-title: "ai-sole-proprietor-business-succession-checklist"
-description: "個人事業を続ける人・たたむ人に引き継ぐために、誰に承継するか、事業の棚卸し、顧客と契約、負債と保証、許認可、財産と知的財産、税と相続、専門家への相談、AIに頼めること、AIに渡さない情報をまとめます。"
+title: ai-sole-proprietor-business-succession-checklist
+description: 個人事業を続ける人・たたむ人に引き継ぐために、誰に承継するか、事業の棚卸し、顧客と契約、負債と保証、許認可、財産と知的財産、税と相続、専門家への相談、AIに頼めること、AIに渡さない情報をまとめます。
 category: ai
-date: 2026-12-14 00:00:00 +0900
-
-
-
-
+date: "2026-12-14 00:00:00 +0900"
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 個人事業の承継は、事業を続けるか、廃業するかで準備が変わります。家族や従業員に引き継ぐ場合も、契約・借金・許認可を一つずつ確認する必要があるため、早めに専門家へ相談してください。

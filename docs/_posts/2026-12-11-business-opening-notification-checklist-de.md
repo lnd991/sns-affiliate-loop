@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer"
+title: Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer
 description: "Wir fassen die Schritte zusammen, mit denen Einzelunternehmer vor der Einreichung der Eröffnungsanzeige Geschäftsinhalt, Eröffnungsdatum, Steuerdomizil, Einreichungsstelle und Aufbewahrung des Belegs prüfen."
 category: business
 translation_key: business-opening-notification-checklist
 lang: de
 permalink: /de/2026/12/11/business-opening-notification-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-171.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Wenn Sie als Einzelunternehmer eine Tätigkeit beginnen, ist die Vorbereitung der Anzeige anlässlich der Geschäftseröffnung erforderlich. Wenn Sie vor der Einreichung die anzugebenden Punkte, die Einreichungsstelle und die Aufbewahrung des Belegs prüfen, lässt sich das Verfahren leichter durchführen. Zum Start eines Nebengewerbes von zu Hause aus lesen Sie auch „Nebengewerbe von zu Hause aus starten“, und zur Organisation von Rechnungen „Kostenverbuchung und Rechnungsstellung als Freelancer“. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

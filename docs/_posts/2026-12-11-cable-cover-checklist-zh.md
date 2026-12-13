@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "配线槽的导入前确认 — 穿过的电缆与粘贴面的确认"
-description: "在引入配线槽之前，梳理要穿过的电缆范围、粘贴面、长度、裁剪方法、转角处理、价格条款的确认步骤。"
+title: 配线槽的导入前确认 — 穿过的电缆与粘贴面的确认
+description: 在引入配线槽之前，梳理要穿过的电缆范围、粘贴面、长度、裁剪方法、转角处理、价格条款的确认步骤。
 category: desk
 translation_key: cable-cover-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cable-cover-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-424.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 沿墙布设电缆，会让脚边更整洁，也更容易打扫。配线槽是否容易浮起，取决于要穿过的电缆根数与粘贴面材质是否匹配。捆扎电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)，桌下的整理可参考理线托盘的导入前确认。本中文版不包含日文版的联盟广告链接。
 

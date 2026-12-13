@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "智能手机三脚架导入前确认 — 放置方式与高度"
-description: "在导入智能手机三脚架之前，整理确认放置位置、高度和角度的调整、稳定性、充电线缆的整理方法和收费条件的步骤。"
+title: 智能手机三脚架导入前确认 — 放置方式与高度
+description: 在导入智能手机三脚架之前，整理确认放置位置、高度和角度的调整、稳定性、充电线缆的整理方法和收费条件的步骤。
 category: device
 translation_key: smartphone-tripod-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/smartphone-tripod-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-208.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 为了拍摄或录制视频，可能会考虑导入智能手机三脚架。在选择之前，确认放置方式和高度的调整很重要。桌面上的放置方式可参考[智能手机支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/)，拍摄环境可参考居家办公的网络摄像头。本中文版不包含日文版的联盟广告链接。
 

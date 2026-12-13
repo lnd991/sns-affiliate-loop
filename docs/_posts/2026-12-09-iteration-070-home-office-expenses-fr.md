@@ -6,9 +6,20 @@ category: business
 translation_key: iteration-070-home-office-expenses
 lang: fr
 permalink: /fr/2026/12/09/iteration-070-home-office-expenses/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-070.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Les dépenses du télétravail se jugent selon qu'elles étaient « nécessaires à l'activité ». Toutefois, les frais du domicile mélangent vie quotidienne et travail. À partir des informations de l'Agence nationale des impôts du Japon, organisez le traitement d'un PC, d'un bureau et de frais de communication. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIでSNS投稿を作るチェックリスト"
-description: "AIでSNS投稿を作るときに、目的、事実確認、広告表示、画像の権利、個人情報、炎上リスク、投稿前の確認、予約投稿、返信の扱いを整理します。"
+title: AIでSNS投稿を作るチェックリスト
+description: AIでSNS投稿を作るときに、目的、事実確認、広告表示、画像の権利、個人情報、炎上リスク、投稿前の確認、予約投稿、返信の扱いを整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1425.svg
 translation_key: ai-sns-content-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 AIは、SNS投稿の案や文章を短時間で作れます。ただし、誤った情報や不適切な表現がそのまま拡散される危険があります。投稿前に人が確認してください。

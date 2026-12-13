@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir a canaleta para cabos — cabos a passar e superfície de fixação"
+title: Confirmação antes de introduzir a canaleta para cabos — cabos a passar e superfície de fixação
 description: "Organiza os passos para confirmar, antes de introduzir a canaleta para cabos, o escopo dos cabos a passar, a superfície de fixação, o comprimento, o modo de corte, o tratamento dos cantos e as condições de preço."
 category: desk
 translation_key: cable-cover-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/cable-cover-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-424.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Passar os cabos ao longo da parede deixa o chão mais limpo e facilita a limpeza. No caso da canaleta para cabos, a facilidade de não descolar depende de o número de cabos a passar e o material da superfície de fixação combinarem. Para saber como agrupar os cabos, consulte também a [confirmação antes de introduzir a abraçadeira](/sns-affiliate-loop/pt-br/2026/12/11/cable-tie-checklist/); para a organização sob a mesa, consulte também a confirmação antes de introduzir a bandeja para cabos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Come pianificare una riunione — come proporre date candidate e cosa verificare"
+title: Come pianificare una riunione — come proporre date candidate e cosa verificare
 description: "Riassumiamo come proporre date e orari candidati, durata e margini prima e dopo, scadenza per le risposte e modalità di comunicazione in caso di modifiche quando si pianifica una riunione di lavoro da casa."
 category: business
 translation_key: meeting-scheduling-checklist
 lang: it
 permalink: /it/2026/12/11/meeting-scheduling-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-165.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Quando si lavora da casa, la pianificazione di riunioni con clienti e altre persone coinvolte può richiedere tempo. Se si stabiliscono in anticipo come proporre le date candidate e la procedura di verifica, è possibile ridurre il numero di scambi di messaggi. Per l'organizzazione della giornata consulta anche la gestione del tempo per il lavoro da casa, e per la registrazione delle interazioni con i clienti la gestione dei clienti per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

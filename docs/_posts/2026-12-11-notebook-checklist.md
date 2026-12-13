@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ノートの導入前確認 — 書く内容と大きさの確認"
-description: "ノートを導入する前に、書く内容の範囲、大きさ、綴じ方、置き場所、持ち運び方、料金条件を確認する手順を整理します。"
+title: ノートの導入前確認 — 書く内容と大きさの確認
+description: ノートを導入する前に、書く内容の範囲、大きさ、綴じ方、置き場所、持ち運び方、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: notebook-checklist
 image: /assets/img/post-279.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 紙に書いて整理する場合、ノートの導入を検討することがあります。選ぶ前に、書く内容の範囲と大きさを確認しておくことが大切です。電子機器で書く方法は[電子メモパッドの導入前確認](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。
 

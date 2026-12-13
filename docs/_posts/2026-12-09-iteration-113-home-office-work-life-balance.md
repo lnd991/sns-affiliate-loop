@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのワークライフバランス — 仕事と家族の時間を分ける"
-description: "在宅ワークで仕事とプライベートの境界を作り、家族と過ごす時間を確保するための区切り方を整理します。"
+title: 在宅ワークのワークライフバランス — 仕事と家族の時間を分ける
+description: 在宅ワークで仕事とプライベートの境界を作り、家族と過ごす時間を確保するための区切り方を整理します。
 category: desk
 translation_key: iteration-113-home-office-work-life-balance
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-113.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワークの定着により、仕事とプライベートの境界線が曖昧になりやすくなります。デスクを仕事場所に固定するだけでなく、家族との過ごし方や時間の使い方を整えることで、仕事の集中力を保ちながら家族との関係も良好に保つ環境を構築します。
 

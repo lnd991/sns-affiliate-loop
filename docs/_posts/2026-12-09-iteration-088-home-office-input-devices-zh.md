@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "远程办公的鼠标和键盘 — 减轻手腕与肩部负担的选择方法"
-description: "整理在远程办公中长时间使用的鼠标和键盘的选择要点，兼顾手腕角度和肩部负担。"
+title: 远程办公的鼠标和键盘 — 减轻手腕与肩部负担的选择方法
+description: 整理在远程办公中长时间使用的鼠标和键盘的选择要点，兼顾手腕角度和肩部负担。
 category: device
 translation_key: iteration-088-home-office-input-devices
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-088-home-office-input-devices/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-088.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 远程办公中长时间使用鼠标和键盘时，手腕弯曲和肩部耸起会造成负担。不仅要调整工具的形状，还要将桌子的高度和摆放方式一并考虑并进行调整，这一点很重要。这里整理选择时的确认要点。本中文版不包含日文版的联盟广告链接。
 

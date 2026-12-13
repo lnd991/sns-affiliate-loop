@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの値上げの進め方の導入前確認"
-description: "フリーランスが値上げを始める前に、現行単価の把握、根拠の整理、伝える時期、文面、既存取引先への配慮、記録の残し方を順に確認する手順をまとめます。"
+title: フリーランスの値上げの進め方の導入前確認
+description: フリーランスが値上げを始める前に、現行単価の把握、根拠の整理、伝える時期、文面、既存取引先への配慮、記録の残し方を順に確認する手順をまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-646.svg
 translation_key: freelance-price-increase-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 値上げは、金額を伝える瞬間だけを見がちですが、実際に揉めやすいのはその前の準備です。手元の単価が案件ごとにばらばらなまま、あるいは根拠が「感覚」だけのまま伝えると、相手は判断の材料を持てず、値上げそのものが交渉の対象になりやすくなります。見積もりの書き方は[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、契約条件の読み返しは[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、改訂時の伝え方は[見積書の改訂前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)も参考にしてください。
 

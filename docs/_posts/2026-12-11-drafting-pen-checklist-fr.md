@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un stylo de dessin technique — épaisseur du trait et recharge d'encre"
+title: Vérification avant achat d'un stylo de dessin technique — épaisseur du trait et recharge d'encre
 description: "Avant d'acheter un stylo de dessin technique : plage d'épaisseurs nécessaires, type d'encre et méthode de recharge, entretien de la pointe, facilité de séchage et conditions tarifaires, vérifiés dans l'ordre."
 category: learn
 translation_key: drafting-pen-checklist
 lang: fr
 permalink: /fr/2026/12/11/drafting-pen-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-439.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Comme le stylo de dessin technique sert à tracer des traits différents, notez d'abord quelles épaisseurs sont nécessaires, du trait fin au trait épais. Beaucoup de modèles se rechargent en encre pour durer longtemps ; vérifier le type d'encre et la procédure de recharge évite de paniquer si le trait s'éclaircit en cours d'usage. Pour la base qui permet de tracer des lignes droites, lisez les bases du dessin technique : la règle, et pour tracer des parallèles, lisez aussi les parallèles : l'équerre ; cela aide à choisir les épaisseurs. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

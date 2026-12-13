@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "小型空气净化器导入前确认 — 放置位置与保养方式确认"
-description: "在导入小型空气净化器之前，请确认放置位置、保养方法、电源的取法、滤网的更换、电缆的走线以及收费条件等事项。"
+title: 小型空气净化器导入前确认 — 放置位置与保养方式确认
+description: 在导入小型空气净化器之前，请确认放置位置、保养方法、电源的取法、滤网的更换、电缆的走线以及收费条件等事项。
 category: desk
 translation_key: air-purifier-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/air-purifier-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-231.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 如果考虑在桌面周围导入小型空气净化器，在选购之前，请确认放置位置和保养方法非常重要。相关确认请参考[桌面加湿器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)和在宅办公的桌面整理。本中文版不包含日文版的联盟广告链接。
 

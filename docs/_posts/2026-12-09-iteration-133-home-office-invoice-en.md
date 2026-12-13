@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "The invoice system and expenses for side work — tax points to check"
-description: "Organises the practical points to check regarding the invoice system and expense treatment for side work."
+title: The invoice system and expenses for side work — tax points to check
+description: Organises the practical points to check regarding the invoice system and expense treatment for side work.
 category: desk
 translation_key: iteration-133-home-office-invoice
 lang: en
 permalink: /en/2026/12/09/iteration-133-home-office-invoice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-133.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When working from home on a side job, the invoice system and the treatment of expenses are important. This article sets out tax points to check. This English edition does not carry the Japanese edition's affiliate link.
 

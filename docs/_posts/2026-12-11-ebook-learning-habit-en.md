@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Keeping up learning with ebooks — reading and notes for working from home"
+title: Keeping up learning with ebooks — reading and notes for working from home
 description: "How to choose books, keep notes, and check free-trial terms when using ebooks to learn in between work at home."
 category: learn
 translation_key: ebook-learning-habit
 lang: en
 permalink: /en/2026/12/11/ebook-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-146.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ebooks are a handy way to learn in between work when working from home. However, if you only read and stop there, little sticks in memory and time simply passes. Here, we organize how to choose books and keep notes so that your learning remains in your work. This English edition does not carry the Japanese edition's affiliate link.
 

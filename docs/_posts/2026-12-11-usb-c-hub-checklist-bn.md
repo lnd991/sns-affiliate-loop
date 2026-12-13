@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "USB-C হাব কেনার আগে যাচাই — সংযোগের ডিভাইস ও পোর্টের যাচাই"
+title: USB-C হাব কেনার আগে যাচাই — সংযোগের ডিভাইস ও পোর্টের যাচাই
 description: "USB-C হাব কেনার আগে সংযোগের ডিভাইস, প্রয়োজনীয় পোর্ট, পাওয়ারের ব্যবস্থা, কেবলের দৈর্ঘ্য ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: device
 translation_key: usb-c-hub-checklist
 lang: bn
 permalink: /bn/2026/12/11/usb-c-hub-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-184.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 ল্যাপটপের পোর্ট কম থাকলে USB-C হাব দিয়ে সংযোগের জায়গা বাড়ানোর কথা ভাবা যায়। কেনার আগে সংযোগের ডিভাইস ও প্রয়োজনীয় পোর্ট, পাওয়ারের ব্যবস্থা যাচাই করে নেওয়া জরুরি। রাখার পদ্ধতি আবার দেখার জন্য ল্যাপটপ স্ট্যান্ড কেনার আগে যাচাই, আর পুরো পেরিফেরাল ডিভাইসের যাচাইয়ের জন্য বাড়ি থেকে কাজের পেরিফেরাল ডিভাইস দেখুন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

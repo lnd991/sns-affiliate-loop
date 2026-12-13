@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pencatatan biaya dan prosedur penagihan untuk freelancer — praktik nyata untuk melindungi pendapatan"
-description: "Merangkum poin-poin yang perlu dipastikan secara praktis saat mencatat biaya dan menjalankan prosedur penagihan sebagai freelancer."
+title: Pencatatan biaya dan prosedur penagihan untuk freelancer — praktik nyata untuk melindungi pendapatan
+description: Merangkum poin-poin yang perlu dipastikan secara praktis saat mencatat biaya dan menjalankan prosedur penagihan sebagai freelancer.
 category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: id
 permalink: /id/2026/12/09/iteration-115-home-office-freelance-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-115.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Bagi freelancer yang memperoleh penghasilan dari bekerja dari rumah atau pekerjaan sampingan, pencatatan biaya dan prosedur penagihan adalah praktik penting untuk menjaga usaha. Pencatatan biaya yang tepat dan alur penagihan yang lancar mencegah masalah perpajakan dan kekacauan dalam operasional usaha. Berikut saran praktik pengelolaan biaya dan prosedur penagihan saat bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum memasang UPS — periksa perangkat yang tersambung dan tempat meletakkannya"
+title: Sebelum memasang UPS — periksa perangkat yang tersambung dan tempat meletakkannya
 description: "Langkah memeriksa perangkat yang tersambung, tempat meletakkan, cara menyambung, cara mengisi daya, cara menyimpan, dan ketentuan harga sebelum memasang UPS."
 category: device
 translation_key: ups-checklist
 lang: id
 permalink: /id/2026/12/11/ups-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-254.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Jika Anda ingin perangkat tetap berjalan saat terjadi pemadaman listrik, Anda mungkin mempertimbangkan menggunakan UPS. Sebelum memilih, penting untuk memeriksa perangkat yang akan disambungkan dan tempat meletakkannya. Untuk pemeriksaan umum seputar daya listrik, lihat panduan daya dan stopkontak untuk bekerja dari rumah; untuk cara meletakkan sumber daya lain, lihat juga panduan sebelum memasang power station portabel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

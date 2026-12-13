@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Before opening a website for a side job — a website checklist"
+title: Before opening a website for a side job — a website checklist
 description: "When opening or ordering a website for a side job or sole proprietorship, check its purpose, structure, labeling, and personal information. This article organizes a pre-launch checklist, drawing on published materials from the Consumer Affairs Agency and the Personal Information Protection Commission."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: en
 permalink: /en/2026/12/09/iteration-080-home-office-website-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-080.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 If you open a website for a side business or sole proprietorship, organizing first what it is for, who it is for, and what you want to convey — not just the design — can reduce having to catch up later in production and operation. This English edition does not carry the Japanese edition's affiliate link.
 

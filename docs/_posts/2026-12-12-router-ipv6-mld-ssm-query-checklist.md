@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2クエリを受けたときのSSM確認チェックリスト"
-description: "MLDv2クエリの一般・グループ固有・送信元固有の違いとQRVの読み方から、SSMで送信元が一致しないときの確認手順、設定を戻すときの注意点までを整理します。"
+title: MLDv2クエリを受けたときのSSM確認チェックリスト
+description: MLDv2クエリの一般・グループ固有・送信元固有の違いとQRVの読み方から、SSMで送信元が一致しないときの確認手順、設定を戻すときの注意点までを整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50046-router-ipv6-mld-ssm-query-checklist.svg
 translation_key: router-ipv6-mld-ssm-query-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 SSM（送信元指定マルチキャスト）で映像が止まる、あるいは再生は続くのにルーターの（S,G）が消えるとき、原因はデータ経路ではなくMLDv2クエリへの応答にあることがあります。クエリは「誰が受けているか」を聞くだけで、SSMかどうかを直接伝えるものではありません。ここでは、クエリの種類とQRVの読み方、送信元固有クエリへの応答の決まり、確認と戻し方を整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリの各フィールドは[IPv6のMLDv2クエリ（Listener Query）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-listener-query-checklist/)、用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
 

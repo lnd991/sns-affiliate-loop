@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "安全密钥导入前确认 — 支持的服务与连接方法确认"
-description: "在引入安全密钥之前，请确认支持的服务、连接方法、使用的设备、保管位置、丢失时的确认方法和价格条款。"
+title: 安全密钥导入前确认 — 支持的服务与连接方法确认
+description: 在引入安全密钥之前，请确认支持的服务、连接方法、使用的设备、保管位置、丢失时的确认方法和价格条款。
 category: device
 translation_key: security-key-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/security-key-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-250.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在登录时增加另一种确认方法的情况下，可能会考虑引入安全密钥。在选择之前，请确认支持的服务和连接方法。关于设备保护，请参考[笔记本电脑锁导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-lock-checklist/)；关于画面确认，也请参考[网络摄像头盖导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/webcam-cover-checklist/)。本中文版不包含日文版的联盟广告链接。
 

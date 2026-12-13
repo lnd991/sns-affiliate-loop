@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのウェブカメラとビデオ通話環境 — 画質と音質で好印象を"
-description: "在宅ワークのビデオ通話で見え方と聞こえ方を整える、ウェブカメラと照明・音声の確認点を整理します。"
+title: 在宅ワークのウェブカメラとビデオ通話環境 — 画質と音質で好印象を
+description: 在宅ワークのビデオ通話で見え方と聞こえ方を整える、ウェブカメラと照明・音声の確認点を整理します。
 category: device
 translation_key: iteration-092-home-office-webcam
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-092.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワークでのビデオ通話は、顔の映り方や音声のクリアさがビジネス印象を左右します。ウェブカメラの選び方と、音質と光環境の整理によって、相手に好印象を与えるビデオ通話環境を提案します。
 

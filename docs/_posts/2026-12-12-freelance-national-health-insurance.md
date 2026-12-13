@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの国民健康保険 — 退職後の加入手続きと保険料の確認"
-description: "会社を辞めてフリーランスになるときに必要になる国民健康保険の加入届、保険料の決まり方、届出のタイミング、保険証・資格情報、確定申告との関係を整理します。"
+title: フリーランスの国民健康保険 — 退職後の加入手続きと保険料の確認
+description: 会社を辞めてフリーランスになるときに必要になる国民健康保険の加入届、保険料の決まり方、届出のタイミング、保険証・資格情報、確定申告との関係を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-459.svg
 translation_key: freelance-national-health-insurance
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 
 会社を辞めてフリーランスになると、健康保険は勤務先の健康保険から国民健康保険に切り替わります。国民健康保険は、他の医療保険に加入していない住民を対象とした制度で、加入・脱退や保険料はお住まいの市町村（特別区を含む）の窓口が担っています（国民健康保険組合を除く）。手続きには期限があるため、退職日が決まったら先に役所の案内を確認しておくと安心です。

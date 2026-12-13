@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "手順・プロセスを覚えるフラッシュカードを作る前の確認事項"
-description: "手順やプロセスを覚えるフラッシュカードを作る前に、ステップの分け方、順序の手がかり、抜けやすい手順、前後の関係、見直し、量の6点を確認する手順を整理します。"
+title: 手順・プロセスを覚えるフラッシュカードを作る前の確認事項
+description: 手順やプロセスを覚えるフラッシュカードを作る前に、ステップの分け方、順序の手がかり、抜けやすい手順、前後の関係、見直し、量の6点を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1142.svg
 translation_key: learning-flashcard-process-sequence-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 設定作業、請求書の作成、動画の書き出しなど、覚えたい手順は身近にあります。手順書をそのまま1枚ずつカードにすると、1枚が長すぎてどこを答えればよいか分からなくなります。逆に細かく分けすぎると、全体の流れが見えなくなります。順序そのものの覚え方は[順序を覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)、自己テストの形は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、復習の間隔は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)を合わせて読むと、作り方の見通しが立ちます。
 

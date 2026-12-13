@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "付箋の導入前確認 — 貼る場所と大きさの確認"
-description: "付箋を導入する前に、貼る場所、大きさ、使い方、枚数、保管方法、料金条件を確認する手順を整理します。"
+title: 付箋の導入前確認 — 貼る場所と大きさの確認
+description: 付箋を導入する前に、貼る場所、大きさ、使い方、枚数、保管方法、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: sticky-notes-checklist
 image: /assets/img/post-285.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 付箋を導入する場合、選ぶ前に貼る場所と大きさを確認しておくことが大切です。貼る場所や大きさに合わせて、必要な枚数や保管の仕方もあわせて考えておくと、導入後に使いやすくなります。あわせて[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)や[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。
 

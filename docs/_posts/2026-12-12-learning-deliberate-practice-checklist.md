@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "意図的な練習を始める前の確認事項"
-description: "弱点の特定、少し背伸びした課題、即時のフィードバック、反復、集中時間、記録の6点を、意図的な練習を始める前に確認する手順として整理します。"
+title: 意図的な練習を始める前の確認事項
+description: 弱点の特定、少し背伸びした課題、即時のフィードバック、反復、集中時間、記録の6点を、意図的な練習を始める前に確認する手順として整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-884.svg
 translation_key: learning-deliberate-practice-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 同じ作業を何回も繰り返しているのに上達を感じないときは、練習の量より中身を見直したほうがよいかもしれません。意図的な練習は、うまくいかない部分を特定し、少しだけ難易度の高い課題に当て、結果をすぐ確かめながらやり直す進め方です。先に集中して取り組む環境を整えるなら[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)、覚えたことを繰り返し定着させるなら[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)、成果を定期的に見返すなら[学習マイルストーンを振り返る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-milestone-review-checklist/)も参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de adquirir uma fragmentadora de papel — confirme os documentos a fragmentar e o local de instalação"
+title: Antes de adquirir uma fragmentadora de papel — confirme os documentos a fragmentar e o local de instalação
 description: "Organizamos os passos para confirmar, antes de adquirir uma fragmentadora de papel, o escopo dos documentos a fragmentar, o local de instalação, o descarte dos resíduos, a forma de obter energia e as condições de preço."
 category: desk
 translation_key: shredder-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/shredder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-200.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao lidar em casa com documentos que não são mais necessários, pode-se considerar a aquisição de uma fragmentadora de papel. Antes de escolher, é importante confirmar o escopo dos documentos a fragmentar e o local de instalação. Consulte também o guia de medidas de segurança da informação para trabalho em casa sobre o tratamento das informações e o guia de organização da mesa para trabalho em casa sobre a disposição dos itens na mesa. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

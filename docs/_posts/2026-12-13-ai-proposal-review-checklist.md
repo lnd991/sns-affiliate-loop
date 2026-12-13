@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIでフリーランスの提案書をレビューするチェックリスト"
-description: "提案書を送る前に、読み手と目的、依頼内容との対応、課題と提案、根拠と数字、見積もりと範囲、前提とリスク、長さと文体、AIに渡してよい情報、送信前の確認をまとめます。"
+title: AIでフリーランスの提案書をレビューするチェックリスト
+description: 提案書を送る前に、読み手と目的、依頼内容との対応、課題と提案、根拠と数字、見積もりと範囲、前提とリスク、長さと文体、AIに渡してよい情報、送信前の確認をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50035.svg
 translation_key: ai-proposal-review-checklist
+sponsor_unit: bizair300
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
 
 
 提案書は、読み手が「頼める」と判断するための資料です。AIは抜けの指摘や文章の短縮に使えますが、金額、納期、実績の事実は自分で確認してください。

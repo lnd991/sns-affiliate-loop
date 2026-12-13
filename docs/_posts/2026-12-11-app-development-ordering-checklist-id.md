@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Prosedur pemesanan pengembangan aplikasi — merapikan fitur yang diperlukan dan hal yang perlu diperiksa"
+title: Prosedur pemesanan pengembangan aplikasi — merapikan fitur yang diperlukan dan hal yang perlu diperiksa
 description: "Langkah memeriksa fitur yang diperlukan, lingkungan penggunaan, penanganan data, cakupan pemeliharaan, dan ketentuan harga saat memesan pengembangan aplikasi."
 category: business
 translation_key: app-development-ordering-checklist
 lang: id
 permalink: /id/2026/12/11/app-development-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-176.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Sebagai sarana promosi untuk pekerjaan sampingan atau usaha, pengembangan aplikasi terkadang dipesan ke pihak luar. Sebelum memesan, penting untuk merapikan fitur yang diperlukan, lingkungan penggunaan, dan cakupan pemeliharaan. Untuk prosedur umum pengerjaan outsourcing, lihat prosedur pemeriksaan saat memesan pekerjaan ke luar; untuk kontrak server, lihat juga prosedur pemeriksaan sebelum mengontrak server sewaan untuk situs pekerjaan sampingan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Affaticamento degli occhi nel lavoro da casa — filtro per la luce blu e come guardare lo schermo"
+title: Affaticamento degli occhi nel lavoro da casa — filtro per la luce blu e come guardare lo schermo
 description: "Quando si passa molto tempo davanti allo schermo lavorando da casa, ecco come scegliere gli occhiali con filtro per la luce blu e come abituarsi a far riposare gli occhi."
 category: device
 translation_key: iteration-099-home-office-blue-light
 lang: it
 permalink: /it/2026/12/09/iteration-099-home-office-blue-light/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-099.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Lavorando da casa si passa più tempo davanti allo schermo e si tende a sentire più facilmente affaticamento e secchezza degli occhi. Gli occhiali con filtro per la luce blu sono una delle opzioni, ma a volte contano di più la distanza dallo schermo e il modo in cui si fanno le pause. Ecco alcuni metodi che si possono seguire senza sforzo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

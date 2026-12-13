@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの稼働計画の前確認"
-description: "請けられる量の目安を出し、案件の重ね方・締切の余白・休みの確保・記録・見直しまでを決めておくための確認項目をまとめます。"
+title: フリーランスの稼働計画の前確認
+description: 請けられる量の目安を出し、案件の重ね方・締切の余白・休みの確保・記録・見直しまでを決めておくための確認項目をまとめます。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-907.svg
 translation_key: freelance-capacity-planning-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 稼働計画は「やる気」ではなく、使える時間の見積もりから始めます。単価を決める前に[単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)で請求できる時間を出しておくと、ここで決める上限とも食い違いません。見積もりを出したあとの連絡は[見積書フォローの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)、新しい取引先との条件の確認は[取引先の初回対応の導入前確認](/sns-affiliate-loop/2026/12/12/client-onboarding-checklist/)も参考にしてください。
 

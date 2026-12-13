@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターの利用時間・アクセス制限を設定する前の確認チェックリスト"
-description: "家族の利用時間を区切る前に、目的、制限する端末、時間帯、MACアドレスの扱い、設定と解除の方法を整理するチェックリストです。"
+title: ルーターの利用時間・アクセス制限を設定する前の確認チェックリスト
+description: 家族の利用時間を区切る前に、目的、制限する端末、時間帯、MACアドレスの扱い、設定と解除の方法を整理するチェックリストです。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-781.svg
 translation_key: router-access-schedule-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 家庭で子どもの利用時間を区切ったり、特定の機器だけを夜間に制限したりするとき、いきなり設定画面を開くと「どの端末を、何時から何時まで止めるのか」が曖昧なまま進みがちです。目的と対象を先に決めておくと、設定後の確認や解除がずっと楽になります。管理画面の基本操作は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、自宅全体の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の回線分けは[自宅のゲストWi-Fiを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)も参考にしてください。
 

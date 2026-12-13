@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "修正液购买前确认 — 涂抹方式与干燥方式"
-description: "在购买修正液之前，请确认需要修正的范围、涂抹方式、干燥方式、笔尖保养、存放方法和价格条款。"
+title: 修正液购买前确认 — 涂抹方式与干燥方式
+description: 在购买修正液之前，请确认需要修正的范围、涂抹方式、干燥方式、笔尖保养、存放方法和价格条款。
 category: learn
 translation_key: correction-fluid-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/correction-fluid-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-385.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 涂掉写错的字时，修正液也适合较细的范围。事先决定好涂抹方式和干燥方式，在上面重写时就不容易晕开。用胶带修正的方法请参考[修正带的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/correction-tape-checklist/)，书写工具请参考[圆珠笔的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/)。本中文版不包含日文版的联盟广告链接。
 

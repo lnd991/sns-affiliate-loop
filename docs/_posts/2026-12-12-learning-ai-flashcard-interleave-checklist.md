@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIで交互学習用のフラッシュカードを作るときの確認チェックリスト"
-description: "AIに交互学習用のカードを作らせるときに、混ぜる単元の決め方、紛らわしい組み合わせの選び方、手がかりの量、順序の固定、正解の根拠の照合、見直しの6点を確認する手順をまとめます。"
+title: AIで交互学習用のフラッシュカードを作るときの確認チェックリスト
+description: AIに交互学習用のカードを作らせるときに、混ぜる単元の決め方、紛らわしい組み合わせの選び方、手がかりの量、順序の固定、正解の根拠の照合、見直しの6点を確認する手順をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50045-learning-ai-flashcard-interleave-checklist.svg
 translation_key: learning-ai-flashcard-interleave-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 AIに「この2つの単元を混ぜたフラッシュカードを作って」と頼むと、短時間で大量のカードができます。ただし交互学習は、単に違う単元を並べることではありません。似ていて間違えやすいものを混ぜ、そのたびに「どちらを使うか」を判断する練習です。目的を決めずに混ぜると、AIは手がかりの多い問題や、単元ごとにまとまった並びを平気で出してきます。交互学習の考え方は[交互学習（インターリービング）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-interleaving-checklist/)、形式を混ぜるときは[混在デッキを使い始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-mixed-deck-checklist/)、AIの答えを確かめる姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を参考にしてください。
 

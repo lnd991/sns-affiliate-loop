@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "万年筆インクの導入前確認 — 補充方法と保管の確認"
-description: "万年筆インクを導入する前に、使うインクの範囲、ボトルからの補充方法、色の見本、ペンの洗い方、保管方法、料金条件を確認する手順を整理します。"
+title: 万年筆インクの導入前確認 — 補充方法と保管の確認
+description: 万年筆インクを導入する前に、使うインクの範囲、ボトルからの補充方法、色の見本、ペンの洗い方、保管方法、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: fountain-pen-ink-checklist
 image: /assets/img/post-389.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 万年筆のインクを選ぶときは、まず使うインクの範囲と、ボトルからどう補充するかを確認しておくと安心です。ペン先を洗う手順や保管のしかたも、あわせて決めておきます。替え芯の考え方は[ボールペン替え芯の導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/)、インクの補充のしかたは[印泥の導入前確認](/sns-affiliate-loop/2026/12/11/seal-ink-checklist/)も参考にしてください。
 

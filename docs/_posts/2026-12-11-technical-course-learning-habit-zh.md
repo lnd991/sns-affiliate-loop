@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "在家学习技术课程 — 持续学习函授课程的步骤与确认事项"
-description: "在居家办公的间隙学习技术课程或函授课程时，整理确认学习期间、教材、提问方法和学习记录的步骤。"
+title: 在家学习技术课程 — 持续学习函授课程的步骤与确认事项
+description: 在居家办公的间隙学习技术课程或函授课程时，整理确认学习期间、教材、提问方法和学习记录的步骤。
 category: learn
 translation_key: technical-course-learning-habit
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/technical-course-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-155.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在居家办公的间隙学习技术课程或函授课程时，如果事先确认学习期间和教材的推进方式，就不容易中途停下来。这里整理报名前要确认的项目，以及持续学习时的记录方法。学习时间的安排方法也请参考居家办公学习计划。本中文版不包含日文版的联盟广告链接。
 

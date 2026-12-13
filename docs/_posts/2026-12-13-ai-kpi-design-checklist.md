@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで仕事のKPIを設計するチェックリスト"
-description: "仕事や副業のKPIをAIで設計するときに、目的、対象の業務、成果と行動の区別、AIに渡してよい情報、候補の出し方、測れる形、目標値、データの集め方、見直し、共有をまとめます。"
+title: AIで仕事のKPIを設計するチェックリスト
+description: 仕事や副業のKPIをAIで設計するときに、目的、対象の業務、成果と行動の区別、AIに渡してよい情報、候補の出し方、測れる形、目標値、データの集め方、見直し、共有をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-9069.svg
 translation_key: ai-kpi-design-checklist
+sponsor_unit: bizair300
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
 
 
 KPIは、頑張りを見せるための数字ではなく、次に何をするかを決めるための目印です。AIに候補を出させるときも、最終的に選ぶのは、自分の仕事をよく知っている人です。

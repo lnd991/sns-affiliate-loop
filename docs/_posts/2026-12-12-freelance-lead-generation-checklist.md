@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスの見込み客を集める前の確認"
-description: "見込み客を集める前に、発信の場、相談が来る導線、問い合わせの一次返信、返信の記録、無理のない頻度、見直しの6項目を順に確認する手順を整理します。"
+title: フリーランスの見込み客を集める前の確認
+description: 見込み客を集める前に、発信の場、相談が来る導線、問い合わせの一次返信、返信の記録、無理のない頻度、見直しの6項目を順に確認する手順を整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-921.svg
 translation_key: freelance-lead-generation-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 見込み客集めは、発信の回数を増やすことから始めると長続きしません。先に「どこで発信し、どこから相談が来て、返信をどう残すか」を決めておくと、問い合わせが来たときに慌てずに対応できます。発信の入り口を整えるなら[ポートフォリオ準備の導入前確認](/sns-affiliate-loop/2026/12/12/portfolio-preparation-checklist/)、何を提供するかを先に決めるなら[サービスメニューの確認](/sns-affiliate-loop/2026/12/12/freelance-service-menu-checklist/)、定期的な接点を持つなら[ニュースレター導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-newsletter-checklist/)も参考にしてください。
 

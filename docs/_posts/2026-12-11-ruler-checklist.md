@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "定規の導入前確認 — 測る物と置き場所の確認"
-description: "定規を導入する前に、測る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。"
+title: 定規の導入前確認 — 測る物と置き場所の確認
+description: 定規を導入する前に、測る物の範囲、置き場所、使い方、大きさ、保管方法、料金条件を案内で確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: ruler-checklist
 image: /assets/img/post-296.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 物を測るとき、定規の導入を検討することがあります。選ぶ前に、測る物の範囲と置き場所を確認しておくことが大切です。関連する確認は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)や[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。
 

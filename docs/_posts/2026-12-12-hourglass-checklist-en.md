@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Hourglass before you buy — checking timing range and how to read the sand"
+title: Hourglass before you buy — checking timing range and how to read the sand
 description: "How to check an hourglass's timing range, how to read the sand, placement, handling, use for intervals, and pricing terms."
 category: learn
 translation_key: hourglass-checklist
 lang: en
 permalink: /en/2026/12/12/hourglass-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-442.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 When deciding how many minutes each focus interval should be, using the time it takes an hourglass's sand to run out as a guide lets you see the remaining time through the falling sand rather than a number. An hourglass uses no battery and makes no sound, and flipping it repeats the same length, so a single one on your desk becomes a signal for your intervals. For tuning your work environment, see [digital detox for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-137-home-office-digital-detox/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This English edition does not carry the Japanese edition's affiliate link.
 

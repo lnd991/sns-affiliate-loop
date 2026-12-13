@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Criação de site e páginas de captação para o negócio paralelo — como construir sua base de divulgação"
+title: Criação de site e páginas de captação para o negócio paralelo — como construir sua base de divulgação
 description: "Organizamos a definição do objetivo, a estrutura das páginas e a revisão após a publicação ao manter um site no negócio paralelo feito em casa."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-141-home-office-hp/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-141.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 No negócio paralelo feito em casa, o site funciona como base de divulgação de informações. Aqui organizamos o fluxo: definir objetivo e público, pensar na estrutura e revisar após a publicação. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

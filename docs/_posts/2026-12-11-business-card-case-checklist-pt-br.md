@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar o porta-cartões de visita — confirme os cartões e o local de armazenamento"
+title: Antes de comprar o porta-cartões de visita — confirme os cartões e o local de armazenamento
 description: "Passos para confirmar o escopo dos cartões de visita a guardar, o tamanho, o local de armazenamento, como abrir e fechar, como retirar e as condições de preço antes de comprar um porta-cartões de visita."
 category: business
 translation_key: business-card-case-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/business-card-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-252.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Antes de escolher um porta-cartões de visita, é importante confirmar os cartões que serão guardados e o local de armazenamento. Para o pedido de cartões de visita, veja também o guia de pedido de cartões de visita para trabalho; para guardar documentos, veja o guia de pasta para documentos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

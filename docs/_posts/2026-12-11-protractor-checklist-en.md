@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Protractor before you buy — reading the scale and centering it"
+title: Protractor before you buy — reading the scale and centering it
 description: "How to check, against an actual drawing, the range of angles you'll measure, the scale unit, how to center it, size, transparency, and pricing terms before getting a protractor."
 category: learn
 translation_key: protractor-checklist
 lang: en
 permalink: /en/2026/12/11/protractor-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-378.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 With a protractor, you align the center with the vertex of the angle you want to measure, and how you read it changes depending on which side the 0-degree scale overlaps. First decide the range of angles you'll measure; if you note on the drawing whether it's a semicircle or a full circle and whether you'll read the inner or outer scale, you won't get confused. For a tool to draw straight lines, see [Ruler before you buy](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/); for paper to draw diagrams, see [Graph paper before you buy](/sns-affiliate-loop/en/2026/12/11/graph-paper-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

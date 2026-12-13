@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AI記事作成ツールの確認手順 — 下書きの出典確認とファクトチェック"
-description: "AI記事作成ツールで下書きを作るときに、出典の確認、数値や固有名詞の裏付け、表現の見直しを行う手順を整理します。"
+title: AI記事作成ツールの確認手順 — 下書きの出典確認とファクトチェック
+description: AI記事作成ツールで下書きを作るときに、出典の確認、数値や固有名詞の裏付け、表現の見直しを行う手順を整理します。
 category: business
 translation_key: ai-article-writing-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-161.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_advertiser: Value AI Writer
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 AI記事作成ツールで下書きを作る場合でも、公開前の確認手順は人が行う必要があります。特に、数値や固有名詞は根拠を確認し、表示や条件の表現は実際の内容と食い違いがないかを見直します。発信内容の企画は[コンテンツマーケティングの進め方](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)、広告を含む記事の確認は[アフィリエイト広告を記事に入れる前の表示・内容・提携確認](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/)も参考にしてください。
 

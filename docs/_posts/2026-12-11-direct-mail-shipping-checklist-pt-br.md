@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Como contratar um serviço de envio de mala direta — confirmação do material a enviar e passo a passo"
+title: Como contratar um serviço de envio de mala direta — confirmação do material a enviar e passo a passo
 description: "Passos para confirmar o tipo de material a enviar, o tratamento dos dados de destinatários, a época de envio, a quantidade, as condições de preço e o tratamento de dados pessoais ao contratar um serviço de envio de mala direta."
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/direct-mail-shipping-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-178.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao enviar cartas de convite etc. em grande quantidade, pode-se contratar um serviço externo de envio. Antes de fazer o pedido, é importante definir o tipo de material a enviar, o tratamento dos dados de destinatários e a época de envio. Para avisos por e-mail, veja também a confirmação antes de usar a distribuição de e-mail; para armazenamento e envio de produtos, veja também a confirmação antes de usar um armazém logístico. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

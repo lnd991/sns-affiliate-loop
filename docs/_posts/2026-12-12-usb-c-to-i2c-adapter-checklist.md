@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→I2C変換アダプターの選び方の導入前確認"
-description: "USB-C端子からI2C機器をつなぐアダプターを買う前に、対応規格、電圧レベル、プルアップ抵抗、ドライバ/ソフト、配線端子、料金の6項目を、接続機器とアダプターの説明書で突き合わせる手順を整理します。"
+title: USB-C→I2C変換アダプターの選び方の導入前確認
+description: USB-C端子からI2C機器をつなぐアダプターを買う前に、対応規格、電圧レベル、プルアップ抵抗、ドライバ/ソフト、配線端子、料金の6項目を、接続機器とアダプターの説明書で突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1093.svg
 translation_key: usb-c-to-i2c-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20I2C%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 センサーや小型ディスプレイ、マイコンのモジュールを、ノートPCのUSB-C端子から直接つないで動作を確かめたいとき、USB→I2Cの変換アダプターが役立ちます。I2CはSDAとSCLの2本の信号線に、電源とグラウンドを加えて通信するバス規格です。同じ2線でも電圧レベルやプルアップ抵抗の扱いは製品ごとに異なります。端子の形だけで選ぶと、通信が出ない、機器に想定外の電圧がかかる、アドレスが見つからないといった食い違いが起きます。USBまわりの基本は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、近い用途の変換アダプターは[USB-C→RS485変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-adapter-checklist/)と[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。買う前に、接続機器とアダプターの説明書を並べて確認しましょう。
 

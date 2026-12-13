@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "布基胶带的导入前确认 — 粘贴面与剪切方式的确认"
-description: "在导入布基胶带之前，整理确认粘贴面的范围、胶带宽度、剪切方式、剥离方法、保管方法、价格条款的步骤。"
+title: 布基胶带的导入前确认 — 粘贴面与剪切方式的确认
+description: 在导入布基胶带之前，整理确认粘贴面的范围、胶带宽度、剪切方式、剥离方法、保管方法、价格条款的步骤。
 category: desk
 translation_key: cloth-tape-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/cloth-tape-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-422.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 封纸箱、临时固定地面上的线缆时使用的布基胶带，事先确定好粘贴面的种类，以及用手撕还是用工具剪，可以减少重贴的次数。以布为基材的胶带虽然可以用手撕开，但切口容易变斜，因此要先确定剪切的方向和长度参考标准再使用。打包物品之前，可参考牛皮纸的导入前确认；邮寄时的容器，可参考信封的导入前确认。本中文版不包含日文版的联盟广告链接。
 

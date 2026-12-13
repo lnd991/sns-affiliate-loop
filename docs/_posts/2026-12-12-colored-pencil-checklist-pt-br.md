@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar lápis de cor — confirme o número de cores e a dureza do grafite"
+title: Antes de comprar lápis de cor — confirme o número de cores e a dureza do grafite
 description: "Confirme cores, dureza do grafite, apontamento, sobreposição, armazenamento e preço antes de comprar lápis de cor."
 category: learn
 translation_key: colored-pencil-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/12/colored-pencil-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-444.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao usar lápis de cor para diferenciar anotações em cadernos ou colorir diagramas, você pode separar significados por cor e facilitar a revisão do conteúdo depois. Como muitas cores também deixam a escolha confusa, decida primeiro quais cores vai usar e só depois monte o conjunto. Para as ferramentas de ajuste do grafite, consulte também o guia de apontador de lápis; para as ferramentas de correção, o guia de borracha. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

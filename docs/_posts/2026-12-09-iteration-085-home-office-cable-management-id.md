@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Merapikan kabel saat bekerja dari rumah — tips menjaga meja dan area kaki tetap aman"
+title: Merapikan kabel saat bekerja dari rumah — tips menjaga meja dan area kaki tetap aman
 description: "Cara merapikan kabel PC, monitor, dan periferal yang cenderung bertambah saat bekerja dari rumah, sambil mencegah kusut dan debu."
 category: network
 translation_key: iteration-085-home-office-cable-management
 lang: id
 permalink: /id/2026/12/09/iteration-085-home-office-cable-management/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-085.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Saat bekerja dari rumah, kabel PC, monitor, printer, speaker, dan perangkat lain bertambah sehingga meja dan area kaki mudah berantakan. Kabel yang kusut tidak hanya merusak tampilan, tetapi juga lebih mudah menumpuk debu dan dapat membuat kaki tersangkut. Di sini kami merangkum cara berpikir untuk merapikan kabel secara wajar. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

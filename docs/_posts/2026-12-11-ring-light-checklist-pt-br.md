@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de introduzir o ring light — confirme o local de instalação e como ajustar o brilho"
+title: Antes de introduzir o ring light — confirme o local de instalação e como ajustar o brilho
 description: "Antes de introduzir o ring light, organizamos o procedimento para confirmar o local de instalação, o método de ajuste do brilho, os dispositivos compatíveis, a forma de alimentação, o método de ajuste do ângulo e as condições de preço."
 category: device
 translation_key: ring-light-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/ring-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-259.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Na preparação para fotos ou transmissões, pode-se considerar a introdução de um ring light. Antes de escolher, é importante confirmar o local de instalação e o método de ajuste do brilho. Para a preparação da câmera, veja também a webcam para trabalho em casa; para a forma de fixação, veja também a conferência antes de introduzir o tripé para smartphone. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

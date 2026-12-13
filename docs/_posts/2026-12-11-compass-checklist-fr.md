@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un compas — cercle à tracer et emplacement"
+title: Vérification avant achat d'un compas — cercle à tracer et emplacement
 description: "Avant d'adopter un compas : étendue du cercle à tracer, emplacement, manipulation de la mine, réglage du rayon, fixation de la pointe et conditions tarifaires, à vérifier dans la notice."
 category: learn
 translation_key: compass-checklist
 lang: fr
 permalink: /fr/2026/12/11/compass-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-318.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Pour tracer un cercle, on peut envisager l'adoption d'un compas. Avant de choisir, il est important de vérifier la taille du cercle à tracer et l'endroit où l'utiliser. Pour les vérifications associées, consultez aussi la vérification avant achat d'une règle et la [vérification avant achat d'un porte-mine](/sns-affiliate-loop/fr/2026/12/11/mechanical-pencil-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

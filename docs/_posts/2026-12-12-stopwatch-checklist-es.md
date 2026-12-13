@@ -6,9 +6,20 @@ category: learn
 translation_key: stopwatch-checklist
 lang: es
 permalink: /es/2026/12/12/stopwatch-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-443.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Cuánto tiempo lleva una tarea o un bloque de estudio suele ser difícil de saber hasta que termina. Con un cronómetro puede medir tal cual desde que empieza hasta que lo detiene y, además, guardar parciales por intervalo, de modo que después puede comparar la estimación con lo real. Si quiere aprovechar el tiempo medido para crear hábitos, le resultará más fácil decidir qué hacer con los registros si lo lee junto con [Hábito de aprendizaje en el teletrabajo y los trabajos secundarios](/sns-affiliate-loop/es/2026/12/09/iteration-114-home-office-learning/) y [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

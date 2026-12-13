@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "使用脚踏板前的确认 — 高度与角度的选择方法"
-description: "使用脚踏板之前，请确认椅子的高度、放脚方式、角度调整、地板材质和收费条件，并据此整理流程。"
+title: 使用脚踏板前的确认 — 高度与角度的选择方法
+description: 使用脚踏板之前，请确认椅子的高度、放脚方式、角度调整、地板材质和收费条件，并据此整理流程。
 category: desk
 translation_key: footrest-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/footrest-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-186.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在桌前长时间工作时，为了整理双脚的放置位置，可能会考虑使用脚踏板。放置之前，请先确认椅子的高度、放脚方式和角度的调整方法。关于椅子的选择、姿势的重新审视，也请一并参考。本中文版不包含日文版的联盟广告链接。
 

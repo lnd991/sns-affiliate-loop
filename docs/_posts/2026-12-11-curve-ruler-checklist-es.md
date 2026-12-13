@@ -6,9 +6,20 @@ category: learn
 translation_key: curve-ruler-checklist
 lang: es
 permalink: /es/2026/12/11/curve-ruler-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-437.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Hay situaciones en las que hay que dibujar a mano curvas que no se pueden trazar con líneas rectas, como mapas o gráficos. Con una regla de curvas, los empalmes quedan suaves si decide la posición de apoyo antes de trazar la línea. Para instrumentos de línea recta, consulte también las comprobaciones antes de comprar una regla; para comprobar ángulos, las comprobaciones antes de comprar una escuadra. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

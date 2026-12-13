@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "笔盒的导入前确认 — 放入的书写工具与放置位置的确认"
-description: "在导入笔盒之前，梳理放入的书写工具范围、放置位置、大小、开合方法、携带方式和价格条款的确认步骤。"
+title: 笔盒的导入前确认 — 放入的书写工具与放置位置的确认
+description: 在导入笔盒之前，梳理放入的书写工具范围、放置位置、大小、开合方法、携带方式和价格条款的确认步骤。
 category: desk
 translation_key: pen-case-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pen-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-281.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 若要集中放置书写工具，可能会考虑导入笔盒。选择之前，先确认放入的书写工具范围和放置位置很重要。立着收纳的方法可参考[引入笔筒前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)，小物件的放置处可参考[桌面托盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -6,9 +6,20 @@ category: desk
 translation_key: iteration-135-home-office-security-policy
 lang: bn
 permalink: /bn/2026/12/09/iteration-135-home-office-security-policy/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-135.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 বাড়ি থেকে কাজ করলে ডিভাইস, ডেটা ও অ্যাকাউন্টের ব্যবস্থাপনা নিজে সামলাতে হয় এমন পরিস্থিতি বাড়ে। এখানে তথ্যের সুরক্ষা, অ্যাক্সেস ব্যবস্থাপনা ও ইনসিডেন্ট মোকাবিলার ক্রম অনুসারে আগে থেকেই ঠিক করে রাখা দরকার এমন নিয়মগুলো সাজানো হয়েছে। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

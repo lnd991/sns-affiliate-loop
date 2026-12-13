@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Updates und Wartung des PCs im Homeoffice – regelmäßige Aktualisierung von OS und Software"
+title: Updates und Wartung des PCs im Homeoffice – regelmäßige Aktualisierung von OS und Software
 description: "Wer den beruflichen PC zu Hause nutzt, sollte Updates für OS und Software regelmäßig prüfen. Auf Basis des Microsoft-Supportstatus und der Update-Strategie fassen wir das Vorgehen zusammen."
 category: device
 translation_key: iteration-079-home-office-pc-maintenance
 lang: de
 permalink: /de/2026/12/09/iteration-079-home-office-pc-maintenance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-079.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Wer den beruflichen PC zu Hause nutzt, für den sind Updates von OS und Software als Sicherheitsmaßnahme wichtig. Besonders nach dem Ende des Supports für Windows 10 sind der Umstieg auf Windows 11 und die Prüfung auf Updates nötig. Hier fassen wir auf Basis des Microsoft-Supportstatus und der Update-Strategie das Vorgehen für PC-Updates im Homeoffice zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

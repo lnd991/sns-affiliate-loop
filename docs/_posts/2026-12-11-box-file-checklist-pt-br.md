@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir a pasta-caixa — montagem e local de armazenamento"
+title: Confirmação antes de introduzir a pasta-caixa — montagem e local de armazenamento
 description: "Organiza os passos para confirmar, antes de introduzir a pasta-caixa, o escopo dos documentos a guardar, a montagem, o tamanho, o local de armazenamento, o modo de retirada e as condições de preço."
 category: business
 translation_key: box-file-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/box-file-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-344.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Juntar documentos em caixas e guardá-los na estante ocupa menos espaço do que deixá-los planos. Na pasta-caixa, a facilidade de uso muda conforme as dimensões montadas combinam com o local de armazenamento. Para o modo de guardar em pé, consulte também a confirmação antes de introduzir a caixa de arquivo; para o modo de encadernar documentos, a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

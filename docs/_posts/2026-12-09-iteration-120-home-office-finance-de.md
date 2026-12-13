@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Einnahmen- und Ausgabenverwaltung sowie Finanzplanung für die Nebentätigkeit – die Grundlage des Geschäfts in Zahlen"
+title: Einnahmen- und Ausgabenverwaltung sowie Finanzplanung für die Nebentätigkeit – die Grundlage des Geschäfts in Zahlen
 description: "Wir fassen die Erfassungsposten und Denkweisen zusammen, wenn Sie Einnahmen und Ausgaben der Nebentätigkeit erfassen und eine Finanzplanung aufstellen. Wir zeigen die Schritte zur monatlichen Überprüfung."
 category: business
 translation_key: iteration-120-home-office-finance
 lang: de
 permalink: /de/2026/12/09/iteration-120-home-office-finance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-120.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Wenn Sie durch Heimarbeit oder Nebentätigkeit Einnahmen erzielen, sind Einnahmen- und Ausgabenverwaltung sowie Finanzplanung wichtig, um das Geschäft zu schützen. Wir schlagen Methoden vor, um die wirtschaftliche Grundlage der Nebentätigkeit zu festigen und eine nachhaltige Führung anzustreben. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

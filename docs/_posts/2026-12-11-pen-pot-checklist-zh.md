@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "笔插的导入前确认 — 放入的书写工具与放置位置的确认"
-description: "在导入笔插之前，梳理放入的书写工具范围、放置位置、深度、大小、是否容易倾倒的确认方法以及价格条款的确认步骤。"
+title: 笔插的导入前确认 — 放入的书写工具与放置位置的确认
+description: 在导入笔插之前，梳理放入的书写工具范围、放置位置、深度、大小、是否容易倾倒的确认方法以及价格条款的确认步骤。
 category: desk
 translation_key: pen-pot-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/pen-pot-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-325.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 如果要在桌面上立着使用书写工具，笔插会是一个候选。购买前，先确认放入的书写工具范围和放置位置。同样是收纳书写工具，若要一起携带，可参考[笔盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/)；若只是浅浅立放，可参考[引入笔筒前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)，用途各有不同。本中文版不包含日文版的联盟广告链接。
 

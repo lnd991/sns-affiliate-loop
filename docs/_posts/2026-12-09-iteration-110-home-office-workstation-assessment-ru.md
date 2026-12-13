@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Пересмотр рабочей станции — регулярно проверяйте рабочую среду"
+title: Пересмотр рабочей станции — регулярно проверяйте рабочую среду
 description: "Упорядочиваем пункты проверки стола, стула, монитора и периферийных устройств для регулярного осмотра рабочей среды при работе из дома."
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: ru
 permalink: /ru/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-110.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Рабочая среда не заканчивается на том, что её один раз обустроили. Когда меняется удобство сидения на стуле, добавляется монитор или меняется одежда по сезону, подходящие настройки перестают подходить. Здесь упорядочиваем пункты проверки при регулярном осмотре. В этой русской версии нет партнёрской ссылки из японской версии.
 

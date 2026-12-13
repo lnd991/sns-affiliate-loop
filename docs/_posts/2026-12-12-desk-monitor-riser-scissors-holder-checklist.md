@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "はさみ立てを下に置けるモニター台の導入前確認"
-description: "モニター台の下にはさみ立てを収める前に、ホルダーの寸法、台の耐荷重、刃の向きと出し入れ、放熱、サイズ、料金を自分の机と道具の実測値で確かめる手順を整理します。"
+title: はさみ立てを下に置けるモニター台の導入前確認
+description: モニター台の下にはさみ立てを収める前に、ホルダーの寸法、台の耐荷重、刃の向きと出し入れ、放熱、サイズ、料金を自分の机と道具の実測値で確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1396.svg
 translation_key: desk-monitor-riser-scissors-holder-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%25AF%25E3%2581%2595%25E3%2581%25BF%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 モニター台は画面を持ち上げ、下にキーボードや小物を置く空間を作る道具です。その下にはさみ立てを収めれば、刃を机の上に転がさずに済み、作業面も広く使えます。ただし高さが足りないと柄が天板に当たり、奥に置くと抜き差しのたびに台をどかすことになります。購入前に、はさみと台の内寸を測り合わせておくと、届いてからの行き違いを減らせます。画面を載せる台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、はさみホルダー単体の選び方は[はさみホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-scissors-holder-checklist/)、筆記具の収納は[ペンホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-pen-holder-checklist/)も参考にしてください。
 

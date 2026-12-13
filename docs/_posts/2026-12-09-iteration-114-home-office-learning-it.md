@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Abitudini di apprendimento per il lavoro da casa e le attività secondarie — come ritagliare il tempo per continuare a imparare"
-description: "Riassumiamo come ritagliare il tempo e mantenere le abitudini per continuare a imparare mentre si lavora da casa e si svolgono attività secondarie."
+title: Abitudini di apprendimento per il lavoro da casa e le attività secondarie — come ritagliare il tempo per continuare a imparare
+description: Riassumiamo come ritagliare il tempo e mantenere le abitudini per continuare a imparare mentre si lavora da casa e si svolgono attività secondarie.
 category: learn
 translation_key: iteration-114-home-office-learning
 lang: it
 permalink: /it/2026/12/09/iteration-114-home-office-learning/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-114.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Continuare ad apprendere nuove competenze lavorando da casa o svolgendo attività secondarie è una fonte di crescita. Tuttavia, senza l'abitudine di continuare a imparare, spesso ci si ferma a un apprendimento di breve periodo. Ecco come progettare un'abitudine di apprendimento continuo e portare avanti in modo efficace la propria crescita personale. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

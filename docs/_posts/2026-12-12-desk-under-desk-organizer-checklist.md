@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "机下オーガナイザーの導入前確認"
-description: "机下オーガナイザーを取り付ける前に、取り付け方法、耐荷重、サイズ、出し入れのしやすさ、天板への影響、料金を順に確認する手順を整理します。"
+title: 机下オーガナイザーの導入前確認
+description: 机下オーガナイザーを取り付ける前に、取り付け方法、耐荷重、サイズ、出し入れのしやすさ、天板への影響、料金を順に確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1003.svg
 translation_key: desk-under-desk-organizer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E4%25B8%258B%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 机下オーガナイザーは、天板の下にトレーや仕切りを取り付けて、ペン、ノート、ケーブルなどの小物を収納する方法です。取り付けてから「天板が薄くて固定できない」「椅子を引くと膝に当たる」と気づくと、穴あけの跡が残ったまま位置を変えることになります。買う前に、設置する場所と収納したい物を書き出しておきましょう。机下への取り付け全般は[机下マウントの導入前確認](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/)、天板上の収納は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、引き出し式の収納は[机下引き出しの導入前確認](/sns-affiliate-loop/2026/12/12/desk-under-desk-drawer-checklist/)も参考にしてください。
 

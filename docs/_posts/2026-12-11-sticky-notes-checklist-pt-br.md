@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar adesivos (sticky notes) — onde colar e qual tamanho"
+title: Antes de comprar adesivos (sticky notes) — onde colar e qual tamanho
 description: "Passos para confirmar, antes de comprar adesivos (sticky notes), o local de colagem, o tamanho, o uso, a quantidade, o armazenamento e as condições de preço."
 category: learn
 translation_key: sticky-notes-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/sticky-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-285.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao usar adesivos (sticky notes), é importante confirmar antes da escolha o local onde vai colar e o tamanho. Pensar também na quantidade necessária e na forma de armazenar, de acordo com o local e o tamanho, facilita o uso depois da compra. Consulte também a [confirmação antes de comprar um quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/) e a confirmação antes de comprar um caderno. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

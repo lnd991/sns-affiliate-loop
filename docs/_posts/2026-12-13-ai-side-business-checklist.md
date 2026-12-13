@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIを副業に使うチェックリスト"
-description: "副業やフリーランスの仕事にAIを取り入れるときに、効率化する作業、クライアントへの開示、契約と権利、データ管理、経費、請求、時間管理、リスクを整理します。"
+title: AIを副業に使うチェックリスト
+description: 副業やフリーランスの仕事にAIを取り入れるときに、効率化する作業、クライアントへの開示、契約と権利、データ管理、経費、請求、時間管理、リスクを整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1321.svg
 translation_key: ai-side-business-checklist
+sponsor_unit: bizair300
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
 
 
 AIは、受注から納品、経理まで副業の作業を短縮できます。一方で、契約・権利・データの扱いを確認しないまま使うと、あとでトラブルになります。用途ごとに確認してください。

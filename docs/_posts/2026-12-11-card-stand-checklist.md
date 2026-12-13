@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "カードスタンドの導入前確認 — 立てるカードと置き場所の確認"
-description: "カードスタンドを導入する前に、立てるカードの範囲、置き場所、角度、大きさ、取り付け方、料金条件を案内で確認する手順を整理します。"
+title: カードスタンドの導入前確認 — 立てるカードと置き場所の確認
+description: カードスタンドを導入する前に、立てるカードの範囲、置き場所、角度、大きさ、取り付け方、料金条件を案内で確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: card-stand-checklist
 image: /assets/img/post-306.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 カードを立てて表示するときに、カードスタンドの導入を検討することがあります。選ぶ前に、立てるカードの範囲と置き場所を確認しておくことが大切です。関連する確認は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)や[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。
 

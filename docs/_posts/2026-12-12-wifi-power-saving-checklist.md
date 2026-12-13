@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "Wi-Fiと端末の省電力設定を見直す前の確認"
-description: "Wi-FiルーターやPC・スマートフォンの省電力設定を変える前に、目的・影響する機器・接続が切れる症状との関係・設定箇所・測定方法・戻し方を整理します。"
+title: Wi-Fiと端末の省電力設定を見直す前の確認
+description: Wi-FiルーターやPC・スマートフォンの省電力設定を変える前に、目的・影響する機器・接続が切れる症状との関係・設定箇所・測定方法・戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-889.svg
 translation_key: wifi-power-saving-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 ノートPCのバッテリー持ちを良くしたい、使っていない時間の電気代を抑えたい、といった動機から省電力設定を触ることがあります。ただしWi-Fiに関わる省電力は、通信の安定性と引き換えになる場合があります。設定を変える前に、接続の切り替えの仕組みは[Wi-Fiローミングの設定前確認](/sns-affiliate-loop/2026/12/12/wifi-roaming-checklist/)、通信品質の考え方は[自宅Wi-FiのQoS（優先設定）を導入する前の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)、ノートPC側の電源設定は[ノートPCバッテリーの扱い方の導入前確認](/sns-affiliate-loop/2026/12/12/laptop-battery-care-checklist/)をあわせて読むと、どこを変えるべきか整理しやすくなります。
 

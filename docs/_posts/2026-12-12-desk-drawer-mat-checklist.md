@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "引き出し用マットの導入前確認"
-description: "引き出しに敷くマットを買う前に、内寸の測り方、切る必要の有無、滑り止め、素材、におい、掃除、料金を順に確認する手順をまとめます。"
+title: 引き出し用マットの導入前確認
+description: 引き出しに敷くマットを買う前に、内寸の測り方、切る必要の有無、滑り止め、素材、におい、掃除、料金を順に確認する手順をまとめます。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-777.svg
 translation_key: desk-drawer-mat-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 引き出しの底にマットを敷くと、物の滑りや底の傷・音が気になりにくくなり、開けたときの見た目も整います。ただ、大きさが合わないと縁が浮いたり、厚みで引き出しが閉まりにくくなったりするので、買う前に測っておきたい項目は意外と多くあります。小物の仕切りは[引き出し用の仕切りトレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-drawer-divider-checklist/)、デスク上の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、棚の収納は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)も参考にしてください。
 

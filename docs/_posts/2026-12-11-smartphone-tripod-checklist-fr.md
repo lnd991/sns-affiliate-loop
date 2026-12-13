@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Trépied pour smartphone avant l'achat — vérifiez l'installation et la hauteur"
+title: Trépied pour smartphone avant l'achat — vérifiez l'installation et la hauteur
 description: "Avant d'introduire un trépied pour smartphone, vérifiez l'emplacement, le réglage de la hauteur et de l'angle, la stabilité, le passage du câble de chargement et les conditions de prix."
 category: device
 translation_key: smartphone-tripod-checklist
 lang: fr
 permalink: /fr/2026/12/11/smartphone-tripod-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-208.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Si vous envisagez d'introduire un trépied pour smartphone pour la prise de vue ou l'enregistrement, il est important de vérifier avant de choisir la façon de le poser et le réglage de la hauteur. Pour la pose sur le bureau, consultez également [les vérifications avant l'achat d'un support pour smartphone](/sns-affiliate-loop/fr/2026/12/11/smartphone-stand-checklist/), et pour l'environnement de prise de vue, consultez également la webcam du poste de télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

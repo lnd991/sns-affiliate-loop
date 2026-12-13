@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "Wi-Fiの電波干渉の確認 — 導入前のチェックリスト"
-description: "Wi-Fi機器を導入する前に、周波数帯、周辺のアクセスポイント、家電との距離、チャンネル、測定方法、料金の6点を確認する手順を整理します。"
+title: Wi-Fiの電波干渉の確認 — 導入前のチェックリスト
+description: Wi-Fi機器を導入する前に、周波数帯、周辺のアクセスポイント、家電との距離、チャンネル、測定方法、料金の6点を確認する手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-567.svg
 translation_key: wifi-interference-check-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在宅でテレビ会議やファイル転送をしていると、回線は契約しているのに通信が途切れることがあります。原因のひとつが電波干渉です。[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)や[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)とあわせて、[Wi-Fi中継機の導入前確認](/sns-affiliate-loop/2026/12/11/wifi-repeater-checklist/)も読んでおくと、機器を増やす前に整理すべき点が見えてきます。ルーターの置き場所は、新しい機器を買う前に見直せる基本のポイントです。
 

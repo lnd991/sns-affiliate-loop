@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターのIPv6ファイアウォールのログを見る前の確認"
-description: "IPv6ファイアウォールのログを読む前に、記録される項目、遮断と許可の見分け方、誤検知の見分け、ログの保存、対応の順番、プライバシーの扱いを整理します。"
+title: ルーターのIPv6ファイアウォールのログを見る前の確認
+description: IPv6ファイアウォールのログを読む前に、記録される項目、遮断と許可の見分け方、誤検知の見分け、ログの保存、対応の順番、プライバシーの扱いを整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1245.svg
 translation_key: router-ipv6-firewall-log-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6のファイアウォールは、外から機器へ入る通信を通すか止めるかを決める場所です。ログには、その判断の記録が残ります。ただし家庭用ルーターのログは保持期間が短く、再起動で消えることもあるため、見る項目と残し方を先に決めておきます。設定の全体像は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で、ログの残し方は[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)、自宅全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)で整理しています。
 

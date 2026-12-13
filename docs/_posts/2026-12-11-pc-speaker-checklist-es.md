@@ -6,9 +6,20 @@ category: device
 translation_key: pc-speaker-checklist
 lang: es
 permalink: /es/2026/12/11/pc-speaker-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-199.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Si va a escuchar el audio del PC a través de altavoces, puede plantearse instalar altavoces para PC. Antes de elegirlos, es importante comprobar el método de conexión y la ubicación. Consulte también el procedimiento de comprobación del audio en Comprobación del audio en reuniones web y el uso del auricular en Cómo elegir un auricular para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

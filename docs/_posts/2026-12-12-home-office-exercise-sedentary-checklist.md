@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの運動不足を補うチェックリスト"
-description: "在宅ワークで座る時間が長くなる人向けに、1日の歩数の目安、週の運動量、筋力トレーニング、座位時間の区切り方、無理なく続けるコツを整理します。"
+title: 在宅ワークの運動不足を補うチェックリスト
+description: 在宅ワークで座る時間が長くなる人向けに、1日の歩数の目安、週の運動量、筋力トレーニング、座位時間の区切り方、無理なく続けるコツを整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-850.svg
 translation_key: home-office-exercise-sedentary-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A8%25E3%2582%25AC%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 
 在宅ワークは通勤や移動が減る分、1日の歩数が落ちやすい働き方です。厚生労働省の「健康づくりのための身体活動・運動ガイド2023」では、成人に対して、3メッツ以上の身体活動を週23メッツ・時以上（1日60分以上、約8,000歩以上に相当）行うことや、筋力トレーニングを週2〜3日行うことが推奨されています。ここでは、デスクワークの合間に実行しやすい順にまとめます。

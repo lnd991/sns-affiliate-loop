@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Escolha de headset para trabalho em casa — ajustando o áudio das reuniões online"
-description: "Organizamos como escolher um headset e o que verificar nas configurações para ter uma voz fácil de ouvir nas reuniões online do trabalho em casa."
+title: Escolha de headset para trabalho em casa — ajustando o áudio das reuniões online
+description: Organizamos como escolher um headset e o que verificar nas configurações para ter uma voz fácil de ouvir nas reuniões online do trabalho em casa.
 category: device
 translation_key: iteration-098-home-office-headset
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-098-home-office-headset/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-098.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Nas reuniões online do trabalho em casa, a forma como a mensagem chega muda conforme a voz seja fácil de ouvir. Também é desejável evitar os sons de fundo típicos de casa, como o barulho do ar-condicionado, o som do trânsito e a conversa da família. Aqui organizamos como escolher o headset e o que verificar antes da reunião. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

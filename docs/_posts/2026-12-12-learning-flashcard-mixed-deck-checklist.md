@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "混在デッキを使い始める前の確認チェックリスト"
-description: "複数の科目や単元をまとめた混在デッキを使い始める前に、混ぜる基準、復習の順番、苦手だけ残す方法、科目の分け方、記録、見直しの6点を確認する手順をまとめました。"
+title: 混在デッキを使い始める前の確認チェックリスト
+description: 複数の科目や単元をまとめた混在デッキを使い始める前に、混ぜる基準、復習の順番、苦手だけ残す方法、科目の分け方、記録、見直しの6点を確認する手順をまとめました。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1102.svg
 translation_key: learning-flashcard-mixed-deck-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 複数の科目や単元のカードを1つのデッキにまとめた「混在デッキ」は、1科目ずつ順番に復習するより、目の前のカードがどれなのかを判断する練習になります。ただし、何でも混ぜればよいわけではありません。混ぜる基準や復習の順番を決めずに始めると、科目が切り替わるたびに混乱し、復習がただの読み返しになりがちです。始める前に、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)でデッキとタグの役割を、[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の間隔を、[交互学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-interleaving-checklist/)で混ぜる題材の選び方を確かめておくと、判断がぶれません。
 

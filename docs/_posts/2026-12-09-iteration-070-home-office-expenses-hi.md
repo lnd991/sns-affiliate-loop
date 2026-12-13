@@ -6,9 +6,20 @@ category: business
 translation_key: iteration-070-home-office-expenses
 lang: hi
 permalink: /hi/2026/12/09/iteration-070-home-office-expenses/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-070.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 घर से काम के व्यय का निर्णय “क्या यह व्यवसाय के लिए आवश्यक था” इस आधार पर किया जाता है। फिर भी, घर के खर्चों में जीवन और काम आपस में मिले होते हैं। राष्ट्रीय कर एजेंसी की जानकारी के आधार पर, PC, डेस्क और संचार लागत के व्यवहार को व्यवस्थित किया गया है। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

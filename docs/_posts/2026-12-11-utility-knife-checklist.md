@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "カッターナイフの導入前確認 — 刃の出し方と替刃の扱いの確認"
-description: "カッターナイフを導入する前に、切る物の範囲、刃の出し方、刃の折り方、替刃の保管、置き場所、料金条件を確認する手順を整理します。"
+title: カッターナイフの導入前確認 — 刃の出し方と替刃の扱いの確認
+description: カッターナイフを導入する前に、切る物の範囲、刃の出し方、刃の折り方、替刃の保管、置き場所、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-368.svg
 translation_key: utility-knife-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%95&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 紙をまっすぐ切りたいとき、カッターナイフは刃の出し方で使い勝手が変わります。切る物と刃の長さが合っているかを先に決めておくと、無理な力がかかりにくくなります。まっすぐ切る下敷きは[カッティングマットの導入前確認](/sns-affiliate-loop/2026/12/11/cutting-mat-checklist/)、線を引く道具は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)も参考にしてください。
 

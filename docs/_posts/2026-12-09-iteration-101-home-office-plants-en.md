@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Houseplants on your home-office desk — how to choose and care for them"
+title: Houseplants on your home-office desk — how to choose and care for them
 description: "How to think about placement, watering, and care when adding a houseplant to your home-office workspace."
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: en
 permalink: /en/2026/12/09/iteration-101-home-office-plants/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-101.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Having greenery on your desk can make it easier to switch your mood when you look away from the screen. On the other hand, choosing the wrong placement or mishandling watering can damage the leaves or dirty your desk with soil and water. Here, we organise how to think about placing a plant on your home-office desk. This English edition does not carry the Japanese edition's affiliate link.
 

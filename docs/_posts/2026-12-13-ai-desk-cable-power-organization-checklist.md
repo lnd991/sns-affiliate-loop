@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "AIでデスクの配線と電源を整理するチェックリスト"
-description: "在宅ワークの机まわりの配線を安全に整理するために、機器の一覧、コンセントの容量、電源タップ、ケーブルの長さ、熱とホコリ、収納、子どものペット、AIに渡してよい情報、半年ごとの点検をまとめます。"
+title: AIでデスクの配線と電源を整理するチェックリスト
+description: 在宅ワークの机まわりの配線を安全に整理するために、機器の一覧、コンセントの容量、電源タップ、ケーブルの長さ、熱とホコリ、収納、子どものペット、AIに渡してよい情報、半年ごとの点検をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-50022.svg
 translation_key: ai-desk-cable-power-organization-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E6%25BA%2590%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 
 配線の整理は見た目だけでなく、発火や転倒、断線を防ぐための作業です。AIは配置の案や持ち物の整理に使えますが、電気の容量や機器の安全は説明書と専門店で確認してください。

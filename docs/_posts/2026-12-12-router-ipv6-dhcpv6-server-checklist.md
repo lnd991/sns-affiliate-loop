@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "DHCPv6サーバー設定を変える前の確認チェックリスト"
-description: "DHCPv6サーバーの設定を変える前に、配布プールとRAのプレフィックスの関係、M/Oフラグとの整合、リース時間、DUID単位の予約、DNS配布の重複、戻し手順を順に確認します。"
+title: DHCPv6サーバー設定を変える前の確認チェックリスト
+description: DHCPv6サーバーの設定を変える前に、配布プールとRAのプレフィックスの関係、M/Oフラグとの整合、リース時間、DUID単位の予約、DNS配布の重複、戻し手順を順に確認します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1314.svg
 translation_key: router-ipv6-dhcpv6-server-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 DHCPv6サーバーの設定は、プール、RAのフラグ、リース時間、予約、DNS配布が別画面に分かれ、一つ変えたつもりが別の設定と食い違うことがあります。DHCPv6全体の役割は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、固定割り当ては[DHCPの固定割り当て（予約）を設定する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)、RAでのDNS配布は[IPv6のRAでDNSを配る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ra-dns-checklist/)で整理しています。
 

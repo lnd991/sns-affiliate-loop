@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "配線カバーの導入前確認 — 通すケーブルと貼る面の確認"
-description: "配線カバーを導入する前に、通すケーブルの範囲、貼る面、長さ、切り方、角の処理、料金条件を確認する手順を整理します。"
+title: 配線カバーの導入前確認 — 通すケーブルと貼る面の確認
+description: 配線カバーを導入する前に、通すケーブルの範囲、貼る面、長さ、切り方、角の処理、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: cable-cover-checklist
 image: /assets/img/post-424.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BHPB9XKX/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 壁沿いにケーブルを這わせると、足元がすっきりして掃除もしやすくなります。配線カバーは、通すケーブルの本数と貼る面の素材が合っているかで、浮きにくさが変わります。ケーブルを束ねる方法は[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)、机下の整理は[ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/)も参考にしてください。
 

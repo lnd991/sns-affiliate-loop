@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "棚上収納オーガナイザーの導入前確認"
-description: "棚板に置く収納オーガナイザーを選ぶ前に、棚板の寸法、仕切りの調整、耐荷重、取り出し、滑り止め、料金を確認する手順を整理します。"
+title: 棚上収納オーガナイザーの導入前確認
+description: 棚板に置く収納オーガナイザーを選ぶ前に、棚板の寸法、仕切りの調整、耐荷重、取り出し、滑り止め、料金を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-546.svg
 translation_key: desk-shelf-organizer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 棚の上は、書類や小物をまとめて置ける反面、奥に押し込むと取り出しにくく、気づくと物がたまります。棚上収納オーガナイザーは、棚板の上に置いて区画を分ける道具ですが、棚板の寸法と耐荷重が合わないと、載せた物ごと傾いたり、はみ出したりします。導入前に、自分の棚を測り、何をどの区画へ置くかを決めておくと、選び間違いを減らせます。
 

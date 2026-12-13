@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Protección contra el phishing en el teletrabajo — medidas mínimas para protegerse"
+title: Protección contra el phishing en el teletrabajo — medidas mínimas para protegerse
 description: "Al trabajar desde casa, hay que enfrentarse a las técnicas de fraude por phishing que suplantan correos electrónicos y sitios web. Se organizan las medidas indicadas en el sitio web de ciberseguridad para la ciudadanía del Ministerio de Asuntos Internos y Comunicaciones de Japón."
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: es
 permalink: /es/2026/12/09/iteration-076-home-office-fraud/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-076.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Al trabajar desde casa, se utiliza información laboral en dispositivos y comunicaciones del hogar. Por ello, es importante adoptar medidas contra las técnicas de fraude por phishing que suplantan correos electrónicos y sitios web. En el «Sitio web de ciberseguridad para la ciudadanía» publicado por el Ministerio de Asuntos Internos y Comunicaciones de Japón se indican medidas contra el fraude por phishing y los ataques dirigidos.
 

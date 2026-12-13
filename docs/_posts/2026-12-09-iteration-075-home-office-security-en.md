@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Information security measures for working from home — the minimum measures to adopt"
+title: Information security measures for working from home — the minimum measures to adopt
 description: "When working from home, you use household devices and communications for work, so you need to check information security measures. This article organizes the minimum measures shown on the Ministry of Internal Affairs and Communications' Cybersecurity Site for Citizens."
 category: network
 translation_key: iteration-075-home-office-security
 lang: en
 permalink: /en/2026/12/09/iteration-075-home-office-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-075.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When working from home, you process work information using a computer, smartphone, and home Wi-Fi. Unlike an office, you need to manage devices and protect communications yourself, so it is important to check information security measures.
 

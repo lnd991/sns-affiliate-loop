@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل إدخال الملاحظات اللاصقة — تأكيد مكان اللصق والحجم"
-description: "خطوات تأكيد مكان اللصق والحجم والاستخدام والعدد وطريقة التخزين وشروط الأسعار قبل إدخال الملاحظات اللاصقة."
+title: قبل إدخال الملاحظات اللاصقة — تأكيد مكان اللصق والحجم
+description: خطوات تأكيد مكان اللصق والحجم والاستخدام والعدد وطريقة التخزين وشروط الأسعار قبل إدخال الملاحظات اللاصقة.
 category: learn
 translation_key: sticky-notes-checklist
 lang: ar
 permalink: /ar/2026/12/11/sticky-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-285.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 عند إدخال الملاحظات اللاصقة، من المهم تأكيد مكان اللصق والحجم قبل الاختيار. وإذا فكرت أيضًا في العدد اللازم وطريقة التخزين بما يناسب مكان اللصق والحجم، صار استخدامها أسهل بعد الإدخال. وانظر مع ذلك [التحقق قبل تركيب السبورة البيضاء للمكتب](/sns-affiliate-loop/ar/2026/12/11/desk-whiteboard-checklist/) و«التحقق قبل إدخال الدفتر». لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

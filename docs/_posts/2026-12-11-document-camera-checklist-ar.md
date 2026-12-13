@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "التحقق قبل شراء كاميرا المستندات — تأكيد مكان الوضع وطريقة التوصيل"
-description: "خطوات تأكيد مكان الوضع والأجهزة المراد توصيلها وطريقة التوصيل وطريقة الاستخدام وتنظيم الكابل وشروط الأسعار قبل شراء كاميرا المستندات."
+title: التحقق قبل شراء كاميرا المستندات — تأكيد مكان الوضع وطريقة التوصيل
+description: خطوات تأكيد مكان الوضع والأجهزة المراد توصيلها وطريقة التوصيل وطريقة الاستخدام وتنظيم الكابل وشروط الأسعار قبل شراء كاميرا المستندات.
 category: device
 translation_key: document-camera-checklist
 lang: ar
 permalink: /ar/2026/12/11/document-camera-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-272.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 عند عرض المستندات أو الأشياء على الشاشة، قد تفكر في شراء كاميرا مستندات. من المهم قبل الاختيار تأكيد مكان الوضع وطريقة التوصيل. لاختيار الأجهزة المراد توصيلها راجع [كاميرا الويب للعمل من المنزل](/sns-affiliate-loop/ar/2026/12/09/iteration-092-home-office-webcam/)، وللتحضير لقراءة المستندات راجع [التحقق قبل شراء الماسح الضوئي](/sns-affiliate-loop/ar/2026/12/11/scanner-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

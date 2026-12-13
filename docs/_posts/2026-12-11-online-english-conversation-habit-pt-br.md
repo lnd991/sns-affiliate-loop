@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Formas de manter a conversação em inglês online — rotina de estudo nos intervalos do trabalho em casa"
+title: Formas de manter a conversação em inglês online — rotina de estudo nos intervalos do trabalho em casa
 description: "Passos para definir o horário das aulas, confirmar o ambiente de áudio e organizar a preparação e a revisão ao manter aulas de conversação em inglês online nos intervalos do trabalho em casa."
 category: learn
 translation_key: online-english-conversation-habit
 lang: pt-BR
 permalink: /pt-br/2026/12/11/online-english-conversation-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-152.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao manter aulas de conversação em inglês online nos intervalos do trabalho em casa, definir o horário das aulas e a rotina de preparação ajuda a continuar estudando sem atrapalhar o fluxo de trabalho. Aqui organizamos os itens a confirmar antes, durante e depois da aula. Para montar o tempo de estudo, veja o guia de plano de estudo para trabalho em casa; para o hábito de leitura e anotações, consulte também o guia de como continuar aprendendo com livros digitais. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

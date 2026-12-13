@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "远程办公的压力管理 — 保持身心健康的生活方式"
-description: "整理在远程办公中为避免积压压力而进行的休息、运动和与人联系的方式。"
+title: 远程办公的压力管理 — 保持身心健康的生活方式
+description: 整理在远程办公中为避免积压压力而进行的休息、运动和与人联系的方式。
 category: desk
 translation_key: iteration-124-home-office-stress
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-124-home-office-stress/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-124.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 远程办公和副业中的居家工作，与办公室相比，压力来源可能有所不同。由于长时间的屏幕作业、孤独感、过度的责任感、环境因素等，需要进行管理以预防压力和身心不适，并提升身心健康状态。本中文版不包含日文版的联盟广告链接。
 

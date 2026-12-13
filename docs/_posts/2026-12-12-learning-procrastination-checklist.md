@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "学習の先延ばし対策を始める前の確認事項"
-description: "先延ばしになる理由の見分け方から、作業を小さくする分け方、始める合図、誘惑の減らし方、記録、崩れたときの立て直しまで、対策を導入する前に確認する手順を整理します。"
+title: 学習の先延ばし対策を始める前の確認事項
+description: 先延ばしになる理由の見分け方から、作業を小さくする分け方、始める合図、誘惑の減らし方、記録、崩れたときの立て直しまで、対策を導入する前に確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-919.svg
 translation_key: learning-procrastination-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 先延ばしは、やる気の問題だけではなく、始め方や環境、記録のどれかが噛み合っていないときに起こります。対策を思いつきで足すと、かえって手順が増えて始めにくくなるため、まず理由を見分けてから一つずつ変えるのが現実的です。1回の学習の長さは[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)、毎日の流れへの組み込みは[習慣の積み重ねで学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-habit-stacking-checklist/)、気持ちの向け方は[学習のモチベーションを保つ前の確認事項](/sns-affiliate-loop/2026/12/12/learning-motivation-checklist/)で整理しています。
 

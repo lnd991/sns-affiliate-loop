@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Learning a technical course from home — steps and checks for sticking with a correspondence course"
+title: Learning a technical course from home — steps and checks for sticking with a correspondence course
 description: "How to check the course period, materials, how to ask questions, and study records when learning a technical or correspondence course between telework tasks."
 category: learn
 translation_key: technical-course-learning-habit
 lang: en
 permalink: /en/2026/12/11/technical-course-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-155.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 When learning with a technical course or correspondence course in between telework tasks, checking the course period and how to work through the materials in advance helps you avoid stopping midway. This article organizes the items to check before enrolling and how to keep records as you continue. For how to structure study time, also see Home-office learning plan. This English edition does not carry the Japanese edition's affiliate link.
 

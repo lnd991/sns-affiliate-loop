@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "モニターの導入前確認 — 画面の大きさと端子の確認"
-description: "モニターを選ぶ前に、画面の大きさ、解像度の表示、端子の種類、台の調整、置き場所、料金条件を確認する手順を整理します。"
+title: モニターの導入前確認 — 画面の大きさと端子の確認
+description: モニターを選ぶ前に、画面の大きさ、解像度の表示、端子の種類、台の調整、置き場所、料金条件を確認する手順を整理します。
 category: device
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-394.svg
 translation_key: monitor-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 モニターを選ぶときは、見た目の大きさだけで決めず、置く場所と接続する機器に合うかを先に確かめます。画面の大きさと端子の種類は、作業のしやすさとケーブルの取り回しに直結します。高さを上げたいときは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、位置を動かしたいときは[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)も参考にしてください。
 

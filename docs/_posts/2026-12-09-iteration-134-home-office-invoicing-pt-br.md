@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Faturas e gestão de pagamentos em trabalhos paralelos — estabilizar até o recebimento"
+title: Faturas e gestão de pagamentos em trabalhos paralelos — estabilizar até o recebimento
 description: "Organizamos os procedimentos para estabilizar a cobrança, da emissão da fatura à confirmação do recebimento em trabalhos paralelos. Apresentamos a gestão de prazos e o fluxo de contato quando não há pagamento."
 category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-134-home-office-invoicing/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-134.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Quando os negócios paralelos aumentam, a emissão de faturas e a conciliação com a confirmação de recebimento costumam ficar para depois. Um recebimento atrasado percebido tarde demais afeta não só o fluxo de caixa, mas também a relação com o cliente. Aqui organizamos como acompanhar o recebimento de cada fatura e o fluxo de contato quando o pagamento não chega. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

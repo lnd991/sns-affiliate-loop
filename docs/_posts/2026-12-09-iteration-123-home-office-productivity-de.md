@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Produktivität und Qualität im Homeoffice – die Arbeitsgestaltung für gute Ergebnisse"
+title: Produktivität und Qualität im Homeoffice – die Arbeitsgestaltung für gute Ergebnisse
 description: "Wir fassen zusammen, wie sich Arbeitsgestaltung und Qualitätsprüfung kombinieren lassen, um im Homeoffice gute Ergebnisse zu erzielen."
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: de
 permalink: /de/2026/12/09/iteration-123-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-123.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Bei Homeoffice und Nebenjob ist die Gestaltung der Arbeit selbst entscheidend, um Produktivität und Qualität zu vereinbaren. Wir zeigen Wege, Produktivität und Qualität der Heimarbeit zu steigern. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

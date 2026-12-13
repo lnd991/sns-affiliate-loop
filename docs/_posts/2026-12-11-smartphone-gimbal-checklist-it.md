@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un gimbal per smartphone — smartphone da montare e metodo di connessione"
+title: Controlli prima di introdurre un gimbal per smartphone — smartphone da montare e metodo di connessione
 description: "Riassumiamo i passi per verificare dimensioni dello smartphone da montare, metodo di connessione, uso, gestione della batteria, conservazione e condizioni di prezzo prima di introdurre un gimbal per smartphone."
 category: device
 translation_key: smartphone-gimbal-checklist
 lang: it
 permalink: /it/2026/12/11/smartphone-gimbal-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-268.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Quando si usa lo smartphone per riprese o dirette, può capitare di valutare l'introduzione di un gimbal per smartphone. Prima della scelta è importante verificare le dimensioni dello smartphone da montare e il metodo di connessione. Per i metodi di ripresa con dispositivo fisso consulta anche i [controlli prima di introdurre un treppiede per smartphone](/sns-affiliate-loop/it/2026/12/11/smartphone-tripod-checklist/), e per l'ambiente di ripresa con il PC anche la webcam per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

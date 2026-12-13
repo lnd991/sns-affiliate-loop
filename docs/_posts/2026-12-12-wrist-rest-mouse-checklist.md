@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "マウス用リストレストの導入前確認"
-description: "マウス用リストレストを買う前に、机とマウスの高さ、硬さ、サイズ、滑り止め、マウスの動きとの相性、料金条件を確かめる手順を整理します。"
+title: マウス用リストレストの導入前確認
+description: マウス用リストレストを買う前に、机とマウスの高さ、硬さ、サイズ、滑り止め、マウスの動きとの相性、料金条件を確かめる手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-624.svg
 translation_key: wrist-rest-mouse-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2520%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 在宅作業でマウスを長く動かしていると、手首を浮かせたまま操作したり、机の角に手首が当たったりしがちです。リストレストは手首を支える小さな台ですが、高さや硬さがマウスと合わないと、かえって腕を持ち上げて操作しづらくなります。買う前に、自分の机・マウス・マウスパッドの組み合わせで寸法を測っておくと判断しやすくなります。机まわりの下地は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、キーボード側の支えは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)も参考にしてください。
 

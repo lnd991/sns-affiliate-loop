@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理"
-description: "在宅ワークで使うPCの調子を保つために、清掃、熱対策、ソフトウェア更新の確認項目を整理します。"
+title: 在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理
+description: 在宅ワークで使うPCの調子を保つために、清掃、熱対策、ソフトウェア更新の確認項目を整理します。
 category: device
 translation_key: iteration-100-home-office-pc-maintenance
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-100.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: PC WRAP
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅ワークでPCを毎日使っていると、ほこりがたまり、排気が悪くなり、空き容量が減っていきます。大きな不具合が出てから対処するのではなく、定期的に状態を確認しておくと、作業の中断を減らせます。ここでは、日常的にできるメンテナンスを整理します。
 

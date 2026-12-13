@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "शार्प पेंसिल लेने से पहले की पुष्टि — लीड की मोटाई और निकलने के तरीके की जाँच"
+title: शार्प पेंसिल लेने से पहले की पुष्टि — लीड की मोटाई और निकलने के तरीके की जाँच
 description: "शार्प पेंसिल लेने से पहले उपयुक्त लीड की मोटाई, नॉक से निकलने की मात्रा, लीड भरने का तरीका, क्लिप का उपयोग, रखने की जगह और मूल्य शर्तों की पुष्टि करने की प्रक्रिया।"
 category: learn
 translation_key: mechanical-pencil-checklist
 lang: hi
 permalink: /hi/2026/12/11/mechanical-pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-316.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 बारीक अक्षर या चित्र बनाते समय शार्प पेंसिल लेने पर विचार कर सकते हैं। चुनने से पहले उपयुक्त लीड की मोटाई और नॉक से लीड निकलने की मात्रा की पुष्टि करना महत्वपूर्ण है। साधारण पेंसिल के लिए [पेंसिल लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/pencil-checklist/) में, और लिखने की जगह तैयार करने के लिए नोटबुक लेने से पहले की पुष्टि भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

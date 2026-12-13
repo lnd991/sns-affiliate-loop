@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ホッチキスの導入前確認 — とめる書類と置き場所の確認"
-description: "ホッチキスを導入する前に、とめる書類の範囲、置き場所、針の入れ方、大きさ、使い方、料金条件を確認する手順を整理します。"
+title: ホッチキスの導入前確認 — とめる書類と置き場所の確認
+description: ホッチキスを導入する前に、とめる書類の範囲、置き場所、針の入れ方、大きさ、使い方、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: stapler-checklist
 image: /assets/img/post-288.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 書類をまとめてとめる場合、ホッチキスの導入を検討することがあります。選ぶ前に、とめる書類の範囲と置き場所を確認しておくことが大切です。書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)、書類を整える方法は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)も参考にしてください。
 

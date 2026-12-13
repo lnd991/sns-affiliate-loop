@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar o porta-canetas — confirme o que vai guardar e o tamanho"
+title: Antes de comprar o porta-canetas — confirme o que vai guardar e o tamanho
 description: "Passos para confirmar o escopo dos objetos guardados, o local de colocação, o tamanho, a estabilidade, o método de armazenamento e as condições de preço antes de comprar o porta-canetas."
 category: desk
 translation_key: pen-holder-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/pen-holder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-226.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao organizar materiais de escrita na mesa, você pode considerar a compra de um porta-canetas. Antes de escolher, é importante confirmar o escopo dos objetos que pretende guardar e o local onde vai colocá-lo. Para o layout na mesa, veja também o guia de organização da mesa para trabalho em casa; para guardar documentos, veja também o guia do suporte para arquivos. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'une boîte de rangement pour documents — documents à dresser et emplacement"
+title: Vérification avant achat d'une boîte de rangement pour documents — documents à dresser et emplacement
 description: "Avant d'adopter une boîte de rangement pour documents : étendue des documents à dresser, profondeur, présence de séparations, emplacement, méthode de retrait et conditions tarifaires, à vérifier."
 category: business
 translation_key: file-box-checklist
 lang: fr
 permalink: /fr/2026/12/11/file-box-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-320.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous rangez des documents debout à côté du bureau, vous pouvez envisager une boîte de rangement pour documents. Avant de choisir, il est important de vérifier l'étendue des documents à dresser et la profondeur de la boîte. Pour la façon de séparer les documents, consultez aussi la vérification avant achat d'une chemise transparente, et pour la façon de lire les documents debout, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

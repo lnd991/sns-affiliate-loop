@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "学習スケジュールを組む前の確認事項"
-description: "学習計画を立てる前に、目標からの逆算、使える時間の把握、週次の配分、復習の入れ方、遅れたときの調整、記録の6点を確認する手順を整理します。"
+title: 学習スケジュールを組む前の確認事項
+description: 学習計画を立てる前に、目標からの逆算、使える時間の把握、週次の配分、復習の入れ方、遅れたときの調整、記録の6点を確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-681.svg
 translation_key: learning-schedule-planning-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 学習を始めるとき、教材を用意してから「いつ勉強するか」を考えると、予定が合わずに途中で止まりがちです。先にスケジュールの枠を決めておけば、忙しい週でも何を優先するかがはっきりします。学習そのものの進め方は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、動画編集の計画例は[動画編集の学習計画の確認事項](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、学んだ内容の残し方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
 

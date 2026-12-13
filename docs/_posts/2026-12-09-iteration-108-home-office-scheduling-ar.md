@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "إدارة الوقت في العمل من المنزل — تنظيم اليوم وضمان التركيز"
-description: "لوضع فواصل زمنية في العمل من المنزل، ننظّم هنا كيفية تحديد الأولويات وروتين اليوم وسبل تقليل العوامل التي تعطّل التركيز."
+title: إدارة الوقت في العمل من المنزل — تنظيم اليوم وضمان التركيز
+description: لوضع فواصل زمنية في العمل من المنزل، ننظّم هنا كيفية تحديد الأولويات وروتين اليوم وسبل تقليل العوامل التي تعطّل التركيز.
 category: device
 translation_key: iteration-108-home-office-scheduling
 lang: ar
 permalink: /ar/2026/12/09/iteration-108-home-office-scheduling/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-108.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 في العمل من المنزل، وبسبب غياب الفاصل الزمني للتنقل إلى العمل والعودة منه، يصبح استخدام الوقت متروكًا لك أنت. فالإفراط في ملء الجدول، أو عدم تحديد أي شيء، لا يحافظ على التركيز. ننظّم هنا كيفية تنظيم اليوم وسبل تقليل العوامل التي تعطّل التركيز. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

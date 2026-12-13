@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Konsentrasi saat bekerja dari rumah — menciptakan lingkungan yang menghindari multitugas"
-description: "Menata cara menjaga konsentrasi saat bekerja dari rumah dengan menghindari multitugas serta menyiapkan lingkungan dan pembatas antar-pekerjaan."
+title: Konsentrasi saat bekerja dari rumah — menciptakan lingkungan yang menghindari multitugas
+description: Menata cara menjaga konsentrasi saat bekerja dari rumah dengan menghindari multitugas serta menyiapkan lingkungan dan pembatas antar-pekerjaan.
 category: desk
 translation_key: iteration-117-home-office-focus
 lang: id
 permalink: /id/2026/12/09/iteration-117-home-office-focus/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-117.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Dengan peralihan ke kerja dari rumah, tidak ada lagi penekan konsentrasi dari lingkungan fisik seperti ketika berada di kantor. Namun sepadan dengan itu, kendali konsentrasi oleh diri sendiri menjadi lebih penting. Kami menyarankan penciptaan lingkungan dan kebiasaan untuk meningkatkan konsentrasi dan mencegah multitugas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

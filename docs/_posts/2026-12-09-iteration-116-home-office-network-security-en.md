@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Network security for working from home — protecting VPNs and your home connection"
+title: Network security for working from home — protecting VPNs and your home connection
 description: "Checkpoints for router settings, VPNs, and device management to protect your home network."
 category: network
 translation_key: iteration-116-home-office-network-security
 lang: en
 permalink: /en/2026/12/09/iteration-116-home-office-network-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-116.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 As working from home becomes established, your home network environment becomes the foundation of your work. With appropriate security measures and use of a VPN, you can protect business data and build a secure remote-access environment. This English edition does not carry the Japanese edition's affiliate link.
 

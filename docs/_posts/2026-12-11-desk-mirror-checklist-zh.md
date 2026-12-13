@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "桌面镜子导入前确认 — 放置位置与尺寸的确认"
-description: "在导入桌面镜子之前，请确认放置位置、尺寸、角度调整、稳定性、收纳方法和价格条款，并整理确认步骤。"
+title: 桌面镜子导入前确认 — 放置位置与尺寸的确认
+description: 在导入桌面镜子之前，请确认放置位置、尺寸、角度调整、稳定性、收纳方法和价格条款，并整理确认步骤。
 category: desk
 translation_key: desk-mirror-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-mirror-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-222.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 通话前确认仪容时，可能会考虑导入桌面镜子。在选择之前，确认放置位置和尺寸很重要。摄像头周围的确认可参考居家办公的网络摄像头，桌面上的布局可参考居家办公的桌面整理。本中文版不包含日文版的联盟广告链接。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "MLDv2のSSMとMTUを確認するチェックリスト"
-description: "MLDv2のレポートがMTUを超えたときの分割の決まり、送信元数の実質的な上限、最大応答コードとの役割の違い、MTUが小さい環境での注意点、確認手順と戻し方を整理します。"
+title: MLDv2のSSMとMTUを確認するチェックリスト
+description: MLDv2のレポートがMTUを超えたときの分割の決まり、送信元数の実質的な上限、最大応答コードとの役割の違い、MTUが小さい環境での注意点、確認手順と戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50092-router-ipv6-mld-ssm-mtu-checklist.svg
 translation_key: router-ipv6-mld-ssm-mtu-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 SSMで一部の送信元だけ受信される、ルーターの（S,G）が欠ける、といった症状は、MLDv2のメッセージがリンクのMTUに収まらないことが原因のことがあります。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDv2クエリとSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、[IPv6のMTU・MSS](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)です。
 

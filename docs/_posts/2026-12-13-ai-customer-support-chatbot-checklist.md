@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIチャットボットを顧客対応に使うチェックリスト"
-description: "AIチャットボットを顧客対応に導入するときに、目的と範囲、人間への引き継ぎ、回答の根拠、誤回答のリスク、個人情報、テスト、表示、運用を整理します。"
+title: AIチャットボットを顧客対応に使うチェックリスト
+description: AIチャットボットを顧客対応に導入するときに、目的と範囲、人間への引き継ぎ、回答の根拠、誤回答のリスク、個人情報、テスト、表示、運用を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1329.svg
 translation_key: ai-customer-support-chatbot-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 AIチャットボットは、問い合わせの一次対応や受付を自動化できます。ただし、誤った案内は顧客との信頼を損ないます。導入前に「何を任せ、何を任せないか」を決めてください。

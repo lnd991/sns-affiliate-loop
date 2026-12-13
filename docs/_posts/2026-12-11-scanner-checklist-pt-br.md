@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Verificação antes de introduzir um scanner — confirmação do método de conexão e do local de instalação"
+title: Verificação antes de introduzir um scanner — confirmação do método de conexão e do local de instalação
 description: "Organizamos o procedimento para confirmar, antes de introduzir um scanner, o método de conexão, o local de instalação, a forma de obter energia, o tamanho dos documentos a digitalizar, a organização dos cabos e as condições de preço."
 category: device
 translation_key: scanner-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/scanner-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-215.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao tratar documentos como dados eletrônicos, pode-se considerar a introdução de um scanner. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Sobre o armazenamento dos dados tratados, consulte também o artigo de backup e restauração do PC; sobre os dispositivos relacionados à conexão, consulte também a [verificação antes de introduzir um hub USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-hub-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

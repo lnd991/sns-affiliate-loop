@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memakai kotak dokumen — cek isi dan ukuran"
+title: Pemeriksaan sebelum memakai kotak dokumen — cek isi dan ukuran
 description: "Langkah memeriksa cakupan dokumen, ukuran, tempat penyimpanan, jumlah sekat, cara membuka dan menutup, serta ketentuan harga sebelum memakai kotak dokumen."
 category: business
 translation_key: document-case-checklist
 lang: id
 permalink: /id/2026/12/11/document-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-238.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat menyimpan dokumen secara terpadu, Anda mungkin mempertimbangkan kotak dokumen. Sebelum memilih, penting untuk memeriksa cakupan dan ukuran dokumen yang akan dimasukkan. Untuk penyimpanan dokumen secara vertikal, lihat juga panduan tempat berkas; untuk menangani dokumen yang tidak perlu, lihat juga panduan mesin penghancur kertas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

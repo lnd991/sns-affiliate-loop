@@ -6,9 +6,20 @@ category: device
 translation_key: iteration-106-home-office-posture
 lang: fr
 permalink: /fr/2026/12/09/iteration-106-home-office-posture/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-106.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 En télétravail, lorsque les douleurs aux épaules ou au dos persistent, la cause peut se trouver dans la combinaison de la hauteur du bureau et de celle de la chaise. Avant de remplacer votre équipement, vérifiez dans l'ordre la hauteur de la chaise, la hauteur du bureau, la position du moniteur et la façon de poser les poignets. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

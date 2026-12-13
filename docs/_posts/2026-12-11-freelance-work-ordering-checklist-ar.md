@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "إجراءات التأكد عند إسناد العمل إلى طرف خارجي — ترتيب المتطلبات والموعد النهائي وشروط التعديل"
-description: "خطوات التأكد من المتطلبات والموعد النهائي وشروط التعديل وطريقة التواصل قبل الطلب عند إسناد إنشاء موقع ويب أو الكتابة أو غيرها إلى طرف خارجي."
+title: إجراءات التأكد عند إسناد العمل إلى طرف خارجي — ترتيب المتطلبات والموعد النهائي وشروط التعديل
+description: خطوات التأكد من المتطلبات والموعد النهائي وشروط التعديل وطريقة التواصل قبل الطلب عند إسناد إنشاء موقع ويب أو الكتابة أو غيرها إلى طرف خارجي.
 category: business
 translation_key: freelance-work-ordering-checklist
 lang: ar
 permalink: /ar/2026/12/11/freelance-work-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-150.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 عند إسناد إنشاء موقع ويب أو التصميم أو الكتابة أو إنتاج الفيديو إلى طرف خارجي، فإن ترتيب المتطلبات والشروط قبل الطلب يساعد على تفادي اختلاف الفهم. ننظّم هنا البنود التي تُؤكَّد عند الطلب وما يُكتب في نص الطلب. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

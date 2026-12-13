@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar um porta-canetas tipo copo — o que colocar e onde colocar"
+title: Antes de comprar um porta-canetas tipo copo — o que colocar e onde colocar
 description: "Passos para confirmar, antes de comprar um porta-canetas tipo copo, o escopo dos materiais de escrita a colocar, o local de colocação, a profundidade, o tamanho, como verificar a estabilidade e as condições de preço."
 category: desk
 translation_key: pen-pot-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/pen-pot-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-325.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Se você usa materiais de escrita em pé na mesa, o porta-canetas tipo copo (pen pot) pode ser uma opção. Antes de comprar, confirme o escopo dos materiais que pretende colocar e o local de colocação. Para guardar os mesmos materiais e levá-los junto, veja a [confirmação antes de comprar um estojo de canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-case-checklist/); para apenas apoiar pouco, veja a [confirmação antes de comprar o porta-canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-holder-checklist/), pois o uso é diferente. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

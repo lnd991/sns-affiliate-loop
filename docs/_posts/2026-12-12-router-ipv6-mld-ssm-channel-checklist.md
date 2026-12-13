@@ -3,10 +3,21 @@ layout: post
 title: "MLDv2のSSMチャンネル（S,G）の管理を確認するチェックリスト"
 description: "SSMのチャンネル（S,G）がどの単位で作られ、INCLUDE/EXCLUDEの切り替えでどう変わるかを整理し、アプリを止めてもチャンネルが残る症状の原因と、Wireshark・端末・スイッチ・ルーターでの確認手順、戻し方をまとめます。"
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50007.svg
 translation_key: router-ipv6-mld-ssm-channel-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 SSM（Source-Specific Multicast）では、送信元SとグループGの組（S,G）を「チャンネル」として受信します。参加と離脱が思ったように反映されないときは、どの層に状態が残っているかを見分けるのが近道です。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、アドレスと(S,G)の対応は[MLDv2のSSMとマルチキャストアドレスの対応](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-mapping-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
 

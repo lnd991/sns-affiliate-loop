@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIに渡す前にデータを匿名化するチェックリスト"
-description: "資料をAIに渡す前に、識別情報の削除、置換、粒度を粗くする方法、再識別のリスク、ファイルに残る情報、集計、送信先の設定、確認と記録を整理します。"
+title: AIに渡す前にデータを匿名化するチェックリスト
+description: 資料をAIに渡す前に、識別情報の削除、置換、粒度を粗くする方法、再識別のリスク、ファイルに残る情報、集計、送信先の設定、確認と記録を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1348.svg
 translation_key: ai-data-anonymization-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 AIに資料を渡すと便利ですが、個人情報が含まれていると漏えいのリスクがあります。匿名化は「名前を消すだけ」では不十分です。渡す前に次の項目を確認してください。

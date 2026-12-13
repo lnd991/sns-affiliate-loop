@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Website-Erstellung im Nebenjob und Seiten zur Kundengewinnung – So bauen Sie Ihre Informationsbasis auf"
+title: Website-Erstellung im Nebenjob und Seiten zur Kundengewinnung – So bauen Sie Ihre Informationsbasis auf
 description: "Wir fassen zusammen, wie Sie beim Aufbau einer Website im Nebenjob von zu Hause Ziele klären, Seiten strukturieren und nach der Veröffentlichung überprüfen."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: de
 permalink: /de/2026/12/09/iteration-141-home-office-hp/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-141.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Im Nebenjob von zu Hause wird die Website zur Informationsbasis. Hier fassen wir den Ablauf zusammen: erst Zweck und Zielgruppe festlegen, dann die Struktur planen und nach der Veröffentlichung überprüfen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

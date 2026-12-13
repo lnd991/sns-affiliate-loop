@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→IEEE 488（IEC 625/GPIB）変換アダプターの選び方の導入前確認"
-description: "USB-CからGPIB（IEEE 488/IEC 625）の測定器を制御するアダプターを買う前に、用途、変換方式、OSとドライバー、機器アドレス、測定器との相性、料金を説明書と突き合わせる手順を整理します。"
+title: USB-C→IEEE 488（IEC 625/GPIB）変換アダプターの選び方の導入前確認
+description: USB-CからGPIB（IEEE 488/IEC 625）の測定器を制御するアダプターを買う前に、用途、変換方式、OSとドライバー、機器アドレス、測定器との相性、料金を説明書と突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1283.svg
 translation_key: usb-c-to-iec-625-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20GPIB%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 オシロスコープ、デジタルマルチメーター、電源、周波数カウンターなど、GPIB（IEEE 488、IEC 625、HP-IBとも呼ばれる）端子を持つ測定器は、今も実験や修理の現場で使われています。USB-CからGPIBへ変換するアダプターは、見た目が似ていても、中身が「専用チップ＋専用ドライバー」なのか「マイコン＋仮想シリアルポート」なのかで、使えるソフトと手間が変わります。接続する機器の説明書と製品の対応表を並べて確認しましょう。シリアル変換全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、RS-232Cの機器は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、GPIOの制御は[USB-C→GPIO変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-gpio-adapter-checklist/)も参考になります。
 

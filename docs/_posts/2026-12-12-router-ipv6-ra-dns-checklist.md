@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のRAでDNSを配る前の確認チェックリスト"
-description: "IPv6のルーター広告（RA）に載せるRDNSSとDNSSLの考え方、端末が受け取る条件、DHCPv6との併用、設定後の確認と戻し方を整理します。"
+title: IPv6のRAでDNSを配る前の確認チェックリスト
+description: IPv6のルーター広告（RA）に載せるRDNSSとDNSSLの考え方、端末が受け取る条件、DHCPv6との併用、設定後の確認と戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1260.svg
 translation_key: router-ipv6-ra-dns-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 IPv6では、DNSサーバーの情報もルーター広告（RA）に載せて配れます。アドレスやゲートウェイと同じ広告にDNSを入れておくと、端末ごとの設定なしで名前解決の設定がそろう一方、意図しない値が広まると切り分けが難しくなります。RAの基本は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、DNS全般は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、アドレスの自動設定は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)、DHCPv6側の設定は[ルーターのIPv6 DHCPv6設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)も参考にしてください。
 

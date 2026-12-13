@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AI翻訳を使う前の確認チェックリスト"
-description: "AI翻訳に原文を渡す前に、原文の渡し方、用語と文体の指定、固有名詞・数字の照合、逆翻訳、文化的な言い回し、人による最終確認を順に行う手順を整理します。"
+title: AI翻訳を使う前の確認チェックリスト
+description: AI翻訳に原文を渡す前に、原文の渡し方、用語と文体の指定、固有名詞・数字の照合、逆翻訳、文化的な言い回し、人による最終確認を順に行う手順を整理します。
 category: ai
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1307.svg
 translation_key: ai-translation-review-checklist
+sponsor_unit: bizair300
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
 
 AI翻訳は資料やメールの下書きを短時間で作れる一方、意味の抜けや用語の揺れ、不自然な言い回しが残ります。取引先に送る文書や公開する文章では、使う前の確認順を決めておくと見落としが減ります。ツール選びは[AI文章作成ツールの選び方](/sns-affiliate-loop/2026/12/13/ai-writing-tool-selection-checklist/)、機密情報の扱いは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)も参考にしてください。
 

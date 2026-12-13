@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIにフラッシュカードの学習統計を分析させるときの確認"
-description: "AIにフラッシュカードの学習統計を渡して分析を頼む前に、期間と項目の指定、数値の意味の確認、平均だけで判断しない見方、苦手カードの特定、小さな改善策、見直しの六点を確かめる手順を整理します。"
+title: AIにフラッシュカードの学習統計を分析させるときの確認
+description: AIにフラッシュカードの学習統計を渡して分析を頼む前に、期間と項目の指定、数値の意味の確認、平均だけで判断しない見方、苦手カードの特定、小さな改善策、見直しの六点を確かめる手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9053.svg
 translation_key: learning-ai-flashcard-stats-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 フラッシュカードアプリの統計画面には正答率や復習回数が並びますが、数字の意味を取り違えたままAIに渡すと、文章は整っていても根拠のずれた分析が返ってきます。AIは流暢に説明する分、前提が間違っていても自信ありげに見えるため、渡す前の確認が大切です。統計の基本は[フラッシュカードの学習統計を見始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-stats-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 

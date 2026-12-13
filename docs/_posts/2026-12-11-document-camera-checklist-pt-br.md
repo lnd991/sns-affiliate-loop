@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar a câmera de documentos — confirme o local de instalação e o método de conexão"
+title: Antes de comprar a câmera de documentos — confirme o local de instalação e o método de conexão
 description: "Antes de comprar a câmera de documentos, organize os passos para confirmar o local de instalação, os equipamentos a conectar, o método de conexão, o uso, o manuseio do cabo e as condições de preço."
 category: device
 translation_key: document-camera-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/document-camera-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-272.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Quando for necessário mostrar documentos ou objetos na tela, pode-se considerar a compra de uma câmera de documentos. Antes de escolher, é importante confirmar o local de instalação e o método de conexão. Para a escolha dos equipamentos a conectar, consulte também a webcam para trabalho em casa; para se preparar para ler documentos, consulte também a verificação antes de comprar o scanner. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

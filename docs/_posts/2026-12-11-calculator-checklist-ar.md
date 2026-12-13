@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل إدخال الآلة الحاسبة — تأكيد مواضع المفاتيح والعرض"
-description: "خطوات تأكيد مواضع المفاتيح وظهور العرض وطريقة الحصول على الطاقة ومكان الوضع وشروط الأسعار قبل إدخال الآلة الحاسبة."
+title: قبل إدخال الآلة الحاسبة — تأكيد مواضع المفاتيح والعرض
+description: خطوات تأكيد مواضع المفاتيح وظهور العرض وطريقة الحصول على الطاقة ومكان الوضع وشروط الأسعار قبل إدخال الآلة الحاسبة.
 category: business
 translation_key: calculator-checklist
 lang: ar
 permalink: /ar/2026/12/11/calculator-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-214.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 في عمل التحقق من المبالغ، قد تستخدم الآلة الحاسبة. ومن المهم قبل الاختيار تأكيد مواضع المفاتيح وظهور العرض. يُرجى أيضًا الرجوع إلى «الفاتورة ونظام الفواتير» بشأن التحقق من المستندات، وإلى «تنظيم مكتب العمل من المنزل» بشأن الترتيب على المكتب. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

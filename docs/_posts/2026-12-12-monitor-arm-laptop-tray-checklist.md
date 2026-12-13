@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "モニターアーム用ノートPCトレーの導入前確認 — 耐荷重・VESA規格・放熱・安定性を順に確かめる"
-description: "モニターアームにノートPCを載せるトレーを買う前に、耐荷重の合計、対応サイズ、VESA規格、放熱、安定性、料金の6点を確認する手順を整理します。"
+title: モニターアーム用ノートPCトレーの導入前確認 — 耐荷重・VESA規格・放熱・安定性を順に確かめる
+description: モニターアームにノートPCを載せるトレーを買う前に、耐荷重の合計、対応サイズ、VESA規格、放熱、安定性、料金の6点を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-630.svg
 translation_key: monitor-arm-laptop-tray-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%83%88%E3%83%AC%E3%83%BC%20%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 ノートPCをモニターアームの高さに合わせたいとき、モニター用のアームにノートPCトレーを取り付ける方法があります。ただしアームはもともとモニターの重さを想定した製品が多く、トレーとノートPCを足した重さや、画面より手前に重心が来ることを見落とすと、たわみや落下につながります。画面の高さの考え方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、アーム自体の選び方は[モニターアームの記事](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)を参考にしてください。ノートPCの熱が気になる場合は[ノートPCの発熱と手入れ](/sns-affiliate-loop/2026/12/12/laptop-overheating-maintenance/)も合わせて読むと、放熱の確認が具体的になります。
 

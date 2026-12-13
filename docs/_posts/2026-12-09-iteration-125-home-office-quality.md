@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークの品質管理 — 成果物を守る基準と確認"
-description: "在宅ワークの成果物を守るために、品質基準の決め方とチェックの手順を整理します。納品前の確認項目を一定にする方法を紹介します。"
+title: 在宅ワークの品質管理 — 成果物を守る基準と確認
+description: 在宅ワークの成果物を守るために、品質基準の決め方とチェックの手順を整理します。納品前の確認項目を一定にする方法を紹介します。
 category: desk
 translation_key: iteration-125-home-office-quality
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-125.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_advertiser: BSP Design まるなげHP
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 在宅ワーク・副業における在宅作業は、品質管理が重要です。作業の成果を守るための品質管理方法を提案します。
 

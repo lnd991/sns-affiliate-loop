@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Mendapatkan domain untuk situs usaha sampingan — langkah memeriksa pendaftaran dan perpanjangan"
+title: Mendapatkan domain untuk situs usaha sampingan — langkah memeriksa pendaftaran dan perpanjangan
 description: "Langkah memeriksa pendaftaran domain, informasi pendaftar, dan pengelolaan perpanjangan yang diperlukan saat memiliki situs untuk pekerjaan sampingan atau usaha perorangan."
 category: business
 translation_key: domain-registration-checklist
 lang: id
 permalink: /id/2026/12/11/domain-registration-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-145.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Saat memiliki situs web untuk pekerjaan sampingan atau usaha perorangan, keputusan tentang domain perlu diambil sejak awal. Meskipun pendaftarannya sendiri mudah, jika salah mengelola cakupan publikasi informasi pendaftar atau tenggat perpanjangan, prosesnya bisa merepotkan di kemudian hari. Berikut ini langkah-langkah yang perlu diperiksa saat mendaftar dan saat mengelolanya setelah itu. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

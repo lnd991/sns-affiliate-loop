@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Triangle ruler before you buy — checking right-angle alignment and markings"
+title: Triangle ruler before you buy — checking right-angle alignment and markings
 description: "A step-by-step guide to checking the angle of the lines you'll draw, right-angle alignment, how to read the markings, combining the two pieces, storage, and pricing terms before getting a triangle ruler."
 category: learn
 translation_key: triangle-ruler-checklist
 lang: en
 permalink: /en/2026/12/11/triangle-ruler-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-436.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When drawing figures, whether you can draw right angles and parallel lines straight depends on how you align the tool. With a triangle ruler, ease of use changes depending on whether you can read the markings and whether the angles match when you combine the two pieces. For a tool that measures straight, see [Ruler before you buy](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/); for a tool that measures angles, see Protractor before you buy as well. This English edition does not carry the Japanese edition's affiliate link.
 

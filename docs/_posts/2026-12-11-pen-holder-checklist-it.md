@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un portapenne — verificare cosa riporre e le dimensioni"
+title: Controlli prima di acquistare un portapenne — verificare cosa riporre e le dimensioni
 description: "Riassumiamo i passi per verificare l'ambito degli oggetti da riporre, il luogo di collocazione, le dimensioni, la stabilità, il metodo di conservazione e le condizioni di prezzo prima di acquistare un portapenne."
 category: desk
 translation_key: pen-holder-checklist
 lang: it
 permalink: /it/2026/12/11/pen-holder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-226.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Quando si vogliono raccogliere i materiali di scrittura sulla scrivania, può essere utile valutare un portapenne. Prima della scelta è importante verificare l'ambito degli oggetti da riporre e il luogo di collocazione. Per la disposizione sulla scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per conservare i documenti i controlli prima dell'acquisto di un reggifaldoni. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

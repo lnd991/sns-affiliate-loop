@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Yang perlu diperiksa sebelum membuka situs web untuk usaha sampingan - daftar periksa pembuatan situs web"
+title: Yang perlu diperiksa sebelum membuka situs web untuk usaha sampingan - daftar periksa pembuatan situs web
 description: "Saat membuka atau meminta pembuatan situs web untuk usaha sampingan atau usaha perorangan, perlu memeriksa tujuan, struktur, tampilan, dan data pribadi. Dengan mengacu pada materi publikasi Badan Urusan Konsumen Jepang dan Komisi Perlindungan Data Pribadi, kami merangkum daftar periksa sebelum pembukaan."
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: id
 permalink: /id/2026/12/09/iteration-080-home-office-website-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-080.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Saat membuka situs web untuk usaha sampingan atau usaha perorangan, selain soal desain, merumuskan lebih dulu untuk apa, untuk siapa, dan apa yang ingin disampaikan dapat mengurangi pekerjaan yang tertunda dalam pembuatan dan pengoperasian. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

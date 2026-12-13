@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "পেনসিল ক্যাপ কেনার আগে যাচাই — আকার ও আটকে থাকার মাত্রা যাচাই"
+title: পেনসিল ক্যাপ কেনার আগে যাচাই — আকার ও আটকে থাকার মাত্রা যাচাই
 description: "পেনসিল ক্যাপ কেনার আগে কোন পেনসিলে লাগবে তার পরিধি, আকার, আটকে থাকার মাত্রা, রঙের ব্যবহার, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: pencil-cap-checklist
 lang: bn
 permalink: /bn/2026/12/11/pencil-cap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-390.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 ধারালো করা পেনসিল পেনকেসে ঢোকার সময় শিস ভেঙে যেতে বা ময়লা হতে পারে। পেনসিল ক্যাপ পেনসিলের পুরুত্বের সাথে মিলে গেলেই আটকে থাকার মাত্রা ঠিক থাকে। পেনসিল বাছাইয়ের পদ্ধতি দেখুন [পেনসিল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-checklist/), আর ধারালো করার সরঞ্জামের জন্য [পেনসিল শার্পনার কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-sharpener-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

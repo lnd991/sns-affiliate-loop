@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Confirmação antes de introduzir o compasso — círculos a desenhar e local de uso"
+title: Confirmação antes de introduzir o compasso — círculos a desenhar e local de uso
 description: "Organiza os passos para confirmar nas informações, antes de introduzir o compasso, a área dos círculos a desenhar, o local de uso, o manuseio da grafite, o ajuste do raio, a fixação da agulha e as condições de preço."
 category: learn
 translation_key: compass-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/compass-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-318.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Ao desenhar círculos, pode-se considerar introduzir um compasso. Antes de escolher, é importante confirmar o tamanho do círculo que se quer desenhar e onde ele será usado. Para confirmações relacionadas, consulte também a confirmação antes de introduzir a régua e a [confirmação antes de introduzir a lapiseira](/sns-affiliate-loop/pt-br/2026/12/11/mechanical-pencil-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

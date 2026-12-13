@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家工作的质量管理 — 保障成果物的标准与确认"
-description: "为保障居家工作的成果物，整理质量标准的制定方法与检查步骤。介绍使交付前确认项目保持一致的方法。"
+title: 居家工作的质量管理 — 保障成果物的标准与确认
+description: 为保障居家工作的成果物，整理质量标准的制定方法与检查步骤。介绍使交付前确认项目保持一致的方法。
 category: desk
 translation_key: iteration-125-home-office-quality
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-125-home-office-quality/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-125.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 居家工作和副业中的居家作业，质量管理很重要。这里提出保障工作成果的质量管理方法。本中文版不包含日文版的联盟广告链接。
 

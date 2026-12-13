@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar um caderno de desenho — confirme os materiais e a gramatura do papel"
+title: Antes de comprar um caderno de desenho — confirme os materiais e a gramatura do papel
 description: "Confira materiais, gramatura, encadernação, páginas, armazenamento e preço antes de comprar um caderno de desenho."
 category: learn
 translation_key: sketchbook-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/12/sketchbook-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-445.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao resumir o que aprendeu com desenhos, um caderno em que você acumula anotações sem se preocupar com a ordem facilita a organização. No caderno de desenho, a sensação ao escrever muda conforme os materiais e a gramatura do papel combinam, por isso decida isso antes. Para o apoio sob o papel, consulte também o guia da base para escrita; para prender folhas em andamento, o guia da prancheta com clipe. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

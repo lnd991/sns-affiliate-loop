@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで競合調査をするチェックリスト"
-description: "AIで競合調査をするときに、目的、情報源、料金と条件、口コミの扱い、比較の基準、事実と推測の区別、引用、記録と更新を整理します。"
+title: AIで競合調査をするチェックリスト
+description: AIで競合調査をするときに、目的、情報源、料金と条件、口コミの扱い、比較の基準、事実と推測の区別、引用、記録と更新を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1405.svg
 translation_key: ai-competitor-research-checklist
+sponsor_unit: bizair300
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
 
 
 競合調査では、AIは情報の整理や比較表の作成を助けてくれます。ただし、古い料金や不確かな口コミを混ぜると判断を誤ります。公式情報を優先してください。

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memakai baki keyboard — lokasi pemasangan dan tinggi"
+title: Pemeriksaan sebelum memakai baki keyboard — lokasi pemasangan dan tinggi
 description: "Langkah memeriksa lokasi pemasangan, tinggi, ukuran, kestabilan, penataan kabel, dan ketentuan harga sebelum memakai baki keyboard."
 category: desk
 translation_key: keyboard-tray-checklist
 lang: id
 permalink: /id/2026/12/11/keyboard-tray-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-225.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Jika Anda meletakkan keyboard di bawah meja, Anda mungkin mempertimbangkan penggunaan baki keyboard. Sebelum memilih, penting untuk memeriksa lokasi pemasangan dan tingginya. Untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja jarak jauh; untuk memeriksa lingkungan meja, lihat juga daftar periksa penataan lingkungan meja kerja jarak jauh. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

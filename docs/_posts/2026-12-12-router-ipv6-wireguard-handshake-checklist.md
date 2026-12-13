@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "WireGuardのハンドシェイクを確認する手順 — 表示の読み方とつながらないときの切り分け"
-description: "WireGuardの接続画面で最新のハンドシェイク時刻と転送バイト数を読み、つながらないときにエンドポイント、時計のずれ、UDPの許可を順に切り分け、変更を元に戻す手順を整理します。"
+title: WireGuardのハンドシェイクを確認する手順 — 表示の読み方とつながらないときの切り分け
+description: WireGuardの接続画面で最新のハンドシェイク時刻と転送バイト数を読み、つながらないときにエンドポイント、時計のずれ、UDPの許可を順に切り分け、変更を元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1140.svg
 translation_key: router-ipv6-wireguard-handshake-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 WireGuardでつないだつもりでも、実際には相手と通信できていないことがあります。この記事では、ハンドシェイクと転送量の表示を手がかりに、つながっているかどうかを判断し、つながらない場合に確認する順番を整理します。接続の基本設定は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、つながった後の名前解決は[WireGuard接続時のDNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-checklist/)、入口の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。
 

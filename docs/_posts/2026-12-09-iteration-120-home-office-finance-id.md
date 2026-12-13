@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pengelolaan pemasukan-pengeluaran dan rencana keuangan pekerjaan sampingan — dasar usaha yang dilihat lewat angka"
-description: "Merangkum item catatan dan cara berpikir saat memahami pemasukan dan pengeluaran pekerjaan sampingan serta menyusun rencana keuangan. Kami sajikan langkah meninjau pemasukan-pengeluaran setiap bulan."
+title: Pengelolaan pemasukan-pengeluaran dan rencana keuangan pekerjaan sampingan — dasar usaha yang dilihat lewat angka
+description: Merangkum item catatan dan cara berpikir saat memahami pemasukan dan pengeluaran pekerjaan sampingan serta menyusun rencana keuangan. Kami sajikan langkah meninjau pemasukan-pengeluaran setiap bulan.
 category: business
 translation_key: iteration-120-home-office-finance
 lang: id
 permalink: /id/2026/12/09/iteration-120-home-office-finance/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-120.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Jika Anda memperoleh penghasilan dari kerja di rumah atau pekerjaan sampingan, pengelolaan pemasukan-pengeluaran dan rencana keuangan penting untuk menjaga usaha. Kami mengusulkan cara membangun fondasi ekonomi pekerjaan sampingan dan mengarah pada pengelolaan yang berkelanjutan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "学習コミュニティの選び方の導入前確認 — 目的・参加形式・費用・やめ方の6項目"
-description: "学習コミュニティに参加する前に、学習目的との一致、参加形式、費用、活動の頻度、運営の透明性、合わないときのやめ方を順に確認する手順をまとめました。"
+title: 学習コミュニティの選び方の導入前確認 — 目的・参加形式・費用・やめ方の6項目
+description: 学習コミュニティに参加する前に、学習目的との一致、参加形式、費用、活動の頻度、運営の透明性、合わないときのやめ方を順に確認する手順をまとめました。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-685.svg
 translation_key: learning-community-selection-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 独学で詰まったときに頼りになるのが学習コミュニティです。ただし、雰囲気やルールは参加してからでないと分かりにくい面があります。入る前に確認したい項目を書き出しておくと、あとで「思っていたのと違う」となりにくくなります。アプリで学ぶなら[学習アプリの選び方](/sns-affiliate-loop/2026/12/12/learning-app-selection-checklist/)、講座で学ぶなら[オンライン講座の選び方](/sns-affiliate-loop/2026/12/12/online-course-selection-checklist/)、資格学習の続け方は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。
 

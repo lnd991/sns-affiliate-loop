@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "UPnPの安全設定を変える前の確認チェックリスト"
-description: "UPnPを切る前に、何のために使われているか、どの機器がポートを開いているか、切った後の影響と戻し方を確認する手順を整理します。"
+title: UPnPの安全設定を変える前の確認チェックリスト
+description: UPnPを切る前に、何のために使われているか、どの機器がポートを開いているか、切った後の影響と戻し方を確認する手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-755.svg
 translation_key: upnp-security-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 UPnPは、家庭内の機器がルーターに「このポートを開けてほしい」と自動で依頼できる仕組みです。設定なしで通信を始められる一方、何が開いているかを把握しにくい面もあります。ルーター全体の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、管理画面の初期設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を参考にしてください。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Produktivitas dan kualitas kerja dari rumah — merancang pekerjaan agar menghasilkan"
-description: "Bagaimana menggabungkan perancangan pekerjaan dan pemeriksaan kualitas agar hasil kerja dari rumah maksimal."
+title: Produktivitas dan kualitas kerja dari rumah — merancang pekerjaan agar menghasilkan
+description: Bagaimana menggabungkan perancangan pekerjaan dan pemeriksaan kualitas agar hasil kerja dari rumah maksimal.
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: id
 permalink: /id/2026/12/09/iteration-123-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-123.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Saat bekerja dari rumah atau menjalankan usaha sampingan, perancangan pekerjaan itu sendiri penting untuk menyeimbangkan produktivitas dan kualitas. Berikut usulan cara meningkatkan produktivitas dan kualitas kerja di rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

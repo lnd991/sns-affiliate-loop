@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Estimate sheets before you send — checking the items you write and the validity period"
+title: Estimate sheets before you send — checking the items you write and the validity period
 description: "Before preparing an estimate sheet's format, check the scope of items to write, the breakdown of amounts, the validity period, the addressee, the sending method, and pricing terms."
 category: business
 translation_key: estimate-sheet-checklist
 lang: en
 permalink: /en/2026/12/11/estimate-sheet-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-403.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 An estimate sheet is a document that conveys, on one page, the breakdown and amount per item, the addressee, and the validity period. Deciding the items to write in advance helps reduce missing breakdowns and forgotten validity dates. Decide in advance whether the validity period will be written as a number of days counted from the issue date or as the deadline date itself. For how to express amounts, see also the invoice and invoice system check, and for organizing received documents, the receipt file pre-send checklist. This English edition does not carry the Japanese edition's affiliate link.
 

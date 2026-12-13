@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Stuhl fürs Homeoffice – Sicherheit am Schreibtischarbeitsplatz"
+title: Stuhl fürs Homeoffice – Sicherheit am Schreibtischarbeitsplatz
 description: "Beim langen Sitzen im Homeoffice beeinflussen Auswahl und Einstellung des Stuhls die Gesundheit. Wir fassen anhand der Leitlinie des Japanischen Ministeriums für Gesundheit, Arbeit und Soziales zur Arbeit an Informationsgeräten zusammen, wie Sie den Stuhl auswählen und einstellen."
 category: desk
 translation_key: iteration-077-home-office-chair
 lang: de
 permalink: /de/2026/12/09/iteration-077-home-office-chair/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-077.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Wer im Homeoffice arbeitet, hat bei langem Sitzen ein Risiko für Rückenschmerzen und eine schlechte Haltung. Anders als im Büro gibt es keine Einrichtungsverwaltung, die Möbel bereitstellt, daher müssen Sie den Stuhl selbst auswählen und einstellen. Hier fassen wir die Prüfung und Einstellung des Stuhls anhand der Leitlinie des Japanischen Ministeriums für Gesundheit, Arbeit und Soziales zur Arbeitshygiene bei der Arbeit an Informationsgeräten zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

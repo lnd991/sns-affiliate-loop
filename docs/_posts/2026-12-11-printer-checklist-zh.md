@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买打印机前确认 — 摆放位置与连接方式"
-description: "在购买打印机之前，整理确认摆放位置、连接方式、纸张种类、尺寸、电源取用方式和价格条款的步骤。"
+title: 购买打印机前确认 — 摆放位置与连接方式
+description: 在购买打印机之前，整理确认摆放位置、连接方式、纸张种类、尺寸、电源取用方式和价格条款的步骤。
 category: business
 translation_key: printer-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/printer-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-273.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 打印文件时，可能会考虑购买打印机。在选择之前，重要的是先确认摆放位置和连接方式。摆放位置的准备可参考[打印机支架购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/printer-stand-checklist/)，与纸张相关的工作可参考[塑封机购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laminator-checklist/)。本中文版不包含日文版的联盟广告链接。
 

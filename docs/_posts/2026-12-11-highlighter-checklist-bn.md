@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "হাইলাইটার কেনার আগে যাচাই — চিহ্ন দেওয়ার পরিধি ও রাখার জায়গা যাচাই"
+title: হাইলাইটার কেনার আগে যাচাই — চিহ্ন দেওয়ার পরিধি ও রাখার জায়গা যাচাই
 description: "হাইলাইটার কেনার আগে চিহ্ন দেওয়ার পরিধি, রঙের ব্যবহার, রাখার জায়গা, আকার, সংরক্ষণের পদ্ধতি ও মূল্যের শর্ত নির্দেশিকায় যাচাই করার ধাপগুলো সাজানো হলো।"
 category: learn
 translation_key: highlighter-checklist
 lang: bn
 permalink: /bn/2026/12/11/highlighter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-294.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 কাগজপত্র বা নোটে চিহ্ন দেওয়ার সময় হাইলাইটার কেনার কথা ভাবা হতে পারে। কেনার আগে চিহ্ন দেওয়ার পরিধি ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। সংশ্লিষ্ট যাচাইয়ের জন্য নোট কেনার আগে যাচাই ও স্টিকি নোট কেনার আগে যাচাই দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Staying motivated when working from home — systems to keep your drive up"
+title: Staying motivated when working from home — systems to keep your drive up
 description: "How to keep your motivation up when working from home, by organizing goal setting, record-keeping, and breaks. Small habits that make it easier to keep going."
 category: desk
 translation_key: iteration-136-home-office-motivation
 lang: en
 permalink: /en/2026/12/09/iteration-136-home-office-motivation/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-136.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 When working from home, including as a side job, staying motivated and keeping going greatly affects your results. Unlike in an office, self-management is entirely your own responsibility, so it is important to put systems in place to maintain motivation. This English edition does not carry the Japanese edition's affiliate link.
 

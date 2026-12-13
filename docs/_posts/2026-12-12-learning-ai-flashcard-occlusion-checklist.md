@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで画像隠し（occlusion）カードを作るときの確認項目"
-description: "AIに図や写真を用意させ、一部を隠して答える画像穴埋めカードで、隠す範囲、答えが画像から推測できないか、複数の隠し方、画像の権利、元画像との照合、使った後の見直しを確認する順序をまとめます。"
+title: AIで画像隠し（occlusion）カードを作るときの確認項目
+description: AIに図や写真を用意させ、一部を隠して答える画像穴埋めカードで、隠す範囲、答えが画像から推測できないか、複数の隠し方、画像の権利、元画像との照合、使った後の見直しを確認する順序をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50120-learning-ai-flashcard-occlusion-checklist.svg
 translation_key: learning-ai-flashcard-occlusion-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 AIに下絵を作らせ、一部を隠して名称や位置を答えるカードにすると、図の準備から隠す候補の洗い出しまで短時間で済みます。ただし、隠す位置のずれ、別の場所から答えが分かる状態、元図と向きや数が違う画像が残りやすい作業でもあります。作り始める前に、[画像穴埋めカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-occlusion-checklist/)で基本を、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像の扱いを、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力の検証を押さえておくと、作り直す枚数が減ります。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérifications avant l'installation d'un déchiqueteur — vérifier les documents à déchiqueter et l'emplacement"
+title: Vérifications avant l'installation d'un déchiqueteur — vérifier les documents à déchiqueter et l'emplacement
 description: "Avant d'installer un déchiqueteur, organisez la procédure pour vérifier le périmètre des documents à déchiqueter, l'emplacement, le traitement des déchets, le branchement électrique et les conditions de prix."
 category: desk
 translation_key: shredder-checklist
 lang: fr
 permalink: /fr/2026/12/11/shredder-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-200.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Lorsqu'il s'agit de traiter des documents devenus inutiles à domicile, l'installation d'un déchiqueteur peut être envisagée. Avant de choisir, il est important de vérifier le périmètre des documents à déchiqueter et l'emplacement. Pour le traitement de l'information, consultez aussi « Mesures de sécurité de l'information en télétravail », et pour la disposition du bureau, « L'organisation du bureau en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

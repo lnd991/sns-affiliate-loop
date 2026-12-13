@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Lettre d'accompagnement avant envoi — vérifier les pièces jointes et le destinataire"
+title: Lettre d'accompagnement avant envoi — vérifier les pièces jointes et le destinataire
 description: "Avant de rédiger une lettre d'accompagnement, voici la marche à suivre pour vérifier l'étendue des rubriques, le destinataire, les pièces jointes, la rédaction de la date, le mode d'envoi et les conditions tarifaires."
 category: business
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: cover-letter-checklist
 lang: fr
 permalink: /fr/2026/12/11/cover-letter-checklist/
 image: /assets/img/post-412.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lorsqu'on envoie des documents, une lettre d'accompagnement permet de voir d'un coup d'œil ce qui a été envoyé. Vérifier d'abord que le destinataire et les pièces jointes concordent permet de réduire les erreurs après l'envoi. Pour la façon d'emballer les documents, voir aussi la vérification préalable de l'enveloppe ; pour la préparation des documents avant envoi, voyez aussi la [vérification préalable de la pochette transparente](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

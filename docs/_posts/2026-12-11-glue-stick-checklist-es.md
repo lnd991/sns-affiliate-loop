@@ -6,9 +6,20 @@ category: desk
 translation_key: glue-stick-checklist
 lang: es
 permalink: /es/2026/12/11/glue-stick-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-292.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Al pegar papeles, puede plantearse usar un pegamento en barra. Antes de elegirlo, conviene comprobar el alcance de lo que va a pegar y dónde lo colocará. Para marcar después de pegar, consulte también las comprobaciones antes de comprar cinta adhesiva de enmascarar, y para tomar notas que se pegan, [las comprobaciones antes de comprar notas adhesivas](/sns-affiliate-loop/es/2026/12/11/sticky-notes-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

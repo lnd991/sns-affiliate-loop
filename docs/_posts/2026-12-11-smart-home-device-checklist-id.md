@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memasang perangkat smart home — cara mengintegrasikannya ke lingkungan kerja dari rumah"
+title: Pemeriksaan sebelum memasang perangkat smart home — cara mengintegrasikannya ke lingkungan kerja dari rumah
 description: "Langkah memeriksa tujuan pemakaian, metode komunikasi, pengaturan otomatisasi, dan pengelolaan daya saat memasang perangkat smart home di lingkungan kerja dari rumah."
 category: desk
 translation_key: smart-home-device-checklist
 lang: id
 permalink: /id/2026/12/11/smart-home-device-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-160.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Perangkat smart home dapat diintegrasikan ke lingkungan kerja dari rumah sebagai cara mengotomatiskan pengoperasian lampu dan peralatan rumah tangga. Dengan menentukan tujuan pemakaian dan cara pengaturan sebelum memasangnya, Anda dapat mencegah kesalahan operasi dan rasa sulit digunakan. Untuk memilih pencahayaan, lihat juga panduan pencahayaan untuk kerja dari rumah; untuk menata bagian kelistrikan, lihat juga panduan pengelolaan daya untuk kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "因果関係を覚えるフラッシュカードを作る前の確認事項"
-description: "原因と結果を覚えるフラッシュカードを作る前に、表裏の書き方、問いの向き、条件の添え方、例での確かめ方、混同しやすい組み合わせの区別、見直しの手順を整理します。"
+title: 因果関係を覚えるフラッシュカードを作る前の確認事項
+description: 原因と結果を覚えるフラッシュカードを作る前に、表裏の書き方、問いの向き、条件の添え方、例での確かめ方、混同しやすい組み合わせの区別、見直しの手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1139.svg
 translation_key: learning-flashcard-cause-effect-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 「Aが起きるとBになる」という因果関係は、用語の丸暗記より方向を取り違えやすい内容です。原因と結果を一枚のカードにまとめると、どちらを問われているのか分からなくなることがあります。作る前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[順序を覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)で前後のつながりの書き方を参考にし、復習の形は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)に合わせておくと、後から問いを直す手間が減ります。
 

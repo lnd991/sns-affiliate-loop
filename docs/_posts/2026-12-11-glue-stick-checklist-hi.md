@@ -6,9 +6,20 @@ category: desk
 translation_key: glue-stick-checklist
 lang: hi
 permalink: /hi/2026/12/11/glue-stick-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-292.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 कागज़ जोड़ते समय ग्लू स्टिक खरीदने पर विचार किया जा सकता है। चुनने से पहले यह पुष्टि करना महत्वपूर्ण है कि किन चीज़ों को चिपकाना है और ग्लू स्टिक कहाँ रखी जाएगी। चिपकाकर निशान लगाने के तरीके के लिए मास्किंग टेप खरीदने से पहले की पुष्टि, और चिपकाने वाले नोट के लिए [स्टिकी नोट्स खरीदने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/sticky-notes-checklist/) भी देखें। इस हिंदी संस्करण में जापानी संस्करण का एफिलिएट लिंक शामिल नहीं है।
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "非例を使うフラッシュカードの導入前確認"
-description: "当てはまらない例をカードにする前に、非例の選び方、定義との組み合わせ、紛らわしい境界例、書き方、見直し、作る量を確認するポイントを整理します。"
+title: 非例を使うフラッシュカードの導入前確認
+description: 当てはまらない例をカードにする前に、非例の選び方、定義との組み合わせ、紛らわしい境界例、書き方、見直し、作る量を確認するポイントを整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1169.svg
 translation_key: learning-flashcard-non-example-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 非例（当てはまらない例）を使うフラッシュカードは、「これは違う」と分かる場面を通して、用語の境界をはっきりさせるのに役立ちます。正しい例だけを覚えると、条件が一つ変わったときに判断を誤りやすくなります。作る前に、その非例がどの条件で外れているのかを決めておくと、あいまいなカードが増えません。例を使うカードの基本は[例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-example-checklist/)で、定義の書き方は[定義を問うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)にまとめています。説明の練習と組み合わせたいときは[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)も参考にしてください。
 

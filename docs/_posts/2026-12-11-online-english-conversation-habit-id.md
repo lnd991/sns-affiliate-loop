@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Cara agar tetap melanjutkan percakapan bahasa Inggris daring — prosedur belajar di sela-sela kerja dari rumah"
+title: Cara agar tetap melanjutkan percakapan bahasa Inggris daring — prosedur belajar di sela-sela kerja dari rumah
 description: "Prosedur untuk menentukan waktu belajar, memeriksa lingkungan audio, serta mempersiapkan dan meninjau saat melanjutkan percakapan bahasa Inggris daring di sela-sela kerja dari rumah."
 category: learn
 translation_key: online-english-conversation-habit
 lang: id
 permalink: /id/2026/12/11/online-english-conversation-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-152.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Saat melanjutkan percakapan bahasa Inggris daring di sela-sela kerja dari rumah, jika Anda menentukan waktu belajar dan prosedur persiapannya, Anda akan lebih mudah melanjutkan belajar tanpa mengganggu alur pekerjaan. Di sini, kami merangkum item yang perlu diperiksa sebelum, selama, dan setelah belajar. Untuk menyusun waktu belajar, silakan merujuk juga ke rencana belajar untuk kerja dari rumah, dan untuk kebiasaan membaca dan mencatat, silakan lihat juga cara melanjutkan belajar dengan buku elektronik. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

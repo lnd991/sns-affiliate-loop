@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Online printing order steps — preparing your manuscript data and points to check"
+title: Online printing order steps — preparing your manuscript data and points to check
 description: "How to organize manuscript data preparation, finished size, quantity and delivery date, pricing terms, and proof-checking steps when ordering online printing."
 category: business
 translation_key: online-printing-checklist
 lang: en
 permalink: /en/2026/12/11/online-printing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-180.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When ordering printed items such as flyers, you may use online printing. Before placing an order, it is important to decide how to prepare your manuscript data and how to check the finished product. For New Year's card printing, see the check steps for business New Year's card printing, and for business cards, see the ordering steps for business cards. This English edition does not carry the Japanese edition's affiliate link.
 

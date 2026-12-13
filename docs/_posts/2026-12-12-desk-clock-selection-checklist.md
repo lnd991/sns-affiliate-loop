@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "デスク時計の選び方の導入前確認 — 表示の見やすさ・視認距離・電源・静音性・置き場所・料金"
-description: "デスク時計を選ぶ前に、表示の見やすさ、視認距離、電源、静音性、置き場所、料金の6点を確認する手順を整理します。"
+title: デスク時計の選び方の導入前確認 — 表示の見やすさ・視認距離・電源・静音性・置き場所・料金
+description: デスク時計を選ぶ前に、表示の見やすさ、視認距離、電源、静音性、置き場所、料金の6点を確認する手順を整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-645.svg
 translation_key: desk-clock-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BD%25AE%25E3%2581%258D%25E6%2599%2582%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅ワーク中は、PCの画面だけを見ていると時間の経過に気づきにくくなります。作業の区切りや休憩のタイミングを知るために、机の上に時計を置く人は少なくありません。ただし、毎日目に入る道具なので、大きさや置き場所が合わないと集中を妨げることがあります。デスクライトの選び方は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、小物の収納は[デスク収納トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。すでに卓上時計の基本を確認したい場合は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)に置き場所と表示の考え方をまとめています。
 

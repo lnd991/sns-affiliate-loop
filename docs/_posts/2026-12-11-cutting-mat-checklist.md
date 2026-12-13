@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "カッティングマットの導入前確認 — 目盛りと大きさの確認"
-description: "カッティングマットを導入する前に、切る物の範囲、大きさ、目盛りの使い方、下敷きの厚み、保管方法、料金条件を確認する手順を整理します。"
+title: カッティングマットの導入前確認 — 目盛りと大きさの確認
+description: カッティングマットを導入する前に、切る物の範囲、大きさ、目盛りの使い方、下敷きの厚み、保管方法、料金条件を確認する手順を整理します。
 category: desk
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: cutting-mat-checklist
 image: /assets/img/post-369.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 紙を切るとき、机に傷が付かないように下敷きがあると安心です。カッティングマットは、目盛りの位置と自分の作業の大きさが合っているかで使いやすさが変わります。切る道具は[カッターナイフの導入前確認](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/)、線を引く道具は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)も参考にしてください。
 

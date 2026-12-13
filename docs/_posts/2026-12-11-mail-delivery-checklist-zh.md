@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目"
-description: "在使用邮件发送服务之前，整理确认收件人名单的获取渠道与同意获得方式、发送频率、退订手续、个人信息处理和收费条件等流程。"
+title: 使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目
+description: 在使用邮件发送服务之前，整理确认收件人名单的获取渠道与同意获得方式、发送频率、退订手续、个人信息处理和收费条件等流程。
 category: business
 translation_key: mail-delivery-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/mail-delivery-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-168.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 在居家工作或副业的内容传播中，有时会通过电子邮件向读者或顾客发送通知。在使用邮件发送服务之前，确认收件人名单的获取渠道与同意获得方式、退订手续非常重要。内容传播的企划请参考内容营销的推进方式，顾客应对的记录请参考居家工作的客户应对。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "整理书桌抽屉 — 按使用频率决定收纳的规则"
-description: "整理居家办公的书桌抽屉：按照使用频率和工作流程整理的步骤，以及保持整洁的规则。"
+title: 整理书桌抽屉 — 按使用频率决定收纳的规则
+description: 整理居家办公的书桌抽屉：按照使用频率和工作流程整理的步骤，以及保持整洁的规则。
 category: device
 translation_key: iteration-103-home-office-drawer-organization
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-103.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 要让桌面保持宽敞，抽屉的使用方式会影响结果。什么都塞进抽屉，会找不到需要的东西；相反，收纳增加得太多，反而会延长寻找的时间。这里整理抽屉的整理步骤和保持整洁的规则。本中文版不包含日文版的联盟广告链接。
 

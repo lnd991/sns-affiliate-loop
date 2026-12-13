@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "IPv6のMLDファストリーブを確認するチェックリスト"
-description: "MLDスヌーピングのファストリーブ（Fast Leave）について、最終リスナークエリとの関係、有効と無効で変わる動作、映像が途切れるときの見分け方、確認方法、元に戻す手順を整理します。"
+title: IPv6のMLDファストリーブを確認するチェックリスト
+description: MLDスヌーピングのファストリーブ（Fast Leave）について、最終リスナークエリとの関係、有効と無効で変わる動作、映像が途切れるときの見分け方、確認方法、元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9054.svg
 translation_key: router-ipv6-mld-fast-leave-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 IPv6のマルチキャスト映像や会議が、チャンネルを変えた直後や、別の端末が視聴をやめたときに途切れることがあります。原因の一つが、スイッチやアクセスポイントにある「MLD Snooping Fast Leave（ファストリーブ）」です。仕組みと副作用を押さえるため、[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)、[IPv6のMLDv2クエリ（Listener Query）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-listener-query-checklist/)、基本用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)も合わせて読むと分かりやすいです。
 

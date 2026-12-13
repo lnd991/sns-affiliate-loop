@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Balance avant l'achat — vérifiez le poids des objets et l'unité d'affichage"
+title: Balance avant l'achat — vérifiez le poids des objets et l'unité d'affichage
 description: "Avant d'acheter une balance : plage de poids, unité affichée, emplacement, entretien, lecture et prix."
 category: business
 translation_key: scale-checklist
 lang: fr
 permalink: /fr/2026/12/12/scale-checklist/
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-447.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Peser à l'avance les documents ou colis à envoyer évite de devoir ajouter plusieurs timbres ou frais d'affranchissement. Avec une balance, le confort d'utilisation dépend de l'adéquation entre le poids des objets et l'unité affichée : avant de l'installer, notez ce que vous allez peser. Pour regrouper les documents, consultez aussi Enveloppe avant l'achat, et pour envoyer des objets fragiles, Enveloppe à bulles avant l'achat. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

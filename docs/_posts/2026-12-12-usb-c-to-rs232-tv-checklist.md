@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RS-232（テレビ制御）アダプターの導入前確認"
-description: "USB-C端子からテレビの制御端子へつなぐ前に、テレビ側の端子の種類と有効化設定、メーカーごとのコマンド形式、ストレート/クロスの別、変換チップと対応OS、料金を突き合わせる手順を整理します。"
+title: USB-C→RS-232（テレビ制御）アダプターの導入前確認
+description: USB-C端子からテレビの制御端子へつなぐ前に、テレビ側の端子の種類と有効化設定、メーカーごとのコマンド形式、ストレート/クロスの別、変換チップと対応OS、料金を突き合わせる手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50020-usb-c-to-rs232-tv-checklist.svg
 translation_key: usb-c-to-rs232-tv-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20TV&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 USB-C→RS-232アダプターでテレビを制御する前に、型番と端子名を確認して説明書の制御の章を開きます。端子の見分けは[モニターの接続端子の確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブルとの違いは[USB-C→RS-232ケーブルの確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ネットワーク制御と比べたいときは[ルーター管理画面の確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
 

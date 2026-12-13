@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Vérification avant achat d'un boîtier à trombones — trombones à ranger et emplacement"
+title: Vérification avant achat d'un boîtier à trombones — trombones à ranger et emplacement
 description: "Avant d'adopter un boîtier à trombones : étendue des trombones rangés, emplacement, méthode de retrait, taille, méthode d'ouverture et de fermeture et conditions tarifaires, à vérifier dans la notice."
 category: desk
 translation_key: clip-case-checklist
 lang: fr
 permalink: /fr/2026/12/11/clip-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-301.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Lorsque vous regroupez vos trombones, vous pouvez envisager un boîtier à trombones. Avant de choisir, il est important de vérifier l'étendue des trombones à ranger et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'une trousse à stylos](/sns-affiliate-loop/fr/2026/12/11/pen-case-checklist/) et la [vérification avant achat d'un plateau de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-tray-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

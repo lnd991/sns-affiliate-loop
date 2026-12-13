@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Como encomendar o desenvolvimento de um aplicativo — organização das funções necessárias e itens a confirmar"
+title: Como encomendar o desenvolvimento de um aplicativo — organização das funções necessárias e itens a confirmar
 description: "Passos para confirmar funções necessárias, ambiente de uso, tratamento de dados, escopo de manutenção e condições de preço ao encomendar o desenvolvimento de um aplicativo."
 category: business
 translation_key: app-development-ordering-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/app-development-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-176.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Como meio de divulgação de um trabalho paralelo ou de um negócio, pode-se solicitar o desenvolvimento de um aplicativo a terceiros. Antes de fazer o pedido, é importante organizar as funções necessárias, o ambiente de uso e o escopo de manutenção. Para o andamento geral da terceirização, consulte também o guia de confirmação ao terceirizar trabalhos; para a contratação de servidores, veja também o guia de confirmação antes de contratar um servidor de hospedagem para o site de trabalho paralelo. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

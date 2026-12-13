@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ページマーカーの導入前確認 — 挟むページと保管の確認"
-description: "ページマーカーを導入する前に、挟むページの範囲、大きさ、留まり具合、書き込みの有無、保管方法、料金条件を確認する手順を整理します。"
+title: ページマーカーの導入前確認 — 挟むページと保管の確認
+description: ページマーカーを導入する前に、挟むページの範囲、大きさ、留まり具合、書き込みの有無、保管方法、料金条件を確認する手順を整理します。
 category: learn
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 translation_key: page-marker-checklist
 image: /assets/img/post-417.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 ページマーカーは、本や資料の目当てのページに薄く挟んで目印にする道具です。使い始める前に、どのページに挟むのかと、使わないときにどう保管するのかを決めておくと、迷いにくくなります。同じように紙を目印にする道具は[ブックマークの導入前確認](/sns-affiliate-loop/2026/12/11/bookmark-checklist/)と[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)でも確認できます。
 

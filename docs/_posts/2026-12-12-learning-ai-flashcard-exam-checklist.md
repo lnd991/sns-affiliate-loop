@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで試験対策カードを作るときの確認チェックリスト"
-description: "AIに試験対策のフラッシュカードを作らせるときに、出題範囲の渡し方、頻出度の根拠、間違えやすい選択肢、正解の根拠の照合、難易度の揃え方、使った後の見直しの6点を順に確認する手順を整理します。"
+title: AIで試験対策カードを作るときの確認チェックリスト
+description: AIに試験対策のフラッシュカードを作らせるときに、出題範囲の渡し方、頻出度の根拠、間違えやすい選択肢、正解の根拠の照合、難易度の揃え方、使った後の見直しの6点を順に確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50049-learning-ai-flashcard-exam-checklist.svg
 translation_key: learning-ai-flashcard-exam-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 AIは短時間で大量の一問一答や選択問題を作れますが、試験の範囲外の内容や、もっともらしいだけの誤った正解を混ぜることもあります。作らせて終わりにせず、カードを1枚ずつ確かめる前提で使うのが安全です。問いの形は[問いの形を工夫するフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-question-checklist/)、AI学習ツール全般の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、試験対策全体の組み立ては[試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)も参考にしてください。
 

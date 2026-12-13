@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Procedura per ordinare un servizio di spedizione di direct mail — verifica dei materiali e come procedere"
+title: Procedura per ordinare un servizio di spedizione di direct mail — verifica dei materiali e come procedere
 description: "Riassumiamo i passi per verificare il tipo di materiale da spedire, il trattamento dei dati dei destinatari, i tempi di spedizione, la quantità, le condizioni di prezzo e la gestione dei dati personali quando si ordina un servizio di spedizione di direct mail."
 category: business
 translation_key: direct-mail-shipping-checklist
 lang: it
 permalink: /it/2026/12/11/direct-mail-shipping-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-178.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche i controlli prima dell'utilizzo della consegna e-mail, e per la conservazione e la spedizione dei prodotti i controlli prima dell'utilizzo di un magazzino logistico. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

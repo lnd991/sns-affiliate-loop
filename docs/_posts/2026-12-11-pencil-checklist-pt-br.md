@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar lápis — confira o que vai escrever e onde guardar"
+title: Antes de comprar lápis — confira o que vai escrever e onde guardar
 description: "Confirme o escopo do que vai escrever, o local de armazenamento, como apontar, o tamanho, a forma de armazenamento e as condições de preço antes de comprar lápis."
 category: learn
 translation_key: pencil-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/pencil-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-298.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Ao fazer rascunhos ou anotações, pode-se considerar a compra de lápis. Antes de escolher, é importante confirmar o escopo do que vai escrever e o local onde guardar. Para preparar o local de escrita, consulte também o guia do caderno; para ferramentas de marcar, o guia do marca-texto. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

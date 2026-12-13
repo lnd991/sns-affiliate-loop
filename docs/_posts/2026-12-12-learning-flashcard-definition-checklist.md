@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "定義を覚えるフラッシュカードの導入前確認"
-description: "用語の定義をカードにする前に、定義の書き方、用語と説明の向き、例の添え方、紛らわしい用語の扱い、見直しの手順、作る量を確認するポイントを整理します。"
+title: 定義を覚えるフラッシュカードの導入前確認
+description: 用語の定義をカードにする前に、定義の書き方、用語と説明の向き、例の添え方、紛らわしい用語の扱い、見直しの手順、作る量を確認するポイントを整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1071.svg
 translation_key: learning-flashcard-definition-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 用語の定義を覚えるとき、説明を長く書きすぎると、カードをめくっても何が要点か分かりません。逆に短くしすぎると、似た用語との区別がつかず、答えを丸暗記するだけになります。定義カードは、用語を見て説明を思い出す往復で使うものなので、作る前に「1枚で何を答えさせたいか」を決めておくことが大切です。
 

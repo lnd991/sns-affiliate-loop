@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ルーターのログ確認の導入前チェックリスト"
-description: "ルーターのログを見始める前に、残るログの種類、保存期間、時刻の同期、外部保存、見る項目、相談先を整理します。"
+title: ルーターのログ確認の導入前チェックリスト
+description: ルーターのログを見始める前に、残るログの種類、保存期間、時刻の同期、外部保存、見る項目、相談先を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-751.svg
 translation_key: router-log-review-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 ルーターは、何かあったときに「いつ、どの機器が、どこへ接続したか」を後から確かめる手がかりになります。ただし家庭用ルーターはログの保持期間が短く、再起動で消えることもあるため、見る項目と残し方を先に決めておきます。まずは[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で初期設定を整え、[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)とあわせて読むと、見守る項目が決めやすくなります。
 

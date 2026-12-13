@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Calculator before you buy — checking key layout and display"
+title: Calculator before you buy — checking key layout and display
 description: "How to check key layout, display visibility, power supply, placement, digit count, and pricing terms before introducing a calculator."
 category: business
 translation_key: calculator-checklist
 lang: en
 permalink: /en/2026/12/11/calculator-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-214.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 In amount-checking work, you may use a calculator. Before choosing one, it is important to check the key layout and how easy the display is to read. For document-related checks, see Invoices and the invoice system; for desk placement, see also Home-office desk organization. This English edition does not carry the Japanese edition's affiliate link.
 

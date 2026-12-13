@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sicurezza di rete per il lavoro da casa — come proteggere VPN e linea domestica"
+title: Sicurezza di rete per il lavoro da casa — come proteggere VPN e linea domestica
 description: "Riassumiamo i punti da verificare per proteggere la rete domestica: configurazione del router, VPN e gestione dei dispositivi."
 category: network
 translation_key: iteration-116-home-office-network-security
 lang: it
 permalink: /it/2026/12/09/iteration-116-home-office-network-security/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-116.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Con il diffondersi del lavoro da casa, l'ambiente di rete domestico diventa la base del lavoro. Con adeguate misure di sicurezza e l'uso della VPN si costruisce un ambiente di accesso remoto sicuro e si proteggono i dati di lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

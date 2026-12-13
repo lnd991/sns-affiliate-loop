@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "书架的导入前确认 — 所放书籍与摆放位置的确认"
-description: "在引入书架之前，梳理要放的书籍范围、摆放位置、大小、层数、组装方式、价格条款的确认步骤。"
+title: 书架的导入前确认 — 所放书籍与摆放位置的确认
+description: 在引入书架之前，梳理要放的书籍范围、摆放位置、大小、层数、组装方式、价格条款的确认步骤。
 category: desk
 translation_key: bookshelf-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/bookshelf-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-283.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 需要集中放置书籍时，有时会考虑引入书架。选择之前，先确认要放的书籍范围和摆放位置很重要。把书立起来的工具可参考[书挡的引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookend-checklist/)，竖放文档的收纳可参考[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "動画編集でポッドキャスト用に書き出す前の確認チェックリスト"
-description: "ポッドキャスト用の音声を書き出す前に、音声のみの形式、音量の基準、ノイズ除去、長さの扱い、配信先の仕様、確認方法の6項目を整理します。"
+title: 動画編集でポッドキャスト用に書き出す前の確認チェックリスト
+description: ポッドキャスト用の音声を書き出す前に、音声のみの形式、音量の基準、ノイズ除去、長さの扱い、配信先の仕様、確認方法の6項目を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-657.svg
 translation_key: video-editing-podcast-workflow-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 ポッドキャストは映像がないぶん、音の質がそのまま聞きやすさになります。動画編集ソフトで作った音声を配信するときは、映像の書き出し設定を使い回さず、音声だけの形式に合わせて見直します。声の調整は[動画編集の音声調整](/sns-affiliate-loop/2026/12/12/video-editing-audio-mixing-checklist/)、書き出し全般は[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)、聞き方の工夫は[ポッドキャスト学習の始め方](/sns-affiliate-loop/2026/12/12/podcast-learning-checklist/)も参考にしてください。
 

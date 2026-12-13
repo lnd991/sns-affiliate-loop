@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Lampe de lecture avant l'achat — vérifiez l'emplacement de fixation et la luminosité"
+title: Lampe de lecture avant l'achat — vérifiez l'emplacement de fixation et la luminosité
 description: "Avant d'installer une lampe de lecture, vérifiez l'emplacement de fixation, le réglage de la luminosité, la façon de prendre l'alimentation, l'emplacement et les conditions de prix."
 category: desk
 translation_key: book-light-checklist
 lang: fr
 permalink: /fr/2026/12/11/book-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-227.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Si vous envisagez d'installer une lampe de lecture, il est important de vérifier avant de choisir l'emplacement de fixation et le réglage de la luminosité. Selon la position où vous placez le livre, consultez également [les vérifications avant l'achat d'un lutrin](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/). Pour la conception de l'éclairage de l'ensemble du bureau, consultez également l'éclairage du bureau en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

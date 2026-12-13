@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-Cケーブルの導入前確認 — 長さと端子の選び方"
-description: "USB-Cケーブルを選ぶ前に、使う機器、必要な長さ、端子の向き、取り回し、料金条件を確認する手順を整理します。"
+title: USB-Cケーブルの導入前確認 — 長さと端子の選び方
+description: USB-Cケーブルを選ぶ前に、使う機器、必要な長さ、端子の向き、取り回し、料金条件を確認する手順を整理します。
 category: device
 translation_key: usb-c-cable-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-194.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
 
 機器の接続や充電では、USB-Cケーブルの長さと端子の向きが使い勝手に影響します。選ぶ前に、使う機器と置き場所の距離を確認しておくことが大切です。接続環境の確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、充電器の確認は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)も参考にしてください。
 

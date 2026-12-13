@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "平板支架导入前确认 — 大小与放置位置的确认"
-description: "在导入平板支架之前，整理平板的大小、放置位置、角度调整、充电线缆的取放、费用条件等确认步骤。"
+title: 平板支架导入前确认 — 大小与放置位置的确认
+description: 在导入平板支架之前，整理平板的大小、放置位置、角度调整、充电线缆的取放、费用条件等确认步骤。
 category: desk
 translation_key: tablet-stand-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/tablet-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-198.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 放置平板进行工作或观看时，可能会考虑导入平板支架。在选择之前，确认平板的大小和放置位置很重要。小型设备的放置方式可参考[智能手机支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/)，资料的放置方式可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Règle avant l'achat — vérifiez ce que vous mesurez et l'emplacement"
+title: Règle avant l'achat — vérifiez ce que vous mesurez et l'emplacement
 description: "Avant d'acheter une règle, vérifiez dans les informations fournies l'étendue de ce que vous mesurez, l'emplacement, l'utilisation, le format, la méthode de rangement et les conditions de prix."
 category: desk
 translation_key: ruler-checklist
 lang: fr
 permalink: /fr/2026/12/11/ruler-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-296.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous mesurez un objet, vous pouvez envisager l'achat d'une règle. Avant de choisir, il est important de vérifier l'étendue de ce que vous mesurez et l'emplacement. Pour d'autres vérifications utiles, consultez aussi [vérification avant l'achat d'un massicot](/sns-affiliate-loop/fr/2026/12/11/paper-cutter-checklist/) et [vérification avant l'achat d'un carnet](/sns-affiliate-loop/fr/2026/12/11/notebook-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

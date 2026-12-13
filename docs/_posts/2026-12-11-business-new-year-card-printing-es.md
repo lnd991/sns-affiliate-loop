@@ -6,9 +6,20 @@ category: business
 translation_key: business-new-year-card-printing
 lang: es
 permalink: /es/2026/12/11/business-new-year-card-printing/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-147.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Las tarjetas de Año Nuevo de trabajo se preparan de forma conjunta en la época más ocupada de fin de año. Si externaliza la impresión, los errores en los datos y los descuidos con el plazo de entrega afectan directamente a la impresión que causará en el destinatario. Aquí organizamos el procedimiento para comprobar las direcciones, el texto, el número de ejemplares y el plazo antes de externalizar. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

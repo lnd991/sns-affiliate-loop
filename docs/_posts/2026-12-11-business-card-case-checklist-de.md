@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Checks vor der Anschaffung einer Visitenkartenmappe – Karten und Aufbewahrungsort prüfen"
+title: Checks vor der Anschaffung einer Visitenkartenmappe – Karten und Aufbewahrungsort prüfen
 description: "Wir fassen die Schritte zusammen, mit denen Sie vor der Anschaffung einer Visitenkartenmappe den Kartenumfang, die Größe, den Aufbewahrungsort, das Öffnen und Schließen, die Entnahme und die Preisbedingungen prüfen."
 category: business
 translation_key: business-card-case-checklist
 lang: de
 permalink: /de/2026/12/11/business-card-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-252.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Vor der Auswahl einer Visitenkartenmappe ist es wichtig, die aufzubewahrenden Visitenkarten und den Aufbewahrungsort zu prüfen. Zur Bestellung von Visitenkarten lesen Sie auch die Bestellschritte für Visitenkarten für die Arbeit, und zur Aufbewahrung von Dokumenten die Checks vor der Anschaffung einer Dokumententasche. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

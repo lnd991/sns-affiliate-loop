@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Apprentissage d'un cours technique à domicile — procédure et points à vérifier pour poursuivre un cours par correspondance"
+title: Apprentissage d'un cours technique à domicile — procédure et points à vérifier pour poursuivre un cours par correspondance
 description: "Lorsque vous suivez un cours technique ou un cours par correspondance entre deux tâches de télétravail, voici la procédure pour vérifier la période d'apprentissage, les supports, la méthode pour poser des questions et l'enregistrement de votre participation."
 category: learn
 translation_key: technical-course-learning-habit
 lang: fr
 permalink: /fr/2026/12/11/technical-course-learning-habit/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-155.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Lorsque vous apprenez à l'aide d'un cours technique ou d'un cours par correspondance pendant le télétravail, vérifier à l'avance la période du cours et la façon de progresser dans les supports permet d'éviter de vous arrêter en cours de route. Nous présentons ici les points à vérifier avant de vous inscrire et la façon de tenir un enregistrement lorsque vous poursuivez l'apprentissage. Pour organiser votre temps d'apprentissage, reportez-vous également au plan d'apprentissage pour le télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

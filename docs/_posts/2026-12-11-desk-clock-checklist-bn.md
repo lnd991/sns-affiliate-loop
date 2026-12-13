@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "ডেস্ক ক্লক বসানোর আগে যাচাই — রাখার জায়গা ও প্রদর্শনের যাচাই"
+title: ডেস্ক ক্লক বসানোর আগে যাচাই — রাখার জায়গা ও প্রদর্শনের যাচাই
 description: "ডেস্ক ক্লক বসানোর আগে রাখার জায়গা, প্রদর্শন কেমন দেখা যায়, বিদ্যুতের ব্যবস্থা, সময় মেলানোর পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: desk-clock-checklist
 lang: bn
 permalink: /bn/2026/12/11/desk-clock-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-209.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 ডেস্কে সময় দেখার জন্য ডেস্ক ক্লক বসানোর কথা ভাবা যায়। বাছাই করার আগে রাখার জায়গা ও প্রদর্শন কেমন দেখা যায় তা যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কে জিনিস সাজানোর জন্য হোম অফিসের ডেস্ক গোছানো, আর নোট রাখার জায়গার জন্য [ডেস্কের জন্য হোয়াইটবোর্ড বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-whiteboard-checklist/)ও দেখতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

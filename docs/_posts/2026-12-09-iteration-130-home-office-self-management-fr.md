@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Autogestion en télétravail — gestion de soi et mécanismes pour continuer"
+title: Autogestion en télétravail — gestion de soi et mécanismes pour continuer
 description: "Pour continuer à vous autogérer en télétravail, organisez vos objectifs, votre temps et votre condition physique. Découvrez une habitude de bilan régulière et sans excès."
 category: desk
 translation_key: iteration-130-home-office-self-management
 lang: fr
 permalink: /fr/2026/12/09/iteration-130-home-office-self-management/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-130.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Dans le travail à domicile, notamment en activité complémentaire, l'autogestion et la capacité à continuer déterminent les résultats. Contrairement au bureau, l'autogestion relève entièrement de votre propre responsabilité ; il est donc important de mettre en place des mécanismes d'autogestion. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

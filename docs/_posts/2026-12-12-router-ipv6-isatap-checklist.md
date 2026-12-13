@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "ISATAPを使う・無効化する前に確認するチェックリスト"
-description: "ISATAPの仕組みと社内IPv4ネットワークでのIPv6移行、ルーター広告（RA）の扱い、使う場面と注意点、Windowsでの無効化と元に戻す手順を整理します。"
+title: ISATAPを使う・無効化する前に確認するチェックリスト
+description: ISATAPの仕組みと社内IPv4ネットワークでのIPv6移行、ルーター広告（RA）の扱い、使う場面と注意点、Windowsでの無効化と元に戻す手順を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1286.svg
 translation_key: router-ipv6-isatap-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 ISATAP（Intra-Site Automatic Tunnel Addressing Protocol）は、社内のIPv4ネットワークの上にIPv6を通す仕組みです。インターネット接続ではなく、IPv4網をIPv6のリンクに見立てて端末とルーターをつなぎます。トンネル全般は[IPv6トンネル接続を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、ネットワークの安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。
 

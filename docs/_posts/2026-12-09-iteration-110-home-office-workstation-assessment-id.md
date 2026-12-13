@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Meninjau ulang workstation — memeriksa lingkungan kerja secara berkala"
+title: Meninjau ulang workstation — memeriksa lingkungan kerja secara berkala
 description: "Untuk memeriksa lingkungan kerja work from home secara berkala, saya rangkum item pemeriksaan meja, kursi, monitor, dan periferal."
 category: device
 translation_key: iteration-110-home-office-workstation-assessment
 lang: id
 permalink: /id/2026/12/09/iteration-110-home-office-workstation-assessment/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-110.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Lingkungan kerja bukanlah sesuatu yang selesai sekali dirapikan. Ketika kenyamanan duduk kursi berubah, monitor ditambah, atau pakaian berubah karena musim, pengaturan yang tadinya cocok menjadi tidak cocok. Di sini, saya rangkum item pemeriksaan saat memeriksa secara berkala. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

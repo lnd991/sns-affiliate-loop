@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Expense reports before you submit — how to attach receipts and check the total"
+title: Expense reports before you submit — how to attach receipts and check the total
 description: "Before writing an expense report, check the scope of items to enter, how to attach receipts, how dates are handled, the total, the submission method, and pricing terms."
 category: business
 translation_key: expense-sheet-checklist
 lang: en
 permalink: /en/2026/12/11/expense-sheet-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-433.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 When you are reimbursed for expenses you paid out of pocket, whether the basis for the amounts is in order changes how many times the report is sent back. An expense report is easier to write if you decide in advance how to attach receipts and how to check the total. For storing receipts, see also the receipt file pre-send checklist, and for recording business trips, [the business trip report pre-send checklist](/sns-affiliate-loop/en/2026/12/11/business-trip-report-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

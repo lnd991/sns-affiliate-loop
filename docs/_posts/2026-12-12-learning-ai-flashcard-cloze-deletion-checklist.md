@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで穴埋め（cloze）カードを作るときの確認項目"
-description: "AIに穴埋め（cloze）カードを作らせるときに、穴埋めが向く場面、1枚の空欄の数、残す文脈、答えの一意性、前後の文との照合、使った後の見直しを順に確認する手順をまとめます。"
+title: AIで穴埋め（cloze）カードを作るときの確認項目
+description: AIに穴埋め（cloze）カードを作らせるときに、穴埋めが向く場面、1枚の空欄の数、残す文脈、答えの一意性、前後の文との照合、使った後の見直しを順に確認する手順をまとめます。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50113-learning-ai-flashcard-cloze-deletion-checklist.svg
 translation_key: learning-ai-flashcard-cloze-deletion-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 AIは、渡した文の一部を隠して穴埋めカードにする作業をすぐにこなします。ただ、空欄の作り方を間違えると、文脈から答えが推測できすぎたり、逆に手がかりが足りず答えられなかったりします。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で基本を押さえ、[AIでフラッシュカードを生成する前の確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)や[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)とあわせて読むと、AIに任せる範囲と自分で確認する範囲が分かれます。
 

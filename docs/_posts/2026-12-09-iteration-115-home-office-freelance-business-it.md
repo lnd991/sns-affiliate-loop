@@ -1,14 +1,25 @@
 ---
 layout: post
 title: "Deduzione delle spese e fatturazione per i liberi professionisti: la pratica che protegge il reddito"
-description: "Riassumiamo i punti pratici da verificare quando si registrano le spese e si gestisce la fatturazione come libero professionista."
+description: Riassumiamo i punti pratici da verificare quando si registrano le spese e si gestisce la fatturazione come libero professionista.
 category: business
 translation_key: iteration-115-home-office-freelance-business
 lang: it
 permalink: /it/2026/12/09/iteration-115-home-office-freelance-business/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-115.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Per chi lavora da casa o ha un'attività secondaria e guadagna come libero professionista, la registrazione delle spese e la fatturazione sono pratiche importanti per proteggere l'attività. Una corretta contabilizzazione delle spese e un flusso di fatturazione regolare prevengono problemi fiscali e confusione nella gestione. Ecco alcuni punti pratici sulla gestione delle spese e sulla fatturazione nel lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

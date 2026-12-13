@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Ordering app development — organizing required features and items to check"
+title: Ordering app development — organizing required features and items to check
 description: "How to order app development: organizing the steps to check required features, usage environment, data handling, maintenance scope, and pricing terms."
 category: business
 translation_key: app-development-ordering-checklist
 lang: en
 permalink: /en/2026/12/11/app-development-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-176.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 You may outsource app development as a way to promote a side business or business venture. Before ordering, it is important to organize the required features, usage environment, and maintenance scope in advance. For how general outsourcing works, also see the checklist for outsourcing work, and for server contracts, see the checklist before contracting a rental server for a side-business website. This English edition does not carry the Japanese edition's affiliate link.
 

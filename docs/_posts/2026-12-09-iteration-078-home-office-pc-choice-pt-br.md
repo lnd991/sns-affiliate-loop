@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Notebook e desktop para trabalho em casa — como escolher por uso"
+title: Notebook e desktop para trabalho em casa — como escolher por uso
 description: "Para trabalhar por longas horas em casa, é preciso considerar se o notebook ou o desktop atende melhor. Organizamos os pontos de escolha conforme os requisitos do sistema operacional e o conteúdo do trabalho."
 category: device
 translation_key: iteration-078-home-office-pc-choice
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-078-home-office-pc-choice/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-078.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao trabalhar em casa, a escolha entre notebook e desktop depende do conteúdo do trabalho. Se você busca mobilidade, o notebook é mais adequado; se busca expansibilidade ou desempenho, o desktop. Aqui organizamos os pontos de decisão conforme os requisitos do sistema operacional e o conteúdo do trabalho. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

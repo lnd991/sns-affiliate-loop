@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Lohnabrechnung auslagern – Leistungsumfang prüfen und Vorgehen"
+title: Lohnabrechnung auslagern – Leistungsumfang prüfen und Vorgehen
 description: "Wir fassen die Schritte zusammen, mit denen Sie beim Auslagern der Lohnabrechnung den Umfang der Leistungen, die Art der Informationsweitergabe, die Preisbedingungen, die Vertragslaufzeit und den Umgang mit personenbezogenen Daten prüfen."
 category: business
 translation_key: payroll-outsourcing-checklist
 lang: de
 permalink: /de/2026/12/11/payroll-outsourcing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-173.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Wenn Sie Mitarbeitende beschäftigen, kann der Aufwand für die Lohnabrechnung steigen. Bei einer Vergabe an Externe ist es wichtig, vorher den Umfang der Leistungen und die Art der Informationsweitergabe zu prüfen. Zur Vorbereitung der Gründung lesen Sie auch die [Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer](/sns-affiliate-loop/de/2026/12/11/business-opening-notification-checklist/), und zur Ordnung der Ausgaben den Artikel über Kostenverbuchung und Rechnungsstellung als Freelancer. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

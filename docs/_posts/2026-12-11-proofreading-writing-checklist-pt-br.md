@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "O processo de revisão e correção de textos — itens de verificação para aprimorar textos de trabalho"
+title: O processo de revisão e correção de textos — itens de verificação para aprimorar textos de trabalho
 description: "Ao revisar e corrigir textos de trabalho, organizo a padronização da grafia, a verificação de erros, a conferência das fontes e o ajuste ao público."
 category: business
 translation_key: proofreading-writing-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/proofreading-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-162.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Textos de trabalho podem ser revisados e corrigidos depois de escritos, o que evita erros e trechos difíceis de ler. O mesmo fluxo de verificação vale tanto para textos de divulgação quanto para a comunicação com clientes. Para o planejamento do conteúdo da comunicação, veja também como conduzir o marketing de conteúdo; para o atendimento ao cliente, veja também atendimento a clientes no trabalho em home office. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

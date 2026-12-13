@@ -6,9 +6,20 @@ category: business
 translation_key: daily-report-checklist
 lang: es
 permalink: /es/2026/12/11/daily-report-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-408.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Dejar un registro breve al final del día facilita decidir la preparación de la mañana siguiente. El informe diario se mantiene más tiempo si se decide de antemano en qué momento se escribe qué y qué se deja pendiente. Para el método de resumirlo por semanas, consulte la comprobación previa del informe semanal; para el registro de reuniones, la comprobación previa del acta. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

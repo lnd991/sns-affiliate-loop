@@ -6,9 +6,20 @@ category: business
 translation_key: ai-article-writing-checklist
 lang: fr
 permalink: /fr/2026/12/11/ai-article-writing-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-161.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Même lorsque vous rédigez un brouillon avec un outil de rédaction d'articles par IA, la procédure de vérification avant publication doit être effectuée par une personne. En particulier, vérifiez le fondement des chiffres et des noms propres, et examinez si les présentations et les formulations conditionnelles correspondent au contenu réel. Pour la planification du contenu, reportez-vous aussi à « Comment procéder au marketing de contenu », et pour la vérification des articles contenant de la publicité, à « Vérification de l'affichage, du contenu et des partenariats avant d'inclure une publicité d'affiliation dans un article ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

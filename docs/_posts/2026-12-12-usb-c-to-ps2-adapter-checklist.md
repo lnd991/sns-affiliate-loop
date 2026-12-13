@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→PS/2変換アダプターの導入前確認"
-description: "古いPS/2キーボードやマウスをUSB-CのPCで使う前に、接続する機器、変換の向きと双方向対応、対応OS、給電、古いPCとの相性、料金の6項目を確認する手順を整理します。"
+title: USB-C→PS/2変換アダプターの導入前確認
+description: 古いPS/2キーボードやマウスをUSB-CのPCで使う前に、接続する機器、変換の向きと双方向対応、対応OS、給電、古いPCとの相性、料金の6項目を確認する手順を整理します。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1255.svg
 translation_key: usb-c-to-ps2-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20PS%2F2%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 USB-CポートしかないノートPCにPS/2キーボードやマウスをつなぐ。逆に、PS/2ポートしかない古いPCにUSB-Cの入力機器をつなぐ。USB-C→PS/2変換アダプターは端子の違いを埋めますが、形が合うだけでは動きません。変換の向き、機器、OS、給電、古いPCとの相性を先に書き出します。USB接続の基本は[USB-C→USB-A変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-adapter-checklist/)、キーボードは[キーボードの配列選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-layout-selection-checklist/)、マウスは[在宅ワーク用マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)も参考にしてください。
 

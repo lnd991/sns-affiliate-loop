@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sebelum membeli pemotong kertas — periksa kertas yang dipotong dan tempat meletakkannya"
+title: Sebelum membeli pemotong kertas — periksa kertas yang dipotong dan tempat meletakkannya
 description: "Langkah memeriksa rentang kertas yang dipotong, tempat meletakkan, cara memotong, ukuran, penanganan mata pisau pengganti, dan ketentuan harga sebelum membeli pemotong kertas."
 category: business
 translation_key: paper-cutter-checklist
 lang: id
 permalink: /id/2026/12/11/paper-cutter-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-253.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Saat merapikan dan memotong kertas, Anda mungkin mempertimbangkan untuk menggunakan pemotong kertas. Sebelum memilih, penting untuk memeriksa rentang kertas yang akan dipotong dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, Anda juga dapat merujuk pada panduan pemeriksaan sebelum menggunakan mesin penghancur kertas; untuk penyimpanan dokumen, lihat panduan pemeriksaan sebelum menggunakan kotak dokumen. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

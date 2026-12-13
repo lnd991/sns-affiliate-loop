@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de usar um PC usado no trabalho — confirmar os requisitos e o prazo de suporte do Windows 11"
+title: Antes de usar um PC usado no trabalho — confirmar os requisitos e o prazo de suporte do Windows 11
 description: "Antes de usar um PC usado no trabalho, organiza o procedimento para confirmar o fim do suporte do Windows 10 e os requisitos mínimos do Windows 11."
 category: device
 translation_key: iteration-066-used-pc-windows11
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-066-used-pc-windows11/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-066.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Um PC usado, mesmo do mesmo modelo, tem tempo de uso diferente conforme o estado do sistema operacional e a situação de suporte. Antes de decidir só pelo preço, confirme o prazo do sistema operacional e os requisitos do Windows 11. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

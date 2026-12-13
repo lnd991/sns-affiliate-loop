@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Schritte zum Bestellen von Visitenkarten für die Arbeit – Angaben und Druckdaten prüfen"
+title: Schritte zum Bestellen von Visitenkarten für die Arbeit – Angaben und Druckdaten prüfen
 description: "Wir fassen die Schritte zusammen, mit denen Sie beim Bestellen von Visitenkarten für die Arbeit Angaben, Druckdaten, Korrektur und Lieferzeit prüfen."
 category: business
 translation_key: business-card-ordering-checklist
 lang: de
 permalink: /de/2026/12/11/business-card-ordering-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-151.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Bei Visitenkarten für die Arbeit kann ein Fehler in den Angaben oder ein Mangel in den Druckdaten eine Neuanfertigung nötig machen. Wenn Sie die Prüfpunkte vor der Bestellung festlegen, lassen sich Korrektur und Lieferzeit leichter verwalten. Die Bestellschritte für Druckerzeugnisse behandeln wir auch in den [Prüfschritten für den Druck von Neujahrskarten für die Arbeit](/sns-affiliate-loop/de/2026/12/11/business-new-year-card-printing/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Notas y registros de reuniones web — pasos de comprobación antes de usar una grabadora de voz"
+title: Notas y registros de reuniones web — pasos de comprobación antes de usar una grabadora de voz
 description: "Cómo organizar las comprobaciones antes de grabar, el lugar de almacenamiento y los pasos para revisar el resultado de la transcripción al usar una grabadora de voz para las notas y los registros de reuniones web."
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: es
 permalink: /es/2026/12/11/voice-recorder-meeting-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-157.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Cuando registre el contenido de una reunión web, si decide de antemano cómo tomar notas y cómo tratar el registro, resultará más fácil comprobar el contenido después. Asimismo, consulte también Comprobación de audio de reuniones web para los pasos de comprobación del audio. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

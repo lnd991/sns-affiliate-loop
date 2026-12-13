@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Backup e recuperação do PC no trabalho remoto — proteja os dados e prepare-se para imprevistos"
+title: Backup e recuperação do PC no trabalho remoto — proteja os dados e prepare-se para imprevistos
 description: "Organizamos os procedimentos de backup e de recuperação do sistema para proteger os dados do PC usado no trabalho remoto. Com base nos recursos de backup e nas ferramentas de recuperação da Microsoft, explicamos desde a configuração inicial até o atendimento em caso de problema."
 category: device
 translation_key: iteration-081-home-office-backup
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-081-home-office-backup/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-081.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Para proteger os dados do PC usado no trabalho remoto, organizamos os procedimentos de backup e de recuperação do sistema. O Windows 11 já vem, desde a configuração inicial, com recursos de backup prontos para uso. Aqui, com base nas diretrizes da Microsoft, organizamos a configuração prévia do backup e os procedimentos de recuperação em caso de problema no sistema. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

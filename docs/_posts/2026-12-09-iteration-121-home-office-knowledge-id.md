@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Manajemen informasi dan pengetahuan saat bekerja dari rumah — menjadikan hasil riset sebagai aset"
+title: Manajemen informasi dan pengetahuan saat bekerja dari rumah — menjadikan hasil riset sebagai aset
 description: "Merangkum cara menata informasi dan pengetahuan yang ditangani dalam pekerjaan sampingan agar dapat dipakai lagi nanti, serta cara berpikir klasifikasi agar catatan mudah dicari."
 category: learn
 translation_key: iteration-121-home-office-knowledge
 lang: id
 permalink: /id/2026/12/09/iteration-121-home-office-knowledge/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-121.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Informasi dan pengetahuan yang ditangani dalam pekerjaan dari rumah atau pekerjaan sampingan adalah aset penting yang terakumulasi seiring waktu. Dengan manajemen informasi dan manajemen pengetahuan yang sistematis, kita membangun lingkungan yang meningkatkan pembelajaran, pekerjaan, dan kreativitas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

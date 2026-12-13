@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Phishing-Abwehr im Homeoffice – die wichtigsten Grundregeln"
+title: Phishing-Abwehr im Homeoffice – die wichtigsten Grundregeln
 description: "Wer von zu Hause aus arbeitet, muss mit Phishing-Angriffen rechnen, bei denen E-Mails oder Websites vorgetäuscht werden. Wir fassen die Maßnahmen zusammen, die die Cybersicherheitsseite des japanischen Ministeriums für innere Angelegenheiten und Kommunikation für Bürgerinnen und Bürger empfiehlt."
 category: network
 translation_key: iteration-076-home-office-fraud
 lang: de
 permalink: /de/2026/12/09/iteration-076-home-office-fraud/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-076.svg
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Wenn Sie von zu Hause aus arbeiten, nutzen Sie Geräte und Verbindungen im Haushalt, um geschäftliche Informationen zu verarbeiten. Deshalb ist es wichtig, sich gegen Phishing-Angriffe zu wappnen, bei denen E-Mails oder Websites vorgetäuscht werden. Die vom japanischen Ministerium für innere Angelegenheiten und Kommunikation (Sōmu-shō) veröffentlichte „Cybersicherheitsseite für Bürgerinnen und Bürger“ zeigt Maßnahmen gegen Phishing und gezielte Angriffe.
 

@@ -6,9 +6,20 @@ category: desk
 translation_key: desk-light-checklist
 lang: es
 permalink: /es/2026/12/11/desk-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-353.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 En una lámpara de escritorio, la zona que ilumina las manos y los documentos cambia la ubicación y la forma de elegirla. Primero confirme en el escritorio qué zona quiere iluminar y si hay suficiente espacio libre donde colocar la lámpara. Aunque se trate de la misma iluminación de escritorio, el entorno de la pantalla se trata en [la revisión previa de la barra de luz para monitor](/sns-affiliate-loop/es/2026/12/11/monitor-light-bar-checklist/) y la lectura de mano en [la revisión previa de la lámpara de lectura](/sns-affiliate-loop/es/2026/12/11/book-light-checklist/), según el uso. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Note e registrazioni delle riunioni online — controlli prima di usare un registratore vocale"
+title: Note e registrazioni delle riunioni online — controlli prima di usare un registratore vocale
 description: "Riassumiamo i controlli prima della registrazione, il luogo di archiviazione e la procedura di verifica dei risultati della trascrizione quando si usa un registratore vocale per note e registrazioni delle riunioni online."
 category: device
 translation_key: voice-recorder-meeting-notes-checklist
 lang: it
 permalink: /it/2026/12/11/voice-recorder-meeting-notes-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-157.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Quando si registra il contenuto di una riunione online, decidere in anticipo come prendere appunti e come gestire le registrazioni facilita la verifica successiva dei contenuti. Per la procedura di verifica dell'audio consulta anche il controllo dell'audio delle riunioni online. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Home-office learning plan — building a routine to keep building skills"
-description: "How to plan and review learning so you can keep building skills between home-based work and side work."
+title: Home-office learning plan — building a routine to keep building skills
+description: How to plan and review learning so you can keep building skills between home-based work and side work.
 category: learn
 translation_key: iteration-140-home-office-learning-plan
 lang: en
 permalink: /en/2026/12/09/iteration-140-home-office-learning-plan/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-140.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 To learn new skills while continuing home-based work or side work, you need both time and a way to keep going. Many people set learning goals but find their plans falling apart when work gets busy. Here, we organize how to make a learning plan that is sustainable without overdoing it, and how to record and review it. This English edition does not carry the Japanese edition's affiliate link.
 

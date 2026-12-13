@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "قبل إدخال المقلمة — تأكيد أدوات الكتابة الموضوعة ومكان الوضع"
-description: "خطوات تأكيد نطاق أدوات الكتابة الموضوعة ومكان الوضع والحجم وطريقة الفتح والإغلاق وطريقة الحمل وشروط الأسعار قبل إدخال المقلمة."
+title: قبل إدخال المقلمة — تأكيد أدوات الكتابة الموضوعة ومكان الوضع
+description: خطوات تأكيد نطاق أدوات الكتابة الموضوعة ومكان الوضع والحجم وطريقة الفتح والإغلاق وطريقة الحمل وشروط الأسعار قبل إدخال المقلمة.
 category: desk
 translation_key: pen-case-checklist
 lang: ar
 permalink: /ar/2026/12/11/pen-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-281.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 عند جمع أدوات الكتابة في مكان واحد، قد يُنظر في إدخال مقلمة. وقبل الاختيار، من المهم تأكيد نطاق أدوات الكتابة الموضوعة ومكان الوضع. وطريقة التخزين منتصبة تجدها في [التحقق قبل إدخال حامل الأقلام](/sns-affiliate-loop/ar/2026/12/11/pen-holder-checklist/)، ومكان الأشياء الصغيرة في [التحقق قبل إدخال صينية المكتب](/sns-affiliate-loop/ar/2026/12/11/desk-tray-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
 

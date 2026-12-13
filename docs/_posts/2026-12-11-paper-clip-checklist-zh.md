@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "购买回形针前确认 — 整理的文件与放置位置"
-description: "在购买回形针之前，整理确认形状种类、夹入文件的张数、插入方向、取下时的弯折方式、缠绕的处理以及保管方法的步骤。"
+title: 购买回形针前确认 — 整理的文件与放置位置
+description: 在购买回形针之前，整理确认形状种类、夹入文件的张数、插入方向、取下时的弯折方式、缠绕的处理以及保管方法的步骤。
 category: desk
 translation_key: paper-clip-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/paper-clip-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-311.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 整理较薄的文件束时，可能会考虑购买回形针。选择之前，确认形状的种类和夹入文件的张数很重要。较大的夹子可参考[购买长尾夹前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-clip-checklist/)，夹子的收纳可参考[购买夹子盒前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clip-case-checklist/)。本中文版不包含日文版的联盟广告链接。
 

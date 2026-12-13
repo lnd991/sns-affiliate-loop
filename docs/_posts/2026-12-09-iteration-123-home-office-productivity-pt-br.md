@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Produtividade e qualidade no home office — como estruturar o trabalho para gerar resultados"
-description: "Organizamos como combinar a estruturação do trabalho com a verificação da qualidade para gerar resultados no home office."
+title: Produtividade e qualidade no home office — como estruturar o trabalho para gerar resultados
+description: Organizamos como combinar a estruturação do trabalho com a verificação da qualidade para gerar resultados no home office.
 category: desk
 translation_key: iteration-123-home-office-productivity
 lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-123-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-123.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 No home office e no trabalho paralelo, para conciliar produtividade e qualidade, a estruturação do próprio trabalho é o que importa. Propomos métodos para aumentar a produtividade e a qualidade do trabalho remoto. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

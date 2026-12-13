@@ -6,9 +6,20 @@ category: business
 translation_key: business-opening-notification-checklist
 lang: es
 permalink: /es/2026/12/11/business-opening-notification-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-171.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Si va a empezar a trabajar como trabajador autónomo, deberá preparar las notificaciones relacionadas con la apertura del negocio. Antes de presentarlas, si comprueba los datos que debe indicar, el destino de presentación y el método de conservación de la copia, el trámite avanzará más fácilmente. Como referencia, consulte también cómo empezar un trabajo secundario desde casa y la organización relacionada con la facturación para trabajadores autónomos independientes. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

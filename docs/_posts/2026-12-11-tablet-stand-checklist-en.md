@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Tablet stand before you buy — checking size and placement"
+title: Tablet stand before you buy — checking size and placement
 description: "How to check a tablet stand's tablet size, placement, angle adjustment, charging cable routing, and pricing terms before buying."
 category: desk
 translation_key: tablet-stand-checklist
 lang: en
 permalink: /en/2026/12/11/tablet-stand-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-198.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 When you want to place a tablet for work or viewing, you may consider a tablet stand. Before choosing one, it is important to check the tablet's size and placement. For how to place small devices, see also [smartphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/), and for how to place documents, see also [book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
 

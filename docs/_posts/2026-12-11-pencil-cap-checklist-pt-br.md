@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar um protetor de ponta de lápis — confira o tamanho e a firmeza"
+title: Antes de comprar um protetor de ponta de lápis — confira o tamanho e a firmeza
 description: "Confirme o lápis em que vai encaixar, o tamanho, a firmeza, o uso de cores diferentes, a forma de guardar e as condições de preço antes de comprar um protetor de ponta de lápis."
 category: learn
 translation_key: pencil-cap-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/pencil-cap-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-390.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Ao guardar um lápis apontado no estojo, a ponta pode quebrar ou sujar. No protetor de ponta de lápis, a firmeza muda conforme ele combine com a espessura do lápis. Para escolher o lápis, consulte também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para a ferramenta de apontar, o [guia do apontador de lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-sharpener-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Перед покупкой HDMI-кабеля — проверьте типы разъёмов и длину"
+title: Перед покупкой HDMI-кабеля — проверьте типы разъёмов и длину
 description: "Шаги проверки подключаемых устройств, типов разъёмов, необходимой длины, прокладки кабеля, способа хранения и условий оплаты перед выбором HDMI-кабеля."
 category: device
 translation_key: hdmi-cable-checklist
 lang: ru
 permalink: /ru/2026/12/11/hdmi-cable-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-202.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 При подключении устройства к дисплею тип разъёмов и длина HDMI-кабеля влияют на удобство использования. Перед выбором важно проверить расстояние между подключаемым устройством и местом установки. Для других кабелей см. также [руководство по проверке перед покупкой USB-C кабеля](/sns-affiliate-loop/ru/2026/12/11/usb-c-cable-checklist/), а для проверки среды подключения — руководство по проверке перед покупкой USB-C хаба. В этой русской версии нет партнёрской ссылки из японской версии.
 

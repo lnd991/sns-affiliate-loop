@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "USB-C→RS-232（RJ45）コンソールケーブルの選び方の導入前確認"
-description: "USB-CからRJ45のコンソール端子へつなぐRS-232ケーブルを買う前に、RJ45ピン配置のメーカー差、ロールオーバーの要否、対応機器、変換チップ、対応OS、料金の6項目を、機器の説明書と配線図で突き合わせる手順をまとめます。"
+title: USB-C→RS-232（RJ45）コンソールケーブルの選び方の導入前確認
+description: USB-CからRJ45のコンソール端子へつなぐRS-232ケーブルを買う前に、RJ45ピン配置のメーカー差、ロールオーバーの要否、対応機器、変換チップ、対応OS、料金の6項目を、機器の説明書と配線図で突き合わせる手順をまとめます。
 category: device
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-9059.svg
 translation_key: usb-c-to-rs232-rj45-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20RJ45&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_advertiser: Amazon
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 ルーター、スイッチ、ファイアウォール、UPS、PLCの初期設定には、RJ45のコンソール端子へUSB-Cからつなぐシリアルケーブルを使うことがあります。見た目はLANケーブルに似ていますが、流れるのはRS-232の信号で、RJ45のピン割り当てはメーカーごとに揃っていません。ケーブル単体の確認は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、シリアル接続全般は[USB-Cシリアルケーブル（コンソールケーブル）の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-cable-checklist/)、接続後の設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
 

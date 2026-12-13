@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ネットショップ開設の確認手順 — 商品販売を始める前の確認項目"
-description: "ネットショップを開設する前に、販売する商品、決済と配送の方法、料金条件、店舗の表示、個人情報の扱いを確認する手順を整理します。"
+title: ネットショップ開設の確認手順 — 商品販売を始める前の確認項目
+description: ネットショップを開設する前に、販売する商品、決済と配送の方法、料金条件、店舗の表示、個人情報の扱いを確認する手順を整理します。
 category: business
 translation_key: online-shop-setup-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-169.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
-affiliate_advertiser: "おちゃのこネット"
+affiliate_advertiser: おちゃのこネット
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
 
 副業で商品を販売する場合、ネットショップの開設には商品登録だけでなく、決済、配送、問い合わせ対応の準備も必要です。開設する前に確認項目を整理しておくと、販売開始後のトラブルを防ぐことができます。ドメインの取得は[副業HPのドメイン取得手順](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)、サーバーの契約は[副業HPのレンタルサーバー契約前の確認手順](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)も参考にしてください。
 

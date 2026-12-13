@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Plantes d'intérieur sur un bureau en télétravail — comment les choisir et en prendre soin"
+title: Plantes d'intérieur sur un bureau en télétravail — comment les choisir et en prendre soin
 description: "Présentation de l'emplacement, de l'arrosage et des soins à envisager lorsqu'on introduit des plantes d'intérieur dans un espace de travail en télétravail."
 category: desk
 translation_key: iteration-101-home-office-plants
 lang: fr
 permalink: /fr/2026/12/09/iteration-101-home-office-plants/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-101.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 La présence de verdure sur un bureau facilite le changement d'ambiance lorsque l'on détourne le regard de l'écran. En revanche, si l'emplacement ou l'arrosage sont mal gérés, les feuilles peuvent s'abîmer et la saleté ou l'eau peut salir le bureau. Voici les points à considérer lorsque l'on place une plante sur un bureau en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

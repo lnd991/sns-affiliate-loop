@@ -1,0 +1,116 @@
+{
+  "name": "Loop Blog - SNS Traffic Dashboard",
+  "description": "GA4 exploration for SNS-driven traffic (YouTube/TikTok/Instagram) to Loop Blog",
+  "dataSource": "GA4 Property: G-K4MZLQ3E15",
+  "dateRange": "Last 28 days (rolling)",
+  "filters": [
+    "utm_medium == social",
+    "utm_source IN (youtube, tiktok, instagram)"
+  ],
+  "tabs": [
+    {
+      "name": "Overview",
+      "type": "scorecard_grid",
+      "metrics": [
+        { "metric": "Sessions", "format": "NUMBER", "comparison": "PREVIOUS_PERIOD" },
+        { "metric": "Engaged Sessions", "format": "NUMBER", "comparison": "PREVIOUS_PERIOD" },
+        { "metric": "Engagement Rate", "format": "PERCENT", "comparison": "PREVIOUS_PERIOD" },
+        { "metric": "Average Engagement Time", "format": "DURATION", "comparison": "PREVIOUS_PERIOD" },
+        { "metric": "Event count (affiliate_click)", "format": "NUMBER", "comparison": "PREVIOUS_PERIOD" },
+        { "metric": "Event count (scroll_depth_90)", "format": "NUMBER", "comparison": "PREVIOUS_PERIOD" }
+      ]
+    },
+    {
+      "name": "By Source",
+      "type": "table",
+      "dimensions": ["Session source", "Session medium", "Campaign"],
+      "metrics": ["Sessions", "Engaged Sessions", "Engagement Rate", "Average Engagement Time", "Event count (affiliate_click)", "Event count (scroll_depth_90)"],
+      "sort": [{ "field": "Sessions", "order": "DESCENDING" }],
+      "rows": 50
+    },
+    {
+      "name": "By Article (Campaign)",
+      "type": "table",
+      "dimensions": ["Campaign", "Session source", "Landing page + query string"],
+      "metrics": ["Sessions", "Engaged Sessions", "Engagement Rate", "Average Engagement Time", "Event count (affiliate_click)", "Conversions (purchase/signup)"],
+      "sort": [{ "field": "Sessions", "order": "DESCENDING" }],
+      "rows": 100
+    },
+    {
+      "name": "By Content Type (utm_content)",
+      "type": "table",
+      "dimensions": ["Session source", "Campaign", "Manual term (utm_content)"],
+      "metrics": ["Sessions", "Engaged Sessions", "Engagement Rate", "Event count (affiliate_click)"],
+      "sort": [{ "field": "Sessions", "order": "DESCENDING" }],
+      "rows": 100
+    },
+    {
+      "name": "Funnel: Session → Article View → Scroll 90% → Affiliate Click",
+      "type": "funnel",
+      "steps": [
+        { "name": "SNS Session", "condition": "utm_medium == social AND utm_source IN (youtube, tiktok, instagram)" },
+        { "name": "Landing Page View", "condition": "page_view AND landing_page CONTAINS /sns-affiliate-loop/" },
+        { "name": "Article View (engaged)", "condition": "engagement_time_msec > 10000" },
+        { "name": "Scroll Depth 90%", "condition": "event_name == scroll_depth AND scroll_depth >= 90" },
+        { "name": "Affiliate Click", "condition": "event_name == affiliate_click" }
+      ]
+    },
+    {
+      "name": "Time Series (Daily)",
+      "type": "time_series",
+      "dimension": "Date",
+      "metrics": ["Sessions", "Engaged Sessions", "Event count (affiliate_click)"],
+      "breakdown": "Session source",
+      "granularity": "DAY"
+    },
+    {
+      "name": "Geography & Device",
+      "type": "table",
+      "dimensions": ["Country", "Device category", "Session source"],
+      "metrics": ["Sessions", "Engagement Rate", "Event count (affiliate_click)"],
+      "sort": [{ "field": "Sessions", "order": "DESCENDING" }],
+      "rows": 50
+    }
+  ],
+  "segments": [
+    {
+      "name": "YouTube Traffic",
+      "condition": "utm_source == youtube"
+    },
+    {
+      "name": "TikTok Traffic",
+      "condition": "utm_source == tiktok"
+    },
+    {
+      "name": "Instagram Traffic",
+      "condition": "utm_source == instagram"
+    },
+    {
+      "name": "Short-form (Reels/Shorts/TikTok)",
+      "condition": "utm_content IN (caption, reel_caption, description) AND utm_source IN (tiktok, instagram)"
+    },
+    {
+      "name": "Long-form (YouTube)",
+      "condition": "utm_source == youtube AND utm_content IN (description, pinned_comment)"
+    },
+    {
+      "name": "Carousel/Static",
+      "condition": "utm_content IN (feed_caption, profile_link)"
+    }
+  ],
+  "setupInstructions": [
+    "1. Open GA4 > Explore > Blank",
+    "2. Import this JSON via 'Import from JSON' (if available) or recreate manually",
+    "3. Set data source to your GA4 property (G-K4MZLQ3E15)",
+    "4. Add custom definitions for utm_source, utm_medium, utm_campaign, utm_content if not already available (Admin > Custom definitions > Create custom dimension > Event-scoped)",
+    "5. For 'Event count (affiliate_click)' and 'Event count (scroll_depth_90)', ensure these events are marked as conversions or available in events list",
+    "6. Save and share with edit access to team"
+  ],
+  "customDimensionsNeeded": [
+    { "name": "utm_source", "scope": "EVENT", "eventParameter": "utm_source" },
+    { "name": "utm_medium", "scope": "EVENT", "eventParameter": "utm_medium" },
+    { "name": "utm_campaign", "scope": "EVENT", "eventParameter": "utm_campaign" },
+    { "name": "utm_content", "scope": "EVENT", "eventParameter": "utm_content" },
+    { "name": "utm_term", "scope": "EVENT", "eventParameter": "utm_term" }
+  ]
+}

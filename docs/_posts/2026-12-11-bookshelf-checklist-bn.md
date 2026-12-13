@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "বইয়ের তাক আনার আগে যাচাই — রাখা বই ও রাখার জায়গার যাচাই"
+title: বইয়ের তাক আনার আগে যাচাই — রাখা বই ও রাখার জায়গার যাচাই
 description: "বইয়ের তাক আনার আগে রাখা বইয়ের পরিধি, রাখার জায়গা, আকার, তাকের সংখ্যা, জোড়া লাগানোর পদ্ধতি ও মূল্যের শর্ত যাচাই করার ধাপগুলো সাজানো হয়েছে।"
 category: desk
 translation_key: bookshelf-checklist
 lang: bn
 permalink: /bn/2026/12/11/bookshelf-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-283.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 বই একসঙ্গে রাখার সময় বইয়ের তাক আনার কথা ভাবা হতে পারে। বেছে নেওয়ার আগে রাখা বইয়ের পরিধি ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। বই খাড়া করার সরঞ্জামের জন্য [বুকএন্ড বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/bookend-checklist/), নথি খাড়া করে রাখার সংরক্ষণের জন্য [ফাইল স্ট্যান্ড ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-stand-checklist/)ও দেখে নিতে পারেন। এই বাংলা সংস্করণে জাপানি সংস্করণের অ্যাফিলিয়েট লিংক অন্তর্ভুক্ত নেই।
 

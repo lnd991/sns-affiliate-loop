@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIで動画用のBGMを作るチェックリスト"
-description: "動画のBGMをAIで作るときに、用途と雰囲気、長さとテンポ、AIに渡してよい情報、権利の確認、生成、動画との相性、音量とループ、商用利用と表示、公開前の確認、保存と削除をまとめます。"
+title: AIで動画用のBGMを作るチェックリスト
+description: 動画のBGMをAIで作るときに、用途と雰囲気、長さとテンポ、AIに渡してよい情報、権利の確認、生成、動画との相性、音量とループ、商用利用と表示、公開前の確認、保存と削除をまとめます。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-9090.svg
 translation_key: ai-bgm-generation-checklist
+sponsor_unit: bizair300
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
 
 
 BGMは動画の印象を大きく変えます。AIで作れますが、商用利用の条件や、既存の曲に似ていないかの確認が必要です。利用規約を確認してから公開してください。

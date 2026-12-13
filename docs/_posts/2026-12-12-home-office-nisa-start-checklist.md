@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "フリーランスがNISAを始める前のチェックリスト"
-description: "NISAの非課税の仕組み、つみたて投資枠と成長投資枠、年間・生涯の枠、口座開設、商品選び、売却後の枠の再利用、iDeCoとの使い分けまでを整理します。"
+title: フリーランスがNISAを始める前のチェックリスト
+description: NISAの非課税の仕組み、つみたて投資枠と成長投資枠、年間・生涯の枠、口座開設、商品選び、売却後の枠の再利用、iDeCoとの使い分けまでを整理します。
 category: business
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-855.svg
 translation_key: home-office-nisa-start-checklist
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 
 NISAは、投資で得た運用益が非課税になる制度です。通常、株式や投資信託の売却益や配当には約20%の税金がかかりますが、NISA口座で投資した商品の利益は非課税になります（[金融庁「NISAを知る」](https://www.fsa.go.jp/policy/nisa2/know/)）。フリーランスは収入の変動が大きいため、生活費の備えと老後の資金を分けて考えながら、制度の枠と引き出しやすさを理解してから始めるのが大切です。

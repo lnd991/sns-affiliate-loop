@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "引入触控笔前确认 — 兼容设备与充电的确认"
-description: "在引入触控笔之前，请确认兼容设备、充电方式、存放位置、笔尖的处理、尺寸和价格条款。"
+title: 引入触控笔前确认 — 兼容设备与充电的确认
+description: 在引入触控笔之前，请确认兼容设备、充电方式、存放位置、笔尖的处理、尺寸和价格条款。
 category: device
 translation_key: stylus-pen-checklist
 lang: zh-CN
 permalink: /zh-cn/2026/12/11/stylus-pen-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-232.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 使用平板电脑记备忘录或进行作业时，可能会考虑引入触控笔。在选择之前，确认兼容设备的说明和充电方式很重要。平板电脑的准备可参考[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)，摆放位置的配置可参考书立引入前确认。本中文版不包含日文版的联盟广告链接。
 

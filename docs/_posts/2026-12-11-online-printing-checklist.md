@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "ネット印刷の発注手順 — 原稿データの準備と確認項目"
-description: "ネット印刷を発注するときに、原稿データの準備、仕上がりサイズ、部数と納期、料金条件、校正の確認手順を整理します。"
+title: ネット印刷の発注手順 — 原稿データの準備と確認項目
+description: ネット印刷を発注するときに、原稿データの準備、仕上がりサイズ、部数と納期、料金条件、校正の確認手順を整理します。
 category: business
 translation_key: online-printing-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-180.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_advertiser: いろぷり
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 チラシなどの印刷物を発注する場合、ネット印刷を利用することがあります。注文する前に、原稿データの準備と仕上がりの確認方法を決めておくことが大切です。年賀状の印刷は[仕事向け年賀状印刷の確認手順](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/)、名刺の発注は[仕事向け名刺の発注手順](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)も参考にしてください。
 

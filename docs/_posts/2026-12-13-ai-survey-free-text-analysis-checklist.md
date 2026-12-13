@@ -1,12 +1,17 @@
 ---
 layout: post
-title: "AIでアンケートの自由回答を分類するチェックリスト"
-description: "アンケートの自由回答をAIで分類するときに、目的、個人情報の除去、前処理、分類の基準、AIへの依頼、人の確認、集計、代表例の選び方、結果のまとめ、保存と削除を整理します。"
+title: AIでアンケートの自由回答を分類するチェックリスト
+description: アンケートの自由回答をAIで分類するときに、目的、個人情報の除去、前処理、分類の基準、AIへの依頼、人の確認、集計、代表例の選び方、結果のまとめ、保存と削除を整理します。
 category: ai
-date: 2026-12-13 00:00:00 +0900
+date: "2026-12-13 00:00:00 +0900"
 image: /assets/img/post-1450.svg
 translation_key: ai-survey-free-text-analysis-checklist
+sponsor_unit: bizair300
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
 
 
 自由回答には、選択式では分からない理由や不満が入っています。AIは大量の回答を分類するのに役立ちますが、分類の基準と最終確認は人が行ってください。回答には個人情報が含まれることがあります。

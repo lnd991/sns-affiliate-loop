@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Gestion du stress en télétravail — une façon de vivre en préservant sa santé physique et mentale"
+title: Gestion du stress en télétravail — une façon de vivre en préservant sa santé physique et mentale
 description: "Présentation des façons de prendre du repos, de faire de l'exercice et de garder le lien avec les autres afin de ne pas accumuler de stress en télétravail."
 category: desk
 translation_key: iteration-124-home-office-stress
 lang: fr
 permalink: /fr/2026/12/09/iteration-124-home-office-stress/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-124.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Le travail à domicile en télétravail et en activité secondaire peut présenter des facteurs de stress différents de ceux du bureau. Le travail prolongé sur écran, le sentiment de solitude, un sens excessif des responsabilités et les facteurs environnementaux rendent nécessaires une gestion permettant de prévenir le stress et les troubles physiques et mentaux, ainsi qu'une amélioration du bien-être. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
 

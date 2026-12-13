@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Sovela antes da compra — confira os usos e o manuseio da ponta"
+title: Sovela antes da compra — confira os usos e o manuseio da ponta
 description: "Confirme os usos, a empunhadura, o manuseio da ponta, a posição do furo, o armazenamento e o preço antes de comprar uma sovela."
 category: desk
 translation_key: awl-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/awl-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-381.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 A sovela pode ser usada para abrir pequenos furos no papel ou marcar dobras. O equilíbrio entre a finura da ponta e a forma de segurar muda a facilidade de acertar o ponto desejado. Para ferramentas de abrir furos, veja também a verificação antes da compra do perfurador; para ferramentas de corte, a verificação antes da compra do estilete. Esta edição em português não inclui o link de afiliado da edição japonesa.
 

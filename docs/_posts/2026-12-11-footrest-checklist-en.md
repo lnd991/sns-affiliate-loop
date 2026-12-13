@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Footrest before you buy — checking height and angle"
+title: Footrest before you buy — checking height and angle
 description: "How to check chair height, foot placement, angle adjustment, floor material, and pricing terms before adding a footrest."
 category: desk
 translation_key: footrest-checklist
 lang: en
 permalink: /en/2026/12/11/footrest-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-186.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 When working at a desk for long periods, you may consider adding a footrest to provide a place for your feet. Before placing one, check your chair height and how you place your feet, as well as how the angle is adjusted. For choosing a chair, see the article on home office chairs, and for reviewing your posture, see the article on home office posture. This English edition does not carry the Japanese edition's affiliate link.
 

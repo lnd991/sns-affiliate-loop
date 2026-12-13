@@ -6,9 +6,20 @@ category: business
 translation_key: business-card-case-checklist
 lang: es
 permalink: /es/2026/12/11/business-card-case-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-252.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Antes de elegir un estuche para tarjetas de visita, es importante comprobar las tarjetas que guardará en él y el lugar de almacenamiento. Consulte también el procedimiento para pedir tarjetas de visita de trabajo en relación con el pedido de tarjetas, y las comprobaciones antes de instalar un estuche para documentos en relación con el almacenamiento de documentos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
 

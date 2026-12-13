@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Filter privasi monitor — cara memilih untuk mencegah orang mengintip layar"
-description: "Merangkum cara memilih filter privasi monitor dan tindakan lain seperti kunci layar ketika Anda khawatir layar diintip saat bekerja dari rumah."
+title: Filter privasi monitor — cara memilih untuk mencegah orang mengintip layar
+description: Merangkum cara memilih filter privasi monitor dan tindakan lain seperti kunci layar ketika Anda khawatir layar diintip saat bekerja dari rumah.
 category: device
 translation_key: iteration-097-home-office-privacy-filter
 lang: id
 permalink: /id/2026/12/09/iteration-097-home-office-privacy-filter/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-097.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Saat bekerja dari rumah, informasi pelanggan atau isi obrolan yang tampil di layar bisa terlihat oleh keluarga atau tamu. Filter privasi adalah alat yang membuat layar tetap terlihat dari depan tetapi lebih sulit dilihat dari samping. Namun, kebocoran informasi tidak bisa dicegah hanya dengan filter. Di sini kami merangkum cara memilih dan tindakan lainnya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Graph paper before you buy — grid spacing and what you'll write"
+title: Graph paper before you buy — grid spacing and what you'll write
 description: "A step-by-step check of grid spacing and paper size, the scope of what you'll write, which writing tools you'll use, storage, and pricing terms before you buy graph paper."
 category: learn
 translation_key: graph-paper-checklist
 lang: en
 permalink: /en/2026/12/11/graph-paper-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-373.svg
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 With graph paper, the grid spacing itself becomes the reference for the dimensions of diagrams and tables, so deciding in advance what you'll draw and how precise it needs to be reduces the work of rewriting later. First measure the grid spacing, and it's reassuring to check in a draft whether what you'll write fits in one square and how many squares you'll use before choosing. For choosing how to use the grid, see also the notebook before-you-buy checklist, and for reading dimensions, the ruler before-you-buy checklist. This English edition does not carry the Japanese edition's affiliate link.
 

@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅ワークのVPN利用 — 接続前に確認する手順"
-description: "在宅ワークでVPNを利用するときの接続先や認証情報の確認、公衆Wi-Fi利用時の注意、速度と安定性の見方を整理します。"
+title: 在宅ワークのVPN利用 — 接続前に確認する手順
+description: 在宅ワークでVPNを利用するときの接続先や認証情報の確認、公衆Wi-Fi利用時の注意、速度と安定性の見方を整理します。
 category: network
 translation_key: vpn-for-remote-work-checklist
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-149.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AI29WY+3JTE+HV7V6"
-affiliate_advertiser: "MillenVPN"
+affiliate_advertiser: MillenVPN
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
 
 在宅ワークで自宅以外の場所から仕事をする場合や、公衆Wi-Fiを利用する場合は、通信経路の確認が重要になります。VPNは、端末と接続先の間に暗号化された通信路を作る仕組みであり、利用する場合の確認手順をあらかじめ決めておくと、現場で慌てずに済みます。ここでは、接続前に確認する項目と、トラブル時の切り分けを整理します。
 

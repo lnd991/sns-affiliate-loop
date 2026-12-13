@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memasang proyektor — memeriksa tempat meletakkan dan cara menyambung"
+title: Pemeriksaan sebelum memasang proyektor — memeriksa tempat meletakkan dan cara menyambung
 description: "Merangkum prosedur memeriksa tempat meletakkan, perangkat yang disambungkan, cara menyambung, ukuran layar, cara mengambil daya, dan ketentuan harga sebelum memasang proyektor."
 category: device
 translation_key: projector-checklist
 lang: id
 permalink: /id/2026/12/11/projector-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-266.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Jika Anda mempertimbangkan memasang proyektor, penting untuk memeriksa tempat meletakkan dan cara menyambung sebelum memilih. Untuk persiapan di sekitar layar, lihat juga pemeriksaan sebelum memasang monitor portabel; untuk persiapan di sekitar sambungan, lihat juga pemeriksaan sebelum memasang kabel HDMI. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

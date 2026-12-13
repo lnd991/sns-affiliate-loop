@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "居家办公的客户应对 — 维护信任的联系与记录"
-description: "整理居家办公中处理客户事务时，为维护信任而推进联系、确认与记录的方法。"
+title: 居家办公的客户应对 — 维护信任的联系与记录
+description: 整理居家办公中处理客户事务时，为维护信任而推进联系、确认与记录的方法。
 category: desk
 translation_key: iteration-127-home-office-client
 lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-127-home-office-client/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-127.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 在家办公时处理客户事务，联系与确认的记录容易只留在脑中，难以察觉彼此认识上的偏差。信任不仅靠礼貌的措辞来维护，也靠“商定事项留有记录”来维护。这里将联系、确认与记录整理为一条流程的方法进行梳理。本中文版不包含日文版的联盟广告链接。
 

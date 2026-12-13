@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pemeriksaan sebelum memasang lampu baca — periksa tempat pemasangan dan tingkat kecerahan"
+title: Pemeriksaan sebelum memasang lampu baca — periksa tempat pemasangan dan tingkat kecerahan
 description: "Langkah memeriksa tempat pemasangan, pengaturan kecerahan, sumber daya, tempat meletakkan, dan ketentuan harga sebelum memasang lampu baca."
 category: desk
 translation_key: book-light-checklist
 lang: id
 permalink: /id/2026/12/11/book-light-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-227.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 詳細・申し込みはこちら →
+head_cta_variant: variant_a
 ---
+
+
+
 
 Jika Anda mempertimbangkan memasang lampu baca, penting untuk memeriksa tempat pemasangan dan pengaturan kecerahan sebelum memilih. Sesuaikan dengan posisi meletakkan buku, dan lihat juga [pemeriksaan sebelum memasang penyangga buku](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Untuk cara memikirkan pencahayaan seluruh meja, lihat juga panduan pencahayaan meja kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "WireGuardのスプリットトンネルを設定する前の確認"
-description: "WireGuardで自宅LANだけをトンネルに通すスプリットトンネルを設定する前に、目的、AllowedIPsの設計、DNSの扱い、確認方法、戻し方を整理します。"
+title: WireGuardのスプリットトンネルを設定する前の確認
+description: WireGuardで自宅LANだけをトンネルに通すスプリットトンネルを設定する前に、目的、AllowedIPsの設計、DNSの扱い、確認方法、戻し方を整理します。
 category: network
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-1124.svg
 translation_key: router-ipv6-wireguard-split-tunnel-checklist
+sponsor_unit: flets728
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: GMOとくとくBB光アクセス
+affiliate_variant: fg2
+affiliate_label: とくとくBB光 mini 公式サイトで確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 外出先から自宅のNASやプリンターにはつなぎたいが、インターネットは普段の回線のまま使いたい、というときは、必要な行き先だけを通すスプリットトンネルが向いています。WireGuardでは、この振り分けをAllowedIPsで決めます。IPv6の入口は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、自宅側のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)、名前解決は[ルーターのIPv6 DNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)で整理しています。
 

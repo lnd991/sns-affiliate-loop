@@ -1,15 +1,18 @@
 ---
 layout: post
-title: "在宅作業環境の空気質の導入前確認"
-description: "換気の回数、CO2表示、加湿と除湿、ほこりの発生源、測定器の選び方、料金の6項目を、空気質の道具を買う前に確認する手順として整理します。"
+title: 在宅作業環境の空気質の導入前確認
+description: 換気の回数、CO2表示、加湿と除湿、ほこりの発生源、測定器の選び方、料金の6項目を、空気質の道具を買う前に確認する手順として整理します。
 category: desk
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-543.svg
 translation_key: home-office-air-quality-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258A%25A0%25E6%25B9%25BF%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_advertiser: 楽天市場
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
 
 在宅で長い時間を過ごすと、空気のよどみや乾燥、ほこりは少しずつ作業の集中力に影響します。空気質の道具を買う前に、まず「換気したいのか、湿度を整えたいのか、ほこりを減らしたいのか」を決めておくと、ムダな買い物を減らせます。湿度を下げたいときは[除湿機の導入前確認](/sns-affiliate-loop/2026/12/11/dehumidifier-checklist/)、乾燥が気になるときは[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)、ほこり対策は[小型空気清浄機の導入前確認](/sns-affiliate-loop/2026/12/11/air-purifier-checklist/)も参考にしてください。
 

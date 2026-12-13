@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Pembuatan situs web untuk pekerjaan sampingan dan halaman akuisisi pelanggan — cara membangun basis informasi"
+title: Pembuatan situs web untuk pekerjaan sampingan dan halaman akuisisi pelanggan — cara membangun basis informasi
 description: "Merapikan tujuan, susunan halaman, dan peninjauan setelah publikasi saat memiliki situs web untuk pekerjaan sampingan dari rumah."
 category: business
 translation_key: iteration-141-home-office-hp
 lang: id
 permalink: /id/2026/12/09/iteration-141-home-office-hp/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-141.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Dalam pekerjaan sampingan dari rumah, situs web menjadi basis penyampaian informasi. Di sini saya merangkum alurnya, mulai dari menetapkan tujuan dan sasaran, lalu menyusun struktur, hingga meninjau kembali setelah publikasi. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
 

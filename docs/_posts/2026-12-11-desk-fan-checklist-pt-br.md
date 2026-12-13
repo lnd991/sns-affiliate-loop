@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Antes de comprar o ventilador de mesa — confirme o local de instalação e a direção do vento"
+title: Antes de comprar o ventilador de mesa — confirme o local de instalação e a direção do vento
 description: "Passos para confirmar local de instalação, ajuste da direção do vento, alimentação elétrica, organização do cabo, forma de guardar e condições de preço antes de comprar o ventilador de mesa."
 category: desk
 translation_key: desk-fan-checklist
 lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-fan-checklist/
-date: 2026-12-11 00:00:00 +0900
+date: "2026-12-11 00:00:00 +0900"
 image: /assets/img/post-211.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Ao trabalhar na mesa em dias quentes, pode-se considerar a compra de um ventilador de mesa. Antes de escolher, é importante confirmar o local de instalação e a direção do vento. Para equipamentos ao redor da mesa, veja também o [guia antes de introduzir o umidificador de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/); para equipamentos para os pés, veja o [guia antes de introduzir o aquecedor de pés](/sns-affiliate-loop/pt-br/2026/12/11/foot-warmer-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
 

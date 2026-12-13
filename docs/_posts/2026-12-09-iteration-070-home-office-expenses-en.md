@@ -6,9 +6,20 @@ category: business
 translation_key: iteration-070-home-office-expenses
 lang: en
 permalink: /en/2026/12/09/iteration-070-home-office-expenses/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-070.svg
+sponsor_unit: easyfactor300
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: EasyFactor
+affiliate_variant: easyfactor300
+affiliate_label: 経理・請求の見積もりを依頼する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Home-office expenses are judged by whether they were necessary for the work. Even so, costs at home mix living and working. Based on National Tax Agency information, here is how to treat a PC, desk, and communications costs. This English edition does not carry the Japanese edition's affiliate link.
 

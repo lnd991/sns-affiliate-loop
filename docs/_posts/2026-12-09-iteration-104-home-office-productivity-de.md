@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Arbeitsgewohnheiten im Homeoffice – Routinen für den Start und das Ende"
+title: Arbeitsgewohnheiten im Homeoffice – Routinen für den Start und das Ende
 description: "Damit Sie im Homeoffice leichter konzentriert bleiben, fassen wir Routinen vor, während und nach der Arbeit sowie den Umgang mit Aufzeichnungen zusammen."
 category: device
 translation_key: iteration-104-home-office-productivity
 lang: de
 permalink: /de/2026/12/09/iteration-104-home-office-productivity/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-104.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 料金プランを比較する →
+head_cta_variant: variant_c
 ---
+
+
+
 
 Im Homeoffice verschwimmen leicht die Grenzen zwischen Arbeitsbeginn und Feierabend. Wenn Sie festlegen, wie Sie die Arbeit beginnen und beenden, fällt der Wechsel der Konzentration leichter, und Sie können die Zeit verringern, in der Sie einfach weiterarbeiten. Hier fassen wir Gewohnheiten zusammen, die sich ohne Überforderung durchhalten lassen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

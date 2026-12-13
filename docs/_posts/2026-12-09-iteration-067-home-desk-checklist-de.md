@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Checkliste für den heimischen Arbeitsplatz – 6 Punkte nach der Leitlinie des japanischen Arbeitsministeriums"
+title: Checkliste für den heimischen Arbeitsplatz – 6 Punkte nach der Leitlinie des japanischen Arbeitsministeriums
 description: "Wir prüfen sechs Punkte – Schreibtisch, Stuhl, Display, Beleuchtung, Pausen und Reinigung – anhand der Leitlinie des japanischen Ministeriums für Gesundheit, Arbeit und Soziales zur Arbeit mit Informationsgeräten."
 category: desk
 translation_key: iteration-067-home-desk-checklist
 lang: de
 permalink: /de/2026/12/09/iteration-067-home-desk-checklist/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-067.svg
+sponsor_unit: fhv
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: オフィスコム
+affiliate_variant: fhv
+affiliate_label: オフィスコム 公式サイトでデスク・椅子を探す
+head_cta_text: 今すぐ公式サイトを見る →
+head_cta_variant: variant_b
 ---
+
+
+
 
 Anders als im Büro des Unternehmens können Sie den Arbeitsplatz zu Hause selbst gestalten. Dafür prüft ihn niemand für Sie. Die „Leitlinie zur Arbeitshygiene-Verwaltung bei der Arbeit mit Informationsgeräten" des japanischen Ministeriums für Gesundheit, Arbeit und Soziales zeigt, wie sich Umgebung und Arbeitsweise bei der Bildschirmarbeit gestalten lassen. Bevor Sie Stuhl oder Schreibtisch austauschen, prüfen Sie die vorhandene Umgebung anhand von sechs Punkten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
 

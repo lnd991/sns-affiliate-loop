@@ -1,12 +1,23 @@
 ---
 layout: post
-title: "AIで要約カードを作るときの確認チェックリスト"
-description: "AIに文章を要約させてフラッシュカードを作るときに、元の文章を欠かさず渡す、要約の長さを先に決める、重要な点が残っているか照合する、原文とAIの補足を混同しない、自分の言葉に直す、見直し日を決める、という6点を順に確認する手順を整理します。"
+title: AIで要約カードを作るときの確認チェックリスト
+description: AIに文章を要約させてフラッシュカードを作るときに、元の文章を欠かさず渡す、要約の長さを先に決める、重要な点が残っているか照合する、原文とAIの補足を混同しない、自分の言葉に直す、見直し日を決める、という6点を順に確認する手順を整理します。
 category: learn
-date: 2026-12-12 00:00:00 +0900
+date: "2026-12-12 00:00:00 +0900"
 image: /assets/img/post-50033-learning-ai-flashcard-summary-checklist.svg
 translation_key: learning-ai-flashcard-summary-checklist
+sponsor_unit: eqh
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: クリエイターズジャパン (CJ School)
+affiliate_variant: eqh
+affiliate_label: CJ School 動画編集講座の詳細を見る
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 AIに章や資料を渡すと、要約カードの下書きは数秒でできます。ただし、出来上がった要約は読みやすくても、大事な一文が抜けていたり、原文に無い説明が自然に混ざっていたりします。カードは後で何度も見返す前提なので、作る前に[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIとの付き合い方の基本を押さえ、[まとめカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-summary-checklist/)と[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)の要点の絞り方と合わせて使うと、判断しやすくなります。
 

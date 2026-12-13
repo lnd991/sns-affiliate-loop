@@ -1,14 +1,25 @@
 ---
 layout: post
-title: "Verifica dei requisiti del PC per il montaggio video — decidere in base ai requisiti di sistema ufficiali"
-description: "Per scegliere un PC da usare per il montaggio video è necessario verificare i requisiti di sistema ufficiali del software di editing e lo stato di supporto del sistema operativo. Riassumiamo i passaggi per controllare i requisiti."
+title: Verifica dei requisiti del PC per il montaggio video — decidere in base ai requisiti di sistema ufficiali
+description: Per scegliere un PC da usare per il montaggio video è necessario verificare i requisiti di sistema ufficiali del software di editing e lo stato di supporto del sistema operativo. Riassumiamo i passaggi per controllare i requisiti.
 category: device
 translation_key: iteration-074-video-edit-pc
 lang: it
 permalink: /it/2026/12/09/iteration-074-video-edit-pc/
-date: 2026-12-09 00:00:00 +0900
+date: "2026-12-09 00:00:00 +0900"
 image: /assets/img/post-074.svg
+sponsor_unit: dx
+affiliate: true
+affiliate_link: "https://rpx.a8.net/xxxxxxxx"
+affiliate_advertiser: PC WRAP
+affiliate_variant: dx
+affiliate_label: PC WRAP 公式サイトで在庫・価格を確認する
+head_cta_text: 公式サイトで料金・在庫を確認する →
+head_cta_variant: default
 ---
+
+
+
 
 Per un PC destinato al montaggio video è necessario verificare i requisiti operativi del software di editing prima di decidere l'acquisto. Qui li riassumiamo dal punto di vista del controllo dello stato di supporto del sistema operativo e dei requisiti di sistema del software di editing. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
