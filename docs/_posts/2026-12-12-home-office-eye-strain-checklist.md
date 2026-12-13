@@ -5,6 +5,9 @@ description: "画面との距離と高さ、1時間ごとの休憩、照明の�
 category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-464.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 
 
 
@@ -66,6 +69,8 @@ image: /assets/img/post-464.svg
 - [ ] 机上300ルクス以上、明暗差と映り込みを確認
 - [ ] まばたき、目薬の用法、室内の乾燥を確認
 - [ ] 痛みやかすみが続くなら眼科と勤務先に相談
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

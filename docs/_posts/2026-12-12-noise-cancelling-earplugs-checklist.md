@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-477.svg
 translation_key: noise-cancelling-earplugs-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%25B3%25E6%25A0%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 人の声や作業音を抑えて集中したいとき、ヘッドホンより軽くて場所を取らない遮音耳栓を検討することがあります。遮音の数字だけを見て選ぶと、自分の耳に合わずに音が漏れたり、長時間使うと痛くなったりするため、付け心地と使う場面を先に決めておきます。ヘッドホンとの違いは[ヘッドホンの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-checklist/)、イヤホンの装着感は[イヤホンの導入前確認](/sns-affiliate-loop/2026/12/11/earphone-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: noise-cancelling-earplugs-checklist
 - 導入前に、遮音値の表示、着け心地とサイズ、使う場面、繰り返し使えるか、通話への影響、料金条件を確認する
 - 遮音値は高ければよいとは限らず、危険の音に気づけるかを考える
 - 使うときは密閉を確かめ、痛みや違和感があれば休む
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

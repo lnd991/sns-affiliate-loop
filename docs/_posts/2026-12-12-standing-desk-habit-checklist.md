@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-603.svg
 translation_key: standing-desk-habit-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2598%2587%25E9%2599%258D%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 立って作業する時間を増やしたいとき、いきなり高い机を買うより先に、自分の身長に合う高さと、切り替えるタイミングを決めておくと続けやすくなります。昇降デスクへの切り替えは[昇降デスクコンバーターの導入前確認](/sns-affiliate-loop/2026/12/12/standing-desk-converter-checklist/)、足元の支えは[フットレストの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)、画面の高さは[モニターの高さ調整の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: standing-desk-habit-checklist
 - 導入前に、高さ、切り替えの頻度、姿勢、マット、靴、続け方を書き出して確認する
 - 設置後は、座った高さと立った高さの両方で肘の角度と足裏の接地を確かめる
 - 立つ時間は記録し、疲れに合わせて調整しながら週単位で見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

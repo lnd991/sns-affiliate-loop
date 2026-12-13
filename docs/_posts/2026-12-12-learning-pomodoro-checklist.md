@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-766.svg
 translation_key: learning-pomodoro-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259D%25E3%2583%25A2%25E3%2583%2589%25E3%2583%25BC%25E3%2583%25AD%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 一定時間集中して短い休憩を挟むポモドーロ式は、学習の区切りを作る方法としてよく知られています。ただし、タイマーを用意しただけでは続きません。1回の長さ、休憩の過ごし方、中断されたときの扱いを決めておかないと、休憩が長引いたり、途中で集中が切れたときにやめてしまったりします。先に[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で学習の枠を決め、[学習を続ける仕組みを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-accountability-checklist/)で記録と締切を整えておくと、組み合わせやすくなります。復習を間に挟むなら[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)も参考にしてください。
@@ -48,6 +51,8 @@ translation_key: learning-pomodoro-checklist
 - 作業時間・休憩・中断の扱いを、始める前に書き出して決めておく
 - 一般的な25分・5分は目安とし、記録を見て自分に合う長さに調整する
 - 中断したセットを失敗と数えず、週次の見直しで1つずつ変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
