@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-953.svg
 translation_key: usb-c-to-micro-usb-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%ADUSB%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 古いスマートフォンや周辺機器、小型の電子機器には Micro-USB の差込口が残っていることがあり、USB-C の充電器やパソコンから給電したい場面で USB-C→Micro-USB ケーブルを使います。一方の端が USB-C、もう一方が Micro-USB という組み合わせなので、どちらを給電側に、どちらを機器側に挿すのかを最初に書き出しておきます。USB-C ケーブル全般の確認は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、充電器側は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)、同じ USB-C 始まりのケーブルは[USB-C→USB-Aケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-a-cable-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ Micro-USB は USB-C と違い、上下の向きが決まっている端子です
 - 購入前に、接続する機器、給電と転送の対応、端子の形状、長さ、耐久性、料金条件を確認する
 - Micro-USB は向きが決まっているので、抵抗を感じたら無理に押し込まない
 - 届いたら充電とデータ転送を実際に確かめ、できなければ専用ケーブルかどうかとポートを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
