@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1376.svg
 translation_key: usb-c-to-mini-dp-cable-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20Mini%20DisplayPort%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCのUSB-C端子と、Mini DisplayPort入力のモニターをつなぐケーブルは、変換アダプターを挟まない分だけ配線がすっきりします。ただし端子の形が合っていても、PC側が映像を送れない端子なら画面は映りません。端子の見分け方は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブル全般は[DisplayPortケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/displayport-cable-selection-checklist/)、変換アダプターは[USB-C→Mini DisplayPort変換の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-mini-displayport-checklist/)も参考にしてください。
@@ -53,6 +56,8 @@ DisplayPortは映像と一緒に音声も送れます。モニターのスピー
 - 購入前に、PCのUSB-C端子が映像出力に対応するかを記号と仕様表で確認する
 - 向きと双方向の可否、解像度とリフレッシュレート、長さ、音声、HDCPの記載を商品説明と照らし合わせる
 - 料金は送料・保証・返品条件を含めて比べ、購入後に映像・音声・HDCPを別々に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

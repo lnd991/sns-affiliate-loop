@@ -4,7 +4,7 @@ title: "スマホスタンドを下に置けるモニター台の導入前確認
 description: "モニター台の下にスマホスタンドを置く前に、スタンドの寸法、耐荷重、画面の角度、充電ケーブルの取り回し、設置サイズ、料金を実測して確かめる手順をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-9064.svg
+image: /assets/img/post-50002.svg
 translation_key: desk-monitor-riser-phone-stand-checklist
 ---
 

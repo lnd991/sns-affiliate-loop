@@ -4,7 +4,7 @@ title: "USB-C→RS-232スキャナー接続の導入前確認"
 description: "シリアル（RS-232）接続のスキャナーをUSB-CのノートPCで使う前に、スキャナーのシリアル仕様、必要なケーブル、ボーレートとパリティ、ドライバー、給電、料金の6項目を、スキャナーの説明書とPCの仕様で突き合わせる手順を整理します。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-9067.svg
+image: /assets/img/post-50001.svg
 translation_key: usb-c-to-rs232-scanner-checklist
 ---
 

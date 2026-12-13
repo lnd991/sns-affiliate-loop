@@ -168,8 +168,110 @@ const motifs = {
   </g>`,
 };
 
+function sparklePath(cx, cy, r) {
+  const k = Math.round(r * 0.16);
+  return `M${cx} ${cy - r} Q${cx + k} ${cy - k} ${cx + r} ${cy} Q${cx + k} ${cy + k} ${cx} ${cy + r} Q${cx - k} ${cy + k} ${cx - r} ${cy} Q${cx - k} ${cy - k} ${cx} ${cy - r} Z`;
+}
+
+// AI category hero: aurora glow + prompt card motif.
+// The card layout (left text block, big number watermark) matches the other
+// categories so the whole site reads as one family, while the aurora wash,
+// glass prompt card and sparkle give AI articles their own identity.
+// Small details (sparkle/dot positions, skeleton line lengths) are seeded by
+// the post number so neighbouring cards do not look identical.
+function aiHero(num) {
+  let seed = (num * 7919 + 13) % 4294967296;
+  const rand = () => {
+    seed = (seed * 1664525 + 1013904223) % 4294967296;
+    return seed / 4294967296;
+  };
+  const ri = (min, max) => Math.round(min + rand() * (max - min));
+  const sparkMain = { cx: ri(1090, 1150), cy: ri(150, 205), r: ri(28, 42) };
+  const sparkSmall = { cx: ri(665, 710), cy: ri(515, 555), r: ri(15, 23) };
+  const aur1 = { cx: ri(950, 1020), cy: ri(150, 195), o: (0.13 + rand() * 0.06).toFixed(2) };
+  const aur2 = { cx: ri(730, 800), cy: ri(500, 545), o: (0.11 + rand() * 0.06).toFixed(2) };
+  const line1 = ri(285, 320);
+  const line2 = ri(330, 365);
+  const line3 = ri(195, 245);
+  const dots = [
+    { cx: ri(685, 705), cy: ri(240, 260), r: ri(3, 5) },
+    { cx: ri(1135, 1155), cy: ri(445, 465), r: ri(4, 6) },
+    { cx: ri(1050, 1075), cy: ri(550, 575), r: ri(3, 4) },
+    { cx: ri(720, 745), cy: ri(150, 175), r: ri(2, 4) },
+  ];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="AI活用のイメージ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050914"/>
+      <stop offset="0.5" stop-color="#062a33"/>
+      <stop offset="1" stop-color="#0d1030"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <circle cx="870" cy="330" r="380" fill="url(#glow)"/>
+  <ellipse cx="${aur1.cx}" cy="${aur1.cy}" rx="260" ry="120" fill="#22d3ee" opacity="${aur1.o}"/>
+  <ellipse cx="${aur2.cx}" cy="${aur2.cy}" rx="300" ry="140" fill="#818cf8" opacity="${aur2.o}"/>
+  <ellipse cx="1010" cy="500" rx="180" ry="100" fill="#34d399" opacity=".10"/>
+
+  <g stroke="#ffffff" opacity=".10" fill="none">
+    <path d="M56 96 V56 H96"/>
+    <path d="M1104 56 H1144 V96"/>
+    <path d="M56 579 V619 H96"/>
+    <path d="M1104 619 H1144 V579"/>
+  </g>
+
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="88" y="250" fill="#67e8f9" font-size="16" letter-spacing="5" opacity=".9">AI TOOLS</text>
+    <rect x="88" y="276" width="52" height="4" rx="2" fill="url(#ac)"/>
+    <text x="84" y="352" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AI活用</text>
+    <text x="88" y="394" fill="#ffffff" font-size="19" opacity=".55" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">AIを使いこなす</text>
+  </g>
+  <text x="76" y="628" font-family="Helvetica,Arial,sans-serif" font-size="140" font-weight="900" fill="#ffffff" opacity=".06">${num}</text>
+
+  <g>
+    <rect x="725" y="205" width="430" height="285" rx="22" fill="#ffffff" opacity=".055"/>
+    <rect x="725" y="205" width="430" height="285" rx="22" fill="none" stroke="url(#ac)" stroke-width="1.6" opacity=".75"/>
+    <circle cx="765" cy="245" r="6" fill="#22d3ee" opacity=".9"/>
+    <circle cx="792" cy="245" r="6" fill="#818cf8" opacity=".9"/>
+    <circle cx="819" cy="245" r="6" fill="#a5f3fc" opacity=".9"/>
+    <g fill="url(#ac)">
+      <rect x="765" y="285" width="${line1}" height="17" rx="8.5" opacity=".85"/>
+      <rect x="765" y="322" width="${line2}" height="17" rx="8.5" opacity=".5"/>
+      <rect x="765" y="359" width="${line3}" height="17" rx="8.5" opacity=".3"/>
+    </g>
+    <rect x="765" y="415" width="3" height="26" rx="1.5" fill="#a5f3fc"/>
+    <rect x="790" y="420" width="120" height="16" rx="8" fill="#ffffff" opacity=".22"/>
+    <g fill="none" stroke="url(#ac)" stroke-width="2">
+      <rect x="985" y="415" width="130" height="36" rx="18" opacity=".8"/>
+    </g>
+    <circle cx="1006" cy="433" r="5" fill="#22d3ee"/>
+    <rect x="1020" y="428" width="72" height="10" rx="5" fill="#ffffff" opacity=".35"/>
+  </g>
+  <path d="${sparklePath(sparkMain.cx, sparkMain.cy, sparkMain.r)}" fill="url(#ac)"/>
+  <path d="${sparklePath(sparkSmall.cx, sparkSmall.cy, sparkSmall.r)}" fill="#a5f3fc" opacity=".8"/>
+  <g fill="#ffffff">
+    ${dots.map((d) => `<circle cx="${d.cx}" cy="${d.cy}" r="${d.r}" opacity=".6"/>`).join('\n    ')}
+  </g>
+</svg>
+`;
+}
+
 function hero(num, category) {
   const key = motifs[category] ? category : 'default';
+  if (key === 'ai') return aiHero(num);
   const c = categories[key];
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="${c.ja}のイメージ">
   <defs>
@@ -226,6 +328,7 @@ function field(front, key) {
   return m ? m[1].trim().replace(/^"(.*)"$/, '$1') : '';
 }
 
+if (require.main === module) {
 const usedNumbers = fs.readdirSync(imgDir)
   .map((n) => (n.match(/^post-(\d+)\.svg$/) || [])[1])
   .filter(Boolean)
@@ -293,3 +396,6 @@ console.log(`${verb} ${generated} hero SVG(s), kept ${kept} existing${assigned ?
 const unreferenced = fs.readdirSync(imgDir)
   .filter((n) => /^post-\d+\.svg$/.test(n) && !seen.has(n));
 if (unreferenced.length) console.log(`Not referenced by posts: ${unreferenced.sort().join(', ')}`);
+}
+
+module.exports = { hero, aiHero, sparklePath, categories, motifs };

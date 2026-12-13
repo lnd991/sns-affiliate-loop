@@ -4,7 +4,7 @@ title: "MLDv2のSSMとマルチキャストアドレスの対応を確認する�
 description: "SSMで使うIPv6マルチキャストアドレスの範囲（ff3x::/32）とff3x::/96内の割り当て区分、送信元SとグループGの対応、MLDv2レポートの送信元指定の読み取り、確認手順、設定を戻すときの注意点を整理します。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-9066.svg
+image: /assets/img/post-50004.svg
 translation_key: router-ipv6-mld-ssm-mapping-checklist
 ---
 

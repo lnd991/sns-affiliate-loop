@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9001.svg
 translation_key: desk-monitor-riser-note-holder-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下にメモホルダーを置くと、電話メモやToDoを画面の近くに立てておけ、机の上がすっきりします。ただ、台の下は暗く、熱がこもりやすいため、メモが読みにくくなったり、ホルダーが当たって傾いたりすることもあります。買う前に、メモ、モニター、机の寸法を測って商品表示と突き合わせておきましょう。[モニタースタンド](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、[付箋ホルダー](/sns-affiliate-loop/2026/12/12/desk-sticky-note-holder-checklist/)の導入前確認も参考です。
@@ -37,6 +40,8 @@ translation_key: desk-monitor-riser-note-holder-checklist
 
 - 導入前に、ホルダーの寸法、耐荷重、出し入れ、角度調整、サイズ、料金を実測値で確認する
 - メモは束の厚みまで測り、購入後は角度の固定、台のぐらつき、熱のこもりを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

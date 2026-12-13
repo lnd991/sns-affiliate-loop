@@ -4,7 +4,7 @@ title: "AIで比較カードを作るときの確認項目"
 description: "AIに「AとBの違い」のフラッシュカードを作らせる前に、比べる2つの選び方、観点のそろえ方、違いの短い書き方、元の内容との照合、共通点の残し方、作った後の見直しを確認するチェックリストです。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-9065.svg
+image: /assets/img/post-50003.svg
 translation_key: learning-ai-flashcard-comparison-checklist
 ---
 
