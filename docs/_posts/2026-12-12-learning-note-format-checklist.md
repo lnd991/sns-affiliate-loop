@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-987.svg
 translation_key: learning-note-format-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2520%25E6%2596%25B9%25E7%259C%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 学習ノートは、書式を先に決めておくと、書くたびに「どう並べようか」で迷わず、後から読み返すときも目的の箇所をすぐ見つけられます。逆に書式がその場ごとに変わると、内容は残っていても探せないノートになりがちです。取り方の基本は[オンライン学習ノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、保存先は[ノートアプリの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/note-app-selection-checklist/)、読み返す前提の整え方は[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)で押さえておくと、書式の判断がしやすくなります。
@@ -46,6 +49,8 @@ translation_key: learning-note-format-checklist
 - 見出し・箇条書き・図・余白・色分け・見返しやすさの6項目を、1ページの試し書きで確かめてから決める
 - 色や図は意味を先に決めて3色・一文の説明を添え、増やすより減らして直す
 - 日付・テーマ・次に調べることを同じ位置に書き、閉じて翌日開いて10秒で見つかるかを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

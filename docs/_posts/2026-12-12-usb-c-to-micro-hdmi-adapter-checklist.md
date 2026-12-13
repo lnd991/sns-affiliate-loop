@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1028.svg
 translation_key: usb-c-to-micro-hdmi-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%ADHDMI%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCのUSB-C端子から、Micro HDMI端子を持つ携帯モニターへ映像を出すとき、変換アダプターが使えます。USB-Cは形が同じでも映像を送れない端子があり、Micro HDMI側も入力か出力かでつなぎ方が変わります。端子の見分け方は[モニターの接続端子の選び方](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、HDMI側は[HDMIケーブルの選び方](/sns-affiliate-loop/2026/12/12/hdmi-cable-selection-checklist/)、通常サイズへの変換は[USB-C→HDMI変換アダプターの選び方](/sns-affiliate-loop/2026/12/12/usb-c-to-hdmi-adapter-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: usb-c-to-micro-hdmi-adapter-checklist
 - 導入前に、映像出力対応、解像度、変換の向き、給電、相性、料金を確認する
 - USB-Cは映像に対応しない端子があり、Micro HDMI側の入出力も確かめる
 - 購入後は映像、音声、充電、設定値を確かめ、映らないときは接続を変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
