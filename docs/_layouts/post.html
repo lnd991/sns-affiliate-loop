@@ -54,20 +54,26 @@
   {% for c in ui.categories %}
     {% if c.key == page.category %}{% assign cat_label = c.label %}{% endif %}
   {% endfor %}
+  {% assign org_id = '/' | absolute_url | append: '#organization' %}
+  {% assign website_id = '/' | absolute_url | append: '#website' %}
+  {% assign schema_image = page.image | default: '/assets/img/og-default.jpg' %}
+  {% assign schema_modified = page.last_modified_at | default: page.updated | default: page.date %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     "headline": {{ page.title | jsonify }},
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
-    "dateModified": {{ page.date | date_to_xmlschema | jsonify }},
+    "dateModified": {{ schema_modified | date_to_xmlschema | jsonify }},
     "inLanguage": {{ page_locale | replace: "_", "-" | jsonify }},
     "articleSection": {{ cat_label | jsonify }},
-    "image": {{ '/assets/img/og-default.jpg' | absolute_url | jsonify }},
-    "author": { "@type": "Organization", "name": {{ site.title | jsonify }} },
+    "image": {{ schema_image | absolute_url | jsonify }},
+    "author": { "@type": "Organization", "@id": {{ org_id | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ '/' | absolute_url | jsonify }} },
     "publisher": {
       "@type": "Organization",
+      "@id": {{ org_id | jsonify }},
       "name": {{ site.title | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
       "logo": {
         "@type": "ImageObject",
         "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
@@ -75,6 +81,7 @@
         "height": 512
       }
     },
+    "isPartOf": { "@type": "WebSite", "@id": {{ website_id | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ '/' | absolute_url | jsonify }} },
     "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
     "description": {{ desc | default: site_description | jsonify }}
   }

@@ -39,11 +39,32 @@ layout: null
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": {{ '/' | absolute_url | append: '#website' | jsonify }},
     "name": {{ site.title | jsonify }},
     "alternateName": "Loop Blog",
     "url": {{ '/' | absolute_url | jsonify }},
     "inLanguage": "ja-JP",
-    "description": {{ site_description | jsonify }}
+    "description": {{ site_description | jsonify }},
+    "publisher": {
+      "@type": "Organization",
+      "@id": {{ '/' | absolute_url | append: '#organization' | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+        "width": 512,
+        "height": 512
+      }
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": {{ '/search.html?q={search_term_string}' | absolute_url | jsonify }}
+      },
+      "query-input": "required name=search_term_string"
+    }
   }
   </script>
 </head>
