@@ -1892,3 +1892,47 @@
   - Amazon 充電ステーション（Unitek USB充電ステーション 10ポート）: https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22
   - Amazon クリアブック（コクヨ クリヤーブック ノビータ A4 40枚）: https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22
 - **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。
+
+## 2026-12-14 Amazonリンクを商品ページ（ASIN）へ変換
+
+- **商品ページの広告リンク（検索一覧ページから置換。tag=loopbg-22 付き）**:
+  - Amazon クリアファイル（プラス クリアファイル A4 100枚）: https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22
+  - Amazon クリアホルダー（プラス クリアファイル A4 100枚）: https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22
+  - Amazon クリップケース（ビーエスエス ミッフィー クリップケース）: https://www.amazon.co.jp/dp/B0GBTT3CVM/?tag=loopbg-22
+  - Amazon クリップライト（オーム電機 LEDクリップライト）: https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22
+  - Amazon ガムテープ（3M スコッチ 布梱包テープ 50mm×25m）: https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22
+  - Amazon コンパス（ソニック コンパス 0.5mm芯用）: https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22
+  - Amazon コピー用紙（PaperOne コピー用紙 A4 500枚×2冊）: https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22
+  - Amazon コルクボード（アイリスオーヤマ コルクボード CRB-4560）: https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22
+  - Amazon 修正液（ぺんてる 修正ペン 極細 XEZL61-W）: https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22
+  - Amazon 修正テープ（トンボ鉛筆 修正テープ MONO CC 3個）: https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22
+  - Amazon 送付状（洋2封筒 100枚 郵便枠付き）: https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22
+  - Amazon カップウォーマー（Gimama カップウォーマー）: https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22
+  - Amazon 曲線定規（ステッドラー 自在曲線定規 30cm）: https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22
+  - Amazon クッション封筒（クッション封筒 50枚入り）: https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22
+  - Amazon カッティングマット（プラス カッティングマット A3）: https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22
+  - Amazon 除湿機（除湿機 小型 除加湿空気清浄機）: https://www.amazon.co.jp/dp/B0G1TD8CTB/?tag=loopbg-22
+  - Amazon 卓上カレンダー（キングコーポレーション 卓上カレンダー）: https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22
+  - Amazon 卓上時計（リズム 電波目覚まし時計 温湿度計付き）: https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22
+  - Amazon 卓上扇風機（MoKo 卓上扇風機 ミニ型）: https://www.amazon.co.jp/dp/B0DSL6VZML/?tag=loopbg-22
+  - Amazon デスクヒーター（パネルヒーター デスク下 足元ヒーター）: https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22
+  - Amazon 卓上加湿器（加湿器 卓上 小型 350ml）: https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22
+  - Amazon デスクライト（デスクライト LED 調色5段階）: https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22
+  - Amazon デスクマット（フェルトデスクマット 90×40cm）: https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22
+  - Amazon 卓上ミラー（FACSINATE 女優ミラー 三面鏡 LED付き）: https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22
+  - Amazon デスクパーテーション（キングジム パーソナルパーティション 折りたたみ）: https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22
+  - Amazon デスク棚（デスク上置き棚 伸縮 木製 収納ラック）: https://www.amazon.co.jp/dp/B0CBFB9CLL/?tag=loopbg-22
+  - Amazon デスクゴミ箱（Mbillion 卓上ゴミ箱 ふた付き 1.5L）: https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22
+  - Amazon デスクトレー（山崎実業 メタルトレー L tower）: https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22
+  - Amazon ホワイトボード（Amazonベーシック ホワイトボード 60×45cm）: https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22
+  - Amazon DisplayPortケーブル（Amazonベーシック DisplayPortケーブル 1.8m）: https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22
+  - Amazon ドキュメントカメラ（書画カメラ 4K対応 折りたたみ式）: https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22
+  - Amazon 書類ケース（JEJアステージ 書類ケース A4 引き出し6段）: https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22
+  - Amazon ドキュメントファイル（セキセイ ドキュメントファイル SSS-1212）: https://www.amazon.co.jp/dp/B002DC6T8K/?tag=loopbg-22
+  - Amazon 書類トレー（Amazonベーシック 書類トレー 2個セット）: https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22
+  - Amazon 両面テープ（鬼ピタ 魔法のテープ 両面テープ 3m）: https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22
+  - Amazon 製図ペン（サクラクレパス ピグマ 黒 5本セット）: https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22
+  - Amazon 引き出し収納（収納ケース 引き出し 5段 スリム）: https://www.amazon.co.jp/dp/B0H13VQPKC/?tag=loopbg-22
+  - Amazon 画用紙（キョクトウ 画用紙 厚口 八ツ切り 100枚）: https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22
+  - Amazon テンプレート（ステッドラー テンプレート 組合せ定規）: https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22
+- **運用**: 商品ページURLは `https://www.amazon.co.jp/dp/<ASIN>/?tag=loopbg-22`。キーワードとASINの対応はローカルの `.asin-map.json` で管理。

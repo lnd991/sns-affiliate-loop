@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: double-sided-tape-checklist
 image: /assets/img/post-308.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%A1%E9%9D%A2%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

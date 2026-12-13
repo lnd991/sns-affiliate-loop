@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: copy-paper-checklist
 image: /assets/img/post-372.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%94%E3%83%BC%E7%94%A8%E7%B4%99&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: cloth-tape-checklist
 image: /assets/img/post-422.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AC%E3%83%A0%E3%83%86%E3%83%BC%E3%83%97&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

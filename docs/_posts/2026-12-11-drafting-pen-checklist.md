@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: drafting-pen-checklist
 image: /assets/img/post-439.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%A3%BD%E5%9B%B3%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

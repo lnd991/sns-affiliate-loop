@@ -7,7 +7,7 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: desk-light-checklist
 image: /assets/img/post-353.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

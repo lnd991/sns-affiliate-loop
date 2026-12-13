@@ -7,7 +7,7 @@ translation_key: desk-mirror-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%93%E4%B8%8A%E3%83%9F%E3%83%A9%E3%83%BC&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -7,7 +7,7 @@ translation_key: desk-fan-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%93%E4%B8%8A%E6%89%87%E9%A2%A8%E6%A9%9F&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/dp/B0DSL6VZML/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
