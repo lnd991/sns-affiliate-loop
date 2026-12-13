@@ -6,6 +6,9 @@ category: device
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1221.svg
 translation_key: keyboard-jis-us-layout-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 キーボードの配列と、OSが認識している配列が違うと、記号や変換キーの入力がずれます。見た目と設定の両方を確認します。
@@ -53,6 +56,8 @@ translation_key: keyboard-jis-us-layout-checklist
 ## まとめ
 
 Enterの形・記号の位置・変換キーで配列を見分け、OSの設定と実際の入力を照合します。買う前は配列表記と接続方式を確認し、設定変更は戻せるようにします。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

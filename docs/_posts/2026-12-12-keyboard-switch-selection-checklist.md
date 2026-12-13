@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-615.svg
 translation_key: keyboard-switch-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 キーボードのスイッチは、同じ見た目の製品でも押した感触と音が大きく変わります。毎日長く文字を打つ在宅ワーカーほど、見た目より先にスイッチを確かめると後悔が少なくなります。基本的な確認項目は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)にまとめています。配列やサイズは[キーボードの配列選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-layout-selection-checklist/)、入力練習は[タイピング練習の導入前確認](/sns-affiliate-loop/2026/12/12/typing-practice-checklist/)も参考にしてください。ここではスイッチに絞って、購入前に書き出しておきたい6項目を見ていきます。
@@ -40,6 +43,8 @@ translation_key: keyboard-switch-selection-checklist
 - 押下圧は数値だけでなく、入力時間と指の疲れを合わせて判断する
 - 打鍵音・静音性は、通話・家族・夜の作業など実際の置き場所で確かめる
 - タクタイルとリニアは試打で比べ、料金は送料・保証込みの総額で見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

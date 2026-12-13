@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-943.svg
 translation_key: keyboard-switch-springs-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 キーボードの打鍵感を変えたいとき、スイッチごと替える前にスプリングだけを交換する方法があります。ただしスプリングは見た目が似ていても、太さや長さ、重さの表記の読み方が製品によって異なります。まず[キーボードスイッチの選び方の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)で手元のスイッチの種類を押さえ、[キーボード潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)とあわせて作業の段取りを決めておくと、組み戻しで迷いません。長いキーのガタつきが気になる場合は[キーボードスタビライザーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-stabilizer-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: keyboard-switch-springs-checklist
 - 交換前に、重さの表記の基準、スプリングの直径と長さ、スイッチとの相性を説明と対応表で確認する
 - 道具はスイッチの形と取り付け方式に合わせ、ホットスワップか半田付けか、保証の扱いも確かめる
 - 組み戻しは少数のキーから試し、曲がりやずれがないか、入力と戻りを交換前のキーと比べて確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

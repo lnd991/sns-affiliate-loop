@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-880.svg
 translation_key: wireless-keyboard-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 デスクの配線を減らしたい、ノートPCを複数の場所で使いたい、といった理由でワイヤレスキーボードを検討するとき、見た目や価格だけで選ぶと、つながらない、電池がすぐ切れる、打ち間違いが増えるといった食い違いが起きます。接続方式の基本は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)、配列の考え方は[キーボードの配列選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-layout-selection-checklist/)、Bluetoothのつなぎ方で迷うときは[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)も参考にしてください。ここでは、候補を絞る前に確かめたい6項目を順に見ていきます。
@@ -42,6 +45,8 @@ translation_key: wireless-keyboard-selection-checklist
 - 接続方式は、使うPCの端子とOSの対応、複数台の切り替えの有無から決める
 - バッテリー、配列、打鍵感は毎日の入力に影響するため、充電方法と返品条件まで確認する
 - 遅延と料金は用途と総額で判断し、購入後は再接続と全キーの入力を見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

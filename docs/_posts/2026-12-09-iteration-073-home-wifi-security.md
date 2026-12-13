@@ -4,6 +4,9 @@ title: "自宅Wi-Fiのセキュリティを設定する — 5つの対策ポイ�
 description: "自宅Wi-Fiでも通信内容が傍受されうるため、暗号化と管理の対策を確認する。総務省が公表する自宅Wi-Fi利用者向けガイドラインの対策を整理します。"
 category: network
 translation_key: iteration-073-home-wifi-security
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
 ---
@@ -48,6 +51,8 @@ image: /assets/img/post-073.svg
 - パスワードの設定とファームウェア更新を管理する
 - 公衆Wi-FiではHTTPSとファイル共有の確認を行う
 - 複数端末を運用する場合は設定の一貫性を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

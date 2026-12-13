@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-956.svg
 translation_key: keyboard-switch-opener-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 キースイッチを開けて潤滑やフィルム、スプリング交換をするなら、上ケースと下ケースを分ける道具が要ります。指や細いドライバーでこじると爪が欠けたり、ケースに傷が入ったりするため、スイッチオープナーを使うのが基本です。作業全体の段取りは[キーボード潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)で、フィルムを挟む場合は[スイッチフィルムの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-film-checklist/)、スプリングを替える場合は[スイッチスプリング交換前の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-springs-checklist/)もあわせて読むと、必要な道具が整理できます。
@@ -40,6 +43,8 @@ translation_key: keyboard-switch-opener-checklist
 - 購入前に、対応スイッチ、爪の形状、開けやすさ、スイッチへの傷、必要な道具、料金を確認する
 - 対応表だけで決めず、自分のスイッチの型番と爪の形を写真で押さえておく
 - 1個で試し、爪の欠けやケースの傷、打鍵の違和感を確かめてから全体に広げる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1332.svg
 translation_key: desk-monitor-riser-plant-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%258D%25E6%259C%25A8%25E9%2589%25A2%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台の下のすき間を観葉植物の置き場所にすると、画面の高さを上げながら机の上がすっきりします。ただし台の下は、水やりの水がモニターやケーブルに近い場所でもあります。見た目が合うかだけでなく、鉢が入るか、水がこぼれても安全かを先に確かめておきましょう。
@@ -44,6 +47,8 @@ translation_key: desk-monitor-riser-plant-checklist
 - 導入前に、鉢の寸法、耐荷重、水やりのこぼれ、光の当たり方、サイズ、料金を確認する
 - 耐荷重は台の上のモニターと、下の鉢の安定を分けて考える
 - 水はモニターや電源に届かない位置に置き、購入後も受け皿とケーブルを定期的に見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1074.svg
 translation_key: desk-monitor-riser-corner-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクの角は、正面の作業スペースを広く取れる代わりに、台の底面が壁や天板の縁に近づきやすい場所です。コーナー用のモニター台は、角に合わせた形で画面を少し高くし、下にキーボードや小物を置く空間を作る道具ですが、寸法を測らずに買うと、はみ出しやぐらつきの原因になります。画面を台の上に載せる基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、木製の台の選び方は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、角の収納は[デスクコーナーシェルフの導入前確認](/sns-affiliate-loop/2026/12/12/desk-corner-shelf-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: desk-monitor-riser-corner-checklist
 - 導入前に、角の寸法とモニターの寸法・重さを実測し、サイズ・耐荷重・高さ・滑り止め・安定性・料金の6項目を確認する
 - 耐荷重は載せる物の合計で考え、表示が台全体か各段かを読み分ける
 - 設置後は空の状態でぐらつきを確かめ、モニターと小物を少しずつ載せて、滑りや傾きが出たら載せる量を減らす
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-538.svg
 translation_key: desk-shelf-light-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 棚の下を照らすライトは、手元の資料やキーボードを明るくし、机の上に置く照明の場所を空けるのに役立ちます。ただし、棚の板の厚みや奥行き、コードの通り道を先に確かめておかないと、取り付けてから置き場所に困ることがあります。手元全体の照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、画面まわりの照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、棚そのものの選び方は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: desk-shelf-light-checklist
 - 導入前に、取り付け場所の寸法、明るさ、色温度、配線、固定方法、料金条件を確認する
 - 固定方法は棚の素材に合うものを選び、賃貸では跡が残りにくい方式も検討する
 - 設置後は、ぐらつき、まぶしさ、切り替えの動き、コードの通り道を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-995.svg
 translation_key: keyboard-switch-lube-station-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AB%E3%83%96%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 キースイッチの潤滑は、スイッチを開けて部品を分け、潤滑剤を塗り、組み直す一連の作業です。台の上でスイッチを保持できるステーションがあると、両手が使えて作業が進みやすくなりますが、自分の作業手順に合わない台はかえって手間になります。まずは潤滑に使う道具全体を見直し、[キーボード潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)と[スイッチオープナーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-opener-checklist/)を読み、何を分解し、どこまで戻す作業なのかを書き出しておきます。スプリングの交換を考えているなら[スイッチスプリングの確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-springs-checklist/)も参考になります。
@@ -38,6 +41,8 @@ translation_key: keyboard-switch-lube-station-checklist
 - 導入前に、必要な作業、固定方法、作業スペース、潤滑剤との相性、片付け、料金を確認する
 - 届いたら予備のスイッチで差し込みと取り出しを試し、無理な力をかけない
 - 作業中は部品を分けて管理し、潤滑剤を拭き取りながら使い、終わったら定位置に戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
