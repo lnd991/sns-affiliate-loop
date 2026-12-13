@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1157.svg
 translation_key: usb-c-to-optical-audio-adapter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E5%85%89%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 デスクトップスピーカーやアンプ、テレビの音をノートPCから送りたいとき、USB-Cの1口を光デジタル（TOSLINK）に変換するアダプターが候補になります。ただし同じ見た目の製品でも、音を出す向き、扱える音声形式、対応するサンプリングレートが異なり、届いてから「音が出ない」「一部の音源だけ無音になる」といった差が出ます。まずつなぐ予定のスピーカーを[デスクトップスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-speaker-selection-checklist/)、会議で使う音の入口を[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)、USB-Cの音声まわりを[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)で整理しておくと、必要な項目が絞り込めます。
@@ -34,6 +37,8 @@ translation_key: usb-c-to-optical-audio-adapter-checklist
 - 導入前に、出力形式、対応サンプリングレート、端子形状、DAC、遅延、料金の6項目を仕様表と取扱説明書で確認する
 - 光デジタルは一方向なので、音を出す側か受け取る側かを先に決め、接続先の入力形式と揃える
 - 届いたら、出力先の認識、複数のサンプリングレート、映像とのずれの順に試し、音が出ないときは向きと差し込みを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

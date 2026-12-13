@@ -5,6 +5,9 @@ description: "花粉症の季節に在宅ワークを快適に過ごすため、
 category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-851.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%258A%25B1%25E7%25B2%2589%25E7%2597%2587%2520%25E5%25AF%25BE%25E7%25AD%2596%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 
 
 
@@ -49,6 +52,8 @@ image: /assets/img/post-851.svg
 ### 症状が重いときは
 
 花粉症の治療には薬物療法や免疫療法などがあり、症状が悪化する前に薬を使い始める「初期療法」も勧められています。市販薬を漫然と使い続けず、強い症状や目のかゆみ、眠気が続くときは医師や薬剤師に相談してください。点眼ステロイド薬は眼圧の検査が必要な場合があるため、眼科の指示に従います。花粉症と食物アレルギーが合わさった場合には、まれにアナフィラキシーが起きることもあるので、気になる症状は医療機関で診てもらいましょう。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

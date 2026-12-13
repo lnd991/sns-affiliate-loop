@@ -5,6 +5,9 @@ description: "デスクの室温、暑さ指数（WBGT）、エアコンと扇�
 category: desk
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-465.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%259C%25E3%2583%2588%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 
 
 
@@ -77,6 +80,8 @@ WBGTが28を超えると熱中症患者が著しく増えるため、28以上の
 - [ ] めまい・立ちくらみ・頭痛がないか確認した
 
 厚生労働省のテレワークガイドラインには、自宅等の作業環境を確認する労働者用チェックリストが別紙にあります。まとめて点検するときに活用してください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
