@@ -35,6 +35,9 @@ jobs:
       - name: Check translation groups
         run: node scripts/check-translations.js
 
+      - name: Check duplicate posts
+        run: node scripts/check-duplicates.js
+
       - name: Test language helpers
         run: node tests/language_test.js
 
