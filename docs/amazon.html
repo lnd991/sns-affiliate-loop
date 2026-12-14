@@ -1,0 +1,87 @@
+---
+layout: null
+title: Amazonストア
+permalink: /amazon.html
+sitemap: true
+---
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Amazonストア | {{ site.title }}</title>
+  <meta name="description" content="Loop Blog の Amazon ストアフロントへのリンクと、ブログ記事から商品を探すためのガイドです。">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="Amazonストア | {{ site.title }}">
+  <meta property="og:description" content="Loop Blog の Amazon ストアフロントへのリンクと、ブログ記事から商品を探すためのガイドです。">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }} - Amazonストア">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Amazonストア | {{ site.title }}">
+  <meta name="twitter:description" content="Loop Blog の Amazon ストアフロントへのリンクと、ブログ記事から商品を探すためのガイドです。">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261214">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/guide.html' | relative_url }}">ガイド</a><a href="{{ '/search.html' | relative_url }}">記事検索</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Amazonストア</h1>
+    </div>
+
+    <p>Loop Blog の Amazon ストアフロントでは、ブログで扱っているデスク環境・PC周辺機器・学びのツールなどの商品をまとめています。商品の追加は順次行っています。</p>
+
+    <p><a href="https://www.amazon.co.jp/shop/lnd" target="_blank" rel="sponsored nofollow noopener">Loop Blog の Amazon ストアを開く →</a></p>
+
+    <h2>ブログ記事から探す</h2>
+    <p>ストアとあわせて、カテゴリー別の記事一覧もご利用ください。</p>
+    <ul>
+      {% for category in site.data.editorial.categories %}{% unless category.legacy %}
+      <li><a href="{{ site.baseurl }}/categories/{{ category.key }}/">{{ category.label }}</a> - {{ category.description }}</li>
+      {% endunless %}{% endfor %}
+    </ul>
+
+    <h2>ご利用にあたって</h2>
+    <ul>
+      <li>商品の価格・在庫・レビュー・配送条件は Amazon の商品ページでご確認ください。当サイトではこれらの数値を断定しません。</li>
+      <li>Amazon での購入・返品・問い合わせは、Amazon のカスタマーサービスが窓口です。</li>
+      <li>紹介している商品が、すべての環境や用途に合うとは限りません。記事の確認手順とあわせてご判断ください。</li>
+    </ul>
+
+    <h2>広告の取扱い</h2>
+    <p>Loop Blog は Amazon アソシエイト・プログラムの参加者で、適格販売により紹介料を受け取ることがあります。リンクから商品を購入しても、購入者への価格が変わることはありません。詳細は<a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>をご確認ください。</p>
+
+    <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
+        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
+        <a href="{{ '/about.html' | relative_url }}">運営者情報</a>
+        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
