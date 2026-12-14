@@ -106,6 +106,37 @@
     ]
   }
   </script>
+  {% assign h2_parts = content | split: '<h2' %}
+  {% if h2_parts.size >= 4 %}
+  {% capture howto_steps %}
+  {% assign first_step = true %}{% assign step_no = 0 %}
+  {% for part in h2_parts offset: 1 %}
+    {% assign h = part | split: '</h2>' | first %}
+    {% assign heading = h | split: '>' | last | strip_html | strip %}
+    {% unless heading contains 'まとめ' or heading contains '参考資料' or heading contains 'Summary' or heading contains 'References' or heading == '' %}
+      {% assign after = part | split: '</h2>' | last %}
+      {% assign step_text = after | split: '<h2' | first | strip_html | normalize_whitespace | truncate: 180 %}
+      {% assign step_no = step_no | plus: 1 %}
+      {% if step_no <= 12 %}
+        {% unless first_step %},{% endunless %}
+        {"@type": "HowToStep", "position": {{ step_no }}, "name": {{ heading | jsonify }}, "text": {{ step_text | jsonify }}}
+        {% assign first_step = false %}
+      {% endif %}
+    {% endunless %}
+  {% endfor %}
+  {% endcapture %}
+  {% if step_no >= 3 %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": {{ page.title | jsonify }},
+    "description": {{ full_desc | jsonify }},
+    "step": [{{ howto_steps | strip }}]
+  }
+  </script>
+  {% endif %}
+  {% endif %}
 </head>
 <body class="category-{{ page.category | default: site.data.editorial.default_category }}">
   <a class="skip-link" href="#main">{{ ui.skip_to_content }}</a>

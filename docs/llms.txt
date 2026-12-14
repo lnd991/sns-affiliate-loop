@@ -13,7 +13,7 @@ Base URL: {{ site.url }}{{ site.baseurl }}/
 サイトマップ: {{ '/sitemap.xml' | absolute_url }}
 RSS: {{ '/feed.xml' | absolute_url }}
 カテゴリ一覧: {% for category in site.data.editorial.categories %}[{{ category.label }}]({{ '/categories/' | append: category.key | append: '/' | absolute_url }}){% unless forloop.last %} / {% endunless %}{% endfor %}
-記事一覧は各カテゴリの新しい順に最大50件を掲載しています。残りの記事はサイトマップとカテゴリページから参照できます。
+記事一覧は各カテゴリの新しい順に最大100件を掲載しています。残りの記事はサイトマップとカテゴリページから参照できます。
 
 ### このサイトについて
 
@@ -25,6 +25,8 @@ RSS: {{ '/feed.xml' | absolute_url }}
 ## ガイド
 
 - [在宅ワーク環境づくりガイド]({{ '/guide.html' | relative_url }}): 目的別に主要記事をたどる案内ページ
+- [在宅ワークの始め方ロードマップ]({{ '/start.html' | relative_url }}): 働き方確認から環境・手続き・毎日の運用までの順序立てた案内
+- [開業・税金の準備ガイド]({{ '/open-business.html' | relative_url }}): 開業届・請求とインボイス・経費記録・税金準備を束ねた案内
 - [運営者情報]({{ '/about.html' | relative_url }}): サイトの運営者と編集方針
 
 {% for category in site.data.editorial.categories %}
@@ -34,7 +36,7 @@ RSS: {{ '/feed.xml' | absolute_url }}
 
 {% assign ja_posts = site.posts | where: "lang", "ja" %}
 {% assign cat_posts = ja_posts | where: "category", category.key %}
-{% for post in cat_posts limit: 50 %}
+{% for post in cat_posts limit: 100 %}
 - [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
 {% endfor %}
 {% endfor %}
