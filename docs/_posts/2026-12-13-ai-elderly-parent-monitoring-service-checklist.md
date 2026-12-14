@@ -120,6 +120,8 @@ translation_key: ai-elderly-parent-monitoring-service-checklist
 - 困ったときは[AIで親の介護の手続きと記録を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-eldercare-procedures-checklist/)も参考にする
 - 公式: [国民生活センター](https://www.kokusen.go.jp/)
 
+関連する記事として、[AIで高齢の親の運転を家族で話し合うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-elderly-driving-conversation-checklist/)、[AIで住宅リフォームの見積もりを比べるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-renovation-quote-comparison-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 見守りの目的を1つに絞る

@@ -102,6 +102,8 @@ affiliate_advertiser: "楽天市場"
 - 3か月に一度、一緒に見る
 - 公式の情報は[デジタル庁](https://www.digital.go.jp/)も参考にする
 
+関連する記事として、[AIで高齢の親の運転を家族で話し合うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-elderly-driving-conversation-checklist/)、[AIで高齢の親の見守りサービスを比べるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-elderly-parent-monitoring-service-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 本人の希望を先に聞く

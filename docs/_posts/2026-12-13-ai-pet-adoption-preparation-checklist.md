@@ -104,6 +104,8 @@ translation_key: ai-pet-adoption-preparation-checklist
 - 困ったこと
 - 記録は[AIでペットの健康記録と通院メモを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-pet-health-record-checklist/)の方法で残す
 
+関連する記事として、[AIでペットのしつけを計画するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-pet-training-plan-checklist/)、[AIでペットの災害対策を家族で決めるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-pet-disaster-preparation-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 家族全員の合意と世話の分担を先に決める

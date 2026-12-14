@@ -120,6 +120,8 @@ translation_key: ai-work-smartphone-selection-checklist
 - アプリの権限
 - 公式の相談窓口: [IPA 情報セキュリティ安心相談窓口](https://www.ipa.go.jp/security/anshin/index.html)
 
+関連する記事として、[ai-desk-mat-selection-checklist](/sns-affiliate-loop/2026/12/13/ai-desk-mat-selection-checklist/)、[ai-work-pc-slowness-troubleshooting-checklist](/sns-affiliate-loop/2026/12/13/ai-work-pc-slowness-troubleshooting-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 仕事でよく使う場面を先に書き出す

@@ -108,6 +108,8 @@ translation_key: ai-proposal-review-checklist
 - 誤って別の人に送らないか
 - 送信後に控えを保存する
 
+関連する記事として、[AIでフリーランスの入金遅れへの催促を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-late-payment-followup-checklist/)、[AIでフリーランスの年金と健康保険を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-freelance-pension-health-insurance-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 読み手と決めてほしいことを最初に決める

@@ -94,7 +94,7 @@ affiliate_advertiser: "楽天市場"
 - バックアップとセットで
 - メモの整理は[AIでメモを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-notes-organization-checklist/)、書類の電子化は[AIで書類を電子化するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-document-digitization-checklist/)も参考にする
 
-関連する記事として、[AIで要件定義を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-requirements-definition-checklist/)、[AIで仕事のツールを乗り換えるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-tool-migration-checklist/)、[AIで仕事の電話対応を練習するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-phone-call-practice-checklist/)も合わせて確認できます。
+関連する記事として、[AIで要件定義を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-requirements-definition-checklist/)、[AIで仕事のツールを乗り換えるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-tool-migration-checklist/)、[AIで仕事の電話対応を練習するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-phone-call-practice-checklist/)、[AIで仕事用の写真を補正するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-photo-editing-checklist/)、[AIで仕事の計画をレッドチーミングするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-red-teaming-plan-checklist/)も合わせて確認できます。
 
 ## まとめ
 

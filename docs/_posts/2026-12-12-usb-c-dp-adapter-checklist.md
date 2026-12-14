@@ -34,6 +34,8 @@ USB-Cの端子は同じ形でも中身が一律ではなく、映像を送るに
 
 給電を使う場合は、充電しながら映像が出るか、USB機器が動くかを別々に確認します。差し込みが固い、画面がちらつく、発熱が気になる場合は使用をやめ、説明書の対応範囲と問い合わせ先を確認します。
 
+関連する記事として、[USB-C→DisplayPortケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-displayport-cable-checklist/)、[USB-C→DisplayLinkアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-displaylink-adapter-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 購入前に、PCのUSB-C端子が映像出力に対応するかを記号と仕様表で確認する

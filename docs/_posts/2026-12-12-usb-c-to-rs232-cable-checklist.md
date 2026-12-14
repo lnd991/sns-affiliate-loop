@@ -42,7 +42,7 @@ affiliate_advertiser: "Amazon"
 
 機器をつながずにケーブルだけをパソコンへ差し、COMポートとして認識されるかを確認します。次にTXとRXを短絡し、送った文字がそのまま戻るかでケーブル単体を切り分けます。機器につなぐときは電源を切って配線し、ボーレート、データビット、パリティ、ストップビット、フロー制御を機器側と同じ値にします。文字化けはボーレートとパリティ、送信だけできないときはTXとRXの入れ替えやGNDの共通化を見直します。
 
-関連する記事として、[USB-C→RS-232 Yケーブル（分岐）の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-y-cable-checklist/)、[USB-C→RS-232（RJ45）コンソールケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-rj45-checklist/)、[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-cable-checklist/)、[USB-C→RS-232プロッター接続の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-plotter-checklist/)、[USB-C→RS-232アダプターのケーブル長の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-length-checklist/)、[USB-C→RS-232アダプターとケーブルの使い分けの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-vs-cable-checklist/)も合わせて確認できます。
+関連する記事として、[USB-C→RS-232 Yケーブル（分岐）の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-y-cable-checklist/)、[USB-C→RS-232（RJ45）コンソールケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-rj45-checklist/)、[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-cable-checklist/)、[USB-C→RS-232プロッター接続の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-plotter-checklist/)、[USB-C→RS-232アダプターのケーブル長の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-length-checklist/)、[USB-C→RS-232アダプターとケーブルの使い分けの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-vs-cable-checklist/)、[USB-C→RS-232スキャナー接続の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-scanner-checklist/)、[USB-C→RS-232のケーブルテスター・ブレークアウトボードの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-tester-checklist/)も合わせて確認できます。
 
 ## まとめ
 

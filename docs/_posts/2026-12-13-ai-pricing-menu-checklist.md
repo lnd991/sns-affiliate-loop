@@ -96,6 +96,8 @@ translation_key: ai-pricing-menu-checklist
 - 値上げ・値下げの理由を残す
 - 事業全体の計画は[AIで事業計画の下書きを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-business-plan-drafting-checklist/)、価格の交渉は[AIで交渉の準備をするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-negotiation-prep-checklist/)も参考にする
 
+関連する記事として、[AIでフリーランスの営業先リストを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-freelance-sales-lead-list-checklist/)、[AIでフリーランスの提案書をレビューするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-proposal-review-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - サービスと対象客を先に整理する

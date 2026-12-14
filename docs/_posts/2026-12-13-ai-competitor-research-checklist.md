@@ -92,6 +92,8 @@ translation_key: ai-competitor-research-checklist
 - [AIで意思決定を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-decision-support-checklist/)も参考にする
 - 定期的に調査を更新する
 
+関連する記事として、[AIで複数のモデルの回答を比較するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-model-comparison-checklist/)、[AIで問い合わせフォームを改善するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-inquiry-form-improvement-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と対象を決める

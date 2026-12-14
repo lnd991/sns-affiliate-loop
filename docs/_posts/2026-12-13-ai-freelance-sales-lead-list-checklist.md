@@ -107,6 +107,8 @@ translation_key: ai-freelance-sales-lead-list-checklist
 - リストを増やすか
 - 次は1つだけ直す
 
+関連する記事として、[AIでフリーランスの提案書をレビューするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-proposal-review-checklist/)、[AIでフリーランスの入金遅れへの催促を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-late-payment-followup-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 誰に何を売るかを1文で決める

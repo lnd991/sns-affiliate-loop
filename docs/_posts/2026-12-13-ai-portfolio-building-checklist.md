@@ -99,6 +99,8 @@ affiliate_advertiser: "ロリポップ！AIホームページ"
 - 依頼の結果を次の説明文に活かす
 - 職務経歴書は[AIで職務経歴書・応募書類を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-resume-application-checklist/)も参考にする
 
+関連する記事として、[AIでフリーランスの営業先リストを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-freelance-sales-lead-list-checklist/)、[AIでフリーランスの提案書をレビューするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-proposal-review-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 誰に何を頼んでほしいかを決める

@@ -36,6 +36,8 @@ HDMIは家電に広く、DisplayPortはPCとモニターで見かけます。HDM
 
 届いたら、モニターの入力切り替えをDisplayPortに合わせ、両方の電源を確かめてから差し込みます。画面が出たらOSの設定で解像度とリフレッシュレートを開き、希望の値が選べるかを見ます。選べないときはケーブルや端子を変えて切り分けます。ロック爪がある端子は抜く前に爪を押し、ケーブルを動かしてちらつかないかも確認します。
 
+関連する記事として、[USB-C→DisplayPortケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-displayport-cable-checklist/)、[USB-C→Mini DisplayPortケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-mini-dp-cable-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に、規格と帯域、解像度とリフレッシュレート、長さ、コネクタの形状、HDMIとの使い分け、料金を確認する

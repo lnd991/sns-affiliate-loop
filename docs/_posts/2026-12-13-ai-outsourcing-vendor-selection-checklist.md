@@ -107,6 +107,8 @@ affiliate_advertiser: "発注ナビ"
 - 次回も使うか
 - 請求書の確認は[AIで請求書の下書きを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/13/ai-invoice-creation-checklist/)、価格の相談は[AIで交渉の準備をするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-negotiation-prep-checklist/)も参考にする
 
+関連する記事として、[AIで複数のモデルの回答を比較するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-model-comparison-checklist/)、[AIで住宅リフォームの見積もりを比べるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-renovation-quote-comparison-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 外注する業務と予算を先に整理する

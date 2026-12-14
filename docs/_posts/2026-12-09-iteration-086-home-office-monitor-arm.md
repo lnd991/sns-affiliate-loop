@@ -30,6 +30,8 @@ affiliate_advertiser: "PC WRAP"
 
 - モニターアーム導入時にケーブルが滑りやすくなるため、ケーブルトレーやクリップでケーブルを固定します。[ケーブル整理の記事](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)で扱った方法と組み合わせると、すっきりとしたデスク環境を維持できます。
 
+関連する記事として、[在宅ワークのデスクチェアとエルゴノミクス — 座り心地と身体への配慮](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/)も合わせて確認できます。
+
 ## まとめ
 
 - モニターアームで視線の高さを最適化し、首への負担を軽減する

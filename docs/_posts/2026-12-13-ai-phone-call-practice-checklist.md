@@ -95,6 +95,8 @@ translation_key: ai-phone-call-practice-checklist
 - 次に練習する場面
 - メモの整理は[AIでメモを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-notes-organization-checklist/)、文字起こしは[AIで音声入力を仕事に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-voice-input-work-checklist/)も参考にする
 
+関連する記事として、[AIで仕事用の写真を補正するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-photo-editing-checklist/)、[AIで仕事の計画をレッドチーミングするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-red-teaming-plan-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 練習する場面を一つに絞る

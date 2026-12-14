@@ -92,6 +92,8 @@ AIは、動画の音声を文字にして字幕の下書きを作れます。た
 
 （[OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)）
 
+関連する記事として、[AIで動画用のBGMを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-bgm-generation-checklist/)、[AIでSNS投稿を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-sns-content-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と形式を先に決める

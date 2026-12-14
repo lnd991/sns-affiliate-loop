@@ -109,6 +109,8 @@ translation_key: ai-home-renovation-quote-comparison-checklist
 - 半年後と1年後の点検
 - 気になる点は早めに伝える
 
+関連する記事として、[AIで問い合わせフォームを改善するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-inquiry-form-improvement-checklist/)、[AIで高齢の親の見守りサービスを比べるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-elderly-parent-monitoring-service-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と予算を先に固める

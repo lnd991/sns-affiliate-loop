@@ -42,6 +42,8 @@ affiliate_advertiser: "Amazon"
 
 反応しないときは、TRSのType A/Bが合っているか、IN/OUTの向きが正しいかを疑います。音が途切れる、ノイズが乗るときは、ケーブルを電源アダプターから離し、ハブを外してPCへ直接つないで切り分けます。初期不良が疑われるときは、保証とサポート窓口を確認して早めに連絡します。
 
+関連する記事として、[USB-C→USB-Bケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-usb-b-cable-checklist/)、[USB-C→PCIe拡張ボックスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-pcie-enclosure-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に、MIDI IN/OUTの向き、端子形状、長さ、ノイズ対策、接続機器、料金の6項目を説明書と突き合わせる

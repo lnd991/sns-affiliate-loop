@@ -44,6 +44,8 @@ affiliate_advertiser: "PC WRAP"
 
 関連して、[ブルーライトと眼のケア](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/)や[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
+関連する記事として、[在宅ワークのデスクチェアとエルゴノミクス — 座り心地と身体への配慮](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/)も合わせて確認できます。
+
 ## まとめ
 
 - 文字が読みやすい明るさを確保し、モニターとの明暗差を小さくする

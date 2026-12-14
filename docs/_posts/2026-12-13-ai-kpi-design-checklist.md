@@ -96,6 +96,8 @@ KPIは、頑張りを見せるための数字ではなく、次に何をする�
 - 次にやることを添える
 - 月次の報告は[AIで月次のクライアントレポートを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-monthly-client-report-checklist/)も参考にする
 
+関連する記事として、[AIで仕事用の写真を補正するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-photo-editing-checklist/)、[AIで仕事の計画をレッドチーミングするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-red-teaming-plan-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と業務を一つに絞る

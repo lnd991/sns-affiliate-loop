@@ -95,6 +95,8 @@ AIは、動画の構成案や話し言葉の下書きを短時間で作れます
 - 外注する場合は[動画制作の発注チェックリスト](/sns-affiliate-loop/2026/12/11/video-production-ordering-checklist/)
 - 説明資料も作る場合は[AIでプレゼン資料を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-presentation-slides-checklist/)
 
+関連する記事として、[AIで動画用のBGMを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-bgm-generation-checklist/)、[AIでSNS投稿を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-sns-content-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的・視聴者・長さを先に決める
