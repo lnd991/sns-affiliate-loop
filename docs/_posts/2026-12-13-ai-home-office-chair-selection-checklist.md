@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用の椅子を選ぶチェックリスト"
 description: "長時間の在宅ワークに向く椅子を選ぶために、体格と測る寸法、座面、高さ、背もたれ、肘掛け、机との組み合わせ、試し方、予算、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50182-ai-home-office-chair-selection-checklist.svg
 translation_key: ai-home-office-chair-selection-checklist
 
 

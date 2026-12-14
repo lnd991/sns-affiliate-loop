@@ -4,6 +4,7 @@ title: "AIでクラウドの共有設定を確認するチェックリスト"
 description: "クラウドに置いた仕事のファイルを安全に共有するために、共有する相手、リンク共有、閲覧と編集の権限、公開範囲、期限、外部の人、フォルダの整理、退職や家族の変化、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50172-ai-cloud-sharing-settings-checklist.svg
 translation_key: ai-cloud-sharing-settings-checklist
 
 

@@ -4,6 +4,7 @@ title: "AIでスマホのアプリ権限を見直すチェックリスト"
 description: "スマホのアプリがどこまで情報を使えるかを見直すために、使っていないアプリ、カメラ・マイク・位置情報・連絡先・写真の権限、通知、バックグラウンド、家族の端末、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50206-ai-smartphone-app-permissions-checklist.svg
 translation_key: ai-smartphone-app-permissions-checklist
 
 

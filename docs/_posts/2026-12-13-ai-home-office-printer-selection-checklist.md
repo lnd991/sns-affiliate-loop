@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用のプリンターを選ぶチェックリスト"
 description: "在宅ワーク用のプリンターを選ぶために、印刷する物、インクかトナーか、印刷の速さと音、接続方法、スキャンとコピー、置き場所、ランニングコスト、ネットワークの設定、AIに頼めることと渡さない情報、買った後の見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50187-ai-home-office-printer-selection-checklist.svg
 translation_key: ai-home-office-printer-selection-checklist
 
 

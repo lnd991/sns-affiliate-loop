@@ -4,6 +4,7 @@ title: "AIで在宅ワークの室温と換気を整えるチェックリスト"
 description: "在宅ワーク中に集中しやすく体調を崩しにくいように、部屋の温度・湿度・空気の入れ替え・光・座る位置・休憩・夏と冬の工夫・AIに頼めること・AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50203-ai-remote-work-room-ventilation-checklist.svg
 translation_key: ai-remote-work-room-ventilation-checklist
 
 

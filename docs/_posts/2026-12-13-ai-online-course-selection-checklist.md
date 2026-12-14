@@ -4,6 +4,7 @@ title: "AIでオンライン講座を選ぶチェックリスト"
 description: "動画編集などのオンライン講座を選ぶために、学ぶ目的、講座の中身、講師と実績、価格と契約、体験と返金、学習時間、サポート、消費者トラブルの注意、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50195-ai-online-course-selection-checklist.svg
 translation_key: ai-online-course-selection-checklist
 
 

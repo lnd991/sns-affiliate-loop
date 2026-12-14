@@ -4,6 +4,7 @@ title: "AIで在宅ワークの目標を四半期ごとに見直すチェック�
 description: "3か月ごとに目標を見直すために、前の四半期の振り返り、数字と手ごたえ、続けること・やめること、次の目標、時間の配分、家族との相談、記録、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-14 00:00:00 +0900
+image: /assets/img/post-50217-ai-quarterly-goal-review-checklist.svg
 translation_key: ai-quarterly-goal-review-checklist
 
 

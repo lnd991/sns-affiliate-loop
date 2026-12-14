@@ -4,6 +4,7 @@ title: "AIで在宅ワークのデスク収納を選ぶチェックリスト"
 description: "在宅ワークの机まわりを片付けやすくするために、収納する物、机の寸法、引き出し、書類と小物、ケーブルの逃げ道、高さと取り出しやすさ、組み立て、AIに頼めること、AIに渡さない情報、1か月後の見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50183-ai-home-office-desk-storage-checklist.svg
 translation_key: ai-home-office-desk-storage-checklist
 
 

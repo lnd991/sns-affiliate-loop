@@ -4,6 +4,7 @@ title: "AIで家庭の防災備蓄を管理するチェックリスト"
 description: "家の防災用品をそろえて管理するために、家族の人数と必要な量、水と食料、トイレと電源、薬と書類、期限の管理、置き場所、AIに渡してよい情報、半年ごとの点検をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50176-ai-emergency-supplies-management-checklist.svg
 translation_key: ai-emergency-supplies-management-checklist
 
 

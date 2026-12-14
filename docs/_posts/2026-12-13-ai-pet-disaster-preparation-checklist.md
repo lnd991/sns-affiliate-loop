@@ -4,6 +4,7 @@ title: "AIでペットの災害対策を家族で決めるチェックリスト"
 description: "災害時にペットと一緒に避難するために、家族の役割、持ち出し品、ケージとトイレ、しつけ、身元の表示、避難先の確認、薬と通院先、写真と記録、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50198-ai-pet-disaster-preparation-checklist.svg
 translation_key: ai-pet-disaster-preparation-checklist
 
 

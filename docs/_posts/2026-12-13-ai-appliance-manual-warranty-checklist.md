@@ -4,6 +4,7 @@ title: "AIで家電の取扱説明書と保証書を整理するチェックリ�
 description: "家電の説明書と保証書を見つけやすくするために、集める書類、家電の一覧、保存の方法、ファイル名、保証の期限、修理の連絡先、安全のための注意、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50171-ai-appliance-manual-warranty-checklist.svg
 translation_key: ai-appliance-manual-warranty-checklist
 
 

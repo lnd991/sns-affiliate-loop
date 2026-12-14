@@ -4,6 +4,7 @@ title: "AIで在宅ワークの部屋の掃除の順番を決めるチェック�
 description: "仕事の合間に無理なく掃除するために、汚れる場所の記録、上から下へ拭く順番、ほこりがたまる場所、机まわり、換気、時間を区切る、家族と分担する、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50202-ai-remote-work-room-cleaning-routine-checklist.svg
 translation_key: ai-remote-work-room-cleaning-routine-checklist
 
 

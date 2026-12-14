@@ -4,6 +4,7 @@ title: "AIで食品表示を読むチェックリスト"
 description: "買い物や食事の前に食品表示を読むために、消費期限と賞味期限、保存方法、原材料、アレルギー、栄養成分、産地、添加物、開封後の扱い、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-14 00:00:00 +0900
+image: /assets/img/post-50212-ai-food-label-reading-checklist.svg
 translation_key: ai-food-label-reading-checklist
 
 

@@ -4,6 +4,7 @@ title: "AIで文字起こしツールを選ぶチェックリスト"
 description: "会議や動画の文字起こしツールを選ぶために、用途、日本語の精度、話者の区別、ファイル形式、タイムスタンプ、編集、保存と学習利用、料金、試し方、AIに頼めることをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50208-ai-transcription-tool-selection-checklist.svg
 translation_key: ai-transcription-tool-selection-checklist
 
 

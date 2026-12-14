@@ -4,6 +4,7 @@ title: "AIで家族のパスワード管理の方法を決めるチェックリ�
 description: "パスワードを安全に保つために、今の管理方法、使う道具、長いパスワード、使い回しをやめる、二段階認証、家族で共有する物としない物、緊急時の引き継ぎ、端末の引っ越し、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50179-ai-family-password-management-checklist.svg
 translation_key: ai-family-password-management-checklist
 
 

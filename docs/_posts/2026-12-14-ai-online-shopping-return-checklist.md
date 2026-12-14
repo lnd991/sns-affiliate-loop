@@ -4,6 +4,7 @@ title: "AIでネット通販の返品を整理するチェックリスト"
 description: "ネット通販で返品するときに、注文の記録、返品の条件、期限、商品の状態、箱と付属品、連絡する文面、返送の方法、返金の確認、困ったときの相談、AIに頼めることをまとめます。"
 category: ai
 date: 2026-12-14 00:00:00 +0900
+image: /assets/img/post-50215-ai-online-shopping-return-checklist.svg
 translation_key: ai-online-shopping-return-checklist
 
 

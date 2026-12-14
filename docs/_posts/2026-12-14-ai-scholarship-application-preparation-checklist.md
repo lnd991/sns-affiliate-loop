@@ -4,6 +4,7 @@ title: "AIで奨学金の申請を準備するチェックリスト"
 description: "奨学金を申し込む前に、募集の時期、種類、家計の書類、成績や学校の手続き、必要書類、入力の確認、締め切り、控えの保管、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-14 00:00:00 +0900
+image: /assets/img/post-50218-ai-scholarship-application-preparation-checklist.svg
 translation_key: ai-scholarship-application-preparation-checklist
 
 

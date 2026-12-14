@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用のモニターを選ぶチェックリスト"
 description: "在宅ワーク用のモニターを選ぶために、用途と作業内容、画面の大きさと解像度、接続端子、目の疲れ、置き場所と机の奥行き、予算、試し方、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50186-ai-home-office-monitor-selection-checklist.svg
 translation_key: ai-home-office-monitor-selection-checklist
 
 

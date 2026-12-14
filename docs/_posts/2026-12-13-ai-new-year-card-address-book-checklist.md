@@ -4,6 +4,7 @@ title: "AIで年賀状の住所録を整理するチェックリスト"
 description: "年賀状を出す前に住所録を整えるために、出す相手の一覧、古い住所、重複、喪中の確認、家族との共有、印刷の準備、出した記録、個人情報の保管、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50194-ai-new-year-card-address-book-checklist.svg
 translation_key: ai-new-year-card-address-book-checklist
 
 

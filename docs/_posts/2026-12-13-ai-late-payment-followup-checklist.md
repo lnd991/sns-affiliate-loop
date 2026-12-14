@@ -4,6 +4,7 @@ title: "AIでフリーランスの入金遅れへの催促を整理するチェ�
 description: "請求書の入金が遅れたときに、契約と支払条件の再確認、事実の記録、最初の連絡、催促の段階、文面の作り方、AIに渡してよい情報、法的な相談、取引を続けるかの判断をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50193-ai-late-payment-followup-checklist.svg
 translation_key: ai-late-payment-followup-checklist
 
 

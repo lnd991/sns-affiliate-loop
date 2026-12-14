@@ -4,6 +4,7 @@ title: "AIで在宅ワークのデータのバックアップを決めるチェ�
 description: "仕事のデータを失わないために、守るデータ、保存先の分け方、クラウドと外付け、自動化、暗号化とパスワード、復元の練習、家族写真、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50199-ai-remote-work-backup-plan-checklist.svg
 translation_key: ai-remote-work-backup-plan-checklist
 
 

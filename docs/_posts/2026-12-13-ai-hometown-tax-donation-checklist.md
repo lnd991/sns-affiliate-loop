@@ -4,6 +4,7 @@ title: "AIでふるさと納税を選ぶチェックリスト"
 description: "ふるさと納税を無理なく選ぶために、目的、寄附する自治体の選び方、返礼品、申し込みの方法、ワンストップ特例と確定申告、書類の保管、限度の目安、家族分の管理、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50191-ai-hometown-tax-donation-checklist.svg
 translation_key: ai-hometown-tax-donation-checklist
 
 

@@ -4,6 +4,7 @@ title: "AIでAIツールの利用規約を確認するチェックリスト"
 description: "AIツールを使う前に、入力した内容の扱い、学習への利用、出力の権利、商用利用、保存期間、アカウント、料金と解約、未成年の利用、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50170-ai-ai-tool-terms-review-checklist.svg
 translation_key: ai-ai-tool-terms-review-checklist
 
 

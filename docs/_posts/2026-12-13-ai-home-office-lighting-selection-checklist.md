@@ -4,6 +4,7 @@ title: "AIで在宅ワーク用の照明を選ぶチェックリスト"
 description: "在宅ワークの机まわりを明るく心地よくするために、部屋の明るさ、デスクライトか天井の照明か、色味と明るさの調整、まぶしさ、影、置き場所、目の疲れ、試し方、AIに頼めることをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50185-ai-home-office-lighting-selection-checklist.svg
 translation_key: ai-home-office-lighting-selection-checklist
 
 

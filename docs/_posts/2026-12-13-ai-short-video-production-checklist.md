@@ -4,6 +4,7 @@ title: "AIで在宅ワークの短い動画を作るチェックリスト"
 description: "仕事や発信に使う短い動画を作るために、目的と長さ、台本、素材、声と音楽、編集、字幕、公開前の権利確認、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900
+image: /assets/img/post-50205-ai-short-video-production-checklist.svg
 translation_key: ai-short-video-production-checklist
 
 
