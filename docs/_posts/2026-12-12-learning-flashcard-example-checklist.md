@@ -40,6 +40,8 @@ translation_key: learning-flashcard-example-checklist
 - 解けなかったカードを、例の追加より先に定義へ戻して確認したか
 - 作った枚数が、復習を回せる範囲に収まっているか
 
+関連する記事として、[自己説明を使うフラッシュカードの作り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-self-explanation-checklist/)、[絵と単語を組み合わせるフラッシュカードの作り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-picture-word-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 例は「働き・具体的な場面・当てはまらない場面」の順に作り、裏には定義を残す

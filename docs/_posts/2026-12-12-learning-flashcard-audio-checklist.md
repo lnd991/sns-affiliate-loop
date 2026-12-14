@@ -33,6 +33,8 @@ translation_key: learning-flashcard-audio-checklist
 
 保管については、カードの番号や見出し語をファイル名に入れ、バックアップを別の場所にも置きます。学習履歴と音声を同じアプリ内に置くか、手元のフォルダにも写すかを決めておくと、アプリを変えたときにもカードを移しやすくなります。不要になった録音は、聞き返したあとに削除して整理します。
 
+関連する記事として、[絵と単語を組み合わせるフラッシュカードの作り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-picture-word-checklist/)、[自己説明を使うフラッシュカードの作り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-self-explanation-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 作る前に、音声を使う場面、録音の質、再生速度、文字との組合せ、聞き取れないときの扱い、保管の6点を決める

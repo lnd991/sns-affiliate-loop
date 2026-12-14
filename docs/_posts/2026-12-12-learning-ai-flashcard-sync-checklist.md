@@ -49,7 +49,7 @@ AIにフラッシュカードを作らせると、同じ問いが少し違う言
 
 仕上げに、テスト用のデッキで一枚だけ直して別の端末に届くか、通信を切って復習した記録が接続後に増えるかを試します。直した内容と理由を一行残せば、同じ競合を繰り返しません。
 
-関連する記事として、[AIで作ったフラッシュカードを「保留（bury）」するときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-bury-checklist/)、[AIで作ったフラッシュカードをアプリに取り込むときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-import-checklist/)、[AIで作ったフラッシュカードのデッキを共有する前の確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-deck-sharing-checklist/)も合わせて確認できます。
+関連する記事として、[AIで作ったフラッシュカードを「保留（bury）」するときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-bury-checklist/)、[AIで作ったフラッシュカードをアプリに取り込むときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-import-checklist/)、[AIで作ったフラッシュカードのデッキを共有する前の確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-deck-sharing-checklist/)、[AIで作ったフラッシュカードを「停止」する理由を残すチェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/)、[読み上げ機能で文章を校正する](/sns-affiliate-loop/2026/12/12/voice-proofreading/)も合わせて確認できます。
 
 ## まとめ
 

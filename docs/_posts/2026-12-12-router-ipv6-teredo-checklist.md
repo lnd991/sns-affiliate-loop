@@ -38,6 +38,8 @@ Windowsでは`netsh interface teredo show state`で状態を確認できます�
 
 変更前に`netsh interface teredo show state`の出力を控えます。無効化は`netsh interface teredo set state type=disabled`、元に戻す場合は控えた種類（clientなど）を指定して`netsh interface teredo set state type=client`を管理者権限で実行します。`type=default`はシステム既定（client）に戻す指定なので注意してください。ルーター側にも設定があれば管理画面で無効にし、再起動後にIPv4のWeb閲覧とメールを確認します。
 
+関連する記事として、[ISATAPを使う・無効化する前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-isatap-checklist/)、[Wake-on-LANを使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-wake-on-lan-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - まずネイティブIPv6の有無を確認し、Teredoは目的がある場合だけ使う

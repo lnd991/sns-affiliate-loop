@@ -35,7 +35,7 @@ translation_key: freelance-capacity-planning-checklist
 
 受け終わった案件は、見積もりの時間と実際の時間を比べ、差が大きかった理由を一言残します。忙しい月が続いたら休みを先に取り直し、断る基準を上げるか、単価を見直すかを決めます。
 
-関連する記事として、[フリーランスの価格交渉の前確認](/sns-affiliate-loop/2026/12/12/freelance-price-negotiation-checklist/)、[フリーランスの年間振り返りの前確認](/sns-affiliate-loop/2026/12/12/freelance-annual-review-checklist/)、[フリーランスの所得控除の整理の前確認](/sns-affiliate-loop/2026/12/12/freelance-tax-deduction-checklist/)も合わせて確認できます。
+関連する記事として、[フリーランスの価格交渉の前確認](/sns-affiliate-loop/2026/12/12/freelance-price-negotiation-checklist/)、[フリーランスの年間振り返りの前確認](/sns-affiliate-loop/2026/12/12/freelance-annual-review-checklist/)、[フリーランスの所得控除の整理の前確認](/sns-affiliate-loop/2026/12/12/freelance-tax-deduction-checklist/)、[フリーランスの入金リマインダー文面の前確認](/sns-affiliate-loop/2026/12/12/freelance-invoice-reminder-template-checklist/)、[フリーランスの仕様変更・追加依頼の契約確認](/sns-affiliate-loop/2026/12/12/freelance-scope-change-checklist/)も合わせて確認できます。
 
 ## まとめ
 

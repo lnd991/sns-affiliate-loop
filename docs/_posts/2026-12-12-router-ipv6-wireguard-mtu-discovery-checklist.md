@@ -35,6 +35,8 @@ MSSクランプはTCPのSYNにあるMSSを書き換える仕組みで、TCPに�
 
 戻すときは、控えた元の値に戻して再起動し、小さい通信と大きい通信の両方、ハンドシェイクの更新を確認します。Linuxなら `ip link set wg0 mtu 1420` のように戻し、wg-quickの設定ファイルにMTU行を書いた場合はその行も直します。遠隔作業では接続が切れる恐れがあるため、手元の入口や、再起動で元に戻る設定を用意してから変えます。
 
+関連する記事として、[WireGuard接続時のDNS漏えいを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-leak-checklist/)、[WireGuardのハンドシェイクを確認する手順 — 表示の読み方とつながらないときの切り分け](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-handshake-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - IPv6ではルーターが分割しないため、Packet Too Big（type 2）が外側から端点、端点から内側の送信元へ届くかを確認する

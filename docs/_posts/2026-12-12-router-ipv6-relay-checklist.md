@@ -41,6 +41,8 @@ translation_key: router-ipv6-relay-checklist
 
 変更前にlink-address、インターフェース名、option、プール、Preferenceを控え、一度に一つだけ変えます。端末には古い情報が有効期間の残りだけ残るため、接続し直すか再起動し、Windowsなら `ipconfig /release6` と `/renew6` も試します。再起動はサーバー、リレー、端末の順です。直らなければパケットキャプチャでRelay-forwardとRelay-reply、hop-count、link-addressを見ます。
 
+関連する記事として、[DHCPv6 Rapid Commitを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-rapid-commit-checklist/)、[DHCPv6の応答が遅いときの前確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-rapid-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - リレーは中身を変えずに包みを足す。hop-countの上限は8

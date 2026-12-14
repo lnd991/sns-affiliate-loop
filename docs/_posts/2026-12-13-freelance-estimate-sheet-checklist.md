@@ -54,6 +54,8 @@ translation_key: freelance-estimate-sheet-checklist
 - 有効期限を過ぎた見積で請求する。
 - 追加作業を、口頭だけで進める。
 
+関連する記事として、[見積書の税表示を送る前のチェックリスト](/sns-affiliate-loop/2026/12/12/estimate-tax-display-checklist/)、[帳簿・請求書・領収書の保存期間チェックリスト](/sns-affiliate-loop/2026/12/13/business-document-retention-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 内訳・数量・単価・条件・有効期限を書き、含む作業と含まない作業を分けます。承認の連絡を保存し、請求時に見積と照合します。

@@ -39,6 +39,8 @@ translation_key: freelance-price-negotiation-checklist
 
 合意した後は、見積書、契約書、請求書に同じ金額と条件が反映されているかを照合します。古い金額のまま請求書を作ると、後から差額の説明が必要になります。次の依頼で以前の金額が出てきた場合は、合意した適用開始日を確認してから訂正します。断られた案件は、理由と次に声をかける時期を記録しておくと、同じ説明を繰り返さずに済みます。
 
+関連する記事として、[フリーランスの入金リマインダー文面の前確認](/sns-affiliate-loop/2026/12/12/freelance-invoice-reminder-template-checklist/)、[フリーランスの仕様変更・追加依頼の契約確認](/sns-affiliate-loop/2026/12/12/freelance-scope-change-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 交渉の前に、断る金額の下限と、金額に影響する根拠を書き出しておく

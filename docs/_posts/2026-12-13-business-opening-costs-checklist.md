@@ -55,6 +55,8 @@ translation_key: business-opening-costs-checklist
 - 予備費を用意せず、入金前に資金が尽きる。
 - 補助金ありきで、自己負担を計算しない。
 
+関連する記事として、[副業の経費を分けて記録するチェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[IMEの単語登録で定型文をすぐ入力する — 読み方・整理・バックアップの手順](/sns-affiliate-loop/2026/12/12/ime-dictionary-snippets/)も合わせて確認できます。
+
 ## まとめ
 
 必須・便利・後回しに分け、3か月と1年の合計で見ます。手持ちの機器を確認し、予備費と生活費を別枠で確保します。

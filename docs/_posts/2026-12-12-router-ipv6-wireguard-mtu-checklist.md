@@ -35,6 +35,8 @@ WireGuardはUDPのVPNで、パケットを暗号化して包むため、トン�
 
 戻すときは、記録した元のMTUに戻して再起動し、小さい通信と大きい通信の両方、ハンドシェイクの更新を確認します。遠隔作業では接続できなくなる恐れがあるため、手元の入口や再起動で戻る設定を用意してから変えます。
 
+関連する記事として、[WireGuardのPersistentKeepaliveを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-keepalive-checklist/)、[WireGuard接続時のDNS漏えいを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-leak-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 外側回線のMTUからIPv6なら80、IPv4なら60バイトを引いた値がトンネルの上限。既定の1420は外側1500が前提

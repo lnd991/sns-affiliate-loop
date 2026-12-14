@@ -33,7 +33,7 @@ translation_key: freelance-project-kickoff-checklist
 
 作業中の変更依頼は、口頭で受けたまま進めず、範囲・追加費用・納期への影響を書き出してから返事をします。納品前には、契約書の納品物リストと実際の成果物を照合し、抜けがないかを確認します。
 
-関連する記事として、[フリーランスの作業時間記録 導入前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-time-tracking-checklist/)、[フリーランスの業務委託契約の更新前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-contract-renewal-checklist/)、[フリーランスの「お客様の声」掲載前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-client-testimonial-checklist/)、[フリーランスの紹介案件、受ける前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-referral-checklist/)、[フリーランスが外注を使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-subcontracting-checklist/)、[フリーランスの取引終了時チェックリスト — 最終納品からアクセス権の返却まで](/sns-affiliate-loop/2026/12/12/freelance-client-offboarding-checklist/)も合わせて確認できます。
+関連する記事として、[フリーランスの作業時間記録 導入前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-time-tracking-checklist/)、[フリーランスの業務委託契約の更新前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-contract-renewal-checklist/)、[フリーランスの「お客様の声」掲載前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-client-testimonial-checklist/)、[フリーランスの紹介案件、受ける前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-referral-checklist/)、[フリーランスが外注を使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-subcontracting-checklist/)、[フリーランスの取引終了時チェックリスト — 最終納品からアクセス権の返却まで](/sns-affiliate-loop/2026/12/12/freelance-client-offboarding-checklist/)、[フリーランス・個人事業主の経営セーフティ共済チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-business-safety-mutual-aid-checklist/)、[開業届の提出前チェックリスト](/sns-affiliate-loop/2026/12/12/opening-notification-checklist/)も合わせて確認できます。
 
 ## まとめ
 

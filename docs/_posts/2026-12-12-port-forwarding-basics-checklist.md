@@ -48,6 +48,8 @@ affiliate_advertiser: "Amazon"
 
 接続できなくなったら、有線で管理画面に入り直前の設定に戻します。変更は一度に一つずつ行うと切り分けやすくなります。
 
+関連する記事として、[ポートトリガリングを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-port-triggering-checklist/)、[スマートフォンのテザリングを使う前のチェックリスト](/sns-affiliate-loop/2026/12/12/mobile-tethering-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と必要なポートを書き出し、クラウドやVPNで代えられないか先に検討する

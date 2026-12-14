@@ -37,6 +37,8 @@ translation_key: learning-flashcard-image-occlusion-checklist
 
 数枚使ったら、隠れた部分を見て答えられたか、周囲の手がかりで簡単すぎたかを振り返ります。簡単すぎるカードは隠す範囲を広げ、難しすぎるカードは1か所に減らすか、ヒントの線を残します。答えが複数あると感じたら、裏に別解を書くか、名称を書き直して答えを1つにします。画像の出典メモが残っているかも見直し、次に復習する日を決めておきます。
 
+関連する記事として、[AIで画像隠し（画像穴埋め）カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-image-occlusion-checklist/)、[段階的なヒント付きカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-progressive-hint-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 図と名称の対応など、画像が必要な場面にだけ使い、隠すのは要点1か所にする
