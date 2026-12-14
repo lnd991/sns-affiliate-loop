@@ -42,7 +42,7 @@ USB-CからVGAへの変換では、デジタルの映像信号をアナログの
 
 届いたら、PCのUSB-C端子にアダプターを直結し、VGAケーブルでプロジェクターへつなぎます。プロジェクターの入力をVGAに切り替え、PC側の画面設定で解像度とリフレッシュレートを選びます。画面が出たら数分間そのまま表示し、ちらつきや黒画面がないかを見ます。音声は、PCの出力先をアダプターかイヤホン端子に切り替えて、スピーカーから音が出るかを確かめます。映らない場合は、給電元を変え、解像度を一段下げ、ケーブルを替えて切り分けます。
 
-関連する記事として、[USB-C→DVI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dvi-adapter-checklist/)、[HDMI→VGA変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-to-vga-checklist/)、[USB-C→MHL変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-mhl-adapter-checklist/)も合わせて確認できます。
+関連する記事として、[USB-C→DVI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dvi-adapter-checklist/)、[HDMI→VGA変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-to-vga-checklist/)、[USB-C→MHL変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-mhl-adapter-checklist/)、[USB-C→コンポーネント映像変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-component-adapter-checklist/)、[USB-C L字アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-right-angle-adapter-checklist/)、[USB-C→RFモジュレーター変換の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rf-modulator-checklist/)も合わせて確認できます。
 
 ## まとめ
 

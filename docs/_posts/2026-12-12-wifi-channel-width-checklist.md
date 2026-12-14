@@ -39,6 +39,8 @@ translation_key: wifi-channel-width-checklist
 
 設定を変えたら、同じ場所で速度測定と動画会議を試し、切れる・遅くなる時間帯や部屋を記録します。幅を広げて悪化した場合は、一段狭い値に戻して比べます。改善しない、または特定の端末がつながらない場合は、控えた設定に戻すか、SSIDを分けて端末ごとに選びます。初期化が必要なときは、SSID・パスワード・接続機器の再設定をまとめて行います。変更は一度に一つだけにし、日時と内容をメモしておくと切り分けやすくなります。
 
+関連する記事として、[Wi-Fiの地域（リージョン）設定の前確認](/sns-affiliate-loop/2026/12/12/wifi-regulatory-domain-checklist/)、[自宅Wi-Fiの混雑とチャネルを確認する手順](/sns-affiliate-loop/2026/12/12/wifi-channel-congestion/)、[DFSチャンネルの利用前確認](/sns-affiliate-loop/2026/12/12/wifi-dfs-channel-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 変更前に、目的、周波数帯、現在値、周辺の混雑、対応端末、戻し方を確認する

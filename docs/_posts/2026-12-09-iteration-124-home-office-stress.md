@@ -35,6 +35,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - **環境とストレス**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参照）とストレス管理を統合し、ストレス軽減のための環境を確保します。
 - **作業とウェルネス**: 作業設計（[在宅ワークの生産性と品質](/sns-affiliate-loop/2026/12/09/iteration-123-home-office-productivity/)も参照）とウェルネスを統合し、生産性と健康のバランスを取ります。
 
+関連する記事として、[在宅ワークのモチベーション維持 — 意欲を保つ仕組み](/sns-affiliate-loop/2026/12/09/iteration-136-home-office-motivation/)、[在宅ワークの品質管理 — 成果物を守る基準と確認](/sns-affiliate-loop/2026/12/09/iteration-125-home-office-quality/)も合わせて確認できます。
+
 ## まとめ
 
 - ストレス要因を認識し、管理する

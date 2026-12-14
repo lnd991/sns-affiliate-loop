@@ -106,6 +106,8 @@ translation_key: ai-car-cost-management-checklist
 - 家計への影響は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
 - 公式: [国土交通省](https://www.mlit.go.jp/)
 
+関連する記事として、[AIで名刺・連絡先を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-business-card-management-checklist/)、[AIでごみの分別と回収日を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-waste-sorting-schedule-checklist/)、[AIでプロンプトを管理・再利用するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 固定費と変動費を分けて記録する

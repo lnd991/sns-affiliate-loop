@@ -47,6 +47,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 会議の進め方は[オンラインミーティングの記事](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/)、音声環境は[ヘッドセットの記事](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
 
+関連する記事として、[在宅ワークのリモートツール活用 — 目的別の選び方と定着](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/)、[在宅ワークの集中用BGM・ホワイトノイズの選び方](/sns-affiliate-loop/2026/12/12/focus-bgm-white-noise/)も合わせて確認できます。
+
 ## まとめ
 
 - 会議・チャット・進捗管理を、目的ごとに分けて選ぶ

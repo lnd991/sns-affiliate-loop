@@ -44,6 +44,8 @@ IPv6のマルチWANでは、それぞれの回線から別々のプレフィッ�
 
 一度に複数を変えず、片方ずつ試すと切り分けやすくなります。
 
+関連する記事として、[複数回線のIPv6負荷分散を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-load-balancing-checklist/)、[IPv6のマルチキャストDNS（mDNS）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-dns-checklist/)、[IPv6のNPTv6を導入する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-nptv6-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 2本目の目的を決め、プレフィックスを両方広告するか決める

@@ -56,7 +56,7 @@ MTUが1280まで小さいと1レコードの送信元は約75件まで減り、�
 
 MTUやMLDの設定を変えていたら、控えた値に一つずつ戻し、保存して機器を再起動します。再接続後にIPv6アドレスの取得、`ping -6 ff02::1%<インターフェース>`、参加グループ、映像の再生を再確認し、再度キャプチャして欠落がないかを見ます。
 
-関連する記事として、[MLDv2のクエリア選出とSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-querier-checklist/)、[MLDv2の最大応答コードとSSM応答を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-max-response-checklist/)、[MLDv2のリスナー報告をSSMで確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-listener-checklist/)も合わせて確認できます。
+関連する記事として、[MLDv2のクエリア選出とSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-querier-checklist/)、[MLDv2の最大応答コードとSSM応答を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-max-response-checklist/)、[MLDv2のリスナー報告をSSMで確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-listener-checklist/)、[MLDv2のSSMでインターフェース番号（zone ID）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-interface-index-checklist/)、[MLDv1とMLDv2が共存するときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-version-checklist/)、[MLDv2でASMとSSMが混在するときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-asm-checklist/)も合わせて確認できます。
 
 ## まとめ
 

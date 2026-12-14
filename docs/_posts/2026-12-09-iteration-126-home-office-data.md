@@ -30,6 +30,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - **データと作業設計**: データ管理と作業設計（[在宅ワークの生産性と品質](/sns-affiliate-loop/2026/12/09/iteration-123-home-office-productivity/)も参照）を統合し、データの活用を最大化します。
 - **環境とデータ**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参照）とデータ管理を統合し、データ操作の効率を高めます。
 
+関連する記事として、[在宅ワークの品質管理 — 成果物を守る基準と確認](/sns-affiliate-loop/2026/12/09/iteration-125-home-office-quality/)、[集中時間を守る通知の整理](/sns-affiliate-loop/2026/12/12/focus-notifications/)も合わせて確認できます。
+
 ## まとめ
 
 - データを分類・保存・整理する

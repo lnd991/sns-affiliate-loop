@@ -89,6 +89,8 @@ affiliate_advertiser: "Amazon"
 - 誤りを修正した箇所
 - 原本の保管場所
 
+関連する記事として、[AIで名刺・連絡先を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-business-card-management-checklist/)、[AIで新規顧客の受け入れを効率化するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-client-onboarding-checklist/)、[AIでセミナー・イベントの運営を効率化するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-event-operations-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と対象を先に決める

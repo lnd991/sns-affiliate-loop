@@ -114,6 +114,8 @@ translation_key: ai-hometown-tax-donation-checklist
 - 来年も続けるか
 - 公式: [国税庁](https://www.nta.go.jp/)
 
+関連する記事として、[AIでオンライン講座を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-online-course-selection-checklist/)、[AIで文字起こしツールを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-transcription-tool-selection-checklist/)、[AIで食品表示を読むチェックリスト](/sns-affiliate-loop/2026/12/14/ai-food-label-reading-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 寄附の目的と今年の合計を決める

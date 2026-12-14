@@ -91,6 +91,8 @@ translation_key: ai-negotiation-prep-checklist
 
 （[OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)、[経済産業省 AI事業者ガイドライン検討会](https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/index.html)）
 
+関連する記事として、[AIで1on1面談の準備をするチェックリスト](/sns-affiliate-loop/2026/12/13/ai-one-on-one-meeting-prep-checklist/)、[AIで賃貸住宅の退去を準備するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-rental-move-out-checklist/)、[AIで新規顧客の受け入れを効率化するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-client-onboarding-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と最低限の結果を決める

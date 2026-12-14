@@ -36,6 +36,8 @@ MicrosoftはWindows 10のサポートを2025年10月14日に終了し、通常�
 
 関連して、[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)や[動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)も参考にしてください。
 
+関連する記事として、[在宅ワークのノートPCとデスクトップPC — 用途別の選び方](/sns-affiliate-loop/2026/12/09/iteration-078-home-office-pc-choice/)、[在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/)も合わせて確認できます。
+
 ## まとめ
 
 - 在宅ワークのPCでは、OS更新とサポート終了後の移行確認を行う

@@ -100,6 +100,8 @@ affiliate_advertiser: "楽天市場"
 - メモの整理は[AIでメモを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-notes-organization-checklist/)も参考にする
 - 公式: [厚生労働省](https://www.mhlw.go.jp/)
 
+関連する記事として、[AIで車の維持費を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-car-cost-management-checklist/)、[AIでごみの分別と回収日を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-waste-sorting-schedule-checklist/)、[AIでプロンプトを管理・再利用するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 家じゅうの薬を一か所に集める

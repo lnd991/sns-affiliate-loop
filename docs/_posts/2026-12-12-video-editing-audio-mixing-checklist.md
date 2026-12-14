@@ -31,6 +31,8 @@ translation_key: video-editing-audio-mixing-checklist
 
 書き出したファイルは、元の素材と別のフォルダに保存し、ファイル名に日付と用途を入れます。書き出し後に一度再生し、音が欠けていないか、左右のチャンネルが意図どおりか、冒頭と末尾に不要な音が入っていないかを確認します。元の音声ファイルは消さずに残しておくと、やり直しができます。
 
+関連する記事として、[動画編集のトランジションを入れる前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/video-editing-transitions-checklist/)、[動画編集でポッドキャスト用に書き出す前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/video-editing-podcast-workflow-checklist/)、[動画のBGM選びの導入前確認チェックリスト](/sns-affiliate-loop/2026/12/12/video-editing-music-selection-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 始める前に、音量の基準、ノイズ除去、BGMと声のバランス、書き出し設定、モニター環境、練習素材の6項目を確認する

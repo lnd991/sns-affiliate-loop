@@ -117,6 +117,8 @@ translation_key: ai-scholarship-application-preparation-checklist
 - 貸与の場合は[AIで奨学金の返還計画を立てるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-student-loan-repayment-plan-checklist/)も参考にする
 - 公式: [日本学生支援機構](https://www.jasso.go.jp/)
 
+関連する記事として、[AIで賃貸住宅の退去を準備するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-rental-move-out-checklist/)、[AIで発表の想定質問を準備するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-presentation-qa-checklist/)、[個人事業の承継・事業継承チェックリスト — 家族・従業員への引き継ぎ準備11項目](/sns-affiliate-loop/2026/12/14/ai-sole-proprietor-business-succession-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 募集の時期と種類を公式で確認する

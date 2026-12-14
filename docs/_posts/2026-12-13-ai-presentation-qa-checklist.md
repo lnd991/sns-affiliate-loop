@@ -90,6 +90,8 @@ translation_key: ai-presentation-qa-checklist
 
 （[OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)）
 
+関連する記事として、[AIで奨学金の申請を準備するチェックリスト](/sns-affiliate-loop/2026/12/14/ai-scholarship-application-preparation-checklist/)、[AIで賃貸住宅の退去を準備するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-rental-move-out-checklist/)、[AIでワーケーション（旅先の在宅ワーク）を準備するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-workation-travel-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 聴衆と目的をAIに伝える

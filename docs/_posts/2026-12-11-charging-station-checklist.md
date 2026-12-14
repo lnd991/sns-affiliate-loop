@@ -30,6 +30,8 @@ affiliate_advertiser: "Amazon"
 
 導入したら、充電する機器が置けるかと、充電が始まるかを確認します。置き場所が合わない場合は、位置を調整します。ケーブルが邪魔になる場合は、取り回しを見直します。
 
+関連する記事として、[スイッチ潤滑ステーションの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-lube-station-checklist/)、[ワークステーションの見直し — 定期的に作業環境を点検する](/sns-affiliate-loop/2026/12/09/iteration-110-home-office-workstation-assessment/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に充電する機器、置き場所、電源の取り方、ケーブルの取り回し、同時充電、料金条件を確認する
