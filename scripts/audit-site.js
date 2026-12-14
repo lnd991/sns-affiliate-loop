@@ -169,3 +169,7 @@ console.log(`posts: ${posts.length} (ja: ${byLang.ja || 0})`);
 console.log(`locales: ${locales.length} langs, groups: ${groupStats.total}, missingJa: ${groupStats.missingJa.length}, incomplete: ${groupStats.incomplete.length}`);
 console.log(`orphans: ${orphans.length} (ja ${jaOrphans.length}), broken internal links: ${broken.length}`);
 console.log(`written: outputs/crawl-audit-${date}.md / .json`);
+if (process.argv.includes('--ci') && (orphans.length > 0 || broken.length > 0)) {
+  console.error(`audit --ci: FAIL orphans=${orphans.length} brokenLinks=${broken.length} (see outputs/crawl-audit-${date}.md)`);
+  process.exit(1);
+}

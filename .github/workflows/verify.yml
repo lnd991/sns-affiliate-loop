@@ -38,6 +38,9 @@ jobs:
       - name: Check duplicate posts
         run: node scripts/check-duplicates.js
 
+      - name: Check orphan posts and broken internal links
+        run: node scripts/audit-site.js --ci
+
       - name: Test language helpers
         run: node tests/language_test.js
 

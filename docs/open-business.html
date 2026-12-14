@@ -28,6 +28,29 @@ sitemap: true
   <meta name="twitter:description" content="開業届、請求・インボイス、経費記録、税金準備の確認項目をまとめた案内ページです。">
   <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <meta name="twitter:image:alt" content="{{ site.title }} - 開業・税金の準備ガイド">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "開業届はいつ確認すればよいですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "事業の開始に合わせて、提出前の確認項目を揃えるのが基本です。開業届チェックリストで提出前の確認ができます。" }
+      },
+      {
+        "@type": "Question",
+        "name": "請求書には何を記載すればよいですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "請求番号、発行日、取引内容、金額などの基本項目を確認し、記載項目の漏れがないか点検します。詳細は請求書発行チェックリストで確認できます。" }
+      },
+      {
+        "@type": "Question",
+        "name": "経費はどのように記録すればよいですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "支出ごとに日付・内容・金額を記録し、勘定科目へ分類すると確定申告の準備がしやすくなります。副業の経費記録チェックリストと経費分類チェックリストで確認できます。" }
+      }
+    ]
+  }
+  </script>
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
@@ -91,6 +114,17 @@ sitemap: true
     <ul>
       <li><a href="{{ '/2026/12/14/ai-sole-proprietor-business-succession-checklist/' | relative_url }}">個人事業の承継・事業継承チェックリスト</a> — 家族・従業員への引き継ぎ準備</li>
     </ul>
+
+    <h2>よくある質問</h2>
+
+    <h3>開業届はいつ確認すればよいですか？</h3>
+    <p>事業の開始に合わせて、提出前の確認項目を揃えるのが基本です。<a href="{{ '/2026/12/12/opening-notification-checklist/' | relative_url }}">開業届チェックリスト</a>で提出前の確認ができます。</p>
+
+    <h3>請求書には何を記載すればよいですか？</h3>
+    <p>請求番号、発行日、取引内容、金額などの基本項目を確認し、記載項目の漏れがないか点検します。詳細は<a href="{{ '/2026/12/12/invoice-issuance-checklist/' | relative_url }}">請求書発行チェックリスト</a>で確認できます。</p>
+
+    <h3>経費はどのように記録すればよいですか？</h3>
+    <p>支出ごとに日付・内容・金額を記録し、勘定科目へ分類すると確定申告の準備がしやすくなります。<a href="{{ '/2026/12/13/side-job-expense-record-checklist/' | relative_url }}">副業の経費記録チェックリスト</a>と<a href="{{ '/2026/12/12/freelance-expense-categorization-checklist/' | relative_url }}">フリーランスの経費分類チェックリスト</a>で確認できます。</p>
 
     <p class="back"><a href="{{ '/start.html' | relative_url }}">← 在宅ワークの始め方ロードマップ</a> / <a href="{{ '/guide.html' | relative_url }}">環境づくりガイド →</a></p>
   </main>

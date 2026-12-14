@@ -28,6 +28,29 @@ sitemap: true
   <meta name="twitter:description" content="在宅ワークを始める順序をステップ別にまとめた案内ページです。">
   <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <meta name="twitter:image:alt" content="{{ site.title }} - 在宅ワークの始め方ロードマップ">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "在宅ワークを始める前に最初に確認すべきことは何ですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "勤務形態と労働時間の考え方を先に確認し、そのうえで作業場所とPC・回線を用意する順序がおすすめです。テレワークの労働時間管理の考え方から確認できます。" }
+      },
+      {
+        "@type": "Question",
+        "name": "作業環境はどこから整えればよいですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "机・椅子・照明などの基本点検から始め、画面と椅子の位置を整えます。在宅ワークのデスク環境を整えるチェックリストと環境づくりガイドを参照してください。" }
+      },
+      {
+        "@type": "Question",
+        "name": "副業として始める場合の手続きは何を確認しますか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "経費の記録方法と開業届の提出前確認を先に揃えておくと、開始後の事務作業が安定します。開業届の提出前に確認することと副業の経費記録チェックリストを確認してください。" }
+      }
+    ]
+  }
+  </script>
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
@@ -88,6 +111,17 @@ sitemap: true
       <li><a href="{{ '/2026/12/11/iteration-143-work-start-check/' | relative_url }}">在宅ワークの始業前チェック</a> — 毎朝5分で確認する電源・通信・資料</li>
       <li><a href="{{ '/2026/12/09/iteration-079-home-office-pc-maintenance/' | relative_url }}">在宅ワークのPCメンテナンス</a> — ほこり・熱・空き容量の管理</li>
     </ul>
+
+    <h2>よくある質問</h2>
+
+    <h3>在宅ワークを始める前に最初に確認すべきことは何ですか？</h3>
+    <p>勤務形態と労働時間の考え方を先に確認し、そのうえで作業場所とPC・回線を用意する順序がおすすめです。<a href="{{ '/2026/12/09/iteration-072-telework-work-hours/' | relative_url }}">テレワークの労働時間管理の考え方</a>から確認できます。</p>
+
+    <h3>作業環境はどこから整えればよいですか？</h3>
+    <p>机・椅子・照明などの基本点検から始め、画面と椅子の位置を整えます。<a href="{{ '/2026/12/09/iteration-067-home-desk-checklist/' | relative_url }}">在宅ワークのデスク環境を整えるチェックリスト</a>と<a href="{{ '/guide.html' | relative_url }}">環境づくりガイド</a>を参照してください。</p>
+
+    <h3>副業として始める場合の手続きは何を確認しますか？</h3>
+    <p>経費の記録方法と開業届の提出前確認を先に揃えておくと、開始後の事務作業が安定します。<a href="{{ '/2026/12/11/business-opening-notification-checklist/' | relative_url }}">開業届の提出前に確認すること</a>と<a href="{{ '/2026/12/13/side-job-expense-record-checklist/' | relative_url }}">副業の経費記録チェックリスト</a>を確認してください。</p>
 
     <p class="back"><a href="{{ '/guide.html' | relative_url }}">← 環境づくりガイド</a> / <a href="{{ '/open-business.html' | relative_url }}">開業・税金の準備ガイド →</a></p>
   </main>

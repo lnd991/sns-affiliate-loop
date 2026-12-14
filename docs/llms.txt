@@ -13,7 +13,7 @@ Base URL: {{ site.url }}{{ site.baseurl }}/
 サイトマップ: {{ '/sitemap.xml' | absolute_url }}
 RSS: {{ '/feed.xml' | absolute_url }}
 カテゴリ一覧: {% for category in site.data.editorial.categories %}[{{ category.label }}]({{ '/categories/' | append: category.key | append: '/' | absolute_url }}){% unless forloop.last %} / {% endunless %}{% endfor %}
-記事一覧は各カテゴリの新しい順に最大100件を掲載しています。残りの記事はサイトマップとカテゴリページから参照できます。
+記事一覧は各カテゴリの新しい順に最大100件を説明付きで掲載し、末尾に全日本語記事のタイトル一覧を掲載しています。残りの詳細はサイトマップとカテゴリページから参照できます。
 
 ### このサイトについて
 
@@ -39,4 +39,11 @@ RSS: {{ '/feed.xml' | absolute_url }}
 {% for post in cat_posts limit: 100 %}
 - [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
 {% endfor %}
+{% endfor %}
+
+## 全記事タイトル（日本語）
+
+{% assign all_ja_posts = site.posts | where: "lang", "ja" %}
+{% for post in all_ja_posts %}
+- [{{ post.title }}]({{ post.url | absolute_url }})
 {% endfor %}
