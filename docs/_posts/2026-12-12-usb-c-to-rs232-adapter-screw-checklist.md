@@ -66,6 +66,8 @@ D-subには、ピンとソケットの性別とは別に、ネジの性別があ
 3. ドライバを入れ、アダプターがCOMポートとして認識されるか確認する。
 4. ネジを締めてから、速度・データ長・パリティ・フロー制御を機器側と合わせる。
 
+関連する記事として、[USB-C→RS-232アダプターのポート構成の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-port-checklist/)、[USB-C→RS-232アダプターのシールドとグランドの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-shield-checklist/)、[USB-C→RS-232ジェンダーチェンジャーの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-gender-changer-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - ネジの規格は4-40 UNCかM3かを説明書で確認し、見た目だけで互換と判断しない

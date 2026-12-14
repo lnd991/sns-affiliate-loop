@@ -30,6 +30,8 @@ affiliate_advertiser: "EMEAO!"
 
 依頼が始まったら、入力形式の指定どおりに納品されているかを確認します。対象業務の範囲が変わる場合は、依頼前に範囲と料金条件を確認します。資料は業務上必要な範囲で共有し、不要になった資料の扱いを見直します。
 
+関連する記事として、[給与計算代行の発注手順 — 業務範囲の確認と進め方](/sns-affiliate-loop/2026/12/11/payroll-outsourcing-checklist/)、[DM発送代行の発注手順 — 発送物の確認と進め方](/sns-affiliate-loop/2026/12/11/direct-mail-shipping-checklist/)、[アプリ開発の発注手順 — 必要な機能の整理と確認項目](/sns-affiliate-loop/2026/12/11/app-development-ordering-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 発注前に対象業務の範囲、入力形式、納品の形、確認方法、個人情報の扱い、料金条件を確認する

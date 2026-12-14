@@ -42,7 +42,7 @@ affiliate_advertiser: "Amazon"
 
 アドレスが見つからないときは、電源電圧、SDAとSCLの入れ替え、プルアップの強さ、アドレス設定を順に疑います。過電圧が心配なら、接続機器を外してアダプター側の電圧を測ってからつなぎます。箱とレシート、保証の案内は保管しましょう。
 
-関連する記事として、[USB-C→DALI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dali-adapter-checklist/)、[USB-C→Modbus変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-modbus-adapter-checklist/)、[USB-C→DMX変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dmx-adapter-checklist/)も合わせて確認できます。
+関連する記事として、[USB-C→DALI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dali-adapter-checklist/)、[USB-C→Modbus変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-modbus-adapter-checklist/)、[USB-C→DMX変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dmx-adapter-checklist/)、[USB-C→DC変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-dc-adapter-checklist/)、[USB-C→パラレルポート変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-parallel-adapter-checklist/)、[USB-C→PCカード変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-pcmcia-adapter-checklist/)も合わせて確認できます。
 
 ## まとめ
 

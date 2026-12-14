@@ -44,6 +44,8 @@ IPv6パススルーは、ルーターがIPv6を自分で終端せず、ONUや上
 
 つながらないときは、ルーターの再起動、ファームウェア、プロバイダの推奨設定の順に確認します。一度に一つずつ変えると、原因を切り分けやすくなります。
 
+関連する記事として、[6to4を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-6to4-checklist/)、[Teredoを使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-teredo-checklist/)、[IPv6のエニーキャストを自宅で使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-anycast-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的と契約の方式を決め、パススルーとブリッジの用語は説明書で確認する

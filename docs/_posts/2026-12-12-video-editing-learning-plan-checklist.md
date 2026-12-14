@@ -35,6 +35,8 @@ translation_key: video-editing-learning-plan-checklist
 
 料金がかかる講座やソフトは、無料期間が終わる日をカレンダーに入れておきます。自動更新の場合は、更新の前に続けるかどうかを決め、解約するなら手順と期限を確認しておきます。
 
+関連する記事として、[動画編集の学習チャレンジを設計する前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-learning-challenge-checklist/)、[動画編集の作品づくりを始める前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-portfolio-project-checklist/)、[動画編集の依頼を受ける前のヒアリング確認](/sns-affiliate-loop/2026/12/12/video-editing-client-brief-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 始める前に、目標、使うソフト、学習時間、練習素材、成果物、料金の6項目を書き出す

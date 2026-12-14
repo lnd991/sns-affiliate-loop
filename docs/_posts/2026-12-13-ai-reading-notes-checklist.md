@@ -95,7 +95,7 @@ AIは要約や用語の説明を手伝ってくれますが、本に書かれて
 - 次のテーマを決める
 - 不要なメモは削除する
 
-関連する記事として、[AIで社内の用語集を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-glossary-creation-checklist/)、[AIで採用の求人票を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-hiring-job-posting-checklist/)、[AIで表計算の数式を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-spreadsheet-formula-checklist/)、[AIで旅行のしおりと持ち物リストを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-travel-itinerary-checklist/)、[AIで画像を作る前の安全チェックリスト](/sns-affiliate-loop/2026/12/12/ai-image-generation-safety-checklist/)、[AIで自分の声を使ってナレーションを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-voice-narration-checklist/)も合わせて確認できます。
+関連する記事として、[AIで社内の用語集を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-glossary-creation-checklist/)、[AIで採用の求人票を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-hiring-job-posting-checklist/)、[AIで表計算の数式を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-spreadsheet-formula-checklist/)、[AIで旅行のしおりと持ち物リストを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-travel-itinerary-checklist/)、[AIで画像を作る前の安全チェックリスト](/sns-affiliate-loop/2026/12/12/ai-image-generation-safety-checklist/)、[AIで自分の声を使ってナレーションを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-voice-narration-checklist/)、[AIでオンラインレビューへの返信を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-review-response-checklist/)、[AIで夏休みの自由研究を進めるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-summer-research-project-checklist/)、[AIで自治体の子育て支援を調べるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-childcare-support-research-checklist/)も合わせて確認できます。
 
 ## まとめ
 

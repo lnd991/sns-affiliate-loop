@@ -44,6 +44,8 @@ affiliate_advertiser: "楽天市場"
 
 数日使って、手首が反っていないか、クリックのたびに手を持ち替えていないかを見ます。カーソルが飛ぶ、切れるときは、レシーバーをPC本体の端子に直接差し、Wi-FiルーターやUSB 3.0の機器から離し、必要なら延長ケーブルで位置を変えます。それでも改善しない場合は、返品や交換の期限を確認して早めに連絡します。
 
+関連する記事として、[ワイヤレステンキーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/wireless-numpad-selection-checklist/)、[ワイヤレスタッチパッドの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/wireless-trackpad-selection-checklist/)、[マウス用グリップテープの導入前確認](/sns-affiliate-loop/2026/12/12/mouse-grip-tape-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 接続方式と遅延は、PCの端子・OSの対応と、周囲の無線機器、用途の水準から決める

@@ -56,6 +56,8 @@ affiliate_advertiser: "Amazon"
 3. 合計重量と耐荷重、ネジの径と長さを説明書で照合する
 4. 送料込みの総額と返品条件を比較する
 
+関連する記事として、[ノートPCスタンドを下に置けるモニター台｜導入前チェックリスト](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-laptop-stand-checklist/)、[モニター台とノートPCの併用｜導入前チェックリスト](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-laptop-combo-checklist/)、[モニターの映り込み（グレア）を減らすチェックリスト](/sns-affiliate-loop/2026/12/13/monitor-glare-reduction-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 台座はモニターを載せた状態で実測する

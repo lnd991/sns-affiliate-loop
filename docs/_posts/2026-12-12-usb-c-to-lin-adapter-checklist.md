@@ -44,6 +44,8 @@ affiliate_advertiser: "Amazon"
 
 トランシーバの電源が車両から供給されるタイプは、ヒューズの位置と容量も説明書で確認し、必要以上に車両の配線をいじらないようにします。
 
+関連する記事として、[USB-C→SFP変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-ethernet-sfp-checklist/)、[USB-C→JTAG変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-jtag-adapter-checklist/)、[USB-C→パラレルポート変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-parallel-adapter-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に、対応規格、アイソレーション、ドライバ/ソフト、配線端子、終端、料金の6項目を、接続する機器の説明書と突き合わせる

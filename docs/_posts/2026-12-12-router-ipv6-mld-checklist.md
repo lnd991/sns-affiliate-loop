@@ -35,7 +35,7 @@ MLDクエリアは、受信者がまだ参加しているかを定期的に問�
 
 問題が出たら、変更は一度に一つだけ戻し、日時と設定値をメモします。元に戻すときは記録した値に戻して保存し、機器を再起動して端末を再接続した後、IPv6アドレスの取得と主要機能の両方を再確認します。未知のマルチキャストを全ポートへ流す設定がある機種では、一時的にそれを有効にすると、スヌーピングの取りこぼしが原因かを切り分けやすくなります。
 
-関連する記事として、[IPv6のMLDプロキシを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-proxy-checklist/)、[IPv6のMLDファストリーブを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-fast-leave-checklist/)、[IPv6のMLDと重複アドレス検出（DAD）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-dad-checklist/)も合わせて確認できます。
+関連する記事として、[IPv6のMLDプロキシを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-proxy-checklist/)、[IPv6のMLDファストリーブを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-fast-leave-checklist/)、[IPv6のMLDと重複アドレス検出（DAD）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-dad-checklist/)、[IPv4 over IPv6方式の違いを確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ipv4-over-ipv6-method-checklist/)、[IPv6のIPsec（トランスポートモード）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ipsec-transport-checklist/)、[MLDスヌーピングの転送テーブルを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-table-checklist/)も合わせて確認できます。
 
 ## まとめ
 

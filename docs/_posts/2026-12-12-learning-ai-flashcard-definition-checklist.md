@@ -43,7 +43,7 @@ AIが作る定義は、「〜のことをいう」という言い回しや、例
 
 使い始めたら、答えを見ずに言えたかどうかで自己採点します。説明が出てこないカードは、定義が長すぎるか、用語が曖昧な可能性があります。条件を一つに絞ってカードを分け、定義を短くします。同じ用語で何度も間違えるなら、定義を詳しくするより、条件別に分けたほうが思い出しやすくなります。似た用語を続けて間違えるときは、2枚を並べて違いを1行ずつ書き足します。月に一度は、古くなった定義と使っていないカードを見直し、更新するか削除します。
 
-関連する記事として、[AIで概念カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-concept-checklist/)、[AIで定義カードと例カードを分けるときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-definition-vs-example-checklist/)、[AIで例文カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-sentence-checklist/)も合わせて確認できます。
+関連する記事として、[AIで概念カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-concept-checklist/)、[AIで定義カードと例カードを分けるときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-definition-vs-example-checklist/)、[AIで例文カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-sentence-checklist/)、[AIで語呂合わせ・記憶術を作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-mnemonic-generation-checklist/)、[AIで基本カード（表裏の一問一答）を作るときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-basic-checklist/)、[AIでリーチカードを直すときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-leech-checklist/)も合わせて確認できます。
 
 ## まとめ
 

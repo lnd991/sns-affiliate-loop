@@ -32,6 +32,8 @@ USB-Aの端子を持つマウス、キーボード、USBメモリ、プリンタ
 
 給電しながら使う場合は、充電の表示が続くかと、アダプターや端子が異常に熱くならないかを見ます。熱い、または接続が頻繁に切れるときは使用をやめ、機器かアダプターのどちらに原因があるかを、別の組み合わせで切り分けます。抜き差しは端子を持ってまっすぐ行い、ケーブルごと引っ張らないようにします。
 
+関連する記事として、[USB-C→Mini-USB変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-mini-usb-adapter-checklist/)、[USB-C→PS/2変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-ps2-adapter-checklist/)、[USB-C→FireWire変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-firewire-adapter-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 買う前に、接続する機器の端子とUSB-Cポートの向き、OTG対応、給電と転送の用途を書き出す

@@ -35,6 +35,8 @@ translation_key: router-ipv6-wireguard-multiple-peers-checklist
 
 戻すときは、変更前の設定ファイルと`wg showconf`の出力を保管しておきます。`wg-quick down`で経路ごと止められるので、切り分け中は元のファイルに戻して再適用するのが確実です。遠隔から設定する場合は、戻せなくならないよう、作業者と連絡手段、復旧の入口を先に決めておきます。
 
+関連する記事として、[WireGuardクライアントを設定する前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-client-checklist/)、[WireGuardで自宅LAN全体にアクセスする前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-lan-access-checklist/)、[WireGuardのピア設定を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-peer-config-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - ピアごとに鍵を分け、公開鍵・端末名・アドレスの対応表を残す

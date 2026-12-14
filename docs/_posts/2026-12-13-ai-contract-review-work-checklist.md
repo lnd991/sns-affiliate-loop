@@ -101,6 +101,8 @@ AIは、長い契約書の要点を拾い出し、確認する点を整理する
 - 修正履歴
 - 署名した版の保存（[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)）
 
+関連する記事として、[AIで年末調整の書類を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-year-end-tax-adjustment-checklist/)、[AIで製品のリコール情報を確認するチェックリスト](/sns-affiliate-loop/2026/12/14/ai-product-recall-check-checklist/)、[AIでクラウドの共有設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-cloud-sharing-settings-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - AIは要点の抽出と疑問の整理に使う

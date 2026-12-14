@@ -50,6 +50,8 @@ translation_key: side-job-expense-record-checklist
 - 副業用と生活用の口座を混ぜる。
 - 申告の要否を、自己判断のままにする。
 
+関連する記事として、[開業時の初期費用を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/business-opening-costs-checklist/)、[消費税の課税事業者になるか判断するチェックリスト](/sns-affiliate-loop/2026/12/13/consumption-tax-taxable-status-checklist/)、[仕事用と個人用でブラウザを分ける](/sns-affiliate-loop/2026/12/12/browser-profile-separation/)も合わせて確認できます。
+
 ## まとめ
 
 副業用の支払い方法を分け、領収書に用途を書き、按分の根拠を残します。申告の要否と住民税の扱いは、条件を確認して判断します。

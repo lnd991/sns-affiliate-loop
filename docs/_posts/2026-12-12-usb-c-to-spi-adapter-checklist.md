@@ -32,6 +32,8 @@ affiliate_advertiser: "Amazon"
 
 届いたら、まず何もつながずにPCへ接続し、認識されるかを確認します。次にテスターで入出力電圧を測り、機器の電源を入れる前の論理レベルを確かめます。最初の通信はクロックを低く設定し、CSが待機時に非選択になっているか、MISOに想定どおりの信号が出るかを確認します。うまく動かないときは、SCLKとMISOの取り違え、CSの極性、GNDの共通接続を順に疑います。
 
+関連する記事として、[USB-C→JTAG変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-jtag-adapter-checklist/)、[USB-C→SFP変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-ethernet-sfp-checklist/)、[USB-C→CAN FD変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-can-fd-adapter-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 買う前に、SPIモードと速度、電圧レベル、チップセレクト数、ドライバ、配線端子、総額を説明書と突き合わせる
