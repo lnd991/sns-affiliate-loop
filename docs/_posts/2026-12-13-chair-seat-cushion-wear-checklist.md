@@ -50,6 +50,8 @@ affiliate_advertiser: "楽天市場"
 - 高さ・奥行きを調整しても、痛みが続く。
 - 耐荷重を超える使い方をしている。
 
+関連する記事として、[椅子のガスシリンダーが下がるときのチェックリスト](/sns-affiliate-loop/2026/12/12/chair-gas-cylinder-checklist/)、[椅子のキャスターと床を傷めないチェックリスト](/sns-affiliate-loop/2026/12/13/chair-caster-floor-protection-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 座面の中央と後ろを押してへたりを確認し、ボルト・高さ・座り方を見直します。薄いクッションで試し、補修部品がなければ買い替えを検討します。

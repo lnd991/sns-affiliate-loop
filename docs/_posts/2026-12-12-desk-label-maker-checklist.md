@@ -36,7 +36,7 @@ affiliate_advertiser: "楽天市場"
 
 届いたら、付属のテープで試しに印字し、次の点を確かめます。文字がかすれずに読めるか、余白と切り取り位置が使いやすいか、貼った面からはがれにくいか、の3点です。貼る前に、貼る面のほこりや油分を拭いておくと、はがれにくくなります。曲面やざらついた面では平らな面より浮きやすいため、短めに切って貼り、端を押さえます。電池式の場合は予備を用意し、長く使わないときは電池を抜いておきます。テープは直射日光を避けて保管し、幅ごとに分けておくと、次に使うときに迷いません。
 
-関連する記事として、[ラベルライターの導入前確認 — 印字する物とテープの確認](/sns-affiliate-loop/2026/12/11/label-printer-checklist/)、[デスク用空気品質モニターの導入前確認](/sns-affiliate-loop/2026/12/12/desk-air-quality-monitor-checklist/)、[デスク用テープディスペンサーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-tape-dispenser-checklist/)も合わせて確認できます。
+関連する記事として、[ラベルライターの導入前確認 — 印字する物とテープの確認](/sns-affiliate-loop/2026/12/11/label-printer-checklist/)、[デスク用空気品質モニターの導入前確認](/sns-affiliate-loop/2026/12/12/desk-air-quality-monitor-checklist/)、[デスク用テープディスペンサーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-tape-dispenser-checklist/)、[デスク用目隠しパネルの導入前確認](/sns-affiliate-loop/2026/12/12/desk-privacy-panel-checklist/)、[デスク用ラミネーターの導入前確認 — 対応サイズ・フィルムの厚み・暖機時間・連続使用・仕上がり・料金](/sns-affiliate-loop/2026/12/12/desk-laminator-checklist/)も合わせて確認できます。
 
 ## まとめ
 

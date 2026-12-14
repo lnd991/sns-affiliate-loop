@@ -50,6 +50,8 @@ affiliate_advertiser: "楽天市場"
 - 規格を確認せずにキャスターを買う。
 - マットの上を走るように移動する。
 
+関連する記事として、[椅子のキャスター交換前チェック](/sns-affiliate-loop/2026/12/12/chair-caster-wheels-checklist/)、[椅子のガスシリンダーが下がるときのチェックリスト](/sns-affiliate-loop/2026/12/12/chair-gas-cylinder-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 床材に合うキャスターと広めのマットを選び、週1回の掃除で砂と髪を取ります。回転が悪くなったら、規格を確認して交換します。
