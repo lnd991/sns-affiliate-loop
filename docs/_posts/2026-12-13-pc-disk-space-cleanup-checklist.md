@@ -52,7 +52,7 @@ affiliate_advertiser: "Amazon"
 - 外付けへ移した後に、元のファイルを確認しない。
 - 容量不足のまま、大型アップデートを強行する。
 
-関連する記事として、[モニターとノートPCの画面を清掃するチェックリスト](/sns-affiliate-loop/2026/12/13/screen-cleaning-checklist/)、[ノートPCのバッテリー残量表示を確かめるチェックリスト](/sns-affiliate-loop/2026/12/13/laptop-battery-gauge-checklist/)、[キーボードのJIS配列とUS配列を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/keyboard-jis-us-layout-checklist/)も合わせて確認できます。
+関連する記事として、[モニターとノートPCの画面を清掃するチェックリスト](/sns-affiliate-loop/2026/12/13/screen-cleaning-checklist/)、[ノートPCのバッテリー残量表示を確かめるチェックリスト](/sns-affiliate-loop/2026/12/13/laptop-battery-gauge-checklist/)、[キーボードのJIS配列とUS配列を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/keyboard-jis-us-layout-checklist/)、[バックアップの復旧訓練チェックリスト](/sns-affiliate-loop/2026/12/12/backup-restore-drill-checklist/)、[画面のちらつき（フリッカー）を切り分けるチェックリスト](/sns-affiliate-loop/2026/12/13/screen-flicker-checklist/)、[外付けドライブを安全に取り外すチェックリスト](/sns-affiliate-loop/2026/12/13/external-drive-safe-removal-checklist/)も合わせて確認できます。
 
 ## まとめ
 

@@ -33,6 +33,8 @@ translation_key: learning-error-log-checklist
 
 見返す日は週に一度など決めておき、そのときに次に試すことを一つだけ選びます。忙しい時期は記録する項目を減らしても止めず、日付と間違えた箇所だけ残しておけば、後から分類を足せます。
 
+関連する記事として、[グループ学習を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-group-study-checklist/)、[人に教えた記録を残す学習法を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-teaching-log-checklist/)、[学習テーマのブレインストーミングを始める前の確認](/sns-affiliate-loop/2026/12/12/learning-brainstorming-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 記録する項目と分類を先に決め、毎回同じ並びで短く残す

@@ -41,6 +41,8 @@ translation_key: learning-speed-reading-checklist
 
 記録は、時間とページ数だけだと速さしか見えません。読んだ後に残せた要点と、説明できなかった部分を1行ずつ書き添えると、次にどこをゆっくり読むべきかが分かります。
 
+関連する記事として、[意図的な練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-deliberate-practice-checklist/)、[グループ学習を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-group-study-checklist/)、[学習プレイリストを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-study-playlist-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的を先に決め、速く読むこと自体を目的にしない

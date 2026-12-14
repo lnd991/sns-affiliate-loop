@@ -30,7 +30,7 @@ affiliate_advertiser: "Amazon"
 
 導入したら、貼る場所と大きさを確認します。貼る場所に合わない場合は、貼る場所を調整します。残りが少なければ、枚数を確認します。
 
-関連する記事として、[赤シートの導入前確認 — 隠す範囲と大きさの確認](/sns-affiliate-loop/2026/12/11/red-sheet-checklist/)、[スケジュール帳の導入前確認 — 書く予定と大きさの確認](/sns-affiliate-loop/2026/12/11/planner-checklist/)、[色鉛筆の導入前確認 — 使う色数と芯の硬さの確認](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/)も合わせて確認できます。
+関連する記事として、[赤シートの導入前確認 — 隠す範囲と大きさの確認](/sns-affiliate-loop/2026/12/11/red-sheet-checklist/)、[スケジュール帳の導入前確認 — 書く予定と大きさの確認](/sns-affiliate-loop/2026/12/11/planner-checklist/)、[色鉛筆の導入前確認 — 使う色数と芯の硬さの確認](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/)、[テンプレートの導入前確認 — 使う図形と穴の大きさの確認](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/)、[砂時計の導入前確認 — 計れる時間と砂の量の見方](/sns-affiliate-loop/2026/12/12/hourglass-checklist/)、[動画の絵コンテ作成の導入前確認 — 目的とカット割りの粒度を先に決める](/sns-affiliate-loop/2026/12/12/video-editing-storyboard-checklist/)も合わせて確認できます。
 
 ## まとめ
 

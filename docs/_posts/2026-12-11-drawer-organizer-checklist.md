@@ -30,6 +30,8 @@ affiliate_advertiser: "Amazon"
 
 導入したら、小物を入れて、取り出しやすいかと、引き出しに入るかを確認します。取り出しにくい場合は、入れる小物の範囲を見直します。大きさが合わない場合は、入れる場所を調整します。
 
+関連する記事として、[レターケースの導入前確認 — 入れる郵便物と置き場所の確認](/sns-affiliate-loop/2026/12/11/letter-case-checklist/)、[モニター下収納の導入前確認 — 入れる小物と高さの確認](/sns-affiliate-loop/2026/12/11/under-monitor-storage-checklist/)、[デスク下収納の導入前確認 — 脚との干渉と引き出し方の確認](/sns-affiliate-loop/2026/12/11/under-desk-storage-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に小物の範囲、置き場所、大きさ、仕切りの数、取り出し方、料金条件を確認する

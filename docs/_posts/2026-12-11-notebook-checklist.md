@@ -30,7 +30,7 @@ affiliate_advertiser: "Amazon"
 
 導入したら、書いてみて、書きやすいかと、置き場所に入るかを確認します。書きにくい場合は、書く内容の範囲を見直します。置き場所が合わない場合は、置く場所を調整します。
 
-関連する記事として、[リングノートの導入前確認 — 書く内容と開き方の確認](/sns-affiliate-loop/2026/12/11/ring-notebook-checklist/)、[スケジュール帳の導入前確認 — 書く予定と大きさの確認](/sns-affiliate-loop/2026/12/11/planner-checklist/)、[赤シートの導入前確認 — 隠す範囲と大きさの確認](/sns-affiliate-loop/2026/12/11/red-sheet-checklist/)も合わせて確認できます。
+関連する記事として、[リングノートの導入前確認 — 書く内容と開き方の確認](/sns-affiliate-loop/2026/12/11/ring-notebook-checklist/)、[スケジュール帳の導入前確認 — 書く予定と大きさの確認](/sns-affiliate-loop/2026/12/11/planner-checklist/)、[赤シートの導入前確認 — 隠す範囲と大きさの確認](/sns-affiliate-loop/2026/12/11/red-sheet-checklist/)、[テンプレートの導入前確認 — 使う図形と穴の大きさの確認](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/)、[ノートカバーの導入前確認 — 収納する冊数と留め具の確認](/sns-affiliate-loop/2026/12/11/notebook-cover-checklist/)、[砂時計の導入前確認 — 計れる時間と砂の量の見方](/sns-affiliate-loop/2026/12/12/hourglass-checklist/)も合わせて確認できます。
 
 ## まとめ
 

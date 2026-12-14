@@ -45,7 +45,7 @@ affiliate_advertiser: "Amazon"
 - 省電力設定を全部無効にして、バッテリーの持ちを悪くする。
 - 変更前の値を控えていない。
 
-関連する記事として、[PCの空き容量を確保するチェックリスト](/sns-affiliate-loop/2026/12/13/pc-disk-space-cleanup-checklist/)、[ノートPCのバッテリー残量表示を確かめるチェックリスト](/sns-affiliate-loop/2026/12/13/laptop-battery-gauge-checklist/)、[モニターの色温度と表示設定チェックリスト](/sns-affiliate-loop/2026/12/12/monitor-color-temperature-checklist/)も合わせて確認できます。
+関連する記事として、[PCの空き容量を確保するチェックリスト](/sns-affiliate-loop/2026/12/13/pc-disk-space-cleanup-checklist/)、[ノートPCのバッテリー残量表示を確かめるチェックリスト](/sns-affiliate-loop/2026/12/13/laptop-battery-gauge-checklist/)、[モニターの色温度と表示設定チェックリスト](/sns-affiliate-loop/2026/12/12/monitor-color-temperature-checklist/)、[モニターのリフレッシュレート設定チェックリスト](/sns-affiliate-loop/2026/12/13/monitor-refresh-rate-checklist/)、[バックアップの復旧訓練チェックリスト](/sns-affiliate-loop/2026/12/12/backup-restore-drill-checklist/)、[外付けドライブを安全に取り外すチェックリスト](/sns-affiliate-loop/2026/12/13/external-drive-safe-removal-checklist/)も合わせて確認できます。
 
 ## まとめ
 

@@ -58,7 +58,7 @@ affiliate_advertiser: "楽天市場"
 
 設置したら、蓋が閉まるか、ケーブルが引っ張られていないか、アダプターの近くで熱がこもっていないかを見ます。台のぐらつきと、画面の高さもあわせて確認します。
 
-関連する記事として、[ケーブルチューブを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-tube-checklist/)、[ケーブルスリーブを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-sleeve-checklist/)、[ケーブルトレーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-tray-checklist/)も合わせて確認できます。
+関連する記事として、[ケーブルチューブを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-tube-checklist/)、[ケーブルスリーブを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-sleeve-checklist/)、[ケーブルトレーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-tray-checklist/)、[ケーブルラベルを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-label-checklist/)、[ケーブルの通り道を下に通せるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-route-checklist/)、[ケーブル巻きテープ（マジックテープ）を下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-wrap-checklist/)も合わせて確認できます。
 
 ## まとめ
 

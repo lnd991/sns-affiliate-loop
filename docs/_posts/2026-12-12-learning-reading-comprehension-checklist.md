@@ -43,6 +43,8 @@ translation_key: learning-reading-comprehension-checklist
 
 読み違いが多いなら、精読する範囲を広げます。語で止まりすぎているなら、調べる基準を「主張に関わる語だけ」に狭めます。知識不足が多いなら、読解ではなく用語の復習を先に足します。
 
+関連する記事として、[意図的な練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-deliberate-practice-checklist/)、[グループ学習を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-group-study-checklist/)、[精査的質問（なぜ・どうしてと問う復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaborative-interrogation-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的を先に決め、精読する部分と速く読む部分を分ける

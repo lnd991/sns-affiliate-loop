@@ -30,6 +30,8 @@ affiliate_advertiser: "一括.jp"
 
 利用が始まったら、入出庫の流れが注文の流れに合っているかを確認します。保管する商品の種類や数量が変わる場合は、利用前に条件を確認します。配送先情報は業務上必要な範囲で扱い、不要になった情報の扱いを見直します。
 
+関連する記事として、[電子契約の利用前確認 — 契約業務の進め方と確認項目](/sns-affiliate-loop/2026/12/11/electronic-contract-checklist/)、[レンタルスペースの利用前確認 — 小さな集まりの場所決め](/sns-affiliate-loop/2026/12/11/rental-space-checklist/)、[Web会議の録画・録音・文字起こしの保管と削除](/sns-affiliate-loop/2026/12/12/meeting-recording-retention-and-deletion/)も合わせて確認できます。
+
 ## まとめ
 
 - 利用前に保管する商品、入出庫の流れ、発送の方法、契約期間、料金条件、個人情報の扱いを確認する

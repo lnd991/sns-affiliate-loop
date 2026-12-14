@@ -51,6 +51,8 @@ affiliate_advertiser: "楽天市場"
 
 目の痛み、かすみ、充血、まぶしさ、頭痛が続くときは眼科へ、首肩腰の痛みや手のしびれが続くときは整形外科や勤務先の産業医に相談します。調整を数日試しても改善しない、症状が強くなる、しびれや力の入りにくさがある場合は、自分で判断せず早めに受診してください。
 
+関連する記事として、[デスクの上を拭く・消毒するチェックリスト](/sns-affiliate-loop/2026/12/13/desk-surface-cleaning-checklist/)、[デスク・椅子・モニターの高さを測って合わせるチェックリスト](/sns-affiliate-loop/2026/12/12/desk-chair-monitor-height-measurement-checklist/)、[デスク上の書類をペーパーレスにするチェックリスト](/sns-affiliate-loop/2026/12/13/desk-paperless-files-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 距離は腕の長さを起点に、40cm以上を守りつつ読みやすさで微調整する

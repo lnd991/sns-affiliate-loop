@@ -39,6 +39,8 @@ translation_key: learning-listen-and-repeat-checklist
 
 記録は1週間ごとに見返します。同じ語に何度も詰まるなら区間を短くするか速度を落とし、簡単すぎるなら長さを増やします。忙しい日は区間を半分にしても、同じ手順で戻れるようにしておきます。
 
+関連する記事として、[学習環境の整え方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-study-environment-checklist/)、[パターン認識で学ぶときの導入前確認](/sns-affiliate-loop/2026/12/12/learning-pattern-recognition-checklist/)、[学習中に集中が途切れたときの対処の導入前確認](/sns-affiliate-loop/2026/12/12/learning-mind-wandering-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 始める前に、素材、聞く回数、区切り、繰り返す長さ、録音、記録の6項目を決める

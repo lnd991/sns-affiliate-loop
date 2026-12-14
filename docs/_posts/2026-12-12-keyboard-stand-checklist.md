@@ -34,6 +34,8 @@ affiliate_advertiser: "Amazon"
 
 届いたら、まずキーボードを乗せずに組み立て、ぐらつきがないか確かめます。次にキーボードを置き、軽く押して滑らないこと、打鍵しても揺れないことを確認します。角度を変えたら、手首が反りすぎず、肩が上がらないかも見ます。合わなければ説明書の範囲で調整し、痛みやしびれが出る場合は使用をやめて椅子の高さも見直します。
 
+関連する記事として、[キーボードのチルティングスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-tenting-stand-checklist/)、[キーボードのマウントプレートの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-mounting-plate-checklist/)、[マイク用ウィンドスクリーンの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mic-windscreen-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 置くキーボードの寸法と重さを測り、対応サイズと耐荷重に余裕があるか確かめる

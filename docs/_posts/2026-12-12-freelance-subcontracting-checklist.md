@@ -39,6 +39,8 @@ translation_key: freelance-subcontracting-checklist
 
 発注したら、見積書・契約書・メールの合意が同じ内容かを文書同士で見直します。納品を受けたら、検収の基準と照らして確認し、結果をメールで残します。請求時には契約の金額、請求書、入金の記録を突き合わせ、支払日を過ぎていれば相手に予定を確認します。やり取りが増えると記録が散らかるため、案件ごとにフォルダを分け、見積書、契約書、納品物、請求書、入金の控えを同じ場所にまとめておきます。
 
+関連する記事として、[フリーランスがNISAを始める前のチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-nisa-start-checklist/)、[画像・フォント・文章を使う前の権利確認チェックリスト](/sns-affiliate-loop/2026/12/12/content-license-checklist/)、[顧問・継続契約の前確認チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-client-retainer-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 発注前に、発注内容・相手・契約と支払条件・納品物・責任・記録の6項目を書き出す
