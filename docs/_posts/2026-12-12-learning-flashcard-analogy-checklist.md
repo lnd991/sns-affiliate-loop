@@ -43,6 +43,8 @@ translation_key: learning-flashcard-analogy-checklist
 - 同じ例えが別の用語と混ざっていないか
 - 数日後に解き直しても、例えがしっくりくるか
 
+関連する記事として、[フローチャート型フラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-flowchart-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 例えは「働き・身近なもの・違い」の順に作り、裏には正確な定義を残す

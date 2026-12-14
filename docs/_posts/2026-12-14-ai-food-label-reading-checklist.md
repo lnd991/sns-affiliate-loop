@@ -116,6 +116,8 @@ translation_key: ai-food-label-reading-checklist
 - 調べ方は[AIで調べ物に図書館を使うチェックリスト](/sns-affiliate-loop/2026/12/14/ai-library-research-checklist/)も参考にする
 - 公式: [消費者庁](https://www.caa.go.jp/)
 
+関連する記事として、[AIで食品ロスを減らす買い物・保存チェックリスト](/sns-affiliate-loop/2026/12/13/ai-food-loss-reduction-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 消費期限と賞味期限を区別する

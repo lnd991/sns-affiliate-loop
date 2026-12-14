@@ -93,6 +93,8 @@ affiliate_advertiser: "楽天市場"
 - 困ったときの相談先
 - 業務マニュアルは[AIで業務マニュアルを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-work-manual-checklist/)、自動化への組み込みは[AIで定型作業を自動化するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-work-automation-checklist/)も参考にする
 
+関連する記事として、[AIへのプロンプトを書く前に確認する6つのこと](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - うまくいった指示と入出力を保存する

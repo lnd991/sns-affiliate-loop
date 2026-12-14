@@ -44,6 +44,8 @@ Windowsは管理者権限で `netsh interface ipv6 show neighbors` を実行し�
 5. 消したあとは、ゲートウェイへ `ping -6`（Windowsは `ping -6 <アドレス>`、macOS・Linuxは `ping6`）を送り、Wi-Fiのつなぎ直しや再起動で再登録させる。
 6. 通信を確認し、改善しなければ設定を変える前に元の状態を記録して切り分けを戻す。
 
+関連する記事として、[IPv6の「Neighbor Unreachable」を調べるときのチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-neighbor-unreachable-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - NDPキャッシュはIPv6アドレスとMACアドレスの対応を状態付きで持つ一時的な表。コマンドと管理画面で確認できる

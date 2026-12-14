@@ -101,6 +101,8 @@ translation_key: ai-insurance-review-checklist
 - 家族にもわかるように整理する
 - 書類の整理は[AIでファイルを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-file-organization-checklist/)
 
+関連する記事として、[AIでコード・Webページを直すチェックリスト](/sns-affiliate-loop/2026/12/13/ai-coding-assistant-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 今の保険を一覧にする

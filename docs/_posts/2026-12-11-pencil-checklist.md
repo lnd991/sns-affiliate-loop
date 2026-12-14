@@ -30,7 +30,7 @@ affiliate_advertiser: "Amazon"
 
 導入したら、実際に書いて、書きやすいかと、置き場所に入るかを確認します。書きづらい場合は、書く内容の範囲を見直します。置き場所が合わない場合は、置く場所を調整します。
 
-関連する記事として、[リングノートの導入前確認 — 書く内容と開き方の確認](/sns-affiliate-loop/2026/12/11/ring-notebook-checklist/)、[コンパスの導入前確認 — 描く円と置き場所の確認](/sns-affiliate-loop/2026/12/11/compass-checklist/)、[画用紙の導入前確認 — 描く内容と紙の厚さの確認](/sns-affiliate-loop/2026/12/11/drawing-paper-checklist/)も合わせて確認できます。
+関連する記事として、[リングノートの導入前確認 — 書く内容と開き方の確認](/sns-affiliate-loop/2026/12/11/ring-notebook-checklist/)、[コンパスの導入前確認 — 描く円と置き場所の確認](/sns-affiliate-loop/2026/12/11/compass-checklist/)、[画用紙の導入前確認 — 描く内容と紙の厚さの確認](/sns-affiliate-loop/2026/12/11/drawing-paper-checklist/)、[曲線定規の導入前確認 — 当て方と手入れの確認](/sns-affiliate-loop/2026/12/11/curve-ruler-checklist/)も合わせて確認できます。
 
 ## まとめ
 

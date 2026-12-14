@@ -37,6 +37,8 @@ translation_key: video-editing-learning-log-checklist
 
 形式が重すぎると感じたら、欄を減らします。書けない日が続いたときは、1行だけに戻して再開し、完璧な記録より続く記録を優先します。
 
+関連する記事として、[動画編集を分担する前に決めておきたい確認項目](/sns-affiliate-loop/2026/12/12/video-editing-teamwork-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 記録は、日付、素材、覚えた操作、つまずき、次に試すことの5点に絞る

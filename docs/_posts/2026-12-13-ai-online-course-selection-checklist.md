@@ -120,6 +120,8 @@ translation_key: ai-online-course-selection-checklist
 - 関連するAIツールの選び方は[AI文章作成ツールの選び方チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-tool-selection-checklist/)も参考にする
 - 公式: [国民生活センター](https://www.kokusen.go.jp/)
 
+関連する記事として、[AIでふるさと納税を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-hometown-tax-donation-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 目的を1文で決める

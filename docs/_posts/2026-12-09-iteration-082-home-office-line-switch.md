@@ -57,6 +57,8 @@ affiliate_advertiser: "とくとくBB光 mini"
 
 関連して、[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)や[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)も参考にしてください。
 
+関連する記事として、[回線乗り換えの違約金・解約金チェックリスト](/sns-affiliate-loop/2026/12/13/internet-contract-penalty-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 乗り換え前には契約内容と解約手続きを文書で確認

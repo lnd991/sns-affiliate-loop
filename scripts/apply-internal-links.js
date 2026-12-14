@@ -55,6 +55,7 @@ const rankedSources = [...bySource.entries()]
   .sort((a, b) => b.cands.length - a.cands.length);
 
 const clean = (s) => String(s).replace(/[\[\]]/g, '').trim();
+const claimed = new Set(); // orphans already linked by an earlier file in this run
 let plannedFiles = 0, plannedLinks = 0;
 for (const { file, cands } of rankedSources.slice(offset, offset + maxSources)) {
   if (dirty.has(file)) { console.log(`skip dirty: ${file}`); continue; }
@@ -63,10 +64,12 @@ for (const { file, cands } of rankedSources.slice(offset, offset + maxSources)) 
   const picks = [];
   for (const c of cands) {
     if (picks.length >= perSource) break;
-    if (text.includes(c.orphan)) continue; // already linked
+    if (text.includes(c.orphan)) continue; // already linked from this file
+    if (claimed.has(c.orphan)) continue; // already linked by an earlier file in this run
     if (picks.some((p) => p.orphan === c.orphan)) continue;
     picks.push(c);
   }
+  for (const pk of picks) claimed.add(pk.orphan);
   if (!picks.length) { console.log(`skip (no new links): ${file}`); continue; }
   const marker = /\r?\n## まとめ\r?\n/;
   if (!marker.test(text)) { console.log(`skip (no summary heading): ${file}`); continue; }

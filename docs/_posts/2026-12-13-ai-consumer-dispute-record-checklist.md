@@ -104,6 +104,8 @@ translation_key: ai-consumer-dispute-record-checklist
 - 家族で共有する
 - 同じ悩みの人にも役立つ形で残す
 
+関連する記事として、[AIで家系図と親族の記録を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-family-tree-records-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 時系列と証拠を先にそろえる

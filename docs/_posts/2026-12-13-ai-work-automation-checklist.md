@@ -95,6 +95,8 @@ translation_key: ai-work-automation-checklist
 
 （[OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)、[経済産業省 AI事業者ガイドライン検討会](https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/index.html)）
 
+関連する記事として、[AIエージェントに作業を任せるときのチェックリスト](/sns-affiliate-loop/2026/12/13/ai-agent-delegation-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 繰り返しが多くルールが明確な作業から始める
