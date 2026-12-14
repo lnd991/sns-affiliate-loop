@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1160.svg
 translation_key: router-ipv6-wireguard-server-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DFFZZM+3JTE+15OK2A"
+affiliate_advertiser: "MillenVPN専用サーバー"
 ---
 
 自宅の外から端末を内部ネットワークにつなぐために、WireGuardサーバーを立てることがあります。設定前に「どこに置くか」「鍵をどう守るか」「失敗したらどう戻すか」を決めておくと迷いません。土台となる考え方は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、接続先の書き方は[WireGuardのEndpoint指定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-endpoint-checklist/)、入口を開ける判断は[ポート開放（ポートフォワーディング）を設定する前の確認](/sns-affiliate-loop/2026/12/12/port-forwarding-basics-checklist/)にまとめています。
@@ -44,6 +47,8 @@ translation_key: router-ipv6-wireguard-server-checklist
 - 設置場所は常時給電と有線LANを確保し、LAN側アドレスを固定する
 - 鍵は端末ごとに分け、権限を絞って暗号化した場所に保管し、配布先を最小限にする
 - 変更前に設定を控え、止める手順・許可の削除・鍵の失効まで決めてから作業する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

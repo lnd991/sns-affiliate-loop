@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1317.svg
 translation_key: learning-ai-study-plan-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C4ER76+5VEK+5YRHE"
+affiliate_advertiser: "DMM 生成AI CAMP"
 ---
 
 AIは数秒でそれらしい学習計画を出してくれますが、渡す情報が少ないと「どこでも通用するが自分には合わない」表になりがちです。計画の質は、依頼する前に決めた条件でほぼ決まります。まずは[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で計画の基本を押さえ、[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の入れ方を確認し、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)とあわせて、AIとの付き合い方を決めておくと安心です。
@@ -65,6 +68,8 @@ AIは数秒でそれらしい学習計画を出してくれますが、渡す情
 - 復習は間隔と範囲を指定し、計画の最後にまとめない
 - 1回の学習は30〜45分で終わる単位に分ける
 - 振り返りの日時を先に決め、実績を渡して計画を直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

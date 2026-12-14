@@ -6,6 +6,9 @@ category: business
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1225.svg
 translation_key: business-opening-costs-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C8KSFM+4FX8+BWVTE"
+affiliate_advertiser: "GVA 会社設立"
 ---
 
 開業は、まとめてお金が出ていく時期です。全部を最初にそろえず、「必須」「あると便利」「後回し」に分けると、資金繰りが楽になります。
@@ -60,6 +63,8 @@ translation_key: business-opening-costs-checklist
 ## まとめ
 
 必須・便利・後回しに分け、3か月と1年の合計で見ます。手持ちの機器を確認し、予備費と生活費を別枠で確保します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

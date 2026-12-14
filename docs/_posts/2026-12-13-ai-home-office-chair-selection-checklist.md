@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50182-ai-home-office-chair-selection-checklist.svg
 translation_key: ai-home-office-chair-selection-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4Z7HV6+5XOI+5YRHE"
+affiliate_advertiser: "LiberNovo"
 
 
 
@@ -127,6 +130,8 @@ translation_key: ai-home-office-chair-selection-checklist
 - 店で長めに座り、返品条件を確認する
 - AIには氏名・病名・体重を入れすぎない
 - 1か月後に調子を見直し、痛みが続くなら医師に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

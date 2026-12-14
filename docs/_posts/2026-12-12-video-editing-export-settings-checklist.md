@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-617.svg
 translation_key: video-editing-export-settings-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C3TBLE+1UTA+25EKCY"
+affiliate_advertiser: "GOM Mix"
 ---
 
 書き出し設定は、編集が終わった後に慌てて選ぶより、動画の使い道を決めた段階で先に決めておくほうが安全です。学び始めの全体像は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、仕上がりの色は[動画編集のカラー調整](/sns-affiliate-loop/2026/12/12/video-editing-color-grading-checklist/)も参考にしてください。音声の形式や音量の考え方は、書き出し前に使用ソフトの公式ヘルプで確認しておくと、書き出した後に「音だけ小さい」という失敗を減らせます。
@@ -44,6 +47,8 @@ translation_key: video-editing-export-settings-checklist
 - 用途と配信先を先に決め、解像度・フレームレート・ビットレートは公式の推奨値を確認する
 - 音声形式とファイル形式は受け付けられる形に揃え、保存名に日付・用途・版番号を入れる
 - 書き出し後は実ファイルを別の端末で再生し、時間・音ズレ・容量を確かめてから共有する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
