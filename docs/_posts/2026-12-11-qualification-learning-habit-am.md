@@ -35,6 +35,8 @@ image: /assets/img/post-182.svg
 - ከትምህርት በኋላ የተሸፈነውን ስፋት ይመዝግቡ፣ ቀጣዩን የሚማሩትን ስፋት ይምረጡ
 - የትምህርት ርዕስ ከተቀየረ፣ የቁሳቁሱን ስፋት ካረጋገጡ በኋላ ይቀይሩ
 
+ተዛማጅ ጽሑፎች: [የቪዲዮ ኤዲቲንግ ትምህርት ቤት ከመመዝገብዎ በፊት የሚረጋገጡ 5 ነጥቦች — ማሳያ፣ መመለሻ፣ ስረዛ፣ ተጨማሪ ወጪዎች](/sns-affiliate-loop/am/2026/12/09/iteration-069-video-school-checklist/)
+
 ## ምንጮች
 
 - የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «ተገቢውን የቴሌወርክ አፈጻጸምና ትግበራ ለማራመድ የቀረበ መመሪያ»: [ገጽ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -35,6 +35,8 @@ Después de instalarlo, compruebe si puede colocarlo en su ubicación y si el ca
 - Después de la instalación, confirme si puede colocarlo en su ubicación y si el cable no obstaculiza
 - Si el tamaño no es adecuado, revise su posición
 
+Artículos relacionados: [Antes de instalar una partición para escritorio: ubicación y tamaño](/sns-affiliate-loop/es/2026/12/11/desk-partition-checklist/), [Antes de comprar una alfombrilla de corte: graduación y tamaño](/sns-affiliate-loop/es/2026/12/11/cutting-mat-checklist/), [Antes de comprar un deshumidificador: ubicación y manejo del depósito](/sns-affiliate-loop/es/2026/12/11/dehumidifier-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

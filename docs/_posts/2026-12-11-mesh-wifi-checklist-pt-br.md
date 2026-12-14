@@ -35,6 +35,8 @@ Após instalar, confirme o local de instalação e os aparelhos conectados. Se a
 - Após instalar, confirme o local de instalação e os aparelhos conectados
 - Se algum aparelho não se conectar, ajuste o local de instalação e a quantidade de unidades
 
+Artigos relacionados: [Antes de comprar o testador de LAN — confirme os cabos a verificar e como conectar](/sns-affiliate-loop/pt-br/2026/12/11/lan-tester-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

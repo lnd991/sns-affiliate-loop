@@ -35,6 +35,8 @@ After introducing the stand, check how the screen looks and how the charging cab
 - After installation, check how the screen looks and how the charging cable is routed
 - If the angle does not suit you, reconsider the type of stand
 
+Related articles: [Smart home devices before you buy — building them into your work-from-home setup](/sns-affiliate-loop/en/2026/12/11/smart-home-device-checklist/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-11)

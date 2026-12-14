@@ -35,7 +35,7 @@ Setelah dipasang, periksa apakah layar menyala dan apakah panjang kabel koneksi 
 - Setelah dipasang, periksa apakah layar menyala dan apakah panjang kabel cukup
 - Jika tempat meletakkan tidak cocok, sesuaikan posisinya
 
-Artikel terkait: [Pemeriksaan sebelum memakai keyboard nirkabel — metode koneksi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/wireless-keyboard-checklist/), [Sebelum memakai keypad angka — periksa tata letak tombol dan koneksi](/sns-affiliate-loop/id/2026/12/11/numeric-keypad-checklist/), [Pemeriksaan sebelum memperkenalkan pemindai — memastikan metode koneksi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/scanner-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai keyboard nirkabel — metode koneksi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/wireless-keyboard-checklist/), [Sebelum memakai keypad angka — periksa tata letak tombol dan koneksi](/sns-affiliate-loop/id/2026/12/11/numeric-keypad-checklist/), [Pemeriksaan sebelum memperkenalkan pemindai — memastikan metode koneksi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/scanner-checklist/), [Sebelum memakai trackball — periksa tempat meletakkan dan cara menghubungkan](/sns-affiliate-loop/id/2026/12/11/trackball-checklist/)
 
 ## Referensi
 

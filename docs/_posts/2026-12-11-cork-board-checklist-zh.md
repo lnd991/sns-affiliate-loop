@@ -35,6 +35,8 @@ image: /assets/img/post-339.svg
 - 导入后放置几天，查看固定的物品是否会掉落
 - 掉落时，把图钉扎深一些，或改变粘贴的位置
 
+相关文章: [标签打印机引入前确认 — 待打印物品与胶带确认](/sns-affiliate-loop/zh-cn/2026/12/11/label-printer-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

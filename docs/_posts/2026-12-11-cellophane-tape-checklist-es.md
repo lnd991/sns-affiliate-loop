@@ -35,7 +35,7 @@ Una vez introducida, péguela de verdad y compruebe si el extremo se encuentra c
 - Después de introducirla, péguela de verdad y compruebe si el extremo se encuentra con facilidad y si encaja con la superficie sobre la que se pega
 - Si cuesta encontrar el extremo, revise la referencia de la longitud que hay que cortar
 
-Artículos relacionados: [Cinta adhesiva de tela: comprobaciones antes de introducirla](/sns-affiliate-loop/es/2026/12/11/cloth-tape-checklist/), [Tablero de corcho: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/cork-board-checklist/), [Papel de copia: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/copy-paper-checklist/)
+Artículos relacionados: [Cinta adhesiva de tela: comprobaciones antes de introducirla](/sns-affiliate-loop/es/2026/12/11/cloth-tape-checklist/), [Tablero de corcho: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/cork-board-checklist/), [Papel de copia: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/copy-paper-checklist/), [Anillos para tarjetas: comprobaciones antes de introducirlos y diámetro](/sns-affiliate-loop/es/2026/12/11/card-ring-checklist/), [Soportes para tarjetas: comprobaciones antes de introducirlos y dónde colocarlos](/sns-affiliate-loop/es/2026/12/11/card-stand-checklist/), [Comprobaciones antes de comprar cinta adhesiva de doble cara: qué pegar y dónde guardarla](/sns-affiliate-loop/es/2026/12/11/double-sided-tape-checklist/)
 
 ## Referencias
 

@@ -35,7 +35,7 @@ image: /assets/img/post-222.svg
 - 导入后，请从坐着的位置确认能否看到，以及能否调整角度
 - 如果看不清，请调整放置位置
 
-相关文章: [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-partition-checklist/), [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-stand-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/zh-cn/2026/12/11/thermo-hygrometer-checklist/)
+相关文章: [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-partition-checklist/), [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-stand-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/zh-cn/2026/12/11/thermo-hygrometer-checklist/), [购买桌面取暖器前确认 — 放置位置与电源](/sns-affiliate-loop/zh-cn/2026/12/11/desk-heater-checklist/), [气吹导入前确认 — 要吹的位置与喷嘴处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/air-duster-checklist/), [切割垫的购买前确认 — 刻度与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cutting-mat-checklist/)
 
 ## 参考资料
 

@@ -35,6 +35,8 @@ Dopo l'acquisto verifica se riesce davvero ad aspirare le zone da pulire. Se è 
 - Dopo l'acquisto verificare se riesce davvero ad aspirare le zone da pulire
 - Se è difficile da estrarre, regolare la posizione e rivedere la posizione di conservazione
 
+Articoli simili: [Controlli prima di acquistare una stampante per etichette — verificare cosa stampare e il nastro](/sns-affiliate-loop/it/2026/12/11/label-printer-checklist/), [Il sistema delle fatture (invoice) per il lavoro secondario e le spese — punti da verificare ai fini fiscali](/sns-affiliate-loop/it/2026/12/09/iteration-133-home-office-invoice/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

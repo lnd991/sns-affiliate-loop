@@ -35,6 +35,8 @@ Une fois les cartes adoptées, vérifiez qu'elles conviennent au périmètre à 
 - Après l'adoption, vérifier qu'elles conviennent au périmètre à mémoriser et qu'elles tiennent dans l'endroit de rangement
 - Si elles sont difficiles à utiliser, revoir l'utilisation et la méthode de rangement
 
+Articles associés: [Avant d'adopter des cartes de vocabulaire — vérifier le contenu à écrire et la reliure](/sns-affiliate-loop/fr/2026/12/11/flashcard-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

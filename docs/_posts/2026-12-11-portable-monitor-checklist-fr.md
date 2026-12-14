@@ -35,7 +35,7 @@ Après l'installation, vérifiez si l'écran s'affiche et si la longueur du câb
 - Après l'installation, vérifiez si l'écran s'affiche et si la longueur du câble est suffisante
 - Si l'emplacement ne convient pas, ajustez la position
 
-Articles associés: [Vérifications avant l'installation d'un projecteur — emplacement et méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/projector-checklist/), [Disque dur externe avant l'installation — vérifiez les données à conserver et le mode de connexion](/sns-affiliate-loop/fr/2026/12/11/external-hdd-checklist/), [Base de refroidissement pour ordinateur portable avant l'installation — vérifiez l'évent d'air et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/laptop-cooling-pad-checklist/)
+Articles associés: [Vérifications avant l'installation d'un projecteur — emplacement et méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/projector-checklist/), [Disque dur externe avant l'installation — vérifiez les données à conserver et le mode de connexion](/sns-affiliate-loop/fr/2026/12/11/external-hdd-checklist/), [Base de refroidissement pour ordinateur portable avant l'installation — vérifiez l'évent d'air et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/laptop-cooling-pad-checklist/), [Trackball avant l'introduction — vérification de l'emplacement et du mode de connexion](/sns-affiliate-loop/fr/2026/12/11/trackball-checklist/), [Avant d'installer un lecteur DVD externe — vérifier les disques à lire et la méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/external-dvd-drive-checklist/), [Avant d'acheter des écouteurs — vérifier le confort d'installation et le rangement](/sns-affiliate-loop/fr/2026/12/11/earphone-checklist/)
 
 ## Références
 

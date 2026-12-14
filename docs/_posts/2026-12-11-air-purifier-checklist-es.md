@@ -35,6 +35,8 @@ Después de instalarlo, compruebe si el lugar donde lo ha colocado estorba y con
 - Después de la instalación, compruebe si el lugar donde lo ha colocado estorba y confirme el procedimiento para realizar el mantenimiento
 - Si la ubicación no es adecuada, ajuste la posición; si el procedimiento de mantenimiento no está claro, revise la información del producto
 
+Artículos relacionados: [Comprobación antes de empezar a trabajar en casa: alimentación, comunicaciones y materiales en 5 minutos](/sns-affiliate-loop/es/2026/12/11/iteration-143-work-start-check/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

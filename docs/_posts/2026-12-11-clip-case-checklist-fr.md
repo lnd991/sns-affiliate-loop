@@ -35,6 +35,8 @@ Une fois le boîtier adopté, sortez réellement des trombones et vérifiez s'il
 - Après l'achat, sortez réellement des trombones et vérifiez s'il est facile à utiliser à l'endroit où vous l'avez posé
 - S'il est difficile de sortir les trombones, revoyez l'étendue des trombones rangés
 
+Articles associés: [Vérification avant achat d'une bibliothèque — livres à ranger et emplacement](/sns-affiliate-loop/fr/2026/12/11/bookshelf-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

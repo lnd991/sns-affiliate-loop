@@ -35,6 +35,8 @@ Après l'achat, vérifiez que les cartes tiennent dans le porte-cartes et dans l
 - Après l'achat, vérifiez que les cartes tiennent dans le porte-cartes et dans le lieu de conservation
 - Si l'ouverture, la fermeture ou le retrait sont difficiles, revoyez l'ordre des cartes rangées et la façon de le poser
 
+Articles associés: [Préparation d'un formulaire de contact — vérifiez les champs et le traitement des informations personnelles](/sns-affiliate-loop/fr/2026/12/11/inquiry-form-checklist/), [Chemise suspendue avant l'achat — position des onglets et compatibilité avec le tiroir](/sns-affiliate-loop/fr/2026/12/11/hanging-file-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

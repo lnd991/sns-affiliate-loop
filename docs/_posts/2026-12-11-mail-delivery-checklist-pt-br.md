@@ -35,6 +35,8 @@ Depois de começar o envio, confirme se a lista de destinatários está dentro d
 - Limite os destinatários ao escopo consentido, trate os dados com cuidado e reveja o envio se a origem da lista for duvidosa
 - Atenda aos pedidos de descadastro seguindo o procedimento informado
 
+Artigos relacionados: [Uso do fax pela internet — itens a confirmar antes do envio e recebimento](/sns-affiliate-loop/pt-br/2026/12/11/internet-fax-usage-checklist/)
+
 ## Referências
 
 - Comissão de Proteção de Informações Pessoais do Japão, «Lei de Proteção de Informações Pessoais etc.»: [Página](https://www.ppc.go.jp/personalinfo/) (verificado em: 2026-12-11)

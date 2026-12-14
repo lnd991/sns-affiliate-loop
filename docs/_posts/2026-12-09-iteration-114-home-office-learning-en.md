@@ -46,6 +46,8 @@ Continuing to learn new skills in remote work and side work is a source of growt
 - Build a mechanism that supports continuing to learn through reviewing and recording
 - Balance learning with rest and work to make it a sustainable habit
 
+Related articles: [Home-office learning plan — building a routine to keep building skills](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-10)

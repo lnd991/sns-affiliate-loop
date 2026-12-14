@@ -35,7 +35,7 @@ When the printed items arrive, check that the finished size and contents are as 
 - After delivery, check that the finished size and contents are as specified
 - Keep the manuscript data and order details for your next order
 
-Related articles: [Ordering business cards for work — checking the printed information and your print-ready data](/sns-affiliate-loop/en/2026/12/11/business-card-ordering-checklist/), [Data entry outsourcing order steps — checking the scope of work and how to proceed](/sns-affiliate-loop/en/2026/12/11/data-entry-outsourcing-checklist/), [Ordering video production — purpose, materials to prepare, and items to check](/sns-affiliate-loop/en/2026/12/11/video-production-ordering-checklist/)
+Related articles: [Ordering business cards for work — checking the printed information and your print-ready data](/sns-affiliate-loop/en/2026/12/11/business-card-ordering-checklist/), [Data entry outsourcing order steps — checking the scope of work and how to proceed](/sns-affiliate-loop/en/2026/12/11/data-entry-outsourcing-checklist/), [Ordering video production — purpose, materials to prepare, and items to check](/sns-affiliate-loop/en/2026/12/11/video-production-ordering-checklist/), [Preparing an inquiry form — checking items and personal information](/sns-affiliate-loop/en/2026/12/11/inquiry-form-checklist/), [Starting a side job from home — preparing to start and your first steps](/sns-affiliate-loop/en/2026/12/09/iteration-118-home-office-side-business/)
 
 ## References
 

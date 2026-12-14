@@ -35,6 +35,8 @@ After setting it up, check whether it can be used with the device you connect it
 - After installation, check whether it can be used with the device you connect it to and whether the data you will store fits
 - If the capacity is not enough, reconsider the range of data you store
 
+Related articles: [External HDD before you buy — checking the data to store and how to connect](/sns-affiliate-loop/en/2026/12/11/external-hdd-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

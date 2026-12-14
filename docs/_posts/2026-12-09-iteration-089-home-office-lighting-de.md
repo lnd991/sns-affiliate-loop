@@ -50,6 +50,8 @@ Ergänzend sind auch die Artikel zu Blaulicht und Augenschonung sowie zu Schreib
 - Tagsüber Tageslicht, abends Schreibtischleuchte und indirekte Beleuchtung kombinieren
 - Pausen alle 20 Minuten und bewusstes Blinzeln einplanen und bei anhaltenden Schmerzen medizinische Hilfe suchen
 
+Ähnliche Artikel: [Augenbelastung bei Heimarbeit – Blaulichtfilter und richtige Bildschirmnutzung](/sns-affiliate-loop/de/2026/12/09/iteration-099-home-office-blue-light/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur Arbeitshygiene für die Arbeit an Informationsgeräten": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (geprüft am: 2026-12-09)

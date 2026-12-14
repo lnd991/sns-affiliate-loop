@@ -44,6 +44,8 @@ Moving to working from home has removed the physical environmental restraints on
 - Avoid multitasking and support focus by separating phases
 - Continuously improve concentration with rest and reflection after focusing
 
+Related articles: [Staying motivated when working from home — systems to keep your drive up](/sns-affiliate-loop/en/2026/12/09/iteration-136-home-office-motivation/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-10)

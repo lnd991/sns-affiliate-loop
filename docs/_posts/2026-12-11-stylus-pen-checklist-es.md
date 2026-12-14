@@ -35,6 +35,8 @@ Después de introducirlo, compruebe si puede utilizarlo con el dispositivo que v
 - Después de la introducción, compruebe si puede utilizarlo con el dispositivo que va a usar y el estado de carga
 - Si no puede utilizarlo o no puede cargarlo, revise la información y el método de carga
 
+Artículos relacionados: [Comprobaciones antes de instalar una película protectora para pantalla: dispositivo compatible y método de colocación](/sns-affiliate-loop/es/2026/12/11/screen-film-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

@@ -43,6 +43,8 @@ Se si ottengono entrate con il lavoro da casa o un'attività secondaria, la gest
 - Collaborare con esperti fiscali, legali e finanziari per un trattamento adeguato
 - Realizzare una gestione sostenibile del lavoro secondario basata sulla pianificazione finanziaria
 
+Articoli simili: [La revisione e la correzione di bozze dei testi — voci da verificare per rifinire i testi di lavoro](/sns-affiliate-loop/it/2026/12/11/proofreading-writing-checklist/), [Iniziare un'attività secondaria da casa — preparativi per l'avvio e primi passi](/sns-affiliate-loop/it/2026/12/09/iteration-118-home-office-side-business/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Lavoro secondario e doppio impiego»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificato il: 2026-12-10)

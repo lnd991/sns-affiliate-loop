@@ -35,7 +35,7 @@ Sobald der Auftrag begonnen hat, prüfen Sie, ob Menge der Sendungen und Adressd
 - Menge der Sendungen und Adressdaten auf Übereinstimmung mit den Vorgaben prüfen
 - Adressdaten nur im geschäftlich erforderlichen Umfang teilen und den Umgang mit nicht mehr benötigten Daten überprüfen
 
-Ähnliche Artikel: [Ablauf der Beauftragung eines Datenerfassungsdienstes – Leistungsumfang prüfen und vorgehen](/sns-affiliate-loop/de/2026/12/11/data-entry-outsourcing-checklist/), [Lohnabrechnung auslagern – Leistungsumfang prüfen und Vorgehen](/sns-affiliate-loop/de/2026/12/11/payroll-outsourcing-checklist/), [App-Entwicklung beauftragen – Funktionen ordnen und Prüfpunkte festlegen](/sns-affiliate-loop/de/2026/12/11/app-development-ordering-checklist/)
+Ähnliche Artikel: [Ablauf der Beauftragung eines Datenerfassungsdienstes – Leistungsumfang prüfen und vorgehen](/sns-affiliate-loop/de/2026/12/11/data-entry-outsourcing-checklist/), [Lohnabrechnung auslagern – Leistungsumfang prüfen und Vorgehen](/sns-affiliate-loop/de/2026/12/11/payroll-outsourcing-checklist/), [App-Entwicklung beauftragen – Funktionen ordnen und Prüfpunkte festlegen](/sns-affiliate-loop/de/2026/12/11/app-development-ordering-checklist/), [E-Mail-Versand vor der Nutzung prüfen – Vorgehen und Prüfpunkte für den Newsletter-Versand](/sns-affiliate-loop/de/2026/12/11/mail-delivery-checklist/), [Videoaufträge richtig vergeben – Ziel, Material und Prüfpunkte](/sns-affiliate-loop/de/2026/12/11/video-production-ordering-checklist/)
 
 ## Quellen
 

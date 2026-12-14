@@ -35,6 +35,8 @@ Après l'adoption, vérifiez que l'appareil utilisé fonctionne et que l'état d
 - Après l'adoption, vérifiez que l'appareil utilisé fonctionne et que l'état de charge est correct
 - Si l'appareil ne fonctionne pas ou ne peut pas être rechargé, réexaminez les informations et le mode de recharge
 
+Articles associés: [Tablette graphique avant l'adoption — vérifiez les appareils compatibles et le mode de connexion](/sns-affiliate-loop/fr/2026/12/11/graphics-tablet-checklist/), [Adaptateur de conversion avant achat — vérifiez les connecteurs et les appareils compatibles](/sns-affiliate-loop/fr/2026/12/11/adapter-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

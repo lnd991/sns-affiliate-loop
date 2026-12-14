@@ -35,6 +35,8 @@ Après l'installation, vérifiez si les réglages d'automatisation fonctionnent 
 - Vérifiez les conditions d'automatisation et la méthode d'arrêt, et essayez après l'installation si le fonctionnement est conforme à l'intention
 - Pour les appareils partagés, décidez qui peut les utiliser et revoyez les automatisations inutiles
 
+Articles associés: [Vérification avant le début du télétravail — alimentation, communication et documents en 5 minutes](/sns-affiliate-loop/fr/2026/12/11/iteration-143-work-start-check/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour promouvoir une mise en place appropriée du télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (vérifié le 2026-12-11)

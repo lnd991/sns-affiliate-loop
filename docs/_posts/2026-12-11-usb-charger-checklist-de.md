@@ -35,6 +35,8 @@ Nach der Anschaffung prüfen Sie, welche Gerätekombinationen sich tatsächlich 
 - Nach der Anschaffung prüfen, welche Geräte sich laden lassen
 - Wenn Kabel fehlen, passende für die Geräte besorgen
 
+Ähnliche Artikel: [HDMI-Splitter vor der Anschaffung prüfen – Geräte und Ausgänge kontrollieren](/sns-affiliate-loop/de/2026/12/11/hdmi-splitter-checklist/), [Arbeitsplatz überprüfen – die Arbeitsumgebung regelmäßig kontrollieren](/sns-affiliate-loop/de/2026/12/09/iteration-110-home-office-workstation-assessment/)
+
 ## Quellen
 
 - Japanische Verbraucherbehörde (Consumer Affairs Agency) „Gesetz gegen unzulässige Werbung usw.“: [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (geprüft am: 2026-12-11)

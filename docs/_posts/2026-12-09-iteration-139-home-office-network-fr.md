@@ -50,6 +50,8 @@ Ne jugez pas uniquement sur les chiffres de vitesse : vérifiez aussi, dans le t
 - Appliquer rigoureusement les mesures de sécurité et les mises à jour du firmware
 - Protéger la productivité du télétravail grâce à une connexion stable
 
+Articles associés: [Utilisation d'un VPN pour le télétravail — vérifications avant la connexion](/sns-affiliate-loop/fr/2026/12/11/vpn-for-remote-work-checklist/)
+
 ## Références
 
 - IPA « Lignes directrices pour les mesures de sécurité de l'information des PME » : [Page](https://www.ipa.go.jp/security/guide/sme/about.html) (vérifié le 2026-12-10)

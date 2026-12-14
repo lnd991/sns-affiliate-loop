@@ -35,6 +35,8 @@ Ao começar a usar, meça uma vez o tempo até a areia cair por completo e confi
 - Ao começar a usar, meça uma vez o tempo até a areia cair por completo e confirme se corresponde ao intervalo
 - Se a areia parar, recoloque em superfície plana e defina o sentido de virada
 
+Artigos relacionados: [Antes de adquirir o cronômetro — confirme a unidade de medição e como guardar os registros](/sns-affiliate-loop/pt-br/2026/12/12/stopwatch-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-12)

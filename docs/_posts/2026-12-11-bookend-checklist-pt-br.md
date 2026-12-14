@@ -35,6 +35,8 @@ Depois de instalar, confirme se os livros ficam inclinados ao serem colocados. S
 - Após a instalação, confirme se os livros ficam inclinados ao serem colocados
 - Se inclinarem, reveja a forma de organizar os livros e a posição de instalação
 
+Artigos relacionados: [Antes de adotar um suporte para fones de ouvido — confirme o local de instalação e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/headphone-stand-checklist/), [Antes de instalar o desumidificador — confirme o local de instalação e o manuseio do tanque](/sns-affiliate-loop/pt-br/2026/12/11/dehumidifier-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

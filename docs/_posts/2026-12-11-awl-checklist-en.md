@@ -35,6 +35,8 @@ After use, check that you are not leaving it with its tip pointing at the desk. 
 - After use, check the direction of the tip
 - If it is hard to make a hole, change what you put underneath to a hard surface
 
+Related articles: [Air duster before you buy: checking where to spray and how to handle the nozzle](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

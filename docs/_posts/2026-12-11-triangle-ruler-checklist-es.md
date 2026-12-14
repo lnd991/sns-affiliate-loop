@@ -35,6 +35,8 @@ Después de trazar una línea, compruebe con una regla si el ángulo recto se ha
 - Después de trazar una línea, compruebe que el ángulo recto no se ha desviado
 - Si las líneas paralelas salen torcidas, cambie la forma de apoyar las dos piezas
 
+Artículos relacionados: [Antes de comprar un reloj de arena: tiempo que mide y lectura de la arena](/sns-affiliate-loop/es/2026/12/12/hourglass-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

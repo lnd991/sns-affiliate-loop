@@ -35,7 +35,7 @@ Após a instalação, confirme a montagem no local e o funcionamento no equipame
 - Após a compra, confirme a montagem no local e o funcionamento no equipamento conectado
 - Se o cabo atrapalhar, ajuste o manuseio
 
-Artigos relacionados: [Antes de comprar um trackball — confirme o local de instalação e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/trackball-checklist/), [Antes de introduzir o projetor — confirme o local de instalação e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/projector-checklist/)
+Artigos relacionados: [Antes de comprar um trackball — confirme o local de instalação e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/trackball-checklist/), [Antes de introduzir o projetor — confirme o local de instalação e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/projector-checklist/), [Antes de comprar o cabo DisplayPort — confirme o formato do conector e o comprimento](/sns-affiliate-loop/pt-br/2026/12/11/displayport-cable-checklist/), [Checagem de áudio em reuniões online — como isolar a dificuldade de audição](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/)
 
 ## Referências
 

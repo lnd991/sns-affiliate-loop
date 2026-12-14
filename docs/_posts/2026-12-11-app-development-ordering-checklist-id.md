@@ -35,6 +35,8 @@ Setelah pengembangan dimulai, periksa apakah fitur yang diperlukan tersedia sesu
 - Untuk penambahan atau perubahan fitur, periksa cakupan dan ketentuan harga sebelum mengajukan permintaan
 - Tinjau juga alur penanganan pertanyaan setelah rilis
 
+Artikel terkait: [Prosedur pemesanan produksi video — tujuan, persiapan materi, dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/video-production-ordering-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)

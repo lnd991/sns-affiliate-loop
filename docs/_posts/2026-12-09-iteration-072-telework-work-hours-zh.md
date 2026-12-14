@@ -44,6 +44,8 @@ image: /assets/img/post-072.svg
 - 通过工作间隔期和对加班劳动的事先设定来防止长时间劳动
 - 长时间劳动对健康的影响，是事业者进行健康管理和提醒注意的对象
 
+相关文章: [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-070-home-office-expenses/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-09)

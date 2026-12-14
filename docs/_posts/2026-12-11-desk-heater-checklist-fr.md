@@ -35,6 +35,8 @@ Une fois l'utilisation commencée, essayez d'abord la température la plus basse
 - Au début de l'utilisation, essayez une température basse et vérifiez l'affichage de la commande ainsi que le fonctionnement de la minuterie
 - Si le cordon s'accroche, corrigez d'abord l'emplacement et le câblage
 
+Articles associés: [Chauffe-tasse avant l'adoption — vérifiez l'emplacement et l'alimentation](/sns-affiliate-loop/fr/2026/12/11/cup-warmer-checklist/), [Lampe de bureau avant l'achat — vérifiez la zone éclairée et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/desk-light-checklist/), [Avant d'installer un déshumidificateur — vérifier l'emplacement et la manipulation du réservoir](/sns-affiliate-loop/fr/2026/12/11/dehumidifier-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

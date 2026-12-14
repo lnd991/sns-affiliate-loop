@@ -36,6 +36,8 @@ Trabajar muchas horas desde casa tiende a aumentar la carga visual y a alterar l
 - Combínelo con la gestión de cables para mantener un espacio de trabajo ordenado
 - Elija un equipo con un rango de ajuste adecuado a su cuerpo
 
+Artículos relacionados: [Silla de escritorio y ergonomía para el teletrabajo — comodidad al sentarse y cuidado del cuerpo](/sns-affiliate-loop/es/2026/12/09/iteration-091-home-office-chair/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para la gestión de la higiene laboral en el trabajo con equipos informáticos»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificado: 2026-12-10)

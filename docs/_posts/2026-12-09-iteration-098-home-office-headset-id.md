@@ -45,6 +45,8 @@ Tepat sebelum rapat, periksa suara dengan fitur perekaman atau panggilan uji. Ji
 - Membuat mute mudah dipakai dan mengurangi suara latar
 - Memeriksa suara dengan rekaman atau panggilan uji sebelum rapat
 
+Artikel terkait: [Perawatan PC untuk kerja dari rumah — mengelola debu, panas, dan ruang penyimpanan](/sns-affiliate-loop/id/2026/12/09/iteration-100-home-office-pc-maintenance/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman untuk mendorong pengenalan dan pelaksanaan telework yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-09)

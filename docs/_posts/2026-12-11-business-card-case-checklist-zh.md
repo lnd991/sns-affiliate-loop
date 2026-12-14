@@ -35,6 +35,8 @@ image: /assets/img/post-252.svg
 - 导入后，请确认名片能够收纳并放入保管位置
 - 如果开合或取出困难，请重新考虑装入顺序和摆放方式
 
+相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/contract-checklist/), [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/zh-cn/2026/12/11/logistics-warehouse-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

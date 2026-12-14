@@ -35,6 +35,8 @@ Setelah berlatih, catat secara singkat topik yang dibahas dan ungkapan yang mena
 - Setelah latihan, catat topik yang dibahas dan ungkapan yang menarik perhatian, lalu gunakan untuk memilih topik berikutnya
 - Sesuaikan waktu latihan dengan alur pekerjaan, dan pindahkan ke waktu yang tidak memberatkan
 
+Artikel terkait: [Cara agar tetap melanjutkan percakapan bahasa Inggris daring — prosedur belajar di sela-sela kerja dari rumah](/sns-affiliate-loop/id/2026/12/11/online-english-conversation-habit/), [Cara melanjutkan belajar untuk kualifikasi — memilih sasaran belajar dan item pemeriksaan](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/), [Pemeriksaan sebelum membeli kamus elektronik — memeriksa kata yang dicari dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/electronic-dictionary-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)

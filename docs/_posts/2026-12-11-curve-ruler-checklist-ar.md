@@ -35,7 +35,7 @@ image: /assets/img/post-437.svg
 - بعد رسم الخط، انظر هل يظهر تفاوت عند الوصلة
 - إذا ظهر تفاوت، فغيّر موضع الاستناد وأعد الرسم
 
-مقالات ذات صلة: [قبل شراء المسطرة المثلثة — تأكيد وضع الزاوية القائمة والتدريجات](/sns-affiliate-loop/ar/2026/12/11/triangle-ruler-checklist/), [قبل شراء سائل التصحيح — تأكيد طريقة التطبيق والتجفيف](/sns-affiliate-loop/ar/2026/12/11/correction-fluid-checklist/), [قبل اعتماد الساعة الرملية — المدة المقاسة وطريقة قراءة كمية الرمل](/sns-affiliate-loop/ar/2026/12/12/hourglass-checklist/)
+مقالات ذات صلة: [قبل شراء المسطرة المثلثة — تأكيد وضع الزاوية القائمة والتدريجات](/sns-affiliate-loop/ar/2026/12/11/triangle-ruler-checklist/), [قبل شراء سائل التصحيح — تأكيد طريقة التطبيق والتجفيف](/sns-affiliate-loop/ar/2026/12/11/correction-fluid-checklist/), [قبل اعتماد الساعة الرملية — المدة المقاسة وطريقة قراءة كمية الرمل](/sns-affiliate-loop/ar/2026/12/12/hourglass-checklist/), [التحقق قبل شراء المنقلة — كيفية قراءة التدريجات ومحاذاة المركز](/sns-affiliate-loop/ar/2026/12/11/protractor-checklist/), [قبل اعتماد الساعة الجيبية — وحدة القياس وطريقة حفظ النتائج](/sns-affiliate-loop/ar/2026/12/12/stopwatch-checklist/), [طريقة المضي في دراسة التأهيل — اختيار موضوع الدراسة وعناصر التحقق](/sns-affiliate-loop/ar/2026/12/11/qualification-learning-habit/)
 
 ## المراجع
 

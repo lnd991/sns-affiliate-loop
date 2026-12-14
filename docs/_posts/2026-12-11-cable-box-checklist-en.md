@@ -35,6 +35,8 @@ Once introduced, put cables in and check whether they are easy to take out and w
 - After introducing, put cables in and check whether they are easy to take out and whether the box fits the spot
 - If they are hard to take out, review the scope of cables to insert
 
+Related articles: [Bookshelf before you buy — checking the books to place and where to put it](/sns-affiliate-loop/en/2026/12/11/bookshelf-checklist/), [Before you buy a card stand — checking the cards you display and where you put it](/sns-affiliate-loop/en/2026/12/11/card-stand-checklist/), [Before you buy a cable tray — checking how to mount it and the cables you route](/sns-affiliate-loop/en/2026/12/11/cable-tray-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

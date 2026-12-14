@@ -35,6 +35,8 @@ image: /assets/img/post-155.svg
 - কোন দিনে কী শিখেছেন তা লিখে রাখুন এবং বাকি অংশ যেন বোঝা যায় সেই অবস্থা বজায় রাখুন
 - ব্যস্ত সপ্তাহে অল্প সময় হলেও রেকর্ড চালু রাখাকে অগ্রাধিকার দিন
 
+সংশ্লিষ্ট নিবন্ধ: [ই-বুক দিয়ে শেখা চালিয়ে যাওয়ার কৌশল — বাড়ি থেকে কাজে পড়া ও নোট](/sns-affiliate-loop/bn/2026/12/11/ebook-learning-habit/), [বাড়ি থেকে কাজের শেখার পরিকল্পনা — দক্ষতা বাড়ানোর ধারাবাহিক কাঠামো](/sns-affiliate-loop/bn/2026/12/09/iteration-140-home-office-learning-plan/), [অনলাইন ইংরেজি কথোপকথন চালিয়ে যাওয়ার কৌশল — হোম ওয়ার্কের ফাঁকে শেখার ধাপ](/sns-affiliate-loop/bn/2026/12/11/online-english-conversation-habit/)
+
 ## সূত্র
 
 - জাপানের স্বাস্থ্য, শ্রম ও কল্যাণ মন্ত্রণালয় «টেলিওয়ার্ক সংক্রান্ত তথ্য»: [পৃষ্ঠা](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (যাচাইয়ের তারিখ: 2026-12-11)

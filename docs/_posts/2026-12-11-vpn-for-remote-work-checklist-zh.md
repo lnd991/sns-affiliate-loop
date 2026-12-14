@@ -46,6 +46,8 @@ image: /assets/img/post-149.svg
 - 连接前确认连接目标、认证信息、自动连接设置和对通信速度的影响
 - 故障时按认证信息、断开时的通信、切换线路的顺序排查
 
+相关文章: [固定IP与专用VPN使用前确认 — 远程连接家庭网络](/sns-affiliate-loop/zh-cn/2026/12/11/fixed-ip-vpn-checklist/), [居家办公的光纤线路更换与事务手续 — 运营商变更清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-082-home-office-line-switch/)
+
 ## 参考资料
 
 - 日本总务省“无线LAN（Wi-Fi）的安全使用（确保安全性）”: [页面](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (确认日期: 2026-12-11)

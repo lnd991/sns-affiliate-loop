@@ -34,6 +34,8 @@ image: /assets/img/post-159.svg
 - 收听后，请回顾笔记，并确定一项可以在工作中使用的方法
 - 需要准确确认的内容，请在原书中确认相应部分
 
+相关文章: [用电子书坚持学习的方法 — 居家办公的阅读与笔记](/sns-affiliate-loop/zh-cn/2026/12/11/ebook-learning-habit/), [持续在线英语会话的诀窍 — 远程办公间隙的学习步骤](/sns-affiliate-loop/zh-cn/2026/12/11/online-english-conversation-habit/)
+
 ## 参考资料
 
 - 日本厚生劳动省“远程办公相关信息”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (确认日期: 2026-12-11)

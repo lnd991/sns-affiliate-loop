@@ -35,6 +35,8 @@ After attaching, route the cables and check whether the cover is lifting and whe
 - After attaching, check whether it is lifting and whether the lid closes
 - If it lifts, wipe the mounting surface and reattach
 
+Related articles: [Before you buy cloth tape — checking the surface you stick to and how you cut it](/sns-affiliate-loop/en/2026/12/11/cloth-tape-checklist/), [Before you buy a cork board — checking what you pin up and caring for the surface](/sns-affiliate-loop/en/2026/12/11/cork-board-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

@@ -35,6 +35,8 @@ Une fois l'utilisation terminée, vérifiez l'état des équipements et les heur
 - Pour l'utilisation de l'adresse, vérifiez les conditions du prestataire et ne l'indiquez pas au-delà de la portée autorisée
 - Après l'utilisation, vérifiez les équipements et les heures d'utilisation, et conservez un enregistrement
 
+Articles associés: [Avant d'utiliser un bureau virtuel — vérifiez l'adresse et le transfert postal](/sns-affiliate-loop/fr/2026/12/11/virtual-office-address-checklist/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour promouvoir une mise en place appropriée du télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (vérifié le 2026-12-11)

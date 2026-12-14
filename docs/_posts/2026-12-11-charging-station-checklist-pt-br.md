@@ -35,7 +35,7 @@ Após instalar, confirme se os aparelhos a carregar cabem e se o carregamento co
 - Após instalar, confirme se os aparelhos a carregar cabem e se o carregamento começa
 - Se o local não for adequado, ajuste a posição
 
-Artigos relacionados: [Antes de instalar um UPS — confirme os dispositivos a conectar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/ups-checklist/), [Antes de adotar uma base de resfriamento para notebook — confirme as saídas de ar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/laptop-cooling-pad-checklist/), [Antes de introduzir o ring light — confirme o local de instalação e como ajustar o brilho](/sns-affiliate-loop/pt-br/2026/12/11/ring-light-checklist/)
+Artigos relacionados: [Antes de instalar um UPS — confirme os dispositivos a conectar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/ups-checklist/), [Antes de adotar uma base de resfriamento para notebook — confirme as saídas de ar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/laptop-cooling-pad-checklist/), [Antes de introduzir o ring light — confirme o local de instalação e como ajustar o brilho](/sns-affiliate-loop/pt-br/2026/12/11/ring-light-checklist/), [Revisão da estação de trabalho — inspecionar periodicamente o ambiente de trabalho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-110-home-office-workstation-assessment/)
 
 ## Referências
 

@@ -35,6 +35,8 @@ Après l'adoption, pincez des documents et vérifiez s'il est facile de les regr
 - Après l'adoption, pincez des documents et vérifiez s'ils se regroupent facilement et si la pince tient dans l'emplacement
 - Si le regroupement est difficile, revoyez l'étendue des documents à regrouper
 
+Articles associés: [Vérification avant achat d'une agrafeuse — documents à agrafer et emplacement](/sns-affiliate-loop/fr/2026/12/11/stapler-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

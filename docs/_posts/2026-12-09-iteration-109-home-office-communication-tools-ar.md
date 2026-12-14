@@ -53,6 +53,8 @@ image: /assets/img/post-109.svg
 - حدّد العملية التي فيها مشكلة قبل التجربة على نطاق صغير
 - ضع قواعد لوسائل التواصل، وراجعها كل ستة أشهر إلى سنة
 
+مقالات ذات صلة: [التعاون في الفريق عن بُعد — قواعد التواصل والمشاركة والاجتماعات](/sns-affiliate-loop/ar/2026/12/09/iteration-131-home-office-collaboration/)
+
 ## المراجع
 
 - وزارة الصحة والعمل والرفاه اليابانية «إرشادات تعزيز إدخال وتنفيذ العمل عن بعد على نحو سليم»: [صفحة](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاريخ التحقق: 2026-12-09)

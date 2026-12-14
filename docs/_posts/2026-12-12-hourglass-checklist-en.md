@@ -35,6 +35,8 @@ Once you start using it, time how long the sand takes to run out once and check 
 - Once you start using it, time how long the sand takes to run out and confirm it matches your interval
 - If the sand stops, set it on a flat surface again and decide the direction you flip it
 
+Related articles: [Checking flashcards before you buy — the range to memorize and how to store them](/sns-affiliate-loop/en/2026/12/11/flash-card-checklist/), [Stopwatch before you buy — checking measurement units and how you keep records](/sns-affiliate-loop/en/2026/12/12/stopwatch-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-12)

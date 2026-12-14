@@ -39,6 +39,8 @@ Après le cours, vérifiez les expressions notées et décidez des formulations 
 - Pendant le cours, vérifier l'écoute et l'état de vos interventions, et noter les expressions que vous ne comprenez pas
 - Après le cours, relire les expressions notées et décider des formulations à utiliser au cours suivant
 
+Articles associés: [Pratiquer l'expression orale avec une application d'anglais — procédure de vérification pour continuer](/sns-affiliate-loop/fr/2026/12/11/english-app-practice-habit/), [Poursuivre ses apprentissages avec les livres électroniques — lecture et notes en télétravail](/sns-affiliate-loop/fr/2026/12/11/ebook-learning-habit/), [Plan d'apprentissage pour le télétravail — comment organiser la montée en compétences dans la durée](/sns-affiliate-loop/fr/2026/12/09/iteration-140-home-office-learning-plan/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Informations liées au télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (vérifié le 2026-12-11)

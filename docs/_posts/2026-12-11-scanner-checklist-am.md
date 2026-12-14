@@ -35,7 +35,7 @@ image: /assets/img/post-215.svg
 - ከመግዛት በኋላ መገናኘት ይቻላል እንደሆነና በማስቀመጫ ቦታው ላይ ማስቀመጥ ይቻላል እንደሆነ ያረጋግጡ
 - ግንኙነቱ ወይም የማስቀመጫ ቦታው የማይስማማ ከሆነ አቀማመጡንና የኬብል አስተዳደሩን እንደገና ይመልከቱ
 
-ተዛማጅ ጽሑፎች: [የትራክቦል ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታንና የግንኙነት ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/trackball-checklist/), [የተንቀሳቃሽ ማሳያ ከማስገባት በፊት ማረጋገጫ — የግንኙነት ዘዴና የማስቀመጫ ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/portable-monitor-checklist/), [የቁጥር ፓድ ከመግዛት በፊት ማረጋገጫ — የቁልፎች አቀራረብና የግንኙነት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/numeric-keypad-checklist/)
+ተዛማጅ ጽሑፎች: [የትራክቦል ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታንና የግንኙነት ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/trackball-checklist/), [የተንቀሳቃሽ ማሳያ ከማስገባት በፊት ማረጋገጫ — የግንኙነት ዘዴና የማስቀመጫ ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/portable-monitor-checklist/), [የቁጥር ፓድ ከመግዛት በፊት ማረጋገጫ — የቁልፎች አቀራረብና የግንኙነት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/numeric-keypad-checklist/), [የሽቦ አልባ ጠቋሚ ከመግዛት በፊት ማረጋገጫ — የግንኙነት ዘዴና የቻርጅ ሁኔታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/wireless-pointer-checklist/), [የሞባይል ባትሪ ከመግዛት በፊት ማረጋገጫ — የአቅምና የግንኙነት ተርሚናል ምርጫ](/sns-affiliate-loop/am/2026/12/11/mobile-battery-checklist/), [የቤት NAS ከመግዛት በፊት ማረጋገጫ — እንደ ምትኬ ማከማቻ ቦታ የመመርመር እርምጃዎች](/sns-affiliate-loop/am/2026/12/11/home-nas-backup-checklist/)
 
 ## ምንጮች
 

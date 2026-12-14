@@ -35,6 +35,8 @@ image: /assets/img/post-163.svg
 - የአድራሻ አጠቃቀም ተቻናልነት የአገልግሎት ሰጪውን ውሎች ያረጋግጡ፣ ከክልሉ በላይ መመሪያ አይስጡ
 - ከአጠቃቀም በኋላ መገልገያዎችንና የአጠቃቀም ሰዓትን ያረጋግጡ፣ መዝገብ ያስቀምጡ
 
+ተዛማጅ ጽሑፎች: [የኪራይ ቦታ ከመጠቀም በፊት ማረጋገጫ — ለትንሽ ስብሰባ ቦታ መምረጥ](/sns-affiliate-loop/am/2026/12/11/rental-space-checklist/)
+
 ## ምንጮች
 
 - የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «ተገቢውን የቴሌወርክ አፈጻጸምና ትግበራ ለማራመድ የቀረበ መመሪያ»: [ገጽ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (የተረጋገጠበት ቀን: 2026-12-11)

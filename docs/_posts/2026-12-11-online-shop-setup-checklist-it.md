@@ -35,6 +35,8 @@ Una volta iniziate le vendite, verifica che il flusso dall'ordine alla spedizion
 - Dopo l'apertura verificare che il flusso dall'ordine alla spedizione proceda come indicato
 - Rivedere anche la gestione delle richieste e l'ambito di conservazione dei dati personali
 
+Articoli simili: [Controlli prima di utilizzare i contratti elettronici — come procedere nelle attività contrattuali e cosa verificare](/sns-affiliate-loop/it/2026/12/11/electronic-contract-checklist/), [Prima di inserire pubblicità di affiliazione in un articolo: indicazioni, contenuti e verifiche di affiliazione](/sns-affiliate-loop/it/2026/12/10/iteration-142-affiliate-advertising-checklist/), [Procedura di verifica per gli strumenti di scrittura di articoli con IA — controllo delle fonti e fact-checking delle bozze](/sns-affiliate-loop/it/2026/12/11/ai-article-writing-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sulle rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

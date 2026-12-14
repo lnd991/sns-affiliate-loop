@@ -35,6 +35,8 @@ Après avoir tracé une ligne, vérifiez avec une règle si l'angle droit n'est 
 - Après avoir tracé une ligne, vérifiez que l'angle droit n'est pas décalé
 - Si les lignes parallèles sont courbes, changez la façon d'appliquer les deux pièces
 
+Articles associés: [Rapporteur avant l'achat — lire les graduations et aligner le centre](/sns-affiliate-loop/fr/2026/12/11/protractor-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

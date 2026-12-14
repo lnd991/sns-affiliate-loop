@@ -35,6 +35,8 @@ image: /assets/img/post-360.svg
 - 购入后检查是否晃动、是否好取
 - 晃动时调整支脚的位置
 
+相关文章: [画架购买前确认 — 放置物品与设置场所](/sns-affiliate-loop/zh-cn/2026/12/11/easel-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

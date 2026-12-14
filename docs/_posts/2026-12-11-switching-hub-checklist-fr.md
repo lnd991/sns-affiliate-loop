@@ -35,6 +35,8 @@ Après l'installation, connectez les appareils et vérifiez s'ils se connectent 
 - Après l'installation, connectez les appareils et vérifiez s'ils se connectent et si l'ensemble tient dans l'emplacement prévu
 - S'ils ne se connectent pas, revoyez la méthode de connexion
 
+Articles associés: [IP fixe et VPN dédié avant utilisation — connexion à distance au réseau domestique](/sns-affiliate-loop/fr/2026/12/11/fixed-ip-vpn-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

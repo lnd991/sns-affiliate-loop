@@ -35,6 +35,8 @@ After the meeting ends, extract the decisions, responsibilities, and deadlines f
 - After the meeting, extract decisions, responsibilities, and deadlines and share them, and check the recording for errors
 - Delete recordings that are no longer needed at the decided time, and do not expand who can access them
 
+Related articles: [Web meeting audio check — steps to isolate why speech is hard to hear](/sns-affiliate-loop/en/2026/12/11/iteration-144-web-meeting-audio-check/), [Standing desk converter — switching between sitting and standing without strain](/sns-affiliate-loop/en/2026/12/09/iteration-090-standing-desk-converter/)
+
 ## References
 
 - Personal Information Protection Commission: [Page](https://www.ppc.go.jp/) (checked: 2026-12-11)

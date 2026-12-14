@@ -35,6 +35,8 @@ After sticking it, press the edge with your finger and see whether it is lifting
 - After sticking it, check whether the edge is lifting and whether the cut edge is slanted
 - When peeling it off, pull slowly at a low angle so as not to damage the surface
 
+Related articles: [Before you buy cellophane tape — checking what you stick and the surface you stick it to](/sns-affiliate-loop/en/2026/12/11/cellophane-tape-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Act against Unjustifiable Premiums and Misleading Representations, etc.": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

@@ -35,6 +35,8 @@ Once you have it, check the installation at the placement and the operation with
 - After buying, check the installation at the placement and the operation with the connected device
 - If it gets in the way, adjust the cable routing
 
+Related articles: [Numeric keypad before you buy — checking key layout and connection](/sns-affiliate-loop/en/2026/12/11/numeric-keypad-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

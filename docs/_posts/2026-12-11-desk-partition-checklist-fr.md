@@ -35,6 +35,8 @@ Après l'installation, vérifiez s'il tient dans l'emplacement prévu et s'il es
 - Après l'installation, vérifiez s'il tient dans l'emplacement prévu et s'il est difficile à renverser
 - S'il gêne, ajustez son emplacement
 
+Articles associés: [Vérifications avant l'installation d'une poubelle de bureau — taille et emplacement](/sns-affiliate-loop/fr/2026/12/11/desk-trash-bin-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

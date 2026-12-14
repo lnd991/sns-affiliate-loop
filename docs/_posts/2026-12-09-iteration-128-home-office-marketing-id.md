@@ -36,7 +36,7 @@ Pemasaran dan akuisisi pelanggan dalam pekerjaan dari rumah atau pekerjaan sampi
 - Integrasikan dengan lingkungan kerja dari rumah dan manajemen waktu
 - Seimbangkan hubungan kepercayaan dengan pemasaran
 
-Artikel terkait: [Pemasaran konten untuk pekerjaan sampingan dari rumah — menyusun penyampaian informasi](/sns-affiliate-loop/id/2026/12/09/iteration-132-home-office-content-marketing/), [Manajemen mutu kerja dari rumah — standar dan pemeriksaan untuk menjaga hasil kerja](/sns-affiliate-loop/id/2026/12/09/iteration-125-home-office-quality/), [Faktur dan pengelolaan pembayaran untuk pekerjaan sampingan — menstabilkan proses hingga dana masuk](/sns-affiliate-loop/id/2026/12/09/iteration-134-home-office-invoicing/)
+Artikel terkait: [Pemasaran konten untuk pekerjaan sampingan dari rumah — menyusun penyampaian informasi](/sns-affiliate-loop/id/2026/12/09/iteration-132-home-office-content-marketing/), [Manajemen mutu kerja dari rumah — standar dan pemeriksaan untuk menjaga hasil kerja](/sns-affiliate-loop/id/2026/12/09/iteration-125-home-office-quality/), [Faktur dan pengelolaan pembayaran untuk pekerjaan sampingan — menstabilkan proses hingga dana masuk](/sns-affiliate-loop/id/2026/12/09/iteration-134-home-office-invoicing/), [Pemeriksaan sebelum memasang perangkat smart home — cara mengintegrasikannya ke lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/11/smart-home-device-checklist/), [Pemanfaatan alat kerja jarak jauh saat bekerja dari rumah — cara memilih sesuai tujuan dan membiasakannya](/sns-affiliate-loop/id/2026/12/09/iteration-129-home-office-tool/), [Kursi kerja dari rumah — langkah aman untuk lingkungan meja](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/)
 
 ## Referensi
 

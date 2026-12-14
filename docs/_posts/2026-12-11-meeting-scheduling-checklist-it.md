@@ -35,6 +35,8 @@ Per prima cosa comunica lo scopo della riunione e la durata, poi proponi le date
 - Indicare una scadenza per le risposte e inviare conferma definitiva della data ai partecipanti
 - In caso di modifica o annullamento, comunicare il prima possibile e proporre nuove date candidate
 
+Articoli simili: [Spese per il lavoro da casa: fino a dove si possono dedurre PC, scrivania e costi di comunicazione](/sns-affiliate-loop/it/2026/12/09/iteration-070-home-office-expenses/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la promozione dell'introduzione e dell'attuazione adeguata del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

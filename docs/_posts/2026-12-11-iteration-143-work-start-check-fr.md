@@ -46,6 +46,8 @@ Fixez les points de contrôle à un endroit visible, comme une note papier ou un
 - En cas d'anomalie, décidez à l'avance de la première mesure pour chaque point : reconnecter, changer de connexion, etc.
 - Séparez les points à vérifier chaque jour de ceux qui le sont une fois par semaine, et fixez la liste de contrôle à un endroit visible
 
+Articles associés: [Vérification avant l'installation d'un appareil pour maison intelligente — l'intégrer à votre environnement de télétravail](/sns-affiliate-loop/fr/2026/12/11/smart-home-device-checklist/), [Politique de sécurité du télétravail — règles pour les terminaux, les données et les comptes](/sns-affiliate-loop/fr/2026/12/09/iteration-135-home-office-security-policy/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Lignes directrices pour la gestion de l'hygiène du travail sur les équipements d'information » : [Page](https://www.mhlw.go.jp/content/000679170.pdf) (vérifié le 2026-12-11)

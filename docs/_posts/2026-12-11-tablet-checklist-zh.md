@@ -35,6 +35,8 @@ image: /assets/img/post-217.svg
 - 引入后，请确认要连接的设备能否使用，以及是否能在摆放位置使用
 - 如果摆放位置不合适，请调整位置
 
+相关文章: [购买平板电脑保护套前确认 — 适配尺寸与放入方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-case-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -35,6 +35,8 @@ Después de instalarlos, compruebe si se oye el audio del PC y si puede ajustar 
 - Después de la instalación, compruebe si se oye el audio del PC y si puede ajustar el volumen
 - Si la ubicación no es adecuada, ajuste la posición
 
+Artículos relacionados: [Comprobaciones antes de instalar un aro de luz: ubicación y ajuste del brillo](/sns-affiliate-loop/es/2026/12/11/ring-light-checklist/), [Antes de instalar un UPS: equipos a conectar y ubicación](/sns-affiliate-loop/es/2026/12/11/ups-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

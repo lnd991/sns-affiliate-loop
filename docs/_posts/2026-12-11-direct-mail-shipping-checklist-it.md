@@ -35,7 +35,7 @@ Una volta iniziato l'incarico, verifica che la quantità di materiale da spedire
 - Verificare che la quantità di materiale da spedire e i dati dei destinatari corrispondano a quanto indicato
 - Condividere i dati dei destinatari solo nella misura necessaria al lavoro e rivedere il trattamento dei dati non più necessari
 
-Articoli simili: [Procedura per ordinare la produzione di un video — obiettivo, materiali e punti da verificare](/sns-affiliate-loop/it/2026/12/11/video-production-ordering-checklist/), [Procedura per usare la deviazione di chiamata — come ricevere le telefonate di lavoro e voci da verificare](/sns-affiliate-loop/it/2026/12/11/phone-forwarding-checklist/), [Procedura per affidare l'inserimento dati a un fornitore esterno — verificare l'ambito del lavoro e come procedere](/sns-affiliate-loop/it/2026/12/11/data-entry-outsourcing-checklist/)
+Articoli simili: [Procedura per ordinare la produzione di un video — obiettivo, materiali e punti da verificare](/sns-affiliate-loop/it/2026/12/11/video-production-ordering-checklist/), [Procedura per usare la deviazione di chiamata — come ricevere le telefonate di lavoro e voci da verificare](/sns-affiliate-loop/it/2026/12/11/phone-forwarding-checklist/), [Procedura per affidare l'inserimento dati a un fornitore esterno — verificare l'ambito del lavoro e come procedere](/sns-affiliate-loop/it/2026/12/11/data-entry-outsourcing-checklist/), [Procedura di verifica prima di esternalizzare un lavoro: definire requisiti, scadenze e condizioni di revisione](/sns-affiliate-loop/it/2026/12/11/freelance-work-ordering-checklist/), [Come usare il fax via internet — punti da verificare prima di inviare e ricevere](/sns-affiliate-loop/it/2026/12/11/internet-fax-usage-checklist/)
 
 ## Fonti
 

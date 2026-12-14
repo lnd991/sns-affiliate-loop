@@ -35,6 +35,8 @@ image: /assets/img/post-249.svg
 - 导入后，请连接到设备，确认是否有声音、能否佩戴
 - 如果无法连接，请重新考虑兼容设备和连接方式
 
+相关文章: [转换适配器导入前确认 — 要连接的端子与对应设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/adapter-checklist/), [耳机购买前确认 — 佩戴便利性与收纳确认](/sns-affiliate-loop/zh-cn/2026/12/11/earphone-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

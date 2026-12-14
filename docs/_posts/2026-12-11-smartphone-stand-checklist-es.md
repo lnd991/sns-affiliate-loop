@@ -35,6 +35,8 @@ Después de introducirlo, compruebe cómo se ve la pantalla y la disposición de
 - Después de la introducción, compruebe cómo se ve la pantalla y la disposición del cable de carga
 - Si el ángulo no es el adecuado, revise el tipo de colocación
 
+Artículos relacionados: [Antes de introducir un soporte para tableta: tamaño y lugar de colocación](/sns-affiliate-loop/es/2026/12/11/tablet-stand-checklist/), [Comprobaciones antes de introducir dispositivos para el hogar inteligente: cómo integrarlos en el entorno de teletrabajo](/sns-affiliate-loop/es/2026/12/11/smart-home-device-checklist/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para promover la introducción y aplicación adecuadas del teletrabajo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado: 2026-12-11)

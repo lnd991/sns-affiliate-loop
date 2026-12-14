@@ -35,6 +35,8 @@ Depois de introduzir, cole de fato e confirme se a ponta é fácil de encontrar 
 - Depois de introduzir, cole de fato e confirme se a ponta é fácil de encontrar e se combina com a superfície de colagem
 - Se a ponta for difícil de identificar, reveja a referência do modo de cortar
 
+Artigos relacionados: [Confirmação antes de introduzir a fita gomada — superfície de colagem e modo de cortar](/sns-affiliate-loop/pt-br/2026/12/11/cloth-tape-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

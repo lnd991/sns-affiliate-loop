@@ -38,6 +38,8 @@ When working from home, including side work done at home, time spent looking at 
 - Make more of analog hobbies and face-to-face time
 - Tidy your sleep environment and find balance with digital devices
 
+Related articles: [Designing your remote-work environment as a whole — a place that balances focus and creativity](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/), [Remote tools for working from home — choosing by purpose and making them stick](/sns-affiliate-loop/en/2026/12/09/iteration-129-home-office-tool/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for occupational health management for work using information equipment": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (checked: 2026-12-10)

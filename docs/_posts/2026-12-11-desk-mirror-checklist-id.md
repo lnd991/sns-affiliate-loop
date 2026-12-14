@@ -35,6 +35,8 @@ Setelah digunakan, periksa apakah cermin terlihat dari posisi duduk dan apakah s
 - Setelah digunakan, periksa apakah terlihat dari posisi duduk dan apakah sudut bisa disesuaikan
 - Jika sulit dilihat, sesuaikan tempat meletakkannya
 
+Artikel terkait: [Pemeriksaan sebelum memakai penopang monitor — periksa tinggi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

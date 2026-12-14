@@ -35,6 +35,8 @@ After installation, check that the mounting location is stable. Confirm how to a
 - After installation, check that the mounting location is stable
 - If the page is hard to see or the cable catches on something, adjust the placement or cable routing
 
+Related articles: [Keyboard tray before you buy — checking mounting location and height](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/), [Clip light before you buy — checking where it clips and what it lights](/sns-affiliate-loop/en/2026/12/11/clip-light-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

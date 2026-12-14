@@ -48,6 +48,8 @@ Wenn Augenschmerzen, verschwommenes Sehen oder Kopfschmerzen anhalten, versuchen
 - Abstand und Höhe zum Bildschirm sowie den Helligkeitsunterschied zur Beleuchtung anpassen
 - Bei anhaltenden Schmerzen oder verschwommenem Sehen eine medizinische Einrichtung aufsuchen
 
+Ähnliche Artikel: [Monitor-Privatsphäre-Filter – den Bildschirm vor Blicken schützen](/sns-affiliate-loop/de/2026/12/09/iteration-097-home-office-privacy-filter/), [PC-Wartung bei der Heimarbeit – Staub, Wärme und freien Speicher im Blick behalten](/sns-affiliate-loop/de/2026/12/09/iteration-100-home-office-pc-maintenance/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur Arbeitshygiene-Management bei der Arbeit mit Informationsgeräten“: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (geprüft am: 2026-12-09)

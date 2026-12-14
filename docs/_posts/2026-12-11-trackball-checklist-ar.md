@@ -35,7 +35,7 @@ image: /assets/img/post-263.svg
 - بعد الإدخال، تأكد من أن كرة التتبع تناسب مكان الموضع
 - إذا لم يناسب، اضبط ترتيب العناصر على المكتب
 
-مقالات ذات صلة: [التحقق قبل إدخال لوحة المفاتيح اللاسلكية — تأكيد طريقة الاتصال ومكان الوضع](/sns-affiliate-loop/ar/2026/12/11/wireless-keyboard-checklist/), [قبل إدخال الشاشة المحمولة — تأكيد طريقة التوصيل ومكان الوضع](/sns-affiliate-loop/ar/2026/12/11/portable-monitor-checklist/), [قبل تركيب جهاز العرض — تأكيد مكان الوضع وطريقة الاتصال](/sns-affiliate-loop/ar/2026/12/11/projector-checklist/)
+مقالات ذات صلة: [التحقق قبل إدخال لوحة المفاتيح اللاسلكية — تأكيد طريقة الاتصال ومكان الوضع](/sns-affiliate-loop/ar/2026/12/11/wireless-keyboard-checklist/), [قبل إدخال الشاشة المحمولة — تأكيد طريقة التوصيل ومكان الوضع](/sns-affiliate-loop/ar/2026/12/11/portable-monitor-checklist/), [قبل تركيب جهاز العرض — تأكيد مكان الوضع وطريقة الاتصال](/sns-affiliate-loop/ar/2026/12/11/projector-checklist/), [قبل إدخال القرص الصلب الخارجي — تأكيد البيانات المراد حفظها وطريقة الاتصال](/sns-affiliate-loop/ar/2026/12/11/external-hdd-checklist/), [قبل تركيب الإضاءة الحلقية — تأكيد مكان الوضع وطريقة ضبط السطوع](/sns-affiliate-loop/ar/2026/12/11/ring-light-checklist/)
 
 ## المراجع
 

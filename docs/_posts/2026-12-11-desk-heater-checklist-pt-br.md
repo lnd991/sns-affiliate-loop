@@ -35,6 +35,8 @@ Ao começar a usar, teste na temperatura mais baixa e verifique se o calor nos p
 - Ao começar a usar, teste em temperatura mais baixa e observe o visor do controle e o funcionamento do timer
 - Se o cabo enroscar, corrija primeiro o local de instalação e a passagem do cabo
 
+Artigos relacionados: [Antes de comprar um cavalete de apoio — confirme o que vai apoiar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/easel-checklist/), [Atendimento a clientes no home office — comunicação e registros que mantêm a confiança](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

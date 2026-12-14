@@ -35,6 +35,8 @@ After bringing it in, check whether the time can be seen from where you sit and 
 - After bringing it in, check whether the time can be seen from where you sit and whether the time is correct
 - If it is hard to see, adjust where it is placed
 
+Related articles: [Thermo-hygrometer before you buy — checking placement and reading the display](/sns-affiliate-loop/en/2026/12/11/thermo-hygrometer-checklist/), [Wall clock before you buy — checking mounting position and display](/sns-affiliate-loop/en/2026/12/12/wall-clock-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

@@ -35,7 +35,7 @@ Après l'installation, vérifiez l'emplacement d'installation, la méthode de co
 - Après l'installation, vérifiez l'emplacement d'installation, la méthode de connexion et l'alimentation électrique
 - Si cela ne convient pas, reconsidérez l'emplacement ou la procédure de connexion
 
-Articles associés: [Vérifications avant l'adoption d'un clavier sans fil — méthode de connexion et emplacement](/sns-affiliate-loop/fr/2026/12/11/wireless-keyboard-checklist/), [Moniteur portable avant l'installation — vérifiez la méthode de connexion et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/portable-monitor-checklist/), [Vérifications avant l'installation d'une clé de sécurité — services compatibles et méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/security-key-checklist/)
+Articles associés: [Vérifications avant l'adoption d'un clavier sans fil — méthode de connexion et emplacement](/sns-affiliate-loop/fr/2026/12/11/wireless-keyboard-checklist/), [Moniteur portable avant l'installation — vérifiez la méthode de connexion et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/portable-monitor-checklist/), [Vérifications avant l'installation d'une clé de sécurité — services compatibles et méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/security-key-checklist/), [Vérifications avant l'introduction d'un pavé numérique — disposition des touches et connexion](/sns-affiliate-loop/fr/2026/12/11/numeric-keypad-checklist/), [Vérifications avant l'adoption d'un pointeur sans fil — connexion et recharge](/sns-affiliate-loop/fr/2026/12/11/wireless-pointer-checklist/)
 
 ## Références
 

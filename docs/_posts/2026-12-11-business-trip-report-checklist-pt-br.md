@@ -35,6 +35,8 @@ Depois de terminar, percorra cada dia do itinerário de cima para baixo e verifi
 - Antes de entregar, releia se os deslocamentos e as despesas de cada dia correspondem e a explicação dos itens sem recibo
 - Confirme o formato do destino e a ordem de aprovação antes de enviar
 
+Artigos relacionados: [Antes de começar o relatório diário — registros ao fim do dia e o que fica para depois](/sns-affiliate-loop/pt-br/2026/12/11/daily-report-checklist/), [Servidor de hospedagem para o site da atividade paralela — passos a confirmar antes do contrato](/sns-affiliate-loop/pt-br/2026/12/11/rental-server-contract-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

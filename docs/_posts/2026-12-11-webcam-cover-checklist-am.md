@@ -35,6 +35,8 @@ image: /assets/img/post-229.svg
 - ከመጠቀም በኋላ ገጥመው፣ ምስሉ ይታያል እንደሆነና ሽፋኑን መክፈትና መዝጋት ይቻላል እንደሆነ ያረጋግጡ
 - ቦታው ከተለወጠ የመገጣጠሚያ ቦታውን ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [የዌብ ስብሰባ ማስታወሻና መዝገብ — የድምጽ መቅረጫ ከመጠቀም በፊት የማረጋገጫ እርምጃዎች](/sns-affiliate-loop/am/2026/12/11/voice-recorder-meeting-notes-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

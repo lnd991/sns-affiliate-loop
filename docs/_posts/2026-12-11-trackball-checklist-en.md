@@ -35,6 +35,8 @@ After installation, check that the trackball fits in the placement area. Reconne
 - After installation, check that it fits in the placement area
 - If it does not fit, adjust the arrangement on the desk
 
+Related articles: [Wireless keyboard before you buy — checking how it connects and where to place it](/sns-affiliate-loop/en/2026/12/11/wireless-keyboard-checklist/), [Smartphone gimbal before you buy — checking your smartphone size and how it connects](/sns-affiliate-loop/en/2026/12/11/smartphone-gimbal-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

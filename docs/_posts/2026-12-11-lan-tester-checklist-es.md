@@ -35,7 +35,7 @@ Después de introducirlo, conéctelo a un cable y compruebe si el procedimiento 
 - Después de introducirlo, conéctelo a un cable y compruebe si el procedimiento de verificación avanza
 - Si no puede comprobarlo, revise el método de conexión
 
-Artículos relacionados: [Comprobaciones antes de instalar un conmutador de red: equipos que conectar y lugar de colocación](/sns-affiliate-loop/es/2026/12/11/switching-hub-checklist/), [Antes de introducir una red Wi-Fi en malla: lugar de colocación y dispositivos a conectar](/sns-affiliate-loop/es/2026/12/11/mesh-wifi-checklist/), [Comprobaciones antes de usar una IP fija y una VPN dedicada — Conexión remota a la red doméstica](/sns-affiliate-loop/es/2026/12/11/fixed-ip-vpn-checklist/)
+Artículos relacionados: [Comprobaciones antes de instalar un conmutador de red: equipos que conectar y lugar de colocación](/sns-affiliate-loop/es/2026/12/11/switching-hub-checklist/), [Antes de introducir una red Wi-Fi en malla: lugar de colocación y dispositivos a conectar](/sns-affiliate-loop/es/2026/12/11/mesh-wifi-checklist/), [Comprobaciones antes de usar una IP fija y una VPN dedicada — Conexión remota a la red doméstica](/sns-affiliate-loop/es/2026/12/11/fixed-ip-vpn-checklist/), [Uso de VPN para el teletrabajo — pasos a comprobar antes de conectarse](/sns-affiliate-loop/es/2026/12/11/vpn-for-remote-work-checklist/)
 
 ## Referencias
 

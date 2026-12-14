@@ -48,6 +48,8 @@ For one week, briefly record what you worked on and for how long. Seeing the gap
 - Reduce interruptions through notifications, your desk, and sharing with family
 - Record for one week, and review your structure from the gap between plan and actual progress
 
+Related articles: [PC backup and recovery for home-office work — protect your data and prepare for sudden trouble](/sns-affiliate-loop/en/2026/12/09/iteration-081-home-office-backup/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-09)

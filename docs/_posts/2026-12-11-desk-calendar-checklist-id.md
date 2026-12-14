@@ -35,6 +35,8 @@ Setelah memakainya, periksa apakah tanggal dan tulisan dapat dibaca dari tempat 
 - Setelah memakainya, periksa apakah tanggal dan tulisan dapat dibaca dari tempat meletakkannya dan apakah operasi membuka lembaran mudah dilakukan
 - Jika sulit terbaca, sesuaikan posisinya; jika arah membuka lembaran sulit dipakai, tinjau kembali arahnya
 
+Artikel terkait: [Sebelum memakai termohigrometer — periksa tempat meletakkan dan cara membaca tampilan](/sns-affiliate-loop/id/2026/12/11/thermo-hygrometer-checklist/), [Pemeriksaan sebelum memasang lampu baca — periksa tempat pemasangan dan tingkat kecerahan](/sns-affiliate-loop/id/2026/12/11/book-light-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

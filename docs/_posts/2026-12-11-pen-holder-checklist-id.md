@@ -35,6 +35,8 @@ Setelah memakai, masukkan alat tulis dan pastikan mudah dikeluarkan. Jika mudah 
 - Setelah memakai, masukkan alat tulis dan pastikan mudah dikeluarkan
 - Jika mudah jatuh, sesuaikan tempat meletakkannya
 
+Artikel terkait: [Sebelum memasang label printer — periksa benda yang dicetak dan pita](/sns-affiliate-loop/id/2026/12/11/label-printer-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

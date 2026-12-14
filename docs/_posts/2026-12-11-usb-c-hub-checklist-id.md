@@ -35,6 +35,8 @@ Setelah dipasang, periksa apakah semua perangkat yang dihubungkan dapat digunaka
 - Setelah dipasang, periksa apakah semua perangkat yang dihubungkan dapat digunakan
 - Jika perangkat yang dipakai berubah, tinjau kembali terminal yang dibutuhkan
 
+Artikel terkait: [Pemeriksaan sebelum memakai power bank — cara memilih kapasitas dan terminal](/sns-affiliate-loop/id/2026/12/11/mobile-battery-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)

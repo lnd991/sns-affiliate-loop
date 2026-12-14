@@ -35,6 +35,8 @@ Después de instalarlo, compruebe el estado de la fijación al puerto de conexi�
 - Después de la instalación, compruebe el estado de la fijación al puerto de conexión y si el cable llega correctamente
 - Si la instalación resulta difícil, revise la ubicación del puerto de conexión y el recorrido del cable
 
+Artículos relacionados: [Revisión del puesto de trabajo: inspeccionar periódicamente el entorno de trabajo](/sns-affiliate-loop/es/2026/12/09/iteration-110-home-office-workstation-assessment/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

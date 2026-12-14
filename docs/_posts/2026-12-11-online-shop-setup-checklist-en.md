@@ -35,6 +35,8 @@ After you start selling, check that the flow from ordering to shipping proceeds 
 - After opening, check that the flow from ordering to shipping proceeds as displayed
 - Also review inquiry handling and the scope of personal information storage
 
+Related articles: [Phone forwarding before you use it — handling work calls and what to check](/sns-affiliate-loop/en/2026/12/11/phone-forwarding-checklist/), [Rental server for a side-business website — steps to check before signing up](/sns-affiliate-loop/en/2026/12/11/rental-server-contract-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

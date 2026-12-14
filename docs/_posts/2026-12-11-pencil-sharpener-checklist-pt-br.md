@@ -35,6 +35,8 @@ Depois de comprar, aponte de fato um lápis curto e confira até onde ele aponta
 - Depois de comprar, aponte de fato e confira até onde aponta e se as aparas não se espalham
 - Se o cuidado com a lâmina ou o descarte das aparas não servir, ajuste o lugar e a forma de apontar
 
+Artigos relacionados: [Antes de comprar um porta-lápis — confira o lápis que vai encaixar e o jeito de segurar](/sns-affiliate-loop/pt-br/2026/12/11/pencil-holder-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

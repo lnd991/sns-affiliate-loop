@@ -35,6 +35,8 @@ Après l'adoption, vérifiez si la clé USB peut être utilisée sur l'appareil 
 - Après l'adoption, vérifiez si la clé USB peut être utilisée sur l'appareil à brancher et si les données à enregistrer y entrent
 - Si la capacité est insuffisante, revoyez l'étendue des données à enregistrer
 
+Articles associés: [Notes et enregistrements de réunions en ligne — points à vérifier avant d'utiliser un enregistreur vocal](/sns-affiliate-loop/fr/2026/12/11/voice-recorder-meeting-notes-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

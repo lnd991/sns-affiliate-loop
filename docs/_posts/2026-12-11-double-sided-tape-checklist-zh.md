@@ -35,6 +35,8 @@ image: /assets/img/post-308.svg
 - 购买后实际粘贴，确认是否容易粘贴，以及是否能放进放置位置
 - 如果不易粘贴，就重新审视粘贴物的范围
 
+相关文章: [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/scissors-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

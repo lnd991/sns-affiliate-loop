@@ -35,6 +35,8 @@ Une fois la demande lancée, vérifiez que la quantité des envois et les donné
 - Vérifiez que la quantité des envois et les données des destinataires correspondent à ce qui a été demandé
 - Partagez les données des destinataires dans la mesure nécessaire à l'activité, et revoyez le traitement des données devenues inutiles
 
+Articles associés: [Commander un service de saisie de données — vérification de l'étendue des tâches et procédure](/sns-affiliate-loop/fr/2026/12/11/data-entry-outsourcing-checklist/), [Externalisation de la paie avant la commande — vérifiez l'étendue des tâches et la procédure](/sns-affiliate-loop/fr/2026/12/11/payroll-outsourcing-checklist/), [Outil de rédaction d'articles par IA : procédure de vérification — sources du brouillon et vérification des faits](/sns-affiliate-loop/fr/2026/12/11/ai-article-writing-checklist/)
+
 ## Références
 
 - Commission japonaise de protection des informations personnelles « Loi sur la protection des informations personnelles et règles associées » : [Page](https://www.ppc.go.jp/personalinfo/) (vérifié le 2026-12-11)

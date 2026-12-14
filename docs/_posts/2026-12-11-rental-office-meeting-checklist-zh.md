@@ -35,6 +35,8 @@ image: /assets/img/post-163.svg
 - 地址是否可以使用，应确认运营商的条件，不要超范围指引
 - 利用后确认设备和利用时间，并留下记录
 
+相关文章: [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/zh-cn/2026/12/11/rental-space-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/virtual-office-address-checklist/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

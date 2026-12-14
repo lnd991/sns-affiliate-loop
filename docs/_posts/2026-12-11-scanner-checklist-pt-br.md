@@ -35,6 +35,8 @@ Após introduzir, confirme o método de conexão e o local de instalação, e ve
 - Após a introdução, confirmar se é possível conectar e se há espaço no local de instalação
 - Se a conexão ou o local de instalação não forem adequados, rever a disposição e a organização dos cabos
 
+Artigos relacionados: [Verificação antes de instalar um NAS doméstico — passos para avaliá-lo como destino de backup](/sns-affiliate-loop/pt-br/2026/12/11/home-nas-backup-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

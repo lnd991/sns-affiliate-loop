@@ -35,6 +35,8 @@ After introducing it, actually calculate amounts and check the keys and display.
 - After introducing it, actually calculate amounts and check the keys and display
 - If the display is hard to see, review the angle at which it is placed
 
+Related articles: [Scales before you buy — checking what you weigh and the display units](/sns-affiliate-loop/en/2026/12/12/scale-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

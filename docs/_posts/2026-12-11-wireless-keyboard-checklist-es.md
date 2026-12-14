@@ -35,7 +35,7 @@ Después de introducirlo, conéctelo al equipo y compruebe si puede escribir y s
 - Después de la introducción, conéctelo al equipo y compruebe si puede escribir y si cabe en el lugar de colocación
 - Si no se puede conectar, revise el método de conexión
 
-Artículos relacionados: [Antes de introducir un puntero inalámbrico: método de conexión y carga](/sns-affiliate-loop/es/2026/12/11/wireless-pointer-checklist/), [Antes de introducir un trackball: comprobación del lugar de colocación y del método de conexión](/sns-affiliate-loop/es/2026/12/11/trackball-checklist/), [Antes de introducir una cámara de documentos: comprobar el lugar de colocación y el método de conexión](/sns-affiliate-loop/es/2026/12/11/document-camera-checklist/)
+Artículos relacionados: [Antes de introducir un puntero inalámbrico: método de conexión y carga](/sns-affiliate-loop/es/2026/12/11/wireless-pointer-checklist/), [Antes de introducir un trackball: comprobación del lugar de colocación y del método de conexión](/sns-affiliate-loop/es/2026/12/11/trackball-checklist/), [Antes de introducir una cámara de documentos: comprobar el lugar de colocación y el método de conexión](/sns-affiliate-loop/es/2026/12/11/document-camera-checklist/), [Comprobaciones antes de introducir un teclado numérico — disposición de las teclas y conexión](/sns-affiliate-loop/es/2026/12/11/numeric-keypad-checklist/), [Comprobaciones antes de introducir una base de refrigeración para portátil: posición de la salida de aire y lugar de colocación](/sns-affiliate-loop/es/2026/12/11/laptop-cooling-pad-checklist/), [Antes de comprar una interfaz de audio: entradas y lugar de colocación](/sns-affiliate-loop/es/2026/12/11/audio-interface-checklist/)
 
 ## Referencias
 

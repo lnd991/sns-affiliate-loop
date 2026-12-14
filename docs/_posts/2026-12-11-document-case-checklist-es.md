@@ -35,6 +35,8 @@ Después de introducirla, guarde los documentos y compruebe que puede abrirla y 
 - Después de la instalación, guarde los documentos y compruebe que puede abrirla y cerrarla y que cabe en el lugar de almacenamiento
 - Si no caben, revise el alcance de los documentos a guardar
 
+Artículos relacionados: [Antes de usar sobres: qué documentos entran y de qué tamaño](/sns-affiliate-loop/es/2026/12/11/envelope-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

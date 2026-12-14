@@ -49,6 +49,8 @@ See also [Gathering information and researching the market for a side job](/sns-
 
 Choosing a course is not only about whether you like the content; confirming the contract terms takes half the effort. For any item you cannot find in the disclosures, ask a question before enrolling and keep the reply by email or another means. If you run into trouble, you can consult the National Consumer Life Center or your local consumer affairs center.
 
+Related articles: [How to proceed with qualification study — choosing what to study and items to check](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/)
+
 ## References
 
 - Consumer Affairs Agency "Act on Specified Commercial Transactions": [Page](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (checked: 2026-12-09)

@@ -35,6 +35,8 @@ After introducing it, check that the business cards fit and that it fits in the 
 - After installation, check that the business cards fit and that it fits in the storage place
 - If opening and closing or taking cards out is difficult, reconsider the order in which cards are placed and how it is put away
 
+Related articles: [Before you buy a business card folder — checking pocket tiers and storage location](/sns-affiliate-loop/en/2026/12/11/business-card-folder-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

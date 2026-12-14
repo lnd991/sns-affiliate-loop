@@ -42,6 +42,8 @@ Nel lavoro da casa e nel lavoro secondario svolto da casa, i fattori di stress p
 - Integrare ambiente e organizzazione del lavoro
 - Mantenere l'equilibrio tra produttività, qualità e benessere
 
+Articoli simili: [Uso degli strumenti remoti nel lavoro da casa — come sceglierli in base allo scopo e consolidarne l'uso](/sns-affiliate-loop/it/2026/12/09/iteration-129-home-office-tool/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la gestione dell'igiene del lavoro nel lavoro con apparecchiature informatiche»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificato il: 2026-12-10)

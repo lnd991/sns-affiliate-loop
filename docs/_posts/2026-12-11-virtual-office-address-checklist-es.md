@@ -35,6 +35,8 @@ Cuando comience la utilización, compruebe que la indicación de la dirección s
 - Ajuste la indicación de la dirección al alcance indicado por el proveedor y confirme la posibilidad de uso según cada uso
 - Revise la frecuencia de reenvío del correo y el método de recepción según el volumen de actividad
 
+Artículos relacionados: [Comprobaciones antes de utilizar el envío de correos: cómo enviar boletines por correo y puntos a comprobar](/sns-affiliate-loop/es/2026/12/11/mail-delivery-checklist/)
+
 ## Referencias
 
 - Comisión de Protección de Información Personal «Ley de protección de información personal, etc.»: [Página](https://www.ppc.go.jp/personalinfo/) (verificado: 2026-12-11)

@@ -53,6 +53,8 @@ Para saber como conduzir reuniões, consulte também o [artigo sobre reuniões o
 - Decida o processo problemático antes de testar em pequena escala
 - Defina regras dos meios de contato e reveja a cada seis meses a um ano
 
+Artigos relacionados: [Uso de ferramentas remotas no home office — como escolher por objetivo e consolidar o uso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-129-home-office-tool/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a promoção da introdução e execução adequadas do trabalho remoto»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado em: 2026-12-09)

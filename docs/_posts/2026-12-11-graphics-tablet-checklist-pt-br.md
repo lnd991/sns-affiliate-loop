@@ -35,6 +35,8 @@ Depois de introduzir, confirme se ele pode ser usado como dispositivo compatíve
 - Após a introdução, confirme se ele pode ser usado como dispositivo compatível
 - Se a conexão não for estável, revise o método de conexão
 
+Artigos relacionados: [Antes de introduzir o teclado numérico — confirme a disposição das teclas e a conexão](/sns-affiliate-loop/pt-br/2026/12/11/numeric-keypad-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

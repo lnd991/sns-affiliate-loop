@@ -35,6 +35,8 @@ Después de introducirla, calcule realmente un importe y compruebe las teclas y 
 - Después de la introducción, calcule realmente un importe y compruebe las teclas y la pantalla
 - Si la pantalla es difícil de ver, revise el ángulo de colocación
 
+Artículos relacionados: [Comprobaciones de indicación, contenido y afiliación antes de incluir publicidad de afiliación en un artículo](/sns-affiliate-loop/es/2026/12/10/iteration-142-affiliate-advertising-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

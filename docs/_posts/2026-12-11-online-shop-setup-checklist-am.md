@@ -35,6 +35,8 @@ image: /assets/img/post-169.svg
 - ከትዕዛዝ እስከ መላኪያ ያለው ሂደት እንደታየው መሆኑን ከመክፈት በኋላ ያረጋግጡ
 - ለጥያቄዎች የሚሰጡበት ዘዴና የግል መረጃ ማስቀመጫ ወሰንንም አብረው ይገምግሙ
 
+ተዛማጅ ጽሑፎች: [የመጠይቅ ቅጽ ዝግጅት — ንጥረ ነገሮችና የግላዊ መረጃ ማረጋገጫ ሂደት](/sns-affiliate-loop/am/2026/12/11/inquiry-form-checklist/), [የመስመር ላይ ህትመት የትዕዛዝ ሂደት — የጽሑፍ ውሂብ ማዘጋጀትና የማረጋገጫ እብዶች](/sns-affiliate-loop/am/2026/12/11/online-printing-checklist/), [የኢንተርኔት ፋክስ አጠቃቀም ሂደት — ከመላክና ከመቀበል በፊት የሚረጋገጡ ነገሮች](/sns-affiliate-loop/am/2026/12/11/internet-fax-usage-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

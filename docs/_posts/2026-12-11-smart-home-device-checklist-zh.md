@@ -35,6 +35,8 @@ image: /assets/img/post-160.svg
 - 确认自动化的条件和中止方法，并在导入后试运行是否按预期工作
 - 对共享设备确定可以操作的人，并重新审视不需要的自动化
 
+相关文章: [在家办公上班前检查 — 5分钟确认电源、通信和资料](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-143-work-start-check/), [居家副业的营销 — 如何传递价值以吸引客户](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-128-home-office-marketing/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

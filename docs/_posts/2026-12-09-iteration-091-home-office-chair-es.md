@@ -39,6 +39,8 @@ Trabajar sentado durante muchas horas en el teletrabajo puede provocar dolor lum
 - Hábitese a cambiar de postura periódicamente y utilice un reposapiés para favorecer la circulación sanguínea
 - Combine la silla con el entorno del escritorio (altura, cables, posición del monitor) para organizar un espacio de trabajo integral
 
+Artículos relacionados: [Filtro de privacidad para monitores: cómo elegirlo para evitar que miren la pantalla](/sns-affiliate-loop/es/2026/12/09/iteration-097-home-office-privacy-filter/), [Convertidor para escritorio de pie: cómo alternar la posición sentada y de pie sin forzar](/sns-affiliate-loop/es/2026/12/09/iteration-090-standing-desk-converter/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía de gestión de la higiene laboral en el trabajo con equipos informáticos»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificado: 2026-12-10)

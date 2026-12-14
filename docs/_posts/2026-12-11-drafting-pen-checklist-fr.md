@@ -35,6 +35,8 @@ Même pour un même stylo, la sensation d'écriture change selon l'épaisseur de
 - À la réception, tracez côte à côte des traits de même épaisseur et comparez le séchage et l'intensité
 - Si le trait s'éclaircit ou bave, lavez et séchez la pointe, rechargez puis retracez
 
+Articles associés: [Vérification avant achat d'une encre de stylo-plume — méthode de recharge et conservation](/sns-affiliate-loop/fr/2026/12/11/fountain-pen-ink-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

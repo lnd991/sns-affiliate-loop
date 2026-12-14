@@ -35,6 +35,8 @@ image: /assets/img/post-265.svg
 - 导入后，请塑封文件，确认步骤是否能顺利进行，以及是否能放入摆放位置
 - 如果步骤不清楚，请重新确认使用方法
 
+相关文章: [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/printer-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/envelope-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

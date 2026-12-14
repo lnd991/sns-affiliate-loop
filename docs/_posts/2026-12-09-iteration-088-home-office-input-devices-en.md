@@ -53,6 +53,8 @@ For how to choose a wrist rest, see [the wrist rest article](/sns-affiliate-loop
 - Use a wrist rest only to support your wrists, without pressing down hard
 - If pain or numbness persists, consult a specialist
 
+Related articles: [Desk chairs and ergonomics for working from home — comfort and care for your body](/sns-affiliate-loop/en/2026/12/09/iteration-091-home-office-chair/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for occupational health management in work with information equipment": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (checked: 2026-12-09)

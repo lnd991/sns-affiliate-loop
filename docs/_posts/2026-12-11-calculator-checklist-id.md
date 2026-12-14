@@ -35,6 +35,8 @@ Setelah dipakai, hitung nominal sungguhan lalu periksa tombol dan tampilan. Jika
 - Setelah dipakai, hitung nominal sungguhan lalu periksa tombol dan tampilan
 - Jika tampilan sulit dilihat, tinjau kembali sudut peletakannya
 
+Artikel terkait: [Pemeriksaan sebelum memakai tempat kartu nama](/sns-affiliate-loop/id/2026/12/11/business-card-case-checklist/), [Pemeriksaan sebelum menggunakan kantor virtual — prosedur memeriksa penulisan alamat dan pengalihan surat](/sns-affiliate-loop/id/2026/12/11/virtual-office-address-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

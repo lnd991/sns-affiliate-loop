@@ -35,6 +35,8 @@ Cuando termine de usarlo, limpie con un paño la suciedad que se haya acumulado 
 - Después de usarlo, limpie la suciedad acumulada cerca
 - Si el polvo vuelve, aspire ligeramente antes de soplar
 
+Artículos relacionados: [Antes de comprar un punzón: usos y manejo de la punta](/sns-affiliate-loop/es/2026/12/11/awl-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

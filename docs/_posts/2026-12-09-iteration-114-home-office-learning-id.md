@@ -46,6 +46,8 @@ Terus mempelajari keterampilan baru melalui kerja jarak jauh atau usaha sampinga
 - Bangun mekanisme yang mendukung kelanjutan belajar melalui refleksi dan pencatatan
 - Jaga keseimbangan antara belajar, istirahat, dan pekerjaan agar kebiasaan berkelanjutan
 
+Artikel terkait: [Rencana belajar untuk kerja dari rumah — menyusun agar terus meningkatkan keterampilan](/sns-affiliate-loop/id/2026/12/09/iteration-140-home-office-learning-plan/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman untuk mendorong pengenalan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-10)

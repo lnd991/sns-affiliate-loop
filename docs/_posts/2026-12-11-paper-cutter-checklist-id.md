@@ -35,6 +35,8 @@ Setelah membelinya, potong kertas dan periksa cara memotong serta apakah pemoton
 - Setelah membeli, potong kertas dan periksa cara memotong serta apakah pemotong kertas muat di tempat meletakkannya
 - Jika cara memotongnya sulit dipahami, tinjau kembali cara memotong
 
+Artikel terkait: [Konfirmasi sebelum membeli laminator - dokumen yang akan dilaminasi dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

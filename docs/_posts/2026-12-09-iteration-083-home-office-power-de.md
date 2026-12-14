@@ -44,6 +44,8 @@ In diesem Zusammenhang lesen Sie auch den Beitrag über den Wechsel des Glasfase
 - Die Nennwerte von Verlängerungskabeln einhalten und Verknoten sowie Durchhängen der Kabel verhindern
 - Bei Auffälligkeiten (Geruch, Verformung, auslösender Schutzschalter) sofort Fachleute hinzuziehen
 
+Ähnliche Artikel: [Leitungsauswahl und WLAN fürs Homeoffice – Stabilität und Sicherheit vereinbaren](/sns-affiliate-loop/de/2026/12/09/iteration-139-home-office-network/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales (Ministry of Health, Labour and Welfare) „Leitlinie zum Arbeitsschutzmanagement bei der Arbeit mit Informationsgeräten“: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (geprüft am: 2026-12-10)

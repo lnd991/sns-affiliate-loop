@@ -35,6 +35,8 @@ image: /assets/img/post-203.svg
 - ከመግዛት በኋላ በእግሮችዎ አጠገብ ማስቀመጥ እንደሚችሉና ኬብሉ እንዳያውክ ያረጋግጡ
 - የሚቀመጥበት ቦታ የማይመጥን ከሆነ ቦታውን ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [ቤት ውስጥ ሥራ ከመጀመሩ በፊት ማረጋገጫ — ኃይል፣ ግንኙነትና ሰነዶችን በ5 ደቂቃ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/iteration-143-work-start-check/), [የጎን ሥራ የኢንቮይስ ሥርዓትና ወጪዎች — የግብር ማረጋገጫ ጉዳዮች](/sns-affiliate-loop/am/2026/12/09/iteration-133-home-office-invoice/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

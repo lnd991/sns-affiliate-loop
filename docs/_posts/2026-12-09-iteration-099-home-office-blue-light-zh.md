@@ -48,6 +48,8 @@ image: /assets/img/post-099.svg
 - 调整与屏幕的距离和高度，以及与照明的明暗差
 - 如果疼痛或发花持续，请咨询医疗机构
 
+相关文章: [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-097-home-office-privacy-filter/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业中的劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-09)

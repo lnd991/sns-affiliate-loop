@@ -35,6 +35,8 @@ image: /assets/img/post-315.svg
 - 导入后捆扎电缆，确认是否能在不过度束紧的情况下固定，以及是否能放进放置位置
 - 如果束得过紧，就重新调整束紧力度
 
+相关文章: [卡片环的导入前确认 — 要归拢的卡片与直径的确认](/sns-affiliate-loop/zh-cn/2026/12/11/card-ring-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -35,6 +35,8 @@ Once you have it, actually glue something and check whether it is easy to apply 
 - After buying, actually glue something and check whether it is easy to apply and whether it fits where you keep it
 - If it is hard to apply, reconsider the range of items you glue
 
+Related articles: [Double-sided tape before you buy — checking what you will stick and where you will keep it](/sns-affiliate-loop/en/2026/12/11/double-sided-tape-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

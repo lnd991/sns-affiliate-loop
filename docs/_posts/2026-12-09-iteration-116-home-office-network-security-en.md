@@ -45,6 +45,8 @@ As working from home becomes established, your home network environment becomes 
 - Strengthen data protection with regular backups and access management
 - Maintain a secure home-working network by using your connection (see also [four points to check before ordering a home fibre connection](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/)) and a mobile environment
 
+Related articles: [Choosing a connection for working from home and Wi-Fi — balancing stability and security](/sns-affiliate-loop/en/2026/12/09/iteration-139-home-office-network/)
+
 ## References
 
 - IPA "Top 10 threats to information security": [Page](https://www.ipa.go.jp/security/10threats/) (checked: 2026-12-10)

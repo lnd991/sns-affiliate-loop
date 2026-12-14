@@ -35,6 +35,8 @@ Once you have it, actually try marking something and check whether it is easy to
 - Once you have it, actually try marking something and check whether it is easy to use where you keep it
 - If it is hard to mark with, review the range of things you mark and how you use it
 
+Related articles: [Bookmarks before you buy — checking the books you will mark and where to keep them](/sns-affiliate-loop/en/2026/12/11/bookmark-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

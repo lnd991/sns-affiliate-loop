@@ -37,6 +37,8 @@ image: /assets/img/post-138.svg
 - 通过外围设备和线缆管理提高作业效率
 - 通过备份和电源管理降低风险
 
+相关文章: [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-100-home-office-pc-maintenance/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业劳动卫生管理指南”：[PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-10)

@@ -35,6 +35,8 @@ Dopo l'introduzione monta lo smartphone e verifica che riesca a connettersi. Se 
 - Dopo l'introduzione montare lo smartphone e verificare che riesca a connettersi
 - Se è difficile da montare ricontrollare il metodo di montaggio, e se non si connette ricontrollare il metodo di connessione nelle istruzioni
 
+Articoli simili: [Controlli prima di installare una copertura per webcam — montaggio e apertura](/sns-affiliate-loop/it/2026/12/11/webcam-cover-checklist/), [Controlli prima di introdurre un NAS domestico: procedura per valutarlo come destinazione di backup](/sns-affiliate-loop/it/2026/12/11/home-nas-backup-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

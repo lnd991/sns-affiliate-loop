@@ -35,6 +35,8 @@ Depois de comprar, encoste primeiro em ângulos de valor conhecido, como o reto 
 - Após a compra, encoste em ângulos de valor conhecido e veja se a leitura correta é pela escala interna ou externa
 - Confirme a mudança na leitura quando deslocado do centro e os riscos ou embaçamento do corpo antes de continuar usando
 
+Artigos relacionados: [Antes de adotar a régua curva — como encostar e como cuidar](/sns-affiliate-loop/pt-br/2026/12/11/curve-ruler-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

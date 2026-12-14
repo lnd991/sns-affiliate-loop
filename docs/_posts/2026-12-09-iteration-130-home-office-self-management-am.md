@@ -37,6 +37,8 @@ image: /assets/img/post-130.svg
 - ከቤት አካባቢና ከጭንቀት አስተዳደር ጋር ያዋህዱ
 - በራስን መቆጣጠርና በመቀጠል ኃይል ዘላቂ የቤት ውስጥ ሥራን ያሳኩ
 
+ተዛማጅ ጽሑፎች: [የተጨማሪ ሥራ ደረሰኝና የክፍያ አስተዳደር — እስከ ገንዘብ መግቢያ ድረስ ማረጋጋት](/sns-affiliate-loop/am/2026/12/09/iteration-134-home-office-invoicing/), [በቤት ሥራ ተነሳሽነትን መጠበቅ — ፍላጎትን ለማቆየት የሚያገለግል ሥርዓት](/sns-affiliate-loop/am/2026/12/09/iteration-136-home-office-motivation/)
+
 ## ምንጮች
 
 - የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «ተገቢውን የቴሌወርክ አፈጻጸምና ትግበራ ለማራመድ የቀረበ መመሪያ»: [ገጽ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (የተረጋገጠበት ቀን: 2026-12-10)

@@ -43,6 +43,8 @@ image: /assets/img/post-150.svg
 - 委托文中简洁地写明条件，确认标示内容与实际条件是否不一致
 - 进行过程中在各个节点确认，追加作业应先确认对费用和工期的影响再委托
 
+相关文章: [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/zh-cn/2026/12/11/business-new-year-card-printing/), [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/zh-cn/2026/12/10/iteration-142-affiliate-advertising-checklist/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

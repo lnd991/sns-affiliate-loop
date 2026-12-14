@@ -35,7 +35,7 @@ image: /assets/img/post-233.svg
 - بعد الإدخال، تأكد مما إذا كان يتناسب مع مكان الوضع وما إذا كان أقل عرضة للسقوط
 - إذا أصبح عائقًا، فاضبط مكان الوضع
 
-مقالات ذات صلة: [قبل تركيب مرآة المكتب — تأكيد مكان الوضع والحجم](/sns-affiliate-loop/ar/2026/12/11/desk-mirror-checklist/), [قبل إضافة سلة مهملات المكتب — تأكيد الحجم ومكان الوضع](/sns-affiliate-loop/ar/2026/12/11/desk-trash-bin-checklist/), [التحقق قبل إدخال مسخّن الأكواب — تأكيد مكان الوضع ومصدر الطاقة](/sns-affiliate-loop/ar/2026/12/11/cup-warmer-checklist/)
+مقالات ذات صلة: [قبل تركيب مرآة المكتب — تأكيد مكان الوضع والحجم](/sns-affiliate-loop/ar/2026/12/11/desk-mirror-checklist/), [قبل إضافة سلة مهملات المكتب — تأكيد الحجم ومكان الوضع](/sns-affiliate-loop/ar/2026/12/11/desk-trash-bin-checklist/), [التحقق قبل إدخال مسخّن الأكواب — تأكيد مكان الوضع ومصدر الطاقة](/sns-affiliate-loop/ar/2026/12/11/cup-warmer-checklist/), [تأكيدات ما قبل اقتناء حامل سماعة الرأس — تأكيد مكان الوضع والحجم](/sns-affiliate-loop/ar/2026/12/11/headphone-stand-checklist/), [التحقق قبل إدخال منفاخ الهواء — تأكيد مكان النفخ والتعامل مع الفوهة](/sns-affiliate-loop/ar/2026/12/11/air-duster-checklist/), [قبل إدخال ألواح امتصاص الصوت — التحقق من مكان التركيب والحجم](/sns-affiliate-loop/ar/2026/12/11/sound-absorption-panel-checklist/)
 
 ## المراجع
 

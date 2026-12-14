@@ -35,6 +35,8 @@ image: /assets/img/post-254.svg
 - 引入后，请连接设备，确认是否供电、是否能放入放置位置
 - 如果无法连接，请重新确认连接方法
 
+相关文章: [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/zh-cn/2026/12/11/kvm-switch-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

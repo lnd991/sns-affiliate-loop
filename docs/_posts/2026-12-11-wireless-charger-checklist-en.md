@@ -35,6 +35,8 @@ Once introduced, check that charging starts when the device is placed. If the pl
 - After installation, check that charging starts when the device is placed
 - If the placement does not suit, adjust its position
 
+Related articles: [Before using a used PC for work — checking Windows 11 requirements and support deadlines](/sns-affiliate-loop/en/2026/12/09/iteration-066-used-pc-windows11/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

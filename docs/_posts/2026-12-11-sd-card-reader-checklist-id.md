@@ -35,6 +35,8 @@ Setelah memakainya, periksa apakah kartu dapat dibaca dan apakah perangkat dapat
 - Setelah memakainya, periksa apakah kartu dapat dibaca dan apakah perangkat dapat terhubung
 - Jika kartu tidak dapat dibaca, tinjau kembali jenis kartu dan cara koneksinya
 
+Artikel terkait: [Pemeriksaan sebelum memakai kabel HDMI — jenis konektor dan panjang yang diperlukan](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

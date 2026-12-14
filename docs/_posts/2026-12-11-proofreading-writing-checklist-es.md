@@ -35,6 +35,8 @@ La corrección se lleva a cabo separando la comprobación del contenido de la de
 - Separe la comprobación de los hechos de la del texto y, tras las correcciones, léalo todo de nuevo
 - En los escritos dirigidos al cliente, compruebe al final si el orden transmite la información con claridad
 
+Artículos relacionados: [Antes de externalizar un trabajo: requisitos, plazos y condiciones de revisión](/sns-affiliate-loop/es/2026/12/11/freelance-work-ordering-checklist/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para promover la introducción y aplicación adecuadas del teletrabajo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado: 2026-12-11)

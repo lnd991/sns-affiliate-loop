@@ -35,6 +35,8 @@ Une fois le bâton de colle acheté, collez réellement du papier et vérifiez s
 - Après l'achat, collez réellement du papier et vérifiez s'il est facile à appliquer et s'il tient dans l'emplacement
 - S'il est difficile à appliquer, revoyez l'étendue de ce que vous collez
 
+Articles associés: [Ciseaux avant l'achat — ce qu'on coupe et où les ranger](/sns-affiliate-loop/fr/2026/12/11/scissors-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

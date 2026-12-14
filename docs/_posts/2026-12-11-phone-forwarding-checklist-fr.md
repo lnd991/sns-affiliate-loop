@@ -35,7 +35,7 @@ Une fois l'utilisation commencée, vérifiez que l'enregistrement des messages p
 - Pour les messages, enregistrez le nom de l'interlocuteur, l'objet de l'appel et les coordonnées pour le rappeler, et utilisez-les pour le rappeler
 - Revoyez les heures de réception et le traitement des notes de messages en fonction du déroulement de l'activité
 
-Articles associés: [Vérifications avant l'utilisation de la distribution de courriels — comment procéder à l'envoi de newsletters et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/mail-delivery-checklist/), [Application mobile : procédure de commande — fonctions nécessaires et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/app-development-ordering-checklist/)
+Articles associés: [Vérifications avant l'utilisation de la distribution de courriels — comment procéder à l'envoi de newsletters et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/mail-delivery-checklist/), [Application mobile : procédure de commande — fonctions nécessaires et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/app-development-ordering-checklist/), [Procédure de relecture et de correction — points à vérifier pour soigner vos textes professionnels](/sns-affiliate-loop/fr/2026/12/11/proofreading-writing-checklist/), [Procédure d'utilisation du fax par Internet — points à vérifier avant l'envoi et la réception](/sns-affiliate-loop/fr/2026/12/11/internet-fax-usage-checklist/), [Vérifications avant l'utilisation des contrats électroniques — déroulement des contrats et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/electronic-contract-checklist/)
 
 ## Références
 

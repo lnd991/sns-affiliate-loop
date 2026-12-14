@@ -35,6 +35,8 @@ Al terminar la reunión, extraiga del registro las decisiones, los responsables 
 - Después de la reunión, extraiga las decisiones, los responsables y los plazos, compártalos y compruebe que el registro no contenga errores
 - Elimine el registro innecesario en el momento decidido y no amplíe el ámbito de almacenamiento
 
+Artículos relacionados: [Comprobación del audio en reuniones web: procedimiento para aislar la causa de la dificultad para oír con claridad](/sns-affiliate-loop/es/2026/12/11/iteration-144-web-meeting-audio-check/)
+
 ## Referencias
 
 - Comisión para la Protección de la Información Personal de Japón: [Página](https://www.ppc.go.jp/) (verificado: 2026-12-11)

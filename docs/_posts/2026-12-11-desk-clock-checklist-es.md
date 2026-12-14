@@ -35,6 +35,8 @@ Después de instalarlo, compruebe que la hora se ve desde donde se sienta y que 
 - Después de la instalación, compruebe que la hora se ve desde donde se sienta y que la hora es correcta
 - Si se ve mal, ajuste la ubicación
 
+Artículos relacionados: [Antes de instalar un reloj de pared: ubicación y visibilidad de la hora](/sns-affiliate-loop/es/2026/12/12/wall-clock-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

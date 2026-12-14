@@ -35,6 +35,8 @@ Antes de presentarla, cuente si el número de recibos coincide con el número de
 - Antes de presentarla, contar si el número de recibos coincide con el de líneas
 - Decidir de antemano si los céntimos se tratan por línea o en el total
 
+Artículos relacionados: [Antes de empezar el informe diario: registro al cierre y tareas pendientes](/sns-affiliate-loop/es/2026/12/11/daily-report-checklist/), [Antes de emitir un presupuesto: qué incluir y cómo fijar la validez](/sns-affiliate-loop/es/2026/12/11/estimate-sheet-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

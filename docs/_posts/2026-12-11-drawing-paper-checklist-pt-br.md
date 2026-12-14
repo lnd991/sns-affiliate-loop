@@ -35,6 +35,8 @@ Quando terminar de desenhar, observe em um lugar iluminado se o papel empenou ou
 - Depois do uso, confira se o papel empenou ou atravessou, e observe após secar
 - Se houver borrão ou ondulação, reveja a espessura do papel e a combinação de materiais para a próxima vez
 
+Artigos relacionados: [Antes de comprar uma caneta de desenho técnico — espessura das linhas e recarga de tinta](/sns-affiliate-loop/pt-br/2026/12/11/drafting-pen-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

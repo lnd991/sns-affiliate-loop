@@ -35,6 +35,8 @@ Depois de adquirir, confirme se as horas são visíveis da posição em que se s
 - Após adquirir, confirme se as horas são visíveis da posição em que se senta e se o horário está correto
 - Se for difícil de ver, ajuste o local de instalação
 
+Artigos relacionados: [Antes de instalar o relógio de parede — confirme a posição e o visor](/sns-affiliate-loop/pt-br/2026/12/12/wall-clock-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

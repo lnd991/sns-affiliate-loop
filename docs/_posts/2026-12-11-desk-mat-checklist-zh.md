@@ -35,6 +35,8 @@ image: /assets/img/post-185.svg
 - 引入后，请确认垫子是否会移位，以及作业是否方便
 - 如果尺寸不合适，请重新考虑摆放范围
 
+相关文章: [购买椅垫前确认 — 尺寸与地板材质](/sns-affiliate-loop/zh-cn/2026/12/11/chair-mat-checklist/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

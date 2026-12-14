@@ -41,6 +41,8 @@ If proof data is displayed, check the presentation of your name, contact details
 - For print-ready data, enlarge and check that letters and symbols are not misread, and follow the printer's guidance on format
 - When proofing, check the presentation of contact details and so on character by character, and after receipt confirm the printed information and finish
 
+Related articles: [Proofreading and editing work writing — checking points for putting work writing in order](/sns-affiliate-loop/en/2026/12/11/proofreading-writing-checklist/)
+
 ## References
 
 - Personal Information Protection Commission: [Page](https://www.ppc.go.jp/) (checked: 2026-12-11)

@@ -44,6 +44,8 @@ image: /assets/img/post-117.svg
 - نتجنب تعدد المهام وندعم التركيز بتقسيم المراحل
 - نعزز التركيز باستمرار بالراحة والمراجعة بعد التركيز
 
+مقالات ذات صلة: [التصميم الشامل لبيئة العمل عن بُعد — مكان يجمع بين التركيز والإبداع](/sns-affiliate-loop/ar/2026/12/09/iteration-122-home-office-environment/), [التعامل مع العملاء أثناء العمل عن بُعد — تواصل وسجلات تحافظ على الثقة](/sns-affiliate-loop/ar/2026/12/09/iteration-127-home-office-client/)
+
 ## المراجع
 
 - وزارة الصحة والعمل والرفاه اليابانية «إرشادات تعزيز إدخال العمل عن بُعد وتنفيذه على نحو مناسب»: [الصفحة](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاريخ التحقق: 2026-12-10)

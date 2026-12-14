@@ -40,6 +40,8 @@ image: /assets/img/post-092.svg
 - ندعم الانطباع الجيد في المواقف المهنية بعادة كتم الصوت وضبط الخلفية
 - نصنع صورة سهلة الإيصال للطرف الآخر بتوازن الإضاءة والخلفية
 
+مقالات ذات صلة: [فحص الصوت في اجتماعات الويب — خطوات تحديد سبب صعوبة السمع](/sns-affiliate-loop/ar/2026/12/11/iteration-144-web-meeting-audio-check/), [مراجعة محطة العمل — فحص بيئة العمل بانتظام](/sns-affiliate-loop/ar/2026/12/09/iteration-110-home-office-workstation-assessment/)
+
 ## المراجع
 
 - وزارة الصحة والعمل والرفاه اليابانية «إرشادات تعزيز الإدخال والتنفيذ المناسب للعمل عن بُعد»: [الصفحة](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاريخ التحقق: 2026-12-10)

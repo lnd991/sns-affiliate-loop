@@ -37,7 +37,7 @@ En el trabajo en casa del teletrabajo y los trabajos secundarios, la gestión de
 - Garantice la calidad integrándola con el entorno y el tiempo
 - Eleve la calidad mediante la mejora continua
 
-Artículos relacionados: [El sistema de facturas cualificadas y los gastos de un trabajo secundario: puntos fiscales a comprobar](/sns-affiliate-loop/es/2026/12/09/iteration-133-home-office-invoice/), [Facturas y gestión de pagos en trabajos secundarios: estabilizar el proceso hasta el cobro](/sns-affiliate-loop/es/2026/12/09/iteration-134-home-office-invoicing/), [Productividad y calidad en el teletrabajo: diseño del trabajo para conseguir resultados](/sns-affiliate-loop/es/2026/12/09/iteration-123-home-office-productivity/)
+Artículos relacionados: [El sistema de facturas cualificadas y los gastos de un trabajo secundario: puntos fiscales a comprobar](/sns-affiliate-loop/es/2026/12/09/iteration-133-home-office-invoice/), [Facturas y gestión de pagos en trabajos secundarios: estabilizar el proceso hasta el cobro](/sns-affiliate-loop/es/2026/12/09/iteration-134-home-office-invoicing/), [Productividad y calidad en el teletrabajo: diseño del trabajo para conseguir resultados](/sns-affiliate-loop/es/2026/12/09/iteration-123-home-office-productivity/), [Herramientas remotas para el teletrabajo: cómo elegir según el objetivo y consolidar su uso](/sns-affiliate-loop/es/2026/12/09/iteration-129-home-office-tool/), [Gestión del estrés en el teletrabajo: cómo cuidar la salud física y mental](/sns-affiliate-loop/es/2026/12/09/iteration-124-home-office-stress/), [Política de seguridad para el teletrabajo — reglas sobre dispositivos, datos y cuentas](/sns-affiliate-loop/es/2026/12/09/iteration-135-home-office-security-policy/)
 
 ## Referencias
 

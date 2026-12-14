@@ -35,6 +35,8 @@ Once you have it, actually stick something and check whether the end is easy to 
 - After buying, actually stick something and check whether the end is easy to find and whether it suits the surface
 - If the end is hard to find, review the guideline for how to cut it
 
+Related articles: [Before you buy copy paper — checking what you use it for and the paper thickness](/sns-affiliate-loop/en/2026/12/11/copy-paper-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Act against Unjustifiable Premiums and Misleading Representations, etc.": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

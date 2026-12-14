@@ -35,6 +35,8 @@ image: /assets/img/post-389.svg
 - 补充后试写，对比断墨、洇墨和颜色与样本
 - 书写手感较重时，清洗并干燥后再重新补充
 
+相关文章: [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/zh-cn/2026/12/11/drafting-pen-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

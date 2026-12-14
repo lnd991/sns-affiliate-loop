@@ -35,6 +35,8 @@ Después de trazar la línea, compruebe si el empalme queda escalonado. Si lo es
 - Después de trazar la línea, compruebe si el empalme queda escalonado
 - Si lo está, cambie la posición de apoyo y vuelva a trazar
 
+Artículos relacionados: [Comprobaciones antes de comprar corrector líquido: cómo aplicarlo y cómo secarlo](/sns-affiliate-loop/es/2026/12/11/correction-fluid-checklist/), [Antes de comprar un cronómetro: unidad de medida y registro de resultados](/sns-affiliate-loop/es/2026/12/12/stopwatch-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

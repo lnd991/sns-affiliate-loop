@@ -35,6 +35,8 @@ image: /assets/img/post-164.svg
 - 签名人的权限和本人确认的方法，在手续之前与对方确认
 - 缔结后记录保管场所和保存期间，并保持可以检索的状态
 
+相关文章: [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/phone-forwarding-checklist/)
+
 ## 参考资料
 
 - 个人信息保护委员会“个人信息保护法等”: [页面](https://www.ppc.go.jp/personalinfo/) (确认日期: 2026-12-11)

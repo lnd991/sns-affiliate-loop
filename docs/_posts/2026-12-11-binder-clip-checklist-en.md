@@ -35,6 +35,8 @@ After getting the binder clips, clip documents and check whether they are easy t
 - After installation, clip documents and check whether they are easy to bundle and whether they fit in the storage place
 - If they are hard to bundle, reconsider the scope of documents to bundle
 
+Related articles: [Stapler before you buy — checking the documents to fasten and where to keep it](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/), [Paper clips before you buy — checking the documents you'll bundle and where you'll keep them](/sns-affiliate-loop/en/2026/12/11/paper-clip-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

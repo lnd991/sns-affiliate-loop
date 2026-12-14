@@ -35,7 +35,7 @@ Após introduzir, confirme se os aparelhos a carregar podem realmente ser carreg
 - Após a introdução, confirme se é possível carregar
 - Se houver problemas, ajuste o local de instalação e a organização dos cabos
 
-Artigos relacionados: [Antes de instalar a estação de carregamento — confirme os aparelhos a carregar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/charging-station-checklist/), [Antes de comprar um monitor portátil — confirme a conexão e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/portable-monitor-checklist/), [Antes de introduzir o apontador sem fio — confirme a conexão e o carregamento](/sns-affiliate-loop/pt-br/2026/12/11/wireless-pointer-checklist/)
+Artigos relacionados: [Antes de instalar a estação de carregamento — confirme os aparelhos a carregar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/charging-station-checklist/), [Antes de comprar um monitor portátil — confirme a conexão e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/portable-monitor-checklist/), [Antes de introduzir o apontador sem fio — confirme a conexão e o carregamento](/sns-affiliate-loop/pt-br/2026/12/11/wireless-pointer-checklist/), [Confirmação antes de adotar um carregador USB-C — aparelhos a carregar e cabos](/sns-affiliate-loop/pt-br/2026/12/11/usb-charger-checklist/), [Notas e registros de reuniões online — procedimento de verificação antes de usar um gravador de voz](/sns-affiliate-loop/pt-br/2026/12/11/voice-recorder-meeting-notes-checklist/), [Hábitos de trabalho no home office — rotina para começar e terminar](/sns-affiliate-loop/pt-br/2026/12/09/iteration-104-home-office-productivity/)
 
 ## Referências
 

@@ -35,6 +35,8 @@ After connecting it, check that the connected device and screen work and that th
 - After installation, check that the connected device and screen work and that the cable is long enough
 - If the length does not suit, reconsider the placement
 
+Related articles: [DisplayPort cables before you buy — checking connector shape and length](/sns-affiliate-loop/en/2026/12/11/displayport-cable-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

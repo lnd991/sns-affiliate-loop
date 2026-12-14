@@ -35,6 +35,8 @@ Après l'installation, vérifiez que les endroits à nettoyer peuvent effectivem
 - Après l'installation, vérifiez que les endroits à nettoyer peuvent effectivement être aspirés
 - S'il est difficile à sortir, ajustez l'emplacement et revoyez la position de rangement
 
+Articles associés: [Panneaux d'absorption acoustique avant l'installation — vérifiez l'emplacement et la taille](/sns-affiliate-loop/fr/2026/12/11/sound-absorption-panel-checklist/), [Lampe à pince avant l'achat — vérifiez l'emplacement de fixation et la zone éclairée](/sns-affiliate-loop/fr/2026/12/11/clip-light-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

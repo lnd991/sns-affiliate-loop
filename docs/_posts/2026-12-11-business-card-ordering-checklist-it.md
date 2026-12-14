@@ -41,6 +41,8 @@ Se viene mostrata una bozza di stampa, verificare carattere per carattere nome, 
 - Per i dati di stampa, ingrandire per controllare che non vi siano errori di lettura di lettere e simboli, e seguire le indicazioni della tipografia
 - In bozza verificare carattere per carattere i recapiti, e dopo la ricezione controllare informazioni e risultato finale
 
+Articoli simili: [Procedura di ordine per la stampa online — preparazione e controlli dei dati del manoscritto](/sns-affiliate-loop/it/2026/12/11/online-printing-checklist/)
+
 ## Fonti
 
 - Commissione giapponese per la protezione delle informazioni personali: [Pagina](https://www.ppc.go.jp/) (verificato il: 2026-12-11)

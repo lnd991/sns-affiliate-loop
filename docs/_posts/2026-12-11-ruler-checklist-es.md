@@ -35,6 +35,8 @@ Una vez adquirida, mida algo de verdad y compruebe si resulta cómoda de usar en
 - Después de la compra, mida algo de verdad y confirme si resulta cómoda de usar en el lugar donde la ha colocado
 - Si le cuesta medir, revise el alcance de lo que va a medir
 
+Artículos relacionados: [Antes de comprar unas tijeras: qué se corta y dónde se guardan](/sns-affiliate-loop/es/2026/12/11/scissors-checklist/), [Antes de comprar un espray de aire: dónde soplar y manejo de la boquilla](/sns-affiliate-loop/es/2026/12/11/air-duster-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

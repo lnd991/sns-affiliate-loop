@@ -63,6 +63,8 @@ image: /assets/img/post-144.svg
 - 用测试录音确认自己的声音，先修正麦克风位置与连接
 - 对中断类症状，通过停止视频或有线连接观察变化，判断线路一侧的可能性
 
+相关文章: [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-110-home-office-workstation-assessment/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

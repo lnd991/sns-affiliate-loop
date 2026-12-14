@@ -35,7 +35,7 @@ Depois de colocar, abra o livro e veja se a capa folheia com facilidade e se a d
 - Depois de colocar, abra o livro e veja se folheia com facilidade e se não sai
 - Se estiver rígida, mude a posição de inserção
 
-Artigos relacionados: [Confirmação antes de introduzir o marcador de páginas — livros em que inserir e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/bookmark-checklist/), [Confirmação antes de introduzir o compasso — círculos a desenhar e local de uso](/sns-affiliate-loop/pt-br/2026/12/11/compass-checklist/), [Prática de fala com aplicativos de conversação em inglês — passos a confirmar para continuar](/sns-affiliate-loop/pt-br/2026/12/11/english-app-practice-habit/)
+Artigos relacionados: [Confirmação antes de introduzir o marcador de páginas — livros em que inserir e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/bookmark-checklist/), [Confirmação antes de introduzir o compasso — círculos a desenhar e local de uso](/sns-affiliate-loop/pt-br/2026/12/11/compass-checklist/), [Prática de fala com aplicativos de conversação em inglês — passos a confirmar para continuar](/sns-affiliate-loop/pt-br/2026/12/11/english-app-practice-habit/), [Como seguir com o estudo para certificações — como escolher o alvo de estudo e itens a confirmar](/sns-affiliate-loop/pt-br/2026/12/11/qualification-learning-habit/), [5 itens para confirmar antes de se inscrever em uma escola de edição de vídeo — exibição, devolução, cancelamento e custos adicionais](/sns-affiliate-loop/pt-br/2026/12/09/iteration-069-video-school-checklist/)
 
 ## Referências
 

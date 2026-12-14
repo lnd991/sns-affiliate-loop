@@ -35,6 +35,8 @@ Once written, count the enclosures and compare them with the list. Read the reci
 - Before sending, compare the number of enclosures and the recipient against the envelope
 - If it is urgent, add a short sentence about the matter
 
+Related articles: [Before writing a daily report — end-of-day notes and how to record carryovers](/sns-affiliate-loop/en/2026/12/11/daily-report-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

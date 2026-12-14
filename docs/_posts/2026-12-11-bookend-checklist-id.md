@@ -35,7 +35,7 @@ Setelah memasangnya, periksa apakah buku miring saat ditata. Jika miring, tinjau
 - Setelah memasang, periksa apakah buku miring saat ditata
 - Jika miring, tinjau kembali cara menata buku dan posisi pemasangan
 
-Artikel terkait: [Sebelum memasang penyangga tablet — periksa ukuran dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/tablet-stand-checklist/), [Sebelum memakai tempat pena — periksa benda yang ditaruh dan ukurannya](/sns-affiliate-loop/id/2026/12/11/pen-holder-checklist/), [Sebelum menggunakan pembersih genggam — periksa area yang disedot dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/handheld-cleaner-checklist/)
+Artikel terkait: [Sebelum memasang penyangga tablet — periksa ukuran dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/tablet-stand-checklist/), [Sebelum memakai tempat pena — periksa benda yang ditaruh dan ukurannya](/sns-affiliate-loop/id/2026/12/11/pen-holder-checklist/), [Sebelum menggunakan pembersih genggam — periksa area yang disedot dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/handheld-cleaner-checklist/), [Sebelum membeli matras kursi — periksa ukuran dan bahan lantai](/sns-affiliate-loop/id/2026/12/11/chair-mat-checklist/), [Pemeriksaan sebelum menggunakan colokan listrik (power strip) — periksa perangkat yang dicolokkan dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/)
 
 ## Referensi
 

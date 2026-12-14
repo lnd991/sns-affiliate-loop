@@ -35,6 +35,8 @@ Une fois le taille-crayon acheté, taillez réellement un crayon assez court pou
 - Après l'achat, taillez réellement et vérifiez jusqu'où il taille et si les copeaux ne se répandent pas
 - Si la manipulation de la lame ou le jet des copeaux ne convient pas, ajustez l'emplacement et la méthode de taille
 
+Articles associés: [Vérification avant achat d'un compas — cercle à tracer et emplacement](/sns-affiliate-loop/fr/2026/12/11/compass-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

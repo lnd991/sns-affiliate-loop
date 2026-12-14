@@ -35,7 +35,7 @@ Quando chegar, desenhe a mesma forma com lápis e com caneta de traço fino, uma
 - Quando chegar, desenhe a mesma forma com lápis e caneta de traço fino e veja a espessura da linha e o enrosco nos cantos
 - Se as emendas saírem deslocadas, mude a forma de segurar e o ângulo; limpe as rebarbas dos furos
 
-Artigos relacionados: [Antes de comprar a fita crepe — confirme onde colar e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/masking-tape-checklist/), [Antes de comprar um caderno de desenho — confirme os materiais e a gramatura do papel](/sns-affiliate-loop/pt-br/2026/12/12/sketchbook-checklist/), [Antes de comprar papel de desenho — confirme o que vai desenhar e a espessura do papel](/sns-affiliate-loop/pt-br/2026/12/11/drawing-paper-checklist/)
+Artigos relacionados: [Antes de comprar a fita crepe — confirme onde colar e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/masking-tape-checklist/), [Antes de comprar um caderno de desenho — confirme os materiais e a gramatura do papel](/sns-affiliate-loop/pt-br/2026/12/12/sketchbook-checklist/), [Antes de comprar papel de desenho — confirme o que vai desenhar e a espessura do papel](/sns-affiliate-loop/pt-br/2026/12/11/drawing-paper-checklist/), [Antes de comprar lápis de cor — confirme o número de cores e a dureza do grafite](/sns-affiliate-loop/pt-br/2026/12/12/colored-pencil-checklist/), [Antes de comprar tinta de caneta-tinteiro — método de recarga e armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/fountain-pen-ink-checklist/), [Antes de comprar o transferidor — como ler a escala e alinhar o centro](/sns-affiliate-loop/pt-br/2026/12/11/protractor-checklist/)
 
 ## Referências
 

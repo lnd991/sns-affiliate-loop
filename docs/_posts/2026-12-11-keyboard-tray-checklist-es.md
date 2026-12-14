@@ -35,6 +35,8 @@ Después de instalarla, coloque el teclado y compruebe la altura y la estabilida
 - Después de la instalación, coloque el teclado y confirme la altura y la estabilidad
 - Si se tambalea, ajuste la posición de instalación
 
+Artículos relacionados: [Antes de instalar un termohigrómetro: ubicación y lectura de la pantalla](/sns-affiliate-loop/es/2026/12/11/thermo-hygrometer-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

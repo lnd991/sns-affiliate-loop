@@ -35,6 +35,8 @@ Una vez comprado, pruebe a marcar de verdad y compruebe si es cómodo de usar en
 - Una vez comprado, pruebe a marcar de verdad y compruebe si es cómodo de usar en el lugar donde lo ha colocado
 - Si es difícil marcar, revise el alcance de los objetos a marcar y el modo de uso
 
+Artículos relacionados: [Antes de comprar cinta de enmascarar: dónde se pega y de qué tamaño](/sns-affiliate-loop/es/2026/12/11/masking-tape-checklist/), [Antes de comprar papel de dibujo: qué dibujar y grosor del papel](/sns-affiliate-loop/es/2026/12/11/drawing-paper-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

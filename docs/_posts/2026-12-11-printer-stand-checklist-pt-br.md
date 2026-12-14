@@ -35,6 +35,8 @@ Depois de instalar, coloque a impressora e confirme se ela cabe no espaço e se 
 - Após a instalação, coloque a impressora e confirme se ela cabe no espaço e se não se desloca
 - Se deslizar, ajuste o local de instalação
 
+Artigos relacionados: [Antes de instalar a impressora — confirme o local e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/printer-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

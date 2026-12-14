@@ -43,6 +43,8 @@ image: /assets/img/post-074.svg
 - لأن دعم Windows 10 قد انتهى، نؤكد Windows 11 في استخدامات تحرير الفيديو
 - الحد الأدنى من المتطلبات هو الحد الأدنى، ونزيد المواصفات بحسب الاستخدام
 
+مقالات ذات صلة: [قبل استخدام كمبيوتر مستعمل في العمل — تأكيد متطلبات Windows 11 وموعد انتهاء الدعم](/sns-affiliate-loop/ar/2026/12/09/iteration-066-used-pc-windows11/)
+
 ## المراجع
 
 - Microsoft «مواصفات Windows 11 ومتطلبات النظام»: [الصفحة](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (تاريخ التحقق: 2026-12-09)

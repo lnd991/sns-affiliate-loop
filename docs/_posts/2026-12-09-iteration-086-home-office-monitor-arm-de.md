@@ -36,6 +36,8 @@ Langes Arbeiten im Homeoffice führt leicht zu visueller Belastung und einer ung
 - Mit Kabelmanagement kombinieren und einen aufgeräumten Arbeitsplatz erhalten
 - Geräte mit einem Verstellbereich wählen, der zum eigenen Körper passt
 
+Ähnliche Artikel: [Steh-Schreibtisch-Konverter – mühelos zwischen Sitzen und Stehen wechseln](/sns-affiliate-loop/de/2026/12/09/iteration-090-standing-desk-converter/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitfaden für die arbeitsmedizinische Verwaltung bei der Arbeit an Informationsgeräten“: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (geprüft am: 2026-12-10)

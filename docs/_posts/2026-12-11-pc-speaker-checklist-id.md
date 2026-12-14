@@ -35,6 +35,8 @@ Setelah memakai, pastikan audio PC keluar dan volume dapat diatur. Jika tempat m
 - Setelah memakai, pastikan audio PC keluar dan volume dapat diatur
 - Jika tempat meletakkan tidak cocok, sesuaikan posisinya
 
+Artikel terkait: [Sebelum memasang monitor portabel — periksa cara koneksi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/portable-monitor-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

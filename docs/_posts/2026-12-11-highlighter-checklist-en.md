@@ -35,6 +35,8 @@ Once you have it, actually mark something and check whether it is easy to use wh
 - Once you have it, actually mark something and check whether it is easy to use where you keep it
 - If it is hard to mark with, review the range you will mark
 
+Related articles: [Triangle ruler before you buy — checking right-angle alignment and markings](/sns-affiliate-loop/en/2026/12/11/triangle-ruler-checklist/), [Fountain pen ink before you buy: checking how you refill and how you store it](/sns-affiliate-loop/en/2026/12/11/fountain-pen-ink-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

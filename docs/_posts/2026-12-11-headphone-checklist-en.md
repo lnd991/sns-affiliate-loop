@@ -35,7 +35,7 @@ After buying, connect them to a device and check that sound comes out and that y
 - After buying, connect them to a device and check that sound comes out and that you can wear them
 - If they cannot be connected, review the compatible devices and connection method
 
-Related articles: [Graphics tablet before you buy — checking compatible devices and connection methods](/sns-affiliate-loop/en/2026/12/11/graphics-tablet-checklist/), [Adapter before you buy: checking connectors and compatible devices](/sns-affiliate-loop/en/2026/12/11/adapter-checklist/), [Screen protector film before you buy — checking compatible devices and how to apply it](/sns-affiliate-loop/en/2026/12/11/screen-film-checklist/)
+Related articles: [Graphics tablet before you buy — checking compatible devices and connection methods](/sns-affiliate-loop/en/2026/12/11/graphics-tablet-checklist/), [Adapter before you buy: checking connectors and compatible devices](/sns-affiliate-loop/en/2026/12/11/adapter-checklist/), [Screen protector film before you buy — checking compatible devices and how to apply it](/sns-affiliate-loop/en/2026/12/11/screen-film-checklist/), [Earphones before you buy — checking fit and storage](/sns-affiliate-loop/en/2026/12/11/earphone-checklist/), [Tablet case before you buy — checking the compatible size and how to insert the tablet](/sns-affiliate-loop/en/2026/12/11/tablet-case-checklist/)
 
 ## References
 

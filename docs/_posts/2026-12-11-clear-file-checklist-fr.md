@@ -35,6 +35,8 @@ Une fois la pochette adoptée, insérez les documents et vérifiez s'il est faci
 - Après l'achat, insérez les documents et vérifiez s'il est facile de les sortir et de les ranger, et de les retrouver grâce aux intercalaires
 - Si la recherche est difficile, ajustez la façon de mettre les intercalaires
 
+Articles associés: [Vérification avant achat d'une planchette à pince — documents à fixer et taille](/sns-affiliate-loop/fr/2026/12/11/clipboard-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

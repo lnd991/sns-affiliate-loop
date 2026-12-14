@@ -35,6 +35,8 @@ Depois de aplicar e secar, observe se a letra não está transparecendo e se nã
 - Aplicar, secar e verificar se a letra não transparece e não borra
 - Se transparecer, aplicar em camadas finas
 
+Artigos relacionados: [Antes de adquirir os cartões de vocabulário — confirme o conteúdo a escrever e a forma de encadernar](/sns-affiliate-loop/pt-br/2026/12/11/flashcard-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, "Lei de Representação de Prêmios etc.": [página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

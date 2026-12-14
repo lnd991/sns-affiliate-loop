@@ -35,6 +35,8 @@ Después de instalarlos, conéctelos a un dispositivo y compruebe que se oye el 
 - Después de la instalación, conéctelos a un dispositivo y compruebe que se oye el sonido y que pueden llevarse
 - Si no pueden conectarse, revise los dispositivos compatibles y el modo de conexión
 
+Artículos relacionados: [Antes de usar un PC usado para el trabajo: compruebe los requisitos de Windows 11 y los plazos de soporte](/sns-affiliate-loop/es/2026/12/09/iteration-066-used-pc-windows11/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

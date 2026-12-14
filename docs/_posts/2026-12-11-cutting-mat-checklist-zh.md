@@ -35,6 +35,8 @@ image: /assets/img/post-369.svg
 - 购买后查看切割痕迹是否集中在同一位置
 - 集中时，挪动作业位置
 
+相关文章: [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/zh-cn/2026/12/12/floor-cushion-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-133-home-office-invoice/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品标示法等相关法律”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -35,6 +35,8 @@ Después de meter los documentos, compruebe si es fácil sacarlos y meterlos abr
 - Después de introducirlo, compruebe si es fácil sacar y meter los documentos de las fundas y si la cubierta se cierra con facilidad
 - Cuando preocupe la comba o el desplazamiento, revise la cantidad que mete en cada funda y la forma de separar
 
+Artículos relacionados: [Funda transparente: comprobaciones antes de introducirla](/sns-affiliate-loop/es/2026/12/11/clear-holder-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

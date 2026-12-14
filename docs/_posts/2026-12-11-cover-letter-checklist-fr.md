@@ -35,6 +35,8 @@ Une fois la lettre rédigée, on compte les pièces jointes et on les compare à
 - Avant l'envoi, comparer le nombre de pièces jointes et le destinataire avec l'enveloppe
 - En cas d'urgence, ajouter l'objet en une courte phrase
 
+Articles associés: [Lettre de salutation avant l'envoi — vérifier le contenu et le moment de l'envoi](/sns-affiliate-loop/fr/2026/12/11/greeting-letter-checklist/), [Rapport journalier avant rédaction — consigner en fin de journée et rédiger le report](/sns-affiliate-loop/fr/2026/12/11/daily-report-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Loi sur les indications relatives aux primes et représentations » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

@@ -46,6 +46,8 @@ No dé la publicación por terminada; revísela siguiendo este orden.
 - Aplicar con rigor la actualización y la seguridad para proteger la confianza
 - Hacer de la página web una base de crecimiento mediante el análisis y la mejora
 
+Artículos relacionados: [Empezar un trabajo secundario desde casa — preparación para iniciar un negocio y primer paso](/sns-affiliate-loop/es/2026/12/09/iteration-118-home-office-side-business/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-10)

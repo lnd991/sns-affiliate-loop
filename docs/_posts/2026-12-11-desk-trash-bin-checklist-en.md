@@ -35,6 +35,8 @@ After setting it up, check whether it fits in the placement space and whether it
 - After installation, check whether it fits in the placement space and whether it is in a convenient position for throwing trash away
 - If it gets in the way, adjust its placement
 
+Related articles: [Desk partition before you buy — checking placement and size](/sns-affiliate-loop/en/2026/12/11/desk-partition-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

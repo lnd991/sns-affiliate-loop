@@ -35,6 +35,8 @@ Depois de comprar, marque de fato e confirme se é fácil de usar no local onde 
 - Depois de comprar, marque de fato e confirme se é fácil de usar no local onde ele fica
 - Se for difícil marcar, reveja a área a marcar
 
+Artigos relacionados: [Antes de comprar um marcador permanente — superfícies a marcar e local de guardar](/sns-affiliate-loop/pt-br/2026/12/11/oil-marker-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

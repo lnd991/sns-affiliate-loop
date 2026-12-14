@@ -35,6 +35,8 @@ Once use has begun, confirm that message records are being used for callbacks to
 - Record the caller's name, subject, and callback contact for messages, and use them for callbacks
 - Review reception hours and the handling of message memos to match your workflow
 
+Related articles: [Setting up an online shop — items to check before you start selling](/sns-affiliate-loop/en/2026/12/11/online-shop-setup-checklist/)
+
 ## References
 
 - Personal Information Protection Commission "Act on the Protection of Personal Information and related rules": [Page](https://www.ppc.go.jp/personalinfo/) (checked: 2026-12-11)

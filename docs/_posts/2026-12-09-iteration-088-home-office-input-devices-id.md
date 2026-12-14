@@ -53,6 +53,8 @@ Cara memilih sandaran pergelangan dibahas di [artikel sandaran pergelangan](/sns
 - Gunakan sandaran pergelangan hanya sebagai penopang, jangan ditekan terlalu kuat
 - Jika nyeri atau mati rasa berlanjut, konsultasikan ke ahli
 
+Artikel terkait: [Tinggi meja dan postur duduk — penyesuaian untuk mengurangi beban pada bahu, pinggang, dan pergelangan tangan](/sns-affiliate-loop/id/2026/12/09/iteration-106-home-office-posture/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman pengelolaan higiene kerja dalam pekerjaan dengan perangkat informasi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (diperiksa: 2026-12-09)

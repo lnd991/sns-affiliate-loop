@@ -35,6 +35,8 @@ Après avoir inséré les documents et fermé la chemise, vérifiez que le fermo
 - Après l'adoption, vérifiez si le fermoir se ferme et si elle ne se plie pas dans le sac
 - Si elle est lâche, réduisez le nombre de feuilles insérées
 
+Articles associés: [Vérification avant achat d'un porte-cartes de visite — nombre de rangées de pochettes et lieu de rangement](/sns-affiliate-loop/fr/2026/12/11/business-card-folder-checklist/), [Vérification avant achat d'un classeur à anneaux — diamètre des anneaux et perforation](/sns-affiliate-loop/fr/2026/12/11/ring-file-checklist/), [Vérifications avant d'utiliser un espace locatif — choisir un lieu pour un petit rassemblement](/sns-affiliate-loop/fr/2026/12/11/rental-space-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

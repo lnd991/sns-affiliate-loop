@@ -44,6 +44,8 @@ image: /assets/img/post-081.svg
 - أنشئ قرص إصلاح بدء التشغيل مبكرًا
 - ضع جدولًا للتحقق والإنشاء بشكل منتظم
 
+مقالات ذات صلة: [التحقق قبل إدخال NAS المنزلي — خطوات دراسته كوجهة لحفظ النسخ الاحتياطي](/sns-affiliate-loop/ar/2026/12/11/home-nas-backup-checklist/)
+
 ## المراجع
 
 - Microsoft «النسخ الاحتياطي والاستعادة في Windows 11»: [الصفحة](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (تاريخ التحقق: 2026-12-09)

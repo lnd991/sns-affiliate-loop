@@ -35,6 +35,8 @@ Depois de colar, pressiona-se a borda com o dedo para ver se não está levantad
 - Depois de colar, verificar se a borda está levantada e se o corte ficou inclinado
 - Ao descolar, puxar devagar e em ângulo baixo, para não danificar a superfície
 
+Artigos relacionados: [Confirmação antes de introduzir a fita adesiva transparente — o que colar e em que superfície](/sns-affiliate-loop/pt-br/2026/12/11/cellophane-tape-checklist/), [Confirmação antes de introduzir o quadro de cortiça — o que fixar e cuidado com a superfície](/sns-affiliate-loop/pt-br/2026/12/11/cork-board-checklist/), [Confirmação antes de introduzir o papel sulfite — uso e espessura do papel](/sns-affiliate-loop/pt-br/2026/12/11/copy-paper-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

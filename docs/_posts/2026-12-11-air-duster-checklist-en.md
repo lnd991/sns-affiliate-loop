@@ -35,6 +35,8 @@ After use, wipe up any dust that has collected nearby. If the dust comes back, v
 - After buying, wipe up any dust that has collected nearby
 - If the dust comes back, vacuum lightly before spraying
 
+Related articles: [Awl before you buy: checking when you will use it and how to handle the tip](/sns-affiliate-loop/en/2026/12/11/awl-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

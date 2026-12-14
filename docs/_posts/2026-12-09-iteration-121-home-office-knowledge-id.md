@@ -37,6 +37,8 @@ Informasi dan pengetahuan yang ditangani dalam pekerjaan dari rumah atau pekerja
 - Lakukan manajemen pengetahuan dengan menggabungkannya dengan lingkungan fokus dan manajemen waktu
 - Melalui manajemen pengetahuan yang berkelanjutan, maksimalkan efek belajar sebagai aset
 
+Artikel terkait: [5 hal yang perlu diperiksa sebelum mendaftar kursus editing video — informasi yang ditampilkan, pengembalian, pembatalan, biaya tambahan](/sns-affiliate-loop/id/2026/12/09/iteration-069-video-school-checklist/)
+
 ## Referensi
 
 - Komisi Perlindungan Informasi Pribadi Jepang: [Halaman](https://www.ppc.go.jp/) (diperiksa: 2026-12-10)

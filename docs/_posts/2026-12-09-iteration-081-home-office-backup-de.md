@@ -44,6 +44,8 @@ Verwandt dazu lesen Sie auch [Updates und Wartung des PCs im Homeoffice](/sns-af
 - Den Wiederherstellungsdatenträger frühzeitig erstellen
 - Regelmäßige Prüfung und einen Erstellungsplan festlegen
 
+Ähnliche Artikel: [Dateifreigabe im Homeoffice – Checks vor der Nutzung von Cloud-Speicher](/sns-affiliate-loop/de/2026/12/11/cloud-storage-sharing-checklist/)
+
 ## Quellen
 
 - Microsoft „Sicherung und Wiederherstellung in Windows 11“: [Seite](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (geprüft am: 2026-12-09)

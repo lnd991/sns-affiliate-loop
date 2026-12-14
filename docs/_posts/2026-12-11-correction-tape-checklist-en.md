@@ -35,6 +35,8 @@ Pull out some tape and check whether it lifts and whether the characters are cov
 - Pull out some tape and check whether it lifts and whether the characters are covered
 - If it lifts, hold the head flat and pull again
 
+Related articles: [Drafting pen before you buy: line widths and refilling ink](/sns-affiliate-loop/en/2026/12/11/drafting-pen-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

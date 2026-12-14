@@ -35,6 +35,8 @@ Zunächst teilen Sie Zweck und Dauer des Meetings mit und schlagen mögliche Ter
 - Eine Antwortfrist ausdrücklich nennen und den vereinbarten Termin gegenüber den Teilnehmenden verbindlich bestätigen
 - Bei Änderungen oder Absagen frühzeitig Kontakt aufnehmen und neue Termine vorschlagen
 
+Ähnliche Artikel: [Ausgaben bei der Heimarbeit – bis wohin sich PC, Schreibtisch und Kommunikationskosten absetzen lassen](/sns-affiliate-loop/de/2026/12/09/iteration-070-home-office-expenses/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur angemessenen Einführung und Umsetzung von Telearbeit": [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (geprüft am: 2026-12-11)

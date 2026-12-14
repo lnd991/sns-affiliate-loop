@@ -35,6 +35,8 @@ Dopo aver studiato, annota brevemente l'ambito svolto. Tenere una registrazione 
 - Dopo lo studio registrare l'ambito svolto e scegliere il prossimo ambito da studiare
 - Se cambia l'oggetto di studio, verificare l'ambito dei materiali prima di passare al nuovo
 
+Articoli simili: [Verifiche prima di acquistare un dizionario elettronico — parole da cercare e posto in cui tenerlo](/sns-affiliate-loop/it/2026/12/11/electronic-dictionary-checklist/), [5 punti da verificare prima di iscriversi a una scuola di montaggio video — indicazioni, resi, disdetta, costi aggiuntivi](/sns-affiliate-loop/it/2026/12/09/iteration-069-video-school-checklist/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

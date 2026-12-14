@@ -35,6 +35,8 @@ Depois de traçar a linha, observe se as emendas não ficaram em degraus. Se fic
 - Depois de traçar, verificar se as emendas não ficaram em degraus
 - Se ficarem em degraus, mudar a posição de encosto e traçar de novo
 
+Artigos relacionados: [Antes de adotar o corretivo líquido — como aplicar e como secar](/sns-affiliate-loop/pt-br/2026/12/11/correction-fluid-checklist/), [Antes de adquirir a ampulheta — confirme o tempo medido e como observar a areia](/sns-affiliate-loop/pt-br/2026/12/12/hourglass-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, "Lei de Representação de Prêmios etc.": [página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

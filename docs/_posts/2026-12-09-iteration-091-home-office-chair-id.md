@@ -39,6 +39,8 @@ Duduk lama saat kerja dari rumah dapat menyebabkan nyeri pinggang, nyeri bahu, d
 - Biasakan mengganti posisi secara berkala, dan manfaatkan pijakan kaki untuk melancarkan peredaran darah
 - Padukan dengan lingkungan meja (tinggi, kabel, posisi monitor) untuk menata ruang kerja secara menyeluruh
 
+Artikel terkait: [Konverter standing desk — bergantian antara duduk dan berdiri dengan nyaman](/sns-affiliate-loop/id/2026/12/09/iteration-090-standing-desk-converter/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman pengelolaan higiene kerja untuk pekerjaan dengan perangkat informasi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (diperiksa: 2026-12-10)

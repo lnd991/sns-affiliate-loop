@@ -48,6 +48,8 @@ Per una settimana, annotare in modo semplice il contenuto e il tempo del lavoro.
 - Ridurre le interruzioni con notifiche, scrivania e condivisione con i familiari
 - Annotare per una settimana e rivedere l'organizzazione a partire dalla differenza tra previsto e svolto
 
+Articoli simili: [Abitudini di lavoro da casa — routine per iniziare e terminare la giornata](/sns-affiliate-loop/it/2026/12/09/iteration-104-home-office-productivity/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-09)

@@ -35,6 +35,8 @@ Depois de adquirir, coloque os materiais de escrita e confirme se é fácil reti
 - Após a introdução, coloque os materiais de escrita e confirme se é fácil retirá-los
 - Se ele tombar com facilidade, ajuste o local de colocação
 
+Artigos relacionados: [Antes de comprar a tesoura — confirme o que vai cortar e onde guardar](/sns-affiliate-loop/pt-br/2026/12/11/scissors-checklist/), [Antes de comprar a base de corte — a escala e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/cutting-mat-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

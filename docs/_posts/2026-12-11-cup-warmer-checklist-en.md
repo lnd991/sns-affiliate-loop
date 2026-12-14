@@ -35,6 +35,8 @@ After installation, check that a cup can be placed on it and that the cable does
 - After installation, check that a cup can be placed on it and that the cable does not get in the way
 - If the placement does not work, adjust its position
 
+Related articles: [Desk heaters before you buy — checking placement and power](/sns-affiliate-loop/en/2026/12/11/desk-heater-checklist/), [Kitchen timer before you buy — checking timing range and alarm volume](/sns-affiliate-loop/en/2026/12/12/kitchen-timer-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

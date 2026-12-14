@@ -35,6 +35,8 @@ image: /assets/img/post-317.svg
 - 导入后实际削一下，确认能削到什么程度、笔屑是否散落
 - 刀刃的处理或笔屑的丢弃方式不合适时，调整放置位置和削法
 
+相关文章: [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-holder-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

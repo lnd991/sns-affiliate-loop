@@ -35,6 +35,8 @@ Después de la instalación, conecte los equipos y compruebe si se conectan y si
 - Después de la instalación, conecte los equipos y compruebe si se conectan y si caben en el lugar de colocación
 - Si no se conectan, revise el método de conexión
 
+Artículos relacionados: [Comprobaciones antes de introducir un comprobador LAN: cables a comprobar y método de conexión](/sns-affiliate-loop/es/2026/12/11/lan-tester-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

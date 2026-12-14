@@ -35,6 +35,8 @@ Une fois les ciseaux achetés, coupez réellement et vérifiez s'ils sont facile
 - Après l'achat, coupez réellement et vérifiez si les ciseaux sont faciles à utiliser et s'ils tiennent dans l'emplacement
 - S'ils sont difficiles à utiliser, revoyez ce que l'on coupe
 
+Articles associés: [Trombones avant l'achat — les documents à réunir et où les ranger](/sns-affiliate-loop/fr/2026/12/11/paper-clip-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

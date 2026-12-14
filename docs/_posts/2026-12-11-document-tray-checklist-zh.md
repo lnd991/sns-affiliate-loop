@@ -35,6 +35,8 @@ image: /assets/img/post-338.svg
 - 购入后逐层放入文件，确认抽出上层时下层是否不会移动
 - 层深不够时移动文件，滑动时检查层底面和放置方式
 
+相关文章: [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/zh-cn/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/zh-cn/2026/12/12/scale-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

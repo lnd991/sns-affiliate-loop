@@ -35,6 +35,8 @@ Après l'adoption, placez les petits objets et vérifiez qu'ils sont faciles à 
 - Après l'adoption, placez les petits objets et vérifiez qu'ils sont faciles à retirer
 - En cas de glissement, ajustez l'emplacement
 
+Articles associés: [Ruban adhésif double face avant l'achat — vérifiez les objets à coller et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/double-sided-tape-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

@@ -35,7 +35,7 @@ KVM ስዊች ለመግጠም እያሰቡ ከሆነ፣ ከመምረጥዎ በ�
 - ከመግጠም በኋላ መታየታቸውንና አሠራሩ መሠራቱን ያረጋግጡ
 - ካልታዩ፣ የማገናኛ ቅደም ተከተሉንና የሚሠራበትን ቦታ ያስተካክሉ
 
-ተዛማጅ ጽሑፎች: [UPS ከመግጠም በፊት ማረጋገጫ — የሚገናኙ መሣሪያዎችንና የማስቀመጫ ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/ups-checklist/), [የግራፊክ ታብሌት ከመግጠም በፊት ማረጋገጫ — ተኳኋኝ መሣሪያዎችንና የግንኙነት ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/graphics-tablet-checklist/), [የደኅንነት ቁልፍ ከመግጠም በፊት ማረጋገጫ — የሚደግፉ አገልግሎቶችንና የመገናኛ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/security-key-checklist/)
+ተዛማጅ ጽሑፎች: [UPS ከመግጠም በፊት ማረጋገጫ — የሚገናኙ መሣሪያዎችንና የማስቀመጫ ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/ups-checklist/), [የግራፊክ ታብሌት ከመግጠም በፊት ማረጋገጫ — ተኳኋኝ መሣሪያዎችንና የግንኙነት ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/graphics-tablet-checklist/), [የደኅንነት ቁልፍ ከመግጠም በፊት ማረጋገጫ — የሚደግፉ አገልግሎቶችንና የመገናኛ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/security-key-checklist/), [የስክሪን መከላከያ ፊልም ከመግጠም በፊት ማረጋገጫ — ተኳኋኝ መሣሪያና የመግጠሚያ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/screen-film-checklist/), [ኤስዲ ካርድ አንባቢን ከመግዛት በፊት ማረጋገጫ — የሚነበቡት ካርዶችና የመገናኛ ዘዴ](/sns-affiliate-loop/am/2026/12/11/sd-card-reader-checklist/)
 
 ## ምንጮች
 

@@ -43,6 +43,8 @@ Bei Homeoffice und Nebenjob ist die Gestaltung der Arbeit selbst entscheidend, u
 - Mit kontinuierlicher Verbesserung die Arbeitsprozesse weiterentwickeln
 - Mit der Heimarbeit-Umgebung verbinden und Produktivität und Qualität vereinbaren
 
+Ähnliche Artikel: [Qualitätsmanagement bei der Heimarbeit – Standards und Prüfung zum Schutz der Ergebnisse](/sns-affiliate-loop/de/2026/12/09/iteration-125-home-office-quality/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur Arbeitsplatzhygiene bei der Arbeit mit Informationsgeräten“: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (geprüft am: 2026-12-10)

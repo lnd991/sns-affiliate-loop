@@ -35,6 +35,8 @@ Setelah dipasang, periksa apakah unit tidak mengganggu di lokasi penempatannya d
 - Setelah dipasang, periksa apakah unit tidak mengganggu di lokasi penempatannya dan apakah prosedur perawatannya jelas
 - Jika lokasi penempatan tidak cocok, sesuaikan posisinya; jika prosedur perawatan sulit dipahami, tinjau kembali panduannya
 
+Artikel terkait: [Pemeriksaan sebelum memakai kipas angin meja — lokasi penempatan dan arah angin](/sns-affiliate-loop/id/2026/12/11/desk-fan-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

@@ -35,6 +35,8 @@ Después de introducirlo, compruebe si se puede conectar correctamente según el
 - Después de la introducción, compruebe si se puede conectar correctamente
 - Si no cabe o los cables son difíciles de disponer, ajuste el lugar de instalación y el cableado
 
+Artículos relacionados: [Antes de comprar una unidad de DVD externa: discos que lee y forma de conexión](/sns-affiliate-loop/es/2026/12/11/external-dvd-drive-checklist/), [Antes de introducir un estuche para gadgets: objetos que guardar y separadores](/sns-affiliate-loop/es/2026/12/11/gadget-pouch-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

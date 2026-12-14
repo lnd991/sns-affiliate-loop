@@ -35,6 +35,8 @@ Une fois l'appareil installé, vérifiez sa mise en place à l'emplacement prév
 - Après l'achat, vérifiez la mise en place à l'emplacement et le fonctionnement avec l'appareil connecté
 - Si le câble gêne, ajustez son passage
 
+Articles associés: [Câbles DisplayPort avant l'achat — vérifier la forme des connecteurs et la longueur](/sns-affiliate-loop/fr/2026/12/11/displayport-cable-checklist/), [Anneau lumineux avant l'achat — vérifiez l'emplacement et le réglage de la luminosité](/sns-affiliate-loop/fr/2026/12/11/ring-light-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

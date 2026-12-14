@@ -35,6 +35,8 @@ Una vez adquirido, escriba en él y compruebe si resulta cómodo escribir y si c
 - Después de la compra, escriba en él y confirme si resulta cómodo escribir y si cabe en su sitio
 - Si le cuesta escribir, revise el alcance de lo que anota
 
+Artículos relacionados: [Antes de comprar tarjetas de vocabulario: qué escribir y cómo encuadernarlas](/sns-affiliate-loop/es/2026/12/11/flashcard-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

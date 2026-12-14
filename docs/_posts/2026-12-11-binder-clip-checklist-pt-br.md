@@ -35,6 +35,8 @@ Depois de introduzir, prenda documentos e confirme se é fácil de juntar e se c
 - Depois de introduzir, prenda documentos e confirme se é fácil de juntar e se cabe no local de armazenamento
 - Se for difícil de juntar, reveja o escopo dos documentos a juntar
 
+Artigos relacionados: [Confirmação antes de introduzir o grampeador — documentos a grampear e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/stapler-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

@@ -35,6 +35,8 @@ Después de instalarla, compruebe que realmente puede triturar documentos. Si el
 - Después de la instalación, compruebe que realmente puede triturar documentos
 - Si los residuos se acumulan fácilmente, revise la frecuencia con la que los retira
 
+Artículos relacionados: [Antes de comprar un temporizador de cocina: tiempo máximo y volumen](/sns-affiliate-loop/es/2026/12/12/kitchen-timer-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

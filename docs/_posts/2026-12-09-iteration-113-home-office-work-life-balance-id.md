@@ -44,6 +44,8 @@ Dengan semakin meluasnya kerja dari rumah, batas antara pekerjaan dan kehidupan 
 - Dalam menyeimbangkan dengan pekerjaan sampingan, tetapkan anggaran waktu dan rutinitas peralihan
 - Pastikan istirahat dan tidur, serta pertahankan kualitas hidup
 
+Artikel terkait: [Detoks digital saat bekerja dari rumah — keseimbangan antara layar dan waktu istirahat](/sns-affiliate-loop/id/2026/12/09/iteration-137-home-office-digital-detox/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman untuk mendorong pengenalan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-10)

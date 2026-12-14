@@ -35,6 +35,8 @@ image: /assets/img/post-214.svg
 - ከመግዛት በኋላ በትክክል ገንዘብ በመቁጠር ቁልፎቹንና ማሳያውን ያረጋግጡ
 - ማሳያው ለማየት ከበድ ካለ የማስቀመጫ ማዕዘኑን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [ምናባዊ ቢሮ ከመጠቀም በፊት ማረጋገጫ — የአድራሻ አቀራረብና የፖስታ ማስተላለፍ የማረጋገጫ ሂደት](/sns-affiliate-loop/am/2026/12/11/virtual-office-address-checklist/), [የአፊሊየት ማስታወቂያን በጽሑፍ ውስጥ ከማስገባት በፊት የማሳያ፣ የይዘትና የአጋርነት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/10/iteration-142-affiliate-advertising-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

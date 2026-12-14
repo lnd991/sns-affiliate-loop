@@ -36,6 +36,8 @@ Le marketing et l'acquisition de clients dans le cadre du travail à domicile, p
 - Intégrer l'environnement à domicile et la gestion du temps
 - Concilier relation de confiance et marketing
 
+Articles associés: [Facturation et gestion des paiements d'une activité complémentaire — stabiliser l'encaissement](/sns-affiliate-loop/fr/2026/12/09/iteration-134-home-office-invoicing/), [Système japonais de factures qualifiées et frais pour une activité secondaire — points fiscaux à vérifier](/sns-affiliate-loop/fr/2026/12/09/iteration-133-home-office-invoice/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-10)

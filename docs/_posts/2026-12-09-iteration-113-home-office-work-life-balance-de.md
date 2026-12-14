@@ -44,6 +44,8 @@ Mit der Verbreitung von Homeoffice verschwimmen die Grenzen zwischen Arbeit und 
 - Bei der Vereinbarkeit mit einem Nebenjob Zeitbudget und Wechselroutine festlegen
 - Pausen und Erholung sichern und die Lebensqualität erhalten
 
+Ähnliche Artikel: [Digital Detox im Homeoffice – Balance zwischen Bildschirm und Erholungszeit](/sns-affiliate-loop/de/2026/12/09/iteration-137-home-office-digital-detox/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur angemessenen Einführung und Umsetzung von Telearbeit“: [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (geprüft am: 2026-12-10)

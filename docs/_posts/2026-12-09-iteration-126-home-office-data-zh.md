@@ -37,6 +37,8 @@ image: /assets/img/post-126.svg
 - 整合工作设计与数据管理
 - 整合环境、数据与工作
 
+相关文章: [远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-124-home-office-stress/)
+
 ## 参考资料
 
 - 日本个人信息保护委员会: [页面](https://www.ppc.go.jp/) (确认日期: 2026-12-10)

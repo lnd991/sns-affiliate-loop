@@ -35,6 +35,8 @@ Una volta iniziato l'invio, verifica che la lista dei destinatari rientri nell'a
 - Limitare i destinatari all'ambito per cui è stato dato il consenso, gestire i dati e, se la provenienza è incerta, rivedere
 - Alle richieste di disiscrizione rispondere secondo la procedura illustrata
 
+Articoli simili: [Controlli prima di usare un ufficio virtuale — come verificare l'indirizzo e l'inoltro della posta](/sns-affiliate-loop/it/2026/12/11/virtual-office-address-checklist/)
+
 ## Fonti
 
 - Commissione giapponese per la protezione dei dati personali (Personal Information Protection Commission) «Legge sulla protezione dei dati personali ecc.»: [Pagina](https://www.ppc.go.jp/personalinfo/) (verificato il: 2026-12-11)

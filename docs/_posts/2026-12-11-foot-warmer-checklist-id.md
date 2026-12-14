@@ -35,6 +35,8 @@ Setelah digunakan, periksa apakah bisa diletakkan di dekat kaki dan apakah kabel
 - Setelah digunakan, periksa apakah bisa diletakkan di dekat kaki dan apakah kabel tidak mengganggu
 - Jika tempat meletakkannya tidak cocok, sesuaikan posisinya
 
+Artikel terkait: [Memeriksa sebelum memasang penghangat cangkir — tempat meletakkan dan sumber daya](/sns-affiliate-loop/id/2026/12/11/cup-warmer-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

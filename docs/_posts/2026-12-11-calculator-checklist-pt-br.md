@@ -35,6 +35,8 @@ Depois de comprar, calcule valores reais e confirme as teclas e o visor. Se algu
 - Após a compra, calcule valores reais e confirme as teclas e o visor
 - Se o visor for difícil de ver, reveja o ângulo de inclinação
 
+Artigos relacionados: [Antes de comprar uma balança — confirme o peso do que vai pesar e a unidade exibida](/sns-affiliate-loop/pt-br/2026/12/12/scale-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

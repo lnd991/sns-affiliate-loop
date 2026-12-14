@@ -35,6 +35,8 @@ Una vez introducidas, agrupe los cables y compruebe si se pueden fijar sin apret
 - Después de introducirlas, agrupe los cables y compruebe si se pueden fijar sin apretar demasiado y si caben en la ubicación
 - Si aprieta demasiado, revise la fuerza de apriete
 
+Artículos relacionados: [Antes de introducir una canaleta para cables: cables que pasarán y superficie de fijación](/sns-affiliate-loop/es/2026/12/11/cable-cover-checklist/), [Antes de introducir clips para cables: superficie de fijación y cables que pasarán](/sns-affiliate-loop/es/2026/12/11/cable-clip-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

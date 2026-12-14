@@ -35,6 +35,8 @@ Dopo averlo introdotto, verifica la combinazione effettiva di dispositivi e port
 - Dopo averlo introdotto verificare la combinazione di dispositivi e porte con cui si ricarica
 - Se è scomodo da trasportare, rivedere il punto in cui lo si mette nella borsa
 
+Articoli simili: [Verifiche prima di introdurre un caricabatterie USB-C — device da caricare e cavi](/sns-affiliate-loop/it/2026/12/11/usb-charger-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

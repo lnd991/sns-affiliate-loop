@@ -35,7 +35,7 @@ Après l'avoir installé, classez les documents et vérifiez s'il peut s'ouvrir 
 - Après l'installation, classez les documents et vérifiez s'il peut s'ouvrir et se fermer et s'il tient dans le lieu de rangement
 - S'il ne tient pas, reconsidérez l'étendue des documents à classer
 
-Articles associés: [Chemise à plat avant l'achat — vérifiez les documents à relier et le mécanisme de reliure](/sns-affiliate-loop/fr/2026/12/11/flat-file-checklist/), [Bac à documents avant l'achat — vérifiez les documents et le nombre de niveaux](/sns-affiliate-loop/fr/2026/12/11/document-tray-checklist/), [Avant d'acheter un classeur de documents — vérifier la fixation et la façon de retirer les documents](/sns-affiliate-loop/fr/2026/12/11/document-file-checklist/)
+Articles associés: [Chemise à plat avant l'achat — vérifiez les documents à relier et le mécanisme de reliure](/sns-affiliate-loop/fr/2026/12/11/flat-file-checklist/), [Bac à documents avant l'achat — vérifiez les documents et le nombre de niveaux](/sns-affiliate-loop/fr/2026/12/11/document-tray-checklist/), [Avant d'acheter un classeur de documents — vérifier la fixation et la façon de retirer les documents](/sns-affiliate-loop/fr/2026/12/11/document-file-checklist/), [Enveloppes avant utilisation — vérifier les documents à insérer et la taille](/sns-affiliate-loop/fr/2026/12/11/envelope-checklist/), [Balance avant l'achat — vérifiez le poids des objets et l'unité d'affichage](/sns-affiliate-loop/fr/2026/12/12/scale-checklist/)
 
 ## Références
 

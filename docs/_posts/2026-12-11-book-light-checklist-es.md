@@ -35,6 +35,8 @@ Después de instalarla, compruebe si el lugar de instalación es estable. Compru
 - Después de la instalación, compruebe si el lugar de instalación es estable
 - Si se ve con dificultad o el cable se engancha, ajuste el lugar de colocación o la forma de pasarlo
 
+Artículos relacionados: [Comprobaciones antes de instalar una impresora de etiquetas: qué imprimir y la cinta](/sns-affiliate-loop/es/2026/12/11/label-printer-checklist/), [Comprobaciones antes de comprar una lámpara de pinza: dónde sujetarla y qué zona iluminar](/sns-affiliate-loop/es/2026/12/11/clip-light-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

@@ -35,6 +35,8 @@ Depois de praticar, registre brevemente os temas tratados e as expressões que c
 - Após a prática, registre os temas tratados e as expressões que chamaram sua atenção e use isso para escolher o próximo tema
 - Ajuste o tempo de prática ao fluxo do trabalho, reposicionando-o em um horário sem esforço excessivo
 
+Artigos relacionados: [Confirmação antes de introduzir a capa de livro — livros a envolver e colocação e remoção](/sns-affiliate-loop/pt-br/2026/12/11/book-cover-checklist/), [Formas de manter a conversação em inglês online — rotina de estudo nos intervalos do trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/11/online-english-conversation-habit/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a promoção da introdução e execução adequadas do trabalho remoto»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado em: 2026-12-11)

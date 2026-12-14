@@ -37,6 +37,8 @@ Nel lavoro da casa, sia come telelavoro sia come attività secondaria, usare str
 - Integrarli con l'ambiente domestico e la gestione del tempo
 - Aumentare la produttività con l'uso degli strumenti
 
+Articoli simili: [Digital detox nel lavoro da casa — equilibrio tra schermo e tempo di riposo](/sns-affiliate-loop/it/2026/12/09/iteration-137-home-office-digital-detox/)
+
 ## Fonti
 
 - IPA (Agenzia per la promozione delle tecnologie informatiche) «Linee guida per le misure di sicurezza informatica delle piccole e medie imprese»: [Pagina](https://www.ipa.go.jp/security/guide/sme/about.html) (verificato il: 2026-12-10)

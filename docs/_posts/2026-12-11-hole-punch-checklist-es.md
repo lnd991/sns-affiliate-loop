@@ -35,6 +35,8 @@ Una vez perforados, compruebe si los agujeros están alineados y si el papel no 
 - Después de perforar, compruebe si los agujeros están alineados y si el papel no se ha rasgado
 - Si se desalinean, alinee el papel y vuelva a perforar
 
+Artículos relacionados: [Antes de introducir un archivador de anillas: diámetro de las anillas y perforación](/sns-affiliate-loop/es/2026/12/11/ring-file-checklist/), [Antes de introducir carpetas colgantes: posición de las pestañas y combinación con el cajón](/sns-affiliate-loop/es/2026/12/11/hanging-file-checklist/), [Antes de introducir una balanza: peso de lo que medirá y unidad mostrada](/sns-affiliate-loop/es/2026/12/12/scale-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

@@ -35,7 +35,7 @@ image: /assets/img/post-274.svg
 - 购买后，请确认能否按记忆范围使用，以及能否放入保管地点
 - 如果不好使用，请重新查看使用方法和保管方法
 
-相关文章: [曲线尺购买前确认 — 贴合方式与保养](/sns-affiliate-loop/zh-cn/2026/12/11/curve-ruler-checklist/), [购买沙漏前确认 — 计时长短与砂量观察方式](/sns-affiliate-loop/zh-cn/2026/12/12/hourglass-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/zh-cn/2026/12/12/colored-pencil-checklist/)
+相关文章: [曲线尺购买前确认 — 贴合方式与保养](/sns-affiliate-loop/zh-cn/2026/12/11/curve-ruler-checklist/), [购买沙漏前确认 — 计时长短与砂量观察方式](/sns-affiliate-loop/zh-cn/2026/12/12/hourglass-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/zh-cn/2026/12/12/colored-pencil-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/zh-cn/2026/12/11/protractor-checklist/)
 
 ## 参考资料
 

@@ -35,6 +35,8 @@ image: /assets/img/post-205.svg
 - بعد الإدخال، تأكد من إمكانية استخدام الأجهزة المراد توصيلها ومن كفاية طول الكابل
 - إذا لم يناسب الطول، أعد النظر في مكان الوضع
 
+مقالات ذات صلة: [التحقق قبل شراء كاميرا المستندات — تأكيد مكان الوضع وطريقة التوصيل](/sns-affiliate-loop/ar/2026/12/11/document-camera-checklist/), [التحقق قبل شراء كابل DisplayPort — تأكيد شكل المنفذ والطول](/sns-affiliate-loop/ar/2026/12/11/displayport-cable-checklist/), [قبل شراء سماعات الأذن — تأكيد سهولة الارتداء والحفظ](/sns-affiliate-loop/ar/2026/12/11/earphone-checklist/)
+
 ## المراجع
 
 - وكالة شؤون المستهلك اليابانية «قانون عرض المكافآت والتمثيلات وما يتصل به من قواعد»: [الصفحة](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (تاريخ التحقق: 2026-12-11)

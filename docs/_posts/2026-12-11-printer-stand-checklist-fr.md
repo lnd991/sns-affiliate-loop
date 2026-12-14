@@ -35,6 +35,8 @@ Après l'installation, placez l'imprimante et vérifiez qu'elle tient dans l'emp
 - Après l'installation, placez l'imprimante et vérifiez qu'elle tient dans l'emplacement et qu'elle ne glisse pas
 - Si elle glisse, ajustez l'emplacement
 
+Articles associés: [Imprimante avant l'achat — vérifiez l'emplacement et la méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/printer-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

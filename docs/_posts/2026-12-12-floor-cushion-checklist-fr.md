@@ -35,6 +35,8 @@ Une fois que vous commencez à l'utiliser, vérifiez après quelques dizaines de
 - Après quelques minutes assis, vérifier l'affaissement et la tendance à glisser
 - Les jours de transpiration, le sécher avant de le ranger dans un endroit peu humide
 
+Articles associés: [Poinçon avant achat — vérifiez les usages et la manipulation de la pointe](/sns-affiliate-loop/fr/2026/12/11/awl-checklist/), [Bombe d'air dépoussiérante avant achat — vérifiez les zones à souffler et l'usage de l'embout](/sns-affiliate-loop/fr/2026/12/11/air-duster-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Loi sur les indications de primes et représentations » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-12)

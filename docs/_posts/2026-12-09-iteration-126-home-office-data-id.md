@@ -37,6 +37,8 @@ Dalam pekerjaan dari rumah untuk kerja jarak jauh maupun sampingan, data pekerja
 - Integrasikan rancangan pekerjaan dengan manajemen data
 - Integrasikan lingkungan, data, dan pekerjaan
 
+Artikel terkait: [Kolaborasi tim jarak jauh — aturan komunikasi, berbagi, dan rapat](/sns-affiliate-loop/id/2026/12/09/iteration-131-home-office-collaboration/)
+
 ## Referensi
 
 - Komisi Perlindungan Informasi Pribadi Jepang: [Halaman](https://www.ppc.go.jp/) (diperiksa: 2026-12-10)

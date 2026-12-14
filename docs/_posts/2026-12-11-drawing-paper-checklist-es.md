@@ -35,6 +35,8 @@ Cuando termine de dibujar, observe en un lugar iluminado si el papel se ha curva
 - Después de dibujar, observe el papel una vez seco para ver si se ha curvado o si hay traspaso
 - Si hay sangrado u ondulación, revise la combinación de grosor de papel y materiales para la próxima vez
 
+Artículos relacionados: [Antes de comprar una plantilla de dibujo: figuras que usará y tamaño de los orificios](/sns-affiliate-loop/es/2026/12/11/drawing-template-checklist/), [Antes de introducir un cuaderno de bocetos: materiales y grosor del papel](/sns-affiliate-loop/es/2026/12/12/sketchbook-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

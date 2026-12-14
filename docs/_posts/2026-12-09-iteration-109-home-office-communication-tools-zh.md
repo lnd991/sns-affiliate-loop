@@ -53,6 +53,8 @@ image: /assets/img/post-109.svg
 - 先确定困扰的环节，再小范围试用
 - 制定联系手段的规则，每半年到一年复盘一次
 
+相关文章: [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-129-home-office-tool/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-09)

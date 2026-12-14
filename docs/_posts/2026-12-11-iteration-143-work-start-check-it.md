@@ -46,6 +46,8 @@ I punti di controllo si tengono in un posto ben visibile, ad esempio un foglio d
 - Se c'è un'anomalia, decidere in anticipo la prossima mossa per ogni punto, ad esempio ricollegare o cambiare connessione
 - Separare i punti da controllare ogni giorno da quelli sufficienti una volta a settimana e tenere la lista in un posto ben visibile
 
+Articoli simili: [Gestione dello stress nel lavoro da casa — come mantenersi in salute fisica e mentale](/sns-affiliate-loop/it/2026/12/09/iteration-124-home-office-stress/), [Content marketing per il lavoro secondario da casa — impostare la pubblicazione dei contenuti](/sns-affiliate-loop/it/2026/12/09/iteration-132-home-office-content-marketing/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la gestione dell'igiene del lavoro nel lavoro con apparecchiature informatiche»: [Pagina](https://www.mhlw.go.jp/content/000679170.pdf) (verificato il: 2026-12-11)

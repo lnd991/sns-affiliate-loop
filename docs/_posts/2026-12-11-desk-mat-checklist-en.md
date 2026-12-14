@@ -35,6 +35,8 @@ After installation, check that the mat does not shift and that the work is comfo
 - After installation, check that the mat does not shift and that the work is comfortable
 - If the size does not fit, reconsider the area where it is placed
 
+Related articles: [Cutting mat before you buy — checking the scale and size](/sns-affiliate-loop/en/2026/12/11/cutting-mat-checklist/), [Floor cushions before you buy — checking seat firmness and size](/sns-affiliate-loop/en/2026/12/12/floor-cushion-checklist/), [Chair mat before you buy — checking size and your floor material](/sns-affiliate-loop/en/2026/12/11/chair-mat-checklist/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-11)

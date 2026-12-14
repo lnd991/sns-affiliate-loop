@@ -35,6 +35,8 @@ Setelah dipasang, letakkan monitor dan periksa tinggi layar serta kestabilannya.
 - Setelah dipasang, letakkan monitor dan periksa tinggi layar serta kestabilannya
 - Jika goyang, sesuaikan tempat meletakkannya
 
+Artikel terkait: [Pemeriksaan sebelum memakai papan memo elektronik — periksa area menulis dan cara menghapus](/sns-affiliate-loop/id/2026/12/11/electronic-memo-pad-checklist/), [Sebelum memasang bilah lampu monitor — posisi pemasangan dan pengaturan kecerahan](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)
