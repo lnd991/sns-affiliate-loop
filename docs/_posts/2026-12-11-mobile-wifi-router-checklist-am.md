@@ -35,6 +35,8 @@ image: /assets/img/post-247.svg
 - ካስተዋወቁ በኋላ በሚጠቀሙበት ቦታ መሣሪያዎች መገናኘታቸውንና የመሙላት ዘዴን ያረጋግጡ
 - የማስቀመጫ ቦታ ካስቸገረ የማከማቻ ዘዴውን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የመሽ ዋይፋይ ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታና የሚገናኙ መሣሪያዎችን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/mesh-wifi-checklist/), [የስዊችቲንግ ሃብ ከመግጠም በፊት ማረጋገጫ — የሚገናኙ መሣሪያዎችንና የማስቀመጫ ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/switching-hub-checklist/), [የLAN መሞኛን ከማስገባት በፊት ማረጋገጫ — የሚረጋገጡ ኬብሎችና የግንኙነት ዘዴ](/sns-affiliate-loop/am/2026/12/11/lan-tester-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -35,6 +35,8 @@ Après l'installation, connectez-vous au service et vérifiez que la procédure 
 - Après l'installation, connectez-vous au service et vérifiez que la procédure de vérification se déroule correctement
 - Si la connexion est impossible, revoyez les services compatibles et la méthode de connexion
 
+Articles associés: [Vérifications avant l'installation d'un film de protection d'écran — appareils compatibles et méthode de pose](/sns-affiliate-loop/fr/2026/12/11/screen-film-checklist/), [Vérifications avant l'installation d'un commutateur KVM — appareils à connecter et méthode de commutation](/sns-affiliate-loop/fr/2026/12/11/kvm-switch-checklist/), [Vérifications avant l'installation d'un bras de microphone — emplacement de fixation et informations sur le microphone compatible](/sns-affiliate-loop/fr/2026/12/11/microphone-arm-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

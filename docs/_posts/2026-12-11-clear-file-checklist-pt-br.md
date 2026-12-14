@@ -35,6 +35,8 @@ Depois de introduzir, coloque os documentos e confirme se é fácil de colocar e
 - Depois de introduzir, coloque os documentos e confirme se é fácil de colocar e tirar e se é fácil encontrar pelos índices
 - Se for difícil de encontrar, ajuste como fazer os índices
 
+Artigos relacionados: [Confirmação antes de introduzir a prancheta — documentos a prender e tamanho](/sns-affiliate-loop/pt-br/2026/12/11/clipboard-checklist/), [Confirmação antes de introduzir a pasta transparente com fecho — espessura dos documentos e modo de transporte](/sns-affiliate-loop/pt-br/2026/12/11/clear-holder-checklist/), [Confirmação antes de introduzir a pasta-caixa — montagem e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/box-file-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

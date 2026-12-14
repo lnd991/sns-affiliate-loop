@@ -35,6 +35,8 @@ Nach der Anschaffung prüfen Sie, ob der Pointer eine Verbindung zum verwendeten
 - Nach der Anschaffung prüfen, ob der Pointer eine Verbindung zum verwendeten Gerät herstellen kann, und wie das Laden funktioniert
 - Wenn sich der Pointer schwer bedienen lässt, Ablageort oder Haltung justieren
 
+Ähnliche Artikel: [Scanner anschaffen – Verbindungsmethode und Aufstellort prüfen](/sns-affiliate-loop/de/2026/12/11/scanner-checklist/), [Sicherheitsschlüssel vor der Einführung prüfen – Unterstützte Dienste und Verbindungsmethode prüfen](/sns-affiliate-loop/de/2026/12/11/security-key-checklist/)
+
 ## Quellen
 
 - Japanische Verbraucherbehörde (Consumer Affairs Agency) „Gesetz gegen unzulässige Werbung usw.“: [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (geprüft am: 2026-12-11)

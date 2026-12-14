@@ -35,6 +35,8 @@ Une fois que vous commencez à l'utiliser, ouvrez réellement la page repérée 
 - Après l'achat, ouvrez la page repérée et vérifiez si vous revenez aussitôt à la page voulue
 - En cas de tenue faible, revoyez l'endroit où le glisser et la plage de pages, et vérifiez qu'il n'est ni sale ni plié avant de le ranger
 
+Articles associés: [Vérification avant adoption d'un marque-page — livres à marquer et emplacement](/sns-affiliate-loop/fr/2026/12/11/bookmark-checklist/), [Vérification avant achat d'un marqueur permanent — objets à marquer et emplacement](/sns-affiliate-loop/fr/2026/12/11/oil-marker-checklist/), [Avant d'adopter des cartes de mémorisation — vérifier le périmètre à mémoriser et la méthode de rangement](/sns-affiliate-loop/fr/2026/12/11/flash-card-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

@@ -93,21 +93,29 @@ for (const p of posts) {
   }
 }
 
+const allLangs = process.argv.includes('--all-langs');
 const jaPosts = posts.filter((p) => p.lang === 'ja');
-const orphans = jaPosts.filter((p) => p.inbound === 0);
-const sources = jaPosts.filter((p) => !p.dirty);
-const byCategory = new Map();
+const scopePosts = allLangs ? posts : jaPosts;
+const orphans = scopePosts.filter((p) => p.inbound === 0);
+const sources = scopePosts.filter((p) => !p.dirty);
+const byLangCat = new Map();
+const byLang = new Map();
 for (const p of sources) {
-  if (!byCategory.has(p.category)) byCategory.set(p.category, []);
-  byCategory.get(p.category).push(p);
+  const key = `${p.lang}|${p.category}`;
+  if (!byLangCat.has(key)) byLangCat.set(key, []);
+  byLangCat.get(key).push(p);
+  if (!byLang.has(p.lang)) byLang.set(p.lang, []);
+  byLang.get(p.lang).push(p);
 }
-// Fallback hubs per category: most inbound first, then newest.
-for (const list of byCategory.values()) list.sort((a, b) => b.inbound - a.inbound || b.date.localeCompare(a.date));
+// Fallback hubs per language+category: most inbound first, then newest.
+for (const list of byLangCat.values()) list.sort((a, b) => b.inbound - a.inbound || b.date.localeCompare(a.date));
+for (const list of byLang.values()) list.sort((a, b) => b.inbound - a.inbound || b.date.localeCompare(a.date));
 
 const hubCounts = new Map();
 const proposals = [];
 for (const orphan of orphans) {
-  const pool = (byCategory.get(orphan.category) || []).filter((s) => s !== orphan && !s.outbound.has(orphan.permalink));
+  let pool = (byLangCat.get(`${orphan.lang}|${orphan.category}`) || []).filter((s) => s !== orphan && !s.outbound.has(orphan.permalink));
+  if (!pool.length) pool = (byLang.get(orphan.lang) || []).filter((s) => s !== orphan && !s.outbound.has(orphan.permalink));
   const scored = pool.map((s) => ({
     source: s,
     score: 2 * jaccard(orphan.titleGrams, s.titleGrams) + jaccard(orphan.descGrams, s.descGrams),
@@ -133,7 +141,11 @@ for (const orphan of orphans) {
 }
 
 const orphanByCat = {};
-for (const o of orphans) orphanByCat[o.category] = (orphanByCat[o.category] || 0) + 1;
+const orphanByLang = {};
+for (const o of orphans) {
+  orphanByCat[o.category] = (orphanByCat[o.category] || 0) + 1;
+  orphanByLang[o.lang] = (orphanByLang[o.lang] || 0) + 1;
+}
 const topHubs = [...hubCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 20);
 
 const date = new Date().toISOString().slice(0, 10);
@@ -141,7 +153,8 @@ fs.mkdirSync(outDir, { recursive: true });
 const md = [
   `# Internal-link proposals — ${date}`,
   '',
-  `- Japanese orphans (no inbound post links): ${orphans.length}`,
+  `- Orphans in scope (${allLangs ? 'all languages' : 'ja'}): ${orphans.length}`,
+  `- Orphans by language: ${Object.entries(orphanByLang).sort().map(([k, v]) => `${k} ${v}`).join(', ')}`,
   `- Dirty post files excluded as sources: ${dirty.size}`,
   `- Suggestions per orphan: up to ${perOrphan}`,
   '',
@@ -163,7 +176,8 @@ for (const pr of proposals) {
   md.push('');
 }
 fs.writeFileSync(path.join(outDir, `link-proposals-${date}.md`), md.join('\n'));
-fs.writeFileSync(path.join(outDir, `link-proposals-${date}.json`), JSON.stringify({ date, orphans: proposals.length, orphanByCat, topHubs, proposals }, null, 2) + '\n');
-console.log(`orphans(ja): ${orphans.length}, proposals written: outputs/link-proposals-${date}.md / .json`);
+fs.writeFileSync(path.join(outDir, `link-proposals-${date}.json`), JSON.stringify({ date, orphans: proposals.length, orphanByCat, orphanByLang, topHubs, proposals }, null, 2) + '\n');
+console.log(`orphans(${allLangs ? 'all' : 'ja'}): ${orphans.length}, proposals written: outputs/link-proposals-${date}.md / .json`);
+console.log('by language:', JSON.stringify(orphanByLang));
 console.log('by category:', JSON.stringify(orphanByCat));
 console.log('top hubs:', topHubs.slice(0, 5).map(([u, n]) => `${u} (${n})`).join('; '));

@@ -37,6 +37,8 @@ image: /assets/img/post-130.svg
 - ادمجها مع بيئة المنزل وإدارة الإجهاد
 - حقّق عملًا منزليًا مستدامًا بالتحكم الذاتي والاستمرار
 
+مقالات ذات صلة: [الحفاظ على الدافعية أثناء العمل من المنزل — نظام يُبقي الحماس مستمرًا](/sns-affiliate-loop/ar/2026/12/09/iteration-136-home-office-motivation/), [استخدام أدوات العمل عن بعد في العمل من المنزل — الاختيار حسب الغرض والترسيخ](/sns-affiliate-loop/ar/2026/12/09/iteration-129-home-office-tool/), [إدارة الجودة في العمل من المنزل — معايير تحمي المخرجات وخطوات التحقق](/sns-affiliate-loop/ar/2026/12/09/iteration-125-home-office-quality/)
+
 ## المراجع
 
 - وزارة الصحة والعمل والرفاه اليابانية «إرشادات تعزيز الإدخال والتنفيذ السليم للعمل عن بعد»: [الصفحة](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاريخ التحقق: 2026-12-10)

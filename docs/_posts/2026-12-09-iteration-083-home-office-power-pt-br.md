@@ -44,6 +44,8 @@ Relacionado a isso, consulte também «Troca de linha de fibra óptica e procedi
 - Respeite a capacidade nominal dos cabos de extensão e evite emaranhados e dobras nos cabos
 - Diante de anormalidades (cheiro, deformação, disjuntor desarmando), consulte imediatamente um especialista
 
+Artigos relacionados: [Organização de cabos no trabalho em casa — dicas para manter a mesa e o chão sob os pés seguros](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/), [Troca de fibra óptica no home office e trâmites administrativos — checklist para mudança de operadora](/sns-affiliate-loop/pt-br/2026/12/09/iteration-082-home-office-line-switch/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a gestão de saúde ocupacional no trabalho com equipamentos de informação»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificado em: 2026-12-10)

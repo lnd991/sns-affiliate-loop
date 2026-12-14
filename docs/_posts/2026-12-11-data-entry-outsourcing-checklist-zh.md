@@ -35,6 +35,8 @@ image: /assets/img/post-175.svg
 - 确认交付的数据是否符合指定要求，并确定修改方法
 - 在业务所必需的范围内共享资料，并重新审视不再需要后资料的处理方式
 
+相关文章: [工资核算外包的订购流程 — 确认业务范围与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/payroll-outsourcing-checklist/), [DM寄送代办的委托流程 — 寄送物品的确认与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/direct-mail-shipping-checklist/), [视频制作委托流程 — 目的与素材准备、确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/video-production-ordering-checklist/)
+
 ## 参考资料
 
 - 日本个人信息保护委员会“个人信息保护法等”: [页面](https://www.ppc.go.jp/personalinfo/) (确认日期: 2026-12-11)

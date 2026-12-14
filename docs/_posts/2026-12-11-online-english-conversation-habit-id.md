@@ -39,6 +39,8 @@ Setelah belajar, periksa ungkapan yang dicatat dan tentukan ungkapan yang akan d
 - Selama belajar, periksa kondisi pendengaran dan berbicara, lalu catat ungkapan yang tidak dipahami
 - Setelah belajar, tinjau ungkapan yang dicatat dan tentukan ungkapan yang akan digunakan pada sesi berikutnya
 
+Artikel terkait: [Latihan berbicara dengan aplikasi percakapan bahasa Inggris — langkah pemeriksaan agar bisa terus berlatih](/sns-affiliate-loop/id/2026/12/11/english-app-practice-habit/), [Cara terus belajar dengan e-book — membaca dan mencatat saat kerja dari rumah](/sns-affiliate-loop/id/2026/12/11/ebook-learning-habit/), [Kebiasaan belajar untuk kerja jarak jauh dan usaha sampingan — cara menyediakan waktu untuk terus belajar](/sns-affiliate-loop/id/2026/12/09/iteration-114-home-office-learning/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Informasi terkait kerja jarak jauh»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (diperiksa: 2026-12-11)

@@ -35,6 +35,8 @@ image: /assets/img/post-319.svg
 - 导入后装入文档，确认是否便于取放、是否便于通过索引查找
 - 如果不易查找，就调整索引的标注方式
 
+相关文章: [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ring-file-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/zh-cn/2026/12/11/document-file-checklist/), [悬挂文件夹的导入前确认 — 标签位置与抽屉的组合](/sns-affiliate-loop/zh-cn/2026/12/11/hanging-file-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

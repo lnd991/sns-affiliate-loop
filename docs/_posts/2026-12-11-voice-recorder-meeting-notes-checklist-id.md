@@ -35,6 +35,8 @@ Setelah rapat selesai, ekstrak keputusan, penanggung jawab, dan tenggat dari cat
 - Setelah rapat, ekstrak keputusan, penanggung jawab, dan tenggat untuk dibagikan, lalu periksa apakah ada kesalahan pada catatan
 - Hapus catatan yang tidak diperlukan pada waktu yang sudah ditentukan, dan jangan memperluas cakupan penyimpanan
 
+Artikel terkait: [Pemeriksaan suara rapat daring — langkah menelusuri penyebab sulit didengar](/sns-affiliate-loop/id/2026/12/11/iteration-144-web-meeting-audio-check/), [Berbagi file saat bekerja dari rumah — langkah memeriksa sebelum memakai penyimpanan cloud](/sns-affiliate-loop/id/2026/12/11/cloud-storage-sharing-checklist/), [Sebelum memakai PC bekas untuk pekerjaan — periksa persyaratan Windows 11 dan masa dukungannya](/sns-affiliate-loop/id/2026/12/09/iteration-066-used-pc-windows11/)
+
 ## Referensi
 
 - Komisi Perlindungan Informasi Pribadi Jepang: [Halaman](https://www.ppc.go.jp/) (diperiksa: 2026-12-11)

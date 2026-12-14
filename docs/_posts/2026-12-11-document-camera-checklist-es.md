@@ -35,6 +35,8 @@ Una vez introducida, compruebe la instalación en el lugar de colocación y el f
 - Después de introducirla, compruebe la instalación en el lugar de colocación y el funcionamiento con el dispositivo conectado
 - Si estorba, ajuste el manejo del cable
 
+Artículos relacionados: [Comprobaciones antes de introducir un teclado inalámbrico: método de conexión y lugar de colocación](/sns-affiliate-loop/es/2026/12/11/wireless-keyboard-checklist/), [Antes de introducir una tableta gráfica: comprobación de los equipos compatibles y del método de conexión](/sns-affiliate-loop/es/2026/12/11/graphics-tablet-checklist/), [Antes de adquirir un HDD externo: comprobar los datos que se guardarán y el método de conexión](/sns-affiliate-loop/es/2026/12/11/external-hdd-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

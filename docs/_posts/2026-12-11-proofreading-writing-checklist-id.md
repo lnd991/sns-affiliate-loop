@@ -35,6 +35,8 @@ Koreksi dilakukan dengan memisahkan pemeriksaan isi dan pemeriksaan tulisan. Per
 - Pisahkan pemeriksaan fakta dan pemeriksaan tulisan, lalu baca keseluruhan teks setelah diperbaiki
 - Untuk tulisan yang ditujukan kepada pelanggan, periksa terakhir apakah urutannya sudah mudah dipahami pembaca
 
+Artikel terkait: [Prosedur pemeriksaan saat memesan pekerjaan ke pihak luar — rapikan persyaratan, tenggat, dan ketentuan revisi](/sns-affiliate-loop/id/2026/12/11/freelance-work-ordering-checklist/), [Prosedur pemeriksaan alat penulisan artikel AI — verifikasi sumber dan pemeriksaan fakta draf](/sns-affiliate-loop/id/2026/12/11/ai-article-writing-checklist/), [Persiapan formulir kontak — prosedur memeriksa kolom dan informasi pribadi](/sns-affiliate-loop/id/2026/12/11/inquiry-form-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang «Panduan untuk mendorong penerapan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)

@@ -35,6 +35,8 @@ Una vez terminada, cuente los documentos adjuntos y compárelos con la lista. Le
 - Antes de enviar, compare el número de adjuntos y el destinatario con el sobre
 - Si es urgente, añada el motivo en una frase breve
 
+Artículos relacionados: [Antes de presentar una hoja de rendición de gastos: cómo adjuntar recibos y comprobar el total](/sns-affiliate-loop/es/2026/12/11/expense-sheet-checklist/), [Preparación de un formulario de consulta: comprobación de los campos y del tratamiento de la información personal](/sns-affiliate-loop/es/2026/12/11/inquiry-form-checklist/), [Antes de guardar un contrato: comprobar firmas y método de conservación](/sns-affiliate-loop/es/2026/12/11/contract-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

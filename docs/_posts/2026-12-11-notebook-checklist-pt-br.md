@@ -35,6 +35,8 @@ Depois de comprar, escreva e confirme se é fácil escrever e se cabe no local d
 - Após a compra, escreva e confirme se é fácil escrever e se cabe no local de armazenamento
 - Se for difícil escrever, reveja o escopo do conteúdo
 
+Artigos relacionados: [Antes de comprar o gabarito de desenho — confirme as formas e o tamanho dos furos](/sns-affiliate-loop/pt-br/2026/12/11/drawing-template-checklist/), [Antes de adquirir cartões de memorização — confirme o conteúdo a memorizar e o armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/flash-card-checklist/), [Antes de comprar um esquadro de desenho — confirme como apoiar o ângulo reto e ler as graduações](/sns-affiliate-loop/pt-br/2026/12/11/triangle-ruler-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

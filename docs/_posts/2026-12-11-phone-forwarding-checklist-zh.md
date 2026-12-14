@@ -35,6 +35,8 @@ image: /assets/img/post-167.svg
 - 留言时记录对方姓名、事项和回拨联系方式，并用于回拨联系
 - 应根据业务流程，重新考虑受理时间和留言备忘录的处理方式
 
+相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-contract-checklist/), [使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/mail-delivery-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/internet-fax-usage-checklist/)
+
 ## 参考资料
 
 - 日本个人信息保护委员会“个人信息保护法等”: [页面](https://www.ppc.go.jp/personalinfo/) (确认日期: 2026-12-11)

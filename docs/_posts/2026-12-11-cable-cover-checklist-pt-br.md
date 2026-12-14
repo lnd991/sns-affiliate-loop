@@ -35,6 +35,8 @@ Depois de colar, passe os cabos e veja se não está descolando e se a tampa fec
 - Depois de colar, veja se não está descolando e se a tampa fecha
 - Se descolar, limpe a superfície e cole de novo
 
+Artigos relacionados: [Confirmação antes de introduzir o clipe para cabos — superfície de fixação e cabos a passar](/sns-affiliate-loop/pt-br/2026/12/11/cable-clip-checklist/), [Confirmação antes de introduzir a bandeja de cabos — modo de fixação e cabos a passar](/sns-affiliate-loop/pt-br/2026/12/11/cable-tray-checklist/), [Confirmação antes de introduzir o anel para cartões — cartões a agrupar e diâmetro](/sns-affiliate-loop/pt-br/2026/12/11/card-ring-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

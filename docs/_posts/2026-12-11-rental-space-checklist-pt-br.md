@@ -35,6 +35,8 @@ Após o uso, confirme o estado dos equipamentos e o horário utilizado e registr
 - Confirme a necessidade de equipamentos nas informações do prestador e compartilhe as orientações aos participantes dentro do escopo indicado
 - Após o uso, confirme os equipamentos e o horário utilizado e registre as informações
 
+Artigos relacionados: [Antes de usar escritório alugado e sala de reunião alugada — como escolher o local do encontro](/sns-affiliate-loop/pt-br/2026/12/11/rental-office-meeting-checklist/), [Como conduzir o ajuste de agenda — datas candidatas para reuniões e itens a confirmar](/sns-affiliate-loop/pt-br/2026/12/11/meeting-scheduling-checklist/), [Antes de usar um escritório virtual — menção de endereço e redirecionamento de correspondência](/sns-affiliate-loop/pt-br/2026/12/11/virtual-office-address-checklist/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a promoção da introdução e execução adequadas do trabalho remoto»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado em: 2026-12-11)

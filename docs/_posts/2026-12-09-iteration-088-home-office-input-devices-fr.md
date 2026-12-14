@@ -53,6 +53,8 @@ Le choix du repose-poignet est détaillé dans [l'article sur le repose-poignet]
 - Utilisez le repose-poignet pour soutenir le poignet, sans le presser fortement
 - Si une douleur ou un engourdissement persiste, consultez un spécialiste
 
+Articles associés: [PC portable et PC de bureau pour le télétravail — comment choisir selon l'usage](/sns-affiliate-loop/fr/2026/12/09/iteration-078-home-office-pc-choice/), [Filtre de confidentialité pour moniteur — comment choisir pour empêcher les regards indiscrets sur l'écran](/sns-affiliate-loop/fr/2026/12/09/iteration-097-home-office-privacy-filter/), [Maintenance du PC en télétravail — poussière, chaleur et espace libre](/sns-affiliate-loop/fr/2026/12/09/iteration-100-home-office-pc-maintenance/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour la gestion de l'hygiène du travail dans le travail sur équipement d'information » : [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (vérifié le 2026-12-09)

@@ -35,6 +35,8 @@ Depois de instalar, confirme se ele cabe no local de instalação. Reconecte seg
 - Após instalar, confirme se ele cabe no local de instalação
 - Se não for adequado, ajuste a disposição sobre a mesa
 
+Artigos relacionados: [Antes de comprar a câmera de documentos — confirme o local de instalação e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/document-camera-checklist/), [Antes de usar um teclado sem fio — confirme o método de conexão e onde colocá-lo](/sns-affiliate-loop/pt-br/2026/12/11/wireless-keyboard-checklist/), [Verificação antes de introduzir um scanner — confirmação do método de conexão e do local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/scanner-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

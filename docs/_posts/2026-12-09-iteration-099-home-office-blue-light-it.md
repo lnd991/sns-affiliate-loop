@@ -48,6 +48,8 @@ Se persistono dolore agli occhi, visione offuscata o mal di testa, non cercare d
 - Regolare distanza e altezza dallo schermo e il contrasto con l'illuminazione
 - Se persistono dolore o visione offuscata, consultare un medico
 
+Articoli simili: [Gestione dei costi di stampa nel lavoro da casa: come scegliere l'inchiostro e cosa verificare](/sns-affiliate-loop/it/2026/12/11/printer-ink-cost-management/), [Filtro privacy per monitor — come sceglierlo per evitare sguardi indiscreti](/sns-affiliate-loop/it/2026/12/09/iteration-097-home-office-privacy-filter/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la gestione dell'igiene del lavoro nel lavoro con apparecchiature informatiche»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificato il: 2026-12-09)

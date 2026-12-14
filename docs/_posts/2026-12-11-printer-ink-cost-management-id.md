@@ -43,6 +43,8 @@ Untuk membuat biaya tinta lebih terlihat, catat bulan pembelian dan jumlahnya. J
 - Saat memilih tinta, periksa model yang didukung, tampilan harga, ketentuan ongkos kirim, serta garansi dan pengembalian
 - Perlakukan indikator sisa tinta sebagai perkiraan, dan sebelum mencetak dokumen penting lakukan pemeriksaan serta siapkan cadangan
 
+Artikel terkait: [Kelelahan mata saat bekerja dari rumah — kacamata blue light cut dan cara melihat layar](/sns-affiliate-loop/id/2026/12/09/iteration-099-home-office-blue-light/), [Kebiasaan kerja saat bekerja dari rumah — rutinitas memulai dan mengakhiri](/sns-affiliate-loop/id/2026/12/09/iteration-104-home-office-productivity/), [Lengan monitor dan ergonomi sekitar meja saat bekerja dari rumah — meningkatkan kenyamanan visual dan efisiensi kerja](/sns-affiliate-loop/id/2026/12/09/iteration-086-home-office-monitor-arm/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, "Undang-Undang tentang Hadiah dan Representasi": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

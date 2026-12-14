@@ -35,6 +35,8 @@ Una vez introducido, saque un clip de verdad y compruebe si es fácil de usar en
 - Después de introducirlo, saque un clip de verdad y compruebe si es fácil de usar en el lugar donde se colocó
 - Si cuesta sacarlos, revise el alcance de los clips que se guardarán
 
+Artículos relacionados: [Antes de introducir una grapadora: los documentos que se unirán y dónde colocarla](/sns-affiliate-loop/es/2026/12/11/stapler-checklist/), [Antes de introducir una estantería: libros que se colocarán y lugar donde se pondrá](/sns-affiliate-loop/es/2026/12/11/bookshelf-checklist/), [Antes de comprar unos clips: los documentos que se unen y dónde se guardan](/sns-affiliate-loop/es/2026/12/11/paper-clip-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

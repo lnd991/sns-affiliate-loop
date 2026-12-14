@@ -35,6 +35,8 @@ Après avoir posé le tapis, déplacez la chaise et vérifiez qu'elle ne sort pa
 - Après l'installation, déplacez la chaise et vérifiez qu'elle ne sort pas du tapis
 - Si elle glisse, ajustez sa position
 
+Articles associés: [Coussin de sol avant l'achat — vérifiez la dureté et la taille de l'assise](/sns-affiliate-loop/fr/2026/12/12/floor-cushion-checklist/), [Tapis de découpe avant l'achat — vérifier les graduations et la taille](/sns-affiliate-loop/fr/2026/12/11/cutting-mat-checklist/), [Minuteur de cuisine avant l'achat — vérifiez la durée mesurable et le son](/sns-affiliate-loop/fr/2026/12/12/kitchen-timer-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

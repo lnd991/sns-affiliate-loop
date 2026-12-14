@@ -39,6 +39,8 @@ Passar longas horas sentado trabalhando em casa pode causar dor lombar, tensão 
 - Criar o hábito de mudar de postura periodicamente e usar apoio para os pés para favorecer a circulação
 - Combinar com o ambiente da mesa (altura, cabos, posição do monitor) para organizar um espaço de trabalho completo
 
+Artigos relacionados: [Braço de monitor no trabalho em casa e ergonomia ao redor da mesa — conforto visual e melhoria da eficiência](/sns-affiliate-loop/pt-br/2026/12/09/iteration-086-home-office-monitor-arm/), [Conversor de mesa para trabalho em pé — alternar entre sentado e em pé sem esforço](/sns-affiliate-loop/pt-br/2026/12/09/iteration-090-standing-desk-converter/), [Altura da escrivaninha e postura ao sentar — ajustes para reduzir a carga nos ombros, costas e pulsos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para gestão da saúde ocupacional em trabalhos com equipamentos de informação»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificado em: 2026-12-10)

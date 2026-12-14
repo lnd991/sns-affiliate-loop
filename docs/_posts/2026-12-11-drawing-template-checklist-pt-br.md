@@ -35,6 +35,8 @@ Quando chegar, desenhe a mesma forma com lápis e com caneta de traço fino, uma
 - Quando chegar, desenhe a mesma forma com lápis e caneta de traço fino e veja a espessura da linha e o enrosco nos cantos
 - Se as emendas saírem deslocadas, mude a forma de segurar e o ângulo; limpe as rebarbas dos furos
 
+Artigos relacionados: [Antes de comprar a fita crepe — confirme onde colar e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/masking-tape-checklist/), [Antes de comprar um caderno de desenho — confirme os materiais e a gramatura do papel](/sns-affiliate-loop/pt-br/2026/12/12/sketchbook-checklist/), [Antes de comprar papel de desenho — confirme o que vai desenhar e a espessura do papel](/sns-affiliate-loop/pt-br/2026/12/11/drawing-paper-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

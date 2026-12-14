@@ -35,6 +35,8 @@ Depois de introduzir, coloque os documentos e confirme se consegue abrir e fecha
 - Após introduzir, coloque os documentos e confirme se consegue abrir e fechar e se cabe no local de armazenamento
 - Se não couber, reveja a variedade de documentos a guardar
 
+Artigos relacionados: [Antes de usar o envelope — confirme os documentos e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/envelope-checklist/), [Antes de instalar a bandeja de documentos — confirme os documentos e o número de níveis](/sns-affiliate-loop/pt-br/2026/12/11/document-tray-checklist/), [Antes de enviar uma carta de encaminhamento — confirme os anexos e o destinatário](/sns-affiliate-loop/pt-br/2026/12/11/cover-letter-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

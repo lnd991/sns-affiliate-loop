@@ -35,6 +35,8 @@ image: /assets/img/post-237.svg
 - ከመግዛት በኋላ ትናንሽ ነገሮችን አስቀምጠው ለማውጣት ቀላል መሆኑን ያረጋግጡ
 - ከተንሸራተተ የማስቀመጫ ቦታውን ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [የመጽሐፍ ደጋፊ ከመግዛት በፊት ማረጋገጫ — የሚያስቀምጡት መጽሐፍ መጠንና ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/bookend-checklist/), [የፋይል መደርደሪያ ከማስገባት በፊት ማረጋገጫ — የሚያስቀምጡት ሰነድና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/file-stand-checklist/), [የኤሌክትሮኒክ ማስታወሻ ፓድ ከመግዛት በፊት ማረጋገጫ — የመጻፊያ ቦታና የማጥፊያ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/electronic-memo-pad-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -35,6 +35,8 @@ Setelah dipasang, pastikan perangkat yang dihubungkan tampil dan operasi peralih
 - Setelah dipasang, pastikan perangkat tampil dan operasi dapat dilakukan
 - Jika tidak tampil, sesuaikan urutan menghubungkan dan tempat mengoperasikannya
 
+Artikel terkait: [Pemeriksaan sebelum memasang splitter HDMI — periksa perangkat yang terhubung dan tujuan keluaran](/sns-affiliate-loop/id/2026/12/11/hdmi-splitter-checklist/), [Pemeriksaan sebelum memasang penutup webcam — cara memasang dan memeriksa buka-tutup](/sns-affiliate-loop/id/2026/12/11/webcam-cover-checklist/), [Sebelum memasang kunci PC laptop — periksa posisi port dan kabel](/sns-affiliate-loop/id/2026/12/11/laptop-lock-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

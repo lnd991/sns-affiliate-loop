@@ -35,6 +35,8 @@ image: /assets/img/post-417.svg
 - 导入后翻开做过记号的页面，确认能否马上回到目标页面
 - 贴合较弱时，重新审视夹入位置或页面范围，并在保管前确认有无污渍或折痕
 
+相关文章: [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/fountain-pen-ink-checklist/), [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-cover-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-069-video-school-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

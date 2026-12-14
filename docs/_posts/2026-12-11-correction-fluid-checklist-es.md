@@ -35,6 +35,8 @@ Aplique el corrector, déjelo secar y compruebe si la letra se transparenta y si
 - Aplique y deje secar, y compruebe si la letra se transparenta y si se corre
 - Si se transparenta, aplique capas finas
 
+Artículos relacionados: [Comprobaciones antes de comprar una regla de curvas: cómo apoyarla y su cuidado](/sns-affiliate-loop/es/2026/12/11/curve-ruler-checklist/), [Antes de introducir la funda para libros: comprobar los libros que se forrarán y cómo ponerla y quitarla](/sns-affiliate-loop/es/2026/12/11/book-cover-checklist/), [Práctica oral con una aplicación de conversación en inglés: pasos para comprobar cómo continuar](/sns-affiliate-loop/es/2026/12/11/english-app-practice-habit/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

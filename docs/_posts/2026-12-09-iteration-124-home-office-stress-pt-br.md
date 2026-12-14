@@ -42,6 +42,8 @@ No trabalho em casa, seja no home office ou no trabalho remoto de um segundo emp
 - Integrar ambiente e design do trabalho
 - Manter o equilíbrio entre produtividade, qualidade e bem-estar
 
+Artigos relacionados: [Gestão da qualidade no trabalho em casa — critérios e verificações que protegem os resultados](/sns-affiliate-loop/pt-br/2026/12/09/iteration-125-home-office-quality/), [Política de segurança no trabalho em casa — regras para dispositivos, dados e contas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-135-home-office-security-policy/), [Checagem antes de começar o trabalho remoto — energia, conexão e materiais em 5 minutos](/sns-affiliate-loop/pt-br/2026/12/11/iteration-143-work-start-check/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a gestão da higiene ocupacional no trabalho com equipamentos de informação»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificado em: 2026-12-10)

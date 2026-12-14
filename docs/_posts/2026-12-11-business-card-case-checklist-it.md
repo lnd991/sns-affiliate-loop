@@ -35,6 +35,8 @@ Una volta introdotto, verifica che i biglietti entrino e che il portabiglietti t
 - Dopo l'introduzione verificare che i biglietti entrino e che trovi posto nel luogo di conservazione
 - Se è difficile aprirlo, chiuderlo o estrarre i biglietti, rivedere l'ordine di inserimento e la disposizione
 
+Articoli simili: [Verifiche prima di usare uno spazio in affitto — scegliere il luogo per un piccolo incontro](/sns-affiliate-loop/it/2026/12/11/rental-space-checklist/), [Controlli prima di acquistare un supporto per stampante — verificare la stampante e la posizione](/sns-affiliate-loop/it/2026/12/11/printer-stand-checklist/), [Controlli prima di introdurre un centralino PBX cloud — verifica di numeri ed interni](/sns-affiliate-loop/it/2026/12/11/cloud-pbx-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

@@ -35,6 +35,8 @@ Después de introducirlo, compruebe si la tarjeta se puede leer y si se puede co
 - Después de la introducción, compruebe si la tarjeta se puede leer y si se puede conectar
 - Si no se puede leer, revise el tipo de tarjeta y el método de conexión
 
+Artículos relacionados: [Comprobaciones antes de introducir un proyector: ubicación y método de conexión](/sns-affiliate-loop/es/2026/12/11/projector-checklist/), [Comprobaciones antes de instalar un conmutador KVM: equipos que se conectarán y método de cambio](/sns-affiliate-loop/es/2026/12/11/kvm-switch-checklist/), [Antes de introducir un gimbal para smartphone: tamaño del smartphone que se va a montar y método de conexión](/sns-affiliate-loop/es/2026/12/11/smartphone-gimbal-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

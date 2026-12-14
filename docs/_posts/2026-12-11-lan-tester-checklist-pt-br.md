@@ -35,6 +35,8 @@ Depois de adquirir, conecte ao cabo e confirme se o procedimento de verificaçã
 - Depois de adquirir, conecte ao cabo e confirme se o procedimento de verificação avança
 - Se não for possível verificar, reveja a forma de conexão
 
+Artigos relacionados: [Antes de instalar o Wi-Fi em malha (mesh) — confirme o local de instalação e os aparelhos conectados](/sns-affiliate-loop/pt-br/2026/12/11/mesh-wifi-checklist/), [Antes de instalar um switch (hub) — confirme os dispositivos conectados e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/switching-hub-checklist/), [Confirmação antes de usar IP fixo e VPN dedicada — conexão remota à rede de casa](/sns-affiliate-loop/pt-br/2026/12/11/fixed-ip-vpn-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

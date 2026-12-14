@@ -37,6 +37,8 @@ En el trabajo en casa del teletrabajo y los trabajos secundarios, la gestión de
 - Garantice la calidad integrándola con el entorno y el tiempo
 - Eleve la calidad mediante la mejora continua
 
+Artículos relacionados: [El sistema de facturas cualificadas y los gastos de un trabajo secundario: puntos fiscales a comprobar](/sns-affiliate-loop/es/2026/12/09/iteration-133-home-office-invoice/), [Facturas y gestión de pagos en trabajos secundarios: estabilizar el proceso hasta el cobro](/sns-affiliate-loop/es/2026/12/09/iteration-134-home-office-invoicing/), [Productividad y calidad en el teletrabajo: diseño del trabajo para conseguir resultados](/sns-affiliate-loop/es/2026/12/09/iteration-123-home-office-productivity/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para promover la introducción y aplicación adecuadas del teletrabajo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado: 2026-12-10)

@@ -35,6 +35,8 @@ Setelah mulai digunakan, pastikan penulisan alamat tetap dalam cakupan yang dibe
 - Jaga penulisan alamat dalam cakupan yang diberikan penyedia, dan periksa boleh atau tidaknya untuk tiap keperluan
 - Sesuaikan frekuensi pengalihan surat dan cara penerimaannya dengan volume pekerjaan
 
+Artikel terkait: [Pemeriksaan sebelum menggunakan ruang sewa — memilih tempat untuk pertemuan kecil](/sns-affiliate-loop/id/2026/12/11/rental-space-checklist/), [Prosedur memeriksa cetak kartu tahun baru untuk bisnis — siapkan alamat, isi, dan tenggat sebelum memesan ke pihak luar](/sns-affiliate-loop/id/2026/12/11/business-new-year-card-printing/), [Pemeriksaan sebelum menggunakan kontrak elektronik — cara menjalankan pekerjaan kontrak dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/electronic-contract-checklist/)
+
 ## Referensi
 
 - Komisi Perlindungan Informasi Pribadi Jepang, «Undang-Undang Perlindungan Informasi Pribadi, dll.»: [Halaman](https://www.ppc.go.jp/personalinfo/) (diperiksa: 2026-12-11)

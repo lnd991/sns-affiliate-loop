@@ -35,6 +35,8 @@ Depois de introduzir, confirme se ela cabe no local de instalação e se não to
 - Após introduzir, confirme se cabe no local de instalação e se não tomba facilmente
 - Se atrapalhar, ajuste o local de instalação
 
+Artigos relacionados: [Antes de introduzir a lixeira de mesa — confirme o tamanho e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/desk-trash-bin-checklist/), [Antes de introduzir o espelho de mesa — confirme o local e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/desk-mirror-checklist/), [Antes de introduzir a bandeja de teclado — confirme o local de instalação e a altura](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-tray-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

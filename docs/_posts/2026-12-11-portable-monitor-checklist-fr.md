@@ -35,6 +35,8 @@ Après l'installation, vérifiez si l'écran s'affiche et si la longueur du câb
 - Après l'installation, vérifiez si l'écran s'affiche et si la longueur du câble est suffisante
 - Si l'emplacement ne convient pas, ajustez la position
 
+Articles associés: [Vérifications avant l'installation d'un projecteur — emplacement et méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/projector-checklist/), [Disque dur externe avant l'installation — vérifiez les données à conserver et le mode de connexion](/sns-affiliate-loop/fr/2026/12/11/external-hdd-checklist/), [Base de refroidissement pour ordinateur portable avant l'installation — vérifiez l'évent d'air et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/laptop-cooling-pad-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

@@ -44,6 +44,8 @@ If a laptop is used on a futon or cushion, its exhaust vents become blocked. The
 - Do not block the exhaust vents, and stop using the PC if there is an unusual noise or power loss
 - Set weekly, monthly, and yearly cadences, and keep up backups and inspections
 
+Related articles: [Working habits when working from home — routines for starting and finishing work](/sns-affiliate-loop/en/2026/12/09/iteration-104-home-office-productivity/), [Managing printing costs when working from home — how to choose ink and what to check](/sns-affiliate-loop/en/2026/12/11/printer-ink-cost-management/), [Laptop or desktop PC for working from home — choosing by use case](/sns-affiliate-loop/en/2026/12/09/iteration-078-home-office-pc-choice/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for occupational health management for information equipment work": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (checked: 2026-12-09)

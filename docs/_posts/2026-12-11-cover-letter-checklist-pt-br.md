@@ -35,6 +35,8 @@ Depois de terminar, conte os anexos e compare com a lista. Confira o endereço e
 - Antes de enviar, compare o número de anexos e o destinatário com o envelope
 - Se for urgente, acrescente uma frase curta com o assunto
 
+Artigos relacionados: [Antes de enviar a carta de saudação — confirme o conteúdo e a época de envio](/sns-affiliate-loop/pt-br/2026/12/11/greeting-letter-checklist/), [Antes de usar um armazém logístico — como conduzir o armazenamento e o envio](/sns-affiliate-loop/pt-br/2026/12/11/logistics-warehouse-checklist/), [Antes de guardar contratos — confirme as assinaturas e o método de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/contract-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

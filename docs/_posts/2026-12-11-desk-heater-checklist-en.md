@@ -35,6 +35,8 @@ Once you start using it, try the lowest temperature setting and check whether th
 - When you start using it, try a lower temperature first, and watch the control display and the timer
 - If the cord catches, fix the placement and wiring first
 
+Related articles: [Cup warmer before you buy — checking placement and power](/sns-affiliate-loop/en/2026/12/11/cup-warmer-checklist/), [Desk fan before you buy — checking placement and airflow direction](/sns-affiliate-loop/en/2026/12/11/desk-fan-checklist/), [Desk light before you buy — checking the area it lights and where to place it](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

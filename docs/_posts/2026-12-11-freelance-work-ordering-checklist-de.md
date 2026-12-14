@@ -43,6 +43,8 @@ Sobald die Produktion begonnen hat, prüfen Sie die Ergebnisse an jedem Meilenst
 - In die Anfrage die Bedingungen knapp schreiben und prüfen, ob Angaben und tatsächliche Bedingungen übereinstimmen
 - Während der Durchführung an jedem Meilenstein prüfen und zusätzliche Arbeit erst nach Prüfung der Auswirkung auf Kosten und Termin beauftragen
 
+Ähnliche Artikel: [Schritte zum Bestellen von Visitenkarten für die Arbeit – Angaben und Druckdaten prüfen](/sns-affiliate-loop/de/2026/12/11/business-card-ordering-checklist/), [Prüfung vor der Nutzung elektronischer Verträge – Ablauf der Vertragsarbeit und Prüfpunkte](/sns-affiliate-loop/de/2026/12/11/electronic-contract-checklist/), [Kontaktformular vorbereiten – Eingabefelder und personenbezogene Daten prüfen](/sns-affiliate-loop/de/2026/12/11/inquiry-form-checklist/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur angemessenen Einführung und Umsetzung von Telearbeit“: [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (geprüft am: 2026-12-11)

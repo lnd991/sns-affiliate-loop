@@ -39,6 +39,8 @@ image: /assets/img/post-152.svg
 - በሚማሩበት ወቅት የማዳመጥና የመናገር ሁኔታን ያረጋግጡ፤ ያልተረዱትን አገላለጽ ይጻፉ
 - ከተማሩ በኋላ የጻፏቸውን አገላለጾች ይመልከቱ፤ በሚቀጥለው ትምህርት የሚጠቀሙባቸውን አገላለጾች ይወስኑ
 
+ተዛማጅ ጽሑፎች: [የቤት ሥራ የመማሪያ እቅድ — ክህሎትን ማሻሻልን ለመቀጠል የሚያገለግል አወቃቀር](/sns-affiliate-loop/am/2026/12/09/iteration-140-home-office-learning-plan/), [በእንግሊዝኛ ልምምድ መተግበሪያ የንግግር ልምምድ — ለመቀጠል የሚያስፈልግ የማረጋገጫ ሂደት](/sns-affiliate-loop/am/2026/12/11/english-app-practice-habit/), [በኤሌክትሮኒክ መጽሐፍ ትምህርትን መቀጠል ላይ የሚደረጉ ጥረቶች — የቤት ሥራ ንባብና ማስታወሻ](/sns-affiliate-loop/am/2026/12/11/ebook-learning-habit/)
+
 ## ምንጮች
 
 - የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «ተዛማጅ የቴሌወርክ መረጃ»: [ገጽ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -35,6 +35,8 @@ After setting it up, put small items on it and check whether they are easy to ta
 - After installation, put small items on it and check whether they are easy to take out
 - If it shifts, adjust its placement
 
+Related articles: [Desk shelf before you buy — checking what you'll put on it and how it's installed](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/), [Sound absorption panel before you buy — checking where to install it and its size](/sns-affiliate-loop/en/2026/12/11/sound-absorption-panel-checklist/), [Productivity and quality in remote work — designing work to get results](/sns-affiliate-loop/en/2026/12/09/iteration-123-home-office-productivity/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

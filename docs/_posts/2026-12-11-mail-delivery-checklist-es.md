@@ -35,6 +35,8 @@ Cuando empiece a enviar correos, compruebe que la lista de destinatarios se limi
 - Limite los destinatarios al ámbito en el que se ha obtenido el consentimiento al tratar los datos, y revise el envío si la procedencia no está clara
 - Actúe conforme al procedimiento indicado cuando alguien solicite la baja
 
+Artículos relacionados: [Comprobaciones antes de utilizar una oficina virtual: indicación de la dirección y reenvío de correo](/sns-affiliate-loop/es/2026/12/11/virtual-office-address-checklist/), [Comprobaciones antes de utilizar un almacén logístico: almacenamiento y envíos](/sns-affiliate-loop/es/2026/12/11/logistics-warehouse-checklist/), [Cómo usar la desviación de llamadas: atención de llamadas laborales y puntos a comprobar](/sns-affiliate-loop/es/2026/12/11/phone-forwarding-checklist/)
+
 ## Referencias
 
 - Comisión de Protección de la Información Personal de Japón «Ley de protección de la información personal y normas relacionadas»: [Página](https://www.ppc.go.jp/personalinfo/) (verificado: 2026-12-11)

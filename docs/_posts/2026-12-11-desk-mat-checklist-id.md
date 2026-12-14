@@ -35,6 +35,8 @@ Setelah memakai, pastikan matras tidak bergeser dan pekerjaan menjadi lebih muda
 - Setelah memakai, pastikan matras tidak bergeser dan pekerjaan menjadi lebih mudah
 - Jika ukuran tidak cocok, tinjau kembali area peletakan
 
+Artikel terkait: [Pemeriksaan sebelum memakai kalender meja — tempat meletakkan dan keterbacaan tampilan](/sns-affiliate-loop/id/2026/12/11/desk-calendar-checklist/), [Pemeriksaan sebelum memakai partisi meja — cek tempat dan ukuran](/sns-affiliate-loop/id/2026/12/11/desk-partition-checklist/), [Pemeriksaan sebelum memakai baki meja desk tray](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)

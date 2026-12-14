@@ -35,6 +35,8 @@ Prüfen Sie zuerst die betroffenen Dokumente und die Gegenseite und vereinbaren 
 - Befugnisse der unterzeichnenden Person und Methode der Identitätsprüfung vor dem Vorgang mit der Gegenseite klären
 - Nach dem Abschluss Aufbewahrungsort und Aufbewahrungsdauer notieren und die Dokumente durchsuchbar halten
 
+Ähnliche Artikel: [Prüfung vor der Nutzung eines virtuellen Büros – Adressangabe und Postweiterleitung](/sns-affiliate-loop/de/2026/12/11/virtual-office-address-checklist/), [Arbeit auslagern: Prüfschritte vor der Vergabe – Anforderungen, Termin und Korrekturbedingungen klären](/sns-affiliate-loop/de/2026/12/11/freelance-work-ordering-checklist/), [Rufumleitung nutzen – Anrufe entgegennehmen und die Prüfpunkte im Geschäftsalltag](/sns-affiliate-loop/de/2026/12/11/phone-forwarding-checklist/)
+
 ## Quellen
 
 - Japanische Kommission für den Schutz personenbezogener Daten (Personal Information Protection Commission) „Gesetz zum Schutz personenbezogener Daten usw.“: [Seite](https://www.ppc.go.jp/personalinfo/) (geprüft am: 2026-12-11)

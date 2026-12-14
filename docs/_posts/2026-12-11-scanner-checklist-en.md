@@ -35,6 +35,8 @@ After installing it, check the connection method and placement, and confirm that
 - After installation, confirm that it can be connected and placed in its location
 - If the connection or placement does not suit, reconsider the layout and cable routing
 
+Related articles: [Projector before you buy — checking placement and connection method](/sns-affiliate-loop/en/2026/12/11/projector-checklist/), [Portable monitor before you buy — checking connection and placement](/sns-affiliate-loop/en/2026/12/11/portable-monitor-checklist/), [Trackball before you buy — checking placement and connection method](/sns-affiliate-loop/en/2026/12/11/trackball-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

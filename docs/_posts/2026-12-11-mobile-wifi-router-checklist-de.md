@@ -35,6 +35,8 @@ Nach der Anschaffung prüfen Sie, ob sich die anzuschließenden Geräte an den E
 - Nach der Anschaffung prüfen, ob sich die Geräte an den Einsatzorten verbinden und wie das Laden funktioniert
 - Ist der Standort unpraktisch, die Aufbewahrung überdenken
 
+Ähnliche Artikel: [Check vor der Anschaffung eines LAN-Testers – zu prüfende Kabel und Anschlussmethode](/sns-affiliate-loop/de/2026/12/11/lan-tester-checklist/), [Checks vor der Anschaffung von Mesh-Wi-Fi – Aufstellort und anzuschließende Geräte prüfen](/sns-affiliate-loop/de/2026/12/11/mesh-wifi-checklist/), [Vor der Anschaffung eines Switching Hubs – angeschlossene Geräte und Aufstellort prüfen](/sns-affiliate-loop/de/2026/12/11/switching-hub-checklist/)
+
 ## Quellen
 
 - Japanische Verbraucherbehörde (Consumer Affairs Agency) „Zum Gesetz gegen unzulässige Werbung usw.“: [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (geprüft am: 2026-12-11)

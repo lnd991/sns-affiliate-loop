@@ -37,6 +37,8 @@ No trabalho em casa, no home office e na renda extra, os dados de trabalho tende
 - Integrar o desenho do trabalho e a gestão de dados
 - Integrar ambiente, dados e trabalho
 
+Artigos relacionados: [Gestão do estresse no trabalho em casa — como manter a saúde física e mental](/sns-affiliate-loop/pt-br/2026/12/09/iteration-124-home-office-stress/), [Design integrado do ambiente de trabalho em casa — um lugar que concilia concentração e criatividade](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/), [Marketing de conteúdo no trabalho paralelo em casa — estruturando a publicação de conteúdo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-132-home-office-content-marketing/)
+
 ## Referências
 
 - Comissão de Proteção de Informações Pessoais do Japão: [Página](https://www.ppc.go.jp/) (verificado em: 2026-12-10)

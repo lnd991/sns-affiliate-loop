@@ -35,6 +35,8 @@ Cuando empiece a usarlo, pruebe la temperatura desde el ajuste más bajo y compr
 - Al empezar a usarlo, pruebe la temperatura desde un ajuste bajo y observe la indicación del mando y el funcionamiento del temporizador
 - Si el cable se engancha, corrija primero el lugar de colocación y el tendido
 
+Artículos relacionados: [Antes de instalar un calentador de tazas: comprobar el lugar de colocación y la alimentación](/sns-affiliate-loop/es/2026/12/11/cup-warmer-checklist/), [Antes de introducir un espejo de escritorio: comprobación del lugar de colocación y el tamaño](/sns-affiliate-loop/es/2026/12/11/desk-mirror-checklist/), [Antes de instalar un ventilador de escritorio: comprobación de la ubicación y la dirección del viento](/sns-affiliate-loop/es/2026/12/11/desk-fan-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

@@ -48,6 +48,8 @@ Por uma semana, registre de forma simples o conteúdo das tarefas e o tempo. Qua
 - Reduzir interrupções com notificações, mesa e comunicação à família
 - Registrar por uma semana e revisar a montagem a partir da diferença entre planejado e realizado
 
+Artigos relacionados: [Manutenção do PC no trabalho em casa — gestão de poeira, calor e espaço livre](/sns-affiliate-loop/pt-br/2026/12/09/iteration-100-home-office-pc-maintenance/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a promoção da introdução e execução adequadas do trabalho remoto»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado em: 2026-12-09)

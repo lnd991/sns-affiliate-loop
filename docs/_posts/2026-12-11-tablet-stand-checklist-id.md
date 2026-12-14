@@ -35,6 +35,8 @@ Setelah dipasang, letakkan tablet dan periksa sudut serta kestabilannya. Jika mu
 - Setelah dipasang, letakkan tablet dan periksa sudut serta kestabilannya
 - Jika mudah jatuh, sesuaikan tempat meletakkannya
 
+Artikel terkait: [Sebelum membeli penyangga buku — periksa ukuran buku dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/bookend-checklist/), [Sebelum memakai tempat sampah meja — periksa ukuran dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/desk-trash-bin-checklist/), [Sebelum memakai penyangga headphone — periksa tempat meletakkan dan ukuran](/sns-affiliate-loop/id/2026/12/11/headphone-stand-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

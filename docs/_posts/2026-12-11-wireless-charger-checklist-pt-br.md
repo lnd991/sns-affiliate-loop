@@ -35,6 +35,8 @@ Depois de adotar, confirme se o carregamento começa com o aparelho apoiado. Se 
 - Depois de adotar, confirme se o carregamento começa com o aparelho apoiado
 - Se o local não for adequado, ajuste a posição
 
+Artigos relacionados: [Antes de comprar a película de proteção de tela — confirme os aparelhos compatíveis e o modo de aplicação](/sns-affiliate-loop/pt-br/2026/12/11/screen-film-checklist/), [Antes de comprar a caneta stylus — confirme os dispositivos compatíveis e o carregamento](/sns-affiliate-loop/pt-br/2026/12/11/stylus-pen-checklist/), [Adaptador de conversão antes da compra — confira conectores e aparelhos compatíveis](/sns-affiliate-loop/pt-br/2026/12/11/adapter-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

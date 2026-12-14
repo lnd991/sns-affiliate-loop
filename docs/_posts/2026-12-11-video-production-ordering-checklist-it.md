@@ -35,6 +35,8 @@ Quando inizia la produzione, allinea il modo di consegnare i materiali e i tempi
 - Per le modifiche al contenuto, verificare l'ambito e le condizioni di prezzo prima della richiesta
 - Dopo la pubblicazione verificare che la dicitura del testo di presentazione e il link di destinazione corrispondano
 
+Articoli simili: [Procedura per ordinare un servizio di spedizione di direct mail — verifica dei materiali e come procedere](/sns-affiliate-loop/it/2026/12/11/direct-mail-shipping-checklist/), [Procedura per ordinare lo sviluppo di un'app — organizzare le funzioni necessarie e i punti da verificare](/sns-affiliate-loop/it/2026/12/11/app-development-ordering-checklist/), [Procedura per ordinare i biglietti da visita di lavoro — verificare le informazioni e i dati di stampa](/sns-affiliate-loop/it/2026/12/11/business-card-ordering-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

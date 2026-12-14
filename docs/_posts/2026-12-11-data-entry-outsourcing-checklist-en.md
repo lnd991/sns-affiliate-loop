@@ -35,6 +35,8 @@ Once the request has started, check that the data is delivered as specified in t
 - Check that the delivered data is as specified, and decide how corrections will be made
 - Share documents only to the extent necessary for the work, and reconsider how documents that are no longer needed are handled
 
+Related articles: [Outsourcing payroll calculation — checking the scope of work and how to proceed](/sns-affiliate-loop/en/2026/12/11/payroll-outsourcing-checklist/), [Direct mail shipping agency ordering steps — checking your mail pieces and how to proceed](/sns-affiliate-loop/en/2026/12/11/direct-mail-shipping-checklist/), [Online printing order steps — preparing your manuscript data and points to check](/sns-affiliate-loop/en/2026/12/11/online-printing-checklist/)
+
 ## References
 
 - Personal Information Protection Commission "Act on the Protection of Personal Information and related rules": [Page](https://www.ppc.go.jp/personalinfo/) (checked: 2026-12-11)

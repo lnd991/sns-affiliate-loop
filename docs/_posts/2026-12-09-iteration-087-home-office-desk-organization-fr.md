@@ -54,6 +54,8 @@ Ne cherchez pas à tout ranger parfaitement ; privilégiez le maintien d'un éta
 - Choisir les accessoires de rangement après avoir mesuré la taille de ce que l'on range
 - Décider où ranger à la fin du travail, et réviser une fois par semaine
 
+Articles associés: [NAS domestique avant l'achat — procédure pour l'envisager comme destination de sauvegarde](/sns-affiliate-loop/fr/2026/12/11/home-nas-backup-checklist/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Lignes directrices pour la gestion de l'hygiène du travail dans le travail sur équipement d'information » : [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (vérifié le 2026-12-09)

@@ -35,6 +35,8 @@ Después de introducirla, corte papel y compruebe el método de corte y si cabe 
 - Después de la introducción, corte papel y compruebe el método de corte y si cabe en el lugar de colocación
 - Si el método de corte no está claro, revíselo
 
+Artículos relacionados: [Portapapeles: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/clipboard-checklist/), [Antes de introducir el archivador de caja: comprobar cómo se monta y el lugar donde se colocará](/sns-affiliate-loop/es/2026/12/11/box-file-checklist/), [Antes de preparar una carta de presentación: comprobar adjuntos y destinatario](/sns-affiliate-loop/es/2026/12/11/cover-letter-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

@@ -44,6 +44,8 @@ Terkait hal ini, lihat juga panduan praktik invoice dan sistem invoice serta [pa
 - Periksa akurasi informasi pelaku usaha dan syarat penjualan, serta persyaratan tampilan
 - Periksa perolehan data pribadi dan kebijakan privasi, pemeliharaan, serta keterangan hak dan izin penggunaan
 
+Artikel terkait: [Mendapatkan domain untuk situs usaha sampingan — langkah memeriksa pendaftaran dan perpanjangan](/sns-affiliate-loop/id/2026/12/11/domain-registration-checklist/), [Server sewa untuk situs web sampingan — langkah memeriksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/11/rental-server-contract-checklist/), [Langkah memeriksa pembukaan toko online — hal yang perlu dipastikan sebelum mulai berjualan produk](/sns-affiliate-loop/id/2026/12/11/online-shop-setup-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, "Undang-Undang Transaksi Komersial Tertentu": [Halaman](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (diperiksa: 2026-12-09)

@@ -35,6 +35,8 @@ Une fois les serre-câbles adoptés, regroupez les câbles et vérifiez que vous
 - Après l'achat, regroupez les câbles et vérifiez que vous pouvez les fixer sans trop serrer et qu'ils tiennent dans l'emplacement prévu
 - Si vous serrez trop, revoyez la force de serrage
 
+Articles associés: [Vérification avant achat d'un support à cartes — cartes à présenter et emplacement](/sns-affiliate-loop/fr/2026/12/11/card-stand-checklist/), [Vérification avant achat d'un anneau à cartes — cartes à regrouper et diamètre](/sns-affiliate-loop/fr/2026/12/11/card-ring-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

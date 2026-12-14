@@ -35,6 +35,8 @@ Une fois que vous avez écrit, posez une règle et vérifiez que les lignes trac
 - Après l'achat, vérifiez si les lignes tracées suivent les carreaux et si les marques d'effacement n'ont pas abîmé les carreaux
 - Ne pliez pas la partie inutilisée et rangez-la à plat, à l'abri de l'humidité
 
+Articles associés: [Gabarit de dessin avant l'achat — vérifiez les formes utilisées et la taille des trous](/sns-affiliate-loop/fr/2026/12/11/drawing-template-checklist/), [Ruban de masquage avant l'achat — où le coller et quelle taille](/sns-affiliate-loop/fr/2026/12/11/masking-tape-checklist/), [Avant d'acheter du papier à dessin — vérifier le contenu du dessin et l'épaisseur du papier](/sns-affiliate-loop/fr/2026/12/11/drawing-paper-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

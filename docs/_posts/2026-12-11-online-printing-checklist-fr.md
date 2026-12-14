@@ -35,6 +35,8 @@ Une fois les imprimés reçus, vérifiez que la taille de finition et le contenu
 - Après la livraison, vérifiez que la taille de finition et le contenu sont conformes aux spécifications
 - Conservez les données d'impression et les détails de la commande en vue de la prochaine commande
 
+Articles associés: [Procédure de commande de cartes de visite professionnelles — vérifiez les informations et les données à imprimer](/sns-affiliate-loop/fr/2026/12/11/business-card-ordering-checklist/), [Procédure de vérification avant l'ouverture d'une boutique en ligne — points à vérifier avant de commencer à vendre des produits](/sns-affiliate-loop/fr/2026/12/11/online-shop-setup-checklist/), [Commande de production vidéo — préparation de l'objectif et des éléments, points à vérifier](/sns-affiliate-loop/fr/2026/12/11/video-production-ordering-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

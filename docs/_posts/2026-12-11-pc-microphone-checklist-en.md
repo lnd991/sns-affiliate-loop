@@ -35,6 +35,8 @@ After introducing it, place it in the spot you decided and check that it connect
 - After installation, check that the placement and connection method follow the steps you decided
 - If the cable gets in the way, adjust where the wiring is placed
 
+Related articles: [Document cameras before you buy — checking placement and connection](/sns-affiliate-loop/en/2026/12/11/document-camera-checklist/), [UPS before you buy — checking connected devices and placement](/sns-affiliate-loop/en/2026/12/11/ups-checklist/), [Microphone arm before you buy — checking the mounting location and microphone compatibility](/sns-affiliate-loop/en/2026/12/11/microphone-arm-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

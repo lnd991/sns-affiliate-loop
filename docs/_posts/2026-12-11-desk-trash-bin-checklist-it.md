@@ -35,6 +35,8 @@ Dopo averlo introdotto, controlla che entri nel posto scelto e che sia in una po
 - Dopo l'acquisto controllare che entri nel posto scelto e che sia in una posizione comoda per buttare i rifiuti
 - Se è d'intralcio, regolare la posizione
 
+Articoli simili: [Controlli prima di acquistare un tappetino per sedia — verificare dimensioni e tipo di pavimento](/sns-affiliate-loop/it/2026/12/11/chair-mat-checklist/), [Controlli prima di acquistare un tappetino da scrivania — come scegliere dimensioni e spessore](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), [Controlli prima di acquistare un vassoio per tastiera — verificare posizione di montaggio e altezza](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

@@ -35,6 +35,8 @@ Depois de aplicar, confirme se a película adere à tela do aparelho-alvo. Se fo
 - Após a aplicação, confirme se a película adere à tela do aparelho-alvo
 - Se for necessário reaplicar, reveja o procedimento de aplicação
 
+Artigos relacionados: [Antes de usar uma capa para tablet — confirme o tamanho compatível e a forma de encaixe](/sns-affiliate-loop/pt-br/2026/12/11/tablet-case-checklist/), [Gestão dos custos de impressão no home office — como escolher a tinta e o que verificar](/sns-affiliate-loop/pt-br/2026/12/11/printer-ink-cost-management/), [Backup e recuperação do PC no trabalho remoto — proteja os dados e prepare-se para imprevistos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

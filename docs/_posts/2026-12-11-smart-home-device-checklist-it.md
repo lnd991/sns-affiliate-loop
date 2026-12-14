@@ -35,6 +35,8 @@ Dopo l'introduzione controlla che le impostazioni di automazione funzionino come
 - Verificare le condizioni di automazione e il modo per interromperla, e provare dopo l'introduzione che funzioni come previsto
 - Per i dispositivi condivisi stabilire chi può comandare e rivedere le automazioni non necessarie
 
+Articoli simili: [Verifiche prima di introdurre una ciabatta elettrica (presa multipla) — controllo dei dispositivi da collegare e del luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/power-tap-checklist/), [Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/), [Progettare l'ambiente di lavoro per il lavoro da casa — un luogo che concilia concentrazione e creatività](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

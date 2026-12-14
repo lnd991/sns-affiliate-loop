@@ -35,6 +35,8 @@ Pertama, pastikan dokumen target dan pihak lain, lalu sepakati dengan pihak lain
 - Kewenangan penanda tangan dan cara verifikasi identitas dikonfirmasi dengan pihak lain sebelum prosedur dijalankan
 - Setelah penandatanganan, catat lokasi penyimpanan dan masa simpan, lalu jaga agar dokumen dapat dicari
 
+Artikel terkait: [Pemeriksaan sebelum memakai pengiriman email — cara menjalankan buletin email dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/mail-delivery-checklist/), [Cara mengatur jadwal rapat — cara mengusulkan tanggal dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/meeting-scheduling-checklist/), [Pemeriksaan sebelum memasang PBX cloud — prosedur memeriksa nomor dan ekstensi](/sns-affiliate-loop/id/2026/12/11/cloud-pbx-checklist/)
+
 ## Referensi
 
 - Komisi Perlindungan Informasi Pribadi Jepang «Undang-Undang Perlindungan Informasi Pribadi dan lain-lain»: [Halaman](https://www.ppc.go.jp/personalinfo/) (diperiksa: 2026-12-11)

@@ -35,6 +35,8 @@ After installation, check placement and the devices you connected. If any device
 - After installation, check placement and the devices connected
 - If any device does not connect, adjust the placement and number of units
 
+Related articles: [Switching hub before you buy — checking devices to connect and placement](/sns-affiliate-loop/en/2026/12/11/switching-hub-checklist/), [LAN tester before you buy — checking the cables to test and how to connect](/sns-affiliate-loop/en/2026/12/11/lan-tester-checklist/), [Mobile Wi-Fi router before you buy — checking your contract and where you will use it](/sns-affiliate-loop/en/2026/12/11/mobile-wifi-router-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

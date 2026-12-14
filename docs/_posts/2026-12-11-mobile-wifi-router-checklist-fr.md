@@ -35,6 +35,8 @@ Après l'installation, vérifiez que les appareils se connectent au lieu d'utili
 - Après l'installation, vérifiez que les appareils se connectent au lieu d'utilisation, ainsi que la méthode de recharge
 - Si l'emplacement pose problème, reconsidérez la méthode de rangement
 
+Articles associés: [Wi-Fi maillé avant l'installation — vérifiez l'emplacement et les appareils à connecter](/sns-affiliate-loop/fr/2026/12/11/mesh-wifi-checklist/), [Switch de réseau avant l'installation — vérifiez les appareils à connecter et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/switching-hub-checklist/), [Points à vérifier avant l'achat d'un testeur LAN — câbles à contrôler et méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/lan-tester-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

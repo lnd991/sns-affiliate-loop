@@ -35,6 +35,8 @@ After installing it, connect the devices and check that power is supplied and th
 - After installation, connect the devices and check that power is supplied and that it fits in the placement space
 - If devices cannot be connected, reconsider the connection method
 
+Related articles: [Wireless pointer before you buy — checking connection and charging](/sns-affiliate-loop/en/2026/12/11/wireless-pointer-checklist/), [Laptop cooling pad before you buy — checking the vents and where to place it](/sns-affiliate-loop/en/2026/12/11/laptop-cooling-pad-checklist/), [HDMI splitter pre-install checklist — checking devices to connect and outputs](/sns-affiliate-loop/en/2026/12/11/hdmi-splitter-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

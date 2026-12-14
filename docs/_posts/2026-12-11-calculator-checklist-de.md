@@ -35,6 +35,8 @@ Nach der Anschaffung berechnen Sie tatsächlich Beträge und prüfen Tasten und 
 - Nach der Anschaffung tatsächlich Beträge berechnen und Tasten und Anzeige prüfen
 - Wenn die Anzeige schwer ablesbar ist, den Neigungswinkel überdenken
 
+Ähnliche Artikel: [Checks vor der Anschaffung eines Ordners – zu heftende Unterlagen und Größe prüfen](/sns-affiliate-loop/de/2026/12/11/binder-checklist/), [Vor dem Einbau von Affiliate-Werbung in Artikel: Kennzeichnung, Inhalt und Partnerschaft prüfen](/sns-affiliate-loop/de/2026/12/10/iteration-142-affiliate-advertising-checklist/), [Prüfschritte für KI-Artikelwerkzeuge – Quellenprüfung und Faktencheck beim Entwurf](/sns-affiliate-loop/de/2026/12/11/ai-article-writing-checklist/)
+
 ## Quellen
 
 - Japanische Verbraucherbehörde (Consumer Affairs Agency) „Gesetz gegen unzulässige Prämien und irreführende Darstellungen“: [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (geprüft am: 2026-12-11)

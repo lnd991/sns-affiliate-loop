@@ -35,6 +35,8 @@ Dopo l'introduzione, verifica luogo di installazione, metodo di collegamento e p
 - Dopo l'introduzione verificare luogo di installazione, metodo di collegamento e presa di corrente
 - Se qualcosa non è adeguato, rivedere il luogo di installazione o la procedura di collegamento
 
+Articoli simili: [Controlli prima di introdurre un braccio per microfono — punto di installazione e verifica delle indicazioni del microfono](/sns-affiliate-loop/it/2026/12/11/microphone-arm-checklist/), [Controlli prima di usare una memoria USB — verifica del connettore e dell'ambito di archiviazione](/sns-affiliate-loop/it/2026/12/11/usb-memory-checklist/), [Note e registrazioni delle riunioni online — controlli prima di usare un registratore vocale](/sns-affiliate-loop/it/2026/12/11/voice-recorder-meeting-notes-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

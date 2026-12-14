@@ -35,6 +35,8 @@ Lorsque la réunion est terminée, extrayez des enregistrements les décisions, 
 - Après la réunion, extrayez et partagez les décisions, les responsables et les délais, et vérifiez l'absence d'erreurs dans l'enregistrement
 - Supprimez les enregistrements inutiles au moment défini et n'élargissez pas le périmètre de conservation
 
+Articles associés: [Révision du poste de travail — vérifier régulièrement l'environnement de travail](/sns-affiliate-loop/fr/2026/12/09/iteration-110-home-office-workstation-assessment/), [Avant d'utiliser un PC d'occasion pour le travail — vérifiez les exigences et la fin du support de Windows 11](/sns-affiliate-loop/fr/2026/12/09/iteration-066-used-pc-windows11/), [Vérification audio en réunion web — étapes pour isoler ce qui rend la voix difficile à entendre](/sns-affiliate-loop/fr/2026/12/11/iteration-144-web-meeting-audio-check/)
+
 ## Références
 
 - Commission de protection des informations personnelles du Japon : [Page](https://www.ppc.go.jp/) (vérifié le 2026-12-11)

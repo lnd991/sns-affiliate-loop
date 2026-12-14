@@ -35,6 +35,8 @@ image: /assets/img/post-256.svg
 - ከመግጠም በኋላ የማስቀመጫ ቦታና የግንኙነት ዘዴ በሂደቱ መሠረት መሆኑን ያረጋግጡ
 - ኬብሉ እንቅፋት ከሆነ የሽቦ ማስቀመጫ ቦታውን ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [የማይክሮፎን ክንድ ከመግጠም በፊት ማረጋገጫ — የመገጠሚያ ቦታና የማይክሮፎን መመሪያ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/microphone-arm-checklist/), [የUSB ማስታወሻ ከመግጠም በፊት ማረጋገጫ — የመገናኛ ተርሚናልና የማከማቻ ክልልን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/usb-memory-checklist/), [ያገለገሉ ፒሲን ለሥራ ከመጠቀም በፊት — የWindows 11 መስፈርቶችንና የድጋፍ ማብቂያን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/09/iteration-066-used-pc-windows11/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -45,6 +45,8 @@ image: /assets/img/post-116.svg
 - 通过定期备份和访问管理强化数据保护
 - 活用线路（也可参考[申请家庭光纤线路前需要确认的4点](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/)）和移动环境，维持安全的居家办公网络
 
+相关文章: [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/zh-cn/2026/12/11/vpn-for-remote-work-checklist/), [居家办公的线路选择与Wi-Fi — 兼顾稳定与安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-139-home-office-network/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-076-home-office-fraud/)
+
 ## 参考资料
 
 - IPA“信息安全十大威胁”： [页面](https://www.ipa.go.jp/security/10threats/) (确认日期: 2026-12-10)

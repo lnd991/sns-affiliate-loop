@@ -35,6 +35,8 @@ Après l'installation, posez le clavier et vérifiez la hauteur et la stabilité
 - Après l'installation, posez le clavier et vérifiez la hauteur et la stabilité
 - S'il vacille, ajustez la position de montage
 
+Articles associés: [Thermo-hygromètre avant l'achat — vérifiez l'emplacement et la lecture de l'affichage](/sns-affiliate-loop/fr/2026/12/11/thermo-hygrometer-checklist/), [Tapis de chaise avant l'achat — vérifiez la taille et le matériau du sol](/sns-affiliate-loop/fr/2026/12/11/chair-mat-checklist/), [Horloge murale avant l'achat — vérifiez l'emplacement et la lisibilité](/sns-affiliate-loop/fr/2026/12/12/wall-clock-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

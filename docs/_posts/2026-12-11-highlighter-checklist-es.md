@@ -35,6 +35,8 @@ Una vez comprado, marque de verdad y compruebe si es cómodo de usar en el lugar
 - Una vez comprado, marque de verdad y compruebe si es cómodo de usar en el lugar donde lo ha colocado
 - Si es difícil marcar, revise el alcance de las marcas
 
+Artículos relacionados: [Antes de comprar un rotulador permanente: qué marcar y dónde guardarlo](/sns-affiliate-loop/es/2026/12/11/oil-marker-checklist/), [Antes de introducir el marcapáginas: comprobar los libros donde se colocará y el lugar de guardado](/sns-affiliate-loop/es/2026/12/11/bookmark-checklist/), [Antes de comprar tarjetas de memorización: alcance del contenido y forma de guardarlas](/sns-affiliate-loop/es/2026/12/11/flash-card-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

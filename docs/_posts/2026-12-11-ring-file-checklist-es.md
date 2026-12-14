@@ -35,6 +35,8 @@ Después de archivar los documentos, abra y cierre el archivador y compruebe si 
 - Después de introducirlo, abra y cierre el archivador y compruebe si las anillas se mueven con suavidad
 - Si los agujeros empiezan a romperse, pegue un refuerzo antes de volver a archivar
 
+Artículos relacionados: [Antes de introducir un archivador de carpetas planas: documentos que encuadernar y mecanismo de sujeción](/sns-affiliate-loop/es/2026/12/11/flat-file-checklist/), [Antes de introducir una perforadora: la posición de los agujeros y el manejo de los restos](/sns-affiliate-loop/es/2026/12/11/hole-punch-checklist/), [Antes de introducir una carpeta de tarjetas de visita: niveles de bolsillos y lugar de almacenamiento](/sns-affiliate-loop/es/2026/12/11/business-card-folder-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

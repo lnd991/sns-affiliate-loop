@@ -35,6 +35,8 @@ Dopo l'acquisto collega la tastiera al dispositivo e controlla che si possa digi
 - Dopo l'acquisto collegarla al dispositivo e controllare che si possa digitare e che entri nello spazio a disposizione
 - Se non si connette, rivedere il metodo di connessione
 
+Articoli simili: [Controlli prima di acquistare un trackball — verificare posizione e modalità di connessione](/sns-affiliate-loop/it/2026/12/11/trackball-checklist/), [Controlli prima di introdurre un HDD esterno — dati da salvare e metodo di connessione](/sns-affiliate-loop/it/2026/12/11/external-hdd-checklist/), [Verifiche prima di introdurre uno scanner — connessione e posizionamento](/sns-affiliate-loop/it/2026/12/11/scanner-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

@@ -35,6 +35,8 @@ Before mailing, reread whether the date and the seasonal greeting still fit the 
 - Before sending, match the date and seasonal words, the addressee in the body and on the envelope, and the enclosures
 - Decide the sending day first so as not to miss the seasonal timing, then finish the wording
 
+Related articles: [Estimate sheets before you send — checking the items you write and the validity period](/sns-affiliate-loop/en/2026/12/11/estimate-sheet-checklist/), [Before sending a cover letter — checking the enclosures and the recipient](/sns-affiliate-loop/en/2026/12/11/cover-letter-checklist/), [Expense reports before you submit — how to attach receipts and check the total](/sns-affiliate-loop/en/2026/12/11/expense-sheet-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

@@ -35,6 +35,8 @@ Dopo averlo introdotto, verifica che i documenti restino stabili in verticale e 
 - Dopo l'introduzione verificare che i documenti restino stabili in verticale e che stiano nel luogo di collocamento
 - Se i documenti si inclinano o lo spazio non è adatto, regolare inserimento e posizione di installazione
 
+Articoli simili: [Controlli prima di introdurre un distruggidocumenti — documenti da triturare e posizione](/sns-affiliate-loop/it/2026/12/11/shredder-checklist/), [Controlli prima di adottare un supporto per cuffie — verificare posizione e dimensioni](/sns-affiliate-loop/it/2026/12/11/headphone-stand-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

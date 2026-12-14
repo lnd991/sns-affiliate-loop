@@ -35,6 +35,8 @@ Dopo l'introduzione verifica che i dispositivi da collegare funzionino e che il 
 - Dopo l'introduzione verificare che i dispositivi da collegare funzionino e che il tablet sia utilizzabile nella posizione scelta
 - Se la posizione non è adatta, regolare il collocamento
 
+Articoli simili: [Controlli prima di introdurre una tastiera wireless — verificare metodo di connessione e posizione](/sns-affiliate-loop/it/2026/12/11/wireless-keyboard-checklist/), [Controlli prima di introdurre un puntatore wireless — metodo di connessione e ricarica](/sns-affiliate-loop/it/2026/12/11/wireless-pointer-checklist/), [Controlli prima di introdurre un proiettore — verifica del luogo di installazione e del metodo di collegamento](/sns-affiliate-loop/it/2026/12/11/projector-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

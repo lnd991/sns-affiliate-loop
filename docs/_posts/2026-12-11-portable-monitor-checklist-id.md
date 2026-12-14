@@ -35,6 +35,8 @@ Setelah dipasang, periksa apakah layar menyala dan apakah panjang kabel koneksi 
 - Setelah dipasang, periksa apakah layar menyala dan apakah panjang kabel cukup
 - Jika tempat meletakkan tidak cocok, sesuaikan posisinya
 
+Artikel terkait: [Pemeriksaan sebelum memakai keyboard nirkabel — metode koneksi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/wireless-keyboard-checklist/), [Sebelum memakai keypad angka — periksa tata letak tombol dan koneksi](/sns-affiliate-loop/id/2026/12/11/numeric-keypad-checklist/), [Pemeriksaan sebelum memperkenalkan pemindai — memastikan metode koneksi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/scanner-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

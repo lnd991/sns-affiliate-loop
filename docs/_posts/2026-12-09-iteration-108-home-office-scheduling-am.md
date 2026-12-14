@@ -48,6 +48,8 @@ image: /assets/img/post-108.svg
 - በማሳወቂያ፣ በዴስክና ለቤተሰብ በማሳወቅ ብድር-ግብይትን መቀነስ
 - ለአንድ ሳምንት በመመዝገብ ከመርሐግብርና ከትክክለኛው ልዩነት አደረጃጀቱን መገምገም
 
+ተዛማጅ ጽሑፎች: [በቤት ውስጥ ሥራ የህትመት ወጪ አስተዳደር — ቀለም እንዴት እንደሚመረጥና የማረጋገጫ እርምጃዎች](/sns-affiliate-loop/am/2026/12/11/printer-ink-cost-management/)
+
 ## ምንጮች
 
 - የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «ቴሌወርክን በተገቢው ለመጀመርና ለመተግበር የሚያግዝ መመሪያ»: [ገጽ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (የተረጋገጠበት ቀን: 2026-12-09)

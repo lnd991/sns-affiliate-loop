@@ -55,6 +55,8 @@ Em relação a isso, consulte também «Medidas contra phishing no trabalho remo
 - Incluir medidas também para envio errado de e-mails, proteção de dados, backup e descarte
 - Nos dispositivos de teletrabalho, manter o software atualizado e adotar medidas contra malware
 
+Artigos relacionados: [Proteção contra phishing no trabalho em casa — medidas mínimas para se proteger](/sns-affiliate-loop/pt-br/2026/12/09/iteration-076-home-office-fraud/), [Escolha da conexão e Wi-Fi para o trabalho remoto — conciliar estabilidade e segurança](/sns-affiliate-loop/pt-br/2026/12/09/iteration-139-home-office-network/), [Uso de VPN no teletrabalho — procedimento a confirmar antes da conexão](/sns-affiliate-loop/pt-br/2026/12/11/vpn-for-remote-work-checklist/)
+
 ## Referências
 
 - Ministério de Assuntos Internos e Comunicações do Japão, «Site de cibersegurança para os cidadãos»: [Página](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (verificado em: 2026-12-09)

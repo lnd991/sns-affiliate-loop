@@ -35,6 +35,8 @@ Once you have it, write with it and check whether the lead advances without jamm
 - After buying, write with it and check whether the lead advances without jamming and whether the clip fits
 - If it jams easily, check whether the lead thickness matches the body
 
+Related articles: [Colored pencils before you buy — checking color count and lead hardness](/sns-affiliate-loop/en/2026/12/12/colored-pencil-checklist/), [Hourglass before you buy — checking timing range and how to read the sand](/sns-affiliate-loop/en/2026/12/12/hourglass-checklist/), [5 things to check before enrolling in a video editing school — disclosures, returns, cancellation, and extra fees](/sns-affiliate-loop/en/2026/12/09/iteration-069-video-school-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

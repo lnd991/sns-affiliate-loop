@@ -35,6 +35,8 @@ Setelah dipasang, periksa apakah perangkat yang dihubungkan dapat tersambung di 
 - Setelah dipasang, periksa apakah perangkat tersambung di tempat penggunaan dan cara mengisi daya
 - Jika kesulitan tempat meletakkan, tinjau kembali cara penyimpanan
 
+Artikel terkait: [Memeriksa sebelum memakai mesh Wi-Fi — periksa tempat meletakkan dan perangkat yang tersambung](/sns-affiliate-loop/id/2026/12/11/mesh-wifi-checklist/), [Pemeriksaan sebelum memasang hub switch — periksa perangkat yang terhubung dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/switching-hub-checklist/), [Pemeriksaan sebelum memasang LAN tester — kabel yang diperiksa dan cara menyambungkan](/sns-affiliate-loop/id/2026/12/11/lan-tester-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

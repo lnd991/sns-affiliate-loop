@@ -35,6 +35,8 @@ Quando l'uso è iniziato, verifica che la registrazione dei messaggi serva per i
 - Registrare nei messaggi nome, motivo e recapito per il richiamo, e usarli per richiamare
 - Rivedere orari di ricezione e trattamento dei messaggi in base al flusso di lavoro
 
+Articoli simili: [Procedura per affidare il calcolo delle buste paga — verifica dell'ambito di attività e come procedere](/sns-affiliate-loop/it/2026/12/11/payroll-outsourcing-checklist/), [Controlli prima di usare l'invio di email — come procedere con la newsletter e cosa verificare](/sns-affiliate-loop/it/2026/12/11/mail-delivery-checklist/), [Preparare un modulo di contatto — voci e verifica dei dati personali](/sns-affiliate-loop/it/2026/12/11/inquiry-form-checklist/)
+
 ## Fonti
 
 - Commissione giapponese per la protezione delle informazioni personali (Personal Information Protection Commission) «Legge sulla protezione delle informazioni personali ecc.»: [Pagina](https://www.ppc.go.jp/personalinfo/) (verificato il: 2026-12-11)

@@ -35,6 +35,8 @@ Once you have it, write with it and check whether it is comfortable to write wit
 - After buying, write with it and check whether it is comfortable to write with and whether it fits where you keep it
 - If it is hard to write with, review the scope of what you will write
 
+Related articles: [Oil marker before you buy: checking what you mark and where you keep it](/sns-affiliate-loop/en/2026/12/11/oil-marker-checklist/), [Pencil holder before you buy: checking the pencil you insert and how it feels to grip](/sns-affiliate-loop/en/2026/12/11/pencil-holder-checklist/), [Checking word cards before you buy — what you write and how they are bound](/sns-affiliate-loop/en/2026/12/11/flashcard-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

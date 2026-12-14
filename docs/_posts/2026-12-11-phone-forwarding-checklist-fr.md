@@ -35,6 +35,8 @@ Une fois l'utilisation commencée, vérifiez que l'enregistrement des messages p
 - Pour les messages, enregistrez le nom de l'interlocuteur, l'objet de l'appel et les coordonnées pour le rappeler, et utilisez-les pour le rappeler
 - Revoyez les heures de réception et le traitement des notes de messages en fonction du déroulement de l'activité
 
+Articles associés: [Vérifications avant l'utilisation de la distribution de courriels — comment procéder à l'envoi de newsletters et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/mail-delivery-checklist/), [Application mobile : procédure de commande — fonctions nécessaires et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/app-development-ordering-checklist/)
+
 ## Références
 
 - Commission japonaise de protection des informations personnelles « Loi sur la protection des informations personnelles, etc. » : [Page](https://www.ppc.go.jp/personalinfo/) (vérifié le 2026-12-11)

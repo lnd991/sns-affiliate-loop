@@ -35,6 +35,8 @@ image: /assets/img/post-180.svg
 - ከማድረስ በኋላ የመጨረሻው መጠንና ይዘት እንደተገለጸው መሆኑን ያረጋግጡ
 - የጽሑፍ ውሂቡንና የትዕዛዙን ይዘት ለሚቀጥለው ትዕዛዝ አስቀምጡ
 
+ተዛማጅ ጽሑፎች: [የመስመር ላይ ሱቅ ከመክፈት በፊት የማረጋገጫ ሂደት — ምርት መሸጥ ከመጀመርዎ በፊት የሚረጋገጡ ነገሮች](/sns-affiliate-loop/am/2026/12/11/online-shop-setup-checklist/), [የሥራ የአዲስ ዓመት መልእክት ካርድ ማተምን የማረጋገጫ ሂደት — ከውጭ አቅራቢ በፊት አድራሻን፣ የመልእክቱን ጽሑፍና የማስረከቢያ ጊዜን ማዘጋጀት](/sns-affiliate-loop/am/2026/12/11/business-new-year-card-printing/), [ሥራን ለውጭ አገልግሎት ሲያዝዙ የማረጋገጫ ሂደት — መስፈርት፣ የማስረከቢያ ጊዜና የማስተካከያ ሁኔታዎችን ማዘጋጀት](/sns-affiliate-loop/am/2026/12/11/freelance-work-ordering-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «የሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

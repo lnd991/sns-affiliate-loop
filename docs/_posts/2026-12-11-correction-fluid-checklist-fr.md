@@ -35,6 +35,8 @@ Après avoir appliqué et laissé sécher, vérifiez que les caractères ne tran
 - Après avoir appliqué et laissé sécher, vérifiez que les caractères ne transparaissent pas et que l'encre ne bave pas
 - S'ils transparaissent, appliquez une couche fine supplémentaire
 
+Articles associés: [Règle courbe avant l'achat — vérifiez la pose et l'entretien](/sns-affiliate-loop/fr/2026/12/11/curve-ruler-checklist/), [Équerre avant l'achat — vérifiez comment appliquer l'angle droit et lire les graduations](/sns-affiliate-loop/fr/2026/12/11/triangle-ruler-checklist/), [Carnet de croquis avant l'achat — vérifiez le matériel et l'épaisseur du papier](/sns-affiliate-loop/fr/2026/12/12/sketchbook-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

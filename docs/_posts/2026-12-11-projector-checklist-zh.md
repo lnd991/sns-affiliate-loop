@@ -35,6 +35,8 @@ image: /assets/img/post-266.svg
 - 引入后，请确认安装位置、连接方式和电源接法
 - 如果不合适，请重新考虑放置位置或连接步骤
 
+相关文章: [轨迹球导入前确认 — 放置位置与连接方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/trackball-checklist/), [智能手机云台引入前确认 — 确认要安装的智能手机与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-gimbal-checklist/), [外置HDD引入前确认 — 要保存的数据与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/external-hdd-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

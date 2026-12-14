@@ -37,6 +37,8 @@ Quality management is important for home-based work, including telework and side
 - Assure quality by integrating it with the environment and time
 - Improve quality through continuous improvement
 
+Related articles: [Home-office start-of-work check — power, communications, and materials in five minutes](/sns-affiliate-loop/en/2026/12/11/iteration-143-work-start-check/), [Home-office security policy — rules for devices, data, and accounts](/sns-affiliate-loop/en/2026/12/09/iteration-135-home-office-security-policy/), [Side-job invoicing and payment management — making receipts more reliable](/sns-affiliate-loop/en/2026/12/09/iteration-134-home-office-invoicing/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-10)

@@ -35,6 +35,8 @@ Después de introducirlo, conéctelo a un cable y compruebe si el procedimiento 
 - Después de introducirlo, conéctelo a un cable y compruebe si el procedimiento de verificación avanza
 - Si no puede comprobarlo, revise el método de conexión
 
+Artículos relacionados: [Comprobaciones antes de instalar un conmutador de red: equipos que conectar y lugar de colocación](/sns-affiliate-loop/es/2026/12/11/switching-hub-checklist/), [Antes de introducir una red Wi-Fi en malla: lugar de colocación y dispositivos a conectar](/sns-affiliate-loop/es/2026/12/11/mesh-wifi-checklist/), [Comprobaciones antes de usar una IP fija y una VPN dedicada — Conexión remota a la red doméstica](/sns-affiliate-loop/es/2026/12/11/fixed-ip-vpn-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

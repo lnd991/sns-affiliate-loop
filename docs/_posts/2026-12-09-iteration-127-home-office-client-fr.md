@@ -50,6 +50,8 @@ Pour le texte d'un message lui-même, écrire d'abord la conclusion, puis indiqu
 - Intégrer l'environnement à domicile et la gestion du temps
 - Construire une relation de confiance et maintenir une relation à long terme
 
+Articles associés: [Gestion de la qualité en télétravail — critères et vérifications pour protéger les livrables](/sns-affiliate-loop/fr/2026/12/09/iteration-125-home-office-quality/), [Utilisation des outils à distance pour le télétravail — comment choisir selon l'objectif et s'installer durablement](/sns-affiliate-loop/fr/2026/12/09/iteration-129-home-office-tool/), [Gestion du stress en télétravail — une façon de vivre en préservant sa santé physique et mentale](/sns-affiliate-loop/fr/2026/12/09/iteration-124-home-office-stress/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-10)

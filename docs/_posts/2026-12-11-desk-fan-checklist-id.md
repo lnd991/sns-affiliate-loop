@@ -35,6 +35,8 @@ Setelah dipakai, pastikan kipas angin dapat diletakkan di atas meja dan arah ang
 - Setelah memakai, pastikan dapat diletakkan di atas meja dan arah angin dapat diatur
 - Jika lokasi atau arah angin tidak sesuai, sesuaikan posisi dan arahnya
 
+Artikel terkait: [Pemeriksaan sebelum memasang pembersih udara kecil — lokasi penempatan dan perawatan](/sns-affiliate-loop/id/2026/12/11/air-purifier-checklist/), [Pemeriksaan sebelum memakai penahan kabel — kabel yang diikat dan lokasinya](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/), [Pemeriksaan sebelum memakai baki keyboard — lokasi pemasangan dan tinggi](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

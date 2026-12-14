@@ -35,6 +35,8 @@ image: /assets/img/post-254.svg
 - ከመግጠም በኋላ መሣሪያዎችን አገናኝተው ኃይል መሰጠቱንና በማስቀመጫ ቦታው ውስጥ መግባቱን ያረጋግጡ
 - ማገናኘት ካልቻሉ የማገናኘት ዘዴውን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [KVM ስዊች ከመግጠም በፊት ማረጋገጫ — የሚገናኙ መሣሪያዎችንና የመቀየሪያ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/kvm-switch-checklist/), [የኤችዲኤምአይ ማከፋፈያ ከመግጠም በፊት ማረጋገጫ — የሚገናኙ መሣሪያዎችንና የውጤት ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/hdmi-splitter-checklist/), [የፕሮጀክተር ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታንና የማገናኘት ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/projector-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

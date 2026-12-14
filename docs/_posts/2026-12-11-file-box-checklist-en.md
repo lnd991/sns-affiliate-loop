@@ -35,6 +35,8 @@ Once you have the file box, stand documents in it and check whether they stay up
 - After buying, stand documents and check whether they stay upright without falling over and whether they are easy to take out
 - If they tend to fall over, adjust the amount of documents you put in
 
+Related articles: [Box files before you buy — checking how to assemble them and where to keep them](/sns-affiliate-loop/en/2026/12/11/box-file-checklist/), [Flat file before you buy — the documents to bind and the binding mechanism](/sns-affiliate-loop/en/2026/12/11/flat-file-checklist/), [Hole punch before you buy — checking the hole positions and how to handle waste](/sns-affiliate-loop/en/2026/12/11/hole-punch-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

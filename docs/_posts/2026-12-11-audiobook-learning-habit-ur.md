@@ -34,6 +34,8 @@ image: /assets/img/post-159.svg
 - سننے کے بعد نوٹوں کا دوبارہ جائزہ لیں اور کام میں استعمال ہونے والی ایک چیز طے کریں
 - درست تصدیق درکار مواد کے لیے اصل کتاب میں متعلقہ حصے کی تصدیق کریں
 
+متعلقہ مضامین: [ای بکس سے سیکھنے کو جاری رکھنے کی تدابیر — گھر سے کام میں مطالعہ اور نوٹس](/sns-affiliate-loop/ur/2026/12/11/ebook-learning-habit/), [آن لائن انگلش گفتگو جاری رکھنے کے طریقے — گھر سے کام کے دوران سیکھنے کا طریقہ](/sns-affiliate-loop/ur/2026/12/11/online-english-conversation-habit/), [اہلیت حاصل کرنے کے لیے سیکھنے کا طریقہ — سیکھنے کے موضوع کا انتخاب اور تصدیق کے امور](/sns-affiliate-loop/ur/2026/12/11/qualification-learning-habit/)
+
 ## حوالہ جات
 
 - جاپان کی وزارت صحت، محنت و بہبود «ٹیلی ورک سے متعلق معلومات»: [صفحہ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (جائزہ لینے کی تاریخ: 2026-12-11)

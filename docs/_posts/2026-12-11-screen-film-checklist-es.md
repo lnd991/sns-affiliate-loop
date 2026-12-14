@@ -35,6 +35,8 @@ Después de instalarla, compruebe si puede colocarse en la pantalla del disposit
 - Después de la instalación, compruebe si puede colocarse en la pantalla del dispositivo objetivo
 - Si es necesario volver a colocarla, revise el procedimiento de colocación
 
+Artículos relacionados: [Antes de instalar una llave de seguridad: servicios compatibles y método de conexión](/sns-affiliate-loop/es/2026/12/11/security-key-checklist/), [Antes de comprar una funda para tableta: tamaño compatible y forma de colocación](/sns-affiliate-loop/es/2026/12/11/tablet-case-checklist/), [Notas y registros de reuniones web — pasos de comprobación antes de usar una grabadora de voz](/sns-affiliate-loop/es/2026/12/11/voice-recorder-meeting-notes-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

@@ -35,6 +35,8 @@ Dopo l'acquisto verifica se i dispositivi da caricare si ricaricano davvero. Con
 - Dopo l'acquisto verificare che sia possibile caricare
 - Se ci sono problemi, regolare il luogo di collocazione e la disposizione dei cavi
 
+Articoli simili: [Controlli prima di acquistare un monitor portatile — verificare collegamento e posizione](/sns-affiliate-loop/it/2026/12/11/portable-monitor-checklist/), [Controlli prima di acquistare una penna stylus — verificare i dispositivi compatibili e la ricarica](/sns-affiliate-loop/it/2026/12/11/stylus-pen-checklist/), [Controlli prima di acquistare una tavoletta grafica — verificare i dispositivi compatibili e il metodo di connessione](/sns-affiliate-loop/it/2026/12/11/graphics-tablet-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

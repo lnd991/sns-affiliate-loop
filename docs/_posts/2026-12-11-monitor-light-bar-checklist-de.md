@@ -35,6 +35,8 @@ Nach der Anschaffung prüfen Sie die Helligkeit am Arbeitsplatz und die Sicht au
 - Nach der Anschaffung die Helligkeit am Arbeitsplatz und die Sicht auf den Bildschirm prüfen
 - Ist die Montageposition instabil, die Befestigung erneut prüfen
 
+Ähnliche Artikel: [Vor der Anschaffung einer Leselampe – Befestigungsort und Helligkeit prüfen](/sns-affiliate-loop/de/2026/12/11/book-light-checklist/), [Check vor Arbeitsbeginn im Homeoffice – in 5 Minuten Strom, Verbindung und Unterlagen prüfen](/sns-affiliate-loop/de/2026/12/11/iteration-143-work-start-check/), [Rechnungen und Zahlungsverwaltung bei Nebentätigkeit – den Eingang stabil gestalten](/sns-affiliate-loop/de/2026/12/09/iteration-134-home-office-invoicing/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur angemessenen Einführung und Umsetzung von Telearbeit“: [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (geprüft am: 2026-12-11)

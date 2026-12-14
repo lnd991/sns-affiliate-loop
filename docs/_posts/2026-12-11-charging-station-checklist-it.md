@@ -35,6 +35,8 @@ Una volta introdotta, verifica che i dispositivi da ricaricare possano essere ap
 - Dopo l'introduzione verificare che i dispositivi da ricaricare possano essere appoggiati e che la ricarica inizi
 - Se il luogo di collocazione non è adatto, regolare la posizione
 
+Articoli simili: [Controlli prima di introdurre un UPS — verificare i dispositivi da collegare e la posizione](/sns-affiliate-loop/it/2026/12/11/ups-checklist/), [Controlli prima di introdurre una ring light — verificare il posizionamento e la regolazione della luminosità](/sns-affiliate-loop/it/2026/12/11/ring-light-checklist/), [Verifiche prima di introdurre la ricarica a induzione — controllare la posizione e i dispositivi compatibili](/sns-affiliate-loop/it/2026/12/11/wireless-charger-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

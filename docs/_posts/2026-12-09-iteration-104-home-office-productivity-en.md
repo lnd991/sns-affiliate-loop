@@ -44,6 +44,8 @@ Keeping a simple record of your working hours and what you did makes your own te
 - After you finish, review what you did, put your desk back in order, and decide your first task for tomorrow
 - Review your records weekly, and adjust to an arrangement that does not put strain on you
 
+Related articles: [PC maintenance for working from home — managing dust, heat, and free space](/sns-affiliate-loop/en/2026/12/09/iteration-100-home-office-pc-maintenance/), [Sharing files when working from home — checking steps before using cloud storage](/sns-affiliate-loop/en/2026/12/11/cloud-storage-sharing-checklist/), [Eye strain when working from home — blue-light cutting glasses and how to view your screen](/sns-affiliate-loop/en/2026/12/09/iteration-099-home-office-blue-light/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-09)

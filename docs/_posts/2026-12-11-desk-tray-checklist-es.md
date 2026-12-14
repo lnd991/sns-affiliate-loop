@@ -35,6 +35,8 @@ Después de introducirla, coloque los pequeños objetos y compruebe si resultan 
 - Después de la introducción, coloque los pequeños objetos y compruebe si resultan fáciles de sacar
 - Si se desplaza, ajuste el lugar de colocación
 
+Artículos relacionados: [Antes de instalar un estante de escritorio: qué colocar y cómo montarlo](/sns-affiliate-loop/es/2026/12/11/desk-shelf-checklist/), [Bandeja de cables: comprobaciones antes de instalarla y cables que pasarán](/sns-affiliate-loop/es/2026/12/11/cable-tray-checklist/), [Antes de introducir un cojín de suelo: dureza y tamaño del asiento](/sns-affiliate-loop/es/2026/12/12/floor-cushion-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

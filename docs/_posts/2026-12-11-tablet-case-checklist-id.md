@@ -35,6 +35,8 @@ Setelah memperkenalkan, masukkan tablet dan pastikan penutup dapat dibuka tutup 
 - Setelah memperkenalkan, masukkan tablet dan pastikan penutup dapat dibuka tutup serta tablet dapat dilepas
 - Jika tablet tidak masuk, periksa kembali ukuran yang didukung
 
+Artikel terkait: [Pemeriksaan sebelum memperkenalkan tablet grafis — memeriksa perangkat yang didukung dan cara menghubungkan](/sns-affiliate-loop/id/2026/12/11/graphics-tablet-checklist/), [Pemeriksaan sebelum memperkenalkan security key — memastikan layanan yang didukung dan cara menghubungkannya](/sns-affiliate-loop/id/2026/12/11/security-key-checklist/), [Pemeriksaan sebelum memakai ring light — tempat meletakkan dan cara menyesuaikan kecerahan](/sns-affiliate-loop/id/2026/12/11/ring-light-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

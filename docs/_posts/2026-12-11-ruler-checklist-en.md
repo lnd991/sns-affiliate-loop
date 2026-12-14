@@ -35,6 +35,8 @@ Once you have it, actually measure something and check whether it is easy to use
 - After you get it, actually measure something and check whether it is easy to use where you put it
 - If it is hard to measure with, reconsider the range of what you'll measure
 
+Related articles: [Scissors before you buy — checking what you'll cut and where you'll keep them](/sns-affiliate-loop/en/2026/12/11/scissors-checklist/), [Easel before you buy — checking what you'll display and where you'll set it up](/sns-affiliate-loop/en/2026/12/11/easel-checklist/), [Label printer before you buy — checking what to print and tape type](/sns-affiliate-loop/en/2026/12/11/label-printer-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

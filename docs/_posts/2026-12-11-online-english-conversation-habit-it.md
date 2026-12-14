@@ -39,6 +39,8 @@ Dopo la lezione verifica le espressioni annotate e decidi quali frasi usare entr
 - Durante la lezione verificare l'ascolto e il parlato, e annotare le espressioni che non si capiscono
 - Dopo la lezione rivedere le espressioni annotate e decidere le frasi da usare nella lezione successiva
 
+Articoli simili: [Come procedere nello studio per una certificazione — come scegliere l'oggetto di studio e cosa verificare](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/), [Piano di apprendimento per il lavoro da casa — come strutturarlo per continuare a migliorare le competenze](/sns-affiliate-loop/it/2026/12/09/iteration-140-home-office-learning-plan/), [Esercitarsi a parlare con un'app di conversazione in inglese — controlli per continuare](/sns-affiliate-loop/it/2026/12/11/english-app-practice-habit/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Informazioni sul telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (verificato il: 2026-12-11)

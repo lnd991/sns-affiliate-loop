@@ -35,6 +35,8 @@ Setelah permintaan dimulai, periksa apakah hasil diserahkan sesuai dengan format
 - Periksa apakah data yang diserahkan sesuai dengan yang ditentukan, dan tetapkan cara perbaikan
 - Bagikan dokumen dalam lingkup yang diperlukan untuk pekerjaan, dan tinjau kembali penanganan dokumen yang sudah tidak diperlukan
 
+Artikel terkait: [Prosedur pemesanan cetak daring — persiapan dan pemeriksaan data naskah](/sns-affiliate-loop/id/2026/12/11/online-printing-checklist/), [Langkah memesan kartu nama untuk pekerjaan — memeriksa informasi yang dicantumkan dan data cetak](/sns-affiliate-loop/id/2026/12/11/business-card-ordering-checklist/), [Prosedur pemesanan pengembangan aplikasi — merapikan fitur yang diperlukan dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/app-development-ordering-checklist/)
+
 ## Referensi
 
 - Komisi Perlindungan Informasi Pribadi Jepang, «Undang-Undang tentang Perlindungan Informasi Pribadi serta ketentuan terkait»: [Halaman](https://www.ppc.go.jp/personalinfo/) (diperiksa: 2026-12-11)

@@ -35,6 +35,8 @@ Setelah memperkenalkan, hubungkan ke layanan dan pastikan langkah verifikasi ber
 - Setelah memperkenalkan, hubungkan ke layanan dan pastikan langkah verifikasi berjalan
 - Jika tidak dapat terhubung, tinjau kembali layanan yang didukung dan cara menghubungkannya
 
+Artikel terkait: [Pemeriksaan sebelum memperkenalkan gimbal ponsel — memeriksa ponsel yang dipasang dan cara menghubungkannya](/sns-affiliate-loop/id/2026/12/11/smartphone-gimbal-checklist/), [Pemeriksaan sebelum memakai pelindung layar — periksa perangkat yang didukung dan cara memasangnya](/sns-affiliate-loop/id/2026/12/11/screen-film-checklist/), [Pemeriksaan sebelum memperkenalkan NAS rumah — prosedur mempertimbangkannya sebagai tujuan penyimpanan cadangan](/sns-affiliate-loop/id/2026/12/11/home-nas-backup-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

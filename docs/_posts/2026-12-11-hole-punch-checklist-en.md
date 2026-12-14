@@ -35,6 +35,8 @@ After punching, check whether the holes are aligned and whether the paper is not
 - After punching, check whether the holes are aligned and whether the paper is not torn
 - When holes are misaligned, align the paper and punch again
 
+Related articles: [Hanging file before you buy — tab position and matching your drawer](/sns-affiliate-loop/en/2026/12/11/hanging-file-checklist/), [Cloud PBX before you adopt it — checking numbers and extensions](/sns-affiliate-loop/en/2026/12/11/cloud-pbx-checklist/), [Before storing a contract — checking the signature fields and how to keep it](/sns-affiliate-loop/en/2026/12/11/contract-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

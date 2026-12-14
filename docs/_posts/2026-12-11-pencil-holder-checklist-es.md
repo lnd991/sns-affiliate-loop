@@ -35,6 +35,8 @@ Una vez adquirido, inserte de verdad un lápiz y escriba, y observe si no se bal
 - Inserte y escriba, y observe si no se balancea y si la longitud es la adecuada
 - Si le cuesta agarrarlo, cambie la profundidad de inserción o el grosor del lápiz
 
+Artículos relacionados: [Antes de comprar un transportador: leer la escala y centrar el vértice](/sns-affiliate-loop/es/2026/12/11/protractor-checklist/), [Antes de comprar un estilógrafo: grosores de línea y recarga de tinta](/sns-affiliate-loop/es/2026/12/11/drafting-pen-checklist/), [Antes de introducir lápices de colores: número de colores y dureza de la mina](/sns-affiliate-loop/es/2026/12/12/colored-pencil-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

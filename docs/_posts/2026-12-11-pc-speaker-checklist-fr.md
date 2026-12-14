@@ -35,6 +35,8 @@ Après l'installation, vérifiez que le son du PC est émis et que le volume peu
 - Après l'installation, vérifiez que le son du PC est émis et que le volume peut être réglé
 - Si l'emplacement ne convient pas, ajustez la position
 
+Articles associés: [Caméras de documents avant l'achat — vérifier l'emplacement et la connexion](/sns-affiliate-loop/fr/2026/12/11/document-camera-checklist/), [Stabilisateur pour smartphone avant l'achat — vérifiez le smartphone à fixer et le mode de connexion](/sns-affiliate-loop/fr/2026/12/11/smartphone-gimbal-checklist/), [Trépied pour smartphone avant l'achat — vérifiez l'installation et la hauteur](/sns-affiliate-loop/fr/2026/12/11/smartphone-tripod-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

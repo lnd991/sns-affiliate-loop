@@ -35,6 +35,8 @@ Cuando se complete el contrato, compruebe que el sitio web se muestra y que se p
 - Compruebe que la indicación del precio no difiere del importe total real a pagar
 - Después de la publicación, compruebe la visualización, el acceso con un dominio propio y el funcionamiento del correo electrónico y del formulario, y guarde un registro de la fecha límite de renovación
 
+Artículos relacionados: [Procedimiento de comprobación para abrir una tienda en línea — comprobaciones antes de empezar a vender productos](/sns-affiliate-loop/es/2026/12/11/online-shop-setup-checklist/), [Procedimiento de uso del fax por Internet: puntos que comprobar antes de enviar y recibir](/sns-affiliate-loop/es/2026/12/11/internet-fax-usage-checklist/), [Procedimiento de comprobación para herramientas de creación de artículos con IA — Revisión de fuentes del borrador y verificación de hechos](/sns-affiliate-loop/es/2026/12/11/ai-article-writing-checklist/)
+
 ## Referencias
 
 - JPRS (Servicios de Registro de Japón): [Página](https://jprs.jp/) (verificado: 2026-12-11)

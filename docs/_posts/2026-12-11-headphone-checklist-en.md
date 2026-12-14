@@ -35,6 +35,8 @@ After buying, connect them to a device and check that sound comes out and that y
 - After buying, connect them to a device and check that sound comes out and that you can wear them
 - If they cannot be connected, review the compatible devices and connection method
 
+Related articles: [Graphics tablet before you buy — checking compatible devices and connection methods](/sns-affiliate-loop/en/2026/12/11/graphics-tablet-checklist/), [Adapter before you buy: checking connectors and compatible devices](/sns-affiliate-loop/en/2026/12/11/adapter-checklist/), [Screen protector film before you buy — checking compatible devices and how to apply it](/sns-affiliate-loop/en/2026/12/11/screen-film-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

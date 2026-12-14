@@ -35,6 +35,8 @@ image: /assets/img/post-263.svg
 - ከመግዛት በኋላ በማስቀመጫ ቦታው ውስጥ እንደሚገባ ያረጋግጡ
 - የማይስማማ ከሆነ በዴስክ ላይ ያለውን አቀማመጥ ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [የስካነር ከመግዛት በፊት ማረጋገጫ — የግንኙነት ዘዴና የማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/scanner-checklist/), [የሽቦ አልባ ኪቦርድ ከመግጠም በፊት ማረጋገጫ — የግንኙነት ዘዴና የማስቀመጫ ቦታ](/sns-affiliate-loop/am/2026/12/11/wireless-keyboard-checklist/), [የስማርትፎን ጂምባል ከመግዛት በፊት ማረጋገጫ — የሚገጥመውን ስማርትፎንና የግንኙነት ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/smartphone-gimbal-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

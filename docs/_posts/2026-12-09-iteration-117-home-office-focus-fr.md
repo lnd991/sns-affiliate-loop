@@ -44,6 +44,8 @@ Le passage au télétravail a fait disparaître la contrainte de concentration q
 - Évitez le multitâche et progressez par phases pour soutenir votre concentration
 - Améliorez durablement votre concentration grâce au repos et au retour d'expérience après la concentration
 
+Articles associés: [Relation client en télétravail — communication et enregistrement pour préserver la confiance](/sns-affiliate-loop/fr/2026/12/09/iteration-127-home-office-client/), [Maintenir la motivation en télétravail — des mécanismes pour garder l'envie de travailler](/sns-affiliate-loop/fr/2026/12/09/iteration-136-home-office-motivation/), [Productivité et qualité du télétravail — concevoir un travail qui donne des résultats](/sns-affiliate-loop/fr/2026/12/09/iteration-123-home-office-productivity/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour promouvoir une mise en place appropriée du télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (vérifié le 2026-12-10)

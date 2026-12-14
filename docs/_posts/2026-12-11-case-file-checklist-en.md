@@ -35,6 +35,8 @@ Put the documents in and close the fastener, then see whether the contents slide
 - After introducing, see whether the contents slide down when it is stood up
 - If they slide down, separate them with dividers
 
+Related articles: [Ring file before you buy — checking ring diameter and hole punching](/sns-affiliate-loop/en/2026/12/11/ring-file-checklist/), [Before you buy a clear holder — checking document thickness and how you carry it](/sns-affiliate-loop/en/2026/12/11/clear-holder-checklist/), [Printer before you buy — checking placement and connection](/sns-affiliate-loop/en/2026/12/11/printer-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

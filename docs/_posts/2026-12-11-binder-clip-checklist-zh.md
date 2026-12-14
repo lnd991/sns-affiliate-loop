@@ -35,6 +35,8 @@ image: /assets/img/post-307.svg
 - 导入后夹住文件，确认是否容易整理、能否放进放置位置
 - 若难以整理，就重新审视要整理的文件范围
 
+相关文章: [订书机的导入前确认 — 装订的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/stapler-checklist/), [购买回形针前确认 — 整理的文件与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/paper-clip-checklist/), [平板支架导入前确认 — 大小与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-stand-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

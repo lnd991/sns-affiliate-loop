@@ -35,6 +35,8 @@ Cuando empiece a vender, compruebe que el flujo desde el pedido hasta el envío 
 - Compruebe después de la apertura si el flujo desde el pedido hasta el envío avanza tal como se indica
 - Revise también la atención de consultas y el alcance de conservación de la información personal
 
+Artículos relacionados: [Cómo pedir impresión en línea: preparación de los datos del original y puntos de comprobación](/sns-affiliate-loop/es/2026/12/11/online-printing-checklist/), [Procedimiento de contratación del envío de correo directo: comprobación del envío y forma de proceder](/sns-affiliate-loop/es/2026/12/11/direct-mail-shipping-checklist/), [Procedimiento para encargar el desarrollo de una aplicación — organización de las funciones necesarias y puntos de comprobación](/sns-affiliate-loop/es/2026/12/11/app-development-ordering-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

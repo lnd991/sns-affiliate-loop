@@ -37,6 +37,8 @@ Nel lavoro da casa, anche come attività secondaria, i dati di lavoro tendono ad
 - Integrare progettazione del lavoro e gestione dei dati
 - Integrare ambiente, dati e lavoro
 
+Articoli simili: [Mantenere la motivazione nel lavoro da casa — sistemi per conservare l'impegno](/sns-affiliate-loop/it/2026/12/09/iteration-136-home-office-motivation/), [Controlli prima dell'inizio del lavoro da casa — alimentazione, connessione e materiali in 5 minuti](/sns-affiliate-loop/it/2026/12/11/iteration-143-work-start-check/), [Fatture e gestione dei pagamenti nel lavoro secondario — stabilizzare fino all'incasso](/sns-affiliate-loop/it/2026/12/09/iteration-134-home-office-invoicing/)
+
 ## Fonti
 
 - Commissione giapponese per la protezione delle informazioni personali (Personal Information Protection Commission): [Pagina](https://www.ppc.go.jp/) (verificato il: 2026-12-10)

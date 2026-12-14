@@ -35,6 +35,8 @@ After installation, connect to the service and check that the confirmation proce
 - After installation, connect to the service and confirm that the confirmation procedure proceeds
 - If you cannot connect, reconsider the supported services and connection method
 
+Related articles: [Gadget pouch before you buy — the items it holds and its dividers](/sns-affiliate-loop/en/2026/12/11/gadget-pouch-checklist/), [Monitor privacy filter — how to choose one to stop others seeing your screen](/sns-affiliate-loop/en/2026/12/09/iteration-097-home-office-privacy-filter/), [Reviewing your workstation — checking your work setup regularly](/sns-affiliate-loop/en/2026/12/09/iteration-110-home-office-workstation-assessment/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

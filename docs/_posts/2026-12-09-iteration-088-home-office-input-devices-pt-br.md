@@ -53,6 +53,8 @@ Para saber como escolher o apoio de pulso, veja [o artigo sobre apoio de pulso](
 - Use o apoio de pulso apenas para sustentar, sem pressionar com força
 - Se a dor ou o formigamento persistirem, consulte um especialista
 
+Artigos relacionados: [Notebook e desktop para trabalho em casa — como escolher por uso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-078-home-office-pc-choice/), [Fadiga ocular no trabalho em casa — corte de luz azul e como olhar para a tela](/sns-affiliate-loop/pt-br/2026/12/09/iteration-099-home-office-blue-light/), [Cadeira de escritório e ergonomia no trabalho em casa — conforto ao sentar e cuidado com o corpo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-091-home-office-chair/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a gestão de higiene ocupacional em trabalhos com equipamentos de informática»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificado em: 2026-12-09)

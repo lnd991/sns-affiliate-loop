@@ -35,6 +35,8 @@ Dopo averlo introdotto, collegalo al cavo e controlla che la procedura di verifi
 - Dopo l'introduzione collegarlo al cavo e controllare che la procedura di verifica proceda
 - Se non riesce a verificare, rivedere il metodo di connessione
 
+Articoli simili: [Controlli prima di introdurre il Wi-Fi mesh — verificare il luogo di collocazione e i dispositivi da collegare](/sns-affiliate-loop/it/2026/12/11/mesh-wifi-checklist/), [Controlli prima di installare uno switch di rete (hub) — verificare i dispositivi da collegare e la posizione](/sns-affiliate-loop/it/2026/12/11/switching-hub-checklist/), [Controlli prima di usare IP fisso e VPN dedicata — connessione remota alla rete di casa](/sns-affiliate-loop/it/2026/12/11/fixed-ip-vpn-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

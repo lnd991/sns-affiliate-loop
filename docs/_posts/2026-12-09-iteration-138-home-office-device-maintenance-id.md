@@ -37,6 +37,8 @@ Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun kerja sampingan, 
 - Tingkatkan efisiensi kerja dengan periferal dan manajemen kabel
 - Kurangi risiko dengan cadangan dan manajemen daya
 
+Artikel terkait: [Manajemen biaya cetak saat bekerja dari rumah - cara memilih tinta dan langkah memeriksanya](/sns-affiliate-loop/id/2026/12/11/printer-ink-cost-management/), [Backup dan pemulihan PC untuk kerja dari rumah — melindungi data dan bersiap menghadapi masalah mendadak](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/), [Laptop atau PC desktop untuk kerja jarak jauh — cara memilih sesuai tujuan penggunaan](/sns-affiliate-loop/id/2026/12/09/iteration-078-home-office-pc-choice/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman pengelolaan higiene kerja untuk pekerjaan dengan perangkat informasi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (diperiksa: 2026-12-10)

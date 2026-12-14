@@ -35,6 +35,8 @@ Una vez introducida, guarde documentos y compruebe si es fácil meterlos y sacar
 - Después de introducirla, guarde documentos y compruebe si es fácil meterlos y sacarlos y si es fácil encontrarlos por las pestañas
 - Si cuesta encontrarlos, ajuste cómo poner las pestañas
 
+Artículos relacionados: [Antes de comprar un archivador de documentos: cierre y forma de sacar hojas](/sns-affiliate-loop/es/2026/12/11/document-file-checklist/), [Antes de introducir sobres acolchados: qué meter y cómo cerrarlos](/sns-affiliate-loop/es/2026/12/11/cushion-envelope-checklist/), [Antes de instalar una bandeja de documentos: qué guardar y cuántos niveles](/sns-affiliate-loop/es/2026/12/11/document-tray-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

@@ -35,6 +35,8 @@ After buying it, laminate a document and check that the steps proceed as describ
 - After installation, laminate a document and confirm that the steps proceed and that it fits the placement space
 - If the steps are unclear, review how to use it
 
+Related articles: [Document tray before you buy — checking what goes in and how many tiers](/sns-affiliate-loop/en/2026/12/11/document-tray-checklist/), [Greeting letters before you send — checking what to write and when to send it](/sns-affiliate-loop/en/2026/12/11/greeting-letter-checklist/), [Cushion envelopes before you buy — checking what goes in and how to seal](/sns-affiliate-loop/en/2026/12/11/cushion-envelope-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

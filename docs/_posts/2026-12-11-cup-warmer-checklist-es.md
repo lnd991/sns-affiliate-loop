@@ -35,6 +35,8 @@ Después de instalarlo, compruebe que puede colocar la taza y que los cables no 
 - Después de la instalación, confirme que puede colocar la taza y que los cables no obstaculizan
 - Si el lugar de colocación no es adecuado, ajuste la posición
 
+Artículos relacionados: [Antes de introducir un calefactor de escritorio: comprobar el lugar de colocación y la alimentación](/sns-affiliate-loop/es/2026/12/11/desk-heater-checklist/), [Antes de introducir un limpiador de mano: alcance de aspiración y lugar de colocación](/sns-affiliate-loop/es/2026/12/11/handheld-cleaner-checklist/), [Antes de comprar un caballete: qué colocar y dónde instalarlo](/sns-affiliate-loop/es/2026/12/11/easel-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

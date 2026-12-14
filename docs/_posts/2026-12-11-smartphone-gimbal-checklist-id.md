@@ -35,6 +35,8 @@ Setelah diperkenalkan, pasang ponsel dan pastikan dapat terhubung. Jika sulit di
 - Setelah diperkenalkan, pasang ponsel dan pastikan dapat terhubung
 - Jika sulit dipasang, periksa kembali cara pemasangan; jika tidak dapat terhubung, periksa kembali cara menghubungkan dalam panduan
 
+Artikel terkait: [Pemeriksaan sebelum memperkenalkan pengisi daya USB-C — periksa perangkat dan kabel yang diisi](/sns-affiliate-loop/id/2026/12/11/usb-charger-checklist/), [Meninjau ulang workstation — memeriksa lingkungan kerja secara berkala](/sns-affiliate-loop/id/2026/12/09/iteration-110-home-office-workstation-assessment/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

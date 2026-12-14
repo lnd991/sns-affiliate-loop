@@ -35,6 +35,8 @@ Dopo l'installazione, collega i dispositivi e verifica che si connettano e che l
 - Dopo l'installazione collegare i dispositivi e verificare che si connettano e che entrino nello spazio previsto
 - Se non si connettono, rivedere il metodo di connessione
 
+Articoli simili: [Controlli prima di introdurre un tester LAN — cavi da verificare e metodo di connessione](/sns-affiliate-loop/it/2026/12/11/lan-tester-checklist/), [Verifiche prima di introdurre un router Wi-Fi mobile — contenuto del contratto e luoghi d'uso](/sns-affiliate-loop/it/2026/12/11/mobile-wifi-router-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

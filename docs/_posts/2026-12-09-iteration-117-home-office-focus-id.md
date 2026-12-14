@@ -44,6 +44,8 @@ Dengan peralihan ke kerja dari rumah, tidak ada lagi penekan konsentrasi dari li
 - Hindari multitugas, dan dukung konsentrasi dengan pembagian fase
 - Tingkatkan konsentrasi secara berkelanjutan melalui istirahat dan refleksi setelah berkonsentrasi
 
+Artikel terkait: [Menangani klien saat bekerja dari rumah — komunikasi dan catatan yang menjaga kepercayaan](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/), [Desain menyeluruh lingkungan kerja saat bekerja dari rumah — tempat yang menyeimbangkan fokus dan kreativitas](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/), [Produktivitas dan kualitas kerja dari rumah — merancang pekerjaan agar menghasilkan](/sns-affiliate-loop/id/2026/12/09/iteration-123-home-office-productivity/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman untuk mendorong pengenalan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-10)

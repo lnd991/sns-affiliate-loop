@@ -35,6 +35,8 @@ Después de introducirlo, compruebe si todos los dispositivos que va a conectar 
 - Después de la introducción, compruebe si todos los dispositivos que va a conectar funcionan
 - Si cambia el dispositivo que va a utilizar, revise los terminales necesarios
 
+Artículos relacionados: [Comprobaciones antes de instalar un divisor HDMI: dispositivos que se conectan y salidas](/sns-affiliate-loop/es/2026/12/11/hdmi-splitter-checklist/), [Antes de introducir un cable DisplayPort: comprobar la forma del conector y la longitud](/sns-affiliate-loop/es/2026/12/11/displayport-cable-checklist/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para promover la introducción y aplicación adecuadas del teletrabajo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado: 2026-12-11)

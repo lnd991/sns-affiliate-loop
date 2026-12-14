@@ -35,6 +35,8 @@ image: /assets/img/post-215.svg
 - ከመግዛት በኋላ መገናኘት ይቻላል እንደሆነና በማስቀመጫ ቦታው ላይ ማስቀመጥ ይቻላል እንደሆነ ያረጋግጡ
 - ግንኙነቱ ወይም የማስቀመጫ ቦታው የማይስማማ ከሆነ አቀማመጡንና የኬብል አስተዳደሩን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የትራክቦል ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታንና የግንኙነት ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/trackball-checklist/), [የተንቀሳቃሽ ማሳያ ከማስገባት በፊት ማረጋገጫ — የግንኙነት ዘዴና የማስቀመጫ ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/portable-monitor-checklist/), [የቁጥር ፓድ ከመግዛት በፊት ማረጋገጫ — የቁልፎች አቀራረብና የግንኙነት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/numeric-keypad-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

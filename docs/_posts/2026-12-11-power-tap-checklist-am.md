@@ -35,6 +35,8 @@ image: /assets/img/post-243.svg
 - ከመግጠም በኋላ የሚሰኩትን መሣሪያዎች በተግባር ሰክተው በማስቀመጫው ቦታ መግባታቸውን ያረጋግጡ
 - ማስቀመጥ ከባድ ከሆነ ቦታውን ያስተካክሉ፣ የኬብል ቦታ ከሌለ ዝግጅቱን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የኬብል ማቆያ ከመግጠም በፊት ማረጋገጫ — የሚቆዩ ኬብሎችንና ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cable-holder-checklist/), [ትንሽ የአየር ማጽጃ ከማስተዋወቅ በፊት ማረጋገጫ — የማስቀመጫ ቦታንና የእንክብካቤ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/air-purifier-checklist/), [የስማርት ቤት መሣሪያዎችን ከመግዛት በፊት ማረጋገጫ — ወደ ቤት ውስጥ የሥራ አካባቢ እንዴት እንደሚቀላቀሉ](/sns-affiliate-loop/am/2026/12/11/smart-home-device-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

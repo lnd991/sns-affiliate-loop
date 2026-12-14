@@ -35,6 +35,8 @@ Después de introducirlo, conéctelo al equipo y compruebe si puede escribir y s
 - Después de la introducción, conéctelo al equipo y compruebe si puede escribir y si cabe en el lugar de colocación
 - Si no se puede conectar, revise el método de conexión
 
+Artículos relacionados: [Antes de introducir un puntero inalámbrico: método de conexión y carga](/sns-affiliate-loop/es/2026/12/11/wireless-pointer-checklist/), [Antes de introducir un trackball: comprobación del lugar de colocación y del método de conexión](/sns-affiliate-loop/es/2026/12/11/trackball-checklist/), [Antes de introducir una cámara de documentos: comprobar el lugar de colocación y el método de conexión](/sns-affiliate-loop/es/2026/12/11/document-camera-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

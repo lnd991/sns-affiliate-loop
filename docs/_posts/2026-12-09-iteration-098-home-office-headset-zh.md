@@ -45,6 +45,8 @@ image: /assets/img/post-098.svg
 - 让静音可以随时使用，并减少背景音
 - 在会议前用录音或测试通话确认声音
 
+相关文章: [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/voice-recorder-meeting-notes-checklist/), [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-090-standing-desk-converter/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-09)

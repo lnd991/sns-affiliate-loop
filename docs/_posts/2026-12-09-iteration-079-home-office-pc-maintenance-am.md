@@ -41,6 +41,8 @@ Microsoft የWindows 10 ድጋፍን በ2025 ኦክቶበር 14 አበቃ፤ የ
 - ከሶፍትዌር ማዘመን በኋላ ባክአፕና የአሠራር ማረጋገጫ ያድርጉ
 - ጥገናን (የመጠገኛ ድራይቭ፣ ማስጀመር) በየጊዜው ያረጋግጡ
 
+ተዛማጅ ጽሑፎች: [የቤት ውስጥ ሥራ ፒሲ ምትኬና መልሶ ማቋቋም — ውሂብን መጠበቅና ለድንገተኛ ችግር መዘጋጀት](/sns-affiliate-loop/am/2026/12/09/iteration-081-home-office-backup/), [የቤት ውስጥ ሥራ የዓይን ድካም — የብሉ ላይት መቀነስና ስክሪኑን የመመልከት ዘዴ](/sns-affiliate-loop/am/2026/12/09/iteration-099-home-office-blue-light/), [በቤት ሥራ የኮምፒውተር ጥገና — አቧራ፣ ሙቀትና ነጻ ቦታን ማስተዳደር](/sns-affiliate-loop/am/2026/12/09/iteration-100-home-office-pc-maintenance/)
+
 ## ምንጮች
 
 - Microsoft «የWindows 11 ዝርዝር መረጃና የስርዓት መስፈርቶች»: [ገጽ](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (የተረጋገጠበት ቀን: 2026-12-09)

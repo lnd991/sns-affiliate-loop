@@ -37,6 +37,8 @@ En el trabajo desde casa y las actividades secundarias, los dispositivos como el
 - Mejorar la eficiencia del trabajo con los periféricos y la gestión de cables
 - Reducir riesgos con copias de seguridad y gestión de la alimentación eléctrica
 
+Artículos relacionados: [Cansancio visual en el teletrabajo: filtros para luz azul y cómo mirar la pantalla](/sns-affiliate-loop/es/2026/12/09/iteration-099-home-office-blue-light/), [Hábitos de trabajo en casa: rutinas para empezar y terminar la jornada](/sns-affiliate-loop/es/2026/12/09/iteration-104-home-office-productivity/), [Portátiles y ordenadores de sobremesa para el teletrabajo: cómo elegir según el uso](/sns-affiliate-loop/es/2026/12/09/iteration-078-home-office-pc-choice/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para la gestión de la higiene laboral en el trabajo con equipos informáticos»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificado: 2026-12-10)

@@ -35,6 +35,8 @@ When you've finished drawing, look at the paper in a bright place for warping or
 - After you start using it, check for warping or show-through once the paper is dry
 - If there is bleeding or waviness, reconsider the combination of paper thickness and art materials for next time
 
+Related articles: [Sketchbooks before you buy — checking your medium and paper thickness](/sns-affiliate-loop/en/2026/12/12/sketchbook-checklist/), [Masking tape before you buy — checking where you'll stick it and the size](/sns-affiliate-loop/en/2026/12/11/masking-tape-checklist/), [Before you buy a compass — checking the circles you draw and where you use it](/sns-affiliate-loop/en/2026/12/11/compass-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

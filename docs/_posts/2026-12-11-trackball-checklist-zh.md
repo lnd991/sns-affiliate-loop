@@ -35,6 +35,8 @@ image: /assets/img/post-263.svg
 - 导入后，请确认是否能放入放置位置
 - 如果不合适，请调整桌面上的布局
 
+相关文章: [投影仪引入前确认 — 放置位置与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/projector-checklist/), [环形灯导入前确认 — 放置位置与亮度调节方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ring-light-checklist/), [购买文档摄像机前确认 — 放置位置与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/document-camera-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -50,6 +50,8 @@ Terkait hal ini, lihat juga cahaya biru dan perawatan mata serta ketinggian meja
 - Siang hari gunakan cahaya alami, malam hari gabungkan lampu meja dan pencahayaan tidak langsung
 - Sadari istirahat setiap 20 menit dan berkedip, serta konsultasikan jika nyeri berlanjut
 
+Artikel terkait: [Kursi kerja untuk kerja dari rumah dan ergonomi — kenyamanan duduk dan perhatian pada tubuh](/sns-affiliate-loop/id/2026/12/09/iteration-091-home-office-chair/), [Filter privasi monitor — cara memilih untuk mencegah orang mengintip layar](/sns-affiliate-loop/id/2026/12/09/iteration-097-home-office-privacy-filter/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan pengelolaan kesehatan kerja pada pekerjaan dengan perangkat informasi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (diperiksa: 2026-12-09)

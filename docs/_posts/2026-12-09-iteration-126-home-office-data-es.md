@@ -37,6 +37,8 @@ En el trabajo desde casa, incluido el trabajo secundario desde casa, los datos l
 - Integrar el diseño del trabajo y la gestión de datos
 - Integrar el entorno, los datos y el trabajo
 
+Artículos relacionados: [Gestión de calidad en el teletrabajo: criterios y comprobaciones para proteger los entregables](/sns-affiliate-loop/es/2026/12/09/iteration-125-home-office-quality/), [Mantenimiento de la motivación en el trabajo desde casa: mecanismos para conservar la motivación](/sns-affiliate-loop/es/2026/12/09/iteration-136-home-office-motivation/), [Atención al cliente en el teletrabajo: comunicación y registro para mantener la confianza](/sns-affiliate-loop/es/2026/12/09/iteration-127-home-office-client/)
+
 ## Referencias
 
 - Comisión de Protección de la Información Personal de Japón: [Página](https://www.ppc.go.jp/) (verificado: 2026-12-10)

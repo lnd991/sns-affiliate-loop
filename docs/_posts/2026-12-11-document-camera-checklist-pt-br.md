@@ -35,6 +35,8 @@ Após a instalação, confirme a montagem no local e o funcionamento no equipame
 - Após a compra, confirme a montagem no local e o funcionamento no equipamento conectado
 - Se o cabo atrapalhar, ajuste o manuseio
 
+Artigos relacionados: [Antes de comprar um trackball — confirme o local de instalação e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/trackball-checklist/), [Antes de introduzir o projetor — confirme o local de instalação e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/projector-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

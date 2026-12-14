@@ -46,6 +46,8 @@ Seguir aprendiendo nuevas habilidades en el teletrabajo o en un trabajo secundar
 - Construir un mecanismo que apoye la continuidad del aprendizaje mediante la revisión y el registro
 - Mantener el equilibrio entre el aprendizaje, el descanso y el trabajo, y convertirlo en un hábito sostenible
 
+Artículos relacionados: [Plan de aprendizaje para el teletrabajo: cómo organizarlo para seguir mejorando las habilidades](/sns-affiliate-loop/es/2026/12/09/iteration-140-home-office-learning-plan/), [Cómo seguir con la conversación en inglés en línea: pasos de aprendizaje entre el teletrabajo](/sns-affiliate-loop/es/2026/12/11/online-english-conversation-habit/), [Cómo seguir aprendiendo con libros electrónicos: lectura y notas en el teletrabajo](/sns-affiliate-loop/es/2026/12/11/ebook-learning-habit/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para promover la introducción y aplicación adecuadas del teletrabajo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado: 2026-12-10)

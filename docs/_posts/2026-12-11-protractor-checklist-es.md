@@ -35,6 +35,8 @@ Una vez adquirido, apóyelo primero sobre ángulos de valor conocido, como un á
 - Después de la compra, apóyelo sobre ángulos de valor conocido y observe con cuál de las escalas, interior o exterior, coincide la lectura
 - Revise cómo cambia la lectura al desviarse del centro y si el cuerpo tiene arañazos o turbidez antes de seguir usándolo
 
+Artículos relacionados: [Antes de comprar una escuadra: cómo apoyar el ángulo recto y leer la escala](/sns-affiliate-loop/es/2026/12/11/triangle-ruler-checklist/), [Antes de comprar un alargador de lápiz: el lápiz que se inserta y el agarre](/sns-affiliate-loop/es/2026/12/11/pencil-holder-checklist/), [Antes de comprar tinta de pluma estilográfica: cómo recargar y cómo conservarla](/sns-affiliate-loop/es/2026/12/11/fountain-pen-ink-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

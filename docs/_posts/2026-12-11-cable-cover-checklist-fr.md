@@ -35,6 +35,8 @@ Collez la goulotte, faites passer les câbles, puis vérifiez qu'elle ne se déc
 - Après le collage, vérifiez que la goulotte ne se décolle pas et que le couvercle se ferme
 - Si elle se décolle, nettoyez la surface avant de recoller
 
+Articles associés: [Vérification avant achat de clips à câbles — surface de collage et câbles à faire passer](/sns-affiliate-loop/fr/2026/12/11/cable-clip-checklist/), [Vérification avant achat d'un plateau de câbles sous le bureau — fixation et câbles à faire passer](/sns-affiliate-loop/fr/2026/12/11/cable-tray-checklist/), [Vérification avant achat d'un tableau en liège — objets à fixer et entretien de la surface](/sns-affiliate-loop/fr/2026/12/11/cork-board-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

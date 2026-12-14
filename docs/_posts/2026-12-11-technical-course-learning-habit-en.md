@@ -35,6 +35,8 @@ As you progress with your studies, simply record the day and content you studied
 - Record the day and content you studied, and keep the remaining scope clear
 - In a busy week, prioritize continuing your records even with a short session
 
+Related articles: [Keeping up learning with ebooks — reading and notes for working from home](/sns-affiliate-loop/en/2026/12/11/ebook-learning-habit/), [Making online English conversation lessons stick — study steps during breaks from working from home](/sns-affiliate-loop/en/2026/12/11/online-english-conversation-habit/), [Practicing speaking with an English conversation app — checking steps to keep going](/sns-affiliate-loop/en/2026/12/11/english-app-practice-habit/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Telework-related information": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (checked: 2026-12-11)

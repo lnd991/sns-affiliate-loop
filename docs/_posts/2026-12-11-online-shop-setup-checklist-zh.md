@@ -35,6 +35,8 @@ image: /assets/img/post-169.svg
 - 开设后，请确认从下单到发货的流程是否按显示内容进行
 - 同时复核咨询应对方法和个人信息的保管范围
 
+相关文章: [引入云PBX前的确认事项 — 号码与分机的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/cloud-pbx-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/proofreading-writing-checklist/), [在线印刷的下单步骤 — 原稿数据的准备与确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/online-printing-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“景品表示法等”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -99,6 +99,8 @@ for (const p of posts) {
 
 const orphans = posts.filter((p) => p.inbound === 0);
 const jaOrphans = orphans.filter((p) => p.lang === 'ja');
+const orphansByLang = {};
+for (const p of orphans) orphansByLang[p.lang] = (orphansByLang[p.lang] || 0) + 1;
 
 // Translation groups.
 const groups = new Map();
@@ -133,6 +135,7 @@ md.push(`- Posts parsed: ${posts.length} (ja: ${byLang.ja || 0})`);
 md.push(`- Published locales: ${locales.join(', ')}`);
 md.push(`- Translation groups: ${groupStats.total} (missing ja: ${groupStats.missingJa.length}, incomplete translations: ${groupStats.incomplete.length})`);
 md.push(`- Orphan posts (no inbound post links): ${orphans.length} (ja: ${jaOrphans.length})`);
+md.push(`- Orphans by language: ${Object.entries(orphansByLang).sort().map(([k, v]) => `${k} ${v}`).join(', ')}`);
 md.push(`- Broken internal links: ${broken.length}`);
 md.push('');
 md.push('## Language counts');
@@ -157,6 +160,7 @@ const json = {
   missingJaGroups: groupStats.missingJa,
   incompleteGroups: groupStats.incomplete,
   orphansTotal: orphans.length, orphansJa: jaOrphans.map((p) => p.permalink),
+  orphansByLang, orphansAll: orphans.map((p) => p.permalink),
   brokenLinks: broken,
 };
 fs.writeFileSync(path.join(outDir, `crawl-audit-${date}.json`), JSON.stringify(json, null, 2) + '\n');

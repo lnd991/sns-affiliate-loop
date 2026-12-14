@@ -55,6 +55,8 @@ image: /assets/img/post-075.svg
 - የኢሜይል ስህተት፣ የውሂብ ጥበቃ፣ ምትኬና መጣል ጉዳዮችም እርምጃ ያካትቱ
 - በቴሌወርክ መሣሪያ ሶፍትዌርን ወቅታዊ ማድረግና የማልዌር መከላከያን ያድርጉ
 
+ተዛማጅ ጽሑፎች: [በቤት ውስጥ ሥራ የፊሺንግ መከላከያ — ራስን ለመጠበቅ አነስተኛ እርምጃዎች](/sns-affiliate-loop/am/2026/12/09/iteration-076-home-office-fraud/), [የቤት ውስጥ ሥራ የኢንተርኔት መስመር ምርጫና ዋይፋይ — መረጋጋትንና ደኅንነትን አንድ ላይ ማስተካከል](/sns-affiliate-loop/am/2026/12/09/iteration-139-home-office-network/), [በቤት ውስጥ ሥራ የፋይበር መስመር መቀየርና የአስተዳደር ሂደቶች — አገልግሎት ሰጪ ለመቀየር የማረጋገጫ ዝርዝር](/sns-affiliate-loop/am/2026/12/09/iteration-082-home-office-line-switch/)
+
 ## ምንጮች
 
 - የጃፓን የውስጥ ጉዳዮችና ኮሙኒኬሽን ሚኒስቴር «ለዜጎች የሳይበር ደኅንነት ጣቢያ»: [ለዜጎች የሳይበር ደኅንነት ጣቢያ](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (የተረጋገጠበት ቀን: 2026-12-09)

@@ -46,6 +46,8 @@ Untuk tindakan menyeluruh pada jaringan, silakan lihat juga panduan keamanan jar
 - Sebelum terhubung, periksa tujuan koneksi, kredensial, pengaturan koneksi otomatis, dan dampak terhadap kecepatan komunikasi
 - Saat terjadi gangguan, pisahkan masalah dengan urutan kredensial, komunikasi saat terputus, lalu pergantian jalur
 
+Artikel terkait: [Pemeriksaan sebelum menggunakan IP statis dan VPN khusus — koneksi jarak jauh ke jaringan rumah](/sns-affiliate-loop/id/2026/12/11/fixed-ip-vpn-checklist/), [Berpindah penyedia internet fiber saat bekerja dari rumah dan prosedur administrasinya — daftar periksa untuk perubahan penyedia](/sns-affiliate-loop/id/2026/12/09/iteration-082-home-office-line-switch/), [Langkah melindungi diri dari phishing saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-076-home-office-fraud/)
+
 ## Referensi
 
 - Kementerian Urusan Dalam Negeri dan Komunikasi Jepang, «Tentang penggunaan aman (pengamanan) LAN nirkabel (Wi-Fi)»: [Halaman](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (diperiksa: 2026-12-11)

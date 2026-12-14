@@ -44,6 +44,8 @@ image: /assets/img/post-113.svg
 - 兼顾副业时设定时间预算和切换流程
 - 确保休息，让生活质量保持良好
 
+相关文章: [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-136-home-office-motivation/), [居家办公的客户应对 — 维护信任的联系与记录](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/), [远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-123-home-office-productivity/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-10)

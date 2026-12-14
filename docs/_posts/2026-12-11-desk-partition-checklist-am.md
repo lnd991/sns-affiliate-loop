@@ -35,6 +35,8 @@ image: /assets/img/post-233.svg
 - ከመግጠም በኋላ በማስቀመጫ ቦታው ውስጥ መግባቱንና በቀላሉ የማይወድቅ መሆኑን ያረጋግጡ
 - እንቅፋት ከሆነ የማስቀመጫ ቦታውን ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [የዴስክ ቆሻሻ ማጠራቀሚያ ከመግዛት በፊት ማረጋገጫ — መጠንና የማስቀመጫ ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/desk-trash-bin-checklist/), [የኃይል ተሰኪ ከመግጠም በፊት ማረጋገጫ — የሚሰኩ መሣሪያዎችንና የማስቀመጫ ቦታን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/power-tap-checklist/), [የሞኒተር መደራጃ ከመግጠም በፊት ማረጋገጫ — ቁመትና የማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/monitor-riser-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -35,6 +35,8 @@ Dopo aver introdotto l'UPS, collega i dispositivi e verifica che l'alimentazione
 - Dopo l'introduzione collegare i dispositivi e verificare che l'alimentazione venga fornita e che entri nello spazio previsto
 - Se non si riesce a collegare, rivedere il metodo di connessione
 
+Articoli simili: [Controlli prima di introdurre un distributore HDMI — verificare i dispositivi da collegare e le uscite](/sns-affiliate-loop/it/2026/12/11/hdmi-splitter-checklist/), [Verifiche prima di installare uno switch KVM — dispositivi da collegare e metodo di commutazione](/sns-affiliate-loop/it/2026/12/11/kvm-switch-checklist/), [Verifiche prima di introdurre una pellicola protettiva per lo schermo — controllare i dispositivi compatibili e come applicarla](/sns-affiliate-loop/it/2026/12/11/screen-film-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

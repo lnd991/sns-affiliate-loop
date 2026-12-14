@@ -35,6 +35,8 @@ Después de introducirlo, compruebe si la operación de consultar palabras resul
 - Después de introducirlo, compruebe si la operación de consultar palabras resulta cómoda desde el lugar donde lo ha colocado y si los caracteres son legibles
 - Si resulta difícil consultar las palabras, ajuste la posición de colocación; si el método de carga resulta incómodo, revise el lugar
 
+Artículos relacionados: [Compás: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/compass-checklist/), [5 puntos a comprobar antes de inscribirse en una escuela de edición de vídeo — indicación, devoluciones, cancelación y gastos adicionales](/sns-affiliate-loop/es/2026/12/09/iteration-069-video-school-checklist/), [Cómo llevar a cabo el aprendizaje para obtener una certificación: cómo elegir el objetivo de estudio y qué comprobar](/sns-affiliate-loop/es/2026/12/11/qualification-learning-habit/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

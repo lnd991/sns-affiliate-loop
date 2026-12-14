@@ -35,6 +35,8 @@ Une fois le développement commencé, vérifiez que les fonctions nécessaires s
 - Pour l'ajout ou la modification de fonctions, vérifiez au préalable la portée et les conditions tarifaires avant de demander
 - Revoyez également le déroulement du traitement des demandes après la publication
 
+Articles associés: [Commande de l'envoi de direct mail — vérification des envois et procédure](/sns-affiliate-loop/fr/2026/12/11/direct-mail-shipping-checklist/), [Procédure d'utilisation du transfert d'appels — comment recevoir les appels professionnels et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/phone-forwarding-checklist/), [Procédure de commande d'impression en ligne — préparation des données d'impression et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/online-printing-checklist/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour promouvoir une mise en place appropriée du télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (vérifié le 2026-12-11)

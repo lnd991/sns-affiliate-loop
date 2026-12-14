@@ -35,6 +35,8 @@ Después de instalarla, compruebe si cabe en el lugar previsto y si es difícil 
 - Después de la instalación, compruebe si cabe en el lugar previsto y si es difícil que se caiga
 - Si supone un obstáculo, ajuste la ubicación
 
+Artículos relacionados: [Antes de comprar un soporte para auriculares: ubicación y tamaño](/sns-affiliate-loop/es/2026/12/11/headphone-stand-checklist/), [Comprobaciones antes de instalar un panel de absorción acústica: ubicación y tamaño](/sns-affiliate-loop/es/2026/12/11/sound-absorption-panel-checklist/), [Antes de instalar un calendario de escritorio: ubicación y visibilidad](/sns-affiliate-loop/es/2026/12/11/desk-calendar-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

@@ -35,6 +35,8 @@ Depois que a operação começar, verifique se os campos coletados não ultrapas
 - Mantenha os campos coletados dentro do escopo necessário para a resposta e defina o escopo de armazenamento das informações enviadas
 - Se o prazo estimado de resposta não se adequar ao trabalho, ajuste o fluxo de atendimento
 
+Artigos relacionados: [Procedimento de verificação de ferramentas de criação de artigos por IA — confirmação das fontes e checagem de fatos do rascunho](/sns-affiliate-loop/pt-br/2026/12/11/ai-article-writing-checklist/), [Procedimento de verificação antes de abrir uma loja online — itens a confirmar antes de começar a vender produtos](/sns-affiliate-loop/pt-br/2026/12/11/online-shop-setup-checklist/), [Procedimento de uso do desvio de chamadas — como receber ligações comerciais e itens a confirmar](/sns-affiliate-loop/pt-br/2026/12/11/phone-forwarding-checklist/)
+
 ## Referências
 
 - Comissão de Proteção de Informações Pessoais do Japão, «Lei de Proteção de Informações Pessoais etc.»: [Página](https://www.ppc.go.jp/personalinfo/) (verificado em: 2026-12-11)

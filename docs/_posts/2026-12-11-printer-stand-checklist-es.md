@@ -35,6 +35,8 @@ Después de instalarlo, coloque la impresora y compruebe si cabe en el lugar de 
 - Después de la instalación, coloque la impresora y compruebe si cabe en el lugar de colocación y si no se desplaza
 - Si se desplaza, ajuste el lugar de colocación
 
+Artículos relacionados: [Comprobaciones antes de utilizar un espacio de alquiler: elegir el lugar para una reunión pequeña](/sns-affiliate-loop/es/2026/12/11/rental-space-checklist/), [Comprobaciones antes de usar la contratación electrónica — cómo avanzar los trámites contractuales y puntos a confirmar](/sns-affiliate-loop/es/2026/12/11/electronic-contract-checklist/), [Comprobaciones antes de adoptar una PBX en la nube: procedimiento para confirmar números y extensiones](/sns-affiliate-loop/es/2026/12/11/cloud-pbx-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

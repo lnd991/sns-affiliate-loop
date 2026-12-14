@@ -44,6 +44,8 @@ Terkait hal ini, lihat juga penjelasan tentang pindah jalur internet fiber dan u
 - Patuhi daya nominal kabel ekstensi serta cegah kabel kusut dan tertekuk
 - Jika ada kelainan (bau, bentuk berubah, pemutus turun), segera konsultasikan ke ahli
 
+Artikel terkait: [Merapikan kabel saat bekerja dari rumah — tips menjaga meja dan area kaki tetap aman](/sns-affiliate-loop/id/2026/12/09/iteration-085-home-office-cable-management/), [Memilih saluran internet dan Wi-Fi untuk bekerja dari rumah — menyeimbangkan stabilitas dan keamanan](/sns-affiliate-loop/id/2026/12/09/iteration-139-home-office-network/), [Penggunaan VPN saat bekerja dari rumah — prosedur pemeriksaan sebelum terhubung](/sns-affiliate-loop/id/2026/12/11/vpn-for-remote-work-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman pengelolaan higiene kerja untuk pekerjaan dengan perangkat informasi»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (diperiksa: 2026-12-10)

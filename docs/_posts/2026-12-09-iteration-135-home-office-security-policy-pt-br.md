@@ -47,6 +47,8 @@ Antes de colocar a política no papel, faça o levantamento na seguinte ordem.
 - Garantir a conformidade com o cumprimento da lei e a elaboração de normas
 - Cooperar com especialistas para realizar uma operação segura
 
+Artigos relacionados: [Cadeira para trabalho em casa — medidas de segurança para o ambiente da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-077-home-office-chair/), [Antes de instalar dispositivos de casa inteligente — como integrá-los ao ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/11/smart-home-device-checklist/), [O sistema de notas fiscais (invoice) e as despesas no trabalho paralelo — pontos a confirmar na área tributária](/sns-affiliate-loop/pt-br/2026/12/09/iteration-133-home-office-invoice/)
+
 ## Referências
 
 - IPA (Agência de Promoção de Tecnologia da Informação e Comunicação do Japão), «Diretrizes de medidas de segurança da informação para pequenas e médias empresas»: [Página](https://www.ipa.go.jp/security/guide/sme/about.html) (verificado em: 2026-12-10)

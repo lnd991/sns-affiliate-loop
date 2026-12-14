@@ -35,6 +35,8 @@ Setelah dipasang, periksa apakah perangkat yang diisi daya bisa diletakkan dan a
 - Setelah memasang, periksa apakah perangkat bisa diletakkan dan pengisian daya dimulai
 - Jika tempatnya tidak cocok, sesuaikan posisinya
 
+Artikel terkait: [Sebelum memasang UPS — periksa perangkat yang tersambung dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/ups-checklist/), [Sebelum memakai alas pendingin laptop — periksa lubang ventilasi dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/laptop-cooling-pad-checklist/), [Sebelum memakai stylus pen — periksa perangkat yang kompatibel dan pengisian daya](/sns-affiliate-loop/id/2026/12/11/stylus-pen-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

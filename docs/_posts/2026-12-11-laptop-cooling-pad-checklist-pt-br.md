@@ -35,6 +35,8 @@ Depois de adotar, coloque o notebook e confirme se as saídas de ar não estão 
 - Após adotar, confirme se as saídas de ar não estão obstruídas
 - Se ficar instável, ajuste o local de instalação
 
+Artigos relacionados: [Antes de introduzir o travamento para notebook — confirme a posição da conexão e o cabo](/sns-affiliate-loop/pt-br/2026/12/11/laptop-lock-checklist/), [Antes de instalar o cabo LAN — confirme o comprimento e a passagem do cabeamento](/sns-affiliate-loop/pt-br/2026/12/11/lan-cable-checklist/), [Interface de áudio antes da compra — confira as entradas e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/audio-interface-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

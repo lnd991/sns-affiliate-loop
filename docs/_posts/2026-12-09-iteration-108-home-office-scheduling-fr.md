@@ -48,6 +48,8 @@ Notez simplement le contenu du travail et le temps pendant une semaine. Lorsque 
 - Réduire les interruptions grâce aux notifications, au bureau et au partage avec la famille
 - Noter pendant une semaine et revoir la structuration à partir de l'écart entre le prévu et le réalisé
 
+Articles associés: [Les habitudes de travail en télétravail — des routines pour commencer et terminer sa journée](/sns-affiliate-loop/fr/2026/12/09/iteration-104-home-office-productivity/), [Gestion des coûts d'impression en télétravail — choix de l'encre et procédure de vérification](/sns-affiliate-loop/fr/2026/12/11/printer-ink-cost-management/), [Sauvegarde et restauration du PC en télétravail — protéger les données et se préparer aux incidents soudains](/sns-affiliate-loop/fr/2026/12/09/iteration-081-home-office-backup/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour promouvoir une mise en place appropriée du télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (vérifié le 2026-12-09)

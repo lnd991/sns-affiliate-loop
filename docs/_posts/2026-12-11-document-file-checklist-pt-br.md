@@ -35,6 +35,8 @@ Depois de guardar os documentos e fechar o mecanismo, retire de fato uma folha e
 - Depois de guardar os documentos, retire uma folha e confirme se a vizinha não sai junto
 - Se for difícil retirar, desloque a posição que prende o mecanismo ou reduza o número de folhas
 
+Artigos relacionados: [Antes de comprar a pasta de arquivo — confirme os documentos e o mecanismo de fixação](/sns-affiliate-loop/pt-br/2026/12/11/flat-file-checklist/), [Procedimento para contratar serviços de folha de pagamento — confirmação do escopo e como proceder](/sns-affiliate-loop/pt-br/2026/12/11/payroll-outsourcing-checklist/), [Confirmação antes de usar um espaço para aluguel — como escolher o local para pequenas reuniões](/sns-affiliate-loop/pt-br/2026/12/11/rental-space-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

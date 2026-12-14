@@ -50,6 +50,8 @@ image: /assets/img/post-127.svg
 - گھر کے ماحول اور وقت کے انتظام کے ساتھ ہم آہنگ کریں
 - اعتماد کا تعلق قائم کریں اور طویل مدتی تعلق برقرار رکھیں
 
+متعلقہ مضامین: [گھر سے کام میں ترغیب برقرار رکھنا — جوش کو قائم رکھنے کا نظام](/sns-affiliate-loop/ur/2026/12/09/iteration-136-home-office-motivation/), [گھر سے کام کی سیکیورٹی پالیسی — ڈیوائس، ڈیٹا اور اکاؤنٹ کے قواعد](/sns-affiliate-loop/ur/2026/12/09/iteration-135-home-office-security-policy/), [گھر سے کام میں تناؤ کا انتظام — ذہنی و جسمانی صحت برقرار رکھنے کا طریقہ](/sns-affiliate-loop/ur/2026/12/09/iteration-124-home-office-stress/)
+
 ## حوالہ جات
 
 - جاپان کا صارفین کے امور کا ادارہ «پریمیم اور نمائندگی سے متعلق قانون»: [صفحہ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (جائزہ لینے کی تاریخ: 2026-12-10)

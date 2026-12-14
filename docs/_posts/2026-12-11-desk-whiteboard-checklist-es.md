@@ -35,6 +35,8 @@ Después de instalarla, compruebe si cabe en el espacio y si la posición permit
 - Después de la instalación, compruebe si cabe en el espacio y si la posición permite escribir con comodidad
 - Si estorba, ajuste su ubicación
 
+Artículos relacionados: [Comprobaciones antes de introducir una papelera de escritorio: tamaño y ubicación](/sns-affiliate-loop/es/2026/12/11/desk-trash-bin-checklist/), [Antes de comprar una bandeja para teclado: ubicación de instalación y altura](/sns-affiliate-loop/es/2026/12/11/keyboard-tray-checklist/), [Antes de instalar una lámpara de escritorio: zona iluminada y ubicación](/sns-affiliate-loop/es/2026/12/11/desk-light-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

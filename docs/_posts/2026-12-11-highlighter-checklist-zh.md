@@ -35,6 +35,8 @@ image: /assets/img/post-294.svg
 - 导入后实际做一次标记，确认在放置的位置上是否好用
 - 难以标记时，重新审视标记范围
 
+相关文章: [油性马克笔的导入前确认 — 标记对象与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/oil-marker-checklist/), [书签的导入前确认 — 夹入的书本与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookmark-checklist/), [圆规的导入前确认 — 所画圆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/compass-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -35,6 +35,8 @@ Commencez par vérifier les documents concernés et la partie adverse, et conven
 - Vérifiez avec la partie adverse, avant les procédures, l'autorité de la personne qui signe et la méthode de vérification de l'identité
 - Après la conclusion, enregistrez le lieu de conservation et la durée de conservation, et gardez les documents interrogeables
 
+Articles associés: [Avant d'insérer de la publicité d'affiliation dans un article — indications, contenu et vérifications du partenariat](/sns-affiliate-loop/fr/2026/12/10/iteration-142-affiliate-advertising-checklist/), [Confier un travail en externe — organiser les exigences, les délais et les conditions de révision](/sns-affiliate-loop/fr/2026/12/11/freelance-work-ordering-checklist/), [Dépenses du télétravail — jusqu'où comptabiliser un PC, un bureau et des frais de communication](/sns-affiliate-loop/fr/2026/12/09/iteration-070-home-office-expenses/)
+
 ## Références
 
 - Commission de protection des informations personnelles du Japon « Loi sur la protection des informations personnelles, etc. » : [Page](https://www.ppc.go.jp/personalinfo/) (vérifié le 2026-12-11)

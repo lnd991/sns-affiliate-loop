@@ -35,6 +35,8 @@ image: /assets/img/post-222.svg
 - 导入后，请从坐着的位置确认能否看到，以及能否调整角度
 - 如果看不清，请调整放置位置
 
+相关文章: [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-partition-checklist/), [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-stand-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/zh-cn/2026/12/11/thermo-hygrometer-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

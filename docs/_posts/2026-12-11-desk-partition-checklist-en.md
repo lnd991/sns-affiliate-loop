@@ -35,6 +35,8 @@ After installation, check that it fits in the placement and is not easily knocke
 - After installation, check that it fits in the placement and is not easily knocked over
 - If it gets in the way, adjust its placement
 
+Related articles: [Headphone stand before you buy — checking placement and size](/sns-affiliate-loop/en/2026/12/11/headphone-stand-checklist/), [Desk mirror before you buy — checking placement and size](/sns-affiliate-loop/en/2026/12/11/desk-mirror-checklist/), [Desk trash bin before you buy — checking size and placement](/sns-affiliate-loop/en/2026/12/11/desk-trash-bin-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

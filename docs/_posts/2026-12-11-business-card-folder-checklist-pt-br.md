@@ -35,6 +35,8 @@ Depois de introduzir, coloque os cartões um a um e verifique se cada compartime
 - Depois de introduzir, verifique se cada compartimento é fácil de visualizar e se os cartões não escorregam ao fechar
 - Se for difícil visualizar, mude o uso dos compartimentos
 
+Artigos relacionados: [Antes de introduzir o PBX em nuvem — procedimento para confirmar números e ramais](/sns-affiliate-loop/pt-br/2026/12/11/cloud-pbx-checklist/), [Antes de incluir anúncios de afiliados no artigo: exibição, conteúdo e confirmação de parceria](/sns-affiliate-loop/pt-br/2026/12/10/iteration-142-affiliate-advertising-checklist/), [Procedimento de conferência da impressão de cartões de Ano-Novo comerciais — organize endereços, texto e prazo antes de terceirizar](/sns-affiliate-loop/pt-br/2026/12/11/business-new-year-card-printing/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

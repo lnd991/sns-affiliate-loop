@@ -35,6 +35,8 @@ Dopo averlo introdotto, verifica se può essere collocato sul piano della scriva
 - Dopo l'introduzione verificare se può essere collocato sulla scrivania e se la direzione del flusso può essere regolata
 - Se la posizione o la direzione del flusso non sono adatte, regolare posizione e orientamento
 
+Articoli simili: [Controlli prima di introdurre un vassoio da scrivania — verificare cosa appoggiare e le dimensioni](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/), [Verifiche prima di introdurre una parete divisoria da scrivania — posizione e dimensioni](/sns-affiliate-loop/it/2026/12/11/desk-partition-checklist/), [Controlli prima di introdurre un piccolo purificatore d'aria — posizione e manutenzione](/sns-affiliate-loop/it/2026/12/11/air-purifier-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

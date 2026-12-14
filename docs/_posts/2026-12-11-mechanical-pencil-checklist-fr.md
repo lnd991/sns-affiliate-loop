@@ -35,6 +35,8 @@ Une fois le porte-mine acheté, écrivez réellement et vérifiez si la mine ava
 - Après l'achat, écrivez réellement et vérifiez si la mine avance sans se bloquer et si le clip s'adapte
 - Si la mine se bloque facilement, vérifiez si son épaisseur correspond au corps
 
+Articles associés: [Vérification avant achat d'un porte-crayon — crayons à insérer et prise en main](/sns-affiliate-loop/fr/2026/12/11/pencil-holder-checklist/), [Vérification avant achat d'un stylo de dessin technique — épaisseur du trait et recharge d'encre](/sns-affiliate-loop/fr/2026/12/11/drafting-pen-checklist/), [Vérification avant adoption d'une couverture de livre — livres à couvrir et mise en place](/sns-affiliate-loop/fr/2026/12/11/book-cover-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

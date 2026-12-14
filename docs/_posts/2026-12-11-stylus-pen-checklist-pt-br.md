@@ -35,6 +35,8 @@ Depois de adquirir, confirme se a caneta funciona no dispositivo que você usa e
 - Após a compra, confirme se funciona no dispositivo que você usa e o estado de carregamento
 - Se não funcionar ou não carregar, revise as orientações e a forma de carregamento
 
+Artigos relacionados: [Antes de introduzir a mesa digitalizadora — confirme os dispositivos compatíveis e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/graphics-tablet-checklist/), [Antes de usar uma chave de segurança — confirme os serviços compatíveis e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/security-key-checklist/), [Antes de comprar a bolsa para gadgets — confirme os itens e as divisórias](/sns-affiliate-loop/pt-br/2026/12/11/gadget-pouch-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

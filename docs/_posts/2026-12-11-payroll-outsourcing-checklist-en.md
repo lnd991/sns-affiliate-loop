@@ -35,6 +35,8 @@ Once outsourcing begins, check that the handover of information fits the flow of
 - If the scope of work changes, confirm the scope and pricing terms before requesting the change
 - Handle personal information only to the extent necessary for the work, and review how information that is no longer needed is handled
 
+Related articles: [How to check before outsourcing work — clarifying requirements, deadlines, and revision terms](/sns-affiliate-loop/en/2026/12/11/freelance-work-ordering-checklist/), [AI article-writing tools: checking sources and fact-checking a draft](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Side jobs and concurrent work": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (checked: 2026-12-11)

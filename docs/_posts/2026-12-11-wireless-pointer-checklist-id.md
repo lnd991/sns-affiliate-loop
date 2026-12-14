@@ -35,6 +35,8 @@ Setelah dipakai, periksa apakah pointer dapat tersambung ke perangkat yang dipak
 - Setelah dipakai, periksa apakah dapat tersambung ke perangkat yang dipakai dan cara pengisian dayanya
 - Jika sulit dioperasikan, sesuaikan tempat meletakkan dan cara memegangnya
 
+Artikel terkait: [Pemeriksaan sebelum memasang SSD eksternal — port koneksi dan cakupan penyimpanan](/sns-affiliate-loop/id/2026/12/11/external-ssd-checklist/), [Sebelum memasang HDD eksternal — memeriksa data yang disimpan dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/external-hdd-checklist/), [Pemeriksaan sebelum memakai pembaca kartu SD — kartu yang dibaca dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/sd-card-reader-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

@@ -37,6 +37,8 @@ Nel lavoro da casa, anche come attività secondaria, PC e periferiche costituisc
 - Migliorare l'efficienza con periferiche e gestione dei cavi
 - Ridurre i rischi con backup e gestione dell'alimentazione
 
+Articoli simili: [Sedia da scrivania per il lavoro da casa ed ergonomia: comfort di seduta e attenzione al corpo](/sns-affiliate-loop/it/2026/12/09/iteration-091-home-office-chair/), [Manutenzione del PC per il lavoro da casa — gestire polvere, calore e spazio libero](/sns-affiliate-loop/it/2026/12/09/iteration-100-home-office-pc-maintenance/), [Convertitore per scrivania standing: alternare posizione seduta e in piedi senza sforzo](/sns-affiliate-loop/it/2026/12/09/iteration-090-standing-desk-converter/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la gestione dell'igiene del lavoro con le apparecchiature informatiche»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificato il: 2026-12-10)

@@ -50,6 +50,8 @@ Untuk isi pesan itu sendiri, tuliskan kesimpulan lebih dulu, lalu sebutkan tinda
 - Memadukannya dengan lingkungan kerja dari rumah dan manajemen waktu
 - Membangun hubungan saling percaya dan menjaganya untuk jangka panjang
 
+Artikel terkait: [Menjaga motivasi saat bekerja dari rumah — sistem untuk mempertahankan semangat](/sns-affiliate-loop/id/2026/12/09/iteration-136-home-office-motivation/), [Pemeriksaan sebelum mulai kerja dari rumah — cek daya, koneksi, dan materi dalam 5 menit](/sns-affiliate-loop/id/2026/12/11/iteration-143-work-start-check/), [Kebijakan keamanan kerja dari rumah — aturan perangkat, data, dan akun](/sns-affiliate-loop/id/2026/12/09/iteration-135-home-office-security-policy/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-10)

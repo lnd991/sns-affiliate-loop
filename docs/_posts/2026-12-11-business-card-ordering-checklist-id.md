@@ -41,6 +41,8 @@ Jika data koreksi ditampilkan, periksa satu per satu penulisan nama, kontak, dan
 - Periksa data cetak dengan memperbesar tampilan untuk mencari kesalahan baca huruf Latin dan simbol, dan ikuti panduan percetakan untuk formatnya
 - Pada koreksi, periksa satu per satu penulisan kontak dan sebagainya, dan setelah menerima, periksa informasi serta hasil akhirnya
 
+Artikel terkait: [Representasi, isi, dan konfirmasi kerja sama sebelum memasukkan iklan afiliasi ke artikel](/sns-affiliate-loop/id/2026/12/10/iteration-142-affiliate-advertising-checklist/), [Faktur dan sistem invoice — daftar periksa praktik untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/), [Biaya kerja dari rumah — sejauh mana PC, meja, dan biaya komunikasi dapat dibebankan](/sns-affiliate-loop/id/2026/12/09/iteration-070-home-office-expenses/)
+
 ## Referensi
 
 - Komisi Perlindungan Informasi Pribadi Jepang: [Halaman](https://www.ppc.go.jp/) (diperiksa: 2026-12-11)

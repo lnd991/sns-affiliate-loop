@@ -35,6 +35,8 @@ Dopo l'introduzione verifica che i dispositivi collegati si connettano e che il 
 - Dopo l'introduzione verificare la connessione e come appare il segnale sullo schermo
 - Se non compare, rivedere il metodo di connessione e la gestione dei cavi
 
+Articoli simili: [Controlli prima di introdurre un cavo HDMI — verificare tipo di connettore e lunghezza](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/), [Controlli prima di introdurre un power bank — come scegliere capacità e porte](/sns-affiliate-loop/it/2026/12/11/mobile-battery-checklist/), [Condivisione di file per il lavoro da casa — procedura di verifica prima di usare un cloud storage](/sns-affiliate-loop/it/2026/12/11/cloud-storage-sharing-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

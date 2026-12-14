@@ -35,6 +35,8 @@ Après avoir pratiqué, notez brièvement le sujet traité et les expressions qu
 - Après la pratique, notez le sujet traité et les expressions qui vous ont marqué, et utilisez-les pour choisir le sujet de la prochaine séance
 - Replacez le temps de pratique à un moment raisonnable, en fonction du déroulement de vos tâches
 
+Articles associés: [Astuces pour continuer les conversations en anglais en ligne — procédure d'apprentissage entre les tâches de télétravail](/sns-affiliate-loop/fr/2026/12/11/online-english-conversation-habit/), [Apprentissage pour une qualification — choix du sujet d'étude et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/qualification-learning-habit/), [Avant de vous inscrire à une école de montage vidéo : 5 points à vérifier — mentions, retours, résiliation et frais supplémentaires](/sns-affiliate-loop/fr/2026/12/09/iteration-069-video-school-checklist/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Guide pour promouvoir une mise en place appropriée du télétravail » : [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (vérifié le 2026-12-11)

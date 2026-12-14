@@ -35,6 +35,8 @@ Setelah diperkenalkan, periksa metode koneksi dan tempat meletakkan, lalu pastik
 - Setelah memperkenalkan, periksa apakah dapat terhubung dan apakah dapat diletakkan di tempatnya
 - Jika koneksi atau tempat meletakkan tidak cocok, tinjau kembali penempatan dan penataan kabel
 
+Artikel terkait: [Pemeriksaan sebelum memakai pointer nirkabel — cek cara koneksi dan pengisian daya](/sns-affiliate-loop/id/2026/12/11/wireless-pointer-checklist/), [Pemeriksaan sebelum memakai lengan mikrofon — tempat pemasangan dan pengecekan panduan mikrofon](/sns-affiliate-loop/id/2026/12/11/microphone-arm-checklist/), [Pemeriksaan sebelum memakai USB flash drive — terminal koneksi dan cakupan penyimpanan](/sns-affiliate-loop/id/2026/12/11/usb-memory-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

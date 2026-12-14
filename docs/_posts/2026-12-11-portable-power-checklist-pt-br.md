@@ -35,6 +35,8 @@ Após introduzir, confirme se os aparelhos a carregar podem realmente ser carreg
 - Após a introdução, confirme se é possível carregar
 - Se houver problemas, ajuste o local de instalação e a organização dos cabos
 
+Artigos relacionados: [Antes de instalar a estação de carregamento — confirme os aparelhos a carregar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/charging-station-checklist/), [Antes de comprar um monitor portátil — confirme a conexão e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/portable-monitor-checklist/), [Antes de introduzir o apontador sem fio — confirme a conexão e o carregamento](/sns-affiliate-loop/pt-br/2026/12/11/wireless-pointer-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

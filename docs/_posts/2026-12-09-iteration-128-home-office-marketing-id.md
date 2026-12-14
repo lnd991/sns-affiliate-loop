@@ -36,6 +36,8 @@ Pemasaran dan akuisisi pelanggan dalam pekerjaan dari rumah atau pekerjaan sampi
 - Integrasikan dengan lingkungan kerja dari rumah dan manajemen waktu
 - Seimbangkan hubungan kepercayaan dengan pemasaran
 
+Artikel terkait: [Pemasaran konten untuk pekerjaan sampingan dari rumah — menyusun penyampaian informasi](/sns-affiliate-loop/id/2026/12/09/iteration-132-home-office-content-marketing/), [Manajemen mutu kerja dari rumah — standar dan pemeriksaan untuk menjaga hasil kerja](/sns-affiliate-loop/id/2026/12/09/iteration-125-home-office-quality/), [Faktur dan pengelolaan pembayaran untuk pekerjaan sampingan — menstabilkan proses hingga dana masuk](/sns-affiliate-loop/id/2026/12/09/iteration-134-home-office-invoicing/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-10)

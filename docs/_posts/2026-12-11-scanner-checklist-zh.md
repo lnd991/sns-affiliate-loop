@@ -35,6 +35,8 @@ image: /assets/img/post-215.svg
 - 导入后，请确认能否连接、能否放置在放置位置
 - 如果连接或放置位置不合适，请重新考虑摆放方式和线缆的走线方式
 
+相关文章: [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-keyboard-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-monitor-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-pointer-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

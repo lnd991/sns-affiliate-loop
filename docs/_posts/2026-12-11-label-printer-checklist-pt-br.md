@@ -35,6 +35,8 @@ Depois de instalar, confirme se a etiqueta adere ao que será identificado e se 
 - Após a instalação, confirme se a etiqueta adere ao que será identificado e se é possível imprimir no tamanho de letra necessário
 - Se o local de aplicação ou o conteúdo impresso não for adequado, reveja o tipo de fita e o conteúdo a imprimir
 
+Artigos relacionados: [Antes de comprar o tapete de cadeira — confirme o tamanho e o material do piso](/sns-affiliate-loop/pt-br/2026/12/11/chair-mat-checklist/), [Antes de adotar a fita dupla-face — confirmar o que colar e onde guardar](/sns-affiliate-loop/pt-br/2026/12/11/double-sided-tape-checklist/), [Antes de adotar a luminária de clipe — onde prender e que área iluminar](/sns-affiliate-loop/pt-br/2026/12/11/clip-light-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

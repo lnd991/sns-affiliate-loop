@@ -55,6 +55,8 @@ Consulte también, en relación con este tema, las medidas contra el phishing en
 - Incluir también medidas contra el envío erróneo de correos, la protección de datos, las copias de seguridad y la eliminación de datos
 - En los equipos de teletrabajo, mantener el software actualizado y adoptar medidas contra el malware
 
+Artículos relacionados: [Protección contra el phishing en el teletrabajo — medidas mínimas para protegerse](/sns-affiliate-loop/es/2026/12/09/iteration-076-home-office-fraud/), [Cambio de línea de fibra óptica para el teletrabajo y trámites administrativos — lista de comprobación para cambiar de operador](/sns-affiliate-loop/es/2026/12/09/iteration-082-home-office-line-switch/), [Selección de la línea y el Wi-Fi para el trabajo desde casa: estabilidad y seguridad a la vez](/sns-affiliate-loop/es/2026/12/09/iteration-139-home-office-network/)
+
 ## Referencias
 
 - Ministerio de Asuntos Internos y Comunicaciones de Japón «Sitio web de ciberseguridad para la ciudadanía»: [Sitio web de ciberseguridad para la ciudadanía](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (verificado: 2026-12-09)

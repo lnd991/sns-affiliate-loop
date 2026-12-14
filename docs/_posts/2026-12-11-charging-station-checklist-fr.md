@@ -35,6 +35,8 @@ Après l'installation, vérifiez si les appareils à charger peuvent être posé
 - Après l'installation, vérifiez si les appareils à charger peuvent être posés et si la charge commence
 - Si l'emplacement ne convient pas, ajustez la position
 
+Articles associés: [Vérifications avant l'installation d'un onduleur (UPS) — appareils à raccorder et emplacement](/sns-affiliate-loop/fr/2026/12/11/ups-checklist/), [Répartiteur HDMI avant l'installation — vérifiez les appareils à connecter et les sorties](/sns-affiliate-loop/fr/2026/12/11/hdmi-splitter-checklist/), [Interface audio avant achat — vérifiez les entrées et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/audio-interface-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

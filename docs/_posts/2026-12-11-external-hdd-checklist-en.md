@@ -35,6 +35,8 @@ After introducing it, check that it can be connected correctly according to the 
 - After introducing it, check that it can be connected correctly
 - If it does not fit or cable routing is difficult, adjust the placement and wiring
 
+Related articles: [External SSD before you buy — checking the connector and what you will store](/sns-affiliate-loop/en/2026/12/11/external-ssd-checklist/), [KVM switch before you buy — checking devices to connect and how to switch](/sns-affiliate-loop/en/2026/12/11/kvm-switch-checklist/), [Checking an external DVD drive before you buy — the discs you read and how you connect it](/sns-affiliate-loop/en/2026/12/11/external-dvd-drive-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

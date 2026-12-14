@@ -35,6 +35,8 @@ Once you have it, actually stick it and check how it peels off and the condition
 - After you get it, actually stick it and check how it peels off and the condition of the surface
 - If it is hard to stick, reconsider the range of where you'll stick it
 
+Related articles: [Drawing template before you buy — checking the shapes you'll use and the hole sizes](/sns-affiliate-loop/en/2026/12/11/drawing-template-checklist/), [Drawing paper before you buy — checking what you'll draw and paper thickness](/sns-affiliate-loop/en/2026/12/11/drawing-paper-checklist/), [Book covers before you buy — checking the books to wrap and putting them on and taking them off](/sns-affiliate-loop/en/2026/12/11/book-cover-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

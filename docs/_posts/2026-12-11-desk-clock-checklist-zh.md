@@ -35,6 +35,8 @@ image: /assets/img/post-209.svg
 - 引入后，请确认从坐着的位置是否能看清时间，以及时间是否准确
 - 如果看不清，请调整摆放位置
 
+相关文章: [购买挂钟前确认 — 安装位置与显示的确认](/sns-affiliate-loop/zh-cn/2026/12/12/wall-clock-checklist/), [购买除湿机前确认 — 摆放位置与水箱处理](/sns-affiliate-loop/zh-cn/2026/12/11/dehumidifier-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-fan-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

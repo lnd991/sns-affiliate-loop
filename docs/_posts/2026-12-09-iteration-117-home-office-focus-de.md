@@ -44,6 +44,8 @@ Mit dem Wechsel ins Homeoffice fällt die Dämpfung der Konzentration durch die 
 - Multitasking vermeiden und mit Phasenaufteilung die Konzentration unterstützen
 - Mit Erholung und Rückblick nach der Konzentration die Konzentrationsfähigkeit dauerhaft steigern
 
+Ähnliche Artikel: [Kundenbetreuung im Homeoffice – Kommunikation und Dokumentation, die Vertrauen erhalten](/sns-affiliate-loop/de/2026/12/09/iteration-127-home-office-client/), [Gesamtdesign des Arbeitsumfelds im Homeoffice – ein Ort für Konzentration und Kreativität](/sns-affiliate-loop/de/2026/12/09/iteration-122-home-office-environment/), [Motivation im Homeoffice erhalten – Systeme, die den Antrieb bewahren](/sns-affiliate-loop/de/2026/12/09/iteration-136-home-office-motivation/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur angemessenen Einführung und Umsetzung von Telearbeit“: [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (geprüft am: 2026-12-10)

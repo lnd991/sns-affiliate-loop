@@ -35,6 +35,8 @@ image: /assets/img/post-424.svg
 - 粘贴后确认是否浮起、盖子是否能合上
 - 如果浮起，就擦拭粘贴面后再贴一次
 
+相关文章: [理线槽的导入前确认 — 安装方式与穿过的电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tray-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cellophane-tape-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

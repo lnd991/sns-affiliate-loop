@@ -35,6 +35,8 @@ Setelah dipasang, periksa apakah pelindung dapat ditempelkan pada layar perangka
 - Setelah dipasang, periksa apakah pelindung dapat ditempelkan pada layar perangkat yang dituju
 - Jika perlu ditempel ulang, tinjau kembali langkah pemasangannya
 
+Artikel terkait: [Pemeriksaan sebelum memasang sakelar KVM — periksa perangkat yang dihubungkan dan cara beralih](/sns-affiliate-loop/id/2026/12/11/kvm-switch-checklist/), [Pemeriksaan sebelum membeli headphone — cara memakai dan perangkat yang didukung](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/), [Catatan dan rekaman rapat daring — langkah pemeriksaan sebelum memakai perekam suara](/sns-affiliate-loop/id/2026/12/11/voice-recorder-meeting-notes-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

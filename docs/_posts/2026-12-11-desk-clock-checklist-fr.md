@@ -35,6 +35,8 @@ Après l'installation, vérifiez que l'heure est visible depuis la position assi
 - Après l'installation, vérifiez que l'heure est visible depuis la position assise et que l'heure est exacte
 - Si elle est difficile à voir, ajustez l'emplacement
 
+Articles associés: [Calendrier de bureau avant l'installation — vérifiez l'emplacement et l'affichage](/sns-affiliate-loop/fr/2026/12/11/desk-calendar-checklist/), [Panneau de séparation pour bureau avant l'installation — vérifiez l'emplacement et la taille](/sns-affiliate-loop/fr/2026/12/11/desk-partition-checklist/), [Étagère de bureau avant l'achat — vérifiez ce que vous rangez et l'installation](/sns-affiliate-loop/fr/2026/12/11/desk-shelf-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

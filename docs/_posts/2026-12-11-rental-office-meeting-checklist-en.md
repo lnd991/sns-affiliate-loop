@@ -35,6 +35,8 @@ When you have finished using the space, check the condition of the facilities an
 - Confirm the provider's conditions for using the address, and do not provide guidance beyond the permitted scope
 - After use, check the facilities and the hours used, and keep a record
 
+Related articles: [Virtual office before you use it — checking address use and mail forwarding](/sns-affiliate-loop/en/2026/12/11/virtual-office-address-checklist/), [Rental space before you book — choosing a venue for a small gathering](/sns-affiliate-loop/en/2026/12/11/rental-space-checklist/), [Internet fax usage steps — items to check before sending and receiving](/sns-affiliate-loop/en/2026/12/11/internet-fax-usage-checklist/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for promoting appropriate telework": [Page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (checked: 2026-12-11)

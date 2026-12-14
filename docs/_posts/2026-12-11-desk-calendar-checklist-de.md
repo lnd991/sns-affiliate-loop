@@ -35,6 +35,8 @@ Nach der Anschaffung prüfen Sie, ob Datum und Schrift vom Aufstellort aus lesba
 - Nach der Anschaffung prüfen, ob Datum und Schrift vom Aufstellort aus lesbar sind und ob sich das Umblättern leicht bedienen lässt
 - Wenn es schwer zu lesen ist, die Position justieren; wenn die Blätterrichtung unpraktisch ist, die Ausrichtung überdenken
 
+Ähnliche Artikel: [Checks vor der Anschaffung eines Monitorständers – Höhe und Aufstellort prüfen](/sns-affiliate-loop/de/2026/12/11/monitor-riser-checklist/), [Checks vor der Anschaffung einer Schreibtisch-Trennwand – Aufstellort und Größe prüfen](/sns-affiliate-loop/de/2026/12/11/desk-partition-checklist/), [Vor der Anschaffung einer Steckdosenleiste – anzuschließende Geräte und Aufstellort prüfen](/sns-affiliate-loop/de/2026/12/11/power-tap-checklist/)
+
 ## Quellen
 
 - Japanische Verbraucherbehörde (Consumer Affairs Agency) „Zum Gesetz gegen unzulässige Werbung usw.“: [Seite](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (geprüft am: 2026-12-11)

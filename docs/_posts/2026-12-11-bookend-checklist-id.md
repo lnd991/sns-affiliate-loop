@@ -35,6 +35,8 @@ Setelah memasangnya, periksa apakah buku miring saat ditata. Jika miring, tinjau
 - Setelah memasang, periksa apakah buku miring saat ditata
 - Jika miring, tinjau kembali cara menata buku dan posisi pemasangan
 
+Artikel terkait: [Sebelum memasang penyangga tablet — periksa ukuran dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/tablet-stand-checklist/), [Sebelum memakai tempat pena — periksa benda yang ditaruh dan ukurannya](/sns-affiliate-loop/id/2026/12/11/pen-holder-checklist/), [Sebelum menggunakan pembersih genggam — periksa area yang disedot dan tempat meletakkan](/sns-affiliate-loop/id/2026/12/11/handheld-cleaner-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

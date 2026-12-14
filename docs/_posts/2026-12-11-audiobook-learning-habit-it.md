@@ -34,6 +34,8 @@ Terminato l'ascolto, rivedi i punti annotati e scegli una formulazione o una pro
 - Dopo l'ascolto rivedere gli appunti e scegliere un elemento utile per il lavoro
 - Per i contenuti che richiedono una verifica accurata, controllare il punto corrispondente sul libro originale
 
+Articoli simili: [Come continuare le conversazioni in inglese online: procedura di apprendimento tra un impegno e l'altro del lavoro da casa](/sns-affiliate-loop/it/2026/12/11/online-english-conversation-habit/), [Abitudini di apprendimento per il lavoro da casa e le attività secondarie — come ritagliare il tempo per continuare a imparare](/sns-affiliate-loop/it/2026/12/09/iteration-114-home-office-learning/), [Continuare a imparare con gli e-book — lettura e appunti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/11/ebook-learning-habit/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Informazioni sul telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (verificato il: 2026-12-11)

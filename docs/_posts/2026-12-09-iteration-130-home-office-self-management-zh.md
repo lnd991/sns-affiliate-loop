@@ -37,6 +37,8 @@ image: /assets/img/post-130.svg
 - 与居家环境和压力管理结合起来
 - 以自我管理和持续力，实现可持续的居家工作
 
+相关文章: [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-125-home-office-quality/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-135-home-office-security-policy/), [副业发票与付款管理 — 稳定回款流程](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-134-home-office-invoicing/)
+
 ## 参考资料
 
 - 日本厚生劳动省“远程办公适当导入与实施推进指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-10)

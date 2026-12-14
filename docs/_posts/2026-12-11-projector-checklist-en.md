@@ -35,6 +35,8 @@ After introducing it, check the installation location, connection method, and ho
 - After introducing one, check the installation location, connection method, and how to take power
 - If it does not suit, reconsider the placement and connection procedure
 
+Related articles: [Security key before you buy — checking supported services and connection method](/sns-affiliate-loop/en/2026/12/11/security-key-checklist/), [Ring light pre-install checklist — checking placement and how to adjust brightness](/sns-affiliate-loop/en/2026/12/11/ring-light-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

@@ -35,6 +35,8 @@ Setelah dipasang, pastikan pengisian daya dimulai saat perangkat diletakkan. Jik
 - Setelah dipasang, pastikan pengisian daya dimulai saat perangkat diletakkan
 - Jika tempat meletakkannya tidak sesuai, sesuaikan posisinya
 
+Artikel terkait: [Memeriksa sebelum memakai stasiun pengisian daya — periksa perangkat yang diisi daya dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/charging-station-checklist/), [Pemeriksaan sebelum memperkenalkan casing tablet — memastikan ukuran yang didukung dan cara memasukkan](/sns-affiliate-loop/id/2026/12/11/tablet-case-checklist/), [Pemeriksaan sebelum memasang proyektor — memeriksa tempat meletakkan dan cara menyambung](/sns-affiliate-loop/id/2026/12/11/projector-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi dan peraturan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

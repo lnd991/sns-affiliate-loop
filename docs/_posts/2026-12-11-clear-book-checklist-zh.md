@@ -35,6 +35,8 @@ image: /assets/img/post-333.svg
 - 导入后确认是否方便从口袋取放、封面是否容易闭合
 - 担心翘起或偏移时，重新检查一个口袋放入的量和分类方式
 
+相关文章: [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-holder-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clipboard-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-folder-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

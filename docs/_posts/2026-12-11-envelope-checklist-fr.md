@@ -35,6 +35,8 @@ Avant de coller, vérifiez que les coins des documents ne sont pas pliés et que
 - Avant de coller, vérifiez que les documents ne sont pas pliés et que la marge de colle suffit
 - Avec une fenêtre, vérifiez la position de la suscription ; en cas d'erreur, fixez d'abord la position pour la suivante
 
+Articles associés: [Enveloppes matelassées avant l'achat — vérifier le contenu et la façon de sceller](/sns-affiliate-loop/fr/2026/12/11/cushion-envelope-checklist/), [Entrepôt logistique avant utilisation — vérifiez le stockage et l'expédition](/sns-affiliate-loop/fr/2026/12/11/logistics-warehouse-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

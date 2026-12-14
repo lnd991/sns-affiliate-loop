@@ -39,6 +39,8 @@ Nach dem Unterricht prüfen Sie die notierten Ausdrücke und legen bis zum näch
 - Während des Unterrichts den Zustand von Verstehen und Sprechen prüfen und unklare Ausdrücke notieren
 - Nach dem Unterricht die notierten Ausdrücke durchsehen und die Wendungen für den nächsten Unterricht festlegen
 
+Ähnliche Artikel: [Mit E-Books beim Lernen dranbleiben – Lesen und Notizen bei der Heimarbeit](/sns-affiliate-loop/de/2026/12/11/ebook-learning-habit/), [Sprechen mit Englisch-Apps üben – Prüfschritte zum Dranbleiben](/sns-affiliate-loop/de/2026/12/11/english-app-practice-habit/), [Lerngewohnheiten für Homeoffice und Nebenjob – wie man Zeit zum Weiterlernen findet](/sns-affiliate-loop/de/2026/12/09/iteration-114-home-office-learning/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Informationen zu Telearbeit“: [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (geprüft am: 2026-12-11)

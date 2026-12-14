@@ -35,6 +35,8 @@ Después de introducirlo, colóquelo en el lugar decidido y compruebe si se cone
 - Después de la introducción, compruebe que la ubicación y el método de conexión siguen el procedimiento
 - Si el cable estorba, ajuste dónde colocar el cableado
 
+Artículos relacionados: [Antes de introducir un monitor portátil: método de conexión y ubicación](/sns-affiliate-loop/es/2026/12/11/portable-monitor-checklist/), [Comprobaciones antes de instalar un brazo para micrófono: ubicación de montaje y confirmación del micrófono indicado](/sns-affiliate-loop/es/2026/12/11/microphone-arm-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

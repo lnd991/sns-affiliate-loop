@@ -50,6 +50,8 @@ En lien avec ce sujet, reportez-vous également à « Lumière bleue et soins de
 - Le jour, utilisez la lumière naturelle ; la nuit, combinez une lampe de bureau et un éclairage indirect
 - Faites une pause toutes les 20 minutes, veillez au clignement des yeux, et consultez si la douleur persiste
 
+Articles associés: [Fatigue oculaire en télétravail — lunettes anti-lumière bleue et usage de l'écran](/sns-affiliate-loop/fr/2026/12/09/iteration-099-home-office-blue-light/), [Chaise de bureau pour le télétravail et ergonomie — confort d'assise et attention au corps](/sns-affiliate-loop/fr/2026/12/09/iteration-091-home-office-chair/)
+
 ## Références
 
 - Ministère japonais de la Santé, du Travail et des Affaires sociales « Lignes directrices pour la gestion de l'hygiène du travail lors du travail sur équipement informatique » : [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (vérifié le 2026-12-09)

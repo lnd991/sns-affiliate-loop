@@ -35,6 +35,8 @@ Après l'installation, installez l'ordinateur portable et vérifiez que l'évent
 - Après l'installation, vérifiez que l'évent d'air n'est pas obstrué
 - En cas de vacillement, ajustez l'emplacement
 
+Articles associés: [Étui pour tablette avant l'achat — vérifiez la taille compatible et le mode d'insertion](/sns-affiliate-loop/fr/2026/12/11/tablet-case-checklist/), [Convertisseur de bureau assis-debout — alterner sans effort la position assise et la position debout](/sns-affiliate-loop/fr/2026/12/09/iteration-090-standing-desk-converter/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

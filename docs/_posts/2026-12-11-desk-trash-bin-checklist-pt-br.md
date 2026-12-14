@@ -35,6 +35,8 @@ Depois de introduzir, confirme se ela cabe no local de instalação e se está e
 - Após a introdução, confirme se cabe no local e se é uma posição fácil para descartar o lixo
 - Se atrapalhar, ajuste o local
 
+Artigos relacionados: [Antes de introduzir a divisória de mesa — confirme o local de instalação e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/desk-partition-checklist/), [Antes de introduzir o suporte para tablet — confirme o tamanho e o local de colocação](/sns-affiliate-loop/pt-br/2026/12/11/tablet-stand-checklist/), [Antes de instalar painéis acústicos de absorção sonora — confirme o local de instalação e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/sound-absorption-panel-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

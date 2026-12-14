@@ -35,6 +35,8 @@ Wenn Sie lernen, notieren Sie kurz Tag und Inhalt und halten so den verbleibende
 - Tag und Inhalt des Lernens protokollieren und den verbleibenden Umfang erkennbar halten
 - In arbeitsreichen Wochen auch mit kurzer Zeit das Protokoll fortsetzen
 
+Ähnliche Artikel: [Vorgehen beim Lernen für Qualifikationen – Auswahl des Lernziels und Prüfpunkte](/sns-affiliate-loop/de/2026/12/11/qualification-learning-habit/), [Elektronisches Wörterbuch vor der Anschaffung prüfen – nachzuschlagende Wörter und Aufstellort klären](/sns-affiliate-loop/de/2026/12/11/electronic-dictionary-checklist/), [Lernplan für die Arbeit von zu Hause – Struktur für kontinuierliche Weiterbildung](/sns-affiliate-loop/de/2026/12/09/iteration-140-home-office-learning-plan/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Informationen zu Telearbeit“: [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (geprüft am: 2026-12-11)

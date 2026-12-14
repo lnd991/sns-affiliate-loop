@@ -35,6 +35,8 @@ Once operation has begun, check that the items collected do not exceed the scope
 - Keep the items collected within the scope needed to respond, and decide the storage scope for submitted information
 - If the target timing for a reply does not suit the work, adjust the response process
 
+Related articles: [Registering a domain for a side-job website — steps to check for registration and renewal](/sns-affiliate-loop/en/2026/12/11/domain-registration-checklist/), [Ordering app development — organizing required features and items to check](/sns-affiliate-loop/en/2026/12/11/app-development-ordering-checklist/), [Before putting affiliate advertising in an article — labels, content, and partnership checks](/sns-affiliate-loop/en/2026/12/10/iteration-142-affiliate-advertising-checklist/)
+
 ## References
 
 - Personal Information Protection Commission "Act on the Protection of Personal Information and related rules": [Page](https://www.ppc.go.jp/personalinfo/) (checked: 2026-12-11)

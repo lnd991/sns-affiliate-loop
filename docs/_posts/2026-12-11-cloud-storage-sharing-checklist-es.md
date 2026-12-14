@@ -37,6 +37,8 @@ Una vez iniciado el funcionamiento, revise la configuración de uso compartido c
 - Cuando cambien las personas con quienes se comparte o los responsables, revise la configuración y determine el alcance del uso compartido según el tipo de información
 - Combine los archivos en la nube con la copia de seguridad en el terminal para disponer de un medio de recuperación
 
+Artículos relacionados: [Gestión del coste de impresión en el teletrabajo: cómo elegir la tinta y procedimiento de comprobación](/sns-affiliate-loop/es/2026/12/11/printer-ink-cost-management/), [Copia de seguridad y recuperación del PC para el teletrabajo: proteger los datos y prepararse ante problemas repentinos](/sns-affiliate-loop/es/2026/12/09/iteration-081-home-office-backup/), [Mantenimiento del PC en el teletrabajo: polvo, calor y espacio libre](/sns-affiliate-loop/es/2026/12/09/iteration-100-home-office-pc-maintenance/)
+
 ## Referencias
 
 - Comisión de Protección de Datos Personales de Japón: [Página](https://www.ppc.go.jp/) (verificado: 2026-12-11)

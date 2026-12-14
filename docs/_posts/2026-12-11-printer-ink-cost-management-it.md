@@ -43,6 +43,8 @@ Per rendere visibili i costi dell'inchiostro si registrano il mese e l'importo d
 - Nella scelta dell'inchiostro verificare modelli compatibili, indicazione del prezzo, condizioni di spedizione e condizioni di garanzia e reso
 - Trattare l'indicazione del residuo come riferimento e, prima delle stampe importanti, controllare e preparare un ricambio
 
+Articoli simili: [Affaticamento degli occhi nel lavoro da casa — filtro per la luce blu e come guardare lo schermo](/sns-affiliate-loop/it/2026/12/09/iteration-099-home-office-blue-light/), [Rivedere la postazione di lavoro — controllare periodicamente l'ambiente di lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-110-home-office-workstation-assessment/), [PC portatile o desktop per il lavoro da casa — come scegliere in base all'uso](/sns-affiliate-loop/it/2026/12/09/iteration-078-home-office-pc-choice/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

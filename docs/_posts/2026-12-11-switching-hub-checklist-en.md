@@ -35,6 +35,8 @@ After installation, connect the devices and check whether they connect and wheth
 - After installation, connect the devices and confirm whether they connect and fit in the placement
 - If they do not connect, review the connection method
 
+Related articles: [Mesh Wi-Fi before you buy — checking placement and the devices to connect](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/), [Fixed IP and dedicated VPN before you use them — remote access to your home network](/sns-affiliate-loop/en/2026/12/11/fixed-ip-vpn-checklist/), [Using a VPN for remote work — steps to check before connecting](/sns-affiliate-loop/en/2026/12/11/vpn-for-remote-work-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

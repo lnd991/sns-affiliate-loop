@@ -35,6 +35,8 @@ image: /assets/img/post-233.svg
 - 导入后，请确认是否能放入放置位置，以及是否不易倒下
 - 如果碍事，请调整放置位置
 
+相关文章: [桌面镜子导入前确认 — 放置位置与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mirror-checklist/), [桌面日历导入前确认 — 放置位置与显示确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-calendar-checklist/), [桌面垃圾桶引入前确认 — 尺寸与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/desk-trash-bin-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -35,6 +35,8 @@ image: /assets/img/post-320.svg
 - 导入后把文件立起来，确认是否能不倒而收纳、是否容易取出
 - 若容易倒下，就调整放入的文件数量
 
+相关文章: [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/box-file-checklist/), [扁平文件夹的导入前确认 — 装订的文件与装订件的确认](/sns-affiliate-loop/zh-cn/2026/12/11/flat-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/hole-punch-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

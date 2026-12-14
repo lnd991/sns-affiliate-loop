@@ -35,6 +35,8 @@ Sobald der Auftrag begonnen hat, prüfen Sie, ob Menge der Sendungen und Adressd
 - Menge der Sendungen und Adressdaten auf Übereinstimmung mit den Vorgaben prüfen
 - Adressdaten nur im geschäftlich erforderlichen Umfang teilen und den Umgang mit nicht mehr benötigten Daten überprüfen
 
+Ähnliche Artikel: [Ablauf der Beauftragung eines Datenerfassungsdienstes – Leistungsumfang prüfen und vorgehen](/sns-affiliate-loop/de/2026/12/11/data-entry-outsourcing-checklist/), [Lohnabrechnung auslagern – Leistungsumfang prüfen und Vorgehen](/sns-affiliate-loop/de/2026/12/11/payroll-outsourcing-checklist/), [App-Entwicklung beauftragen – Funktionen ordnen und Prüfpunkte festlegen](/sns-affiliate-loop/de/2026/12/11/app-development-ordering-checklist/)
+
 ## Quellen
 
 - Japanische Kommission für den Schutz personenbezogener Daten (Personal Information Protection Commission) „Gesetz zum Schutz personenbezogener Daten u. a.“: [Seite](https://www.ppc.go.jp/personalinfo/) (geprüft am: 2026-12-11)

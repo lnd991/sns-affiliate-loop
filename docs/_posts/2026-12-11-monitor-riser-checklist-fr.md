@@ -35,6 +35,8 @@ Après l'installation, posez le moniteur dessus et vérifiez la hauteur de l'éc
 - Après l'installation, posez le moniteur dessus et vérifiez la hauteur de l'écran et la stabilité
 - S'il vacille, ajustez son emplacement
 
+Articles associés: [Plateau de clavier avant l'achat — vérifiez l'emplacement de montage et la hauteur](/sns-affiliate-loop/fr/2026/12/11/keyboard-tray-checklist/), [Support de casque avant l'achat — vérifiez l'emplacement et la taille](/sns-affiliate-loop/fr/2026/12/11/headphone-stand-checklist/), [Aspirateur portatif avant l'achat — vérifiez la zone d'aspiration et l'emplacement](/sns-affiliate-loop/fr/2026/12/11/handheld-cleaner-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

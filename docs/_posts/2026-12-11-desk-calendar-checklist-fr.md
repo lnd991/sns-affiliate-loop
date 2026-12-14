@@ -35,6 +35,8 @@ Après l'installation, vérifiez si la date et les caractères sont lisibles dep
 - Après l'installation, vérifiez si la date et les caractères sont lisibles depuis l'endroit où vous l'avez posé, et si la manipulation pour tourner les pages est aisée
 - Si l'affichage est difficile à voir, ajustez sa position ; si le sens dans lequel tourner les pages est inconfortable, reconsidérez son orientation
 
+Articles associés: [Ventilateur de bureau avant l'installation — vérifiez l'emplacement et l'orientation du flux d'air](/sns-affiliate-loop/fr/2026/12/11/desk-fan-checklist/), [Chauffe-bureau avant l'achat — vérifier l'emplacement et l'alimentation](/sns-affiliate-loop/fr/2026/12/11/desk-heater-checklist/), [Miroir de bureau avant l'introduction — vérification de l'emplacement et de la taille](/sns-affiliate-loop/fr/2026/12/11/desk-mirror-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

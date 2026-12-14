@@ -35,6 +35,8 @@ Cuando empiece el desarrollo, compruebe si las funciones necesarias se han prepa
 - Para añadir o cambiar funciones, confirme antes de solicitarlo el alcance y las condiciones de precio
 - Revise también el flujo de respuesta a las consultas después de la publicación
 
+Artículos relacionados: [Procedimiento para encargar la producción de vídeo: preparación del objetivo y los materiales, y puntos de comprobación](/sns-affiliate-loop/es/2026/12/11/video-production-ordering-checklist/), [Procedimiento para encargar la externalización del cálculo de nómina: comprobación del alcance del trabajo y cómo proceder](/sns-affiliate-loop/es/2026/12/11/payroll-outsourcing-checklist/), [Procedimiento para encargar tarjetas de visita para el trabajo — comprobar la información indicada y los datos de entrega](/sns-affiliate-loop/es/2026/12/11/business-card-ordering-checklist/)
+
 ## Referencias
 
 - Ministerio de Salud, Trabajo y Bienestar de Japón «Guía para promover la introducción y aplicación adecuadas del teletrabajo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado: 2026-12-11)

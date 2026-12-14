@@ -39,6 +39,8 @@ Domain tidak selesai setelah didapatkan. Karena bisa jadi tidak dapat dipakai la
 - Saat mendaftar, periksa cakupan publikasi informasi pendaftar, email kontak, metode pembayaran, dan masa pendaftaran
 - Catat tenggat perpanjangan dan kelola dengan baik, serta segera urus prosesnya jika informasi pendaftaran berubah
 
+Artikel terkait: [Memulai usaha sampingan di rumah — persiapan membuka usaha dan langkah pertama](/sns-affiliate-loop/id/2026/12/09/iteration-118-home-office-side-business/), [Prosedur menyunting dan mengoreksi tulisan — item pemeriksaan untuk merapikan tulisan kerja](/sns-affiliate-loop/id/2026/12/11/proofreading-writing-checklist/)
+
 ## Referensi
 
 - JPRS (Japan Registry Services), «Panduan layanan nama domain JP»: [Halaman](https://jprs.jp/) (diperiksa: 2026-12-11)

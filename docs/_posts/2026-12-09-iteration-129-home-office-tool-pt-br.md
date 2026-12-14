@@ -37,6 +37,8 @@ No trabalho em casa, inclusive no home office e em atividades paralelas, o uso d
 - Integre ao ambiente doméstico e à gestão do tempo
 - Aumente a produtividade com o uso das ferramentas
 
+Artigos relacionados: [Produtividade e qualidade no home office — como estruturar o trabalho para gerar resultados](/sns-affiliate-loop/pt-br/2026/12/09/iteration-123-home-office-productivity/), [Colaboração em equipes remotas — regras de comunicação, compartilhamento e reuniões](/sns-affiliate-loop/pt-br/2026/12/09/iteration-131-home-office-collaboration/), [Manter a motivação no home office — mecanismos para preservar o ânimo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-136-home-office-motivation/)
+
 ## Referências
 
 - IPA (Agência de Promoção da Indústria de TI e Informação do Japão), «Diretrizes de segurança da informação para pequenas e médias empresas»: [Página](https://www.ipa.go.jp/security/guide/sme/about.html) (verificado em: 2026-12-10)

@@ -35,6 +35,8 @@ Una vez introducida, péguela de verdad y compruebe si el extremo se encuentra c
 - Después de introducirla, péguela de verdad y compruebe si el extremo se encuentra con facilidad y si encaja con la superficie sobre la que se pega
 - Si cuesta encontrar el extremo, revise la referencia de la longitud que hay que cortar
 
+Artículos relacionados: [Cinta adhesiva de tela: comprobaciones antes de introducirla](/sns-affiliate-loop/es/2026/12/11/cloth-tape-checklist/), [Tablero de corcho: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/cork-board-checklist/), [Papel de copia: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/copy-paper-checklist/)
+
 ## Referencias
 
 - Agencia del Consumidor de Japón «Ley de indicación justa de premios y normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado: 2026-12-11)

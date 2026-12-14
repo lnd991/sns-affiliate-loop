@@ -35,6 +35,8 @@ Depois de adotar, coloque-o no local definido e confirme se ele se conecta aos a
 - Depois de adotar, confirme se o local e o método de conexão seguem o procedimento
 - Se o cabo atrapalhar, ajuste onde ele fica
 
+Artigos relacionados: [Antes de comprar um gimbal para smartphone — confirme o aparelho e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-gimbal-checklist/), [Antes de comprar um fone de ouvido — confirme a facilidade de colocação e o armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/earphone-checklist/), [Antes de instalar o braço de microfone — local de fixação e informações do microfone](/sns-affiliate-loop/pt-br/2026/12/11/microphone-arm-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

@@ -45,6 +45,8 @@ image: /assets/img/post-101.svg
 - መስኖና የቅጠል እንክብካቤን በማይጨናነቅ ድግግሞሽ ይቀጥሉ
 - ለአየር ጥራት አየር ማደስን ቅድሚያ ይስጡ፤ የተክሎችን ተጽዕኖ አትገምቱ
 
+ተዛማጅ ጽሑፎች: [በቤት ውስጥ ሥራ የርቀት መሣሪያዎችን መጠቀም — በዓላማ መምረጥና ማስጠምዘዝ](/sns-affiliate-loop/am/2026/12/09/iteration-129-home-office-tool/), [በቤት ውስጥ ሥራ የዲጂታል ዲቶክስ — ስክሪንና የእረፍት ጊዜ ሚዛን](/sns-affiliate-loop/am/2026/12/09/iteration-137-home-office-digital-detox/), [የቤት ውስጥ ሥራ ጭንቀት አያያዝ — የአእምሮና የአካል ጤናን ለመጠበቅ የሚረዳ ኑሮ](/sns-affiliate-loop/am/2026/12/09/iteration-124-home-office-stress/)
+
 ## ምንጮች
 
 - የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «በመረጃ መሣሪያ ሥራ ላይ የሙያ ጤና አስተዳደር መመሪያ»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (የተረጋገጠበት ቀን: 2026-12-09)

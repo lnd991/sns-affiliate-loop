@@ -35,6 +35,8 @@ Após começar a vender, confirme se o fluxo do pedido até o envio ocorre confo
 - Após a abertura, confirmar se o fluxo do pedido até o envio ocorre conforme exibido
 - Revisar também o atendimento a dúvidas e o escopo de armazenamento dos dados pessoais
 
+Artigos relacionados: [Pedido em gráfica online — preparação dos dados do original e itens a confirmar](/sns-affiliate-loop/pt-br/2026/12/11/online-printing-checklist/), [Confirmação antes de usar contratos eletrônicos — como conduzir o trabalho contratual e itens a verificar](/sns-affiliate-loop/pt-br/2026/12/11/electronic-contract-checklist/), [O processo de revisão e correção de textos — itens de verificação para aprimorar textos de trabalho](/sns-affiliate-loop/pt-br/2026/12/11/proofreading-writing-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

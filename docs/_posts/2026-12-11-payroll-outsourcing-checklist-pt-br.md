@@ -35,6 +35,8 @@ Depois de iniciar a solicitação, confirme se a troca de informações se encai
 - Se o escopo das tarefas mudar, confirme o escopo e as condições de preço antes de fazer a solicitação
 - Trate os dados pessoais apenas dentro do escopo necessário para o trabalho e reveja o tratamento das informações que não forem mais necessárias
 
+Artigos relacionados: [Como solicitar serviços de entrada de dados — confirmar o escopo e conduzir o pedido](/sns-affiliate-loop/pt-br/2026/12/11/data-entry-outsourcing-checklist/), [Preparação de formulário de contato — campos e procedimento de verificação de dados pessoais](/sns-affiliate-loop/pt-br/2026/12/11/inquiry-form-checklist/), [Antes de comprar uma pasta de documentos — confirme o mecanismo de fixação e a forma de retirar as folhas](/sns-affiliate-loop/pt-br/2026/12/11/document-file-checklist/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Trabalho secundário e simultâneo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificado em: 2026-12-11)

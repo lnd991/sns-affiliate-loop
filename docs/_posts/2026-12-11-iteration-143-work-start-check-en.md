@@ -46,6 +46,8 @@ Fix the checklist items somewhere visible, such as a paper memo or a sticky note
 - If something is wrong, decide a next step for each item in advance, such as reconnecting or switching
 - Split items into daily checks and weekly checks, and fix the checklist somewhere visible
 
+Related articles: [Home-office quality management — standards and checks to protect deliverables](/sns-affiliate-loop/en/2026/12/09/iteration-125-home-office-quality/), [Client communication for remote work — keeping trust through contact and records](/sns-affiliate-loop/en/2026/12/09/iteration-127-home-office-client/), [The invoice system and expenses for side work — tax points to check](/sns-affiliate-loop/en/2026/12/09/iteration-133-home-office-invoice/)
+
 ## References
 
 - Ministry of Health, Labour and Welfare "Guidelines for labour health management in information equipment work": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (checked: 2026-12-11)

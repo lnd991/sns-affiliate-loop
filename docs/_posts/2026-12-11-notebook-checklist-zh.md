@@ -35,6 +35,8 @@ image: /assets/img/post-279.svg
 - 购买后试着书写，确认是否好写、是否能放进摆放位置
 - 如果不好写，重新审视书写内容的范围
 
+相关文章: [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/zh-cn/2026/12/11/flashcard-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/masking-tape-checklist/), [绘画纸购买前确认 — 绘制内容与纸张厚度](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-paper-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

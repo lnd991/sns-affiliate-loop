@@ -35,6 +35,8 @@ After introducing it, put documents in it and check whether it can be opened and
 - After introducing one, put documents in it and check whether it can be opened and closed and whether it fits in the storage location
 - If it does not fit, reconsider the range of documents to store
 
+Related articles: [Before you buy a clipboard — checking the documents you clip and the size](/sns-affiliate-loop/en/2026/12/11/clipboard-checklist/), [Envelopes before you use them — checking the documents inside and the size](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/), [Document file before you buy — checking the fastener and how you take documents out](/sns-affiliate-loop/en/2026/12/11/document-file-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

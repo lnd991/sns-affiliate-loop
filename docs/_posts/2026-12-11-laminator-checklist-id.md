@@ -35,6 +35,8 @@ Setelah memiliki laminator, laminasi dokumen dan pastikan langkah penggunaannya 
 - Setelah dibeli, laminasi dokumen dan pastikan langkahnya berjalan serta alatnya muat di tempat meletakkan
 - Jika langkahnya sulit dipahami, tinjau kembali cara penggunaannya
 
+Artikel terkait: [Sebelum membeli pemotong kertas — periksa kertas yang dipotong dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/), [Pemeriksaan sebelum memasang stand printer — memastikan printer yang diletakkan dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/printer-stand-checklist/), [Pemeriksaan sebelum membeli binder — dokumen yang dijilid dan ukurannya](/sns-affiliate-loop/id/2026/12/11/binder-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, "Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

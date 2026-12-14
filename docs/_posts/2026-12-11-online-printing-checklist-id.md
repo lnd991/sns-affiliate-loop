@@ -35,6 +35,8 @@ Setelah bahan cetak tiba, periksa apakah ukuran hasil cetak dan isinya sesuai de
 - Setelah barang tiba, periksa apakah ukuran hasil cetak dan isinya sesuai dengan yang ditentukan
 - Simpan data naskah dan isi pesanan untuk pemesanan berikutnya
 
+Artikel terkait: [Prosedur pemesanan jasa entri data — memastikan lingkup pekerjaan dan cara pelaksanaannya](/sns-affiliate-loop/id/2026/12/11/data-entry-outsourcing-checklist/), [Prosedur pemesanan jasa pengiriman surat massal (DM) — pemeriksaan kiriman dan langkah pelaksanaannya](/sns-affiliate-loop/id/2026/12/11/direct-mail-shipping-checklist/), [Prosedur memesan jasa penggajian (payroll outsourcing) — memastikan cakupan pekerjaan dan cara menjalankannya](/sns-affiliate-loop/id/2026/12/11/payroll-outsourcing-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

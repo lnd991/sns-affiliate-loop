@@ -54,6 +54,8 @@ Streben Sie nicht nach perfekter Aufgeräumtheit, sondern priorisieren Sie einen
 - Aufbewahrungsutensilien erst nach dem Messen der zu verstauenden Dinge auswählen
 - Einen Rücklegeplatz für das Arbeitsende festlegen und einmal pro Woche überprüfen
 
+Ähnliche Artikel: [Arbeitsgewohnheiten im Homeoffice – Routinen für den Start und das Ende](/sns-affiliate-loop/de/2026/12/09/iteration-104-home-office-productivity/), [Schreibtischstuhl fürs Homeoffice und Ergonomie – Sitzkomfort und Rücksicht auf den Körper](/sns-affiliate-loop/de/2026/12/09/iteration-091-home-office-chair/), [Druckkosten im Homeoffice verwalten – Tintenauswahl und Prüfschritte](/sns-affiliate-loop/de/2026/12/11/printer-ink-cost-management/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitfaden für die arbeitsmedizinische Verwaltung bei der Arbeit an Informationsgeräten“: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (geprüft am: 2026-12-09)

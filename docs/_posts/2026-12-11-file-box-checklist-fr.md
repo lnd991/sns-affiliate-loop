@@ -35,6 +35,8 @@ Une fois la boîte adoptée, dressez des documents et vérifiez s'ils tiennent s
 - Après l'achat, dressez des documents et vérifiez s'ils tiennent sans tomber et s'ils se retirent facilement
 - S'ils tombent facilement, ajustez la quantité de documents à ranger
 
+Articles associés: [Vérification avant adoption d'une boîte-classeur — montage et emplacement](/sns-affiliate-loop/fr/2026/12/11/box-file-checklist/), [Vérification avant achat d'une chemise transparente — épaisseur des documents et transport](/sns-affiliate-loop/fr/2026/12/11/clear-holder-checklist/), [Vérification avant achat d'une perforatrice — position des trous et gestion des chutes](/sns-affiliate-loop/fr/2026/12/11/hole-punch-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

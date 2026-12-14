@@ -35,6 +35,8 @@ Collez le clip, faites passer les câbles, puis vérifiez qu'ils ne tombent pas.
 - Après l'achat, faites passer les câbles et vérifiez qu'ils ne tombent pas
 - S'ils tombent, nettoyez à nouveau la surface avant de recoller
 
+Articles associés: [Vérification avant achat d'une goulotte de câbles — câbles à faire passer et surface de collage](/sns-affiliate-loop/fr/2026/12/11/cable-cover-checklist/), [Vérification avant achat de ruban adhésif en toile — surface à coller et méthode de coupe](/sns-affiliate-loop/fr/2026/12/11/cloth-tape-checklist/), [Vérification avant achat de papier pour copie — usage et épaisseur du papier](/sns-affiliate-loop/fr/2026/12/11/copy-paper-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

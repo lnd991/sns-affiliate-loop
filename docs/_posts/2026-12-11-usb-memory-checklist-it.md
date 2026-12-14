@@ -35,6 +35,8 @@ Dopo averla introdotta, verificare che funzioni sul dispositivo da collegare e c
 - Dopo l'uso verificare che funzioni sul dispositivo da collegare e che i dati da salvare vi entrino
 - Se la capacità non basta, rivedere l'ambito dei dati da salvare
 
+Articoli simili: [Controllo dell'audio nelle riunioni web — come individuare la causa di un ascolto difficoltoso](/sns-affiliate-loop/it/2026/12/11/iteration-144-web-meeting-audio-check/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

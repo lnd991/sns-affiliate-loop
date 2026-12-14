@@ -35,6 +35,8 @@ Before submitting, count whether the number of receipts matches the number of li
 - Before submitting, count whether the number of receipts matches the number of lines
 - Decide whether fractions are handled per line or in the total
 
+Related articles: [Electronic contracts before you use them — how to proceed and what to check](/sns-affiliate-loop/en/2026/12/11/electronic-contract-checklist/), [Email delivery before you use it — how to run a newsletter and what to check](/sns-affiliate-loop/en/2026/12/11/mail-delivery-checklist/), [Home-office expenses — how much of your PC, desk, and communications costs you can claim](/sns-affiliate-loop/en/2026/12/09/iteration-070-home-office-expenses/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

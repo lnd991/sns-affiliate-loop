@@ -43,6 +43,8 @@ Quando se obtém renda com trabalho em casa ou atividade paralela, a gestão de 
 - Conte com especialistas em tributos, direito e finanças para fazer o tratamento adequado
 - Com base no planejamento financeiro, realize uma gestão sustentável da atividade paralela
 
+Artigos relacionados: [Começar um trabalho paralelo em casa — preparação para abrir o negócio e o primeiro passo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-118-home-office-side-business/), [Domínio para o site do seu negócio paralelo — como registrar e renovar](/sns-affiliate-loop/pt-br/2026/12/11/domain-registration-checklist/), [Despesas do trabalho em casa — até onde é possível declarar PC, mesa e telecomunicações](/sns-affiliate-loop/pt-br/2026/12/09/iteration-070-home-office-expenses/)
+
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Trabalho secundário e paralelo»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (verificado em: 2026-12-10)

@@ -41,6 +41,8 @@ Cuando se muestren los datos de corrección de pruebas, compruebe antes de la im
 - Amplíe los datos de entrega y compruebe que no haya confusiones al leer las letras romanas y los símbolos, y siga las indicaciones de la empresa de impresión sobre el formato
 - En la corrección de pruebas, compruebe carácter por carácter la grafía de los datos de contacto, etc., y tras la recepción compruebe la información indicada y el acabado
 
+Artículos relacionados: [Procedimiento para encargar la entrada de datos externalizada: alcance del trabajo y cómo proceder](/sns-affiliate-loop/es/2026/12/11/data-entry-outsourcing-checklist/), [Revisión y corrección de textos: lista de comprobación para pulir escritos de trabajo](/sns-affiliate-loop/es/2026/12/11/proofreading-writing-checklist/), [Gastos del teletrabajo: hasta qué punto pueden contabilizarse el PC, el escritorio y los gastos de comunicaciones](/sns-affiliate-loop/es/2026/12/09/iteration-070-home-office-expenses/)
+
 ## Referencias
 
 - Comisión de Protección de Información Personal de Japón: [Página](https://www.ppc.go.jp/) (verificado: 2026-12-11)

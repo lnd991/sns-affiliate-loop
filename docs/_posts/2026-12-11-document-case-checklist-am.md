@@ -35,6 +35,8 @@ image: /assets/img/post-238.svg
 - ከመግጠም በኋላ ሰነዶችን አስገብተው መክፈትና መዝጋት ይቻል እንደሆነና በማከማቻ ቦታው ውስጥ ይገባ እንደሆነ ያረጋግጡ
 - ካልገባ የሚከተቡ ሰነዶችን ክልል እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የቢዝነስ ካርድ መያዣ ከመግዛት በፊት ማረጋገጫ — የሚከተቡትን ካርዶችና የማከማቻ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/business-card-case-checklist/), [የቢንደር ከመግዛት በፊት ማረጋገጫ — የሚታሰሩ ሰነዶችና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/binder-checklist/), [የፕሪንተር ማቆሚያ ከመግጠም በፊት ማረጋገጫ — የሚቀመጥ ፕሪንተርና የማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/printer-stand-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

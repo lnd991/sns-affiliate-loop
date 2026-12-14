@@ -44,6 +44,8 @@ Correlati: consulta anche il cambio dell'operatore per la linea in fibra nel lav
 - Rispettare la portata nominale delle prolunghe e prevenire grovigli e pieghe dei cavi
 - In caso di anomalie (odore, deformazione, interruttore che scatta) consultare subito un esperto
 
+Articoli simili: [Scelta della linea e Wi-Fi per il lavoro da casa — conciliare stabilità e sicurezza](/sns-affiliate-loop/it/2026/12/09/iteration-139-home-office-network/), [Passaggio alla fibra ottica e pratiche amministrative per il lavoro da casa — lista di controllo per il cambio operatore](/sns-affiliate-loop/it/2026/12/09/iteration-082-home-office-line-switch/), [Uso della VPN per il lavoro da casa: procedura da verificare prima della connessione](/sns-affiliate-loop/it/2026/12/11/vpn-for-remote-work-checklist/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la gestione dell'igiene del lavoro nel lavoro con apparecchiature informatiche»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (verificato il: 2026-12-10)

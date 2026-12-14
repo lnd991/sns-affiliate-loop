@@ -35,6 +35,8 @@ Depois de adquirir, conecte ao aparelho e confirme se o som sai e se é possíve
 - Após adquirir, conecte ao aparelho e confirme se o som sai e se é possível usá-lo
 - Se não for possível conectar, reveja os aparelhos compatíveis e a forma de conexão
 
+Artigos relacionados: [Compartilhamento de arquivos no home office — passos de confirmação antes de usar armazenamento em nuvem](/sns-affiliate-loop/pt-br/2026/12/11/cloud-storage-sharing-checklist/), [Antes de usar um PC usado no trabalho — confirmar os requisitos e o prazo de suporte do Windows 11](/sns-affiliate-loop/pt-br/2026/12/09/iteration-066-used-pc-windows11/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

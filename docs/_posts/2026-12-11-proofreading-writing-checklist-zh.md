@@ -35,6 +35,8 @@ image: /assets/img/post-162.svg
 - 将事实关系的确认与文章的确认分开进行，修正后通读
 - 面向客户的文章，最后确认顺序是否能传达给对方
 
+相关文章: [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/online-shop-setup-checklist/), [AI 文章创作工具的确认步骤 — 草稿的出处确认与事实核查](/sns-affiliate-loop/zh-cn/2026/12/11/ai-article-writing-checklist/), [委托外包工作前的确认流程 — 整理要求、工期与修改条件](/sns-affiliate-loop/zh-cn/2026/12/11/freelance-work-ordering-checklist/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

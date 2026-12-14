@@ -35,6 +35,8 @@ Wenn Sie den Versand beginnen, prüfen Sie, ob die Empfängerliste im Rahmen der
 - Empfänger auf den Rahmen der Einwilligung beschränken, Daten sorgfältig behandeln und bei unklarer Herkunft den Versand überdenken
 - Bei Abmeldewunsch nach dem mitgeteilten Verfahren vorgehen
 
+Ähnliche Artikel: [Internet-Fax nutzen – Prüfpunkte vor dem Senden und Empfangen](/sns-affiliate-loop/de/2026/12/11/internet-fax-usage-checklist/), [Lektorat und Korrekturlesen von Texten – Prüfpunkte für geschäftliche Texte](/sns-affiliate-loop/de/2026/12/11/proofreading-writing-checklist/)
+
 ## Quellen
 
 - Japanische Kommission für den Schutz personenbezogener Daten (Personal Information Protection Commission) „Gesetz zum Schutz personenbezogener Daten usw.“: [Seite](https://www.ppc.go.jp/personalinfo/) (geprüft am: 2026-12-11)

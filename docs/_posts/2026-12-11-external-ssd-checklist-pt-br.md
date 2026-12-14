@@ -35,6 +35,8 @@ Depois de instalar, confirme se ele funciona no aparelho conectado e se os dados
 - Após a instalação, confirme se ele funciona no aparelho conectado e se os dados a salvar cabem
 - Se a capacidade for insuficiente, revise o escopo dos dados a salvar
 
+Artigos relacionados: [Antes de adotar um HDD externo — confirme os dados a salvar e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/external-hdd-checklist/), [Antes de instalar a unidade de DVD externa — confirme os discos a ler e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/external-dvd-drive-checklist/), [Antes de instalar um divisor HDMI — confirme os aparelhos conectados e as saídas](/sns-affiliate-loop/pt-br/2026/12/11/hdmi-splitter-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

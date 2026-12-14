@@ -35,6 +35,8 @@ Une fois le contrat terminé, vérifiez que le site s'affiche et qu'il est acces
 - Vérifiez que l'affichage des tarifs ne diffère pas du montant total réellement à payer
 - Après la publication, vérifiez l'affichage, l'accès avec le domaine personnalisé et le fonctionnement des e-mails et du formulaire, et notez la date limite de renouvellement
 
+Articles associés: [Vérifications avant l'introduction d'un PBX en cloud — procédure de vérification des numéros et des postes internes](/sns-affiliate-loop/fr/2026/12/11/cloud-pbx-checklist/), [Commencer une activité secondaire à domicile — préparation de l'ouverture et premiers pas](/sns-affiliate-loop/fr/2026/12/09/iteration-118-home-office-side-business/), [Contrat avant archivage — vérifier les signatures et la méthode de conservation](/sns-affiliate-loop/fr/2026/12/11/contract-checklist/)
+
 ## Références
 
 - JPRS (Japan Registry Services) : [Page](https://jprs.jp/) (vérifié le 2026-12-11)

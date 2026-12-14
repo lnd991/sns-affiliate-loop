@@ -35,6 +35,8 @@ Dopo l'acquisto muovi la sedia e controlla che il tappetino non si sposti. Se si
 - Dopo l'acquisto muovere la sedia e controllare che il tappetino non si sposti
 - Se si sposta, regolare la posizione
 
+Articoli simili: [Controlli prima di acquistare un cestino per la scrivania — verificare dimensioni e posizione](/sns-affiliate-loop/it/2026/12/11/desk-trash-bin-checklist/), [Controlli prima di installare un supporto per tablet — verifica di dimensioni e posizione](/sns-affiliate-loop/it/2026/12/11/tablet-stand-checklist/), [Controlli prima di introdurre una copertura per tastiera — dimensioni e metodo di applicazione](/sns-affiliate-loop/it/2026/12/11/keyboard-cover-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

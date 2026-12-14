@@ -35,6 +35,8 @@ Dopo l'introduzione calcola un importo reale e verifica i tasti e il display. Se
 - Dopo l'introduzione calcolare un importo reale e verificare i tasti e il display
 - Se il display è difficile da leggere, rivedere l'angolazione
 
+Articoli simili: [Controlli prima di introdurre un portabiglietti da visita — verificare i biglietti da inserire e il luogo di conservazione](/sns-affiliate-loop/it/2026/12/11/business-card-case-checklist/), [Controlli prima di acquistare una taglierina per carta — verificare la carta da tagliare e la posizione](/sns-affiliate-loop/it/2026/12/11/paper-cutter-checklist/), [Verifiche prima di introdurre una plastificatrice: documenti da plastificare e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/laminator-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

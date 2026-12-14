@@ -35,6 +35,8 @@ Dopo l'acquisto, inserisci i materiali di scrittura e controlla che sia facile e
 - Dopo l'acquisto inserire i materiali di scrittura e controllare che sia facile estrarli
 - Se tende a ribaltarsi, regolare il luogo di collocazione
 
+Articoli simili: [Controlli prima di acquistare un portacavi — verificare i cavi da fissare e le posizioni](/sns-affiliate-loop/it/2026/12/11/cable-holder-checklist/), [Controlli prima di acquistare un reggilibri — verificare dimensioni dei libri e posizione](/sns-affiliate-loop/it/2026/12/11/bookend-checklist/), [Controlli prima di introdurre un porta-documenti — verificare i documenti da riporre e le dimensioni](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

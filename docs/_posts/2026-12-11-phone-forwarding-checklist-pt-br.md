@@ -35,6 +35,8 @@ Depois de começar a usar, confirme se o registro dos recados está sendo usado 
 - Registre nos recados o nome do interlocutor, o assunto e o contato para retorno, e use-os para retornar a ligação
 - Revise o horário de atendimento e o tratamento das anotações de recados conforme o fluxo do trabalho
 
+Artigos relacionados: [Procedimento para pedir cartões de visita profissionais — confirme as informações impressas e os dados enviados](/sns-affiliate-loop/pt-br/2026/12/11/business-card-ordering-checklist/), [Como encomendar o desenvolvimento de um aplicativo — organização das funções necessárias e itens a confirmar](/sns-affiliate-loop/pt-br/2026/12/11/app-development-ordering-checklist/), [Antes de usar o envio de e-mails — como conduzir a newsletter e o que confirmar](/sns-affiliate-loop/pt-br/2026/12/11/mail-delivery-checklist/)
+
 ## Referências
 
 - Comissão de Proteção de Informações Pessoais do Japão, «Lei de Proteção de Informações Pessoais etc.»: [Página](https://www.ppc.go.jp/personalinfo/) (verificado em: 2026-12-11)

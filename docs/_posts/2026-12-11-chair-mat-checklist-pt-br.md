@@ -35,6 +35,8 @@ Depois de colocar o tapete, mova a cadeira e confirme que ela não sai do tapete
 - Após a instalação, mova a cadeira e confirme que ela não sai do tapete
 - Se escorregar, ajuste a posição
 
+Artigos relacionados: [Antes de comprar uma etiquetadora — confirme o que será impresso e a fita](/sns-affiliate-loop/pt-br/2026/12/11/label-printer-checklist/), [Antes de comprar o termo-higrômetro — confirme o local de colocação e como ler o visor](/sns-affiliate-loop/pt-br/2026/12/11/thermo-hygrometer-checklist/), [Antes de adquirir o timer de cozinha — confirme o tempo máximo e o som](/sns-affiliate-loop/pt-br/2026/12/12/kitchen-timer-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

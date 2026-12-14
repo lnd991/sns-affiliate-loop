@@ -35,6 +35,8 @@ Avant de poster, relisez la date et la salutation saisonnière pour vérifier qu
 - Avant d'envoyer, comparez la date et les mots de saison, la suscription du corps et celle de l'enveloppe, ainsi que les pièces jointes
 - Pour ne pas manquer la période saisonnière, fixez la date d'envoi avant de finaliser le texte
 
+Articles associés: [Lettre d'accompagnement avant envoi — vérifier les pièces jointes et le destinataire](/sns-affiliate-loop/fr/2026/12/11/cover-letter-checklist/), [Devis avant l'établissement — vérifier les mentions et la durée de validité](/sns-affiliate-loop/fr/2026/12/11/estimate-sheet-checklist/), [Note de frais avant l'établissement — coller les reçus et vérifier le total](/sns-affiliate-loop/fr/2026/12/11/expense-sheet-checklist/)
+
 ## Références
 
 - Agence de la consommation du Japon « Indications équitables et règles associées » : [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (vérifié le 2026-12-11)

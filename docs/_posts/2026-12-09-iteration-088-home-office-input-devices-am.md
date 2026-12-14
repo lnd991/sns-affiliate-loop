@@ -53,6 +53,8 @@ image: /assets/img/post-088.svg
 - የእጅ መደገፊያን በደግፎ መጠን ይጠቀሙ፤ በኃይል አይጫኑ
 - ሕመም ወይም ድንጋጤ ከቀጠለ ባለሙያ ያማክሩ
 
+ተዛማጅ ጽሑፎች: [የማሳያ ግላዊነት ማጣሪያ — የማያ ገጽ ስርቆትን ለመከላከል የመምረጫ መንገድ](/sns-affiliate-loop/am/2026/12/09/iteration-097-home-office-privacy-filter/), [የቤት ሥራ ልማድ — የመጀመሪያና የማጠናቀቂያ ሂደት](/sns-affiliate-loop/am/2026/12/09/iteration-104-home-office-productivity/)
+
 ## ምንጮች
 
 - የጃፓን ጤና፣ ሠራተኛና ደኅንነት ሚኒስቴር «በኢንፎርሜሽን መሣሪያ ሥራ ላይ ለሠራተኛ ጤና አጠባበቅ የቀረበ መመሪያ»: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (የተረጋገጠበት ቀን: 2026-12-09)

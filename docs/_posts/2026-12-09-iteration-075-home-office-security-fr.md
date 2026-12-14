@@ -55,6 +55,8 @@ Vérifiez également la présence d'un logiciel de sécurité et, si vous n'en a
 - Prévoyez aussi des mesures contre l'envoi erroné d'e-mails, ainsi que pour la protection, la sauvegarde et l'élimination des données
 - Pour un terminal de télétravail, mettez le logiciel à jour et prenez des mesures contre les logiciels malveillants
 
+Articles associés: [Mesures contre le phishing en télétravail — les mesures minimales à adopter](/sns-affiliate-loop/fr/2026/12/09/iteration-076-home-office-fraud/), [Changement de ligne fibre optique en télétravail et démarches administratives — liste de vérification pour le changement d'opérateur](/sns-affiliate-loop/fr/2026/12/09/iteration-082-home-office-line-switch/), [Sélection de la ligne Internet et Wi-Fi pour le télétravail — concilier stabilité et sécurité](/sns-affiliate-loop/fr/2026/12/09/iteration-139-home-office-network/)
+
 ## Références
 
 - Ministère japonais des Affaires intérieures et des Communications « Site de cybersécurité destiné aux citoyens » : [Site de cybersécurité destiné aux citoyens](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (vérifié le 2026-12-09)

@@ -35,6 +35,8 @@ After introducing it, place it in your chosen spot and check that the display is
 - After installation, place it in your chosen spot and check that the display is visible and that it fits in the spot
 - If it is hard to see, adjust the placement
 
+Related articles: [Desk calendar before you buy — checking placement and the display](/sns-affiliate-loop/en/2026/12/11/desk-calendar-checklist/), [Handheld cleaner before you buy — checking the cleaning range and placement](/sns-affiliate-loop/en/2026/12/11/handheld-cleaner-checklist/), [Checking a dehumidifier before you buy — placement and handling the tank](/sns-affiliate-loop/en/2026/12/11/dehumidifier-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)
