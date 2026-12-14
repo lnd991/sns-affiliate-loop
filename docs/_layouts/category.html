@@ -74,7 +74,8 @@
       {% capture default_category_description %}カテゴリ「{{ page.title }}」の記事一覧です。{% endcapture %}
       <p>{{ page.description | default: default_category_description }}</p>
       <div class="site-stats" aria-label="カテゴリ状況">
-        <div><strong>{{ cat_posts | size }}</strong><span>記事</span></div>
+        {% if page.index %}{% assign hero_count = ja_posts | size %}{% else %}{% assign hero_count = cat_posts | size %}{% endif %}
+        <div><strong>{{ hero_count }}</strong><span>記事</span></div>
         <div><strong>{{ site.data.editorial.categories | size }}</strong><span>カテゴリ</span></div>
       </div>
       {% if page.hero_image %}
@@ -92,6 +93,24 @@
       {% endfor %}
     </nav>
 
+    {% if page.index %}
+    <p>全{{ ja_posts | size }}記事を6つのカテゴリーに分けています。カードから各カテゴリーの記事一覧へ移動できます。</p>
+    <ul class="category-index fade-in">
+      {% for category in site.data.editorial.categories %}
+      {% unless category.legacy %}
+      {% assign cat_count = ja_posts | where: "category", category.key | size %}
+      <li class="category-index-card category-{{ category.key }}">
+        <a href="{{ site.baseurl }}/categories/{{ category.key }}/">
+          <span class="category-index-label">{{ category.label }}</span>
+          <span class="category-index-count">{{ cat_count }} 記事</span>
+          <span class="category-index-desc">{{ category.description }}</span>
+          <span class="category-index-more">記事を見る →</span>
+        </a>
+      </li>
+      {% endunless %}
+      {% endfor %}
+    </ul>
+    {% else %}
     <p>「{{ page.title }}」の日本語記事 {{ cat_posts | size }} 件を新しい順に表示しています（1ページ {{ display_limit }} 件）。下部のページ送りで切り替えられます。<a href="{{ '/search.html' | relative_url }}?category={{ cat_key }}">キーワードで絞り込む</a></p>
 
     <ul class="post-list fade-in" id="category-posts" tabindex="-1">
@@ -148,6 +167,7 @@
       <a class="pagination-next" id="category-page-next" href="{{ page.url | relative_url }}?page=2" rel="next">次のページ →</a>
     </nav>
     {% endif %}
+    {% endif %}
   </main>
 
   <footer class="site">
@@ -155,6 +175,7 @@
       <p class="footer-brand">{{ site.title }}</p>
       <nav class="footer-nav" aria-label="フッターメニュー">
         <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ '/categories/' | relative_url }}">カテゴリー一覧</a>
         <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
         <a href="{{ '/search.html' | relative_url }}">記事検索</a>
         <a href="{{ '/about.html' | relative_url }}">運営者情報</a>

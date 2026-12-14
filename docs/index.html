@@ -125,6 +125,8 @@ layout: null
       {% endfor %}
     </nav>
 
+    <p class="topic-index-link"><a href="{{ '/categories/' | relative_url }}">カテゴリー一覧を見る →</a></p>
+
     <ul class="post-list fade-in" id="topic-posts">
       {% if paginator.page == 1 or paginator.page == nil %}
       {% comment %}トップは各カテゴリの最新記事を1件ずつ表示する。{% endcomment %}
