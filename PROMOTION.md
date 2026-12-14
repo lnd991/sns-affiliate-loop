@@ -52,6 +52,7 @@ node scripts/monitor-sources.js --limit=50       # 例: 先頭50件で試運転
 ```
 
 - 順番に1件ずつ、識別可能なUser-Agent（`LoopBlogSourceMonitor/1.0`）と既定800ms間隔で取得する
+- ハッシュは生HTMLではなく表示テキストの正規化結果から取る（方式v2。タグ・script/style/svg除去、実体参照デコード、日付と長トークンの除去、空白圧縮）。旧方式（v1）の状態ファイルは `outputs/source-monitor-state-v1.json` に退避済みで、v1記録は自動的に新規として扱われベースラインが取り直される
 - 状態は `outputs/source-monitor-state.json`、差分レポートは `outputs/source-monitor-<date>.md`
 - 「Changed」が出たら、該当記事の主張と出典・確認日を見直す（自動で記事は書き換えない）
 

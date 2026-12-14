@@ -30,6 +30,8 @@ affiliate_advertiser: "Amazon"
 
 導入したら、本を置いたときに傾きがないかを確認します。傾く場合は、置く本の並べ方と設置の位置を見直します。
 
+関連する記事として、[本棚の導入前確認 — 置く本と置き場所の確認](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/)、[デスク用ゴミ箱の導入前確認 — 大きさと置き場所の確認](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/)、[デスクのブックエンドの導入前確認 — 本の量と置き場所に合わせた選び方](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に置く本の大きさ、置き場所、安定性、設置の方法、収納方法、料金条件を確認する

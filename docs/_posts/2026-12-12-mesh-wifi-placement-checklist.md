@@ -54,6 +54,8 @@ affiliate_advertiser: "Amazon"
 
 子機を置いたら、各室で同じ測定を繰り返し、設置前の記録と比べます。改善が見られない場合は、子機の位置を親機に近づける、高さを変える、有線に切り替える、台数を見直す、の順に一つずつ試し、その都度前後を比較します。管理画面で子機の接続状態を確認できる機種なら、親機との接続が安定しているかも合わせて見ます。
 
+関連する記事として、[メッシュWi-Fiの機器を組み合わせる前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/mesh-compatibility-checklist/)、[Wi-Fi 6Eをバックホールに使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-6e-backhaul-checklist/)、[Wi-FiのSSIDを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-ssid-naming-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 子機は親機から離しすぎず、壁や階を挟む場合は取扱説明書の範囲内で候補を絞る

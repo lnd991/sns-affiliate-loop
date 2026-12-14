@@ -32,7 +32,7 @@ affiliate_advertiser: "楽天市場"
 
 届いたら、プリンターを入れる前に台を組み立て、空の状態でぐらつかないかを見ます。次にプリンターだけを下に入れ、給紙と排紙が台の脚に当たらないかを確かめてからモニターを載せます。試し印刷を1枚行い、用紙が出る音と揺れを観察し、モニターがずれるようなら滑り止めを足すか、プリンターの位置を奥に寄せます。最後に、排紙口の前に常に空間が残るよう、台の向きを決めてから配線をまとめます。
 
-関連する記事として、[プリンターを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-printer-stand-checklist/)、[プロジェクターを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-projector-checklist/)、[書類トレーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-document-tray-checklist/)も合わせて確認できます。
+関連する記事として、[プリンターを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-printer-stand-checklist/)、[プロジェクターを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-projector-checklist/)、[書類トレーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-document-tray-checklist/)、[ウェブカメラを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-webcam-checklist/)、[観葉植物を下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-plant-checklist/)、[ノートPCクーラーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cooling-pad-checklist/)も合わせて確認できます。
 
 ## まとめ
 

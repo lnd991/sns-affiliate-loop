@@ -42,6 +42,8 @@ affiliate_advertiser: "Amazon"
 
 反応しないときは、TRSのType A/Bが合っているか、ケーブルの向きが正しいかを疑います。遅れるときはバッファサイズを段階的に変え、途切れない範囲を探します。USBハブ経由ならPCへ直接つないで切り分けます。初期不良が疑われるときは、保証とサポート窓口を確認して早めに連絡します。
 
+関連する記事として、[USB-C→MIDIケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-midi-cable-checklist/)、[USB-C→Micro HDMI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-micro-hdmi-adapter-checklist/)、[USB-C→Art-Net変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-artnet-adapter-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に、MIDI IN/OUTの数、端子形状、ドライバ、遅延、対応機器、料金の6項目を説明書と突き合わせる

@@ -41,7 +41,7 @@ AIの文章をそのままカードにすると、読んで分かったつもり
 
 使い始めて数日後、間違えたカード、毎回止まるカード、簡単すぎるカードを分けます。間違えるカードは問いを小さく分け、簡単すぎるカードは隠す語や聞く角度を変え、答えが曖昧なカードは元資料に戻って書き直します。同じ内容のカードが増えていたら統合し、使わないカードは削除します。枚数を増やすことより、1枚ずつが正しく、一意で、思い出せる問いになっているかを見ます。
 
-関連する記事として、[AIでフラッシュカード用の画像を作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-image-checklist/)、[AIで手順のフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-process-checklist/)、[AIで入力式フラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-typing-checklist/)も合わせて確認できます。
+関連する記事として、[AIでフラッシュカード用の画像を作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-image-checklist/)、[AIで手順のフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-process-checklist/)、[AIで入力式フラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-typing-checklist/)、[AIでフラッシュカード用のストーリーを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-story-checklist/)、[AIでフラッシュカードの補足ノートを作るときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-note-checklist/)、[AIでマッチング形式のフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-matching-checklist/)も合わせて確認できます。
 
 ## まとめ
 

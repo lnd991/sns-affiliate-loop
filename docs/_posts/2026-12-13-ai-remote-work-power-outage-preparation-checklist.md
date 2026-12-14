@@ -116,6 +116,8 @@ translation_key: ai-remote-work-power-outage-preparation-checklist
 - 家族の連絡先
 - 公式: [防災庁](https://www.bousai.go.jp/)
 
+関連する記事として、[AIで在宅ワークの睡眠を整えるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-remote-work-sleep-routine-checklist/)、[AIで在宅ワークの短い動画を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-short-video-production-checklist/)、[AIで在宅ワークの騒音を減らすチェックリスト](/sns-affiliate-loop/2026/12/13/ai-remote-work-noise-reduction-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 停電の長さと時間帯を想定する

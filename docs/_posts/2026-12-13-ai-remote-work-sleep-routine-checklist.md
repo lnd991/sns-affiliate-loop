@@ -108,6 +108,8 @@ translation_key: ai-remote-work-sleep-routine-checklist
 - 改善しないなら医師に相談する
 - 公式: [厚生労働省 テレワークの適切な導入及び実施の推進のためのガイドライン](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
 
+関連する記事として、[AIで在宅ワークの停電に備えるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-remote-work-power-outage-preparation-checklist/)、[AIで在宅ワークの短い動画を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-short-video-production-checklist/)、[AIで在宅ワークの騒音を減らすチェックリスト](/sns-affiliate-loop/2026/12/13/ai-remote-work-noise-reduction-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 起きる時間を先に決める

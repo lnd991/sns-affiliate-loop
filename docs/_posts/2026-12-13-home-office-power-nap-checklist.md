@@ -58,7 +58,7 @@ affiliate_advertiser: "楽天市場"
 - 眠気をすべて仮眠で解決しようとする。
 - いびき・日中の強い眠気が続くのに、受診しない。
 
-関連する記事として、[在宅ワークの運動不足を補うチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-exercise-sedentary-checklist/)、[在宅ワークの睡眠の質を整えるチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-sleep-quality-checklist/)、[在宅ワークの電気代を見直すチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-electricity-cost-checklist/)も合わせて確認できます。
+関連する記事として、[在宅ワークの運動不足を補うチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-exercise-sedentary-checklist/)、[在宅ワークの睡眠の質を整えるチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-sleep-quality-checklist/)、[在宅ワークの電気代を見直すチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-electricity-cost-checklist/)、[在宅ワークの昼食で食中毒を防ぐチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-lunch-food-safety-checklist/)、[花粉症の季節に在宅ワークを快適にするチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-hay-fever-checklist/)、[在宅ワークの始業前チェック — 5分で確認する電源・通信・資料](/sns-affiliate-loop/2026/12/11/iteration-143-work-start-check/)も合わせて確認できます。
 
 ## まとめ
 

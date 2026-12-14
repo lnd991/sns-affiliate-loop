@@ -42,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 
 掛けた物が床につく、または揺れる場合は、フックの高さか掛け方を見直します。しばらく使って緩みが出たら、そのつど締め直すと安心です。
 
-関連する記事として、[デスクフックレールの導入前確認](/sns-affiliate-loop/2026/12/12/desk-hook-rail-checklist/)、[デスク下フットハンモックの導入前確認](/sns-affiliate-loop/2026/12/12/desk-foot-hammock-checklist/)、[デスク引き出し用ロックの導入前確認](/sns-affiliate-loop/2026/12/12/desk-drawer-lock-checklist/)も合わせて確認できます。
+関連する記事として、[デスクフックレールの導入前確認](/sns-affiliate-loop/2026/12/12/desk-hook-rail-checklist/)、[デスク下フットハンモックの導入前確認](/sns-affiliate-loop/2026/12/12/desk-foot-hammock-checklist/)、[デスク引き出し用ロックの導入前確認](/sns-affiliate-loop/2026/12/12/desk-drawer-lock-checklist/)、[デスクのピンボードの導入前確認](/sns-affiliate-loop/2026/12/12/desk-pin-board-checklist/)、[デスク棚ブラケットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-shelf-bracket-checklist/)、[デスク天板のエッジガードの導入前確認](/sns-affiliate-loop/2026/12/12/desk-edge-guard-checklist/)も合わせて確認できます。
 
 ## まとめ
 

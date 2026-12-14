@@ -71,11 +71,19 @@ for (const { file, cands } of rankedSources.slice(offset, offset + maxSources)) 
   const marker = /\r?\n## まとめ\r?\n/;
   if (!marker.test(text)) { console.log(`skip (no summary heading): ${file}`); continue; }
   const links = picks.map((c) => `[${clean(c.anchor)}](/sns-affiliate-loop${c.orphan}/)`).join('、');
-  const paragraph = `\n関連する記事として、${links}も合わせて確認できます。\n`;
   console.log(`${apply ? 'apply' : 'plan'}: ${file} (+${picks.length} links)`);
   for (const c of picks) console.log(`    -> ${c.orphan} (score ${c.score})`);
   plannedFiles++; plannedLinks += picks.length;
-  if (apply) fs.writeFileSync(full, text.replace(marker, `${paragraph}$&`));
+  if (!apply) continue;
+  // Append into an existing related-links paragraph when present; otherwise add a new one before ## まとめ.
+  const existing = text.match(/関連する記事として、[^\n]*?も合わせて確認できます。/);
+  if (existing) {
+    const merged = existing[0].replace(/も合わせて確認できます。$/, `、${links}も合わせて確認できます。`);
+    fs.writeFileSync(full, text.replace(existing[0], merged));
+  } else {
+    const paragraph = `\n関連する記事として、${links}も合わせて確認できます。\n`;
+    fs.writeFileSync(full, text.replace(marker, `${paragraph}$&`));
+  }
 }
 console.log(`\n${apply ? 'applied' : 'dry-run'}: ${plannedFiles} files, ${plannedLinks} links${apply ? '' : ' (re-run with --apply to edit)'}`);
 if (apply) console.log('verify: node scripts/check-posts.js && node scripts/audit-site.js');

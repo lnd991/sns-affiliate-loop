@@ -31,6 +31,8 @@ WireGuardは、少ない設定項目で動くVPNの仕組みで、外出先の�
 
 鍵を変えたときは、古い公開鍵を相手側の設定からも削除します。使わなくなった接続の設定は残さず、秘密鍵は共有のメモやチャットに貼らず、管理アプリなど限られた場所に保管します。
 
+関連する記事として、[IPv6優先の環境でWireGuard経由のIPv4 DNSを使う前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-ipv4-dns-checklist/)、[WireGuardの事前共有鍵（PSK）を設定する前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-preshared-key-checklist/)、[TailscaleをIPv6環境で使い始める前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-tailscale-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 用途とつなぐ範囲を先に決め、公開鍵だけを共有して秘密鍵は限られた場所で管理する

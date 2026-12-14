@@ -45,7 +45,7 @@ translation_key: learning-ai-mock-exam-checklist
 
 最後に、問題文の数字・条件・否定表現を教材と突き合わせます。AIが作った問題は、正答が複数あったり、解説が教材と食い違ったりすることがあるため、解く前に一度目を通すと安心です。使った問題と間違えた問題を記録し、次の模擬試験の範囲と難易度に反映させます。
 
-関連する記事として、[AIでマインドマップを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-mind-map-checklist/)、[AIで記述式・論述式の答案を作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-essay-checklist/)、[AIでプレゼン練習をするときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-presentation-practice-checklist/)も合わせて確認できます。
+関連する記事として、[AIでマインドマップを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-mind-map-checklist/)、[AIで記述式・論述式の答案を作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-essay-checklist/)、[AIでプレゼン練習をするときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-presentation-practice-checklist/)、[AIで複数形式の混在デッキを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-mixed-checklist/)、[AIに試験の出題予想を頼むときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-exam-prediction-checklist/)、[AIに概念の説明を求めるときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-concept-explanation-checklist/)も合わせて確認できます。
 
 ## まとめ
 

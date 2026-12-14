@@ -53,6 +53,8 @@ translation_key: certification-past-exam-checklist
 - 古い過去問だけを使い、改正を反映していない。
 - 記録を作ることに時間をかけ、解き直しが進まない。
 
+関連する記事として、[資格試験の申込手続きチェックリスト](/sns-affiliate-loop/2026/12/13/exam-application-procedure-checklist/)、[オンライン受験・CBT試験の環境チェックリスト](/sns-affiliate-loop/2026/12/13/online-exam-environment-checklist/)、[試験の配点から学習の優先順位を決めるチェックリスト](/sns-affiliate-loop/2026/12/13/exam-score-weighting-study-priority-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 過去問は、時間を測って解く → 間違いを分類する → 間違えた問題を間隔を空けて解き直す、の順で使います。点数より、間違いの理由と次の対策を残します。

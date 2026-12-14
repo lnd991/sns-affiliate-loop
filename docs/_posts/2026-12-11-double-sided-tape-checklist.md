@@ -30,6 +30,8 @@ affiliate_advertiser: "Amazon"
 
 導入したら、実際に貼って、貼りやすいかと、置き場所に入るかを確認します。貼りにくい場合は、貼る物の範囲を見直します。置き場所が合わない場合は、置く場所を調整します。
 
+関連する記事として、[セロハンテープの導入前確認 — 貼る物と貼る面の確認](/sns-affiliate-loop/2026/12/11/cellophane-tape-checklist/)、[ラベルライターの導入前確認 — 印字する物とテープの確認](/sns-affiliate-loop/2026/12/11/label-printer-checklist/)、[養生テープの導入前確認 — 貼る面と貼る期間の確認](/sns-affiliate-loop/2026/12/11/masking-film-tape-checklist/)も合わせて確認できます。
+
 ## まとめ
 
 - 導入前に貼る物の範囲、置き場所、切り方、大きさ、使用後の扱い、料金条件を確認する

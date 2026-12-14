@@ -32,7 +32,7 @@ affiliate_advertiser: "楽天市場"
 
 届いたら、モニターを載せる前に台を天板へ置き、四隅を押してぐらつきがないか確かめます。次にモニターを台の中央へ載せ、端に寄せた場合と比べて安定が変わるかを見ます。下にキーボードを入れる場合は、打鍵のたびに台が揺れないか、手が窮屈でないかを試します。数日使ったあとは、板の中央が反っていないか、滑り止めがずれていないか、ネジや脚が緩んでいないかを確認します。たわみや傷が出たときは、重い物を端へ移すか、当て物を足して負担を分散させます。
 
-関連する記事として、[U字型モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-u-shape-checklist/)、[T字型モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-t-shape-checklist/)、[スリム型モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-slim-checklist/)も合わせて確認できます。
+関連する記事として、[U字型モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-u-shape-checklist/)、[T字型モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-t-shape-checklist/)、[スリム型モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-slim-checklist/)、[L字型モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-l-shape-checklist/)、[ロータイプのモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-low-checklist/)、[兼用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-convertible-checklist/)も合わせて確認できます。
 
 ## まとめ
 

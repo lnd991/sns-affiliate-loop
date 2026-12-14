@@ -32,7 +32,7 @@ affiliate_advertiser: "楽天市場"
 
 届いたら、モニターを載せる前に台を天板へ置き、四隅を押してぐらつきがないか確かめます。付箋を入れ、束の一番上と一番下を一枚ずつ取り出して、取りにくさや台の動きを見ます。数日使ったあとは、付箋の端が反っていないか、粘着が弱まっていないか、台の下にホコリや熱がこもっていないかを確認します。付箋が落ちたり粘着が弱ったりするときは、位置を変えるか、付箋ホルダーなど立てて置ける道具へ移します。台が動くときは、底面の滑り止めを確かめ、重い物を端へ寄せて負担を分散させます。
 
-関連する記事として、[名刺入れを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-card-holder-checklist/)、[メモホルダーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-note-holder-checklist/)、[充電器を下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-charger-checklist/)も合わせて確認できます。
+関連する記事として、[名刺入れを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-card-holder-checklist/)、[メモホルダーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-note-holder-checklist/)、[充電器を下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-charger-checklist/)、[モニターライトバーを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-light-bar-checklist/)、[キーボードを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-keyboard-checklist/)、[スマートフォンを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-phone-checklist/)も合わせて確認できます。
 
 ## まとめ
 
