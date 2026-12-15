@@ -279,6 +279,8 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
 
 ## 10. 公開実績と現在地（2026-12-15）
 
+> 重複防止の台帳は `PRODUCTION_LOG.md`（リポジトリの `youtube-workflow/PRODUCTION_LOG.md` と同一内容）。記事を選ぶ前に必ず照合すること。
+
 - 外付けSSD 5分版（通常動画）: https://youtu.be/1K9IRuJVTvw
   - `external-ssd-longform`、28シーン・約4分48秒。概要欄に記事URL＋Amazon直接リンク＋開示＋チャプター適用済み。サムネイル設定済み
   - 有料プロモーション申告: 実施済み（2026-12-15、ユーザー操作。今後はLoopSiteブラウザ自動操作が標準）
