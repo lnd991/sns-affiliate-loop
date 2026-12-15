@@ -38,6 +38,8 @@ After setting it up, actually enter numbers and check the keys and connection. I
 - After installation, actually enter numbers and check the keys and connection
 - If the cable gets in the way, reconsider how it is routed
 
+Related articles: [Keyboard before you buy — checking the key layout and spacing](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

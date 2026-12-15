@@ -33,7 +33,7 @@ SSIDは、近くにある機器から見えるネットワークの名前です�
 
 最後に、変更後の名前、パスワード、日時を記録に追記します。紙のメモは紛失しやすく、パスワードを書きっぱなしにすると漏えいの元になります。家族だけが分かる場所にまとめるか、パスワード管理アプリに入れておくと、次の変更時に確認が早くなります。
 
-関連する記事として、[Wi-Fiパスワード変更前後の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-password-change-checklist/)、[Wi-Fiの端末間通信を分離する前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/wifi-client-isolation-checklist/)、[Wi-Fiの2.4GHzと5GHzを使い分けるチェックリスト](/sns-affiliate-loop/2026/12/13/wifi-24ghz-5ghz-checklist/)も合わせて確認できます。
+関連する記事として、[Wi-Fiパスワード変更前後の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-password-change-checklist/)、[Wi-Fiの端末間通信を分離する前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/wifi-client-isolation-checklist/)、[Wi-Fiの2.4GHzと5GHzを使い分けるチェックリスト](/sns-affiliate-loop/2026/12/13/wifi-24ghz-5ghz-checklist/)、[外出先のフリーWi-Fiを使う前の確認 — 公式SSIDとHTTPSを確認する](/sns-affiliate-loop/2026/12/15/public-wifi-caution-check/)も合わせて確認できます。
 
 ## まとめ
 

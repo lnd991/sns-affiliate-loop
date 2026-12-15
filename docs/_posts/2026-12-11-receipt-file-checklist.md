@@ -30,7 +30,7 @@ affiliate_advertiser: "Amazon"
 
 入れ終えたら、月をまたいだ領収書が同じ仕切りに混ざっていないかを、何件か抜き出して確かめます。探すときに迷うようなら、仕切りの見出しを書き直すか、取り出し順を月の前後から日付順に変えてみます。いっぱいになって閉じにくくなったら、保管期間を過ぎた分を別の場所へ移す前に、本当に不要かを一件ずつ見直します。
 
-関連する記事として、[レターファイルの導入前確認 — 入れる書類と仕切りの確認](/sns-affiliate-loop/2026/12/11/letter-file-checklist/)、[プロジェクトファイルの導入前確認 — 分ける案件と持ち歩き方の確認](/sns-affiliate-loop/2026/12/11/project-file-checklist/)、[はかりの導入前確認 — 計る物の重さと表示の単位の確認](/sns-affiliate-loop/2026/12/12/scale-checklist/)も合わせて確認できます。
+関連する記事として、[レターファイルの導入前確認 — 入れる書類と仕切りの確認](/sns-affiliate-loop/2026/12/11/letter-file-checklist/)、[プロジェクトファイルの導入前確認 — 分ける案件と持ち歩き方の確認](/sns-affiliate-loop/2026/12/11/project-file-checklist/)、[はかりの導入前確認 — 計る物の重さと表示の単位の確認](/sns-affiliate-loop/2026/12/12/scale-checklist/)、[メールにファイルを添付する前の確認 — ファイル・宛先・容量を順に見る](/sns-affiliate-loop/2026/12/15/email-attachment-check/)、[経費の領収書が見つからないときの確認 — 代替記録の探し方を順に試す](/sns-affiliate-loop/2026/12/15/expense-receipt-lost-check/)も合わせて確認できます。
 
 ## まとめ
 

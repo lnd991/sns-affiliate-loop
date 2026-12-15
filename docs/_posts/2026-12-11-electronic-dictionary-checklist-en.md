@@ -38,7 +38,7 @@ After installing it, check whether looking up words is easy from where you place
 - After installation, check whether looking up words is easy from where you placed it, and whether the characters are readable
 - If it is hard to look words up, adjust where it is placed, and if the charging method is awkward to use, reconsider the location
 
-Related articles: [Curve ruler before you buy — how to place it and care for it](/sns-affiliate-loop/en/2026/12/11/curve-ruler-checklist/), [Protractor before you buy — reading the scale and centering it](/sns-affiliate-loop/en/2026/12/11/protractor-checklist/), [Correction fluid before you buy — applying it and letting it dry](/sns-affiliate-loop/en/2026/12/11/correction-fluid-checklist/)
+Related articles: [Curve ruler before you buy — how to place it and care for it](/sns-affiliate-loop/en/2026/12/11/curve-ruler-checklist/), [Protractor before you buy — reading the scale and centering it](/sns-affiliate-loop/en/2026/12/11/protractor-checklist/), [Correction fluid before you buy — applying it and letting it dry](/sns-affiliate-loop/en/2026/12/11/correction-fluid-checklist/), [A Japanese dictionary before you buy — checking the words you look up and how you search](/sns-affiliate-loop/en/2026/12/11/japanese-dictionary-checklist/)
 
 ## References
 
