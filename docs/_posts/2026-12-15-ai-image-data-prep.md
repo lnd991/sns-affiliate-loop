@@ -62,6 +62,8 @@ AIに渡す前に、形式、画素数、縦横比、ファイルサイズを確
 - 形式・画素・サイズの制限を確認し、元ファイルは保全する
 - 人物・権利・個人情報の確認と、生成の記録をセットで残す
 
+あわせて読みたい: [AI議事録に渡すデータの整理 — 音声・資料・参加者情報をそろえる手順](/sns-affiliate-loop/2026/12/15/ai-minutes-data-prep/)、[AI翻訳に渡すデータの整理 — 原文・用語・記号を整える手順](/sns-affiliate-loop/2026/12/15/ai-translation-data-prep/)
+
 ## 参考資料
 
 - OpenAI「Image prompting」: [ページ](https://developers.openai.com/api/docs/guides/image-prompting) (確認日: 2026-12-15)

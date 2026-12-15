@@ -72,7 +72,7 @@ image: /assets/img/post-52006.svg
 - ドライバーのリセット・ロールバック・再インストールを試す
 - 別ケーブル・別端子・別モニター・別PCで、モニター側かPC側かを決める
 
-あわせて読みたい: [キーボードの接続が切れるときの切り分け — 有線・無線・省電力の順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-connection-drops/)
+あわせて読みたい: [キーボードの接続が切れるときの切り分け — 有線・無線・省電力の順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-connection-drops/), [ヘッドセットの接続が切れるときの切り分け](/sns-affiliate-loop/2026/12/15/headset-connection-drops/)、[マウスの接続が切れるときの切り分け — 切れ方と接続方式から原因を絞る](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/)
 
 ## 参考資料
 

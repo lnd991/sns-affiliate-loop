@@ -37,6 +37,8 @@ translation_key: estimate-revision-checklist
 - 旧版を残したまま版番号と日付を付け、変更点は旧版との差分で示す
 - 期限は発行日から数え直し、再送後に最新版と差額を確認する
 
+あわせて読みたい: [請求書を税理士に相談する前の整理 — 資料・数字・質問のまとめ方](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
