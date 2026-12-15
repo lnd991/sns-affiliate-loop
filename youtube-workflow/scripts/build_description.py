@@ -90,26 +90,28 @@ def main() -> None:
     fm = parse_frontmatter(article_path)
     url = article_url(article_path, fm)
 
-    parts = [
-        "【広告・PR】",
-        "この動画にはアフィリエイト広告を含みます。",
-        "",
-        "■ 元記事",
-        url,
-        "",
-    ]
-
     affiliate_link = fm.get("affiliate_link", "")
     advertiser = fm.get("affiliate_advertiser", "")
+    sponsor = None
+    if not affiliate_link:
+        sponsor = CATEGORY_SPONSORS.get(fm.get("category", ""))
+    # Articles with neither an affiliate link nor a category sponsor
+    # (e.g. most "ai" category posts) carry no advertising: omit the
+    # PR disclosure header entirely instead of claiming one.
+    has_affiliate = bool(affiliate_link or sponsor)
+
+    parts = []
+    if has_affiliate:
+        parts += ["【広告・PR】", "この動画にはアフィリエイト広告を含みます。", ""]
+    parts += ["■ 元記事", url, ""]
+
     if affiliate_link:
         parts += [f"■ 記事で紹介している商品（{advertiser}）", affiliate_link]
         if advertiser.lower() == "amazon":
             parts.append("※Amazonアソシエイトとして、適格販売により収入を得ています。表示価格や在庫は変動する場合があります。")
-    else:
-        sponsor = CATEGORY_SPONSORS.get(fm.get("category", ""))
-        if sponsor:
-            name, href = sponsor
-            parts += [f"■ スポンサー（PR）：{name}", href]
+    elif sponsor:
+        name, href = sponsor
+        parts += [f"■ スポンサー（PR）：{name}", href]
     parts.append("")
 
     summary = args.summary or fm.get("description", "")

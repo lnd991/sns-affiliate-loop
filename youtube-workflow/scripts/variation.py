@@ -165,8 +165,14 @@ def presenter_for(slug: str, scene_index: int, salt: int = 0, category: str | No
         rep_name, rep_accent = CATEGORY_CHARACTERS[category]
         if scene_index == 0:
             return {"character": rep_name, "accentColor": rep_accent, "position": position}
+        # Post-opener rotation varies per slug (step 1-3, either
+        # direction) so consecutive videos in the same category do not
+        # replay the identical character sequence. The opener itself
+        # stays the category representative.
         rep_idx = [c[0] for c in CHARACTERS].index(rep_name)
-        character, accent = CHARACTERS[(rep_idx + scene_index) % len(CHARACTERS)]
+        step = ((v["seed"] // 11) % 3) + 1
+        direction = 1 if (v["seed"] // 5) % 2 == 0 else -1
+        character, accent = CHARACTERS[(rep_idx + direction * step * scene_index) % len(CHARACTERS)]
         return {"character": character, "accentColor": accent, "position": position}
     character, accent = CHARACTERS[(v["character_offset"] + scene_index) % len(CHARACTERS)]
     return {

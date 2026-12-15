@@ -1,0 +1,16 @@
+■ 元記事
+https://lnd991.github.io/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/
+
+
+■ 動画の内容
+AIへのプロンプトを書く前に確認する6項目を短く解説します。詳しい内容はブログ記事と通常動画で紹介しています。
+
+■ チャプター
+0:00 AIへのプロンプトを書く前に確認する6つのこと
+0:11 項目1：目的を1文で書く
+0:32 項目3：出力の形を指定する
+0:45 6項目
+0:59 記事で詳しく解説 ・ リンクは概要欄から
+
+■ ブログ
+Loop Blog: https://lnd991.github.io/sns-affiliate-loop/
