@@ -479,6 +479,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - メッシュWi-Fiショート版（縦型・52秒）: https://youtu.be/jV1ydgxgGcE
   - `mesh-wifi-short`、1080×1920、tips-progress構成、BGM=`bgm-calm`、ナレーターは通常版と共通の `piper-male`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- デスクライト通常動画（2分29秒）: https://youtu.be/h_fSK5AlgHU
+  - `desk-light-longform`、15シーン。構成D（Q&A型）。カテゴリ担当クマ登場、BGM=`bgm-news`、ヒーロー背景はdesk。概要欄に記事URL＋Amazonリンク＋開示＋チャプター適用済み。ナレーターは `edge-keita-brisk`（Edge Keita brisk、salt=3）。音量は平均-18.2dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- デスクライトショート版（縦型・58秒）: https://youtu.be/IUETzs8UtoA
+  - `desk-light-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-news`、ナレーターは通常版と共通の `edge-keita-brisk`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み。音量は平均-18.1dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 

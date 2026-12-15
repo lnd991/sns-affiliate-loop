@@ -36,6 +36,7 @@
 | 20 | 在宅ワークのファイル共有 `2026-12-11-cloud-storage-sharing-checklist.md` | device | 公開済み https://youtu.be/2XrxFY2znrw （15シーン・2分50秒、2026-12-16） | 公開済み https://youtu.be/yeSDXLZ_O90 （縦型71秒・hero-tips-stat構成、2026-12-16） | 担当キャラ: robot（device）。BGM: 通常 `bgm-bright`／ショート `bgm-playful`。ヒーロー背景は desk。ナレーターは `edge-keita`（Edge Keita、salt=2）。構成A（標準型）。アフィリエイトはA8（XServerドライブ）・申告実施済み |
 | 21 | オーディオブックで学ぶ工夫 `2026-12-11-audiobook-learning-habit.md` | learn | 公開済み https://youtu.be/SXMLb-Crjhk （14シーン・2分39秒、2026-12-16） | 公開済み https://youtu.be/aOmjLUWta1I （縦型59秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: human（learn）。BGM: 通常 `bgm-sunny`／ショート `bgm-calm`。ヒーロー背景は desk。ナレーターは `edge-nanami`（Edge Nanami、salt=3）。構成B（問題提起型）。アフィリエイトはA8（Audible）・申告実施済み |
 | 22 | メッシュWi-Fiの導入前確認 `2026-12-11-mesh-wifi-checklist.md` | network | 公開済み https://youtu.be/4kCKpBL9DZ8 （14シーン・2分13秒、2026-12-16） | 公開済み https://youtu.be/jV1ydgxgGcE （縦型52秒・tips-progress構成、2026-12-16） | 担当キャラ: owl（network）。BGM: 通常 `bgm-playful`／ショート `bgm-calm`。ヒーロー背景は connector。ナレーターは `piper-male`（Piper男性・0.88）。構成C（チェックリスト順行型）。アフィリエイトはAmazon・申告実施済み |
+| 23 | デスクライトの導入前確認 `2026-12-11-desk-light-checklist.md` | desk | 公開済み https://youtu.be/h_fSK5AlgHU （15シーン・2分29秒、2026-12-16） | 公開済み https://youtu.be/IUETzs8UtoA （縦型58秒・hero-tips-stat構成、2026-12-16） | 担当キャラ: bear（desk）。BGM: 通常/ショートとも `bgm-news`。ヒーロー背景は desk。ナレーターは `edge-keita-brisk`（Edge Keita brisk、salt=3）。構成D（Q&A型）。アフィリエイトはAmazon・申告実施済み。音量は平均-18.2dB/-18.1dBに整音済み |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -82,8 +83,10 @@
 - オーディオブックショート: `C:\Users\chi\Downloads\blog-videos\audiobook-learning-short.mp4`
 - メッシュWi-Fi通常: `C:\Users\chi\Downloads\blog-videos\mesh-wifi-longform.mp4`
 - メッシュWi-Fiショート: `C:\Users\chi\Downloads\blog-videos\mesh-wifi-short.mp4`
+- デスクライト通常: `C:\Users\chi\Downloads\blog-videos\desk-light-longform.mp4`
+- デスクライトショート: `C:\Users\chi\Downloads\blog-videos\desk-light-short.mp4`
 
-有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。メッシュWi-Fiペア2本も2026-12-16に申告実施済み。申告対象36本すべて実施済み。
+有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。申告対象38本すべて実施済み。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -102,7 +105,7 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| デスクライトの導入前確認（`desk-light-checklist`） | desk | bear（クマ） |
+| キーボードの導入前確認（`keyboard-checklist`） | device | robot（ロボット） |
 
 公開ペース（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。
 
