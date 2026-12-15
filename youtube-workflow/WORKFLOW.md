@@ -34,7 +34,7 @@
 入り口の成果物（2026-12-15時点）:
 - 公開済み: `https://youtu.be/nnu75w-oaqs`（外付けSSD 80秒・キャラ版）
   - ローカル原本: `blog-videos\external-ssd-checklist-character.mp4`（PRエンドカード・口パク同期・キャラ拡大版）
-- 5分版（制作中）: `external-ssd-longform`（約4分47秒・28シーン）— アップロード前に `projects\blog-videos\external-ssd-longform\renders\final.mp4` の存在を確認すること
+- 5分版（公開済み）: `external-ssd-longform`（約4分48秒・28シーン）https://youtu.be/1K9IRuJVTvw ／ ショート版（公開済み）: `external-ssd-short`（縦型・約61秒）https://youtu.be/m95QGMWRw_A
 
 ---
 
@@ -95,6 +95,7 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 ### 5.4 映像（Remotion）
 
 - 方式: 同梱コンポジション `Explainer` に自作props JSONを流す（`render_demo.py <slug>` が `remotion-composer/public/demo-props/<slug>.json` をレンダリング）
+- ショート版は縦型コンポジション `ExplainerVertical`（1080×1920）を `Root.tsx` に追加し、`npx remotion render` で直接レンダリングする。`PrEndCard` は幅1400px未満で縦積みレイアウトに切り替わる（QR 280px）
 - シーン種別: `hero_title` / `callout` / `comparison` / `stat_card` / `bar_chart` / `text_card` / `pr_endcard`
 - 背景: PILでシーンごとに生成（斜めグラデーション＋円のぼかし＋波＋ドット柄）。`backgroundImage` + `backgroundOverlay: 0.32–0.4` で敷く。単色の使い回しをしない
 - 日本語フォント: 同梱フォントはLatinのみだが、Chromeのフォールバックで日本語は正常描画される（フレーム抽出で毎回確認）
@@ -239,12 +240,14 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
 
 ## 10. 公開実績と現在地（2026-12-15）
 
-- 公開済み1本目: 外付けSSD 80秒・キャラ版
-  - https://youtu.be/nnu75w-oaqs （AIマネー史 / 公開 / 埋め込み可 / サムネイル設定済み）
-  - 概要欄に記事URL＋Amazon直接リンク＋開示を適用済み。固定コメントで記事URLをクリック可能化済み
+- 外付けSSD 5分版（通常動画）: https://youtu.be/1K9IRuJVTvw
+  - `external-ssd-longform`、28シーン・約4分48秒。概要欄に記事URL＋Amazon直接リンク＋開示＋チャプター適用済み。サムネイル設定済み
   - 残作業: Studioでの有料プロモーション申告（未実施なら実施すること）
-- 制作中: 外付けSSD 5分版（`external-ssd-longform`、28シーン・約4分47秒・概要欄文面とチャプター生成済み）
-- 次の展開案: 柱記事の5分版を数本 → 同じ台本の縦型ショート版（45〜60秒）で集客、という二段構成
+- 外付けSSD ショート版（縦型）: https://youtu.be/m95QGMWRw_A
+  - `external-ssd-short`、1080×1920・約61秒（`ExplainerVertical` コンポジション使用）。タイトルに `#Shorts` を付与
+  - 残作業: Studioでの有料プロモーション申告（未実施なら実施すること）
+- 外付けSSD 80秒版（旧・横型キャラ版）: https://youtu.be/nnu75w-oaqs はユーザー判断により削除済み（APIで not found を確認）
+- 次の展開案: 柱記事の5分版を数本 → 同じ台本の縦型ショート版（60秒前後）で集客、という二段構成
 
 ---
 
