@@ -47,6 +47,8 @@ Come articoli correlati puoi consultare anche [i controlli prima di acquistare u
 - Per il consumo stimare la bolletta e sommarlo agli apparecchi sulla stessa presa entro la capacità
 - All'arrivo verificare concretamente spegnimento in caso di ribaltamento, termostato, timer, assenza di odori anomali e surriscaldamento
 
+Articoli simili: [Perforatrice da scrivania a 2 fori: controlli prima dell'acquisto — diametro e distanza dei fori, fogli perforabili, formati supportati, guida, smaltimento della carta, prezzo](/sns-affiliate-loop/it/2026/12/12/desk-hole-punch-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)

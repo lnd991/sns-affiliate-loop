@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga dapat melihat [pemeriksaan sebelum membeli ka
 - Setelah membeli, coba ukur benda yang sebenarnya dan pastikan mudah dipakai di tempat penyimpanannya
 - Jika sulit mengukur, tinjau kembali cakupan benda yang diukur
 
+Artikel terkait: [Pemeriksaan sebelum membeli gunting — benda yang dipotong dan tempat penyimpanan](/sns-affiliate-loop/id/2026/12/11/scissors-checklist/), [Pemeriksaan sebelum membeli amplas — memilih nomor grit dan penanganan sisa serbuk](/sns-affiliate-loop/id/2026/12/11/sandpaper-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

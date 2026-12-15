@@ -37,6 +37,8 @@ Setelah dipasang, buka dan tutup laci sambil tetap duduk di kursi, lalu periksa 
 
 Bacaan terkait: Pemeriksaan sebelum memperbaiki goyang meja — memeriksa titik kontak kaki dengan lantai satu per satu
 
+Artikel terkait: [Pemeriksaan sebelum memakai mat pengurang kelelahan di bawah meja](/sns-affiliate-loop/id/2026/12/12/desk-anti-fatigue-mat-checklist/), [Pemeriksaan sebelum memakai penopang buku meja — cara memilih sesuai jumlah buku dan tempat penyimpanan](/sns-affiliate-loop/id/2026/12/12/desk-bookend-checklist/), [Pemeriksaan sebelum memakai pelubang kertas 2 lubang untuk meja — diameter dan jarak lubang, jumlah lembar, ukuran kertas, panduan, limbah kertas, harga](/sns-affiliate-loop/id/2026/12/12/desk-hole-punch-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

@@ -35,6 +35,8 @@ Quando inizi a usarlo, prova la temperatura partendo dall'impostazione più bass
 - All'inizio provare la temperatura partendo da un valore basso e controllare il display del comando e il funzionamento del timer
 - Se il cavo si impiglia, sistemare prima il luogo di installazione e il percorso dei cavi
 
+Articoli simili: [Controlli prima di acquistare un deumidificatore — verificare il luogo di installazione e la gestione del serbatoio](/sns-affiliate-loop/it/2026/12/11/dehumidifier-checklist/), [Come scegliere un orologio da scrivania: verifiche prima dell'acquisto — leggibilità del display, distanza visiva, alimentazione, silenziosità, collocazione, prezzo](/sns-affiliate-loop/it/2026/12/12/desk-clock-selection-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

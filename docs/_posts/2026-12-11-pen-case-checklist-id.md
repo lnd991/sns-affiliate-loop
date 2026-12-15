@@ -35,6 +35,8 @@ Setelah membeli, masukkan alat tulis dan pastikan mudah diambil serta bisa dibuk
 - Setelah membeli, masukkan alat tulis dan pastikan mudah diambil serta bisa dibuka dan ditutup
 - Jika sulit diambil, tinjau kembali cakupan alat tulis yang dimasukkan
 
+Artikel terkait: [Pemeriksaan sebelum membeli pot pensil — alat tulis yang dimasukkan dan tempat penempatan](/sns-affiliate-loop/id/2026/12/11/pen-pot-checklist/), [Pemeriksaan sebelum membeli kotak surat (letter case) — surat yang dimasukkan dan tempat penempatan](/sns-affiliate-loop/id/2026/12/11/letter-case-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

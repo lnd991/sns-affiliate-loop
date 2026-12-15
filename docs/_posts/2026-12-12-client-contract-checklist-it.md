@@ -47,6 +47,8 @@ Dopo il contratto, si confrontano i documenti reali per verificare che la versio
 - Chiedere prima dell'avvio su ciò che non è definito e lasciare in un unico documento quanto concordato
 - Dopo il contratto conservare copia e registrazioni delle modifiche, e confrontare fattura e incassi
 
+Articoli simili: [Checklist di verifica dei diritti prima di usare immagini, font e testi](/sns-affiliate-loop/it/2026/12/12/content-license-checklist/)
+
 ## Fonti
 
 - Commissione giapponese per il commercio equo (Japan Fair Trade Commission) «Sito della Fair Trade Commission»: [Pagina](https://www.jftc.go.jp/) (verificato il: 2026-12-12)

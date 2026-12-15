@@ -38,6 +38,8 @@ Setelah membeli, hubungkan ke perangkat dan periksa apakah suara keluar dan apak
 - Setelah membeli, hubungkan ke perangkat dan periksa apakah suara keluar dan apakah dapat dipakai
 - Jika tidak dapat terhubung, tinjau kembali perangkat yang didukung dan cara menghubungkan
 
+Artikel terkait: [Pemeriksaan sebelum memakai earphone — memeriksa kemudahan pemakaian dan penyimpanan](/sns-affiliate-loop/id/2026/12/11/earphone-checklist/), [Daftar periksa latihan pemulihan cadangan](/sns-affiliate-loop/id/2026/12/12/backup-restore-drill-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

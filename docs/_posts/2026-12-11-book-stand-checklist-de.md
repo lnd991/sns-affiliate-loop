@@ -38,7 +38,7 @@ Nach der Anschaffung legen Sie die Unterlagen tatsächlich auf und prüfen Neigu
 - Nach der Anschaffung die Unterlagen auflegen und Neigung und Standfestigkeit prüfen
 - Wenn er leicht umkippt, den Standort justieren
 
-Ähnliche Artikel: [Dateiständer vor der Anschaffung prüfen – Unterlagen und Größe](/sns-affiliate-loop/de/2026/12/11/file-stand-checklist/), [Rechnungssystem und Ausgaben bei Nebentätigkeiten – steuerliche Prüfpunkte](/sns-affiliate-loop/de/2026/12/09/iteration-133-home-office-invoice/)
+Ähnliche Artikel: [Dateiständer vor der Anschaffung prüfen – Unterlagen und Größe](/sns-affiliate-loop/de/2026/12/11/file-stand-checklist/), [Rechnungssystem und Ausgaben bei Nebentätigkeiten – steuerliche Prüfpunkte](/sns-affiliate-loop/de/2026/12/09/iteration-133-home-office-invoice/), [Doppelklammern vor der Anschaffung prüfen – zu bündelnde Unterlagen und Ablageort kontrollieren](/sns-affiliate-loop/de/2026/12/11/binder-clip-checklist/), [Druckluftspray vor der Anschaffung prüfen – Sprühbereiche und Umgang mit der Düse kontrollieren](/sns-affiliate-loop/de/2026/12/11/air-duster-checklist/)
 
 ## Quellen
 

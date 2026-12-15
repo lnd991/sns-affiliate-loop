@@ -45,6 +45,8 @@ Setelah dipasang, goyangkan seluruh kursi pelan untuk melihat apakah ada goyanga
 
 Baca juga: memilah penyebab roda kursi yang keras atau tidak berputar
 
+Artikel terkait: [Daftar periksa ketika gas silinder kursi turun](/sns-affiliate-loop/id/2026/12/12/chair-gas-cylinder-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

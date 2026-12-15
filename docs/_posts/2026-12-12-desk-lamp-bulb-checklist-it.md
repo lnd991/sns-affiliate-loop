@@ -35,6 +35,8 @@ Dopo la sostituzione, si verifica anzitutto che si accenda e che non sfarfalli. 
 - Con le lampade dimmerabili, verificare sulle indicazioni che sia la lampada sia la lampadina siano compatibili
 - Dopo la sostituzione, controllare accensione, sfarfallio, luminosità minima e tonalità; in caso di problemi, ricontrollare attacco e intervallo di prodotti compatibili
 
+Articoli simili: [Controlli prima di acquistare un braccio per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-arm-checklist/), [Controlli prima di acquistare una lente d'ingrandimento per monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-magnifier-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori «Legge sui marchi di qualità e sulla rappresentazione equa»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)

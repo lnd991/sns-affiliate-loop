@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - ከመግዛት በኋላ ታብሌትን አስገብተው መክፈትና መዝጋት እንደሚችሉ እና ማውጣት እንደሚችሉ ያረጋግጡ
 - የማይገባ ከሆነ የሚስማማውን መጠን እንደገና ያረጋግጡ
 
+ተዛማጅ ጽሑፎች: [ማውስ ከመጠቀም በፊት ማረጋገጫ — ከእጅ ጋር የሚስማማ መጠንና የመገናኛ ዘዴ ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/mouse-checklist/), [የጋጀት መያዣ ከመግዛት በፊት ማረጋገጫ — የሚከተቡት ትናንሽ ነገሮችና ክፍልፋዮች ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/gadget-pouch-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

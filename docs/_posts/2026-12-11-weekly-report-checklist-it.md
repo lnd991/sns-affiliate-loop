@@ -35,6 +35,8 @@ Prima di condividere, verificate uno per uno la fonte dei numeri. Aggiungete anc
 - Prima di condividere, verificate la fonte dei numeri e l'esito dei problemi della settimana scorsa
 - Se è lungo, mettete all'inizio un riassunto di 3 righe
 
+Articoli simili: [Controlli prima di creare un manuale operativo — come raccogliere le procedure e come aggiornarlo](/sns-affiliate-loop/it/2026/12/11/work-manual-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

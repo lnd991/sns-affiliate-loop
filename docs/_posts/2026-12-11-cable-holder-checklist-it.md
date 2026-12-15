@@ -38,6 +38,8 @@ Dopo l'acquisto fissa i cavi e controlla che non si spostino e che sia possibile
 - Dopo l'acquisto fissare i cavi e controllare che non si spostino e che sia possibile rimuoverli
 - Se si spostano, regolare la posizione di fissaggio
 
+Articoli simili: [Controlli prima di acquistare un fermacavo per mouse (mouse bungee) — cavo da fissare e posizione](/sns-affiliate-loop/it/2026/12/11/mouse-bungee-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

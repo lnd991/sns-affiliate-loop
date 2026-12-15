@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai ma
 - Setelah digunakan, masukkan dokumen dan periksa apakah mudah dikeluarkan-masukkan serta mudah dicari lewat judul
 - Jika sulit dicari, sesuaikan cara memberi judul
 
+Artikel terkait: [Pemeriksaan sebelum membeli map bening — ketebalan dokumen dan cara membawanya](/sns-affiliate-loop/id/2026/12/11/clear-holder-checklist/), [Pemeriksaan sebelum membeli amplop berlapis empuk — benda yang dimasukkan dan cara menutup](/sns-affiliate-loop/id/2026/12/11/cushion-envelope-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

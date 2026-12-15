@@ -47,7 +47,7 @@ Terkait hal ini, lihat juga panduan praktik invoice dan sistem invoice serta [pa
 - Periksa akurasi informasi pelaku usaha dan syarat penjualan, serta persyaratan tampilan
 - Periksa perolehan data pribadi dan kebijakan privasi, pemeliharaan, serta keterangan hak dan izin penggunaan
 
-Artikel terkait: [Mendapatkan domain untuk situs usaha sampingan — langkah memeriksa pendaftaran dan perpanjangan](/sns-affiliate-loop/id/2026/12/11/domain-registration-checklist/), [Server sewa untuk situs web sampingan — langkah memeriksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/11/rental-server-contract-checklist/), [Langkah memeriksa pembukaan toko online — hal yang perlu dipastikan sebelum mulai berjualan produk](/sns-affiliate-loop/id/2026/12/11/online-shop-setup-checklist/)
+Artikel terkait: [Mendapatkan domain untuk situs usaha sampingan — langkah memeriksa pendaftaran dan perpanjangan](/sns-affiliate-loop/id/2026/12/11/domain-registration-checklist/), [Server sewa untuk situs web sampingan — langkah memeriksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/11/rental-server-contract-checklist/), [Langkah memeriksa pembukaan toko online — hal yang perlu dipastikan sebelum mulai berjualan produk](/sns-affiliate-loop/id/2026/12/11/online-shop-setup-checklist/), [Daftar periksa hak sebelum memakai gambar, font, dan teks](/sns-affiliate-loop/id/2026/12/12/content-license-checklist/), [Daftar periksa pembukuan SPT biru (Aoiro Shinkoku)](/sns-affiliate-loop/id/2026/12/12/blue-return-bookkeeping-checklist/)
 
 ## Referensi
 

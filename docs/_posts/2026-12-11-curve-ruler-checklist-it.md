@@ -35,6 +35,8 @@ Dopo aver tracciato la linea, controlla che i raccordi non presentino gradini. S
 - Dopo aver tracciato la linea, controllare che i raccordi non presentino gradini
 - Se ci sono gradini, spostare la posizione di appoggio e ridisegnare
 
+Articoli simili: [Correttore liquido: verifiche prima dell'acquisto — come applicarlo e asciugarlo](/sns-affiliate-loop/it/2026/12/11/correction-fluid-checklist/), [Nastro correttore: verifiche prima dell'acquisto — larghezza del nastro e uso della testina](/sns-affiliate-loop/it/2026/12/11/correction-tape-checklist/)
+
 ## Fonti
 
 - Agenzia per i consumatori del Giappone «Legge sulle rappresentazioni dei premi e sulle indicazioni ingannevoli»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

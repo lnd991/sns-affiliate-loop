@@ -48,6 +48,8 @@ Setelah tiba, rakit dudukan sebelum meletakkan monitor, dan lihat kegoyahannya d
 - Ukur tonjolan saat baki kertas dibuka dan ruang di depan mulut keluaran dengan asumsi baki akan dibuka-tutup
 - Batas beban dipikirkan dari total monitor dan printer; setelah pembelian lakukan uji cetak sebelum meletakkan monitor
 
+Artikel terkait: [Pemeriksaan sebelum membeli dudukan monitor yang bisa menaruh printer di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-printer-checklist/), [Pemeriksaan sebelum membeli dudukan monitor yang bisa menaruh dudukan ponsel di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-phone-stand-checklist/), [Pemeriksaan sebelum membeli dudukan monitor yang bisa menaruh colokan listrik di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-power-strip-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Representasi Hadiah dan Sejenisnya»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-13)

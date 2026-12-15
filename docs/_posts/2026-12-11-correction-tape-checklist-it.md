@@ -35,6 +35,8 @@ Dopo averlo steso, controlla che il nastro non si sollevi e che il testo sia cop
 - Dopo averlo steso, controllare che il nastro non si sollevi e che il testo sia coperto
 - Se si solleva, appoggiare la testina dritta e ripassare
 
+Articoli simili: [Verifiche prima di introdurre matite colorate: numero di colori e durezza della mina](/sns-affiliate-loop/it/2026/12/12/colored-pencil-checklist/)
+
 ## Fonti
 
 - Agenzia per i consumatori del Giappone «Legge sulle rappresentazioni dei premi e sulle indicazioni ingannevoli»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

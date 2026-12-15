@@ -47,6 +47,8 @@ Dopo il montaggio, verifica che le viti siano serrate fino in fondo, mettilo sul
 - Confrontare la portata con il peso massimo misurato dei libri, e per le dimensioni considerare anche larghezza da aperto e margini
 - Dopo l'acquisto verificare con i libri reali oscillazione, angolo e antiscivolo, e ricontrollare di tanto in tanto che le viti non si allentino
 
+Articoli simili: [Verifiche prima di acquistare un leggio portadocumenti da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-document-stand-checklist/), [Verifiche prima di introdurre dei fermalibri da scrivania: come scegliere in base alla quantità di libri e al posto](/sns-affiliate-loop/it/2026/12/12/desk-bookend-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)

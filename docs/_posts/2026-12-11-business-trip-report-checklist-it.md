@@ -37,6 +37,8 @@ Quando lo hai scritto, ripercorri dall'alto ogni giorno dell'itinerario e verifi
 
 Da leggere anche: Quando il preventivo non torna: riproporre l'offerta sistemando prima le condizioni, non lo sconto
 
+Articoli simili: [Controlli prima di preparare una richiesta di approvazione interna (ringi) — approvatori e allegati](/sns-affiliate-loop/it/2026/12/11/ringi-checklist/), [Controlli prima di scrivere un avviso: data, orario e destinatario delle risposte](/sns-affiliate-loop/it/2026/12/11/notice-letter-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

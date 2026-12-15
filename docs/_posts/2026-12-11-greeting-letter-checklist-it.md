@@ -35,6 +35,8 @@ Prima di imbucare, rileggi per verificare che la data e il saluto stagionale non
 - Prima di inviare, confrontare data e parole stagionali, destinatario nel testo e sulla busta, e allegati
 - Per non sbagliare il periodo stagionale, decidere il giorno di invio prima di rifinire il testo
 
+Articoli simili: [Controlli prima di scrivere una lettera di ringraziamento — contenuto e momento di invio](/sns-affiliate-loop/it/2026/12/11/thank-you-letter-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

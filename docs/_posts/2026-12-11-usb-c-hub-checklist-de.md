@@ -38,6 +38,8 @@ Nach der Anschaffung prüfen Sie, ob alle anzuschließenden Geräte funktioniere
 - Nach der Anschaffung prüfen, ob alle anzuschließenden Geräte funktionieren
 - Wenn sich die verwendeten Geräte ändern, die benötigten Anschlüsse überdenken
 
+Ähnliche Artikel: [Konverter-Adapter vor der Anschaffung prüfen – Anschlüsse und passende Geräte kontrollieren](/sns-affiliate-loop/de/2026/12/11/adapter-checklist/), [Audio-Interface vor der Anschaffung prüfen – Eingänge und Aufstellort kontrollieren](/sns-affiliate-loop/de/2026/12/11/audio-interface-checklist/)
+
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zur angemessenen Einführung und Umsetzung von Telearbeit“: [Seite](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (geprüft am: 2026-12-11)

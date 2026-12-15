@@ -35,6 +35,8 @@ Dopo averle applicate, sfoglia le pagine e verifica se il titolo cercato salta s
 - Dopo l'applicazione, sfogliare le pagine e controllare che i titoli si trovino facilmente e che le linguette non si sovrappongano
 - Se si sollevano o si sovrappongono, regolare posizione e lunghezza del testo
 
+Articoli simili: [Controlli prima di introdurre le linguette adesive — ordine di applicazione e altezza](/sns-affiliate-loop/it/2026/12/11/tack-index-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

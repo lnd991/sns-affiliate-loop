@@ -35,6 +35,8 @@ Dopo l'uso, verifica di non averlo lasciato con la punta rivolta verso la scriva
 - Dopo l'uso verificare la direzione della punta
 - Se è difficile praticare il foro, cambiare ciò che si mette sotto con una superficie dura
 
+Articoli simili: [Controlli prima di acquistare un taglierino — verificare come si estrae la lama e come gestire le lame di ricambio](/sns-affiliate-loop/it/2026/12/11/utility-knife-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

@@ -33,6 +33,8 @@ La mattina dopo rileggi la registrazione inviata e controlla che le voci in sosp
 - Rileggere la mattina dopo e controllare che le attività in sospeso corrispondano al programma
 - Uniformare i numeri a un'unica unità
 
+Articoli simili: [Busta imbottita: verifiche prima dell'acquisto — cosa inserire e come sigillarla](/sns-affiliate-loop/it/2026/12/11/cushion-envelope-checklist/), [Checklist per la tenuta dei libri contabili nel regime «blue return»](/sns-affiliate-loop/it/2026/12/12/blue-return-bookkeeping-checklist/)
+
 ## Fonti
 
 - Agenzia per i consumatori del Giappone «Legge sulle rappresentazioni dei premi e sulle indicazioni ingannevoli»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

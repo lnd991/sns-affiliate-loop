@@ -37,6 +37,8 @@ Appoggia il foglio al materiale che hai e controlla se le parole da nascondere d
 
 Da leggere insieme: controlli quando si cercano materiali didattici gratuiti — che cosa comprende «gratuito» e condizioni d'uso
 
+Articoli simili: [Controlli prima di introdurre la carta da lucido — area da ricalcare e dimensioni del foglio](/sns-affiliate-loop/it/2026/12/11/tracing-paper-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

@@ -37,6 +37,8 @@ Dopo averli fissati, controlla che i cavi non si siano deformati e non si siano 
 - I cavi di alimentazione non vanno stretti troppo: lascia un po' di spazio per non ostacolare la dissipazione del calore
 - L'estremità tagliata è affilata: rivolgila verso l'interno
 
+Articoli simili: [Verifiche prima di acquistare un peso fermacavi](/sns-affiliate-loop/it/2026/12/12/cable-weight-checklist/), [Verifiche prima di sostituire le ruote della sedia](/sns-affiliate-loop/it/2026/12/12/chair-caster-wheels-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)

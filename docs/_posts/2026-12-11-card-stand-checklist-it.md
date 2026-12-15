@@ -35,6 +35,8 @@ Dopo l'acquisto, prova realmente a esporre una scheda e verifica che sia ben vis
 - Dopo l'acquisto provare realmente a esporre una scheda e verificare che sia ben visibile nella posizione scelta
 - Se è difficile da leggere, regolare l'angolo
 
+Articoli simili: [Controlli prima di acquistare una libreria — verificare i libri da riporre e dove metterla](/sns-affiliate-loop/it/2026/12/11/bookshelf-checklist/), [Controlli prima di acquistare un porta-memo — fogli da esporre e spazio](/sns-affiliate-loop/it/2026/12/11/memo-stand-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

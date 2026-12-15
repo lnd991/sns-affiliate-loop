@@ -35,6 +35,8 @@ Dopo aver finito di scrivere, rivedi la data e il nome e controlla che la foto n
 - Dopo aver finito, controllare data, nome e incollaggio della foto
 - Se gli spazi non bastano, verificare nelle indicazioni il metodo per riassumere su un foglio separato
 
+Articoli simili: [Controlli prima di preparare un curriculum delle esperienze lavorative — voci da scrivere e periodi da organizzare](/sns-affiliate-loop/it/2026/12/11/work-history-checklist/), [Controlli prima di preparare un rapporto sulle vendite — voci da aggregare e verifiche prima della condivisione](/sns-affiliate-loop/it/2026/12/11/sales-report-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

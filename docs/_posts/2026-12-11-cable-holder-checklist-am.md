@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - ከመግጠም በኋላ ኬብሎችን አቁውና እንደማይንቀሳቀሱና ማንሳት እንደሚቻል ያረጋግጡ
 - ቢንቀሳቀሱ የማቆያ ቦታውን ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [የኬብል ትሪ ከመግጠም በፊት ማረጋገጫ — የመገጣጠም ዘዴና የሚያልፉ ኬብሎች ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cable-tray-checklist/), [የመውጫ ሽፋን ከመግጠም በፊት ማረጋገጫ — የሚሸፈኑት መውጫዎችና የመክፈት/መዝጋት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/outlet-cover-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

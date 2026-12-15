@@ -37,6 +37,8 @@ Setelah tiba, pertama periksa di tempat terang apakah ada retak atau bagian yang
 - Untuk daya tumpu sertakan benda kecil selain monitor, dan untuk ukuran ukur sampai benda yang diletakkan di bawah dudukan
 - Setelah tiba, periksa retak dan goyangan, jangan mengencangkan sekrup berlebihan, dan hindari pembersih beralkohol saat merawat
 
+Artikel terkait: [Pemeriksaan sebelum membeli dudukan monitor dari plastik](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-plastic-checklist/), [Pemeriksaan sebelum membeli dudukan monitor portabel](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-portable-checklist/), [Pemeriksaan sebelum memakai dudukan monitor serbaguna](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-convertible-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

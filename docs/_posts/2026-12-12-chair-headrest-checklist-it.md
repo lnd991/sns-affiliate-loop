@@ -43,6 +43,8 @@ Quando arriva, montalo seguendo le istruzioni e stringi i bulloni poco alla volt
 - Portare l'altezza all'altezza della nuca o dell'attaccatura del collo e regolare l'angolo in modo che non spinga la testa in avanti
 - Dopo il montaggio verificare che non oscilli; se dolore o intorpidimento continuano, smettere e consultarsi
 
+Articoli simili: [Verifiche prima di acquistare una document camera (fotocamera per documenti)](/sns-affiliate-loop/it/2026/12/12/desk-document-camera-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)

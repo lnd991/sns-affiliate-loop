@@ -38,7 +38,7 @@ Dopo l'installazione, collega i dispositivi e verifica che si connettano e che l
 - Dopo l'installazione collegare i dispositivi e verificare che si connettano e che entrino nello spazio previsto
 - Se non si connettono, rivedere il metodo di connessione
 
-Articoli simili: [Controlli prima di introdurre un tester LAN — cavi da verificare e metodo di connessione](/sns-affiliate-loop/it/2026/12/11/lan-tester-checklist/), [Verifiche prima di introdurre un router Wi-Fi mobile — contenuto del contratto e luoghi d'uso](/sns-affiliate-loop/it/2026/12/11/mobile-wifi-router-checklist/)
+Articoli simili: [Controlli prima di introdurre un tester LAN — cavi da verificare e metodo di connessione](/sns-affiliate-loop/it/2026/12/11/lan-tester-checklist/), [Verifiche prima di introdurre un router Wi-Fi mobile — contenuto del contratto e luoghi d'uso](/sns-affiliate-loop/it/2026/12/11/mobile-wifi-router-checklist/), [Controlli prima di acquistare un ripetitore Wi-Fi — posizione e dispositivi da collegare](/sns-affiliate-loop/it/2026/12/11/wifi-repeater-checklist/), [Controlli prima di acquistare un adattatore LAN wireless — standard supportati e porta di inserimento](/sns-affiliate-loop/it/2026/12/11/wireless-lan-adapter-checklist/)
 
 ## Fonti
 
