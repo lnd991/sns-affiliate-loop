@@ -27,6 +27,7 @@
 | 11 | AIへのプロンプトを書く前に確認する6つのこと `2026-12-12-ai-prompt-basics-checklist.md` | ai | 公開済み https://youtu.be/8XKvt3cuTJo （21シーン・4分00秒、2026-12-15） | 公開済み https://youtu.be/jKeH_AuHJ5c （縦型69秒・hero-tips-stat構成、2026-12-15） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-news`／ショート `bgm-bright`。ヒーロー背景は connector。ナレーターは `piper-female-brisk`（Piper女性・0.84）。**アフィリエイト・カテゴリスポンサーなし**のためPRエンドカードではなく記事案内カードを使用し、有料プロモーション申告なし（概要欄の広告開示も省略） |
 | 12 | AIチャットを安全に使う確認 `2026-12-15-ai-chat-safety-check.md` | ai | 公開済み https://youtu.be/sn8AJMP5618 （22シーン・3分51秒、2026-12-15） | 公開済み https://youtu.be/vzNYcfOlr34 （縦型55秒・hook-compare-tips構成、2026-12-15） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-bright`／ショート `bgm-news`。ヒーロー背景は sky。ナレーターは `edge-keita-brisk`（Edge男性・+20%）。キャラ順序は新ローテーション（逆方向2つ飛ばし）。アフィリエイトなしのため記事案内カードで終了・申告なし |
 | 13 | AIの出力を事実確認するチェックリスト `2026-12-13-ai-fact-checking-checklist.md` | ai | 公開済み https://youtu.be/QNUtm2Muwnc （22シーン・4分17秒、2026-12-16） | 公開済み https://youtu.be/QDrifv-i5bM （縦型71秒・hero-tips-stat構成、2026-12-16） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ヒーロー背景は desk。ナレーターは `piper-female`（Piper女性・0.88、salt=3）。アフィリエイトなしのため記事案内カードで終了・申告なし |
+| 14 | AIでプロンプトを管理・再利用するチェックリスト `2026-12-13-ai-prompt-library-checklist.md` | ai | 公開済み https://youtu.be/BGE5WOkwhyo （21シーン・3分59秒、2026-12-16） | 公開済み https://youtu.be/A85cp8ugMXQ （縦型74秒・tips-progress構成、2026-12-16） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-news`／ショート `bgm-playful`。ヒーロー背景は connector。ナレーターは `edge-nanami`（Edge女性・+10%、salt=1）。アフィリエイトは楽天市場（メモ帳検索）・申告実施済み |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -55,8 +56,10 @@
 - AIチャット安全ショート: `C:\Users\chi\Downloads\blog-videos\ai-chat-safety-short.mp4`
 - AI事実確認通常: `C:\Users\chi\Downloads\blog-videos\ai-fact-checking-longform.mp4`
 - AI事実確認ショート: `C:\Users\chi\Downloads\blog-videos\ai-fact-checking-short.mp4`
+- AIプロンプト管理通常: `C:\Users\chi\Downloads\blog-videos\ai-prompt-library-longform.mp4`
+- AIプロンプト管理ショート: `C:\Users\chi\Downloads\blog-videos\ai-prompt-library-short.mp4`
 
-有料プロモーション申告: 申告対象の20本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。
+有料プロモーション申告: 申告対象の22本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -75,7 +78,7 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| 使えるプロンプトを保存・再利用する（`ai-prompt-library-checklist`） | ai | ai（AIオーブ） |
+| Wi-Fiの速度が出ないときに確認すること（`wifi-slow-speed`） | network | owl（フクロウ） |
 
 公開ペース（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。
 

@@ -1,0 +1,32 @@
+【広告・PR】
+この動画にはアフィリエイト広告を含みます。
+
+■ 元記事
+https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/
+
+■ 記事で紹介している商品（楽天市場）
+https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%25A2%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+
+■ 動画の内容
+AIでプロンプトを管理・再利用する手順を詳しく解説します。うまくいった例の保存、記録項目の決め方、変数の置き方、禁止事項、バージョン管理、共有範囲、個人情報の扱い、定期的な見直しまで紹介します。
+
+■ チャプター
+0:00 プロンプトを管理・再利用するチェックリスト
+0:14 書き直すたびに結果がばらつく
+0:29 目的を決める
+0:41 うまくいった例を保存する
+0:52 理由まで残すと再利用しやすい
+1:10 記録する項目
+1:21 変数を置き換えられるようにする
+1:32 例を一つ入れ、空欄時の扱いを決める
+1:50 古い情報と長さの上限
+2:10 共有範囲を決める
+2:20 個人情報を例に入れない
+2:30 学習設定を確認する
+2:53 チームで運用する
+3:03 5点
+3:20 関連記事も参考に
+3:33 記事で詳しく確認
+
+■ ブログ
+Loop Blog: https://lnd991.github.io/sns-affiliate-loop/

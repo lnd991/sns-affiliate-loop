@@ -1,0 +1,21 @@
+【広告・PR】
+この動画にはアフィリエイト広告を含みます。
+
+■ 元記事
+https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/
+
+■ 記事で紹介している商品（楽天市場）
+https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%25A2%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+
+■ 動画の内容
+AIプロンプトを管理・再利用する型の作り方を短く解説します。詳しい内容はブログ記事と通常動画で紹介しています。
+
+■ チャプター
+0:00 目的を決める
+0:11 うまくいった例を保存する
+0:22 変数を置き換えられるようにする
+0:32 禁止事項を書く
+0:58 PR・記事リンク
+
+■ ブログ
+Loop Blog: https://lnd991.github.io/sns-affiliate-loop/

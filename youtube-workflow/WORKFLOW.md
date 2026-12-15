@@ -417,12 +417,18 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - AI事実確認ショート版（縦型・71秒）: https://youtu.be/QDrifv-i5bM
   - `ai-fact-checking-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-bright`、ナレーターは通常版と共通の `piper-female`
   - 有料プロモーション申告: なし（対象外。2026-12-16確認）
+- AIプロンプト管理通常動画（3分59秒）: https://youtu.be/BGE5WOkwhyo
+  - `ai-prompt-library-longform`、21シーン。カテゴリ担当AIオーブ登場、BGM=`bgm-news`、ヒーロー背景はconnector。概要欄に記事URL＋楽天市場アフィリエイトリンク＋開示＋チャプター適用済み。ナレーターは `edge-nanami`（Edge Nanami女性・rate+10%、salt=1）
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- AIプロンプト管理ショート版（縦型・74秒）: https://youtu.be/A85cp8ugMXQ
+  - `ai-prompt-library-short`、1080×1920、tips-progress構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-nanami`
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
 - YouTube: 表示名「AIマネー史」→「Loop Blog 在宅ワーク」、ハンドル `@AI_Money_History` → `@loopblog.telework` に変更済み（2026-12-16、チャンネルIDは変更なし）。説明文もLoop Blog（在宅ワーク）向けに更新（Data API `brandingSettings` で設定）。バナー画像（2560×1440・`channel-banner.png`）とアバター画像（800×800・`channel-avatar.png`）をStudioから設定し、公開ページで反映確認済み
   - 注意: チャンネル名に全角パイプ「｜」を含むとStudio公開が保存されなかったため、空白区切りの「Loop Blog 在宅ワーク」を採用。名前・ハンドルの変更は14日間で2回まで
-- Instagram（`ai.money.history`）: ユーザー名・表示名は未変更（デスクトップ編集画面に項目がなくモバイルアプリからの変更が必要。ウェブサイト欄もモバイル専用）。紹介文はLoop Blog向けに更新済み（ブログURLを記載）。リールはMeta Business Suiteの作成画面から手動アップロードする経路で公開実績あり（AI事実確認・AIチャット安全の2本、2026-12-16確認）。API経路（レジューム可能アップロード）はトークン再発行と送信エラー再検証が残作業
+- Instagram（`loopblog.telework`）: ユーザー名を `ai.money.history` → `loopblog.telework` に変更済み（2026-12-16、アカウントセンターのプロフィール編集から）。表示名も「Loop Blog 在宅ワーク」に変更済み、アバター画像（800×800）も変更済み。紹介文はLoop Blog向けに更新済み（ブログURLを記載。ウェブサイト欄自体はモバイル専用）。リールはMeta Business Suiteの作成画面から手動アップロードする経路で公開実績あり（AI事実確認・AIチャット安全・AIプロンプト基礎・テレワーク労働時間、2026-12-16確認）。API経路（レジューム可能アップロード）はトークン再発行と送信エラー再検証が残作業
 - TikTok（`@loopblog.telework`）: ユーザー名を `ai.money.history` → `loopblog.telework` に変更済み（2026-12-16、30日に1回のみ変更可能）。紹介文もLoop Blog向けに更新済み。表示名（ニックネーム）は「AIマネー史」のまま（7日に1回のみ変更可能で、ウェブからの確認ダイアログが完了しなかった。次回変更可能時期に再試行）
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 制作ペース方針（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。機械的上限は通常6〜8本＋ショート10本/日（8時間フル稼働換算）だが、公開ペースは抑える
