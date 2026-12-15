@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-091-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-长时间在家办公久坐，会成为腰痛、肩颈僵硬、血液循环不良的原因。选择合适的办公椅，实践人体工学的坐姿，可以减轻身体负担、提高工作效率，这里整理相关工具和方法。本中文版不包含日文版的联盟广告链接。
+长时间在家办公久坐，会成为腰痛、肩颈僵硬、血液循环不良的原因。选择合适的办公椅，实践人体工学的坐姿，可以减轻身体负担、提高工作效率，这里整理相关工具和方法。本文章包含联盟广告（产品链接）。
 
 ## 办公椅的选择方法
 

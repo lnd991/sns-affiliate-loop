@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si le nombre d'appareils connectés en réseau local filaire augmente, vous pouvez envisager d'installer un switch de réseau. Avant de choisir, il est important de vérifier le nombre d'appareils à connecter et l'emplacement. Pour la préparation des câbles, reportez-vous aussi à la [vérification avant l'installation d'un câble LAN](/sns-affiliate-loop/fr/2026/12/11/lan-cable-checklist/), et pour l'organisation des connexions, à la [vérification avant l'installation d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si le nombre d'appareils connectés en réseau local filaire augmente, vous pouvez envisager d'installer un switch de réseau. Avant de choisir, il est important de vérifier le nombre d'appareils à connecter et l'emplacement. Pour la préparation des câbles, reportez-vous aussi à la [vérification avant l'installation d'un câble LAN](/sns-affiliate-loop/fr/2026/12/11/lan-cable-checklist/), et pour l'organisation des connexions, à la [vérification avant l'installation d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

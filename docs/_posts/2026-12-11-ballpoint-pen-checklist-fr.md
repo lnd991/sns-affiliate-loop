@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous écrivez dans un carnet ou sur des documents, vous pouvez envisager l'achat d'un stylo à bille. Avant de choisir, il est important de vérifier l'étendue de ce que vous écrivez et l'emplacement où vous le rangerez. Pour préparer le lieu d'écriture, consultez aussi la vérification avant achat d'un carnet, et pour le rangement des instruments d'écriture, la vérification avant achat d'une trousse à stylos. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous écrivez dans un carnet ou sur des documents, vous pouvez envisager l'achat d'un stylo à bille. Avant de choisir, il est important de vérifier l'étendue de ce que vous écrivez et l'emplacement où vous le rangerez. Pour préparer le lieu d'écriture, consultez aussi la vérification avant achat d'un carnet, et pour le rangement des instruments d'écriture, la vérification avant achat d'une trousse à stylos. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

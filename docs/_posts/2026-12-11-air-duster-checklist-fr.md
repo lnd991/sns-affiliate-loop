@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-La poussière accumulée dans les interstices d'un clavier ou les grilles d'aération peut être difficile à retirer en essuyant seulement. Avec une bombe d'air, si vous décidez d'abord des zones à souffler et de l'orientation de l'embout, les saletés se dispersent moins autour. Pour la manipulation du clavier, consultez aussi la [vérification avant achat d'une housse de clavier](/sns-affiliate-loop/fr/2026/12/11/keyboard-cover-checklist/), et pour le nettoyage autour du bureau, la vérification avant achat d'un nettoyant pour écran. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+La poussière accumulée dans les interstices d'un clavier ou les grilles d'aération peut être difficile à retirer en essuyant seulement. Avec une bombe d'air, si vous décidez d'abord des zones à souffler et de l'orientation de l'embout, les saletés se dispersent moins autour. Pour la manipulation du clavier, consultez aussi la [vérification avant achat d'une housse de clavier](/sns-affiliate-loop/fr/2026/12/11/keyboard-cover-checklist/), et pour le nettoyage autour du bureau, la vérification avant achat d'un nettoyant pour écran. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

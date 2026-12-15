@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
+affiliate_advertiser: "bookrun"
 ---
 
-In der Heimarbeit kann die Terminabstimmung für Meetings mit Kundinnen, Kunden und Beteiligten zeitaufwendig sein. Wenn Sie vorab festlegen, wie Sie mögliche Termine vorschlagen und prüfen, können Sie die Zahl der Rückfragen verringern. Zur Tagesplanung lesen Sie auch Zeitmanagement in der Heimarbeit, und zum Umgang mit Kundinnen und Kunden die Notizen zu Kundenkontakt in der Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+In der Heimarbeit kann die Terminabstimmung für Meetings mit Kundinnen, Kunden und Beteiligten zeitaufwendig sein. Wenn Sie vorab festlegen, wie Sie mögliche Termine vorschlagen und prüfen, können Sie die Zahl der Rückfragen verringern. Zur Tagesplanung lesen Sie auch Zeitmanagement in der Heimarbeit, und zum Umgang mit Kundinnen und Kunden die Notizen zu Kundenkontakt in der Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor dem Vorschlagen von Terminen
 

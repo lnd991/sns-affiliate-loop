@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
+affiliate_advertiser: "一括.jp"
 ---
 
-Wenn Sie Videos für die Vorstellung oder Erklärung eines Geschäfts nutzen, kann die Produktion an ein externes Unternehmen vergeben werden. Vor dem Auftrag ist es wichtig, Ziel und benötigtes Material sowie Länge und Liefertermin festzulegen. Zum allgemeinen Vorgehen bei der Vergabe an Externe lesen Sie auch die Prüfschritte beim Auslagern von Arbeiten, und zur Planung der Kommunikation den Artikel zum Vorgehen beim Content-Marketing. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Videos für die Vorstellung oder Erklärung eines Geschäfts nutzen, kann die Produktion an ein externes Unternehmen vergeben werden. Vor dem Auftrag ist es wichtig, Ziel und benötigtes Material sowie Länge und Liefertermin festzulegen. Zum allgemeinen Vorgehen bei der Vergabe an Externe lesen Sie auch die Prüfschritte beim Auslagern von Arbeiten, und zur Planung der Kommunikation den Artikel zum Vorgehen beim Content-Marketing. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor dem Auftrag
 

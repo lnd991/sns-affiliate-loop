@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao cortar papel, é mais seguro ter uma base para não riscar a mesa. Na base de corte, a facilidade de uso muda conforme a posição da escala e o tamanho do seu trabalho combinam. Para o instrumento de corte, veja também o guia do estilete; para o instrumento de traçar linhas, veja também o guia da régua. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao cortar papel, é mais seguro ter uma base para não riscar a mesa. Na base de corte, a facilidade de uso muda conforme a posição da escala e o tamanho do seu trabalho combinam. Para o instrumento de corte, veja também o guia do estilete; para o instrumento de traçar linhas, veja também o guia da régua. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

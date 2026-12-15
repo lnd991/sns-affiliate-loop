@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous prenez des notes ou travaillez sur une tablette, vous pouvez envisager d'adopter un stylet. Avant de choisir, il est important de vérifier les informations concernant les appareils compatibles et le mode de recharge. Pour préparer la tablette, consultez aussi la [vérification avant l'adoption d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/) ; pour l'aménagement de l'emplacement, consultez également la vérification avant l'adoption d'un support à livres. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous prenez des notes ou travaillez sur une tablette, vous pouvez envisager d'adopter un stylet. Avant de choisir, il est important de vérifier les informations concernant les appareils compatibles et le mode de recharge. Pour préparer la tablette, consultez aussi la [vérification avant l'adoption d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/) ; pour l'aménagement de l'emplacement, consultez également la vérification avant l'adoption d'un support à livres. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

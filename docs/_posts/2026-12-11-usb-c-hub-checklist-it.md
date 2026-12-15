@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando il notebook ha pochi connettori, si valuta un hub USB-C per aumentare le porte disponibili. Prima di installarlo è importante verificare i dispositivi da collegare, i connettori necessari e il modo di alimentarlo. Per rivedere il posizionamento consulta anche i controlli prima di installare un supporto per notebook, e per una verifica complessiva delle periferiche vedi anche le periferiche per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando il notebook ha pochi connettori, si valuta un hub USB-C per aumentare le porte disponibili. Prima di installarlo è importante verificare i dispositivi da collegare, i connettori necessari e il modo di alimentarlo. Per rivedere il posizionamento consulta anche i controlli prima di installare un supporto per notebook, e per una verifica complessiva delle periferiche vedi anche le periferiche per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'installazione
 

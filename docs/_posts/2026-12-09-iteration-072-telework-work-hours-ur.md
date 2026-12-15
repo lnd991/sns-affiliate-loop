@@ -8,7 +8,12 @@ lang: ur
 permalink: /ur/2026/12/09/iteration-072-telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔
 
 ٹیلی ورک اپنانے پر دفتر اور گھر کے درمیان اوقاتِ کار کو کیسے منظم کیا جائے، یہ ایک چیلنج بن جاتا ہے۔ جاپان کی وزارت صحت، محنت اور فلاح و بہبود نے ٹیلی ورک کے مناسب تعارف اور نفاذ کو فروغ دینے کے لیے رہنما خطوط جاری کیے ہیں۔
 

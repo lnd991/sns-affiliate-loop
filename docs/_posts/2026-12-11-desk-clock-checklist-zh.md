@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-clock-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-如果您想在桌面上确认时间，可以考虑购买桌面时钟。在选择之前，请确认摆放位置和显示的可见性。桌面上的布局可参考在家办公的桌面整理，备忘录的摆放位置可参考[桌面白板引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本中文版不包含日文版的联盟广告链接。
+如果您想在桌面上确认时间，可以考虑购买桌面时钟。在选择之前，请确认摆放位置和显示的可见性。桌面上的布局可参考在家办公的桌面整理，备忘录的摆放位置可参考[桌面白板引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

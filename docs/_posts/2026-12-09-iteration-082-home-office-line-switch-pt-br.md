@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Organizamos os trâmites administrativos e os pontos a confirmar ao trocar de fibra óptica para manter e melhorar a qualidade da comunicação no home office. A troca do provedor atual para um novo provedor exige preparação prévia, pois um erro no procedimento pode deixar a linha temporariamente sem uso. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Organizamos os trâmites administrativos e os pontos a confirmar ao trocar de fibra óptica para manter e melhorar a qualidade da comunicação no home office. A troca do provedor atual para um novo provedor exige preparação prévia, pois um erro no procedimento pode deixar a linha temporariamente sem uso. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Fluxo da troca
 

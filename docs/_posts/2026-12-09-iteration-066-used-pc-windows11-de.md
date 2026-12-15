@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Bei gebrauchten PCs kann die nutzbare Dauer selbst bei gleicher Modellnummer je nach OS-Zustand und Supportlage variieren. Bevor Sie allein nach dem Preis entscheiden, prüfen Sie das OS-Enddatum und die Anforderungen von Windows 11. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Bei gebrauchten PCs kann die nutzbare Dauer selbst bei gleicher Modellnummer je nach OS-Zustand und Supportlage variieren. Bevor Sie allein nach dem Preis entscheiden, prüfen Sie das OS-Enddatum und die Anforderungen von Windows 11. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Zuerst das Support-Ende prüfen
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
+affiliate_advertiser: "KANBEI SIGN"
 ---
 
-Cuando en el teletrabajo se avanza el trabajo con clientes, surgen las tareas de envío e intercambio de contratos. Incluso al utilizar la contratación electrónica, antes de celebrarla es importante confirmar con la otra parte el contenido acordado, el método de verificación de identidad y el método de conservación posterior. Consulte también el artículo sobre la atención al cliente en el teletrabajo para saber cómo avanzar la atención al cliente, y el artículo sobre la contabilización de gastos y los trámites de facturación para autónomos para organizar los aspectos relacionados con la facturación. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando en el teletrabajo se avanza el trabajo con clientes, surgen las tareas de envío e intercambio de contratos. Incluso al utilizar la contratación electrónica, antes de celebrarla es importante confirmar con la otra parte el contenido acordado, el método de verificación de identidad y el método de conservación posterior. Consulte también el artículo sobre la atención al cliente en el teletrabajo para saber cómo avanzar la atención al cliente, y el artículo sobre la contabilización de gastos y los trámites de facturación para autónomos para organizar los aspectos relacionados con la facturación. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de su uso
 

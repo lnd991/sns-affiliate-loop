@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour maintenir provisoirement des notes ou des documents, on envisage parfois du ruban de masquage. Avant de choisir, il est important de vérifier où le coller et quelle taille prendre. Pour des vérifications associées, consultez aussi [la vérification avant l'achat de post-it](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/) et [la vérification avant l'achat d'un carnet](/sns-affiliate-loop/fr/2026/12/11/notebook-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour maintenir provisoirement des notes ou des documents, on envisage parfois du ruban de masquage. Avant de choisir, il est important de vérifier où le coller et quelle taille prendre. Pour des vérifications associées, consultez aussi [la vérification avant l'achat de post-it](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/) et [la vérification avant l'achat d'un carnet](/sns-affiliate-loop/fr/2026/12/11/notebook-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/12/kitchen-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-441.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour marquer les pauses entre travail et repos, un outil qui mesure le temps posé près de vous facilite les transitions. Avec un minuteur de cuisine, vérifier à l'avance la durée maximale et le volume du signal sonore vous permet de l'utiliser partout. Pour un outil qui affiche l'heure en permanence, consultez aussi [Horloge de bureau avant l'achat](/sns-affiliate-loop/fr/2026/12/11/desk-clock-checklist/), et pour structurer vos séquences, [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour marquer les pauses entre travail et repos, un outil qui mesure le temps posé près de vous facilite les transitions. Avec un minuteur de cuisine, vérifier à l'avance la durée maximale et le volume du signal sonore vous permet de l'utiliser partout. Pour un outil qui affiche l'heure en permanence, consultez aussi [Horloge de bureau avant l'achat](/sns-affiliate-loop/fr/2026/12/11/desk-clock-checklist/), et pour structurer vos séquences, [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

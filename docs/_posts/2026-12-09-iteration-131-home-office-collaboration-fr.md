@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dans le travail à domicile, y compris dans le cadre d'une activité secondaire, la collaboration à distance avec les membres de l'équipe et les clients est importante. Voici une proposition de méthode de collaboration en équipe. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Dans le travail à domicile, y compris dans le cadre d'une activité secondaire, la collaboration à distance avec les membres de l'équipe et les clients est importante. Voici une proposition de méthode de collaboration en équipe. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de base de la collaboration en équipe
 

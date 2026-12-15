@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CBFB9CLL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quand les objets s'accumulent sur le bureau, on a envie d'ajouter une étagère pour ranger en hauteur. Pour une étagère de bureau, le confort d'utilisation du plan de travail dépend du poids des objets que vous rangez et de la méthode d'installation. Pour le rangement sur le bureau, consultez aussi la [vérification avant l'achat d'un pot à stylos](/sns-affiliate-loop/fr/2026/12/11/pen-pot-checklist/) ; pour la hauteur de l'écran, la [vérification avant l'achat d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Quand les objets s'accumulent sur le bureau, on a envie d'ajouter une étagère pour ranger en hauteur. Pour une étagère de bureau, le confort d'utilisation du plan de travail dépend du poids des objets que vous rangez et de la méthode d'installation. Pour le rangement sur le bureau, consultez aussi la [vérification avant l'achat d'un pot à stylos](/sns-affiliate-loop/fr/2026/12/11/pen-pot-checklist/) ; pour la hauteur de l'écran, la [vérification avant l'achat d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -8,9 +8,12 @@ translation_key: notebook-checklist
 lang: ar
 permalink: /ar/2026/12/11/notebook-checklist/
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-عند التنظيم بالكتابة على الورق، قد تفكر في شراء دفتر ملاحظات. ومن المهم قبل الاختيار تأكيد نطاق ما تكتبه والحجم. راجع أيضًا [قبل شراء لوحة المذكرات الإلكترونية](/sns-affiliate-loop/ar/2026/12/11/electronic-memo-pad-checklist/) لطريقة الكتابة بالأجهزة الإلكترونية، و[قبل شراء الملف المجلّد](/sns-affiliate-loop/ar/2026/12/11/binder-checklist/) لطريقة تجليد المستندات. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
+عند التنظيم بالكتابة على الورق، قد تفكر في شراء دفتر ملاحظات. ومن المهم قبل الاختيار تأكيد نطاق ما تكتبه والحجم. راجع أيضًا [قبل شراء لوحة المذكرات الإلكترونية](/sns-affiliate-loop/ar/2026/12/11/electronic-memo-pad-checklist/) لطريقة الكتابة بالأجهزة الإلكترونية، و[قبل شراء الملف المجلّد](/sns-affiliate-loop/ar/2026/12/11/binder-checklist/) لطريقة تجليد المستندات. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 
 ## ما يجب تأكيده قبل الشراء
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-No trabalho em casa, no home office e na renda extra, a colaboração remota com membros da equipe e clientes é importante. Propomos formas de colaboração em equipe. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No trabalho em casa, no home office e na renda extra, a colaboração remota com membros da equipe e clientes é importante. Propomos formas de colaboração em equipe. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Princípios básicos da colaboração em equipe
 

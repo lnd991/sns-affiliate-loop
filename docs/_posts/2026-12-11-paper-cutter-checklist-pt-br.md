@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao alinhar e cortar papel, você pode considerar a compra de uma guilhotina de papel. Antes de escolher, é importante confirmar o tipo de papel a cortar e o local de instalação. Para o descarte de documentos desnecessários, consulte também o guia de verificação antes de adquirir uma fragmentadora; para guardar documentos, o guia de verificação antes de adquirir uma caixa de documentos. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao alinhar e cortar papel, você pode considerar a compra de uma guilhotina de papel. Antes de escolher, é importante confirmar o tipo de papel a cortar e o local de instalação. Para o descarte de documentos desnecessários, consulte também o guia de verificação antes de adquirir uma fragmentadora; para guardar documentos, o guia de verificação antes de adquirir uma caixa de documentos. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membuat catatan atau mengerjakan sesuatu dengan tablet, Anda mungkin mempertimbangkan untuk memakai stylus pen. Sebelum memilih, penting untuk memeriksa panduan perangkat yang kompatibel dan cara pengisian dayanya. Untuk persiapan tablet, lihat juga [panduan sebelum memakai tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/); untuk penempatan barang, lihat juga [panduan sebelum memakai book stand](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membuat catatan atau mengerjakan sesuatu dengan tablet, Anda mungkin mempertimbangkan untuk memakai stylus pen. Sebelum memilih, penting untuk memeriksa panduan perangkat yang kompatibel dan cara pengisian dayanya. Untuk persiapan tablet, lihat juga [panduan sebelum memakai tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/); untuk penempatan barang, lihat juga [panduan sebelum memakai book stand](/sns-affiliate-loop/id/2026/12/11/book-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

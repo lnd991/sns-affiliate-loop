@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Anschaffung eines KVM-Switch erwägen, ist es wichtig, vor der Auswahl die anzuschließenden Geräte und die Umschaltmethode zu prüfen. Zum Anschluss von Peripheriegeräten lesen Sie auch die Checks vor der Anschaffung eines USB-C-Hubs, und zum Anschluss an den Bildschirm die Checks vor der Anschaffung eines HDMI-Kabels. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie die Anschaffung eines KVM-Switch erwägen, ist es wichtig, vor der Auswahl die anzuschließenden Geräte und die Umschaltmethode zu prüfen. Zum Anschluss von Peripheriegeräten lesen Sie auch die Checks vor der Anschaffung eines USB-C-Hubs, und zum Anschluss an den Bildschirm die Checks vor der Anschaffung eines HDMI-Kabels. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

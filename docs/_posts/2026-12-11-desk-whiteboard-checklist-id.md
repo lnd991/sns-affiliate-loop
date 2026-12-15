@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengatur catatan dan jadwal di atas meja, Anda mungkin mempertimbangkan menggunakan papan tulis putih untuk meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan alat tulis. Untuk penataan di atas meja, lihat juga penataan meja kerja dari rumah; untuk penataan lingkungan menulis, lihat juga pemeriksaan sebelum membeli penyangga buku. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengatur catatan dan jadwal di atas meja, Anda mungkin mempertimbangkan menggunakan papan tulis putih untuk meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan alat tulis. Untuk penataan di atas meja, lihat juga penataan meja kerja dari rumah; untuk penataan lingkungan menulis, lihat juga pemeriksaan sebelum membeli penyangga buku. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Um neben Homeoffice und Nebentätigkeit neue Fähigkeiten zu erlernen, braucht es sowohl Zeit als auch eine Methode zum Dranbleiben. Viele setzen sich Lernziele, doch die Alltagshektik bringt den Plan dann durcheinander. Hier fassen wir zusammen, wie Sie einen Lernplan aufstellen, der sich ohne Überforderung halten lässt, und wie Sie ihn dokumentieren und überprüfen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Um neben Homeoffice und Nebentätigkeit neue Fähigkeiten zu erlernen, braucht es sowohl Zeit als auch eine Methode zum Dranbleiben. Viele setzen sich Lernziele, doch die Alltagshektik bringt den Plan dann durcheinander. Hier fassen wir zusammen, wie Sie einen Lernplan aufstellen, der sich ohne Überforderung halten lässt, und wie Sie ihn dokumentieren und überprüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Wie Sie einen Lernplan aufstellen
 

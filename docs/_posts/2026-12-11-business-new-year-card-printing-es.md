@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
+affiliate_advertiser: "Rakpo"
 ---
 
-Las tarjetas de Año Nuevo de trabajo se preparan de forma conjunta en la época más ocupada de fin de año. Si externaliza la impresión, los errores en los datos y los descuidos con el plazo de entrega afectan directamente a la impresión que causará en el destinatario. Aquí organizamos el procedimiento para comprobar las direcciones, el texto, el número de ejemplares y el plazo antes de externalizar. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Las tarjetas de Año Nuevo de trabajo se preparan de forma conjunta en la época más ocupada de fin de año. Si externaliza la impresión, los errores en los datos y los descuidos con el plazo de entrega afectan directamente a la impresión que causará en el destinatario. Aquí organizamos el procedimiento para comprobar las direcciones, el texto, el número de ejemplares y el plazo antes de externalizar. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Preparación de la lista de direcciones
 

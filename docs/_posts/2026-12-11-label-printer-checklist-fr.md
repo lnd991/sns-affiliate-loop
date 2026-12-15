@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez créer des étiquettes pour vous organiser, vous pouvez envisager d'installer une étiqueteuse. Avant de choisir, il est important de vérifier ce qu'il faut imprimer et le type de bande. Pour l'organisation autour du bureau en télétravail, consultez l'organisation du bureau en télétravail, et pour l'organisation des documents papier, consultez aussi les [vérifications avant l'achat d'une déchiqueteuse](/sns-affiliate-loop/fr/2026/12/11/shredder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez créer des étiquettes pour vous organiser, vous pouvez envisager d'installer une étiqueteuse. Avant de choisir, il est important de vérifier ce qu'il faut imprimer et le type de bande. Pour l'organisation autour du bureau en télétravail, consultez l'organisation du bureau en télétravail, et pour l'organisation des documents papier, consultez aussi les [vérifications avant l'achat d'une déchiqueteuse](/sns-affiliate-loop/fr/2026/12/11/shredder-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

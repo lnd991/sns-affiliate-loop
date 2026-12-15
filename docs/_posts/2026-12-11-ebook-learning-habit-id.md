@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
-Untuk belajar di sela kerja dari rumah, e-book sangat praktis. Namun, jika berhenti hanya pada membaca, isinya sulit diingat dan waktu saja yang berlalu. Di sini kami merangkum cara menggunakan e-book agar hasil belajar tetap berguna untuk pekerjaan, mulai dari cara memilih buku hingga cara menyimpan catatan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk belajar di sela kerja dari rumah, e-book sangat praktis. Namun, jika berhenti hanya pada membaca, isinya sulit diingat dan waktu saja yang berlalu. Di sini kami merangkum cara menggunakan e-book agar hasil belajar tetap berguna untuk pekerjaan, mulai dari cara memilih buku hingga cara menyimpan catatan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Cara memilih buku
 

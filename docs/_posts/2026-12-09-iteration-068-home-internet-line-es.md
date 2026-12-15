@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-068-home-internet-line/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-068.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-En el teletrabajo, si se detiene la línea, se detiene el trabajo. Si decide mirando solo la cuota mensual en un sitio comparador, puede fallar en sus previsiones por la fecha de activación o por la velocidad real. Antes de solicitarla, compruebe los cuatro puntos siguientes. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el teletrabajo, si se detiene la línea, se detiene el trabajo. Si decide mirando solo la cuota mensual en un sitio comparador, puede fallar en sus previsiones por la fecha de activación o por la velocidad real. Antes de solicitarla, compruebe los cuatro puntos siguientes. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## 1. Zona de cobertura y condiciones del edificio
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Ao usar o PC todos os dias no trabalho em casa, a poeira se acumula, a exaustão piora e o espaço livre diminui. Em vez de lidar com o problema só depois que uma falha grande aparece, verificar o estado periodicamente ajuda a reduzir interrupções no trabalho. Aqui organizamos a manutenção que pode ser feita no dia a dia. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao usar o PC todos os dias no trabalho em casa, a poeira se acumula, a exaustão piora e o espaço livre diminui. Em vez de lidar com o problema só depois que uma falha grande aparece, verificar o estado periodicamente ajuda a reduzir interrupções no trabalho. Aqui organizamos a manutenção que pode ser feita no dia a dia. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Limpeza do hardware
 

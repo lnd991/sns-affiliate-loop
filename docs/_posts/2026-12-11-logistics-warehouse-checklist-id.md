@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
+affiliate_advertiser: "一括.jp"
 ---
 
-Dalam usaha yang menjual produk, penyimpanan dan pengiriman di rumah bisa terasa memberatkan. Jika mempertimbangkan penggunaan gudang logistik, penting untuk memeriksa terlebih dahulu produk yang disimpan, alur masuk dan keluar barang, serta ketentuan kontrak. Untuk pembukaan toko, lihat langkah konfirmasi pembukaan toko online; untuk persiapan seputar alamat, lihat juga konfirmasi sebelum menggunakan kantor virtual. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dalam usaha yang menjual produk, penyimpanan dan pengiriman di rumah bisa terasa memberatkan. Jika mempertimbangkan penggunaan gudang logistik, penting untuk memeriksa terlebih dahulu produk yang disimpan, alur masuk dan keluar barang, serta ketentuan kontrak. Untuk pembukaan toko, lihat langkah konfirmasi pembukaan toko online; untuk persiapan seputar alamat, lihat juga konfirmasi sebelum menggunakan kantor virtual. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menggunakan
 

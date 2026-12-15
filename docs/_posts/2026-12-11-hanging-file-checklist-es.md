@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-343.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Las carpetas colgantes son un almacenamiento en el que se separan los documentos con pestañas y se cuelgan dentro de un cajón. Antes de comprarlas, si comprueba dónde se colocan las pestañas y si los raíles encajan en el cajón que tiene, se evitará tener que cambiarlas después. Para colocar documentos de pie, consulte también [Comprobaciones antes de introducir una caja de archivo](/sns-affiliate-loop/es/2026/12/11/file-box-checklist/); para separar el interior de un cajón, consulte también [Comprobaciones antes de introducir un organizador de cajones](/sns-affiliate-loop/es/2026/12/11/drawer-organizer-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Las carpetas colgantes son un almacenamiento en el que se separan los documentos con pestañas y se cuelgan dentro de un cajón. Antes de comprarlas, si comprueba dónde se colocan las pestañas y si los raíles encajan en el cajón que tiene, se evitará tener que cambiarlas después. Para colocar documentos de pie, consulte también [Comprobaciones antes de introducir una caja de archivo](/sns-affiliate-loop/es/2026/12/11/file-box-checklist/); para separar el interior de un cajón, consulte también [Comprobaciones antes de introducir un organizador de cajones](/sns-affiliate-loop/es/2026/12/11/drawer-organizer-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de introducirlas
 

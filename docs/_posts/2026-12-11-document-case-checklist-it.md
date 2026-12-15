@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si vogliono raccogliere e conservare insieme i documenti, può capitare di valutare l'introduzione di una custodia portadocumenti. Prima di sceglierla è importante verificare l'ambito dei documenti da inserire e le dimensioni. Per la conservazione verticale dei documenti consulta anche le verifiche prima dell'acquisto di un portadocumenti verticale, e per il trattamento dei documenti inutili le verifiche prima dell'acquisto di un distruggidocumenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si vogliono raccogliere e conservare insieme i documenti, può capitare di valutare l'introduzione di una custodia portadocumenti. Prima di sceglierla è importante verificare l'ambito dei documenti da inserire e le dimensioni. Per la conservazione verticale dei documenti consulta anche le verifiche prima dell'acquisto di un portadocumenti verticale, e per il trattamento dei documenti inutili le verifiche prima dell'acquisto di un distruggidocumenti. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

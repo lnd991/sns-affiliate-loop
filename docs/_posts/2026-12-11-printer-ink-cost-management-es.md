@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
+affiliate_advertiser: "インク革命.com"
 ---
 
-Aunque no son pocas las ocasiones de imprimir materiales en el teletrabajo, la tinta es un consumible y, si se olvida comprarla, el trabajo se detiene. Aquí se organiza cómo conocer el volumen de impresión, los puntos a comprobar al elegir la tinta y el procedimiento para visibilizar el coste. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Aunque no son pocas las ocasiones de imprimir materiales en el teletrabajo, la tinta es un consumible y, si se olvida comprarla, el trabajo se detiene. Aquí se organiza cómo conocer el volumen de impresión, los puntos a comprobar al elegir la tinta y el procedimiento para visibilizar el coste. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Conocer el volumen de impresión
 

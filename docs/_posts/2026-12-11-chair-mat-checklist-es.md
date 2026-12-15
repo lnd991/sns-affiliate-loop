@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/chair-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere proteger el suelo en la zona donde se mueve su silla, puede plantearse instalar una alfombrilla para silla. Antes de elegirla, compruebe su tamaño y el material del suelo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere proteger el suelo en la zona donde se mueve su silla, puede plantearse instalar una alfombrilla para silla. Antes de elegirla, compruebe su tamaño y el material del suelo. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

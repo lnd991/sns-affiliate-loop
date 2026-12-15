@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao usar o smartphone para gravação de vídeos ou transmissões, pode-se considerar a aquisição de um gimbal para smartphone. Antes de escolher, é importante confirmar o tamanho do smartphone a ser acoplado e o método de conexão. Para formas de fixar e gravar, veja também [antes de comprar um tripé para smartphone](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-tripod-checklist/); para um ambiente de gravação com computador, veja também a webcam para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao usar o smartphone para gravação de vídeos ou transmissões, pode-se considerar a aquisição de um gimbal para smartphone. Antes de escolher, é importante confirmar o tamanho do smartphone a ser acoplado e o método de conexão. Para formas de fixar e gravar, veja também [antes de comprar um tripé para smartphone](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-tripod-checklist/); para um ambiente de gravação com computador, veja também a webcam para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

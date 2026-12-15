@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
+affiliate_advertiser: "一括.jp"
 ---
 
-Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche i controlli prima dell'utilizzo della consegna e-mail, e per la conservazione e la spedizione dei prodotti i controlli prima dell'utilizzo di un magazzino logistico. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche i controlli prima dell'utilizzo della consegna e-mail, e per la conservazione e la spedizione dei prodotti i controlli prima dell'utilizzo di un magazzino logistico. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'ordine
 

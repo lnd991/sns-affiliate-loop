@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Cuando se contrata a empleados, el volumen de trabajo del cálculo de nómina puede aumentar. Si va a encargarlo a un tercero, es importante comprobar de antemano el alcance de los trabajos objeto de externalización y el método de intercambio de información. Como referencia, consulte el [procedimiento para presentar la notificación de apertura](/sns-affiliate-loop/es/2026/12/11/business-opening-notification-checklist/) para la preparación de la apertura del negocio y la contabilización de gastos y los trámites de facturación para trabajadores autónomos independientes para la organización de los gastos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se contrata a empleados, el volumen de trabajo del cálculo de nómina puede aumentar. Si va a encargarlo a un tercero, es importante comprobar de antemano el alcance de los trabajos objeto de externalización y el método de intercambio de información. Como referencia, consulte el [procedimiento para presentar la notificación de apertura](/sns-affiliate-loop/es/2026/12/11/business-opening-notification-checklist/) para la preparación de la apertura del negocio y la contabilización de gastos y los trámites de facturación para trabajadores autónomos independientes para la organización de los gastos. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de encargar el servicio
 

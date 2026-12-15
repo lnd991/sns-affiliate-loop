@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-123-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-No home office e no trabalho paralelo, para conciliar produtividade e qualidade, a estruturação do próprio trabalho é o que importa. Propomos métodos para aumentar a produtividade e a qualidade do trabalho remoto. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No home office e no trabalho paralelo, para conciliar produtividade e qualidade, a estruturação do próprio trabalho é o que importa. Propomos métodos para aumentar a produtividade e a qualidade do trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Fundamentos da estruturação do trabalho
 

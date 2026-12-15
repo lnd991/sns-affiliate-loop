@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Com a consolidação do trabalho em casa, a fronteira entre trabalho e vida pessoal tende a ficar indefinida. Além de fixar a mesa como local de trabalho, organizar a convivência com a família e o uso do tempo constrói um ambiente que mantém o foco no trabalho e também boas relações familiares. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Com a consolidação do trabalho em casa, a fronteira entre trabalho e vida pessoal tende a ficar indefinida. Além de fixar a mesa como local de trabalho, organizar a convivência com a família e o uso do tempo constrói um ambiente que mantém o foco no trabalho e também boas relações familiares. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Fronteira entre trabalho e vida pessoal
 

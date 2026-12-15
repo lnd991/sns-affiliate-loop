@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/pen-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-226.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si vogliono raccogliere i materiali di scrittura sulla scrivania, può essere utile valutare un portapenne. Prima della scelta è importante verificare l'ambito degli oggetti da riporre e il luogo di collocazione. Per la disposizione sulla scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per conservare i documenti i controlli prima dell'acquisto di un reggifaldoni. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si vogliono raccogliere i materiali di scrittura sulla scrivania, può essere utile valutare un portapenne. Prima della scelta è importante verificare l'ambito degli oggetti da riporre e il luogo di collocazione. Per la disposizione sulla scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per conservare i documenti i controlli prima dell'acquisto di un reggifaldoni. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

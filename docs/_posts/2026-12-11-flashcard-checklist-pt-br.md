@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Separar o conteúdo a memorizar em pequenos cartões facilita o transporte e a revisão. Nos cartões de vocabulário, a facilidade de uso depende da quantidade escrita em cada cartão e da forma de encadernar definida. Para organizar em caderno, veja também o guia do caderno; para revisar com marcações, veja também o [guia do marca-texto](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Separar o conteúdo a memorizar em pequenos cartões facilita o transporte e a revisão. Nos cartões de vocabulário, a facilidade de uso depende da quantidade escrita em cada cartão e da forma de encadernar definida. Para organizar em caderno, veja também o guia do caderno; para revisar com marcações, veja também o [guia do marca-texto](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

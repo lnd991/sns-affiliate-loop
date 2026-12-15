@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Per verificare importi può capitare di usare una calcolatrice. Prima della scelta è importante controllare la disposizione dei tasti e la visibilità del display. Per i controlli sui documenti consulta anche Fatture e sistema invoice, e per l'organizzazione sulla scrivania anche Organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Per verificare importi può capitare di usare una calcolatrice. Prima della scelta è importante controllare la disposizione dei tasti e la visibilità del display. Per i controlli sui documenti consulta anche Fatture e sistema invoice, e per l'organizzazione sulla scrivania anche Organizzazione della scrivania per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

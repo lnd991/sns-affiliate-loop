@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-如果您想制作标签并进行整理，可能会考虑引入标签打印机。在选择之前，确认待打印物品和胶带种类很重要。关于桌面周围的整理，请参考居家办公的桌面整理，关于纸类整理，也请参考[碎纸机引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)。本中文版不包含日文版的联盟广告链接。
+如果您想制作标签并进行整理，可能会考虑引入标签打印机。在选择之前，确认待打印物品和胶带种类很重要。关于桌面周围的整理，请参考居家办公的桌面整理，关于纸类整理，也请参考[碎纸机引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

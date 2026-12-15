@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez recouvrir votre clavier lorsque vous ne l'utilisez pas, vous pouvez envisager un cache pour clavier. Avant de choisir, il est important de vérifier la taille et le mode de fixation. Pour le choix des dispositifs de saisie, voir aussi « La souris et le clavier en télétravail », et pour l'agencement du bureau, « L'organisation du bureau en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez recouvrir votre clavier lorsque vous ne l'utilisez pas, vous pouvez envisager un cache pour clavier. Avant de choisir, il est important de vérifier la taille et le mode de fixation. Pour le choix des dispositifs de saisie, voir aussi « La souris et le clavier en télétravail », et pour l'agencement du bureau, « L'organisation du bureau en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

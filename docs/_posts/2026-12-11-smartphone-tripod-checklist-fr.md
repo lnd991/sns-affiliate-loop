@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous envisagez d'introduire un trépied pour smartphone pour la prise de vue ou l'enregistrement, il est important de vérifier avant de choisir la façon de le poser et le réglage de la hauteur. Pour la pose sur le bureau, consultez également [les vérifications avant l'achat d'un support pour smartphone](/sns-affiliate-loop/fr/2026/12/11/smartphone-stand-checklist/), et pour l'environnement de prise de vue, consultez également la webcam du poste de télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envisagez d'introduire un trépied pour smartphone pour la prise de vue ou l'enregistrement, il est important de vérifier avant de choisir la façon de le poser et le réglage de la hauteur. Pour la pose sur le bureau, consultez également [les vérifications avant l'achat d'un support pour smartphone](/sns-affiliate-loop/fr/2026/12/11/smartphone-stand-checklist/), et pour l'environnement de prise de vue, consultez également la webcam du poste de télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

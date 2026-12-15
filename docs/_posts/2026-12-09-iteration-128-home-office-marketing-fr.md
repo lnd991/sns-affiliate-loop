@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Le marketing et l'acquisition de clients dans le cadre du travail à domicile, pour une activité secondaire, sont indispensables à la croissance de cette activité. Voici des méthodes pour développer une activité secondaire commencée à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Le marketing et l'acquisition de clients dans le cadre du travail à domicile, pour une activité secondaire, sont indispensables à la croissance de cette activité. Voici des méthodes pour développer une activité secondaire commencée à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de base du marketing
 

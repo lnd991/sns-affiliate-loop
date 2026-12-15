@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
+affiliate_advertiser: "文賢"
 ---
 
-Les textes professionnels peuvent éviter les erreurs et les passages difficiles à lire en les relisant et en les corrigeant après leur rédaction. Le même processus de vérification s'applique aussi bien aux textes destinés à la diffusion qu'aux messages adressés aux clients. Pour la planification du contenu diffusé, consultez aussi « Comment faire avancer le marketing de contenu », et pour la relation client, « La relation client en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Les textes professionnels peuvent éviter les erreurs et les passages difficiles à lire en les relisant et en les corrigeant après leur rédaction. Le même processus de vérification s'applique aussi bien aux textes destinés à la diffusion qu'aux messages adressés aux clients. Pour la planification du contenu diffusé, consultez aussi « Comment faire avancer le marketing de contenu », et pour la relation client, « La relation client en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier lors de la correction
 

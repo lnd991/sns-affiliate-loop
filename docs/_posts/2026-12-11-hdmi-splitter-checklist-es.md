@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere aumentar el número de dispositivos que muestran en una pantalla, puede plantearse instalar un divisor HDMI. Antes de elegirlo, es importante confirmar de antemano los dispositivos que se conectan y el número de salidas. Como referencia para preparar los cables, consulte Comprobaciones antes de instalar un cable HDMI, y para saber cómo cambiar de dispositivo, consulte Comprobaciones antes de instalar un conmutador KVM. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere aumentar el número de dispositivos que muestran en una pantalla, puede plantearse instalar un divisor HDMI. Antes de elegirlo, es importante confirmar de antemano los dispositivos que se conectan y el número de salidas. Como referencia para preparar los cables, consulte Comprobaciones antes de instalar un cable HDMI, y para saber cómo cambiar de dispositivo, consulte Comprobaciones antes de instalar un conmutador KVM. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Quando, nel lavoro da casa, persistono dolori a spalle e schiena, la causa può essere la combinazione tra altezza della scrivania e della sedia. Prima di sostituire gli strumenti, controlliamo in ordine l'altezza della sedia, l'altezza della scrivania, la posizione del monitor e l'appoggio dei polsi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando, nel lavoro da casa, persistono dolori a spalle e schiena, la causa può essere la combinazione tra altezza della scrivania e della sedia. Prima di sostituire gli strumenti, controlliamo in ordine l'altezza della sedia, l'altezza della scrivania, la posizione del monitor e l'appoggio dei polsi. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Regolazioni a partire dalla sedia
 

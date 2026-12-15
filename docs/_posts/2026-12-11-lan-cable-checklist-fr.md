@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous connectez des appareils en réseau filaire, la longueur du câble LAN et son passage influent sur la facilité d'utilisation. Avant de choisir, il est important de vérifier les appareils à connecter et la distance jusqu'à leur emplacement. Pour vérifier la connexion, reportez-vous à la sélection de la ligne et au Wi-Fi au télétravail, et pour les autres câbles, aux [points à vérifier avant l'achat d'un câble USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous connectez des appareils en réseau filaire, la longueur du câble LAN et son passage influent sur la facilité d'utilisation. Avant de choisir, il est important de vérifier les appareils à connecter et la distance jusqu'à leur emplacement. Pour vérifier la connexion, reportez-vous à la sélection de la ligne et au Wi-Fi au télétravail, et pour les autres câbles, aux [points à vérifier avant l'achat d'un câble USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-cable-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

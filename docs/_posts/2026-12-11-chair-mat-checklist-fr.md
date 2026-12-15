@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/chair-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez protéger le sol situé sous l'espace de déplacement de votre chaise, vous pouvez envisager un tapis de chaise. Avant de choisir, vérifiez la taille et le matériau de votre sol. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez protéger le sol situé sous l'espace de déplacement de votre chaise, vous pouvez envisager un tapis de chaise. Avant de choisir, vérifiez la taille et le matériau de votre sol. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
+affiliate_advertiser: "XServerドライブ"
 ---
 
-Cuando comparta archivos en el teletrabajo, si comprueba de antemano la configuración del alcance de uso compartido y de los permisos del almacenamiento en la nube, podrá evitar usos compartidos innecesarios o publicaciones accidentales. Aquí se resumen los puntos que debe confirmar antes de utilizarlo y los procedimientos de comprobación durante su funcionamiento. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando comparta archivos en el teletrabajo, si comprueba de antemano la configuración del alcance de uso compartido y de los permisos del almacenamiento en la nube, podrá evitar usos compartidos innecesarios o publicaciones accidentales. Aquí se resumen los puntos que debe confirmar antes de utilizarlo y los procedimientos de comprobación durante su funcionamiento. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la utilización
 

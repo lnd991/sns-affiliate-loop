@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在需要将文件集中保管时，有时会考虑引入文件收纳盒。在选择之前，确认放入文件的范围和尺寸很重要。文件的竖放收纳请参考文件架的引入前确认，不需要的文件的处理请参考碎纸机的引入前确认。本中文版不包含日文版的联盟广告链接。
+在需要将文件集中保管时，有时会考虑引入文件收纳盒。在选择之前，确认放入文件的范围和尺寸很重要。文件的竖放收纳请参考文件架的引入前确认，不需要的文件的处理请参考碎纸机的引入前确认。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

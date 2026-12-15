@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%83%96%E3%83%83%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao resumir o que aprendeu com desenhos, um caderno em que você acumula anotações sem se preocupar com a ordem facilita a organização. No caderno de desenho, a sensação ao escrever muda conforme os materiais e a gramatura do papel combinam, por isso decida isso antes. Para o apoio sob o papel, consulte também o guia da base para escrita; para prender folhas em andamento, o guia da prancheta com clipe. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao resumir o que aprendeu com desenhos, um caderno em que você acumula anotações sem se preocupar com a ordem facilita a organização. No caderno de desenho, a sensação ao escrever muda conforme os materiais e a gramatura do papel combinam, por isso decida isso antes. Para o apoio sob o papel, consulte também o guia da base para escrita; para prender folhas em andamento, o guia da prancheta com clipe. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

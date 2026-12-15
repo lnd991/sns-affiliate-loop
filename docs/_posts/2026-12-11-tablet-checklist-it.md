@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se si usa un tablet per consultare contenuti o inserire dati, se ne può valutare l'introduzione. Prima della scelta è importante verificare dimensioni e metodo di connessione. Per il posizionamento consulta anche i controlli prima di introdurre un supporto per tablet, e per come collocare dispositivi più piccoli i controlli prima di introdurre un supporto per smartphone. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se si usa un tablet per consultare contenuti o inserire dati, se ne può valutare l'introduzione. Prima della scelta è importante verificare dimensioni e metodo di connessione. Per il posizionamento consulta anche i controlli prima di introdurre un supporto per tablet, e per come collocare dispositivi più piccoli i controlli prima di introdurre un supporto per smartphone. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

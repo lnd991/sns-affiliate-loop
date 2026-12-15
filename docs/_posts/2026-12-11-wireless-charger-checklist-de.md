@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%91%E5%85%85%E9%9B%BB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie eine Umgebung einrichten möchten, in der sich das Smartphone durch bloßes Auflegen laden lässt, ist die Prüfung der kompatiblen Geräte und des Aufstellorts wichtig. Vor der Anschaffung prüfen Sie die zu ladenden Geräte und die Art der Stromversorgung. Zum Laden per Kabel lesen Sie auch die Checks vor der Anschaffung eines USB-C-Ladegeräts, und zum Laden unterwegs die Checks vor der Anschaffung einer mobilen Powerbank. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie eine Umgebung einrichten möchten, in der sich das Smartphone durch bloßes Auflegen laden lässt, ist die Prüfung der kompatiblen Geräte und des Aufstellorts wichtig. Vor der Anschaffung prüfen Sie die zu ladenden Geräte und die Art der Stromversorgung. Zum Laden per Kabel lesen Sie auch die Checks vor der Anschaffung eines USB-C-Ladegeräts, und zum Laden unterwegs die Checks vor der Anschaffung einer mobilen Powerbank. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

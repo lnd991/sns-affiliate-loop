@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsqu'on veut transporter tel quel un document distribué, une chemise transparente évite que les feuilles ne se dispersent. Comme elle réunit plusieurs feuilles, l'épaisseur et la présence d'un fermoir influencent le confort d'utilisation. Pour séparer les documents un par un, consultez aussi la [vérification avant achat d'un fichier de documents](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/), et pour transporter les documents sans encombrement, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on veut transporter tel quel un document distribué, une chemise transparente évite que les feuilles ne se dispersent. Comme elle réunit plusieurs feuilles, l'épaisseur et la présence d'un fermoir influencent le confort d'utilisation. Pour séparer les documents un par un, consultez aussi la [vérification avant achat d'un fichier de documents](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/), et pour transporter les documents sans encombrement, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

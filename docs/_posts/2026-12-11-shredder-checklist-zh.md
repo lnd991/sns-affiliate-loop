@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/shredder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-处理不再需要的文书时，有时会考虑在家引入碎纸机。在选用之前，确认要碎的文书范围和摆放位置非常重要。信息的处理请参考居家工作的信息安全对策，桌面上的布置请参考居家工作的桌面整理。本中文版不包含日文版的联盟广告链接。
+处理不再需要的文书时，有时会考虑在家引入碎纸机。在选用之前，确认要碎的文书范围和摆放位置非常重要。信息的处理请参考居家工作的信息安全对策，桌面上的布置请参考居家工作的桌面整理。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

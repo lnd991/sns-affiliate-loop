@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja lama di meja, Anda mungkin mempertimbangkan menggunakan pijakan kaki untuk menata tempat meletakkan kaki. Sebelum meletakkannya, penting untuk memeriksa tinggi kursi, cara meletakkan kaki, dan cara menyesuaikan sudut. Untuk memilih kursi, lihat juga kursi kerja dari rumah; untuk meninjau postur, lihat juga postur saat bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja lama di meja, Anda mungkin mempertimbangkan menggunakan pijakan kaki untuk menata tempat meletakkan kaki. Sebelum meletakkannya, penting untuk memeriksa tinggi kursi, cara meletakkan kaki, dan cara menyesuaikan sudut. Untuk memilih kursi, lihat juga kursi kerja dari rumah; untuk meninjau postur, lihat juga postur saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang diperiksa sebelum menggunakan
 

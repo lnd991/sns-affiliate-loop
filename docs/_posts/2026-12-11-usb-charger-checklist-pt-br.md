@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao carregar smartphones ou tablets, pode-se considerar a adoção de um carregador USB-C. Antes de escolher, é importante confirmar os aparelhos a carregar, os cabos necessários e a posição da tomada. Para carregamento em deslocamentos, veja também o artigo de confirmação antes de adotar uma bateria portátil; para o ambiente de conexão, veja o artigo de confirmação antes de adotar um hub USB-C. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao carregar smartphones ou tablets, pode-se considerar a adoção de um carregador USB-C. Antes de escolher, é importante confirmar os aparelhos a carregar, os cabos necessários e a posição da tomada. Para carregamento em deslocamentos, veja também o artigo de confirmação antes de adotar uma bateria portátil; para o ambiente de conexão, veja o artigo de confirmação antes de adotar um hub USB-C. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da adoção
 

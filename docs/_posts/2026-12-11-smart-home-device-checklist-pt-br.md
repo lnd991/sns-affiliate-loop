@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
+affiliate_advertiser: "SwitchBot"
 ---
 
-Os dispositivos de casa inteligente também podem ser integrados ao ambiente de trabalho em casa como meio de automatizar a operação de iluminação e eletrodomésticos. Definir antes da instalação o uso e a forma de configuração ajuda a evitar funcionamento incorreto e dificuldade de uso. Para escolher a iluminação, consulte também o guia de iluminação para trabalho em casa; para organizar a parte elétrica, consulte também o guia de gestão de energia para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Os dispositivos de casa inteligente também podem ser integrados ao ambiente de trabalho em casa como meio de automatizar a operação de iluminação e eletrodomésticos. Definir antes da instalação o uso e a forma de configuração ajuda a evitar funcionamento incorreto e dificuldade de uso. Para escolher a iluminação, consulte também o guia de iluminação para trabalho em casa; para organizar a parte elétrica, consulte também o guia de gestão de energia para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

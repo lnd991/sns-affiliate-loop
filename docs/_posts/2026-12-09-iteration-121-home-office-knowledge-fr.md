@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Les informations et les connaissances traitées dans le télétravail et les activités secondaires deviennent, avec le temps, un atout important qui s'accumule. Une gestion systématique de l'information et des connaissances permet de créer un environnement qui favorise l'apprentissage, le travail et la créativité. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Les informations et les connaissances traitées dans le télétravail et les activités secondaires deviennent, avec le temps, un atout important qui s'accumule. Une gestion systématique de l'information et des connaissances permet de créer un environnement qui favorise l'apprentissage, le travail et la créativité. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de la gestion de l'information
 

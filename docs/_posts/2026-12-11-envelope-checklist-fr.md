@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Au moment de choisir une enveloppe, vérifier d'abord que les documents à envoyer y entrent correctement évite de les remettre après avoir collé. Écrivez le type et le nombre de documents à insérer, décidez s'ils entrent sans pliage ou pliés, puis comparez avec les dimensions de l'enveloppe. Pour regrouper les documents, consultez aussi [le dossier transparent](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/) ; pour les conserver debout, [la boîte à documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Au moment de choisir une enveloppe, vérifier d'abord que les documents à envoyer y entrent correctement évite de les remettre après avoir collé. Écrivez le type et le nombre de documents à insérer, décidez s'ils entrent sans pliage ou pliés, puis comparez avec les dimensions de l'enveloppe. Pour regrouper les documents, consultez aussi [le dossier transparent](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/) ; pour les conserver debout, [la boîte à documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant utilisation
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Saat membuka situs web untuk usaha sampingan atau usaha perorangan, selain soal desain, merumuskan lebih dulu untuk apa, untuk siapa, dan apa yang ingin disampaikan dapat mengurangi pekerjaan yang tertunda dalam pembuatan dan pengoperasian. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membuka situs web untuk usaha sampingan atau usaha perorangan, selain soal desain, merumuskan lebih dulu untuk apa, untuk siapa, dan apa yang ingin disampaikan dapat mengurangi pekerjaan yang tertunda dalam pembuatan dan pengoperasian. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Tujuan dan struktur
 

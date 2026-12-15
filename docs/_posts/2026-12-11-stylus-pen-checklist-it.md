@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se usi un tablet per prendere appunti o lavorare, può capitare di valutare l'acquisto di una penna stylus. Prima della scelta è importante controllare le indicazioni sui dispositivi compatibili e le modalità di ricarica. Per la preparazione del tablet consulta anche i [controlli prima dell'acquisto di un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/), e per la disposizione sul posto di lavoro l'articolo sui [controlli prima di acquistare un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se usi un tablet per prendere appunti o lavorare, può capitare di valutare l'acquisto di una penna stylus. Prima della scelta è importante controllare le indicazioni sui dispositivi compatibili e le modalità di ricarica. Per la preparazione del tablet consulta anche i [controlli prima dell'acquisto di un tablet](/sns-affiliate-loop/it/2026/12/11/tablet-checklist/), e per la disposizione sul posto di lavoro l'articolo sui [controlli prima di acquistare un supporto per libri](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

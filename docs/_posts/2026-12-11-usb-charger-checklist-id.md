@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengisi daya ponsel atau tablet, Anda mungkin mempertimbangkan pengisi daya USB-C. Sebelum memilih, penting untuk memeriksa perangkat yang akan diisi, kabel yang diperlukan, dan posisi stopkontak. Untuk pengisian daya saat bepergian, lihat juga pemeriksaan sebelum memperkenalkan baterai portabel; untuk pemeriksaan lingkungan koneksi, lihat juga pemeriksaan sebelum memperkenalkan hub USB-C. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengisi daya ponsel atau tablet, Anda mungkin mempertimbangkan pengisi daya USB-C. Sebelum memilih, penting untuk memeriksa perangkat yang akan diisi, kabel yang diperlukan, dan posisi stopkontak. Untuk pengisian daya saat bepergian, lihat juga pemeriksaan sebelum memperkenalkan baterai portabel; untuk pemeriksaan lingkungan koneksi, lihat juga pemeriksaan sebelum memperkenalkan hub USB-C. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memperkenalkan
 

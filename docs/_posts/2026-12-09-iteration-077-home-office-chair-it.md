@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
-Quando si lavora da casa, stare seduti a lungo aumenta il rischio di mal di schiena e di posture scorrette. A differenza dell'ufficio, non c'è un responsabile delle strutture che prepara l'attrezzatura: è l'utente stesso a dover scegliere e regolare la sedia. Qui organizziamo la verifica e la regolazione della sedia sulla base delle linee guida del Ministero giapponese della salute, del lavoro e del welfare per l'igiene del lavoro nel lavoro con dispositivi informatici. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si lavora da casa, stare seduti a lungo aumenta il rischio di mal di schiena e di posture scorrette. A differenza dell'ufficio, non c'è un responsabile delle strutture che prepara l'attrezzatura: è l'utente stesso a dover scegliere e regolare la sedia. Qui organizziamo la verifica e la regolazione della sedia sulla base delle linee guida del Ministero giapponese della salute, del lavoro e del welfare per l'igiene del lavoro nel lavoro con dispositivi informatici. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Nozioni di base sulla sedia
 

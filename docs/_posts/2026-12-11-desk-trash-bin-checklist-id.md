@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat merapikan sampah di sekitar meja, Anda mungkin mempertimbangkan memakai tempat sampah meja. Sebelum memilih, penting untuk memeriksa ukuran dan tempat meletakkannya. Untuk penataan di atas meja, lihat juga panduan merapikan meja kerja di rumah; untuk penanganan kertas, lihat juga panduan sebelum memakai mesin penghancur kertas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat merapikan sampah di sekitar meja, Anda mungkin mempertimbangkan memakai tempat sampah meja. Sebelum memilih, penting untuk memeriksa ukuran dan tempat meletakkannya. Untuk penataan di atas meja, lihat juga panduan merapikan meja kerja di rumah; untuk penanganan kertas, lihat juga panduan sebelum memakai mesin penghancur kertas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

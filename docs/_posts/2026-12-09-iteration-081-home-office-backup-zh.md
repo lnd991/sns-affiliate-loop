@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-为保护居家办公所用电脑的数据，整理备份和系统恢复的步骤。Windows 11 配备了初始设置后即可使用的备份功能。这里依据 Microsoft 的指南，整理事前备份设置和系统故障时的恢复步骤。本中文版不包含日文版的联盟广告链接。
+为保护居家办公所用电脑的数据，整理备份和系统恢复的步骤。Windows 11 配备了初始设置后即可使用的备份功能。这里依据 Microsoft 的指南，整理事前备份设置和系统故障时的恢复步骤。本文章包含联盟广告（产品链接）。
 
 ## 备份的类型与目的
 

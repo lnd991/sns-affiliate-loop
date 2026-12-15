@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
+affiliate_advertiser: "クラウディア"
 ---
 
-Banyak orang memperoleh penghasilan dari kerja jarak jauh atau usaha sampingan, tetapi saat baru memulai usaha sampingan, persiapan dan pembentukan lingkungan menjadi penting. Kami mengusulkan langkah pertama untuk memulai usaha sampingan di rumah dan dasar-dasar persiapan membuka usaha. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Banyak orang memperoleh penghasilan dari kerja jarak jauh atau usaha sampingan, tetapi saat baru memulai usaha sampingan, persiapan dan pembentukan lingkungan menjadi penting. Kami mengusulkan langkah pertama untuk memulai usaha sampingan di rumah dan dasar-dasar persiapan membuka usaha. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Persiapan sebelum memulai usaha sampingan
 

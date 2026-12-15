@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/pc-speaker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se si vuole ascoltare l'audio del PC dalle casse, può essere utile valutare l'acquisto di casse per PC. Prima della scelta è importante verificare il metodo di collegamento e la posizione. Per la procedura di verifica dell'audio consulta anche il controllo audio per le riunioni online, e per la gestione degli headset la scelta dell'headset per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se si vuole ascoltare l'audio del PC dalle casse, può essere utile valutare l'acquisto di casse per PC. Prima della scelta è importante verificare il metodo di collegamento e la posizione. Per la procedura di verifica dell'audio consulta anche il controllo audio per le riunioni online, e per la gestione degli headset la scelta dell'headset per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

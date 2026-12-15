@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan memasang bilah lampu di atas monitor, penting untuk memeriksa posisi pemasangan dan pengaturan kecerahan terlebih dahulu. Sebelum memasang, periksa kesesuaian dengan monitor dan cara menyambungkan sumber daya. Untuk tata letak pencahayaan secara keseluruhan, lihat tata letak pencahayaan kerja dari rumah; untuk lingkungan di sekitar kaki, lihat juga [panduan pijakan kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mempertimbangkan memasang bilah lampu di atas monitor, penting untuk memeriksa posisi pemasangan dan pengaturan kecerahan terlebih dahulu. Sebelum memasang, periksa kesesuaian dengan monitor dan cara menyambungkan sumber daya. Untuk tata letak pencahayaan secara keseluruhan, lihat tata letak pencahayaan kerja dari rumah; untuk lingkungan di sekitar kaki, lihat juga [panduan pijakan kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

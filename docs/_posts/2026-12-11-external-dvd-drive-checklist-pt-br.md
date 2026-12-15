@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/external-dvd-drive-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-280.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a aquisição de uma unidade de DVD externa, é importante confirmar com antecedência os tipos de disco a ler e o método de conexão. Para a preparação da conexão, veja também o [guia da memória USB](/sns-affiliate-loop/pt-br/2026/12/11/usb-memory-checklist/); para a organização da leitura, veja também o [guia do leitor de cartões SD](/sns-affiliate-loop/pt-br/2026/12/11/sd-card-reader-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao considerar a aquisição de uma unidade de DVD externa, é importante confirmar com antecedência os tipos de disco a ler e o método de conexão. Para a preparação da conexão, veja também o [guia da memória USB](/sns-affiliate-loop/pt-br/2026/12/11/usb-memory-checklist/); para a organização da leitura, veja também o [guia do leitor de cartões SD](/sns-affiliate-loop/pt-br/2026/12/11/sd-card-reader-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

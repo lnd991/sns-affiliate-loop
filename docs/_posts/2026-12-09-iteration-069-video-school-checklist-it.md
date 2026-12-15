@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-I modi per imparare il montaggio video sono vari: studio autonomo, libri, corsi online, scuole. Poiché i corsi tendono a creare problemi con disdette e rimborsi dopo l'iscrizione, conviene stabilire in anticipo gli elementi da verificare prima di premere il pulsante di iscrizione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+I modi per imparare il montaggio video sono vari: studio autonomo, libri, corsi online, scuole. Poiché i corsi tendono a creare problemi con disdette e rimborsi dopo l'iscrizione, conviene stabilire in anticipo gli elementi da verificare prima di premere il pulsante di iscrizione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## 1. Le indicazioni richieste dalla legge
 

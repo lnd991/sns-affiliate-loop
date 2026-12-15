@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menutup kamera setelah panggilan selesai, Anda mungkin mempertimbangkan memasang penutup webcam. Sebelum memilih, penting untuk memeriksa cara memasang dan cara membuka-tutupnya. Untuk pemeriksaan di sekitar kamera, lihat juga panduan webcam untuk kerja dari rumah; untuk penanganan informasi, lihat juga panduan keamanan informasi untuk kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menutup kamera setelah panggilan selesai, Anda mungkin mempertimbangkan memasang penutup webcam. Sebelum memilih, penting untuk memeriksa cara memasang dan cara membuka-tutupnya. Untuk pemeriksaan di sekitar kamera, lihat juga panduan webcam untuk kerja dari rumah; untuk penanganan informasi, lihat juga panduan keamanan informasi untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

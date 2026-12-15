@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
+affiliate_advertiser: "JTEX"
 ---
 
-Wenn Sie zwischen der Arbeit von zu Hause in technischen Kursen oder Fernkursen lernen, stockt es weniger leicht, wenn Sie Kurszeit und Umgang mit dem Lernmaterial vorab prüfen. Hier fassen wir die Punkte vor dem Kurs zusammen und wie Sie beim Dranbleiben ein Protokoll führen. Zur Einteilung der Lernzeit lesen Sie auch den Lernplan für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie zwischen der Arbeit von zu Hause in technischen Kursen oder Fernkursen lernen, stockt es weniger leicht, wenn Sie Kurszeit und Umgang mit dem Lernmaterial vorab prüfen. Hier fassen wir die Punkte vor dem Kurs zusammen und wie Sie beim Dranbleiben ein Protokoll führen. Zur Einteilung der Lernzeit lesen Sie auch den Lernplan für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor dem Kurs
 

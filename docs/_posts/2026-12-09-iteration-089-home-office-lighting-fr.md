@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Lorsque vous regardez un moniteur pendant de longues heures en télétravail, la fatigue oculaire varie selon la luminosité et l'orientation de l'éclairage. Un éclairage trop fort comme trop faible peut imposer une charge, il convient donc de l'ajuster selon le contenu du travail et le moment de la journée. Nous présentons ici la démarche de base concernant l'éclairage de bureau. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous regardez un moniteur pendant de longues heures en télétravail, la fatigue oculaire varie selon la luminosité et l'orientation de l'éclairage. Un éclairage trop fort comme trop faible peut imposer une charge, il convient donc de l'ajuster selon le contenu du travail et le moment de la journée. Nous présentons ici la démarche de base concernant l'éclairage de bureau. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Luminosité et température de couleur
 

@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-居家办公时，联系、会议、文件共享和进度管理都通过工具进行。方便的工具很多，但如果在用途不明确的情况下引入，联系会分散到多个地方。本文按用途整理需要确认的要点。本中文版不包含日文版的联盟广告链接。
+居家办公时，联系、会议、文件共享和进度管理都通过工具进行。方便的工具很多，但如果在用途不明确的情况下引入，联系会分散到多个地方。本文按用途整理需要确认的要点。本文章包含联盟广告（产品链接）。
 
 ## 视频会议工具
 

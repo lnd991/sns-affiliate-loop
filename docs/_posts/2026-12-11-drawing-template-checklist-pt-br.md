@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-O gabarito de desenho é um instrumento em que se passa o instrumento de escrita pelos furos de círculos, triângulos, quadrados etc. e se traça o contorno ao longo da borda. Anotar antes as formas que se quer desenhar e testar no papel se o corpo da caneta passa pelo furo e se o furo não é grande demais a ponto de a linha oscilar facilita a escolha. Para instrumentos que medem retas e ângulos, veja também o guia do esquadro e o guia do transferidor. Esta edição em português não inclui o link de afiliado da edição japonesa.
+O gabarito de desenho é um instrumento em que se passa o instrumento de escrita pelos furos de círculos, triângulos, quadrados etc. e se traça o contorno ao longo da borda. Anotar antes as formas que se quer desenhar e testar no papel se o corpo da caneta passa pelo furo e se o furo não é grande demais a ponto de a linha oscilar facilita a escolha. Para instrumentos que medem retas e ângulos, veja também o guia do esquadro e o guia do transferidor. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

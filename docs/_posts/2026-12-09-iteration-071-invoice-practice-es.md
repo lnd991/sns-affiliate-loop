@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Cuando un autónomo empieza a emitir y recibir facturas, llega el momento de comprobar la adaptación al sistema de facturas. El sistema de facturas del impuesto al consumo comenzó el 1 de octubre de 2023. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando un autónomo empieza a emitir y recibir facturas, llega el momento de comprobar la adaptación al sistema de facturas. El sistema de facturas del impuesto al consumo comenzó el 1 de octubre de 2023. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Por qué se necesita una factura
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Les méthodes pour apprendre le montage vidéo sont variées : l'auto-apprentissage, les livres, les cours en ligne, les écoles, etc. Les cours sont sujets à des difficultés liées à la résiliation ou au remboursement après l'inscription, alors déterminez à l'avance les points à vérifier avant d'appuyer sur le bouton d'inscription. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Les méthodes pour apprendre le montage vidéo sont variées : l'auto-apprentissage, les livres, les cours en ligne, les écoles, etc. Les cours sont sujets à des difficultés liées à la résiliation ou au remboursement après l'inscription, alors déterminez à l'avance les points à vérifier avant d'appuyer sur le bouton d'inscription. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## 1. Les mentions exigées par la loi
 

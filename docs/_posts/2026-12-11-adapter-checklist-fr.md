@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous connectez un ordinateur ou un périphérique, vous pouvez envisager l'achat d'un adaptateur de conversion. Avant de choisir, il est important de vérifier le type de connecteur à relier et les appareils compatibles. Pour les aspects liés à la connexion, consultez aussi la [vérification avant achat d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/), et pour la connexion vidéo, la [vérification avant achat d'un câble HDMI](/sns-affiliate-loop/fr/2026/12/11/hdmi-cable-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous connectez un ordinateur ou un périphérique, vous pouvez envisager l'achat d'un adaptateur de conversion. Avant de choisir, il est important de vérifier le type de connecteur à relier et les appareils compatibles. Pour les aspects liés à la connexion, consultez aussi la [vérification avant achat d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/), et pour la connexion vidéo, la [vérification avant achat d'un câble HDMI](/sns-affiliate-loop/fr/2026/12/11/hdmi-cable-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

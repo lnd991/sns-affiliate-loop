@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengisi daya beberapa perangkat sekaligus, Anda mungkin mempertimbangkan stasiun pengisian daya. Sebelum memilih, penting memeriksa perangkat yang akan diisi daya dan tempat meletakkannya. Untuk pengisian daya lewat kabel, lihat juga panduan memeriksa sebelum memakai pengisi daya USB-C; untuk pengisian daya tanpa kabel, lihat juga [panduan memeriksa sebelum memakai pengisian daya nirkabel](/sns-affiliate-loop/id/2026/12/11/wireless-charger-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengisi daya beberapa perangkat sekaligus, Anda mungkin mempertimbangkan stasiun pengisian daya. Sebelum memilih, penting memeriksa perangkat yang akan diisi daya dan tempat meletakkannya. Untuk pengisian daya lewat kabel, lihat juga panduan memeriksa sebelum memakai pengisi daya USB-C; untuk pengisian daya tanpa kabel, lihat juga [panduan memeriksa sebelum memakai pengisian daya nirkabel](/sns-affiliate-loop/id/2026/12/11/wireless-charger-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

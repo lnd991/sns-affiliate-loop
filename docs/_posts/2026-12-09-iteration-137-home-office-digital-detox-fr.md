@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Lors d'un travail à domicile, en télétravail ou en activité secondaire à domicile, le temps passé devant l'écran a tendance à augmenter. Nous proposons une détox numérique et une façon de trouver l'équilibre, afin d'instaurer une relation saine avec l'écran. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lors d'un travail à domicile, en télétravail ou en activité secondaire à domicile, le temps passé devant l'écran a tendance à augmenter. Nous proposons une détox numérique et une façon de trouver l'équilibre, afin d'instaurer une relation saine avec l'écran. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de la détox numérique
 

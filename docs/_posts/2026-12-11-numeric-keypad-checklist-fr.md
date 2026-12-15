@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si le travail de saisie de chiffres est nombreux, vous pouvez envisager l'introduction d'un pavé numérique. Avant de choisir, il est important de vérifier la disposition des touches et la méthode de connexion. Pour la vérification des montants, consultez les [vérifications avant l'achat d'une calculatrice](/sns-affiliate-loop/fr/2026/12/11/calculator-checklist/), et pour le choix des appareils de saisie, la souris et le clavier du télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si le travail de saisie de chiffres est nombreux, vous pouvez envisager l'introduction d'un pavé numérique. Avant de choisir, il est important de vérifier la disposition des touches et la méthode de connexion. Pour la vérification des montants, consultez les [vérifications avant l'achat d'une calculatrice](/sns-affiliate-loop/fr/2026/12/11/calculator-checklist/), et pour le choix des appareils de saisie, la souris et le clavier du télétravail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'introduction
 

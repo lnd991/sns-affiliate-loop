@@ -8,9 +8,12 @@ translation_key: ruler-checklist
 lang: ar
 permalink: /ar/2026/12/11/ruler-checklist/
 image: /assets/img/post-296.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-عند قياس الأشياء، قد تفكر في شراء مسطرة. ومن المهم قبل الاختيار تأكيد نطاق ما تقيسه ومكان الوضع. راجع أيضًا [قبل شراء قاطعة الورق](/sns-affiliate-loop/ar/2026/12/11/paper-cutter-checklist/) للتأكيدات ذات الصلة، وكذلك [قبل شراء دفتر الملاحظات](/sns-affiliate-loop/ar/2026/12/11/notebook-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
+عند قياس الأشياء، قد تفكر في شراء مسطرة. ومن المهم قبل الاختيار تأكيد نطاق ما تقيسه ومكان الوضع. راجع أيضًا [قبل شراء قاطعة الورق](/sns-affiliate-loop/ar/2026/12/11/paper-cutter-checklist/) للتأكيدات ذات الصلة، وكذلك [قبل شراء دفتر الملاحظات](/sns-affiliate-loop/ar/2026/12/11/notebook-checklist/). تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 
 ## ما يجب تأكيده قبل الشراء
 

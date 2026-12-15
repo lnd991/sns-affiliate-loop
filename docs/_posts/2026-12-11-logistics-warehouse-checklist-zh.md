@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
+affiliate_advertiser: "一括.jp"
 ---
 
-销售商品的业务中，在家保管和发货可能会成为负担。如果考虑使用物流仓库，确认要保管的商品、出入库流程和合同条件很重要。店铺开设可参考网上商店开设的确认步骤，地址方面的准备可参考虚拟办公室的使用前确认。本中文版不包含日文版的联盟广告链接。
+销售商品的业务中，在家保管和发货可能会成为负担。如果考虑使用物流仓库，确认要保管的商品、出入库流程和合同条件很重要。店铺开设可参考网上商店开设的确认步骤，地址方面的准备可参考虚拟办公室的使用前确认。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认事项
 

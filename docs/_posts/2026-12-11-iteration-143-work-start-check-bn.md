@@ -8,7 +8,12 @@ lang: bn
 permalink: /bn/2026/12/11/iteration-143-work-start-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।
 
 বাড়ি থেকে কাজে কাজ শুরুর আগের ছোট ত্রুটি সকালের কাজ আটকে দিতে পারে। পাওয়ার কেবলের সংযোগগত ত্রুটি, লাইনের অস্থিরতা, খোলার কথা থাকা নথি না পাওয়া। কাজের পরে একসঙ্গে খুঁজলে এসব সময় নেয়, তাই শুরুর আগে কয়েক মিনিটে ধারাবাহিকভাবে যাচাই করে রাখলে কারণ আলাদা করা দ্রুত হয়। এখানে প্রতিদিন 5 মিনিটে শেষ হওয়া শুরুর আগের যাচাই কীভাবে সাজাবেন তা আলোচনা করা হয়েছে।
 

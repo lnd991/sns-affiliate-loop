@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-126-home-office-data/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Nel lavoro da casa, anche come attività secondaria, i dati di lavoro tendono ad aumentare. Una gestione sistematica dei dati permette di mantenere efficienza e qualità del lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro da casa, anche come attività secondaria, i dati di lavoro tendono ad aumentare. Una gestione sistematica dei dati permette di mantenere efficienza e qualità del lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Principi di base della gestione dei dati
 

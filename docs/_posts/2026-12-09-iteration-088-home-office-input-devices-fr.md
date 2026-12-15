@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-088-home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-L'utilisation prolongée d'une souris et d'un clavier en télétravail peut fatiguer les poignets courbés et les épaules relevées. Il est important d'ajuster non seulement la forme de l'outil, mais aussi la hauteur du bureau et la façon de le placer. Voici les points à vérifier lors du choix. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+L'utilisation prolongée d'une souris et d'un clavier en télétravail peut fatiguer les poignets courbés et les épaules relevées. Il est important d'ajuster non seulement la forme de l'outil, mais aussi la hauteur du bureau et la façon de le placer. Voici les points à vérifier lors du choix. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Choisir une souris
 

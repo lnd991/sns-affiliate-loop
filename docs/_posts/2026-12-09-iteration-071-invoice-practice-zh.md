@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-自由职业者开始开具、接收请求书后，就到了确认发票制度的时期。2023年10月1日起，日本消费税的发票（Invoice）制度开始实施。本中文版不包含日文版的联盟广告链接。
+自由职业者开始开具、接收请求书后，就到了确认发票制度的时期。2023年10月1日起，日本消费税的发票（Invoice）制度开始实施。本文章包含联盟广告（产品链接）。
 
 ## 为什么需要发票制度
 

@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在连接设备或充电时，USB-C 线缆的长度和接口方向会影响使用便利性。在选用之前，请确认使用的设备与摆放位置之间的距离。连接环境的确认可参考 USB-C 集线器导入前确认，充电器的确认可参考 USB-C 充电器导入前确认。本中文版不包含日文版的联盟广告链接。
+在连接设备或充电时，USB-C 线缆的长度和接口方向会影响使用便利性。在选用之前，请确认使用的设备与摆放位置之间的距离。连接环境的确认可参考 USB-C 集线器导入前确认，充电器的确认可参考 USB-C 充电器导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lors des vérifications de montants, il peut arriver d'utiliser une calculatrice. Avant de choisir, il est important de vérifier la disposition des touches et la lisibilité de l'affichage. Pour la vérification des documents, consultez également les factures et le système japonais d'invoicing, et pour l'organisation du bureau, le rangement du bureau en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lors des vérifications de montants, il peut arriver d'utiliser une calculatrice. Avant de choisir, il est important de vérifier la disposition des touches et la lisibilité de l'affichage. Pour la vérification des documents, consultez également les factures et le système japonais d'invoicing, et pour l'organisation du bureau, le rangement du bureau en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

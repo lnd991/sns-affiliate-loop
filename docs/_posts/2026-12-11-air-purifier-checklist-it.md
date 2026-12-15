@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/air-purifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se intorno alla scrivania stai valutando di introdurre un piccolo purificatore d'aria, prima di sceglierlo è importante verificare la posizione e il metodo di manutenzione. Come controlli correlati, consulta anche i [controlli prima di introdurre un umidificatore da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-humidifier-checklist/) e l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se intorno alla scrivania stai valutando di introdurre un piccolo purificatore d'aria, prima di sceglierlo è importante verificare la posizione e il metodo di manutenzione. Come controlli correlati, consulta anche i [controlli prima di introdurre un umidificatore da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-humidifier-checklist/) e l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

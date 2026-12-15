@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
+affiliate_advertiser: "クラウディア"
 ---
 
-Viele Menschen verdienen im Homeoffice oder mit einem Nebenjob Geld, aber wenn man einen Nebenjob neu beginnt, sind Vorbereitung und das Einrichten der Umgebung wichtig. Wir zeigen den ersten Schritt zum Start eines Nebenjobs von zu Hause und die Grundlagen der Vorbereitung der Selbstständigkeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Viele Menschen verdienen im Homeoffice oder mit einem Nebenjob Geld, aber wenn man einen Nebenjob neu beginnt, sind Vorbereitung und das Einrichten der Umgebung wichtig. Wir zeigen den ersten Schritt zum Start eines Nebenjobs von zu Hause und die Grundlagen der Vorbereitung der Selbstständigkeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Vorbereitung vor dem Start des Nebenjobs
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si introduce una light bar da montare sopra il monitor, è importante verificare in anticipo la posizione di installazione e la regolazione della luminosità. Prima di montarla, controlla la compatibilità con il monitor e come collegare l'alimentazione. Per la disposizione complessiva dell'illuminazione consulta anche l'articolo sull'illuminazione per il lavoro da casa, e per l'ambiente sotto la scrivania i [controlli prima dell'acquisto di un poggiapiedi](/sns-affiliate-loop/it/2026/12/11/footrest-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si introduce una light bar da montare sopra il monitor, è importante verificare in anticipo la posizione di installazione e la regolazione della luminosità. Prima di montarla, controlla la compatibilità con il monitor e come collegare l'alimentazione. Per la disposizione complessiva dell'illuminazione consulta anche l'articolo sull'illuminazione per il lavoro da casa, e per l'ambiente sotto la scrivania i [controlli prima dell'acquisto di un poggiapiedi](/sns-affiliate-loop/it/2026/12/11/footrest-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

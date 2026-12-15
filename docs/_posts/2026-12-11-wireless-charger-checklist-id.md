@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%91%E5%85%85%E9%9B%BB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan lingkungan agar ponsel cerdas dapat diisi daya hanya dengan meletakkannya, penting untuk memeriksa perangkat yang didukung dan tempat meletakkannya. Sebelum memasangnya, periksa perangkat yang akan diisi daya dan cara mengambil daya. Untuk pengisian daya dengan kabel, lihat juga panduan pengisi daya USB-C; untuk pengisian daya saat bepergian, lihat juga panduan baterai portabel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyiapkan lingkungan agar ponsel cerdas dapat diisi daya hanya dengan meletakkannya, penting untuk memeriksa perangkat yang didukung dan tempat meletakkannya. Sebelum memasangnya, periksa perangkat yang akan diisi daya dan cara mengambil daya. Untuk pengisian daya dengan kabel, lihat juga panduan pengisi daya USB-C; untuk pengisian daya saat bepergian, lihat juga panduan baterai portabel. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

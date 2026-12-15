@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
+affiliate_advertiser: "Rakpo"
 ---
 
-Berufliche Neujahrskarten bereitet man in der hektischen Zeit zum Jahresende in einem Rutsch vor. Bei einer externen Druckvergabe wirken sich Datenfehler oder übersehene Liefertermine unmittelbar auf den Eindruck beim Empfänger aus. Hier fassen wir die Schritte zusammen, mit denen Sie vor der Vergabe Adressen, Text, Auflage und Liefertermin prüfen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Berufliche Neujahrskarten bereitet man in der hektischen Zeit zum Jahresende in einem Rutsch vor. Bei einer externen Druckvergabe wirken sich Datenfehler oder übersehene Liefertermine unmittelbar auf den Eindruck beim Empfänger aus. Hier fassen wir die Schritte zusammen, mit denen Sie vor der Vergabe Adressen, Text, Auflage und Liefertermin prüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Adressliste vorbereiten
 

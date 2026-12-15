@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-067-home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
-Diferente de um escritório da empresa, o ambiente de trabalho em casa é definido por você mesmo. Por outro lado, ninguém o inspeciona. As «Diretrizes para a gestão da higiene ocupacional no trabalho com equipamentos de informática» do Ministério da Saúde, Trabalho e Bem-Estar do Japão apresentam a forma de pensar para preparar o ambiente e os métodos de trabalho com computador. Antes de trocar cadeira ou mesa, verificamos o ambiente atual em 6 itens. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Diferente de um escritório da empresa, o ambiente de trabalho em casa é definido por você mesmo. Por outro lado, ninguém o inspeciona. As «Diretrizes para a gestão da higiene ocupacional no trabalho com equipamentos de informática» do Ministério da Saúde, Trabalho e Bem-Estar do Japão apresentam a forma de pensar para preparar o ambiente e os métodos de trabalho com computador. Antes de trocar cadeira ou mesa, verificamos o ambiente atual em 6 itens. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## 1. Espaço e altura da mesa
 

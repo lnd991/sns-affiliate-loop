@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dans le travail à domicile, notamment en activité complémentaire, l'autogestion et la capacité à continuer déterminent les résultats. Contrairement au bureau, l'autogestion relève entièrement de votre propre responsabilité ; il est donc important de mettre en place des mécanismes d'autogestion. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Dans le travail à domicile, notamment en activité complémentaire, l'autogestion et la capacité à continuer déterminent les résultats. Contrairement au bureau, l'autogestion relève entièrement de votre propre responsabilité ; il est donc important de mettre en place des mécanismes d'autogestion. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de base de l'autogestion
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous écrivez des caractères fins ou dessinez des schémas, vous pouvez envisager l'achat d'un porte-mine. Avant de choisir, il est important de vérifier l'épaisseur de mine compatible et la quantité de mine avancée à chaque pression. Pour un crayon ordinaire, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour préparer le lieu d'écriture, la vérification avant achat d'un carnet. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous écrivez des caractères fins ou dessinez des schémas, vous pouvez envisager l'achat d'un porte-mine. Avant de choisir, il est important de vérifier l'épaisseur de mine compatible et la quantité de mine avancée à chaque pression. Pour un crayon ordinaire, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour préparer le lieu d'écriture, la vérification avant achat d'un carnet. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

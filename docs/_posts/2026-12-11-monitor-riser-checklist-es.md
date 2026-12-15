@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere ajustar la altura a la que se coloca el monitor, puede plantearse instalar un soporte para monitor. Antes de elegirlo, es importante comprobar la altura y la ubicación. Para la disposición alrededor de la pantalla, consulte Brazo para monitor para el teletrabajo y ergonomía alrededor del escritorio; para la forma de colocar un ordenador portátil, consulte también Comprobaciones antes de comprar un soporte para ordenador portátil. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere ajustar la altura a la que se coloca el monitor, puede plantearse instalar un soporte para monitor. Antes de elegirlo, es importante comprobar la altura y la ubicación. Para la disposición alrededor de la pantalla, consulte Brazo para monitor para el teletrabajo y ergonomía alrededor del escritorio; para la forma de colocar un ordenador portátil, consulte también Comprobaciones antes de comprar un soporte para ordenador portátil. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-129-home-office-tool/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Al trabajar desde casa, en el teletrabajo y en trabajos secundarios, aprovechar herramientas para el trabajo remoto puede aumentar la productividad y la eficiencia. Aquí se propone cómo aprovechar las herramientas para el trabajo remoto. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al trabajar desde casa, en el teletrabajo y en trabajos secundarios, aprovechar herramientas para el trabajo remoto puede aumentar la productividad y la eficiencia. Aquí se propone cómo aprovechar las herramientas para el trabajo remoto. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Principios básicos para las herramientas de trabajo remoto
 

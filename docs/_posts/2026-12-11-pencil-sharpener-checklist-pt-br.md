@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se você aponta lápis com frequência, conferir antes o lápis a apontar e o lugar onde o apontador vai ficar facilita o trabalho. Para o cuidado com a ponta e o corpo do lápis, consulte também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para o item que apaga erros de escrita, o [guia da borracha](/sns-affiliate-loop/pt-br/2026/12/11/eraser-checklist/). Veja também se é um lugar onde as aparas caem com facilidade. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Se você aponta lápis com frequência, conferir antes o lápis a apontar e o lugar onde o apontador vai ficar facilita o trabalho. Para o cuidado com a ponta e o corpo do lápis, consulte também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para o item que apaga erros de escrita, o [guia da borracha](/sns-affiliate-loop/pt-br/2026/12/11/eraser-checklist/). Veja também se é um lugar onde as aparas caem com facilidade. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

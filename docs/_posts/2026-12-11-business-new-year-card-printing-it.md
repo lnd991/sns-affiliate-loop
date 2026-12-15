@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
+affiliate_advertiser: "Rakpo"
 ---
 
-I biglietti di auguri di Capodanno per il lavoro si preparano tutti insieme nel periodo più intenso di fine anno. Quando si affida la stampa a terzi, errori nei dati o tempi di consegna trascurati influiscono direttamente sull'impressione che si dà ai destinatari. Qui riassumiamo i passi per verificare indirizzi, testo, numero di copie e tempi di consegna prima di affidare l'ordine a terzi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+I biglietti di auguri di Capodanno per il lavoro si preparano tutti insieme nel periodo più intenso di fine anno. Quando si affida la stampa a terzi, errori nei dati o tempi di consegna trascurati influiscono direttamente sull'impressione che si dà ai destinatari. Qui riassumiamo i passi per verificare indirizzi, testo, numero di copie e tempi di consegna prima di affidare l'ordine a terzi. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Preparazione della lista degli indirizzi
 

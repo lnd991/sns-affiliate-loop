@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-对于通过居家工作、副业获得收入的自由职业者来说，费用记账和开票手续是保护事业的重要实务。适当的费用记账和顺畅的开票流程，可以防止税务问题和事业运营混乱。本文提出居家工作中的费用管理和开票手续的实务做法。本中文版不包含日文版的联盟广告链接。
+对于通过居家工作、副业获得收入的自由职业者来说，费用记账和开票手续是保护事业的重要实务。适当的费用记账和顺畅的开票流程，可以防止税务问题和事业运营混乱。本文提出居家工作中的费用管理和开票手续的实务做法。本文章包含联盟广告（产品链接）。
 
 ## 费用记账的基本
 

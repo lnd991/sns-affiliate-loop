@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
+affiliate_advertiser: "UGREEN NAS"
 ---
 
-家用NAS可以作为将备份数据置于同一网络上的保存目标来研讨。引入前确定要保存的数据范围和与另一保存目标的职责分工，更容易确保恢复手段。备份的基础请参考在家办公的PC备份与恢复，云侧的保存请参考[在家办公的文件共享](/sns-affiliate-loop/zh-cn/2026/12/11/cloud-storage-sharing-checklist/)。本中文版不包含日文版的联盟广告链接。
+家用NAS可以作为将备份数据置于同一网络上的保存目标来研讨。引入前确定要保存的数据范围和与另一保存目标的职责分工，更容易确保恢复手段。备份的基础请参考在家办公的PC备份与恢复，云侧的保存请参考[在家办公的文件共享](/sns-affiliate-loop/zh-cn/2026/12/11/cloud-storage-sharing-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认项目
 

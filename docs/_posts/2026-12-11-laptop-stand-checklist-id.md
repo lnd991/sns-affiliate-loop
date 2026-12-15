@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/laptop-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-183.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakan laptop di meja, posisi layar berubah tergantung cara meletakkannya. Sebelum memasang penyangga, penting untuk memeriksa jenis cara meletakkan, tinggi, dan kelancaran pembuangan panas. Untuk penataan pencahayaan, lihat juga pencahayaan kerja dari rumah; untuk menyusun keseluruhan lingkungan kerja, lihat juga perancangan menyeluruh lingkungan kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggunakan laptop di meja, posisi layar berubah tergantung cara meletakkannya. Sebelum memasang penyangga, penting untuk memeriksa jenis cara meletakkan, tinggi, dan kelancaran pembuangan panas. Untuk penataan pencahayaan, lihat juga pencahayaan kerja dari rumah; untuk menyusun keseluruhan lingkungan kerja, lihat juga perancangan menyeluruh lingkungan kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

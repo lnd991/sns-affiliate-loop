@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
-Ao buscar uma certificação, é importante decidir primeiro qual certificação será o alvo e como reservar tempo para continuar estudando. Antes de se inscrever, confirme o alvo de estudo, as condições de preço e o procedimento de cancelamento. Para cursos técnicos, consulte também o [estudo de cursos técnicos em casa](/sns-affiliate-loop/pt-br/2026/12/11/technical-course-learning-habit/); para montar o plano de estudo, consulte também o plano de estudo para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao buscar uma certificação, é importante decidir primeiro qual certificação será o alvo e como reservar tempo para continuar estudando. Antes de se inscrever, confirme o alvo de estudo, as condições de preço e o procedimento de cancelamento. Para cursos técnicos, consulte também o [estudo de cursos técnicos em casa](/sns-affiliate-loop/pt-br/2026/12/11/technical-course-learning-habit/); para montar o plano de estudo, consulte também o plano de estudo para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de começar
 

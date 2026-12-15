@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al corregir letras o líneas, puede plantearse comprar una goma de borrar. Antes de elegirla, es importante comprobar el rango de lo que se va a corregir y el lugar donde guardarla. Para las comprobaciones relacionadas, consulte también Antes de comprar un cuaderno y Antes de comprar un subrayador. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al corregir letras o líneas, puede plantearse comprar una goma de borrar. Antes de elegirla, es importante comprobar el rango de lo que se va a corregir y el lugar donde guardarla. Para las comprobaciones relacionadas, consulte también Antes de comprar un cuaderno y Antes de comprar un subrayador. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarla
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao guardar documentos em pé ao lado da mesa, pode-se considerar a introdução de uma caixa de arquivos. Antes de escolher, é importante confirmar o escopo dos documentos a manter em pé e a profundidade da caixa. Para o modo de separar documentos, consulte também a confirmação antes de introduzir a pasta transparente; para o modo de ler documentos em pé, a [confirmação antes de introduzir o suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/) também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao guardar documentos em pé ao lado da mesa, pode-se considerar a introdução de uma caixa de arquivos. Antes de escolher, é importante confirmar o escopo dos documentos a manter em pé e a profundidade da caixa. Para o modo de separar documentos, consulte também a confirmação antes de introduzir a pasta transparente; para o modo de ler documentos em pé, a [confirmação antes de introduzir o suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/) também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

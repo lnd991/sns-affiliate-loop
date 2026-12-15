@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-116-home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Da die Heimarbeit sich etabliert hat, wird die Netzwerkumgebung zu Hause zur Grundlage der Arbeit. Mit geeigneten Sicherheitsmaßnahmen und dem Einsatz eines VPN schützen Sie Geschäftsdaten und schaffen eine sichere Umgebung für den Fernzugriff. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Da die Heimarbeit sich etabliert hat, wird die Netzwerkumgebung zu Hause zur Grundlage der Arbeit. Mit geeigneten Sicherheitsmaßnahmen und dem Einsatz eines VPN schützen Sie Geschäftsdaten und schaffen eine sichere Umgebung für den Fernzugriff. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Sicherheitsmaßnahmen für das Heimnetzwerk
 

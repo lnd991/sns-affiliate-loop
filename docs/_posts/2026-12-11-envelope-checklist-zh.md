@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-选择信封时，先确认要寄的文书能否好好装入，封口之后就不必重新装。写出想装入的文书种类和张数，决定是不折叠装入还是折叠装入，再与信封的尺寸对照。关于整理文书的方法，也可参考[透明文件夹的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)；关于把文书立起来保管的方法，也可参考[文件盒的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本中文版不包含日文版的联盟广告链接。
+选择信封时，先确认要寄的文书能否好好装入，封口之后就不必重新装。写出想装入的文书种类和张数，决定是不折叠装入还是折叠装入，再与信封的尺寸对照。关于整理文书的方法，也可参考[透明文件夹的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)；关于把文书立起来保管的方法，也可参考[文件盒的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前的确认项目
 

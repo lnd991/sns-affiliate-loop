@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a instalação de uma luminária de leitura, é importante confirmar antes o local de fixação e o ajuste do brilho. De acordo com a posição em que você coloca o livro, veja também o guia de verificação antes de instalar um suporte para livros. Para pensar na iluminação de toda a mesa, veja também o guia de iluminação de mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao considerar a instalação de uma luminária de leitura, é importante confirmar antes o local de fixação e o ajuste do brilho. De acordo com a posição em que você coloca o livro, veja também o guia de verificação antes de instalar um suporte para livros. Para pensar na iluminação de toda a mesa, veja também o guia de iluminação de mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

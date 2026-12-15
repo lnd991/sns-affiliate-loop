@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/cup-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se você costuma deixar a bebida sobre a mesa, pode considerar usar um aquecedor de caneca. Antes de escolher, é importante confirmar o local de instalação e como obter energia. Para equipamentos ao redor da mesa, veja também o guia do umidificador de mesa; para a organização sobre a mesa, veja também o guia de organização da mesa de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Se você costuma deixar a bebida sobre a mesa, pode considerar usar um aquecedor de caneca. Antes de escolher, é importante confirmar o local de instalação e como obter energia. Para equipamentos ao redor da mesa, veja também o guia do umidificador de mesa; para a organização sobre a mesa, veja também o guia de organização da mesa de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

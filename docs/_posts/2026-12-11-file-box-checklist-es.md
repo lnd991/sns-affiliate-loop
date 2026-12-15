@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando se colocan documentos de pie al lado del escritorio, a veces se considera la posibilidad de introducir un archivador de pie. Antes de elegirlo, es importante confirmar el alcance de los documentos que se pondrán de pie y la profundidad del archivador. Para saber cómo separar documentos, consulte también la comprobación antes de introducir una funda transparente, y para leer documentos colocados de pie, la [comprobación antes de introducir un soporte vertical para archivos](/sns-affiliate-loop/es/2026/12/11/file-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se colocan documentos de pie al lado del escritorio, a veces se considera la posibilidad de introducir un archivador de pie. Antes de elegirlo, es importante confirmar el alcance de los documentos que se pondrán de pie y la profundidad del archivador. Para saber cómo separar documentos, consulte también la comprobación antes de introducir una funda transparente, y para leer documentos colocados de pie, la [comprobación antes de introducir un soporte vertical para archivos](/sns-affiliate-loop/es/2026/12/11/file-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirlo
 

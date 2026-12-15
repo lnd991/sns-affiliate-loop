@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-在远程办公或副业中持续学习新技能，是成长的源泉。但是，如果没有持续学习的习惯，往往只能以短期的学习告终。本文提出设计持续学习习惯、有效推进自我提升的方法。本中文版不包含日文版的联盟广告链接。
+在远程办公或副业中持续学习新技能，是成长的源泉。但是，如果没有持续学习的习惯，往往只能以短期的学习告终。本文提出设计持续学习习惯、有效推进自我提升的方法。本文章包含联盟广告（产品链接）。
 
 ## 学习目标与路线图
 

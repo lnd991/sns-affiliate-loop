@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-笔记本电脑的接口较少时，可以考虑用 USB-C 集线器增加连接对象。在导入之前，确认要连接的设备和所需接口、电源来源很重要。摆放方式的调整可参考笔记本电脑支架导入前确认，外围设备整体的确认可参考居家办公的外围设备。本中文版不包含日文版的联盟广告链接。
+笔记本电脑的接口较少时，可以考虑用 USB-C 集线器增加连接对象。在导入之前，确认要连接的设备和所需接口、电源来源很重要。摆放方式的调整可参考笔记本电脑支架导入前确认，外围设备整体的确认可参考居家办公的外围设备。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/12/wall-clock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%81%E6%8E%9B%E3%81%91%E6%99%82%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Un reloj de pared permite saber la hora con solo levantar la vista mientras trabaja, por lo que resulta útil para quien quiere aprovechar más espacio sobre el escritorio. Sin embargo, si no decide de antemano la altura y la orientación de la instalación, la luz puede reflejarse y dificultar la lectura. Para consultar la hora a mano, puede ver también [Antes de instalar un reloj de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-clock-checklist/) y, para organizar el día, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Un reloj de pared permite saber la hora con solo levantar la vista mientras trabaja, por lo que resulta útil para quien quiere aprovechar más espacio sobre el escritorio. Sin embargo, si no decide de antemano la altura y la orientación de la instalación, la luz puede reflejarse y dificultar la lectura. Para consultar la hora a mano, puede ver también [Antes de instalar un reloj de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-clock-checklist/) y, para organizar el día, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

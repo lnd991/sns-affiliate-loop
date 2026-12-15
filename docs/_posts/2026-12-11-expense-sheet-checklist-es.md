@@ -8,9 +8,12 @@ translation_key: expense-sheet-checklist
 lang: es
 permalink: /es/2026/12/11/expense-sheet-checklist/
 image: /assets/img/post-433.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al liquidar gastos adelantados por su cuenta, el número de devoluciones depende de si la justificación de los importes está completa. La hoja de rendición de gastos resulta más fácil de rellenar si antes decide cómo adjuntar los recibos y cómo comprobar el total. Para guardar recibos, consulte también Antes de usar una carpeta de recibos, y para los registros de viaje, Antes de redactar un informe de viaje de negocios. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al liquidar gastos adelantados por su cuenta, el número de devoluciones depende de si la justificación de los importes está completa. La hoja de rendición de gastos resulta más fácil de rellenar si antes decide cómo adjuntar los recibos y cómo comprobar el total. Para guardar recibos, consulte también Antes de usar una carpeta de recibos, y para los registros de viaje, Antes de redactar un informe de viaje de negocios. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de empezar
 

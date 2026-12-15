@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Wenn Sie durch Heimarbeit oder Nebentätigkeit Einnahmen erzielen, sind Einnahmen- und Ausgabenverwaltung sowie Finanzplanung wichtig, um das Geschäft zu schützen. Wir schlagen Methoden vor, um die wirtschaftliche Grundlage der Nebentätigkeit zu festigen und eine nachhaltige Führung anzustreben. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie durch Heimarbeit oder Nebentätigkeit Einnahmen erzielen, sind Einnahmen- und Ausgabenverwaltung sowie Finanzplanung wichtig, um das Geschäft zu schützen. Wir schlagen Methoden vor, um die wirtschaftliche Grundlage der Nebentätigkeit zu festigen und eine nachhaltige Führung anzustreben. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Grundlagen der Einnahmen- und Ausgabenverwaltung
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/desk-partition-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membatasi area di sekitar meja, Anda mungkin mempertimbangkan partisi meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk cara membatasi lingkungan kerja, lihat juga panduan konsentrasi kerja jarak jauh; untuk penataan di atas meja, lihat juga panduan merapikan meja kerja jarak jauh. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membatasi area di sekitar meja, Anda mungkin mempertimbangkan partisi meja. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan ukurannya. Untuk cara membatasi lingkungan kerja, lihat juga panduan konsentrasi kerja jarak jauh; untuk penataan di atas meja, lihat juga panduan merapikan meja kerja jarak jauh. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-068-home-internet-line/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-068.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-No trabalho em casa, quando a conexão para, o trabalho para. Se você decide apenas olhando o valor mensal dos sites de comparação, pode errar a previsão quanto à data de ativação e à velocidade real. Antes de contratar, confirme os 4 pontos a seguir. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No trabalho em casa, quando a conexão para, o trabalho para. Se você decide apenas olhando o valor mensal dos sites de comparação, pode errar a previsão quanto à data de ativação e à velocidade real. Antes de contratar, confirme os 4 pontos a seguir. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## 1. Área de atendimento e condições do imóvel
 

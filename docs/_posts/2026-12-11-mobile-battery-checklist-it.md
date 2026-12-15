@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa uno smartphone o un tablet fuori casa, può capitare di valutare l'introduzione di un power bank. Prima di scegliere è importante verificare come si legge la capacità, le porte usate per la ricarica e la facilità di trasporto. Per la verifica dell'ambiente di connessione consulta anche i controlli prima dell'acquisto di un hub USB-C, e per rivedere il modo di appoggiare il telefono l'articolo sui controlli prima dell'acquisto di un supporto per smartphone. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si usa uno smartphone o un tablet fuori casa, può capitare di valutare l'introduzione di un power bank. Prima di scegliere è importante verificare come si legge la capacità, le porte usate per la ricarica e la facilità di trasporto. Per la verifica dell'ambiente di connessione consulta anche i controlli prima dell'acquisto di un hub USB-C, e per rivedere il modo di appoggiare il telefono l'articolo sui controlli prima dell'acquisto di un supporto per smartphone. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

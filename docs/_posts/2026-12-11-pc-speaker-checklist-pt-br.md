@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/pc-speaker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao ouvir o áudio do PC em um alto-falante, pode-se considerar a instalação de um alto-falante de PC. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Para os passos de verificação do áudio, veja também a verificação de áudio em reuniões online; para o uso do headset, veja a escolha de headset para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao ouvir o áudio do PC em um alto-falante, pode-se considerar a instalação de um alto-falante de PC. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Para os passos de verificação do áudio, veja também a verificação de áudio em reuniões online; para o uso do headset, veja a escolha de headset para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

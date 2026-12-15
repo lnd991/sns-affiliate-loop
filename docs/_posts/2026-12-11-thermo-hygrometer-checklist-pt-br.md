@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao verificar a temperatura e a umidade do ambiente, você pode considerar a compra de um termo-higrômetro. Antes de escolher, é importante confirmar o local de colocação e como ler o visor. Para eletrodomésticos relacionados à umidade, veja também o guia do umidificador de mesa; para eletrodomésticos relacionados ao ar, veja também o guia do purificador de ar compacto. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao verificar a temperatura e a umidade do ambiente, você pode considerar a compra de um termo-higrômetro. Antes de escolher, é importante confirmar o local de colocação e como ler o visor. Para eletrodomésticos relacionados à umidade, veja também o guia do umidificador de mesa; para eletrodomésticos relacionados ao ar, veja também o guia do purificador de ar compacto. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

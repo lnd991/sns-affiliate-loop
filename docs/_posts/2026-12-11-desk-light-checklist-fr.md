@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour une lampe de bureau, l'emplacement et le choix dépendent de la zone que vous voulez éclairer : vos mains pendant le travail et vos documents. Vérifiez d'abord sur le bureau la zone à éclairer, puis assurez-vous qu'il y a assez d'espace à l'endroit où poser la lampe. Même pour l'éclairage de bureau, les usages diffèrent : autour de l'écran, consultez la [vérification avant l'achat d'une barre lumineuse de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-light-bar-checklist/) ; pour la lecture à portée de main, la [vérification avant l'achat d'une lampe de lecture](/sns-affiliate-loop/fr/2026/12/11/book-light-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour une lampe de bureau, l'emplacement et le choix dépendent de la zone que vous voulez éclairer : vos mains pendant le travail et vos documents. Vérifiez d'abord sur le bureau la zone à éclairer, puis assurez-vous qu'il y a assez d'espace à l'endroit où poser la lampe. Même pour l'éclairage de bureau, les usages diffèrent : autour de l'écran, consultez la [vérification avant l'achat d'une barre lumineuse de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-light-bar-checklist/) ; pour la lecture à portée de main, la [vérification avant l'achat d'une lampe de lecture](/sns-affiliate-loop/fr/2026/12/11/book-light-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

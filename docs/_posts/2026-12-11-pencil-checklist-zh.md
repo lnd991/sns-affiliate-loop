@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-298.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-书写草稿或笔记时，有时会考虑导入铅笔。选择之前，确认书写内容的范围和放置位置非常重要。书写场所的准备可参考笔记本的导入前确认，做标记的工具可参考荧光笔的导入前确认。本中文版不包含日文版的联盟广告链接。
+书写草稿或笔记时，有时会考虑导入铅笔。选择之前，确认书写内容的范围和放置位置非常重要。书写场所的准备可参考笔记本的导入前确认，做标记的工具可参考荧光笔的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous utilisez un smartphone pour les visioconférences ou les prises de vue, vous pouvez envisager d'installer un support. Avant de le placer, il est important de vérifier le type de pose et la gestion du câble de charge. Pour le choix de la caméra, consultez aussi la webcam du poste de télétravail, et pour le contrôle du son, consultez aussi la vérification audio en visioconférence. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous utilisez un smartphone pour les visioconférences ou les prises de vue, vous pouvez envisager d'installer un support. Avant de le placer, il est important de vérifier le type de pose et la gestion du câble de charge. Pour le choix de la caméra, consultez aussi la webcam du poste de télétravail, et pour le contrôle du son, consultez aussi la vérification audio en visioconférence. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

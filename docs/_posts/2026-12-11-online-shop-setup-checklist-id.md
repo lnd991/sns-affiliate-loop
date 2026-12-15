@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
+affiliate_advertiser: "おちゃのこネット"
 ---
 
-Saat menjual produk sebagai pekerjaan sampingan, membuka toko online tidak hanya memerlukan pendaftaran produk, tetapi juga persiapan pembayaran, pengiriman, dan penanganan pertanyaan pelanggan. Dengan merangkum hal yang perlu diperiksa sebelum membuka toko, Anda dapat mencegah masalah setelah mulai berjualan. Untuk pendaftaran domain, lihat juga prosedur pendaftaran domain HP pekerjaan sampingan; untuk kontrak server, lihat juga prosedur pemeriksaan sebelum kontrak server sewa HP pekerjaan sampingan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menjual produk sebagai pekerjaan sampingan, membuka toko online tidak hanya memerlukan pendaftaran produk, tetapi juga persiapan pembayaran, pengiriman, dan penanganan pertanyaan pelanggan. Dengan merangkum hal yang perlu diperiksa sebelum membuka toko, Anda dapat mencegah masalah setelah mulai berjualan. Untuk pendaftaran domain, lihat juga prosedur pendaftaran domain HP pekerjaan sampingan; untuk kontrak server, lihat juga prosedur pemeriksaan sebelum kontrak server sewa HP pekerjaan sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuka toko
 

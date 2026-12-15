@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-123-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dans le télétravail et les activités secondaires, pour concilier productivité et qualité, la conception du travail lui-même est importante. Voici des méthodes pour améliorer la productivité et la qualité du travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Dans le télétravail et les activités secondaires, pour concilier productivité et qualité, la conception du travail lui-même est importante. Voici des méthodes pour améliorer la productivité et la qualité du travail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de conception du travail
 

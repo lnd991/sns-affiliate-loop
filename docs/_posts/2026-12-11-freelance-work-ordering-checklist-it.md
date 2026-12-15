@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
+affiliate_advertiser: "ココナラ"
 ---
 
-Quando si esternalizzano la realizzazione di un sito web, il design, la scrittura o la produzione di video, chiarire in anticipo requisiti e condizioni aiuta a prevenire fraintendimenti. Qui riassumiamo gli elementi da verificare al momento dell'ordine e ciò che conviene scrivere nella richiesta. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si esternalizzano la realizzazione di un sito web, il design, la scrittura o la produzione di video, chiarire in anticipo requisiti e condizioni aiuta a prevenire fraintendimenti. Qui riassumiamo gli elementi da verificare al momento dell'ordine e ciò che conviene scrivere nella richiesta. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Verificare i presupposti dell'esternalizzazione
 

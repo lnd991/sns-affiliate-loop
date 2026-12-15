@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Nella preparazione di riprese e trasmissioni si può valutare l'introduzione di una ring light. Prima della scelta è importante verificare il posizionamento e il metodo di regolazione della luminosità. Per la preparazione della fotocamera consulta anche la webcam per il lavoro da casa, e per il fissaggio i controlli prima di introdurre un treppiede per smartphone. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nella preparazione di riprese e trasmissioni si può valutare l'introduzione di una ring light. Prima della scelta è importante verificare il posizionamento e il metodo di regolazione della luminosità. Per la preparazione della fotocamera consulta anche la webcam per il lavoro da casa, e per il fissaggio i controlli prima di introdurre un treppiede per smartphone. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

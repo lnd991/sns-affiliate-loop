@@ -8,7 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-073-home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+本文章包含联盟广告（产品链接）。
 
 在家使用Wi-Fi开展业务时，请确认连接终端的管理和加密设置。无线LAN由于可代替有线LAN使用，通信内容有被窃听的危险。与企业办公室不同，没有设备管理人员负责检查，因此需要由使用者自行确认设置，这是一项实际工作。
 

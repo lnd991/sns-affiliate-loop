@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/laptop-cooling-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous utilisez votre ordinateur portable pendant de longues heures, vous pouvez envisager d'installer une base de refroidissement. Avant de choisir, il est important de vérifier la position de l'évent d'air de votre ordinateur portable et son emplacement. Pour la hauteur et la façon de le poser, reportez-vous aussi à la vérification avant l'installation d'un support pour ordinateur portable, et pour la base de l'emplacement, à la [vérification avant l'installation d'un tapis de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-mat-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous utilisez votre ordinateur portable pendant de longues heures, vous pouvez envisager d'installer une base de refroidissement. Avant de choisir, il est important de vérifier la position de l'évent d'air de votre ordinateur portable et son emplacement. Pour la hauteur et la façon de le poser, reportez-vous aussi à la vérification avant l'installation d'un support pour ordinateur portable, et pour la base de l'emplacement, à la [vérification avant l'installation d'un tapis de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-mat-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

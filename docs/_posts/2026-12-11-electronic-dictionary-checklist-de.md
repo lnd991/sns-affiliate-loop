@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Beim Nachschlagen von Wörtern für Lernen oder Arbeit kann die Anschaffung eines elektronischen Wörterbuchs infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der nachzuschlagenden Wörter und den Aufstellort zu prüfen. Zum Vorgehen beim Lernen lesen Sie auch den Artikel zu Lerngewohnheiten für die Arbeit von zu Hause und Nebentätigkeit, und zur Einrichtung des Aufstellorts den Artikel zur Prüfung vor der Anschaffung eines [Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Beim Nachschlagen von Wörtern für Lernen oder Arbeit kann die Anschaffung eines elektronischen Wörterbuchs infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der nachzuschlagenden Wörter und den Aufstellort zu prüfen. Zum Vorgehen beim Lernen lesen Sie auch den Artikel zu Lerngewohnheiten für die Arbeit von zu Hause und Nebentätigkeit, und zur Einrichtung des Aufstellorts den Artikel zur Prüfung vor der Anschaffung eines [Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

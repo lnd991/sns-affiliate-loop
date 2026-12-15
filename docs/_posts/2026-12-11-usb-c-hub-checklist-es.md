@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si su ordenador portátil tiene pocos terminales, puede plantearse ampliar los destinos de conexión con un concentrador USB-C. Antes de introducirlo, es importante comprobar los dispositivos que va a conectar, los terminales necesarios y el método para obtener alimentación. En cuanto a revisar cómo colocarlo, consulte también las comprobaciones antes de introducir un soporte para portátil y, en cuanto a los periféricos en conjunto, los periféricos para el teletrabajo en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si su ordenador portátil tiene pocos terminales, puede plantearse ampliar los destinos de conexión con un concentrador USB-C. Antes de introducirlo, es importante comprobar los dispositivos que va a conectar, los terminales necesarios y el método para obtener alimentación. En cuanto a revisar cómo colocarlo, consulte también las comprobaciones antes de introducir un soporte para portátil y, en cuanto a los periféricos en conjunto, los periféricos para el teletrabajo en casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

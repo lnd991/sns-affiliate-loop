@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous chargez des appareils en cas de coupure de courant ou en déplacement, vous pouvez envisager d'introduire une alimentation portable. Avant de choisir, il est important de vérifier les appareils à charger et l'emplacement. Pour organiser l'alimentation électrique autour de votre espace de travail, reportez-vous à l'alimentation et aux prises au télétravail, et pour les options portables, aux points à vérifier avant l'achat d'une batterie mobile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous chargez des appareils en cas de coupure de courant ou en déplacement, vous pouvez envisager d'introduire une alimentation portable. Avant de choisir, il est important de vérifier les appareils à charger et l'emplacement. Pour organiser l'alimentation électrique autour de votre espace de travail, reportez-vous à l'alimentation et aux prises au télétravail, et pour les options portables, aux points à vérifier avant l'achat d'une batterie mobile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao voltar de uma viagem a negócios, coloque lado a lado o itinerário e as despesas que tem em mãos, de modo a poder explicar os lugares por onde passou, as datas e os valores gastos. No relatório, quando o registro dos deslocamentos e o das despesas podem ser acompanhados na mesma ordem, fica mais fácil para quem lê conferir. Para o cálculo das despesas de viagem, consulte também o guia de verificação prévia da planilha de prestação de contas; para organizar os recibos, o guia de verificação prévia do arquivo de recibos. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao voltar de uma viagem a negócios, coloque lado a lado o itinerário e as despesas que tem em mãos, de modo a poder explicar os lugares por onde passou, as datas e os valores gastos. No relatório, quando o registro dos deslocamentos e o das despesas podem ser acompanhados na mesma ordem, fica mais fácil para quem lê conferir. Para o cálculo das despesas de viagem, consulte também o guia de verificação prévia da planilha de prestação de contas; para organizar os recibos, o guia de verificação prévia do arquivo de recibos. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de preparar
 

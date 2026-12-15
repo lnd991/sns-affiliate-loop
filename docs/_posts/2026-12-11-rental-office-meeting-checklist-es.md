@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
+affiliate_advertiser: "Regus"
 ---
 
-Puede recurrir a una oficina en alquiler o a una sala de reuniones alquilable como lugar para reuniones con clientes o trabajo concentrado. Antes de solicitarla, conviene comprobar el uso y las condiciones de uso para evitar problemas el día de la utilización. Para cómo atender a los clientes, consulte también «Atención a clientes en el trabajo desde casa»; y para organizar los registros, consulte también «Contabilización de gastos y trámites de facturación para autónomos». Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Puede recurrir a una oficina en alquiler o a una sala de reuniones alquilable como lugar para reuniones con clientes o trabajo concentrado. Antes de solicitarla, conviene comprobar el uso y las condiciones de uso para evitar problemas el día de la utilización. Para cómo atender a los clientes, consulte también «Atención a clientes en el trabajo desde casa»; y para organizar los registros, consulte también «Contabilización de gastos y trámites de facturación para autónomos». Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes del uso
 

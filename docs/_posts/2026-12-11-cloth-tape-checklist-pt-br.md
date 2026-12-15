@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-422.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A fita gomada, usada para fechar caixas de papelão ou prender provisoriamente cabos estendidos no chão, reduz as reaplicações quando se decide de antemão o tipo de superfície de colagem e se o corte será feito à mão ou com ferramenta. A fita com base de tecido pode ser rasgada à mão, mas a borda cortada tende a ficar inclinada; por isso, define-se a direção do corte e a referência de comprimento antes de usar. Antes de organizar volumes, consulte também a confirmação antes de introduzir o papel kraft, e para o recipiente de envio, a confirmação antes de introduzir o envelope. Esta edição em português não inclui o link de afiliado da edição japonesa.
+A fita gomada, usada para fechar caixas de papelão ou prender provisoriamente cabos estendidos no chão, reduz as reaplicações quando se decide de antemão o tipo de superfície de colagem e se o corte será feito à mão ou com ferramenta. A fita com base de tecido pode ser rasgada à mão, mas a borda cortada tende a ficar inclinada; por isso, define-se a direção do corte e a referência de comprimento antes de usar. Antes de organizar volumes, consulte também a confirmação antes de introduzir o papel kraft, e para o recipiente de envio, a confirmação antes de introduzir o envelope. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al reordenar libros en una estantería o sobre el escritorio, puede plantearse introducir un sujetalibros. Antes de elegirlo, es importante comprobar el tamaño de los libros a colocar y el lugar de colocación. Consulte también, como referencia, la comprobación previa a la introducción del soporte para libros y la comprobación previa a la introducción del archivador vertical. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al reordenar libros en una estantería o sobre el escritorio, puede plantearse introducir un sujetalibros. Antes de elegirlo, es importante comprobar el tamaño de los libros a colocar y el lugar de colocación. Consulte también, como referencia, la comprobación previa a la introducción del soporte para libros y la comprobación previa a la introducción del archivador vertical. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

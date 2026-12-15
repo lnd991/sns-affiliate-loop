@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si va a cargar un teléfono inteligente o una tableta, puede plantearse instalar un cargador USB-C. Antes de elegirlo, es importante comprobar los dispositivos a cargar, el cable necesario y la ubicación del enchufe. Consulte también Comprobaciones antes de instalar una batería móvil para la carga fuera de casa y [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/) para comprobar el entorno de conexión. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si va a cargar un teléfono inteligente o una tableta, puede plantearse instalar un cargador USB-C. Antes de elegirlo, es importante comprobar los dispositivos a cargar, el cable necesario y la ubicación del enchufe. Consulte también Comprobaciones antes de instalar una batería móvil para la carga fuera de casa y [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/) para comprobar el entorno de conexión. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

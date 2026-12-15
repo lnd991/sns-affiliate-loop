@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
-在居家办公的空隙学习，电子书很方便。不过，如果只是读完就结束，就很难记住，时间也会白白流逝。这里从选书方法到笔记记录方式，整理让学习成果留在工作中的使用方法。本中文版不包含日文版的联盟广告链接。
+在居家办公的空隙学习，电子书很方便。不过，如果只是读完就结束，就很难记住，时间也会白白流逝。这里从选书方法到笔记记录方式，整理让学习成果留在工作中的使用方法。本文章包含联盟广告（产品链接）。
 
 ## 选书方法
 

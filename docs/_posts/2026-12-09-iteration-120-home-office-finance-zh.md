@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-在居家办公、从事副业获得收入的情况下，收支管理和资金计划对于守护事业十分重要。这里提出建立副业经济基础、实现可持续经营的方法。本中文版不包含日文版的联盟广告链接。
+在居家办公、从事副业获得收入的情况下，收支管理和资金计划对于守护事业十分重要。这里提出建立副业经济基础、实现可持续经营的方法。本文章包含联盟广告（产品链接）。
 
 ## 收支管理的基本
 

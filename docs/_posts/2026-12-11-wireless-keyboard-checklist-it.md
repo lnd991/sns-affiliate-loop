@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se non vuoi gestire i cavi della tastiera, può essere utile valutare una tastiera wireless. Prima della scelta è importante verificare il metodo di connessione e la posizione. Per regolare la posizione consulta anche i controlli prima dell'acquisto di un vassoio per tastiera, e per proteggere la tastiera i controlli prima dell'acquisto di una copertura per tastiera. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se non vuoi gestire i cavi della tastiera, può essere utile valutare una tastiera wireless. Prima della scelta è importante verificare il metodo di connessione e la posizione. Per regolare la posizione consulta anche i controlli prima dell'acquisto di un vassoio per tastiera, e per proteggere la tastiera i controlli prima dell'acquisto di una copertura per tastiera. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

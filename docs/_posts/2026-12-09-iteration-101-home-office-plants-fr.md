@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-La présence de verdure sur un bureau facilite le changement d'ambiance lorsque l'on détourne le regard de l'écran. En revanche, si l'emplacement ou l'arrosage sont mal gérés, les feuilles peuvent s'abîmer et la saleté ou l'eau peut salir le bureau. Voici les points à considérer lorsque l'on place une plante sur un bureau en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+La présence de verdure sur un bureau facilite le changement d'ambiance lorsque l'on détourne le regard de l'écran. En revanche, si l'emplacement ou l'arrosage sont mal gérés, les feuilles peuvent s'abîmer et la saleté ou l'eau peut salir le bureau. Voici les points à considérer lorsque l'on place une plante sur un bureau en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant de placer la plante
 

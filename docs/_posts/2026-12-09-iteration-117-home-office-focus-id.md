@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dengan peralihan ke kerja dari rumah, tidak ada lagi penekan konsentrasi dari lingkungan fisik seperti ketika berada di kantor. Namun sepadan dengan itu, kendali konsentrasi oleh diri sendiri menjadi lebih penting. Kami menyarankan penciptaan lingkungan dan kebiasaan untuk meningkatkan konsentrasi dan mencegah multitugas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dengan peralihan ke kerja dari rumah, tidak ada lagi penekan konsentrasi dari lingkungan fisik seperti ketika berada di kantor. Namun sepadan dengan itu, kendali konsentrasi oleh diri sendiri menjadi lebih penting. Kami menyarankan penciptaan lingkungan dan kebiasaan untuk meningkatkan konsentrasi dan mencegah multitugas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Menciptakan lingkungan untuk berkonsentrasi
 

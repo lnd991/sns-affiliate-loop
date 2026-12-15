@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-428.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al conectar un monitor y un PC, que se vea la imagen depende de si la forma del conector coincide. Con un cable DisplayPort, es más tranquilizador comprobar de antemano si la forma del conector y la longitud del cable encajan con el lugar de instalación. Para cables con otro tipo de conector, consulte la [comprobación previa a la introducción de un cable HDMI](/sns-affiliate-loop/es/2026/12/11/hdmi-cable-checklist/); para monitores antiguos, la comprobación previa a la introducción de un cable VGA también puede servirle de referencia. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al conectar un monitor y un PC, que se vea la imagen depende de si la forma del conector coincide. Con un cable DisplayPort, es más tranquilizador comprobar de antemano si la forma del conector y la longitud del cable encajan con el lugar de instalación. Para cables con otro tipo de conector, consulte la [comprobación previa a la introducción de un cable HDMI](/sns-affiliate-loop/es/2026/12/11/hdmi-cable-checklist/); para monitores antiguos, la comprobación previa a la introducción de un cable VGA también puede servirle de referencia. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

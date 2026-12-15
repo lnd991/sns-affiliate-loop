@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si está pensando en instalar un conmutador KVM, es importante comprobar antes de elegirlo los equipos que se conectarán y el método de cambio. Como referencia, consulte también las comprobaciones previas a la instalación de un concentrador USB-C y las comprobaciones previas a la instalación de un cable HDMI. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si está pensando en instalar un conmutador KVM, es importante comprobar antes de elegirlo los equipos que se conectarán y el método de cambio. Como referencia, consulte también las comprobaciones previas a la instalación de un concentrador USB-C y las comprobaciones previas a la instalación de un cable HDMI. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

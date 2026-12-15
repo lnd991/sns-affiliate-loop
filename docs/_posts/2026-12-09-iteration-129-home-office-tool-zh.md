@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-129-home-office-tool/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-在家办公与副业的在家工作中，运用面向远程办公的工具，可以提高生产率和效率。本文提出远程办公工具的应用方法。本中文版不包含日文版的联盟广告链接。
+在家办公与副业的在家工作中，运用面向远程办公的工具，可以提高生产率和效率。本文提出远程办公工具的应用方法。本文章包含联盟广告（产品链接）。
 
 ## 远程办公工具的基本原则
 

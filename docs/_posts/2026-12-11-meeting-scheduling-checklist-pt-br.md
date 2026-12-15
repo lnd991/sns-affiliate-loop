@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
+affiliate_advertiser: "bookrun"
 ---
 
-No trabalho remoto, o ajuste de agenda de reuniões com clientes e pessoas envolvidas pode levar tempo. Se você definir com antecedência como apresentar datas candidatas e os passos de confirmação, é possível reduzir o número de trocas de mensagens. Para organizar o dia, veja também o guia de gestão de tempo no trabalho remoto; para o registro do atendimento a clientes, veja também o guia de atendimento a clientes no trabalho remoto. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No trabalho remoto, o ajuste de agenda de reuniões com clientes e pessoas envolvidas pode levar tempo. Se você definir com antecedência como apresentar datas candidatas e os passos de confirmação, é possível reduzir o número de trocas de mensagens. Para organizar o dia, veja também o guia de gestão de tempo no trabalho remoto; para o registro do atendimento a clientes, veja também o guia de atendimento a clientes no trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de apresentar candidatas
 

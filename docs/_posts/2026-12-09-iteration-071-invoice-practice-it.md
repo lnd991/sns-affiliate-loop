@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Quando un libero professionista inizia a emettere e a ricevere fatture, è il momento di verificare l'adeguamento al sistema della fattura qualificata (Invoice). In Giappone il sistema Invoice ai fini dell'IVA sui consumi è entrato in vigore il 1° ottobre 2023. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando un libero professionista inizia a emettere e a ricevere fatture, è il momento di verificare l'adeguamento al sistema della fattura qualificata (Invoice). In Giappone il sistema Invoice ai fini dell'IVA sui consumi è entrato in vigore il 1° ottobre 2023. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Perché diventa necessaria la fattura qualificata
 

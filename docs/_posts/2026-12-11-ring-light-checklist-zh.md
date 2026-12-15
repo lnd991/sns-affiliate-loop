@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-如果您在为拍摄或直播做准备，可能会考虑导入环形灯。在选择之前，请确认放置位置和亮度调节方式。相机的准备，请参考在宅办公网络摄像头；固定方法方面，请参考智能手机三脚架导入前确认。本中文版不包含日文版的联盟广告链接。
+如果您在为拍摄或直播做准备，可能会考虑导入环形灯。在选择之前，请确认放置位置和亮度调节方式。相机的准备，请参考在宅办公网络摄像头；固定方法方面，请参考智能手机三脚架导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

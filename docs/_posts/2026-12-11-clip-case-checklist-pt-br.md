@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/clip-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-301.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GBTT3CVM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao guardar clipes juntos, pode-se considerar a introdução de um estojo de clipes. Antes de escolher, é importante confirmar o escopo dos clipes a guardar e o local de armazenamento. Para confirmações relacionadas, consulte também a [confirmação antes de introduzir o estojo de canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-case-checklist/) e a [confirmação antes de introduzir a bandeja de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao guardar clipes juntos, pode-se considerar a introdução de um estojo de clipes. Antes de escolher, é importante confirmar o escopo dos clipes a guardar e o local de armazenamento. Para confirmações relacionadas, consulte também a [confirmação antes de introduzir o estojo de canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-case-checklist/) e a [confirmação antes de introduzir a bandeja de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

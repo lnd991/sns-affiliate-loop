@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Nel lavoro da casa, un problema alla linea significa direttamente un'interruzione del lavoro. Poiché videoconferenze e condivisione di file sono attività centrali, i criteri di scelta sono più "non avere interruzioni" e "poter verificare da soli le impostazioni" che la velocità massima. Qui riassumiamo come scegliere la linea e come isolare il problema quando compaiono dei sintomi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro da casa, un problema alla linea significa direttamente un'interruzione del lavoro. Poiché videoconferenze e condivisione di file sono attività centrali, i criteri di scelta sono più "non avere interruzioni" e "poter verificare da soli le impostazioni" che la velocità massima. Qui riassumiamo come scegliere la linea e come isolare il problema quando compaiono dei sintomi. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Criteri per scegliere la linea
 

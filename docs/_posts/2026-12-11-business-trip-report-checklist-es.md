@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al volver de un viaje de negocios, conviene poner en orden el itinerario y los gastos que tiene a mano, de modo que pueda explicar los lugares visitados, las fechas y los importes utilizados. El informe resulta más fácil de revisar para quien lo lee si el registro de los desplazamientos y el de los gastos se pueden seguir en el mismo orden. Para la suma de los gastos de viaje, consulte también la comprobación previa de la hoja de liquidación de gastos; para organizar los recibos, la comprobación previa del archivador de recibos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al volver de un viaje de negocios, conviene poner en orden el itinerario y los gastos que tiene a mano, de modo que pueda explicar los lugares visitados, las fechas y los importes utilizados. El informe resulta más fácil de revisar para quien lo lee si el registro de los desplazamientos y el de los gastos se pueden seguir en el mismo orden. Para la suma de los gastos de viaje, consulte también la comprobación previa de la hoja de liquidación de gastos; para organizar los recibos, la comprobación previa del archivador de recibos. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de redactar
 

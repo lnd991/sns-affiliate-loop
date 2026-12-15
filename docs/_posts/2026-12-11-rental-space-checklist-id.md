@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/rental-space-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-179.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
+affiliate_advertiser: "インスタベース"
 ---
 
-Untuk pertemuan kecil atau rapat, terkadang digunakan ruang sewa. Jika jumlah orang, waktu penggunaan, dan fasilitas diperiksa sebelum memesan, persiapan pada hari itu akan lebih mudah. Untuk penggunaan ruang rapat, pemeriksaan sebelum menggunakan ruang kantor sewa dan ruang rapat sewa; untuk persiapan seputar alamat, pemeriksaan sebelum menggunakan kantor virtual juga dapat dijadikan rujukan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk pertemuan kecil atau rapat, terkadang digunakan ruang sewa. Jika jumlah orang, waktu penggunaan, dan fasilitas diperiksa sebelum memesan, persiapan pada hari itu akan lebih mudah. Untuk penggunaan ruang rapat, pemeriksaan sebelum menggunakan ruang kantor sewa dan ruang rapat sewa; untuk persiapan seputar alamat, pemeriksaan sebelum menggunakan kantor virtual juga dapat dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum penggunaan
 

@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在进行绘画作业或文字输入作业时使用平板，首先确认兼容设备和连接方式很重要。在根据要使用的设备进行选择之前，请同时确认[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)和[手写笔引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/stylus-pen-checklist/)。本中文版不包含日文版的联盟广告链接。
+在进行绘画作业或文字输入作业时使用平板，首先确认兼容设备和连接方式很重要。在根据要使用的设备进行选择之前，请同时确认[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)和[手写笔引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/stylus-pen-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

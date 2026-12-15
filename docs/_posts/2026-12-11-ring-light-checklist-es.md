@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al preparar una grabación o una transmisión, puede plantearse instalar un aro de luz. Antes de elegirlo, es importante comprobar la ubicación y el ajuste del brillo. Para preparar la cámara, consulte también la webcam para el trabajo desde casa; para el método de fijación, consulte también las comprobaciones antes de instalar un trípode para smartphone. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al preparar una grabación o una transmisión, puede plantearse instalar un aro de luz. Antes de elegirlo, es importante comprobar la ubicación y el ajuste del brillo. Para preparar la cámara, consulte también la webcam para el trabajo desde casa; para el método de fijación, consulte también las comprobaciones antes de instalar un trípode para smartphone. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

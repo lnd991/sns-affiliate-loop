@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/tablet-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si appoggia un tablet per lavorare o guardare contenuti, può capitare di valutare l'installazione di un supporto per tablet. Prima della scelta è importante controllare le dimensioni del tablet e la posizione. Per il posizionamento dei dispositivi piccoli consulta anche i controlli prima di installare un supporto per smartphone, e per l'appoggio dei documenti i controlli prima di installare un supporto per libri. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si appoggia un tablet per lavorare o guardare contenuti, può capitare di valutare l'installazione di un supporto per tablet. Prima della scelta è importante controllare le dimensioni del tablet e la posizione. Per il posizionamento dei dispositivi piccoli consulta anche i controlli prima di installare un supporto per smartphone, e per l'appoggio dei documenti i controlli prima di installare un supporto per libri. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'installazione
 

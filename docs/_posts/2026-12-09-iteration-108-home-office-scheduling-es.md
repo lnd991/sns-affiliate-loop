@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-En el teletrabajo, al no existir límites como el desplazamiento al trabajo o la salida del trabajo, el uso del tiempo queda en manos de cada persona. Si se llena demasiado la agenda o, al contrario, no se decide nada, la concentración no se mantiene. Aquí se organiza cómo estructurar el día y cómo reducir los factores que dificultan la concentración. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el teletrabajo, al no existir límites como el desplazamiento al trabajo o la salida del trabajo, el uso del tiempo queda en manos de cada persona. Si se llena demasiado la agenda o, al contrario, no se decide nada, la concentración no se mantiene. Aquí se organiza cómo estructurar el día y cómo reducir los factores que dificultan la concentración. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Decidir las prioridades
 

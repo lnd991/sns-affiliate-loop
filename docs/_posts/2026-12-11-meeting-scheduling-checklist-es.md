@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
+affiliate_advertiser: "bookrun"
 ---
 
-En el teletrabajo, programar reuniones con clientes y personas relacionadas puede llevar tiempo. Si decide de antemano cómo proponer fechas y horas candidatas y el procedimiento de confirmación, podrá reducir el número de intercambios. Para organizar el día, véase también la gestión del tiempo en el teletrabajo, y para registrar la atención al cliente, véase también la atención al cliente en el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el teletrabajo, programar reuniones con clientes y personas relacionadas puede llevar tiempo. Si decide de antemano cómo proponer fechas y horas candidatas y el procedimiento de confirmación, podrá reducir el número de intercambios. Para organizar el día, véase también la gestión del tiempo en el teletrabajo, y para registrar la atención al cliente, véase también la atención al cliente en el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de proponer las candidaturas
 

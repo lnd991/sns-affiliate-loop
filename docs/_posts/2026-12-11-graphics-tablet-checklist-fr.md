@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous utilisez une tablette pour dessiner ou saisir du texte, il est important de vérifier d'abord les appareils compatibles et le mode de connexion. Avant de choisir selon l'appareil que vous utiliserez, consultez aussi la [vérification avant l'adoption d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/) et la [vérification avant l'adoption d'un stylet](/sns-affiliate-loop/fr/2026/12/11/stylus-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous utilisez une tablette pour dessiner ou saisir du texte, il est important de vérifier d'abord les appareils compatibles et le mode de connexion. Avant de choisir selon l'appareil que vous utiliserez, consultez aussi la [vérification avant l'adoption d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/) et la [vérification avant l'adoption d'un stylet](/sns-affiliate-loop/fr/2026/12/11/stylus-pen-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

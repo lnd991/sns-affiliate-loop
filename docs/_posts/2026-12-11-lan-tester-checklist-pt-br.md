@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se você quer verificar a conexão de um cabo de LAN, pode considerar adquirir um testador de LAN. Antes de escolher, é importante confirmar o escopo dos cabos a verificar e a forma de conexão. Para o preparo dos cabos, consulte também o guia de verificação antes de comprar cabos de LAN; para organizar a parte de conexão, consulte também o guia de verificação antes de comprar um hub switch. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Se você quer verificar a conexão de um cabo de LAN, pode considerar adquirir um testador de LAN. Antes de escolher, é importante confirmar o escopo dos cabos a verificar e a forma de conexão. Para o preparo dos cabos, consulte também o guia de verificação antes de comprar cabos de LAN; para organizar a parte de conexão, consulte também o guia de verificação antes de comprar um hub switch. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

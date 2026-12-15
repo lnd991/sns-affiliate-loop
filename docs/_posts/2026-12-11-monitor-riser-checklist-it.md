@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si regola l'altezza a cui appoggiare il monitor, si può valutare l'introduzione di un rialzo per monitor. Prima della scelta è importante verificare altezza e posizione. Per la disposizione intorno allo schermo consulta anche l'articolo su braccio per monitor ed ergonomia della scrivania per il lavoro da casa, e per come appoggiare il notebook l'articolo sulle verifiche prima di introdurre un supporto per notebook. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si regola l'altezza a cui appoggiare il monitor, si può valutare l'introduzione di un rialzo per monitor. Prima della scelta è importante verificare altezza e posizione. Per la disposizione intorno allo schermo consulta anche l'articolo su braccio per monitor ed ergonomia della scrivania per il lavoro da casa, e per come appoggiare il notebook l'articolo sulle verifiche prima di introdurre un supporto per notebook. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

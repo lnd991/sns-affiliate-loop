@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/file-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie auf dem Schreibtisch Unterlagen aufrecht ordnen möchten, kann ein Dateiständer infrage kommen. Vor der Auswahl ist es wichtig, die Größe der abzulegenden Unterlagen und den Aufstellort zu prüfen. Zur Ordnung rund um den Schreibtisch lesen Sie auch die Schreibtischorganisation für die Arbeit von zu Hause, und zum aufrecht lesenden Gerät die [Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie auf dem Schreibtisch Unterlagen aufrecht ordnen möchten, kann ein Dateiständer infrage kommen. Vor der Auswahl ist es wichtig, die Größe der abzulegenden Unterlagen und den Aufstellort zu prüfen. Zur Ordnung rund um den Schreibtisch lesen Sie auch die Schreibtischorganisation für die Arbeit von zu Hause, und zum aufrecht lesenden Gerät die [Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

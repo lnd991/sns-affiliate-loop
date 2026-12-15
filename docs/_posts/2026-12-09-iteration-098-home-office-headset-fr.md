@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-098-home-office-headset/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
-Lors des réunions en ligne en télétravail, la façon dont votre voix est transmise dépend de sa facilité à être entendue. Il faut aussi éviter les bruits de fond propres au domicile, comme le bruit du climatiseur, le bruit de la circulation et les voix des membres de la famille. Voici comment choisir un casque-micro et les points à vérifier avant une réunion. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lors des réunions en ligne en télétravail, la façon dont votre voix est transmise dépend de sa facilité à être entendue. Il faut aussi éviter les bruits de fond propres au domicile, comme le bruit du climatiseur, le bruit de la circulation et les voix des membres de la famille. Voici comment choisir un casque-micro et les points à vérifier avant une réunion. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Comment choisir un casque-micro
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando você quer reunir pequenos objetos sobre a mesa, pode considerar a compra de uma bandeja de mesa. Antes de escolher, é importante confirmar o escopo dos objetos que vai colocar e o local onde ela ficará. Para a organização da mesa, veja também o guia de organização da mesa para trabalho em casa; para guardar materiais de escrita, veja o guia de porta-canetas. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você quer reunir pequenos objetos sobre a mesa, pode considerar a compra de uma bandeja de mesa. Antes de escolher, é importante confirmar o escopo dos objetos que vai colocar e o local onde ela ficará. Para a organização da mesa, veja também o guia de organização da mesa para trabalho em casa; para guardar materiais de escrita, veja o guia de porta-canetas. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

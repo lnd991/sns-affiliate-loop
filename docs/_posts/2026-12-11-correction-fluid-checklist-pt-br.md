@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao cobrir e apagar uma letra escrita errada, o corretivo líquido também serve para áreas estreitas. Se você definir antes como aplicar e como secar, fica mais difícil borrar ao reescrever por cima. Para corrigir com fita, consulte também a [verificação antes de adotar a fita corretiva](/sns-affiliate-loop/pt-br/2026/12/11/correction-tape-checklist/); para o instrumento de escrita, consulte também a [verificação antes de adotar a caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao cobrir e apagar uma letra escrita errada, o corretivo líquido também serve para áreas estreitas. Se você definir antes como aplicar e como secar, fica mais difícil borrar ao reescrever por cima. Para corrigir com fita, consulte também a [verificação antes de adotar a fita corretiva](/sns-affiliate-loop/pt-br/2026/12/11/correction-tape-checklist/); para o instrumento de escrita, consulte também a [verificação antes de adotar a caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

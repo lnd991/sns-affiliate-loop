@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous rangez vos livres ensemble, vous pouvez envisager l'adoption d'une bibliothèque. Avant de choisir, il est important de vérifier l'étendue des livres à ranger et l'emplacement. Pour les accessoires qui maintiennent les livres debout, consultez aussi la [vérification avant achat d'un serre-livres](/sns-affiliate-loop/fr/2026/12/11/bookend-checklist/), et pour le rangement des documents debout, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous rangez vos livres ensemble, vous pouvez envisager l'adoption d'une bibliothèque. Avant de choisir, il est important de vérifier l'étendue des livres à ranger et l'emplacement. Pour les accessoires qui maintiennent les livres debout, consultez aussi la [vérification avant achat d'un serre-livres](/sns-affiliate-loop/fr/2026/12/11/bookend-checklist/), et pour le rangement des documents debout, la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

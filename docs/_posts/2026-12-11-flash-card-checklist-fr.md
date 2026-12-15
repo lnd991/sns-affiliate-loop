@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous envisagez d'adopter des cartes de mémorisation pour apprendre, il est important de vérifier avant de choisir le périmètre à mémoriser et la méthode de rangement. Vérifiez aussi la taille et la façon de les transporter en fonction du périmètre à mémoriser. Pour la recherche d'informations, consultez également [vérification avant l'achat d'un dictionnaire électronique](/sns-affiliate-loop/fr/2026/12/11/electronic-dictionary-checklist/) et [vérification avant l'achat d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envisagez d'adopter des cartes de mémorisation pour apprendre, il est important de vérifier avant de choisir le périmètre à mémoriser et la méthode de rangement. Vérifiez aussi la taille et la façon de les transporter en fonction du périmètre à mémoriser. Pour la recherche d'informations, consultez également [vérification avant l'achat d'un dictionnaire électronique](/sns-affiliate-loop/fr/2026/12/11/electronic-dictionary-checklist/) et [vérification avant l'achat d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'adoption
 

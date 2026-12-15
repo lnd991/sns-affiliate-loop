@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Cuando aumentan las transacciones en un trabajo secundario, la correspondencia entre la emisión de facturas y la confirmación del pago tiende a quedar relegada. Descubrir un pago no recibido después de que haya pasado el vencimiento afecta no solo a la financiación, sino también a la relación con el cliente. Aquí se organiza un método para hacer el seguimiento de los pagos factura por factura y el flujo de contacto cuando el pago no llega. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando aumentan las transacciones en un trabajo secundario, la correspondencia entre la emisión de facturas y la confirmación del pago tiende a quedar relegada. Descubrir un pago no recibido después de que haya pasado el vencimiento afecta no solo a la financiación, sino también a la relación con el cliente. Aquí se organiza un método para hacer el seguimiento de los pagos factura por factura y el flujo de contacto cuando el pago no llega. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Principios básicos de la gestión de facturas
 

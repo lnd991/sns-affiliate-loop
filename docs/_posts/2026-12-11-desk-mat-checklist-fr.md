@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez aménager la surface de travail de votre bureau, vous pouvez envisager l'installation d'un tapis de bureau. Avant de le poser, il est important de vérifier la superficie du bureau, la taille du tapis et son épaisseur. Pour organiser l'espace autour du bureau, consultez également la vérification avant l'installation d'un humidificateur de bureau ; pour revoir la façon de le placer, consultez la vérification avant l'installation d'un support pour ordinateur portable. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez aménager la surface de travail de votre bureau, vous pouvez envisager l'installation d'un tapis de bureau. Avant de le poser, il est important de vérifier la superficie du bureau, la taille du tapis et son épaisseur. Pour organiser l'espace autour du bureau, consultez également la vérification avant l'installation d'un humidificateur de bureau ; pour revoir la façon de le placer, consultez la vérification avant l'installation d'un support pour ordinateur portable. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

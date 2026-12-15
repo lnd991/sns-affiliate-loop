@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao escrever em cadernos ou documentos, pode-se considerar a compra de uma caneta esferográfica. Antes de escolher, é importante confirmar o escopo do que vai escrever e o local onde guardar. Para preparar o local de escrita, consulte também o guia do caderno; para guardar os itens de escrita, o guia do estojo de canetas. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao escrever em cadernos ou documentos, pode-se considerar a compra de uma caneta esferográfica. Antes de escolher, é importante confirmar o escopo do que vai escrever e o local onde guardar. Para preparar o local de escrita, consulte também o guia do caderno; para guardar os itens de escrita, o guia do estojo de canetas. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

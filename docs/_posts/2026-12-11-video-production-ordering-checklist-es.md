@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
+affiliate_advertiser: "一括.jp"
 ---
 
-Si utiliza vídeos para presentar o explicar su actividad, es posible que encargue la producción a un proveedor externo. Antes de encargarlo, es importante decidir el objetivo y los materiales necesarios, la duración y el plazo de entrega. En cuanto al procedimiento general de subcontratación, consulte también el procedimiento de comprobación al subcontratar trabajo, y en cuanto a la planificación de la difusión, cómo desarrollar el marketing de contenidos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si utiliza vídeos para presentar o explicar su actividad, es posible que encargue la producción a un proveedor externo. Antes de encargarlo, es importante decidir el objetivo y los materiales necesarios, la duración y el plazo de entrega. En cuanto al procedimiento general de subcontratación, consulte también el procedimiento de comprobación al subcontratar trabajo, y en cuanto a la planificación de la difusión, cómo desarrollar el marketing de contenidos. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la contratación
 

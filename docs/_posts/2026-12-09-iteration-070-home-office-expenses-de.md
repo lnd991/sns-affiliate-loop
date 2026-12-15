@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Ob Ausgaben bei der Heimarbeit absetzbar sind, entscheidet sich daran, ob sie für den Betrieb notwendig waren. Allerdings vermischen sich bei Kosten rund um das eigene Zuhause Wohnen und Arbeit. Auf Grundlage der Informationen der Japanischen Nationalen Steuerbehörde (National Tax Agency) ordnen wir die Behandlung von PC, Schreibtisch und Kommunikationskosten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Ob Ausgaben bei der Heimarbeit absetzbar sind, entscheidet sich daran, ob sie für den Betrieb notwendig waren. Allerdings vermischen sich bei Kosten rund um das eigene Zuhause Wohnen und Arbeit. Auf Grundlage der Informationen der Japanischen Nationalen Steuerbehörde (National Tax Agency) ordnen wir die Behandlung von PC, Schreibtisch und Kommunikationskosten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## 1. Grundlagen der notwendigen Betriebsausgaben
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
+affiliate_advertiser: "SwitchBot"
 ---
 
-I dispositivi per la smart home possono essere integrati anche nell'ambiente di lavoro da casa come mezzo per automatizzare il funzionamento di illuminazione ed elettrodomestici. Decidere in anticipo utilizzo e criteri di configurazione aiuta a prevenire malfunzionamenti e difficoltà d'uso. Per la scelta dell'illuminazione puoi consultare anche l'articolo sull'illuminazione per il lavoro da casa, e per l'organizzazione dell'alimentazione l'articolo sulla gestione dell'alimentazione per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+I dispositivi per la smart home possono essere integrati anche nell'ambiente di lavoro da casa come mezzo per automatizzare il funzionamento di illuminazione ed elettrodomestici. Decidere in anticipo utilizzo e criteri di configurazione aiuta a prevenire malfunzionamenti e difficoltà d'uso. Per la scelta dell'illuminazione puoi consultare anche l'articolo sull'illuminazione per il lavoro da casa, e per l'organizzazione dell'alimentazione l'articolo sulla gestione dell'alimentazione per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

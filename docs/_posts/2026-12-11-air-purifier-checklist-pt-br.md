@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/air-purifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a instalação de um purificador de ar compacto perto da mesa, é importante confirmar o local de instalação e os métodos de limpeza antes de escolher. Como verificações relacionadas, consulte também a verificação antes de instalar o umidificador de mesa e a organização da mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao considerar a instalação de um purificador de ar compacto perto da mesa, é importante confirmar o local de instalação e os métodos de limpeza antes de escolher. Como verificações relacionadas, consulte também a verificação antes de instalar o umidificador de mesa e a organização da mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/dehumidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-271.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G1TD8CTB/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere reducir la humedad de una habitación, puede plantearse adquirir un deshumidificador. Antes de elegirlo, conviene comprobar la ubicación y el manejo del depósito. Para electrodomésticos que aumentan la humedad, consulte también [Antes de comprar un humidificador de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-humidifier-checklist/); para los relacionados con el aire, [Antes de comprar un purificador de aire compacto](/sns-affiliate-loop/es/2026/12/11/air-purifier-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere reducir la humedad de una habitación, puede plantearse adquirir un deshumidificador. Antes de elegirlo, conviene comprobar la ubicación y el manejo del depósito. Para electrodomésticos que aumentan la humedad, consulte también [Antes de comprar un humidificador de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-humidifier-checklist/); para los relacionados con el aire, [Antes de comprar un purificador de aire compacto](/sns-affiliate-loop/es/2026/12/11/air-purifier-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

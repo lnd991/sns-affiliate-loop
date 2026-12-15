@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
+affiliate_advertiser: "文賢"
 ---
 
-工作文章在写完后进行推敲和校对，可以防止错误和难读之处。发送业务的文章也好，给客户的联络也好，都可以使用相同的确认流程。关于发送内容的策划，请参考内容营销的推进方法，关于客户应对，请参考在家工作的客户应对。本中文版不包含日文版的联盟广告链接。
+工作文章在写完后进行推敲和校对，可以防止错误和难读之处。发送业务的文章也好，给客户的联络也好，都可以使用相同的确认流程。关于发送内容的策划，请参考内容营销的推进方法，关于客户应对，请参考在家工作的客户应对。本文章包含联盟广告（产品链接）。
 
 ## 校对的确认事项
 

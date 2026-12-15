@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/screen-film-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-264.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao comprar uma película de proteção de tela, é importante confirmar antes os aparelhos compatíveis e o modo de aplicação. Além disso, confirmar o tamanho, o modo de remoção e o local de armazenamento ajuda a entender os passos depois da compra. Para a relação de posicionamento com periféricos, veja também o guia de capa para tablet e o guia de tampa para webcam. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao comprar uma película de proteção de tela, é importante confirmar antes os aparelhos compatíveis e o modo de aplicação. Além disso, confirmar o tamanho, o modo de remoção e o local de armazenamento ajuda a entender os passos depois da compra. Para a relação de posicionamento com periféricos, veja também o guia de capa para tablet e o guia de tampa para webcam. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-在家使用办公用 PC 时，操作系统和软件的更新是安全对策的重要一环。尤其是 Windows 10 支持终止后，需要迁移到 Windows 11 并确认更新。这里基于 Microsoft 的支持情况和更新方针，整理在家办公时 PC 更新的步骤。本中文版不包含日文版的联盟广告链接。
+在家使用办公用 PC 时，操作系统和软件的更新是安全对策的重要一环。尤其是 Windows 10 支持终止后，需要迁移到 Windows 11 并确认更新。这里基于 Microsoft 的支持情况和更新方针，整理在家办公时 PC 更新的步骤。本文章包含联盟广告（产品链接）。
 
 ## 操作系统的更新与支持终止
 

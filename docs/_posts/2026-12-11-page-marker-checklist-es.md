@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-El marcador de páginas es una herramienta que se inserta finamente en la página deseada de un libro o documento para señalarla. Antes de empezar a usarlo, si decide en qué páginas lo insertará y cómo lo conservará cuando no lo use, le resultará más fácil no dudar. Las herramientas que señalan papel de forma similar también se pueden comprobar en las comprobaciones antes de comprar un marcapáginas y en las comprobaciones antes de comprar notas adhesivas. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+El marcador de páginas es una herramienta que se inserta finamente en la página deseada de un libro o documento para señalarla. Antes de empezar a usarlo, si decide en qué páginas lo insertará y cómo lo conservará cuando no lo use, le resultará más fácil no dudar. Las herramientas que señalan papel de forma similar también se pueden comprobar en las comprobaciones antes de comprar un marcapáginas y en las comprobaciones antes de comprar notas adhesivas. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

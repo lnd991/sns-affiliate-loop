@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao juntar e organizar documentos, pode-se considerar a introdução do clipe de encadernação. Antes de escolher, é importante confirmar o escopo dos documentos a juntar e o local de armazenamento. Para guardar os clipes, consulte também a confirmação antes de introduzir o estojo de clipes; para o modo de prender documentos, a confirmação antes de introduzir o grampeador também ajuda. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao juntar e organizar documentos, pode-se considerar a introdução do clipe de encadernação. Antes de escolher, é importante confirmar o escopo dos documentos a juntar e o local de armazenamento. Para guardar os clipes, consulte também a confirmação antes de introduzir o estojo de clipes; para o modo de prender documentos, a confirmação antes de introduzir o grampeador também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

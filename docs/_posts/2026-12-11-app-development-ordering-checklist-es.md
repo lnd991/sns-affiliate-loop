@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Como medio para dar a conocer una actividad secundaria o un negocio, en ocasiones se encarga el desarrollo de una aplicación a un tercero. Antes de encargarlo, es importante organizar las funciones necesarias, el entorno de uso y el alcance del mantenimiento. Consulte también el procedimiento de comprobación al externalizar un trabajo y el [procedimiento de comprobación antes de contratar un servidor de alquiler para un sitio web de un trabajo secundario](/sns-affiliate-loop/es/2026/12/11/rental-server-contract-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Como medio para dar a conocer una actividad secundaria o un negocio, en ocasiones se encarga el desarrollo de una aplicación a un tercero. Antes de encargarlo, es importante organizar las funciones necesarias, el entorno de uso y el alcance del mantenimiento. Consulte también el procedimiento de comprobación al externalizar un trabajo y el [procedimiento de comprobación antes de contratar un servidor de alquiler para un sitio web de un trabajo secundario](/sns-affiliate-loop/es/2026/12/11/rental-server-contract-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos de comprobación antes del encargo
 

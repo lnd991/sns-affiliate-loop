@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
+affiliate_advertiser: "お名前.com"
 ---
 
-Saat memiliki situs web untuk pekerjaan sampingan atau usaha perorangan, keputusan tentang domain perlu diambil sejak awal. Meskipun pendaftarannya sendiri mudah, jika salah mengelola cakupan publikasi informasi pendaftar atau tenggat perpanjangan, prosesnya bisa merepotkan di kemudian hari. Berikut ini langkah-langkah yang perlu diperiksa saat mendaftar dan saat mengelolanya setelah itu. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memiliki situs web untuk pekerjaan sampingan atau usaha perorangan, keputusan tentang domain perlu diambil sejak awal. Meskipun pendaftarannya sendiri mudah, jika salah mengelola cakupan publikasi informasi pendaftar atau tenggat perpanjangan, prosesnya bisa merepotkan di kemudian hari. Berikut ini langkah-langkah yang perlu diperiksa saat mendaftar dan saat mengelolanya setelah itu. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Cara memilih nama domain
 

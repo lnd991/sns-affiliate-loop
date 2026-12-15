@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
+affiliate_advertiser: "名刺通販ドットコム"
 ---
 
-Bei Visitenkarten für die Arbeit kann ein Fehler in den Angaben oder ein Mangel in den Druckdaten eine Neuanfertigung nötig machen. Wenn Sie die Prüfpunkte vor der Bestellung festlegen, lassen sich Korrektur und Lieferzeit leichter verwalten. Die Bestellschritte für Druckerzeugnisse behandeln wir auch in den [Prüfschritten für den Druck von Neujahrskarten für die Arbeit](/sns-affiliate-loop/de/2026/12/11/business-new-year-card-printing/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Bei Visitenkarten für die Arbeit kann ein Fehler in den Angaben oder ein Mangel in den Druckdaten eine Neuanfertigung nötig machen. Wenn Sie die Prüfpunkte vor der Bestellung festlegen, lassen sich Korrektur und Lieferzeit leichter verwalten. Die Bestellschritte für Druckerzeugnisse behandeln wir auch in den [Prüfschritten für den Druck von Neujahrskarten für die Arbeit](/sns-affiliate-loop/de/2026/12/11/business-new-year-card-printing/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Bestellung
 

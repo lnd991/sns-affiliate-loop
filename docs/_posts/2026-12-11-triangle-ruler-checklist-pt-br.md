@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao desenhar figuras, a precisão ao traçar ângulos retos e linhas paralelas depende de como a ferramenta é apoiada. Com um esquadro de desenho, a facilidade de uso muda conforme você consegue ler as graduações e conforme os ângulos coincidem ao combinar as duas peças. Para ferramentas de medir em linha reta, veja também [Antes de comprar uma régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/); para ferramentas de medir ângulos, veja também as dicas antes de comprar um transferidor. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao desenhar figuras, a precisão ao traçar ângulos retos e linhas paralelas depende de como a ferramenta é apoiada. Com um esquadro de desenho, a facilidade de uso muda conforme você consegue ler as graduações e conforme os ângulos coincidem ao combinar as duas peças. Para ferramentas de medir em linha reta, veja também [Antes de comprar uma régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/); para ferramentas de medir ângulos, veja também as dicas antes de comprar um transferidor. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

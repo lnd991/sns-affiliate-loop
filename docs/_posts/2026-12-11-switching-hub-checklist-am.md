@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-በገመድ የሚገናኙ መሣሪያዎች ብዛት ሲጨምር የስዊችቲንግ ሃብ መግጠምን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚገናኙ መሣሪያዎችን ብዛትና የማስቀመጫ ቦታ ማረጋገጥ አስፈላጊ ነው። ስለ ኬብል ዝግጅት [የLAN ኬብል ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/lan-cable-checklist/)፣ ስለ ግንኙነት አካባቢ ማስተካከል ደግሞ [የUSB-C ሃብ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/usb-c-hub-checklist/) ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+በገመድ የሚገናኙ መሣሪያዎች ብዛት ሲጨምር የስዊችቲንግ ሃብ መግጠምን ሊያስቡበት ይችላሉ። ከመምረጥዎ በፊት የሚገናኙ መሣሪያዎችን ብዛትና የማስቀመጫ ቦታ ማረጋገጥ አስፈላጊ ነው። ስለ ኬብል ዝግጅት [የLAN ኬብል ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/lan-cable-checklist/)፣ ስለ ግንኙነት አካባቢ ማስተካከል ደግሞ [የUSB-C ሃብ ከመግጠም በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/usb-c-hub-checklist/) ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግጠም በፊት የሚረጋገጡ ነገሮች
 

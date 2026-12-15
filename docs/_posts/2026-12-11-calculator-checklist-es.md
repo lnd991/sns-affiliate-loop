@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-En el trabajo de comprobación de importes, puede utilizarse una calculadora. Antes de elegirla, es importante comprobar la distribución de las teclas y la visibilidad de la pantalla. Para las comprobaciones relacionadas con los documentos, consulte también Facturas y el sistema de facturación con factura calificada; para la disposición sobre el escritorio, Organización del escritorio para el teletrabajo en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el trabajo de comprobación de importes, puede utilizarse una calculadora. Antes de elegirla, es importante comprobar la distribución de las teclas y la visibilidad de la pantalla. Para las comprobaciones relacionadas con los documentos, consulte también Facturas y el sistema de facturación con factura calificada; para la disposición sobre el escritorio, Organización del escritorio para el teletrabajo en casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

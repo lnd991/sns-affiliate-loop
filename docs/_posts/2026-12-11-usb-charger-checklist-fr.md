@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous chargez un smartphone ou une tablette, vous pouvez envisager d'installer un chargeur USB-C. Avant de choisir, il est important de vérifier les appareils à charger, le câble nécessaire et l'emplacement de la prise. Pour la charge en déplacement, consultez également la vérification d'une batterie externe avant l'achat, et pour la vérification de l'environnement de connexion, consultez également [Vérification d'un hub USB-C avant l'achat](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous chargez un smartphone ou une tablette, vous pouvez envisager d'installer un chargeur USB-C. Avant de choisir, il est important de vérifier les appareils à charger, le câble nécessaire et l'emplacement de la prise. Pour la charge en déplacement, consultez également la vérification d'une batterie externe avant l'achat, et pour la vérification de l'environnement de connexion, consultez également [Vérification d'un hub USB-C avant l'achat](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

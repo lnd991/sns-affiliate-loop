@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Em trabalhos em que se passa muito tempo sentado, uma pequena diferença na altura do assento já muda a sensação na lombar e nos joelhos. Uma almofada de assento eleva o assento, então vale conferir antes a combinação de altura com a mesa. Para ajustar os pés, consulte também o [guia de apoio para os pés](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/); para o apoio das mãos, o [guia de tapete de mesa e apoio de punho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Em trabalhos em que se passa muito tempo sentado, uma pequena diferença na altura do assento já muda a sensação na lombar e nos joelhos. Uma almofada de assento eleva o assento, então vale conferir antes a combinação de altura com a mesa. Para ajustar os pés, consulte também o [guia de apoio para os pés](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/); para o apoio das mãos, o [guia de tapete de mesa e apoio de punho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

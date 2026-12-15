@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/desk-partition-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si vuole delimitare lo spazio attorno alla scrivania, può capitare di valutare l'introduzione di una parete divisoria da scrivania. Prima di sceglierla è importante verificare la posizione e le dimensioni. Per come suddividere l'ambiente di lavoro consulta anche la concentrazione nel lavoro da casa, e per la disposizione sulla scrivania l'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si vuole delimitare lo spazio attorno alla scrivania, può capitare di valutare l'introduzione di una parete divisoria da scrivania. Prima di sceglierla è importante verificare la posizione e le dimensioni. Per come suddividere l'ambiente di lavoro consulta anche la concentrazione nel lavoro da casa, e per la disposizione sulla scrivania l'organizzazione della scrivania per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si está pensando en introducir un trackball para usar el ordenador, es importante comprobar antes de elegirlo el lugar de colocación y el método de conexión. En relación con esto, puede consultar también la comprobación previa de un puntero inalámbrico y la comprobación previa de un micrófono para PC. Compruebe los puntos en orden, según el espacio del escritorio y el entorno de conexión. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si está pensando en introducir un trackball para usar el ordenador, es importante comprobar antes de elegirlo el lugar de colocación y el método de conexión. En relación con esto, puede consultar también la comprobación previa de un puntero inalámbrico y la comprobación previa de un micrófono para PC. Compruebe los puntos en orden, según el espacio del escritorio y el entorno de conexión. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

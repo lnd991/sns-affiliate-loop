@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-装订文件进行保管时，可能会考虑选用活页夹。在选择之前，确认要装订的文件范围和尺寸很重要。文件保管可参考文件盒的选用前确认，文件竖放收纳可参考文件架的选用前确认。本中文版不包含日文版的联盟广告链接。
+装订文件进行保管时，可能会考虑选用活页夹。在选择之前，确认要装订的文件范围和尺寸很重要。文件保管可参考文件盒的选用前确认，文件竖放收纳可参考文件架的选用前确认。本文章包含联盟广告（产品链接）。
 
 ## 选用前确认事项
 

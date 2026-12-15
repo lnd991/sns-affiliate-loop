@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/handheld-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao limpar pequenos detritos que caem ao redor da mesa, pode-se considerar a compra de um aspirador portátil. Antes de escolher, é importante confirmar a área de sucção e o local onde ele será guardado. Para organizar a mesa de trabalho, veja também o guia de organização de mesa para trabalho em casa; para a gestão de papéis, veja também a verificação antes de comprar um triturador de papel. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao limpar pequenos detritos que caem ao redor da mesa, pode-se considerar a compra de um aspirador portátil. Antes de escolher, é importante confirmar a área de sucção e o local onde ele será guardado. Para organizar a mesa de trabalho, veja também o guia de organização de mesa para trabalho em casa; para a gestão de papéis, veja também a verificação antes de comprar um triturador de papel. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

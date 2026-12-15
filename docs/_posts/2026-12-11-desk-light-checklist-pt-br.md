@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A luminária de mesa muda o local de instalação e a escolha conforme até onde ela ilumina as mãos e os documentos durante o trabalho. Primeiro, confirme no tampo da mesa a área que deseja iluminar e veja se há espaço suficiente no local onde vai colocar a luminária. Mesmo sendo iluminação de mesa, o uso se divide: ao redor da tela, veja o [guia da barra de luz para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-light-bar-checklist/); para leitura das mãos, veja o [guia da luz de leitura](/sns-affiliate-loop/pt-br/2026/12/11/book-light-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+A luminária de mesa muda o local de instalação e a escolha conforme até onde ela ilumina as mãos e os documentos durante o trabalho. Primeiro, confirme no tampo da mesa a área que deseja iluminar e veja se há espaço suficiente no local onde vai colocar a luminária. Mesmo sendo iluminação de mesa, o uso se divide: ao redor da tela, veja o [guia da barra de luz para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-light-bar-checklist/); para leitura das mãos, veja o [guia da luz de leitura](/sns-affiliate-loop/pt-br/2026/12/11/book-light-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

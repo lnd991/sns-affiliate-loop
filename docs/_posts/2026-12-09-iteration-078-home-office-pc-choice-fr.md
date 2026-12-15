@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Lorsque vous travaillez à domicile, le choix entre un PC portable et un PC de bureau dépend de la nature du travail. Si vous recherchez la mobilité, le PC portable convient ; si vous recherchez l'évolutivité ou la performance, le PC de bureau convient. Voici les points de décision à considérer en fonction des exigences du système d'exploitation et de la nature du travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous travaillez à domicile, le choix entre un PC portable et un PC de bureau dépend de la nature du travail. Si vous recherchez la mobilité, le PC portable convient ; si vous recherchez l'évolutivité ou la performance, le PC de bureau convient. Voici les points de décision à considérer en fonction des exigences du système d'exploitation et de la nature du travail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Exigences relatives au système d'exploitation
 

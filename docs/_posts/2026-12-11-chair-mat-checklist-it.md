@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/chair-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se il pavimento deve adattarsi al movimento della sedia, può essere utile valutare un tappetino per sedia. Prima della scelta è importante controllare le dimensioni e il tipo di pavimento. Per l'appoggio dei piedi consulta anche i controlli prima dell'acquisto di un poggiapiedi, e per la scelta della sedia l'articolo sulla sedia per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se il pavimento deve adattarsi al movimento della sedia, può essere utile valutare un tappetino per sedia. Prima della scelta è importante controllare le dimensioni e il tipo di pavimento. Per l'appoggio dei piedi consulta anche i controlli prima dell'acquisto di un poggiapiedi, e per la scelta della sedia l'articolo sulla sedia per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

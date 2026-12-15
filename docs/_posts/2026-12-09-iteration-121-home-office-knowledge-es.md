@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-La información y el conocimiento que se manejan en el teletrabajo y en el trabajo secundario se convierten, con el tiempo, en un activo importante que se acumula. Con una gestión sistemática de la información y del conocimiento, se construye un entorno que favorece el aprendizaje, el trabajo y la creatividad. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+La información y el conocimiento que se manejan en el teletrabajo y en el trabajo secundario se convierten, con el tiempo, en un activo importante que se acumula. Con una gestión sistemática de la información y del conocimiento, se construye un entorno que favorece el aprendizaje, el trabajo y la creatividad. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Fundamentos de la gestión de la información
 

@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie für die Bedienung des Computers die Anschaffung eines Trackballs erwägen, ist es wichtig, vor der Auswahl Aufstellort und Verbindungsart zu prüfen. Zur verwandten Thematik lesen Sie auch die Checks vor der Anschaffung eines drahtlosen Zeigegeräts und die Checks vor der Anschaffung eines PC-Mikrofons. Passend zum Platz auf dem Schreibtisch und zur Verbindungsumgebung gehen Sie die Prüfpunkte der Reihe nach durch. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie für die Bedienung des Computers die Anschaffung eines Trackballs erwägen, ist es wichtig, vor der Auswahl Aufstellort und Verbindungsart zu prüfen. Zur verwandten Thematik lesen Sie auch die Checks vor der Anschaffung eines drahtlosen Zeigegeräts und die Checks vor der Anschaffung eines PC-Mikrofons. Passend zum Platz auf dem Schreibtisch und zur Verbindungsumgebung gehen Sie die Prüfpunkte der Reihe nach durch. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

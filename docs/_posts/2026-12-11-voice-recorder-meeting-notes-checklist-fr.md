@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
+affiliate_advertiser: "Plaud"
 ---
 
-Lorsque vous enregistrez le contenu d'une réunion en ligne, décider à l'avance de la prise de notes et du traitement des enregistrements facilite la vérification ultérieure du contenu. Pour la procédure de vérification du son, consultez aussi Vérification audio d'une réunion en ligne. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous enregistrez le contenu d'une réunion en ligne, décider à l'avance de la prise de notes et du traitement des enregistrements facilite la vérification ultérieure du contenu. Pour la procédure de vérification du son, consultez aussi Vérification audio d'une réunion en ligne. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'utilisation : points à vérifier
 

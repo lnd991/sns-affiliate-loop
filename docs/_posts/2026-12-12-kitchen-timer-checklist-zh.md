@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/kitchen-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-441.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在划分工作与休息的节点时，手边放一件计时工具会让切换更顺畅。厨房计时器如果事先确认好可计时的长度和响铃时的音量，就不必挑使用地点。想随时查看时间的工具，可参考[购买桌面时钟前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/)；如何安排节奏，也可参考[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)。本中文版不包含日文版的联盟广告链接。
+在划分工作与休息的节点时，手边放一件计时工具会让切换更顺畅。厨房计时器如果事先确认好可计时的长度和响铃时的音量，就不必挑使用地点。想随时查看时间的工具，可参考[购买桌面时钟前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/)；如何安排节奏，也可参考[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

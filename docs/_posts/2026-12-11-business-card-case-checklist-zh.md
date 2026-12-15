@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在选择名片夹之前，请务必确认要装入的名片和保管位置。关于名片订购，请参考工作用名片订购步骤，关于文件保管，请参考文件盒导入前确认。本中文版不包含日文版的联盟广告链接。
+在选择名片夹之前，请务必确认要装入的名片和保管位置。关于名片订购，请参考工作用名片订购步骤，关于文件保管，请参考文件盒导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

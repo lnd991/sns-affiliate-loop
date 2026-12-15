@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Sebagai sarana promosi untuk pekerjaan sampingan atau usaha, pengembangan aplikasi terkadang dipesan ke pihak luar. Sebelum memesan, penting untuk merapikan fitur yang diperlukan, lingkungan penggunaan, dan cakupan pemeliharaan. Untuk prosedur umum pengerjaan outsourcing, lihat prosedur pemeriksaan saat memesan pekerjaan ke luar; untuk kontrak server, lihat juga prosedur pemeriksaan sebelum mengontrak server sewaan untuk situs pekerjaan sampingan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Sebagai sarana promosi untuk pekerjaan sampingan atau usaha, pengembangan aplikasi terkadang dipesan ke pihak luar. Sebelum memesan, penting untuk merapikan fitur yang diperlukan, lingkungan penggunaan, dan cakupan pemeliharaan. Untuk prosedur umum pengerjaan outsourcing, lihat prosedur pemeriksaan saat memesan pekerjaan ke luar; untuk kontrak server, lihat juga prosedur pemeriksaan sebelum mengontrak server sewaan untuk situs pekerjaan sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memesan
 

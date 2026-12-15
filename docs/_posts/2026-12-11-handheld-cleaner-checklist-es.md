@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/handheld-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere recoger la suciedad fina que ha caído alrededor del escritorio, puede plantearse introducir un limpiador de mano. Antes de elegirlo, es importante comprobar el alcance de aspiración y el lugar de colocación. Para organizar el entorno del escritorio, consulte también «Organización del escritorio en el trabajo desde casa» y, para gestionar el papel, «Comprobaciones antes de introducir una trituradora de papel». Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere recoger la suciedad fina que ha caído alrededor del escritorio, puede plantearse introducir un limpiador de mano. Antes de elegirlo, es importante comprobar el alcance de aspiración y el lugar de colocación. Para organizar el entorno del escritorio, consulte también «Organización del escritorio en el trabajo desde casa» y, para gestionar el papel, «Comprobaciones antes de introducir una trituradora de papel». Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
+affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-Lorsque vous ouvrez un site d'activité secondaire, vérifiez, en même temps que l'obtention du domaine, les conditions du contrat de serveur de location qui servira d'hébergement. Pour les points à vérifier concernant le site lui-même, reportez-vous à ce qu'il faut vérifier avant d'ouvrir un site pour une activité secondaire, et pour la procédure d'obtention du domaine, à l'obtention d'un domaine pour un site d'activité secondaire. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous ouvrez un site d'activité secondaire, vérifiez, en même temps que l'obtention du domaine, les conditions du contrat de serveur de location qui servira d'hébergement. Pour les points à vérifier concernant le site lui-même, reportez-vous à ce qu'il faut vérifier avant d'ouvrir un site pour une activité secondaire, et pour la procédure d'obtention du domaine, à l'obtention d'un domaine pour un site d'activité secondaire. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant le contrat
 

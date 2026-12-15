@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在需要将文件或物品拍摄到画面中时，有时会考虑购买文档摄像机。在选择之前，确认放置位置和连接方式很重要。连接设备的选择方法，请参考居家办公的网络摄像头；读取文件的准备，请参考[扫描仪的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/scanner-checklist/)。本中文版不包含日文版的联盟广告链接。
+在需要将文件或物品拍摄到画面中时，有时会考虑购买文档摄像机。在选择之前，确认放置位置和连接方式很重要。连接设备的选择方法，请参考居家办公的网络摄像头；读取文件的准备，请参考[扫描仪的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/scanner-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous souhaitez conserver des données telles que des photos ou des documents, vous pouvez envisager l'installation d'un disque dur externe. Avant de choisir, il est important de vérifier l'étendue des données à conserver et le mode de connexion. Pour comparer les stockages externes, reportez-vous également à la vérification avant l'installation d'un SSD externe, et pour le traitement des données sur l'ordinateur, à la sauvegarde du PC en télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous souhaitez conserver des données telles que des photos ou des documents, vous pouvez envisager l'installation d'un disque dur externe. Avant de choisir, il est important de vérifier l'étendue des données à conserver et le mode de connexion. Pour comparer les stockages externes, reportez-vous également à la vérification avant l'installation d'un SSD externe, et pour le traitement des données sur l'ordinateur, à la sauvegarde du PC en télétravail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

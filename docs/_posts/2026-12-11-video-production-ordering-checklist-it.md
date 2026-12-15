@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
+affiliate_advertiser: "一括.jp"
 ---
 
-Quando si usa un video per presentare o spiegare l'attività, può capitare di affidare la produzione all'esterno. Prima di ordinarla è importante decidere l'obiettivo, i materiali necessari, la durata e la scadenza. Per come procedere in generale con l'esternalizzazione consulta la procedura di verifica quando si esternalizza un lavoro, e per la pianificazione della comunicazione anche come procedere con il content marketing. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si usa un video per presentare o spiegare l'attività, può capitare di affidare la produzione all'esterno. Prima di ordinarla è importante decidere l'obiettivo, i materiali necessari, la durata e la scadenza. Per come procedere in generale con l'esternalizzazione consulta la procedura di verifica quando si esternalizza un lavoro, e per la pianificazione della comunicazione anche come procedere con il content marketing. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'ordine
 

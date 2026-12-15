@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika terminal laptop sedikit, Anda mungkin mempertimbangkan menggunakan hub USB-C untuk menambah tujuan koneksi. Sebelum memasang, penting untuk memeriksa perangkat yang akan dihubungkan, terminal yang dibutuhkan, dan cara mengambil daya. Untuk meninjau cara meletakkannya, lihat panduan pemeriksaan sebelum memasang penyangga laptop; untuk pemeriksaan periferal secara keseluruhan, lihat juga panduan periferal untuk kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika terminal laptop sedikit, Anda mungkin mempertimbangkan menggunakan hub USB-C untuk menambah tujuan koneksi. Sebelum memasang, penting untuk memeriksa perangkat yang akan dihubungkan, terminal yang dibutuhkan, dan cara mengambil daya. Untuk meninjau cara meletakkannya, lihat panduan pemeriksaan sebelum memasang penyangga laptop; untuk pemeriksaan periferal secara keseluruhan, lihat juga panduan periferal untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

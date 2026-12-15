@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
 
-Lorsque vous poursuivez des conversations en anglais en ligne entre vos tâches de télétravail, décider à l'avance de l'horaire des cours et de la procédure de préparation facilite la poursuite de l'apprentissage sans perturber le déroulement du travail. Ici, nous organisons les points à vérifier avant, pendant et après le cours. Pour la façon d'organiser le temps d'apprentissage, veuillez aussi consulter « Plan d'apprentissage en télétravail », et pour les habitudes de lecture et de prise de notes, « Astuces pour continuer à apprendre avec des livres électroniques ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous poursuivez des conversations en anglais en ligne entre vos tâches de télétravail, décider à l'avance de l'horaire des cours et de la procédure de préparation facilite la poursuite de l'apprentissage sans perturber le déroulement du travail. Ici, nous organisons les points à vérifier avant, pendant et après le cours. Pour la façon d'organiser le temps d'apprentissage, veuillez aussi consulter « Plan d'apprentissage en télétravail », et pour les habitudes de lecture et de prise de notes, « Astuces pour continuer à apprendre avec des livres électroniques ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## À décider avant le cours
 

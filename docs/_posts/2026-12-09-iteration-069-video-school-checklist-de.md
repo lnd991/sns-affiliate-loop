@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Videoschnitt lässt sich auf verschiedene Weise lernen: im Selbststudium, mit Büchern, Onlinekursen, Schulen und mehr. Bei Kursen kommt es nach der Anmeldung leicht zu Problemen mit Kündigung oder Rückerstattung. Deshalb legen wir vor dem Klick auf den Anmeldebutton fest, welche Punkte wir prüfen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Videoschnitt lässt sich auf verschiedene Weise lernen: im Selbststudium, mit Büchern, Onlinekursen, Schulen und mehr. Bei Kursen kommt es nach der Anmeldung leicht zu Problemen mit Kündigung oder Rückerstattung. Deshalb legen wir vor dem Klick auf den Anmeldebutton fest, welche Punkte wir prüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## 1. Gesetzlich geforderte Angaben
 

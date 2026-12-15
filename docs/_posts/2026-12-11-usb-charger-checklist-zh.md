@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/usb-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-192.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-给智能手机或平板电脑充电时，可以考虑导入 USB-C 充电器。在选择之前，确认充电设备、所需线缆和插座位置很重要。外出充电可参考移动电源导入前确认，连接环境确认可参考 [USB-C 集线器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)。本中文版不包含日文版的联盟广告链接。
+给智能手机或平板电脑充电时，可以考虑导入 USB-C 充电器。在选择之前，确认充电设备、所需线缆和插座位置很重要。外出充电可参考移动电源导入前确认，连接环境确认可参考 [USB-C 集线器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

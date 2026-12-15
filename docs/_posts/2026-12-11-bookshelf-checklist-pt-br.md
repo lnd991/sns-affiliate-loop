@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao guardar livros juntos, pode-se considerar a introdução de uma estante de livros. Antes de escolher, é importante confirmar o escopo dos livros a colocar e o local de instalação. Para acessórios que deixam os livros em pé, consulte também o [aparador de livros](/sns-affiliate-loop/pt-br/2026/12/11/bookend-checklist/); para armazenamento de documentos em pé, consulte também o [suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao guardar livros juntos, pode-se considerar a introdução de uma estante de livros. Antes de escolher, é importante confirmar o escopo dos livros a colocar e o local de instalação. Para acessórios que deixam os livros em pé, consulte também o [aparador de livros](/sns-affiliate-loop/pt-br/2026/12/11/bookend-checklist/); para armazenamento de documentos em pé, consulte também o [suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Bücher im Regal oder auf dem Schreibtisch neu ordnen, kann die Anschaffung einer Buchstütze infrage kommen. Vor der Auswahl ist es wichtig, die Größe der Bücher und den Aufstellort zu prüfen. Lesen Sie dazu auch die Checks vor der Anschaffung eines Buchständers und die Checks vor der Anschaffung eines Aktenständers. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Bücher im Regal oder auf dem Schreibtisch neu ordnen, kann die Anschaffung einer Buchstütze infrage kommen. Vor der Auswahl ist es wichtig, die Größe der Bücher und den Aufstellort zu prüfen. Lesen Sie dazu auch die Checks vor der Anschaffung eines Buchständers und die Checks vor der Anschaffung eines Aktenständers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -8,9 +8,12 @@ translation_key: notebook-checklist
 lang: es
 permalink: /es/2026/12/11/notebook-checklist/
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando organiza sus ideas escribiendo en papel, puede plantearse comprar un cuaderno. Antes de elegirlo, conviene comprobar el alcance de lo que va a escribir y el tamaño. Para escribir con un dispositivo electrónico, consulte también [Antes de comprar un bloc de notas electrónico](/sns-affiliate-loop/es/2026/12/11/electronic-memo-pad-checklist/); para archivar documentos, [Antes de comprar una carpeta de anillas](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando organiza sus ideas escribiendo en papel, puede plantearse comprar un cuaderno. Antes de elegirlo, conviene comprobar el alcance de lo que va a escribir y el tamaño. Para escribir con un dispositivo electrónico, consulte también [Antes de comprar un bloc de notas electrónico](/sns-affiliate-loop/es/2026/12/11/electronic-memo-pad-checklist/); para archivar documentos, [Antes de comprar una carpeta de anillas](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a introdução de cartões de memorização nos estudos, é importante confirmar antes da escolha o conteúdo a memorizar e o armazenamento. Confirme também o tamanho e a forma de transporte de acordo com o conteúdo a memorizar. Como forma de consulta, veja também o [guia do dicionário eletrônico](/sns-affiliate-loop/pt-br/2026/12/11/electronic-dictionary-checklist/) e o [guia do quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao considerar a introdução de cartões de memorização nos estudos, é importante confirmar antes da escolha o conteúdo a memorizar e o armazenamento. Confirme também o tamanho e a forma de transporte de acordo com o conteúdo a memorizar. Como forma de consulta, veja também o [guia do dicionário eletrônico](/sns-affiliate-loop/pt-br/2026/12/11/electronic-dictionary-checklist/) e o [guia do quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

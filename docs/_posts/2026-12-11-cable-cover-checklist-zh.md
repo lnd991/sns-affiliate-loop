@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/cable-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-424.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BHPB9XKX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-沿墙布设电缆，会让脚边更整洁，也更容易打扫。配线槽是否容易浮起，取决于要穿过的电缆根数与粘贴面材质是否匹配。捆扎电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)，桌下的整理可参考理线托盘的导入前确认。本中文版不包含日文版的联盟广告链接。
+沿墙布设电缆，会让脚边更整洁，也更容易打扫。配线槽是否容易浮起，取决于要穿过的电缆根数与粘贴面材质是否匹配。捆扎电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)，桌下的整理可参考理线托盘的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

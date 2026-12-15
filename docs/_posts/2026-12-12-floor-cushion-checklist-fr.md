@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsqu'on reste assis longtemps, une légère différence de hauteur d'assise suffit à changer la sensation au niveau du dos ou des genoux. Ajouter un coussin surélève l'assise, il vaut donc mieux vérifier d'abord la combinaison de hauteur avec le bureau. Pour ajuster le repose-pieds, consultez aussi [Repose-pieds avant l'achat](/sns-affiliate-loop/fr/2026/12/11/footrest-checklist/), et pour le soutien des mains, [Tapis de bureau et repose-poignet](/sns-affiliate-loop/fr/2026/12/09/iteration-093-home-office-wrist-rest/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on reste assis longtemps, une légère différence de hauteur d'assise suffit à changer la sensation au niveau du dos ou des genoux. Ajouter un coussin surélève l'assise, il vaut donc mieux vérifier d'abord la combinaison de hauteur avec le bureau. Pour ajuster le repose-pieds, consultez aussi [Repose-pieds avant l'achat](/sns-affiliate-loop/fr/2026/12/11/footrest-checklist/), et pour le soutien des mains, [Tapis de bureau et repose-poignet](/sns-affiliate-loop/fr/2026/12/09/iteration-093-home-office-wrist-rest/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

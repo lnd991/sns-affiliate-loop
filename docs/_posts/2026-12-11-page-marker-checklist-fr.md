@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/page-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-417.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Le marque-page fin est un outil que l'on glisse légèrement entre les pages d'un livre ou d'un document pour servir de repère. Avant de commencer à l'utiliser, décider sur quelles pages le glisser et comment le ranger lorsqu'on ne s'en sert pas permet d'hésiter moins. Pour les outils qui servent aussi de repère sur papier, consultez également la vérification avant achat d'un signet et la vérification avant achat de notes autocollantes. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Le marque-page fin est un outil que l'on glisse légèrement entre les pages d'un livre ou d'un document pour servir de repère. Avant de commencer à l'utiliser, décider sur quelles pages le glisser et comment le ranger lorsqu'on ne s'en sert pas permet d'hésiter moins. Pour les outils qui servent aussi de repère sur papier, consultez également la vérification avant achat d'un signet et la vérification avant achat de notes autocollantes. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
+affiliate_advertiser: "Karigoバーチャルオフィス"
 ---
 
-Si trabaja desde casa, puede sentir reparos a la hora de indicar su dirección domiciliaria como dirección profesional. Una oficina virtual se utiliza para la indicación de la dirección y la recepción de correo, pero es importante comprobar antes de contratarla el alcance en el que puede utilizarse. Para el uso de salas de reuniones, consulte también [Comprobaciones antes de usar una oficina en alquiler y una sala de reuniones](/sns-affiliate-loop/es/2026/12/11/rental-office-meeting-checklist/); y para la atención a clientes, consulte también la atención a clientes en el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si trabaja desde casa, puede sentir reparos a la hora de indicar su dirección domiciliaria como dirección profesional. Una oficina virtual se utiliza para la indicación de la dirección y la recepción de correo, pero es importante comprobar antes de contratarla el alcance en el que puede utilizarse. Para el uso de salas de reuniones, consulte también [Comprobaciones antes de usar una oficina en alquiler y una sala de reuniones](/sns-affiliate-loop/es/2026/12/11/rental-office-meeting-checklist/); y para la atención a clientes, consulte también la atención a clientes en el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la utilización
 

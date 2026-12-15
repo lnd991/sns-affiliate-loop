@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-如果您想整理桌面的工作区域，可以考虑购买桌面垫。在摆放之前，请确认桌面的大小以及垫子的尺寸和厚度。桌面周边的整理可参考桌面加湿器引入前确认，摆放方式的调整可参考笔记本电脑支架引入前确认。本中文版不包含日文版的联盟广告链接。
+如果您想整理桌面的工作区域，可以考虑购买桌面垫。在摆放之前，请确认桌面的大小以及垫子的尺寸和厚度。桌面周边的整理可参考桌面加湿器引入前确认，摆放方式的调整可参考笔记本电脑支架引入前确认。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

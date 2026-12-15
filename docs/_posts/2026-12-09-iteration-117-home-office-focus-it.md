@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Con il passaggio al lavoro da casa è venuta meno la limitazione della concentrazione dovuta all'ambiente fisico, come avveniva in ufficio. In compenso, però, diventa più importante il controllo della concentrazione da parte di ciascuno. Proponiamo un ambiente e abitudini per aumentare la concentrazione ed evitare il multitasking. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Con il passaggio al lavoro da casa è venuta meno la limitazione della concentrazione dovuta all'ambiente fisico, come avveniva in ufficio. In compenso, però, diventa più importante il controllo della concentrazione da parte di ciascuno. Proponiamo un ambiente e abitudini per aumentare la concentrazione ed evitare il multitasking. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Creare un ambiente per la concentrazione
 

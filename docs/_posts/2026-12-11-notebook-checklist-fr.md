@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous organisez vos idées sur papier, vous pouvez envisager l'achat d'un carnet. Avant de choisir, il est important de vérifier l'étendue de ce que vous allez écrire et le format. Pour écrire avec un appareil électronique, consultez aussi [vérification avant l'achat d'un bloc-notes électronique](/sns-affiliate-loop/fr/2026/12/11/electronic-memo-pad-checklist/), et pour classer des documents, [vérification avant l'achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous organisez vos idées sur papier, vous pouvez envisager l'achat d'un carnet. Avant de choisir, il est important de vérifier l'étendue de ce que vous allez écrire et le format. Pour écrire avec un appareil électronique, consultez aussi [vérification avant l'achat d'un bloc-notes électronique](/sns-affiliate-loop/fr/2026/12/11/electronic-memo-pad-checklist/), et pour classer des documents, [vérification avant l'achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

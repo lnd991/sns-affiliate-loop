@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/shredder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando trata en casa documentos que ya no necesita, puede plantearse instalar una destructora de documentos. Antes de elegirla, es importante comprobar el alcance de los documentos que va a triturar y el lugar de colocación. Consulte también Medidas de seguridad de la información en el trabajo en casa para el tratamiento de la información y Organización del escritorio en el trabajo en casa para la distribución sobre el escritorio. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando trata en casa documentos que ya no necesita, puede plantearse instalar una destructora de documentos. Antes de elegirla, es importante comprobar el alcance de los documentos que va a triturar y el lugar de colocación. Consulte también Medidas de seguridad de la información en el trabajo en casa para el tratamiento de la información y Organización del escritorio en el trabajo en casa para la distribución sobre el escritorio. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

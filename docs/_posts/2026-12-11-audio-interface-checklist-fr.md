@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/audio-interface-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Avant d'acheter une interface audio, commencez par noter ce que vous allez connecter. En supposant que les micros et les instruments se branchent sur les entrées, et les enceintes et le casque sur les sorties, il est plus facile de choisir si vous vérifiez d'abord que le nombre et la forme des connecteurs suffisent. Pour les bases de l'entrée, consultez aussi la [vérification avant achat d'un micro PC](/sns-affiliate-loop/fr/2026/12/11/pc-microphone-checklist/), et pour le contrôle au niveau de l'oreille, la vérification avant achat d'écouteurs. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Avant d'acheter une interface audio, commencez par noter ce que vous allez connecter. En supposant que les micros et les instruments se branchent sur les entrées, et les enceintes et le casque sur les sorties, il est plus facile de choisir si vous vérifiez d'abord que le nombre et la forme des connecteurs suffisent. Pour les bases de l'entrée, consultez aussi la [vérification avant achat d'un micro PC](/sns-affiliate-loop/fr/2026/12/11/pc-microphone-checklist/), et pour le contrôle au niveau de l'oreille, la vérification avant achat d'écouteurs. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

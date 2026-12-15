@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao guardar um lápis apontado no estojo, a ponta pode quebrar ou sujar. No protetor de ponta de lápis, a firmeza muda conforme ele combine com a espessura do lápis. Para escolher o lápis, consulte também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para a ferramenta de apontar, o [guia do apontador de lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-sharpener-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao guardar um lápis apontado no estojo, a ponta pode quebrar ou sujar. No protetor de ponta de lápis, a firmeza muda conforme ele combine com a espessura do lápis. Para escolher o lápis, consulte também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para a ferramenta de apontar, o [guia do apontador de lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-sharpener-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

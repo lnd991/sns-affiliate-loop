@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/shredder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao lidar em casa com documentos que não são mais necessários, pode-se considerar a aquisição de uma fragmentadora de papel. Antes de escolher, é importante confirmar o escopo dos documentos a fragmentar e o local de instalação. Consulte também o guia de medidas de segurança da informação para trabalho em casa sobre o tratamento das informações e o guia de organização da mesa para trabalho em casa sobre a disposição dos itens na mesa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao lidar em casa com documentos que não são mais necessários, pode-se considerar a aquisição de uma fragmentadora de papel. Antes de escolher, é importante confirmar o escopo dos documentos a fragmentar e o local de instalação. Consulte também o guia de medidas de segurança da informação para trabalho em casa sobre o tratamento das informações e o guia de organização da mesa para trabalho em casa sobre a disposição dos itens na mesa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 

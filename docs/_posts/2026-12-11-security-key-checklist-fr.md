@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-250.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous ajoutez une autre méthode de vérification lors de la connexion, vous pouvez envisager d'installer une clé de sécurité. Avant de choisir, il est important de vérifier les services compatibles et la méthode de connexion. Pour la protection de l'appareil, consultez également [les vérifications avant l'installation d'un antivol pour ordinateur portable](/sns-affiliate-loop/fr/2026/12/11/laptop-lock-checklist/), et pour la vérification de l'écran, [les vérifications avant l'installation d'un cache pour webcam](/sns-affiliate-loop/fr/2026/12/11/webcam-cover-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous ajoutez une autre méthode de vérification lors de la connexion, vous pouvez envisager d'installer une clé de sécurité. Avant de choisir, il est important de vérifier les services compatibles et la méthode de connexion. Pour la protection de l'appareil, consultez également [les vérifications avant l'installation d'un antivol pour ordinateur portable](/sns-affiliate-loop/fr/2026/12/11/laptop-lock-checklist/), et pour la vérification de l'écran, [les vérifications avant l'installation d'un cache pour webcam](/sns-affiliate-loop/fr/2026/12/11/webcam-cover-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

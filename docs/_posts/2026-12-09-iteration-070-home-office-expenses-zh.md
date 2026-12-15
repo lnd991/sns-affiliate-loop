@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-在家办公的经费，以“是否为业务所必需”来判断。不过，自家产生的费用往往混杂着生活和工作。本文依据日本国税厅的信息，整理PC、办公桌和通信费的处理方式。本中文版不包含日文版的联盟广告链接。
+在家办公的经费，以“是否为业务所必需”来判断。不过，自家产生的费用往往混杂着生活和工作。本文依据日本国税厅的信息，整理PC、办公桌和通信费的处理方式。本文章包含联盟广告（产品链接）。
 
 ## 1. 必要经费的基本原则
 

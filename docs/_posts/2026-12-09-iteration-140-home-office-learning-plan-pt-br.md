@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Para adquirir novas habilidades enquanto se continua o trabalho remoto ou a renda extra, são necessários tanto tempo disponível quanto uma forma de manter a constância. Mesmo quem define metas de estudo muitas vezes vê o plano desmoronar por causa da correria. Aqui organizamos como montar um plano de estudos sustentável e como registrá-lo e revisá-lo. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para adquirir novas habilidades enquanto se continua o trabalho remoto ou a renda extra, são necessários tanto tempo disponível quanto uma forma de manter a constância. Mesmo quem define metas de estudo muitas vezes vê o plano desmoronar por causa da correria. Aqui organizamos como montar um plano de estudos sustentável e como registrá-lo e revisá-lo. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Como montar o plano de estudos
 

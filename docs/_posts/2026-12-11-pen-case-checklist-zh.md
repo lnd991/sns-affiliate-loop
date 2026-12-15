@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/pen-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-281.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-若要集中放置书写工具，可能会考虑导入笔盒。选择之前，先确认放入的书写工具范围和放置位置很重要。立着收纳的方法可参考[引入笔筒前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)，小物件的放置处可参考[桌面托盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)。本中文版不包含日文版的联盟广告链接。
+若要集中放置书写工具，可能会考虑导入笔盒。选择之前，先确认放入的书写工具范围和放置位置很重要。立着收纳的方法可参考[引入笔筒前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)，小物件的放置处可参考[桌面托盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

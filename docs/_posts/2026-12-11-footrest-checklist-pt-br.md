@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao trabalhar por longos períodos na mesa, pode-se considerar a introdução de um apoio para os pés para organizar onde os pés ficam. Antes de colocá-lo, é importante confirmar a altura da cadeira, a posição dos pés e o método de ajuste do ângulo. Para a escolha da cadeira, veja também a cadeira para trabalho em casa; para revisar a postura, veja também a postura para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao trabalhar por longos períodos na mesa, pode-se considerar a introdução de um apoio para os pés para organizar onde os pés ficam. Antes de colocá-lo, é importante confirmar a altura da cadeira, a posição dos pés e o método de ajuste do ângulo. Para a escolha da cadeira, veja também a cadeira para trabalho em casa; para revisar a postura, veja também a postura para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

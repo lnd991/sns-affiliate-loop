@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
+affiliate_advertiser: "名刺通販ドットコム"
 ---
 
-工作用名片如果记载信息有误或入稿数据不完整，需要重新制作。提前确定订购前确认的项目，就更容易管理校对和交货期。印刷品的订购流程也在工作用新年贺卡印刷的确认流程中进行了介绍。本中文版不包含日文版的联盟广告链接。
+工作用名片如果记载信息有误或入稿数据不完整，需要重新制作。提前确定订购前确认的项目，就更容易管理校对和交货期。印刷品的订购流程也在工作用新年贺卡印刷的确认流程中进行了介绍。本文章包含联盟广告（产品链接）。
 
 ## 订购前的确认项目
 

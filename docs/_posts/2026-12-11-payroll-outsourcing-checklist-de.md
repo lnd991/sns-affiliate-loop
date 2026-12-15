@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D8W8C2+2LHA+4YM976"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Wenn Sie Mitarbeitende beschäftigen, kann der Aufwand für die Lohnabrechnung steigen. Bei einer Vergabe an Externe ist es wichtig, vorher den Umfang der Leistungen und die Art der Informationsweitergabe zu prüfen. Zur Vorbereitung der Gründung lesen Sie auch die [Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer](/sns-affiliate-loop/de/2026/12/11/business-opening-notification-checklist/), und zur Ordnung der Ausgaben den Artikel über Kostenverbuchung und Rechnungsstellung als Freelancer. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Mitarbeitende beschäftigen, kann der Aufwand für die Lohnabrechnung steigen. Bei einer Vergabe an Externe ist es wichtig, vorher den Umfang der Leistungen und die Art der Informationsweitergabe zu prüfen. Zur Vorbereitung der Gründung lesen Sie auch die [Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer](/sns-affiliate-loop/de/2026/12/11/business-opening-notification-checklist/), und zur Ordnung der Ausgaben den Artikel über Kostenverbuchung und Rechnungsstellung als Freelancer. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Beauftragung
 

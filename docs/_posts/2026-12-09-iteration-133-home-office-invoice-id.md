@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Saat mengerjakan pekerjaan sampingan dari rumah, sistem invoice dan perlakuan biaya menjadi hal yang penting. Artikel ini menyusun hal-hal pajak yang perlu diperiksa. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengerjakan pekerjaan sampingan dari rumah, sistem invoice dan perlakuan biaya menjadi hal yang penting. Artikel ini menyusun hal-hal pajak yang perlu diperiksa. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Dasar sistem invoice
 

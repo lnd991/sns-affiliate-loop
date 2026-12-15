@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando utiliza un smartphone o una tableta fuera de casa, puede plantearse introducir una batería móvil. Antes de elegirla, es importante comprobar cómo interpretar la capacidad, los conectores utilizados para cargar y la facilidad de transporte. Para comprobar el entorno de conexión, consulte también [Comprobaciones antes de introducir un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/); para revisar cómo colocarlo, consulte también [Comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando utiliza un smartphone o una tableta fuera de casa, puede plantearse introducir una batería móvil. Antes de elegirla, es importante comprobar cómo interpretar la capacidad, los conectores utilizados para cargar y la facilidad de transporte. Para comprobar el entorno de conexión, consulte también [Comprobaciones antes de introducir un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/); para revisar cómo colocarlo, consulte también [Comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

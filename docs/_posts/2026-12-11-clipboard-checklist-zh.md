@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-需要夹持文件来处理时，可能会考虑导入写字板。选择之前，先确认夹持文件的范围和尺寸很重要。文件的保管可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)，装订文件的方法可参考[活页夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本中文版不包含日文版的联盟广告链接。
+需要夹持文件来处理时，可能会考虑导入写字板。选择之前，先确认夹持文件的范围和尺寸很重要。文件的保管可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)，装订文件的方法可参考[活页夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

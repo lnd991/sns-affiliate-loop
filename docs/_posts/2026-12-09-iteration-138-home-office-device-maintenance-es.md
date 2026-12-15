@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-138-home-office-device-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-138.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-En el trabajo desde casa y las actividades secundarias, los dispositivos como el PC y los periféricos son la base del trabajo. Se propone una forma de pensar sobre la selección y el mantenimiento de dispositivos para construir un entorno de herramientas que se pueda usar durante mucho tiempo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el trabajo desde casa y las actividades secundarias, los dispositivos como el PC y los periféricos son la base del trabajo. Se propone una forma de pensar sobre la selección y el mantenimiento de dispositivos para construir un entorno de herramientas que se pueda usar durante mucho tiempo. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Criterios para elegir dispositivos
 

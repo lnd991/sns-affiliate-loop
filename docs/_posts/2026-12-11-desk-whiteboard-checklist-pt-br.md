@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando você organiza anotações e compromissos sobre a mesa, pode considerar adquirir um quadro branco de mesa. Antes de escolher, é importante confirmar o local onde vai colocá-lo e o material de escrita. Para a disposição sobre a mesa, veja também a organização da mesa para trabalho em casa; para organizar o ambiente de escrita, veja também a verificação antes de adquirir um suporte para livros. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você organiza anotações e compromissos sobre a mesa, pode considerar adquirir um quadro branco de mesa. Antes de escolher, é importante confirmar o local onde vai colocá-lo e o material de escrita. Para a disposição sobre a mesa, veja também a organização da mesa para trabalho em casa; para organizar o ambiente de escrita, veja também a verificação antes de adquirir um suporte para livros. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 

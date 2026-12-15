@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-No papel quadriculado, o espaçamento da escala serve diretamente de base para as dimensões de figuras e tabelas; por isso, decidir antes o que será escrito e com qual precisão reduz o trabalho de reescrever depois. Primeiro meça o espaçamento da grade e, no rascunho, confirme se o conteúdo cabe em 1 quadrícula e quantas quadrículas serão usadas; assim fica mais seguro escolher. Para o uso diferenciado da grade, veja também o guia do caderno; para a leitura de dimensões, veja também o guia da régua. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No papel quadriculado, o espaçamento da escala serve diretamente de base para as dimensões de figuras e tabelas; por isso, decidir antes o que será escrito e com qual precisão reduz o trabalho de reescrever depois. Primeiro meça o espaçamento da grade e, no rascunho, confirme se o conteúdo cabe em 1 quadrícula e quantas quadrículas serão usadas; assim fica mais seguro escolher. Para o uso diferenciado da grade, veja também o guia do caderno; para a leitura de dimensões, veja também o guia da régua. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
+affiliate_advertiser: "XServerドライブ"
 ---
 
-Quando si condividono file lavorando da casa, verificare in anticipo l'ambito di condivisione e le impostazioni dei permessi del cloud storage aiuta a evitare condivisioni superflue o pubblicazioni errate. Qui riassumiamo gli elementi da verificare prima dell'uso e la procedura di controllo durante l'operatività. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si condividono file lavorando da casa, verificare in anticipo l'ambito di condivisione e le impostazioni dei permessi del cloud storage aiuta a evitare condivisioni superflue o pubblicazioni errate. Qui riassumiamo gli elementi da verificare prima dell'uso e la procedura di controllo durante l'operatività. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Elementi da verificare prima dell'uso
 

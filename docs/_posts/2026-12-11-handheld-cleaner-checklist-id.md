@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/handheld-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membersihkan debu dan kotoran halus yang jatuh di sekitar meja kerja, Anda mungkin mempertimbangkan menggunakan pembersih genggam. Sebelum memilih, penting untuk memeriksa area yang disedot dan tempat meletakkannya. Untuk merapikan area meja kerja, lihat juga panduan merapikan meja kerja untuk kerja jarak jauh; untuk mengelola kertas, lihat juga panduan sebelum menggunakan mesin penghancur kertas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membersihkan debu dan kotoran halus yang jatuh di sekitar meja kerja, Anda mungkin mempertimbangkan menggunakan pembersih genggam. Sebelum memilih, penting untuk memeriksa area yang disedot dan tempat meletakkannya. Untuk merapikan area meja kerja, lihat juga panduan merapikan meja kerja untuk kerja jarak jauh; untuk mengelola kertas, lihat juga panduan sebelum menggunakan mesin penghancur kertas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 

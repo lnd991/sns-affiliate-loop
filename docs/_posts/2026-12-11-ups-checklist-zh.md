@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在停电时也不想让设备停止运行时，有时会考虑引入UPS。在选择之前，确认连接的设备和放置位置很重要。关于电源方面的一般确认，请参考在宅办公的电源与插座，另一种电源的放置方式请参考便携式电源的引入前确认。本中文版不包含日文版的联盟广告链接。
+在停电时也不想让设备停止运行时，有时会考虑引入UPS。在选择之前，确认连接的设备和放置位置很重要。关于电源方面的一般确认，请参考在宅办公的电源与插座，另一种电源的放置方式请参考便携式电源的引入前确认。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

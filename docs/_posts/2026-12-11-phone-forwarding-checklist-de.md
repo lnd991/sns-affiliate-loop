@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
+affiliate_advertiser: "Toones"
 ---
 
-Wenn Sie im Homeoffice konzentriert arbeiten, kann die Beantwortung geschäftlicher Anrufe zu kurz kommen. Bei der Nutzung einer Rufumleitung können Sie Lücken in der telefonischen Erreichbarkeit vermeiden, indem Sie Umleitungsziel, Annahmezeiten und die Art der Notizaufzeichnung vorab festlegen. Zur Kundenkommunikation im Homeoffice lesen Sie auch den Artikel zur Kundenbetreuung im Homeoffice, und zur Terminabstimmung das [Vorgehen bei der Terminabstimmung](/sns-affiliate-loop/de/2026/12/11/meeting-scheduling-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie im Homeoffice konzentriert arbeiten, kann die Beantwortung geschäftlicher Anrufe zu kurz kommen. Bei der Nutzung einer Rufumleitung können Sie Lücken in der telefonischen Erreichbarkeit vermeiden, indem Sie Umleitungsziel, Annahmezeiten und die Art der Notizaufzeichnung vorab festlegen. Zur Kundenkommunikation im Homeoffice lesen Sie auch den Artikel zur Kundenbetreuung im Homeoffice, und zur Terminabstimmung das [Vorgehen bei der Terminabstimmung](/sns-affiliate-loop/de/2026/12/11/meeting-scheduling-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Nutzung
 

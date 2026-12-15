@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Wenn Sie bei der Heimarbeit lange auf den Monitor schauen, hängt die Ermüdung der Augen von Helligkeit und Ausrichtung der Beleuchtung ab. Zu hell wie zu dunkel belastet, daher passen Sie die Beleuchtung an Inhalt und Tageszeit an. Hier fassen wir die grundlegenden Überlegungen zur Schreibtischbeleuchtung zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie bei der Heimarbeit lange auf den Monitor schauen, hängt die Ermüdung der Augen von Helligkeit und Ausrichtung der Beleuchtung ab. Zu hell wie zu dunkel belastet, daher passen Sie die Beleuchtung an Inhalt und Tageszeit an. Hier fassen wir die grundlegenden Überlegungen zur Schreibtischbeleuchtung zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Helligkeit und Farbtemperatur
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/tablet-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si coloca una tableta para trabajar o ver contenidos, puede plantearse introducir un soporte para tableta. Antes de elegirlo, es importante comprobar el tamaño de la tableta y el lugar de colocación. Sobre cómo colocar dispositivos pequeños, consulte también [las comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/) y, sobre cómo colocar documentos, [las comprobaciones antes de introducir un atril para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si coloca una tableta para trabajar o ver contenidos, puede plantearse introducir un soporte para tableta. Antes de elegirlo, es importante comprobar el tamaño de la tableta y el lugar de colocación. Sobre cómo colocar dispositivos pequeños, consulte también [las comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/) y, sobre cómo colocar documentos, [las comprobaciones antes de introducir un atril para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de su introducción
 

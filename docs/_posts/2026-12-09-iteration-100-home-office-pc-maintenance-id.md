@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Jika PC dipakai setiap hari untuk kerja dari rumah, debu menumpuk, pembuangan panas memburuk, dan ruang penyimpanan kosong menyusut. Daripada menanganinya setelah muncul kerusakan besar, memeriksa kondisi secara berkala dapat mengurangi gangguan pekerjaan. Di sini, kami merangkum perawatan yang bisa dilakukan sehari-hari. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika PC dipakai setiap hari untuk kerja dari rumah, debu menumpuk, pembuangan panas memburuk, dan ruang penyimpanan kosong menyusut. Daripada menanganinya setelah muncul kerusakan besar, memeriksa kondisi secara berkala dapat mengurangi gangguan pekerjaan. Di sini, kami merangkum perawatan yang bisa dilakukan sehari-hari. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Pembersihan perangkat keras
 

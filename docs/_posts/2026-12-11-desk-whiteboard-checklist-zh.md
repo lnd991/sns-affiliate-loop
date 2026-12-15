@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在桌面上整理备忘录和日程时，可以考虑引入桌面白板。在选择之前确认摆放位置和书写工具很重要。关于桌面布局，请参考在宅工作的桌面整理；关于书写环境的整理，也请参考书立引入前确认。本中文版不包含日文版的联盟广告链接。
+在桌面上整理备忘录和日程时，可以考虑引入桌面白板。在选择之前确认摆放位置和书写工具很重要。关于桌面布局，请参考在宅工作的桌面整理；关于书写环境的整理，也请参考书立引入前确认。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

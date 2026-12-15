@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-En télétravail, le PC, le moniteur, les fournitures de bureau, les documents et autres objets ont tendance à s'étaler sur le bureau. Lorsque l'espace de travail se réduit, le temps passé à chercher des documents augmente et la concentration est plus facilement interrompue. Nous présentons ici comment organiser le bureau selon la fréquence d'utilisation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail, le PC, le moniteur, les fournitures de bureau, les documents et autres objets ont tendance à s'étaler sur le bureau. Lorsque l'espace de travail se réduit, le temps passé à chercher des documents augmente et la concentration est plus facilement interrompue. Nous présentons ici comment organiser le bureau selon la fréquence d'utilisation. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Comprendre la situation actuelle
 

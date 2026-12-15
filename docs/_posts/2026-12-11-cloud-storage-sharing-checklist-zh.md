@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
+affiliate_advertiser: "XServerドライブ"
 ---
 
-在远程办公中共享文件时，事先确认云存储的共享范围和权限设置，可以防止不必要的共享或误公开。这里整理使用前要确认的项目和运行中的确认步骤。本中文版不包含日文版的联盟广告链接。
+在远程办公中共享文件时，事先确认云存储的共享范围和权限设置，可以防止不必要的共享或误公开。这里整理使用前要确认的项目和运行中的确认步骤。本文章包含联盟广告（产品链接）。
 
 ## 使用前的确认项目
 

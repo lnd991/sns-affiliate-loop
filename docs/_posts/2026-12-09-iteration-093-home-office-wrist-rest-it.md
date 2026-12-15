@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Nel lavoro da casa, digitare a lungo affatica polsi e avambracci. Il tappetino da scrivania e il poggiapolsi sono strumenti che sostengono il polso e riducono graffi e scivolamento sulla superficie della scrivania. Tuttavia, se usati male, possono anche aumentare il carico. Qui organizziamo come sceglierli e come usarli. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro da casa, digitare a lungo affatica polsi e avambracci. Il tappetino da scrivania e il poggiapolsi sono strumenti che sostengono il polso e riducono graffi e scivolamento sulla superficie della scrivania. Tuttavia, se usati male, possono anche aumentare il carico. Qui organizziamo come sceglierli e come usarli. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Come scegliere il tappetino da scrivania
 

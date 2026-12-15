@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/displayport-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-428.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous reliez un moniteur à un PC, la compatibilité des connecteurs détermine si l'image s'affiche. Avec un câble DisplayPort, il est rassurant de vérifier d'abord si la forme des connecteurs et la longueur du câble conviennent à l'emplacement. Pour un autre type de connecteur, consultez aussi [Câbles HDMI avant l'achat](/sns-affiliate-loop/fr/2026/12/11/hdmi-cable-checklist/), et pour un ancien moniteur « Câbles VGA avant l'achat ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous reliez un moniteur à un PC, la compatibilité des connecteurs détermine si l'image s'affiche. Avec un câble DisplayPort, il est rassurant de vérifier d'abord si la forme des connecteurs et la longueur du câble conviennent à l'emplacement. Pour un autre type de connecteur, consultez aussi [Câbles HDMI avant l'achat](/sns-affiliate-loop/fr/2026/12/11/hdmi-cable-checklist/), et pour un ancien moniteur « Câbles VGA avant l'achat ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

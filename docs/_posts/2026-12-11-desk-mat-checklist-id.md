@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menata permukaan kerja meja, Anda mungkin mempertimbangkan untuk memakai matras meja. Sebelum meletakkannya, penting untuk memeriksa luas meja serta ukuran dan ketebalan matras. Untuk merapikan area sekitar meja, lihat juga panduan pelembap udara meja; untuk meninjau cara meletakkan, lihat juga panduan penopang laptop. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menata permukaan kerja meja, Anda mungkin mempertimbangkan untuk memakai matras meja. Sebelum meletakkannya, penting untuk memeriksa luas meja serta ukuran dan ketebalan matras. Untuk merapikan area sekitar meja, lihat juga panduan pelembap udara meja; untuk meninjau cara meletakkan, lihat juga panduan penopang laptop. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

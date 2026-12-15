@@ -8,9 +8,12 @@ translation_key: printer-checklist
 lang: ar
 permalink: /ar/2026/12/11/printer-checklist/
 image: /assets/img/post-273.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-عند طباعة المستندات، قد تفكر في شراء طابعة. ومن المهم قبل الاختيار تأكيد مكان الوضع وطريقة التوصيل. راجع أيضًا [قبل شراء حامل الطابعة](/sns-affiliate-loop/ar/2026/12/11/printer-stand-checklist/) للتحضير لمكان الوضع، و[قبل شراء جهاز التغليف الحراري](/sns-affiliate-loop/ar/2026/12/11/laminator-checklist/) للأعمال المتعلقة بالورق. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
+عند طباعة المستندات، قد تفكر في شراء طابعة. ومن المهم قبل الاختيار تأكيد مكان الوضع وطريقة التوصيل. راجع أيضًا [قبل شراء حامل الطابعة](/sns-affiliate-loop/ar/2026/12/11/printer-stand-checklist/) للتحضير لمكان الوضع، و[قبل شراء جهاز التغليف الحراري](/sns-affiliate-loop/ar/2026/12/11/laminator-checklist/) للأعمال المتعلقة بالورق. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 
 ## ما يجب تأكيده قبل الشراء
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-090-standing-desk-converter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Un convertisseur de bureau assis-debout est un dispositif que l'on pose sur un bureau existant pour en modifier la hauteur. Il permet d'alterner entre la position assise et la position debout sans acheter un nouveau bureau, mais son objectif n'est pas de rester debout pendant de longues périodes. Ici, nous présentons comment le choisir et les points d'attention pour alterner entre ces positions. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Un convertisseur de bureau assis-debout est un dispositif que l'on pose sur un bureau existant pour en modifier la hauteur. Il permet d'alterner entre la position assise et la position debout sans acheter un nouveau bureau, mais son objectif n'est pas de rester debout pendant de longues périodes. Ici, nous présentons comment le choisir et les points d'attention pour alterner entre ces positions. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Comment choisir
 

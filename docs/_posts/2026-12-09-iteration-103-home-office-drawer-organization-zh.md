@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-要让桌面保持宽敞，抽屉的使用方式会影响结果。什么都塞进抽屉，会找不到需要的东西；相反，收纳增加得太多，反而会延长寻找的时间。这里整理抽屉的整理步骤和保持整洁的规则。本中文版不包含日文版的联盟广告链接。
+要让桌面保持宽敞，抽屉的使用方式会影响结果。什么都塞进抽屉，会找不到需要的东西；相反，收纳增加得太多，反而会延长寻找的时间。这里整理抽屉的整理步骤和保持整洁的规则。本文章包含联盟广告（产品链接）。
 
 ## 整理步骤
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando você usa um tablet para leitura e entrada de dados, pode considerar adquiri-lo. Antes de escolher, é importante confirmar o tamanho e o método de conexão. Para a forma de posicionar, consulte também o guia de verificação antes de adquirir um suporte para tablet; para posicionar dispositivos menores, consulte também o guia de verificação antes de adquirir um suporte para smartphone. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você usa um tablet para leitura e entrada de dados, pode considerar adquiri-lo. Antes de escolher, é importante confirmar o tamanho e o método de conexão. Para a forma de posicionar, consulte também o guia de verificação antes de adquirir um suporte para tablet; para posicionar dispositivos menores, consulte também o guia de verificação antes de adquirir um suporte para smartphone. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 

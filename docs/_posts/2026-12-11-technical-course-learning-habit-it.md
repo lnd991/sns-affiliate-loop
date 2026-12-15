@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
+affiliate_advertiser: "JTEX"
 ---
 
-Quando si studia con corsi tecnici o per corrispondenza tra un impegno e l'altro del lavoro da casa, verificare in anticipo la durata del corso e come procedere con i materiali aiuta a non fermarsi a metà. Qui riassumiamo i punti da verificare prima di iniziare e il metodo per registrare i progressi mentre si continua. Per organizzare il tempo di studio consulta anche il piano di apprendimento per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si studia con corsi tecnici o per corrispondenza tra un impegno e l'altro del lavoro da casa, verificare in anticipo la durata del corso e come procedere con i materiali aiuta a non fermarsi a metà. Qui riassumiamo i punti da verificare prima di iniziare e il metodo per registrare i progressi mentre si continua. Per organizzare il tempo di studio consulta anche il piano di apprendimento per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima di iniziare
 

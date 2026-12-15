@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Le poinçon peut servir à percer de petits trous dans du papier ou à marquer des plis. La finesse de la pointe et l'équilibre de la prise en main déterminent la facilité à viser l'endroit voulu. Pour les outils qui percent, consultez aussi la vérification avant achat d'une perforatrice, et pour les outils qui coupent, la vérification avant achat d'un cutter. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Le poinçon peut servir à percer de petits trous dans du papier ou à marquer des plis. La finesse de la pointe et l'équilibre de la prise en main déterminent la facilité à viser l'endroit voulu. Pour les outils qui percent, consultez aussi la vérification avant achat d'une perforatrice, et pour les outils qui coupent, la vérification avant achat d'un cutter. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

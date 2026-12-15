@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
+affiliate_advertiser: "Plaud"
 ---
 
-Saat mencatat isi rapat daring, menentukan lebih dulu cara mencatat dan cara menangani rekaman akan memudahkan pemeriksaan isi nanti. Untuk prosedur pemeriksaan audio, lihat juga "Pemeriksaan audio rapat daring". Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mencatat isi rapat daring, menentukan lebih dulu cara mencatat dan cara menangani rekaman akan memudahkan pemeriksaan isi nanti. Untuk prosedur pemeriksaan audio, lihat juga "Pemeriksaan audio rapat daring". Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 

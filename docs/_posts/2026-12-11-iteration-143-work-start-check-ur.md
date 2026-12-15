@@ -8,7 +8,12 @@ lang: ur
 permalink: /ur/2026/12/11/iteration-143-work-start-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+اس مضمون میں ملحق اشتہارات (مصنوعات کے لنکس) شامل ہیں۔
 
 گھر سے کام کرتے وقت، کام شروع کرنے سے پہلے کی چھوٹی خرابیاں صبح کا کام رکوا سکتی ہیں۔ پاور کیبل کا ڈھیلا رابطہ، لائن کا غیر مستحکم ہونا، یا وہ دستاویز جو کھلنی چاہیے تھی نہ ملنا۔ چونکہ کام کے بعد یہ سب ایک ساتھ دیکھنے میں وقت لگتا ہے، اس لیے کام شروع کرنے سے پہلے چند منٹوں میں باری باری جانچ لینے سے وجہ جلدی الگ ہو جاتی ہے۔ یہاں یہ ترتیب دیا گیا ہے کہ روزانہ 5 منٹ میں مکمل ہونے والی پیشگی جانچ کی ترتیب کیسے بنائیں۔
 

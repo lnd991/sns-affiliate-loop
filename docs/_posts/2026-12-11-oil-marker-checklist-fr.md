@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous marquez des documents ou des outils, vous pouvez envisager l'achat d'un marqueur permanent. Avant de choisir, il est important de vérifier les objets à marquer et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'un surligneur](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/) et la [vérification avant achat d'un stylo à bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-pen-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous marquez des documents ou des outils, vous pouvez envisager l'achat d'un marqueur permanent. Avant de choisir, il est important de vérifier les objets à marquer et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'un surligneur](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/) et la [vérification avant achat d'un stylo à bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-pen-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

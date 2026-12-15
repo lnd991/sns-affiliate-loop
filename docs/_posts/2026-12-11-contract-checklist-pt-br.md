@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-O contrato é um documento para conferir depois o que foi acordado; por isso, antes de guardá-lo, confirme «o que foi assinado» e «como será conservado». Revise as assinaturas e as datas e verifique se você tem em mãos a sua via, separada da via entregue à outra parte. Antes de decidir a caixa e o local de armazenamento, consulte o [guia de verificação prévia da caixa de arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/) e o [guia de verificação prévia do estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/) para ver como organizar e guardar os documentos. Esta edição em português não inclui o link de afiliado da edição japonesa.
+O contrato é um documento para conferir depois o que foi acordado; por isso, antes de guardá-lo, confirme «o que foi assinado» e «como será conservado». Revise as assinaturas e as datas e verifique se você tem em mãos a sua via, separada da via entregue à outra parte. Antes de decidir a caixa e o local de armazenamento, consulte o [guia de verificação prévia da caixa de arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/) e o [guia de verificação prévia do estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/) para ver como organizar e guardar os documentos. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do armazenamento
 

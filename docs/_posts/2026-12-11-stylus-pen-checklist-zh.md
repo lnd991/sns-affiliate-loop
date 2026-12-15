@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-使用平板电脑记备忘录或进行作业时，可能会考虑引入触控笔。在选择之前，确认兼容设备的说明和充电方式很重要。平板电脑的准备可参考[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)，摆放位置的配置可参考书立引入前确认。本中文版不包含日文版的联盟广告链接。
+使用平板电脑记备忘录或进行作业时，可能会考虑引入触控笔。在选择之前，确认兼容设备的说明和充电方式很重要。平板电脑的准备可参考[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)，摆放位置的配置可参考书立引入前确认。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

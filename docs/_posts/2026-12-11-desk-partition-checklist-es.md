@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/desk-partition-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere delimitar la zona de su escritorio, puede plantearse instalar una partición para escritorio. Antes de elegirla, compruebe la ubicación y el tamaño. Consulte también la concentración en el teletrabajo y la organización del escritorio en el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere delimitar la zona de su escritorio, puede plantearse instalar una partición para escritorio. Antes de elegirla, compruebe la ubicación y el tamaño. Consulte también la concentración en el teletrabajo y la organización del escritorio en el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

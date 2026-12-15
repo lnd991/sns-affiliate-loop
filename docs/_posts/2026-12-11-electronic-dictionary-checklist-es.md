@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando consulta palabras para el aprendizaje o el trabajo, puede plantearse introducir un diccionario electrónico. Antes de elegirlo, es importante comprobar el alcance de las palabras que se consultan y el lugar de colocación. Para avanzar en el aprendizaje, consulte también el hábito de aprendizaje en el teletrabajo y el trabajo por cuenta propia, y para organizar el entorno donde colocarlo, consulte también las [comprobaciones antes de introducir un atril para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando consulta palabras para el aprendizaje o el trabajo, puede plantearse introducir un diccionario electrónico. Antes de elegirlo, es importante comprobar el alcance de las palabras que se consultan y el lugar de colocación. Para avanzar en el aprendizaje, consulte también el hábito de aprendizaje en el teletrabajo y el trabajo por cuenta propia, y para organizar el entorno donde colocarlo, consulte también las [comprobaciones antes de introducir un atril para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

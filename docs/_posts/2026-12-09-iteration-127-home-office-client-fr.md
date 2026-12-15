@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Lorsqu'on assure la relation client depuis son domicile, les échanges et les confirmations ne restent que dans la tête, et il devient difficile de remarquer un décalage dans la compréhension. La confiance se maintient non seulement par des mots courtois, mais aussi parce que « ce dont on est convenu reste dans les enregistrements ». Voici comment organiser la communication, la confirmation et l'enregistrement dans un même flux. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on assure la relation client depuis son domicile, les échanges et les confirmations ne restent que dans la tête, et il devient difficile de remarquer un décalage dans la compréhension. La confiance se maintient non seulement par des mots courtois, mais aussi parce que « ce dont on est convenu reste dans les enregistrements ». Voici comment organiser la communication, la confirmation et l'enregistrement dans un même flux. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de base de la relation client
 

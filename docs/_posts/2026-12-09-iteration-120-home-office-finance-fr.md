@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Si vous tirez des recettes d'un télétravail et d'une activité secondaire, la gestion des recettes et des dépenses et la planification financière sont importantes pour protéger l'activité. Nous vous proposons une méthode pour établir la base économique de l'activité secondaire et viser une gestion durable. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous tirez des recettes d'un télétravail et d'une activité secondaire, la gestion des recettes et des dépenses et la planification financière sont importantes pour protéger l'activité. Nous vous proposons une méthode pour établir la base économique de l'activité secondaire et viser une gestion durable. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Bases de la gestion des recettes et des dépenses
 

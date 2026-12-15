@@ -8,9 +8,12 @@ translation_key: contract-checklist
 lang: fr
 permalink: /fr/2026/12/11/contract-checklist/
 image: /assets/img/post-406.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Le contrat est un document qui permet de vérifier plus tard ce qui a été conclu ; avant de le ranger, on vérifie « ce qui a été signé » et « comment le conserver ». On revoit les signatures et la date, et l'on vérifie que l'on dispose de son propre double, distinct de celui remis à l'autre partie. Avant de choisir la boîte ou le lieu de conservation, voyez aussi la [vérification préalable de la boîte à dossiers](/sns-affiliate-loop/fr/2026/12/11/file-box-checklist/) et la [vérification préalable de la pochette de documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/) pour la façon de dresser et de ranger les documents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Le contrat est un document qui permet de vérifier plus tard ce qui a été conclu ; avant de le ranger, on vérifie « ce qui a été signé » et « comment le conserver ». On revoit les signatures et la date, et l'on vérifie que l'on dispose de son propre double, distinct de celui remis à l'autre partie. Avant de choisir la boîte ou le lieu de conservation, voyez aussi la [vérification préalable de la boîte à dossiers](/sns-affiliate-loop/fr/2026/12/11/file-box-checklist/) et la [vérification préalable de la pochette de documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/) pour la façon de dresser et de ranger les documents. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant archivage
 

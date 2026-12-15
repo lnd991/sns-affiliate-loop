@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Il arrive de tracer à la main des courbes qu'une ligne droite ne permet pas de dessiner, comme sur une carte ou un graphique. Avec une règle courbe, tracer la ligne après avoir décidé de la position de pose rend les raccords plus réguliers. Pour les outils de tracé de lignes droites, voyez aussi la vérification avant l'achat d'une règle ; pour les outils servant à vérifier les angles, celle d'une équerre. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Il arrive de tracer à la main des courbes qu'une ligne droite ne permet pas de dessiner, comme sur une carte ou un graphique. Avec une règle courbe, tracer la ligne après avoir décidé de la position de pose rend les raccords plus réguliers. Pour les outils de tracé de lignes droites, voyez aussi la vérification avant l'achat d'une règle ; pour les outils servant à vérifier les angles, celle d'une équerre. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

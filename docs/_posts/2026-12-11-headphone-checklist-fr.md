@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/headphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lors d'une réunion en ligne ou d'une écoute de musique, vous pouvez envisager d'adopter un casque pour entendre le son. Avant de choisir, il est important de vérifier le mode de port et les appareils compatibles. Pour vérifier l'emplacement, reportez-vous également aux points à vérifier avant l'achat d'un support pour casque, et pour vérifier la diffusion du son, aux points à vérifier avant l'achat de haut-parleurs pour PC. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lors d'une réunion en ligne ou d'une écoute de musique, vous pouvez envisager d'adopter un casque pour entendre le son. Avant de choisir, il est important de vérifier le mode de port et les appareils compatibles. Pour vérifier l'emplacement, reportez-vous également aux points à vérifier avant l'achat d'un support pour casque, et pour vérifier la diffusion du son, aux points à vérifier avant l'achat de haut-parleurs pour PC. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-088-home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Usar o mouse e o teclado por muito tempo no trabalho em casa faz com que a curvatura do pulso e a tensão nos ombros se tornem uma sobrecarga. É importante ajustar não só o formato dos equipamentos, mas também a altura da mesa e a forma de posicioná-los. Aqui organizo os pontos a confirmar na escolha. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Usar o mouse e o teclado por muito tempo no trabalho em casa faz com que a curvatura do pulso e a tensão nos ombros se tornem uma sobrecarga. É importante ajustar não só o formato dos equipamentos, mas também a altura da mesa e a forma de posicioná-los. Aqui organizo os pontos a confirmar na escolha. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Como escolher o mouse
 

@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-在家办公时处理客户事务，联系与确认的记录容易只留在脑中，难以察觉彼此认识上的偏差。信任不仅靠礼貌的措辞来维护，也靠“商定事项留有记录”来维护。这里将联系、确认与记录整理为一条流程的方法进行梳理。本中文版不包含日文版的联盟广告链接。
+在家办公时处理客户事务，联系与确认的记录容易只留在脑中，难以察觉彼此认识上的偏差。信任不仅靠礼貌的措辞来维护，也靠“商定事项留有记录”来维护。这里将联系、确认与记录整理为一条流程的方法进行梳理。本文章包含联盟广告（产品链接）。
 
 ## 客户应对的基本原则
 

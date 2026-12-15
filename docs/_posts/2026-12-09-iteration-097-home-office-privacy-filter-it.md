@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-097-home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Lavorando da casa, le informazioni sui clienti o i contenuti delle chat visualizzati sullo schermo possono finire sotto gli occhi dei familiari o di chi entra in casa. Il filtro privacy è uno strumento che rende lo schermo leggibile frontalmente ma difficile da vedere di lato. Da solo, però, non basta a evitare fughe di informazioni. Qui riassumiamo come sceglierlo e quali altre misure adottare. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Lavorando da casa, le informazioni sui clienti o i contenuti delle chat visualizzati sullo schermo possono finire sotto gli occhi dei familiari o di chi entra in casa. Il filtro privacy è uno strumento che rende lo schermo leggibile frontalmente ma difficile da vedere di lato. Da solo, però, non basta a evitare fughe di informazioni. Qui riassumiamo come sceglierlo e quali altre misure adottare. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Come scegliere il filtro
 

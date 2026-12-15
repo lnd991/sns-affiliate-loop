@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menutup keyboard ketika tidak digunakan, Anda mungkin mempertimbangkan menggunakan pelindung keyboard. Sebelum memilih, penting untuk memeriksa ukuran dan cara memasangnya. Untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja jarak jauh; untuk penataan di atas meja, lihat juga panduan merapikan meja kerja jarak jauh. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menutup keyboard ketika tidak digunakan, Anda mungkin mempertimbangkan menggunakan pelindung keyboard. Sebelum memilih, penting untuk memeriksa ukuran dan cara memasangnya. Untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja jarak jauh; untuk penataan di atas meja, lihat juga panduan merapikan meja kerja jarak jauh. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

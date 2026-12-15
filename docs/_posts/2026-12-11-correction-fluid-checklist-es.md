@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando quiere tapar y borrar una letra escrita por error, el corrector líquido también sirve para zonas finas. Si decide de antemano cómo aplicarlo y cómo secarlo, es menos probable que se corra al escribir encima. Para corregir con cinta, consulte también [Comprobaciones antes de comprar cinta correctora](/sns-affiliate-loop/es/2026/12/11/correction-tape-checklist/); para los instrumentos de escritura, [Comprobaciones antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando quiere tapar y borrar una letra escrita por error, el corrector líquido también sirve para zonas finas. Si decide de antemano cómo aplicarlo y cómo secarlo, es menos probable que se corra al escribir encima. Para corregir con cinta, consulte también [Comprobaciones antes de comprar cinta correctora](/sns-affiliate-loop/es/2026/12/11/correction-tape-checklist/); para los instrumentos de escritura, [Comprobaciones antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

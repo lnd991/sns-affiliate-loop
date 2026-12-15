@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%91%E5%85%85%E9%9B%BB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando prepare un entorno en el que un teléfono inteligente pueda cargarse simplemente colocándolo, es importante comprobar los dispositivos compatibles y la ubicación. Antes de introducirlo, confirme el dispositivo que va a cargar y cómo se obtendrá la electricidad. Asimismo, consulte también Comprobaciones antes de introducir un cargador USB-C para la carga por cable y Comprobaciones antes de introducir una batería móvil para la carga cuando sale. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando prepare un entorno en el que un teléfono inteligente pueda cargarse simplemente colocándolo, es importante comprobar los dispositivos compatibles y la ubicación. Antes de introducirlo, confirme el dispositivo que va a cargar y cómo se obtendrá la electricidad. Asimismo, consulte también Comprobaciones antes de introducir un cargador USB-C para la carga por cable y Comprobaciones antes de introducir una batería móvil para la carga cuando sale. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

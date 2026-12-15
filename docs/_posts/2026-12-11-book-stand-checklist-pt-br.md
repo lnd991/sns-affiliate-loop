@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao abrir livros ou materiais para trabalhar, você pode considerar a introdução de um suporte para livros. Antes de escolher, é importante confirmar o tamanho do material a colocar e o local de instalação sobre a mesa. Para a disposição ao redor da tela, veja também a verificação antes de adquirir um suporte para smartphone; para o andamento dos estudos, veja também o hábito de estudo para trabalho em casa e renda extra. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao abrir livros ou materiais para trabalhar, você pode considerar a introdução de um suporte para livros. Antes de escolher, é importante confirmar o tamanho do material a colocar e o local de instalação sobre a mesa. Para a disposição ao redor da tela, veja também a verificação antes de adquirir um suporte para smartphone; para o andamento dos estudos, veja também o hábito de estudo para trabalho em casa e renda extra. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

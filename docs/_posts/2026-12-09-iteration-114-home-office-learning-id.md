@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Terus mempelajari keterampilan baru melalui kerja jarak jauh atau usaha sampingan menjadi sumber pertumbuhan. Namun, tanpa kebiasaan belajar yang berkelanjutan, banyak yang berhenti pada pembelajaran jangka pendek. Kami mengusulkan cara merancang kebiasaan belajar berkelanjutan dan mengembangkan diri secara efektif. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Terus mempelajari keterampilan baru melalui kerja jarak jauh atau usaha sampingan menjadi sumber pertumbuhan. Namun, tanpa kebiasaan belajar yang berkelanjutan, banyak yang berhenti pada pembelajaran jangka pendek. Kami mengusulkan cara merancang kebiasaan belajar berkelanjutan dan mengembangkan diri secara efektif. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Tujuan dan peta jalan belajar
 

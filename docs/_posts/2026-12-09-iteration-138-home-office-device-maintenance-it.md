@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-138-home-office-device-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-138.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Nel lavoro da casa, anche come attività secondaria, PC e periferiche costituiscono la base dell'attività. Proponiamo criteri per la scelta e la manutenzione dei dispositivi, per costruire un ambiente di lavoro che duri a lungo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro da casa, anche come attività secondaria, PC e periferiche costituiscono la base dell'attività. Proponiamo criteri per la scelta e la manutenzione dei dispositivi, per costruire un ambiente di lavoro che duri a lungo. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Criteri per la scelta dei dispositivi
 

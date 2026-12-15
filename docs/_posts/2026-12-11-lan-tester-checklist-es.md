@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al comprobar la conexión de un cable LAN, puede plantearse introducir un comprobador LAN. Antes de elegirlo, es importante comprobar el alcance de los cables que va a verificar y el método de conexión. En cuanto a la preparación de los cables, consulte también las comprobaciones antes de introducir un cable LAN y, en cuanto a la organización de las conexiones, las comprobaciones antes de introducir un conmutador de red. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al comprobar la conexión de un cable LAN, puede plantearse introducir un comprobador LAN. Antes de elegirlo, es importante comprobar el alcance de los cables que va a verificar y el método de conexión. En cuanto a la preparación de los cables, consulte también las comprobaciones antes de introducir un cable LAN y, en cuanto a la organización de las conexiones, las comprobaciones antes de introducir un conmutador de red. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

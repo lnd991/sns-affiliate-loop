@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a introdução de um trackball para operar o computador, é importante confirmar o local de instalação e o método de conexão antes de escolher. Para mais informações, consulte também a verificação prévia do ponteiro sem fio e a verificação prévia do microfone para PC. Confira os itens na ordem, de acordo com o espaço na mesa e o ambiente de conexão. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao considerar a introdução de um trackball para operar o computador, é importante confirmar o local de instalação e o método de conexão antes de escolher. Para mais informações, consulte também a verificação prévia do ponteiro sem fio e a verificação prévia do microfone para PC. Confira os itens na ordem, de acordo com o espaço na mesa e o ambiente de conexão. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

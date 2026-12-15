@@ -8,7 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-073-home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Este artigo contém anúncios de afiliados (links de produtos).
 
 Quando se trabalha por Wi-Fi em casa, é necessário confirmar a gestão dos dispositivos conectados e as configurações de criptografia. Como a LAN sem fio é usada no lugar do cabo, há o risco de o conteúdo da comunicação ser interceptado. Diferente de um escritório corporativo, não há um responsável pela gestão dos equipamentos fazendo inspeções, então a verificação das configurações fica a cargo do próprio usuário.
 

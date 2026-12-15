@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/pen-pot-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-325.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BZTXF2FH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si va a usar los instrumentos de escritura de pie sobre el escritorio, instalar un bote para bolígrafos es una opción. Antes de comprarlo, confirme el alcance de los instrumentos que se guardarán y la ubicación. Aunque se trata del mismo almacenamiento de instrumentos de escritura, el uso es distinto: si los llevará todos juntos, [Antes de comprar un estuche de bolígrafos](/sns-affiliate-loop/es/2026/12/11/pen-case-checklist/); si solo los colocará de pie a poca profundidad, [Antes de comprar un portalápices](/sns-affiliate-loop/es/2026/12/11/pen-holder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si va a usar los instrumentos de escritura de pie sobre el escritorio, instalar un bote para bolígrafos es una opción. Antes de comprarlo, confirme el alcance de los instrumentos que se guardarán y la ubicación. Aunque se trata del mismo almacenamiento de instrumentos de escritura, el uso es distinto: si los llevará todos juntos, [Antes de comprar un estuche de bolígrafos](/sns-affiliate-loop/es/2026/12/11/pen-case-checklist/); si solo los colocará de pie a poca profundidad, [Antes de comprar un portalápices](/sns-affiliate-loop/es/2026/12/11/pen-holder-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

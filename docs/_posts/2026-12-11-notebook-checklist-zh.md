@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在纸上书写整理时，可能会考虑购买笔记本。在选择之前，重要的是先确认书写内容的范围和尺寸。用电子设备书写的方法可参考[电子备忘板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/)，装订文件的方法可参考[活页夹购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本中文版不包含日文版的联盟广告链接。
+在纸上书写整理时，可能会考虑购买笔记本。在选择之前，重要的是先确认书写内容的范围和尺寸。用电子设备书写的方法可参考[电子备忘板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/)，装订文件的方法可参考[活页夹购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

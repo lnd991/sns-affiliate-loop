@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/12/wall-clock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%81%E6%8E%9B%E3%81%91%E6%99%82%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-O relógio de parede permite saber as horas apenas levantando o olhar enquanto trabalha, por isso é indicado para quem quer liberar espaço sobre a mesa. Porém, se a altura e a direção da instalação não forem definidas, a luz pode refletir e dificultar a leitura. Para consultar as horas de perto, veja também o [guia do relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para organizar o dia, veja o [guia de gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+O relógio de parede permite saber as horas apenas levantando o olhar enquanto trabalha, por isso é indicado para quem quer liberar espaço sobre a mesa. Porém, se a altura e a direção da instalação não forem definidas, a luz pode refletir e dificultar a leitura. Para consultar as horas de perto, veja também o [guia do relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para organizar o dia, veja o [guia de gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

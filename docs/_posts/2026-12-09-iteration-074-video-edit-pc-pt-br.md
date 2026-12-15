@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-A compra de um PC para edição de vídeo deve ser decidida depois de confirmar os requisitos de funcionamento do software de edição. Aqui organizamos o tema sob a ótica de verificar a situação de suporte do sistema operacional e os requisitos de sistema do software de edição. Esta edição em português não inclui o link de afiliado da edição japonesa.
+A compra de um PC para edição de vídeo deve ser decidida depois de confirmar os requisitos de funcionamento do software de edição. Aqui organizamos o tema sob a ótica de verificar a situação de suporte do sistema operacional e os requisitos de sistema do software de edição. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Sistema operacional e requisitos de software necessários para edição de vídeo
 

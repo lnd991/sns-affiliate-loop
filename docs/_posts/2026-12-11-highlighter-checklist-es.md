@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al marcar documentos y cuadernos, a veces se considera comprar un subrayador. Antes de elegirlo, conviene comprobar el alcance de las marcas y el lugar donde se guardará. Para comprobaciones relacionadas, puede consultar también las comprobaciones antes de comprar un cuaderno y las comprobaciones antes de comprar notas adhesivas. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al marcar documentos y cuadernos, a veces se considera comprar un subrayador. Antes de elegirlo, conviene comprobar el alcance de las marcas y el lugar donde se guardará. Para comprobaciones relacionadas, puede consultar también las comprobaciones antes de comprar un cuaderno y las comprobaciones antes de comprar notas adhesivas. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

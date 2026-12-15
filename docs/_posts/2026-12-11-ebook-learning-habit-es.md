@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
-Para aprender durante el teletrabajo, los libros electrónicos resultan prácticos. Sin embargo, si la lectura termina sin más, el contenido no se fija en la memoria y el tiempo pasa sin aprovechar. Aquí se expone cómo utilizarlos para que el aprendizaje perdure en el trabajo, desde la elección del libro hasta la toma de notas. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Para aprender durante el teletrabajo, los libros electrónicos resultan prácticos. Sin embargo, si la lectura termina sin más, el contenido no se fija en la memoria y el tiempo pasa sin aprovechar. Aquí se expone cómo utilizarlos para que el aprendizaje perdure en el trabajo, desde la elección del libro hasta la toma de notas. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Cómo elegir libros
 

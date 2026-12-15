@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja di meja pada musim dingin, Anda mungkin mempertimbangkan menggunakan penghangat kaki. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara mengambil sumber daya. Untuk cara meletakkan kaki, lihat juga panduan pijakan kaki; untuk perangkat di sekitar meja, lihat juga panduan pelembap udara meja. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja di meja pada musim dingin, Anda mungkin mempertimbangkan menggunakan penghangat kaki. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara mengambil sumber daya. Untuk cara meletakkan kaki, lihat juga panduan pijakan kaki; untuk perangkat di sekitar meja, lihat juga panduan pelembap udara meja. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 

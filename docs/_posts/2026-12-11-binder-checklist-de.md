@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Unterlagen abheften und aufbewahren möchten, kann die Anschaffung eines Ordners infrage kommen. Vor der Auswahl ist es wichtig, den Umfang und die Größe der zu heftenden Unterlagen zu prüfen. Zur Aufbewahrung von Unterlagen lesen Sie auch die Checks vor der Anschaffung einer Dokumentenmappe, und zur aufrechten Ablage die Checks vor der Anschaffung eines Aktenständers. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Unterlagen abheften und aufbewahren möchten, kann die Anschaffung eines Ordners infrage kommen. Vor der Auswahl ist es wichtig, den Umfang und die Größe der zu heftenden Unterlagen zu prüfen. Zur Aufbewahrung von Unterlagen lesen Sie auch die Checks vor der Anschaffung einer Dokumentenmappe, und zur aufrechten Ablage die Checks vor der Anschaffung eines Aktenständers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

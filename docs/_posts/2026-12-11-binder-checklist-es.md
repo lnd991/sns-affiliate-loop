@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando se encuadernan documentos para guardarlos, puede plantearse introducir una carpeta archivadora. Antes de elegirla, es importante comprobar el alcance de los documentos a encuadernar y el tamaño. En cuanto al almacenamiento de documentos, consulte también la comprobación previa a la introducción de una caja para documentos, y en cuanto al almacenamiento vertical de documentos, la comprobación previa a la introducción de un soporte para archivos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se encuadernan documentos para guardarlos, puede plantearse introducir una carpeta archivadora. Antes de elegirla, es importante comprobar el alcance de los documentos a encuadernar y el tamaño. En cuanto al almacenamiento de documentos, consulte también la comprobación previa a la introducción de una caja para documentos, y en cuanto al almacenamiento vertical de documentos, la comprobación previa a la introducción de un soporte para archivos. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

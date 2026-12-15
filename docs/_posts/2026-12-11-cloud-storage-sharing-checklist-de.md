@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
+affiliate_advertiser: "XServerドライブ"
 ---
 
-Wenn Sie im Homeoffice Dateien teilen, können Sie unnötige Freigaben und versehentliche Veröffentlichungen vermeiden, indem Sie Freigabebereich und Berechtigungen des Cloud-Speichers vorab prüfen. Hier fassen wir die Punkte zusammen, die vor der Nutzung zu prüfen sind, sowie die Prüfschritte im laufenden Betrieb. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie im Homeoffice Dateien teilen, können Sie unnötige Freigaben und versehentliche Veröffentlichungen vermeiden, indem Sie Freigabebereich und Berechtigungen des Cloud-Speichers vorab prüfen. Hier fassen wir die Punkte zusammen, die vor der Nutzung zu prüfen sind, sowie die Prüfschritte im laufenden Betrieb. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Nutzung
 

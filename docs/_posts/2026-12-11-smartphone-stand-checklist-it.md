@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa lo smartphone per riunioni web o riprese, può capitare di valutare l'introduzione di un supporto. Prima di posizionarlo, è importante verificare il tipo di posizionamento e la gestione del cavo di ricarica. Per la scelta della fotocamera consulta anche la webcam per il lavoro da casa, e per la verifica dell'audio il controllo audio per riunioni web. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si usa lo smartphone per riunioni web o riprese, può capitare di valutare l'introduzione di un supporto. Prima di posizionarlo, è importante verificare il tipo di posizionamento e la gestione del cavo di ricarica. Per la scelta della fotocamera consulta anche la webcam per il lavoro da casa, e per la verifica dell'audio il controllo audio per riunioni web. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Elementi da verificare prima dell'introduzione
 

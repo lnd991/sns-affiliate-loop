@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-138-home-office-device-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-138.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-在远程办公和副业中的居家工作中，PC、外围设备等设备是工作的基础。本文提出设备选定和维护的思路，构建可以长期使用的工具环境。本中文版不包含日文版的联盟广告链接。
+在远程办公和副业中的居家工作中，PC、外围设备等设备是工作的基础。本文提出设备选定和维护的思路，构建可以长期使用的工具环境。本文章包含联盟广告（产品链接）。
 
 ## 设备选定的标准
 

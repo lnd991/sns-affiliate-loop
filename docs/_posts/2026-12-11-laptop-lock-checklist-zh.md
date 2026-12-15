@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/laptop-lock-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-228.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0042IQRD0/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在决定笔记本电脑的摆放位置时，可能会考虑引入笔记本电脑锁。在选择之前，请确认接口位置和线缆长度。也请参考在家办公的信息安全对策和[笔记本电脑支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
+在决定笔记本电脑的摆放位置时，可能会考虑引入笔记本电脑锁。在选择之前，请确认接口位置和线缆长度。也请参考在家办公的信息安全对策和[笔记本电脑支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认项目
 

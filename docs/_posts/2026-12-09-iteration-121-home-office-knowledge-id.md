@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Informasi dan pengetahuan yang ditangani dalam pekerjaan dari rumah atau pekerjaan sampingan adalah aset penting yang terakumulasi seiring waktu. Dengan manajemen informasi dan manajemen pengetahuan yang sistematis, kita membangun lingkungan yang meningkatkan pembelajaran, pekerjaan, dan kreativitas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Informasi dan pengetahuan yang ditangani dalam pekerjaan dari rumah atau pekerjaan sampingan adalah aset penting yang terakumulasi seiring waktu. Dengan manajemen informasi dan manajemen pengetahuan yang sistematis, kita membangun lingkungan yang meningkatkan pembelajaran, pekerjaan, dan kreativitas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Dasar manajemen informasi
 

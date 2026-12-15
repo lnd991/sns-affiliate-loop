@@ -8,9 +8,12 @@ translation_key: printer-checklist
 lang: es
 permalink: /es/2026/12/11/printer-checklist/
 image: /assets/img/post-273.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando necesita imprimir documentos, puede plantearse comprar una impresora. Antes de elegirla, conviene comprobar la ubicación y el método de conexión. Para preparar el lugar, consulte también [Antes de comprar un soporte para impresora](/sns-affiliate-loop/es/2026/12/11/printer-stand-checklist/); para el trabajo con papel, [Antes de comprar una plastificadora](/sns-affiliate-loop/es/2026/12/11/laminator-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando necesita imprimir documentos, puede plantearse comprar una impresora. Antes de elegirla, conviene comprobar la ubicación y el método de conexión. Para preparar el lugar, consulte también [Antes de comprar un soporte para impresora](/sns-affiliate-loop/es/2026/12/11/printer-stand-checklist/); para el trabajo con papel, [Antes de comprar una plastificadora](/sns-affiliate-loop/es/2026/12/11/laminator-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

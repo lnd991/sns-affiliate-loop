@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-116-home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-随着居家办公的普及，家庭网络环境已成为工作的基础。通过采取适当的安全措施并活用VPN，可以保护业务数据，构建安全的远程访问环境。本中文版不包含日文版的联盟广告链接。
+随着居家办公的普及，家庭网络环境已成为工作的基础。通过采取适当的安全措施并活用VPN，可以保护业务数据，构建安全的远程访问环境。本文章包含联盟广告（产品链接）。
 
 ## 家庭网络的安全对策
 

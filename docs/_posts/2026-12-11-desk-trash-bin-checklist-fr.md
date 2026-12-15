@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous souhaitez regrouper les déchets autour de votre bureau, vous pouvez envisager l'installation d'une poubelle de bureau. Avant de choisir, il est important de vérifier la taille et l'emplacement. Pour l'aménagement sur le bureau, voir aussi l'organisation du bureau en télétravail à domicile, et pour le traitement des documents papier, les vérifications avant l'achat d'un broyeur de documents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous souhaitez regrouper les déchets autour de votre bureau, vous pouvez envisager l'installation d'une poubelle de bureau. Avant de choisir, il est important de vérifier la taille et l'emplacement. Pour l'aménagement sur le bureau, voir aussi l'organisation du bureau en télétravail à domicile, et pour le traitement des documents papier, les vérifications avant l'achat d'un broyeur de documents. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-No trabalho em casa, o tempo em frente à tela aumenta e a fadiga ou o ressecamento dos olhos se tornam mais comuns. Óculos com corte de luz azul são uma opção, mas a distância até a tela e a forma de fazer pausas muitas vezes têm mais influência. Aqui organizamos métodos que você consegue manter sem esforço excessivo. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No trabalho em casa, o tempo em frente à tela aumenta e a fadiga ou o ressecamento dos olhos se tornam mais comuns. Óculos com corte de luz azul são uma opção, mas a distância até a tela e a forma de fazer pausas muitas vezes têm mais influência. Aqui organizamos métodos que você consegue manter sem esforço excessivo. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Como escolher óculos com corte de luz azul
 

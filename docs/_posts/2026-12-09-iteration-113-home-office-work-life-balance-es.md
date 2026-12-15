@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Con la consolidación del teletrabajo, los límites entre el trabajo y la vida privada tienden a volverse difusos. Además de fijar el escritorio como lugar de trabajo, al ordenar cómo pasar el tiempo con la familia y cómo usar el tiempo, se construye un entorno que mantiene la concentración en el trabajo y, al mismo tiempo, unas buenas relaciones con la familia. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Con la consolidación del teletrabajo, los límites entre el trabajo y la vida privada tienden a volverse difusos. Además de fijar el escritorio como lugar de trabajo, al ordenar cómo pasar el tiempo con la familia y cómo usar el tiempo, se construye un entorno que mantiene la concentración en el trabajo y, al mismo tiempo, unas buenas relaciones con la familia. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## La frontera entre el trabajo y la vida privada
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Le devis est un document qui communique sur une seule page le détail et le montant par article, le destinataire et la durée de validité. En décidant à l'avance des mentions à écrire, on réduit les oublis dans le détail et les dates de validité manquantes. Pour la validité, décidez si vous l'exprimez en nombre de jours à compter de la date d'émission ou par la date d'échéance elle-même. Pour la présentation des montants, consultez aussi la facturation et le régime des factures ; pour classer les documents reçus, la vérification préalable du classeur de reçus. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Le devis est un document qui communique sur une seule page le détail et le montant par article, le destinataire et la durée de validité. En décidant à l'avance des mentions à écrire, on réduit les oublis dans le détail et les dates de validité manquantes. Pour la validité, décidez si vous l'exprimez en nombre de jours à compter de la date d'émission ou par la date d'échéance elle-même. Pour la présentation des montants, consultez aussi la facturation et le régime des factures ; pour classer les documents reçus, la vérification préalable du classeur de reçus. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la rédaction
 

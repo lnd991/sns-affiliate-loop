@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour couper du papier ou du ruban adhésif, on envisage parfois une paire de ciseaux. Avant de choisir, il est important de vérifier ce que l'on coupe et l'emplacement. Pour couper en lot, consultez aussi [la vérification avant l'achat d'un massicot](/sns-affiliate-loop/fr/2026/12/11/paper-cutter-checklist/), et pour couper du ruban adhésif, la vérification avant l'achat d'un dérouleur de ruban adhésif. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour couper du papier ou du ruban adhésif, on envisage parfois une paire de ciseaux. Avant de choisir, il est important de vérifier ce que l'on coupe et l'emplacement. Pour couper en lot, consultez aussi [la vérification avant l'achat d'un massicot](/sns-affiliate-loop/fr/2026/12/11/paper-cutter-checklist/), et pour couper du ruban adhésif, la vérification avant l'achat d'un dérouleur de ruban adhésif. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

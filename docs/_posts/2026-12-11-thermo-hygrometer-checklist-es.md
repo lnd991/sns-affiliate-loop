@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere comprobar la temperatura y la humedad de la habitación, puede plantearse instalar un termohigrómetro. Antes de elegirlo, es importante comprobar la ubicación y la lectura de la pantalla. Consulte también las comprobaciones antes de instalar un humidificador de sobremesa para los aparatos relacionados con la humedad, y las comprobaciones antes de instalar un purificador de aire compacto para los aparatos relacionados con el aire. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere comprobar la temperatura y la humedad de la habitación, puede plantearse instalar un termohigrómetro. Antes de elegirlo, es importante comprobar la ubicación y la lectura de la pantalla. Consulte también las comprobaciones antes de instalar un humidificador de sobremesa para los aparatos relacionados con la humedad, y las comprobaciones antes de instalar un purificador de aire compacto para los aparatos relacionados con el aire. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

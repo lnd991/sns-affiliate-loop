@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyimpan dokumen secara terpadu, Anda mungkin mempertimbangkan kotak dokumen. Sebelum memilih, penting untuk memeriksa cakupan dan ukuran dokumen yang akan dimasukkan. Untuk penyimpanan dokumen secara vertikal, lihat juga panduan tempat berkas; untuk menangani dokumen yang tidak perlu, lihat juga panduan mesin penghancur kertas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyimpan dokumen secara terpadu, Anda mungkin mempertimbangkan kotak dokumen. Sebelum memilih, penting untuk memeriksa cakupan dan ukuran dokumen yang akan dimasukkan. Untuk penyimpanan dokumen secara vertikal, lihat juga panduan tempat berkas; untuk menangani dokumen yang tidak perlu, lihat juga panduan mesin penghancur kertas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

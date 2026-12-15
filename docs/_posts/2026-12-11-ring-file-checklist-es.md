@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si consulta documentos abiertos con frecuencia, el formato que se archiva con anillas resulta adecuado. En un archivador de anillas, la facilidad para pasar las hojas depende de si el diámetro de las anillas y la posición de la perforación encajan con los documentos. Para saber cómo guardar documentos antes de perforarlos, consulte también la comprobación antes de introducir un archivador de documentos; para el método de archivo, la [comprobación antes de introducir un archivador](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si consulta documentos abiertos con frecuencia, el formato que se archiva con anillas resulta adecuado. En un archivador de anillas, la facilidad para pasar las hojas depende de si el diámetro de las anillas y la posición de la perforación encajan con los documentos. Para saber cómo guardar documentos antes de perforarlos, consulte también la comprobación antes de introducir un archivador de documentos; para el método de archivo, la [comprobación antes de introducir un archivador](/sns-affiliate-loop/es/2026/12/11/binder-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirlo
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-En una reunión en línea, las expresiones faciales y las pausas se perciben de forma distinta a como ocurre en persona, y pueden surgir problemas como que la voz se oiga mal o que no se sepa cuándo intervenir. Además de configurar el equipo y las herramientas, es necesario aplicar recursos en la forma de dirigir la reunión. Aquí se resume desde la preparación hasta el seguimiento posterior. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En una reunión en línea, las expresiones faciales y las pausas se perciben de forma distinta a como ocurre en persona, y pueden surgir problemas como que la voz se oiga mal o que no se sepa cuándo intervenir. Además de configurar el equipo y las herramientas, es necesario aplicar recursos en la forma de dirigir la reunión. Aquí se resume desde la preparación hasta el seguimiento posterior. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Preparación antes de la reunión
 

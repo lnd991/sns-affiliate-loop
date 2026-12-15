@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
+affiliate_advertiser: "SwitchBot"
 ---
 
-智能家居设备可以作为照明和家电操作自动化的手段，纳入居家办公环境。导入前如果先确定用途和设置的思路，可以避免误动作和用起来不便。关于照明的选择，请参考居家办公的照明；关于电源周边的整理，请参考居家办公的电源管理。本中文版不包含日文版的联盟广告链接。
+智能家居设备可以作为照明和家电操作自动化的手段，纳入居家办公环境。导入前如果先确定用途和设置的思路，可以避免误动作和用起来不便。关于照明的选择，请参考居家办公的照明；关于电源周边的整理，请参考居家办公的电源管理。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

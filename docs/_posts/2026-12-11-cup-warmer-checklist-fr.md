@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/cup-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous laissez une boisson sur votre bureau, vous pouvez envisager d'adopter un chauffe-tasse. Avant de choisir, il est important de vérifier l'emplacement et le mode d'alimentation. Pour les appareils autour du bureau, consultez aussi [les vérifications avant l'adoption d'un humidificateur de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-humidifier-checklist/) ; pour la disposition sur le bureau, consultez aussi l'organisation du bureau pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous laissez une boisson sur votre bureau, vous pouvez envisager d'adopter un chauffe-tasse. Avant de choisir, il est important de vérifier l'emplacement et le mode d'alimentation. Pour les appareils autour du bureau, consultez aussi [les vérifications avant l'adoption d'un humidificateur de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-humidifier-checklist/) ; pour la disposition sur le bureau, consultez aussi l'organisation du bureau pour le travail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

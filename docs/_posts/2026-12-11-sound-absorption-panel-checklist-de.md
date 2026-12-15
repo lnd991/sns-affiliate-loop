@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/sound-absorption-panel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-258.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn der Ton bei Webkonferenzen im Raum nachhallt, kann die Anschaffung von Akustikpanelen infrage kommen. Vor der Auswahl ist es wichtig, den Montageort und die Größe zu prüfen. Zur allgemeinen Prüfung des Tons lesen Sie auch den Artikel zur Audioprüfung bei Webkonferenzen, und zur Abgrenzung des Arbeitsbereichs den Artikel zur Konzentration bei der Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn der Ton bei Webkonferenzen im Raum nachhallt, kann die Anschaffung von Akustikpanelen infrage kommen. Vor der Auswahl ist es wichtig, den Montageort und die Größe zu prüfen. Zur allgemeinen Prüfung des Tons lesen Sie auch den Artikel zur Audioprüfung bei Webkonferenzen, und zur Abgrenzung des Arbeitsbereichs den Artikel zur Konzentration bei der Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

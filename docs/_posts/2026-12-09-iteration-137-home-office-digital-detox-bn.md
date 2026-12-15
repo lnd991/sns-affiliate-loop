@@ -8,7 +8,12 @@ lang: bn
 permalink: /bn/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
+
+এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।
 
 বাড়ি থেকে কাজ ও পাশের কাজে ঘরে বসে কাজ করার সময় স্ক্রিন দেখার সময় দীর্ঘ হয়ে যায়। ডিজিটাল ডিটক্স ও ভারসাম্য রাখার উপায় প্রস্তাব করা হয়েছে, যাতে স্ক্রিনের সঙ্গে স্বাস্থ্যকর সম্পর্ক ঠিক রাখা যায়।
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Quando si inizia un lavoro da casa o un lavoro secondario, la raccolta di informazioni e la ricerca di mercato sono la chiave del successo. Proponiamo metodi di ricerca a sostegno del lavoro secondario iniziato da casa e il processo decisionale basato sulle informazioni. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si inizia un lavoro da casa o un lavoro secondario, la raccolta di informazioni e la ricerca di mercato sono la chiave del successo. Proponiamo metodi di ricerca a sostegno del lavoro secondario iniziato da casa e il processo decisionale basato sulle informazioni. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Nozioni di base sulla raccolta di informazioni
 

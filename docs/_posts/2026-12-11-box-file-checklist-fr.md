@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsqu'on regroupe des documents dans une boîte et qu'on les range sur une étagère, cela prend moins de place qu'à plat. Pour une boîte-classeur, la facilité d'utilisation dépend de l'adéquation entre les dimensions une fois montée et l'emplacement. Pour la façon de ranger debout, consultez aussi la vérification avant adoption d'une boîte de classement, et pour la façon de relier des documents, [la vérification avant adoption d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on regroupe des documents dans une boîte et qu'on les range sur une étagère, cela prend moins de place qu'à plat. Pour une boîte-classeur, la facilité d'utilisation dépend de l'adéquation entre les dimensions une fois montée et l'emplacement. Pour la façon de ranger debout, consultez aussi la vérification avant adoption d'une boîte de classement, et pour la façon de relier des documents, [la vérification avant adoption d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'adoption
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao colocar o teclado sob a mesa, você pode considerar a introdução de uma bandeja de teclado. Antes de escolher, é importante confirmar o local de instalação e a altura. Para a escolha dos dispositivos de entrada, veja também o guia de mouse e teclado para trabalho em casa; para verificar o ambiente da mesa, veja também a checklist para organizar o ambiente de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao colocar o teclado sob a mesa, você pode considerar a introdução de uma bandeja de teclado. Antes de escolher, é importante confirmar o local de instalação e a altura. Para a escolha dos dispositivos de entrada, veja também o guia de mouse e teclado para trabalho em casa; para verificar o ambiente da mesa, veja também a checklist para organizar o ambiente de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

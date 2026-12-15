@@ -8,7 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-073-home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Wenn Sie zu Hause Wi-Fi für die Arbeit nutzen, prüfen Sie die Verwaltung der verbundenen Geräte und die Verschlüsselungseinstellungen. Da WLAN statt Kabel verwendet wird, besteht die Gefahr, dass Kommunikationsinhalte abgehört werden. Anders als im Büro eines Unternehmens gibt es keine Person, die die Anlagen wartet, daher ist es praktische Aufgabe der Nutzer selbst, die Einstellungen zu prüfen.
 

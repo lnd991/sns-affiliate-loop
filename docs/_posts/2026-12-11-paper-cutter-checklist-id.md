@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat merapikan dan memotong kertas, Anda mungkin mempertimbangkan untuk menggunakan pemotong kertas. Sebelum memilih, penting untuk memeriksa rentang kertas yang akan dipotong dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, Anda juga dapat merujuk pada panduan pemeriksaan sebelum menggunakan mesin penghancur kertas; untuk penyimpanan dokumen, lihat panduan pemeriksaan sebelum menggunakan kotak dokumen. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat merapikan dan memotong kertas, Anda mungkin mempertimbangkan untuk menggunakan pemotong kertas. Sebelum memilih, penting untuk memeriksa rentang kertas yang akan dipotong dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, Anda juga dapat merujuk pada panduan pemeriksaan sebelum menggunakan mesin penghancur kertas; untuk penyimpanan dokumen, lihat panduan pemeriksaan sebelum menggunakan kotak dokumen. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

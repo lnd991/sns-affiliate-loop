@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/pc-microphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Para usar em reuniões online e chamadas, pode-se considerar a compra de um microfone para PC. Antes de escolher, é importante confirmar o local de instalação e o método de conexão. Para testar o som, veja a verificação de áudio em reuniões online; para os aparelhos usados junto, consulte o guia antes de comprar um fone de ouvido. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para usar em reuniões online e chamadas, pode-se considerar a compra de um microfone para PC. Antes de escolher, é importante confirmar o local de instalação e o método de conexão. Para testar o som, veja a verificação de áudio em reuniões online; para os aparelhos usados junto, consulte o guia antes de comprar um fone de ouvido. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando você quer aumentar o número de aparelhos que enviam imagem para a tela, pode considerar a instalação de um divisor HDMI. Antes de escolher, é importante confirmar os aparelhos que serão conectados e o número de saídas. Sobre a preparação dos cabos, veja também o guia de verificação antes de instalar um cabo HDMI; sobre como alternar entre aparelhos, veja o guia de verificação antes de instalar um switch KVM. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você quer aumentar o número de aparelhos que enviam imagem para a tela, pode considerar a instalação de um divisor HDMI. Antes de escolher, é importante confirmar os aparelhos que serão conectados e o número de saídas. Sobre a preparação dos cabos, veja também o guia de verificação antes de instalar um cabo HDMI; sobre como alternar entre aparelhos, veja o guia de verificação antes de instalar um switch KVM. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

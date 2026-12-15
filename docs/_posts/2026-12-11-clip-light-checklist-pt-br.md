@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando você quer iluminar apenas um livro ou as mãos, a luminária de clipe é útil sem ocupar espaço. Fica mais fácil de usar se você confirmar antes a espessura do lugar onde vai prender e se o alcance da luz é adequado. Para a iluminação de toda a mesa, consulte também a verificação antes de adotar a luminária de mesa; para a iluminação ao redor da tela, consulte também a [verificação antes de adotar a barra de luz para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-light-bar-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você quer iluminar apenas um livro ou as mãos, a luminária de clipe é útil sem ocupar espaço. Fica mais fácil de usar se você confirmar antes a espessura do lugar onde vai prender e se o alcance da luz é adequado. Para a iluminação de toda a mesa, consulte também a verificação antes de adotar a luminária de mesa; para a iluminação ao redor da tela, consulte também a [verificação antes de adotar a barra de luz para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-light-bar-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

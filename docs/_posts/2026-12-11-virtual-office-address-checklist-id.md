@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
+affiliate_advertiser: "Karigoバーチャルオフィス"
 ---
 
-Saat bekerja dari rumah, Anda mungkin ragu untuk memberikan alamat rumah kepada pihak tempat Anda bekerja. Kantor virtual digunakan untuk penulisan alamat atau penerimaan surat, tetapi sebelum mendaftar penting untuk memeriksa cakupan penggunaannya. Untuk penggunaan ruang rapat, lihat juga [Pemeriksaan sebelum menggunakan kantor sewa dan ruang rapat sewa](/sns-affiliate-loop/id/2026/12/11/rental-office-meeting-checklist/), dan untuk catatan penanganan pelanggan, lihat juga penanganan klien saat bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah, Anda mungkin ragu untuk memberikan alamat rumah kepada pihak tempat Anda bekerja. Kantor virtual digunakan untuk penulisan alamat atau penerimaan surat, tetapi sebelum mendaftar penting untuk memeriksa cakupan penggunaannya. Untuk penggunaan ruang rapat, lihat juga [Pemeriksaan sebelum menggunakan kantor sewa dan ruang rapat sewa](/sns-affiliate-loop/id/2026/12/11/rental-office-meeting-checklist/), dan untuk catatan penanganan pelanggan, lihat juga penanganan klien saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 

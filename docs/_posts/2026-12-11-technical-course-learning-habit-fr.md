@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
+affiliate_advertiser: "JTEX"
 ---
 
-Lorsque vous apprenez à l'aide d'un cours technique ou d'un cours par correspondance pendant le télétravail, vérifier à l'avance la période du cours et la façon de progresser dans les supports permet d'éviter de vous arrêter en cours de route. Nous présentons ici les points à vérifier avant de vous inscrire et la façon de tenir un enregistrement lorsque vous poursuivez l'apprentissage. Pour organiser votre temps d'apprentissage, reportez-vous également au plan d'apprentissage pour le télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous apprenez à l'aide d'un cours technique ou d'un cours par correspondance pendant le télétravail, vérifier à l'avance la période du cours et la façon de progresser dans les supports permet d'éviter de vous arrêter en cours de route. Nous présentons ici les points à vérifier avant de vous inscrire et la façon de tenir un enregistrement lorsque vous poursuivez l'apprentissage. Pour organiser votre temps d'apprentissage, reportez-vous également au plan d'apprentissage pour le télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant de vous inscrire
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez ajouter des appareils affichant sur un écran, vous pouvez envisager un répartiteur HDMI. Avant de choisir, il est important de vérifier d'abord les appareils à connecter et le nombre de sorties. Pour préparer les câbles, consultez aussi la vérification avant l'installation du câble HDMI, et pour la méthode de commutation des appareils, la vérification avant l'installation du commutateur KVM. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez ajouter des appareils affichant sur un écran, vous pouvez envisager un répartiteur HDMI. Avant de choisir, il est important de vérifier d'abord les appareils à connecter et le nombre de sorties. Pour préparer les câbles, consultez aussi la vérification avant l'installation du câble HDMI, et pour la méthode de commutation des appareils, la vérification avant l'installation du commutateur KVM. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

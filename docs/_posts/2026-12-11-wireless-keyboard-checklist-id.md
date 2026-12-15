@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda tidak ingin menata kabel keyboard, Anda mungkin mempertimbangkan penggunaan keyboard nirkabel. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyesuaian posisi, lihat juga pemeriksaan sebelum memakai baki keyboard; untuk melindungi keyboard, lihat juga [pemeriksaan sebelum memakai pelindung keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-cover-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda tidak ingin menata kabel keyboard, Anda mungkin mempertimbangkan penggunaan keyboard nirkabel. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyesuaian posisi, lihat juga pemeriksaan sebelum memakai baki keyboard; untuk melindungi keyboard, lihat juga [pemeriksaan sebelum memakai pelindung keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-cover-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

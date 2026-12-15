@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Saat bekerja dari rumah dengan postur yang sama terus-menerus, ketegangan mudah menumpuk di bahu, leher, dan pinggang. Peregangan bisa dimulai tanpa alat khusus, tetapi jika ada nyeri atau penyakit kronis, jangan memaksakan diri. Berikut gerakan yang bisa dilakukan di sela pekerjaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah dengan postur yang sama terus-menerus, ketegangan mudah menumpuk di bahu, leher, dan pinggang. Peregangan bisa dimulai tanpa alat khusus, tetapi jika ada nyeri atau penyakit kronis, jangan memaksakan diri. Berikut gerakan yang bisa dilakukan di sela pekerjaan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Peregangan tubuh bagian atas
 

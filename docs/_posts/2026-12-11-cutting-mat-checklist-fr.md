@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous coupez du papier, un support permet d'éviter d'abîmer le bureau. Avec un tapis de découpe, la facilité d'utilisation dépend de la correspondance entre la position des graduations et la taille de votre travail. Pour l'outil de coupe, consultez aussi la vérification avant l'achat d'un cutter ; pour l'outil de tracé, consultez aussi la vérification avant l'achat d'une règle. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous coupez du papier, un support permet d'éviter d'abîmer le bureau. Avec un tapis de découpe, la facilité d'utilisation dépend de la correspondance entre la position des graduations et la taille de votre travail. Pour l'outil de coupe, consultez aussi la vérification avant l'achat d'un cutter ; pour l'outil de tracé, consultez aussi la vérification avant l'achat d'une règle. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

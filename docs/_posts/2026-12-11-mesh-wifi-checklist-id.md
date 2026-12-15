@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat meninjau lingkungan komunikasi di rumah atau kantor, Anda mungkin mempertimbangkan mesh Wi-Fi. Sebelum memilih, penting memeriksa tempat meletakkan dan perangkat yang tersambung. Untuk cara menyambungkan perangkat di sekitar, lihat juga panduan memeriksa sebelum memakai hub switching; untuk sarana komunikasi saat di luar rumah, lihat juga [panduan memeriksa sebelum memakai router Wi-Fi seluler](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat meninjau lingkungan komunikasi di rumah atau kantor, Anda mungkin mempertimbangkan mesh Wi-Fi. Sebelum memilih, penting memeriksa tempat meletakkan dan perangkat yang tersambung. Untuk cara menyambungkan perangkat di sekitar, lihat juga panduan memeriksa sebelum memakai hub switching; untuk sarana komunikasi saat di luar rumah, lihat juga [panduan memeriksa sebelum memakai router Wi-Fi seluler](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

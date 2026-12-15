@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/headphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al escuchar sonido en reuniones web o al reproducir música, puede plantearse incorporar unos auriculares. Antes de elegirlos, es importante comprobar cómo se llevan y los dispositivos compatibles. Consulte también la comprobación previa a la instalación de un soporte para auriculares para el lugar de colocación y la comprobación previa a la instalación de altavoces para PC para la emisión de sonido. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al escuchar sonido en reuniones web o al reproducir música, puede plantearse incorporar unos auriculares. Antes de elegirlos, es importante comprobar cómo se llevan y los dispositivos compatibles. Consulte también la comprobación previa a la instalación de un soporte para auriculares para el lugar de colocación y la comprobación previa a la instalación de altavoces para PC para la emisión de sonido. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

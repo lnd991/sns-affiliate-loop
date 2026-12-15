@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Seguir aprendiendo nuevas habilidades en el teletrabajo o en un trabajo secundario es una fuente de crecimiento. Sin embargo, si no existe un hábito de aprendizaje continuo, el aprendizaje suele terminar siendo algo de corto plazo. Se propone un método para diseñar un hábito de aprendizaje continuo y avanzar eficazmente en el desarrollo personal. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Seguir aprendiendo nuevas habilidades en el teletrabajo o en un trabajo secundario es una fuente de crecimiento. Sin embargo, si no existe un hábito de aprendizaje continuo, el aprendizaje suele terminar siendo algo de corto plazo. Se propone un método para diseñar un hábito de aprendizaje continuo y avanzar eficazmente en el desarrollo personal. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Objetivos de aprendizaje y hoja de ruta
 

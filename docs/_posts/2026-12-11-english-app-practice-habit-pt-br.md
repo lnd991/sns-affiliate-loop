@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/english-app-practice-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D9HNXU+4FL0+BWVTE"
+affiliate_advertiser: "LanCul"
 ---
 
-Os aplicativos de conversação em inglês são usados para praticar a fala em intervalos curtos durante o trabalho. Para continuar, é importante definir o horário de prática e o método de revisão. Para aprender no formato de aulas, veja também o artigo sobre como continuar a conversação online em inglês; para aprender ouvindo, veja também [Como continuar aprendendo com audiolivros](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Os aplicativos de conversação em inglês são usados para praticar a fala em intervalos curtos durante o trabalho. Para continuar, é importante definir o horário de prática e o método de revisão. Para aprender no formato de aulas, veja também o artigo sobre como continuar a conversação online em inglês; para aprender ouvindo, veja também [Como continuar aprendendo com audiolivros](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de começar
 

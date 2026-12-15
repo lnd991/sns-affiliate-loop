@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan perangkat dengan layar, jenis konektor dan panjang kabel HDMI memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang dihubungkan dan tempat meletakkannya. Untuk kabel lain, lihat juga [pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/); untuk memeriksa lingkungan koneksi, lihat juga pemeriksaan sebelum memakai hub USB-C. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghubungkan perangkat dengan layar, jenis konektor dan panjang kabel HDMI memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang dihubungkan dan tempat meletakkannya. Untuk kabel lain, lihat juga [pemeriksaan sebelum memakai kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/); untuk memeriksa lingkungan koneksi, lihat juga pemeriksaan sebelum memakai hub USB-C. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

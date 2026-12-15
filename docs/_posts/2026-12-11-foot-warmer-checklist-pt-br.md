@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao trabalhar na mesa em estações frias, você pode considerar a introdução de um aquecedor de pés. Antes de escolher, é importante confirmar o local de instalação e a forma de obter energia. Para a posição dos pés, veja também o guia de apoio para os pés; para equipamentos ao redor da mesa, veja também o guia de umidificador de mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao trabalhar na mesa em estações frias, você pode considerar a introdução de um aquecedor de pés. Antes de escolher, é importante confirmar o local de instalação e a forma de obter energia. Para a posição dos pés, veja também o guia de apoio para os pés; para equipamentos ao redor da mesa, veja também o guia de umidificador de mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

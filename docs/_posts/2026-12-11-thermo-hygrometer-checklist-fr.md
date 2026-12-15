@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez vérifier la température ambiante et l'humidité, vous pouvez envisager l'installation d'un thermo-hygromètre. Avant de choisir, il est important de vérifier l'emplacement et la lecture de l'affichage. Pour les appareils liés à l'humidité, consultez également la vérification avant l'achat d'un humidificateur de bureau, et pour les appareils liés à l'air, la vérification avant l'achat d'un petit purificateur d'air. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez vérifier la température ambiante et l'humidité, vous pouvez envisager l'installation d'un thermo-hygromètre. Avant de choisir, il est important de vérifier l'emplacement et la lecture de l'affichage. Pour les appareils liés à l'humidité, consultez également la vérification avant l'achat d'un humidificateur de bureau, et pour les appareils liés à l'air, la vérification avant l'achat d'un petit purificateur d'air. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

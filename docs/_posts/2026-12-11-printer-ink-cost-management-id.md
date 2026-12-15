@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
+affiliate_advertiser: "インク革命.com"
 ---
 
-Saat bekerja dari rumah, kesempatan mencetak dokumen tidak sedikit, tetapi tinta adalah barang habis pakai, dan jika lupa membelinya pekerjaan akan terhenti. Di sini kami merangkum cara mengetahui volume cetak, hal-hal yang perlu diperiksa saat memilih tinta, dan langkah membuat biaya lebih terlihat. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah, kesempatan mencetak dokumen tidak sedikit, tetapi tinta adalah barang habis pakai, dan jika lupa membelinya pekerjaan akan terhenti. Di sini kami merangkum cara mengetahui volume cetak, hal-hal yang perlu diperiksa saat memilih tinta, dan langkah membuat biaya lebih terlihat. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Mengetahui volume cetak
 

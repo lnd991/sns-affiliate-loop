@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez revoir votre environnement de communication à domicile ou au travail, vous pouvez envisager l'installation d'un réseau Wi-Fi maillé. Avant de choisir, il est important de vérifier l'emplacement et les appareils à connecter. Pour le raccordement des périphériques, consultez les points à vérifier avant d'installer un commutateur réseau, et pour le moyen de communication en déplacement, consultez aussi les [points à vérifier avant d'installer un routeur Wi-Fi mobile](/sns-affiliate-loop/fr/2026/12/11/mobile-wifi-router-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez revoir votre environnement de communication à domicile ou au travail, vous pouvez envisager l'installation d'un réseau Wi-Fi maillé. Avant de choisir, il est important de vérifier l'emplacement et les appareils à connecter. Pour le raccordement des périphériques, consultez les points à vérifier avant d'installer un commutateur réseau, et pour le moyen de communication en déplacement, consultez aussi les [points à vérifier avant d'installer un routeur Wi-Fi mobile](/sns-affiliate-loop/fr/2026/12/11/mobile-wifi-router-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

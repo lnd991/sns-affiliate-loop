@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Avec l'installation du télétravail, la frontière entre travail et vie privée a tendance à devenir floue. En plus de fixer le bureau comme lieu de travail, aménagez la façon de passer du temps en famille et d'utiliser votre temps : vous construirez ainsi un environnement qui préserve votre concentration au travail tout en gardant de bonnes relations avec votre famille. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Avec l'installation du télétravail, la frontière entre travail et vie privée a tendance à devenir floue. En plus de fixer le bureau comme lieu de travail, aménagez la façon de passer du temps en famille et d'utiliser votre temps : vous construirez ainsi un environnement qui préserve votre concentration au travail tout en gardant de bonnes relations avec votre famille. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## La frontière entre travail et vie privée
 

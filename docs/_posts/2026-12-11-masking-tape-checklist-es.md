@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando se sujetan notas o documentos de forma provisional, a veces se plantea comprar cinta de enmascarar. Antes de elegirla, es importante comprobar dónde se va a pegar y de qué tamaño se necesita. Para comprobaciones relacionadas, consulte también [Antes de comprar notas adhesivas](/sns-affiliate-loop/es/2026/12/11/sticky-notes-checklist/) y [Antes de comprar un cuaderno](/sns-affiliate-loop/es/2026/12/11/notebook-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se sujetan notas o documentos de forma provisional, a veces se plantea comprar cinta de enmascarar. Antes de elegirla, es importante comprobar dónde se va a pegar y de qué tamaño se necesita. Para comprobaciones relacionadas, consulte también [Antes de comprar notas adhesivas](/sns-affiliate-loop/es/2026/12/11/sticky-notes-checklist/) y [Antes de comprar un cuaderno](/sns-affiliate-loop/es/2026/12/11/notebook-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

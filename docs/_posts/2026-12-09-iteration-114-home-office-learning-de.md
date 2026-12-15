@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Wer im Homeoffice oder im Nebenjob immer wieder neue Fähigkeiten lernt, schöpft daraus Wachstum. Ohne eine Lerngewohnheit bleibt es aber oft beim kurzfristigen Lernen. Wir zeigen, wie man eine dauerhafte Lerngewohnheit gestaltet und die eigene Weiterbildung wirksam vorantreibt. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wer im Homeoffice oder im Nebenjob immer wieder neue Fähigkeiten lernt, schöpft daraus Wachstum. Ohne eine Lerngewohnheit bleibt es aber oft beim kurzfristigen Lernen. Wir zeigen, wie man eine dauerhafte Lerngewohnheit gestaltet und die eigene Weiterbildung wirksam vorantreibt. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Lernziele und Roadmap
 

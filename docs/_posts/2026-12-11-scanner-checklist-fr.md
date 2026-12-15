@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/scanner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous traitez les documents sous forme de données électroniques, vous pouvez envisager d'adopter un scanner. Avant de choisir, il est important de vérifier la méthode de connexion et l'emplacement. Pour la sauvegarde des données traitées, consultez aussi la sauvegarde et la restauration du PC ; pour les appareils liés à la connexion, consultez aussi [les vérifications avant l'adoption d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous traitez les documents sous forme de données électroniques, vous pouvez envisager d'adopter un scanner. Avant de choisir, il est important de vérifier la méthode de connexion et l'emplacement. Pour la sauvegarde des données traitées, consultez aussi la sauvegarde et la restauration du PC ; pour les appareils liés à la connexion, consultez aussi [les vérifications avant l'adoption d'un hub USB-C](/sns-affiliate-loop/fr/2026/12/11/usb-c-hub-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

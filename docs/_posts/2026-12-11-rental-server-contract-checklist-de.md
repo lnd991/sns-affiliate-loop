@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
+affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-Wenn Sie eine Homepage für eine Nebentätigkeit aufbauen, prüfen Sie neben der Beschaffung der Domain auch die Vertragsbedingungen des gemieteten Servers, auf dem die Seite läuft. Die Prüfpunkte zur Homepage selbst finden Sie unter „Was vor dem Aufbau einer Homepage für die Nebentätigkeit zu prüfen ist“, die Schritte zur Domainbeschaffung unter „Domainregistrierung für die Nebentätigkeit-Homepage“. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie eine Homepage für eine Nebentätigkeit aufbauen, prüfen Sie neben der Beschaffung der Domain auch die Vertragsbedingungen des gemieteten Servers, auf dem die Seite läuft. Die Prüfpunkte zur Homepage selbst finden Sie unter „Was vor dem Aufbau einer Homepage für die Nebentätigkeit zu prüfen ist“, die Schritte zur Domainbeschaffung unter „Domainregistrierung für die Nebentätigkeit-Homepage“. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor dem Vertragsabschluss
 

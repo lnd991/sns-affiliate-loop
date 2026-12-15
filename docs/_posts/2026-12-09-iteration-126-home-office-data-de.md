@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-126-home-office-data/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Bei Heimarbeit, auch im Nebenjob, wachsen die Arbeitsdaten schnell an. Eine systematische Datenverwaltung hilft, Effizienz und Qualität der Arbeit zu erhalten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Bei Heimarbeit, auch im Nebenjob, wachsen die Arbeitsdaten schnell an. Eine systematische Datenverwaltung hilft, Effizienz und Qualität der Arbeit zu erhalten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Grundprinzipien der Datenverwaltung
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao rever o ambiente de comunicação em casa ou no trabalho, você pode considerar a instalação de Wi-Fi em malha. Antes de escolher, é importante confirmar o local de instalação e os aparelhos a conectar. Para conectar aparelhos periféricos, veja também o guia do hub de comutação; para meios de comunicação fora de casa, veja também o guia do [roteador Wi-Fi móvel](/sns-affiliate-loop/pt-br/2026/12/11/mobile-wifi-router-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao rever o ambiente de comunicação em casa ou no trabalho, você pode considerar a instalação de Wi-Fi em malha. Antes de escolher, é importante confirmar o local de instalação e os aparelhos a conectar. Para conectar aparelhos periféricos, veja também o guia do hub de comutação; para meios de comunicação fora de casa, veja também o guia do [roteador Wi-Fi móvel](/sns-affiliate-loop/pt-br/2026/12/11/mobile-wifi-router-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Lors d'une activité secondaire à domicile, un site web devient un point de diffusion de l'information. Voici comment organiser le déroulement, depuis la définition de l'objectif et de la cible et la conception de la structure jusqu'à la révision après publication. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lors d'une activité secondaire à domicile, un site web devient un point de diffusion de l'information. Voici comment organiser le déroulement, depuis la définition de l'objectif et de la cible et la conception de la structure jusqu'à la révision après publication. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Objectif et orientation de la création du site web
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-PC untuk pengeditan video perlu diputuskan pembeliannya setelah memeriksa persyaratan kerja perangkat lunak pengeditan. Di sini, saya rangkum dari sudut pandang memeriksa status dukungan OS dan persyaratan sistem perangkat lunak pengeditan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+PC untuk pengeditan video perlu diputuskan pembeliannya setelah memeriksa persyaratan kerja perangkat lunak pengeditan. Di sini, saya rangkum dari sudut pandang memeriksa status dukungan OS dan persyaratan sistem perangkat lunak pengeditan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## OS dan persyaratan perangkat lunak yang diperlukan untuk pengeditan video
 

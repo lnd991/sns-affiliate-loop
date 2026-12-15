@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si valuta l'introduzione di un proiettore, è importante verificare luogo di installazione e metodo di collegamento prima della scelta. Per la preparazione intorno allo schermo consulta anche i controlli prima dell'acquisto di un monitor portatile, e per la preparazione dei collegamenti i controlli prima dell'acquisto di un cavo HDMI. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si valuta l'introduzione di un proiettore, è importante verificare luogo di installazione e metodo di collegamento prima della scelta. Per la preparazione intorno allo schermo consulta anche i controlli prima dell'acquisto di un monitor portatile, e per la preparazione dei collegamenti i controlli prima dell'acquisto di un cavo HDMI. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

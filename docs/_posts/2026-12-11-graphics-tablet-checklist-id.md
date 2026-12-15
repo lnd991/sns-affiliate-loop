@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakan tablet untuk pekerjaan menggambar atau memasukkan teks, penting untuk terlebih dahulu memeriksa perangkat yang didukung dan cara menghubungkannya. Sebelum memilih sesuai perangkat yang akan digunakan, periksa juga [pemeriksaan sebelum memperkenalkan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/) dan pemeriksaan sebelum memperkenalkan stylus pen. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggunakan tablet untuk pekerjaan menggambar atau memasukkan teks, penting untuk terlebih dahulu memeriksa perangkat yang didukung dan cara menghubungkannya. Sebelum memilih sesuai perangkat yang akan digunakan, periksa juga [pemeriksaan sebelum memperkenalkan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/) dan pemeriksaan sebelum memperkenalkan stylus pen. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang diperiksa sebelum memperkenalkan
 

@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie auch bei einem Stromausfall verhindern möchten, dass Geräte ausfallen, kann die Anschaffung einer UPS infrage kommen. Vor der Auswahl ist es wichtig, die anzuschließenden Geräte und den Aufstellort zu prüfen. Allgemeine Hinweise zur Stromversorgung finden Sie auch unter Stromversorgung und Steckdosen im Homeoffice, und eine andere Art der Stromversorgung beschreibt der Artikel Prüfung vor der Anschaffung eines mobilen Stromspeichers. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie auch bei einem Stromausfall verhindern möchten, dass Geräte ausfallen, kann die Anschaffung einer UPS infrage kommen. Vor der Auswahl ist es wichtig, die anzuschließenden Geräte und den Aufstellort zu prüfen. Allgemeine Hinweise zur Stromversorgung finden Sie auch unter Stromversorgung und Steckdosen im Homeoffice, und eine andere Art der Stromversorgung beschreibt der Artikel Prüfung vor der Anschaffung eines mobilen Stromspeichers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

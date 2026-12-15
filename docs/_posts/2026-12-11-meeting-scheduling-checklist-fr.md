@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
+affiliate_advertiser: "bookrun"
 ---
 
-En télétravail, la coordination des dates d'une réunion avec des clients ou des parties prenantes peut prendre du temps. Si vous définissez à l'avance comment proposer les dates et heures candidates et la procédure de confirmation, vous pouvez réduire le nombre d'échanges. Pour l'organisation d'une journée, consultez également la gestion du temps en télétravail à domicile ; pour l'enregistrement du suivi client, consultez également le suivi client en télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail, la coordination des dates d'une réunion avec des clients ou des parties prenantes peut prendre du temps. Si vous définissez à l'avance comment proposer les dates et heures candidates et la procédure de confirmation, vous pouvez réduire le nombre d'échanges. Pour l'organisation d'une journée, consultez également la gestion du temps en télétravail à domicile ; pour l'enregistrement du suivi client, consultez également le suivi client en télétravail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant de proposer des dates candidates
 

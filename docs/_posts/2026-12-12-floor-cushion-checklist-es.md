@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-En el trabajo sentado durante mucho tiempo, basta con una ligera diferencia en la altura del asiento para que cambie la sensación en la espalda y las rodillas. Añadir un cojín de suelo eleva el asiento, así que conviene revisar antes la combinación de alturas con el escritorio. Para preparar la zona de los pies, consulte también [Antes de introducir un reposapiés](/sns-affiliate-loop/es/2026/12/11/footrest-checklist/), y para el apoyo de las manos, [Alfombrilla de escritorio y reposamuñecas](/sns-affiliate-loop/es/2026/12/09/iteration-093-home-office-wrist-rest/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el trabajo sentado durante mucho tiempo, basta con una ligera diferencia en la altura del asiento para que cambie la sensación en la espalda y las rodillas. Añadir un cojín de suelo eleva el asiento, así que conviene revisar antes la combinación de alturas con el escritorio. Para preparar la zona de los pies, consulte también [Antes de introducir un reposapiés](/sns-affiliate-loop/es/2026/12/11/footrest-checklist/), y para el apoyo de las manos, [Alfombrilla de escritorio y reposamuñecas](/sns-affiliate-loop/es/2026/12/09/iteration-093-home-office-wrist-rest/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

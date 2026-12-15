@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Ao passar muito tempo diante do monitor no home office, o cansaço dos olhos varia conforme o brilho e a direção da iluminação. Tanto o excesso quanto a falta de luz sobrecarregam os olhos, por isso ajuste conforme a tarefa e o horário. Aqui organizamos as ideias básicas sobre a iluminação da mesa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao passar muito tempo diante do monitor no home office, o cansaço dos olhos varia conforme o brilho e a direção da iluminação. Tanto o excesso quanto a falta de luz sobrecarregam os olhos, por isso ajuste conforme a tarefa e o horário. Aqui organizamos as ideias básicas sobre a iluminação da mesa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Brilho e temperatura de cor
 

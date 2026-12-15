@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/sticky-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-285.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous adoptez des notes autocollantes, il est important de vérifier la zone de collage et la taille avant de choisir. En réfléchissant en même temps au nombre nécessaire et au mode de conservation en fonction de la zone et de la taille, l'usage sera plus facile après l'achat. Consultez aussi la [vérification avant achat d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/) et la vérification avant achat d'un carnet. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous adoptez des notes autocollantes, il est important de vérifier la zone de collage et la taille avant de choisir. En réfléchissant en même temps au nombre nécessaire et au mode de conservation en fonction de la zone et de la taille, l'usage sera plus facile après l'achat. Consultez aussi la [vérification avant achat d'un tableau blanc de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-whiteboard-checklist/) et la vérification avant achat d'un carnet. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

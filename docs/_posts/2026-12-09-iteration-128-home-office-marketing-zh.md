@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-居家办公和副业中的居家作业营销与获客，是副业成长不可或缺的一部分。本文提出扩大在家开始的副业的方法。本中文版不包含日文版的联盟广告链接。
+居家办公和副业中的居家作业营销与获客，是副业成长不可或缺的一部分。本文提出扩大在家开始的副业的方法。本文章包含联盟广告（产品链接）。
 
 ## 营销的基本原则
 

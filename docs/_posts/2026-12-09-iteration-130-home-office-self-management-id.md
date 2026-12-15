@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun pekerjaan sampingan, manajemen diri dan kemampuan menjaga konsistensi menentukan hasil. Berbeda dari kantor, karena manajemen diri sepenuhnya menjadi tanggung jawab sendiri, menata sistem manajemen diri menjadi hal yang penting. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun pekerjaan sampingan, manajemen diri dan kemampuan menjaga konsistensi menentukan hasil. Berbeda dari kantor, karena manajemen diri sepenuhnya menjadi tanggung jawab sendiri, menata sistem manajemen diri menjadi hal yang penting. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Prinsip dasar manajemen diri
 

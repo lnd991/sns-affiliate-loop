@@ -8,7 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-129-home-office-tool/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
+
+Este artigo contém anúncios de afiliados (links de produtos).
 
 No trabalho em casa, inclusive no home office e em atividades paralelas, o uso de ferramentas voltadas ao trabalho remoto pode aumentar a produtividade e a eficiência. Propomos formas de aproveitar essas ferramentas.
 

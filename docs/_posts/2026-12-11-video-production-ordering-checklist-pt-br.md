@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
+affiliate_advertiser: "一括.jp"
 ---
 
-Quando você usa vídeos para apresentar ou explicar o seu negócio, pode contratar a produção com terceiros. Antes de fazer o pedido, é importante definir o objetivo, os materiais necessários, a duração e o prazo. Sobre o andamento geral de trabalhos terceirizados, veja também o guia de verificação ao terceirizar um trabalho; sobre o planejamento da comunicação, veja o guia sobre como conduzir o marketing de conteúdo. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando você usa vídeos para apresentar ou explicar o seu negócio, pode contratar a produção com terceiros. Antes de fazer o pedido, é importante definir o objetivo, os materiais necessários, a duração e o prazo. Sobre o andamento geral de trabalhos terceirizados, veja também o guia de verificação ao terceirizar um trabalho; sobre o planejamento da comunicação, veja o guia sobre como conduzir o marketing de conteúdo. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do pedido
 

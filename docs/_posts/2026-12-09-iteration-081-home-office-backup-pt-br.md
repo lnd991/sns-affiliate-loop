@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-081-home-office-backup/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-081.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Para proteger os dados do PC usado no trabalho remoto, organizamos os procedimentos de backup e de recuperação do sistema. O Windows 11 já vem, desde a configuração inicial, com recursos de backup prontos para uso. Aqui, com base nas diretrizes da Microsoft, organizamos a configuração prévia do backup e os procedimentos de recuperação em caso de problema no sistema. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para proteger os dados do PC usado no trabalho remoto, organizamos os procedimentos de backup e de recuperação do sistema. O Windows 11 já vem, desde a configuração inicial, com recursos de backup prontos para uso. Aqui, com base nas diretrizes da Microsoft, organizamos a configuração prévia do backup e os procedimentos de recuperação em caso de problema no sistema. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Tipos de backup e sua finalidade
 

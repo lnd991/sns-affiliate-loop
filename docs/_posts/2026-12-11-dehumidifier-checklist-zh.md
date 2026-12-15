@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/dehumidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-271.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G1TD8CTB/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-如果需要降低室内湿度，可能会考虑购买除湿机。在选择之前，请先确认摆放位置和水箱的处理方式。想提高湿度的家电，可参考[桌面加湿器购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)；空气相关家电，可参考[小型空气净化器购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/air-purifier-checklist/)。本中文版不包含日文版的联盟广告链接。
+如果需要降低室内湿度，可能会考虑购买除湿机。在选择之前，请先确认摆放位置和水箱的处理方式。想提高湿度的家电，可参考[桌面加湿器购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)；空气相关家电，可参考[小型空气净化器购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/air-purifier-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

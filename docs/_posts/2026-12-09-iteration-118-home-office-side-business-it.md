@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
+affiliate_advertiser: "クラウディア"
 ---
 
-Molte persone guadagnano lavorando da casa o svolgendo attività secondarie, ma quando se ne inizia una nuova sono importanti la preparazione e la creazione dell'ambiente. Ecco i primi passi per iniziare un'attività secondaria da casa e le basi della preparazione all'avvio. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Molte persone guadagnano lavorando da casa o svolgendo attività secondarie, ma quando se ne inizia una nuova sono importanti la preparazione e la creazione dell'ambiente. Ecco i primi passi per iniziare un'attività secondaria da casa e le basi della preparazione all'avvio. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Preparazione prima di iniziare l'attività secondaria
 

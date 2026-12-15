@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao enviar documentos, uma carta de encaminhamento permite ver de imediato o que foi enviado. Confirmar antes se o destinatário e os anexos coincidem reduz trocas de correspondência depois do envio. Para saber como embalar os documentos, consulte também o guia de verificação prévia do envelope; para organizar os documentos antes do envio, o [guia de verificação prévia da pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao enviar documentos, uma carta de encaminhamento permite ver de imediato o que foi enviado. Confirmar antes se o destinatário e os anexos coincidem reduz trocas de correspondência depois do envio. Para saber como embalar os documentos, consulte também o guia de verificação prévia do envelope; para organizar os documentos antes do envio, o [guia de verificação prévia da pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de escrever
 

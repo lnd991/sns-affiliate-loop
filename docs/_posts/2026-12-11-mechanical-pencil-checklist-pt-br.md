@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao escrever letras pequenas ou desenhos, pode-se considerar a compra de uma lapiseira. Antes de escolher, é importante confirmar a espessura de grafite compatível e a quantidade que avança por clique. Para o lápis comum, veja também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para preparar o local de escrita, o guia do caderno. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao escrever letras pequenas ou desenhos, pode-se considerar a compra de uma lapiseira. Antes de escolher, é importante confirmar a espessura de grafite compatível e a quantidade que avança por clique. Para o lápis comum, veja também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para preparar o local de escrita, o guia do caderno. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

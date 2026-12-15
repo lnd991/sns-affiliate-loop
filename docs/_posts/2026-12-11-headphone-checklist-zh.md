@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/headphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在网络会议或播放音乐时聆听声音，可能会考虑选用耳机。在选用之前，请确认佩戴方式和兼容设备。摆放位置的确认可参考耳机支架导入前确认，出声方式的确认可参考 PC 音箱导入前确认。本中文版不包含日文版的联盟广告链接。
+在网络会议或播放音乐时聆听声音，可能会考虑选用耳机。在选用之前，请确认佩戴方式和兼容设备。摆放位置的确认可参考耳机支架导入前确认，出声方式的确认可参考 PC 音箱导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-422.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Con la cinta adhesiva de tela que se usa para cerrar cajas de cartón o para fijar provisionalmente cables tendidos en el suelo, si se decide de antemano el tipo de superficie sobre la que se pega y si se corta a mano o con una herramienta, se reducen las veces que hay que volver a pegarla. La cinta con base de tela se puede rasgar a mano, pero el corte tiende a quedar en diagonal, así que se usa después de decidir la dirección de corte y la longitud de referencia. Antes de preparar un paquete, consulte también la comprobación antes de introducir papel kraft; para el recipiente al enviar, la comprobación antes de introducir sobres. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Con la cinta adhesiva de tela que se usa para cerrar cajas de cartón o para fijar provisionalmente cables tendidos en el suelo, si se decide de antemano el tipo de superficie sobre la que se pega y si se corta a mano o con una herramienta, se reducen las veces que hay que volver a pegarla. La cinta con base de tela se puede rasgar a mano, pero el corte tiende a quedar en diagonal, así que se usa después de decidir la dirección de corte y la longitud de referencia. Antes de preparar un paquete, consulte también la comprobación antes de introducir papel kraft; para el recipiente al enviar, la comprobación antes de introducir sobres. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirla
 

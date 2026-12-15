@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
+affiliate_advertiser: "いろぷり"
 ---
 
-Lorsque vous commandez des documents imprimés tels que des prospectus, vous pouvez utiliser l'impression en ligne. Avant de passer commande, il est important de décider comment préparer les données d'impression et comment vérifier la finition. Pour l'impression des cartes de vœux du Nouvel An, consultez également Procédure de vérification de l'impression des cartes de vœux du Nouvel An destinées au travail, et pour la commande de cartes de visite, Procédure de commande de cartes de visite destinées au travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous commandez des documents imprimés tels que des prospectus, vous pouvez utiliser l'impression en ligne. Avant de passer commande, il est important de décider comment préparer les données d'impression et comment vérifier la finition. Pour l'impression des cartes de vœux du Nouvel An, consultez également Procédure de vérification de l'impression des cartes de vœux du Nouvel An destinées au travail, et pour la commande de cartes de visite, Procédure de commande de cartes de visite destinées au travail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la commande
 

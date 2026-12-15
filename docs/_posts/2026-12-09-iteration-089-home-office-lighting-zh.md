@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-在居家办公时长时间看显示器，照明的亮度或朝向会影响眼睛的疲劳程度。过亮或过暗都会增加负担，因此要根据作业内容和时间段进行调整。这里整理桌面照明的基本思路。本中文版不包含日文版的联盟广告链接。
+在居家办公时长时间看显示器，照明的亮度或朝向会影响眼睛的疲劳程度。过亮或过暗都会增加负担，因此要根据作业内容和时间段进行调整。这里整理桌面照明的基本思路。本文章包含联盟广告（产品链接）。
 
 ## 亮度与色温
 

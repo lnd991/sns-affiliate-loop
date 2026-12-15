@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-O orçamento é um documento que comunica em uma única folha o detalhamento por item e os valores, o destinatário e a validade. Decidir antes os itens a escrever reduz a falta de detalhes e o esquecimento do prazo. Para a validade, decide-se se será escrita em dias contados a partir da data de emissão ou pela própria data-limite. Para a forma de representar valores, consulte também [fatura e sistema de invoice](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/); para organizar os documentos recebidos, consulte também a verificação prévia do arquivo de recibos. Esta edição em português não inclui o link de afiliado da edição japonesa.
+O orçamento é um documento que comunica em uma única folha o detalhamento por item e os valores, o destinatário e a validade. Decidir antes os itens a escrever reduz a falta de detalhes e o esquecimento do prazo. Para a validade, decide-se se será escrita em dias contados a partir da data de emissão ou pela própria data-limite. Para a forma de representar valores, consulte também [fatura e sistema de invoice](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/); para organizar os documentos recebidos, consulte também a verificação prévia do arquivo de recibos. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de preparar
 

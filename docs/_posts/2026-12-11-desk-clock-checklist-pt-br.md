@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-clock-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao conferir as horas sobre a mesa, pode-se considerar a aquisição de um relógio de mesa. Antes de escolher, é importante confirmar o local de instalação e a visibilidade do visor. Para a organização sobre a mesa, veja também a organização da mesa para trabalho em casa; para o local de colocar anotações, veja também a [confirmação antes de adquirir um quadro branco para mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao conferir as horas sobre a mesa, pode-se considerar a aquisição de um relógio de mesa. Antes de escolher, é importante confirmar o local de instalação e a visibilidade do visor. Para a organização sobre a mesa, veja também a organização da mesa para trabalho em casa; para o local de colocar anotações, veja também a [confirmação antes de adquirir um quadro branco para mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 

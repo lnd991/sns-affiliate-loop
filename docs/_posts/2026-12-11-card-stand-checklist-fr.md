@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/card-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-306.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour présenter des cartes debout, on envisage parfois d'adopter un support à cartes. Avant de choisir, il est important de vérifier les cartes à présenter et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'un porte-livres](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/) et le [porte-documents avant l'achat](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour présenter des cartes debout, on envisage parfois d'adopter un support à cartes. Avant de choisir, il est important de vérifier les cartes à présenter et l'emplacement. Pour les vérifications associées, consultez aussi la [vérification avant achat d'un porte-livres](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/) et le [porte-documents avant l'achat](/sns-affiliate-loop/fr/2026/12/11/file-stand-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

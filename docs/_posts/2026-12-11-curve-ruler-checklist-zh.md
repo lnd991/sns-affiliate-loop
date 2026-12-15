@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-像地图或图表那样，有时需要手绘无法用直线画出的曲线。使用曲线尺时，先确定贴合位置再画线，接缝会更平滑。画直线的工具请参考直线尺的购买前确认，确认角度的工具请参考三角尺的购买前确认。本中文版不包含日文版的联盟广告链接。
+像地图或图表那样，有时需要手绘无法用直线画出的曲线。使用曲线尺时，先确定贴合位置再画线，接缝会更平滑。画直线的工具请参考直线尺的购买前确认，确认角度的工具请参考三角尺的购买前确认。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

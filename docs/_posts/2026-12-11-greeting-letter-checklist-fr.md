@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-La lettre de salutation est un document qui rassemble en un texte court les mots de la saison et le respect envers le destinataire. Si vous décidez, avant de commencer à écrire, ce que vous allez dire et quand l'envoyer, le texte et le moment se correspondent mieux. Pour construire le texte, consultez aussi la vérification préalable des lettres de remerciement ; pour les éléments d'une annonce, la vérification préalable des lettres d'invitation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+La lettre de salutation est un document qui rassemble en un texte court les mots de la saison et le respect envers le destinataire. Si vous décidez, avant de commencer à écrire, ce que vous allez dire et quand l'envoyer, le texte et le moment se correspondent mieux. Pour construire le texte, consultez aussi la vérification préalable des lettres de remerciement ; pour les éléments d'une annonce, la vérification préalable des lettres d'invitation. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la rédaction
 

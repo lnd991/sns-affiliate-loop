@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando trabaja con libros o documentos abiertos, puede plantearse introducir un atril para libros. Antes de elegirlo, es importante comprobar el tamaño de los documentos que colocará y el lugar en el escritorio. Para la colocación alrededor de la pantalla, consulte también las comprobaciones previas a la introducción de un soporte para smartphone, y para el avance del aprendizaje, consulte también el hábito de aprendizaje en el teletrabajo y el trabajo por cuenta propia. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando trabaja con libros o documentos abiertos, puede plantearse introducir un atril para libros. Antes de elegirlo, es importante comprobar el tamaño de los documentos que colocará y el lugar en el escritorio. Para la colocación alrededor de la pantalla, consulte también las comprobaciones previas a la introducción de un soporte para smartphone, y para el avance del aprendizaje, consulte también el hábito de aprendizaje en el teletrabajo y el trabajo por cuenta propia. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

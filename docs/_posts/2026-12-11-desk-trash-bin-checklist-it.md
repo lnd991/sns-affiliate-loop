@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si vogliono raccogliere i rifiuti intorno alla scrivania, può capitare di valutare l'acquisto di un cestino per la scrivania. Prima di scegliere è importante verificare dimensioni e posizione. Per la disposizione sulla scrivania consulta anche l'organizzazione della scrivania per il lavoro da casa, e per la gestione della carta i controlli prima dell'acquisto di un distruggidocumenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si vogliono raccogliere i rifiuti intorno alla scrivania, può capitare di valutare l'acquisto di un cestino per la scrivania. Prima di scegliere è importante verificare dimensioni e posizione. Per la disposizione sulla scrivania consulta anche l'organizzazione della scrivania per il lavoro da casa, e per la gestione della carta i controlli prima dell'acquisto di un distruggidocumenti. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

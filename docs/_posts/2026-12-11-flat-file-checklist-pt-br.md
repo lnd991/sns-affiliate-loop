@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se você vai guardar documentos em maços grossos, fica mais fácil escolher se observar antes o mecanismo de fixação e a rigidez da capa da pasta de arquivo. O mecanismo plano prende os documentos empilhados, então primeiro defina a espessura e o escopo dos documentos e depois procure o modelo adequado. Confira também [checklist antes de comprar o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) e [checklist antes de comprar o álbum de folhas plásticas](/sns-affiliate-loop/pt-br/2026/12/11/clear-book-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Se você vai guardar documentos em maços grossos, fica mais fácil escolher se observar antes o mecanismo de fixação e a rigidez da capa da pasta de arquivo. O mecanismo plano prende os documentos empilhados, então primeiro defina a espessura e o escopo dos documentos e depois procure o modelo adequado. Confira também [checklist antes de comprar o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) e [checklist antes de comprar o álbum de folhas plásticas](/sns-affiliate-loop/pt-br/2026/12/11/clear-book-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

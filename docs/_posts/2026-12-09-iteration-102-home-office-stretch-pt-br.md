@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Quando a mesma postura se prolonga no trabalho em casa, a tensão tende a se acumular nos ombros, no pescoço e na lombar. O alongamento pode ser começado sem ferramentas especiais, mas, se houver dor ou doença pré-existente, a premissa é não forçar. Aqui organizamos movimentos que podem ser feitos entre uma tarefa e outra. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando a mesma postura se prolonga no trabalho em casa, a tensão tende a se acumular nos ombros, no pescoço e na lombar. O alongamento pode ser começado sem ferramentas especiais, mas, se houver dor ou doença pré-existente, a premissa é não forçar. Aqui organizamos movimentos que podem ser feitos entre uma tarefa e outra. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Alongamento da parte superior do corpo
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si coloca el teclado debajo del escritorio, puede plantearse instalar una bandeja para teclado. Antes de elegirla, es importante comprobar la ubicación de instalación y la altura. Para la elección de dispositivos de entrada, consulte el ratón y el teclado para el teletrabajo; para el entorno del escritorio, también puede consultar la lista de comprobación para organizar el entorno de escritorio para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si coloca el teclado debajo del escritorio, puede plantearse instalar una bandeja para teclado. Antes de elegirla, es importante comprobar la ubicación de instalación y la altura. Para la elección de dispositivos de entrada, consulte el ratón y el teclado para el teletrabajo; para el entorno del escritorio, también puede consultar la lista de comprobación para organizar el entorno de escritorio para el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

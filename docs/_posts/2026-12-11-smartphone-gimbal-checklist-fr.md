@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/smartphone-gimbal-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-268.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous utilisez un smartphone pour filmer ou diffuser, vous pouvez envisager un stabilisateur pour smartphone. Avant de choisir, vérifiez la taille du smartphone à fixer et le mode de connexion. Pour filmer en le fixant, consultez aussi « Vérifications avant l'achat d'un trépied pour smartphone », et pour un environnement de prise de vue avec ordinateur, « Webcam pour le travail à domicile ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous utilisez un smartphone pour filmer ou diffuser, vous pouvez envisager un stabilisateur pour smartphone. Avant de choisir, vérifiez la taille du smartphone à fixer et le mode de connexion. Pour filmer en le fixant, consultez aussi « Vérifications avant l'achat d'un trépied pour smartphone », et pour un environnement de prise de vue avec ordinateur, « Webcam pour le travail à domicile ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

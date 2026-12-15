@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Registrar brevemente no fim do dia ajuda a definir o planejamento da manhã seguinte. O relatório diário dura mais quando se decide em que momento escrever o quê e o que fica para depois. Para saber como reunir por semana, consulte também o guia de verificação prévia do relatório semanal; para o registro de reuniões, o guia de verificação prévia da ata. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Registrar brevemente no fim do dia ajuda a definir o planejamento da manhã seguinte. O relatório diário dura mais quando se decide em que momento escrever o quê e o que fica para depois. Para saber como reunir por semana, consulte também o guia de verificação prévia do relatório semanal; para o registro de reuniões, o guia de verificação prévia da ata. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de terminar o expediente
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
+affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-Quando si apre un sito web per il lavoro secondario, insieme all'acquisizione del dominio conviene verificare le condizioni contrattuali del server in affitto su cui installarlo. Per i punti da verificare sul sito web stesso vedi i controlli prima di aprire un sito web per il lavoro secondario, mentre la procedura per acquisire un dominio è riassunta in acquisizione del dominio per il sito web del lavoro secondario. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si apre un sito web per il lavoro secondario, insieme all'acquisizione del dominio conviene verificare le condizioni contrattuali del server in affitto su cui installarlo. Per i punti da verificare sul sito web stesso vedi i controlli prima di aprire un sito web per il lavoro secondario, mentre la procedura per acquisire un dominio è riassunta in acquisizione del dominio per il sito web del lavoro secondario. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima del contratto
 

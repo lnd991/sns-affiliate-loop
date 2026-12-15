@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous souhaitez éclairer uniquement un livre ou vos mains, une lampe à pince ne prend pas de place. Il est plus facile de l'utiliser si vous vérifiez d'abord l'épaisseur de l'emplacement de fixation et si la zone éclairée convient. Pour l'éclairage de tout le bureau, voyez aussi la vérification avant l'achat d'une lampe de bureau ; pour l'éclairage autour de l'écran, [Barre lumineuse pour moniteur avant l'achat](/sns-affiliate-loop/fr/2026/12/11/monitor-light-bar-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous souhaitez éclairer uniquement un livre ou vos mains, une lampe à pince ne prend pas de place. Il est plus facile de l'utiliser si vous vérifiez d'abord l'épaisseur de l'emplacement de fixation et si la zone éclairée convient. Pour l'éclairage de tout le bureau, voyez aussi la vérification avant l'achat d'une lampe de bureau ; pour l'éclairage autour de l'écran, [Barre lumineuse pour moniteur avant l'achat](/sns-affiliate-loop/fr/2026/12/11/monitor-light-bar-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

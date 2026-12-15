@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Para hacer pequeños agujeros o marcar pliegues en el papel se puede usar un punzón. Según si el grosor de la punta y el agarre están equilibrados, cambia la facilidad para acertar en la posición deseada. Para las herramientas con las que se hacen agujeros también puede consultar Antes de comprar un perforador, y para las de corte, Antes de comprar un cúter. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Para hacer pequeños agujeros o marcar pliegues en el papel se puede usar un punzón. Según si el grosor de la punta y el agarre están equilibrados, cambia la facilidad para acertar en la posición deseada. Para las herramientas con las que se hacen agujeros también puede consultar Antes de comprar un perforador, y para las de corte, Antes de comprar un cúter. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie in der kalten Jahreszeit am Schreibtisch arbeiten, kann die Anschaffung eines Fußwärmers infrage kommen. Vor der Auswahl ist es wichtig, Standort und Stromanschluss zu prüfen. Zur Position der Füße lesen Sie auch die Checks vor der Anschaffung einer Fußstütze, und zu Geräten rund um den Schreibtisch die Checks vor der Anschaffung eines Schreibtisch-Luftbefeuchters. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie in der kalten Jahreszeit am Schreibtisch arbeiten, kann die Anschaffung eines Fußwärmers infrage kommen. Vor der Auswahl ist es wichtig, Standort und Stromanschluss zu prüfen. Zur Position der Füße lesen Sie auch die Checks vor der Anschaffung einer Fußstütze, und zu Geräten rund um den Schreibtisch die Checks vor der Anschaffung eines Schreibtisch-Luftbefeuchters. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

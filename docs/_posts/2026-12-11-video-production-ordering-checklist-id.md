@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
+affiliate_advertiser: "一括.jp"
 ---
 
-Saat menggunakan video untuk pengumuman atau penjelasan bisnis, produksi kadang dipercayakan ke pihak eksternal. Sebelum memesan, penting untuk menetapkan tujuan, materi yang diperlukan, durasi, dan tenggat waktu. Untuk cara umum melakukan outsourcing, lihat juga panduan pemeriksaan saat meng-outsource pekerjaan; untuk perencanaan penyampaian, lihat juga cara menjalankan pemasaran konten. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggunakan video untuk pengumuman atau penjelasan bisnis, produksi kadang dipercayakan ke pihak eksternal. Sebelum memesan, penting untuk menetapkan tujuan, materi yang diperlukan, durasi, dan tenggat waktu. Untuk cara umum melakukan outsourcing, lihat juga panduan pemeriksaan saat meng-outsource pekerjaan; untuk perencanaan penyampaian, lihat juga cara menjalankan pemasaran konten. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memesan
 

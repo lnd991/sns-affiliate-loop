@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Los métodos para aprender edición de vídeo son variados: estudio autónomo, libros, cursos en línea, escuelas, etc. Como los cursos pueden dar lugar a problemas con la cancelación o el reembolso después de la inscripción, conviene decidir qué puntos comprobar antes de pulsar el botón de inscripción. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Los métodos para aprender edición de vídeo son variados: estudio autónomo, libros, cursos en línea, escuelas, etc. Como los cursos pueden dar lugar a problemas con la cancelación o el reembolso después de la inscripción, conviene decidir qué puntos comprobar antes de pulsar el botón de inscripción. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## 1. La indicación exigida por la ley
 

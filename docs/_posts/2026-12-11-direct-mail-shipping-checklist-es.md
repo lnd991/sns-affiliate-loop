@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
+affiliate_advertiser: "一括.jp"
 ---
 
-Si envía cartas de información de forma conjunta, es posible que encargue el trabajo de envío a un proveedor externo. Antes de contratarlo, es importante decidir el tipo de envío y el tratamiento de los datos de los destinatarios, y el momento de envío. En cuanto a la información por correo electrónico, consulte también la comprobación previa al uso de la distribución por correo electrónico, y en cuanto al almacenamiento y envío de productos, la comprobación previa al uso de un almacén logístico. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si envía cartas de información de forma conjunta, es posible que encargue el trabajo de envío a un proveedor externo. Antes de contratarlo, es importante decidir el tipo de envío y el tratamiento de los datos de los destinatarios, y el momento de envío. En cuanto a la información por correo electrónico, consulte también la comprobación previa al uso de la distribución por correo electrónico, y en cuanto al almacenamiento y envío de productos, la comprobación previa al uso de un almacén logístico. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la contratación
 

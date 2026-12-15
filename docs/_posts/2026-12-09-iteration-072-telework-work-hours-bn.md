@@ -8,7 +8,12 @@ lang: bn
 permalink: /bn/2026/12/09/iteration-072-telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।
 
 টেলিওয়ার্ক চালু করলে অফিস ও বাড়ির মধ্যে কর্মঘণ্টা কীভাবে ব্যবস্থাপনা করা হবে তা একটি চ্যালেঞ্জ হয়ে দাঁড়ায়। জাপানের স্বাস্থ্য, শ্রম ও কল্যাণ মন্ত্রণালয় টেলিওয়ার্কের যথাযথ প্রবর্তন ও বাস্তবায়ন এগিয়ে নেওয়ার জন্য নির্দেশিকা প্রকাশ করেছে।
 

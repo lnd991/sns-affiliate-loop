@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/internet-fax-usage-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-156.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
+affiliate_advertiser: "秒速FAX Plus"
 ---
 
-Si utiliza el fax para enviar y recibir documentos, en el teletrabajo puede utilizar el fax por Internet. Antes de empezar a usarlo, compruebe cómo obtener un número y cómo tratar los datos recibidos para que la operativa sea estable. Para la gestión de documentos como facturas, consulte también la facturación y la gestión de pagos en el trabajo por cuenta propia. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si utiliza el fax para enviar y recibir documentos, en el teletrabajo puede utilizar el fax por Internet. Antes de empezar a usarlo, compruebe cómo obtener un número y cómo tratar los datos recibidos para que la operativa sea estable. Para la gestión de documentos como facturas, consulte también la facturación y la gestión de pagos en el trabajo por cuenta propia. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes del uso
 

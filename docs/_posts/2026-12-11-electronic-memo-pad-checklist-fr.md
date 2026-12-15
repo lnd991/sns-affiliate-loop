@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/electronic-memo-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous envisagez d'adopter un bloc-notes électronique, il est important de vérifier, avant de choisir, l'espace d'écriture et la façon d'effacer. Pour écrire sur le bureau, consultez aussi la vérification avant l'achat d'un tableau blanc de bureau, et pour travailler sur un grand écran, la [vérification avant l'achat d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/). Vérifier également l'emplacement et la taille vous aidera à choisir plus facilement. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envisagez d'adopter un bloc-notes électronique, il est important de vérifier, avant de choisir, l'espace d'écriture et la façon d'effacer. Pour écrire sur le bureau, consultez aussi la vérification avant l'achat d'un tableau blanc de bureau, et pour travailler sur un grand écran, la [vérification avant l'achat d'une tablette](/sns-affiliate-loop/fr/2026/12/11/tablet-checklist/). Vérifier également l'emplacement et la taille vous aidera à choisir plus facilement. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

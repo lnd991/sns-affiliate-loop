@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-287.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CPSHQM2Y/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous regroupez les câbles autour du bureau, vous pouvez envisager l'adoption d'un boîtier de câbles. Avant de choisir, il est important de vérifier l'étendue des câbles à insérer et l'emplacement. Pour la méthode de fixation des câbles, consultez aussi la [vérification avant achat d'un support de câbles](/sns-affiliate-loop/fr/2026/12/11/cable-holder-checklist/), et pour l'alimentation, la [vérification avant achat d'une multiprise](/sns-affiliate-loop/fr/2026/12/11/power-tap-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous regroupez les câbles autour du bureau, vous pouvez envisager l'adoption d'un boîtier de câbles. Avant de choisir, il est important de vérifier l'étendue des câbles à insérer et l'emplacement. Pour la méthode de fixation des câbles, consultez aussi la [vérification avant achat d'un support de câbles](/sns-affiliate-loop/fr/2026/12/11/cable-holder-checklist/), et pour l'alimentation, la [vérification avant achat d'une multiprise](/sns-affiliate-loop/fr/2026/12/11/power-tap-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

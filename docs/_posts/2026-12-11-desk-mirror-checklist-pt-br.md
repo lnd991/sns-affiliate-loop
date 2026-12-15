@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao verificar a aparência antes de uma chamada, você pode considerar a introdução de um espelho de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para a verificação ao redor da câmera, veja também o guia de webcam para trabalho em casa; para a organização sobre a mesa, veja também o guia de organização de mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao verificar a aparência antes de uma chamada, você pode considerar a introdução de um espelho de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para a verificação ao redor da câmera, veja também o guia de webcam para trabalho em casa; para a organização sobre a mesa, veja também o guia de organização de mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

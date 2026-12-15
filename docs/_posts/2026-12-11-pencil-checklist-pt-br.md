@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-298.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao fazer rascunhos ou anotações, pode-se considerar a compra de lápis. Antes de escolher, é importante confirmar o escopo do que vai escrever e o local onde guardar. Para preparar o local de escrita, consulte também o guia do caderno; para ferramentas de marcar, o guia do marca-texto. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao fazer rascunhos ou anotações, pode-se considerar a compra de lápis. Antes de escolher, é importante confirmar o escopo do que vai escrever e o local onde guardar. Para preparar o local de escrita, consulte também o guia do caderno; para ferramentas de marcar, o guia do marca-texto. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

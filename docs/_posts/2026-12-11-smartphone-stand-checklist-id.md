@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakan ponsel pintar untuk rapat daring atau pengambilan gambar, Anda mungkin mempertimbangkan memasang penyangga. Sebelum meletakkannya, penting untuk memeriksa jenis cara meletakkan dan pengaturan kabel pengisian. Untuk memilih kamera, lihat juga panduan webcam kerja dari rumah, dan untuk memeriksa suara, lihat juga panduan pemeriksaan audio rapat daring. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggunakan ponsel pintar untuk rapat daring atau pengambilan gambar, Anda mungkin mempertimbangkan memasang penyangga. Sebelum meletakkannya, penting untuk memeriksa jenis cara meletakkan dan pengaturan kabel pengisian. Untuk memilih kamera, lihat juga panduan webcam kerja dari rumah, dan untuk memeriksa suara, lihat juga panduan pemeriksaan audio rapat daring. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

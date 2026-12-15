@@ -8,7 +8,12 @@ lang: bn
 permalink: /bn/2026/12/09/iteration-076-home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।
 
 বাড়ি থেকে কাজ করলে পারিবারিক ডিভাইস ও যোগাযোগ ব্যবহার করে অফিসের কাজের তথ্য হাতে নেওয়া হয়। তাই ইমেইল বা ওয়েবসাইটের ছদ্মবেশে ফিশিং প্রতারণার কৌশলের বিরুদ্ধে ব্যবস্থা নেওয়া গুরুত্বপূর্ণ। জাপানের অভ্যন্তরীণ বিষয় ও যোগাযোগ মন্ত্রণালয়ের প্রকাশিত «নাগরিকদের জন্য সাইবার নিরাপত্তা সাইট»-এ ফিশিং প্রতারণা ও লক্ষ্যবস্তু আক্রমণের বিরুদ্ধে ব্যবস্থা দেখানো হয়েছে।
 

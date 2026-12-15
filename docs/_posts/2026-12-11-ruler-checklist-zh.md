@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-测量物品时，可能会考虑购买直尺。在选择之前，重要的是先确认测量对象的范围和摆放位置。相关的确认可参考[裁纸机购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)和[笔记本购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本中文版不包含日文版的联盟广告链接。
+测量物品时，可能会考虑购买直尺。在选择之前，重要的是先确认测量对象的范围和摆放位置。相关的确认可参考[裁纸机购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)和[笔记本购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

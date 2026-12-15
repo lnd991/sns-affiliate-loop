@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
+affiliate_advertiser: "UGREEN NAS"
 ---
 
-O NAS doméstico é considerado um destino de armazenamento para dados de backup dentro da mesma rede. Se você definir antes da instalação o escopo dos dados a salvar e a divisão de papéis com outro destino, fica mais fácil garantir meios de recuperação. Para o básico de backup, veja o guia de backup e recuperação do PC para trabalho em casa; para armazenamento na nuvem, consulte também o guia de compartilhamento de arquivos para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+O NAS doméstico é considerado um destino de armazenamento para dados de backup dentro da mesma rede. Se você definir antes da instalação o escopo dos dados a salvar e a divisão de papéis com outro destino, fica mais fácil garantir meios de recuperação. Para o básico de backup, veja o guia de backup e recuperação do PC para trabalho em casa; para armazenamento na nuvem, consulte também o guia de compartilhamento de arquivos para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

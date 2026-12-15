@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/cup-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se si desidera tenere una bevanda sulla scrivania, può essere utile valutare l'acquisto di uno scaldabevande. Prima di scegliere è importante verificare la posizione e il modo di alimentazione. Per i dispositivi intorno alla scrivania consulta anche i controlli prima dell'acquisto di un umidificatore da scrivania, e per la disposizione sulla scrivania anche l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se si desidera tenere una bevanda sulla scrivania, può essere utile valutare l'acquisto di uno scaldabevande. Prima di scegliere è importante verificare la posizione e il modo di alimentazione. Per i dispositivi intorno alla scrivania consulta anche i controlli prima dell'acquisto di un umidificatore da scrivania, e per la disposizione sulla scrivania anche l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'acquisto
 

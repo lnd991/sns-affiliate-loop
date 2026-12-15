@@ -8,7 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/iteration-143-work-start-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
+
+本文章包含联盟广告（产品链接）。
 
 在家办公时，上班前的小故障有时会让上午的工作停滞。电源线接触不良、线路不稳定、应该能打开的资料却找不到。如果工作开始后再一起排查会花费时间，因此最好在上班前的几分钟内按顺序确认，以便快速缩小问题范围。这里整理每天用5分钟完成的上班前检查的组成方法。
 

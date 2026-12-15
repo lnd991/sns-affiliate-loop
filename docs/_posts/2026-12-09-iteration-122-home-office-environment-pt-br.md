@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-122-home-office-environment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-No trabalho em casa e nos trabalhos paralelos, buscar conciliar concentração e criatividade em um único lugar mostra a importância do design do ambiente. Ao projetar de forma integrada o ambiente de trabalho em casa, é possível aumentar a produtividade e a criatividade. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No trabalho em casa e nos trabalhos paralelos, buscar conciliar concentração e criatividade em um único lugar mostra a importância do design do ambiente. Ao projetar de forma integrada o ambiente de trabalho em casa, é possível aumentar a produtividade e a criatividade. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Princípios básicos do design do ambiente
 

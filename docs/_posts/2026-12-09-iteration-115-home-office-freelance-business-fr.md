@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Pour un freelance qui tire un revenu du télétravail ou d'une activité complémentaire, la comptabilisation des frais et les procédures de facturation sont une pratique importante qui protège l'activité. Une comptabilisation appropriée des frais et un flux de facturation fluide préviennent les problèmes fiscaux et la confusion dans la gestion de l'activité. Nous proposons la pratique de la gestion des frais et des procédures de facturation en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour un freelance qui tire un revenu du télétravail ou d'une activité complémentaire, la comptabilisation des frais et les procédures de facturation sont une pratique importante qui protège l'activité. Une comptabilisation appropriée des frais et un flux de facturation fluide préviennent les problèmes fiscaux et la confusion dans la gestion de l'activité. Nous proposons la pratique de la gestion des frais et des procédures de facturation en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Les bases de la comptabilisation des frais
 

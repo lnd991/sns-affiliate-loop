@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Si vous commencez un travail à domicile ou une activité complémentaire, la collecte d'information et l'étude de marché sont la clé du succès. Nous proposons une méthode d'enquête pour soutenir une activité complémentaire commencée à domicile, ainsi qu'un processus de prise de décision utilisant les informations. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous commencez un travail à domicile ou une activité complémentaire, la collecte d'information et l'étude de marché sont la clé du succès. Nous proposons une méthode d'enquête pour soutenir une activité complémentaire commencée à domicile, ainsi qu'un processus de prise de décision utilisant les informations. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Les bases de la collecte d'information
 

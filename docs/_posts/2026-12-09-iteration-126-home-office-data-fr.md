@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-126-home-office-data/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dans le travail à domicile, y compris en télétravail et en activité secondaire, les données professionnelles ont tendance à augmenter. Une gestion systématique des données permet de maintenir l'efficacité et la qualité du travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Dans le travail à domicile, y compris en télétravail et en activité secondaire, les données professionnelles ont tendance à augmenter. Une gestion systématique des données permet de maintenir l'efficacité et la qualité du travail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes fondamentaux de la gestion des données
 

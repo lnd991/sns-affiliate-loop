@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si afila lápices con frecuencia, comprobar antes de elegir los lápices que va a afilar y el lugar donde colocar el sacapuntas le facilitará el trabajo. Para el manejo de la mina y el cuerpo del lápiz, consulte también [Antes de comprar un lápiz](/sns-affiliate-loop/es/2026/12/11/pencil-checklist/); para la herramienta que borra los errores, [Antes de comprar una goma de borrar](/sns-affiliate-loop/es/2026/12/11/eraser-checklist/). Conviene mirar además si es un lugar donde las virutas caen con facilidad. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si afila lápices con frecuencia, comprobar antes de elegir los lápices que va a afilar y el lugar donde colocar el sacapuntas le facilitará el trabajo. Para el manejo de la mina y el cuerpo del lápiz, consulte también [Antes de comprar un lápiz](/sns-affiliate-loop/es/2026/12/11/pencil-checklist/); para la herramienta que borra los errores, [Antes de comprar una goma de borrar](/sns-affiliate-loop/es/2026/12/11/eraser-checklist/). Conviene mirar además si es un lugar donde las virutas caen con facilidad. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

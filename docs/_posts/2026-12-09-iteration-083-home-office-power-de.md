@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Wir ordnen, wie man Stromversorgung und Steckdosen für PC, Monitor, Drucker und weitere Peripheriegeräte bei der Heimarbeit auswählt und worauf bei einer sicheren Verkabelung zu achten ist. Schließt man Geräte an, die die Kapazität einer Haushaltssteckdose überschreiten, besteht Überhitzungs- und Brandgefahr. Hier geben wir Grundwissen zur Elektrosicherheit und Hinweise zur Auswahl geeigneter Verkabelungsgeräte für das Homeoffice. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wir ordnen, wie man Stromversorgung und Steckdosen für PC, Monitor, Drucker und weitere Peripheriegeräte bei der Heimarbeit auswählt und worauf bei einer sicheren Verkabelung zu achten ist. Schließt man Geräte an, die die Kapazität einer Haushaltssteckdose überschreiten, besteht Überhitzungs- und Brandgefahr. Hier geben wir Grundwissen zur Elektrosicherheit und Hinweise zur Auswahl geeigneter Verkabelungsgeräte für das Homeoffice. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Grundwissen zu Steckdosen und Lastberechnung
 

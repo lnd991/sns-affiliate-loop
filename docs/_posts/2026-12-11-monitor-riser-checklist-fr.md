@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous souhaitez ajuster la hauteur à laquelle votre moniteur est placé, vous pouvez envisager d'installer un support de moniteur. Avant de choisir, il est important de vérifier la hauteur et l'emplacement. Pour l'agencement autour de l'écran, référez-vous également au bras de moniteur en télétravail et à l'ergonomie du bureau, et pour la façon de placer l'ordinateur portable, à la vérification avant l'achat d'un support pour ordinateur portable. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous souhaitez ajuster la hauteur à laquelle votre moniteur est placé, vous pouvez envisager d'installer un support de moniteur. Avant de choisir, il est important de vérifier la hauteur et l'emplacement. Pour l'agencement autour de l'écran, référez-vous également au bras de moniteur en télétravail et à l'ergonomie du bureau, et pour la façon de placer l'ordinateur portable, à la vérification avant l'achat d'un support pour ordinateur portable. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

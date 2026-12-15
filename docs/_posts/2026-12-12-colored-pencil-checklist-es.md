@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al usar lápices de colores para distinguir notas o colorear diagramas, puede separar los significados por color y así repasar el contenido más fácilmente más adelante. Si tiene demasiados colores también dudará al elegir, así que primero decida qué colores usará y luego los reúne. Para las herramientas de afilar la mina, consulte también Antes de introducir un sacapuntas, y para las de corregir, Antes de introducir una goma de borrar. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al usar lápices de colores para distinguir notas o colorear diagramas, puede separar los significados por color y así repasar el contenido más fácilmente más adelante. Si tiene demasiados colores también dudará al elegir, así que primero decida qué colores usará y luego los reúne. Para las herramientas de afilar la mina, consulte también Antes de introducir un sacapuntas, y para las de corregir, Antes de introducir una goma de borrar. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

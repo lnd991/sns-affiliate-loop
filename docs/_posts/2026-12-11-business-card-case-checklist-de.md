@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Vor der Auswahl einer Visitenkartenmappe ist es wichtig, die aufzubewahrenden Visitenkarten und den Aufbewahrungsort zu prüfen. Zur Bestellung von Visitenkarten lesen Sie auch die Bestellschritte für Visitenkarten für die Arbeit, und zur Aufbewahrung von Dokumenten die Checks vor der Anschaffung einer Dokumententasche. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Vor der Auswahl einer Visitenkartenmappe ist es wichtig, die aufzubewahrenden Visitenkarten und den Aufbewahrungsort zu prüfen. Zur Bestellung von Visitenkarten lesen Sie auch die Bestellschritte für Visitenkarten für die Arbeit, und zur Aufbewahrung von Dokumenten die Checks vor der Anschaffung einer Dokumententasche. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

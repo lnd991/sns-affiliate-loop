@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-heater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-387.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Com o aquecedor de mesa, decidir antes o local de instalação e a tomada de energia evita dúvidas na montagem quando ele chegar. Meça o espaço para os pés e a posição da tomada, e confira também nas informações como trocar a temperatura e usar o timer. Para ajustar a posição dos pés, consulte também a verificação antes de comprar o apoio para os pés; para comparar formas de aquecer os pés, consulte também a verificação antes de comprar o aquecedor de pés. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Com o aquecedor de mesa, decidir antes o local de instalação e a tomada de energia evita dúvidas na montagem quando ele chegar. Meça o espaço para os pés e a posição da tomada, e confira também nas informações como trocar a temperatura e usar o timer. Para ajustar a posição dos pés, consulte também a verificação antes de comprar o apoio para os pés; para comparar formas de aquecer os pés, consulte também a verificação antes de comprar o aquecedor de pés. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

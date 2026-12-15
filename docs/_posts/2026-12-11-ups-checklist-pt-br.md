@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao querer evitar que os dispositivos parem durante uma queda de energia, você pode considerar a instalação de um UPS. Antes de escolher, é importante confirmar os dispositivos a conectar e o local de instalação. Para verificações gerais sobre energia elétrica, consulte também o guia de energia e tomadas para trabalho em casa; para outra forma de posicionar a fonte de energia, consulte também o guia de verificação antes de instalar uma fonte de energia portátil. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao querer evitar que os dispositivos parem durante uma queda de energia, você pode considerar a instalação de um UPS. Antes de escolher, é importante confirmar os dispositivos a conectar e o local de instalação. Para verificações gerais sobre energia elétrica, consulte também o guia de energia e tomadas para trabalho em casa; para outra forma de posicionar a fonte de energia, consulte também o guia de verificação antes de instalar uma fonte de energia portátil. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

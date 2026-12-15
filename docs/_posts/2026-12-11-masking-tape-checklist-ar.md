@@ -8,9 +8,12 @@ lang: ar
 permalink: /ar/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-عند تثبيت الملاحظات أو المستندات مؤقتًا، قد تفكر في شراء الشريط اللاصق الورقي. ومن المهم قبل الاختيار التحقق من مكان اللصق والحجم. راجع أيضًا [التحقق قبل شراء الملاحظات اللاصقة](/sns-affiliate-loop/ar/2026/12/11/sticky-notes-checklist/) و[التحقق قبل شراء الدفتر](/sns-affiliate-loop/ar/2026/12/11/notebook-checklist/) للتحققات ذات الصلة. لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
+عند تثبيت الملاحظات أو المستندات مؤقتًا، قد تفكر في شراء الشريط اللاصق الورقي. ومن المهم قبل الاختيار التحقق من مكان اللصق والحجم. راجع أيضًا [التحقق قبل شراء الملاحظات اللاصقة](/sns-affiliate-loop/ar/2026/12/11/sticky-notes-checklist/) و[التحقق قبل شراء الدفتر](/sns-affiliate-loop/ar/2026/12/11/notebook-checklist/) للتحققات ذات الصلة. تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 
 ## بنود التحقق قبل الشراء
 

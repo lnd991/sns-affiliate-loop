@@ -8,9 +8,12 @@ lang: am
 permalink: /am/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-ለፎቶግራፍና ለቪዲዮ ቀረጻ የስማርት ስልክ ሶስት እግር ለመግዛት ሊያስቡ ይችላሉ። ከመምረጥዎ በፊት የማስቀመጫ ዘዴና የቁመት ማስተካከያ ማረጋገጥ ያስፈልጋል። በጠረጴዛ ላይ የማስቀመጥ ዘዴ ላይ [የስማርት ስልክ ማቆሚያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/smartphone-stand-checklist/)፣ የቀረጻ አካባቢ ላይ የቤት ሥራ ዌብ ካሜራም ይመልከቱ። ይህ የአማርኛ እትም የጃፓን እትሙን የአፊሊየት አገናኝ አልያዘም።
+ለፎቶግራፍና ለቪዲዮ ቀረጻ የስማርት ስልክ ሶስት እግር ለመግዛት ሊያስቡ ይችላሉ። ከመምረጥዎ በፊት የማስቀመጫ ዘዴና የቁመት ማስተካከያ ማረጋገጥ ያስፈልጋል። በጠረጴዛ ላይ የማስቀመጥ ዘዴ ላይ [የስማርት ስልክ ማቆሚያ ከመግዛት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/11/smartphone-stand-checklist/)፣ የቀረጻ አካባቢ ላይ የቤት ሥራ ዌብ ካሜራም ይመልከቱ። ይህ ጽሑፍ የአፊሊየት ማስታወቂያ (የምርት አገናኞች) ይዟል።
 
 ## ከመግዛት በፊት የሚረጋገጡ ነገሮች
 

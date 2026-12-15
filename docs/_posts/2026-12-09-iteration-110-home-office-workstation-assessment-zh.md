@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-作业环境并非整备一次就结束。椅子的坐感发生变化、增加显示器，或者因季节服装发生变化时，原本合适的设置就会变得不合适。这里整理定期检查时的确认项目。本中文版不包含日文版的联盟广告链接。
+作业环境并非整备一次就结束。椅子的坐感发生变化、增加显示器，或者因季节服装发生变化时，原本合适的设置就会变得不合适。这里整理定期检查时的确认项目。本文章包含联盟广告（产品链接）。
 
 ## 椅子和桌子
 

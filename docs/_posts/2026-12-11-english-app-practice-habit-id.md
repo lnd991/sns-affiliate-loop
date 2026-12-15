@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/english-app-practice-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D9HNXU+4FL0+BWVTE"
+affiliate_advertiser: "LanCul"
 ---
 
-Aplikasi percakapan bahasa Inggris digunakan saat berlatih berbicara dalam waktu singkat di sela-sela pekerjaan. Agar bisa terus berlatih, penting untuk menentukan waktu latihan dan cara mengulangnya. Untuk belajar dalam bentuk mengikuti kelas, lihat juga tips melanjutkan kelas bahasa Inggris online; untuk belajar dengan mendengarkan, lihat juga [tips belajar dengan buku audio](/sns-affiliate-loop/id/2026/12/11/audiobook-learning-habit/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Aplikasi percakapan bahasa Inggris digunakan saat berlatih berbicara dalam waktu singkat di sela-sela pekerjaan. Agar bisa terus berlatih, penting untuk menentukan waktu latihan dan cara mengulangnya. Untuk belajar dalam bentuk mengikuti kelas, lihat juga tips melanjutkan kelas bahasa Inggris online; untuk belajar dengan mendengarkan, lihat juga [tips belajar dengan buku audio](/sns-affiliate-loop/id/2026/12/11/audiobook-learning-habit/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum mulai
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-En un trabajo secundario desde casa, una página web se convierte en la base de publicación de la información. Aquí organizamos el flujo que va desde decidir el objetivo y el destinatario, pensar la estructura de la página, hasta revisarla después de la publicación. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En un trabajo secundario desde casa, una página web se convierte en la base de publicación de la información. Aquí organizamos el flujo que va desde decidir el objetivo y el destinatario, pensar la estructura de la página, hasta revisarla después de la publicación. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Objetivo y planteamiento de la creación de la página web
 

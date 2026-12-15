@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Nel lavoro da casa, compreso quello svolto per attività secondarie, l'autogestione e la costanza influenzano i risultati. A differenza dell'ufficio, l'autogestione ricade interamente sulla propria responsabilità, perciò è importante predisporre un sistema di gestione di sé. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro da casa, compreso quello svolto per attività secondarie, l'autogestione e la costanza influenzano i risultati. A differenza dell'ufficio, l'autogestione ricade interamente sulla propria responsabilità, perciò è importante predisporre un sistema di gestione di sé. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Principi di base della gestione di sé
 

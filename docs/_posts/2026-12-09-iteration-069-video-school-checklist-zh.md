@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-069-video-school-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-学习视频剪辑的方法有自学、书籍、在线课程、培训学校等多种。课程在报名后的解约或退款方面容易引发纠纷，因此在点击报名按钮之前，先确定要确认的项目。本中文版不包含日文版的联盟广告链接。
+学习视频剪辑的方法有自学、书籍、在线课程、培训学校等多种。课程在报名后的解约或退款方面容易引发纠纷，因此在点击报名按钮之前，先确定要确认的项目。本文章包含联盟广告（产品链接）。
 
 ## 1. 法律要求的标示
 

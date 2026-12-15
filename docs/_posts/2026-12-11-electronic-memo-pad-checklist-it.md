@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/electronic-memo-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se stai valutando l'introduzione di un blocco note elettronico, è importante verificare prima della scelta dove scrivere e come cancellare. Per scrivere sulla scrivania consulta anche i controlli prima di introdurre una lavagna bianca da scrivania, e per lavorare su uno schermo più grande i controlli prima di acquistare un tablet. Verificare anche il luogo di appoggio e le dimensioni facilita la scelta. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se stai valutando l'introduzione di un blocco note elettronico, è importante verificare prima della scelta dove scrivere e come cancellare. Per scrivere sulla scrivania consulta anche i controlli prima di introdurre una lavagna bianca da scrivania, e per lavorare su uno schermo più grande i controlli prima di acquistare un tablet. Verificare anche il luogo di appoggio e le dimensioni facilita la scelta. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

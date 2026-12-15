@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-312.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando se quer prender a ponta de um papel ou colar algo temporariamente, pode-se considerar introduzir fita adesiva transparente. Antes de escolher, é importante confirmar a largura da fita e a área da superfície de colagem. Para a ferramenta de corte, consulte também a confirmação antes de introduzir o cortador de fita; para o modo de colar, consulte também a confirmação antes de introduzir a fita dupla-face. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando se quer prender a ponta de um papel ou colar algo temporariamente, pode-se considerar introduzir fita adesiva transparente. Antes de escolher, é importante confirmar a largura da fita e a área da superfície de colagem. Para a ferramenta de corte, consulte também a confirmação antes de introduzir o cortador de fita; para o modo de colar, consulte também a confirmação antes de introduzir a fita dupla-face. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

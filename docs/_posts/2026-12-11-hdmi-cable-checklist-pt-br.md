@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao conectar um dispositivo a um monitor, o tipo de conector e o comprimento do cabo HDMI influenciam a praticidade. Antes de escolher, é importante confirmar a distância entre o dispositivo a conectar e o local de instalação. Para outros cabos, veja também o guia de cabo USB-C; para o ambiente de conexão, veja o guia de hub USB-C. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao conectar um dispositivo a um monitor, o tipo de conector e o comprimento do cabo HDMI influenciam a praticidade. Antes de escolher, é importante confirmar a distância entre o dispositivo a conectar e o local de instalação. Para outros cabos, veja também o guia de cabo USB-C; para o ambiente de conexão, veja o guia de hub USB-C. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de usar
 

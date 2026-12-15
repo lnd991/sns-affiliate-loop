@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/usb-memory-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CBPF2ZJ1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memakai USB flash drive untuk memindahkan atau menyimpan data, penting untuk memeriksa jenis terminal yang akan disambungkan dan cakupan data yang disimpan. Untuk konfirmasi tempat penyimpanan, lihat juga "Pemeriksaan sebelum memakai SSD eksternal"; untuk prosedur pencadangan, lihat juga "Pencadangan dan pemulihan PC". Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memakai USB flash drive untuk memindahkan atau menyimpan data, penting untuk memeriksa jenis terminal yang akan disambungkan dan cakupan data yang disimpan. Untuk konfirmasi tempat penyimpanan, lihat juga "Pemeriksaan sebelum memakai SSD eksternal"; untuk prosedur pencadangan, lihat juga "Pencadangan dan pemulihan PC". Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 

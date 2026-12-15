@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se si vuole sistemare il piano di lavoro della scrivania, può essere utile valutare un tappetino da scrivania. Prima di posarlo è importante verificare lo spazio della scrivania, le dimensioni e lo spessore del tappetino. Per l'organizzazione della zona scrivania consulta anche i controlli prima dell'acquisto di un umidificatore da scrivania, e per rivedere la disposizione i controlli prima dell'acquisto di un supporto per laptop. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se si vuole sistemare il piano di lavoro della scrivania, può essere utile valutare un tappetino da scrivania. Prima di posarlo è importante verificare lo spazio della scrivania, le dimensioni e lo spessore del tappetino. Per l'organizzazione della zona scrivania consulta anche i controlli prima dell'acquisto di un umidificatore da scrivania, e per rivedere la disposizione i controlli prima dell'acquisto di un supporto per laptop. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

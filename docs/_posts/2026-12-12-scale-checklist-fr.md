@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Peser à l'avance les documents ou colis à envoyer évite de devoir ajouter plusieurs timbres ou frais d'affranchissement. Avec une balance, le confort d'utilisation dépend de l'adéquation entre le poids des objets et l'unité affichée : avant de l'installer, notez ce que vous allez peser. Pour regrouper les documents, consultez aussi Enveloppe avant l'achat, et pour envoyer des objets fragiles, Enveloppe à bulles avant l'achat. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Peser à l'avance les documents ou colis à envoyer évite de devoir ajouter plusieurs timbres ou frais d'affranchissement. Avec une balance, le confort d'utilisation dépend de l'adéquation entre le poids des objets et l'unité affichée : avant de l'installer, notez ce que vous allez peser. Pour regrouper les documents, consultez aussi Enveloppe avant l'achat, et pour envoyer des objets fragiles, Enveloppe à bulles avant l'achat. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

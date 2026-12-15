@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan perangkat dengan kabel, panjang kabel LAN dan jalur kabel memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk pemeriksaan seputar koneksi internet, lihat panduan pemilihan koneksi dan Wi-Fi untuk kerja dari rumah; untuk kabel lain, lihat juga [pemeriksaan sebelum memasang kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghubungkan perangkat dengan kabel, panjang kabel LAN dan jalur kabel memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk pemeriksaan seputar koneksi internet, lihat panduan pemilihan koneksi dan Wi-Fi untuk kerja dari rumah; untuk kabel lain, lihat juga [pemeriksaan sebelum memasang kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-绘画纸会因绘制内容和使用的画材而需要不同的厚度，因此先确定要画什么，选择起来会更容易。纸张的厚度也会影响叠涂和橡皮的使用方式，建议先试画，再决定需要的用量。关于纸张的透光与描摹方法，可参考描摹纸的购买前确认；关于颜色区分和标记方法，也可参考[荧光笔的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)。本中文版不包含日文版的联盟广告链接。
+绘画纸会因绘制内容和使用的画材而需要不同的厚度，因此先确定要画什么，选择起来会更容易。纸张的厚度也会影响叠涂和橡皮的使用方式，建议先试画，再决定需要的用量。关于纸张的透光与描摹方法，可参考描摹纸的购买前确认；关于颜色区分和标记方法，也可参考[荧光笔的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

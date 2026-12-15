@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
+affiliate_advertiser: "formrun"
 ---
 
-En una página web de actividad secundaria o una página de presentación de servicios, se utiliza un formulario de consulta como medio de contacto. Antes de instalar el formulario, es importante decidir los campos que se recogen, el tratamiento de la información personal y la respuesta tras el envío. Consulte también lo que hay que comprobar antes de abrir una página web para una actividad secundaria y el registro de la atención al cliente en el trabajo desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En una página web de actividad secundaria o una página de presentación de servicios, se utiliza un formulario de consulta como medio de contacto. Antes de instalar el formulario, es importante decidir los campos que se recogen, el tratamiento de la información personal y la respuesta tras el envío. Consulte también lo que hay que comprobar antes de abrir una página web para una actividad secundaria y el registro de la atención al cliente en el trabajo desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

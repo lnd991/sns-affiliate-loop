@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/headphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao ouvir som em reuniões web ou na reprodução de música, pode-se considerar a aquisição de fones de ouvido. Antes de escolher, é importante confirmar o método de uso e os aparelhos compatíveis. Para confirmar o local de instalação, consulte também a confirmação antes de adquirir um suporte para fones de ouvido; para a forma de emitir som, consulte também a confirmação antes de adquirir caixas de som para PC. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao ouvir som em reuniões web ou na reprodução de música, pode-se considerar a aquisição de fones de ouvido. Antes de escolher, é importante confirmar o método de uso e os aparelhos compatíveis. Para confirmar o local de instalação, consulte também a confirmação antes de adquirir um suporte para fones de ouvido; para a forma de emitir som, consulte também a confirmação antes de adquirir caixas de som para PC. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 

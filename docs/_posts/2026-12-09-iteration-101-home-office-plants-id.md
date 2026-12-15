@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dengan adanya tanaman hijau di meja, Anda lebih mudah mengalihkan suasana hati saat mengalihkan pandangan dari layar. Di sisi lain, jika salah dalam mengatur tempat meletakkan atau penyiraman, daun bisa rusak, atau meja bisa kotor karena tanah atau air. Di sini, kami merangkum cara berpikir saat menaruh tanaman di meja kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dengan adanya tanaman hijau di meja, Anda lebih mudah mengalihkan suasana hati saat mengalihkan pandangan dari layar. Di sisi lain, jika salah dalam mengatur tempat meletakkan atau penyiraman, daun bisa rusak, atau meja bisa kotor karena tanah atau air. Di sini, kami merangkum cara berpikir saat menaruh tanaman di meja kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menaruh
 

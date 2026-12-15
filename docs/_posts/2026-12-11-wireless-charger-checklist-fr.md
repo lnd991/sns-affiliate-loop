@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%91%E5%85%85%E9%9B%BB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous aménagez un environnement où un smartphone peut se recharger simplement en le posant, il est important de vérifier les appareils compatibles et l'emplacement. Avant l'adoption, vérifiez l'appareil à recharger et le mode d'alimentation électrique. Pour la recharge par câble, consultez aussi Vérifications avant l'adoption d'un chargeur USB-C, et pour la recharge en déplacement, Vérifications avant l'adoption d'une batterie externe. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous aménagez un environnement où un smartphone peut se recharger simplement en le posant, il est important de vérifier les appareils compatibles et l'emplacement. Avant l'adoption, vérifiez l'appareil à recharger et le mode d'alimentation électrique. Pour la recharge par câble, consultez aussi Vérifications avant l'adoption d'un chargeur USB-C, et pour la recharge en déplacement, Vérifications avant l'adoption d'une batterie externe. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

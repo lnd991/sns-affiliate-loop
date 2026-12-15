@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao marcar documentos e cadernos, você pode considerar a compra de um marca-texto. Antes de escolher, é importante confirmar a área a marcar e o local de guardar. Para verificações relacionadas, consulte também a confirmação antes de comprar um caderno e a confirmação antes de comprar adesivos (sticky notes). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao marcar documentos e cadernos, você pode considerar a compra de um marca-texto. Antes de escolher, é importante confirmar a área a marcar e o local de guardar. Para verificações relacionadas, consulte também a confirmação antes de comprar um caderno e a confirmação antes de comprar adesivos (sticky notes). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

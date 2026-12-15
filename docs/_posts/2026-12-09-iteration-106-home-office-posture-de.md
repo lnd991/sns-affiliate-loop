@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Wenn bei der Arbeit von zu Hause Schulter- oder Rückenschmerzen anhalten, kann die Ursache im Zusammenspiel von Schreibtisch- und Stuhlhöhe liegen. Bevor Sie Ausstattung neu kaufen, prüfen Sie der Reihe nach die Stuhlhöhe, die Schreibtischhöhe, die Monitorposition und die Ablage des Handgelenks. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn bei der Arbeit von zu Hause Schulter- oder Rückenschmerzen anhalten, kann die Ursache im Zusammenspiel von Schreibtisch- und Stuhlhöhe liegen. Bevor Sie Ausstattung neu kaufen, prüfen Sie der Reihe nach die Stuhlhöhe, die Schreibtischhöhe, die Monitorposition und die Ablage des Handgelenks. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Zuerst den Stuhl einstellen
 

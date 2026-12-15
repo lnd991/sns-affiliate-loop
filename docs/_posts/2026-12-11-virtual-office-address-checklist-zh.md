@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
+affiliate_advertiser: "Karigoバーチャルオフィス"
 ---
 
-在家工作时，可能会对将自家地址告知工作相关方有所顾虑。虚拟办公室用于地址标注和收取邮件，但在申请前确认可使用范围很重要。会议室的使用请参考[租赁办公室与会议室使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/rental-office-meeting-checklist/)，客户应对的记录请参考居家工作的客户应对。本中文版不包含日文版的联盟广告链接。
+在家工作时，可能会对将自家地址告知工作相关方有所顾虑。虚拟办公室用于地址标注和收取邮件，但在申请前确认可使用范围很重要。会议室的使用请参考[租赁办公室与会议室使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/rental-office-meeting-checklist/)，客户应对的记录请参考居家工作的客户应对。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认项目
 

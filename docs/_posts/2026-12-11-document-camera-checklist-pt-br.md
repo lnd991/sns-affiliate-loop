@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando for necessário mostrar documentos ou objetos na tela, pode-se considerar a compra de uma câmera de documentos. Antes de escolher, é importante confirmar o local de instalação e o método de conexão. Para a escolha dos equipamentos a conectar, consulte também a webcam para trabalho em casa; para se preparar para ler documentos, consulte também a verificação antes de comprar o scanner. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando for necessário mostrar documentos ou objetos na tela, pode-se considerar a compra de uma câmera de documentos. Antes de escolher, é importante confirmar o local de instalação e o método de conexão. Para a escolha dos equipamentos a conectar, consulte também a webcam para trabalho em casa; para se preparar para ler documentos, consulte também a verificação antes de comprar o scanner. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

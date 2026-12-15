@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/file-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere organizar documentos en vertical en el escritorio, puede plantearse introducir un soporte vertical para archivos. Antes de elegirlo, es importante comprobar el tamaño de los documentos y la ubicación. Como referencia sobre la organización del escritorio, consulte Organización del escritorio para el trabajo desde casa; para leer dispositivos en vertical, consulte también [Comprobaciones antes de introducir un soporte para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere organizar documentos en vertical en el escritorio, puede plantearse introducir un soporte vertical para archivos. Antes de elegirlo, es importante comprobar el tamaño de los documentos y la ubicación. Como referencia sobre la organización del escritorio, consulte Organización del escritorio para el trabajo desde casa; para leer dispositivos en vertical, consulte también [Comprobaciones antes de introducir un soporte para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

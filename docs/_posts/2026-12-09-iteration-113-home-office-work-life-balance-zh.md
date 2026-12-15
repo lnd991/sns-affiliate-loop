@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-随着居家办公的普及，工作与私人生活的界限容易变得模糊。不仅要把桌子固定为工作场所，还要整顿与家人相处的方式和时间的使用方法，在保持工作专注力的同时，构建与家人关系也良好的环境。本中文版不包含日文版的联盟广告链接。
+随着居家办公的普及，工作与私人生活的界限容易变得模糊。不仅要把桌子固定为工作场所，还要整顿与家人相处的方式和时间的使用方法，在保持工作专注力的同时，构建与家人关系也良好的环境。本文章包含联盟广告（产品链接）。
 
 ## 工作与私人生活的界限
 

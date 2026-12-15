@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/usb-memory-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-206.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CBPF2ZJ1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在进行数据传递或保存时使用 USB 闪存盘，确认要连接的接口种类和要保存的数据范围非常重要。保存目标的确认请参考“外置 SSD 使用前确认”，备份步骤请参考“PC 备份与恢复”。本中文版不包含日文版的联盟广告链接。
+在进行数据传递或保存时使用 USB 闪存盘，确认要连接的接口种类和要保存的数据范围非常重要。保存目标的确认请参考“外置 SSD 使用前确认”，备份步骤请参考“PC 备份与恢复”。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认事项
 

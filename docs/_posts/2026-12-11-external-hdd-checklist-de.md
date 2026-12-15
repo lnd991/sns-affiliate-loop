@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Daten wie Fotos oder Dokumente speichern, kann die Anschaffung einer externen HDD infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der zu speichernden Daten und die Anschlussart zu prüfen. Zum Vergleich externer Speichermedien lesen Sie auch die Prüfung vor der Anschaffung einer externen SSD, und zum Umgang mit Daten auf dem PC die PC-Sicherung für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Daten wie Fotos oder Dokumente speichern, kann die Anschaffung einer externen HDD infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der zu speichernden Daten und die Anschlussart zu prüfen. Zum Vergleich externer Speichermedien lesen Sie auch die Prüfung vor der Anschaffung einer externen SSD, und zum Umgang mit Daten auf dem PC die PC-Sicherung für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/iteration-144-web-meeting-audio-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-144.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
-Ketika merasa «sulit didengar» dalam rapat daring, penyebabnya bisa ada di lingkungan suara Anda sendiri, atau di sisi lawan bicara atau koneksi. Sebelum mengganti perangkat secara sembarangan, membagi penyebab menjadi empat dan memeriksanya berurutan akan memperlihatkan bagian mana yang perlu diperbaiki. Di sini saya rangkum langkah penelusuran yang bisa dilakukan sebelum dan selama rapat. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Ketika merasa «sulit didengar» dalam rapat daring, penyebabnya bisa ada di lingkungan suara Anda sendiri, atau di sisi lawan bicara atau koneksi. Sebelum mengganti perangkat secara sembarangan, membagi penyebab menjadi empat dan memeriksanya berurutan akan memperlihatkan bagian mana yang perlu diperbaiki. Di sini saya rangkum langkah penelusuran yang bisa dilakukan sebelum dan selama rapat. Artikel ini berisi iklan afiliasi (tautan produk).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Pemeriksaan suara dilakukan berurutan: input sendiri, suara ruangan, koneksi, pengaturan aplikasi">

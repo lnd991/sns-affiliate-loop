@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
+affiliate_advertiser: "文賢"
 ---
 
-Tulisan kerja dapat terhindar dari kesalahan dan bagian yang sulit dibaca dengan menyunting dan mengoreksinya setelah selesai ditulis. Alur pemeriksaan yang sama dapat digunakan untuk tulisan dalam pekerjaan publikasi maupun untuk komunikasi dengan pelanggan. Untuk perencanaan isi yang dipublikasikan, lihat cara menjalankan pemasaran konten; untuk penanganan pelanggan, lihat juga pelayanan pelanggan saat bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Tulisan kerja dapat terhindar dari kesalahan dan bagian yang sulit dibaca dengan menyunting dan mengoreksinya setelah selesai ditulis. Alur pemeriksaan yang sama dapat digunakan untuk tulisan dalam pekerjaan publikasi maupun untuk komunikasi dengan pelanggan. Untuk perencanaan isi yang dipublikasikan, lihat cara menjalankan pemasaran konten; untuk penanganan pelanggan, lihat juga pelayanan pelanggan saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan koreksi
 

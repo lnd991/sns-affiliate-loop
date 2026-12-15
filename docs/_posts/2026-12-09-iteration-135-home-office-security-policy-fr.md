@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Lorsque vous travaillez depuis chez vous, vous êtes plus souvent chargé(e) de gérer vous-même les terminaux, les données et les comptes. Voici les règles à définir, dans l'ordre de la protection des informations, de la gestion des accès et de la réponse aux incidents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous travaillez depuis chez vous, vous êtes plus souvent chargé(e) de gérer vous-même les terminaux, les données et les comptes. Voici les règles à définir, dans l'ordre de la protection des informations, de la gestion des accès et de la réponse aux incidents. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de base de la politique de sécurité
 

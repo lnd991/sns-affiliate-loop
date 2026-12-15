@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-125-home-office-quality/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Untuk pekerjaan dari rumah dalam kerja dari rumah atau pekerjaan sampingan, manajemen mutu itu penting. Kami mengusulkan metode manajemen mutu untuk menjaga hasil pekerjaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk pekerjaan dari rumah dalam kerja dari rumah atau pekerjaan sampingan, manajemen mutu itu penting. Kami mengusulkan metode manajemen mutu untuk menjaga hasil pekerjaan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Prinsip dasar manajemen mutu
 

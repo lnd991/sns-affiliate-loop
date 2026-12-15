@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si va a utilizar una tableta para consultar información o introducir datos, es posible que se plantee introducir una. Antes de elegirla, es importante comprobar su tamaño y su método de conexión. En cuanto a cómo colocarla, consulte también las comprobaciones antes de adquirir un soporte para tableta y, para colocar dispositivos pequeños, las comprobaciones antes de adquirir un soporte para smartphone. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si va a utilizar una tableta para consultar información o introducir datos, es posible que se plantee introducir una. Antes de elegirla, es importante comprobar su tamaño y su método de conexión. En cuanto a cómo colocarla, consulte también las comprobaciones antes de adquirir un soporte para tableta y, para colocar dispositivos pequeños, las comprobaciones antes de adquirir un soporte para smartphone. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
+affiliate_advertiser: "文賢"
 ---
 
-I testi di lavoro, se sottoposti a revisione e correzione dopo la stesura, permettono di evitare errori e passaggi di difficile lettura. Lo stesso flusso di verifica si può usare sia per i testi delle attività di comunicazione sia per i messaggi ai clienti. Per la pianificazione dei contenuti da comunicare consulta anche «Come procedere nel content marketing», e per il rapporto con i clienti «Il rapporto con i clienti nel lavoro da casa». Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+I testi di lavoro, se sottoposti a revisione e correzione dopo la stesura, permettono di evitare errori e passaggi di difficile lettura. Lo stesso flusso di verifica si può usare sia per i testi delle attività di comunicazione sia per i messaggi ai clienti. Per la pianificazione dei contenuti da comunicare consulta anche «Come procedere nel content marketing», e per il rapporto con i clienti «Il rapporto con i clienti nel lavoro da casa». Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare nella correzione
 

@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Wenn bei der Heimarbeit die gleiche Haltung länger anhält, sammeln sich Spannungen in Schultern, Nacken und Rücken. Dehnen lässt sich ohne spezielle Hilfsmittel beginnen, doch bei Schmerzen oder Vorerkrankungen gilt: nicht überfordern. Hier fassen wir Bewegungen zusammen, die sich zwischen den Arbeiten machen lassen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn bei der Heimarbeit die gleiche Haltung länger anhält, sammeln sich Spannungen in Schultern, Nacken und Rücken. Dehnen lässt sich ohne spezielle Hilfsmittel beginnen, doch bei Schmerzen oder Vorerkrankungen gilt: nicht überfordern. Hier fassen wir Bewegungen zusammen, die sich zwischen den Arbeiten machen lassen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Dehnen des Oberkörpers
 

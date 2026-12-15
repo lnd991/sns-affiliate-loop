@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao organizar o lixo ao redor da mesa, você pode considerar a introdução de uma lixeira de mesa. Antes de escolher, é importante confirmar o tamanho e o local de instalação. Para a organização sobre a mesa, veja também a organização de mesa para trabalho em casa; para o descarte de papéis, veja também a verificação antes de introduzir uma fragmentadora de papel. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao organizar o lixo ao redor da mesa, você pode considerar a introdução de uma lixeira de mesa. Antes de escolher, é importante confirmar o tamanho e o local de instalação. Para a organização sobre a mesa, veja também a organização de mesa para trabalho em casa; para o descarte de papéis, veja também a verificação antes de introduzir uma fragmentadora de papel. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

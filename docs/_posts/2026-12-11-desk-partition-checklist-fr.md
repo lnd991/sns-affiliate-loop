@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-partition-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous souhaitez délimiter l'espace autour de votre bureau, vous pouvez envisager l'installation d'un panneau de séparation pour bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour la façon de délimiter votre environnement de travail, consultez aussi « La concentration en télétravail » et, pour la disposition sur le bureau, « L'organisation du bureau en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous souhaitez délimiter l'espace autour de votre bureau, vous pouvez envisager l'installation d'un panneau de séparation pour bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour la façon de délimiter votre environnement de travail, consultez aussi « La concentration en télétravail » et, pour la disposition sur le bureau, « L'organisation du bureau en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

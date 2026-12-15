@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-El entorno de trabajo no queda terminado una sola vez al organizarlo. Cuando cambia la comodidad de la silla, se añade un monitor o cambia la ropa según la estación, la configuración que antes era adecuada deja de serlo. Aquí se organizan los puntos a comprobar al inspeccionarlo periódicamente. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+El entorno de trabajo no queda terminado una sola vez al organizarlo. Cuando cambia la comodidad de la silla, se añade un monitor o cambia la ropa según la estación, la configuración que antes era adecuada deja de serlo. Aquí se organizan los puntos a comprobar al inspeccionarlo periódicamente. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Silla y escritorio
 

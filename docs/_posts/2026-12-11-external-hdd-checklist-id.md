@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyimpan data seperti foto atau dokumen, Anda mungkin mempertimbangkan memasang HDD eksternal. Sebelum memilih, penting untuk memeriksa cakupan data yang akan disimpan dan cara koneksi. Untuk perbandingan penyimpanan eksternal, lihat juga panduan sebelum memasang SSD eksternal, dan untuk penanganan data di dalam komputer, lihat juga panduan pencadangan PC kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyimpan data seperti foto atau dokumen, Anda mungkin mempertimbangkan memasang HDD eksternal. Sebelum memilih, penting untuk memeriksa cakupan data yang akan disimpan dan cara koneksi. Untuk perbandingan penyimpanan eksternal, lihat juga panduan sebelum memasang SSD eksternal, dan untuk penanganan data di dalam komputer, lihat juga panduan pencadangan PC kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

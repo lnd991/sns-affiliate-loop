@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Marketing und Kundengewinnung bei Heimarbeit und im Nebenjob sind für das Wachstum eines Nebenjobs unverzichtbar. Wir zeigen Wege, wie Sie einen von zu Hause begonnenen Nebenjob ausbauen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Marketing und Kundengewinnung bei Heimarbeit und im Nebenjob sind für das Wachstum eines Nebenjobs unverzichtbar. Wir zeigen Wege, wie Sie einen von zu Hause begonnenen Nebenjob ausbauen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Grundprinzipien des Marketings
 

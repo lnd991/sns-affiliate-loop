@@ -8,7 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-073-home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Cet article contient de la publicité d'affiliation (liens produits).
 
 Lorsque vous travaillez à domicile en utilisant le Wi-Fi, vérifiez la gestion des terminaux connectés et les paramètres de chiffrement. Le réseau local sans fil servant d'alternative au câble, le contenu des communications risque d'être intercepté. Contrairement au bureau d'une entreprise, aucun responsable de l'équipement ne vient effectuer les vérifications : il s'agit donc d'une tâche pratique consistant à contrôler soi-même les paramètres.
 

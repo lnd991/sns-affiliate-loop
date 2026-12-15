@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda meletakkan keyboard di bawah meja, Anda mungkin mempertimbangkan penggunaan baki keyboard. Sebelum memilih, penting untuk memeriksa lokasi pemasangan dan tingginya. Untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja jarak jauh; untuk memeriksa lingkungan meja, lihat juga daftar periksa penataan lingkungan meja kerja jarak jauh. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda meletakkan keyboard di bawah meja, Anda mungkin mempertimbangkan penggunaan baki keyboard. Sebelum memilih, penting untuk memeriksa lokasi pemasangan dan tingginya. Untuk memilih perangkat input, lihat juga panduan mouse dan keyboard untuk kerja jarak jauh; untuk memeriksa lingkungan meja, lihat juga daftar periksa penataan lingkungan meja kerja jarak jauh. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

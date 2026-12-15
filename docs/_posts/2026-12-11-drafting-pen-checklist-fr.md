@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Comme le stylo de dessin technique sert à tracer des traits différents, notez d'abord quelles épaisseurs sont nécessaires, du trait fin au trait épais. Beaucoup de modèles se rechargent en encre pour durer longtemps ; vérifier le type d'encre et la procédure de recharge évite de paniquer si le trait s'éclaircit en cours d'usage. Pour la base qui permet de tracer des lignes droites, lisez les bases du dessin technique : la règle, et pour tracer des parallèles, lisez aussi les parallèles : l'équerre ; cela aide à choisir les épaisseurs. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Comme le stylo de dessin technique sert à tracer des traits différents, notez d'abord quelles épaisseurs sont nécessaires, du trait fin au trait épais. Beaucoup de modèles se rechargent en encre pour durer longtemps ; vérifier le type d'encre et la procédure de recharge évite de paniquer si le trait s'éclaircit en cours d'usage. Pour la base qui permet de tracer des lignes droites, lisez les bases du dessin technique : la règle, et pour tracer des parallèles, lisez aussi les parallèles : l'équerre ; cela aide à choisir les épaisseurs. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

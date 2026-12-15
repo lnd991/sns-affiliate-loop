@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous envisagez d'installer un projecteur, il est important de vérifier l'emplacement et la méthode de connexion avant de choisir. Pour la préparation autour de l'écran, voir aussi les vérifications avant l'installation d'un moniteur portable, et pour la préparation des connexions, les vérifications avant l'achat d'un câble HDMI. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envisagez d'installer un projecteur, il est important de vérifier l'emplacement et la méthode de connexion avant de choisir. Pour la préparation autour de l'écran, voir aussi les vérifications avant l'installation d'un moniteur portable, et pour la préparation des connexions, les vérifications avant l'achat d'un câble HDMI. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

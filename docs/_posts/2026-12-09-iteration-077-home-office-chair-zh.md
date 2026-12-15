@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-077-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
-在家工作时，长时间坐着会带来腰痛和姿势紊乱的风险。与办公室不同，由于没有设备管理人员来准备，需要使用者自己选择和设置椅子。这里根据日本厚生劳动省的信息设备作业劳动卫生指南，整理椅子的确认和设置方法。本中文版不包含日文版的联盟广告链接。
+在家工作时，长时间坐着会带来腰痛和姿势紊乱的风险。与办公室不同，由于没有设备管理人员来准备，需要使用者自己选择和设置椅子。这里根据日本厚生劳动省的信息设备作业劳动卫生指南，整理椅子的确认和设置方法。本文章包含联盟广告（产品链接）。
 
 ## 椅子的基本
 

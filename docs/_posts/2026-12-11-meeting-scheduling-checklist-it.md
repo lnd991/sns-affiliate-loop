@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
+affiliate_advertiser: "bookrun"
 ---
 
-Quando si lavora da casa, la pianificazione di riunioni con clienti e altre persone coinvolte può richiedere tempo. Se si stabiliscono in anticipo come proporre le date candidate e la procedura di verifica, è possibile ridurre il numero di scambi di messaggi. Per l'organizzazione della giornata consulta anche la gestione del tempo per il lavoro da casa, e per la registrazione delle interazioni con i clienti la gestione dei clienti per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si lavora da casa, la pianificazione di riunioni con clienti e altre persone coinvolte può richiedere tempo. Se si stabiliscono in anticipo come proporre le date candidate e la procedura di verifica, è possibile ridurre il numero di scambi di messaggi. Per l'organizzazione della giornata consulta anche la gestione del tempo per il lavoro da casa, e per la registrazione delle interazioni con i clienti la gestione dei clienti per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima di proporre le date candidate
 

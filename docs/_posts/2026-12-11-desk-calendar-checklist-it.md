@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se vuoi controllare la data alla scrivania, può capitare di valutare l'acquisto di un calendario da scrivania. Prima di scegliere è importante verificare dove metterlo e quanto grande è la visualizzazione. Per i dispositivi che mostrano l'ora consulta anche i controlli prima dell'acquisto di un orologio da scrivania, e per l'ordine intorno alla scrivania l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se vuoi controllare la data alla scrivania, può capitare di valutare l'acquisto di un calendario da scrivania. Prima di scegliere è importante verificare dove metterlo e quanto grande è la visualizzazione. Per i dispositivi che mostrano l'ora consulta anche i controlli prima dell'acquisto di un orologio da scrivania, e per l'ordine intorno alla scrivania l'articolo sull'organizzazione della scrivania per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

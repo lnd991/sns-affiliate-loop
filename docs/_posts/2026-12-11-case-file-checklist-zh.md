@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-随身携带文件时，有时需要选择能合上、不让内容物散开的款式。文件盒的易用性取决于扣具的种类和有无内隔板是否合适。归拢较薄文件的方法可参考透明文件夹的导入前确认，存放大量文件的方法可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本中文版不包含日文版的联盟广告链接。
+随身携带文件时，有时需要选择能合上、不让内容物散开的款式。文件盒的易用性取决于扣具的种类和有无内隔板是否合适。归拢较薄文件的方法可参考透明文件夹的导入前确认，存放大量文件的方法可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

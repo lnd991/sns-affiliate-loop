@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando usa un smartphone en videoconferencias o grabaciones, puede plantearse introducir un soporte. Antes de colocarlo, es importante comprobar el tipo de colocación y la disposición del cable de carga. Como referencia, consulte también la webcam para el teletrabajo y la comprobación del audio en videoconferencias. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando usa un smartphone en videoconferencias o grabaciones, puede plantearse introducir un soporte. Antes de colocarlo, es importante comprobar el tipo de colocación y la disposición del cable de carga. Como referencia, consulte también la webcam para el teletrabajo y la comprobación del audio en videoconferencias. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

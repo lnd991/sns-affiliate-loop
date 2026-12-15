@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Pour maintenir et améliorer la qualité de communication en télétravail, nous résumons les démarches administratives et les points à vérifier lorsque vous changez de ligne fibre optique. Un changement de fournisseur, du fournisseur actuel vers un nouveau fournisseur, peut rendre la ligne temporairement indisponible si les démarches sont mal effectuées ; une préparation préalable est donc importante. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour maintenir et améliorer la qualité de communication en télétravail, nous résumons les démarches administratives et les points à vérifier lorsque vous changez de ligne fibre optique. Un changement de fournisseur, du fournisseur actuel vers un nouveau fournisseur, peut rendre la ligne temporairement indisponible si les démarches sont mal effectuées ; une préparation préalable est donc importante. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Déroulement du changement
 

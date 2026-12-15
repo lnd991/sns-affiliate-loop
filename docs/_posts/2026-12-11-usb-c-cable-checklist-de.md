@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Bei der Verbindung und dem Laden von Geräten beeinflussen die Länge und die Ausrichtung der Anschlüsse eines USB-C-Kabels die Nutzbarkeit. Vor der Auswahl ist es wichtig, die verwendeten Geräte und die Entfernung zum Aufstellort zu prüfen. Zur Prüfung der Verbindungsumgebung lesen Sie auch die Checks vor der Anschaffung eines USB-C-Hubs, und zu Ladegeräten die Checks vor der Anschaffung eines USB-C-Ladegeräts. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Bei der Verbindung und dem Laden von Geräten beeinflussen die Länge und die Ausrichtung der Anschlüsse eines USB-C-Kabels die Nutzbarkeit. Vor der Auswahl ist es wichtig, die verwendeten Geräte und die Entfernung zum Aufstellort zu prüfen. Zur Prüfung der Verbindungsumgebung lesen Sie auch die Checks vor der Anschaffung eines USB-C-Hubs, und zu Ladegeräten die Checks vor der Anschaffung eines USB-C-Ladegeräts. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

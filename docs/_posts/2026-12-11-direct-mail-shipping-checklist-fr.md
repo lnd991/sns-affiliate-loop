@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
+affiliate_advertiser: "一括.jp"
 ---
 
-Si vous envoyez des courriers d'information en nombre, vous pouvez parfois confier l'envoi à un prestataire externe. Avant de commander, il est important de décider du type d'envoi, du traitement des données des destinataires et de la période d'envoi. Pour les informations par e-mail, reportez-vous également à la vérification avant l'utilisation d'un service d'envoi d'e-mails, et pour le stockage et l'envoi des produits, à la vérification avant l'utilisation d'un entrepôt logistique. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envoyez des courriers d'information en nombre, vous pouvez parfois confier l'envoi à un prestataire externe. Avant de commander, il est important de décider du type d'envoi, du traitement des données des destinataires et de la période d'envoi. Pour les informations par e-mail, reportez-vous également à la vérification avant l'utilisation d'un service d'envoi d'e-mails, et pour le stockage et l'envoi des produits, à la vérification avant l'utilisation d'un entrepôt logistique. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la commande
 

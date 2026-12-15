@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-126-home-office-data/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-在远程办公、副业的居家作业中，业务数据容易增加。通过系统管理数据，可以保持工作的效率和质量。本中文版不包含日文版的联盟广告链接。
+在远程办公、副业的居家作业中，业务数据容易增加。通过系统管理数据，可以保持工作的效率和质量。本文章包含联盟广告（产品链接）。
 
 ## 数据管理的基本原则
 

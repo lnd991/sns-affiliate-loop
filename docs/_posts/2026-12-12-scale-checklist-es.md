@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si pesa de antemano los documentos o paquetes que va a enviar, se ahorra el trabajo de añadir varios sellos o gastos de envío. En una balanza, la facilidad de uso cambia según si coinciden el peso de lo que medirá y la unidad mostrada, así que antes de colocarla anote qué va a pesar. Para organizar documentos, consulte también Antes de introducir sobres, y para enviar objetos frágiles, Antes de introducir sobres acolchados. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si pesa de antemano los documentos o paquetes que va a enviar, se ahorra el trabajo de añadir varios sellos o gastos de envío. En una balanza, la facilidad de uso cambia según si coinciden el peso de lo que medirá y la unidad mostrada, así que antes de colocarla anote qué va a pesar. Para organizar documentos, consulte también Antes de introducir sobres, y para enviar objetos frágiles, Antes de introducir sobres acolchados. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

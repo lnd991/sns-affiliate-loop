@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous envisagez d'installer une lampe de lecture, il est important de vérifier avant de choisir l'emplacement de fixation et le réglage de la luminosité. Selon la position où vous placez le livre, consultez également [les vérifications avant l'achat d'un lutrin](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/). Pour la conception de l'éclairage de l'ensemble du bureau, consultez également l'éclairage du bureau en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envisagez d'installer une lampe de lecture, il est important de vérifier avant de choisir l'emplacement de fixation et le réglage de la luminosité. Selon la position où vous placez le livre, consultez également [les vérifications avant l'achat d'un lutrin](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/). Pour la conception de l'éclairage de l'ensemble du bureau, consultez également l'éclairage du bureau en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

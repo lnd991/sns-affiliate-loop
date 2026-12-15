@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/drawer-organizer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-300.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H13VQPKC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在抽屉里分隔小物件时，可能会考虑引入抽屉收纳。选择之前，先确认放入的小物件范围与放置位置很重要。关于放置小物件的方法，请参考[桌面托盘的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)；关于书写工具的收纳，也请参考[笔盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/)。本中文版不包含日文版的联盟广告链接。
+在抽屉里分隔小物件时，可能会考虑引入抽屉收纳。选择之前，先确认放入的小物件范围与放置位置很重要。关于放置小物件的方法，请参考[桌面托盘的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)；关于书写工具的收纳，也请参考[笔盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

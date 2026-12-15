@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Nel lavoro secondario da casa, un sito web diventa la base da cui diffondere le informazioni. Qui riassumiamo il percorso che va dalla definizione di obiettivi e destinatari alla struttura delle pagine, fino alle revisioni dopo la pubblicazione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro secondario da casa, un sito web diventa la base da cui diffondere le informazioni. Qui riassumiamo il percorso che va dalla definizione di obiettivi e destinatari alla struttura delle pagine, fino alle revisioni dopo la pubblicazione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Scopo e impostazione della creazione del sito web
 

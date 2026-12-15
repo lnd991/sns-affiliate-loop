@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
+affiliate_advertiser: "いろぷり"
 ---
 
-Saat memesan bahan cetak seperti selebaran, Anda mungkin menggunakan layanan cetak daring. Sebelum memesan, penting untuk memutuskan cara menyiapkan data naskah dan cara memeriksa hasil cetak. Untuk cetak kartu tahun baru, lihat juga prosedur pemeriksaan cetak kartu tahun baru untuk keperluan kerja; untuk pemesanan kartu nama, lihat juga prosedur pemesanan kartu nama untuk keperluan kerja. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memesan bahan cetak seperti selebaran, Anda mungkin menggunakan layanan cetak daring. Sebelum memesan, penting untuk memutuskan cara menyiapkan data naskah dan cara memeriksa hasil cetak. Untuk cetak kartu tahun baru, lihat juga prosedur pemeriksaan cetak kartu tahun baru untuk keperluan kerja; untuk pemesanan kartu nama, lihat juga prosedur pemesanan kartu nama untuk keperluan kerja. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memesan
 

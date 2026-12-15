@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Lavorando da casa si passa più tempo davanti allo schermo e si tende a sentire più facilmente affaticamento e secchezza degli occhi. Gli occhiali con filtro per la luce blu sono una delle opzioni, ma a volte contano di più la distanza dallo schermo e il modo in cui si fanno le pause. Ecco alcuni metodi che si possono seguire senza sforzo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Lavorando da casa si passa più tempo davanti allo schermo e si tende a sentire più facilmente affaticamento e secchezza degli occhi. Gli occhiali con filtro per la luce blu sono una delle opzioni, ma a volte contano di più la distanza dallo schermo e il modo in cui si fanno le pause. Ecco alcuni metodi che si possono seguire senza sforzo. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Come scegliere gli occhiali con filtro per la luce blu
 

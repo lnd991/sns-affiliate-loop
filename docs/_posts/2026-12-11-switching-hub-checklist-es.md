@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si ha aumentado el número de equipos conectados por LAN por cable, puede plantearse introducir un conmutador de red. Antes de elegirlo, es importante comprobar el número de equipos que conectar y el lugar de colocación. Para preparar los cables, consulte también [Comprobaciones antes de instalar un cable LAN](/sns-affiliate-loop/es/2026/12/11/lan-cable-checklist/) y, para organizar las conexiones, [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si ha aumentado el número de equipos conectados por LAN por cable, puede plantearse introducir un conmutador de red. Antes de elegirlo, es importante comprobar el número de equipos que conectar y el lugar de colocación. Para preparar los cables, consulte también [Comprobaciones antes de instalar un cable LAN](/sns-affiliate-loop/es/2026/12/11/lan-cable-checklist/) y, para organizar las conexiones, [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

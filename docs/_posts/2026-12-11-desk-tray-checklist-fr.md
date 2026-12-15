@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez regrouper de petits objets sur votre bureau, vous pouvez envisager l'adoption d'un plateau de bureau. Avant de choisir, il est important de vérifier les objets à y ranger et l'emplacement. Pour l'organisation du bureau, consultez également le rangement du bureau en télétravail, et pour le rangement des instruments d'écriture, les [vérifications avant l'achat d'un porte-stylos](/sns-affiliate-loop/fr/2026/12/11/pen-holder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez regrouper de petits objets sur votre bureau, vous pouvez envisager l'adoption d'un plateau de bureau. Avant de choisir, il est important de vérifier les objets à y ranger et l'emplacement. Pour l'organisation du bureau, consultez également le rangement du bureau en télétravail, et pour le rangement des instruments d'écriture, les [vérifications avant l'achat d'un porte-stylos](/sns-affiliate-loop/fr/2026/12/11/pen-holder-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

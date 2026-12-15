@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/printer-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan tempat untuk meletakkan printer, Anda mungkin mempertimbangkan untuk memasang stand printer. Sebelum memilih, penting untuk memastikan ukuran printer yang akan diletakkan dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, lihat juga [pemeriksaan sebelum memasang mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/), dan untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum memasang kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyiapkan tempat untuk meletakkan printer, Anda mungkin mempertimbangkan untuk memasang stand printer. Sebelum memilih, penting untuk memastikan ukuran printer yang akan diletakkan dan tempat meletakkannya. Untuk penanganan dokumen yang tidak diperlukan, lihat juga [pemeriksaan sebelum memasang mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/), dan untuk penyimpanan dokumen, lihat juga [pemeriksaan sebelum memasang kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/graphics-tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-255.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si utiliza una tableta para dibujar o para introducir texto, es importante comprobar primero los equipos compatibles y el método de conexión. Antes de elegirla según el equipo que vaya a utilizar, consulte también la [comprobación antes de comprar una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/) y la [comprobación antes de comprar un lápiz stylus](/sns-affiliate-loop/es/2026/12/11/stylus-pen-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si utiliza una tableta para dibujar o para introducir texto, es importante comprobar primero los equipos compatibles y el método de conexión. Antes de elegirla según el equipo que vaya a utilizar, consulte también la [comprobación antes de comprar una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/) y la [comprobación antes de comprar un lápiz stylus](/sns-affiliate-loop/es/2026/12/11/stylus-pen-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

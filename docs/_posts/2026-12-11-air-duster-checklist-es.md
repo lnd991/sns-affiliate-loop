@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/air-duster-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-359.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-El polvo acumulado entre las teclas y en las salidas de ventilación puede ser difícil de quitar solo con un paño. Con un espray de aire, si decide antes dónde soplar y la dirección de la boquilla, es menos probable que se disperse alrededor. Para el cuidado del teclado también puede consultar [Antes de comprar una funda de teclado](/sns-affiliate-loop/es/2026/12/11/keyboard-cover-checklist/), y para limpiar alrededor del escritorio, Antes de comprar un limpiador de pantalla. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+El polvo acumulado entre las teclas y en las salidas de ventilación puede ser difícil de quitar solo con un paño. Con un espray de aire, si decide antes dónde soplar y la dirección de la boquilla, es menos probable que se disperse alrededor. Para el cuidado del teclado también puede consultar [Antes de comprar una funda de teclado](/sns-affiliate-loop/es/2026/12/11/keyboard-cover-checklist/), y para limpiar alrededor del escritorio, Antes de comprar un limpiador de pantalla. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando colleghi un dispositivo a un display, il tipo di connettore e la lunghezza del cavo HDMI influiscono sull'usabilità. Prima della scelta è importante verificare la distanza tra il dispositivo da collegare e la posizione. Per gli altri cavi consulta anche i controlli prima dell'acquisto di un cavo USB-C, e per l'ambiente di connessione i controlli prima dell'acquisto di un hub USB-C. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando colleghi un dispositivo a un display, il tipo di connettore e la lunghezza del cavo HDMI influiscono sull'usabilità. Prima della scelta è importante verificare la distanza tra il dispositivo da collegare e la posizione. Per gli altri cavi consulta anche i controlli prima dell'acquisto di un cavo USB-C, e per l'ambiente di connessione i controlli prima dell'acquisto di un hub USB-C. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

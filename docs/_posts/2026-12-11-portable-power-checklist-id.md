@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mengisi daya perangkat ketika listrik padam atau di luar ruangan, Anda mungkin mempertimbangkan power station portabel. Sebelum memilih, penting untuk memeriksa perangkat yang akan diisi daya dan tempat meletakkannya. Untuk menata sekitar sumber listrik, lihat juga sumber listrik dan stopkontak untuk bekerja dari rumah; untuk pilihan yang mudah dibawa, lihat juga pemeriksaan sebelum memakai power bank. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengisi daya perangkat ketika listrik padam atau di luar ruangan, Anda mungkin mempertimbangkan power station portabel. Sebelum memilih, penting untuk memeriksa perangkat yang akan diisi daya dan tempat meletakkannya. Untuk menata sekitar sumber listrik, lihat juga sumber listrik dan stopkontak untuk bekerja dari rumah; untuk pilihan yang mudah dibawa, lihat juga pemeriksaan sebelum memakai power bank. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum menggunakan
 

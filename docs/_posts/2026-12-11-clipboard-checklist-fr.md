@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour manipuler des documents en les fixant, on peut envisager l'adoption d'une planchette à pince. Avant de choisir, il est important de vérifier l'étendue des documents à fixer et leur taille. Pour le rangement des documents, consultez aussi la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/), et pour la façon de relier les documents, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour manipuler des documents en les fixant, on peut envisager l'adoption d'une planchette à pince. Avant de choisir, il est important de vérifier l'étendue des documents à fixer et leur taille. Pour le rangement des documents, consultez aussi la [vérification avant achat d'un porte-documents](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/), et pour la façon de relier les documents, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Para marcar documentos e ferramentas, você pode considerar a compra de um marcador permanente. Antes de escolher, é importante confirmar as superfícies a marcar e o local de guardar. Para verificações relacionadas, consulte também a [confirmação antes de comprar um marca-texto](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/) e a [confirmação antes de comprar uma caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para marcar documentos e ferramentas, você pode considerar a compra de um marcador permanente. Antes de escolher, é importante confirmar as superfícies a marcar e o local de guardar. Para verificações relacionadas, consulte também a [confirmação antes de comprar um marca-texto](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/) e a [confirmação antes de comprar uma caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

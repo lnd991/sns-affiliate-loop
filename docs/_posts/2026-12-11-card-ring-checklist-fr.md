@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour emporter un lot de cartes, les enfiler sur un anneau à cartes est une solution possible pour les regrouper. Avant l'achat, vérifiez si la taille des trous des cartes à regrouper correspond au diamètre de l'anneau. Pour ranger des trombones ou de petits objets, voyez la [vérification avant achat d'un boîtier à trombones](/sns-affiliate-loop/fr/2026/12/11/clip-case-checklist/), et pour serrer des liasses de papier, la [vérification avant adoption d'une pince double](/sns-affiliate-loop/fr/2026/12/11/binder-clip-checklist/) : la méthode de regroupement diffère. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour emporter un lot de cartes, les enfiler sur un anneau à cartes est une solution possible pour les regrouper. Avant l'achat, vérifiez si la taille des trous des cartes à regrouper correspond au diamètre de l'anneau. Pour ranger des trombones ou de petits objets, voyez la [vérification avant achat d'un boîtier à trombones](/sns-affiliate-loop/fr/2026/12/11/clip-case-checklist/), et pour serrer des liasses de papier, la [vérification avant adoption d'une pince double](/sns-affiliate-loop/fr/2026/12/11/binder-clip-checklist/) : la méthode de regroupement diffère. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

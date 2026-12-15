@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous mesurez un objet, vous pouvez envisager l'achat d'une règle. Avant de choisir, il est important de vérifier l'étendue de ce que vous mesurez et l'emplacement. Pour d'autres vérifications utiles, consultez aussi [vérification avant l'achat d'un massicot](/sns-affiliate-loop/fr/2026/12/11/paper-cutter-checklist/) et [vérification avant l'achat d'un carnet](/sns-affiliate-loop/fr/2026/12/11/notebook-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous mesurez un objet, vous pouvez envisager l'achat d'une règle. Avant de choisir, il est important de vérifier l'étendue de ce que vous mesurez et l'emplacement. Pour d'autres vérifications utiles, consultez aussi [vérification avant l'achat d'un massicot](/sns-affiliate-loop/fr/2026/12/11/paper-cutter-checklist/) et [vérification avant l'achat d'un carnet](/sns-affiliate-loop/fr/2026/12/11/notebook-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

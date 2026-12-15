@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Nel lavoro da casa e nel lavoro secondario, è importante il trattamento del sistema delle fatture (invoice) e delle spese. Proponiamo i punti da verificare ai fini fiscali. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro da casa e nel lavoro secondario, è importante il trattamento del sistema delle fatture (invoice) e delle spese. Proponiamo i punti da verificare ai fini fiscali. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Le basi del sistema delle fatture
 

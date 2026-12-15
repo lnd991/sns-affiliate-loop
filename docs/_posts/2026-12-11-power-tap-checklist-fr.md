@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/power-tap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-243.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous utilisez une multiprise autour de votre bureau, il est important de vérifier d'abord les appareils à brancher et l'emplacement avant de choisir. Si vous organisez les types et le nombre d'appareils à brancher ainsi que l'espace disponible pour l'emplacement, le choix en sera facilité. Pour la réflexion sur l'ensemble du câblage, reportez-vous à l'alimentation et aux prises au télétravail, et pour une autre approche de l'alimentation électrique, aux [points à vérifier avant l'achat d'une alimentation portable](/sns-affiliate-loop/fr/2026/12/11/portable-power-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous utilisez une multiprise autour de votre bureau, il est important de vérifier d'abord les appareils à brancher et l'emplacement avant de choisir. Si vous organisez les types et le nombre d'appareils à brancher ainsi que l'espace disponible pour l'emplacement, le choix en sera facilité. Pour la réflexion sur l'ensemble du câblage, reportez-vous à l'alimentation et aux prises au télétravail, et pour une autre approche de l'alimentation électrique, aux [points à vérifier avant l'achat d'une alimentation portable](/sns-affiliate-loop/fr/2026/12/11/portable-power-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

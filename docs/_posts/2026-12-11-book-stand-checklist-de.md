@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Bücher oder Unterlagen aufgeschlagen bearbeiten, kann die Anschaffung eines Buchständers infrage kommen. Vor der Auswahl ist es wichtig, die Größe der Unterlagen und den Standort auf dem Schreibtisch zu prüfen. Zur Platzierung rund um den Bildschirm lesen Sie auch die [Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/), und zum Lernfortschritt den Artikel über Lerngewohnheiten für Heimarbeit und Nebentätigkeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie Bücher oder Unterlagen aufgeschlagen bearbeiten, kann die Anschaffung eines Buchständers infrage kommen. Vor der Auswahl ist es wichtig, die Größe der Unterlagen und den Standort auf dem Schreibtisch zu prüfen. Zur Platzierung rund um den Bildschirm lesen Sie auch die [Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/), und zum Lernfortschritt den Artikel über Lerngewohnheiten für Heimarbeit und Nebentätigkeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

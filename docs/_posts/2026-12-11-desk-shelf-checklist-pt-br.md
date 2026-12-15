@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CBFB9CLL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando os objetos sobre a mesa aumentam, dá vontade de acrescentar uma prateleira e guardar na vertical. A utilidade da prateleira de mesa muda conforme o peso dos objetos e o método de instalação combinam com a mesa. Para armazenamento sobre a mesa, veja também o [guia do porta-canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-pot-checklist/); para a altura da tela, o [guia do suporte para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-riser-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando os objetos sobre a mesa aumentam, dá vontade de acrescentar uma prateleira e guardar na vertical. A utilidade da prateleira de mesa muda conforme o peso dos objetos e o método de instalação combinam com a mesa. Para armazenamento sobre a mesa, veja também o [guia do porta-canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-pot-checklist/); para a altura da tela, o [guia do suporte para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-riser-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

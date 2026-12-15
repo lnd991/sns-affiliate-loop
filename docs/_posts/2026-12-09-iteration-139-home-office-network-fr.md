@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-En télétravail, un dysfonctionnement de la ligne Internet mène directement à l'arrêt du travail. Les vidéoconférences et le partage de fichiers étant au centre des activités, ce sont « la continuité de la connexion » et « la possibilité de vérifier personnellement les réglages » qui constituent les critères de sélection, plutôt que la vitesse maximale. Nous organisons ici la façon de choisir une ligne Internet et la procédure de diagnostic lorsque des symptômes apparaissent. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail, un dysfonctionnement de la ligne Internet mène directement à l'arrêt du travail. Les vidéoconférences et le partage de fichiers étant au centre des activités, ce sont « la continuité de la connexion » et « la possibilité de vérifier personnellement les réglages » qui constituent les critères de sélection, plutôt que la vitesse maximale. Nous organisons ici la façon de choisir une ligne Internet et la procédure de diagnostic lorsque des symptômes apparaissent. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Critères de sélection de la ligne Internet
 

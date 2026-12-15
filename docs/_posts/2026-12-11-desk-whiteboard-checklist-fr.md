@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous organisez des notes ou des rendez-vous sur votre bureau, vous pouvez envisager d'installer un tableau blanc de bureau. Avant de choisir, il est important de vérifier l'emplacement et les instruments d'écriture. Pour l'agencement sur le bureau, référez-vous également à l'organisation du bureau en télétravail, et pour l'environnement d'écriture, à la vérification avant l'achat d'un support de livre. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous organisez des notes ou des rendez-vous sur votre bureau, vous pouvez envisager d'installer un tableau blanc de bureau. Avant de choisir, il est important de vérifier l'emplacement et les instruments d'écriture. Pour l'agencement sur le bureau, référez-vous également à l'organisation du bureau en télétravail, et pour l'environnement d'écriture, à la vérification avant l'achat d'un support de livre. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

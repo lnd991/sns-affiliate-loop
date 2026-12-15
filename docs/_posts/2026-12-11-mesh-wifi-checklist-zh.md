@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/mesh-wifi-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-251.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在家里或工作场所重新审视通信环境时，有时会考虑引入 Mesh Wi-Fi。在选择之前，确认放置位置和连接设备很重要。外围设备的连接方法请参考交换机的引入前确认，外出时的通信方式请参考[引入移动 Wi-Fi 路由器前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-wifi-router-checklist/)。本中文版不包含日文版的联盟广告链接。
+在家里或工作场所重新审视通信环境时，有时会考虑引入 Mesh Wi-Fi。在选择之前，确认放置位置和连接设备很重要。外围设备的连接方法请参考交换机的引入前确认，外出时的通信方式请参考[引入移动 Wi-Fi 路由器前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-wifi-router-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

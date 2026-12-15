@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour réunir une liasse de documents fins, on envisage parfois des trombones. Avant de choisir, il est important de vérifier le type de forme et le nombre de feuilles à attacher. Pour les grosses pinces, consultez aussi [la vérification avant l'achat de pinces double clip](/sns-affiliate-loop/fr/2026/12/11/binder-clip-checklist/), et pour ranger les trombones, [la vérification avant l'achat d'un boîtier à trombones](/sns-affiliate-loop/fr/2026/12/11/clip-case-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour réunir une liasse de documents fins, on envisage parfois des trombones. Avant de choisir, il est important de vérifier le type de forme et le nombre de feuilles à attacher. Pour les grosses pinces, consultez aussi [la vérification avant l'achat de pinces double clip](/sns-affiliate-loop/fr/2026/12/11/binder-clip-checklist/), et pour ranger les trombones, [la vérification avant l'achat d'un boîtier à trombones](/sns-affiliate-loop/fr/2026/12/11/clip-case-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

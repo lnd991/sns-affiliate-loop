@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous dessinez des figures, la possibilité de tracer droit un angle droit ou des lignes parallèles dépend de la façon dont vous appliquez l'instrument. Pour une équerre, la facilité d'utilisation change selon que les graduations sont lisibles ou non et que les angles concordent lorsque les deux pièces sont combinées. Pour un instrument qui mesure droit, consultez aussi [vérification avant l'achat d'une règle](/sns-affiliate-loop/fr/2026/12/11/ruler-checklist/), et pour un instrument qui mesure les angles, vérification avant l'achat d'un rapporteur. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous dessinez des figures, la possibilité de tracer droit un angle droit ou des lignes parallèles dépend de la façon dont vous appliquez l'instrument. Pour une équerre, la facilité d'utilisation change selon que les graduations sont lisibles ou non et que les angles concordent lorsque les deux pièces sont combinées. Pour un instrument qui mesure droit, consultez aussi [vérification avant l'achat d'une règle](/sns-affiliate-loop/fr/2026/12/11/ruler-checklist/), et pour un instrument qui mesure les angles, vérification avant l'achat d'un rapporteur. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

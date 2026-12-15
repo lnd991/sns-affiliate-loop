@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao usar lápis de cor para diferenciar anotações em cadernos ou colorir diagramas, você pode separar significados por cor e facilitar a revisão do conteúdo depois. Como muitas cores também deixam a escolha confusa, decida primeiro quais cores vai usar e só depois monte o conjunto. Para as ferramentas de ajuste do grafite, consulte também o guia de apontador de lápis; para as ferramentas de correção, o guia de borracha. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao usar lápis de cor para diferenciar anotações em cadernos ou colorir diagramas, você pode separar significados por cor e facilitar a revisão do conteúdo depois. Como muitas cores também deixam a escolha confusa, decida primeiro quais cores vai usar e só depois monte o conjunto. Para as ferramentas de ajuste do grafite, consulte também o guia de apontador de lápis; para as ferramentas de correção, o guia de borracha. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

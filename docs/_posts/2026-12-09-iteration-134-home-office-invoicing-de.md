@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Wenn die Geschäfte in einer Nebentätigkeit zunehmen, geraten die Zuordnung von Rechnungsstellung und Zahlungsbestätigung leicht in den Hintergrund. Ausbleibende Zahlungen, die erst nach Ablauf der Frist bemerkt werden, wirken sich nicht nur auf die Liquidität aus, sondern auch auf die Beziehung zu den Geschäftspartnern. Hier fassen wir zusammen, wie Sie Zahlungen pro Rechnung verfolgen und wie der Ablauf bei ausbleibender Zahlung aussieht. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn die Geschäfte in einer Nebentätigkeit zunehmen, geraten die Zuordnung von Rechnungsstellung und Zahlungsbestätigung leicht in den Hintergrund. Ausbleibende Zahlungen, die erst nach Ablauf der Frist bemerkt werden, wirken sich nicht nur auf die Liquidität aus, sondern auch auf die Beziehung zu den Geschäftspartnern. Hier fassen wir zusammen, wie Sie Zahlungen pro Rechnung verfolgen und wie der Ablauf bei ausbleibender Zahlung aussieht. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Grundprinzipien der Rechnungsverwaltung
 

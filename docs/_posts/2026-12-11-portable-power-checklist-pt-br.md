@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Para carregar aparelhos durante quedas de energia ou fora de casa, pode-se considerar a introdução de uma estação de energia portátil. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para organizar a parte elétrica, veja também o guia de energia e tomadas para home office; para opções portáteis, veja também a verificação prévia de power banks. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para carregar aparelhos durante quedas de energia ou fora de casa, pode-se considerar a introdução de uma estação de energia portátil. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para organizar a parte elétrica, veja também o guia de energia e tomadas para home office; para opções portáteis, veja também a verificação prévia de power banks. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a verificar antes de introduzir
 

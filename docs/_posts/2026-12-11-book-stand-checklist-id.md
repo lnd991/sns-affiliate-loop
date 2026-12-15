@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat membuka buku atau bahan bacaan untuk bekerja, Anda mungkin mempertimbangkan untuk memakai book stand. Sebelum memilih, penting untuk memeriksa ukuran bahan yang akan diletakkan dan tempatnya di atas meja. Untuk penempatan di sekitar layar, Anda bisa merujuk ke panduan penyangga ponsel; untuk cara belajar, ke kebiasaan belajar untuk kerja jarak jauh dan pekerjaan sampingan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membuka buku atau bahan bacaan untuk bekerja, Anda mungkin mempertimbangkan untuk memakai book stand. Sebelum memilih, penting untuk memeriksa ukuran bahan yang akan diletakkan dan tempatnya di atas meja. Untuk penempatan di sekitar layar, Anda bisa merujuk ke panduan penyangga ponsel; untuk cara belajar, ke kebiasaan belajar untuk kerja jarak jauh dan pekerjaan sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

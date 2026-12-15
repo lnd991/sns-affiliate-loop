@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-As despesas do trabalho em casa são avaliadas pelo critério de «terem sido necessárias para o trabalho». Ainda assim, os custos de casa misturam vida pessoal e trabalho. Com base nas informações da Agência Nacional de Impostos do Japão (NTA), organizo o tratamento de PC, mesa e telecomunicações. Esta edição em português não inclui o link de afiliado da edição japonesa.
+As despesas do trabalho em casa são avaliadas pelo critério de «terem sido necessárias para o trabalho». Ainda assim, os custos de casa misturam vida pessoal e trabalho. Com base nas informações da Agência Nacional de Impostos do Japão (NTA), organizo o tratamento de PC, mesa e telecomunicações. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## 1. Noções básicas de despesas necessárias
 

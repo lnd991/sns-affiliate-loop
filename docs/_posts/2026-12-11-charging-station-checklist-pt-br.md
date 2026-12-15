@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao carregar vários aparelhos de uma vez, você pode considerar a instalação de uma estação de carregamento. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para carregamento por cabo, veja também o guia do carregador USB-C; para carregamento por indução, veja também o guia da [base de carregamento por indução](/sns-affiliate-loop/pt-br/2026/12/11/wireless-charger-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao carregar vários aparelhos de uma vez, você pode considerar a instalação de uma estação de carregamento. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para carregamento por cabo, veja também o guia do carregador USB-C; para carregamento por indução, veja também o guia da [base de carregamento por indução](/sns-affiliate-loop/pt-br/2026/12/11/wireless-charger-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous placez votre clavier sous le bureau, vous pouvez envisager l'installation d'un plateau de clavier. Avant de choisir, il est important de vérifier l'emplacement de montage et la hauteur. Pour le choix des périphériques de saisie, reportez-vous à la souris et au clavier pour le télétravail, et pour l'aménagement de l'espace de bureau, à la liste de contrôle pour aménager l'espace de bureau à domicile également. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous placez votre clavier sous le bureau, vous pouvez envisager l'installation d'un plateau de clavier. Avant de choisir, il est important de vérifier l'emplacement de montage et la hauteur. Pour le choix des périphériques de saisie, reportez-vous à la souris et au clavier pour le télétravail, et pour l'aménagement de l'espace de bureau, à la liste de contrôle pour aménager l'espace de bureau à domicile également. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/wireless-pointer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-236.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika koneksi pointer terputus atau dayanya habis saat bekerja, pekerjaan mudah terhenti. Sebelum memilih, penting untuk memeriksa cara koneksi dan cara pengisian daya. Untuk pemeriksaan seputar rapat web, lihat juga «Pemeriksaan audio rapat web»; untuk pengaturan kamera, lihat juga «Webcam kerja dari rumah». Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika koneksi pointer terputus atau dayanya habis saat bekerja, pekerjaan mudah terhenti. Sebelum memilih, penting untuk memeriksa cara koneksi dan cara pengisian daya. Untuk pemeriksaan seputar rapat web, lihat juga «Pemeriksaan audio rapat web»; untuk pengaturan kamera, lihat juga «Webcam kerja dari rumah». Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipakai
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
+affiliate_advertiser: "める配くん"
 ---
 
-Nell'attività da casa o nel lavoro secondario può capitare di inviare comunicazioni a lettori e clienti via email. Prima di usare l'invio di email è importante verificare la provenienza della lista dei destinatari, come si raccoglie il consenso e la procedura di disiscrizione. Per la pianificazione delle comunicazioni consulta anche come procedere con il marketing dei contenuti, e per la registrazione delle risposte ai clienti la gestione dei clienti nel lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nell'attività da casa o nel lavoro secondario può capitare di inviare comunicazioni a lettori e clienti via email. Prima di usare l'invio di email è importante verificare la provenienza della lista dei destinatari, come si raccoglie il consenso e la procedura di disiscrizione. Per la pianificazione delle comunicazioni consulta anche come procedere con il marketing dei contenuti, e per la registrazione delle risposte ai clienti la gestione dei clienti nel lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'uso
 

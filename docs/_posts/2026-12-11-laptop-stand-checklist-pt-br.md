@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/laptop-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-183.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao usar o notebook na mesa, a posição da tela muda conforme o formato de apoio. Antes de usar um suporte, é importante confirmar o tipo de apoio, a altura e a dissipação de calor. Para a disposição da iluminação, veja também o guia de iluminação para trabalho em casa; para montar todo o ambiente de trabalho, veja também o guia de planejamento geral do ambiente de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao usar o notebook na mesa, a posição da tela muda conforme o formato de apoio. Antes de usar um suporte, é importante confirmar o tipo de apoio, a altura e a dissipação de calor. Para a disposição da iluminação, veja também o guia de iluminação para trabalho em casa; para montar todo o ambiente de trabalho, veja também o guia de planejamento geral do ambiente de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

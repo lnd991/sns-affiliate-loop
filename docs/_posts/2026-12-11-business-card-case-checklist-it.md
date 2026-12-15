@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Prima di scegliere un portabiglietti da visita è importante verificare quali biglietti inserire e dove conservarli. Per l'ordine dei biglietti da visita consulta anche la procedura per ordinare biglietti da visita professionali, e per la conservazione dei documenti i controlli prima di introdurre una custodia per documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Prima di scegliere un portabiglietti da visita è importante verificare quali biglietti inserire e dove conservarli. Per l'ordine dei biglietti da visita consulta anche la procedura per ordinare biglietti da visita professionali, e per la conservazione dei documenti i controlli prima di introdurre una custodia per documenti. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

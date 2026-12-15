@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/external-ssd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-197.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan tempat penyimpanan data pekerjaan, Anda mungkin mempertimbangkan untuk memasang SSD eksternal. Sebelum memilih, penting untuk memeriksa port koneksi dan cakupan data yang akan disimpan. Untuk prosedur pencadangan, lihat juga panduan pencadangan dan pemulihan PC; untuk tujuan penyimpanan jaringan, lihat juga panduan pemeriksaan sebelum memasang NAS rumahan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyiapkan tempat penyimpanan data pekerjaan, Anda mungkin mempertimbangkan untuk memasang SSD eksternal. Sebelum memilih, penting untuk memeriksa port koneksi dan cakupan data yang akan disimpan. Untuk prosedur pencadangan, lihat juga panduan pencadangan dan pemulihan PC; untuk tujuan penyimpanan jaringan, lihat juga panduan pemeriksaan sebelum memasang NAS rumahan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

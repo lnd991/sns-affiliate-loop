@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在家办公的桌面周围，可能会考虑导入桌面加湿器。在放置之前，请务必确认放置位置和供水方法、保养频率。照明的配置是“在家办公的照明”，作业环境整体的组装是“在家办公的作业环境综合设计”，也请参考这些内容。本中文版不包含日文版的联盟广告链接。
+在家办公的桌面周围，可能会考虑导入桌面加湿器。在放置之前，请务必确认放置位置和供水方法、保养频率。照明的配置是“在家办公的照明”，作业环境整体的组装是“在家办公的作业环境综合设计”，也请参考这些内容。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认项目
 

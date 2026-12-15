@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous conservez vos documents en liasses épaisses, il est plus facile de choisir en examinant d'abord le mécanisme de reliure et la rigidité de la couverture d'une chemise à plat. Comme le mécanisme plat insère les documents les uns sur les autres, déterminez l'épaisseur et l'étendue des documents à relier avant de chercher un modèle adapté. Les vérifications associées sont aussi récapitulées dans [Classeur avant l'achat](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/) et [Porte-vues transparent avant l'achat](/sns-affiliate-loop/fr/2026/12/11/clear-book-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous conservez vos documents en liasses épaisses, il est plus facile de choisir en examinant d'abord le mécanisme de reliure et la rigidité de la couverture d'une chemise à plat. Comme le mécanisme plat insère les documents les uns sur les autres, déterminez l'épaisseur et l'étendue des documents à relier avant de chercher un modèle adapté. Les vérifications associées sont aussi récapitulées dans [Classeur avant l'achat](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/) et [Porte-vues transparent avant l'achat](/sns-affiliate-loop/fr/2026/12/11/clear-book-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

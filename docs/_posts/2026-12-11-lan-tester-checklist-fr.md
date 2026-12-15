@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez vérifier la continuité des câbles LAN, vous pouvez envisager d'acheter un testeur LAN. Avant de choisir, il est important de vérifier l'étendue des câbles à contrôler et la méthode de connexion. Pour préparer les câbles, reportez-vous aux vérifications avant l'achat d'un câble LAN, et pour organiser les connexions, reportez-vous aux vérifications avant l'achat d'un commutateur réseau. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez vérifier la continuité des câbles LAN, vous pouvez envisager d'acheter un testeur LAN. Avant de choisir, il est important de vérifier l'étendue des câbles à contrôler et la méthode de connexion. Pour préparer les câbles, reportez-vous aux vérifications avant l'achat d'un câble LAN, et pour organiser les connexions, reportez-vous aux vérifications avant l'achat d'un commutateur réseau. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

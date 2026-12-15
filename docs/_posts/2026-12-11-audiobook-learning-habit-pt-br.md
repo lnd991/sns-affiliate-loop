@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
+affiliate_advertiser: "Audible"
 ---
 
-Os audiolivros são uma forma de ouvir o conteúdo de um livro durante deslocamentos ou entre tarefas. Para não terminar apenas ouvindo, vale definir o tempo de escuta e a forma de anotar, o que facilita usar o conteúdo no trabalho. Para o hábito de leitura em papel ou digital, veja também como continuar aprendendo com livros digitais; para o plano de estudos, veja também o plano de estudos para home office. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Os audiolivros são uma forma de ouvir o conteúdo de um livro durante deslocamentos ou entre tarefas. Para não terminar apenas ouvindo, vale definir o tempo de escuta e a forma de anotar, o que facilita usar o conteúdo no trabalho. Para o hábito de leitura em papel ou digital, veja também como continuar aprendendo com livros digitais; para o plano de estudos, veja também o plano de estudos para home office. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a verificar antes de ouvir
 

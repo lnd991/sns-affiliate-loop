@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando os cabos ficam espalhados sobre a mesa, você pode considerar a introdução de um organizador de cabos. Antes de escolher, é importante confirmar o escopo dos cabos a fixar e o local. Para o posicionamento ao redor do carregamento, veja também a checklist de estação de carregamento; para a escolha de cabos, veja também a [checklist do cabo USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-cable-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando os cabos ficam espalhados sobre a mesa, você pode considerar a introdução de um organizador de cabos. Antes de escolher, é importante confirmar o escopo dos cabos a fixar e o local. Para o posicionamento ao redor do carregamento, veja também a checklist de estação de carregamento; para a escolha de cabos, veja também a [checklist do cabo USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-cable-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

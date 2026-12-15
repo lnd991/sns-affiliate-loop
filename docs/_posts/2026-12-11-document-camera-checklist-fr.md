@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour filmer des documents ou des objets vers l'écran, on envisage parfois une caméra de documents. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour le choix des appareils à connecter, consultez aussi « Webcam pour le télétravail », et pour préparer la lecture de documents, [Scanner avant l'achat](/sns-affiliate-loop/fr/2026/12/11/scanner-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour filmer des documents ou des objets vers l'écran, on envisage parfois une caméra de documents. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour le choix des appareils à connecter, consultez aussi « Webcam pour le télétravail », et pour préparer la lecture de documents, [Scanner avant l'achat](/sns-affiliate-loop/fr/2026/12/11/scanner-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

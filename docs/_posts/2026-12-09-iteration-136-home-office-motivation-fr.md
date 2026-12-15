@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dans le travail à domicile, y compris les activités annexes, le maintien de la motivation et la continuité déterminent les résultats. Contrairement au bureau, l'auto-gestion relève entièrement de votre responsabilité, il est donc important de mettre en place des mécanismes pour maintenir la motivation. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Dans le travail à domicile, y compris les activités annexes, le maintien de la motivation et la continuité déterminent les résultats. Contrairement au bureau, l'auto-gestion relève entièrement de votre responsabilité, il est donc important de mettre en place des mécanismes pour maintenir la motivation. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de base du maintien de la motivation
 

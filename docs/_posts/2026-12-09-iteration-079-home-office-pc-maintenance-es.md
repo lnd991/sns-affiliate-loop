@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Cuando usa un PC de trabajo desde casa, las actualizaciones del sistema operativo y del software son importantes como medida de seguridad. En especial, después del fin del soporte de Windows 10, es necesario migrar a Windows 11 y comprobar las actualizaciones. Aquí se organiza el procedimiento de actualización del PC en el teletrabajo basándose en la situación de soporte y la política de actualizaciones de Microsoft. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando usa un PC de trabajo desde casa, las actualizaciones del sistema operativo y del software son importantes como medida de seguridad. En especial, después del fin del soporte de Windows 10, es necesario migrar a Windows 11 y comprobar las actualizaciones. Aquí se organiza el procedimiento de actualización del PC en el teletrabajo basándose en la situación de soporte y la política de actualizaciones de Microsoft. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Actualización del sistema operativo y fin del soporte
 

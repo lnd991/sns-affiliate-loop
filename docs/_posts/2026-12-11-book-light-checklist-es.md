@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si se plantea instalar una luz de lectura, antes de elegirla es importante comprobar el lugar de instalación y el ajuste de la luminosidad. Según la posición en la que coloque el libro, consulte también las [comprobaciones antes de introducir un atril para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Para la iluminación de todo el escritorio, consulte también la iluminación del escritorio para el trabajo desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si se plantea instalar una luz de lectura, antes de elegirla es importante comprobar el lugar de instalación y el ajuste de la luminosidad. Según la posición en la que coloque el libro, consulte también las [comprobaciones antes de introducir un atril para libros](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Para la iluminación de todo el escritorio, consulte también la iluminación del escritorio para el trabajo desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

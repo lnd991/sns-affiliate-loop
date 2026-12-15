@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-居家工作时，开始工作和结束工作的分界容易变得模糊。如果事先决定工作的开始方式和结束方式，就更容易切换到专注状态，也能减少拖拖拉拉持续工作的时间。本文整理可以无负担持续下去的习惯。本中文版不包含日文版的联盟广告链接。
+居家工作时，开始工作和结束工作的分界容易变得模糊。如果事先决定工作的开始方式和结束方式，就更容易切换到专注状态，也能减少拖拖拉拉持续工作的时间。本文整理可以无负担持续下去的习惯。本文章包含联盟广告（产品链接）。
 
 ## 工作开始前
 

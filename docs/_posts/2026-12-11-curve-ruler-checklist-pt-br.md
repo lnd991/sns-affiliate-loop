@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/curve-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Há situações em que se desenha à mão uma curva que não se consegue com linha reta, como em mapas ou gráficos. Com a régua curva, ao definir a posição de encosto antes de traçar a linha, as emendas ficam mais suaves. Para o instrumento de traçar linhas retas, consulte também a verificação antes de adotar a régua; para o instrumento de conferir ângulos, consulte também a verificação antes de adotar o esquadro. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Há situações em que se desenha à mão uma curva que não se consegue com linha reta, como em mapas ou gráficos. Com a régua curva, ao definir a posição de encosto antes de traçar a linha, as emendas ficam mais suaves. Para o instrumento de traçar linhas retas, consulte também a verificação antes de adotar a régua; para o instrumento de conferir ângulos, consulte também a verificação antes de adotar o esquadro. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-En télétravail, les câbles de l'ordinateur, du moniteur, de l'imprimante, des haut-parleurs et d'autres équipements augmentent, et le bureau et l'espace au sol se dérangent facilement. Les câbles emmêlés nuisent non seulement à l'apparence, mais accumulent aussi facilement la poussière et peuvent faire trébucher. Nous présentons ici une façon de penser pour organiser les câbles sans forcer. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail, les câbles de l'ordinateur, du moniteur, de l'imprimante, des haut-parleurs et d'autres équipements augmentent, et le bureau et l'espace au sol se dérangent facilement. Les câbles emmêlés nuisent non seulement à l'apparence, mais accumulent aussi facilement la poussière et peuvent faire trébucher. Nous présentons ici une façon de penser pour organiser les câbles sans forcer. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Tout d'abord, définir les priorités
 

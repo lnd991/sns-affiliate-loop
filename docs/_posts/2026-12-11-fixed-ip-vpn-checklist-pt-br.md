@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/fixed-ip-vpn-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-170.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CDXOVM+7QW+2BF1KI"
+affiliate_advertiser: "インターリンク専用VPN"
 ---
 
-Ao se conectar remotamente aos equipamentos de casa, considera-se o uso de IP fixo ou VPN dedicada. Antes de contratar, é importante confirmar o equipamento de destino da conexão, a combinação com a linha e a forma de gerenciar as credenciais. Para a confirmação de uma VPN comum, consulte também o procedimento de confirmação para uso de VPN em trabalho remoto; para a introdução de um NAS em casa, consulte também a confirmação antes da introdução de NAS em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao se conectar remotamente aos equipamentos de casa, considera-se o uso de IP fixo ou VPN dedicada. Antes de contratar, é importante confirmar o equipamento de destino da conexão, a combinação com a linha e a forma de gerenciar as credenciais. Para a confirmação de uma VPN comum, consulte também o procedimento de confirmação para uso de VPN em trabalho remoto; para a introdução de um NAS em casa, consulte também a confirmação antes da introdução de NAS em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

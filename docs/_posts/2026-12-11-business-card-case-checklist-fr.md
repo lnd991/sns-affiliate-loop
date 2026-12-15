@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Avant de choisir un porte-cartes de visite, il est important de vérifier les cartes à ranger et le lieu de conservation. Pour la commande de cartes de visite, consultez également la procédure de commande de cartes de visite professionnelles, et pour la conservation des documents, la vérification avant l'achat d'un porte-documents. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Avant de choisir un porte-cartes de visite, il est important de vérifier les cartes à ranger et le lieu de conservation. Pour la commande de cartes de visite, consultez également la procédure de commande de cartes de visite professionnelles, et pour la conservation des documents, la vérification avant l'achat d'un porte-documents. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

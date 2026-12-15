@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在把文件束在一起整理时，有时会考虑引入双夹。选择之前，先确认要整理的文件范围和放置位置很重要。夹子的收纳可参考夹子盒的导入前确认，固定文件的方法也可参考订书机的导入前确认。本中文版不包含日文版的联盟广告链接。
+在把文件束在一起整理时，有时会考虑引入双夹。选择之前，先确认要整理的文件范围和放置位置很重要。夹子的收纳可参考夹子盒的导入前确认，固定文件的方法也可参考订书机的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

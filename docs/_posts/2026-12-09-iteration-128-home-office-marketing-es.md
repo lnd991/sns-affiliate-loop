@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-El marketing y la captación de clientes en el trabajo en casa y el trabajo secundario son indispensables para el crecimiento del trabajo secundario. Proponemos métodos para ampliar un trabajo secundario iniciado en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+El marketing y la captación de clientes en el trabajo en casa y el trabajo secundario son indispensables para el crecimiento del trabajo secundario. Proponemos métodos para ampliar un trabajo secundario iniciado en casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Principios básicos del marketing
 

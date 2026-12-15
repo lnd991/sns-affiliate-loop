@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/stopwatch-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-443.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-一个任务或一个学习阶段究竟花了多久，往往要等结束才清楚。秒表既能从开始到停止原样计时，也能保留每一段的计时，因此事后可以回顾预估与实际的差距。若想把计下的时间用于养成习惯，可配合阅读[居家办公与副业的学习习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-114-home-office-learning/)和[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)，会更容易决定记录的用途。本中文版不包含日文版的联盟广告链接。
+一个任务或一个学习阶段究竟花了多久，往往要等结束才清楚。秒表既能从开始到停止原样计时，也能保留每一段的计时，因此事后可以回顾预估与实际的差距。若想把计下的时间用于养成习惯，可配合阅读[居家办公与副业的学习习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-114-home-office-learning/)和[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)，会更容易决定记录的用途。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

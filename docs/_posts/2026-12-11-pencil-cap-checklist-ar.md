@@ -8,9 +8,12 @@ lang: ar
 permalink: /ar/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-عند وضع قلم رصاص مبري في المقلمة، قد ينكسر السن أو يتسخ. ويختلف ثبات تثبيت غطاء قلم الرصاص بحسب توافقه مع سُمك القلم. راجع أيضًا اختيار القلم في [«التحقق قبل إدخال قلم الرصاص»](/sns-affiliate-loop/ar/2026/12/11/pencil-checklist/)، وأداة البري في [«التحقق قبل إدخال مبراة الأقلام»](/sns-affiliate-loop/ar/2026/12/11/pencil-sharpener-checklist/). لا تتضمن هذه النسخة العربية رابط التسويق التابع للنسخة اليابانية.
+عند وضع قلم رصاص مبري في المقلمة، قد ينكسر السن أو يتسخ. ويختلف ثبات تثبيت غطاء قلم الرصاص بحسب توافقه مع سُمك القلم. راجع أيضًا اختيار القلم في [«التحقق قبل إدخال قلم الرصاص»](/sns-affiliate-loop/ar/2026/12/11/pencil-checklist/)، وأداة البري في [«التحقق قبل إدخال مبراة الأقلام»](/sns-affiliate-loop/ar/2026/12/11/pencil-sharpener-checklist/). تحتوي هذه المقالة على إعلانات تابعة (روابط منتجات).
 
 ## عناصر التحقق قبل الإدخال
 

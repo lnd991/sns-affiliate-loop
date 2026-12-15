@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
+affiliate_advertiser: "名刺通販ドットコム"
 ---
 
-Pour les cartes de visite professionnelles, une erreur dans les informations ou un défaut dans les données à imprimer impose de les refaire. Si vous déterminez à l'avance les points à vérifier avant la commande, vous pourrez gérer plus facilement l'épreuve et les délais. La procédure de commande de produits imprimés est également traitée dans [Impression des cartes de Nouvel An professionnelles](/sns-affiliate-loop/fr/2026/12/11/business-new-year-card-printing/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour les cartes de visite professionnelles, une erreur dans les informations ou un défaut dans les données à imprimer impose de les refaire. Si vous déterminez à l'avance les points à vérifier avant la commande, vous pourrez gérer plus facilement l'épreuve et les délais. La procédure de commande de produits imprimés est également traitée dans [Impression des cartes de Nouvel An professionnelles](/sns-affiliate-loop/fr/2026/12/11/business-new-year-card-printing/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la commande
 

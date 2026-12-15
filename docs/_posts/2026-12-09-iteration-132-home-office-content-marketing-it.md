@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Nella pubblicazione di contenuti per il lavoro secondario, più della quantità conta restringere «a chi e a quale problema» si risponde, e questo rende più facile continuare. Se il tema è vago, si finisce per stancarsi ogni volta che si cercano nuovi argomenti. Qui riassumiamo come raccogliere i temi di pubblicazione dai registri del lavoro svolto e come trasformarli in un piano di aggiornamento sostenibile. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nella pubblicazione di contenuti per il lavoro secondario, più della quantità conta restringere «a chi e a quale problema» si risponde, e questo rende più facile continuare. Se il tema è vago, si finisce per stancarsi ogni volta che si cercano nuovi argomenti. Qui riassumiamo come raccogliere i temi di pubblicazione dai registri del lavoro svolto e come trasformarli in un piano di aggiornamento sostenibile. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Principi di base del content marketing
 

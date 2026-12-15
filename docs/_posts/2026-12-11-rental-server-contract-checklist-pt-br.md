@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
+affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-Ao abrir o site de uma atividade paralela, junto com a obtenção do domínio, confirme as condições de contrato do servidor de hospedagem onde o site será instalado. Para os itens a confirmar sobre o próprio site, veja o guia de verificação antes de abrir um site para atividade paralela; para os passos de obtenção de domínio, veja o guia de obtenção de domínio para o site da atividade paralela. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao abrir o site de uma atividade paralela, junto com a obtenção do domínio, confirme as condições de contrato do servidor de hospedagem onde o site será instalado. Para os itens a confirmar sobre o próprio site, veja o guia de verificação antes de abrir um site para atividade paralela; para os passos de obtenção de domínio, veja o guia de obtenção de domínio para o site da atividade paralela. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do contrato
 

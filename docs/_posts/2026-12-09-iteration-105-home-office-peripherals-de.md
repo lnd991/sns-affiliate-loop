@@ -8,6 +8,9 @@ lang: de
 permalink: /de/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
 Maus, Tastatur, externes Laufwerk, Kamera – je mehr Peripheriegeräte, desto mehr Kabel. Ein USB-Hub bündelt die Anschlüsse, aber eine falsche Auswahl führt zu Unannehmlichkeiten wie zu geringer Geschwindigkeit oder fehlender Ladung. Hier fassen wir die Schritte zum Ordnen und die Prüfpunkte für einen Hub zusammen.
@@ -45,7 +48,7 @@ Für Details zur Verkabelung lesen Sie den Artikel zur Kabelordnung, für die Pr
 - Auch den Standard der anzuschließenden Geräte prüfen
 - Kabel mit Wanne und Clips bündeln und den Fußbereich sicher halten
 
-Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Quellen
 

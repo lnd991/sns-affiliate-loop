@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Para fotografiar o grabar, puede plantearse introducir un trípode para smartphone. Antes de elegirlo, es importante comprobar la forma de colocación y el ajuste de la altura. Para la colocación sobre el escritorio, consulte también las [comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/), y para el entorno de grabación, consulte también la webcam para el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Para fotografiar o grabar, puede plantearse introducir un trípode para smartphone. Antes de elegirlo, es importante comprobar la forma de colocación y el ajuste de la altura. Para la colocación sobre el escritorio, consulte también las [comprobaciones antes de introducir un soporte para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/), y para el entorno de grabación, consulte también la webcam para el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

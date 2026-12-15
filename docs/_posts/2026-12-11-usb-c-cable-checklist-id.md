@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan atau mengisi daya perangkat, panjang kabel USB-C dan arah konektor memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang digunakan dan tempat meletakkannya. Untuk pemeriksaan lingkungan koneksi, lihat juga pemeriksaan sebelum memakai hub USB-C; untuk pemeriksaan pengisi daya, lihat juga pemeriksaan sebelum memakai pengisi daya USB-C. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menghubungkan atau mengisi daya perangkat, panjang kabel USB-C dan arah konektor memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang digunakan dan tempat meletakkannya. Untuk pemeriksaan lingkungan koneksi, lihat juga pemeriksaan sebelum memakai hub USB-C; untuk pemeriksaan pengisi daya, lihat juga pemeriksaan sebelum memakai pengisi daya USB-C. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum dipakai
 

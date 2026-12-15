@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-In caso di interruzione di corrente o quando ci si trova fuori casa e bisogna caricare dei dispositivi, può capitare di valutare l'acquisto di una stazione di alimentazione portatile. Prima della scelta è importante verificare i dispositivi da caricare e il luogo in cui collocarla. Per sistemare l'area intorno all'alimentazione puoi consultare anche Alimentazione e prese per il lavoro da casa, e per le opzioni portatili anche Controlli prima di acquistare un power bank. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+In caso di interruzione di corrente o quando ci si trova fuori casa e bisogna caricare dei dispositivi, può capitare di valutare l'acquisto di una stazione di alimentazione portatile. Prima della scelta è importante verificare i dispositivi da caricare e il luogo in cui collocarla. Per sistemare l'area intorno all'alimentazione puoi consultare anche Alimentazione e prese per il lavoro da casa, e per le opzioni portatili anche Controlli prima di acquistare un power bank. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

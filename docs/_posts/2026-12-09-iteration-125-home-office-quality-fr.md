@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-125-home-office-quality/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Pour le travail à domicile et les activités annexes effectués depuis le domicile, la gestion de la qualité est importante. Voici une proposition de méthode de gestion de la qualité pour protéger les résultats du travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour le travail à domicile et les activités annexes effectués depuis le domicile, la gestion de la qualité est importante. Voici une proposition de méthode de gestion de la qualité pour protéger les résultats du travail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de base de la gestion de la qualité
 

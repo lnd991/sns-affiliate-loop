@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si no quiere tratar con el cable del teclado, puede plantearse introducir un teclado inalámbrico. Antes de elegirlo, es importante confirmar el método de conexión y el lugar de colocación. Para ajustar la colocación, consulte también las comprobaciones previas a la introducción de una bandeja para teclado; para proteger el teclado, consulte también [las comprobaciones previas a la compra de una cubierta para teclado](/sns-affiliate-loop/es/2026/12/11/keyboard-cover-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si no quiere tratar con el cable del teclado, puede plantearse introducir un teclado inalámbrico. Antes de elegirlo, es importante confirmar el método de conexión y el lugar de colocación. Para ajustar la colocación, consulte también las comprobaciones previas a la introducción de una bandeja para teclado; para proteger el teclado, consulte también [las comprobaciones previas a la compra de una cubierta para teclado](/sns-affiliate-loop/es/2026/12/11/keyboard-cover-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

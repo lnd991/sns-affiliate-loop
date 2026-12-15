@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-116-home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Con la consolidación del teletrabajo, el entorno de red doméstico se convierte en la base del trabajo. Con medidas de seguridad adecuadas y el uso de una VPN, puede proteger los datos laborales y crear un entorno de acceso remoto seguro. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Con la consolidación del teletrabajo, el entorno de red doméstico se convierte en la base del trabajo. Con medidas de seguridad adecuadas y el uso de una VPN, puede proteger los datos laborales y crear un entorno de acceso remoto seguro. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Medidas de seguridad para la red doméstica
 

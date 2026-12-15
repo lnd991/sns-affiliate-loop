@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
+affiliate_advertiser: "ナイセンクラウド"
 ---
 
-La PBX en la nube se utiliza como mecanismo que permite usar los números de teléfono del trabajo independientemente del lugar. Antes de adoptarla, es importante confirmar el número que se utilizará, el alcance de las extensiones y el flujo de llamadas entrantes y salientes. Consulte también el procedimiento de uso de la transferencia de llamadas y la atención al cliente en el trabajo desde casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+La PBX en la nube se utiliza como mecanismo que permite usar los números de teléfono del trabajo independientemente del lugar. Antes de adoptarla, es importante confirmar el número que se utilizará, el alcance de las extensiones y el flujo de llamadas entrantes y salientes. Consulte también el procedimiento de uso de la transferencia de llamadas y la atención al cliente en el trabajo desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la adopción
 

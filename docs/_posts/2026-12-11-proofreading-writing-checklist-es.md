@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
+affiliate_advertiser: "文賢"
 ---
 
-En un escrito de trabajo, revisar y corregir el texto después de terminar de escribirlo permite evitar errores y dificultades de lectura. El mismo proceso de comprobación puede utilizarse tanto en escritos de publicación como en comunicaciones dirigidas al cliente. Para la planificación del contenido de publicación, consulte también cómo avanzar con el marketing de contenidos, y para la atención al cliente, consulte también la atención al cliente en el teletrabajo. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En un escrito de trabajo, revisar y corregir el texto después de terminar de escribirlo permite evitar errores y dificultades de lectura. El mismo proceso de comprobación puede utilizarse tanto en escritos de publicación como en comunicaciones dirigidas al cliente. Para la planificación del contenido de publicación, consulte también cómo avanzar con el marketing de contenidos, y para la atención al cliente, consulte también la atención al cliente en el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos de comprobación al corregir
 

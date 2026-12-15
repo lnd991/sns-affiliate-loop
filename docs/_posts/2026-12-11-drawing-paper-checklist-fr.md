@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour le papier à dessin, l'épaisseur nécessaire varie selon ce que l'on dessine et le matériel utilisé ; il est donc plus facile de choisir si l'on décide d'abord de ce que l'on va dessiner. L'épaisseur du papier influence aussi les superpositions de couleur et l'usage de la gomme ; il est donc rassurant de faire un essai avant de déterminer la quantité nécessaire. Pour la transparence du papier et le décalquage, voir la vérification avant l'achat du papier calque, et pour distinguer les couleurs et poser des repères, la [vérification avant l'achat du surligneur](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour le papier à dessin, l'épaisseur nécessaire varie selon ce que l'on dessine et le matériel utilisé ; il est donc plus facile de choisir si l'on décide d'abord de ce que l'on va dessiner. L'épaisseur du papier influence aussi les superpositions de couleur et l'usage de la gomme ; il est donc rassurant de faire un essai avant de déterminer la quantité nécessaire. Pour la transparence du papier et le décalquage, voir la vérification avant l'achat du papier calque, et pour distinguer les couleurs et poser des repères, la [vérification avant l'achat du surligneur](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

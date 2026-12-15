@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous travaillez longtemps à un bureau, vous pouvez envisager l'installation d'un repose-pieds afin d'aménager l'emplacement de vos pieds. Avant de le placer, il est important de vérifier la hauteur de la chaise, la façon de placer les pieds et la méthode de réglage de l'angle. Pour le choix de la chaise, consultez également Chaise pour le télétravail et, pour revoir votre posture, Posture en télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous travaillez longtemps à un bureau, vous pouvez envisager l'installation d'un repose-pieds afin d'aménager l'emplacement de vos pieds. Avant de le placer, il est important de vérifier la hauteur de la chaise, la façon de placer les pieds et la méthode de réglage de l'angle. Pour le choix de la chaise, consultez également Chaise pour le télétravail et, pour revoir votre posture, Posture en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

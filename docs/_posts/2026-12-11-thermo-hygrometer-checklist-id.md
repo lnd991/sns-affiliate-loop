@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat memeriksa suhu dan kelembapan ruangan, Anda mungkin mempertimbangkan memakai termohigrometer. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara membaca tampilannya. Untuk peralatan rumah tangga seputar kelembapan, lihat juga panduan sebelum memakai pelembap udara meja; untuk peralatan seputar udara, lihat juga panduan sebelum memakai pembersih udara kecil. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memeriksa suhu dan kelembapan ruangan, Anda mungkin mempertimbangkan memakai termohigrometer. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara membaca tampilannya. Untuk peralatan rumah tangga seputar kelembapan, lihat juga panduan sebelum memakai pelembap udara meja; untuk peralatan seputar udara, lihat juga panduan sebelum memakai pembersih udara kecil. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

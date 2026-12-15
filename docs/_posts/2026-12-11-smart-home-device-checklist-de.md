@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
+affiliate_advertiser: "SwitchBot"
 ---
 
-Smart-Home-Geräte lassen sich als Mittel zur Automatisierung von Beleuchtung und Haushaltsgeräten auch in die Homeoffice-Umgebung einbinden. Wenn Sie vor der Anschaffung den Einsatzbereich und die Grundgedanken zur Einrichtung festlegen, lassen sich Fehlfunktionen und Bedienprobleme vermeiden. Zur Auswahl der Beleuchtung lesen Sie auch den Artikel zur Beleuchtung für die Arbeit von zu Hause, und zur Ordnung rund um die Stromversorgung den Artikel zum Strommanagement für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Smart-Home-Geräte lassen sich als Mittel zur Automatisierung von Beleuchtung und Haushaltsgeräten auch in die Homeoffice-Umgebung einbinden. Wenn Sie vor der Anschaffung den Einsatzbereich und die Grundgedanken zur Einrichtung festlegen, lassen sich Fehlfunktionen und Bedienprobleme vermeiden. Zur Auswahl der Beleuchtung lesen Sie auch den Artikel zur Beleuchtung für die Arbeit von zu Hause, und zur Ordnung rund um die Stromversorgung den Artikel zum Strommanagement für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/tablet-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-245.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se vuoi riporre il tablet in una custodia, può valere la pena considerare l'acquisto di una custodia per tablet. Prima della scelta è importante controllare le dimensioni del tablet compatibili e come inserirlo. Per la scelta del tablet consulta anche i controlli prima di acquistare un tablet, e per come appoggiarlo i controlli prima di acquistare un supporto per tablet. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se vuoi riporre il tablet in una custodia, può valere la pena considerare l'acquisto di una custodia per tablet. Prima della scelta è importante controllare le dimensioni del tablet compatibili e come inserirlo. Per la scelta del tablet consulta anche i controlli prima di acquistare un tablet, e per come appoggiarlo i controlli prima di acquistare un supporto per tablet. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

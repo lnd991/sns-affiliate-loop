@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-En télétravail, faute de repères comme le départ et la fin de la journée de travail liés aux déplacements, l'utilisation du temps est laissée à chacun. Trop charger l'emploi du temps, ou au contraire ne rien décider, empêche de rester concentré. Nous organisons ici la structuration de la journée et la réduction des facteurs qui perturbent la concentration. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail, faute de repères comme le départ et la fin de la journée de travail liés aux déplacements, l'utilisation du temps est laissée à chacun. Trop charger l'emploi du temps, ou au contraire ne rien décider, empêche de rester concentré. Nous organisons ici la structuration de la journée et la réduction des facteurs qui perturbent la concentration. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Définir les priorités
 

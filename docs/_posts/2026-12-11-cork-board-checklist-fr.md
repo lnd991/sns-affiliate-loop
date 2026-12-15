@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Afficher des notes ou un planning au mur augmente le nombre de fois où on les voit. Pour un tableau en liège, la concordance entre le poids des objets fixés et le type de punaises change le confort d'utilisation. Pour le choix des punaises, consultez aussi la vérification avant achat de punaises, et pour l'astuce des notes affichées, la [vérification avant achat de notes adhésives](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Afficher des notes ou un planning au mur augmente le nombre de fois où on les voit. Pour un tableau en liège, la concordance entre le poids des objets fixés et le type de punaises change le confort d'utilisation. Pour le choix des punaises, consultez aussi la vérification avant achat de punaises, et pour l'astuce des notes affichées, la [vérification avant achat de notes adhésives](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

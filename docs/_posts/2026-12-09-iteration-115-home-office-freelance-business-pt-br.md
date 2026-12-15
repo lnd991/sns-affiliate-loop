@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-115-home-office-freelance-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Para freelancers que obtêm renda com trabalho em casa ou atividades paralelas, o registro de despesas e o procedimento de cobrança são tarefas importantes para proteger o negócio. O registro adequado das despesas e um fluxo de cobrança ágil evitam problemas fiscais e confusões na operação do negócio. Propomos aqui a prática de gestão de despesas e de cobrança no trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para freelancers que obtêm renda com trabalho em casa ou atividades paralelas, o registro de despesas e o procedimento de cobrança são tarefas importantes para proteger o negócio. O registro adequado das despesas e um fluxo de cobrança ágil evitam problemas fiscais e confusões na operação do negócio. Propomos aqui a prática de gestão de despesas e de cobrança no trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Noções básicas de contabilização de despesas
 

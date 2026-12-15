@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Como meio de divulgação de um trabalho paralelo ou de um negócio, pode-se solicitar o desenvolvimento de um aplicativo a terceiros. Antes de fazer o pedido, é importante organizar as funções necessárias, o ambiente de uso e o escopo de manutenção. Para o andamento geral da terceirização, consulte também o guia de confirmação ao terceirizar trabalhos; para a contratação de servidores, veja também o guia de confirmação antes de contratar um servidor de hospedagem para o site de trabalho paralelo. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Como meio de divulgação de um trabalho paralelo ou de um negócio, pode-se solicitar o desenvolvimento de um aplicativo a terceiros. Antes de fazer o pedido, é importante organizar as funções necessárias, o ambiente de uso e o escopo de manutenção. Para o andamento geral da terceirização, consulte também o guia de confirmação ao terceirizar trabalhos; para a contratação de servidores, veja também o guia de confirmação antes de contratar um servidor de hospedagem para o site de trabalho paralelo. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do pedido
 

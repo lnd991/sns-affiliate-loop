@@ -8,9 +8,12 @@ translation_key: cover-letter-checklist
 lang: fr
 permalink: /fr/2026/12/11/cover-letter-checklist/
 image: /assets/img/post-412.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsqu'on envoie des documents, une lettre d'accompagnement permet de voir d'un coup d'œil ce qui a été envoyé. Vérifier d'abord que le destinataire et les pièces jointes concordent permet de réduire les erreurs après l'envoi. Pour la façon d'emballer les documents, voir aussi la vérification préalable de l'enveloppe ; pour la préparation des documents avant envoi, voyez aussi la [vérification préalable de la pochette transparente](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on envoie des documents, une lettre d'accompagnement permet de voir d'un coup d'œil ce qui a été envoyé. Vérifier d'abord que le destinataire et les pièces jointes concordent permet de réduire les erreurs après l'envoi. Pour la façon d'emballer les documents, voir aussi la vérification préalable de l'enveloppe ; pour la préparation des documents avant envoi, voyez aussi la [vérification préalable de la pochette transparente](/sns-affiliate-loop/fr/2026/12/11/clear-file-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'envoi
 

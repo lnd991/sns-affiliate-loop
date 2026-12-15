@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao organizar anotações no papel, você pode considerar a compra de um caderno. Antes de escolher, é importante confirmar o escopo do conteúdo e o tamanho. Para escrever em dispositivos eletrônicos, veja também [Antes de comprar o bloco de notas eletrônico](/sns-affiliate-loop/pt-br/2026/12/11/electronic-memo-pad-checklist/); para arquivar documentos, veja também [Antes de adquirir um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao organizar anotações no papel, você pode considerar a compra de um caderno. Antes de escolher, é importante confirmar o escopo do conteúdo e o tamanho. Para escrever em dispositivos eletrônicos, veja também [Antes de comprar o bloco de notas eletrônico](/sns-affiliate-loop/pt-br/2026/12/11/electronic-memo-pad-checklist/); para arquivar documentos, veja também [Antes de adquirir um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

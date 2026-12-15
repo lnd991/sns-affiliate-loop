@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Höhe einstellen möchten, auf der Ihr Monitor steht, kann ein Monitorständer infrage kommen. Vor der Auswahl ist es wichtig, Höhe und Aufstellort zu prüfen. Zur Anordnung um den Bildschirm lesen Sie auch den Artikel über Ergonomie am Schreibtisch: Monitorarm und Schreibtischumfeld für die Heimarbeit, und zum Aufstellen des Laptops die Checks vor der Anschaffung eines Laptop-Ständers. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie die Höhe einstellen möchten, auf der Ihr Monitor steht, kann ein Monitorständer infrage kommen. Vor der Auswahl ist es wichtig, Höhe und Aufstellort zu prüfen. Zur Anordnung um den Bildschirm lesen Sie auch den Artikel über Ergonomie am Schreibtisch: Monitorarm und Schreibtischumfeld für die Heimarbeit, und zum Aufstellen des Laptops die Checks vor der Anschaffung eines Laptop-Ständers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

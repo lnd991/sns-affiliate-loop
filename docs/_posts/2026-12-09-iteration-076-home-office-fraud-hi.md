@@ -8,7 +8,12 @@ lang: hi
 permalink: /hi/2026/12/09/iteration-076-home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
+affiliate_advertiser: "楽天市場"
 ---
+
+इस लेख में एफिलिएट विज्ञापन (उत्पाद लिंक) शामिल है।
 
 घर से काम करते समय, घरेलू उपकरणों और संचार का उपयोग करके कार्य-संबंधी जानकारी को संभाला जाता है। इस कारण, ईमेल या वेबसाइट का रूप धारण करने वाले फ़िशिंग धोखे के तरीकों के विरुद्ध उपाय करना महत्वपूर्ण है। जापान आंतरिक मामलों और संचार मंत्रालय द्वारा प्रकाशित “नागरिकों के लिए साइबर सुरक्षा साइट” में, फ़िशिंग धोखे और लक्षित हमलों के विरुद्ध उपाय बताए गए हैं।
 

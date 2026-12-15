@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
-Vous pouvez faire appel à un prestataire externe pour développer une application comme moyen de présenter une activité secondaire ou une entreprise. Avant de commander, il est important d'organiser les fonctions nécessaires, l'environnement d'utilisation et la portée de la maintenance. Pour la démarche générale de sous-traitance, reportez-vous à la procédure de vérification avant de confier un travail à un prestataire externe, et pour le contrat de serveur, aux [points à vérifier avant de souscrire un serveur de location pour un site d'activité secondaire](/sns-affiliate-loop/fr/2026/12/11/rental-server-contract-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Vous pouvez faire appel à un prestataire externe pour développer une application comme moyen de présenter une activité secondaire ou une entreprise. Avant de commander, il est important d'organiser les fonctions nécessaires, l'environnement d'utilisation et la portée de la maintenance. Pour la démarche générale de sous-traitance, reportez-vous à la procédure de vérification avant de confier un travail à un prestataire externe, et pour le contrat de serveur, aux [points à vérifier avant de souscrire un serveur de location pour un site d'activité secondaire](/sns-affiliate-loop/fr/2026/12/11/rental-server-contract-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant de commander
 

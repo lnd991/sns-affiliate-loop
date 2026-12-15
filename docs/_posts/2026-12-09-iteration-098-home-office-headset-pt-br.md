@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-098-home-office-headset/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
-Nas reuniões online do trabalho em casa, a forma como a mensagem chega muda conforme a voz seja fácil de ouvir. Também é desejável evitar os sons de fundo típicos de casa, como o barulho do ar-condicionado, o som do trânsito e a conversa da família. Aqui organizamos como escolher o headset e o que verificar antes da reunião. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Nas reuniões online do trabalho em casa, a forma como a mensagem chega muda conforme a voz seja fácil de ouvir. Também é desejável evitar os sons de fundo típicos de casa, como o barulho do ar-condicionado, o som do trânsito e a conversa da família. Aqui organizamos como escolher o headset e o que verificar antes da reunião. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Como escolher o headset
 

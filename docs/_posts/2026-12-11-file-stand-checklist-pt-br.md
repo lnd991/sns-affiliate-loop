@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/file-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao organizar documentos em pé na mesa, você pode considerar a compra de um suporte para arquivos. Antes de escolher, é importante confirmar o tamanho dos documentos que serão colocados e o local de instalação. Para a organização ao redor da mesa, veja também o guia de organização de mesa para trabalho em casa; para equipamentos que você lê em pé, veja também o [guia de verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao organizar documentos em pé na mesa, você pode considerar a compra de um suporte para arquivos. Antes de escolher, é importante confirmar o tamanho dos documentos que serão colocados e o local de instalação. Para a organização ao redor da mesa, veja também o guia de organização de mesa para trabalho em casa; para equipamentos que você lê em pé, veja também o [guia de verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

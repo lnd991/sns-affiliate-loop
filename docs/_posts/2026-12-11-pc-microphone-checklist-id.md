@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/pc-microphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakannya untuk rapat daring atau panggilan, Anda mungkin mempertimbangkan memasang mikrofon PC. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menyambungkan. Untuk cara menguji suara, lihat juga panduan pemeriksaan audio rapat daring; untuk perangkat yang digunakan bersamaan, lihat juga panduan headphone. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menggunakannya untuk rapat daring atau panggilan, Anda mungkin mempertimbangkan memasang mikrofon PC. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menyambungkan. Untuk cara menguji suara, lihat juga panduan pemeriksaan audio rapat daring; untuk perangkat yang digunakan bersamaan, lihat juga panduan headphone. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

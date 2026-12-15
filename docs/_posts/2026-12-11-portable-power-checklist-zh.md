@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在停电时或外出时需要为设备充电的情况下，可以考虑导入便携式电源。在选择之前，请确认要充电的设备和存放位置。关于电源周边的整理方法，请参考居家办公的电源与插座；关于便携式选项，请参考移动电源导入前确认。本中文版不包含日文版的联盟广告链接。
+在停电时或外出时需要为设备充电的情况下，可以考虑导入便携式电源。在选择之前，请确认要充电的设备和存放位置。关于电源周边的整理方法，请参考居家办公的电源与插座；关于便携式选项，请参考移动电源导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

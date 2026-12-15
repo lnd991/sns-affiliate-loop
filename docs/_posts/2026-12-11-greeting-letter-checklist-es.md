@@ -8,9 +8,12 @@ translation_key: greeting-letter-checklist
 lang: es
 permalink: /es/2026/12/11/greeting-letter-checklist/
 image: /assets/img/post-413.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Una carta de saludo es un documento en el que se reúnen en un texto breve las palabras de temporada y el respeto hacia el destinatario. Si antes de empezar a escribir decide qué va a escribir y cuándo la va a enviar, el texto y el momento encajarán. Para la estructura del texto, consulte también Antes de enviar una carta de agradecimiento, y para los elementos de un aviso, Antes de enviar una carta de aviso. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Una carta de saludo es un documento en el que se reúnen en un texto breve las palabras de temporada y el respeto hacia el destinatario. Si antes de empezar a escribir decide qué va a escribir y cuándo la va a enviar, el texto y el momento encajarán. Para la estructura del texto, consulte también Antes de enviar una carta de agradecimiento, y para los elementos de un aviso, Antes de enviar una carta de aviso. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de crearla
 

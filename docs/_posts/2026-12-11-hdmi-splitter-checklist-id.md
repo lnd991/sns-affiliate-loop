@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/hdmi-splitter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-260.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menambah perangkat yang mengeluarkan gambar ke layar, Anda mungkin mempertimbangkan memasang splitter HDMI. Sebelum memilih, penting untuk memastikan perangkat yang akan dihubungkan dan jumlah tujuan keluaran terlebih dahulu. Untuk menyiapkan kabel, lihat juga panduan pemeriksaan sebelum memasang kabel HDMI; untuk cara beralih antar perangkat, lihat juga panduan pemeriksaan sebelum memasang sakelar KVM. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menambah perangkat yang mengeluarkan gambar ke layar, Anda mungkin mempertimbangkan memasang splitter HDMI. Sebelum memilih, penting untuk memastikan perangkat yang akan dihubungkan dan jumlah tujuan keluaran terlebih dahulu. Untuk menyiapkan kabel, lihat juga panduan pemeriksaan sebelum memasang kabel HDMI; untuk cara beralih antar perangkat, lihat juga panduan pemeriksaan sebelum memasang sakelar KVM. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

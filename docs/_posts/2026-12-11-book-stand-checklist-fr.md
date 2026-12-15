@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous travaillez avec des livres ou des documents ouverts, vous pouvez envisager l'installation d'un porte-livres. Avant de choisir, il est important de vérifier la taille des documents à poser et l'emplacement sur le bureau. Pour l'agencement autour de l'écran, consultez également les vérifications avant l'installation d'un support pour smartphone, et pour la progression de l'apprentissage, les habitudes d'apprentissage dans le télétravail et les activités secondaires. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous travaillez avec des livres ou des documents ouverts, vous pouvez envisager l'installation d'un porte-livres. Avant de choisir, il est important de vérifier la taille des documents à poser et l'emplacement sur le bureau. Pour l'agencement autour de l'écran, consultez également les vérifications avant l'installation d'un support pour smartphone, et pour la progression de l'apprentissage, les habitudes d'apprentissage dans le télétravail et les activités secondaires. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

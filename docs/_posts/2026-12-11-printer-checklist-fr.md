@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-273.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous imprimez des documents, vous pouvez envisager l'achat d'une imprimante. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour préparer l'emplacement, consultez aussi [vérification avant l'achat d'un support d'imprimante](/sns-affiliate-loop/fr/2026/12/11/printer-stand-checklist/), et pour les travaux autour du papier, [vérification avant l'achat d'une plastifieuse](/sns-affiliate-loop/fr/2026/12/11/laminator-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous imprimez des documents, vous pouvez envisager l'achat d'une imprimante. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour préparer l'emplacement, consultez aussi [vérification avant l'achat d'un support d'imprimante](/sns-affiliate-loop/fr/2026/12/11/printer-stand-checklist/), et pour les travaux autour du papier, [vérification avant l'achat d'une plastifieuse](/sns-affiliate-loop/fr/2026/12/11/laminator-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

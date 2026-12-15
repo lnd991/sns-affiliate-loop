@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al conectar o cargar dispositivos, la longitud del cable USB-C y la orientación del conector afectan a la facilidad de uso. Antes de elegirlo, es importante comprobar los dispositivos que se usarán y la distancia hasta el lugar de colocación. Consulte también la comprobación previa a la instalación de un hub USB-C para el entorno de conexión y la comprobación previa a la instalación de un cargador USB-C para el cargador. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al conectar o cargar dispositivos, la longitud del cable USB-C y la orientación del conector afectan a la facilidad de uso. Antes de elegirlo, es importante comprobar los dispositivos que se usarán y la distancia hasta el lugar de colocación. Consulte también la comprobación previa a la instalación de un hub USB-C para el entorno de conexión y la comprobación previa a la instalación de un cargador USB-C para el cargador. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

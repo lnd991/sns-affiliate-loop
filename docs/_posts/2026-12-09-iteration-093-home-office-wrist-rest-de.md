@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Beim langen Tippen in der Heimarbeit werden Handgelenk und Unterarm stark belastet. Schreibtischmatte und Handballenauflage sind Hilfsmittel, die das Handgelenk stützen und Kratzer oder Verrutschen auf der Schreibtischfläche vermeiden. Bei falscher Anwendung kann die Belastung jedoch zunehmen. Hier fassen wir Auswahl und Anwendung zusammen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Beim langen Tippen in der Heimarbeit werden Handgelenk und Unterarm stark belastet. Schreibtischmatte und Handballenauflage sind Hilfsmittel, die das Handgelenk stützen und Kratzer oder Verrutschen auf der Schreibtischfläche vermeiden. Bei falscher Anwendung kann die Belastung jedoch zunehmen. Hier fassen wir Auswahl und Anwendung zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Auswahl der Schreibtischmatte
 

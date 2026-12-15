@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Un PC para edición de vídeo debe elegirse tras comprobar los requisitos de funcionamiento del software de edición. Aquí se organiza el tema desde la perspectiva de comprobar el estado de soporte del sistema operativo y los requisitos del sistema del software de edición. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Un PC para edición de vídeo debe elegirse tras comprobar los requisitos de funcionamiento del software de edición. Aquí se organiza el tema desde la perspectiva de comprobar el estado de soporte del sistema operativo y los requisitos del sistema del software de edición. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Sistema operativo y requisitos de software necesarios para la edición de vídeo
 

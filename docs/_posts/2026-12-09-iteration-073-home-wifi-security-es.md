@@ -8,7 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-073-home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 Cuando se trabaja desde casa con Wi-Fi, hay que comprobar la gestión de los dispositivos conectados y la configuración del cifrado. Como la red inalámbrica sustituye al cable, existe el riesgo de que se intercepte el contenido de las comunicaciones. A diferencia de la oficina de una empresa, no hay un responsable de mantenimiento de equipos que lo inspeccione, por lo que el propio usuario debe comprobar la configuración.
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-Quando se obtém renda com trabalho em casa ou atividade paralela, a gestão de receitas e despesas e o planejamento financeiro são importantes para proteger o negócio. Propomos formas de estabelecer a base econômica da atividade paralela e buscar uma gestão sustentável. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando se obtém renda com trabalho em casa ou atividade paralela, a gestão de receitas e despesas e o planejamento financeiro são importantes para proteger o negócio. Propomos formas de estabelecer a base econômica da atividade paralela e buscar uma gestão sustentável. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Fundamentos da gestão de receitas e despesas
 

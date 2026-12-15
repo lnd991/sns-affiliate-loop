@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere guardar documentos como fajos gruesos, resulta más fácil elegir si revisa antes el mecanismo de sujeción y la dureza de la cubierta de un archivador de carpetas planas. Como el mecanismo de sujeción es plano, los documentos se sujetan apilados, así que conviene decidir el grosor y el alcance de los documentos que se van a encuadernar y después buscar el que encaje. Las comprobaciones relacionadas también se resumen en [Comprobaciones antes de introducir un archivador de anillas](/sns-affiliate-loop/es/2026/12/11/binder-checklist/) y en [Comprobaciones antes de introducir un archivador de fundas transparentes](/sns-affiliate-loop/es/2026/12/11/clear-book-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere guardar documentos como fajos gruesos, resulta más fácil elegir si revisa antes el mecanismo de sujeción y la dureza de la cubierta de un archivador de carpetas planas. Como el mecanismo de sujeción es plano, los documentos se sujetan apilados, así que conviene decidir el grosor y el alcance de los documentos que se van a encuadernar y después buscar el que encaje. Las comprobaciones relacionadas también se resumen en [Comprobaciones antes de introducir un archivador de anillas](/sns-affiliate-loop/es/2026/12/11/binder-checklist/) y en [Comprobaciones antes de introducir un archivador de fundas transparentes](/sns-affiliate-loop/es/2026/12/11/clear-book-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de introducirlo
 

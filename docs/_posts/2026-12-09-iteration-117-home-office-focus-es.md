@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-La transición al teletrabajo ha eliminado la contención de la concentración que antes ejercía el entorno físico de la oficina. Sin embargo, precisamente por ello, controlar la concentración por uno mismo se vuelve más importante. Se proponen un entorno y unos hábitos para aumentar la concentración y evitar la multitarea. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+La transición al teletrabajo ha eliminado la contención de la concentración que antes ejercía el entorno físico de la oficina. Sin embargo, precisamente por ello, controlar la concentración por uno mismo se vuelve más importante. Se proponen un entorno y unos hábitos para aumentar la concentración y evitar la multitarea. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Creación de un entorno para concentrarse
 

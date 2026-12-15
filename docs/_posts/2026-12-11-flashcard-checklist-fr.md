@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-En divisant le contenu à mémoriser sur de petites cartes, il devient plus facile de les transporter et de les consulter. Pour les cartes de vocabulaire, la facilité d'utilisation dépend de la quantité écrite sur chaque carte et de la reliure. Pour la méthode consistant à regrouper dans un cahier, reportez-vous aussi à la vérification avant l'achat d'un cahier, et pour la méthode consistant à marquer puis à revenir sur le contenu, à la [vérification avant l'achat d'un surligneur](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En divisant le contenu à mémoriser sur de petites cartes, il devient plus facile de les transporter et de les consulter. Pour les cartes de vocabulaire, la facilité d'utilisation dépend de la quantité écrite sur chaque carte et de la reliure. Pour la méthode consistant à regrouper dans un cahier, reportez-vous aussi à la vérification avant l'achat d'un cahier, et pour la méthode consistant à marquer puis à revenir sur le contenu, à la [vérification avant l'achat d'un surligneur](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'adoption
 

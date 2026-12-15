@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn die Anschlüsse eines Notebooks knapp sind, kann ein USB-C-Hub die Zahl der Anschlussmöglichkeiten erhöhen. Vor der Anschaffung ist es wichtig, die anzuschließenden Geräte, die benötigten Anschlüsse und die Stromversorgung zu prüfen. Zur Überprüfung der Aufstellung lesen Sie auch den Artikel über Notebook-Ständer vor der Anschaffung, und zur Prüfung der gesamten Peripherie den Artikel über Peripheriegeräte für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn die Anschlüsse eines Notebooks knapp sind, kann ein USB-C-Hub die Zahl der Anschlussmöglichkeiten erhöhen. Vor der Anschaffung ist es wichtig, die anzuschließenden Geräte, die benötigten Anschlüsse und die Stromversorgung zu prüfen. Zur Überprüfung der Aufstellung lesen Sie auch den Artikel über Notebook-Ständer vor der Anschaffung, und zur Prüfung der gesamten Peripherie den Artikel über Peripheriegeräte für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-在家工作中，电脑、显示器、打印机、扬声器等线缆会增加，桌面和脚边容易变得杂乱。缠绕的线缆不仅有损外观，也容易积聚灰尘，还可能成为绊脚的原因。这里整理在合理范围内整理线缆的思路。本中文版不包含日文版的联盟广告链接。
+在家工作中，电脑、显示器、打印机、扬声器等线缆会增加，桌面和脚边容易变得杂乱。缠绕的线缆不仅有损外观，也容易积聚灰尘，还可能成为绊脚的原因。这里整理在合理范围内整理线缆的思路。本文章包含联盟广告（产品链接）。
 
 ## 先确定优先级
 

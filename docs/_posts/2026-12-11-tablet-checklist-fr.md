@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous effectuez des consultations et des saisies sur une tablette, vous pouvez envisager son adoption. Avant de choisir, il est important de vérifier la taille et le mode de connexion. Pour la façon de la poser, consultez aussi la vérification avant l'adoption d'un support pour tablette ; pour la façon de poser de petits appareils, consultez aussi la vérification avant l'adoption d'un support pour smartphone. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous effectuez des consultations et des saisies sur une tablette, vous pouvez envisager son adoption. Avant de choisir, il est important de vérifier la taille et le mode de connexion. Pour la façon de la poser, consultez aussi la vérification avant l'adoption d'un support pour tablette ; pour la façon de poser de petits appareils, consultez aussi la vérification avant l'adoption d'un support pour smartphone. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

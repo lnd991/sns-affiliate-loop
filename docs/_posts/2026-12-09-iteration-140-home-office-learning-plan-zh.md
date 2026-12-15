@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-一边持续居家办公或从事副业，一边学习新技能，既要确保时间，也要讲究持续的方法。即使制定了学习目标，也常有人因忙碌而计划落空。这里整理不勉强也能持续的学习计划制定方法，以及记录和复盘的方法。本中文版不包含日文版的联盟广告链接。
+一边持续居家办公或从事副业，一边学习新技能，既要确保时间，也要讲究持续的方法。即使制定了学习目标，也常有人因忙碌而计划落空。这里整理不勉强也能持续的学习计划制定方法，以及记录和复盘的方法。本文章包含联盟广告（产品链接）。
 
 ## 制定学习计划的方法
 

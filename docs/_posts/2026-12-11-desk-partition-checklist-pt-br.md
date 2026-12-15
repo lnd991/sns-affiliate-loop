@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-partition-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao separar o espaço ao redor da mesa, você pode considerar a introdução de uma divisória de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para saber como delimitar o ambiente de trabalho, veja também o guia de concentração no trabalho em casa; para a organização sobre a mesa, veja o guia de organização da mesa de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao separar o espaço ao redor da mesa, você pode considerar a introdução de uma divisória de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para saber como delimitar o ambiente de trabalho, veja também o guia de concentração no trabalho em casa; para a organização sobre a mesa, veja o guia de organização da mesa de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

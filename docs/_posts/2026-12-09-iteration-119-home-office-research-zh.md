@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-开始在家工作或副业时，信息收集和市场调研是成功的关键。本文提出支持在家开始副业的调研方法，以及利用信息进行决策的过程。本中文版不包含日文版的联盟广告链接。
+开始在家工作或副业时，信息收集和市场调研是成功的关键。本文提出支持在家开始副业的调研方法，以及利用信息进行决策的过程。本文章包含联盟广告（产品链接）。
 
 ## 信息收集的基本
 

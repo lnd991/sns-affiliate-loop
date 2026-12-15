@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si riordinano i libri su uno scaffale o sulla scrivania, si può valutare l'acquisto di un reggilibri. Prima di scegliere è importante verificare le dimensioni dei libri da disporre e la posizione. Consulta anche i controlli prima dell'acquisto di un supporto per libri e i controlli prima dell'acquisto di un supporto per documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si riordinano i libri su uno scaffale o sulla scrivania, si può valutare l'acquisto di un reggilibri. Prima di scegliere è importante verificare le dimensioni dei libri da disporre e la posizione. Consulta anche i controlli prima dell'acquisto di un supporto per libri e i controlli prima dell'acquisto di un supporto per documenti. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'acquisto
 

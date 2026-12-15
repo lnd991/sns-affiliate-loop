@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/stapler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-288.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous rassemblez et agrafez des documents, vous pouvez envisager une agrafeuse. Avant de choisir, il est important de vérifier l'étendue des documents à agrafer et l'emplacement. Pour la façon de relier des documents, consultez aussi la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/), et pour la façon de mettre en forme les documents, la [vérification avant installation d'un massicot](/sns-affiliate-loop/fr/2026/12/11/paper-cutter-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous rassemblez et agrafez des documents, vous pouvez envisager une agrafeuse. Avant de choisir, il est important de vérifier l'étendue des documents à agrafer et l'emplacement. Pour la façon de relier des documents, consultez aussi la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/), et pour la façon de mettre en forme les documents, la [vérification avant installation d'un massicot](/sns-affiliate-loop/fr/2026/12/11/paper-cutter-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

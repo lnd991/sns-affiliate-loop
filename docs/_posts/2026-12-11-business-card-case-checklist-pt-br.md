@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Antes de escolher um porta-cartões de visita, é importante confirmar os cartões que serão guardados e o local de armazenamento. Para o pedido de cartões de visita, veja também o guia de pedido de cartões de visita para trabalho; para guardar documentos, veja o guia de pasta para documentos. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Antes de escolher um porta-cartões de visita, é importante confirmar os cartões que serão guardados e o local de armazenamento. Para o pedido de cartões de visita, veja também o guia de pedido de cartões de visita para trabalho; para guardar documentos, veja o guia de pasta para documentos. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

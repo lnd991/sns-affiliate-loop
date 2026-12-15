@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Mit der Verbreitung von Homeoffice verschwimmen die Grenzen zwischen Arbeit und Privatleben leicht. Indem Sie nicht nur den Schreibtisch als Arbeitsplatz festlegen, sondern auch den Umgang mit der Familie und die Zeiteinteilung ordnen, schaffen Sie eine Umgebung, in der Sie konzentriert arbeiten und zugleich gute Beziehungen zur Familie pflegen. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Mit der Verbreitung von Homeoffice verschwimmen die Grenzen zwischen Arbeit und Privatleben leicht. Indem Sie nicht nur den Schreibtisch als Arbeitsplatz festlegen, sondern auch den Umgang mit der Familie und die Zeiteinteilung ordnen, schaffen Sie eine Umgebung, in der Sie konzentriert arbeiten und zugleich gute Beziehungen zur Familie pflegen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Grenzen zwischen Arbeit und Privatleben
 

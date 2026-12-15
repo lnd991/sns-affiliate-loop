@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/paper-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando se reúne un fajo fino de documentos, a veces se plantea comprar unos clips. Antes de elegirlos, es importante comprobar los tipos de forma y el número de hojas que se van a sujetar. Para clips más grandes, consulte también [Antes de comprar un clip de resorte](/sns-affiliate-loop/es/2026/12/11/binder-clip-checklist/); para guardar los clips, [Antes de comprar un organizador de clips](/sns-affiliate-loop/es/2026/12/11/clip-case-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se reúne un fajo fino de documentos, a veces se plantea comprar unos clips. Antes de elegirlos, es importante comprobar los tipos de forma y el número de hojas que se van a sujetar. Para clips más grandes, consulte también [Antes de comprar un clip de resorte](/sns-affiliate-loop/es/2026/12/11/binder-clip-checklist/); para guardar los clips, [Antes de comprar un organizador de clips](/sns-affiliate-loop/es/2026/12/11/clip-case-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

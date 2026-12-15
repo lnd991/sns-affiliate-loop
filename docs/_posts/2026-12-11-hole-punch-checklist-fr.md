@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Pour classer des documents dans un fichier, il arrive que l'on perce des trous. Avec une perforatrice, la netteté des trous dépend de la concordance entre la position des trous, le nombre de feuilles perforées et le document. Pour les outils de reliure, consultez aussi la vérification avant achat d'un fichier à anneaux, et pour la façon de regrouper des documents perforés, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour classer des documents dans un fichier, il arrive que l'on perce des trous. Avec une perforatrice, la netteté des trous dépend de la concordance entre la position des trous, le nombre de feuilles perforées et le document. Pour les outils de reliure, consultez aussi la vérification avant achat d'un fichier à anneaux, et pour la façon de regrouper des documents perforés, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

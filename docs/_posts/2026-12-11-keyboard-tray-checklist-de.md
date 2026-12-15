@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Tastatur unterhalb des Schreibtischs unterbringen möchten, kann eine Tastaturablage infrage kommen. Vor der Auswahl ist es wichtig, Montageort und Höhe zu prüfen. Zur Auswahl der Eingabegeräte lesen Sie auch den Artikel über Maus und Tastatur für die Arbeit von zu Hause, und zur Prüfung der Schreibtischumgebung die Checkliste zum Einrichten des Schreibtischarbeitsplatzes für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie die Tastatur unterhalb des Schreibtischs unterbringen möchten, kann eine Tastaturablage infrage kommen. Vor der Auswahl ist es wichtig, Montageort und Höhe zu prüfen. Zur Auswahl der Eingabegeräte lesen Sie auch den Artikel über Maus und Tastatur für die Arbeit von zu Hause, und zur Prüfung der Schreibtischumgebung die Checkliste zum Einrichten des Schreibtischarbeitsplatzes für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

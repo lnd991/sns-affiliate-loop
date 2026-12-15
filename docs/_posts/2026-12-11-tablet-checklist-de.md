@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie das Ansehen von Inhalten und die Eingabe mit einem Tablet erledigen möchten, kann die Anschaffung infrage kommen. Vor der Auswahl ist es wichtig, Größe und Anschlussmethode zu prüfen. Zur Platzierung lesen Sie auch die Prüfung vor der Anschaffung eines Tablet-Ständers, und zur Platzierung kleiner Geräte die Prüfung vor der Anschaffung eines Smartphone-Ständers. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie das Ansehen von Inhalten und die Eingabe mit einem Tablet erledigen möchten, kann die Anschaffung infrage kommen. Vor der Auswahl ist es wichtig, Größe und Anschlussmethode zu prüfen. Zur Platzierung lesen Sie auch die Prüfung vor der Anschaffung eines Tablet-Ständers, und zur Platzierung kleiner Geräte die Prüfung vor der Anschaffung eines Smartphone-Ständers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

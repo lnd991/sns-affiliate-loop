@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Ao trabalhar em casa, aumentam as situações em que você mesmo cuida da gestão de dispositivos, dados e contas. Aqui organizamos, na ordem de proteção da informação, gestão de acesso e resposta a incidentes, as regras que convém definir. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao trabalhar em casa, aumentam as situações em que você mesmo cuida da gestão de dispositivos, dados e contas. Aqui organizamos, na ordem de proteção da informação, gestão de acesso e resposta a incidentes, as regras que convém definir. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Princípios básicos da política de segurança
 

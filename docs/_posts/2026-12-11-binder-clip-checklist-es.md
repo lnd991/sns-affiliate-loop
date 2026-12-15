@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando se agrupan documentos, a veces se considera la posibilidad de introducir clips dobles. Antes de elegirlos, es importante confirmar el alcance de los documentos que se agruparán y el lugar donde se guardarán. Para guardar los clips, consulte también la comprobación antes de introducir un estuche de clips, y para saber cómo sujetar documentos, la comprobación antes de introducir una grapadora. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se agrupan documentos, a veces se considera la posibilidad de introducir clips dobles. Antes de elegirlos, es importante confirmar el alcance de los documentos que se agruparán y el lugar donde se guardarán. Para guardar los clips, consulte también la comprobación antes de introducir un estuche de clips, y para saber cómo sujetar documentos, la comprobación antes de introducir una grapadora. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirlos
 

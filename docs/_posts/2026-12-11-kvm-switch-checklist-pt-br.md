@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a instalação de um switch KVM, é importante confirmar antes os dispositivos que serão conectados e o método de comutação. Para saber como conectar periféricos, consulte também o guia de verificação antes de instalar um hub USB-C; para a conexão com a tela, consulte o guia de verificação antes de usar um cabo HDMI. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao considerar a instalação de um switch KVM, é importante confirmar antes os dispositivos que serão conectados e o método de comutação. Para saber como conectar periféricos, consulte também o guia de verificação antes de instalar um hub USB-C; para a conexão com a tela, consulte o guia de verificação antes de usar um cabo HDMI. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

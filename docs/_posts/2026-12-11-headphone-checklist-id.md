@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/headphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat mendengarkan suara untuk rapat daring atau memutar musik, Anda mungkin mempertimbangkan membeli headphone. Sebelum memilih, penting untuk memeriksa cara memakai dan perangkat yang didukung. Untuk tempat meletakkannya, lihat juga pemeriksaan sebelum membeli stand headphone; untuk cara mengeluarkan suara, lihat juga pemeriksaan sebelum membeli speaker PC. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mendengarkan suara untuk rapat daring atau memutar musik, Anda mungkin mempertimbangkan membeli headphone. Sebelum memilih, penting untuk memeriksa cara memakai dan perangkat yang didukung. Untuk tempat meletakkannya, lihat juga pemeriksaan sebelum membeli stand headphone; untuk cara mengeluarkan suara, lihat juga pemeriksaan sebelum membeli speaker PC. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

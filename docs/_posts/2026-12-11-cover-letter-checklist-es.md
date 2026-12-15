@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando se envían documentos, una carta de presentación permite ver de un vistazo qué se ha enviado. Si primero confirma que el destinatario y los adjuntos coinciden, puede reducir las confusiones después del envío. Para la forma de envolver los documentos, consulte la comprobación previa del sobre; para organizar los documentos antes de enviarlos, la [comprobación previa del archivador transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se envían documentos, una carta de presentación permite ver de un vistazo qué se ha enviado. Si primero confirma que el destinatario y los adjuntos coinciden, puede reducir las confusiones después del envío. Para la forma de envolver los documentos, consulte la comprobación previa del sobre; para organizar los documentos antes de enviarlos, la [comprobación previa del archivador transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de prepararla
 

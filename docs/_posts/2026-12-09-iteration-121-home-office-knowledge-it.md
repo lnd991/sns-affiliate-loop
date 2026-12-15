@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Le informazioni e le conoscenze trattate nel lavoro da casa e nel lavoro secondario sono un patrimonio importante che si accumula nel tempo. Con una gestione sistematica delle informazioni e della conoscenza si crea un ambiente che migliora l'apprendimento, il lavoro e la creatività. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Le informazioni e le conoscenze trattate nel lavoro da casa e nel lavoro secondario sono un patrimonio importante che si accumula nel tempo. Con una gestione sistematica delle informazioni e della conoscenza si crea un ambiente che migliora l'apprendimento, il lavoro e la creatività. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Fondamenti della gestione delle informazioni
 

@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
+affiliate_advertiser: "UGREEN NAS"
 ---
 
-Ein Heim-NAS wird als Speicherort erwogen, um Backup-Daten im selben Netzwerk abzulegen. Wenn Sie vor der Anschaffung den Umfang der zu speichernden Daten und die Aufteilung der Rollen mit einem weiteren Speicherort festlegen, wird es leichter, ein Wiederherstellungsmittel sicherzustellen. Die Grundlagen zum Backup finden Sie in PC-Backup und Wiederherstellung für die Heimarbeit, und zur Speicherung in der Cloud auch in Dateifreigabe für die Heimarbeit. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Ein Heim-NAS wird als Speicherort erwogen, um Backup-Daten im selben Netzwerk abzulegen. Wenn Sie vor der Anschaffung den Umfang der zu speichernden Daten und die Aufteilung der Rollen mit einem weiteren Speicherort festlegen, wird es leichter, ein Wiederherstellungsmittel sicherzustellen. Die Grundlagen zum Backup finden Sie in PC-Backup und Wiederherstellung für die Heimarbeit, und zur Speicherung in der Cloud auch in Dateifreigabe für die Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

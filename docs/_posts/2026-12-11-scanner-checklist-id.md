@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/scanner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menangani dokumen sebagai data elektronik, Anda mungkin mempertimbangkan memperkenalkan pemindai. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyimpanan data yang ditangani, lihat juga pencadangan dan pemulihan PC; untuk perangkat seputar koneksi, lihat juga [pemeriksaan sebelum memperkenalkan hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/). Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menangani dokumen sebagai data elektronik, Anda mungkin mempertimbangkan memperkenalkan pemindai. Sebelum memilih, penting untuk memeriksa metode koneksi dan tempat meletakkan. Untuk penyimpanan data yang ditangani, lihat juga pencadangan dan pemulihan PC; untuk perangkat seputar koneksi, lihat juga [pemeriksaan sebelum memperkenalkan hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memperkenalkan
 

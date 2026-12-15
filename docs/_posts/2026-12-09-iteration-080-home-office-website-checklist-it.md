@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Quando si apre un sito web per un lavoro secondario o un'attività individuale, non basta pensare al design: chiarire prima per quale scopo, a chi e cosa si vuole comunicare aiuta a ridurre le correzioni successive nella realizzazione e nella gestione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si apre un sito web per un lavoro secondario o un'attività individuale, non basta pensare al design: chiarire prima per quale scopo, a chi e cosa si vuole comunicare aiuta a ridurre le correzioni successive nella realizzazione e nella gestione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Scopo e struttura
 

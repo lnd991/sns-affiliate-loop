@@ -8,7 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-073-home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Artikel ini berisi iklan afiliasi (tautan produk).
 
 Saat bekerja menggunakan Wi-Fi di rumah, periksa pengelolaan perangkat yang terhubung dan pengaturan enkripsi. Karena LAN nirkabel dipakai sebagai pengganti kabel, ada risiko isi komunikasi disadap. Berbeda dengan kantor perusahaan, tidak ada petugas pengelola fasilitas yang memeriksa untuk Anda, sehingga Anda sendiri yang harus memeriksa pengaturannya.
 

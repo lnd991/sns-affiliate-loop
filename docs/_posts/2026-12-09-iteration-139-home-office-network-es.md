@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-139-home-office-network/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-139.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-En el trabajo desde casa, los problemas de la línea se traducen directamente en la detención del trabajo. Dado que el trabajo se centra en videoconferencias y en el intercambio de archivos, más que la velocidad máxima, el eje de la selección es «que no se interrumpa» y «poder comprobar la configuración por uno mismo». Aquí organizamos cómo elegir la línea y el procedimiento para aislar la causa cuando aparecen síntomas. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el trabajo desde casa, los problemas de la línea se traducen directamente en la detención del trabajo. Dado que el trabajo se centra en videoconferencias y en el intercambio de archivos, más que la velocidad máxima, el eje de la selección es «que no se interrumpa» y «poder comprobar la configuración por uno mismo». Aquí organizamos cómo elegir la línea y el procedimiento para aislar la causa cuando aparecen síntomas. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Criterios de selección de la línea
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
+affiliate_advertiser: "める配くん"
 ---
 
-Saat bekerja dari rumah atau menjalankan usaha sampingan, Anda mungkin mengirim informasi kepada pembaca atau pelanggan melalui email. Sebelum memakai pengiriman email, penting untuk memeriksa asal daftar tujuan dan cara memperoleh persetujuan, serta prosedur berhenti berlangganan. Untuk perencanaan konten, lihat juga cara menjalankan pemasaran konten; untuk catatan penanganan pelanggan, lihat juga penanganan klien dalam bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat bekerja dari rumah atau menjalankan usaha sampingan, Anda mungkin mengirim informasi kepada pembaca atau pelanggan melalui email. Sebelum memakai pengiriman email, penting untuk memeriksa asal daftar tujuan dan cara memperoleh persetujuan, serta prosedur berhenti berlangganan. Untuk perencanaan konten, lihat juga cara menjalankan pemasaran konten; untuk catatan penanganan pelanggan, lihat juga penanganan klien dalam bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

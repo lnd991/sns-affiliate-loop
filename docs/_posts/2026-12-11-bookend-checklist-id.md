@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menata ulang buku di rak buku atau di atas meja, Anda mungkin mempertimbangkan untuk menggunakan penyangga buku. Sebelum memilih, penting untuk memeriksa ukuran buku yang akan ditata dan tempat meletakkannya. Anda juga dapat merujuk pada panduan pemeriksaan sebelum menggunakan dudukan buku dan panduan pemeriksaan sebelum menggunakan dudukan berkas. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menata ulang buku di rak buku atau di atas meja, Anda mungkin mempertimbangkan untuk menggunakan penyangga buku. Sebelum memilih, penting untuk memeriksa ukuran buku yang akan ditata dan tempat meletakkannya. Anda juga dapat merujuk pada panduan pemeriksaan sebelum menggunakan dudukan buku dan panduan pemeriksaan sebelum menggunakan dudukan berkas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

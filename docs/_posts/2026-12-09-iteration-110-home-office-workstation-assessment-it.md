@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-L'ambiente di lavoro non è qualcosa che si sistema una volta e basta. Quando cambia la comodità della sedia, si aggiunge un monitor o cambiano i vestiti con le stagioni, impostazioni che andavano bene non vanno più bene. Qui riassumiamo le voci da verificare nei controlli periodici. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+L'ambiente di lavoro non è qualcosa che si sistema una volta e basta. Quando cambia la comodità della sedia, si aggiunge un monitor o cambiano i vestiti con le stagioni, impostazioni che andavano bene non vanno più bene. Qui riassumiamo le voci da verificare nei controlli periodici. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Sedia e scrivania
 

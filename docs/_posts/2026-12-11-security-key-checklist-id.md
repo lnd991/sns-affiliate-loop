@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-250.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda ingin menambahkan metode verifikasi lain saat masuk (login), Anda mungkin mempertimbangkan untuk memperkenalkan security key. Sebelum memilih, penting untuk memastikan layanan yang didukung dan cara menghubungkannya. Untuk perlindungan perangkat, lihat juga panduan kunci laptop; untuk pemeriksaan layar, lihat juga panduan penutup kamera web. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda ingin menambahkan metode verifikasi lain saat masuk (login), Anda mungkin mempertimbangkan untuk memperkenalkan security key. Sebelum memilih, penting untuk memastikan layanan yang didukung dan cara menghubungkannya. Untuk perlindungan perangkat, lihat juga panduan kunci laptop; untuk pemeriksaan layar, lihat juga panduan penutup kamera web. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memperkenalkan
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/12/hourglass-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-442.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A0%82%E6%99%82%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando decida de cuántos minutos hacer cada bloque de concentración, si toma como referencia el tiempo que tarda en caer toda la arena del reloj de arena, podrá ver el tiempo restante no en números, sino por cómo disminuye la arena. El reloj de arena no usa pila ni sonido, y al darle la vuelta repite la misma duración, así que basta con tener uno sobre el escritorio como señal de corte. Para preparar el entorno de trabajo, puede ver también [Desintoxicación digital en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-137-home-office-digital-detox/) y, para organizar el día, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando decida de cuántos minutos hacer cada bloque de concentración, si toma como referencia el tiempo que tarda en caer toda la arena del reloj de arena, podrá ver el tiempo restante no en números, sino por cómo disminuye la arena. El reloj de arena no usa pila ni sonido, y al darle la vuelta repite la misma duración, así que basta con tener uno sobre el escritorio como señal de corte. Para preparar el entorno de trabajo, puede ver también [Desintoxicación digital en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-137-home-office-digital-detox/) y, para organizar el día, [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes del uso
 

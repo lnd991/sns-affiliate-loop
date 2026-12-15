@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/english-app-practice-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D9HNXU+4FL0+BWVTE"
+affiliate_advertiser: "LanCul"
 ---
 
-Une application d'anglais est utilisée pour pratiquer l'expression orale pendant un court moment entre les tâches. Pour continuer, il est important de décider à l'avance du moment de pratique et de la méthode de révision. Pour l'apprentissage sous forme de leçons, reportez-vous à poursuivre l'apprentissage des conversations en anglais en ligne, et pour l'apprentissage par l'écoute, à [Apprendre avec un livre audio](/sns-affiliate-loop/fr/2026/12/11/audiobook-learning-habit/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Une application d'anglais est utilisée pour pratiquer l'expression orale pendant un court moment entre les tâches. Pour continuer, il est important de décider à l'avance du moment de pratique et de la méthode de révision. Pour l'apprentissage sous forme de leçons, reportez-vous à poursuivre l'apprentissage des conversations en anglais en ligne, et pour l'apprentissage par l'écoute, à [Apprendre avec un livre audio](/sns-affiliate-loop/fr/2026/12/11/audiobook-learning-habit/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant de commencer
 

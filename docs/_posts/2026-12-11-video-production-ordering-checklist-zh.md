@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/video-production-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2VLG1E+2LHA+2T8Z4X"
+affiliate_advertiser: "一括.jp"
 ---
 
-如果要将视频用于业务介绍或说明，可能需要委托外部制作。在委托之前，确定目的、所需素材、时长和交期非常重要。关于外包工作的整体推进方法，请参考“外包工作时的确认流程”；关于内容传播的企划，请参考“内容营销的推进方法”。本中文版不包含日文版的联盟广告链接。
+如果要将视频用于业务介绍或说明，可能需要委托外部制作。在委托之前，确定目的、所需素材、时长和交期非常重要。关于外包工作的整体推进方法，请参考“外包工作时的确认流程”；关于内容传播的企划，请参考“内容营销的推进方法”。本文章包含联盟广告（产品链接）。
 
 ## 委托前确认事项
 

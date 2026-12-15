@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao medir objetos, você pode considerar a compra de uma régua. Antes de escolher, é importante confirmar o alcance do que vai medir e o local de uso. Para confirmações relacionadas, veja também [Antes de comprar a guilhotina de papel](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/) e [Antes de comprar um caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao medir objetos, você pode considerar a compra de uma régua. Antes de escolher, é importante confirmar o alcance do que vai medir e o local de uso. Para confirmações relacionadas, veja também [Antes de comprar a guilhotina de papel](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/) e [Antes de comprar um caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

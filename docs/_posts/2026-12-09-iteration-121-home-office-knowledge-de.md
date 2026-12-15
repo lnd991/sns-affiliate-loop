@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Informationen und Wissen, die im Homeoffice oder in einem Nebenjob anfallen, sind ein wichtiger Vermögenswert, der mit der Zeit wächst. Mit systematischem Informations- und Wissensmanagement schaffen Sie ein Umfeld, das Lernen, Arbeit und Kreativität fördert. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Informationen und Wissen, die im Homeoffice oder in einem Nebenjob anfallen, sind ein wichtiger Vermögenswert, der mit der Zeit wächst. Mit systematischem Informations- und Wissensmanagement schaffen Sie ein Umfeld, das Lernen, Arbeit und Kreativität fördert. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Grundlagen des Informationsmanagements
 

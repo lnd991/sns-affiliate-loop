@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Como a caneta de desenho técnico é uma ferramenta que desenha linhas de diferentes espessuras, anote antes quais espessuras são necessárias, da linha fina à grossa. Muitas são recarregáveis e duram muito, então confirmar o tipo e o procedimento de recarga evita se desesperar se a linha falhar no meio. A base para traçar linhas retas é a régua, explicada em «O básico do desenho técnico é a régua»; para linhas paralelas, vale ler também «Linhas paralelas são o esquadro», o que facilita decidir a espessura. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Como a caneta de desenho técnico é uma ferramenta que desenha linhas de diferentes espessuras, anote antes quais espessuras são necessárias, da linha fina à grossa. Muitas são recarregáveis e duram muito, então confirmar o tipo e o procedimento de recarga evita se desesperar se a linha falhar no meio. A base para traçar linhas retas é a régua, explicada em «O básico do desenho técnico é a régua»; para linhas paralelas, vale ler também «Linhas paralelas são o esquadro», o que facilita decidir a espessura. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

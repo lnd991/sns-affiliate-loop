@@ -8,9 +8,12 @@ translation_key: daily-report-checklist
 lang: fr
 permalink: /fr/2026/12/11/daily-report-checklist/
 image: /assets/img/post-408.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Consigner brièvement en fin de journée facilite la préparation du lendemain matin. Un rapport journalier dure plus longtemps si l'on décide à quel moment écrire quoi et ce qui est reporté. Pour la synthèse à l'échelle de la semaine, voir aussi la vérification préalable du rapport hebdomadaire ; pour le compte rendu des réunions, voir aussi la vérification préalable du procès-verbal. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Consigner brièvement en fin de journée facilite la préparation du lendemain matin. Un rapport journalier dure plus longtemps si l'on décide à quel moment écrire quoi et ce qui est reporté. Pour la synthèse à l'échelle de la semaine, voir aussi la vérification préalable du rapport hebdomadaire ; pour le compte rendu des réunions, voir aussi la vérification préalable du procès-verbal. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la fin de journée
 

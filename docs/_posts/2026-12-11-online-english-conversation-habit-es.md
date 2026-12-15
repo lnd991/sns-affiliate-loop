@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
 
-Cuando siga con la conversación en inglés en línea durante el teletrabajo, si decide el horario de las clases y los procedimientos de preparación, le resultará más fácil continuar aprendiendo sin alterar el flujo del trabajo. Aquí se resumen los puntos que debe confirmar antes, durante y después de las clases. Para cómo organizar el tiempo de estudio, consulte también Plan de aprendizaje en el teletrabajo, y para el hábito de lectura y notas, Trucos para seguir aprendiendo con libros electrónicos. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando siga con la conversación en inglés en línea durante el teletrabajo, si decide el horario de las clases y los procedimientos de preparación, le resultará más fácil continuar aprendiendo sin alterar el flujo del trabajo. Aquí se resumen los puntos que debe confirmar antes, durante y después de las clases. Para cómo organizar el tiempo de estudio, consulte también Plan de aprendizaje en el teletrabajo, y para el hábito de lectura y notas, Trucos para seguir aprendiendo con libros electrónicos. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Qué decidir antes de las clases
 

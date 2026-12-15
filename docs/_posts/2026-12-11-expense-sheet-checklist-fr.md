@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque l'on se fait rembourser des frais avancés, le nombre de renvois dépend de la présence des justificatifs de montant. Pour la note de frais, il est plus simple d'écrire une fois décidés la façon de coller les reçus et la vérification du total. Pour conserver les reçus, consultez aussi la vérification préalable du classeur de reçus ; pour les déplacements, [le rapport de déplacement professionnel](/sns-affiliate-loop/fr/2026/12/11/business-trip-report-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque l'on se fait rembourser des frais avancés, le nombre de renvois dépend de la présence des justificatifs de montant. Pour la note de frais, il est plus simple d'écrire une fois décidés la façon de coller les reçus et la vérification du total. Pour conserver les reçus, consultez aussi la vérification préalable du classeur de reçus ; pour les déplacements, [le rapport de déplacement professionnel](/sns-affiliate-loop/fr/2026/12/11/business-trip-report-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la rédaction
 

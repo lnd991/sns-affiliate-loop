@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Verbindung von LAN-Kabeln prüfen möchten, kann ein LAN-Tester infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der zu prüfenden Kabel und die Anschlussmethode zu prüfen. Zur Kabelvorbereitung lesen Sie auch den Check vor der Anschaffung eines LAN-Kabels, und zur Ordnung rund um den Anschluss den Check vor der Anschaffung eines Switching-Hubs. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie die Verbindung von LAN-Kabeln prüfen möchten, kann ein LAN-Tester infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der zu prüfenden Kabel und die Anschlussmethode zu prüfen. Zur Kabelvorbereitung lesen Sie auch den Check vor der Anschaffung eines LAN-Kabels, und zur Ordnung rund um den Anschluss den Check vor der Anschaffung eines Switching-Hubs. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

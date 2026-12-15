@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez vérifier votre apparence avant un appel, vous pouvez envisager d'introduire un miroir de bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour les vérifications autour de la caméra, consultez également la webcam pour le travail à domicile, et pour la disposition sur le bureau, consultez également l'organisation du bureau pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez vérifier votre apparence avant un appel, vous pouvez envisager d'introduire un miroir de bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour les vérifications autour de la caméra, consultez également la webcam pour le travail à domicile, et pour la disposition sur le bureau, consultez également l'organisation du bureau pour le travail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'introduction
 

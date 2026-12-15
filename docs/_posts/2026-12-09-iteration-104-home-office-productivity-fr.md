@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-En télétravail, la frontière entre le début et la fin de la journée a tendance à devenir floue. Décider à l'avance comment commencer et comment terminer son travail facilite le basculement de la concentration et réduit le temps passé à traîner. Voici des habitudes que vous pouvez tenir sans forcer. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail, la frontière entre le début et la fin de la journée a tendance à devenir floue. Décider à l'avance comment commencer et comment terminer son travail facilite le basculement de la concentration et réduit le temps passé à traîner. Voici des habitudes que vous pouvez tenir sans forcer. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant de commencer le travail
 

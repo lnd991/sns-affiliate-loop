@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/protractor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Avec un rapporteur, on aligne le centre sur le sommet de l'angle à mesurer, et la façon de lire change selon laquelle des deux graduations à 0 degré coïncide avec le côté. Commencez par décider la plage d'angles à mesurer, puis notez sur le dessin s'il faut un demi-cercle ou un cercle complet, et si vous utilisez la graduation intérieure ou extérieure : vous hésiterez moins. Pour tracer des droites, consultez aussi [la vérification avant l'achat d'une règle](/sns-affiliate-loop/fr/2026/12/11/ruler-checklist/), et pour le papier des schémas, [la vérification avant l'achat de papier quadrillé](/sns-affiliate-loop/fr/2026/12/11/graph-paper-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Avec un rapporteur, on aligne le centre sur le sommet de l'angle à mesurer, et la façon de lire change selon laquelle des deux graduations à 0 degré coïncide avec le côté. Commencez par décider la plage d'angles à mesurer, puis notez sur le dessin s'il faut un demi-cercle ou un cercle complet, et si vous utilisez la graduation intérieure ou extérieure : vous hésiterez moins. Pour tracer des droites, consultez aussi [la vérification avant l'achat d'une règle](/sns-affiliate-loop/fr/2026/12/11/ruler-checklist/), et pour le papier des schémas, [la vérification avant l'achat de papier quadrillé](/sns-affiliate-loop/fr/2026/12/11/graph-paper-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

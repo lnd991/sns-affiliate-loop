@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/business-new-year-card-printing/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
+affiliate_advertiser: "Rakpo"
 ---
 
-工作的年贺状需要在年末忙碌时期集中准备。委托印刷时，数据的错误或交期的遗漏会直接影响送达对象对您的印象。本文整理委托前确认收件人、文案、数量和交期的流程。本中文版不包含日文版的联盟广告链接。
+工作的年贺状需要在年末忙碌时期集中准备。委托印刷时，数据的错误或交期的遗漏会直接影响送达对象对您的印象。本文整理委托前确认收件人、文案、数量和交期的流程。本文章包含联盟广告（产品链接）。
 
 ## 收件人名单的整理
 

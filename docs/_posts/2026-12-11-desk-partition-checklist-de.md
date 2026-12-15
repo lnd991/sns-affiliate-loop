@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/desk-partition-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie den Arbeitsplatz am Schreibtisch abgrenzen möchten, kann eine Schreibtisch-Trennwand infrage kommen. Vor der Auswahl ist es wichtig, Aufstellort und Größe zu prüfen. Zur Strukturierung der Arbeitsumgebung lesen Sie auch die Checks zum Fokus bei der Arbeit von zu Hause, und zur Anordnung auf dem Schreibtisch die Checks zur Schreibtisch-Organisation für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie den Arbeitsplatz am Schreibtisch abgrenzen möchten, kann eine Schreibtisch-Trennwand infrage kommen. Vor der Auswahl ist es wichtig, Aufstellort und Größe zu prüfen. Zur Strukturierung der Arbeitsumgebung lesen Sie auch die Checks zum Fokus bei der Arbeit von zu Hause, und zur Anordnung auf dem Schreibtisch die Checks zur Schreibtisch-Organisation für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

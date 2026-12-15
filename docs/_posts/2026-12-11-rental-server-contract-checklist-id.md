@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
+affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-Saat membuka situs web sampingan, bersama dengan pengadaan domain, periksa juga ketentuan kontrak server sewa yang menjadi tempat pemasangannya. Untuk hal yang perlu diperiksa pada situs web itu sendiri, lihat juga hal yang perlu diperiksa sebelum membuka situs web sampingan; untuk langkah pengadaan domain, lihat juga pengadaan domain untuk situs web sampingan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat membuka situs web sampingan, bersama dengan pengadaan domain, periksa juga ketentuan kontrak server sewa yang menjadi tempat pemasangannya. Untuk hal yang perlu diperiksa pada situs web itu sendiri, lihat juga hal yang perlu diperiksa sebelum membuka situs web sampingan; untuk langkah pengadaan domain, lihat juga pengadaan domain untuk situs web sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum kontrak
 

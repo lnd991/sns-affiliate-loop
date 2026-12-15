@@ -8,7 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
+
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Wenn Freelancer Rechnungen ausstellen und erhalten, ist es Zeit, die Anforderungen des Rechnungssystems zu prüfen. Am 1. Oktober 2023 trat das Rechnungssystem für die Verbrauchsteuer in Kraft.
 

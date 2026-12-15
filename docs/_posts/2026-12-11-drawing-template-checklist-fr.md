@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Un gabarit de dessin est un outil qui permet de tracer des cercles, des triangles, des carrés et d'autres formes en faisant passer un instrument d'écriture dans des trous puis en suivant le contour le long du bord. Il est plus facile de choisir si vous listez d'abord les formes à tracer, puis essayez sur papier si le corps du stylo passe dans le trou et si le trou n'est pas trop grand, ce qui ferait dévier le trait. Pour les outils de tracé de lignes droites et d'angles, consultez aussi la vérification avant l'achat d'une équerre à dessin et celle d'un rapporteur. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Un gabarit de dessin est un outil qui permet de tracer des cercles, des triangles, des carrés et d'autres formes en faisant passer un instrument d'écriture dans des trous puis en suivant le contour le long du bord. Il est plus facile de choisir si vous listez d'abord les formes à tracer, puis essayez sur papier si le corps du stylo passe dans le trou et si le trou n'est pas trop grand, ce qui ferait dévier le trait. Pour les outils de tracé de lignes droites et d'angles, consultez aussi la vérification avant l'achat d'une équerre à dessin et celle d'un rapporteur. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

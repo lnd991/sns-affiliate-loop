@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Na preparação para fotos ou transmissões, pode-se considerar a introdução de um ring light. Antes de escolher, é importante confirmar o local de instalação e o método de ajuste do brilho. Para a preparação da câmera, veja também a webcam para trabalho em casa; para a forma de fixação, veja também a conferência antes de introduzir o tripé para smartphone. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Na preparação para fotos ou transmissões, pode-se considerar a introdução de um ring light. Antes de escolher, é importante confirmar o local de instalação e o método de ajuste do brilho. Para a preparação da câmera, veja também a webcam para trabalho em casa; para a forma de fixação, veja também a conferência antes de introduzir o tripé para smartphone. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous envisagez d'installer un commutateur KVM, il est important de vérifier, avant de choisir, les appareils à connecter et la méthode de commutation. Pour la connexion des périphériques, reportez-vous également à « Vérifications avant l'achat d'un hub USB-C », et pour la connexion à l'écran, à « Vérifications avant l'achat d'un câble HDMI ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous envisagez d'installer un commutateur KVM, il est important de vérifier, avant de choisir, les appareils à connecter et la méthode de commutation. Pour la connexion des périphériques, reportez-vous également à « Vérifications avant l'achat d'un hub USB-C », et pour la connexion à l'écran, à « Vérifications avant l'achat d'un câble HDMI ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

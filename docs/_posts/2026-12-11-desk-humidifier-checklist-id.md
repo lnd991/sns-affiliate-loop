@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Di sekitar meja kerja saat bekerja dari rumah, Anda mungkin mempertimbangkan memakai pelembap udara di atas meja. Sebelum menaruhnya, penting untuk memeriksa tempat menaruh, cara mengisi air, dan frekuensi perawatan. Untuk penataan pencahayaan, lihat panduan pencahayaan untuk bekerja dari rumah; untuk merancang keseluruhan lingkungan kerja, lihat panduan rancangan menyeluruh lingkungan kerja bekerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Di sekitar meja kerja saat bekerja dari rumah, Anda mungkin mempertimbangkan memakai pelembap udara di atas meja. Sebelum menaruhnya, penting untuk memeriksa tempat menaruh, cara mengisi air, dan frekuensi perawatan. Untuk penataan pencahayaan, lihat panduan pencahayaan untuk bekerja dari rumah; untuk merancang keseluruhan lingkungan kerja, lihat panduan rancangan menyeluruh lingkungan kerja bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

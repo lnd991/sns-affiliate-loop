@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/adapter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al conectar un ordenador o periféricos, puede plantearse usar un adaptador de conversión. Antes de elegirlo, conviene comprobar el tipo de conector y los equipos compatibles. Para las conexiones también puede consultar [Antes de comprar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/), y para la conexión de vídeo, [Antes de comprar un cable HDMI](/sns-affiliate-loop/es/2026/12/11/hdmi-cable-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al conectar un ordenador o periféricos, puede plantearse usar un adaptador de conversión. Antes de elegirlo, conviene comprobar el tipo de conector y los equipos compatibles. Para las conexiones también puede consultar [Antes de comprar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/), y para la conexión de vídeo, [Antes de comprar un cable HDMI](/sns-affiliate-loop/es/2026/12/11/hdmi-cable-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

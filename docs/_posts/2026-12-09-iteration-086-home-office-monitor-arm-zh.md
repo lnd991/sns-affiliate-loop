@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-居家办公时的长时间工作容易给视力带来负担并导致姿势紊乱，从而成为降低工作效率的原因。通过引入显示器支架并设置桌面周边的人体工学环境，可以优化视线高度，减轻肩部和颈部的负担。这里整理提升工作效率的设置要点。本中文版不包含日文版的联盟广告链接。
+居家办公时的长时间工作容易给视力带来负担并导致姿势紊乱，从而成为降低工作效率的原因。通过引入显示器支架并设置桌面周边的人体工学环境，可以优化视线高度，减轻肩部和颈部的负担。这里整理提升工作效率的设置要点。本文章包含联盟广告（产品链接）。
 
 ## 显示器支架的选择方法
 

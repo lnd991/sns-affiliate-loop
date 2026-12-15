@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
-如果您想取得资格，选择以哪个资格为目标、如何安排持续学习的时间很重要。在报名之前，请先确认学习对象、收费条件和解约手续。技术类课程请参考[居家技术课程学习](/sns-affiliate-loop/zh-cn/2026/12/11/technical-course-learning-habit/)，学习计划的制定请参考居家办公的学习计划。本中文版不包含日文版的联盟广告链接。
+如果您想取得资格，选择以哪个资格为目标、如何安排持续学习的时间很重要。在报名之前，请先确认学习对象、收费条件和解约手续。技术类课程请参考[居家技术课程学习](/sns-affiliate-loop/zh-cn/2026/12/11/technical-course-learning-habit/)，学习计划的制定请参考居家办公的学习计划。本文章包含联盟广告（产品链接）。
 
 ## 开始前的确认事项
 

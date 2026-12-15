@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/shredder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-200.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si gestiscono in casa documenti non più necessari, può capitare di valutare l'introduzione di un distruggidocumenti. Prima della scelta è importante verificare l'ambito dei documenti da triturare e la posizione. Per la gestione delle informazioni consulta anche la sicurezza informatica per il lavoro da casa, e per la disposizione sulla scrivania anche l'organizzazione della scrivania per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si gestiscono in casa documenti non più necessari, può capitare di valutare l'introduzione di un distruggidocumenti. Prima della scelta è importante verificare l'ambito dei documenti da triturare e la posizione. Per la gestione delle informazioni consulta anche la sicurezza informatica per il lavoro da casa, e per la disposizione sulla scrivania anche l'organizzazione della scrivania per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

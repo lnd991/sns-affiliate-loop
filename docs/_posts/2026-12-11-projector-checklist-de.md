@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Einführung eines Projektors erwägen, ist es wichtig, vor der Auswahl den Aufstellort und die Anschlussmethode zu prüfen. Zur Vorbereitung rund um das Bild lesen Sie auch die Prüfung vor der Einführung eines mobilen Displays, und zur Vorbereitung des Anschlusses die Prüfung vor der Einführung eines HDMI-Kabels. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie die Einführung eines Projektors erwägen, ist es wichtig, vor der Auswahl den Aufstellort und die Anschlussmethode zu prüfen. Zur Vorbereitung rund um das Bild lesen Sie auch die Prüfung vor der Einführung eines mobilen Displays, und zur Vorbereitung des Anschlusses die Prüfung vor der Einführung eines HDMI-Kabels. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Einführung
 

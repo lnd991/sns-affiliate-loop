@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在学习或工作中需要查询词语时，可能会考虑导入电子词典。在选择之前，确认查询词语的范围和放置位置很重要。学习推进方式可参考居家办公与副业的学习习惯，放置环境的整理方法可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本中文版不包含日文版的联盟广告链接。
+在学习或工作中需要查询词语时，可能会考虑导入电子词典。在选择之前，确认查询词语的范围和放置位置很重要。学习推进方式可参考居家办公与副业的学习习惯，放置环境的整理方法可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认项目
 

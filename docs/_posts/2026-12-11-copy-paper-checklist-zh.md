@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-用于打印或记笔记的纸，用途确定后更容易选择。复印纸会因使用场景与纸张厚度是否匹配，而影响透印和卡纸的难易程度。打印设备的确认，可参考打印机的导入前确认；书写用纸的选择，可参考笔记本的导入前确认。本中文版不包含日文版的联盟广告链接。
+用于打印或记笔记的纸，用途确定后更容易选择。复印纸会因使用场景与纸张厚度是否匹配，而影响透印和卡纸的难易程度。打印设备的确认，可参考打印机的导入前确认；书写用纸的选择，可参考笔记本的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

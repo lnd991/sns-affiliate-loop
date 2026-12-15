@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在学习中使用记忆卡时，在选择之前先确认记忆范围和保管方法很重要。请根据记忆范围，同时确认尺寸和携带方式。作为查询方法，可参考[电子词典购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-dictionary-checklist/)和[桌面白板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本中文版不包含日文版的联盟广告链接。
+在学习中使用记忆卡时，在选择之前先确认记忆范围和保管方法很重要。请根据记忆范围，同时确认尺寸和携带方式。作为查询方法，可参考[电子词典购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-dictionary-checklist/)和[桌面白板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

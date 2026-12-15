@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Pour le travail à domicile dans le télétravail et les activités secondaires, le traitement du système japonais de factures qualifiées et des frais est important. Voici les points fiscaux à vérifier. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour le travail à domicile dans le télétravail et les activités secondaires, le traitement du système japonais de factures qualifiées et des frais est important. Voici les points fiscaux à vérifier. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Présentation de base du système japonais de factures qualifiées
 

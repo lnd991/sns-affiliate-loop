@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-在需要调整显示器摆放高度时，可以考虑引入显示器支架。在选择之前确认高度和摆放位置很重要。关于屏幕周围的布局，请参考在宅工作的显示器支架臂与桌面周边工效学；关于笔记本电脑的摆放方法，也请参考笔记本电脑支架引入前确认。本中文版不包含日文版的联盟广告链接。
+在需要调整显示器摆放高度时，可以考虑引入显示器支架。在选择之前确认高度和摆放位置很重要。关于屏幕周围的布局，请参考在宅工作的显示器支架臂与桌面周边工效学；关于笔记本电脑的摆放方法，也请参考笔记本电脑支架引入前确认。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

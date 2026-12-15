@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-092-home-office-webcam/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dalam panggilan video saat kerja dari rumah, cara wajah tampil dan kejernihan suara memengaruhi kesan bisnis. Kami mengusulkan lingkungan panggilan video yang memberi kesan baik kepada lawan bicara melalui cara memilih webcam serta penataan kualitas suara dan lingkungan cahaya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dalam panggilan video saat kerja dari rumah, cara wajah tampil dan kejernihan suara memengaruhi kesan bisnis. Kami mengusulkan lingkungan panggilan video yang memberi kesan baik kepada lawan bicara melalui cara memilih webcam serta penataan kualitas suara dan lingkungan cahaya. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Cara memilih webcam
 

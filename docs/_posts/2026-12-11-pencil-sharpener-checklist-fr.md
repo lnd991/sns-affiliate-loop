@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous taillez souvent des crayons, vérifier avant de choisir les crayons à tailler et l'emplacement facilite le travail. Pour la manipulation de la mine et du corps du crayon, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour l'outil qui efface les erreurs, la [vérification avant achat d'une gomme](/sns-affiliate-loop/fr/2026/12/11/eraser-checklist/). Regardez également si l'emplacement est un endroit où les copeaux tombent facilement. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous taillez souvent des crayons, vérifier avant de choisir les crayons à tailler et l'emplacement facilite le travail. Pour la manipulation de la mine et du corps du crayon, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour l'outil qui efface les erreurs, la [vérification avant achat d'une gomme](/sns-affiliate-loop/fr/2026/12/11/eraser-checklist/). Regardez également si l'emplacement est un endroit où les copeaux tombent facilement. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

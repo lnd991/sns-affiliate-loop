@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se si vuole evitare che i dispositivi si arrestino durante un'interruzione di corrente, si può valutare l'introduzione di un UPS. Prima della scelta è importante verificare i dispositivi da collegare e la posizione. Per i controlli generali sull'alimentazione consulta anche l'articolo sull'alimentazione e le prese per il lavoro da casa, e per un altro modo di collocare l'alimentazione l'articolo sui controlli prima di introdurre una batteria portatile. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se si vuole evitare che i dispositivi si arrestino durante un'interruzione di corrente, si può valutare l'introduzione di un UPS. Prima della scelta è importante verificare i dispositivi da collegare e la posizione. Per i controlli generali sull'alimentazione consulta anche l'articolo sull'alimentazione e le prese per il lavoro da casa, e per un altro modo di collocare l'alimentazione l'articolo sui controlli prima di introdurre una batteria portatile. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

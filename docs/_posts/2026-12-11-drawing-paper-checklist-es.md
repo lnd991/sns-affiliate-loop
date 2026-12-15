@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-El grosor necesario del papel de dibujo varía según lo que vaya a dibujar y los materiales que use, así que decidir de antemano qué va a dibujar facilita la elección. El grosor del papel también influye en las capas de pintura y en el uso de la goma de borrar, por lo que conviene hacer una prueba de dibujo antes de decidir la cantidad necesaria. Para saber cómo se transparenta el papel y cómo calcar, consulte también Antes de comprar papel de calcar; para separar por colores y hacer marcas, [Antes de comprar rotuladores fluorescentes](/sns-affiliate-loop/es/2026/12/11/highlighter-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+El grosor necesario del papel de dibujo varía según lo que vaya a dibujar y los materiales que use, así que decidir de antemano qué va a dibujar facilita la elección. El grosor del papel también influye en las capas de pintura y en el uso de la goma de borrar, por lo que conviene hacer una prueba de dibujo antes de decidir la cantidad necesaria. Para saber cómo se transparenta el papel y cómo calcar, consulte también Antes de comprar papel de calcar; para separar por colores y hacer marcas, [Antes de comprar rotuladores fluorescentes](/sns-affiliate-loop/es/2026/12/11/highlighter-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

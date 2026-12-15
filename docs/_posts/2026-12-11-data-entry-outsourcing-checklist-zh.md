@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
+affiliate_advertiser: "EMEAO!"
 ---
 
-资料的录入工作增加时，可能会考虑委托外部机构。在委托之前，确定对象业务的范围、录入格式和确认方法非常重要。外包工作的整体推进方法请参考外包工作委托时的确认流程，数据的整理请参考在家办公的数据管理。本中文版不包含日文版的联盟广告链接。
+资料的录入工作增加时，可能会考虑委托外部机构。在委托之前，确定对象业务的范围、录入格式和确认方法非常重要。外包工作的整体推进方法请参考外包工作委托时的确认流程，数据的整理请参考在家办公的数据管理。本文章包含联盟广告（产品链接）。
 
 ## 委托前确认事项
 

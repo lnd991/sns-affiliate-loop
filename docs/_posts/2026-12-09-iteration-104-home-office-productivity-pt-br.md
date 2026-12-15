@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-No home office, a divisão entre o início e o fim do expediente tende a ficar nebulosa. Definir como começar e como terminar o trabalho facilita alternar a concentração e reduz o tempo que se arrasta sem propósito. Aqui organizamos hábitos que dá para manter sem forçar. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No home office, a divisão entre o início e o fim do expediente tende a ficar nebulosa. Definir como começar e como terminar o trabalho facilita alternar a concentração e reduz o tempo que se arrasta sem propósito. Aqui organizamos hábitos que dá para manter sem forçar. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Antes de começar o trabalho
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/ring-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-259.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Saat menyiapkan pengambilan gambar atau siaran, Anda mungkin mempertimbangkan memakai ring light. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menyesuaikan kecerahan. Untuk persiapan kamera, lihat juga webcam untuk kerja dari rumah; untuk cara memasang, lihat juga pemeriksaan sebelum memakai tripod ponsel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat menyiapkan pengambilan gambar atau siaran, Anda mungkin mempertimbangkan memakai ring light. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menyesuaikan kecerahan. Untuk persiapan kamera, lihat juga webcam untuk kerja dari rumah; untuk cara memasang, lihat juga pemeriksaan sebelum memakai tripod ponsel. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

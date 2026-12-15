@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%91%E5%85%85%E9%9B%BB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Se vuoi preparare un ambiente in cui lo smartphone si ricarica semplicemente appoggiandolo, è importante verificare i dispositivi compatibili e la posizione. Prima di introdurre la ricarica, controlla i dispositivi da ricaricare e come collegare l'alimentazione. Per la ricarica via cavo consulta anche le verifiche prima di introdurre un caricabatterie USB-C, e per la ricarica in mobilità le verifiche prima di introdurre un power bank. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se vuoi preparare un ambiente in cui lo smartphone si ricarica semplicemente appoggiandolo, è importante verificare i dispositivi compatibili e la posizione. Prima di introdurre la ricarica, controlla i dispositivi da ricaricare e come collegare l'alimentazione. Per la ricarica via cavo consulta anche le verifiche prima di introdurre un caricabatterie USB-C, e per la ricarica in mobilità le verifiche prima di introdurre un power bank. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

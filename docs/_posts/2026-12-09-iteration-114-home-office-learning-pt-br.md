@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Continuar aprendendo novas habilidades no trabalho remoto e nas atividades paralelas é uma fonte de crescimento. Porém, sem o hábito de estudar continuamente, muitas vezes o aprendizado fica limitado ao curto prazo. Propomos desenhar um hábito de aprendizado contínuo e avançar o desenvolvimento pessoal de forma eficaz. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Continuar aprendendo novas habilidades no trabalho remoto e nas atividades paralelas é uma fonte de crescimento. Porém, sem o hábito de estudar continuamente, muitas vezes o aprendizado fica limitado ao curto prazo. Propomos desenhar um hábito de aprendizado contínuo e avançar o desenvolvimento pessoal de forma eficaz. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Metas e roteiro de aprendizado
 

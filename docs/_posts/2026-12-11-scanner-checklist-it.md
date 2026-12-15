@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/scanner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si trattano i documenti come dati digitali, può nascere l'esigenza di introdurre uno scanner. Prima di scegliere è importante verificare il metodo di connessione e la posizione. Per la conservazione dei dati trattati consulta anche il backup e il ripristino del PC, e per i dispositivi di connessione la [verifica prima dell'introduzione di un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si trattano i documenti come dati digitali, può nascere l'esigenza di introdurre uno scanner. Prima di scegliere è importante verificare il metodo di connessione e la posizione. Per la conservazione dei dati trattati consulta anche il backup e il ripristino del PC, e per i dispositivi di connessione la [verifica prima dell'introduzione di un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

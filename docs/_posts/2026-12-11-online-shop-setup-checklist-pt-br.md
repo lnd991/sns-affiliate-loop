@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CCQTO2+3CZK+5YJRM"
+affiliate_advertiser: "おちゃのこネット"
 ---
 
-Ao vender produtos como atividade paralela, abrir uma loja online exige não apenas o cadastro de produtos, mas também preparativos para pagamento, envio e atendimento a dúvidas. Organizar os itens a confirmar antes da abertura ajuda a evitar problemas após começar a vender. Para a aquisição do domínio, consulte também o procedimento para obter domínio para o site do trabalho paralelo; para a contratação do servidor, consulte também os itens a confirmar antes de contratar um servidor de hospedagem para o site do trabalho paralelo. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao vender produtos como atividade paralela, abrir uma loja online exige não apenas o cadastro de produtos, mas também preparativos para pagamento, envio e atendimento a dúvidas. Organizar os itens a confirmar antes da abertura ajuda a evitar problemas após começar a vender. Para a aquisição do domínio, consulte também o procedimento para obter domínio para o site do trabalho paralelo; para a contratação do servidor, consulte também os itens a confirmar antes de contratar um servidor de hospedagem para o site do trabalho paralelo. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da abertura
 

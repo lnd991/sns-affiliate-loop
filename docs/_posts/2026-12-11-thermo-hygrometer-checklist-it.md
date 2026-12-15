@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si vogliono controllare la temperatura e l'umidità della stanza, può essere utile valutare un termoigrometro. Prima della scelta è importante verificare il luogo di collocazione e come leggere il display. Per gli elettrodomestici legati all'umidità consulta anche i controlli prima dell'acquisto di un umidificatore da scrivania, e per quelli legati all'aria i controlli prima dell'acquisto di un piccolo purificatore d'aria. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si vogliono controllare la temperatura e l'umidità della stanza, può essere utile valutare un termoigrometro. Prima della scelta è importante verificare il luogo di collocazione e come leggere il display. Per gli elettrodomestici legati all'umidità consulta anche i controlli prima dell'acquisto di un umidificatore da scrivania, e per quelli legati all'aria i controlli prima dell'acquisto di un piccolo purificatore d'aria. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

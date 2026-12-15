@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al escribir en cuadernos o documentos, puede plantearse usar un bolígrafo. Antes de elegirlo, es importante comprobar el alcance de lo que se va a escribir y el lugar donde guardarlo. Para preparar el lugar donde escribir puede consultar Antes de comprar un cuaderno, y para guardar los útiles de escritura, Antes de comprar un estuche. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al escribir en cuadernos o documentos, puede plantearse usar un bolígrafo. Antes de elegirlo, es importante comprobar el alcance de lo que se va a escribir y el lugar donde guardarlo. Para preparar el lugar donde escribir puede consultar Antes de comprar un cuaderno, y para guardar los útiles de escritura, Antes de comprar un estuche. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

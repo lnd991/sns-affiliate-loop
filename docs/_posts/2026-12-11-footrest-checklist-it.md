@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si lavora a lungo alla scrivania, può capitare di valutare l'introduzione di un poggiapiedi per sistemare l'appoggio dei piedi. Prima di posizionarlo è importante verificare l'altezza della sedia, come appoggiare i piedi e come regolare l'angolo. Per la scelta della sedia consulta anche la sedia per il lavoro da casa, e per rivedere la postura la postura per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si lavora a lungo alla scrivania, può capitare di valutare l'introduzione di un poggiapiedi per sistemare l'appoggio dei piedi. Prima di posizionarlo è importante verificare l'altezza della sedia, come appoggiare i piedi e come regolare l'angolo. Per la scelta della sedia consulta anche la sedia per il lavoro da casa, e per rivedere la postura la postura per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

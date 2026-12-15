@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Mouse, teclado, drive externo, câmera: quando os periféricos aumentam, os cabos também. Com um hub USB dá para reunir as conexões, mas uma escolha errada causa transtornos como falta de velocidade ou impossibilidade de carregar. Aqui organizamos o procedimento de arrumação e os pontos a confirmar no hub. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Mouse, teclado, drive externo, câmera: quando os periféricos aumentam, os cabos também. Com um hub USB dá para reunir as conexões, mas uma escolha errada causa transtornos como falta de velocidade ou impossibilidade de carregar. Aqui organizamos o procedimento de arrumação e os pontos a confirmar no hub. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Procedimento de organização dos periféricos
 

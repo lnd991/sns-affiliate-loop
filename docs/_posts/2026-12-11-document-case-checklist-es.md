@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere guardar los documentos juntos, puede plantearse introducir una carpeta portadocumentos. Antes de elegirla, es importante comprobar el alcance de los documentos a guardar y el tamaño. Como referencia, consulte también Comprobaciones antes de instalar un soporte para archivos para el almacenamiento vertical de documentos y Comprobaciones antes de instalar una trituradora de papel para el tratamiento de los documentos innecesarios. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere guardar los documentos juntos, puede plantearse introducir una carpeta portadocumentos. Antes de elegirla, es importante comprobar el alcance de los documentos a guardar y el tamaño. Como referencia, consulte también Comprobaciones antes de instalar un soporte para archivos para el almacenamiento vertical de documentos y Comprobaciones antes de instalar una trituradora de papel para el tratamiento de los documentos innecesarios. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

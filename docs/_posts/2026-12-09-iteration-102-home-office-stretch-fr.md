@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-102-home-office-stretch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-102.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-En télétravail, rester longtemps dans la même posture peut entraîner une accumulation de tensions au niveau des épaules, du cou et du bas du dos. Les étirements peuvent commencer sans matériel particulier, mais il faut partir du principe de ne pas forcer lorsque vous ressentez une douleur ou que vous avez une maladie préexistante. Voici les mouvements possibles entre deux sessions de travail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail, rester longtemps dans la même posture peut entraîner une accumulation de tensions au niveau des épaules, du cou et du bas du dos. Les étirements peuvent commencer sans matériel particulier, mais il faut partir du principe de ne pas forcer lorsque vous ressentez une douleur ou que vous avez une maladie préexistante. Voici les mouvements possibles entre deux sessions de travail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Étirements du haut du corps
 

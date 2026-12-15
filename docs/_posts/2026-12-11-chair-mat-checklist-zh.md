@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/chair-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-如果您想保护椅子移动区域的地板，可以考虑购买椅垫。在选择之前，请确认尺寸和地板材质。本中文版不包含日文版的联盟广告链接。
+如果您想保护椅子移动区域的地板，可以考虑购买椅垫。在选择之前，请确认尺寸和地板材质。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

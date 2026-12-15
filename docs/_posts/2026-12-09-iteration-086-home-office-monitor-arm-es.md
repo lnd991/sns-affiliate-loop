@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-086-home-office-monitor-arm/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-086.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Trabajar muchas horas desde casa tiende a aumentar la carga visual y a alterar la postura, lo que puede reducir la eficiencia laboral. Con un brazo para monitor y una configuración ergonómica del entorno del escritorio es posible optimizar la altura de la mirada y reducir la carga sobre los hombros y el cuello. Aquí se resumen los puntos clave de una configuración que mejora la eficiencia laboral. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Trabajar muchas horas desde casa tiende a aumentar la carga visual y a alterar la postura, lo que puede reducir la eficiencia laboral. Con un brazo para monitor y una configuración ergonómica del entorno del escritorio es posible optimizar la altura de la mirada y reducir la carga sobre los hombros y el cuello. Aquí se resumen los puntos clave de una configuración que mejora la eficiencia laboral. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Cómo elegir un brazo para monitor
 

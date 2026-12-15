@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Nel lavoro da casa e nel lavoro a distanza per il telelavoro e le attività secondarie, la collaborazione a distanza con i membri del team e con i clienti è importante. Proponiamo alcuni metodi di collaborazione in team. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro da casa e nel lavoro a distanza per il telelavoro e le attività secondarie, la collaborazione a distanza con i membri del team e con i clienti è importante. Proponiamo alcuni metodi di collaborazione in team. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Principi di base della collaborazione in team
 

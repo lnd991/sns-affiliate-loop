@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-298.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al escribir borradores o notas, puede plantearse usar un lápiz. Antes de elegirlo, es importante comprobar el alcance de lo que se va a escribir y el lugar donde guardarlo. Para preparar el lugar donde escribir puede consultar Antes de comprar un cuaderno, y para los útiles con los que marcar, Antes de comprar un subrayador. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al escribir borradores o notas, puede plantearse usar un lápiz. Antes de elegirlo, es importante comprobar el alcance de lo que se va a escribir y el lugar donde guardarlo. Para preparar el lugar donde escribir puede consultar Antes de comprar un cuaderno, y para los útiles con los que marcar, Antes de comprar un subrayador. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

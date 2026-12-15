@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
+affiliate_advertiser: "ココナラ"
 ---
 
-Saat memesan pembuatan situs web, desain, penulisan, produksi video, dan sebagainya ke pihak luar, merapikan persyaratan dan ketentuan sebelum memesan dapat mencegah perbedaan pemahaman. Di sini, kami merangkum hal-hal yang perlu diperiksa saat memesan dan hal-hal yang sebaiknya ditulis dalam teks permintaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat memesan pembuatan situs web, desain, penulisan, produksi video, dan sebagainya ke pihak luar, merapikan persyaratan dan ketentuan sebelum memesan dapat mencegah perbedaan pemahaman. Di sini, kami merangkum hal-hal yang perlu diperiksa saat memesan dan hal-hal yang sebaiknya ditulis dalam teks permintaan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Memeriksa prasyarat pemesanan
 

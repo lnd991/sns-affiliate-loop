@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/laminator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda ingin membungkus dokumen dengan film, Anda mungkin mempertimbangkan membeli laminator. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dilaminasi dan tempat meletakkannya. Untuk penyimpanan dokumen, lihat [konfirmasi sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk persiapan kartu nama untuk pekerjaan, lihat juga prosedur pemesanan kartu nama untuk pekerjaan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda ingin membungkus dokumen dengan film, Anda mungkin mempertimbangkan membeli laminator. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dilaminasi dan tempat meletakkannya. Untuk penyimpanan dokumen, lihat [konfirmasi sebelum membeli kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/); untuk persiapan kartu nama untuk pekerjaan, lihat juga prosedur pemesanan kartu nama untuk pekerjaan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

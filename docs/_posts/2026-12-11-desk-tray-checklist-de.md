@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/desk-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie kleine Utensilien auf dem Schreibtisch zusammenfassen möchten, kann die Anschaffung eines Schreibtisch-Tabletts infrage kommen. Vor der Auswahl ist es wichtig, den Ablagebereich und den Stellplatz zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch den Artikel über die Schreibtischorganisation bei der Arbeit von zu Hause, und zur Aufbewahrung von Schreibutensilien die [Checks vor der Anschaffung eines Stiftehalters](/sns-affiliate-loop/de/2026/12/11/pen-holder-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie kleine Utensilien auf dem Schreibtisch zusammenfassen möchten, kann die Anschaffung eines Schreibtisch-Tabletts infrage kommen. Vor der Auswahl ist es wichtig, den Ablagebereich und den Stellplatz zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch den Artikel über die Schreibtischorganisation bei der Arbeit von zu Hause, und zur Aufbewahrung von Schreibutensilien die [Checks vor der Anschaffung eines Stiftehalters](/sns-affiliate-loop/de/2026/12/11/pen-holder-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-No trabalho em casa, é comum considerar a instalação de um umidificador de mesa. Antes de colocá-lo, é importante confirmar onde vai ficar, como abastecer com água e com que frequência fazer a manutenção. Para a disposição da iluminação, consulte também o guia de iluminação para trabalho em casa; para montar o ambiente de trabalho como um todo, consulte também o guia de design geral do ambiente de trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+No trabalho em casa, é comum considerar a instalação de um umidificador de mesa. Antes de colocá-lo, é importante confirmar onde vai ficar, como abastecer com água e com que frequência fazer a manutenção. Para a disposição da iluminação, consulte também o guia de iluminação para trabalho em casa; para montar o ambiente de trabalho como um todo, consulte também o guia de design geral do ambiente de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-129-home-office-tool/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Dalam bekerja dari rumah, baik pekerjaan utama maupun sampingan, memanfaatkan alat untuk kerja jarak jauh dapat meningkatkan produktivitas dan efisiensi. Berikut cara memanfaatkan alat untuk kerja jarak jauh. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dalam bekerja dari rumah, baik pekerjaan utama maupun sampingan, memanfaatkan alat untuk kerja jarak jauh dapat meningkatkan produktivitas dan efisiensi. Berikut cara memanfaatkan alat untuk kerja jarak jauh. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Prinsip dasar alat untuk kerja jarak jauh
 

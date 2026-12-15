@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/desk-clock-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie am Schreibtisch die Uhrzeit prüfen möchten, kann die Anschaffung eines Tischuhres infrage kommen. Vor der Auswahl ist es wichtig, Standort und Ablesbarkeit der Anzeige zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch die Organisation des Homeoffice-Schreibtischs, zum Aufbewahrungsort von Notizen die [Checks vor der Anschaffung eines Schreibtisch-Whiteboards](/sns-affiliate-loop/de/2026/12/11/desk-whiteboard-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie am Schreibtisch die Uhrzeit prüfen möchten, kann die Anschaffung eines Tischuhres infrage kommen. Vor der Auswahl ist es wichtig, Standort und Ablesbarkeit der Anzeige zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch die Organisation des Homeoffice-Schreibtischs, zum Aufbewahrungsort von Notizen die [Checks vor der Anschaffung eines Schreibtisch-Whiteboards](/sns-affiliate-loop/de/2026/12/11/desk-whiteboard-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

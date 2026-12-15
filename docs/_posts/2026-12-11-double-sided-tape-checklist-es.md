@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/double-sided-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando se trata de unir objetos, a veces se plantea la compra de cinta adhesiva de doble cara. Antes de elegirla, es importante comprobar la superficie a pegar y el lugar donde la va a guardar. Para pegar y marcar, consulte también las comprobaciones antes de comprar cinta de enmascarar; para pegar aplicando, [Comprobaciones antes de comprar una barra de pegamento](/sns-affiliate-loop/es/2026/12/11/glue-stick-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se trata de unir objetos, a veces se plantea la compra de cinta adhesiva de doble cara. Antes de elegirla, es importante comprobar la superficie a pegar y el lugar donde la va a guardar. Para pegar y marcar, consulte también las comprobaciones antes de comprar cinta de enmascarar; para pegar aplicando, [Comprobaciones antes de comprar una barra de pegamento](/sns-affiliate-loop/es/2026/12/11/glue-stick-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

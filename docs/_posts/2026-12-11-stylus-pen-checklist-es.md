@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si utiliza una tableta para tomar notas o realizar tareas, es posible que se plantee introducir un lápiz óptico. Antes de elegirlo, es importante comprobar la información sobre los dispositivos compatibles y el método de carga. En cuanto a la preparación de la tableta, consulte también las [Comprobaciones antes de introducir una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/) y, en cuanto a la colocación, las comprobaciones antes de introducir un soporte para libros. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si utiliza una tableta para tomar notas o realizar tareas, es posible que se plantee introducir un lápiz óptico. Antes de elegirlo, es importante comprobar la información sobre los dispositivos compatibles y el método de carga. En cuanto a la preparación de la tableta, consulte también las [Comprobaciones antes de introducir una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/) y, en cuanto a la colocación, las comprobaciones antes de introducir un soporte para libros. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

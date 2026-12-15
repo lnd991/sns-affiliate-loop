@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Para conferir a data na mesa, você pode considerar a adoção de um calendário de mesa. Antes de escolher, é importante confirmar onde colocá-lo e o tamanho da exibição. Para o aparelho que mostra as horas, veja também o [guia do relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para organizar a mesa, veja também o guia de organização da mesa para trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para conferir a data na mesa, você pode considerar a adoção de um calendário de mesa. Antes de escolher, é importante confirmar onde colocá-lo e o tamanho da exibição. Para o aparelho que mostra as horas, veja também o [guia do relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para organizar a mesa, veja também o guia de organização da mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

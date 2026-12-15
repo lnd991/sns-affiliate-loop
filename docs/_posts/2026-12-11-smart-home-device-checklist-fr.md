@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/smart-home-device-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-160.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
+affiliate_advertiser: "SwitchBot"
 ---
 
-Un appareil pour maison intelligente peut être intégré à un environnement de télétravail comme moyen d'automatiser le contrôle de l'éclairage et des appareils électroménagers. Si vous décidez dès avant l'installation de l'usage prévu et de la façon de penser les réglages, vous pouvez éviter les dysfonctionnements et les difficultés d'utilisation. Pour le choix de l'éclairage, consultez aussi l'éclairage pour le télétravail ; pour l'organisation de l'alimentation, consultez aussi la gestion de l'alimentation pour le télétravail. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Un appareil pour maison intelligente peut être intégré à un environnement de télétravail comme moyen d'automatiser le contrôle de l'éclairage et des appareils électroménagers. Si vous décidez dès avant l'installation de l'usage prévu et de la façon de penser les réglages, vous pouvez éviter les dysfonctionnements et les difficultés d'utilisation. Pour le choix de l'éclairage, consultez aussi l'éclairage pour le télétravail ; pour l'organisation de l'alimentation, consultez aussi la gestion de l'alimentation pour le télétravail. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/handheld-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn sich feiner Staub rund um den Schreibtisch sammelt, kann die Anschaffung eines Handstaubsaugers infrage kommen. Vor der Auswahl ist es wichtig, den Saugbereich und den Aufstellort zu prüfen. Zur Organisation des Arbeitsplatzes lesen Sie auch den Artikel zur Schreibtischorganisation für die Arbeit von zu Hause, und zur Verwaltung von Papier die Checks vor der Anschaffung eines Aktenvernichters. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn sich feiner Staub rund um den Schreibtisch sammelt, kann die Anschaffung eines Handstaubsaugers infrage kommen. Vor der Auswahl ist es wichtig, den Saugbereich und den Aufstellort zu prüfen. Zur Organisation des Arbeitsplatzes lesen Sie auch den Artikel zur Schreibtischorganisation für die Arbeit von zu Hause, und zur Verwaltung von Papier die Checks vor der Anschaffung eines Aktenvernichters. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

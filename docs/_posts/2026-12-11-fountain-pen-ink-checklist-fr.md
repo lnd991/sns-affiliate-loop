@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous choisissez une encre de stylo-plume, il est rassurant de vérifier d'abord l'étendue des encres que vous utiliserez et la façon de recharger depuis le flacon. Définissez également la procédure de lavage de la plume et le mode de conservation. Pour la logique des recharges, consultez aussi la [vérification avant achat d'une recharge de stylo-bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-refill-checklist/), et pour la méthode de recharge d'encre, la vérification avant achat d'encre de tampon. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous choisissez une encre de stylo-plume, il est rassurant de vérifier d'abord l'étendue des encres que vous utiliserez et la façon de recharger depuis le flacon. Définissez également la procédure de lavage de la plume et le mode de conservation. Pour la logique des recharges, consultez aussi la [vérification avant achat d'une recharge de stylo-bille](/sns-affiliate-loop/fr/2026/12/11/ballpoint-refill-checklist/), et pour la méthode de recharge d'encre, la vérification avant achat d'encre de tampon. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

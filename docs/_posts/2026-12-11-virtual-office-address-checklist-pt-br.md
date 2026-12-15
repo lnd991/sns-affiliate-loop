@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
+affiliate_advertiser: "Karigoバーチャルオフィス"
 ---
 
-Ao trabalhar em home office, pode surgir hesitação em informar o endereço residencial a clientes e parceiros de trabalho. O escritório virtual é usado para a menção de endereço e o recebimento de correspondência, mas antes de contratar é importante confirmar o escopo de uso. Para o uso de salas de reunião, veja também o guia de verificação antes de usar escritório de aluguel e sala de reunião; para o registro do atendimento ao cliente, veja também o guia de atendimento a clientes no trabalho em casa. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao trabalhar em home office, pode surgir hesitação em informar o endereço residencial a clientes e parceiros de trabalho. O escritório virtual é usado para a menção de endereço e o recebimento de correspondência, mas antes de contratar é importante confirmar o escopo de uso. Para o uso de salas de reunião, veja também o guia de verificação antes de usar escritório de aluguel e sala de reunião; para o registro do atendimento ao cliente, veja também o guia de atendimento a clientes no trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

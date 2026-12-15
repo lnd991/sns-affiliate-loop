@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+9ZLU5U+2DS2+BWVTE"
+affiliate_advertiser: "名刺通販ドットコム"
 ---
 
-Si hay errores en la información indicada en las tarjetas de visita para el trabajo o deficiencias en los datos de entrega, será necesario rehacerlas. Si decide de antemano los puntos que comprobará antes de encargarlas, será más fácil gestionar la corrección de pruebas y el plazo de entrega. El procedimiento para encargar impresos también se trata en el [procedimiento de comprobación para la impresión de tarjetas de Año Nuevo para el trabajo](/sns-affiliate-loop/es/2026/12/11/business-new-year-card-printing/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si hay errores en la información indicada en las tarjetas de visita para el trabajo o deficiencias en los datos de entrega, será necesario rehacerlas. Si decide de antemano los puntos que comprobará antes de encargarlas, será más fácil gestionar la corrección de pruebas y el plazo de entrega. El procedimiento para encargar impresos también se trata en el [procedimiento de comprobación para la impresión de tarjetas de Año Nuevo para el trabajo](/sns-affiliate-loop/es/2026/12/11/business-new-year-card-printing/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos que comprobar antes de encargar
 

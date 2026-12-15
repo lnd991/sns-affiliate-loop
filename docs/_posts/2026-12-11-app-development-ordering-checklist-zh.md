@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
-副业或业务的宣传手段有时会涉及将应用开发委托给外部机构。委托前，整理好必要功能、使用环境和维护范围非常重要。外包整体的推进方法可参考委托外包工作时的确认流程，服务器签约也可参考[副业主页租赁服务器签约前的确认流程](/sns-affiliate-loop/zh-cn/2026/12/11/rental-server-contract-checklist/)。本中文版不包含日文版的联盟广告链接。
+副业或业务的宣传手段有时会涉及将应用开发委托给外部机构。委托前，整理好必要功能、使用环境和维护范围非常重要。外包整体的推进方法可参考委托外包工作时的确认流程，服务器签约也可参考[副业主页租赁服务器签约前的确认流程](/sns-affiliate-loop/zh-cn/2026/12/11/rental-server-contract-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 委托前确认项目
 

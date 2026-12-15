@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda ingin perangkat tetap berjalan saat terjadi pemadaman listrik, Anda mungkin mempertimbangkan menggunakan UPS. Sebelum memilih, penting untuk memeriksa perangkat yang akan disambungkan dan tempat meletakkannya. Untuk pemeriksaan umum seputar daya listrik, lihat panduan daya dan stopkontak untuk bekerja dari rumah; untuk cara meletakkan sumber daya lain, lihat juga panduan sebelum memasang power station portabel. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Jika Anda ingin perangkat tetap berjalan saat terjadi pemadaman listrik, Anda mungkin mempertimbangkan menggunakan UPS. Sebelum memilih, penting untuk memeriksa perangkat yang akan disambungkan dan tempat meletakkannya. Untuk pemeriksaan umum seputar daya listrik, lihat panduan daya dan stopkontak untuk bekerja dari rumah; untuk cara meletakkan sumber daya lain, lihat juga panduan sebelum memasang power station portabel. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

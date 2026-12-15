@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si salvano foto, documenti e altri dati, può capitare di valutare l'introduzione di un HDD esterno. Prima della scelta è importante verificare l'ambito dei dati da salvare e il metodo di connessione. Per il confronto tra supporti di archiviazione esterni consulta anche i controlli prima dell'acquisto di un SSD esterno, e per la gestione dei dati all'interno del PC l'articolo sul backup del PC per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si salvano foto, documenti e altri dati, può capitare di valutare l'introduzione di un HDD esterno. Prima della scelta è importante verificare l'ambito dei dati da salvare e il metodo di connessione. Per il confronto tra supporti di archiviazione esterni consulta anche i controlli prima dell'acquisto di un SSD esterno, e per la gestione dei dati all'interno del PC l'articolo sul backup del PC per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Elementi da verificare prima dell'introduzione
 

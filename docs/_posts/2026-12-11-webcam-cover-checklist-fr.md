@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez recouvrir votre caméra après un appel, vous pouvez envisager un cache pour webcam. Avant de choisir, il est important de vérifier le mode de fixation et le mode d'ouverture et de fermeture. Pour les vérifications autour de la caméra, voir aussi « La webcam en télétravail », et pour le traitement des informations, « Les mesures de sécurité de l'information en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous souhaitez recouvrir votre caméra après un appel, vous pouvez envisager un cache pour webcam. Avant de choisir, il est important de vérifier le mode de fixation et le mode d'ouverture et de fermeture. Pour les vérifications autour de la caméra, voir aussi « La webcam en télétravail », et pour le traitement des informations, « Les mesures de sécurité de l'information en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

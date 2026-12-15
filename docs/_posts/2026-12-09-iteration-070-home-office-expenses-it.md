@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-Le spese per il lavoro da casa si valutano in base al criterio «se sono state necessarie per l'attività». Tuttavia, i costi della propria abitazione mescolano vita privata e lavoro. Sulla base delle informazioni dell'Agenzia nazionale giapponese delle entrate (National Tax Agency), organizziamo il trattamento di PC, scrivania e costi di comunicazione. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Le spese per il lavoro da casa si valutano in base al criterio «se sono state necessarie per l'attività». Tuttavia, i costi della propria abitazione mescolano vita privata e lavoro. Sulla base delle informazioni dell'Agenzia nazionale giapponese delle entrate (National Tax Agency), organizziamo il trattamento di PC, scrivania e costi di comunicazione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## 1. Le basi delle spese necessarie
 

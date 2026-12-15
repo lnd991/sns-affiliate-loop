@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Na conferência de valores, às vezes se usa uma calculadora. Antes de escolher, é importante confirmar a disposição das teclas e a visibilidade do visor. Para a conferência de documentos, consulte também a prática de faturas e o sistema de notas fiscais; para a organização sobre a mesa, consulte também a organização da mesa de trabalho em home office. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Na conferência de valores, às vezes se usa uma calculadora. Antes de escolher, é importante confirmar a disposição das teclas e a visibilidade do visor. Para a conferência de documentos, consulte também a prática de faturas e o sistema de notas fiscais; para a organização sobre a mesa, consulte também a organização da mesa de trabalho em home office. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

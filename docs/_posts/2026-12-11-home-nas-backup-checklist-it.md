@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
+affiliate_advertiser: "UGREEN NAS"
 ---
 
-Un NAS domestico viene considerato come destinazione per collocare i dati di backup sulla stessa rete. Se prima dell'introduzione si decidono l'ambito dei dati da salvare e la suddivisione dei ruoli con un'altra destinazione, diventa più facile assicurarsi un mezzo di ripristino. Per le basi del backup fai riferimento anche a Backup e ripristino del PC per il lavoro da casa, e per la conservazione lato cloud a Condivisione dei file per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Un NAS domestico viene considerato come destinazione per collocare i dati di backup sulla stessa rete. Se prima dell'introduzione si decidono l'ambito dei dati da salvare e la suddivisione dei ruoli con un'altra destinazione, diventa più facile assicurarsi un mezzo di ripristino. Per le basi del backup fai riferimento anche a Backup e ripristino del PC per il lavoro da casa, e per la conservazione lato cloud a Condivisione dei file per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

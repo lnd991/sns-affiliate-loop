@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%83%96%E3%83%83%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Al resumir con dibujos lo aprendido, resulta más fácil organizarse si se tiene un cuaderno donde acumular las ideas sin preocuparse por el orden. En un cuaderno de bocetos, la sensación al dibujar cambia según si coinciden los materiales y el grosor del papel, así que decídalos de antemano. Para el utensilio que se coloca debajo del papel, consulte también Antes de introducir una tabla de escribir, y para sujetar las hojas a medio hacer, Antes de introducir un portapapeles. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Al resumir con dibujos lo aprendido, resulta más fácil organizarse si se tiene un cuaderno donde acumular las ideas sin preocuparse por el orden. En un cuaderno de bocetos, la sensación al dibujar cambia según si coinciden los materiales y el grosor del papel, así que decídalos de antemano. Para el utensilio que se coloca debajo del papel, consulte también Antes de introducir una tabla de escribir, y para sujetar las hojas a medio hacer, Antes de introducir un portapapeles. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

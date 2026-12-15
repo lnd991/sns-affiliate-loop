@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/document-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-338.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Comme un bac à documents permet de ranger les documents séparés par niveau, il est plus facile de décider du nombre de niveaux si vous listez d'abord les types et la quantité de documents à ranger. Décidez ce que vous mettrez dans chaque niveau, puis comparez la profondeur et la présence d'un antidérapant pour choisir. Pour les solutions de rangement, consultez la vérification avant l'achat d'un rangement de tiroir ; si vous le posez sur le bureau, consultez aussi la [vérification avant l'achat d'un plateau de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-tray-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Comme un bac à documents permet de ranger les documents séparés par niveau, il est plus facile de décider du nombre de niveaux si vous listez d'abord les types et la quantité de documents à ranger. Décidez ce que vous mettrez dans chaque niveau, puis comparez la profondeur et la présence d'un antidérapant pour choisir. Pour les solutions de rangement, consultez la vérification avant l'achat d'un rangement de tiroir ; si vous le posez sur le bureau, consultez aussi la [vérification avant l'achat d'un plateau de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-tray-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-开展副业后，随着交易增多，开具发票与确认收款的对应处理容易被搁置。过了到期日才发现未收款，不仅影响资金周转，也会影响与交易对方的关系。本文整理按每张发票追踪收款的方法，以及未收款时的联系流程。本中文版不包含日文版的联盟广告链接。
+开展副业后，随着交易增多，开具发票与确认收款的对应处理容易被搁置。过了到期日才发现未收款，不仅影响资金周转，也会影响与交易对方的关系。本文整理按每张发票追踪收款的方法，以及未收款时的联系流程。本文章包含联盟广告（产品链接）。
 
 ## 发票管理的基本原则
 

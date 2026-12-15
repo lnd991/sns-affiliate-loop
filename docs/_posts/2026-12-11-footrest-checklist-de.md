@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Bei langer Arbeit am Schreibtisch kann eine Fußstütze in Betracht gezogen werden, um die Ablage der Füße zu ordnen. Vor dem Aufstellen ist es wichtig, die Sitzhöhe, die Fußhaltung und die Methode zur Winkeleinstellung zu prüfen. Zur Stuhlauswahl lesen Sie auch den Artikel über den Stuhl für die Arbeit von zu Hause, und zur Überprüfung der Haltung den Artikel über die Haltung bei der Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Bei langer Arbeit am Schreibtisch kann eine Fußstütze in Betracht gezogen werden, um die Ablage der Füße zu ordnen. Vor dem Aufstellen ist es wichtig, die Sitzhöhe, die Fußhaltung und die Methode zur Winkeleinstellung zu prüfen. Zur Stuhlauswahl lesen Sie auch den Artikel über den Stuhl für die Arbeit von zu Hause, und zur Überprüfung der Haltung den Artikel über die Haltung bei der Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

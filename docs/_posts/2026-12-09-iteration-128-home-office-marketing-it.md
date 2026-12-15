@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Nel lavoro da casa e nel lavoro secondario, il marketing e l'acquisizione di clienti sono essenziali per la crescita dell'attività. Proponiamo metodi per ampliare un lavoro secondario avviato da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel lavoro da casa e nel lavoro secondario, il marketing e l'acquisizione di clienti sono essenziali per la crescita dell'attività. Proponiamo metodi per ampliare un lavoro secondario avviato da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Principi fondamentali del marketing
 

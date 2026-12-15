@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Para manter a mesa livre, o uso das gavetas faz diferença. Se você guarda tudo dentro delas, não encontra o que precisa; por outro lado, se criar armazenamento demais, o tempo para procurar acaba aumentando. Aqui organizamos o passo a passo para arrumar as gavetas e as regras para manter a organização. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Para manter a mesa livre, o uso das gavetas faz diferença. Se você guarda tudo dentro delas, não encontra o que precisa; por outro lado, se criar armazenamento demais, o tempo para procurar acaba aumentando. Aqui organizamos o passo a passo para arrumar as gavetas e as regras para manter a organização. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Passo a passo da organização
 

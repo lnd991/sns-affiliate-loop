@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/external-ssd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-197.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao preparar um destino para salvar dados de trabalho, você pode considerar a instalação de um SSD externo. Antes de escolher, é importante confirmar o conector de conexão e o escopo dos dados a salvar. Para os procedimentos de backup, consulte também o guia de backup e recuperação do PC; para um destino de armazenamento em rede, consulte também o guia de verificação antes de instalar um NAS doméstico. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao preparar um destino para salvar dados de trabalho, você pode considerar a instalação de um SSD externo. Antes de escolher, é importante confirmar o conector de conexão e o escopo dos dados a salvar. Para os procedimentos de backup, consulte também o guia de backup e recuperação do PC; para um destino de armazenamento em rede, consulte também o guia de verificação antes de instalar um NAS doméstico. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

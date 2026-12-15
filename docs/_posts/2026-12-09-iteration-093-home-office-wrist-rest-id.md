@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Saat mengetik lama dalam kerja dari rumah, pergelangan tangan dan lengan bawah bisa terbebani. Matras meja dan sandaran pergelangan tangan adalah alat untuk menopang pergelangan tangan serta mencegah goresan dan pergeseran pada permukaan meja. Namun, jika cara pemakaiannya salah, beban justru bisa bertambah. Di sini saya merangkum cara memilih dan cara memakainya. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat mengetik lama dalam kerja dari rumah, pergelangan tangan dan lengan bawah bisa terbebani. Matras meja dan sandaran pergelangan tangan adalah alat untuk menopang pergelangan tangan serta mencegah goresan dan pergeseran pada permukaan meja. Namun, jika cara pemakaiannya salah, beban justru bisa bertambah. Di sini saya merangkum cara memilih dan cara memakainya. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Cara memilih matras meja
 

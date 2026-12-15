@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Wer von zu Hause aus arbeitet, übernimmt häufiger selbst die Verwaltung von Geräten, Daten und Konten. Hier fassen wir in der Reihenfolge Schutz der Informationen, Zugriffsverwaltung und Incident-Reaktion die Regeln zusammen, die Sie vorab festlegen sollten. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wer von zu Hause aus arbeitet, übernimmt häufiger selbst die Verwaltung von Geräten, Daten und Konten. Hier fassen wir in der Reihenfolge Schutz der Informationen, Zugriffsverwaltung und Incident-Reaktion die Regeln zusammen, die Sie vorab festlegen sollten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Grundprinzipien der Sicherheitsrichtlinie
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao organizar a superfície de trabalho da mesa, pode-se considerar a instalação de um tapete de mesa. Antes de colocá-lo, é importante confirmar a largura da mesa, o tamanho e a espessura do tapete. Para organizar o espaço ao redor da mesa, veja também a verificação antes de instalar o umidificador de mesa; para revisar a disposição, veja a verificação antes de instalar o suporte para notebook. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao organizar a superfície de trabalho da mesa, pode-se considerar a instalação de um tapete de mesa. Antes de colocá-lo, é importante confirmar a largura da mesa, o tamanho e a espessura do tapete. Para organizar o espaço ao redor da mesa, veja também a verificação antes de instalar o umidificador de mesa; para revisar a disposição, veja a verificação antes de instalar o suporte para notebook. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/security-key-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-250.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si quiere añadir otro método de verificación al iniciar sesión, puede plantearse instalar una llave de seguridad. Antes de elegirla, es importante comprobar los servicios compatibles y el método de conexión. Para proteger el equipo, consulte las [comprobaciones antes de instalar un candado para ordenador portátil](/sns-affiliate-loop/es/2026/12/11/laptop-lock-checklist/), y para comprobar la pantalla, las [comprobaciones antes de instalar una cubierta para cámara web](/sns-affiliate-loop/es/2026/12/11/webcam-cover-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si quiere añadir otro método de verificación al iniciar sesión, puede plantearse instalar una llave de seguridad. Antes de elegirla, es importante comprobar los servicios compatibles y el método de conexión. Para proteger el equipo, consulte las [comprobaciones antes de instalar un candado para ordenador portátil](/sns-affiliate-loop/es/2026/12/11/laptop-lock-checklist/), y para comprobar la pantalla, las [comprobaciones antes de instalar una cubierta para cámara web](/sns-affiliate-loop/es/2026/12/11/webcam-cover-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

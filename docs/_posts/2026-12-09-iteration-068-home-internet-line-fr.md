@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-068-home-internet-line/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-068.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-En télétravail, si la ligne s'arrête, le travail s'arrête. Si vous ne regardez que le tarif mensuel sur un site de comparaison pour décider, vos hypothèses peuvent être faussées par la date d'ouverture ou la vitesse réelle. Avant de souscrire, vérifiez les quatre points suivants. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail, si la ligne s'arrête, le travail s'arrête. Si vous ne regardez que le tarif mensuel sur un site de comparaison pour décider, vos hypothèses peuvent être faussées par la date d'ouverture ou la vitesse réelle. Avant de souscrire, vérifiez les quatre points suivants. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## 1. Zone de couverture et conditions du bâtiment
 

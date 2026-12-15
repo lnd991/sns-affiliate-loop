@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
+affiliate_advertiser: "Toones"
 ---
 
-Saat berkonsentrasi bekerja dari rumah, menjawab telepon bisnis bisa tertunda. Jika menggunakan panggilan dialihkan, menentukan lebih dulu tujuan pengalihan, jam layanan, dan cara mencatat pesan dapat mencegah terlewatnya penanganan telepon. Untuk cara menangani klien, lihat juga menangani klien saat bekerja dari rumah; untuk penjadwalan, lihat juga langkah penjadwalan pertemuan. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat berkonsentrasi bekerja dari rumah, menjawab telepon bisnis bisa tertunda. Jika menggunakan panggilan dialihkan, menentukan lebih dulu tujuan pengalihan, jam layanan, dan cara mencatat pesan dapat mencegah terlewatnya penanganan telepon. Untuk cara menangani klien, lihat juga menangani klien saat bekerja dari rumah; untuk penjadwalan, lihat juga langkah penjadwalan pertemuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang perlu diperiksa sebelum digunakan
 

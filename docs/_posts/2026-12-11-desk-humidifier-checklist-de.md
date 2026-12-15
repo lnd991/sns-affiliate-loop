@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Bei der Arbeit von zu Hause am Schreibtisch kann die Anschaffung eines Tischbefeuchters erwogen werden. Vor dem Aufstellen ist es wichtig, Aufstellort, Wasserzufuhr und Pflegehäufigkeit zu prüfen. Zur Platzierung der Beleuchtung lesen Sie auch den Artikel über die Beleuchtung für die Arbeit von zu Hause, und zum Aufbau der gesamten Arbeitsumgebung den Artikel über die Gesamtplanung der Arbeitsumgebung für die Arbeit von zu Hause. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Bei der Arbeit von zu Hause am Schreibtisch kann die Anschaffung eines Tischbefeuchters erwogen werden. Vor dem Aufstellen ist es wichtig, Aufstellort, Wasserzufuhr und Pflegehäufigkeit zu prüfen. Zur Platzierung der Beleuchtung lesen Sie auch den Artikel über die Beleuchtung für die Arbeit von zu Hause, und zum Aufbau der gesamten Arbeitsumgebung den Artikel über die Gesamtplanung der Arbeitsumgebung für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

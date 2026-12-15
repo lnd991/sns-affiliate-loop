@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
+affiliate_advertiser: "クラウディア"
 ---
 
-靠在家工作或副业获得收入的人很多，但新开始副业时，准备与环境打造很重要。本文介绍在家开始副业的第一步与开业准备的基本事项。本中文版不包含日文版的联盟广告链接。
+靠在家工作或副业获得收入的人很多，但新开始副业时，准备与环境打造很重要。本文介绍在家开始副业的第一步与开业准备的基本事项。本文章包含联盟广告（产品链接）。
 
 ## 副业开始前的准备
 

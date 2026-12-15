@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-As informações e os conhecimentos tratados no home office e no trabalho paralelo são ativos importantes que se acumulam com o tempo. Com uma gestão sistemática de informações e de conhecimento, construímos um ambiente que amplia o aprendizado, o trabalho e a criatividade. Esta edição em português não inclui o link de afiliado da edição japonesa.
+As informações e os conhecimentos tratados no home office e no trabalho paralelo são ativos importantes que se acumulam com o tempo. Com uma gestão sistemática de informações e de conhecimento, construímos um ambiente que amplia o aprendizado, o trabalho e a criatividade. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Fundamentos da gestão de informações
 

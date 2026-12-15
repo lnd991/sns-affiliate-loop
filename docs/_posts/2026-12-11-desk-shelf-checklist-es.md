@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CBFB9CLL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando aumentan los objetos sobre el escritorio, apetece añadir un estante para guardarlos en vertical. En un estante de escritorio, el peso de lo que se coloca y el método de instalación encajan o no, y eso cambia la comodidad de uso del escritorio. Para el almacenamiento sobre la mesa, consulte también [la revisión previa del lapicero](/sns-affiliate-loop/es/2026/12/11/pen-pot-checklist/) y, para la altura de la pantalla, [la revisión previa del alza-monitor](/sns-affiliate-loop/es/2026/12/11/monitor-riser-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando aumentan los objetos sobre el escritorio, apetece añadir un estante para guardarlos en vertical. En un estante de escritorio, el peso de lo que se coloca y el método de instalación encajan o no, y eso cambia la comodidad de uso del escritorio. Para el almacenamiento sobre la mesa, consulte también [la revisión previa del lapicero](/sns-affiliate-loop/es/2026/12/11/pen-pot-checklist/) y, para la altura de la pantalla, [la revisión previa del alza-monitor](/sns-affiliate-loop/es/2026/12/11/monitor-riser-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la instalación
 

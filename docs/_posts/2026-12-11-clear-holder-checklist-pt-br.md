@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando se quer transportar os materiais distribuídos como estão, uma pasta transparente com fecho ajuda a evitar que os documentos se espalhem. Como se agrupam várias folhas, a espessura e a presença de fecho influenciam a facilidade de uso. Para separar uma folha de cada vez, consulte também a [confirmação antes de introduzir a pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/); para transportar documentos sem volume excessivo, consulte também a [confirmação antes de introduzir o estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Quando se quer transportar os materiais distribuídos como estão, uma pasta transparente com fecho ajuda a evitar que os documentos se espalhem. Como se agrupam várias folhas, a espessura e a presença de fecho influenciam a facilidade de uso. Para separar uma folha de cada vez, consulte também a [confirmação antes de introduzir a pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/); para transportar documentos sem volume excessivo, consulte também a [confirmação antes de introduzir o estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

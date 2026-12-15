@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Quando si organizzano appunti e impegni sulla scrivania, può capitare di valutare l'introduzione di una lavagna bianca da scrivania. Prima della scelta è importante verificare dove posizionarla e con quali strumenti scrivere. Per la disposizione sulla scrivania consulta anche l'organizzazione della scrivania per il lavoro da casa, e per l'organizzazione dell'ambiente di scrittura i controlli prima dell'acquisto di un leggio. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si organizzano appunti e impegni sulla scrivania, può capitare di valutare l'introduzione di una lavagna bianca da scrivania. Prima della scelta è importante verificare dove posizionarla e con quali strumenti scrivere. Per la disposizione sulla scrivania consulta anche l'organizzazione della scrivania per il lavoro da casa, e per l'organizzazione dell'ambiente di scrittura i controlli prima dell'acquisto di un leggio. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

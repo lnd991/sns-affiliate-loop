@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5HNXMA+4F8I+BYLJM"
+affiliate_advertiser: "クラウディア"
 ---
 
-Beaucoup de personnes tirent un revenu du travail à domicile ou d'une activité secondaire, mais lorsque vous commencez une nouvelle activité secondaire, la préparation et l'aménagement de l'environnement sont importants. Nous vous proposons les premiers pas pour commencer une activité secondaire à domicile et les bases de la préparation de l'ouverture. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Beaucoup de personnes tirent un revenu du travail à domicile ou d'une activité secondaire, mais lorsque vous commencez une nouvelle activité secondaire, la préparation et l'aménagement de l'environnement sont importants. Nous vous proposons les premiers pas pour commencer une activité secondaire à domicile et les bases de la préparation de l'ouverture. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Préparation avant de commencer l'activité secondaire
 

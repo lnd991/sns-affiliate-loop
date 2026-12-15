@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Dejar un registro breve al final del día facilita decidir la preparación de la mañana siguiente. El informe diario se mantiene más tiempo si se decide de antemano en qué momento se escribe qué y qué se deja pendiente. Para el método de resumirlo por semanas, consulte la comprobación previa del informe semanal; para el registro de reuniones, la comprobación previa del acta. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Dejar un registro breve al final del día facilita decidir la preparación de la mañana siguiente. El informe diario se mantiene más tiempo si se decide de antemano en qué momento se escribe qué y qué se deja pendiente. Para el método de resumirlo por semanas, consulte la comprobación previa del informe semanal; para el registro de reuniones, la comprobación previa del acta. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de terminar la jornada
 

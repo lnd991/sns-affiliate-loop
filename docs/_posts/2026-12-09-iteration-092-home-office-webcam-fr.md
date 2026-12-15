@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-092-home-office-webcam/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Lors d'une visioconférence en télétravail, la façon dont votre visage apparaît et la clarté du son déterminent l'impression professionnelle que vous laissez. Nous vous proposons un environnement de visioconférence qui donne une bonne impression à votre interlocuteur, grâce au choix de la webcam et à l'organisation du son et de l'éclairage. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lors d'une visioconférence en télétravail, la façon dont votre visage apparaît et la clarté du son déterminent l'impression professionnelle que vous laissez. Nous vous proposons un environnement de visioconférence qui donne une bonne impression à votre interlocuteur, grâce au choix de la webcam et à l'organisation du son et de l'éclairage. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Comment choisir une webcam
 

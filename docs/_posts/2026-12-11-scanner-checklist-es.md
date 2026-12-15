@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/scanner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si va a tratar los documentos como datos electrónicos, puede plantearse instalar un escáner. Antes de elegirlo, es importante comprobar el método de conexión y el lugar de colocación. Para guardar los datos tratados, consulte también Copia de seguridad y recuperación del PC; para los equipos relacionados con la conexión, consulte también [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si va a tratar los documentos como datos electrónicos, puede plantearse instalar un escáner. Antes de elegirlo, es importante comprobar el método de conexión y el lugar de colocación. Para guardar los datos tratados, consulte también Copia de seguridad y recuperación del PC; para los equipos relacionados con la conexión, consulte también [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

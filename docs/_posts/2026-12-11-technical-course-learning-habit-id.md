@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
+affiliate_advertiser: "JTEX"
 ---
 
-Saat belajar kursus teknik atau kursus jarak jauh di sela-sela kerja dari rumah, memeriksa terlebih dahulu masa belajar dan cara memajukan materi membuat Anda tidak mudah berhenti di tengah jalan. Di sini kami merangkum hal yang perlu diperiksa sebelum mengikuti kursus dan cara mencatat saat melanjutkannya. Untuk cara menyusun waktu belajar, lihat juga «Rencana belajar kerja dari rumah». Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Saat belajar kursus teknik atau kursus jarak jauh di sela-sela kerja dari rumah, memeriksa terlebih dahulu masa belajar dan cara memajukan materi membuat Anda tidak mudah berhenti di tengah jalan. Di sini kami merangkum hal yang perlu diperiksa sebelum mengikuti kursus dan cara mencatat saat melanjutkannya. Untuk cara menyusun waktu belajar, lihat juga «Rencana belajar kerja dari rumah». Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum mengikuti kursus
 

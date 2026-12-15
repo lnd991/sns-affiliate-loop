@@ -8,9 +8,12 @@ translation_key: ruler-checklist
 lang: es
 permalink: /es/2026/12/11/ruler-checklist/
 image: /assets/img/post-296.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando necesita medir objetos, puede plantearse comprar una regla. Antes de elegirla, conviene comprobar el alcance de lo que va a medir y el lugar donde la guardará. Para otras comprobaciones relacionadas, consulte también [Antes de comprar una cortadora de papel](/sns-affiliate-loop/es/2026/12/11/paper-cutter-checklist/) y [Antes de comprar un cuaderno](/sns-affiliate-loop/es/2026/12/11/notebook-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando necesita medir objetos, puede plantearse comprar una regla. Antes de elegirla, conviene comprobar el alcance de lo que va a medir y el lugar donde la guardará. Para otras comprobaciones relacionadas, consulte también [Antes de comprar una cortadora de papel](/sns-affiliate-loop/es/2026/12/11/paper-cutter-checklist/) y [Antes de comprar un cuaderno](/sns-affiliate-loop/es/2026/12/11/notebook-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

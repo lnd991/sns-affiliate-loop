@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
+affiliate_advertiser: "JTEX"
 ---
 
-Cuando aprenda cursos técnicos o por correspondencia en los ratos libres del trabajo desde casa, si comprueba de antemano el periodo del curso y cómo avanzar con los materiales, será menos probable que lo abandone a mitad. Aquí se resumen los puntos a comprobar antes de matricularse y el método de registro para continuar. Consulte también el plan de aprendizaje para el trabajo desde casa en cuanto a cómo organizar el tiempo de estudio. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando aprenda cursos técnicos o por correspondencia en los ratos libres del trabajo desde casa, si comprueba de antemano el periodo del curso y cómo avanzar con los materiales, será menos probable que lo abandone a mitad. Aquí se resumen los puntos a comprobar antes de matricularse y el método de registro para continuar. Consulte también el plan de aprendizaje para el trabajo desde casa en cuanto a cómo organizar el tiempo de estudio. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de matricularse
 

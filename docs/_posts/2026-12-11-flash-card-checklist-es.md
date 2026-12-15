@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si está pensando en usar tarjetas de memorización para estudiar, conviene comprobar antes de elegirlas el alcance de lo que desea memorizar y cómo guardarlas. Ajuste también el tamaño y la forma de transporte al alcance del contenido. Como método de consulta, puede ver también [Antes de comprar un diccionario electrónico](/sns-affiliate-loop/es/2026/12/11/electronic-dictionary-checklist/) y [Antes de comprar una pizarra blanca de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si está pensando en usar tarjetas de memorización para estudiar, conviene comprobar antes de elegirlas el alcance de lo que desea memorizar y cómo guardarlas. Ajuste también el tamaño y la forma de transporte al alcance del contenido. Como método de consulta, puede ver también [Antes de comprar un diccionario electrónico](/sns-affiliate-loop/es/2026/12/11/electronic-dictionary-checklist/) y [Antes de comprar una pizarra blanca de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Cuando la rigidez de hombros o el dolor de cintura persisten en el teletrabajo, la causa puede estar en la combinación de alturas del escritorio y la silla. Antes de cambiar de muebles, compruebe en orden la altura de la silla, la altura del escritorio, la posición del monitor y la colocación de las muñecas. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando la rigidez de hombros o el dolor de cintura persisten en el teletrabajo, la causa puede estar en la combinación de alturas del escritorio y la silla. Antes de cambiar de muebles, compruebe en orden la altura de la silla, la altura del escritorio, la posición del monitor y la colocación de las muñecas. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Ajustar primero la silla
 

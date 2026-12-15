@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
+affiliate_advertiser: "める配くん"
 ---
 
-Dans la diffusion en télétravail ou en activité secondaire, il peut arriver que vous adressiez des informations à vos lecteurs ou clients par courriel. Avant d'utiliser la distribution de courriels, il est important de vérifier au préalable l'origine de la liste de destinataires et la façon d'obtenir le consentement, ainsi que la procédure de désinscription. Pour la planification de la diffusion, consultez aussi « Comment procéder au marketing de contenu », et pour le suivi de la relation client, « La relation client en télétravail ». Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Dans la diffusion en télétravail ou en activité secondaire, il peut arriver que vous adressiez des informations à vos lecteurs ou clients par courriel. Avant d'utiliser la distribution de courriels, il est important de vérifier au préalable l'origine de la liste de destinataires et la façon d'obtenir le consentement, ainsi que la procédure de désinscription. Pour la planification de la diffusion, consultez aussi « Comment procéder au marketing de contenu », et pour le suivi de la relation client, « La relation client en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'utilisation
 

@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/protractor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-O transferidor exige alinhar o centro ao vértice do ângulo a medir, e a leitura muda conforme qual lado coincide com a marca de 0 grau. Primeiro defina o intervalo de ângulos a medir e anote no desenho se usará o semicírculo ou o círculo completo e se lerá a escala interna ou a externa, para não se confundir. Para a ferramenta de traçar retas, veja também [Antes de comprar a régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/); para o papel de desenho, veja [Antes de comprar o papel milimetrado](/sns-affiliate-loop/pt-br/2026/12/11/graph-paper-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+O transferidor exige alinhar o centro ao vértice do ângulo a medir, e a leitura muda conforme qual lado coincide com a marca de 0 grau. Primeiro defina o intervalo de ângulos a medir e anote no desenho se usará o semicírculo ou o círculo completo e se lerá a escala interna ou a externa, para não se confundir. Para a ferramenta de traçar retas, veja também [Antes de comprar a régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/); para o papel de desenho, veja [Antes de comprar o papel milimetrado](/sns-affiliate-loop/pt-br/2026/12/11/graph-paper-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

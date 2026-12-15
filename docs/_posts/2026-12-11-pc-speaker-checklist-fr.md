@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/pc-speaker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous écoutez le son de votre PC avec des haut-parleurs, vous pouvez envisager d'installer des haut-parleurs pour PC. Avant de choisir, il est important de vérifier la méthode de connexion et l'emplacement. Pour la procédure de vérification du son, consultez également la vérification du son en réunion web, et pour l'utilisation d'un casque, consultez également le choix d'un casque pour le travail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous écoutez le son de votre PC avec des haut-parleurs, vous pouvez envisager d'installer des haut-parleurs pour PC. Avant de choisir, il est important de vérifier la méthode de connexion et l'emplacement. Pour la procédure de vérification du son, consultez également la vérification du son en réunion web, et pour l'utilisation d'un casque, consultez également le choix d'un casque pour le travail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

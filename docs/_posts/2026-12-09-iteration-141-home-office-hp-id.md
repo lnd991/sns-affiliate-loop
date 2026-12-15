@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Dalam pekerjaan sampingan dari rumah, situs web menjadi basis penyampaian informasi. Di sini saya merangkum alurnya, mulai dari menetapkan tujuan dan sasaran, lalu menyusun struktur, hingga meninjau kembali setelah publikasi. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Dalam pekerjaan sampingan dari rumah, situs web menjadi basis penyampaian informasi. Di sini saya merangkum alurnya, mulai dari menetapkan tujuan dan sasaran, lalu menyusun struktur, hingga meninjau kembali setelah publikasi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Tujuan dan kebijakan pembuatan situs web
 

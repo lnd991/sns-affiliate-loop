@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/laptop-cooling-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-195.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao usar o notebook por longos períodos, você pode considerar adotar uma base de resfriamento. Antes de escolher, é importante confirmar a posição das saídas de ar do notebook e o local de instalação. Para conferir altura e forma de posicionamento, consulte também o guia de suporte para notebook; para a base do local de instalação, consulte também [o guia de tapete de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-mat-checklist/). Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao usar o notebook por longos períodos, você pode considerar adotar uma base de resfriamento. Antes de escolher, é importante confirmar a posição das saídas de ar do notebook e o local de instalação. Para conferir altura e forma de posicionamento, consulte também o guia de suporte para notebook; para a base do local de instalação, consulte também [o guia de tapete de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-mat-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da adoção
 

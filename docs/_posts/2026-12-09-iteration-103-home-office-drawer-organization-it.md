@@ -8,9 +8,12 @@ lang: it
 permalink: /it/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Per mantenere ampia la superficie della scrivania conta molto come si usano i cassetti. Se si ripone tutto dentro, non si trova ciò che serve; al contrario, se si aggiungono troppi contenitori, il tempo per cercare finisce per allungarsi. Qui riassumiamo la procedura per organizzare i cassetti e le regole per mantenere l'ordine. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Per mantenere ampia la superficie della scrivania conta molto come si usano i cassetti. Se si ripone tutto dentro, non si trova ciò che serve; al contrario, se si aggiungono troppi contenitori, il tempo per cercare finisce per allungarsi. Qui riassumiamo la procedura per organizzare i cassetti e le regole per mantenere l'ordine. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Procedura di organizzazione
 

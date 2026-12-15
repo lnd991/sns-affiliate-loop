@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si vous consultez souvent des documents en les gardant ouverts, le format relié par anneaux vous conviendra. Pour un classeur à anneaux, la facilité de feuilletage dépend de l'adéquation entre le diamètre des anneaux, la position de la perforation et vos documents. Avant de perforer, consultez aussi la vérification avant achat d'un fichier de documents, et pour la méthode de classement, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Si vous consultez souvent des documents en les gardant ouverts, le format relié par anneaux vous conviendra. Pour un classeur à anneaux, la facilité de feuilletage dépend de l'adéquation entre le diamètre des anneaux, la position de la perforation et vos documents. Avant de perforer, consultez aussi la vérification avant achat d'un fichier de documents, et pour la méthode de classement, la [vérification avant achat d'un classeur](/sns-affiliate-loop/fr/2026/12/11/binder-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

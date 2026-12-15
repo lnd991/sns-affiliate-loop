@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsqu'on veut repérer où l'on en est dans un livre, on envisage parfois l'adoption d'un marque-page. Avant de choisir, il est important de vérifier l'étendue des livres à marquer et l'emplacement. Pour la préparation de l'endroit où écrire, consultez aussi la vérification avant adoption d'un carnet, et pour la façon de lire un livre posé debout, [la vérification avant adoption d'un support de livre](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsqu'on veut repérer où l'on en est dans un livre, on envisage parfois l'adoption d'un marque-page. Avant de choisir, il est important de vérifier l'étendue des livres à marquer et l'emplacement. Pour la préparation de l'endroit où écrire, consultez aussi la vérification avant adoption d'un carnet, et pour la façon de lire un livre posé debout, [la vérification avant adoption d'un support de livre](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'adoption
 

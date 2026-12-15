@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-En el trabajo desde casa y las actividades secundarias, los factores de estrés pueden diferir de los de la oficina. Por causas como las largas horas de trabajo frente a la pantalla, la sensación de soledad, una excesiva sensación de responsabilidad y factores ambientales, es necesario gestionar el estrés y mejorar el bienestar para prevenirlo y evitar problemas físicos y mentales. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el trabajo desde casa y las actividades secundarias, los factores de estrés pueden diferir de los de la oficina. Por causas como las largas horas de trabajo frente a la pantalla, la sensación de soledad, una excesiva sensación de responsabilidad y factores ambientales, es necesario gestionar el estrés y mejorar el bienestar para prevenirlo y evitar problemas físicos y mentales. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Reconocimiento y gestión del estrés
 

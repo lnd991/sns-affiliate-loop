@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-123-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-En el teletrabajo y los trabajos secundarios, para combinar la productividad y la calidad es importante el diseño del propio trabajo. Le proponemos métodos para aumentar la productividad y la calidad del trabajo en casa. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En el teletrabajo y los trabajos secundarios, para combinar la productividad y la calidad es importante el diseño del propio trabajo. Le proponemos métodos para aumentar la productividad y la calidad del trabajo en casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Lo básico del diseño del trabajo
 

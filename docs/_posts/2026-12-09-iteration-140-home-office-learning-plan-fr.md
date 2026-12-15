@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Pour acquérir de nouvelles compétences tout en continuant le télétravail ou une activité secondaire, il faut à la fois vous réserver du temps et trouver une façon de continuer. Même lorsque vous fixez un objectif d'apprentissage, il n'est pas rare que le planning s'effondre à cause de la charge de travail. Voici comment établir un plan d'apprentissage tenable sans forcer, ainsi que comment le consigner et le réviser. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Pour acquérir de nouvelles compétences tout en continuant le télétravail ou une activité secondaire, il faut à la fois vous réserver du temps et trouver une façon de continuer. Même lorsque vous fixez un objectif d'apprentissage, il n'est pas rare que le planning s'effondre à cause de la charge de travail. Voici comment établir un plan d'apprentissage tenable sans forcer, ainsi que comment le consigner et le réviser. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Comment établir un plan d'apprentissage
 

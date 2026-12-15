@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous rangez des crayons taillés dans une trousse, la mine peut se casser ou salir. La tenue d'un capuchon de crayon varie selon qu'il correspond ou non au diamètre du crayon. Pour le choix des crayons, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour l'outil de taille, la [vérification avant achat d'un taille-crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-sharpener-checklist/). Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous rangez des crayons taillés dans une trousse, la mine peut se casser ou salir. La tenue d'un capuchon de crayon varie selon qu'il correspond ou non au diamètre du crayon. Pour le choix des crayons, consultez aussi la [vérification avant achat d'un crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-checklist/), et pour l'outil de taille, la [vérification avant achat d'un taille-crayon](/sns-affiliate-loop/fr/2026/12/11/pencil-sharpener-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

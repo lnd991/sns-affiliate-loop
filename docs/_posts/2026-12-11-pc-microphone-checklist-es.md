@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/pc-microphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Cuando se utiliza en reuniones web o llamadas, puede plantearse la introducción de un micrófono para PC. Antes de elegirlo, es importante comprobar la ubicación y el método de conexión. Como referencia, también puede consultar la comprobación de audio para reuniones web y, para el equipo que se utiliza junto con él, la [Comprobación antes de introducir unos auriculares](/sns-affiliate-loop/es/2026/12/11/headphone-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Cuando se utiliza en reuniones web o llamadas, puede plantearse la introducción de un micrófono para PC. Antes de elegirlo, es importante comprobar la ubicación y el método de conexión. Como referencia, también puede consultar la comprobación de audio para reuniones web y, para el equipo que se utiliza junto con él, la [Comprobación antes de introducir unos auriculares](/sns-affiliate-loop/es/2026/12/11/headphone-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

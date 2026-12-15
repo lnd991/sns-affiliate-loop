@@ -8,9 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Ao guardar documentos em conjunto, você pode considerar a introdução de um estojo de documentos. Antes de escolher, é importante confirmar a variedade e o tamanho dos documentos que serão guardados. Para o armazenamento vertical de documentos, veja também o guia do suporte para arquivos; para lidar com documentos desnecessários, veja o guia da fragmentadora. Esta edição em português não inclui o link de afiliado da edição japonesa.
+Ao guardar documentos em conjunto, você pode considerar a introdução de um estojo de documentos. Antes de escolher, é importante confirmar a variedade e o tamanho dos documentos que serão guardados. Para o armazenamento vertical de documentos, veja também o guia do suporte para arquivos; para lidar com documentos desnecessários, veja o guia da fragmentadora. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

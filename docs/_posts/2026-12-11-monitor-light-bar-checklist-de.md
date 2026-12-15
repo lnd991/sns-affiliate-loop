@@ -8,9 +8,12 @@ lang: de
 permalink: /de/2026/12/11/monitor-light-bar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-187.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie eine Lichtleiste über dem Monitor anbringen möchten, ist es wichtig, Montageposition und Helligkeitseinstellung vorab zu prüfen. Vor der Montage prüfen Sie die Kombination mit dem Monitor und die Stromversorgung. Zur gesamten Beleuchtungsplanung lesen Sie auch den Artikel über Beleuchtung im Homeoffice, und zur Umgebung unter dem Schreibtisch die [Checks vor der Anschaffung einer Fußstütze](/sns-affiliate-loop/de/2026/12/11/footrest-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie eine Lichtleiste über dem Monitor anbringen möchten, ist es wichtig, Montageposition und Helligkeitseinstellung vorab zu prüfen. Vor der Montage prüfen Sie die Kombination mit dem Monitor und die Stromversorgung. Zur gesamten Beleuchtungsplanung lesen Sie auch den Artikel über Beleuchtung im Homeoffice, und zur Umgebung unter dem Schreibtisch die [Checks vor der Anschaffung einer Fußstütze](/sns-affiliate-loop/de/2026/12/11/footrest-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Prüfpunkte vor der Anschaffung
 

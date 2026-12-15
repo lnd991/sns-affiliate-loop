@@ -8,6 +8,9 @@ lang: de
 permalink: /de/2026/12/09/iteration-127-home-office-client/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-127.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
 Wenn Sie Kunden von zu Hause betreuen, bleiben Absprachen und Bestätigungen oft nur im Kopf, und Missverständnisse fallen schwer auf. Vertrauen entsteht nicht allein durch höfliche Formulierungen, sondern dadurch, dass Vereinbartes dokumentiert ist. Hier fassen wir zusammen, wie Sie Kontakt, Abstimmung und Dokumentation als einen Ablauf organisieren.
@@ -50,7 +53,7 @@ Auch in der Nachricht selbst erleichtert es dem Gegenüber die Prüfung, wenn Si
 - Homeoffice-Umfeld und Zeitmanagement zusammenführen
 - Eine Vertrauensbeziehung aufbauen und langfristig pflegen
 
-Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 ## Quellen
 

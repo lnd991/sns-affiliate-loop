@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Si se dejan notas y calendarios a la vista en la pared, se ven más veces. Con el tablero de corcho, la comodidad de uso cambia según si el peso de lo que se fija y el tipo de chinchetas encajan. Para elegir las chinchetas, consulte también la comprobación antes de introducir chinchetas; para ideas sobre las notas que se pegan, la comprobación antes de introducir [notas adhesivas](/sns-affiliate-loop/es/2026/12/11/sticky-notes-checklist/). Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+Si se dejan notas y calendarios a la vista en la pared, se ven más veces. Con el tablero de corcho, la comodidad de uso cambia según si el peso de lo que se fija y el tipo de chinchetas encajan. Para elegir las chinchetas, consulte también la comprobación antes de introducir chinchetas; para ideas sobre las notas que se pegan, la comprobación antes de introducir [notas adhesivas](/sns-affiliate-loop/es/2026/12/11/sticky-notes-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirlo
 

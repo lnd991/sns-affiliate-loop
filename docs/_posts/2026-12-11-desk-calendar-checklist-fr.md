@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous vérifiez la date sur votre bureau, vous pouvez envisager l'installation d'un calendrier de bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille de l'affichage. Pour les appareils permettant de vérifier l'heure, consultez la [vérification avant l'installation d'une horloge de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-clock-checklist/) ; pour l'organisation autour du bureau, consultez également l'organisation du bureau en télétravail à domicile. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Lorsque vous vérifiez la date sur votre bureau, vous pouvez envisager l'installation d'un calendrier de bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille de l'affichage. Pour les appareils permettant de vérifier l'heure, consultez la [vérification avant l'installation d'une horloge de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-clock-checklist/) ; pour l'organisation autour du bureau, consultez également l'organisation du bureau en télétravail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

@@ -8,9 +8,12 @@ lang: es
 permalink: /es/2026/12/09/iteration-092-home-office-webcam/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-092.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-En las videollamadas de teletrabajo, cómo se ve el rostro y la claridad del audio influyen en la impresión profesional. Al elegir la cámara web y organizar la calidad del sonido y el entorno de luz, es posible crear un entorno de videollamada que dé una buena impresión a la otra persona. Esta edición en español no incluye el enlace de afiliación de la edición japonesa.
+En las videollamadas de teletrabajo, cómo se ve el rostro y la claridad del audio influyen en la impresión profesional. Al elegir la cámara web y organizar la calidad del sonido y el entorno de luz, es posible crear un entorno de videollamada que dé una buena impresión a la otra persona. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Cómo elegir una cámara web
 

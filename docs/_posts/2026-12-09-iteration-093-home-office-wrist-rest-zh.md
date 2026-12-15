@@ -8,9 +8,12 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-093.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-居家办公时长时间打字，手腕和前臂会承受负担。桌垫和腕托是支撑手腕、减少桌面刮伤和滑动的工具。但使用不当也可能增加负担。本文整理其选购方法与使用方法。本中文版不包含日文版的联盟广告链接。
+居家办公时长时间打字，手腕和前臂会承受负担。桌垫和腕托是支撑手腕、减少桌面刮伤和滑动的工具。但使用不当也可能增加负担。本文整理其选购方法与使用方法。本文章包含联盟广告（产品链接）。
 
 ## 桌垫的选购方法
 

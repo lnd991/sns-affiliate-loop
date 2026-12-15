@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-122-home-office-environment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-En télétravail ou en activité secondaire, chercher à concilier concentration et créativité dans un même lieu montre l'importance de la conception de l'environnement. En concevant globalement votre environnement de travail à domicile, vous pouvez améliorer votre productivité et votre créativité. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+En télétravail ou en activité secondaire, chercher à concilier concentration et créativité dans un même lieu montre l'importance de la conception de l'environnement. En concevant globalement votre environnement de travail à domicile, vous pouvez améliorer votre productivité et votre créativité. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Principes de base de la conception de l'environnement
 

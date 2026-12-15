@@ -8,9 +8,12 @@ lang: id
 permalink: /id/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Untuk mengambil foto atau merekam video, Anda mungkin mempertimbangkan untuk memasang tripod ponsel. Sebelum memilih, penting untuk memeriksa cara meletakkan dan penyesuaian ketinggian. Untuk meletakkan di atas meja, lihat juga panduan [pemeriksaan sebelum memasang penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/); untuk lingkungan pengambilan gambar, lihat juga panduan kamera web untuk kerja dari rumah. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+Untuk mengambil foto atau merekam video, Anda mungkin mempertimbangkan untuk memasang tripod ponsel. Sebelum memilih, penting untuk memeriksa cara meletakkan dan penyesuaian ketinggian. Untuk meletakkan di atas meja, lihat juga panduan [pemeriksaan sebelum memasang penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/); untuk lingkungan pengambilan gambar, lihat juga panduan kamera web untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

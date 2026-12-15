@@ -8,9 +8,12 @@ lang: fr
 permalink: /fr/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Continuer à acquérir de nouvelles compétences en télétravail ou dans une activité secondaire est une source de progrès. Cependant, sans habitude d'apprentissage durable, on n'apprend souvent que sur le court terme. Voici comment concevoir une habitude d'apprentissage continue et progresser efficacement dans son développement personnel. Cette édition française ne contient pas le lien d'affiliation de l'édition japonaise.
+Continuer à acquérir de nouvelles compétences en télétravail ou dans une activité secondaire est une source de progrès. Cependant, sans habitude d'apprentissage durable, on n'apprend souvent que sur le court terme. Voici comment concevoir une habitude d'apprentissage continue et progresser efficacement dans son développement personnel. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Objectifs d'apprentissage et feuille de route
 
