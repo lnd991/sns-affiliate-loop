@@ -115,7 +115,8 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 ### 5.5b 品質テンプレート（2026-12-15〜の標準、サンプル検証済み）
 
 - **明るい背景**: 暗色グラデーションではなく、記事に関連した明るいイラスト背景をPILで生成（`make_light_backgrounds.py`: 空と山の景色／デスク＋ノートPC＋SSD／コネクタのフラットデザイン／棚と収納）。`backgroundOverlayColor: "255,255,255"` の白ウォッシュ＋濃色文字（`#1F2937`）＋白カード（`rgba(255,255,255,0.94)`）で可読性を確保。テーマは `themeConfig` で明色化（`backgroundColor: #F0F9FF` 等）
-- **句切り字幕（焼き込み）**: ナレーション文を「、」「。」で割った句ごとに1ページ表示（`WordCaption`、`pageBreakAfter: true` 全句、`wordSeparator: ""`）。タイミングはセグメント内を文字数比例で按分（Piperの単語時刻は無いため）。`captionStyle` は横型 `fontSize:44 / bottomOffset:72`、縦型ショートはプラットフォームUIを避けるため `bottomOffset` を大きく取ること
+- **フォント（見やすく、少し可愛く）**: 見出しは Zen Maru Gothic（Bold/Black）、本文・字幕は M PLUS Rounded 1c（Regular/Bold）。いずれもSIL OFLの無料フォントで、`remotion-composer/src/fonts/` にTTFを同梱し `lib/localFonts.ts` の `loadJapaneseFonts()` で登録する（取得元: github.com/google/fonts の `ofl/mplusrounded1c` および `ofl/zenmarugothic`。TTF本体は各3〜4MBのためリポジトリには載せず再ダウンロードする）。コンポーネントのフォントスタックはJPフォントを先頭に置く（`apply_jp_fonts.py` で一括適用）。テーマの文字色は明色背景用の濃色（`#1F2937`）を基本とし、アクセントは `#0284C7` 系で統一する
+- **句切り字幕（焼き込み）**: ナレーション文を「、」「。」で割った句ごとに1ページ表示（`WordCaption`、`pageBreakAfter: true` 全句、`wordSeparator: ""`）。タイミングはセグメント内を文字数比例で按分（Piperの単語時刻は無いため）。`captionStyle` は横型 `fontSize:44 / bottomOffset:72`、縦型ショートはプラットフォームUIを避けるため `bottomOffset: 620`。**PRエンドカードのセグメントには字幕を出さない**（開示文を隠さないため）
 - **手続き的BGM（複数バリエーション・明るい系が標準）**: `generate_bgm.py` が著作権フリーの自作ループWAVを生成する。旧来のAm起点で暗い曲（`mellow`）は通常使わず、明るい系から動画毎に選ぶ（`variation.music_track()`）: `bright`（爽やかポップ C-G-Am-F）／`sunny`（陽気）／`playful`（弾む五音階メロディ）／`calm`（穏やかで明るい）／`news`（情報番組風）。propsの `audio.music` で `volume: 0.16〜0.20 / offsetSeconds: 0〜15 / fadeIn 1.5s / fadeOut 2s / loop: true`。ナレーション平均-16dBに対しBGMは無音区間で-27dB程度を確認。サンプルv4は `sunny` を使用
 - **場面転換フェード**: `Explainer.tsx` の `SceneFade` ラッパーで各シーンを0.25秒フェードイン/アウト（最初はインのみ、最後はアウトのみ）。硬いカット切り替えを廃止
 - サンプル: `external-ssd-quality-sample-v4.mp4`（冒頭4シーン・約48秒、PC・機器カテゴリ担当ロボット登場、背景4種、句字幕＋明るいBGM `sunny`＋フェード入り、GPU併用描画）。ビルドは `build_quality_sample.py`
@@ -285,6 +286,13 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
   - `external-ssd-short`、1080×1920・約61秒（`ExplainerVertical` コンポジション使用）。タイトルに `#Shorts` を付与
   - 有料プロモーション申告: 実施済み（2026-12-15、ユーザー操作。今後はLoopSiteブラウザ自動操作が標準）
 - 外付けSSD 80秒版（旧・横型キャラ版）: https://youtu.be/nnu75w-oaqs はユーザー判断により削除済み（APIで not found を確認）
+- 自宅Wi-Fi 5分版（通常動画・品質テンプレート初適用）: https://youtu.be/OVyOwTDpqfE
+  - `home-wifi-security-longform`、23シーン・約4分07秒。カテゴリ担当フクロウ登場、BGM=`bgm-bright`、丸みフォント（Zen Maru Gothic / M PLUS Rounded 1c）適用。概要欄に記事URL＋Amazon直接リンク＋開示＋チャプター適用済み
+  - 有料プロモーション申告: **未実施**（2026-12-15公開直後。ブラウザ側でGoogleログインが必要だったため保留。ログイン後にStudioでONにすること）
+- 自宅Wi-Fi ショート版（縦型・66秒）: https://youtu.be/KlS9jFQmHaA
+  - `home-wifi-security-short`、1080×1920。字幕はプラットフォームUI回避のため `bottomOffset: 620`
+  - 有料プロモーション申告: **未実施**（上記と同時に対応すること）
+- 制作ペース方針（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。機械的上限は通常6〜8本＋ショート10本/日（8時間フル稼働換算）だが、公開ペースは抑える
 - 次の展開案: 柱記事の5分版を数本 → 同じ台本の縦型ショート版（60秒前後）で集客、という二段構成
 
 ---

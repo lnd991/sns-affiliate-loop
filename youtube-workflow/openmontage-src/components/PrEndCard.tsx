@@ -35,13 +35,21 @@ export const PrEndCard: React.FC<PrEndCardProps> = ({
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
+  // Secondary text follows the theme text color (dark on light themes,
+  // light on dark themes) instead of assuming a dark backdrop.
+  const withAlpha = (hex: string, alpha: number): string => {
+    const m = /^#([0-9a-fA-F]{6})$/.exec(hex.trim());
+    if (!m) return hex;
+    const n = parseInt(m[1], 16);
+    return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${alpha})`;
+  };
 
   return (
     <div
       style={{
         position: "absolute",
         inset: 0,
-        padding: vertical ? "70px 56px 56px" : "80px 96px 60px",
+        padding: vertical ? "150px 56px 190px" : "80px 96px 60px",
         display: "flex",
         flexDirection: "column",
         opacity,
@@ -76,7 +84,7 @@ export const PrEndCard: React.FC<PrEndCardProps> = ({
             {title}
           </div>
           {subtitle ? (
-            <div style={{ fontSize: 32, lineHeight: 1.45, color: "rgba(248,250,252,0.82)", marginTop: 18 }}>
+            <div style={{ fontSize: 32, lineHeight: 1.45, color: withAlpha(textColor, 0.82), marginTop: 18 }}>
               {subtitle}
             </div>
           ) : null}
@@ -107,7 +115,7 @@ export const PrEndCard: React.FC<PrEndCardProps> = ({
               </div>
             </div>
           ) : null}
-          <div style={{ fontSize: 26, lineHeight: 1.4, color: "rgba(248,250,252,0.75)", marginTop: 20 }}>
+          <div style={{ fontSize: 26, lineHeight: 1.4, color: withAlpha(textColor, 0.78), marginTop: 20 }}>
             QRコードを読み取るか、概要欄のリンクからアクセスできます
           </div>
         </div>
@@ -129,7 +137,7 @@ export const PrEndCard: React.FC<PrEndCardProps> = ({
           </div>
         ) : null}
       </div>
-      <div style={{ fontSize: 24, lineHeight: 1.4, color: "rgba(248,250,252,0.72)", marginTop: 24 }}>
+      <div style={{ fontSize: 24, lineHeight: 1.4, color: withAlpha(textColor, 0.85), marginTop: 24 }}>
         {disclosure}
       </div>
     </div>

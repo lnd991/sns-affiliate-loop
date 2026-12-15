@@ -9,7 +9,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { loadSpaceGrotesk } from "./lib/localFonts";
+import { loadJapaneseFonts, loadSpaceGrotesk } from "./lib/localFonts";
 import { TextCard } from "./components/TextCard";
 import { StatCard } from "./components/StatCard";
 import { CalloutBox } from "./components/CalloutBox";
@@ -38,6 +38,10 @@ import { resolveTheme, type ThemeConfig, DEFAULT_THEME } from "./Root";
 
 // Load Space Grotesk font for cinematic typography
 const { fontFamily } = loadSpaceGrotesk(["400", "700"]);
+// Japanese rounded faces (Zen Maru Gothic / M PLUS Rounded 1c); components
+// put them first in their font stacks, themed compositions select them
+// via headingFont/bodyFont.
+loadJapaneseFonts();
 
 // ---------------------------------------------------------------------------
 // Animated Background — Gradient Mesh + Floating Orbs
