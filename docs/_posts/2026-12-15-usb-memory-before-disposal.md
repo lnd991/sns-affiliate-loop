@@ -77,7 +77,7 @@ X はUSBメモリのドライブ文字です。/P は全セクターを0で埋�
 - クイックフォーマットは中身を上書きしない。消去は /P 指定か物理破壊で
 - 消せない場合や会社の機器は、回収や会社の手順に従う
 
-あわせて読みたい: [外付けSSDを手放す前のデータ整理 — 移す・確かめる・消すの順に進める](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/)
+あわせて読みたい: [外付けSSDを手放す前のデータ整理 — 移す・確かめる・消すの順に進める](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/), [ノートPCを手放す前のデータ整理 — 退避・サインアウト・消去の順に進める](/sns-affiliate-loop/2026/12/15/laptop-before-disposal/)
 
 ## 参考資料
 

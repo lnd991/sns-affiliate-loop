@@ -77,6 +77,8 @@ image: /assets/img/post-52145.svg
 - 再送は同じ請求書番号を明示し、支払い済みの場合は返金か相殺かを協議する
 - それでも解決しない場合は、記録を揃えたうえで法テラスなどの相談先や裁判所の手続を検討する
 
+あわせて読みたい: [見積書のトラブル対応 — 追加費用・発注ずれ・口頭合意を整理する手順](/sns-affiliate-loop/2026/12/15/estimate-trouble/)
+
 ## 参考資料
 
 - 国税庁「消費税インボイス制度特設サイト」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice.htm) (確認日: 2026-12-15)

@@ -98,6 +98,8 @@ AIチャットボットは、問い合わせの一次対応や受付を自動化
 - AIであることと人間への連絡方法を表示する
 - ログを確認し、誤回答を訂正する体制を作る
 
+あわせて読みたい: [AIチャットに渡すデータの整理 — 目的を絞り、除いて、区切る](/sns-affiliate-loop/2026/12/15/ai-chat-data-prep/)
+
 ## 参考資料
 
 - OpenAI「Enterprise Privacy」: [ページ](https://openai.com/enterprise-privacy/) (確認日: 2026-12-13)

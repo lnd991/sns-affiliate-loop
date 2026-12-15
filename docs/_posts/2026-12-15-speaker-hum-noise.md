@@ -66,6 +66,8 @@ Windowsの「設定」→「システム」→「サウンド」で、出力デ�
 
 聞き取り環境は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、音声の切り分けは[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
+あわせて読みたい: [Bluetoothイヤホンで音が遅れるとき — 接続モードと音声設定から順に確認する](/sns-affiliate-loop/2026/12/15/bluetooth-audio-delay/)、[Web会議で自分の映像が反転して見えるとき — プレビューの仕様からカメラ設定まで順に確認する](/sns-affiliate-loop/2026/12/15/webcam-mirror-display/)、[PCが勝手にシャットダウンするとき — 異常な熱やにおいがある場合の対応から順に確認する](/sns-affiliate-loop/2026/12/15/pc-sudden-shutdown/)
+
 ## 参考資料
 
 - Microsoft サポート「Fix sound or audio problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) (確認日: 2026-12-15)

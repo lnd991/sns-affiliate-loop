@@ -62,6 +62,8 @@ image: /assets/img/post-52001.svg
 
 周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC自体の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
+あわせて読みたい: [モニターの接続が切れるときの切り分け — 一瞬消える・繰り返す場合の確認順](/sns-affiliate-loop/2026/12/15/monitor-connection-drops/)
+
 ## 参考資料
 
 - Microsoft サポート「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (確認日: 2026-12-15)
