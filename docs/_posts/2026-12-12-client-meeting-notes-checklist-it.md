@@ -41,6 +41,8 @@ Se arrivano correzioni, non cancellare il testo originale: aggiungile con data e
 
 Da leggere insieme: cosa verificare al primo incontro con il cliente.
 
+Articoli simili: [Verifiche prima del primo contatto con un nuovo cliente](/sns-affiliate-loop/it/2026/12/12/client-onboarding-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)

@@ -37,6 +37,8 @@ Setelah tiba, pertama periksa apakah pelat atas dan kaki melengkung atau penyok 
 - Untuk daya dukung, sertakan barang kecil selain monitor; untuk ukuran, ukur sampai barang yang akan diletakkan di bawah riser
 - Setelah tiba, periksa goyangan kaki dan alas antislip, lalu tinjau juga pengelupasan cat dan finishing sudut
 
+Artikel terkait: [Pemeriksaan sebelum membeli riser monitor mini](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-mini-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Hadiah dan Representasi yang Menyesatkan»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

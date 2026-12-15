@@ -37,6 +37,8 @@ Setelah barang datang, periksa dulu ukuran bodi dan tempat menaruhnya, lalu liha
 - Anggap luas jangkauan sebagai perkiraan, dan nilailah berdasarkan kelonggaran antara luas ruangan dan tempat menaruh
 - Setelah barang datang, pastikan langsung suara operasi, pemasangan filter, dan arah lubang embusan
 
+Artikel terkait: [Pemeriksaan sebelum memakai pemanas untuk meja — konsumsi daya, cara pemanasan, suara, lokasi, fitur keamanan, harga](/sns-affiliate-loop/id/2026/12/12/desk-heater-selection-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-undang Label Hadiah dan sebagainya»: [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

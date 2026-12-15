@@ -37,6 +37,8 @@ Setelah rapat, buat notulen singkat berisi hal yang diputuskan dan yang ditunda,
 - Catat secara terpisah orang yang memberi arahan dan orang yang memastikan tagihan
 - Setelah rapat, kirim notulen, lalu baca ulang nama penerima dan jumlah pada kontrak serta faktur
 
+Artikel terkait: [Pemeriksaan sebelum menerapkan catatan rapat dengan klien](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-undang Label Hadiah dan sebagainya»: [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

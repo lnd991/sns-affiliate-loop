@@ -35,6 +35,8 @@ Setelah tiba, cocokkan ukuran tanpa memasukkannya ke laci terlebih dahulu, dan p
 - Periksa berurutan perlu tidaknya memotong, antislip, bahan, bau, kemudahan pembersihan, dan ketentuan harga
 - Setelah tiba, jangan langsung dipasang; periksa ukuran, permukaan potongan, bau, dan kerapatan penutupan sebelum dipakai
 
+Artikel terkait: [Pemeriksaan sebelum memasang liner laci](/sns-affiliate-loop/id/2026/12/12/desk-drawer-liner-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, "Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

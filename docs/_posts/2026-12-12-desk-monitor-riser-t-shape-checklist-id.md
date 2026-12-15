@@ -45,7 +45,7 @@ Setelah tiba, cocokkan jumlah dan jenis komponen dengan daftar di petunjuk, peri
 - Membersihkan baki kabel
 - Batas beban keset kursi
 
-Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor bambu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-bamboo-checklist/), [Pemeriksaan sebelum memasang penopang monitor berbentuk L](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-l-shape-checklist/), [Pemeriksaan sebelum memakai penyangga untuk dua monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-dual-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor bambu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-bamboo-checklist/), [Pemeriksaan sebelum memasang penopang monitor berbentuk L](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-l-shape-checklist/), [Pemeriksaan sebelum memakai penyangga untuk dua monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-dual-checklist/), [Pemeriksaan sebelum memasang penyangga untuk tiga monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-trio-checklist/)
 
 ## Referensi
 

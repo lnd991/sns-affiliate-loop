@@ -59,6 +59,8 @@ Harga tabung berbeda menurut diameter dalam dan panjang, dan tersedia penjualan 
 - Pahami apa yang dimaksud angka kapasitas beban, lalu lihat margin dari total
 - Ukur tinggi bawah penyangga dan jarak antarkaki, lalu bandingkan total termasuk ongkos kirim
 
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor dengan baki kabel di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-cable-tray-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, "Panduan untuk penerapan dan pelaksanaan kerja jarak jauh yang tepat": [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)

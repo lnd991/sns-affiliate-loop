@@ -43,7 +43,7 @@ image: /assets/img/post-1174.svg
 - Уход за кабельным лотком
 - Предельная нагрузка на коврик для стула
 
-Похожие статьи: [Подставка для игровых консолей и техники: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-console-checklist/), [Подставка для документов на столе: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-document-stand-checklist/)
+Похожие статьи: [Подставка для игровых консолей и техники: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-console-checklist/), [Подставка для документов на столе: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-document-stand-checklist/), [Подставка под монитор для двух колонок: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-speaker-pair-checklist/)
 
 ## Источники
 
