@@ -411,6 +411,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - AIチャット安全ショート版（縦型・55秒）: https://youtu.be/vzNYcfOlr34
   - `ai-chat-safety-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-news`、ナレーターは通常版と共通の `edge-keita-brisk`
   - 有料プロモーション申告: なし（対象外。2026-12-15確認）
+- AI事実確認通常動画（4分17秒）: https://youtu.be/QNUtm2Muwnc
+  - `ai-fact-checking-longform`、22シーン。カテゴリ担当AIオーブ登場、BGM=`bgm-playful`、ヒーロー背景はdesk。概要欄に記事URL＋チャプター適用済み（広告開示なし）。ナレーターは `piper-female`（Piper女性・length_scale 0.88、salt=3）。アフィリエイトなしのため記事案内カードで終了
+  - 有料プロモーション申告: なし（対象外。2026-12-16確認）
+- AI事実確認ショート版（縦型・71秒）: https://youtu.be/QDrifv-i5bM
+  - `ai-fact-checking-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-bright`、ナレーターは通常版と共通の `piper-female`
+  - 有料プロモーション申告: なし（対象外。2026-12-16確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
