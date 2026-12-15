@@ -58,7 +58,7 @@ OSHA の資料では、キャスターは床の種類に合ったものを選ぶ
 - 長辺を移動方向に沿わせ、前端はデスクの下、後端は最も引いた位置まで
 - マット表面とキャスターの相性で、滑りすぎ・重すぎを分けて考える
 
-写真に残すと、椅子を替えた後に比べられます。キャスターを替える場合は[椅子のキャスター交換前チェック](/sns-affiliate-loop/2026/12/12/chair-caster-wheels-checklist/)も参考にしてください。
+写真に残すと、椅子を替えた後に比べられます。キャスターを替える場合は[椅子のキャスター交換前チェック](/sns-affiliate-loop/2026/12/12/chair-caster-wheels-checklist/)も参考にしてください。韓国語・トルコ語版のチェアマット記事（[ko](/sns-affiliate-loop/ko/2026/12/11/chair-mat-checklist/)、[tr](/sns-affiliate-loop/tr/2026/12/11/chair-mat-checklist/)）も同じ内容を扱っています。
 
 ## 参考資料
 
