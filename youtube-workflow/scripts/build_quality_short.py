@@ -76,6 +76,29 @@ SEG_TEXTS = {
 }
 
 
+def chunk_long_captions(captions: list[dict], max_chars: int = 16) -> list[dict]:
+    """Split over-long clause captions so they fit vertical frames.
+
+    CaptionOverlay renders each entry as one unbreakable word span, so a
+    long clause overflows a 1080px-wide frame. Chunk at max_chars with
+    character-proportional timings.
+    """
+    out = []
+    for c in captions:
+        w = c["word"]
+        if len(w) <= max_chars:
+            out.append(c)
+            continue
+        chunks = [w[i : i + max_chars] for i in range(0, len(w), max_chars)]
+        cursor = c["startMs"]
+        for j, ch in enumerate(chunks):
+            dur = round((c["endMs"] - c["startMs"]) * len(ch) / len(w))
+            end = c["endMs"] if j == len(chunks) - 1 else cursor + dur
+            out.append({**c, "word": ch, "startMs": cursor, "endMs": end, "pageBreakAfter": True})
+            cursor = end
+    return out
+
+
 def duration_of(path: Path) -> float:
     with wave.open(str(path), "rb") as w:
         return w.getnframes() / w.getframerate()
@@ -107,6 +130,7 @@ def main() -> None:
         captions = build_captions(seg_texts[:-1], starts[:-1], durations[:-1])
     else:
         captions = build_captions(seg_texts, starts, durations)
+    captions = chunk_long_captions(captions)
 
     variant = vr.video_variant(SLUG, VARIANT_SALT)
     cuts, overlays = [], []
@@ -170,16 +194,29 @@ def main() -> None:
     }
     props_path = ROOT / "remotion-composer" / "public" / "demo-props" / f"{SLUG}.json"
     props_path.write_text(json.dumps(props, ensure_ascii=False, indent=2), encoding="utf-8")
+    # The Short shares the longform's voice (it reuses its segment WAVs).
+    voice = None
+    long_meta = ROOT / "projects" / "blog-videos" / LONG_SLUG / "meta.json"
+    if long_meta.exists():
+        try:
+            voice = json.loads(long_meta.read_text(encoding="utf-8")).get("voice")
+        except Exception:
+            voice = None
+    if not voice:
+        voice = vr.voice_for(LONG_SLUG, 0)
+    variation = vr.variation_record(SLUG, VARIANT_SALT, category=CATEGORY)
+    variation["voice"] = voice
     meta = {
         "slug": SLUG,
         "category": CATEGORY,
         "article_url": ARTICLE_URL,
         "source_longform": LONG_SLUG,
+        "voice": voice,
         "seg_indices": [idx for idx, _, _ in ITEMS],
         "durations": durations,
         "starts": starts,
         "total": total,
-        "variation": vr.variation_record(SLUG, VARIANT_SALT, category=CATEGORY),
+        "variation": variation,
     }
     (proj / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print("props:", props_path)

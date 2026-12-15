@@ -78,6 +78,7 @@ def video_variant(slug: str, salt: int = 0) -> dict:
     # salt=1, 2, ... until it differs. Record the used salt in meta.json.
     seed = _seed(slug) + salt * 10131
     music_name = MUSIC_VARIANTS[(seed // 11) % len(MUSIC_VARIANTS)]
+    short_pat = SHORT_PATTERNS[(seed // 17) % len(SHORT_PATTERNS)]
     return {
         "seed": seed,
         "character_offset": seed % len(CHARACTERS),
@@ -85,6 +86,7 @@ def video_variant(slug: str, salt: int = 0) -> dict:
         "start_side": (seed // 7) % 2,
         "music_name": music_name,
         "music_track": f"bgm-{music_name}.wav",
+        "short_pattern": short_pat,
         "music_offset_seconds": (seed % 4) * 5.0,
         "music_volume": round(0.16 + (seed % 3) * 0.02, 2),
     }
@@ -92,6 +94,47 @@ def video_variant(slug: str, salt: int = 0) -> dict:
 
 def music_track(slug: str, salt: int = 0) -> str:
     return video_variant(slug, salt)["music_track"]
+
+
+# Shorts structure patterns (rotate so Shorts do not all share one design):
+#   A hero-tips-stat     hero_title -> tips (callout) -> stat -> PR
+#   B hook-compare-tips  hook text_card -> comparison -> tips -> PR
+#   C tips-progress      tips -> progress_bar check -> PR
+SHORT_PATTERNS = ["hero-tips-stat", "hook-compare-tips", "tips-progress"]
+
+
+def short_pattern(slug: str, salt: int = 0) -> str:
+    return SHORT_PATTERNS[(_seed(slug) + salt * 10131) // 17 % len(SHORT_PATTERNS)]
+
+
+# Narrator roster (added 2026-12-15 at the user's request, like the
+# character roster). Free Japanese voices available offline/online
+# without an API key:
+#   - Piper ja_JP-hi_fi_captain-medium: speaker 0=female, 1=male
+#     (the only Japanese Piper model; length_scale jitters tempo)
+#   - Edge TTS (edge-tts library, no key): ja-JP-KeitaNeural (male),
+#     ja-JP-NanamiNeural (female); rate jitters tempo
+# 4 base voices x tempo variants = 8 narrator settings. The narrator is
+# chosen per article pair (longform + its Short share one narrator;
+# the Short reuses the longform segment WAVs) so consecutive videos do
+# not all sound identical, while a pair stays consistent. Recorded in
+# meta.json ("voice"). Videos published before this roster all used
+# piper-female at length_scale 0.88 and have no "voice" field.
+VOICE_VARIANTS = [
+    {"narrator_id": "edge-keita", "backend": "edge", "voice": "ja-JP-KeitaNeural", "speaker_id": None, "speaker_label": "male", "length_scale": None, "rate": "+10%"},
+    {"narrator_id": "piper-female", "backend": "piper", "voice": None, "speaker_id": 0, "speaker_label": "female", "length_scale": 0.88, "rate": None},
+    {"narrator_id": "edge-nanami", "backend": "edge", "voice": "ja-JP-NanamiNeural", "speaker_id": None, "speaker_label": "female", "length_scale": None, "rate": "+10%"},
+    {"narrator_id": "piper-male", "backend": "piper", "voice": None, "speaker_id": 1, "speaker_label": "male", "length_scale": 0.88, "rate": None},
+    {"narrator_id": "edge-keita-brisk", "backend": "edge", "voice": "ja-JP-KeitaNeural", "speaker_id": None, "speaker_label": "male", "length_scale": None, "rate": "+20%"},
+    {"narrator_id": "piper-female-brisk", "backend": "piper", "voice": None, "speaker_id": 0, "speaker_label": "female", "length_scale": 0.84, "rate": None},
+    {"narrator_id": "edge-nanami-calm", "backend": "edge", "voice": "ja-JP-NanamiNeural", "speaker_id": None, "speaker_label": "female", "length_scale": None, "rate": "+0%"},
+    {"narrator_id": "piper-male-calm", "backend": "piper", "voice": None, "speaker_id": 1, "speaker_label": "male", "length_scale": 0.94, "rate": None},
+]
+
+
+def voice_for(slug: str, salt: int = 0) -> dict:
+    seed = _seed(slug) + salt * 10131
+    return dict(VOICE_VARIANTS[(seed // 23) % len(VOICE_VARIANTS)])
 
 
 def accent_for(slug: str, salt: int = 0) -> str:
@@ -160,6 +203,7 @@ def variation_record(slug: str, salt: int = 0, category: str | None = None) -> d
     v = video_variant(slug, salt)
     return {
         **v,
+        "voice": voice_for(slug, salt),
         "salt": salt,
         "category": category,
         "category_representative": CATEGORY_CHARACTERS.get(category, (None, None))[0],

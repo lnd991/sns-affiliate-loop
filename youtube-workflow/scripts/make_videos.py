@@ -99,20 +99,41 @@ VIDEOS = [
 ]
 
 
+def _synthesize_edge(text: str, voice_name: str, rate: str, out: Path) -> None:
+    """One Edge TTS segment (free, no API key) converted to the same
+    22050 Hz mono s16 WAV format the Piper segments use."""
+    import asyncio
+    import subprocess
+
+    import edge_tts
+
+    tmp_mp3 = out.with_suffix(".edge.mp3")
+    asyncio.run(edge_tts.Communicate(text, voice_name, rate=rate).save(str(tmp_mp3)))
+    subprocess.run(
+        ["ffmpeg", "-y", "-v", "error", "-i", str(tmp_mp3), "-ar", "22050", "-ac", "1", "-sample_fmt", "s16", str(out)],
+        check=True,
+    )
+    tmp_mp3.unlink(missing_ok=True)
+
+
 def synthesize(tool: PiperTTS, video: dict, assets: Path) -> dict:
     durations = []
     for i, text in enumerate(video["segments"], start=1):
         out = assets / f"seg{i}.wav"
-        result = tool.execute(
-            {
-                "text": text,
-                "model": "ja_JP-hi_fi_captain-medium",
-                "length_scale": 0.88,
-                "output_path": str(out),
-            }
-        )
-        if not result.success:
-            raise SystemExit(f"{video['slug']} seg{i} failed: {result.error}")
+        if video.get("backend", "piper") == "edge":
+            _synthesize_edge(text, video["edge_voice"], video.get("rate") or "+10%", out)
+        else:
+            result = tool.execute(
+                {
+                    "text": text,
+                    "model": "ja_JP-hi_fi_captain-medium",
+                    "speaker_id": video.get("speaker_id", 0),
+                    "length_scale": video.get("length_scale", 0.88),
+                    "output_path": str(out),
+                }
+            )
+            if not result.success:
+                raise SystemExit(f"{video['slug']} seg{i} failed: {result.error}")
         with wave.open(str(out), "rb") as w:
             durations.append(w.getnframes() / w.getframerate())
         print(f"{video['slug']} seg{i}: {durations[-1]:.2f}s")

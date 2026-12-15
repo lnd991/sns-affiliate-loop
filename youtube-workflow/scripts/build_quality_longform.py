@@ -159,11 +159,29 @@ def main() -> None:
     assets = proj / "assets"
     assets.mkdir(parents=True, exist_ok=True)
 
-    video = {"slug": SLUG, "segments": [seg for _, seg, _ in ITEMS]}
-    # Reuse existing segment WAVs when present (same ITEMS) to avoid
-    # re-synthesizing on template tweaks.
+    voice = vr.voice_for(SLUG, VARIANT_SALT)
+    print("voice:", voice)
+    video = {
+        "slug": SLUG,
+        "segments": [seg for _, seg, _ in ITEMS],
+        "backend": voice.get("backend", "piper"),
+        "edge_voice": voice.get("voice"),
+        "rate": voice.get("rate"),
+        "speaker_id": voice.get("speaker_id") if voice.get("speaker_id") is not None else 0,
+        "length_scale": voice.get("length_scale") or 0.88,
+        "voice": voice,
+    }
+    # Reuse existing segment WAVs when present (same ITEMS and same voice)
+    # to avoid re-synthesizing on template tweaks.
+    existing_voice = None
+    meta_path = proj / "meta.json"
+    if meta_path.exists():
+        try:
+            existing_voice = json.loads(meta_path.read_text(encoding="utf-8")).get("voice")
+        except Exception:
+            existing_voice = None
     seg_paths = [assets / f"seg{i}.wav" for i in range(1, len(ITEMS) + 1)]
-    if all(p.exists() for p in seg_paths) and (assets / "narration-ja.wav").exists():
+    if all(p.exists() for p in seg_paths) and (assets / "narration-ja.wav").exists() and existing_voice == voice:
         import wave as _wave
 
         durations = []
@@ -263,6 +281,7 @@ def main() -> None:
         "article_url": ARTICLE_URL,
         "affiliate_url": AFFILIATE_URL,
         "segments": video["segments"],
+        "voice": voice,
         "variation": vr.variation_record(SLUG, VARIANT_SALT, category=CATEGORY),
         **timing,
     }

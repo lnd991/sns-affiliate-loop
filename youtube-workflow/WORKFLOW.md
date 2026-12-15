@@ -62,7 +62,8 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 .\.venv\Scripts\python.exe -m piper.download_voices --download-dir "$HOME\.piper\models" ja_JP-hi_fi_captain-medium
 ```
 
-  - 日本語ボイスはこの1種類のみ（Piper公式カタログで確認）。`ja_JP-lessac-medium` は存在せず404になる
+  - 日本語ボイスはこの1種類のみ（Piper公式カタログで確認）。`ja_JP-lessac-medium` は存在せず404になる。ただしこのモデルには話者2種（0=female／1=male）が含まれ、`speaker_id` で切り替えられる
+  - Edge TTS（無料・APIキー不要）もナレーターとして使用可能: `uv pip install --python .venv\Scripts\python.exe edge-tts`。日本語ボイスは `ja-JP-KeitaNeural`（男性）／`ja-JP-NanamiNeural`（女性）の2種。MP3で出力されるため ffmpeg で22050HzモノラルWAVへ変換する（`make_videos._synthesize_edge`）
 
 検証コマンド: `.\.venv\Scripts\python.exe -c "from tools.tool_registry import registry; print(len(registry.discover()))"` → 166ツール登録されれば正常。
 
@@ -88,7 +89,10 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 ### 5.3 音声合成
 
 - リポジトリの `tools/audio/piper_tts.py`（`PiperTTS`）をPythonから呼ぶ
-- `model="ja_JP-hi_fi_captain-medium"`, `length_scale=0.88`
+- **ナレーターロスター（`variation.VOICE_VARIANTS`、2026-12-15追加）**: 無料日本語ボイス4種（Piper女性／Piper男性／Edge Keita男性／Edge Nanami女性）×速度違いの8設定から、slugで決定的に選ぶ（`variation.voice_for(slug)`）。ナレーターは記事ペア単位（通常＋ショート共通。ショートは通常版のセグメントWAVを再利用するため）で記録し、直前動画と声が被らないようにする。meta.jsonの `voice` フィールドに記録され、ビルダーはvoice不一致時は再合成する
+  - Piper: `model="ja_JP-hi_fi_captain-medium"`, `speaker_id` 0/1, `length_scale` 0.84〜0.94
+  - Edge: `edge_tts.Communicate(text, voice, rate="+10%"等)` → ffmpeg変換
+  - 2026-12-15以前の公開動画は全てPiper女性・`length_scale=0.88`（voiceフィールドなし）。光回線ペアから新ロスター適用（Edge Keita）
 - Windowsでは `piper` コマンドがPATHにある必要があるため、実行前に `.venv\Scripts` をPATH先頭へ
 - 各セグメントのWAV尺を実測し、0.5秒の無音を挟んで連結。カットの開始/終了時刻はこの実測値から自動決定する（ズレ防止）
 
@@ -370,6 +374,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 経費ショート版（縦型・84秒）: https://youtu.be/HuuHvpvBz24
   - `home-office-expenses-short`、1080×1920、tips-progress構成、BGM=`bgm-playful`。長い字幕句は16文字で分割してはみ出しを防止
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- 光回線通常動画（3分55秒）: https://youtu.be/8CLI0YlDZhU
+  - `home-internet-line-longform`、21シーン。カテゴリ担当フクロウ登場、BGM=`bgm-calm`、ヒーロー背景はconnector。概要欄に記事URL＋A8リンク（とくとくBB光 mini）＋開示＋チャプター適用済み。ナレーターは新ロスター初の `edge-keita`（Edge KeitaNeural男性・rate+10%）
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- 光回線ショート版（縦型・94秒）: https://youtu.be/0VwL4GP0W6Y
+  - `home-internet-line-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-keita`
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 制作ペース方針（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。機械的上限は通常6〜8本＋ショート10本/日（8時間フル稼働換算）だが、公開ペースは抑える
