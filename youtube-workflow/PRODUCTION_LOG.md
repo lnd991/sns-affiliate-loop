@@ -23,6 +23,7 @@
 | 7 | 自宅の光回線を申し込む前に確認する4点 `2026-12-09-iteration-068-home-internet-line.md` | network | 公開済み https://youtu.be/8CLI0YlDZhU （21シーン・3分55秒、2026-12-15） | 公開済み https://youtu.be/0VwL4GP0W6Y （縦型94秒・hero-tips-stat構成、2026-12-15） | 担当キャラ: owl（network）。BGM: 通常 `bgm-calm`／ショート `bgm-playful`。ヒーロー背景は connector。ナレーターは新ロスター `edge-keita`（Edge男性）。アフィリエイトはA8（とくとくBB光 mini） |
 | 8 | 動画編集に使うPCの要件確認 `2026-12-09-iteration-074-video-edit-pc.md` | device | 公開済み https://youtu.be/PkLNjVleLiw （21シーン・3分35秒、2026-12-15） | 公開済み https://youtu.be/P-z0HOeo_9A （縦型74秒・tips-progress構成、2026-12-15） | 担当キャラ: robot（device）。BGM: 通常 `bgm-bright`／ショート `bgm-calm`。ヒーロー背景は desk。ナレーターは `piper-male`（Piper男性・0.88）。アフィリエイトはA8（PC WRAP） |
 | 9 | 中古PCを業務に使う前に `2026-12-09-iteration-066-used-pc-windows11.md` | device | 公開済み https://youtu.be/2dhzzBt7tds （22シーン・3分57秒、2026-12-15） | 公開済み https://youtu.be/13GCC5QV8zY （縦型71秒・hero-tips-stat構成、2026-12-15） | 担当キャラ: robot（device）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ヒーロー背景は sky（本棚背景でサブタイトルが埋没したため変更）。ナレーターは `edge-keita-brisk`（Edge男性・+20%）。統計シーン背景は空に固定するテンプレ修正込み。アフィリエイトはA8（PC WRAP） |
+| 10 | テレワークの労働時間管理と長時間労働の防止 `2026-12-09-iteration-072-telework-work-hours.md` | business | 公開済み https://youtu.be/k7nYfrrh-o4 （21シーン・4分37秒、2026-12-15） | 公開済み https://youtu.be/2a09dvSAN6g （縦型71秒・hook-compare-tips構成、2026-12-15） | 担当キャラ: fox（business）。BGM: 通常 `bgm-sunny`／ショート `bgm-bright`。ヒーロー背景は desk。ナレーターは `edge-nanami-calm`（Edge女性・+0%）。アフィリエイトは楽天市場（タイムカード検索） |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -43,8 +44,10 @@
 - 動画編集PCショート: `C:\Users\chi\Downloads\blog-videos\video-edit-pc-short.mp4`
 - 中古PC通常: `C:\Users\chi\Downloads\blog-videos\used-pc-windows11-longform.mp4`
 - 中古PCショート: `C:\Users\chi\Downloads\blog-videos\used-pc-windows11-short.mp4`
+- テレワーク労働時間通常: `C:\Users\chi\Downloads\blog-videos\telework-work-hours-longform.mp4`
+- テレワーク労働時間ショート: `C:\Users\chi\Downloads\blog-videos\telework-work-hours-short.mp4`
 
-有料プロモーション申告: 上記の公開済み18本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。
+有料プロモーション申告: 上記の公開済み20本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -63,7 +66,7 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| テレワークの労働時間管理（`iteration-072-telework-work-hours`） | business | fox（キツネ） |
+（現在候補なし。次回制作時にブログ記事から新規選定する）
 
 公開ペース（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。
 
