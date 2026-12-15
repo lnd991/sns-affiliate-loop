@@ -38,6 +38,7 @@ THUMBS = {
     "ai-source-verification-short": ("AI活用", ["AIの出典確認", "4ステップ"], "4点"),
     "wifi-slow-at-night-short": ("回線・通信", ["夜だけWi-Fiが遅いときの", "確認順序"], "4手順"),
     "ai-article-writing-short": ("実務・事業", ["AI記事作成の", "公開前確認6項目"], "6項目"),
+    "ai-writing-revision-short": ("AI活用", ["AIで文章を推敲する", "5つの確認"], "5点"),
 }
 
 W, H = 1080, 1920
