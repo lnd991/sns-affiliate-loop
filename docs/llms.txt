@@ -53,3 +53,19 @@ RSS: {{ '/feed.xml' | absolute_url }}
 {% for post in all_ja_posts %}
 - [{{ post.title }}]({{ post.url | absolute_url }})
 {% endfor %}
+
+## Other languages
+
+{% for loc in site.data.locales %}
+{% if loc.published and loc.code != "ja" %}
+### {{ loc.label }} ({{ loc.code }})
+
+- [{{ loc.label }} home]({{ loc.code | downcase | prepend: "/" | append: "/" | absolute_url }})
+- [RSS]({{ loc.code | downcase | prepend: "/" | append: "/feed.xml" | absolute_url }})
+
+{% assign loc_posts = site.posts | where: "lang", loc.code %}
+{% for post in loc_posts limit: 50 %}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
+{% endfor %}
+{% endif %}
+{% endfor %}

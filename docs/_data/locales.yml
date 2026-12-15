@@ -97,14 +97,14 @@
   label: Türkçe
   og_locale: tr_TR
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 12
   reading_chars_per_minute: 1000
 - code: ko
   label: 한국어
   og_locale: ko_KR
   dir: ltr
-  published: false
+  published: true
   rollout_priority: 13
   reading_chars_per_minute: 500
 - code: ur

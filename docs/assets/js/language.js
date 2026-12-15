@@ -150,6 +150,16 @@
       text: 'Questa pagina è disponibile anche in {language} in base alle impostazioni della lingua del browser.',
       switchLabel: 'Cambia lingua',
       dismissLabel: 'Chiudi'
+    },
+    tr: {
+      text: 'Bu sayfa, tarayıcı dil ayarlarınıza göre {language} dilinde de mevcut.',
+      switchLabel: 'Dili değiştir',
+      dismissLabel: 'Kapat'
+    },
+    ko: {
+      text: '이 페이지는 브라우저 언어 설정에 따라 {language}로도 볼 수 있습니다.',
+      switchLabel: '언어 전환',
+      dismissLabel: '닫기'
     }
   };
 

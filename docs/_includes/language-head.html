@@ -37,6 +37,9 @@ window.__LOOP_I18N__ = {
 };
 </script>
 <script src="{{ '/assets/js/language.js' | relative_url }}" defer></script>
+{% assign feed_dir = current_lang | downcase %}
+{% if feed_dir == "ja" %}{% assign feed_href = "/feed.xml" %}{% else %}{% assign feed_href = feed_dir | prepend: "/" | append: "/feed.xml" %}{% endif %}
+<link rel="alternate" type="application/atom+xml" title="{{ site.title | xml_escape }} ({{ current_lang }})" href="{{ feed_href | absolute_url }}">
 {% comment %}
 Static-page hreflang set. Post pages (post.html) and home pages
 (hreflang-home.html) emit their own alternates; 404 has no translations.

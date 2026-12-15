@@ -362,7 +362,7 @@ main { padding-top: 56px; padding-bottom: 80px; }
   border-radius: 16px;
 }
 
-.hero h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.12; margin: 0 0 6px; letter-spacing: -0.03em; background: linear-gradient(135deg, var(--fg), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-wrap: balance; }
+.hero h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.25; padding-bottom: 0.12em; margin: 0 0 6px; letter-spacing: -0.03em; background: linear-gradient(135deg, var(--fg), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-wrap: balance; }
 .hero p { color: var(--muted); margin: 0; font-size: clamp(0.92rem, 1.6vw, 1rem); max-width: 720px; line-height: 1.5; }
 .site-stats {
   display: grid;
