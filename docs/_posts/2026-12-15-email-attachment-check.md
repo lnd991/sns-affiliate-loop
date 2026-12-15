@@ -53,6 +53,8 @@ image: /assets/img/post-54031.svg
 
 署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、メール全体の整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
 
+あわせて読みたい: [年末の挨拶メールを送る前の確認 — 宛先・日程・署名の順に見る](/sns-affiliate-loop/2026/12/15/year-end-greeting-send-check/)
+
 ## 参考資料
 
 - Google Gmail ヘルプ「Gmail のメールにファイルを添付して送信する」: [ページ](https://support.google.com/mail/answer/6584?hl=ja) (確認日: 2026-12-15)

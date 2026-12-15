@@ -41,6 +41,8 @@ translation_key: learning-group-study-checklist
 - 目的は達成を確かめられる形にし、役割は持ち回り、記録は決めたこと・宿題・担当者に絞る
 - 初回から数回は試運転とし、合わなければ進め方を変え、離れるときは引き継ぎを伝える
 
+あわせて読みたい: [学習計画を始める前の確認 — 目的・現在地・教材・時間を揃える](/sns-affiliate-loop/2026/12/15/study-plan-before-start/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
