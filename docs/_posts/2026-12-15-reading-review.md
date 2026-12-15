@@ -66,6 +66,8 @@ The Learning Scientists が紹介する間隔練習（spaced practice）のよ�
 - 小さくても一度使うと、自分の経験として残る
 - 週に一度、短く見返して次の一つを選ぶ
 
+あわせて読みたい: [オンライン講座の振り返り方 — 思い出す・使う・見返すを短く回す](/sns-affiliate-loop/2026/12/15/online-course-review/)
+
 ## 参考資料
 
 - The Learning Scientists「Retrieval Practice」: [ページ](https://www.learningscientists.org/retrieval-practice) (確認日: 2026-12-15)
