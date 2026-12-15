@@ -75,6 +75,8 @@ image: /assets/img/post-52107.svg
 - 週2回の固定枠をカレンダーに入れ、短くても書き出して完成品を残す
 - 学習ログに1行、休む日も決め、講座は給付と修了条件を確認する
 
+あわせて読みたい: [資格試験の勉強を続けるコツ — 忙しい週でも細く長く続ける仕組み](/sns-affiliate-loop/2026/12/15/exam-keep-going/)
+
 ## 参考資料
 
 - Blackmagic Design「DaVinci Resolve – Training」: [ページ](https://www.blackmagicdesign.com/products/davinciresolve/training) (確認日: 2026-12-15)

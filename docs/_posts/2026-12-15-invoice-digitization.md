@@ -70,6 +70,8 @@ image: /assets/img/post-52159.svg
 - 電子で受け取った請求書は印刷して元データを消さず、電子のまま保存する
 - 命名規則と一覧表を用意し、入金の突合までを一件の流れとして閉じる
 
+あわせて読みたい: [見積書のデジタル化 — 作る・送る・残すを分けて整える](/sns-affiliate-loop/2026/12/15/estimate-digitization/)
+
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)
