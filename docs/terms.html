@@ -1,0 +1,71 @@
+---
+layout: null
+title: 利用規約
+permalink: /terms.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>利用規約 | {{ site.title }}</title>
+  <meta name="description" content="Loop Blog の利用規約">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261214">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ site.baseurl }}/">記事一覧</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>利用規約</h1>
+    </div>
+
+    <h2>本規約の適用</h2>
+    <p>この利用規約は、Loop Blog（以下「当サイト」）の利用条件を定めるものです。当サイトの記事は、在宅ワークや副業のための環境づくりと学びに関する情報提供を目的としています。</p>
+
+    <h2>コンテンツについて</h2>
+    <p>当サイトの記事・画像・動画は、当サイト運営者が作成したものです。私的使用の範囲を超えて、複製・転載・再配布することを禁止します。引用する場合は出典を明示してください。</p>
+
+    <h2>アフィリエイト広告について</h2>
+    <p>当サイトにはアフィリエイト広告（Amazonアソシエイト、A8.net等）が含まれる場合があります。広告を含む記事ではその旨を表示します。商品の価格・在庫・仕様・販売条件はリンク先でご確認ください。</p>
+
+    <h2>免責事項</h2>
+    <p>当サイトの情報は正確性の確保に努めていますが、内容の完全性や最新性を保証するものではありません。購入・申込み・契約に関する判断は、利用者ご自身の責任で行ってください。当サイトの利用によって生じたいかなる損害についても、運営者は責任を負いません。</p>
+
+    <h2>プライバシーについて</h2>
+    <p>個人情報の取扱いについては、<a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>をご確認ください。</p>
+
+    <h2>規約の変更</h2>
+    <p>本規約は、必要に応じて予告なく変更されることがあります。変更後の規約は当サイトに掲載した時点で効力を生じます。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>お問い合わせはリポジトリの Issue よりご連絡ください。Issue は公開されるため、住所・電話番号などの個人情報を投稿しないでください。</p>
+
+    <p class="back"><a href="{{ site.baseurl }}/">← 記事一覧</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
+        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
+        <a href="{{ '/about.html' | relative_url }}">運営者情報</a>
+        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
