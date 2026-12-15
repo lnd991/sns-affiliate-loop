@@ -84,7 +84,17 @@ def main() -> None:
     ap.add_argument("--summary", default="")
     ap.add_argument("--tags", default="外付けSSD,SSD,導入前確認,接続端子,容量,バックアップ,ガジェット,テレワーク,選び方")
     ap.add_argument("--out", required=True, help="output prefix (without extension)")
+    ap.add_argument("--shortmap", default=str(Path(__file__).resolve().parent / "shortlinks.json"),
+                    help="JSON map of long affiliate URL -> short URL (default: shortlinks.json beside this script)")
     args = ap.parse_args()
+
+    shortmap = {}
+    sm_path = Path(args.shortmap)
+    if sm_path.exists():
+        try:
+            shortmap = json.loads(sm_path.read_text(encoding="utf-8"))
+        except Exception:
+            shortmap = {}
 
     article_path = Path(args.article)
     fm = parse_frontmatter(article_path)
@@ -106,12 +116,12 @@ def main() -> None:
     parts += ["■ 元記事", url, ""]
 
     if affiliate_link:
-        parts += [f"■ 記事で紹介している商品（{advertiser}）", affiliate_link]
+        parts += [f"■ 記事で紹介している商品（{advertiser}）", shortmap.get(affiliate_link, affiliate_link)]
         if advertiser.lower() == "amazon":
             parts.append("※Amazonアソシエイトとして、適格販売により収入を得ています。表示価格や在庫は変動する場合があります。")
     elif sponsor:
         name, href = sponsor
-        parts += [f"■ スポンサー（PR）：{name}", href]
+        parts += [f"■ スポンサー（PR）：{name}", shortmap.get(href, href)]
     parts.append("")
 
     summary = args.summary or fm.get("description", "")
