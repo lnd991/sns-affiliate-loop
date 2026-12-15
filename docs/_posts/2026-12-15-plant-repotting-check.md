@@ -62,6 +62,8 @@ image: /assets/img/post-55006.svg
 
 季節ごとの管理は[観葉植物の冬の対策](/sns-affiliate-loop/2026/12/15/plant-winter/)、[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)も参考にしてください。
 
+あわせて読みたい: [卓上扇風機のほこりを取るときの確認 — 電源を抜いてから羽根とガードを見る](/sns-affiliate-loop/2026/12/15/desk-fan-dust-cleaning/)
+
 ## 参考資料
 
 - ハイポネックス Plantia「【観葉植物の水やり】「土が乾いたら」「たっぷりと」って、具体的にいつ・どのくらいあげればいいの？」: [ページ](https://www.hyponex.co.jp/plantia/plantia-15291/) (確認日: 2026-12-15)

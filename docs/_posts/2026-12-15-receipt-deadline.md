@@ -83,6 +83,8 @@ image: /assets/img/post-52138.svg
 - 確定申告は原則翌年3月15日。1か月前を記帳の締めにする
 - 保存は帳簿7年・領収書等5年が目安。区分で変わるので公式情報で確認する
 
+あわせて読みたい: [契約書の期限管理 — 更新・通知・支払・保存の期限を一覧にする](/sns-affiliate-loop/2026/12/15/contract-deadline/)、[見積書の期限管理 — 有効期限・回答期限・支払期日を一覧で追う](/sns-affiliate-loop/2026/12/15/estimate-deadline/)
+
 ## 参考資料
 
 - 国税庁 タックスアンサー「No.2030 還付申告」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm) (確認日: 2026-12-15)
