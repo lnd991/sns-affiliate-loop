@@ -443,6 +443,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - Wi-Fi夜ショート版（縦型・74秒）: https://youtu.be/pt92KCdM4PA
   - `wifi-slow-at-night-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-keita`。専用サムネイル（`make_short_thumbnails.py` 生成）をAPIで設定
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- AI記事ライティング通常動画（3分05秒）: https://youtu.be/hT0v-R3QYTE
+  - `ai-article-writing-longform`、18シーン。構成C（チェックリスト順行型）。カテゴリ担当キツネ登場、BGM=`bgm-calm`、ヒーロー背景はdesk。概要欄に記事URL＋A8リンク（Value AI Writer）＋開示＋チャプター適用済み。ナレーターは `piper-male`（Piper男性・length_scale 0.88、salt=1）
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- AI記事ライティングショート版（縦型・72秒）: https://youtu.be/MVM9yYIGTXw
+  - `ai-article-writing-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-sunny`、ナレーターは通常版と共通の `piper-male`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
