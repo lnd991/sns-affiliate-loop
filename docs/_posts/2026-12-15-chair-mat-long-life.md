@@ -1,0 +1,83 @@
+---
+layout: post
+title: "チェアマットを長持ちさせる — 選び方・敷き方・手入れの順序"
+description: "チェアマットを長持ちさせるために、床の種類に合う素材と裏面の選び方、キャスターや荷重の扱い、掃除と乾燥、巻きぐせの直し方を一次資料に沿って整理します。"
+category: desk
+translation_key: chair-mat-long-life
+date: 2026-12-15 00:00:00 +0900
+image: /assets/img/post-52054.svg
+---
+
+オフィスチェアのキャスターから床を守るチェアマットは、敷きっぱなしにすると端から割れたり、滑ったり、下に汚れがたまったりします。長持ちの鍵は買い替えではなく、床に合うタイプを選び、平らに敷き、汚れと水分をためないことです。ここでは、チェアマットメーカーのFloortexが公開している使用・手入れガイドに沿って、確認する順番を整理します。
+
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="チェアマットを長持ちさせる手順は、型を選ぶ、平らに敷く、荷重を分散、掃除と乾燥、巻きぐせ直しの順に確認する">
+<defs><marker id="arr-chair-mat-long-life" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="75" y="82" text-anchor="middle" fill="#ffffff" font-size="14">型を選ぶ</text>
+<path d="M143 75H162" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-chair-mat-long-life)"/>
+<rect x="165" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="230" y="82" text-anchor="middle" fill="#ffffff" font-size="14">平らに敷く</text>
+<path d="M298 75H317" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-chair-mat-long-life)"/>
+<rect x="320" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="385" y="82" text-anchor="middle" fill="#ffffff" font-size="14">荷重を分散</text>
+<path d="M453 75H472" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-chair-mat-long-life)"/>
+<rect x="475" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="540" y="82" text-anchor="middle" fill="#ffffff" font-size="14">掃除と乾燥</text>
+<path d="M608 75H627" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-chair-mat-long-life)"/>
+<rect x="630" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="695" y="82" text-anchor="middle" fill="#ffffff" font-size="14">巻きぐせ直し</text>
+</svg>
+<figcaption>選び方から手入れまでを一つの順番として確認すると、どこで傷みが進んでいるか分かりやすくなります。</figcaption>
+</figure>
+
+## 床とマットのタイプを合わせる
+
+最初に確認するのは、マットの裏面が床に合っているかです。硬い床（木、タイル、リノリウム、ビニル）には平滑な裏面を、カーペットにはグリッパー（突起）裏面を使います。スパイク状のマットはカーペット専用で、木の床に使うと床を傷つけるとされています。光沢のある床はマットが滑りやすいため、滑り止め付きの裏面か滑り止めパッドを組み合わせます。
+
+| 床の状態 | 選ぶ裏面と注意 |
+| --- | --- |
+| 硬い床（非光沢） | 平滑な裏面 |
+| 光沢のある硬い床 | 平滑な裏面＋滑り止め |
+| カーペット | グリッパー裏面（パイルの深さに合わせる） |
+| 室温15℃未満の部屋 | ポリカーボネート製 |
+
+カーペットのパイルが深いのに、短いパイル用のマットを使うと、支えが足りずに割れることがあります。逆に、凸凹したコンクリートや目地の深いタイルはマットを傷めるため、向かない床もあります。
+
+## キャスターと荷重を見直す
+
+マットの寿命に効くのがキャスターです。金属製など不適切なキャスターで使わないこと、Wタイプのキャスターがマットの寿命を延ばすとメーカーは説明しています。キャスターがマットの端から落ちて戻る動きが繰り返されると、マットがずれます。椅子の可動範囲全体をカバーするサイズを選びます。
+
+また、家具や固定物をマットの上に置かず、一点に荷重を集中させないことも大切です。マットを敷くと数ミリ高くなるため、椅子の座面高さと足裏の接地をあらためて調整します。椅子の合わせ方は[デスクチェアとエルゴノミクスの記事](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/)に、足元の環境を確認する考え方は厚生労働省のテレワークガイドラインの労働者用チェックリストにもあります。
+
+## 汚れ・水分・薬剤を避ける
+
+マットは、薄めた石けん水を含ませた布やスポンジで掃除します。溶剤系の塗料・インク・ニス、アルカリ性洗剤、漂白剤、油は避けます。特にポリカーボネート製には有害とされています。こぼした液体はすぐ拭き、乾かします。濡れる場所での使用は避けます。
+
+見落としやすいのがマットの下です。定期的にめくって床を掃除し、床が清潔で乾いていることを確認してから戻します。デスクマットやリストレストとの使い分けは[デスクマットとリストレストの記事](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)も参考になります。
+
+## 巻きぐせと保管を正しく扱う
+
+通販で届いたマットは丸まった状態で届きます。PVC（ビニル）製は暖かい部屋で最低72時間かけて平らになります。22℃前後あれば戻りが早いとされています。ポリカーボネート、エンハンストポリマー、APETは結束バンドを外すとすぐ戻りますが、圧力がかかっているため、ゆっくり少しずつ広げ、手袋をして扱います。不安なら二人で作業します。
+
+敷くときは重ねず、完全に平らにします。使わないときは折らずに保管します。マットを切ったり加工したりすると性能が損なわれるため、サイズは最初に必要な範囲を測って選びます。
+
+## 冬は下の結露も確認する
+
+マットの下は空気がよどみ、結露しやすい場所です。窓際や壁際にデスクがある場合は、めくったときに水滴がないか見ます。見つけたら拭き、完全に乾かしてから戻します。デスク下の湿気の手順は[デスク下の結露・カビ対策](/sns-affiliate-loop/2026/12/15/under-desk-condensation/)にまとめています。床材の手入れ方法がある場合は、メーカーの注意書きもあわせて確認します。
+
+## まとめ
+
+- 硬い床には平滑な裏面、カーペットにはパイルの深さに合うグリッパー裏面を選ぶ
+- キャスターがマットから落ちないサイズにし、金属製などの不適切なキャスターを避ける
+- 家具や固定物を置かず、一点に荷重を集中させない
+- 掃除は薄めた石けん水で行い、溶剤・アルカリ性洗剤・漂白剤・油を避ける
+- マットの下の床を乾かし、濡れたらすぐ拭く
+- 丸まったマットは暖かい部屋でゆっくり平らにしてから使う
+
+## 参考資料
+
+- Floortex「Use & Care Guides」: [ページ](https://www.floortex.com/use-care-guide-uk-links) (確認日: 2026-12-15)
+- Floortex「Floor Protection Mats – Selection, Use & Care」: [PDF](https://www.floortex.com/_files/ugd/4f62cb_9feea8d2793d45ea905939302ff5a06f.pdf) (確認日: 2026-12-15)
+- Floortex「Chair Mat User Guide」: [PDF](https://www.floortex.com/_files/ugd/4f62cb_5833972e12c643d98cda32527eb05d9e.pdf) (確認日: 2026-12-15)
+- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)
