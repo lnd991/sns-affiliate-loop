@@ -437,6 +437,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - Wi-Fi速度ショート版（縦型・53秒）: https://youtu.be/4TIwvMqwPCw
   - `wifi-slow-speed-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-news`、ナレーターは通常版と共通の `piper-female-brisk`
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- Wi-Fi夜通常動画（4分01秒）: https://youtu.be/m5RGEC5h2Ig
+  - `wifi-slow-at-night-longform`、20シーン。問題提起型の構成（症状提示→原因→有線比較→症状別切り分け）。カテゴリ担当フクロウ登場、BGM=`bgm-bright`、ヒーロー背景はconnector。概要欄に記事URL＋カテゴリスポンサー（フレッツ光）フォールバック＋開示＋チャプター適用済み。ナレーターは `edge-keita`（Edge Keita男性・rate+10%、salt=3）
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- Wi-Fi夜ショート版（縦型・74秒）: https://youtu.be/pt92KCdM4PA
+  - `wifi-slow-at-night-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-keita`。専用サムネイル（`make_short_thumbnails.py` 生成）をAPIで設定
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
