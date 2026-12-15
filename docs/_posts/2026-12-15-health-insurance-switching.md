@@ -5,7 +5,7 @@ description: "被用者保険から国民健康保険へ切り替えるときに
 category: business
 translation_key: health-insurance-switching
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52023.svg
+image: /assets/img/post-56012.svg
 ---
 
 会社を退職して独立したときや、被用者保険の資格を失ったときは、国民健康保険への切り替えが必要になる場合があります。手続きの窓口や必要書類は自治体ごとに案内が異なるため、自分の住所の市町村の情報を確認してから動くことが大切です。ここでは、切り替え前に確認する項目を順に整理します。

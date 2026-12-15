@@ -5,7 +5,7 @@ description: "マウスの接続が切れるときに、切れ方（すぐ戻る
 category: device
 translation_key: mouse-connection-drops
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52008.svg
+image: /assets/img/post-56036.svg
 ---
 
 マウスが突然止まる。切れたまま戻らない。スリープ復帰後だけ切れる。同じ「接続が切れる」でも原因は違います。買い替える前に、切れ方と接続方式から絞ります。

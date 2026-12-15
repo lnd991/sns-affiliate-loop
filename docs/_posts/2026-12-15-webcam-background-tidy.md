@@ -5,7 +5,7 @@ description: "Web会議で背景が映り込むときに、カメラの画角、
 category: desk
 translation_key: webcam-background-tidy
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52018.svg
+image: /assets/img/post-56031.svg
 ---
 
 Web会議を始めると、身の回りの物が思ったより大きく映り込むことがあります。背景を整えるには、まずカメラの画角を確認し、映る範囲を狭めるのが始めやすい手当です。

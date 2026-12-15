@@ -5,7 +5,7 @@ description: "USB機器が認識しないときに、別のポートとハブを
 category: device
 translation_key: usb-device-not-recognized
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52007.svg
+image: /assets/img/post-56024.svg
 ---
 
 USB機器を挿しても反応がないとき、機器の故障とは限らず、ポートやケーブル、ハブが原因であることが多くあります。まず別のポートに直接つなぐなど、負担の少ない切り分けから試します。デバイスマネージャーで状態を見ると、原因の絞り込みがしやすくなります。

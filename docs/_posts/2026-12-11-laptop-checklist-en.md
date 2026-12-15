@@ -38,8 +38,6 @@ When it arrives, first weigh the machine and compare it with the weight you expe
 - After you get it, weigh the machine and connect the devices you use to the ports to check whether any adapters are missing
 - Prepare the charger to match the number of days you carry it
 
-Related articles: [Laptop bag before you buy — checking the size it fits and how you carry it](/sns-affiliate-loop/en/2026/12/11/laptop-bag-checklist/)
-
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

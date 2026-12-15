@@ -5,7 +5,7 @@ description: "マイクに乗るノイズを、部屋の音・電気的なノイ
 category: device
 translation_key: microphone-noise-reduction
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52033.svg
+image: /assets/img/post-56000.svg
 ---
 
 会議中に「ザーッ」「ブーン」が乗る、キーボード音が相手に響く、息づかいばかりが入る。マイクのノイズは本体の故障とは限らず、部屋の音、電気的なノイズ、入力レベルの設定が重なっていることが多いものです。録音で症状を記録しながら、順に切り分けます。

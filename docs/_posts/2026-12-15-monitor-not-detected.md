@@ -5,7 +5,7 @@ description: "モニターがPCに認識されないときに、症状の分け�
 category: device
 translation_key: monitor-not-detected
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52001.svg
+image: /assets/img/post-56025.svg
 ---
 
 モニターをつないだのに Windows の画面設定に表示が出ない、2台目だけ認識されない――こうした状態は、故障とは限りません。ケーブルや端子、入力切替、PC側の設定のどこかで接続が成立していないだけのこともあります。上流から確認する順番を整理します。

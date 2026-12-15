@@ -5,7 +5,7 @@ description: "USBメモリを処分・譲渡する前に、中身の棚卸し、
 category: device
 translation_key: usb-memory-before-disposal
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52025.svg
+image: /assets/img/post-56006.svg
 ---
 
 USBメモリは小さく、引き出しの奥に何本もたまりがちです。仕事のPDFや請求書、パスワードの控えなど、中身を覚えていないまま手放すと、あとで困るのは自分です。どの場合も「中身を知る → 残すものを取り出す → 消す」の順で進めます。

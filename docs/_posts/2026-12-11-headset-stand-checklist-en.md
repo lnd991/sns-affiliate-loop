@@ -38,8 +38,6 @@ Once the headset is hanging, check that the ear pads are not deformed and that t
 - After you start using it, check the ear pads for deformation and the cable for tautness
 - If the pads deform, change where the headset hangs
 
-Related articles: [Letter case before you buy — checking the mail it holds and where it goes](/sns-affiliate-loop/en/2026/12/11/letter-case-checklist/), [Kraft paper before you buy — checking what you wrap and how you cut it](/sns-affiliate-loop/en/2026/12/11/kraft-paper-checklist/)
-
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

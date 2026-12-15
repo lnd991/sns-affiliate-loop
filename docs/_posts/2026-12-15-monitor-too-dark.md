@@ -64,8 +64,6 @@ image: /assets/img/post-54002.svg
 
 モニター選びの基本は[モニターの導入前チェック](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、真っ暗で映らない場合は[モニターが認識されないとき](/sns-affiliate-loop/2026/12/15/monitor-not-detected/)も参考にしてください。
 
-あわせて読みたい: [画面の解像度が勝手に変わるとき — 設定と接続から順に確認する](/sns-affiliate-loop/2026/12/15/display-resolution-changed/)、[モニター内蔵スピーカーから音が出ないとき — 出力先と接続から確認する](/sns-affiliate-loop/2026/12/15/monitor-speaker-no-sound/)
-
 ## 参考資料
 
 - Microsoft サポート「Change display brightness and color in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows) (確認日: 2026-12-15)

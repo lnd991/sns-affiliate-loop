@@ -5,7 +5,7 @@ description: "スマホテザリングが途切れる、つながらないとき
 category: device
 translation_key: smartphone-tethering-unstable
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52010.svg
+image: /assets/img/post-56032.svg
 ---
 
 スマホテザリングが不安定なとき、原因はPC側だけでなく、スマホの電波やホットスポット設定にもあります。まずスマホで通常の通信ができるかを確認し、ホットスポットを入れ直します。次にPC側のWi-Fi接続を見直すと、原因の切り分けが進みます。

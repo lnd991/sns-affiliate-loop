@@ -5,7 +5,7 @@ description: "Wi-Fiの届かない場所ができたら、ルーターの設置�
 category: network
 translation_key: wifi-dead-zone
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52011.svg
+image: /assets/img/post-56038.svg
 ---
 
 1台のルーターで家全体をまかなおうとすると、部屋の隅や廊下の先でWi-Fiが弱くなることがあります。買い替える前に、設置場所と障害物の見直しから順に確認します。原因の切り分け方を、負担の少ない順にまとめました。

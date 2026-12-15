@@ -66,8 +66,6 @@ image: /assets/img/post-54036.svg
 
 受講前の選び方は[オンライン講座の申込前確認](/sns-affiliate-loop/2026/12/15/learn-course-enrollment-check/)、止まった講座の再開は[オンライン講座を再開する確認](/sns-affiliate-loop/2026/12/15/online-course-restart/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
 
-あわせて読みたい: [オンライン講座を続けるコツ — 週のリズムと小さな達成で学習を途切れさせない](/sns-affiliate-loop/2026/12/15/online-course-keep-going/)、[オンライン講座の教材の選び方 — 中身・形式・利用条件を確認する](/sns-affiliate-loop/2026/12/15/online-course-materials/)
-
 ## 参考資料
 
 - Microsoft Learn「Training - Courses, Learning Paths, Modules」: [ページ](https://learn.microsoft.com/en-us/training/) (確認日: 2026-12-15)

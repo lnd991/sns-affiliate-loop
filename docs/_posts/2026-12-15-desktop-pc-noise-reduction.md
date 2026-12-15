@@ -5,7 +5,7 @@ description: "デスクトップPCの動作音が気になるときに、音の�
 category: device
 translation_key: desktop-pc-noise-reduction
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52035.svg
+image: /assets/img/post-56004.svg
 ---
 
 デスクトップPCの音が気になるとき、いきなりファンやケースを買い替える前に、音の種類と発生源を分けておくと、効果の見込みが立てやすくなります。机まわりで聞こえる音を手がかりに、設定・通気・設置の順で見直す手順を整理します。擦れる音や異音がある場合は、[PCファンの異音が気になるとき](/sns-affiliate-loop/2026/12/15/pc-fan-noise/)の切り分けも参考にしてください。

@@ -5,7 +5,7 @@ description: "夏にスマホが熱くなるとき、正常な発熱と保護機
 category: device
 translation_key: smartphone-summer-heat
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52021.svg
+image: /assets/img/post-56037.svg
 ---
 
 夏の外出先や窓際のデスクで、スマートフォンが熱くなることがあります。本体が温かくなること自体は珍しくありませんが、暑い環境で使い続けるとバッテリーの劣化が早まったり、充電や画面表示が一時的に制限されたりします。ここでは、まず症状を見分け、置き場所、充電、負荷と冷却の順に確認する手順を整理します。

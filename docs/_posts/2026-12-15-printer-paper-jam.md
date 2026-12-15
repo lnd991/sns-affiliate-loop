@@ -5,7 +5,7 @@ description: "プリンターの紙詰まりが起きたときに、電源を切
 category: device
 translation_key: printer-paper-jam
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52004.svg
+image: /assets/img/post-56020.svg
 ---
 
 プリンターの紙詰まりは、無理に引っ張ると紙片が残って再発の原因になります。先に電源を切り、取扱説明書の手順どおりにカバーを開けて取り除くのが基本です。詰まりを取り除いたら、用紙の入れ方を見直すことで再発を防げます。

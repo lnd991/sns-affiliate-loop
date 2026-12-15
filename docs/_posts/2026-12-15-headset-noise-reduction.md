@@ -5,7 +5,7 @@ description: "ヘッドセットで気になるノイズを、マイクに入る
 category: device
 translation_key: headset-noise-reduction
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52032.svg
+image: /assets/img/post-56005.svg
 ---
 
 会議で「キーボードの音がうるさい」「エアコンの音が入る」と言われても、原因はヘッドセットとは限りません。マイクの位置、アプリの設定、部屋の音が重なるため、買い替える前に切り分けます。相手に届く音と自分が聞く音に分けて、減らす手順を整理します。

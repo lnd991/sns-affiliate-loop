@@ -62,7 +62,7 @@ image: /assets/img/post-52015.svg
 
 椅子と姿勢の関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、部屋全体の環境は[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 
-あわせて読みたい: [卓上加湿器から霧が出ないときの確認 — 電源・水まわり・フィルターの順に見る](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/), [引き出しの中身にラベルを付けるときの確認 — 中身の分類と貼る位置から見る](/sns-affiliate-loop/2026/12/15/desk-drawer-labeling/)、[観葉植物を植え替えるときの確認 — 根詰まり・時期・鉢と土から見る](/sns-affiliate-loop/2026/12/15/plant-repotting-check/)、[卓上扇風機のほこりを取るときの確認 — 電源を抜いてから羽根とガードを見る](/sns-affiliate-loop/2026/12/15/desk-fan-dust-cleaning/)
+あわせて読みたい: [卓上加湿器から霧が出ないときの確認 — 電源・水まわり・フィルターの順に見る](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/)
 
 ## 参考資料
 

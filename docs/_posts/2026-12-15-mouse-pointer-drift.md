@@ -64,8 +64,6 @@ Windowsの「設定」→「Bluetoothとデバイス」→「マウス」でポ�
 
 周辺機器選びは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC側の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
-あわせて読みたい: [スマホの画面が勝手に暗くなるとき — 自動調整と温度から確認する](/sns-affiliate-loop/2026/12/15/smartphone-auto-brightness-trouble/)
-
 ## 参考資料
 
 - Microsoft サポート「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (確認日: 2026-12-15)

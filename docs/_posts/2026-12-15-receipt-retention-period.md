@@ -5,7 +5,7 @@ description: "領収書や請求書などを種類ごとに整理し、国税庁
 category: business
 translation_key: receipt-retention-period
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52024.svg
+image: /assets/img/post-56016.svg
 ---
 
 領収書は受け取ったときは少なくとも、後から探すと見つからないことがあります。収入や経費の書類は、日付順にそろえるだけでなく、種類ごとに分けて保管場所を決めておくことが大切です。ここでは、国税庁の案内をもとに、保管期間の確認の仕方と整理の手順を整理します。

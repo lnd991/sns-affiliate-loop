@@ -5,7 +5,7 @@ description: "換気不足で眠くなると感じるときに、窓と換気扇
 category: desk
 translation_key: ventilation-drowsiness
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52017.svg
+image: /assets/img/post-56017.svg
 ---
 
 会議が続く午後や、閉め切った部屋で作業していると、眠気が強くなることがあります。眠さの原因は一つではありませんが、空気がこもった部屋では換気の見直しが始めやすい手当です。

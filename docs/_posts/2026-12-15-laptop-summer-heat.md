@@ -5,7 +5,7 @@ description: "夏にノートPCが熱くなるとき、置き場所と通気、�
 category: device
 translation_key: laptop-summer-heat
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52019.svg
+image: /assets/img/post-56015.svg
 ---
 
 夏にノートPCを使うと、ファンの音が大きくなったり、底面が熱くなったりします。室温の高さに、放熱しにくい置き方や充電中の負荷が重なるためです。ここでは原因を「置き場所」「通気」「室温」「充電と負荷」に分け、順に確認する手順を整理します。

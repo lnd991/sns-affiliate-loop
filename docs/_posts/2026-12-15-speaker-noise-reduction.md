@@ -5,7 +5,7 @@ description: "スピーカーから出るノイズを種類ごとに分け、Win
 category: device
 translation_key: speaker-noise-reduction
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52034.svg
+image: /assets/img/post-56002.svg
 ---
 
 スピーカーから「ブーン」「ザーッ」「プツプツ」と聞こえるとき、原因はスピーカー本体とは限りません。音の出方を観察して種類を分け、Windowsの設定から順に確認すると、買い替えずに改善できることがあります。電気的なハム音の詳しい切り分けは[スピーカーのノイズ・ハム音が気になるとき](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)に譲り、ここでは設定と音声形式を中心に手順を整理します。

@@ -5,7 +5,7 @@ description: "年末に収入、経費、書類、契約、作業記録を棚卸
 category: business
 translation_key: year-end-business-review
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52030.svg
+image: /assets/img/post-56028.svg
 ---
 
 年末は、一年の収入と経費をそろえ、不足している書類や契約の確認事項を見つける機会です。確定申告の準備だけでなく、来年の請求や記帳を楽にする整え方も合わせて行うと、新年の業務が進めやすくなります。ここでは、棚卸しの順序を整理します。

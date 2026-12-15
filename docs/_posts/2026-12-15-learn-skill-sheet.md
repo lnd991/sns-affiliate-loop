@@ -5,7 +5,7 @@ description: "スキルシートを準備するときに、経験の棚卸し、
 category: learn
 translation_key: learn-skill-sheet
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52039.svg
+image: /assets/img/post-56018.svg
 ---
 
 スキルシートは、経験を盛るための書類ではなく、根拠と一緒に伝えるための書類です。使ったことがあるツール、担当した範囲、成果の出し方を分けると、読み手が判断しやすくなります。言い換えで大きく見せると、面談で説明できなくなるため注意します。

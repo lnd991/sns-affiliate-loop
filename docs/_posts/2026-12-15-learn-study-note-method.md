@@ -5,7 +5,7 @@ description: "学習ノートを付けるときに、目的の明記、要点の
 category: learn
 translation_key: learn-study-note-method
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52037.svg
+image: /assets/img/post-56023.svg
 ---
 
 学習ノートは、きれいに写すことより、後で思い出せる形に残すことが大事です。板書や資料をそのまま写すと、読む量は増えても理解したか分かりません。目的と要点を絞り、自分の言葉で短くまとめ直す習慣が、復習の効率を上げます。
@@ -53,8 +53,6 @@ image: /assets/img/post-52037.svg
 - 原文と自分の言葉を分け、定義・理由・手順に分けて書く
 - 分からない点には印を付け、資料や質問で後から確認する
 - 見返す日をノートに先に書いて、復習の入口を作る
-
-あわせて読みたい: [単語ノートを付け直すときの確認 — 意味・例文・出典の順にそろえる](/sns-affiliate-loop/2026/12/15/learn-vocabulary-notebook-method/)、[学習メモを写真に撮って残すときの確認 — 読める・探せる・見返せる形にする](/sns-affiliate-loop/2026/12/15/learn-note-photo-organizing/)
 
 ## 参考資料
 

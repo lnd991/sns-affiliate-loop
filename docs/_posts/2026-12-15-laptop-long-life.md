@@ -5,7 +5,7 @@ description: "ノートPCの寿命は、置き場所や充電のしかた、電�
 category: device
 translation_key: laptop-long-life
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52012.svg
+image: /assets/img/post-56013.svg
 ---
 
 ノートPCの寿命は、置き場所や充電のしかた、設定、手入れの積み重ねで変わります。熱を逃がすことから始め、充電、設定、手入れの順に見直すと、どこに無理がかかっているか分かりやすくなります。

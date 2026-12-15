@@ -5,7 +5,7 @@ description: "マウスが反応しない・認識されないときに、USBポ
 category: device
 translation_key: mouse-not-detected
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52003.svg
+image: /assets/img/post-56021.svg
 ---
 
 マウスが反応しないとき、原因はマウス本体とは限りません。給電、USBポート、ハブ、電池、ペアリング、ドライバーのどこかで止まっていることが多くあります。ここでは、Microsoftのサポート情報をもとに、負担の少ない順に確認する手順を整理します。

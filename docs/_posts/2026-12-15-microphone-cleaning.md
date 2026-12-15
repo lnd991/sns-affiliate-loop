@@ -5,7 +5,7 @@ description: "マイクの汚れを落とすときに、外してよい部品と
 category: device
 translation_key: microphone-cleaning
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52040.svg
+image: /assets/img/post-56030.svg
 ---
 
 在宅会議や配信で毎日使うマイクは、口元の飛沫や皮脂、ほこりがグリルにたまります。見た目が汚れていても、洗ってよいのは一部の部品だけで、音を拾う素子（カプセル）は触れるだけで音質が変わり得る繊細な部分です。ここでは、Shureの公式クリーニング案内に沿って、掃除の順番と避けるべき洗剤・道具を整理します。

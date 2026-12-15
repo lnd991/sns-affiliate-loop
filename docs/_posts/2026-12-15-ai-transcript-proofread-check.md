@@ -62,8 +62,6 @@ AIに直させる場合も、「意味を変えずに読みやすくして」と
 
 文章の推敲は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、記事作成前の確認は[AI記事作成チェック](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)も参考にしてください。
 
-あわせて読みたい: [AIで書いたメール文の口調を直すときの確認 — 相手・事実・約束の順に見る](/sns-affiliate-loop/2026/12/15/ai-email-tone-check/)
-
 ## 参考資料
 
 - YouTube ヘルプ「Add subtitles & captions」: [ページ](https://support.google.com/youtube/answer/2734796) (確認日: 2026-12-15)

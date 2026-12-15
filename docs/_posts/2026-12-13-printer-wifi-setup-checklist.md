@@ -59,8 +59,6 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
-あわせて読みたい: [プリンターのWi-Fi接続が切れたとき — 同ネットワークと再接続から確認する](/sns-affiliate-loop/2026/12/15/printer-wifi-disconnect-check/)
-
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（サイバーセキュリティ関係）」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-13)

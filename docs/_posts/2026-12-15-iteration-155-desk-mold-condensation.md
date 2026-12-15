@@ -65,8 +65,6 @@ image: /assets/img/post-51011.svg
 - 加湿器は窓から離し、暖房は20℃前後を目安にして上げすぎない
 - 湿度は60%以下を意識し、湿度計はデスクの高さに置く
 
-あわせて読みたい: [デスク天板の結露・カビ対策 — 水滴のたまる場所を見つけて乾かす手順](/sns-affiliate-loop/2026/12/15/desk-top-condensation/)
-
 ## 参考資料
 
 - パナソニック「窓に結露ができる原因は？ 結露対策8選をご紹介」: [ページ](https://panasonic.jp/joshitsu/contents/condensation.html) (確認日: 2026-12-15)

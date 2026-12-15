@@ -5,7 +5,7 @@ description: "モニターのほこりや指紋を落とすときに、傷や変
 category: device
 translation_key: monitor-cleaning
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52036.svg
+image: /assets/img/post-56003.svg
 ---
 
 モニターの画面にほこりや指紋が目立つと、ティッシュでさっと拭きたくなります。しかし液晶パネルの表面は繊細で、布や液を間違えると傷や変色につながります。ここでは、EIZOとDellの公式サポート案内をもとに、壊さないための手順を整理します。

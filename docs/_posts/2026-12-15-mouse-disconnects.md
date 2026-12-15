@@ -5,7 +5,7 @@ description: "マウスが途切れる、カーソルが飛ぶときに、接続
 category: device
 translation_key: mouse-disconnects
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52002.svg
+image: /assets/img/post-56026.svg
 ---
 
 マウスが急に止まったり、カーソルが大きく飛んだりするとき、まず疑うのは接続まわりです。電池の消耗、レシーバーまでの距離、Bluetoothの切断がよくある原因で、マウス本体の故障は最後に考えます。負担の少ない順に確認します。

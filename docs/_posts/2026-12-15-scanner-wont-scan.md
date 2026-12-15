@@ -5,7 +5,7 @@ description: "スキャナが読み取らないときに、電源と接続、Win
 category: device
 translation_key: scanner-wont-scan
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52005.svg
+image: /assets/img/post-56033.svg
 ---
 
 スキャナで読み取りが始まらないとき、原因はスキャナ本体とは限りません。電源が入っていない、PCに機器として追加されていない、読み取りアプリが選ばれていない、のどれかであることが多くあります。負担の少ない順に確認します。

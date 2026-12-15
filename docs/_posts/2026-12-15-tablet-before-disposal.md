@@ -5,7 +5,7 @@ description: "タブレットを下取り・譲渡・回収に出す前に、中
 category: device
 translation_key: tablet-before-disposal
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52027.svg
+image: /assets/img/post-56022.svg
 ---
 
 タブレットには、写真や動画、仕事のPDF、メモ、ブラウザのログインがまとめて入っています。家族に譲る、下取りに出す、自治体で回収してもらう、どれを選んでも、先に中身を整理すれば「残すデータを失った」「見られたくない情報が残った」という失敗を避けられます。

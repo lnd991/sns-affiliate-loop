@@ -5,7 +5,7 @@ description: "PCファンの異音が気になるときに、CPUの負荷、吸�
 category: device
 translation_key: pc-fan-noise
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52006.svg
+image: /assets/img/post-56035.svg
 ---
 
 PCのファン音が急に大きくなったとき、故障とは限らず、CPUの負荷が高いだけのことも多くあります。逆に、負荷が低いのに異音が続く場合は、ほこりやファンの劣化も考えられます。まず負荷と吸排気を確認し、異音の種類を見分けます。

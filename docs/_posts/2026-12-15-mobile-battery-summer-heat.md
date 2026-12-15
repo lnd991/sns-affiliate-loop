@@ -5,7 +5,7 @@ description: "夏にモバイルバッテリーが熱くなるとき、車内や
 category: device
 translation_key: mobile-battery-summer-heat
 date: 2026-12-15 00:00:00 +0900
-image: /assets/img/post-52022.svg
+image: /assets/img/post-56009.svg
 ---
 
 夏の外出先や窓際では、モバイルバッテリーが熱くなりがちです。熱がこもると劣化や事故のリスクが上がるため、置き場所、充電、使用中、異常のサインの順に確認します。製品の選び方は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)で触れています。

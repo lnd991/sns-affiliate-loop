@@ -44,8 +44,6 @@ affiliate_advertiser: "楽天市場"
 
 この記事にはアフィリエイト広告を含みます。
 
-あわせて読みたい: [プリンターがインクを認識しないとき — カートリッジの装着から本体の表示まで順に確認する](/sns-affiliate-loop/2026/12/15/printer-ink-not-detected/)
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

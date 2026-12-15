@@ -51,7 +51,7 @@ Wi-Fi設定では、SSID（ネットワーク名）とパスワードを自分�
 - ファームウェア・Wi-Fi設定・不要な機能を確認し、使わない機能はオフにする
 - 設定を書き出して別の場所に保存し、復元手順も控えておく
 
-あわせて読みたい: [ルーターの管理パスワードを変える — 初期値から変更する手順と確認項目](/sns-affiliate-loop/2026/12/15/iteration-163-network-router-password/), [ルーターの速度が出ないときに確認すること](/sns-affiliate-loop/2026/12/15/router-slow-speed/)
+あわせて読みたい: [ルーターの管理パスワードを変える — 初期値から変更する手順と確認項目](/sns-affiliate-loop/2026/12/15/iteration-163-network-router-password/)
 
 ## 参考資料
 
