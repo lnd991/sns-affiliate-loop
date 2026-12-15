@@ -64,6 +64,8 @@ image: /assets/img/post-52225.svg
 - 親機との電波強度を見て、置き場所を先に調整する
 - メッシュとの併用は、メーカーの接続確認情報と制限事項で型番ごとに確認する
 
+あわせて読みたい: [メッシュWi-Fi機器の設定を見直す — ノードの配置からローミングまで点検する](/sns-affiliate-loop/2026/12/15/mesh-device-settings-review/)
+
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

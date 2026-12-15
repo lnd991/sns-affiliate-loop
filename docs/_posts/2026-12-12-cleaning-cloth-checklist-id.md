@@ -41,6 +41,8 @@ Setelah mengelap, periksa kembali layar di tempat terang dan pastikan tidak ada 
 - Pisahkan kain menurut penggunaan, jangan menuang cairan langsung ke layar, basakan sedikit ke kain, dan elap dari tepi
 - Setelah mengelap, periksa garis, goresan, dan genangan cairan di tepi, lalu cuci atau ganti kainnya
 
+Artikel terkait: [Pemeriksaan sebelum memakai aplikasi pemindai dokumen](/sns-affiliate-loop/id/2026/12/12/document-scanner-app-checklist/), [Cara memilih docking station: pemeriksaan sebelum membeli](/sns-affiliate-loop/id/2026/12/12/docking-station-selection-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-undang Label Hadiah dan sebagainya»: [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

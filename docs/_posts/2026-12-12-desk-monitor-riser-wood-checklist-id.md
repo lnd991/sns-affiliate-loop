@@ -39,6 +39,8 @@ Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum memasang
 - Kapasitas beban mencakup benda kecil selain monitor, dan ukuran diukur sampai benda yang diletakkan di bawah dudukan
 - Setelah tiba, periksa goyangan kaki dan lapisan anti-selip, lalu tinjau apakah dudukan tidak bergeser setelah diletakkan
 
+Artikel terkait: [Pemeriksaan sebelum membeli monitor riser kayu dengan laci](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wood-drawer-checklist/), [Pemeriksaan sebelum memasang tudung pelindung cahaya monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-sun-shade-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

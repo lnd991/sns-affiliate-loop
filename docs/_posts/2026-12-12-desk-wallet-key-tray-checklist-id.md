@@ -49,6 +49,8 @@ Jika barang yang diletakkan bertambah, keluarkan isinya sebulan sekali dan kemba
 - Untuk ukuran, ukur lebar, kedalaman, dan tinggi barang terbesar; jika tidak ada ukuran dalam, tanyakan kepada penjual
 - Setelah mulai digunakan, perhatikan selama seminggu gerakan, kemudahan pengambilan, dan penumpukan barang, lalu sesuaikan tata letak dan jumlah barang
 
+Artikel terkait: [Pemeriksaan sebelum meletakkan organizer benda kecil di atas alas meja](/sns-affiliate-loop/id/2026/12/12/desk-pad-organizer-checklist/), [Pemeriksaan sebelum menangani kebisingan di sekitar meja kerja](/sns-affiliate-loop/id/2026/12/12/desk-noise-level-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Hadiah dan Representasi»: [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

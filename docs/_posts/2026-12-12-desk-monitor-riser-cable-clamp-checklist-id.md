@@ -62,6 +62,8 @@ Dengan monitor terpasang di penyangga, bandingkan kedalaman permukaan atas, dudu
 - Bandingkan kapasitas beban dengan total monitor, dudukan, klem, dan kabel, serta pertimbangkan gaya tarikan
 - Untuk harga, jadikan penyangga dan klem satu set, dan bandingkan termasuk ongkos kirim dan aksesori
 
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor yang dapat menampung webcam di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-webcam-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, "Panduan untuk penerapan dan pelaksanaan kerja jarak jauh yang tepat": [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)

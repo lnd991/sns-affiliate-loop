@@ -47,6 +47,8 @@ All'arrivo, con il vaso vuoto verifichiamo prima se entra sotto il rialzo e se i
 - Per la portata considerare separatamente il monitor sopra il rialzo e la stabilità del vaso sotto
 - Mettere l'acqua in una posizione che non raggiunga monitor e alimentazione e, anche dopo l'acquisto, controllare regolarmente sottovaso e cavi
 
+Articoli simili: [Cosa verificare prima di scegliere un rialzo per monitor sotto cui collocare una ciabatta](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-power-strip-checklist/), [Cosa verificare prima di collocare una stampante sotto il rialzo del monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-printer-checklist/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la promozione dell'introduzione e dell'attuazione adeguata del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)

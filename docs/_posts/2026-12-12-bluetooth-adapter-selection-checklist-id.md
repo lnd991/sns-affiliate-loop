@@ -41,6 +41,8 @@ Sebagai artikel terkait, pemeriksaan sebelum memilih Bluetooth receiver dan peme
 - Karena interferensi berubah menurut tempat penempatan, tentukan dulu ada tidaknya kabel ekstensi atau antena
 - Setelah pembelian, hubungkan perangkat satu per satu, pastikan input, suara, dan koneksi ulang, lalu mulai memakai bersamaan
 
+Artikel terkait: [Pemeriksaan sebelum memilih adaptor LAN kabel USB](/sns-affiliate-loop/id/2026/12/12/ethernet-adapter-selection-checklist/), [Pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/), [Pemeriksaan sebelum memilih kabel DisplayPort](/sns-affiliate-loop/id/2026/12/12/displayport-cable-selection-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

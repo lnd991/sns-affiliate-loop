@@ -71,6 +71,8 @@ image: /assets/img/post-52110.svg
 
 間をあけた復習や、思い出して使う練習も知識の定着に役立ちます。自分に合うペースで続けてください。
 
+あわせて読みたい: [電子書籍を続けるコツ — 読む位置と表示設定を整える](/sns-affiliate-loop/2026/12/15/ebook-keep-going/)、[動画講座を続けるコツ — 見るだけで終わらせない視聴の組み立て](/sns-affiliate-loop/2026/12/15/video-course-keep-going/)
+
 ## 参考資料
 
 - 文部科学省「学習指導要領「生きる力」」: [ページ](https://www.mext.go.jp/a_menu/shotou/new-cs/) (確認日: 2026-12-15)

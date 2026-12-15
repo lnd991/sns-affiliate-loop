@@ -78,6 +78,8 @@ AIで作るとしても、次の3つを先に決めると選び直しが減り�
 - 雰囲気の案出しや短い素材はAIが速く、長さは編集で補う
 - 公開前に権利と利用条件を確認し、作った条件を記録する
 
+あわせて読みたい: [AI要約の使い分け — 把握・判断・共有で任せ方を変える](/sns-affiliate-loop/2026/12/15/ai-summary-when-to-use/)
+
 ## 参考資料
 
 - Google Cloud「Lyria music generation」: [ページ](https://cloud.google.com/vertex-ai/generative-ai/docs/music/generate-music) (確認日: 2026-12-15)

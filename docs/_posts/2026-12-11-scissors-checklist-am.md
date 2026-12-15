@@ -37,6 +37,8 @@ image: /assets/img/post-291.svg
 - ከመግዛት በኋላ በትክክል ቁረጠው፣ ለመቁረጥ ቀላል እንደሆነና በማስቀመጫ ቦታው ውስጥ እንደሚገባ ያረጋግጡ
 - ለመቁረጥ አስቸጋሪ ከሆነ የሚቆረጡ ነገሮችን ይዘት እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [ከማሳያ ስር ማከማቻ ከመግዛት በፊት ማረጋገጫ — የሚቀመጡ ትንንሽ ነገሮችና ቁመት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/under-monitor-storage-checklist/), [ሳንድፔፐር ከመግዛት በፊት ማረጋገጫ — የግርድ ደረጃ ምርጫና ቆሻሻ አያያዝ](/sns-affiliate-loop/am/2026/12/11/sandpaper-checklist/), [የመቁረጫ ቢላዋ ከመግዛት በፊት ማረጋገጫ — ቢላዋውን የማውጣት ዘዴና ተለዋጭ ቢላዋ አያያዝ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/utility-knife-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -47,6 +47,8 @@ Setelah tiba, rakit sesuai manual dan pastikan sekrup atau pengencang sudah dike
 - Bandingkan kapasitas beban dengan berat tumpukan dokumen yang ditimbang, dan untuk ukuran perhatikan sampai kedalaman meja
 - Setelah membeli, pastikan goyangan dan sudut dengan dokumen nyata, dan tinjau antislip serta tempat meletakkan sesekali
 
+Artikel terkait: [Pemeriksaan sebelum memakai baki penata dokumen meja](/sns-affiliate-loop/id/2026/12/12/desk-paper-organizer-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, "Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

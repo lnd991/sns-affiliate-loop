@@ -41,6 +41,8 @@ Setelah tiba, letakkan di meja yang rata dan pastikan tidak goyang dalam keadaan
 - Ukur ukuran nyata dengan casing terpasang, dan periksa apakah port pengisian cocok dengan arah kabel
 - Setelah tiba, pastikan tidak goyang dan tidak mudah jatuh di meja yang rata, lalu sesuaikan posisi agar pangkal kabel tidak bengkok
 
+Artikel terkait: [Pemeriksaan sebelum menggunakan pemotong selotip meja](/sns-affiliate-loop/id/2026/12/12/desk-tape-dispenser-checklist/), [Pemeriksaan sebelum menggunakan pengisi daya nirkabel di meja](/sns-affiliate-loop/id/2026/12/12/desk-wireless-charger-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, "Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

@@ -63,6 +63,8 @@ Appleは、リチウムイオンバッテリーの化学的な経年劣化には
 - 長期保管は50%前後で涼しく、6か月ごとに充電する
 - 膨らみ・異臭・変形があれば使わない。買い替え時期は[モバイルバッテリーの買い替え時期の見極め](/sns-affiliate-loop/2026/12/15/mobile-battery-replacement-timing/)を参考に
 
+あわせて読みたい: [タブレットスタンドを長持ちさせる使い方 — 荷重・角度・接地面・配線・置き場所の順に見直す](/sns-affiliate-loop/2026/12/15/tablet-stand-long-life/)、[電源コードを長持ちさせる使い方 — 折れ・熱・ホコリから守る日常の扱い](/sns-affiliate-loop/2026/12/15/power-cord-long-life/)
+
 ## 参考資料
 
 - 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: [ページ](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (確認日: 2026-12-15)

@@ -43,6 +43,8 @@ Setelah tiba, rakit dulu dalam keadaan kosong dan pastikan tidak goyang. Lalu le
 
 Bacaan terkait: Dampak sinar matahari di meja dekat jendela terhadap perangkat — panas, pantulan, dan peninjauan tata letak
 
+Artikel terkait: [Pemeriksaan sebelum memasang papan pin untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-pin-board-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

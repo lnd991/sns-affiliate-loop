@@ -41,6 +41,8 @@ Setelah barang tiba, beri daya penerima terlebih dahulu, sambungkan ke speaker a
 - Untuk terminal, periksa bukan hanya bentuk tetapi juga jumlah kutub; untuk profil yang didukung, pisahkan musik dan panggilan
 - Setelah membeli, uji dari sambungan berkabel dulu, lalu uji pemutaran, mikrofon, dan penyambungan ulang satu per satu
 
+Artikel terkait: [Cara memilih earphone untuk bekerja dari rumah: pemeriksaan sebelum membeli](/sns-affiliate-loop/id/2026/12/12/earbuds-selection-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

@@ -37,6 +37,8 @@ Setelah tiba, cocokkan jumlah dan jenis komponen dengan daftar di manual, periks
 - Bentuk U mudah melengkung di tengah, jadi baca ketebalan permukaan atas, penguatan, dan jarak antarkaki di halaman produk, serta beri kelonggaran pada kapasitas beban berdasarkan total berat
 - Setelah pemasangan, periksa goyangan dalam keadaan kosong, lalu letakkan monitor dan benda kecil sedikit demi sedikit sambil memeriksa kelenturan, pergeseran, dan goresan secara berkala
 
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor untuk monitor lebar](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wide-checklist/), [Pemeriksaan sebelum memasang penyangga monitor berlubang ventilasi](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-ventilated-checklist/), [Pemeriksaan sebelum pemasangan untuk memastikan ventilasi penyangga monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-ventilation-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

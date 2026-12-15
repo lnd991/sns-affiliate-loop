@@ -57,6 +57,8 @@ Come articoli correlati si possono consultare anche: Verifiche prima di introdur
 - Per il vassoio, misurare le dimensioni interne e l'altezza degli scomparti e confrontarle con l'apertura aggiungendo il margine per le dita
 - Sommare monitor, vassoio e documenti per la portata e, dopo l'acquisto, verificare oscillazione ed estrazione
 
+Articoli simili: [Verifiche prima di introdurre un rialzo per monitor sotto cui alloggiare una docking station](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-docking-checklist/)
+
 ## Fonti
 
 - Ministero della salute, del lavoro e del welfare giapponese «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-13)

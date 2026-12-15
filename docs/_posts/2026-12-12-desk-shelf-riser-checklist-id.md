@@ -41,6 +41,8 @@ Setelah tiba, goyangkan sedikit tepat setelah dirakit untuk memastikan tidak ada
 - Tuliskan benda yang akan diletakkan, jumlahkan beratnya, dan baca apakah daya dukung bersifat per tingkat atau keseluruhan
 - Setelah pemasangan, pastikan tidak ada goyangan dan sekrup longgar, lalu letakkan benda berat di tingkat bawah atau bagian tengah
 
+Artikel terkait: [Pemeriksaan sebelum menggunakan pemegang tablet meja](/sns-affiliate-loop/id/2026/12/12/desk-tablet-holder-checklist/), [Pemeriksaan sebelum menggunakan bantalan pergelangan tangan berbahan gel](/sns-affiliate-loop/id/2026/12/12/desk-wrist-pad-gel-checklist/), [Pemeriksaan sebelum menggunakan baki kecil meja](/sns-affiliate-loop/id/2026/12/12/desk-wallet-key-tray-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, "Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

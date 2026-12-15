@@ -35,6 +35,8 @@ image: /assets/img/post-364.svg
 - ከገዙ በኋላ በመጫን የማህተሙ ምስል አለመቋረጡንና አለመንሸራተቱን ይመልከቱ
 - ሲቋረጥ ማስቀመጫው ከሰነዱ በታች ደርሶ እንደሆነ ያረጋግጡ
 
+ተዛማጅ ጽሑፎች: [የማህተም ቀለም ማስቀመጫ ከመግዛት በፊት ማረጋገጫ — የሚጠቀሙበት ማህተምና መቀመጫ](/sns-affiliate-loop/am/2026/12/11/stamp-pad-checklist/), [የማህተም ቀለም ከመግዛት በፊት ማረጋገጫ — የመሙላት ምቾትና የማከማቻ ጉዳይ](/sns-affiliate-loop/am/2026/12/11/seal-ink-checklist/)
+
 ## ምንጮች
 
 - የጃፓን የሸማቾች ጉዳዮች ኤጀንሲ «የሽልማት ማሳወቂያ ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

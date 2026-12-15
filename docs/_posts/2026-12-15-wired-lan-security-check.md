@@ -67,7 +67,7 @@ Windowsの「設定 > ネットワークとインターネット」で接続の�
 - 仕事用と私用は分け、PCの共有設定と更新も点検する
 - 変更は記録し、不明点は会社やメーカーに確認する
 
-あわせて読みたい: [光回線のセキュリティ確認 — ONU・接続情報・契約を順に点検する](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)、[VPNのセキュリティ確認 — 守れる範囲・認証・通信の漏れ・更新を順に点検する](/sns-affiliate-loop/2026/12/15/vpn-security-check/)
+あわせて読みたい: [光回線のセキュリティ確認 — ONU・接続情報・契約を順に点検する](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)、[VPNのセキュリティ確認 — 守れる範囲・認証・通信の漏れ・更新を順に点検する](/sns-affiliate-loop/2026/12/15/vpn-security-check/), [ONUのセキュリティ確認 — 設置場所・設定画面・接続情報を順に点検する](/sns-affiliate-loop/2026/12/15/onu-security-check/)、[Wi-Fi中継機のセキュリティ確認 — 管理画面・暗号化・動作モードを順に点検する](/sns-affiliate-loop/2026/12/15/repeater-security-check/)
 
 ## 参考資料
 

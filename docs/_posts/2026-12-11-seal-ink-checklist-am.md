@@ -37,6 +37,8 @@ image: /assets/img/post-365.svg
 - ከገዙ በኋላ በመጫን የማህተሙ ምስል ደካማ አለመሆኑን ይመልከቱ
 - ደካማ ሲሆን በመመሪያው መሠረት ይሙሉት
 
+ተዛማጅ ጽሑፎች: [የስቴፕለር ቀለብ ከመግዛት በፊት ማረጋገጫ — የቀለብ መጠንና ማከማቻ](/sns-affiliate-loop/am/2026/12/11/staple-refill-checklist/)
+
 ## ምንጮች
 
 - የጃፓን የሸማቾች ጉዳዮች ኤጀንሲ «የሽልማት ማሳወቂያ ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

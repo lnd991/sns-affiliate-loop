@@ -43,6 +43,8 @@ image: /assets/img/post-1259.svg
 - Допустимую нагрузку читайте отдельно для верхней плоскости и полки и суммируйте камеру с проводкой
 - После установки проверьте по предпросмотру линию глаз и кадр, а после долгой работы пересмотрите температуру камеры и натяжение кабелей
 
+Похожие статьи: [Что проверить перед покупкой подставки под монитор с местом для стойки веб-камеры](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-webcam-stand-checklist/), [Что проверить перед покупкой подставки под монитор с местом для USB-хаба](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-usb-hub-checklist/), [Что проверить перед покупкой подставки под монитор с местом для стикеров](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-sticky-note-checklist/)
+
 ## Источники
 
 - USB Implementers Forum, «Document Library (USB Video Class Specification)»: [Страница](https://www.usb.org/documents) (проверено: 2026-12-13)

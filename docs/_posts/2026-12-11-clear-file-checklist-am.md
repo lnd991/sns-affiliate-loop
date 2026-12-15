@@ -37,6 +37,8 @@ image: /assets/img/post-319.svg
 - ከመግጠም በኋላ ሰነዶችን አስገብተው ማስገባትና ማውጣት ቀላል መሆኑን፣ በርዕስ መፈለግ ቀላል መሆኑን ያረጋግጡ
 - ለማግኘት አስቸጋሪ ከሆነ የርዕስ አጻጻፉን ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [የማሰሪያ ፋይል ከመጠቀም በፊት ማረጋገጫ — የማሰሪያ ገመድና የማስገባት/ማውጣት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/string-file-checklist/), [የገቢ ታክስ ማሳወቂያ ዝግጅት ማረጋገጫ — የሚሰበሰቡ ሰነዶችና የማከማቻ ዘዴ](/sns-affiliate-loop/am/2026/12/11/tax-return-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

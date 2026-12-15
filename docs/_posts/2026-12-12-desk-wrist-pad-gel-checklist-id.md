@@ -41,6 +41,8 @@ Setelah mulai digunakan, pertama periksa dengan cermin atau foto apakah pergelan
 - Jadikan sudut pergelangan saat siku ditekuk 90 derajat sebagai acuan tinggi, dan pertimbangkan pemadatan saat memilih ketebalan
 - Jika setelah digunakan masih terasa tidak nyaman, kurangi durasi dan tinjau juga tinggi meja, kursi, dan keyboard
 
+Artikel terkait: [Pemeriksaan sebelum menggunakan stapler meja: standar staples, jumlah lembar, ringan, perbedaan dengan tipe tanpa staples, ketersediaan habis pakai, harga](/sns-affiliate-loop/id/2026/12/12/desk-stapler-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Hadiah dan Representasi»: [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

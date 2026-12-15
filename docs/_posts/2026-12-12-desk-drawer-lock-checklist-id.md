@@ -49,6 +49,8 @@ Setelah tiba, kosongkan laci terlebih dahulu, lalu pasang. Kencangkan logam untu
 
 Bacaan terkait: Memeriksa laci meja yang sulit dibuka-tutup — periksa berurutan dari isi, rel, sekrup, hingga kemiringan
 
+Artikel terkait: [Pemeriksaan sebelum memasang braket rak meja](/sns-affiliate-loop/id/2026/12/12/desk-shelf-bracket-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, "Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

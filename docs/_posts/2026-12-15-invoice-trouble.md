@@ -77,7 +77,7 @@ image: /assets/img/post-52145.svg
 - 再送は同じ請求書番号を明示し、支払い済みの場合は返金か相殺かを協議する
 - それでも解決しない場合は、記録を揃えたうえで法テラスなどの相談先や裁判所の手続を検討する
 
-あわせて読みたい: [見積書のトラブル対応 — 追加費用・発注ずれ・口頭合意を整理する手順](/sns-affiliate-loop/2026/12/15/estimate-trouble/), [領収書のトラブル対応 — 不備・二重計上・保存・再発行を切り分ける手順](/sns-affiliate-loop/2026/12/15/receipt-trouble/)、[源泉徴収のトラブル対応 — 納付遅れ・納期の特例・金額の不一致を切り分ける](/sns-affiliate-loop/2026/12/15/withholding-trouble/)、[契約書のトラブル対応 — 支払い遅れ・範囲のずれ・一方的な変更を整理する手順](/sns-affiliate-loop/2026/12/15/contract-trouble/)
+あわせて読みたい: [見積書のトラブル対応 — 追加費用・発注ずれ・口頭合意を整理する手順](/sns-affiliate-loop/2026/12/15/estimate-trouble/), [領収書のトラブル対応 — 不備・二重計上・保存・再発行を切り分ける手順](/sns-affiliate-loop/2026/12/15/receipt-trouble/)、[源泉徴収のトラブル対応 — 納付遅れ・納期の特例・金額の不一致を切り分ける](/sns-affiliate-loop/2026/12/15/withholding-trouble/)、[契約書のトラブル対応 — 支払い遅れ・範囲のずれ・一方的な変更を整理する手順](/sns-affiliate-loop/2026/12/15/contract-trouble/), [e-Taxのトラブル対応 — ログイン・送信・電子証明書のエラーを切り分ける順序](/sns-affiliate-loop/2026/12/15/e-tax-trouble/)、[会計ソフトのトラブル対応 — 症状の切り分けからデータ保護、相談まで](/sns-affiliate-loop/2026/12/15/accounting-software-trouble/)
 
 ## 参考資料
 

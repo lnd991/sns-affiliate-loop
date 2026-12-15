@@ -39,6 +39,8 @@ Setelah tiba, letakkan dulu di atas meja yang rata dan pastikan tidak goyang dal
 - Ukur model yang didukung dengan casing terpasang, dan periksa apakah port pengisian dan arah kabel cocok
 - Setelah tiba, pastikan tidak goyang dan tidak mudah jatuh di meja yang rata, lalu periksa panas saat mengisi daya dan pangkal kabel
 
+Artikel terkait: [Pemeriksaan sebelum membeli dudukan ponsel magnetik](/sns-affiliate-loop/id/2026/12/12/desk-phone-stand-magnetic-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

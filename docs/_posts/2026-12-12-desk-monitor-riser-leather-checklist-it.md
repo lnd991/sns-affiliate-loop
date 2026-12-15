@@ -39,6 +39,8 @@ Alla consegna, per prima cosa si controlla che il piano e gli angoli non abbiano
 - Per la portata considerare anche gli oggetti oltre al monitor; per le dimensioni misurare anche ciò che va sotto il rialzo
 - Alla consegna verificare l'oscillamento delle gambe e l'antiscivolo, e curare la superficie seguendo il manuale
 
+Articoli simili: [Rialzo per monitor in metallo: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-metal-checklist/), [Mini rialzo per monitor: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-mini-checklist/), [Rialzo per monitor di tipo basso: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-low-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)

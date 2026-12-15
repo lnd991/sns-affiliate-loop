@@ -63,6 +63,8 @@ image: /assets/img/post-52220.svg
 - 汚れは乾拭きから始め、洗剤や水を直接かけない
 - 調整しても直らないガタつきや落下は、メーカーに相談してから買い替える
 
+あわせて読みたい: [本棚を長持ちさせる手入れ — ほこり・湿気・重さ・ゆるみを順に点検する](/sns-affiliate-loop/2026/12/15/bookshelf-long-life/)
+
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

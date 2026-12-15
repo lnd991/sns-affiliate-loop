@@ -35,6 +35,8 @@ Setelah dipasang, pertama tempelkan pada kondisi tanpa beban, lalu tarik ringan 
 - Lihat apakah kekuatan magnet mampu menahan berat lengan yang dipanjangkan, serta apakah jumlah cahaya, suhu warna, dan metode catu daya sesuai dengan kebutuhan
 - Setelah pemasangan, periksa tergelincir, kemiringan, bayangan, silau, dan jangkauan kabel, lalu tinjau pergeseran posisi dari waktu ke waktu
 
+Artikel terkait: [Pemeriksaan sebelum memasang lampu bawah meja](/sns-affiliate-loop/id/2026/12/12/desk-under-desk-light-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

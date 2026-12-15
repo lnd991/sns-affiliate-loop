@@ -69,6 +69,8 @@ AI画像生成は、ブログのアイキャッチや資料の挿絵を短時間
 - 文字・数字・ラベルは生成後に必ず人が確認する
 - 公開前に権利・類似・個人情報を確認する
 
+あわせて読みたい: [AI動画生成の使い分け — 雰囲気はAI、実演と証拠は撮影・画面収録で](/sns-affiliate-loop/2026/12/15/ai-video-when-to-use/)、[AI音楽生成の使い分け — BGM・効果音・曲づくりで任せる範囲を決める](/sns-affiliate-loop/2026/12/15/ai-music-when-to-use/)
+
 ## 参考資料
 
 - OpenAI「Image prompting」: [ページ](https://developers.openai.com/api/docs/guides/image-prompting) (確認日: 2026-12-15)

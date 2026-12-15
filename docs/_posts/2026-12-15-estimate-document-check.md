@@ -58,6 +58,8 @@ image: /assets/img/post-52142.svg
 - 曖昧な項目は承認前に質問し、回答を書面で残す
 - 見積番号と版を、請求書の照合まで引き継ぐ
 
+あわせて読みたい: [業務マニュアルの書類チェック — 配布前に版・手順・図・用語を確かめる](/sns-affiliate-loop/2026/12/15/work-manual-document-check/)、[単価表の書類チェック — 単位・税・範囲・版をそろえる手順](/sns-affiliate-loop/2026/12/15/rate-card-document-check/)、[屋号の書類チェック — 名義の表記ゆれを洗い出す手順](/sns-affiliate-loop/2026/12/15/trade-name-document-check/)
+
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

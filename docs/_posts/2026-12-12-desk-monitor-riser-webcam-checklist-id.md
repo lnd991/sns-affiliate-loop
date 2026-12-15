@@ -43,6 +43,8 @@ Setelah dirakit, pertama periksa goyangan dudukan tanpa meletakkan monitor. Kemu
 - Baca kapasitas beban permukaan atas dan papan rak secara terpisah, lalu pertimbangkan juga kamera dan kabel dalam total
 - Setelah pemasangan, periksa garis pandang dan hasil gambar di pratinjau, lalu tinjau suhu kamera dan tarikan kabel setelah penggunaan lama
 
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor yang dapat menampung stand webcam di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-webcam-stand-checklist/), [Pemeriksaan sebelum memasang penyangga monitor yang dapat menampung hub USB di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-usb-hub-checklist/)
+
 ## Referensi
 
 - USB Implementers Forum, «Document Library (USB Video Class Specification)»: [Halaman](https://www.usb.org/documents) (diperiksa: 2026-12-13)

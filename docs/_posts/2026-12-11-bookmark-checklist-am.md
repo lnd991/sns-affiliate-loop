@@ -35,7 +35,7 @@ image: /assets/img/post-303.svg
 - ከመግዛት በኋላ በመጽሐፉ ውስጥ አስቀምጠው ቦታውን ማወቅ እንደሚችሉና በማስቀመጫው ላይ እንደሚገባ ያረጋግጡ
 - ለመረዳት ከባድ ከሆነ የሚያስቀመጡበትን መጽሐፍ ክልል እንደገና ይመልከቱ
 
-ተዛማጅ ጽሑፎች: [የመጽሐፍ ሽፋን ከመግዛት በፊት ማረጋገጫ — የሚለብሱት መጽሐፍና የማያያዝና የማፍቀድ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/book-cover-checklist/), [የመርሃ ግብር ደብተር ከመግዛት በፊት ማረጋገጫ — የሚጻፉ እቅዶችና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/planner-checklist/), [የገጽ ምልክት ማድረጊያ ከመግጠም በፊት ማረጋገጫ — የሚያስገቡት ገጽና የማከማቻ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/page-marker-checklist/), [የነዳጅ ማርከሪያ ከመግጠም በፊት ማረጋገጫ — ምልክት የሚደረግባቸውን ነገሮችና ማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/oil-marker-checklist/)
+ተዛማጅ ጽሑፎች: [የመጽሐፍ ሽፋን ከመግዛት በፊት ማረጋገጫ — የሚለብሱት መጽሐፍና የማያያዝና የማፍቀድ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/book-cover-checklist/), [የመርሃ ግብር ደብተር ከመግዛት በፊት ማረጋገጫ — የሚጻፉ እቅዶችና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/planner-checklist/), [የገጽ ምልክት ማድረጊያ ከመግጠም በፊት ማረጋገጫ — የሚያስገቡት ገጽና የማከማቻ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/page-marker-checklist/), [የነዳጅ ማርከሪያ ከመግጠም በፊት ማረጋገጫ — ምልክት የሚደረግባቸውን ነገሮችና ማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/oil-marker-checklist/), [የሶስት ማዕዘን መለኪያ ከመግዛት በፊት ማረጋገጫ — ቀኝ ማዕዘን አቀማመጥና መለኪያ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/triangle-ruler-checklist/)
 
 ## ምንጮች
 

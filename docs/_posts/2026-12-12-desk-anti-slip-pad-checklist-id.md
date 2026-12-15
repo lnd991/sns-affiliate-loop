@@ -47,6 +47,8 @@ Setelah mulai dipakai, periksa sesekali apakah tidak bergeser dan ujungnya tidak
 - Kekuatan perekat dan bekas yang ditinggalkan berbeda menurut bahan permukaan meja, jadi pikirkan area yang bisa dicoba
 - Periksa ketahanan panas dan total harga, lalu setelah pembelian patuhi cara membersihkan dan menempel
 
+Artikel terkait: [Pemeriksaan sebelum memakai gelas pena untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-pencil-cup-checklist/), [Pemeriksaan sebelum membeli wadah gunting untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-scissors-holder-checklist/), [Pemeriksaan sebelum membeli panel penutup untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-privacy-panel-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-undang Label Hadiah dan sebagainya»: [halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)
