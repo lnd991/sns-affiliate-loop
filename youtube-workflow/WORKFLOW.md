@@ -423,6 +423,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - AIプロンプト管理ショート版（縦型・74秒）: https://youtu.be/A85cp8ugMXQ
   - `ai-prompt-library-short`、1080×1920、tips-progress構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-nanami`
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- Wi-Fi速度通常動画（4分06秒）: https://youtu.be/VzN0wi9lLzE
+  - `wifi-slow-speed-longform`、22シーン。カテゴリ担当フクロウ登場、BGM=`bgm-bright`、ヒーロー背景はsky。概要欄に記事URL＋カテゴリスポンサー（フレッツ光）フォールバック＋開示＋チャプター適用済み。ナレーターは `piper-female-brisk`（Piper女性・length_scale 0.84）
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- Wi-Fi速度ショート版（縦型・53秒）: https://youtu.be/4TIwvMqwPCw
+  - `wifi-slow-speed-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-news`、ナレーターは通常版と共通の `piper-female-brisk`
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
