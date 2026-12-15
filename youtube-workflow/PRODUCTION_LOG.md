@@ -21,6 +21,7 @@
 | 5 | 動画編集スクールを申し込む前に確認する5項目 `2026-12-09-iteration-069-video-school-checklist.md` | learn | 公開済み https://youtu.be/RobG8KCZIJ8 （21シーン・4分22秒、2026-12-15） | 公開済み https://youtu.be/-OH8oQmU1jQ （縦型75秒・hero-tips-stat構成、2026-12-15） | 担当キャラ: human（learn）。BGM: 通常 `bgm-playful`／ショート `bgm-sunny`。ヒーロー背景は sky。アフィリエイトはA8（CJ School） |
 | 6 | 在宅ワークの経費 `2026-12-09-iteration-070-home-office-expenses.md` | business | 公開済み https://youtu.be/d4igYLeRnTs （20シーン・4分08秒、2026-12-15） | 公開済み https://youtu.be/HuuHvpvBz24 （縦型84秒・tips-progress構成、2026-12-15） | 担当キャラ: fox（business）。BGM: 通常 `bgm-sunny`／ショート `bgm-playful`。ヒーロー背景は shelf。アフィリエイトはA8（弥生シリーズ） |
 | 7 | 自宅の光回線を申し込む前に確認する4点 `2026-12-09-iteration-068-home-internet-line.md` | network | 公開済み https://youtu.be/8CLI0YlDZhU （21シーン・3分55秒、2026-12-15） | 公開済み https://youtu.be/0VwL4GP0W6Y （縦型94秒・hero-tips-stat構成、2026-12-15） | 担当キャラ: owl（network）。BGM: 通常 `bgm-calm`／ショート `bgm-playful`。ヒーロー背景は connector。ナレーターは新ロスター `edge-keita`（Edge男性）。アフィリエイトはA8（とくとくBB光 mini） |
+| 8 | 動画編集に使うPCの要件確認 `2026-12-09-iteration-074-video-edit-pc.md` | device | 公開済み https://youtu.be/PkLNjVleLiw （21シーン・3分35秒、2026-12-15） | 公開済み https://youtu.be/P-z0HOeo_9A （縦型74秒・tips-progress構成、2026-12-15） | 担当キャラ: robot（device）。BGM: 通常 `bgm-bright`／ショート `bgm-calm`。ヒーロー背景は desk。ナレーターは `piper-male`（Piper男性・0.88）。アフィリエイトはA8（PC WRAP） |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -37,8 +38,10 @@
 - 経費ショート: `C:\Users\chi\Downloads\blog-videos\home-office-expenses-short.mp4`
 - 光回線通常: `C:\Users\chi\Downloads\blog-videos\home-internet-line-longform.mp4`
 - 光回線ショート: `C:\Users\chi\Downloads\blog-videos\home-internet-line-short.mp4`
+- 動画編集PC通常: `C:\Users\chi\Downloads\blog-videos\video-edit-pc-longform.mp4`
+- 動画編集PCショート: `C:\Users\chi\Downloads\blog-videos\video-edit-pc-short.mp4`
 
-有料プロモーション申告: 上記の公開済み14本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。
+有料プロモーション申告: 上記の公開済み16本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -57,7 +60,6 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| 動画編集に使うPCの要件確認（`iteration-074-video-edit-pc`） | device | robot（ロボット） |
 | 中古PCを業務に使う前に（`iteration-066-used-pc-windows11`） | device | robot（ロボット） |
 | テレワークの労働時間管理（`iteration-072-telework-work-hours`） | business | fox（キツネ） |
 
