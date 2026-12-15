@@ -38,6 +38,8 @@ affiliate_advertiser: "formrun"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [メール署名の準備と確認 — 記載項目と表示を送信前に見る](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、[税金の納付手段の確認 — 納付方法ごとの準備を公式情報で見る](/sns-affiliate-loop/2026/12/15/tax-payment-method-check/)
+
 ## 参考資料
 
 - 個人情報保護委員会「個人情報保護法等」: [ページ](https://www.ppc.go.jp/personalinfo/) (確認日: 2026-12-11)

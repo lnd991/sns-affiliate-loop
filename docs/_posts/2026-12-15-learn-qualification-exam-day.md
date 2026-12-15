@@ -54,6 +54,8 @@ image: /assets/img/post-52038.svg
 - 会場までの時間と受付時刻から逆算して出発時刻を決める
 - 不明点は公式の案内と問い合わせ先で確認する
 
+あわせて読みたい: [資格試験の再受験準備の確認 — 成績と要項から見直す](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)
+
 ## 参考資料
 
 - 日本語能力試験 JLPT「日本語能力試験 JLPT」: [ページ](https://www.jlpt.jp/) (確認日: 2026-12-15)

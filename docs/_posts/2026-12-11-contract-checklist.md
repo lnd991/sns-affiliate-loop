@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
-あわせて読みたい: [領収書の保管期間と整理の確認 — 種類ごとに分けて残す](/sns-affiliate-loop/2026/12/15/receipt-retention-period/)、[作業記録を残す方法の確認 — 日々の記録を後から使える形に](/sns-affiliate-loop/2026/12/15/work-record-diary/)
+あわせて読みたい: [領収書の保管期間と整理の確認 — 種類ごとに分けて残す](/sns-affiliate-loop/2026/12/15/receipt-retention-period/)、[作業記録を残す方法の確認 — 日々の記録を後から使える形に](/sns-affiliate-loop/2026/12/15/work-record-diary/), [紙の領収書の保管方法を確認する — 日付順の整理と保存期間の確認](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/)
 
 ## 参考資料
 

@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [見積書の有効期限の伝え方 — 期限と条件を書面でそろえる](/sns-affiliate-loop/2026/12/15/estimate-validity-period/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

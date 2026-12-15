@@ -56,6 +56,8 @@ image: /assets/img/post-52033.svg
 
 文章の整え方は[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、数字の扱いは[AIで経費を整理するときのチェック](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)も参考にしてください。
 
+あわせて読みたい: [AIでマニュアルを作成するときの確認 — 手順と責任者](/sns-affiliate-loop/2026/12/15/ai-manual-creation-check/)
+
 ## 参考資料
 
 - Microsoft Support「Get help with Copilot」: [ページ](https://support.microsoft.com/en-us/microsoft-copilot/) (確認日: 2026-12-15)

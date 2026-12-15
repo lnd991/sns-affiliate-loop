@@ -64,6 +64,8 @@ image: /assets/img/post-52024.svg
 
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
+あわせて読みたい: [紙の名刺の保管と管理を確認する — 受け取り直後と定期整理の順で見る](/sns-affiliate-loop/2026/12/15/paper-business-card-management/)
+
 ## 参考資料
 
 - 国税庁「No.2080 白色申告者の記帳・帳簿等保存制度」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2080.htm) (確認日: 2026-12-15)

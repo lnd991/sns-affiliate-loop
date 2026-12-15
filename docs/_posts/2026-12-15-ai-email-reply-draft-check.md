@@ -56,6 +56,8 @@ image: /assets/img/post-52034.svg
 
 文面の作り方は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、送信前の推敲は[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
+あわせて読みたい: [AIで日程調整の下書きを作るときの確認 — 条件と送信前チェック](/sns-affiliate-loop/2026/12/15/ai-schedule-coordination/)
+
 ## 参考資料
 
 - Google Workspace Help「Generative AI in Google Workspace Privacy Hub」: [ページ](https://support.google.com/a/answer/15706919) (確認日: 2026-12-15)

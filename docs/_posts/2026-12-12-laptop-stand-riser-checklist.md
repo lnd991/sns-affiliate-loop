@@ -46,6 +46,8 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [ノートPCスタンドの高さ調整の確認 — 画面・キーボード・外付け機器の順に合わせる](/sns-affiliate-loop/2026/12/15/laptop-stand-height/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

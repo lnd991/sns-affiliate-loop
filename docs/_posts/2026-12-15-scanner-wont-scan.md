@@ -66,6 +66,8 @@ Windowsの「Windows Fax and Scan」やメーカー製アプリで読み取り�
 
 PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
+あわせて読みたい: [スキャンが暗くて読み取れないときの確認 — 設定と原稿の置き方から直す](/sns-affiliate-loop/2026/12/15/scanner-contrast-dark/)
+
 ## 参考資料
 
 - Microsoft サポート「Install and use a scanner in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/printer/install-and-use-a-scanner-in-windows) (確認日: 2026-12-15)

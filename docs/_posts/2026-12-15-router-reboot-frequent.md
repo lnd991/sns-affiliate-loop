@@ -62,6 +62,8 @@ image: /assets/img/post-52013.svg
 
 回線自体の見直しは[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
+あわせて読みたい: [ルーターのランプの意味を確認する — 電源・回線・Wi-Fi・LANの順に見る](/sns-affiliate-loop/2026/12/15/router-led-meanings/)
+
 ## 参考資料
 
 - Apple Support「Recommended settings for Wi-Fi routers and access points」: [ページ](https://support.apple.com/en-us/102766) (確認日: 2026-12-15)

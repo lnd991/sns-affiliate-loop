@@ -92,6 +92,8 @@ AIは、もっともらしい文章で誤った情報を出すことがありま
 - 専門的な判断は専門家に確認する
 - 確認の記録を残す
 
+あわせて読みたい: [AIの回答の出典確認を習慣にする方法 — 一次情報に戻る手順](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)
+
 ## 参考資料
 
 - OpenAI「Terms of Use」: [ページ](https://openai.com/policies/terms-of-use/) (確認日: 2026-12-13)

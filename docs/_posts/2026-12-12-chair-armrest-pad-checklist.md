@@ -42,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 
 取り付けたら、まず肘置きにしっかり密着しているかを見ます。腕を置いてみて、パッドが前後にずれたり、端がめくれたりしないか確かめます。高さ調整を端まで動かし、引っかかりがないかも確認します。数日使ってみて、肘に当たる位置が毎回同じか、汗で滑らないかを見直し、必要ならベルトの締め方や位置を変えます。違和感が続く場合は無理に使い続けず、厚みの違うものや固定方法の違うものに替えることも検討します。
 
-関連する記事として、[椅子のヘッドレスト導入前確認](/sns-affiliate-loop/2026/12/12/chair-headrest-checklist/)、[ゲル素材のリストパッドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-wrist-pad-gel-checklist/)も合わせて確認できます。
+関連する記事として、[椅子のヘッドレスト導入前確認](/sns-affiliate-loop/2026/12/12/chair-headrest-checklist/)、[ゲル素材のリストパッドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-wrist-pad-gel-checklist/)、[椅子のアームレスト調整の確認 — 高さ・幅・前後で腕の置き場を見直す](/sns-affiliate-loop/2026/12/15/chair-armrest-adjust/)も合わせて確認できます。
 
 ## まとめ
 

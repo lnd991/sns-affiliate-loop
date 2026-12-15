@@ -60,6 +60,8 @@ image: /assets/img/post-52022.svg
 
 関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[在宅ワークの請求実務を確認](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
+あわせて読みたい: [契約書の押印前に確認すること — 内容・印紙・保管先を順に見る](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)、[入金督促の電話をする前に確認すること — 請求書と入金状況から順に見る](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)
+
 ## 参考資料
 
 - e-Gov 法令データ提供システム「法令検索」: [ページ](https://elaws.e-gov.go.jp/document?lawid=129AC0000000089) (確認日: 2026-12-15)

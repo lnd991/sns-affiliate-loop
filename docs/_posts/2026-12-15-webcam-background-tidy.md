@@ -62,6 +62,8 @@ Web会議を始めると、身の回りの物が思ったより大きく映り�
 
 音声側の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、部屋の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 
+あわせて読みたい: [Web会議の背景ぼかしの使い方 — 効果の選び方と顔周りの見え方を確認する](/sns-affiliate-loop/2026/12/15/webcam-background-blur/)
+
 ## 参考資料
 
 - Microsoft サポート「Change your background in Microsoft Teams meetings」: [ページ](https://support.microsoft.com/en-us/teams/meetings/change-your-background-in-microsoft-teams-meetings) (確認日: 2026-12-15)

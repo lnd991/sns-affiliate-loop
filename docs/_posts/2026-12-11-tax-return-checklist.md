@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
-あわせて読みたい: [副業で確定申告が必要かどうかの確認 — 収入と区分から調べる手順](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/)、[国民健康保険への切り替え手続きの確認 — 届出先と書類の準備](/sns-affiliate-loop/2026/12/15/health-insurance-switching/)、[年末に事業の棚卸しと来年の準備 — 書類・契約・記録を見直す](/sns-affiliate-loop/2026/12/15/year-end-business-review/)
+あわせて読みたい: [副業で確定申告が必要かどうかの確認 — 収入と区分から調べる手順](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/)、[国民健康保険への切り替え手続きの確認 — 届出先と書類の準備](/sns-affiliate-loop/2026/12/15/health-insurance-switching/)、[年末に事業の棚卸しと来年の準備 — 書類・契約・記録を見直す](/sns-affiliate-loop/2026/12/15/year-end-business-review/), [年金事務所への相談準備の確認 — 窓口と持ち物を先に調べる](/sns-affiliate-loop/2026/12/15/pension-consultation-prep/)
 
 ## 参考資料
 

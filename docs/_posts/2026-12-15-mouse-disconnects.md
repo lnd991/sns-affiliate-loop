@@ -62,6 +62,8 @@ image: /assets/img/post-52002.svg
 
 周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC自体の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
+あわせて読みたい: [マウスカーソルが勝手に動くとき — センサーと設定から順に確認する](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、[スピーカーのノイズ・ハム音が気になるとき — ケーブルと電源から順に確認する](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)、[キーボード入力が繰り返されるとき — リピート設定とキーの詰まりから確認する](/sns-affiliate-loop/2026/12/15/keyboard-key-repeat/)
+
 ## 参考資料
 
 - Microsoft サポート「Mouse and keyboard problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows) (確認日: 2026-12-15)

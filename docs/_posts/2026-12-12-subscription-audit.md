@@ -39,6 +39,8 @@ affiliate_advertiser: "楽天市場"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [タスクの洗い出しと優先順位の付け方 — 一覧化から着手順まで](/sns-affiliate-loop/2026/12/15/task-prioritization-method/)
+
 ## 参考資料
 
 - 消費者庁「ネット通販での購入時には、最終確認画面のスクリーンショットを保存しましょう！」: [ページ](https://www.caa.go.jp/policies/policy/consumer_transaction/amendment/2021/notice04/index.html) (確認日: 2026-12-12)
