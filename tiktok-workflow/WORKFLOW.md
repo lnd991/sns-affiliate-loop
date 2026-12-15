@@ -12,7 +12,7 @@ YouTubeワークフロー（`youtube-workflow/`）と同型の、TikTokへの自
 - スコープ: user.info.basic / video.publish / video.upload（製品追加で自動付与）
 - 基本情報: アイコン（1024×1024、`app-icon.png`）、説明文（120文字以内）、利用規約URL、プライバシーURL、URLプロパティ検証（URLプレフィックス `https://lnd991.github.io/sns-affiliate-loop/`）は完了。**フォーム全体のSaveはデモ動画アップロードが先**（未保存のまま再読込すると製品・スコープ等の入力が消えるため注意）
 - 保存・検証: デモ動画（`tiktok-review-demo.mp4`、Remotion製ターミナル風デモ）をアップロードしてSave成功。リロード後も製品・スコープ・Direct Post ON・Desktop Redirect URI（`http://127.0.0.1:3455/callback/`）の保持を確認
-- 審査（audit）: **提出済み（In review）**。監査合格まではDirect Postも非公開（SELF_ONLY）制限。公開投稿には監査合格が必要
+- 審査（audit）: **提出済み（In review）**。監査合格まではDirect Postも非公開（SELF_ONLY）制限。公開投稿には監査合格が必要（2026-12-16にポータルで再確認: Productionが「In review」のまま。ポータルには「App reviews are taking longer than usual」と申請混雑のバナー表示あり）
 - Sandbox: `loopblog-sandbox` をProductionから複製作成。ターゲットユーザー `@ai.money.history` を登録済み。Sandbox用トークン取得・Creator Info取得に成功。Draft投稿は受信箱到達（SEND_TO_USER_INBOX）まで確認（ステータス監視の終了条件はスクリプト側で修正済み）
 - Draftエンドポイント: `POST /v2/post/publish/inbox/video/init/`（`video.upload` スコープが必要。認可URLのスコープに含めること）
 - PKCE注意点: TikTok DesktopのPKCEチャレンジはRFC7636のbase64urlではなく **SHA256の16進数文字列**（公式Desktopドキュメント準拠）。スクリプトはその形式で実装済み。認可URLのスコープには `video.upload` も含める（Draft用）
