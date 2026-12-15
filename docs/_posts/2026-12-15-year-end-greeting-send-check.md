@@ -60,6 +60,8 @@ image: /assets/img/post-55016.svg
 
 署名の作り方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、打ち合わせ後の文面の分け方は[フォロー連絡を送る前の確認](/sns-affiliate-loop/2026/12/15/meeting-followup-send-check/)も参考にしてください。
 
+あわせて読みたい: [打ち合わせのキャンセル連絡を送る前の確認 — 日時・相手・代替案から順に見る](/sns-affiliate-loop/2026/12/15/meeting-cancellation-notice/)、[メールでCCに入れる相手を決めるとき — 役割から順に確認する](/sns-affiliate-loop/2026/12/15/email-cc-decision-check/)
+
 ## 参考資料
 
 - Google Gmail ヘルプ「Create a Gmail signature - Computer」: [ページ](https://support.google.com/mail/answer/8395?hl=ja) (確認日: 2026-12-15)

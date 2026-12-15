@@ -85,6 +85,8 @@ image: /assets/img/post-52133.svg
 - 次の一手は1つだけ、終わったか判定できる行動として決める
 - 現在地の確認は月1回。Can-doの結果は点数ではなく、偏りのヒントとして使う
 
+あわせて読みたい: [資格試験の振り返り方 — 成績と手応えを次の学習に変える手順](/sns-affiliate-loop/2026/12/15/exam-review/)、[英語学習の記録の残し方 — 5項目を1行で書き、週に一度見直す](/sns-affiliate-loop/2026/12/15/english-record/)
+
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)

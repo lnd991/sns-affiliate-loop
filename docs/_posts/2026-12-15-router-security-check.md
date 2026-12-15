@@ -67,6 +67,8 @@ Wi-Fiの暗号化は、WPA3 Personal を第一候補にし、古い端末があ�
 - リモート管理・UPnP・ポート開放は、説明できないものを閉じる
 - 接続機器の一覧を照合し、半年に一度の確認を習慣にする
 
+あわせて読みたい: [Wi-Fiの接続機器が増えてきたとき — 一覧と利用状況から順に確認する](/sns-affiliate-loop/2026/12/15/wifi-many-devices-check/)
+
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

@@ -39,6 +39,8 @@ translation_key: learning-exam-strategy-checklist
 - 過去問は点数ではなく、時間切れ・迷い・自信を持って外した問題を分けて記録する
 - 直前期は範囲を増やさず、間違いの解き直しと生活リズムの調整に切り替える
 
+あわせて読みたい: [オンライン講座を始める前の確認](/sns-affiliate-loop/2026/12/15/online-course-before-start/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

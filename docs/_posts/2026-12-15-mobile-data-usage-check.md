@@ -62,6 +62,8 @@ image: /assets/img/post-55011.svg
 
 夜間に遅くなる場合の切り分けは[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、帯域が見えない場合は[5GHzが見えないときの確認](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)、回線選びの基本は[自宅のインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)も参考にしてください。
 
+あわせて読みたい: [回線契約の更新時期を確認するとき — 契約書面とマイページから順に見る](/sns-affiliate-loop/2026/12/15/internet-contract-renewal-check/)、[スマホのWi-Fi自動接続を切るときの確認 — 保存済みネットワークと設定から見る](/sns-affiliate-loop/2026/12/15/smartphone-wifi-auto-connect-off/)
+
 ## 参考資料
 
 - Google Pixel ヘルプ「Reduce & manage mobile data usage」: [ページ](https://support.google.com/pixelphone/answer/2819524?hl=en) (確認日: 2026-12-15)
