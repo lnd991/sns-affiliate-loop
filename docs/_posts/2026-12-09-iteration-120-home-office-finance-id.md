@@ -46,6 +46,8 @@ Jika Anda memperoleh penghasilan dari kerja di rumah atau pekerjaan sampingan, p
 - Bekerja sama dengan ahli pajak, hukum, dan keuangan untuk melakukan pemrosesan yang tepat
 - Wujudkan pengelolaan pekerjaan sampingan yang berkelanjutan berdasarkan rencana keuangan
 
+Artikel terkait: [Rekening bank usaha dan nama usaha saat wiraswasta membuka usaha](/sns-affiliate-loop/id/2026/12/12/freelance-business-bank-account/), [Jadwal pajak tahunan wiraswasta dan pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/12/freelance-annual-tax-schedule/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pekerjaan sampingan / rangkap»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (diperiksa: 2026-12-10)

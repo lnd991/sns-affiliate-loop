@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认放置的位置是否不碍事，以及保养的步骤
 - 如果放置位置不合适，请调整位置；如果保养步骤难以理解，请重新查看说明
 
+相关文章: [桌面加湿器导入前确认 — 桌面周围的放置位置与保养](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

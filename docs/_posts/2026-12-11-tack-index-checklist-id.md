@@ -35,7 +35,7 @@ Setelah menempel, coba buka-buka dan pastikan tidak bertumpuk dengan tab di sebe
 - Setelah memakai, buka-buka dan pastikan tidak bertumpuk dengan tab di sebelahnya
 - Jika bertumpuk, geser tingginya sedikit demi sedikit
 
-Artikel terkait: [Daftar periksa sebelum menindaklanjuti penawaran harga](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/), [Pengaturan penyortiran email kerja — dari desain folder hingga urutan aturan](/sns-affiliate-loop/2026/12/12/email-filter-rules/)
+Artikel terkait: [Daftar periksa sebelum menindaklanjuti penawaran harga](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/), [Pengaturan penyortiran email kerja — dari desain folder hingga urutan aturan](/sns-affiliate-loop/2026/12/12/email-filter-rules/), [Pengaturan penyortiran email kerja — dari desain folder hingga urutan aturan](/sns-affiliate-loop/id/2026/12/12/email-filter-rules/)
 
 ## Referensi
 

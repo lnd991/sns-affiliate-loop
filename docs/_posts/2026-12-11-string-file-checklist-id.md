@@ -35,7 +35,7 @@ Setelah memasukkan dokumen dan memasang tali, periksa apakah dokumennya bergeser
 - Setelah memakai, periksa apakah dokumennya bergeser
 - Jika bergeser, rapikan dokumen sebelum memasang tali
 
-Artikel terkait: [Pemeriksaan sebelum membeli file saku — jumlah saku dan cara mengambilnya](/sns-affiliate-loop/id/2026/12/11/pocket-file-checklist/)
+Artikel terkait: [Pemeriksaan sebelum membeli file saku — jumlah saku dan cara mengambilnya](/sns-affiliate-loop/id/2026/12/11/pocket-file-checklist/), [Pemeriksaan sebelum memakai lembar wawancara awal untuk klien freelance](/sns-affiliate-loop/id/2026/12/12/freelance-client-questionnaire-checklist/)
 
 ## Referensi
 

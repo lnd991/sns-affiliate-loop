@@ -40,7 +40,7 @@ Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun pekerjaan samping
 - Mengintegrasikannya dengan lingkungan rumah dan manajemen stres
 - Mewujudkan kerja dari rumah yang berkelanjutan dengan menjaga motivasi dan konsistensi
 
-Artikel terkait: [Manajemen stres saat kerja dari rumah — cara menjaga kesehatan fisik dan mental](/sns-affiliate-loop/id/2026/12/09/iteration-124-home-office-stress/), [Sistem invoice dan biaya untuk pekerjaan sampingan — hal pajak yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/09/iteration-133-home-office-invoice/)
+Artikel terkait: [Manajemen stres saat kerja dari rumah — cara menjaga kesehatan fisik dan mental](/sns-affiliate-loop/id/2026/12/09/iteration-124-home-office-stress/), [Sistem invoice dan biaya untuk pekerjaan sampingan — hal pajak yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/09/iteration-133-home-office-invoice/), [Cara memilih BGM dan white noise untuk fokus saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/focus-bgm-white-noise/), [Merapikan notifikasi untuk menjaga waktu fokus](/sns-affiliate-loop/id/2026/12/12/focus-notifications/)
 
 ## Referensi
 

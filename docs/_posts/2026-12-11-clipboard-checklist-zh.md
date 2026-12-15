@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后夹住文件，确认能否夹住、能否取下
 - 难以夹住时，重新检查夹持文件的范围
 
-相关文章: [塑封机导入前确认 — 要塑封的文件与摆放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/laminator-checklist/), [活页夹选用前确认 — 装订文件与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/), [名片夹导入前确认 — 装入的名片与保管位置](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-case-checklist/)
+相关文章: [塑封机导入前确认 — 要塑封的文件与摆放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/laminator-checklist/), [活页夹选用前确认 — 装订文件与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/), [名片夹导入前确认 — 装入的名片与保管位置](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-case-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/envelope-checklist/)
 
 ## 参考资料
 

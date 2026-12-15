@@ -35,6 +35,8 @@ Setelah diletakkan, gerakkan mouse dan lihat apakah tersangkut di tepi. Jika ter
 - Setelah memakai, gerakkan mouse dan lihat apakah tersangkut di tepi
 - Jika tersangkut, geser posisi pad ke arah belakang
 
+Artikel terkait: [Pemeriksaan sebelum memakai bantalan duduk — memeriksa kekerasan dan ukuran permukaan duduk](/sns-affiliate-loop/id/2026/12/12/floor-cushion-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)
