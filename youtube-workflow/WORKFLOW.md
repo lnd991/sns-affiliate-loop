@@ -457,10 +457,10 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
   - 有料プロモーション申告: なし（対象外。対象外のため申告不要。Studioでの「いいえ」確認は未実施（ブラウザ再接続後に確認））
 - 文章校正通常動画（3分07秒）: https://youtu.be/o-_OMtn0V7c
   - `proofreading-writing-longform`、17シーン。構成D（Q&A型）。カテゴリ担当キツネ登場、BGM=`bgm-sunny`、ヒーロー背景はdesk。概要欄に記事URL＋A8リンク（文賢）＋開示＋チャプター適用済み。ナレーターは `piper-male`（Piper男性・length_scale 0.88、salt=3）
-  - 有料プロモーション申告: 未実施（対象。ブラウザ再接続後に実施予定）
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 文章校正ショート版（縦型・61秒）: https://youtu.be/l3f0saND2ds
   - `proofreading-writing-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-calm`、ナレーターは通常版と共通の `piper-male`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
-  - 有料プロモーション申告: 未実施（対象。ブラウザ再接続後に実施予定）
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
