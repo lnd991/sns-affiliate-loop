@@ -178,7 +178,8 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
 
 ### 6.4 公開後の必須手作業
 
-- **有料プロモーション申告**: APIからは設定できない。Studio → コンテンツ → 動画 → 詳細（Show more）→ 有料プロモーション「はい」
+- **有料プロモーション申告**: APIからは設定できない（YouTube Data API v3 の `videos` リソースに paid promotion 用フィールドは存在しない。`status.containsSyntheticMedia` のようなAI開示とは別項目）。Studio → コンテンツ → 動画 → 詳細（Show more）→ 有料プロモーション「はい」
+  - 自動化する場合はAPIではなく、ログイン済みブラウザ（LoopSite）でのStudio操作になる: 編集画面で「有料プロモーション、コラボレーションなど」セクションを展開しチェック→保存。UI依存のため都度スクリーンショットで検証する
   - PRエンドカードやアフィリエイトを含む動画は申告対象。概要欄冒頭の【広告・PR】開示とセットで行う
 
 ---
