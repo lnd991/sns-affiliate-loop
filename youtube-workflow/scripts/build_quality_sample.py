@@ -22,6 +22,7 @@ sys.path.insert(0, str(HERE))
 import build_character_one as bc  # noqa: E402
 import build_longform as bl  # noqa: E402
 import build_pr_one as bp  # noqa: E402
+import variation as vr  # noqa: E402
 
 SLUG = "external-ssd-quality-sample"
 SRC = ROOT / "projects" / "blog-videos" / "external-ssd-longform" / "assets"
@@ -29,17 +30,12 @@ GAP = 0.5
 TAIL = 1.2
 SCENE_COUNT = 4
 
-# Light, article-related backgrounds (make_light_backgrounds.py) per scene.
-LIGHT_BGS = ["bg/light-sky.jpg", "bg/light-desk.jpg", "bg/light-connector.jpg", "bg/light-shelf.jpg"]
 DARK_TEXT = "#1F2937"
 LIGHT_ACCENT = "#0284C7"
-# Rotating presenters: (character, body accent, screen position)
-PRESENTERS = [
-    ("robot", "#0284C7", "bottom-left"),
-    ("cat", "#EC4899", "bottom-right"),
-    ("fox", "#0D9488", "bottom-left"),
-    ("penguin", "#2563EB", "bottom-right"),
-]
+# Per-video variation (character order/side, background order, BGM offset)
+# is decided by variation.py from the slug — see WORKFLOW.md §5.5c.
+VARIANT_SALT = 0
+SCENE_TOPICS = ["sky", "desk", "connector", "shelf"]
 LIGHT_THEME = {
     "primaryColor": "#0284C7",
     "accentColor": "#0284C7",
@@ -117,8 +113,8 @@ def main() -> None:
             "out_seconds": starts[i + 1] if i + 1 < len(starts) else total,
             # White card surface + dark text on the bright scenery
             "backgroundColor": "rgba(255, 255, 255, 0.94)",
-            "backgroundImage": LIGHT_BGS[i % len(LIGHT_BGS)],
-            "backgroundOverlay": 0.18 if i == 0 else 0.22,
+            "backgroundImage": vr.background_for(SLUG, i, topic=SCENE_TOPICS[i] if i == 0 else None, salt=VARIANT_SALT),
+            "backgroundOverlay": 0.10 if i == 0 else 0.12,
             "backgroundOverlayColor": "255, 255, 255",
         }
         cut.update(scene)
@@ -129,16 +125,16 @@ def main() -> None:
         cuts.append(cut)
 
         if label:
-            character, char_accent, char_position = PRESENTERS[i % len(PRESENTERS)]
+            presenter = vr.presenter_for(SLUG, i, salt=VARIANT_SALT)
             overlays.append(
                 {
                     "type": "presenter",
                     "in_seconds": round(starts[i] + 0.3, 3),
                     "out_seconds": round(starts[i + 1], 3) if i + 1 < len(starts) else total,
                     "text": label,
-                    "accentColor": char_accent,
-                    "character": character,
-                    "position": char_position,
+                    "accentColor": presenter["accentColor"],
+                    "character": presenter["character"],
+                    "position": presenter["position"],
                     "envelope": envelope,
                     "startFrame": round((starts[i] + 0.3) * 30),
                     "scale": 1.38 if scene["type"] in ("hero_title", "stat_card", "text_card") else 1.18,
@@ -156,7 +152,8 @@ def main() -> None:
             "narration": {"src": f"{SLUG}-narration.wav", "volume": 1.0},
             "music": {
                 "src": "bgm-loop.wav",
-                "volume": 0.18,
+                "volume": vr.video_variant(SLUG, VARIANT_SALT)["music_volume"],
+                "offsetSeconds": vr.video_variant(SLUG, VARIANT_SALT)["music_offset_seconds"],
                 "fadeInSeconds": 1.5,
                 "fadeOutSeconds": 2.0,
                 "loop": True,
@@ -166,7 +163,7 @@ def main() -> None:
     props_path = ROOT / "remotion-composer" / "public" / "demo-props" / f"{SLUG}.json"
     props_path.write_text(json.dumps(props, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    meta = {"slug": SLUG, "durations": durations, "starts": starts, "total": total, "captions": captions}
+    meta = {"slug": SLUG, "durations": durations, "starts": starts, "total": total, "captions": captions, "variation": vr.variation_record(SLUG, VARIANT_SALT)}
     (proj / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print("props:", props_path)
 

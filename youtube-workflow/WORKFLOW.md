@@ -118,6 +118,17 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 - **場面転換フェード**: `Explainer.tsx` の `SceneFade` ラッパーで各シーンを0.25秒フェードイン/アウト（最初はインのみ、最後はアウトのみ）。硬いカット切り替えを廃止
 - サンプル: `external-ssd-quality-sample-v2.mp4`（冒頭4シーン・約48秒、ロボット→猫→キツネ→ペンギン、背景4種、字幕＋BGM＋フェード入り）。ビルドは `build_quality_sample.py`
 
+### 5.5c バリエーション規則（見飽き防止・必須、2026-12-15 ルール化）
+
+- **動画ごとにキャラと背景を変えること**。同じ顔・同じ背景のまま量産しない
+- 決定方式: `projects/blog-videos/variation.py` が動画slugから決定的に決める（`presenter_for` / `background_for` / `video_variant`）。同じslugでは再現され、別slugでは通常別の組み合わせになる
+  - キャラ: 4種（ロボット/猫/キツネ/ペンギン）の開始キャラと回転順、左右配置の開始側、BGM開始オフセット（0/5/10/15秒）と音量（0.16〜0.20）
+  - 背景: 明るい背景プール（空/デスク/コネクタ/棚）の順序を動画毎に回転。ヒーロー背景は記事トピック優先（`TOPIC_HERO`）＋回転で調整
+- **動画内でも交代させる**: キャラは原則シーン毎に交代、配置も左右交互。背景は連続シーンで同一にしない（`background_for` が保証）
+- **直前動画との照合**: 制作前に前回制作動画の `meta.json` の `variation` 記録と比較する。開始キャラと初背景の両方が前回と同一の場合は `VARIANT_SALT` を1ずつ増やして回避し、使用したsaltをmetaに記録する
+- 記録: 各動画の `meta.json` に `variation`（seed、offset、BGM設定、キャラ順、背景順）を保存する。§10 の公開実績にも開始キャラ・ヒーロー背景を1行で残す
+- 新しい記事トピックで背景が足りない場合は、`make_light_backgrounds.py` にテーマ背景を追加してプールに登録する（プール自体も増やすと変化がさらに大きくなる）
+
 ### 5.6 PRエンドカード（広告＋URL導線）
 
 - 実装: `remotion-composer/src/components/PrEndCard.tsx`（`pr_endcard` シーン）
@@ -133,6 +144,7 @@ py -3.15 render_demo.py <slug>   # または .venv の python（標準ライブ�
 ```
 
 検証チェックリスト:
+- バリエーション確認: `meta.json` の `variation` 記録があり、開始キャラ・ヒーロー背景が直前動画と異なること（§5.5c）
 - `ffprobe` で映像/音声ストリーム・尺・サイズを確認
 - 複数時刻でフレーム抽出し、文字化け・レイアウト崩れ・キャラ被りを確認
 - `ffmpeg -af volumedetect` で音量（目安: 平均 -16dB前後、最大 -3dB程度で無音・クリッピングなし）

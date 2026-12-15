@@ -42,7 +42,7 @@ def birds(draw, rng, n=5):
 
 def sky_scene(seed=7):
     rng = random.Random(seed)
-    img = vgradient((W, H), (125, 211, 252), (224, 242, 254))
+    img = vgradient((W, H), (56, 120, 220), (147, 197, 253))
     draw = ImageDraw.Draw(img, "RGBA")
     # warm horizon glow
     for r in range(420, 0, -20):
@@ -60,15 +60,15 @@ def sky_scene(seed=7):
         x += rng.uniform(150, 260)
         pts.append((min(x, W), rng.uniform(640, 740)))
     pts.append((W, 820))
-    draw.polygon(pts + [(W, 1080), (0, 1080)], fill=(147, 197, 253, 200))
+    draw.polygon(pts + [(W, 1080), (0, 1080)], fill=(96, 165, 250, 215))
     # snow-ish caps: small white triangles at peaks
     for (px, py) in pts[1::2]:
         if py < 560:
             draw.polygon([(px - 42, py + 46), (px, py), (px + 42, py + 46), (px + 18, py + 34), (px, py + 48), (px - 20, py + 32)], fill=(255, 255, 255, 220))
     # rolling hills
-    draw.ellipse([-500, 720, 1150, 1250], fill=(134, 239, 172))
-    draw.ellipse([750, 760, 2450, 1300], fill=(110, 231, 183))
-    draw.ellipse([-300, 860, 1400, 1400], fill=(74, 222, 128, 160))
+    draw.ellipse([-500, 720, 1150, 1250], fill=(74, 222, 128))
+    draw.ellipse([750, 760, 2450, 1300], fill=(52, 211, 153))
+    draw.ellipse([-300, 860, 1400, 1400], fill=(34, 197, 94, 170))
     # flowers speckles on near hill
     for _ in range(90):
         x, y = rng.uniform(0, W), rng.uniform(900, H - 15)
@@ -79,11 +79,11 @@ def sky_scene(seed=7):
 
 def desk_scene(seed=11):
     rng = random.Random(seed)
-    img = vgradient((W, H), (254, 249, 195), (255, 237, 213))
+    img = vgradient((W, H), (253, 224, 150), (254, 205, 140))
     draw = ImageDraw.Draw(img, "RGBA")
     # window with sky (top-left)
     wx, wy, ww, wh = 120, 90, 620, 520
-    draw.rounded_rectangle([wx, wy, wx + ww, wy + wh], 24, fill=(186, 230, 253), outline=(255, 255, 255), width=16)
+    draw.rounded_rectangle([wx, wy, wx + ww, wy + wh], 24, fill=(125, 211, 252), outline=(255, 255, 255), width=16)
     draw.ellipse([wx + 430, wy + 60, wx + 540, wy + 170], fill=(253, 224, 71))
     cloud(draw, wx + 180, wy + 150, 0.9)
     cloud(draw, wx + 420, wy + 300, 0.7)
@@ -140,12 +140,12 @@ def desk_scene(seed=11):
 
 def connector_scene(seed=23):
     rng = random.Random(seed)
-    img = vgradient((W, H), (219, 234, 254), (240, 249, 255))
+    img = vgradient((W, H), (147, 197, 253), (191, 219, 254))
     draw = ImageDraw.Draw(img, "RGBA")
     # soft dot grid pattern
     for gx in range(60, W, 90):
         for gy in range(60, H, 90):
-            draw.ellipse([gx - 4, gy - 4, gx + 4, gy + 4], fill=(147, 197, 253, 130))
+            draw.ellipse([gx - 4, gy - 4, gx + 4, gy + 4], fill=(255, 255, 255, 150))
     # big USB-C connector (rounded capsule) top-center-right, tilted slightly via polygon approx: keep axis-aligned for crispness
     cx, cy = 1350, 210
     draw.rounded_rectangle([cx - 260, cy - 85, cx + 260, cy + 85], 85, fill=(30, 41, 59))
@@ -180,7 +180,7 @@ def connector_scene(seed=23):
 
 def shelf_scene(seed=31):
     rng = random.Random(seed)
-    img = vgradient((W, H), (204, 251, 241), (236, 253, 245))
+    img = vgradient((W, H), (110, 231, 183), (167, 243, 208))
     draw = ImageDraw.Draw(img, "RGBA")
     # wall clock
     cx, cy = 300, 190
