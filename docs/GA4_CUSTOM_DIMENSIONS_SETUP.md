@@ -55,7 +55,7 @@ SNS（YouTube / TikTok / Instagram）からの流入を `utm_source` / `utm_medi
 説明: 配置箇所・形式（description/pinned_comment/reel_caption/profile_link等）
 ```
 
-### 4. utm_term
+### 5. utm_term
 ```
 ディメンション名: utm_term
 範囲: イベント

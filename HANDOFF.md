@@ -140,7 +140,7 @@
 
 ## 残っているブロッカー・注意点
 
-1. ~~`ANTHROPIC_API_KEY` がGitHub Secretsに未登録のため、記事生成・レビューのActionsはまだ稼働できない。~~ → 2026-12-14 Secret登録済み＋workflow修正済み（`github_token` 明示・`id-token: write`）。残るブロッカーはAnthropicアカウントのクレジット残高不足。
+1. [解決済み] `ANTHROPIC_API_KEY` はGitHub Secretsに登録済み（2026-12-14）。workflowも修正済み（`github_token` 明示・`id-token: write`）。残るブロッカーはAnthropicアカウントのクレジット残高不足。
 2. A8広告素材はユーザー提供で、掲載許可は2026-12-09にサイト所有者が確認済み。**個別プログラムの提携状態・成果条件・報酬・支払条件は2026-12-11にA8管理画面で確認済み（詳細は `ADS.md`「A8管理画面での確認結果」）。広告掲載URL146件の提出も同日完了。** キャンペーン報酬の終了時（PC WRAP 2026-12-31、オフィスコム 2027-01-31）に再確認する。
 3. GA4の実績データや購入CVは未確認。A8側の確定成果は2026-12-11時点で0件（振込予定なし・繰越0円）。GA4 `affiliate_click` との突合は未実施。
 4. 古い `iteration-003-phase2-concrete-draft.md` はプレースホルダーを含むため、allowlistに入れない。公開スクリプトも拒否する。
