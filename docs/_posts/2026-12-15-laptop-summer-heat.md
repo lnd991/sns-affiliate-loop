@@ -62,6 +62,8 @@ image: /assets/img/post-56015.svg
 - 高温の場所での充電を避け、充電と高負荷の作業を重ねない
 - 膨張・異臭・煙があれば使用をやめてメーカーに相談する
 
+あわせて読みたい: [プロジェクターを夏に使うときの熱対策 — 置き場所・通気・室温・手入れの順に整える](/sns-affiliate-loop/2026/12/15/projector-summer-heat/)
+
 ## 参考資料
 
 - Apple「バッテリーの駆動時間と耐用年数を最大限に延ばす」: [ページ](https://www.apple.com/jp/batteries/maximizing-performance/) (確認日: 2026-12-15)

@@ -45,6 +45,8 @@ Setelah tiba, sebelum meletakkan monitor, letakkan riser di atas meja dan tekan 
 - Ukur dimensi termasuk klem dan kabel, lalu pahami total berat serta makna nilai daya dukung
 - Bagian bawah riser mudah menumpuk panas, jadi jangan menutup ventilasi dan periksa suhu dengan tangan setelah digunakan
 
+Artikel terkait: [Pemeriksaan sebelum membeli monitor riser yang bisa diberi writing pad di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-writing-pad-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang «Pedoman untuk promosi pengenalan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)

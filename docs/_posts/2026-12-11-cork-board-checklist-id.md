@@ -35,7 +35,7 @@ Setelah menempel, diamkan beberapa hari dan lihat apakah benda yang ditempel jat
 - Setelah membeli, diamkan beberapa hari dan lihat apakah benda yang ditempel jatuh atau tidak
 - Jika jatuh, tancapkan paku lebih dalam atau ubah tempat menempel
 
-Artikel terkait: [Pemeriksaan sebelum memakai penghapus papan tulis putih — permukaan yang dihapus dan perawatan](/sns-affiliate-loop/id/2026/12/11/whiteboard-eraser-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai penghapus papan tulis putih — permukaan yang dihapus dan perawatan](/sns-affiliate-loop/id/2026/12/11/whiteboard-eraser-checklist/), [Pemeriksaan penempatan dan sambungan dual display](/sns-affiliate-loop/id/2026/12/12/dual-display-setup-checklist/)
 
 ## Referensi
 

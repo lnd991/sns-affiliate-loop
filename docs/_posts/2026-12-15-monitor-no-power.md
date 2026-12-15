@@ -62,6 +62,8 @@ HDMIやDisplayPortケーブルを両端とも挿し直します。モニター�
 
 モニターの確認項目は[モニター導入前のチェックリスト](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
+あわせて読みたい: [モバイルモニターの電源をどう確保するか](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)
+
 ## 参考資料
 
 - Microsoft サポート「Troubleshoot external monitor connections in Windows」: [ページ](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows) (確認日: 2026-12-15)

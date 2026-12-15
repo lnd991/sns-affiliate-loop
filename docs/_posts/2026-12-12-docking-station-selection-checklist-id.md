@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai sta
 - Resolusi dan kemampuan pengisian daya harus diputuskan dengan mencocokkan spesifikasi PC dan monitor, bukan hanya docking station
 - Setelah membeli, sambungkan perangkat satu per satu untuk memastikan dikenali, lalu simpan kotak dan struk
 
+Artikel terkait: [Pemeriksaan sebelum memakai docking station — merapikan port laptop dan perangkat yang tersambung](/sns-affiliate-loop/id/2026/12/12/docking-station-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang "UU Representasi Hadiah dan sebagainya": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

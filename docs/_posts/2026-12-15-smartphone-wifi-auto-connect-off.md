@@ -62,6 +62,8 @@ iPhoneでは、ネットワークの詳細画面で「自動接続」をオフ�
 
 夜間に遅くなるときは[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、外出先での注意は[公共Wi-Fiを使うときの確認](/sns-affiliate-loop/2026/12/15/public-wifi-caution-check/)も参考にしてください。
 
+あわせて読みたい: [スマホのWi-Fi設定を見直す — 保存ネットワーク・自動接続・プライベートアドレス](/sns-affiliate-loop/2026/12/15/smartphone-wifi-settings-review/)
+
 ## 参考資料
 
 - 総務省「無線LAN(Wi-Fi)の安全な利用(セキュリティ確保)について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

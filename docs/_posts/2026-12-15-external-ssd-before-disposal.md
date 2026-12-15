@@ -88,6 +88,8 @@ BitLocker To Goは、USBメモリ、SDカード、外付けハードディスク
 - 同期・バックアップの設定を外してから消去する
 - コピーは件数・容量・開けるかで検証し、消去方法は暗号化キーの破棄も含めて選ぶ
 
+あわせて読みたい: [外付けHDDを手放す前のデータ整理 — バックアップを確かめてから消す](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)
+
 ## 参考資料
 
 - NIST「SP 800-88 Rev. 2, Guidelines for Media Sanitization」: [ページ](https://csrc.nist.gov/pubs/sp/800/88/r2/final) (確認日: 2026-12-15)

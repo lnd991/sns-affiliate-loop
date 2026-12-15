@@ -52,6 +52,8 @@ Jumlahkan monitor (sekitar 5–10 kg per unit), badan lengan monitor, speaker, p
 
 Periksa bahan, tebal, dan daya tumpu permukaan meja, lalu lihat total berat perangkat dan ketidakseimbangannya. Prinsip dasarnya: lengan monitor memerlukan penguat dan pengencangan ulang, perangkat yang menghasilkan panas memerlukan ventilasi, dan benda berat sebaiknya lebih ke tengah.
 
+Artikel terkait: [Daftar periksa daya nominal dan panas colokan listrik](/sns-affiliate-loop/id/2026/12/12/desk-power-strip-capacity-checklist/)
+
 ## Referensi
 
 - Lembaga Administrasi Independen Institut Nasional Teknologi dan Evaluasi (NITE): [Halaman](https://www.nite.go.jp/) (diperiksa: 2026-12-12)

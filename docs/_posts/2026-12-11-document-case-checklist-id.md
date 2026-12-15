@@ -38,6 +38,8 @@ Setelah dipakai, masukkan dokumen, lalu periksa apakah bisa dibuka dan ditutup s
 - Setelah dipakai, masukkan dokumen, lalu periksa apakah bisa dibuka dan ditutup serta masuk ke tempat penyimpanan
 - Jika tidak masuk, tinjau kembali cakupan dokumen yang dimasukkan
 
+Artikel terkait: [Pemeriksaan sebelum memakai dompet dokumen](/sns-affiliate-loop/id/2026/12/12/document-wallet-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

@@ -69,7 +69,7 @@ image: /assets/img/post-52051.svg
 - 濡れ拭きは説明書の範囲だけにし、コンセント周りは乾いた状態で見る
 - 床は月に一度、配線とプラグは季節の変わり目に点検する
 
-あわせて読みたい: [ケーブルトレーの掃除と手入れ — ほこりと発熱をチェックする手順](/sns-affiliate-loop/2026/12/15/cable-tray-cleaning/)
+あわせて読みたい: [ケーブルトレーの掃除と手入れ — ほこりと発熱をチェックする手順](/sns-affiliate-loop/2026/12/15/cable-tray-cleaning/), [モニター台の掃除と手入れ — 天板・下のすき間・配線を傷めずに整える](/sns-affiliate-loop/2026/12/15/monitor-stand-cleaning/)
 
 ## 参考資料
 

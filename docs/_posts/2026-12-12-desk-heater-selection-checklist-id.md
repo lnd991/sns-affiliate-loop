@@ -47,6 +47,8 @@ Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum memakai 
 - Perkirakan biaya listrik dari konsumsi daya, dan pastikan totalnya dengan perangkat lain di stopkontak yang sama masih dalam kapasitas
 - Setelah barang tiba, uji apakah mati otomatis saat jatuh, termostat, timer, serta tidak ada bau aneh atau panas berlebih
 
+Artikel terkait: [Pemeriksaan sebelum membeli penghangat mug untuk meja — cangkir yang didukung, suhu, konsumsi daya, fitur keselamatan, penanganan tumpahan, dan harga](/sns-affiliate-loop/id/2026/12/12/desk-mug-warmer-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

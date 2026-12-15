@@ -62,6 +62,8 @@ image: /assets/img/post-53021.svg
 
 請求書の発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
+あわせて読みたい: [会計ソフトを乗り換える前に確認すること](/sns-affiliate-loop/2026/12/15/accounting-software-migration/)
+
 ## 参考資料
 
 - 中小企業庁「取引適正化、価格交渉・価格転嫁、官公需対策」: [ページ](https://www.chusho.meti.go.jp/keiei/torihiki/index.html) (確認日: 2026-12-15)
