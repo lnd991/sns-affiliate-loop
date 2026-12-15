@@ -41,3 +41,9 @@ image: /assets/img/post-210.svg
 
 - 일본 소비자청 (Consumer Affairs Agency) 「경품표시법 등」: [페이지](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (확인일: 2026-12-11)
 - 일본 후생노동성 「재택근무의 적절한 도입 및 실시 추진을 위한 가이드라인」: [페이지](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (확인일: 2026-12-11)
+
+## 参考資料
+
+- 消費者庁「景品表示法について」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)
+- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)
+

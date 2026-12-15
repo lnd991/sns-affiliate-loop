@@ -12,7 +12,7 @@ image: /assets/img/post-653.svg
 
 Quando lavori alla scrivania consultando un libro, se resta disteso lo sguardo si abbassa e serve anche una mano per tenere le pagine. Il leggilibro riduce questa fatica, ma se l'angolo o le dimensioni non sono adatti il libro cade o la scrivania si restringe. Prima di comprare, decidi concretamente quali libri userai e dove lo metterai.
 
-Per l'ordine sulla scrivania sono utili anche le [verifiche prima di introdurre uno scaffale da scrivania](/it/2026/12/11/desk-shelf-checklist/) e le verifiche prima di introdurre un vassoio organizza scrivania. Per la postura davanti allo schermo, considerandola insieme alle verifiche prima di introdurre la regolazione dell'altezza del monitor, le altezze si allineano su tutto il lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Per l'ordine sulla scrivania sono utili anche le [verifiche prima di introdurre uno scaffale da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/) e le verifiche prima di introdurre un vassoio organizza scrivania. Per la postura davanti allo schermo, considerandola insieme alle verifiche prima di introdurre la regolazione dell'altezza del monitor, le altezze si allineano su tutto il lavoro. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
 
 ## Voci da verificare prima dell'introduzione
 
