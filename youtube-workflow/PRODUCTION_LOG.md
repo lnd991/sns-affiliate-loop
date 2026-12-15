@@ -16,15 +16,17 @@
 |---|---|---|---|---|---|
 | 1 | 外付けSSD導入前確認 `2026-12-11-external-ssd-checklist.md` | device | 公開済み https://youtu.be/1K9IRuJVTvw （28シーン・4分48秒、2026-12-15） | 公開済み https://youtu.be/m95QGMWRw_A （縦型61秒、2026-12-15） | 旧80秒横型版 `nnu75w-oaqs` は削除済み。旧テンプレート版（キャラなし1分版・キャラ版80秒）のローカルMP4あり |
 | 2 | 自宅Wi-Fiのセキュリティを設定する `2026-12-09-iteration-073-home-wifi-security.md` | network | 公開済み https://youtu.be/OVyOwTDpqfE （23シーン・4分07秒、2026-12-15） | 公開済み https://youtu.be/KlS9jFQmHaA （縦型66秒、2026-12-15） | 品質テンプレート初適用。担当キャラ: フクロウ（network）。BGM: 両方とも `bgm-bright`。旧1分版（`home-wifi-security/final.mp4`）は未公開のまま。品質テンプレート版で置き換え済みのため再制作不要 |
-| 3 | イヤホンの導入前確認 `2026-12-11-earphone-checklist.md` | device | 未公開（旧1分版のみ制作済み） | 未制作 | 旧テンプレートの1分版 `earphone-checklist/final.mp4`（10.3MB、未公開）あり。品質テンプレートでの通常＋ショートは未制作（作り直す場合は旧版を流用せず新規台本で作る） |
+| 3 | イヤホンの導入前確認 `2026-12-11-earphone-checklist.md` | device | 公開済み https://youtu.be/leoQ8temvC8 （22シーン・3分37秒、2026-12-15） | 公開済み https://youtu.be/ETzd00k9cok （縦型66秒、2026-12-15） | 品質テンプレートで新規制作（旧1分版 `earphone-checklist/final.mp4` は未公開のまま。担当キャラ: robot（device）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ヒーロー背景は connector でWi-Fi版と差別化） |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
 - 外付けSSDショート: `C:\Users\chi\Downloads\blog-videos\external-ssd-short.mp4`
 - 自宅Wi-Fi通常: `C:\Users\chi\Downloads\blog-videos\home-wifi-security-longform.mp4`
 - 自宅Wi-Fiショート: `C:\Users\chi\Downloads\blog-videos\home-wifi-security-short.mp4`
+- イヤホン通常: `C:\Users\chi\Downloads\blog-videos\earphone-checklist-longform.mp4`
+- イヤホンショート: `C:\Users\chi\Downloads\blog-videos\earphone-checklist-short.mp4`
 
-有料プロモーション申告: 上記の公開済み4本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。
+有料プロモーション申告: 上記の公開済み6本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 

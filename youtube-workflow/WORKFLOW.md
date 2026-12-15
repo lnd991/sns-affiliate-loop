@@ -262,6 +262,11 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 
 **結論**: どちらも技術的にはコマンド一発化できる。着手前に必要なのは (1) InstagramはMetaアプリ作成＋プロアカウント連携、(2) TikTokは開発者アプリ登録＋監査対応。YouTubeと違い「登録すれば即公開」にはならない点が最大の差。
 
+**アカウント確認結果（2026-12-15、LoopSiteブラウザ）**
+- Instagram: `ai.money.history` にログイン済み。設定にプロフェッショナル用メニュー（インサイトとツール）がありプロアカウントの可能性が高い。Facebook側は未ログインでMeta Business Suiteに入れず、Facebookページ連携の有無は未確認
+- TikTok: `@ai.money.history` にログイン済み（www.tiktok.com）。ただし開発者ポータルは専用の開発者アカウントログイン/登録が必要で未実施
+- アップロードスクリプトは先行作成済み: `upload_to_instagram.py`（レジューム可能アップロード方式）／`upload_to_tiktok.py`（Direct Post、チャンクアップロード）。認証情報は `~/.config/social-upload/` に保存する設計。アプリ登録後に使用可能
+
 ### 6.4 公開後の必須手作業
 
 - **有料プロモーション申告**: APIからは設定できない（YouTube Data API v3 の `videos` リソースに paid promotion 用フィールドは存在しない。`status.containsSyntheticMedia` のようなAI開示とは別項目）
@@ -341,6 +346,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 自宅Wi-Fi ショート版（縦型・66秒）: https://youtu.be/KlS9jFQmHaA
   - `home-wifi-security-short`、1080×1920。字幕はプラットフォームUI回避のため `bottomOffset: 620`
+- イヤホン通常動画（3分37秒）: https://youtu.be/leoQ8temvC8
+  - `earphone-checklist-longform`、22シーン。カテゴリ担当ロボット登場、BGM=`bgm-playful`、ヒーロー背景はconnectorでWi-Fi版と差別化。概要欄に記事URL＋Amazon直接リンク＋開示＋チャプター適用済み
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- イヤホン ショート版（縦型・66秒）: https://youtu.be/ETzd00k9cok
+  - `earphone-checklist-short`、1080×1920、BGM=`bgm-bright`
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 制作ペース方針（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。機械的上限は通常6〜8本＋ショート10本/日（8時間フル稼働換算）だが、公開ペースは抑える
 - 次の展開案: 柱記事の5分版を数本 → 同じ台本の縦型ショート版（60秒前後）で集客、という二段構成

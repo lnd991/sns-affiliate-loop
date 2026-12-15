@@ -31,7 +31,7 @@ ARTICLE_PATH = "C:/Users/chi/Downloads/loop/docs/_posts/2026-12-09-iteration-073
 AFFILIATE_URL = "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 HERO_TOPIC = "desk"
 DARK_TEXT = "#1F2937"
-LIGHT_ACCENT = "#0284C7"
+LIGHT_ACCENT = vr.accent_for(SLUG)
 VARIANT_SALT = 0
 
 # (scene fields, narration segment, presenter label or None to hide character)
@@ -229,7 +229,7 @@ def main() -> None:
                     "position": presenter["position"],
                     "envelope": envelope,
                     "startFrame": round((starts[i] + 0.3) * 30),
-                    "scale": 1.38 if scene["type"] in ("hero_title", "stat_card", "text_card") else 1.18,
+                    "scale": round((1.38 if scene["type"] in ("hero_title", "stat_card", "text_card") else 1.18) * (1 + ((variant["seed"] // 5) % 3 - 1) * 0.07), 3),
                 }
             )
 
@@ -239,7 +239,7 @@ def main() -> None:
         "cuts": cuts,
         "overlays": overlays,
         "captions": captions,
-        "captionStyle": {"wordsPerPage": 10, "fontSize": 44, "bottomOffset": 72},
+        "captionStyle": vr.caption_style(SLUG, VARIANT_SALT),
         "captionProps": {"wordSeparator": ""},
         "audio": {
             "narration": {"src": f"{SLUG}-narration.wav", "volume": 1.0},

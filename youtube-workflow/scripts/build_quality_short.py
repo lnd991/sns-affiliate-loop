@@ -27,7 +27,7 @@ LONG_SLUG = "home-wifi-security-longform"
 CATEGORY = "network"
 ARTICLE_URL = "https://lnd991.github.io/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/"
 DARK_TEXT = "#1F2937"
-LIGHT_ACCENT = "#0284C7"
+LIGHT_ACCENT = vr.accent_for(SLUG)
 VARIANT_SALT = 0
 GAP = 0.5
 TAIL = 1.2
@@ -144,7 +144,7 @@ def main() -> None:
                     "position": presenter["position"],
                     "envelope": envelope,
                     "startFrame": round((starts[i] + 0.3) * 30),
-                    "scale": 1.05 if scene["type"] in ("hero_title", "stat_card") else 0.95,
+                    "scale": round((1.05 if scene["type"] in ("hero_title", "stat_card") else 0.95) * (1 + ((variant["seed"] // 5) % 3 - 1) * 0.07), 3),
                 }
             )
 
@@ -154,7 +154,7 @@ def main() -> None:
         "overlays": overlays,
         "captions": captions,
         # Vertical: keep burned captions clear of Shorts platform UI
-        "captionStyle": {"wordsPerPage": 10, "fontSize": 46, "bottomOffset": 620},
+        "captionStyle": vr.caption_style(SLUG, VARIANT_SALT, vertical=True),
         "captionProps": {"wordSeparator": ""},
         "audio": {
             "narration": {"src": f"{SLUG}-narration.wav", "volume": 1.0},

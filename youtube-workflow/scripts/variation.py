@@ -56,6 +56,9 @@ BACKGROUND_POOL = [
 # legacy "mellow" track is only used when explicitly requested.
 MUSIC_VARIANTS = ["bright", "sunny", "playful", "bright", "calm", "news", "playful"]
 
+# Accent colors rotated per video (callout borders, progress, PR card).
+ACCENTS = ["#0284C7", "#9333EA", "#059669", "#D97706", "#DB2777", "#2563EB"]
+
 # Topic -> preferred hero (first-scene) background
 TOPIC_HERO = {
     "sky": "bg/light-sky.jpg",
@@ -89,6 +92,19 @@ def video_variant(slug: str, salt: int = 0) -> dict:
 
 def music_track(slug: str, salt: int = 0) -> str:
     return video_variant(slug, salt)["music_track"]
+
+
+def accent_for(slug: str, salt: int = 0) -> str:
+    return ACCENTS[(_seed(slug) + salt * 10131) // 13 % len(ACCENTS)]
+
+
+def caption_style(slug: str, salt: int = 0, vertical: bool = False) -> dict:
+    """Per-video caption sizing jitter (within safe ranges) so the
+    burned-in subtitles also differ subtly between videos."""
+    seed = _seed(slug) + salt * 10131
+    if vertical:
+        return {"wordsPerPage": 10, "fontSize": 44 + (seed % 3) * 2, "bottomOffset": 600 + (seed % 3) * 40}
+    return {"wordsPerPage": 10, "fontSize": 42 + (seed % 4) * 2, "bottomOffset": 64 + (seed % 3) * 16}
 
 
 def presenter_for(slug: str, scene_index: int, salt: int = 0, category: str | None = None) -> dict:
