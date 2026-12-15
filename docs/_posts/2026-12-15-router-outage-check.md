@@ -1,0 +1,76 @@
+---
+layout: post
+title: "ルーターの障害かどうかを確かめる — 回線・ルーター・端末を順に切り分ける"
+description: "インターネットにつながらないときに、回線事業者の障害、ルーターの不調、端末側の問題を順に切り分ける確認手順を整理します。"
+category: network
+translation_key: router-outage-check
+date: 2026-12-15 00:00:00 +0900
+image: /assets/img/post-52076.svg
+---
+
+インターネットが突然つながらなくなると、真っ先にルーターを疑いたくなります。しかし回線事業者の障害なら、ルーターを再起動しても交換しても変わりません。逆にルーターが原因なら、障害情報を待っても復旧しません。まず「回線側か、端末側か」を分けて確認します。
+
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="ルーターの障害を確かめるときは、症状の記録、ランプと管理画面、回線側の障害情報、直結での比較、再起動と相談の順に進む">
+<defs><marker id="arr-router-outage-check" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="8" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="73" y="82" text-anchor="middle" fill="#ffffff" font-size="14">1. 症状を記録</text>
+<path d="M143 75H167" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-router-outage-check)"/>
+<rect x="170" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="235" y="82" text-anchor="middle" fill="#ffffff" font-size="14">2. ランプ・画面</text>
+<path d="M305 75H329" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-router-outage-check)"/>
+<rect x="332" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="397" y="82" text-anchor="middle" fill="#ffffff" font-size="14">3. 回線の障害情報</text>
+<path d="M467 75H491" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-router-outage-check)"/>
+<rect x="494" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="559" y="82" text-anchor="middle" fill="#ffffff" font-size="14">4. 直結と比較</text>
+<path d="M629 75H653" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-router-outage-check)"/>
+<rect x="656" y="45" width="130" height="60" rx="10" fill="#312e81"/>
+<text x="721" y="82" text-anchor="middle" fill="#ffffff" font-size="14">5. 再起動・相談</text>
+</svg>
+<figcaption>回線側の可能性を先に消してから、ルーターと端末を疑うと遠回りが減ります。</figcaption>
+</figure>
+
+## まず症状を一文で記録する
+
+切り分けの前に「いつから、どの端末で、何ができないか」をメモします。Webページが開けないのか、特定のアプリだけか、Wi-Fiにはつながっているのかで疑う場所が変わります。別の端末でも同じなら影響は広く、1台だけなら端末側の可能性が高いです。時刻も残します。
+
+## ランプと管理画面で状態を見る
+
+本体ランプは電源、回線側、LAN、Wi-Fiなどに分かれていることが一般的です。色や点灯・点滅の意味は機種ごとに違うため、見た目だけで故障と決めず取扱説明書と照らし合わせます。管理画面では、回線側の接続状態、IPアドレスの取得状況、ファームウェアの版を確認します。読み方は[ルーターのランプの意味を確認する記事](/sns-affiliate-loop/2026/12/15/router-led-meanings/)で詳しく扱っています。
+
+## 回線事業者・プロバイダの障害情報を見る
+
+NTT東日本は、通信サービスの故障・障害・災害に関するお知らせを公式サイトで公開しています。契約している回線事業者とプロバイダの障害情報を同じ時間帯に確認してください。地域一括の障害やメンテナンス中なら、ルーターを触っても解決しません。停電や工事の影響も併せて見ます。
+
+| 症状 | 先に疑う場所 | 確認のしかた |
+| --- | --- | --- |
+| 全端末でつながらない | 回線側・ルーター | 障害情報、ランプ、再起動 |
+| 1台だけつながらない | 端末側 | 別端末で試す、端末のWi-Fi設定 |
+| Wi-Fiは見えるが通信できない | ルーター〜回線 | 管理画面の接続状態 |
+| 速度だけが出ない | 回線・電波・端末 | 直結との比較、測定条件をそろえる |
+
+## 直結と比較して場所を絞る
+
+可能なら、PCをルーターではなく回線終端装置（ONU・モデム）に直接つなぎ、同じサイトをルーター経由と比べます。TP-Linkも、ルーターを介す場合と介さない場合で同じ条件のダウンロードを比べる方法を案内しています。直結で改善するならルーター側、だめなら回線側やPC側が残ります。無線なら有線との違いも見ます。速度は[ルーターの速度が出ないときに確認すること](/sns-affiliate-loop/2026/12/15/router-slow-speed/)も参考になります。
+
+## 再起動と配線を一つずつ確認する
+
+再起動は、回線終端装置とルーターの電源を切り、少し待ってから回線終端装置、ルーターの順に入れ直すのが基本です。ケーブルは回線側とLAN側の差し込み先を間違えないようにします。TP-Linkも、再起動で速度が変わることがあると案内しています。何度も繰り返さず、1回ずつ結果を確認します。再起動後にIPアドレスを取得できない場合、DHCPの応答がない可能性があります。DHCPはアドレスを一定期間貸し出す仕組みで、応答がないと端末が期限切れまで古いアドレスを使い続けることがあります（RFC 2131）。
+
+## それでも直らないときの相談先
+
+回線側の障害がなく、直結でも改善せず、複数端末で同じ症状ならプロバイダまたは回線事業者へ相談します。直結では使えてルーター経由だけ不調なら、メーカーサポートが適切です。連絡前に型番、ファームウェアの版、発生時刻、ランプの状態、試した手順をまとめると説明が短く済みます。切断や再起動が頻発する場合は[ルーターの再接続や再起動が頻発するときの記事](/sns-affiliate-loop/2026/12/15/router-reconnects/)も確認してください。
+
+## まとめ
+
+- 最初に「回線側・ルーター・端末」のどこかを分け、症状と時刻を記録する
+- ランプは機種ごとに意味が違うため、取扱説明書と管理画面で確認する
+- 事業者の障害情報を見てから、直結との比較で原因の場所を絞る
+- 再起動は一度ずつ結果を確かめ、直らなければ型番と経緯を添えて相談する
+
+## 参考資料
+
+- NTT東日本「故障・障害・災害について」: [ページ](https://www.ntt-east.co.jp/info/trouble.html) (確認日: 2026-12-15)
+- TP-Link「ルーターの速度に関して」: [ページ](https://www.tp-link.com/jp/support/faq/690/) (確認日: 2026-12-15)
+- RFC 2131「Dynamic Host Configuration Protocol」: [ページ](https://www.rfc-editor.org/rfc/rfc2131) (確認日: 2026-12-15)
