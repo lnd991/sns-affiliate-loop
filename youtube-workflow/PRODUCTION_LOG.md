@@ -17,6 +17,9 @@
 | 1 | 外付けSSD導入前確認 `2026-12-11-external-ssd-checklist.md` | device | 公開済み https://youtu.be/1K9IRuJVTvw （28シーン・4分48秒、2026-12-15） | 公開済み https://youtu.be/m95QGMWRw_A （縦型61秒、2026-12-15） | 旧80秒横型版 `nnu75w-oaqs` は削除済み。旧テンプレート版（キャラなし1分版・キャラ版80秒）のローカルMP4あり |
 | 2 | 自宅Wi-Fiのセキュリティを設定する `2026-12-09-iteration-073-home-wifi-security.md` | network | 公開済み https://youtu.be/OVyOwTDpqfE （23シーン・4分07秒、2026-12-15） | 公開済み https://youtu.be/KlS9jFQmHaA （縦型66秒、2026-12-15） | 品質テンプレート初適用。担当キャラ: フクロウ（network）。BGM: 両方とも `bgm-bright`。旧1分版（`home-wifi-security/final.mp4`）は未公開のまま。品質テンプレート版で置き換え済みのため再制作不要 |
 | 3 | イヤホンの導入前確認 `2026-12-11-earphone-checklist.md` | device | 公開済み https://youtu.be/leoQ8temvC8 （22シーン・3分37秒、2026-12-15） | 公開済み https://youtu.be/ETzd00k9cok （縦型66秒、2026-12-15） | 品質テンプレートで新規制作（旧1分版 `earphone-checklist/final.mp4` は未公開のまま。担当キャラ: robot（device）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ヒーロー背景は connector でWi-Fi版と差別化） |
+| 4 | 在宅ワークのデスク環境を整えるチェックリスト `2026-12-09-iteration-067-home-desk-checklist.md` | desk | 公開済み https://youtu.be/eYgiSGJuvdM （22シーン・4分07秒、2026-12-15） | 公開済み https://youtu.be/YQAXEkRm5RM （縦型66秒・hook-compare-tips構成、2026-12-15） | 担当キャラ: bear（desk）。BGM: 両方とも `bgm-calm`（salt=4で前回と重複回避）。ヒーロー背景は shelf。アフィリエイトはA8（オフィスコム） |
+| 5 | 動画編集スクールを申し込む前に確認する5項目 `2026-12-09-iteration-069-video-school-checklist.md` | learn | 公開済み https://youtu.be/RobG8KCZIJ8 （21シーン・4分22秒、2026-12-15） | 公開済み https://youtu.be/-OH8oQmU1jQ （縦型75秒・hero-tips-stat構成、2026-12-15） | 担当キャラ: human（learn）。BGM: 通常 `bgm-playful`／ショート `bgm-sunny`。ヒーロー背景は sky。アフィリエイトはA8（CJ School） |
+| 6 | 在宅ワークの経費 `2026-12-09-iteration-070-home-office-expenses.md` | business | 公開済み https://youtu.be/d4igYLeRnTs （20シーン・4分08秒、2026-12-15） | 公開済み https://youtu.be/HuuHvpvBz24 （縦型84秒・tips-progress構成、2026-12-15） | 担当キャラ: fox（business）。BGM: 通常 `bgm-sunny`／ショート `bgm-playful`。ヒーロー背景は shelf。アフィリエイトはA8（弥生シリーズ） |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -25,8 +28,14 @@
 - 自宅Wi-Fiショート: `C:\Users\chi\Downloads\blog-videos\home-wifi-security-short.mp4`
 - イヤホン通常: `C:\Users\chi\Downloads\blog-videos\earphone-checklist-longform.mp4`
 - イヤホンショート: `C:\Users\chi\Downloads\blog-videos\earphone-checklist-short.mp4`
+- デスク環境通常: `C:\Users\chi\Downloads\blog-videos\home-desk-checklist-longform.mp4`
+- デスク環境ショート: `C:\Users\chi\Downloads\blog-videos\home-desk-checklist-short.mp4`
+- 動画編集スクール通常: `C:\Users\chi\Downloads\blog-videos\video-school-checklist-longform.mp4`
+- 動画編集スクールショート: `C:\Users\chi\Downloads\blog-videos\video-school-checklist-short.mp4`
+- 経費通常: `C:\Users\chi\Downloads\blog-videos\home-office-expenses-longform.mp4`
+- 経費ショート: `C:\Users\chi\Downloads\blog-videos\home-office-expenses-short.mp4`
 
-有料プロモーション申告: 上記の公開済み6本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。
+有料プロモーション申告: 上記の公開済み12本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -45,9 +54,6 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| 在宅ワークのデスク環境を整えるチェックリスト（`iteration-067-home-desk-checklist`） | desk | bear（クマ） |
-| 動画編集スクールを申し込む前に確認する5項目（`iteration-069-video-school-checklist`） | learn | human（人間） |
-| 在宅ワークの経費―PC・デスク・通信費（`iteration-070-home-office-expenses`） | business | fox（キツネ） |
 | 自宅の光回線を申し込む前に確認する4点（`iteration-068-home-internet-line`） | network | owl（フクロウ） |
 | 動画編集に使うPCの要件確認（`iteration-074-video-edit-pc`） | device | robot（ロボット） |
 | 中古PCを業務に使う前に（`iteration-066-used-pc-windows11`） | device | robot（ロボット） |

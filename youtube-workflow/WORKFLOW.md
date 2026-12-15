@@ -129,6 +129,7 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
   - BGM: トラック名（bright/sunny/playful/calm/news の重み付き選択）、開始オフセット（0/5/10/15秒）、音量（0.16〜0.20）
   - 背景: 明るい背景プール（空/デスク/コネクタ/棚）の順序を動画毎に回転。ヒーロー背景は記事トピック優先（`TOPIC_HERO`）＋回転で調整
 - **動画内でも交代させる**: キャラは原則シーン毎に交代、配置も左右交互。背景は連続シーンで同一にしない（`background_for` が保証）
+- **ショートも同様に差別化する**（2026-12-15 ユーザー指摘）: ショートは全て同じ骨格（hero→tips→stat→PR）にならないよう、`variation.short_pattern()` のパターン（`hero-tips-stat` / `hook-compare-tips` / `tips-progress`）を動画ごとに交代させ、尺（45〜90秒）・冒頭の見せ方・場面タイプの順序も変える。通常動画よりテンプレート感が出やすい形式なので、特に意識する
 - **直前動画との照合**: 制作前に前回制作動画の `meta.json` の `variation` 記録と比較する。開始キャラと初背景の両方が前回と同一の場合は `VARIANT_SALT` を1ずつ増やして回避し、使用したsaltをmetaに記録する
 - 記録: 各動画の `meta.json` に `variation`（seed、offset、BGM設定、キャラ順、背景順）を保存する。§10 の公開実績にも開始キャラ・ヒーロー背景を1行で残す
 - 新しい記事トピックで背景が足りない場合は、`make_light_backgrounds.py` にテーマ背景を追加してプールに登録する（プール自体も増やすと変化がさらに大きくなる）
@@ -351,6 +352,24 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - イヤホン ショート版（縦型・66秒）: https://youtu.be/ETzd00k9cok
   - `earphone-checklist-short`、1080×1920、BGM=`bgm-bright`
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- デスク環境チェックリスト通常動画（4分07秒）: https://youtu.be/eYgiSGJuvdM
+  - `home-desk-checklist-longform`、22シーン。カテゴリ担当クマ登場、BGM=`bgm-calm`（salt=4）、ヒーロー背景はshelf。概要欄に記事URL＋A8リンク（オフィスコム）＋開示＋チャプター適用済み
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- デスク環境ショート版（縦型・66秒）: https://youtu.be/YQAXEkRm5RM
+  - `home-desk-checklist-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-calm`
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- 動画編集スクール通常動画（4分22秒）: https://youtu.be/RobG8KCZIJ8
+  - `video-school-checklist-longform`、21シーン。カテゴリ担当人間登場、BGM=`bgm-playful`、ヒーロー背景はsky。概要欄に記事URL＋A8リンク（CJ School）＋開示＋チャプター適用済み
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- 動画編集スクール ショート版（縦型・75秒）: https://youtu.be/-OH8oQmU1jQ
+  - `video-school-checklist-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-sunny`
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- 経費通常動画（4分08秒）: https://youtu.be/d4igYLeRnTs
+  - `home-office-expenses-longform`、20シーン。カテゴリ担当キツネ登場、BGM=`bgm-sunny`、ヒーロー背景はshelf。概要欄に記事URL＋A8リンク（弥生シリーズ）＋開示＋チャプター適用済み
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- 経費ショート版（縦型・84秒）: https://youtu.be/HuuHvpvBz24
+  - `home-office-expenses-short`、1080×1920、tips-progress構成、BGM=`bgm-playful`。長い字幕句は16文字で分割してはみ出しを防止
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
   - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 制作ペース方針（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。機械的上限は通常6〜8本＋ショート10本/日（8時間フル稼働換算）だが、公開ペースは抑える

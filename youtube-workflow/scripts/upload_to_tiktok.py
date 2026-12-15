@@ -25,9 +25,11 @@ from pathlib import Path
 
 import requests
 
+import os
+
 CONFIG_DIR = Path.home() / ".config" / "social-upload"
-CLIENT_FILE = CONFIG_DIR / "tiktok_client.json"
-TOKEN_FILE = CONFIG_DIR / "tiktok_token.json"
+CLIENT_FILE = Path(os.environ.get("TIKTOK_CLIENT_FILE", CONFIG_DIR / "tiktok_client.json"))
+TOKEN_FILE = Path(os.environ.get("TIKTOK_TOKEN_FILE", CONFIG_DIR / "tiktok_token.json"))
 API = "https://open.tiktokapis.com"
 
 
@@ -42,34 +44,144 @@ def save_json(path: Path, data: dict) -> None:
     path.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
 
-def auth_url(client: dict) -> str:
+PKCE_FILE = CONFIG_DIR / "tiktok_pkce.json"
+
+
+def gen_pkce() -> tuple[str, str]:
+    import base64
+    import hashlib
+    import secrets
+
+    import string
+
+    alphabet = string.ascii_letters + string.digits + "-._~"
+    verifier = "".join(secrets.choice(alphabet) for _ in range(128))
+    # TikTok Desktop PKCE quirk: challenge is the HEX encoding of
+    # SHA256(verifier), not the RFC7636 base64url form (official docs:
+    # "use hex encoding of SHA256 to generate the code challenge").
+    challenge = hashlib.sha256(verifier.encode()).hexdigest()
+    return verifier, challenge
+
+
+def auth_url(client: dict, verifier: str | None = None) -> str:
+    if os.environ.get("TIKTOK_NO_PKCE"):
+        return (
+            f"https://www.tiktok.com/v2/auth/authorize/?client_key={client['client_key']}"
+            f"&scope=user.info.basic,video.publish,video.upload&response_type=code"
+            f"&redirect_uri={client['redirect_uri']}&state=loopblog-upload"
+        )
+    method = os.environ.get("TIKTOK_PKCE_METHOD", "S256")
+    if verifier is None:
+        verifier, s256_challenge = gen_pkce()
+        save_json(PKCE_FILE, {"verifier": verifier})
+    else:
+        import base64
+        import hashlib
+
+        s256_challenge = hashlib.sha256(verifier.encode()).hexdigest()
+    challenge = verifier if method.lower() == "plain" else s256_challenge
     params = (
         f"client_key={client['client_key']}"
-        f"&scope=user.info.basic,video.publish"
+        f"&scope=user.info.basic,video.publish,video.upload"
         f"&response_type=code"
         f"&redirect_uri={client['redirect_uri']}"
         f"&state=loopblog-upload"
+        f"&code_challenge={os.environ.get('TIKTOK_PKCE_PADDED') and challenge.replace('=', '%3D') or challenge}"
+        f"&code_challenge_method={method}"
     )
     return f"https://www.tiktok.com/v2/auth/authorize/?{params}"
 
 
+def auth_local(timeout_seconds: int = 600) -> None:
+    """Run a localhost redirect server, open the consent URL, capture code."""
+    import threading
+    import webbrowser
+    from http.server import BaseHTTPRequestHandler, HTTPServer
+    from urllib.parse import parse_qs, urlparse
+
+    client = load_json(CLIENT_FILE)
+    captured: dict = {}
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):
+            qs = parse_qs(urlparse(self.path).query)
+            if "code" in qs:
+                captured["code"] = qs["code"][0]
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.end_headers()
+            self.wfile.write(b"<html><body><h2>Authorization received.</h2><p>You can close this tab and return to the terminal.</p></body></html>")
+
+        def log_message(self, *args):
+            pass
+
+    server = HTTPServer(("127.0.0.1", 3455), Handler)
+    server.timeout = 1
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    url = auth_url(client)
+    print("Open this URL in your browser and consent:\n" + url)
+    import os
+
+    if os.environ.get("LOOP_ALLOW_BROWSER_OPEN"):
+        try:
+            webbrowser.open(url)
+        except Exception:
+            pass
+    deadline = time.time() + timeout_seconds
+    while time.time() < deadline and "code" not in captured:
+        server.handle_request()
+    server.shutdown()
+    if "code" not in captured:
+        raise SystemExit("Timed out waiting for OAuth code on http://127.0.0.1:3455/callback/")
+    exchange_code(captured["code"])
+
+
 def exchange_code(code: str) -> None:
     client = load_json(CLIENT_FILE)
-    r = requests.post(
-        f"{API}/v2/oauth/token/",
-        data={
-            "client_key": client["client_key"],
-            "client_secret": client["client_secret"],
-            "code": code,
-            "grant_type": "authorization_code",
-            "redirect_uri": client["redirect_uri"],
-        },
-        timeout=30,
-    )
-    r.raise_for_status()
-    tok = r.json()
-    if "access_token" not in tok:
-        raise SystemExit(f"Token exchange failed: {tok}")
+    verifier = None
+    if PKCE_FILE.exists() and not os.environ.get("TIKTOK_NO_PKCE"):
+        try:
+            verifier = json.loads(PKCE_FILE.read_text(encoding="utf-8"))["verifier"]
+        except Exception:
+            verifier = None
+    base = {
+        "client_key": client["client_key"],
+        "client_secret": client["client_secret"],
+        "code": code,
+        "grant_type": "authorization_code",
+        "redirect_uri": client["redirect_uri"],
+    }
+    # TikTok has been observed to reject some verifier encodings; try the
+    # documented form-encoded request first, then JSON, then without the
+    # verifier, all with the same (possibly still-valid) code.
+    variants = []
+    if verifier:
+        variants.append(("form+verifier", {**base, "code_verifier": verifier}, "form"))
+        variants.append(("json+verifier", {**base, "code_verifier": verifier}, "json"))
+    variants.append(("form-no-verifier", dict(base), "form"))
+    variants.append(("json-no-verifier", dict(base), "json"))
+
+    tok = None
+    last: dict | None = None
+    for name, payload, encoding in variants:
+        try:
+            if encoding == "form":
+                r = requests.post(f"{API}/v2/oauth/token/", data=payload, timeout=30)
+            else:
+                r = requests.post(f"{API}/v2/oauth/token/", json=payload, timeout=30)
+            body = r.json()
+        except Exception as exc:
+            print(f"exchange variant {name}: request error {exc}")
+            continue
+        if "access_token" in body:
+            print(f"exchange succeeded with variant: {name}")
+            tok = body
+            break
+        last = body
+        print(f"exchange variant {name}: {body.get('error')} {body.get('error_description', '')}")
+    if tok is None:
+        raise SystemExit(f"Token exchange failed all variants: {last}")
     tok["expires_at_epoch"] = int(time.time()) + int(tok.get("expires_in", 86400))
     tok["refresh_expires_at_epoch"] = int(time.time()) + int(tok.get("refresh_expires_in", 31536000))
     save_json(TOKEN_FILE, tok)
@@ -109,14 +221,15 @@ def api_post(path: str, token: str, payload: dict) -> dict:
         json=payload,
         timeout=60,
     )
-    r.raise_for_status()
+    if r.status_code >= 400:
+        raise SystemExit(f"TikTok API HTTP {r.status_code} on {path}: {r.text[:500]}")
     body = r.json()
     if body.get("error", {}).get("code") not in (None, "ok"):
         raise SystemExit(f"TikTok API error on {path}: {body['error']}")
     return body.get("data", {})
 
 
-def upload_video(file: Path, title: str, privacy: str, dry_run: bool) -> None:
+def upload_video(file: Path, title: str, privacy: str, dry_run: bool, draft: bool = False) -> None:
     if dry_run:
         print(f"[dry-run] would post {file} title={title!r} privacy={privacy}")
         return
@@ -131,17 +244,26 @@ def upload_video(file: Path, title: str, privacy: str, dry_run: bool) -> None:
 
     chunk_size = size if size <= 64 * 1024 * 1024 else 10 * 1024 * 1024
     total_chunks = (size + chunk_size - 1) // chunk_size
+    extra_top = {}
+    if draft:
+        # Upload-as-draft endpoint (requires video.upload scope).
+        init_path = "/v2/post/publish/inbox/video/init/"
+        post_info = {"title": title[:2200]}
+    else:
+        init_path = "/v2/post/publish/video/init/"
+        post_info = {
+            "title": title[:2200],
+            "privacy_level": privacy,
+            "disable_duet": False,
+            "disable_comment": False,
+            "disable_stitch": False,
+        }
     data = api_post(
-        "/v2/post/publish/video/init/",
+        init_path,
         token,
         {
-            "post_info": {
-                "title": title[:2200],
-                "privacy_level": privacy,
-                "disable_duet": False,
-                "disable_comment": False,
-                "disable_stitch": False,
-            },
+            **extra_top,
+            "post_info": post_info,
             "source_info": {
                 "source": "FILE_UPLOAD",
                 "video_size": size,
@@ -180,6 +302,11 @@ def upload_video(file: Path, title: str, privacy: str, dry_run: bool) -> None:
         if status == "PUBLISH_COMPLETE":
             print(f"Posted. publish_id={publish_id}")
             return
+        if draft and status == "SEND_TO_USER_INBOX":
+            # Draft uploads terminate at the inbox-delivery stage (measured
+            # 2026-12-15 on sandbox: status stayed SEND_TO_USER_INBOX).
+            print(f"Draft delivered to TikTok inbox. publish_id={publish_id}")
+            return
         if status in ("FAILED", "PUBLISH_FAILED"):
             raise SystemExit(f"TikTok publish failed: {st}")
         time.sleep(15)
@@ -191,8 +318,10 @@ def main() -> None:
     ap.add_argument("--file", help="MP4 file to upload")
     ap.add_argument("--title", help="Caption/title text")
     ap.add_argument("--privacy", default="SELF_ONLY", choices=["SELF_ONLY", "PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS"])
+    ap.add_argument("--draft", action="store_true", help="Upload as draft (inbox) instead of direct post")
     ap.add_argument("--auth-url", action="store_true", help="Print the OAuth authorize URL and exit")
     ap.add_argument("--exchange-code", help="Exchange an OAuth code for tokens and exit")
+    ap.add_argument("--auth-local", action="store_true", help="Run localhost redirect server (127.0.0.1:3455), capture code, exchange")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -202,9 +331,12 @@ def main() -> None:
     if args.exchange_code:
         exchange_code(args.exchange_code)
         return
+    if args.auth_local:
+        auth_local()
+        return
     if not args.file or not args.title:
         ap.error("--file and --title are required")
-    upload_video(Path(args.file), args.title, args.privacy, args.dry_run)
+    upload_video(Path(args.file), args.title, args.privacy, args.dry_run, draft=args.draft)
 
 
 if __name__ == "__main__":
