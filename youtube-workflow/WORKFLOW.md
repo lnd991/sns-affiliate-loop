@@ -467,6 +467,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - ファイル共有ショート版（縦型・71秒）: https://youtu.be/yeSDXLZ_O90
   - `cloud-storage-sharing-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-keita`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- オーディオブック通常動画（2分39秒）: https://youtu.be/SXMLb-Crjhk
+  - `audiobook-learning-longform`、14シーン。構成B（問題提起型: 聴くだけで終わる→決めて聴く）。カテゴリ担当人間登場、BGM=`bgm-sunny`、ヒーロー背景はdesk。概要欄に記事URL＋A8リンク（Audible）＋開示＋チャプター適用済み。ナレーターは `edge-nanami`（Edge Nanami、salt=3）。音量は平均-17.2dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- オーディオブックショート版（縦型・59秒）: https://youtu.be/aOmjLUWta1I
+  - `audiobook-learning-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-calm`、ナレーターは通常版と共通の `edge-nanami`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
