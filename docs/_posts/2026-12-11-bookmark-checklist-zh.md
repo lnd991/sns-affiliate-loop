@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后夹进书里，确认能否分辨位置、能否放进放置位置
 - 若不易分辨，就重新审视要夹入的书本范围
 
+相关文章: [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/japanese-dictionary-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

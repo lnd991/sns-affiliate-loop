@@ -37,6 +37,8 @@ image: /assets/img/post-412.svg
 - ከመላክ በፊት የተዘጋጁትን ነገሮች ቁጥርና ተቀባይን ከኤንቨሎፑ ጋር ያመሳስሉ
 - አስቸኳይ ከሆነ፣ ዓላማውን በአጭር አንድ ዓረፍተ ነገር ያክሉ
 
+ተዛማጅ ጽሑፎች: [የሰላምታ ደብዳቤ ከመላክ በፊት ማረጋገጫ — የሚጻፈው ይዘትና የመላኪያ ጊዜ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/greeting-letter-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

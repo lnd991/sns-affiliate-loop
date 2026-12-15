@@ -35,6 +35,8 @@ Setelah mulai menulis, pastikan ring tidak mengenai tangan. Jika mengenai, geser
 - Setelah memakai, pastikan ring tidak mengenai tangan
 - Jika mengenai, geser posisi menulis
 
+Artikel terkait: [Pemeriksaan sebelum membeli sampul buku — buku yang disampul dan cara memasangnya](/sns-affiliate-loop/id/2026/12/11/book-cover-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Representasi yang Adil»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

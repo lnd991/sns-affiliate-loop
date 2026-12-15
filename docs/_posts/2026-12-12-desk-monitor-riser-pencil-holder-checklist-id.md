@@ -49,6 +49,8 @@ Setelah tiba, pertama periksa apakah permukaan meja dan kaki melengkung atau rus
 - Ukur dengan tinggi saat berisi pensil, lalu bandingkan dengan celah bawah dudukan ditambah kelonggaran untuk jari
 - Setelah pemasangan, pastikan kegoyahan, kemudahan pengambilan, dan penumpukan panas, dan ubah tata letak jika perlu
 
+Artikel terkait: [Pemeriksaan sebelum memakai dudukan monitor yang bisa menampung tempat pena di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-pen-holder-checklist/), [Pemeriksaan sebelum memakai dudukan monitor yang bisa menampung baki penyimpanan barang kecil di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-organizer-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang «Pedoman untuk promosi pengenalan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)

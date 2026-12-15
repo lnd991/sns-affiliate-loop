@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认能否放在摆放位置上，以及线缆是否会妨碍工作
 - 如果尺寸不合适，请重新考虑摆放位置
 
+相关文章: [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headset-stand-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

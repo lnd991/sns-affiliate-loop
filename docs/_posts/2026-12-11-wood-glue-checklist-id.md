@@ -35,6 +35,8 @@ Setelah disambung, seka lem yang keluar, dan sebelum melepas klem, pastikan deng
 - Setelah disambung, seka yang keluar dan pastikan dengan jari apakah pengerasannya sudah berjalan
 - Jika belum cukup kering, pasang kembali penjepit, dan seka mulut wadah sebelum lem mengeras
 
+Artikel terkait: [Sebelum memakai lem cair — periksa area yang dioles dan cara mengeringkannya](/sns-affiliate-loop/id/2026/12/11/liquid-glue-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-undang Hadiah dan Representasi»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

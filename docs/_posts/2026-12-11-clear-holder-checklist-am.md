@@ -35,6 +35,8 @@ image: /assets/img/post-329.svg
 - ከመግዛት በኋላ መዝጊያው እንደሚዘጋና በቦርሳ ውስጥ እንደማይታጠፍ ይመልከቱ
 - ዘና ያለ ከሆነ የሚያስገቡትን ወረቀት ቁጥር ይቀንሱ
 
+ተዛማጅ ጽሑፎች: [የሚንጠለጠል ፋይል ከመግዛት በፊት ማረጋገጫ — የታብ አቀማመጥና የመሳቢያ ጥምረት](/sns-affiliate-loop/am/2026/12/11/hanging-file-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

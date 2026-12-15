@@ -64,6 +64,8 @@ Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum memakai t
 - Membersihkan baki kabel
 - Batas beban keset kursi
 
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor yang dapat menampung sticky note di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-sticky-note-checklist/), [Daftar periksa sebelum memasang penyangga monitor yang dapat menampung stand monitor di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-stand-mount-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman untuk mempromosikan pengenalan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)

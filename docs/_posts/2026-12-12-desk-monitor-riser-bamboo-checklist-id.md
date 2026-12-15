@@ -39,7 +39,7 @@ Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum memasang 
 - Untuk kapasitas beban sertakan barang kecil selain monitor; untuk ukuran, ukur sampai benda yang diletakkan di bawah penyangga
 - Setelah tiba, pastikan kegoyahan kaki dan alas antislip, lalu rawat dengan menghindari kelembapan
 
-Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor aluminium](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-aluminum-checklist/), [Pemeriksaan sebelum memasang penyangga monitor bertumpuk](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-stackable-checklist/), [Pemeriksaan sebelum memasang penyangga monitor berbentuk T](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-t-shape-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor aluminium](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-aluminum-checklist/), [Pemeriksaan sebelum memasang penyangga monitor bertumpuk](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-stackable-checklist/), [Pemeriksaan sebelum memasang penyangga monitor berbentuk T](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-t-shape-checklist/), [Pemeriksaan sebelum memasang penyangga monitor tebal](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-thick-checklist/), [Pemeriksaan sebelum memasang penyangga dokumen meja](/sns-affiliate-loop/id/2026/12/12/desk-document-stand-checklist/)
 
 ## Referensi
 

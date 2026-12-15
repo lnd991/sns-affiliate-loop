@@ -38,6 +38,8 @@ After installing it, place the tablet and check the angle and stability. If it i
 - After installation, place the tablet and check the angle and stability
 - If it is prone to falling, adjust the placement
 
+Related articles: [Headset stand before you buy — checking where it hangs and how the cable runs](/sns-affiliate-loop/en/2026/12/11/headset-stand-checklist/)
+
 ## References
 
 - Consumer Affairs Agency "Fair Labeling Act and related rules": [Page](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (checked: 2026-12-11)

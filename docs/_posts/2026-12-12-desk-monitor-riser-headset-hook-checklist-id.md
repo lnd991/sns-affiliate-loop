@@ -64,6 +64,8 @@ Bandingkan total harga: harga unit ditambah ongkir, pengait, sekrup dan alat, ka
 - Kencangkan kabel dengan kelonggaran, dan pastikan sirkulasi udara di sekitar pengisi daya
 - Periksa ukuran dan harga termasuk monitor, meja, dan aksesorinya
 
+Artikel terkait: [Pemeriksaan sebelum memakai penopang monitor yang bisa menampung dudukan headset di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-headset-stand-checklist/), [Pemeriksaan sebelum meletakkan laptop di bawah penopang monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-laptop-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman untuk mendorong penerapan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)

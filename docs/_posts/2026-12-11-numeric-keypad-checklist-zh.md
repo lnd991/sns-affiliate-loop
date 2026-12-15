@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 购买后，请实际输入数字，确认按键和连接
 - 如果线缆妨碍工作，请重新考虑线缆整理方式
 
+相关文章: [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

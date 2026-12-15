@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后放入小物件，确认是否容易取出、能否放入抽屉
 - 如果难以取出，重新考虑放入的小物件范围
 
+相关文章: [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/letter-case-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

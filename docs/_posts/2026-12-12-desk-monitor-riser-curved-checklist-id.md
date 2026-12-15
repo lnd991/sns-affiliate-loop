@@ -41,6 +41,8 @@ Sebagai artikel terkait, Anda juga bisa memeriksa Pemeriksaan sebelum memasang d
 - Kapasitas beban dipertimbangkan dari total benda yang diletakkan, dan pada monitor melengkung pastikan dari depan-belakang serta kiri-kanan bahwa seluruh bidang sentuh kaki duduk di atas dudukan
 - Setelah pemasangan, pastikan kegoyahan dalam keadaan kosong, letakkan monitor dan benda kecil sedikit demi sedikit, dan jika ada pergeseran atau kemiringan, kurangi bebannya
 
+Artikel terkait: [Pemeriksaan sebelum memasang dudukan monitor dengan manajemen kabel](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-cable-management-checklist/), [Pemeriksaan sebelum memasang dudukan untuk konsol game dan perangkat](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-console-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

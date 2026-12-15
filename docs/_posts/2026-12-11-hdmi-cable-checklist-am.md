@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - ከመግጠም በኋላ የሚገናኙ መሣሪያዎችና ማሳያው መሥራት እንደሚችሉ፣ የገመዱ ርዝመት በቂ መሆኑን ያረጋግጡ
 - ርዝመቱ የማይስማማ ከሆነ የመቀመጫ ቦታውን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የDisplayPort ገመድ ከመግዛት በፊት ማረጋገጫ — የተርሚናሉን ቅርጽና ርዝመት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/displayport-cable-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

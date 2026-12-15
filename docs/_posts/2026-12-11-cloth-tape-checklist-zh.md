@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 粘贴之后，查看端头是否翘起、切口是否变斜
 - 剥离时，为避免损伤表面，以较低角度慢慢拉
 
+相关文章: [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/kraft-paper-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

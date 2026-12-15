@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - ከመትከል በኋላ መጽሐፍትን ሲያስቀምጡ ዘንበል ያለ መሆን አለመሆኑን ያረጋግጡ
 - የሚዘነብል ከሆነ የመጽሐፍትን አቀማመጥና የመትከያ ቦታውን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የመጽሐፍ መደርደሪያ ከመግዛት በፊት ማረጋገጫ — የሚያስቀምጡት መጽሐፍና ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/bookshelf-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

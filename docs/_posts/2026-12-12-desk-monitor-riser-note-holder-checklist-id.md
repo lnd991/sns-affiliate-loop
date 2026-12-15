@@ -40,6 +40,8 @@ Setelah tiba, sebelum meletakkan monitor, tekan keempat sudut dudukan untuk meli
 - Sebelum memakai, periksa dengan hasil pengukuran: dimensi penyangga, beban maksimum, pengambilan dan penyisipan, penyesuaian sudut, ukuran, dan harga
 - Ukur memo termasuk ketebalan tumpukannya, dan setelah pembelian tinjau kembali penguncian sudut, kegoyahan dudukan, dan penumpukan panas
 
+Artikel terkait: [Pemeriksaan sebelum memakai dudukan monitor yang bisa menampung baki dokumen di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-paper-tray-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang «Pedoman untuk promosi pengenalan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)
