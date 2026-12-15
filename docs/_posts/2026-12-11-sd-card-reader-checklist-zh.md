@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认是否能读取卡以及是否能连接
 - 如果无法读取，请重新确认卡的类型和连接方式
 
-相关文章: [购买外置DVD光驱前确认 — 读取的光盘与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/external-dvd-drive-checklist/), [外置HDD引入前确认 — 要保存的数据与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/external-hdd-checklist/), [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-keyboard-checklist/)
+相关文章: [购买外置DVD光驱前确认 — 读取的光盘与连接方式](/sns-affiliate-loop/2026/12/11/external-dvd-drive-checklist/), [外置HDD引入前确认 — 要保存的数据与连接方式](/sns-affiliate-loop/2026/12/11/external-hdd-checklist/), [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/)
 
 ## 参考资料
 

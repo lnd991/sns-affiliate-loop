@@ -37,7 +37,7 @@ image: /assets/img/post-393.svg
 - 试着打字，查看手指能否够到、手腕是否没有悬空
 - 不易够到时，重新审视键距
 
-相关文章: [笔记本电脑包的导入前确认 — 收纳尺寸与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-bag-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/zh-cn/2026/12/11/gadget-pouch-checklist/)
+相关文章: [笔记本电脑包的导入前确认 — 收纳尺寸与携带方式的确认](/sns-affiliate-loop/2026/12/11/laptop-bag-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/)
 
 ## 参考资料
 

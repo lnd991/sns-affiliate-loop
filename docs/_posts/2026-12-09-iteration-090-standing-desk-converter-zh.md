@@ -54,7 +54,7 @@ affiliate_advertiser: "PC WRAP"
 - 即使站立时，也要调整到手肘约呈 90 度的高度
 - 确认布线和脚边的安全，并根据身体状况使用
 
-相关文章: [远程办公设备的选定与维护 — 长期使用的思路](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-138-home-office-device-maintenance/), [办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-102-home-office-stretch/)
+相关文章: [远程办公设备的选定与维护 — 长期使用的思路](/sns-affiliate-loop/2026/12/09/iteration-138-home-office-device-maintenance/), [办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)
 
 ## 参考资料
 

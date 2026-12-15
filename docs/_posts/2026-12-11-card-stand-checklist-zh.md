@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际把卡片立起来，确认在放置的位置上是否容易看清
 - 如果不容易看清，就调整角度
 
-相关文章: [扎带的导入前确认 — 要捆扎的电缆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/), [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/letter-case-checklist/), [理线盒的导入前确认 — 装入电缆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-box-checklist/)
+相关文章: [扎带的导入前确认 — 要捆扎的电缆与放置位置的确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/), [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/2026/12/11/letter-case-checklist/), [理线盒的导入前确认 — 装入电缆与放置位置的确认](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 安装后，请确认要连接的设备和画面是否可以使用，以及线缆长度是否足够
 - 如果长度不合适，请重新考虑摆放位置
 
-相关文章: [购买 DisplayPort 线缆前确认 — 接口形状与长度](/sns-affiliate-loop/zh-cn/2026/12/11/displayport-cable-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-lock-checklist/), [USB-C 线缆导入前确认 — 长度与接口的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-cable-checklist/)
+相关文章: [购买 DisplayPort 线缆前确认 — 接口形状与长度](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/), [USB-C 线缆导入前确认 — 长度与接口的选择方法](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)
 
 ## 参考资料
 

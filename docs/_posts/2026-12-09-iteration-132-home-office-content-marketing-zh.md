@@ -52,7 +52,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 与居家环境和时间管理相整合
 - 借助信息发布，扩大在家开始的副业
 
-相关文章: [居家副业的营销 — 如何传递价值以吸引客户](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-128-home-office-marketing/), [副业发票与付款管理 — 稳定回款流程](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-134-home-office-invoicing/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-135-home-office-security-policy/)
+相关文章: [居家副业的营销 — 如何传递价值以吸引客户](/sns-affiliate-loop/2026/12/09/iteration-128-home-office-marketing/), [副业发票与付款管理 — 稳定回款流程](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/2026/12/09/iteration-135-home-office-security-policy/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际书写，确认笔芯能否不卡顿地送出、笔夹能否收好
 - 如果容易卡芯，检查笔芯粗细是否与笔身匹配
 
-相关文章: [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/zh-cn/2026/12/11/drafting-pen-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/zh-cn/2026/12/12/colored-pencil-checklist/)
+相关文章: [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/)
 
 ## 参考资料
 

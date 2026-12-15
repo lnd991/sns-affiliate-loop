@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后确认可以充电的设备与端子的组合
 - 若携带不便，请复核包中放置的位置
 
-相关文章: [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-098-home-office-headset/)
+相关文章: [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)
 
 ## 参考资料
 

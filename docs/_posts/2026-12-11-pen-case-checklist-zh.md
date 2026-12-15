@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后放入书写工具，确认是否容易取出、能否开合
 - 若不易取出，重新审视放入的书写工具范围
 
-相关文章: [笔插的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-pot-checklist/), [夹子盒的导入前确认 — 放入的夹子与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clip-case-checklist/), [抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/drawer-organizer-checklist/)
+相关文章: [笔插的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/), [夹子盒的导入前确认 — 放入的夹子与放置位置的确认](/sns-affiliate-loop/2026/12/11/clip-case-checklist/), [抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/)
 
 ## 参考资料
 

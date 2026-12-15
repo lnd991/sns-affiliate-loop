@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 涂抹并干燥后，检查文字是否透出、是否晕开
 - 如果透出，就薄薄地多层涂抹
 
-相关文章: [曲线尺购买前确认 — 贴合方式与保养](/sns-affiliate-loop/zh-cn/2026/12/11/curve-ruler-checklist/), [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/zh-cn/2026/12/11/flashcard-checklist/), [购买秒表前确认 — 计时单位与记录方式](/sns-affiliate-loop/zh-cn/2026/12/12/stopwatch-checklist/)
+相关文章: [曲线尺购买前确认 — 贴合方式与保养](/sns-affiliate-loop/2026/12/11/curve-ruler-checklist/), [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/2026/12/11/flashcard-checklist/), [购买秒表前确认 — 计时单位与记录方式](/sns-affiliate-loop/2026/12/12/stopwatch-checklist/)
 
 ## 参考资料
 

@@ -35,7 +35,7 @@ Sebelum membeli, bandingkan spesifikasi PC dan monitor dengan kabel yang sudah A
 
 Setelah tiba, sesuaikan pemilihan input monitor ke DisplayPort, pastikan kedua perangkat menyala, lalu sambungkan. Jika layar muncul, buka pengaturan resolusi dan refresh rate di OS dan lihat apakah nilai yang diinginkan dapat dipilih. Jika tidak dapat dipilih, ganti kabel atau terminal untuk mempersempit penyebabnya. Untuk terminal dengan kait pengunci, tekan kait sebelum mencabut, dan gerakkan kabel untuk memastikan gambar tidak berkedip.
 
-Artikel terkait: Pemeriksaan sebelum memilih kabel USB-C ke DisplayPort dan Pemeriksaan sebelum memilih kabel USB-C ke Mini DisplayPort juga dapat Anda periksa., [Pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/), [Pemeriksaan sebelum memilih adaptor LAN kabel USB](/sns-affiliate-loop/id/2026/12/12/ethernet-adapter-selection-checklist/)
+Artikel terkait: Pemeriksaan sebelum memilih kabel USB-C ke DisplayPort dan Pemeriksaan sebelum memilih kabel USB-C ke Mini DisplayPort juga dapat Anda periksa., [Pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/), [Pemeriksaan sebelum memilih adaptor LAN kabel USB](/sns-affiliate-loop/2026/12/12/ethernet-adapter-selection-checklist/)
 
 ## Ringkasan
 

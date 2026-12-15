@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 更换后试着书写，查看墨水是否顺畅、是否晃动
 - 不出墨时，确认笔芯是否装到底
 
-相关文章: [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/english-app-practice-habit/)
+相关文章: [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/)
 
 ## 参考资料
 

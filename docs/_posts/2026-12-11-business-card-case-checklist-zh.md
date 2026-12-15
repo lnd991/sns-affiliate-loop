@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认名片能够收纳并放入保管位置
 - 如果开合或取出困难，请重新考虑装入顺序和摆放方式
 
-相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/2026/12/11/contract-checklist/), [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/), [塑封机导入前确认 — 要塑封的文件与摆放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/laminator-checklist/), [活页夹选用前确认 — 装订文件与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)
+相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/2026/12/11/contract-checklist/), [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/), [塑封机导入前确认 — 要塑封的文件与摆放位置确认](/sns-affiliate-loop/2026/12/11/laminator-checklist/), [活页夹选用前确认 — 装订文件与尺寸确认](/sns-affiliate-loop/2026/12/11/binder-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/2026/12/11/document-case-checklist/)
 
 ## 参考资料
 

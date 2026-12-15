@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后实际夹到文件上，确认文件是否错位、是否缠绕
 - 如果容易错位，请调整张数的大致标准
 
-相关文章: [双夹的导入前确认 — 整理的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-clip-checklist/), [购买固体胶前确认 — 粘贴对象与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/glue-stick-checklist/)
+相关文章: [双夹的导入前确认 — 整理的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/), [购买固体胶前确认 — 粘贴对象与放置位置](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)
 
 ## 参考资料
 

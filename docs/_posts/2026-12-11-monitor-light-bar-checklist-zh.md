@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认手边的亮度和画面的显示情况
 - 安装位置不稳定时，请重新确认安装方法
 
-相关文章: [键盘托盘导入前确认 — 安装位置与高度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-tray-checklist/), [吸音板安装前确认 — 安装位置和尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/sound-absorption-panel-checklist/), [智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/zh-cn/2026/12/11/smart-home-device-checklist/)
+相关文章: [键盘托盘导入前确认 — 安装位置与高度的确认](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/), [吸音板安装前确认 — 安装位置和尺寸确认](/sns-affiliate-loop/2026/12/11/sound-absorption-panel-checklist/), [智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/2026/12/11/smart-home-device-checklist/)
 
 ## 参考资料
 

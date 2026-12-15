@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请确认是否能在所连接的设备上使用，以及要保存的数据能否存入
 - 如果容量不足，请重新考虑要保存的数据范围
 
-相关文章: [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-memory-checklist/)
+相关文章: [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/)
 
 ## 参考资料
 

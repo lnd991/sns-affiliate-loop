@@ -37,7 +37,7 @@ Setelah membeli, pastikan kartu dapat dipakai sesuai cakupan yang dihafal dan mu
 
 Bacaan terkait: memeriksa perlengkapan dan alur di hari ujian sertifikasi — menyiapkan semuanya sehari sebelumnya sesuai panduan ujian
 
-Artikel terkait: [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-pronunciation-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)
 
 ## Referensi
 

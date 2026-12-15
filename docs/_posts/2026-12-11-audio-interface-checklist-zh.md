@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 连接后，请查看每个输入的增益旋钮是否能让音量变化、是否能切换输出目标
 - 电源请根据供电方式，确认空闲端口或插座的位置
 
-相关文章: [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-monitor-checklist/), [充电站导入前确认 — 要充电的设备与摆放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/charging-station-checklist/), [放置式充电的导入前确认 — 摆放位置与支持设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-charger-checklist/)
+相关文章: [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/), [充电站导入前确认 — 要充电的设备与摆放位置确认](/sns-affiliate-loop/2026/12/11/charging-station-checklist/), [放置式充电的导入前确认 — 摆放位置与支持设备的确认](/sns-affiliate-loop/2026/12/11/wireless-charger-checklist/)
 
 ## 参考资料
 

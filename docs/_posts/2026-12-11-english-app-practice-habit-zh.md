@@ -38,7 +38,7 @@ affiliate_advertiser: "LanCul"
 - 练习后，记录涉及的话题和在意的表达，用于选择下次的话题
 - 练习时间请配合工作流程，重新调整到不勉强的时间段
 
-相关文章: [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/zh-cn/2026/12/11/audiobook-learning-habit/)
+相关文章: [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/)
 
 ## 参考资料
 

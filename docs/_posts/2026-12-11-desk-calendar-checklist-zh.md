@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认从放置的位置是否能看清日期和文字，以及翻页操作是否方便
 - 如果看不清楚，请调整放置位置；如果翻页方向不好用，请重新考虑朝向
 
-相关文章: [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-partition-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/zh-cn/2026/12/11/thermo-hygrometer-checklist/), [桌面镜子导入前确认 — 放置位置与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mirror-checklist/)
+相关文章: [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-partition-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/2026/12/11/thermo-hygrometer-checklist/), [桌面镜子导入前确认 — 放置位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/desk-mirror-checklist/)
 
 ## 参考资料
 

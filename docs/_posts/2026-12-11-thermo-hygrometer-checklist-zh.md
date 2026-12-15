@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请将其放在放置位置，确认显示是否可见、是否能放入放置位置
 - 如果难以看清，请调整放置位置
 
-相关文章: [桌面日历导入前确认 — 放置位置与显示确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-calendar-checklist/), [暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cup-warmer-checklist/), [小型空气净化器导入前确认 — 放置位置与保养方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/air-purifier-checklist/)
+相关文章: [桌面日历导入前确认 — 放置位置与显示确认](/sns-affiliate-loop/2026/12/11/desk-calendar-checklist/), [暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/2026/12/11/cup-warmer-checklist/), [小型空气净化器导入前确认 — 放置位置与保养方式确认](/sns-affiliate-loop/2026/12/11/air-purifier-checklist/)
 
 ## 参考资料
 

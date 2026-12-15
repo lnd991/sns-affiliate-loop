@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后查看切割痕迹是否集中在同一位置
 - 集中时，挪动作业位置
 
-相关文章: [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/), [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/zh-cn/2026/12/12/floor-cushion-checklist/), [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/), [键盘保护盖购买前确认 — 尺寸与安装方法](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-cover-checklist/)
+相关文章: [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/), [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/), [键盘保护盖购买前确认 — 尺寸与安装方法](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)
 
 ## 参考资料
 

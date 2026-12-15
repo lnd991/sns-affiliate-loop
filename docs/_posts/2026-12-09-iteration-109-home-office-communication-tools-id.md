@@ -56,7 +56,7 @@ Cara menjalankan rapat dibahas di [artikel rapat online](/sns-affiliate-loop/id/
 - Tentukan proses yang bermasalah lebih dulu, lalu uji dalam skala kecil
 - Tentukan aturan sarana komunikasi dan tinjau dalam setengah sampai satu tahun
 
-Artikel terkait: [Cara memilih BGM dan white noise untuk fokus saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/focus-bgm-white-noise/)
+Artikel terkait: [Cara memilih BGM dan white noise untuk fokus saat bekerja dari rumah](/sns-affiliate-loop/2026/12/12/focus-bgm-white-noise/)
 
 ## Referensi
 

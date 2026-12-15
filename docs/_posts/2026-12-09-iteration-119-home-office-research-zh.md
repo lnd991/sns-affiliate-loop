@@ -46,7 +46,7 @@ affiliate_advertiser: "CJ School"
 - 通过持续调查和学习，应对市场变化
 - 结合在家环境（[人体工学配件](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)、“在家工作的专注力”）和时间管理（[在家工作的工作与生活平衡](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)、“在家开始副业”）一起执行
 
-相关文章: [远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)
+相关文章: [远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)
 
 ## 参考资料
 

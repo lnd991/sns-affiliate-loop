@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认是否能粘贴到目标设备的屏幕上
 - 如果需要重新粘贴，请复核粘贴方法的步骤
 
-相关文章: [麦克风支架导入前的确认 — 安装位置与兼容麦克风的指引确认](/sns-affiliate-loop/zh-cn/2026/12/11/microphone-arm-checklist/), [引入移动电源前确认 — 容量与端子的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-battery-checklist/)
+相关文章: [麦克风支架导入前的确认 — 安装位置与兼容麦克风的指引确认](/sns-affiliate-loop/2026/12/11/microphone-arm-checklist/), [引入移动电源前确认 — 容量与端子的选择方法](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)
 
 ## 参考资料
 

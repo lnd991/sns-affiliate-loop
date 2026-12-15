@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认是否能实际吸到想要打扫的场所
 - 如果不容易取出，请调整放置位置，并重新考虑收纳位置
 
-相关文章: [引入笔筒前的确认事项 — 存放物品与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)
+相关文章: [引入笔筒前的确认事项 — 存放物品与尺寸的确认](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)
 
 ## 参考资料
 

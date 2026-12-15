@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 安装之后，查看理线槽是否沿着桌面稳固
 - 在灰尘堆积之前，拆下理线槽擦拭内部，并重新检查要穿过的电缆
 
-相关文章: [电缆固定架导入前确认 — 要固定的电缆与位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-holder-checklist/)
+相关文章: [电缆固定架导入前确认 — 要固定的电缆与位置确认](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)
 
 ## 参考资料
 

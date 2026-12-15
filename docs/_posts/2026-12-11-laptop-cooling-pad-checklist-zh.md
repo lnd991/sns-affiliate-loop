@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认排气口没有被堵住
 - 如果晃动，请调整摆放位置
 
-相关文章: [笔记本电脑的导入前确认 — 使用用途与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-checklist/)
+相关文章: [笔记本电脑的导入前确认 — 使用用途与携带方式的确认](/sns-affiliate-loop/2026/12/11/laptop-checklist/)
 
 ## 参考资料
 

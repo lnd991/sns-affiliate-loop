@@ -42,7 +42,7 @@ JP域名的注册是通过指定注册商进行的机制。关于注册信息的
 - 注册时确认注册者信息的公开范围、联系邮箱、支付方式和注册期间
 - 记录续期期限进行管理，注册信息变更时迅速办理手续
 
-相关文章: [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/inquiry-form-checklist/), [在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-118-home-office-side-business/)
+相关文章: [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/2026/12/11/inquiry-form-checklist/), [在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认放置位置的周围是否不会沾上水滴
 - 如果保养频率不适合业务，请重新考虑放置位置或使用方法
 
-相关文章: [购买桌面取暖器前确认 — 放置位置与电源](/sns-affiliate-loop/zh-cn/2026/12/11/desk-heater-checklist/), [平板支架导入前确认 — 大小与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-stand-checklist/), [桌面垃圾桶引入前确认 — 尺寸与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/desk-trash-bin-checklist/)
+相关文章: [购买桌面取暖器前确认 — 放置位置与电源](/sns-affiliate-loop/2026/12/11/desk-heater-checklist/), [平板支架导入前确认 — 大小与放置位置的确认](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/), [桌面垃圾桶引入前确认 — 尺寸与放置位置](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/)
 
 ## 参考资料
 

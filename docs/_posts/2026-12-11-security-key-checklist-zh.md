@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请连接到服务，确认验证步骤能否推进
 - 如果无法连接，请重新考虑支持的服务和连接方法
 
-相关文章: [桌垫与腕托 — 支撑手腕的工具选购方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)
+相关文章: [桌垫与腕托 — 支撑手腕的工具选购方法](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)
 
 ## 参考资料
 

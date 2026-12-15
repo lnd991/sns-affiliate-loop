@@ -46,7 +46,7 @@ affiliate_advertiser: "インク革命.com"
 - 选择墨水时确认兼容机型、价格显示、运费条件、保修与退货条件
 - 墨水余量显示只作参考，在重要打印前确认余量并准备备用
 
-相关文章: [在家办公的笔记本电脑与台式电脑 — 按用途的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-078-home-office-pc-choice/), [居家办公的时间管理 — 一天的安排与保持专注](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/), [居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)
+相关文章: [在家办公的笔记本电脑与台式电脑 — 按用途的选择方法](/sns-affiliate-loop/2026/12/09/iteration-078-home-office-pc-choice/), [居家办公的时间管理 — 一天的安排与保持专注](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/), [居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)
 
 ## 参考资料
 

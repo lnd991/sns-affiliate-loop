@@ -47,7 +47,7 @@ image: /assets/img/post-589.svg
 - По нерешённым пунктам спросите до начала работы и оставьте договорённости в одном документе
 - После заключения храните копию и записи об изменениях, сверяйте счёт с поступлением оплаты
 
-Похожие статьи: [Чек-лист перед превращением бухгалтерских записей фрилансера в привычку](/sns-affiliate-loop/ru/2026/12/12/freelance-bookkeeping-routine-checklist/), [Чек-лист перед началом работы с сопровождением смет](/sns-affiliate-loop/ru/2026/12/12/estimate-followup-checklist/), [Чек-лист перед отправкой сметы с отображением налога](/sns-affiliate-loop/ru/2026/12/12/estimate-tax-display-checklist/)
+Похожие статьи: [Чек-лист перед превращением бухгалтерских записей фрилансера в привычку](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/), [Чек-лист перед началом работы с сопровождением смет](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/), [Чек-лист перед отправкой сметы с отображением налога](/sns-affiliate-loop/2026/12/12/estimate-tax-display-checklist/)
 
 ## Источники
 

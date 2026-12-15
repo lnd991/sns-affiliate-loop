@@ -35,7 +35,7 @@ Setelah selesai ditulis, mintalah orang yang belum pernah melakukan pekerjaan it
 - Setelah selesai ditulis, mintalah orang yang tidak mengenal pekerjaan itu membacanya dan pastikan tidak ada yang terlewat atau urutan yang melompat
 - Sebelum dibagikan, tinjau apakah penanggung jawab pembaruan dan cara menunjukkan versi terbaru sudah jelas dari isi dokumen
 
-Artikel terkait: [Pengaturan penyortiran email kerja — dari desain folder hingga urutan aturan](/sns-affiliate-loop/id/2026/12/12/email-filter-rules/)
+Artikel terkait: [Pengaturan penyortiran email kerja — dari desain folder hingga urutan aturan](/sns-affiliate-loop/2026/12/12/email-filter-rules/)
 
 ## Referensi
 

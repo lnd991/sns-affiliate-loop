@@ -53,7 +53,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 与居家环境和时间管理相结合
 - 构建信赖关系，维持长期关系
 
-相关文章: [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-136-home-office-motivation/), [居家办公的专注力 — 避免多任务、营造专注环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-117-home-office-focus/), [居家办公的工作与生活平衡 — 区分工作和家庭时间](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/)
+相关文章: [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/2026/12/09/iteration-136-home-office-motivation/), [居家办公的专注力 — 避免多任务、营造专注环境](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/), [居家办公的工作与生活平衡 — 区分工作和家庭时间](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)
 
 ## 参考资料
 

@@ -37,7 +37,7 @@ image: /assets/img/post-422.svg
 - ከለጠፉ በኋላ የጫፉን መነሳትና የተቆረጠውን ጫፍ መዘንበል ይመልከቱ
 - ሲያነሱ ገጽታው እንዳይጎዳ ቀስ ብለው በዝቅተኛ ማዕዘን ይጎትቱ
 
-ተዛማጅ ጽሑፎች: [የክራፍት ወረቀት ከመግዛት በፊት ማረጋገጫ — የሚጠቀለል ነገርና የመቁረጫ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/kraft-paper-checklist/), [የመቁረጫ ምንጣፍ ከመግዛት በፊት ማረጋገጫ — ሚዛንና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cutting-mat-checklist/), [ኮርክ ቦርድ ከመግዛት በፊት ማረጋገጫ — የሚለጠፉ ነገሮችና የገጽታ እንክብካቤ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cork-board-checklist/), [የነጭ ሰሌዳ ማጥፊያ ከመግዛት በፊት ማረጋገጫ — የሚጠፋው ገጽታና የእንክብካቤ ዘዴ](/sns-affiliate-loop/am/2026/12/11/whiteboard-eraser-checklist/)
+ተዛማጅ ጽሑፎች: [የክራፍት ወረቀት ከመግዛት በፊት ማረጋገጫ — የሚጠቀለል ነገርና የመቁረጫ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/kraft-paper-checklist/), [የመቁረጫ ምንጣፍ ከመግዛት በፊት ማረጋገጫ — ሚዛንና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cutting-mat-checklist/), [ኮርክ ቦርድ ከመግዛት በፊት ማረጋገጫ — የሚለጠፉ ነገሮችና የገጽታ እንክብካቤ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cork-board-checklist/), [የነጭ ሰሌዳ ማጥፊያ ከመግዛት በፊት ማረጋገጫ — የሚጠፋው ገጽታና የእንክብካቤ ዘዴ](/sns-affiliate-loop/2026/12/11/whiteboard-eraser-checklist/)
 
 ## ምንጮች
 

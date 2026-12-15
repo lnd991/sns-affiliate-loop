@@ -46,7 +46,7 @@ affiliate_advertiser: "Rakpo"
 - 文案应根据与对方的关系区分用语，选择易读的设计
 - 数量、费用的构成、交期、是否包含收件人印刷，应在申请前于官方指南中确认
 
-相关文章: [视频制作委托流程 — 目的与素材准备、确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/video-production-ordering-checklist/), [副业主页的租赁服务器 — 签约前确认流程](/sns-affiliate-loop/zh-cn/2026/12/11/rental-server-contract-checklist/)
+相关文章: [视频制作委托流程 — 目的与素材准备、确认事项](/sns-affiliate-loop/2026/12/11/video-production-ordering-checklist/), [副业主页的租赁服务器 — 签约前确认流程](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)
 
 ## 参考资料
 

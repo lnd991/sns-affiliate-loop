@@ -38,7 +38,7 @@ affiliate_advertiser: "秒速FAX Plus"
 - 设置后，通过测试发送和接收确认内容是否以可读状态送达
 - 接收数据请决定保存场所和保存期限并进行整理
 
-相关文章: [在线印刷的下单步骤 — 原稿数据的准备与确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/online-printing-checklist/), [AI 文章创作工具的确认步骤 — 草稿的出处确认与事实核查](/sns-affiliate-loop/zh-cn/2026/12/11/ai-article-writing-checklist/)
+相关文章: [在线印刷的下单步骤 — 原稿数据的准备与确认事项](/sns-affiliate-loop/2026/12/11/online-printing-checklist/), [AI 文章创作工具的确认步骤 — 草稿的出处确认与事实核查](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)
 
 ## 参考资料
 

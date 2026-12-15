@@ -51,7 +51,7 @@ affiliate_advertiser: "楽天市場"
 - 若发现异常，要事先决定各项目的下一步处理，例如重新连接、切换连接等
 - 将每天确认的项目和每周确认一次就够的项目分开，并将清单固定放在一目了然的位置
 
-相关文章: [居家办公的客户应对 — 维护信任的联系与记录](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)
+相关文章: [居家办公的客户应对 — 维护信任的联系与记录](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)
 
 ## 参考资料
 

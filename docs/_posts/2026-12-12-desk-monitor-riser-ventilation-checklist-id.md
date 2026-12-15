@@ -56,7 +56,7 @@ Bandingkan total harga barang ditambah ongkos kirim, pajak, aksesori, kabel ekst
 - Ketinggian: pilih dalam rentang tepi atas layar setinggi mata atau lebih rendah
 - Harga: bandingkan total termasuk ongkos kirim dan ketentuan pengembalian
 
-Artikel terkait: [Merapikan notifikasi untuk menjaga waktu fokus](/sns-affiliate-loop/id/2026/12/12/focus-notifications/)
+Artikel terkait: [Merapikan notifikasi untuk menjaga waktu fokus](/sns-affiliate-loop/2026/12/12/focus-notifications/)
 
 ## Referensi
 

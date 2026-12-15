@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认放置位置和连接设备
 - 如果有连不上的设备，请调整放置位置和台数
 
-相关文章: [移动Wi-Fi路由器引入前确认 — 合同内容与使用场所](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-wifi-router-checklist/), [引入交换机前确认 — 确认连接设备与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/switching-hub-checklist/), [LAN测试仪引入前确认 — 确认要检查的线缆与连接方法](/sns-affiliate-loop/zh-cn/2026/12/11/lan-tester-checklist/)
+相关文章: [移动Wi-Fi路由器引入前确认 — 合同内容与使用场所](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/), [引入交换机前确认 — 确认连接设备与摆放位置](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/), [LAN测试仪引入前确认 — 确认要检查的线缆与连接方法](/sns-affiliate-loop/2026/12/11/lan-tester-checklist/)
 
 ## 参考资料
 

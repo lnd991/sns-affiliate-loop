@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请放置资料并确认角度和稳定性
 - 如果容易倒下，请调整放置位置
 
-相关文章: [导入文件架前确认 — 要放置的文件与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)
+相关文章: [导入文件架前确认 — 要放置的文件与大小的确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)
 
 ## 参考资料
 
