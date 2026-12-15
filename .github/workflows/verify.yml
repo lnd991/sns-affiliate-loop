@@ -32,6 +32,9 @@ jobs:
       - name: Check published posts
         run: node scripts/check-posts.js
 
+      - name: Check hero images (existence, uniqueness, title text)
+        run: node scripts/check-hero-consistency.js
+
       - name: Check translation groups
         run: node scripts/check-translations.js
 
