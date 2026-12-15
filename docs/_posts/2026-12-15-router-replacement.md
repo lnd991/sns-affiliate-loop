@@ -65,6 +65,8 @@ image: /assets/img/post-52099.svg
 - SSID・接続情報・固定IP・ポート開放などは交換前に控える
 - 新機器が安定するまで旧機器を残し、交換後は端末ごとに確認する
 
+あわせて読みたい: [モバイルルーターの機器を買い替える前に — 契約・バッテリー・設定の引き継ぎを確認する](/sns-affiliate-loop/2026/12/15/mobile-router-replacement/)
+
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

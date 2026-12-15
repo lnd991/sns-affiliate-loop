@@ -62,6 +62,8 @@ image: /assets/img/post-55012.svg
 
 回線選びの基本は[自宅のインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、宅内ネットワーク全体の見直しは[自宅オフィスのネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
+あわせて読みたい: [スマホのデータ通信量を確認するとき — 端末の表示とアプリ別内訳から見る](/sns-affiliate-loop/2026/12/15/mobile-data-usage-check/)
+
 ## 参考資料
 
 - 総務省「電気通信消費者情報コーナー｜消費者保護ルール」: [ページ](https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/shohi.htm) (確認日: 2026-12-15)

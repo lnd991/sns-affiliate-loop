@@ -77,6 +77,8 @@ image: /assets/img/post-52128.svg
 - 候補は無料の教材で1〜2週間試し、確認項目を満たすものだけ買う
 - 1か月後に日数・できたこと・詰まりの3点で見直し、必要なら方向を変える
 
+あわせて読みたい: [資格試験の教材の選び方 — 公式情報から逆算して絞る](/sns-affiliate-loop/2026/12/15/exam-materials/)
+
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)
