@@ -1,0 +1,256 @@
+# ブログ記事 → YouTube動画 制作・公開RUNBOOK
+
+最終更新: 2026-12-15
+対象: Loop Blog（`C:\Users\chi\Downloads\loop`）の記事を題材に、OpenMontage（Remotion/Piper）で動画を作り、YouTube Data APIで公開する一連の手順。
+費用: **完全無料**（ローカルTTS・Remotion・QR生成・YouTube API。課金APIキーは使わない）
+
+---
+
+## 1. 全体フロー
+
+```
+ブログ記事を選ぶ（docs/_posts の日本語記事）
+  → 台本化（セグメント単位の日本語原稿）
+  → Piper TTSでシーンごとに音声合成 → 尺を実測してカット割りを自動設計
+  → Remotion props (JSON) + 生成背景画像 + プレゼンターキャラ(口パク擬似同期)
+  → レンダリング (render_demo.py) → ffprobe/フレーム抽出で検証
+  → PRエンドカード（開示 + 記事URL + QRコード）を末尾に追加
+  → 概要欄文面を生成（広告適用ルール §7）
+  → YouTube Data APIでアップロード（非公開→処理完了→公開）
+  → YouTube Studioで「有料プロモーション」申告（手作業・API不可）
+  → 固定コメントで記事URLをクリック可能にする
+```
+
+## 2. 保存場所のルール（重要）
+
+| 場所 | 中身 | 寿命 |
+|---|---|---|
+| `C:\Users\chi\Downloads\blog-videos\` | 最終動画・制作スクリプト保全コピー・アップロード用スクリプト・このRUNBOOK | 永続 |
+| `C:\Users\chi\Downloads\blog-videos\scripts\` | 制作スクリプトの保全コピー（§5参照） | 永続 |
+| `C:\Users\chi\Downloads\blog-videos\youtube-upload\` | アップローダー、`build_description.py`、サムネイル、生成メタデータ | 永続 |
+| `~/.config/openmontage-youtube\` | `client_secrets.json`（OAuth設定）、`token.json`（認証トークン） | 永続。**絶対にチャットやGitに載せない・共有しない** |
+| `R:\Temp\opencode\OpenMontage\` | OpenMontageクローン、`.venv`、`node_modules`、作業プロジェクト | **シャットダウンで消える**。消えたら §4 から再構築 |
+
+入り口の成果物（2026-12-15時点）:
+- 公開済み: `https://youtu.be/nnu75w-oaqs`（外付けSSD 80秒・キャラ版）
+  - ローカル原本: `blog-videos\external-ssd-checklist-character.mp4`（PRエンドカード・口パク同期・キャラ拡大版）
+- 5分版（制作中）: `external-ssd-longform`（約4分47秒・28シーン）— アップロード前に `projects\blog-videos\external-ssd-longform\renders\final.mp4` の存在を確認すること
+
+---
+
+## 3. 前提ツール
+
+- Python 3.12（uv管理。3.10以上。3.15等の最新でも可だが依存のwheel都合で3.12推奨）
+- Node.js 22.23.4+ / 24.22.1+ / 26.12.1+ のいずれか（`.node-version` = 22.23.4、実際に使用したのは26.12.1）
+- FFmpeg / ffprobe
+- Googleアカウント（チャンネル「AIマネー史」`UCkozCGxJ4StE4i7aso8ua-Q` の所有者）
+
+## 4. 初期セットアップ（OpenMontage側、Rドライブ消失後の再構築も兼用）
+
+```powershell
+git clone --depth 1 https://github.com/OpenMontageInc/OpenMontage.git R:\Temp\opencode\OpenMontage
+cd R:\Temp\opencode\OpenMontage
+uv venv --python 3.12 .venv
+uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "piper-tts[ja]" qrcode google-api-python-client google-auth-oauthlib google-auth-httplib2
+```
+
+- `piper-tts[ja]` が必須。無いと日本語ボイスで `ModuleNotFoundError: pyopenjtalk` になる（Sudachi辞書も入る）
+- Remotion依存は初回レンダリング時に `render_demo.py` が自動で `npm install` する。Windowsで `npm install` が `ERR_INVALID_ARG_TYPE` になったら `npx --yes npm install` を試す
+- 日本語ボイス取得（約77MB。配置先は `~/.piper/models`）:
+
+```powershell
+.\.venv\Scripts\python.exe -m piper.download_voices --download-dir "$HOME\.piper\models" ja_JP-hi_fi_captain-medium
+```
+
+  - 日本語ボイスはこの1種類のみ（Piper公式カタログで確認）。`ja_JP-lessac-medium` は存在せず404になる
+
+検証コマンド: `.\.venv\Scripts\python.exe -c "from tools.tool_registry import registry; print(len(registry.discover()))"` → 166ツール登録されれば正常。
+
+## 5. 動画制作手順
+
+### 5.1 本体スクリプト（保全コピーは `blog-videos\scripts\`）
+
+| スクリプト | 用途 |
+|---|---|
+| `make_videos.py` | 複数本の原稿→音声合成→タイミング算出→props生成 |
+| `build_character_one.py` | キャラ＋口パク版＋背景生成（80秒版の実績あり） |
+| `build_pr_one.py` | PRエンドカード（URL/QR/開示）追加 |
+| `build_longform.py` | 5分版フル制作（28シーン） |
+| `verify*.py` | フレーム抽出・口パク検証（音量大/小フレーム比較） |
+
+### 5.2 台本の作り方
+
+- 1セグメント＝1シーン。日本語は `length_scale=0.88` で **約5.5文字/秒**（間含む）
+  - 目安: 60秒 ≈ 330字、5分 ≈ 1,650字
+- 題材記事の本文・まとめ節を忠実に要約し、具体名詞・数値は記事のものを使う（捏造しない）
+- 長尺版で深掘りする場合は一般知識の範囲で補足し、断定しすぎない表現にする
+
+### 5.3 音声合成
+
+- リポジトリの `tools/audio/piper_tts.py`（`PiperTTS`）をPythonから呼ぶ
+- `model="ja_JP-hi_fi_captain-medium"`, `length_scale=0.88`
+- Windowsでは `piper` コマンドがPATHにある必要があるため、実行前に `.venv\Scripts` をPATH先頭へ
+- 各セグメントのWAV尺を実測し、0.5秒の無音を挟んで連結。カットの開始/終了時刻はこの実測値から自動決定する（ズレ防止）
+
+### 5.4 映像（Remotion）
+
+- 方式: 同梱コンポジション `Explainer` に自作props JSONを流す（`render_demo.py <slug>` が `remotion-composer/public/demo-props/<slug>.json` をレンダリング）
+- シーン種別: `hero_title` / `callout` / `comparison` / `stat_card` / `bar_chart` / `text_card` / `pr_endcard`
+- 背景: PILでシーンごとに生成（斜めグラデーション＋円のぼかし＋波＋ドット柄）。`backgroundImage` + `backgroundOverlay: 0.32–0.4` で敷く。単色の使い回しをしない
+- 日本語フォント: 同梱フォントはLatinのみだが、Chromeのフォールバックで日本語は正常描画される（フレーム抽出で毎回確認）
+
+### 5.5 プレゼンターキャラ（口パク擬似同期）
+
+- 実装: `remotion-composer/src/components/PresenterMascot.tsx`（SVGロボット）。揺れ・瞬き・指し棒＋吹き出しラベル付き
+- 口の開き具合: **ナレーションWAVのフレーム毎RMS音量**（30fps、平滑化、正規化）を `envelope` としてpropsに渡し、無音区間では口が閉じる
+  - 検証方法: 音量最大フレームと最小フレームを抽出して口の開きを目視比較（`verify_lipsync.py`）
+- サイズ: `scale` 指定（ヒーロー・統計・テキストシーン1.38、それ以外1.18）
+- 非表示シーン: `comparison` と `bar_chart` と `pr_endcard`（カード/QRを隠さないため）
+- 音素単位のリップシンクではない（音量連動のみ）。その旨は視聴者に見える範囲では問題なし
+
+### 5.6 PRエンドカード（広告＋URL導線）
+
+- 実装: `remotion-composer/src/components/PrEndCard.tsx`（`pr_endcard` シーン）
+- 内容: 「PR・広告」バッジ、タイトル、**記事URL（画面表示）**、**QRコード画像**、下部に開示文
+- QR生成: Python `qrcode` ライブラリで記事URLからローカル生成し `remotion-composer/public/qr/` に配置
+- 音声でも「広告のお知らせです」と読み上げるセグメントを末尾に置く
+- 画面に焼いたURL/QRはクリックできない（QRはスマホ読み取り用）。クリック可能な導線は §9 の固定コメント＋概要欄
+
+### 5.7 レンダリングと検証
+
+```powershell
+py -3.15 render_demo.py <slug>   # または .venv の python（標準ライブラリのみ使用）
+```
+
+検証チェックリスト:
+- `ffprobe` で映像/音声ストリーム・尺・サイズを確認
+- 複数時刻でフレーム抽出し、文字化け・レイアウト崩れ・キャラ被りを確認
+- `ffmpeg -af volumedetect` で音量（目安: 平均 -16dB前後、最大 -3dB程度で無音・クリッピングなし）
+
+成果物は `projects/demos/renders/<slug>.mp4` に出るので、プロジェクト側 `renders/final.mp4` と永続側 `Downloads\blog-videos\` へコピーする。
+
+---
+
+## 6. YouTubeアップロード（Data API・コマンド1つ）
+
+### 6.1 初回セットアップ（1回だけ・ユーザー作業）
+
+1. Google Cloud Consoleでプロジェクト作成（例: `openmontage-youtube`）
+2. **YouTube Data API v3** を有効化
+3. OAuth同意画面を作成（External）。**公開ステータス「テスト中」の間はテストユーザーのみ許可される**ため、同意画面の「テストユーザー」に、許可時に使うGoogleアカウントを**明示的に追加**する（プロジェクト所有者でも自動では含まれない）
+4. 認証情報 → OAuthクライアントID（デスクトップアプリ）を作成しJSONをダウンロード
+5. 保存先: `~/.config/openmontage-youtube/client_secrets.json`
+   - ダウンロード時のファイル名（`client_secret_....json`）のまま渡された場合は `client_secrets.json` にリネームする
+   - **中身はチャットに貼らない・Gitに入れない**
+
+### 6.2 アップローダー
+
+`blog-videos\youtube-upload\upload_to_youtube.py`（本体はOpenMontage側 `scripts/upload_to_youtube.py`、保全コピーと同期させること）
+
+- 方式: 公式サンプル（`google-api-python-client` + `google-auth-oauthlib`、レジューム＆リトライ）を土台に拡張
+- 必須スコープ: `https://www.googleapis.com/auth/youtube`（管理用）
+  - `youtube.upload` のみだと `channels.list` 等が403（insufficient scopes）になるため使用しない
+- 認証: 初回はブラウザ同意 → `token.json` をクライアントシークレットと同じフォルダにキャッシュ。以後はアクセストークン（1時間）を自動リフレッシュし、画面は出ない
+- スコープ互換チェック: `token.json` の `scopes`（リスト形式）を判定する（旧 `scope` 文字列形式との混同で毎回再認証になるバグを修正済み）
+- テストモードの注意: リフレッシュトークンは7日で失効する。恒常運用では同意画面を「本番環境に公開」に切り替えると失効しなくなる（パスワード変更・取り消し・6か月未使用時は別途失効）
+- 【2026-12-15 切替済み】公開ステータスは「本番環境」に切替完了。実施内容: データアクセスへ `auth/youtube`（機密スコープ）を登録、ブランディングへブログのホームページ／プライバシーページURLを設定し、承認済みドメイン `lnd991.github.io` を追加（既存のSearch Console確認済みプロパティで受理）、「アプリを公開」で公開。切替後に旧トークンを削除して本番発行トークンを取り直し済み（チャンネル照合成功）。機密スコープの未検証上限（100人）には該当するが所有者個人利用では問題なし。一般公開ユーザー向けの検証申請は別途必要（未実施）
+
+### 6.3 実行例（PowerShell）
+
+```powershell
+$desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-ssd-longform-description.txt" -Raw
+.\.venv\Scripts\python.exe scripts\upload_to_youtube.py `
+  --file "C:\Users\chi\Downloads\blog-videos\blog-videos\external-ssd-longform.mp4" `
+  --title "外付けSSDの導入前確認を詳しく解説｜接続端子と保存範囲" `
+  --description $desc `
+  --keywords "外付けSSD,SSD,導入前確認,接続端子,容量,バックアップ,ガジェット" `
+  --category 28 --privacy-status private --publish-after-upload `
+  --channel-id UCkozCGxJ4StE4i7aso8ua-Q `
+  --thumbnail "C:\Users\chi\Downloads\blog-videos\youtube-upload\ssd-thumbnail.jpg"
+```
+
+- `--dry-run` で認証なしにリクエスト内容だけ確認できる
+- `--export-dir` を渡すと export_bundle の `metadata/metadata.json` + `video/output.mp4` を自動で読む
+- `--publish-after-upload`: 非公開で上げて処理完了をポーリングし、完了後に公開へ切り替える（推奨フロー）
+- `--channel-id`: 認証後に `channels.list(mine)` でチャンネルIDを照合し、別チャンネルならアップロード前に停止する
+- クォータ（公式ドキュメント確認時点）: `videos.insert` は専用枠で1日100回（コスト1/回）。サムネイル設定は別枠10,000ユニット/日側でコスト50
+
+### 6.4 公開後の必須手作業
+
+- **有料プロモーション申告**: APIからは設定できない。Studio → コンテンツ → 動画 → 詳細（Show more）→ 有料プロモーション「はい」
+  - PRエンドカードやアフィリエイトを含む動画は申告対象。概要欄冒頭の【広告・PR】開示とセットで行う
+
+---
+
+## 7. 広告の適用ルール（ブログと同_logic）
+
+ブログ側（`docs/_layouts/post.html`）と揃える:
+
+1. 記事に固有 `affiliate_link` がある → 動画の概要欄にその直接リンクを掲載する（開示付き）
+   - Amazonの場合は開示文「※Amazonアソシエイトとして、適格販売により収入を得ています。表示価格や在庫は変動する場合があります。」を併記
+2. 無い場合 → カテゴリ別スポンサー（A8）を概要欄末尾に掲載する
+   - desk=オフィスコム / device=PC WRAP / network=フレッツ光 / learn=CJ School / business=EasyFactor
+3. 動画内のPRエンドカードは常に「記事URL＋QR＋開示文」（記事ページ自体がブログ側の広告表示として完結する形を維持）
+
+実装:
+- `blog-videos\youtube-upload\build_description.py` … 記事front matter＋（任意で）尺メタから概要欄文面（チャプター付き）を生成
+- `blog-videos\youtube-upload\update_published_description.py` … 公開済み動画の概要欄へ後から直接リンクを追加（取得→挿入→更新→再取得で検証）
+
+適用可否の線引き:
+- ✅ 可: 概要欄・固定コメントへのアフィリエイト/スポンサーリンク（開示付き）、自作PRエンドカードでの紹介（バナー画像をカードの一部として静止表示する場合は案件条件を確認）
+- ❌ 不可: 他社CM動画の焼き込み（プリロール等のブロードキャスト広告の埋め込みは規約違反）、AdSense/AdMax等の表示広告ユニットの転用（ウェブページ配信専用のため）
+- ⚠️ 注意: A8案件ごとに動画・SNSプロモーション禁止の条件がある場合がある。直接リンクを入れる場合は案件条件を確認し、迷う場合は記事URL経由（QR/固定コメント）に留める
+
+---
+
+## 8. クリック可能な導線の現実解
+
+- 動画に焼いたURL/QRはクリックできない（QRはスマホ読み取り用21）
+- 外部URLへの情報カード（画面右上の i）は **YouTubeパートナープログラム参加者限定**（Studioでボタン無効＋理由ツールチップを確認済み）
+  - 本格参加の条件: 登録者1,000人 ＋ 過去12か月4,000時間（または90日Shorts1,000万回）＋審査。500人枠は早期アクセス（限定機能先行）で、リンクカードや広告収益の対象ではない
+- 現実解（実施済み）:
+  1. 概要欄の冒頭に記事URLと直接アフィリエイトリンク
+  2. **固定コメント**に記事URL（自動でクリック可能なリンクになる）
+  3. 動画内QRコード（スマホ向け）
+
+### 固定コメントの付け方（APIは権限不足で使えないためブラウザ操作）
+
+- コメント投稿API（`commentThreads.insert`）は `youtube.force-ssl` スコープが必要で、管理スコープだけでは403になる
+- 代替: LoopSiteブラウザ（実ブラウザ接続）で視聴ページを開き、コメント欄に投稿 → コメントの「その他の操作」→「固定」→ 確認ダイアログで固定
+- 固定されると「@チャンネルさんによって固定されています」と表示されることをスクリーンショットで確認する
+
+---
+
+## 9. トラブルシューティング
+
+| 症状 | 原因と対処 |
+|---|---|
+| OAuthで403 `access_denied` / 「テストユーザーとして承認されたユーザーのみ」 | 同意画面のテストユーザーに未登録。Cloud Console → OAuth同意画面 → テストユーザー追加に、許可に使うGoogleアカウントを登録する |
+| APIで403 `insufficient authentication scopes` | スコープ不足。`youtube.upload` では `channels.list`/`videos.update` 等が使えないため管理スコープ `auth/youtube` を使う。旧トークンが残っている場合は `token.json` の `scopes` を確認し、必要なら削除して再同意 |
+| 実行のたびに許可URLが出る | トークンのスコープ判定バグ（`scopes` リスト vs `scope` 文字列）を修正済み。直った版を使うこと。再同意が繰り返される場合はテストモードの7日失効を疑う |
+| チャンネル照合で停止した | 認証したアカウント/チャンネルが想定と違う。`token.json` を削除し、正しいアカウントで許可し直す |
+| Piperで日本語が `pyopenjtalk` エラー | `piper-tts[ja]` 未導入。追加する（§4） |
+| `ja_JP-lessac-medium` が404 | その名前のボイスは存在しない。正しくは `ja_JP-hi_fi_captain-medium` |
+| `npm install` が `ERR_INVALID_ARG_TYPE` | `npx --yes npm install` を試す（README記載） |
+| レンダリングが重い/長い | 5分版は約8,600フレーム。バックグラウンド実行して完了通知を待つ（ポーリングしない） |
+| Rドライブの環境が消えた | §4で再構築。成果物とスクリプト保全コピーは永続側にあるため、制作は継続可能 |
+
+---
+
+## 10. 公開実績と現在地（2026-12-15）
+
+- 公開済み1本目: 外付けSSD 80秒・キャラ版
+  - https://youtu.be/nnu75w-oaqs （AIマネー史 / 公開 / 埋め込み可 / サムネイル設定済み）
+  - 概要欄に記事URL＋Amazon直接リンク＋開示を適用済み。固定コメントで記事URLをクリック可能化済み
+  - 残作業: Studioでの有料プロモーション申告（未実施なら実施すること）
+- 制作中: 外付けSSD 5分版（`external-ssd-longform`、28シーン・約4分47秒・概要欄文面とチャプター生成済み）
+- 次の展開案: 柱記事の5分版を数本 → 同じ台本の縦型ショート版（45〜60秒）で集客、という二段構成
+
+---
+
+## 11. セキュリティ注意
+
+- `client_secrets.json` / `token.json` は認証情報。チャット・Git・共有フォルダに載せない
+- 動画・概要欄・サムネイルに認証情報を出さない
+- アップロード前に対象チャンネルIDを必ず照合する（誤チャンネル投稿防止）
+- 公開前に必ず非公開（private）で上げ、処理完了とメタデータを確認してから公開する
