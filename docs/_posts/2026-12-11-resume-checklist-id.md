@@ -35,7 +35,7 @@ Setelah selesai menulis, tinjau kembali tanggal dan nama, serta pastikan foto ti
 - Setelah selesai menulis, pastikan tanggal, nama, dan penempelan foto
 - Jika kolomnya kurang, periksa ketentuan untuk merangkumnya di lembar terpisah
 
-Artikel terkait: [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/)
+Artikel terkait: [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/), [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-bookkeeping-routine-checklist/)
 
 ## Referensi
 

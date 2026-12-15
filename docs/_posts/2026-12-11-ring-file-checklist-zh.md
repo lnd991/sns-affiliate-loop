@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后开合查看环是否顺畅移动
 - 如果孔开始撕裂，就先贴上加固贴，再重新装订
 
-相关文章: [附函的导入前确认 — 随附物与收件人的确认](/sns-affiliate-loop/2026/12/11/cover-letter-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/), [透明文件夹的导入前确认 — 装入文档与取出方式的确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), [悬挂文件夹的导入前确认 — 标签位置与抽屉的组合](/sns-affiliate-loop/2026/12/11/hanging-file-checklist/), [附函的导入前确认 — 随附物与收件人的确认](/sns-affiliate-loop/2026/12/11/cover-letter-checklist/), [透明文件夹的导入前确认 — 装入文档与取出方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/hole-punch-checklist/), [悬挂文件夹的导入前确认 — 标签位置与抽屉的组合](/sns-affiliate-loop/zh-cn/2026/12/11/hanging-file-checklist/)
+相关文章: [附函的导入前确认 — 随附物与收件人的确认](/sns-affiliate-loop/2026/12/11/cover-letter-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/), [透明文件夹的导入前确认 — 装入文档与取出方式的确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), [悬挂文件夹的导入前确认 — 标签位置与抽屉的组合](/sns-affiliate-loop/2026/12/11/hanging-file-checklist/), [附函的导入前确认 — 随附物与收件人的确认](/sns-affiliate-loop/2026/12/11/cover-letter-checklist/), [透明文件夹的导入前确认 — 装入文档与取出方式的确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), [悬挂文件夹的导入前确认 — 标签位置与抽屉的组合](/sns-affiliate-loop/2026/12/11/hanging-file-checklist/)
 
 ## 参考资料
 

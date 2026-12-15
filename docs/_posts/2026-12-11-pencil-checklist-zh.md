@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际书写，确认是否好写、是否能放入放置位置
 - 如果难写，重新审视书写内容的范围
 
-相关文章: [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/), [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/), [电子词典导入前确认 — 查询的词语与放置位置](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/), [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-sharpener-checklist/)
+相关文章: [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/), [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/), [电子词典导入前确认 — 查询的词语与放置位置](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/), [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/)
 
 ## 参考资料
 

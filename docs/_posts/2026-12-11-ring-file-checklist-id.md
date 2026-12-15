@@ -35,6 +35,8 @@ Setelah menjilid dokumen, buka dan tutup untuk melihat apakah ring bergerak lanc
 - Setelah memakai, buka dan tutup untuk melihat apakah ring bergerak lancar
 - Jika lubang mulai robek, tempelkan penguat lubang lalu jilid ulang
 
+Artikel terkait: [Daftar periksa sebelum memulai proyek sebagai pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-project-kickoff-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Representasi yang Adil»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

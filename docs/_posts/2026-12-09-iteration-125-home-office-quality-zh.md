@@ -40,7 +40,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 与环境和时间整合，保障质量
 - 通过持续改进提升质量
 
-相关文章: [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/), [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-130-home-office-self-management/)
+相关文章: [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/), [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/)
 
 ## 参考资料
 

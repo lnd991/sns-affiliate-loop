@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 开始使用后，确认零点显示并等数字稳定后再读
 - 数值有偏差时，检查放置位置的倾斜和称量台的触碰，并每次确认显示单位
 
+相关文章: [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/zh-cn/2026/12/11/calculator-checklist/), [索引标签的导入前确认 — 加标题的范围与粘贴位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/index-tab-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/virtual-office-address-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-12)

@@ -38,7 +38,7 @@ affiliate_advertiser: "bookrun"
 - 明确回复期限，并将确定的日期时间通知参加者确认
 - 变更或取消时，请尽早联系，并提出新的候选日期时间
 
-相关文章: [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)
+相关文章: [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/), [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-141-home-office-hp/)
 
 ## 参考资料
 

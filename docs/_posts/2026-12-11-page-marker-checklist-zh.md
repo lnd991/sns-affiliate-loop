@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后翻开做过记号的页面，确认能否马上回到目标页面
 - 贴合较弱时，重新审视夹入位置或页面范围，并在保管前确认有无污渍或折痕
 
-相关文章: [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/), [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/2026/12/11/book-cover-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/), [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/), [荧光笔的导入前确认 — 标记范围与放置位置的确认](/sns-affiliate-loop/2026/12/11/highlighter-checklist/), [便签的导入前确认 — 粘贴位置与大小的确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)
+相关文章: [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/), [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/2026/12/11/book-cover-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/), [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/), [荧光笔的导入前确认 — 标记范围与放置位置的确认](/sns-affiliate-loop/2026/12/11/highlighter-checklist/), [便签的导入前确认 — 粘贴位置与大小的确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/), [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/fountain-pen-ink-checklist/), [荧光笔的导入前确认 — 标记范围与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/), [便签的导入前确认 — 粘贴位置与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)
 
 ## 参考资料
 

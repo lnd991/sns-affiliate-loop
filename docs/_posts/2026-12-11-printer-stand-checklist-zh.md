@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请摆放打印机，确认是否能放入摆放位置，以及是否不会移位
 - 如果会移位，请调整摆放位置
 
-相关文章: [引入裁纸机前确认 — 所裁用纸与摆放位置](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)
+相关文章: [引入裁纸机前确认 — 所裁用纸与摆放位置](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [引入裁纸机前确认 — 所裁用纸与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)
 
 ## 参考资料
 

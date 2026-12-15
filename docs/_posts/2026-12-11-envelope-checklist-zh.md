@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 封口之前，查看文书是否折了、封口余量是否足够
 - 带窗口的，确认收件人的位置；写错时，下一份先定好位置再写
 
-相关文章: [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/zh-cn/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/zh-cn/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/zh-cn/2026/12/11/expense-sheet-checklist/)
+相关文章: [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)
 
 ## 参考资料
 

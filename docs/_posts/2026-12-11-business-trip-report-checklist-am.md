@@ -37,7 +37,7 @@ image: /assets/img/post-434.svg
 
 አንድ ላይ ማንበብ ይመረጣል፦ ዋጋዎች ሲያልመሉ እንደገና ማቅረብ — ከቅናሽ በፊት ውሎችን እንደገና ማስተካከል
 
-ተዛማጅ ጽሑፎች: [የሽያጭ ሪፖርት ከማዘጋጀት በፊት ማረጋገጫ — የሚጠቃለሉ ዓንተዋዶችና ከማጋራት በፊት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/sales-report-checklist/), [በAI የስብሰባ ማስታወሻ ከማዘጋጀት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/12/ai-meeting-notes-checklist/)
+ተዛማጅ ጽሑፎች: [የሽያጭ ሪፖርት ከማዘጋጀት በፊት ማረጋገጫ — የሚጠቃለሉ ዓንተዋዶችና ከማጋራት በፊት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/sales-report-checklist/), [በAI የስብሰባ ማስታወሻ ከማዘጋጀት በፊት ማረጋገጫ](/sns-affiliate-loop/2026/12/12/ai-meeting-notes-checklist/)
 
 ## ምንጮች
 

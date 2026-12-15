@@ -37,7 +37,7 @@ Setelah rapat, buat notulen singkat berisi hal yang diputuskan dan yang ditunda,
 - Catat secara terpisah orang yang memberi arahan dan orang yang memastikan tagihan
 - Setelah rapat, kirim notulen, lalu baca ulang nama penerima dan jumlah pada kontrak serta faktur
 
-Artikel terkait: [Pemeriksaan sebelum menerapkan catatan rapat dengan klien](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/), [Pemeriksaan sebelum memakai lembar wawancara awal untuk klien freelance](/sns-affiliate-loop/2026/12/12/freelance-client-questionnaire-checklist/), [Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga](/sns-affiliate-loop/2026/12/12/estimate-tax-display-checklist/)
+Artikel terkait: [Pemeriksaan sebelum menerapkan catatan rapat dengan klien](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/), [Pemeriksaan sebelum memakai lembar wawancara awal untuk klien freelance](/sns-affiliate-loop/2026/12/12/freelance-client-questionnaire-checklist/), [Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga](/sns-affiliate-loop/2026/12/12/estimate-tax-display-checklist/), [Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga](/sns-affiliate-loop/id/2026/12/12/estimate-tax-display-checklist/), [Daftar periksa sebelum memperkenalkan perangkat lunak faktur untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-invoice-software-checklist/), [Pemeriksaan sebelum negosiasi harga sebagai pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-price-negotiation-checklist/)
 
 ## Referensi
 

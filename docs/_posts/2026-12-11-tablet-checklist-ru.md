@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - После покупки проверьте, можно ли пользоваться подключаемыми устройствами и удобно ли работать на выбранном месте
 - Если место не подходит, скорректируйте положение
 
-Похожие статьи: [Перед покупкой мыши — размер под руку и способ подключения](/sns-affiliate-loop/ru/2026/12/11/mouse-checklist/), [Проверка перед покупкой очков с защитой от синего света](/sns-affiliate-loop/ru/2026/12/12/blue-light-glasses-checklist/)
+Похожие статьи: [Перед покупкой мыши — размер под руку и способ подключения](/sns-affiliate-loop/ru/2026/12/11/mouse-checklist/), [Проверка перед покупкой очков с защитой от синего света](/sns-affiliate-loop/ru/2026/12/12/blue-light-glasses-checklist/), [Вводная проверка перед покупкой док-станции — как выбрать](/sns-affiliate-loop/ru/2026/12/12/docking-station-selection-checklist/), [Вводная проверка перед покупкой наушников для удалённой работы](/sns-affiliate-loop/ru/2026/12/12/earbuds-selection-checklist/), [Вводная проверка приложения-сканера документов](/sns-affiliate-loop/ru/2026/12/12/document-scanner-app-checklist/)
 
 ## Источники
 

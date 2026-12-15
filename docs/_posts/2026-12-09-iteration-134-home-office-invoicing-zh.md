@@ -63,7 +63,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 将付款计划与资金计划整合起来
 - 通过监控未收款项并及早处理，稳定回款周期
 
-相关文章: [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/), [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/), [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/2026/12/09/iteration-125-home-office-quality/)
+相关文章: [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/), [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/), [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/2026/12/09/iteration-125-home-office-quality/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-133-home-office-invoice/), [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-130-home-office-self-management/), [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-125-home-office-quality/)
 
 ## 参考资料
 

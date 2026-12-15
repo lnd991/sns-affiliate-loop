@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 保管后，用标签和目录记录场所，打开确认附件是否在同一组中
 - 纸质与电子副本用相同名称对齐，事先确定以哪一份为原件
 
-相关文章: [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/)
+相关文章: [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/), [日程调整的推进方法 — 会议候选日期的提出方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/meeting-scheduling-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认是否可以摆放在书桌上，以及是否可以调整风向
 - 如果摆放位置或风向不合适，请调整位置或朝向
 
-相关文章: [标签打印机引入前确认 — 待打印物品与胶带确认](/sns-affiliate-loop/2026/12/11/label-printer-checklist/), [标签打印机引入前确认 — 待打印物品与胶带确认](/sns-affiliate-loop/zh-cn/2026/12/11/label-printer-checklist/)
+相关文章: [标签打印机引入前确认 — 待打印物品与胶带确认](/sns-affiliate-loop/2026/12/11/label-printer-checklist/), [标签打印机引入前确认 — 待打印物品与胶带确认](/sns-affiliate-loop/2026/12/11/label-printer-checklist/)
 
 ## 参考资料
 

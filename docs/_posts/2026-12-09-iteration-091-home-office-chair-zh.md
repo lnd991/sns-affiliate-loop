@@ -42,7 +42,7 @@ affiliate_advertiser: "PC WRAP"
 - 养成定期改变姿势的习惯，利用脚凳促进血液循环
 - 与办公桌环境（高度、线缆、显示器位置）结合，整理出整体的作业空间
 
-相关文章: [居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/), [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/), [人体工学配件 — 决定从什么开始配备](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/), [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-098-home-office-headset/), [人体工学配件 — 决定从什么开始配备](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)
+相关文章: [居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/), [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/), [人体工学配件 — 决定从什么开始配备](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/), [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/), [人体工学配件 — 决定从什么开始配备](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)
 
 ## 参考资料
 

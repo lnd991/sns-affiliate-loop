@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 套上之后，观察是否容易脱落、笔芯是否顶到
 - 容易脱落时，换成不同直径的笔帽
 
-相关文章: [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/2026/12/11/pencil-holder-checklist/), [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/2026/12/11/book-cover-checklist/), [页面标记的导入前确认 — 夹入页面与保管的确认](/sns-affiliate-loop/2026/12/11/page-marker-checklist/)
+相关文章: [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/2026/12/11/pencil-holder-checklist/), [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/2026/12/11/book-cover-checklist/), [页面标记的导入前确认 — 夹入页面与保管的确认](/sns-affiliate-loop/2026/12/11/page-marker-checklist/), [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-holder-checklist/), [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-cover-checklist/), [页面标记的导入前确认 — 夹入页面与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/page-marker-checklist/)
 
 ## 参考资料
 

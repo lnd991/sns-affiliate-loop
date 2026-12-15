@@ -36,7 +36,7 @@ affiliate_advertiser: "Amazon"
 - 第二天早上重读，看结转事项是否与安排一致
 - 数字的单位统一成一种
 
-相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/)
+相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/zh-cn/2026/12/11/business-trip-report-checklist/)
 
 ## 参考资料
 

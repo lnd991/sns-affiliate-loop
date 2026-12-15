@@ -35,7 +35,7 @@ Masukkan dokumen dan tutup pengait, lalu lihat apakah isi tidak melorot ke bawah
 - Setelah digunakan, lihat apakah isi melorot saat ditegakkan
 - Jika melorot, pisahkan dengan sekat
 
-Artikel terkait: [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/), [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/), [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/id/2026/12/12/file-encryption-checklist/)
+Artikel terkait: [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/), [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/), [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)
 
 ## Referensi
 

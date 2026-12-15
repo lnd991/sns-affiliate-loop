@@ -43,7 +43,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 通过静音习惯和背景调整，支持商务场景中的好印象
 - 通过光线环境与背景的平衡，制作易于向对方传达的画面
 
-相关文章: [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/2026/12/09/iteration-110-home-office-workstation-assessment/)
+相关文章: [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/2026/12/09/iteration-110-home-office-workstation-assessment/), [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-110-home-office-workstation-assessment/)
 
 ## 参考资料
 

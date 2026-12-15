@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 到手后并排画出相同粗细的线条，比较干燥情况和浓淡
 - 出现变淡或晕染时，清洗笔尖并晾干，重新补充后再画一遍
 
+相关文章: [电子词典导入前确认 — 查询的词语与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-dictionary-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-069-video-school-checklist/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/english-app-practice-habit/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

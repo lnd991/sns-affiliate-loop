@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认文件能否稳定竖立、能否收进摆放位置
 - 如果文件倾斜或位置不合适，请调整放入方式或摆放位置
 
-相关文章: [书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/), [导入笔记本电脑支架前确认 — 摆放方式与高度确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)
+相关文章: [书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/), [导入笔记本电脑支架前确认 — 摆放方式与高度确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/), [书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/), [导入笔记本电脑支架前确认 — 摆放方式与高度确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)
 
 ## 参考资料
 

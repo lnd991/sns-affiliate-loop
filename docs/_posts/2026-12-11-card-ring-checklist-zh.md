@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，穿过卡片并翻动，查看孔的边缘是否会卡住
 - 如果环错位或难以合上，就调整直径、孔的位置和叠放的张数
 
-相关文章: [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/)
+相关文章: [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-clip-checklist/), [理线槽的导入前确认 — 安装方式与穿过的电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tray-checklist/)
 
 ## 参考资料
 

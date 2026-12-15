@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 插入书写，观察是否晃动、长度是否合适
 - 难握时，改变插入深度或铅笔的粗细
 
-相关文章: [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/)
+相关文章: [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/), [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mechanical-pencil-checklist/)
 
 ## 参考资料
 

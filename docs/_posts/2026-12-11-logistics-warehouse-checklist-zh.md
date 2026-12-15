@@ -38,7 +38,7 @@ affiliate_advertiser: "一括.jp"
 - 如果要保管商品的种类或数量发生变化，请在使用前确认条件
 - 收货地址信息要在业务所需的范围内处理，并重新审视不再需要的信息的处理方式
 
-相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/electronic-contract-checklist/), [自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/), [请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)
+相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/electronic-contract-checklist/), [自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/), [请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/), [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-contract-checklist/), [自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/), [请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-071-invoice-practice/)
 
 ## 参考资料
 

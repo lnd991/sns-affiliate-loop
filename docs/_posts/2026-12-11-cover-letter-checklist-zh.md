@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 寄送前，将随附物的数量和收件人与信封对照
 - 如果紧急，用简短的一句话补充事由
 
-相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/), [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/zh-cn/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/)
+相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/), [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/)
 
 ## 参考资料
 

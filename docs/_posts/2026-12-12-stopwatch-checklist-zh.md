@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 价格不仅看本体价格，还要包含运费和配件，以总额进行比较
 - 开始使用后，请用较短的计时试一遍开始、停止、分段、重置，并在当天写下结果
 
-相关文章: [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/)
+相关文章: [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/), [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/triangle-ruler-checklist/)
 
 ## 参考资料
 

@@ -37,6 +37,8 @@ Setelah selesai menulis, telusuri tiap hari dalam itinerari dari atas sambil mem
 
 Bacaan terkait: Penawaran ulang saat estimasi tidak cocok — merapikan syarat sebelum memberi diskon
 
+Artikel terkait: [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-expense-categorization-checklist/), [Pemeriksaan awal sebelum merapikan deduksi penghasilan bagi freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-tax-deduction-checklist/), [Daftar periksa sebelum simulasi pajak freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-tax-simulation-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

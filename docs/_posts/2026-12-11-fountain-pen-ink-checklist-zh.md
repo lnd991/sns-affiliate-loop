@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 补充后试写，对比断墨、洇墨和颜色与样本
 - 书写手感较重时，清洗并干燥后再重新补充
 
-相关文章: [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/), [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/), [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/zh-cn/2026/12/11/drafting-pen-checklist/)
+相关文章: [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/), [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/), [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/)
 
 ## 参考资料
 

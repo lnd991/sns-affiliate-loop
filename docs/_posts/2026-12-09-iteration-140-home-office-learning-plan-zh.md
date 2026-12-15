@@ -53,7 +53,7 @@ affiliate_advertiser: "CJ School"
 - 整备学习环境，养成记录与复盘的习惯
 - 通过持续学习，提高居家办公和副业的价值
 
-相关文章: [远程办公与副业的学习习惯 — 如何安排持续学习的时间](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/), [用电子书坚持学习的方法 — 居家办公的阅读与笔记](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), [持续在线英语会话的诀窍 — 远程办公间隙的学习步骤](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/), [远程办公与副业的学习习惯 — 如何安排持续学习的时间](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-114-home-office-learning/), [用电子书坚持学习的方法 — 居家办公的阅读与笔记](/sns-affiliate-loop/zh-cn/2026/12/11/ebook-learning-habit/), [持续在线英语会话的诀窍 — 远程办公间隙的学习步骤](/sns-affiliate-loop/zh-cn/2026/12/11/online-english-conversation-habit/)
+相关文章: [远程办公与副业的学习习惯 — 如何安排持续学习的时间](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/), [用电子书坚持学习的方法 — 居家办公的阅读与笔记](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), [持续在线英语会话的诀窍 — 远程办公间隙的学习步骤](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/), [远程办公与副业的学习习惯 — 如何安排持续学习的时间](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/), [用电子书坚持学习的方法 — 居家办公的阅读与笔记](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), [持续在线英语会话的诀窍 — 远程办公间隙的学习步骤](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)
 
 ## 参考资料
 

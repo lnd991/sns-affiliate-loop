@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 装上之后打开书本，看看是否容易翻页、是否会脱落
 - 若感觉发硬，就改变插入的位置
 
-相关文章: [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/), [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/2026/12/11/japanese-dictionary-checklist/), [圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/)
+相关文章: [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/), [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/2026/12/11/japanese-dictionary-checklist/), [圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/), [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-cap-checklist/), [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/japanese-dictionary-checklist/), [圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-refill-checklist/)
 
 ## 参考资料
 

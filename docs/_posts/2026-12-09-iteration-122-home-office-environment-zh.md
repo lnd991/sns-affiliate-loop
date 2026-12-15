@@ -52,7 +52,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 将管理环境与信息管理整合起来
 - 通过定期回顾持续改善综合设计
 
-相关文章: [远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/2026/12/09/iteration-124-home-office-stress/), [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/), [打造居家办公桌面环境的检查清单 — 从厚生劳动省指南看6个项目](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)
+相关文章: [远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/2026/12/09/iteration-124-home-office-stress/), [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/), [打造居家办公桌面环境的检查清单 — 从厚生劳动省指南看6个项目](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/), [远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-124-home-office-stress/), [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-129-home-office-tool/), [打造居家办公桌面环境的检查清单 — 从厚生劳动省指南看6个项目](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-067-home-desk-checklist/)
 
 ## 参考资料
 

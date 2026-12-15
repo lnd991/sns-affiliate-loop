@@ -48,7 +48,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 以无负担的频率持续浇水和叶片养护
 - 空气质量优先考虑通风，不要过信植物的效果
 
-相关文章: [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/), [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-109-home-office-communication-tools/)
+相关文章: [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/), [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认是否可以作为兼容设备使用
 - 如果连接不稳定，请重新检查连接方式
 
-相关文章: [引入触控笔前确认 — 兼容设备与充电的确认](/sns-affiliate-loop/2026/12/11/stylus-pen-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/), [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/), [引入触控笔前确认 — 兼容设备与充电的确认](/sns-affiliate-loop/zh-cn/2026/12/11/stylus-pen-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/), [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-checklist/)
+相关文章: [引入触控笔前确认 — 兼容设备与充电的确认](/sns-affiliate-loop/2026/12/11/stylus-pen-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/), [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/), [引入触控笔前确认 — 兼容设备与充电的确认](/sns-affiliate-loop/2026/12/11/stylus-pen-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/), [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/)
 
 ## 参考资料
 

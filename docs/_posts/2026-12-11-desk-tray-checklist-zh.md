@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请放上小物件，确认是否容易取出
 - 如果会滑动，请调整摆放位置
 
-相关文章: [引入笔筒前的确认事项 — 存放物品与尺寸的确认](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [购买桌面垫前确认 — 尺寸与厚度](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/), [引入笔筒前的确认事项 — 存放物品与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/zh-cn/2026/12/11/desk-shelf-checklist/), [购买桌面垫前确认 — 尺寸与厚度](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mat-checklist/)
+相关文章: [引入笔筒前的确认事项 — 存放物品与尺寸的确认](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [购买桌面垫前确认 — 尺寸与厚度](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/), [引入笔筒前的确认事项 — 存放物品与尺寸的确认](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [购买桌面垫前确认 — 尺寸与厚度](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)
 
 ## 参考资料
 

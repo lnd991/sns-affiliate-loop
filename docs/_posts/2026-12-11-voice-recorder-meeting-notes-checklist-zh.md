@@ -38,7 +38,7 @@ affiliate_advertiser: "Plaud"
 - 会议后提取决定事项、负责人和期限并共享，确认记录有无错误
 - 不需要的记录在决定的时期删除，不扩大保存范围
 
-相关文章: [远程办公中的文件共享 — 使用云存储前的确认步骤](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/), [整理书桌抽屉 — 按使用频率决定收纳的规则](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)
+相关文章: [远程办公中的文件共享 — 使用云存储前的确认步骤](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/), [整理书桌抽屉 — 按使用频率决定收纳的规则](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/), [远程办公中的文件共享 — 使用云存储前的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/cloud-storage-sharing-checklist/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/), [整理书桌抽屉 — 按使用频率决定收纳的规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认连接的设备能否使用，以及线缆长度是否足够
 - 如果长度不合适，请重新考虑摆放位置
 
-相关文章: [USB-C 集线器导入前确认 — 连接设备与接口的确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/), [LAN线缆导入前确认 — 长度与布线确认](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/), [HDMI线缆安装前确认 — 接口种类和长度确认](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)
+相关文章: [USB-C 集线器导入前确认 — 连接设备与接口的确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/), [LAN线缆导入前确认 — 长度与布线确认](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/), [HDMI线缆安装前确认 — 接口种类和长度确认](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/), [LAN线缆导入前确认 — 长度与布线确认](/sns-affiliate-loop/zh-cn/2026/12/11/lan-cable-checklist/), [HDMI线缆安装前确认 — 接口种类和长度确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-cable-checklist/), [引入移动电源前确认 — 容量与端子的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-battery-checklist/)
 
 ## 参考资料
 

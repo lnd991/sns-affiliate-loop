@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后实际粘贴，确认撕下的情况和粘贴面的状态
 - 如果不易粘贴，请重新考虑粘贴位置范围
 
-相关文章: [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/2026/12/11/flash-card-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/2026/12/11/protractor-checklist/)
+相关文章: [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/2026/12/11/flash-card-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/2026/12/11/protractor-checklist/), [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/zh-cn/2026/12/11/flash-card-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-template-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/zh-cn/2026/12/11/protractor-checklist/)
 
 ## 参考资料
 

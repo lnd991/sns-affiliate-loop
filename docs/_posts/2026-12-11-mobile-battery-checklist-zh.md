@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后确认可以充电的设备与端子的组合
 - 若携带不便，请复核包中放置的位置
 
-相关文章: [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)
+相关文章: [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/), [屏幕保护膜导入前确认 — 适配设备与粘贴方法的确认](/sns-affiliate-loop/zh-cn/2026/12/11/screen-film-checklist/), [引入笔记本电脑冷却台前确认 — 确认排气口与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-cooling-pad-checklist/), [居家办公耳机的选择 — 让线上会议的语音清晰易听](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-098-home-office-headset/)
 
 ## 参考资料
 

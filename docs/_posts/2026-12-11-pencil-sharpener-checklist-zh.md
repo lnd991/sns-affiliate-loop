@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际削一下，确认能削到什么程度、笔屑是否散落
 - 刀刃的处理或笔屑的丢弃方式不合适时，调整放置位置和削法
 
-相关文章: [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/2026/12/11/pencil-holder-checklist/), [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/2026/12/11/pencil-holder-checklist/), [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/), [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-holder-checklist/), [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-cap-checklist/)
+相关文章: [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/2026/12/11/pencil-holder-checklist/), [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/2026/12/11/pencil-holder-checklist/), [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/), [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/2026/12/11/pencil-holder-checklist/), [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/)
 
 ## 参考资料
 

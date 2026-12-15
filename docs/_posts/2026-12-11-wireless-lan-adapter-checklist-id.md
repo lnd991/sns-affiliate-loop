@@ -35,7 +35,7 @@ Setelah dipasang, pastikan apakah tujuan koneksi terlihat dan apakah koneksi sta
 - Setelah dipasang, pastikan apakah tujuan koneksi terlihat dan apakah koneksi stabil tanpa terputus
 - Jika terputus, sesuaikan arah antena dan tempat menaruhnya
 
-Artikel terkait: [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/2026/12/12/ethernet-wall-port-checklist/), [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/id/2026/12/12/ethernet-wall-port-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/2026/12/12/ethernet-wall-port-checklist/), [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/2026/12/12/ethernet-wall-port-checklist/)
 
 ## Referensi
 

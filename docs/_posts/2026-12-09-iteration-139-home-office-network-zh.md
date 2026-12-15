@@ -53,7 +53,7 @@ affiliate_advertiser: "とくとくBB光 mini"
 - 彻底做好安全对策与固件更新
 - 以稳定的连接守护居家作业的生产效率
 
-相关文章: [设置家庭Wi-Fi安全 — 五项对策要点](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/), [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/), [设置家庭Wi-Fi安全 — 五项对策要点](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-073-home-wifi-security/), [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/zh-cn/2026/12/11/vpn-for-remote-work-checklist/)
+相关文章: [设置家庭Wi-Fi安全 — 五项对策要点](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/), [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/), [设置家庭Wi-Fi安全 — 五项对策要点](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/), [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/)
 
 ## 参考资料
 

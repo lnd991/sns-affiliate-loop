@@ -49,7 +49,7 @@ Jangan berhenti setelah publikasi; tinjau kembali dengan urutan berikut.
 - Tegakkan pembaruan dan keamanan untuk menjaga kepercayaan
 - Jadikan situs web sebagai basis pertumbuhan melalui analisis dan perbaikan
 
-Artikel terkait: [Rekening bank usaha dan nama usaha saat wiraswasta membuka usaha](/sns-affiliate-loop/id/2026/12/12/freelance-business-bank-account/)
+Artikel terkait: [Rekening bank usaha dan nama usaha saat wiraswasta membuka usaha](/sns-affiliate-loop/2026/12/12/freelance-business-bank-account/)
 
 ## Referensi
 

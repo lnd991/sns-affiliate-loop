@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购入后逐层放入文件，确认抽出上层时下层是否不会移动
 - 层深不够时移动文件，滑动时检查层底面和放置方式
 
-相关文章: [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/), [透明资料册的导入前确认 — 放入文件与口袋的确认](/sns-affiliate-loop/2026/12/11/clear-book-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/), [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/)
+相关文章: [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/), [透明资料册的导入前确认 — 放入文件与口袋的确认](/sns-affiliate-loop/2026/12/11/clear-book-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/), [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/zh-cn/2026/12/11/document-file-checklist/), [透明资料册的导入前确认 — 放入文件与口袋的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-book-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)
 
 ## 参考资料
 

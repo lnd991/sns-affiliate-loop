@@ -35,7 +35,7 @@ image: /assets/img/post-395.svg
 - 导入后称一下机身的重量，把使用的设备连接到端子，确认是否缺少转换
 - 充电器按携带的天数来准备
 
-相关文章: [笔记本电脑包的导入前确认 — 收纳尺寸与携带方式的确认](/sns-affiliate-loop/2026/12/11/laptop-bag-checklist/), [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/), [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/voice-recorder-meeting-notes-checklist/)
+相关文章: [笔记本电脑包的导入前确认 — 收纳尺寸与携带方式的确认](/sns-affiliate-loop/2026/12/11/laptop-bag-checklist/), [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/), [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/)
 
 ## 参考资料
 

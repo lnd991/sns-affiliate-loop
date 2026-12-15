@@ -51,7 +51,7 @@ PC、办公桌和椅子适用哪种处理方式，取决于取得价额、取得
 - 10万日元以上时，可能成为折旧或特例的对象
 - 请确认发票的保存和过渡措施
 
-相关文章: [远程办公的劳动时间管理与防止长时间劳动](/sns-affiliate-loop/2026/12/09/iteration-072-telework-work-hours/)
+相关文章: [远程办公的劳动时间管理与防止长时间劳动](/sns-affiliate-loop/2026/12/09/iteration-072-telework-work-hours/), [远程办公的劳动时间管理与防止长时间劳动](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-072-telework-work-hours/)
 
 ## 参考资料
 

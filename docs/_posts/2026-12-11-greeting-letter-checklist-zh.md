@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 寄出之前，核对日期与时令用词、正文与信封的收件人、随附物
 - 为了不错过时令时机，先定下寄出日期再完成文面
 
-相关文章: [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/), [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/zh-cn/2026/12/10/iteration-142-affiliate-advertising-checklist/)
+相关文章: [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/), [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/)
 
 ## 参考资料
 

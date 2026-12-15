@@ -35,6 +35,8 @@ Setelah dilubangi, periksa apakah lubangnya sejajar dan apakah kertas tidak robe
 - Setelah dilubangi, periksa apakah lubangnya sejajar dan apakah kertas tidak robek
 - Jika bergeser, rapikan kertas lalu lubangi ulang
 
+Artikel terkait: [Daftar periksa sebelum mengirim proposal sebagai pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-proposal-writing-checklist/), [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/id/2026/12/12/file-encryption-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

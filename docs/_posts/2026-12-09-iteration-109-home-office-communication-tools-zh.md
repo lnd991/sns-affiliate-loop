@@ -56,7 +56,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 先确定困扰的环节，再小范围试用
 - 制定联系手段的规则，每半年到一年复盘一次
 
-相关文章: [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/), [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/), [线上会议的推进方法 — 会前准备、发言与会后跟进](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/), [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-129-home-office-tool/), [线上会议的推进方法 — 会前准备、发言与会后跟进](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-107-home-office-communication/)
+相关文章: [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/), [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/), [线上会议的推进方法 — 会前准备、发言与会后跟进](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/), [在家办公远程工具的应用 — 按目的选用并形成习惯](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/), [线上会议的推进方法 — 会前准备、发言与会后跟进](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/)
 
 ## 参考资料
 

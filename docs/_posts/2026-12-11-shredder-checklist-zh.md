@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认是否能实际碎文书
 - 如果垃圾容易积聚，请重新考虑丢弃频率
 
-相关文章: [引入电源接线板前的确认 — 确认要插的设备与摆放位置](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)
+相关文章: [引入电源接线板前的确认 — 确认要插的设备与摆放位置](/sns-affiliate-loop/2026/12/11/power-tap-checklist/), [引入电源接线板前的确认 — 确认要插的设备与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/power-tap-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认是否能正确连接
 - 如果放不下或走线困难，请调整放置位置和布线
 
-相关文章: [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/), [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/zh-cn/2026/12/11/external-ssd-checklist/), [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-memory-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/zh-cn/2026/12/11/home-nas-backup-checklist/)
+相关文章: [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/), [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/), [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)
 
 ## 参考资料
 

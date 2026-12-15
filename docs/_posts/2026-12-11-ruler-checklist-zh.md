@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后实际测量，确认在放置的位置是否好用
 - 如果难以测量，重新审视测量对象的范围
 
-相关文章: [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/), [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/desk-light-checklist/)
+相关文章: [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/), [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)
 
 ## 参考资料
 

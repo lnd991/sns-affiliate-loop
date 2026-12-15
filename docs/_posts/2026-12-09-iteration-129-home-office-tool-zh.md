@@ -40,7 +40,7 @@ affiliate_advertiser: "CJ School"
 - 与在家环境和时间管理整合
 - 通过工具的应用提高生产率
 
-相关文章: [远程团队协作 — 联系、共享与会议规则](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)
+相关文章: [远程团队协作 — 联系、共享与会议规则](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/), [远程团队协作 — 联系、共享与会议规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-131-home-office-collaboration/)
 
 ## 参考资料
 

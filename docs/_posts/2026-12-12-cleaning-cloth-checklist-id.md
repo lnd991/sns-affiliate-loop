@@ -41,7 +41,7 @@ Setelah mengelap, periksa kembali layar di tempat terang dan pastikan tidak ada 
 - Pisahkan kain menurut penggunaan, jangan menuang cairan langsung ke layar, basakan sedikit ke kain, dan elap dari tepi
 - Setelah mengelap, periksa garis, goresan, dan genangan cairan di tepi, lalu cuci atau ganti kainnya
 
-Artikel terkait: [Pemeriksaan sebelum memakai aplikasi pemindai dokumen](/sns-affiliate-loop/id/2026/12/12/document-scanner-app-checklist/), [Cara memilih docking station: pemeriksaan sebelum membeli](/sns-affiliate-loop/id/2026/12/12/docking-station-selection-checklist/), [Persiapan sebelum memakai foot massager](/sns-affiliate-loop/2026/12/12/foot-massager-checklist/), [Persiapan sebelum memakai foot massager](/sns-affiliate-loop/id/2026/12/12/foot-massager-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai aplikasi pemindai dokumen](/sns-affiliate-loop/id/2026/12/12/document-scanner-app-checklist/), [Cara memilih docking station: pemeriksaan sebelum membeli](/sns-affiliate-loop/id/2026/12/12/docking-station-selection-checklist/), [Persiapan sebelum memakai foot massager](/sns-affiliate-loop/2026/12/12/foot-massager-checklist/), [Persiapan sebelum memakai foot massager](/sns-affiliate-loop/2026/12/12/foot-massager-checklist/)
 
 ## Referensi
 

@@ -55,7 +55,7 @@ Terkait hal ini, silakan lihat juga «Peralihan internet serat optik dan prosedu
 - Hitung mundur dari jadwal pemasangan aktivasi
 - Pahami bahwa «kecepatan maksimum» bukan hasil pengukuran nyata
 
-Artikel terkait: [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/), [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/), [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/id/2026/12/12/fiber-optic-installation-checklist/)
+Artikel terkait: [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/), [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/), [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/)
 
 ## Referensi
 

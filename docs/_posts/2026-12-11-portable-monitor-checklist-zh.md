@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认屏幕是否能够显示，以及线缆的长度是否充足
 - 如果摆放位置不合适，请调整位置
 
-相关文章: [PC 扬声器导入前确认 — 连接方式与放置位置确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/), [音频接口导入前确认 — 输入端子和摆放位置的确认](/sns-affiliate-loop/2026/12/11/audio-interface-checklist/), [扫描仪导入前确认 — 连接方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/scanner-checklist/)
+相关文章: [PC 扬声器导入前确认 — 连接方式与放置位置确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/), [音频接口导入前确认 — 输入端子和摆放位置的确认](/sns-affiliate-loop/2026/12/11/audio-interface-checklist/), [扫描仪导入前确认 — 连接方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/scanner-checklist/), [PC 扬声器导入前确认 — 连接方式与放置位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-speaker-checklist/), [音频接口导入前确认 — 输入端子和摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/audio-interface-checklist/), [扫描仪导入前确认 — 连接方法与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/scanner-checklist/)
 
 ## 参考资料
 

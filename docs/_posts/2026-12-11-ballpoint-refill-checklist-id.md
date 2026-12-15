@@ -35,7 +35,7 @@ Setelah diganti, cobalah menulis dan lihat apakah tinta keluar serta apakah isin
 - Setelah diganti, cobalah menulis dan lihat apakah tinta keluar serta apakah isinya goyah
 - Jika tinta tidak keluar, pastikan isi sudah masuk sampai dalam
 
-Artikel terkait: [Pemeriksaan sebelum memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/), [Pemeriksaan sebelum memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-listening-habit-checklist/)
 
 ## Referensi
 

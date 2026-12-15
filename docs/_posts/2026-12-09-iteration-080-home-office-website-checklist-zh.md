@@ -47,7 +47,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 确认经营者信息与销售条件的准确性、标示要件
 - 确认个人信息的取得与隐私政策、维护、权利标示·使用权限
 
-相关文章: [副业主页的租赁服务器 — 签约前确认流程](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/), [副业网站的域名取得 — 注册与续期确认步骤](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/), [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/), [副业主页的租赁服务器 — 签约前确认流程](/sns-affiliate-loop/zh-cn/2026/12/11/rental-server-contract-checklist/), [副业网站的域名取得 — 注册与续期确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/domain-registration-checklist/), [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-141-home-office-hp/)
+相关文章: [副业主页的租赁服务器 — 签约前确认流程](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/), [副业网站的域名取得 — 注册与续期确认步骤](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/), [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/), [副业主页的租赁服务器 — 签约前确认流程](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/), [副业网站的域名取得 — 注册与续期确认步骤](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/), [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)
 
 ## 参考资料
 

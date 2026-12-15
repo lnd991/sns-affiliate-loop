@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 选用后，请确认是否能放在脚边，以及线缆是否会造成妨碍
 - 如果摆放位置不合适，请调整位置
 
-相关文章: [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/), [购买除湿机前确认 — 摆放位置与水箱处理](/sns-affiliate-loop/2026/12/11/dehumidifier-checklist/), [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/), [导入笔记本电脑支架前确认 — 摆放方式与高度确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/), [引入电源接线板前的确认 — 确认要插的设备与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/power-tap-checklist/)
+相关文章: [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/), [购买除湿机前确认 — 摆放位置与水箱处理](/sns-affiliate-loop/2026/12/11/dehumidifier-checklist/), [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/), [导入笔记本电脑支架前确认 — 摆放方式与高度确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/), [引入电源接线板前的确认 — 确认要插的设备与摆放位置](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)
 
 ## 参考资料
 

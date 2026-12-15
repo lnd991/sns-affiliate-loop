@@ -43,6 +43,8 @@ Setelah mengirim, buka isi yang sama di folder terkirim dan pastikan alamat sert
 - Tentukan jumlah contoh yang diperlukan per situasi, dan pisahkan bagian yang tetap dari bagian yang diganti
 - Setelah mengirim, pastikan alamat dan lampiran di folder terkirim, lalu rapikan contoh yang tidak dipakai
 
+Artikel terkait: [Pemeriksaan sebelum memakai templat kontrak kerja sama](/sns-affiliate-loop/id/2026/12/12/freelance-contract-template-checklist/), [Pemeriksaan sebelum membuat menu layanan freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-service-menu-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

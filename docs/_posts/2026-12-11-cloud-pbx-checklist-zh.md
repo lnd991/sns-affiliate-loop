@@ -38,7 +38,7 @@ affiliate_advertiser: "ナイセンクラウド"
 - 使用人员范围如有变化，请重新审视分机范围
 - 通话记录要在业务所需的范围内保管
 
-相关文章: [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/2026/12/11/online-shop-setup-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/2026/12/11/internet-fax-usage-checklist/)
+相关文章: [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/2026/12/11/online-shop-setup-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/2026/12/11/internet-fax-usage-checklist/), [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/online-shop-setup-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/proofreading-writing-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/internet-fax-usage-checklist/)
 
 ## 参考资料
 

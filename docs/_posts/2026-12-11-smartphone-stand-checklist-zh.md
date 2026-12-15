@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认屏幕的显示效果和充电线缆的取放
 - 如果角度不合适，请重新考虑放置方式
 
+相关文章: [平板支架导入前确认 — 大小与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-stand-checklist/), [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headset-stand-checklist/), [桌面加湿器导入前确认 — 桌面周围的放置位置与保养](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

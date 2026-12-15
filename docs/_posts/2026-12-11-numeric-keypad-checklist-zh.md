@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请实际输入数字，确认按键和连接
 - 如果线缆妨碍工作，请重新考虑线缆整理方式
 
-相关文章: [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [耳机购买前确认 — 佩戴便利性与收纳确认](/sns-affiliate-loop/2026/12/11/earphone-checklist/), [网络摄像头保护盖购买前确认 — 安装方法与开合确认](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)
+相关文章: [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [耳机购买前确认 — 佩戴便利性与收纳确认](/sns-affiliate-loop/2026/12/11/earphone-checklist/), [网络摄像头保护盖购买前确认 — 安装方法与开合确认](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-checklist/), [耳机购买前确认 — 佩戴便利性与收纳确认](/sns-affiliate-loop/zh-cn/2026/12/11/earphone-checklist/), [网络摄像头保护盖购买前确认 — 安装方法与开合确认](/sns-affiliate-loop/zh-cn/2026/12/11/webcam-cover-checklist/)
 
 ## 参考资料
 

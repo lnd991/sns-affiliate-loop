@@ -48,7 +48,7 @@ affiliate_advertiser: "e☆イヤホン"
 - 让静音可以随时使用，并减少背景音
 - 在会议前用录音或测试通话确认声音
 
-相关文章: [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/), [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/)
+相关文章: [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/), [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/), [网络会议音频检查 — 逐步排查听不清的原因](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)
 
 ## 参考资料
 

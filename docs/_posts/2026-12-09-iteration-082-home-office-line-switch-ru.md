@@ -66,7 +66,7 @@ affiliate_advertiser: "とくとくBB光 mini"
 - Не забудьте перенести настройки сети и сохранить документы
 - Используйте чек-лист проверки договора, чтобы предотвратить проблемы
 
-Похожие статьи: [Как проверить настройки DNS, когда сайт не открывается или работает медленно](/sns-affiliate-loop/2026/12/12/dns-settings-checklist/), [Чек-лист работ по оптической линии и проверки после запуска](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/), [Как проверить настройки DNS, когда сайт не открывается или работает медленно](/sns-affiliate-loop/2026/12/12/dns-settings-checklist/), [Чек-лист работ по оптической линии и проверки после запуска](/sns-affiliate-loop/ru/2026/12/12/fiber-optic-installation-checklist/), [Как проверить настройки DNS, когда сайт не открывается или работает медленно](/sns-affiliate-loop/ru/2026/12/12/dns-settings-checklist/)
+Похожие статьи: [Как проверить настройки DNS, когда сайт не открывается или работает медленно](/sns-affiliate-loop/2026/12/12/dns-settings-checklist/), [Чек-лист работ по оптической линии и проверки после запуска](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/), [Как проверить настройки DNS, когда сайт не открывается или работает медленно](/sns-affiliate-loop/2026/12/12/dns-settings-checklist/), [Чек-лист работ по оптической линии и проверки после запуска](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/), [Как проверить настройки DNS, когда сайт не открывается или работает медленно](/sns-affiliate-loop/2026/12/12/dns-settings-checklist/)
 
 ## Источники
 

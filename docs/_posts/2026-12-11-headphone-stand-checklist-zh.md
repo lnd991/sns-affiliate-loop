@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认能否放在摆放位置上，以及线缆是否会妨碍工作
 - 如果尺寸不合适，请重新考虑摆放位置
 
-相关文章: [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/2026/12/11/desk-fan-checklist/), [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-fan-checklist/), [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headset-stand-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)
+相关文章: [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/2026/12/11/desk-fan-checklist/), [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/2026/12/11/desk-fan-checklist/), [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)
 
 ## 参考资料
 

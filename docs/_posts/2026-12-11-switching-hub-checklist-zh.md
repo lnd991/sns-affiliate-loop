@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请连接设备，确认是否能连通、是否能放入摆放位置
 - 如果不能连通，请重新检查连接方法
 
-相关文章: [固定IP与专用VPN使用前确认 — 远程连接家庭网络](/sns-affiliate-loop/2026/12/11/fixed-ip-vpn-checklist/), [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/), [居家工作的电源与插座 — 安全持续工作的布线与设备选择](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)
+相关文章: [固定IP与专用VPN使用前确认 — 远程连接家庭网络](/sns-affiliate-loop/2026/12/11/fixed-ip-vpn-checklist/), [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/), [居家工作的电源与插座 — 安全持续工作的布线与设备选择](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/), [固定IP与专用VPN使用前确认 — 远程连接家庭网络](/sns-affiliate-loop/zh-cn/2026/12/11/fixed-ip-vpn-checklist/), [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/), [居家工作的电源与插座 — 安全持续工作的布线与设备选择](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-083-home-office-power/)
 
 ## 参考资料
 

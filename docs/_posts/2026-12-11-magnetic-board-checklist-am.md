@@ -35,7 +35,7 @@ image: /assets/img/post-340.svg
 - ከገጠሙ በኋላ የተያዘው ነገር ላይ ሆኖ ቦርዱ እንደማያዘነብል ወይም እንደማይወድቅ ያረጋግጡ
 - ገጹን በደረቅ ጨርቅ ያጥፉ፤ ነገሮች ካልተስተካከሉ የማስቀመጫ ቦታውንና መጠኑን እንደገና ይመልከቱ
 
-ተዛማጅ ጽሑፎች: [ማግኔት ከመጠቀም በፊት ማረጋገጫ — የሚያዙ ነገሮችና የሚለጠፍበት ገጽ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/magnet-checklist/), [የፈሳሽ ሙጫ ከመጠቀም በፊት ማረጋገጫ — የሚቀባው ክልልና የማድረቂያ ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/liquid-glue-checklist/), [የእንጨት ሙጫ ከመጠቀም በፊት ማረጋገጫ — የመቀባትና የማድረቂያ ዘዴ](/sns-affiliate-loop/2026/12/11/wood-glue-checklist/)
+ተዛማጅ ጽሑፎች: [ማግኔት ከመጠቀም በፊት ማረጋገጫ — የሚያዙ ነገሮችና የሚለጠፍበት ገጽ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/magnet-checklist/), [የፈሳሽ ሙጫ ከመጠቀም በፊት ማረጋገጫ — የሚቀባው ክልልና የማድረቂያ ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/liquid-glue-checklist/), [የእንጨት ሙጫ ከመጠቀም በፊት ማረጋገጫ — የመቀባትና የማድረቂያ ዘዴ](/sns-affiliate-loop/2026/12/11/wood-glue-checklist/), [የእንጨት ሙጫ ከመጠቀም በፊት ማረጋገጫ — የመቀባትና የማድረቂያ ዘዴ](/sns-affiliate-loop/am/2026/12/11/wood-glue-checklist/), [AI ትርጉምን ከመጠቀም በፊት የማረጋገጫ ዝርዝር](/sns-affiliate-loop/am/2026/12/12/ai-translation-review-checklist/)
 
 ## ምንጮች
 

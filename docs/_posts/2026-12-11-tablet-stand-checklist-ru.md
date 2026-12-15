@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - После установки поставьте планшет и проверьте угол и устойчивость
 - Если он легко опрокидывается, отрегулируйте место размещения
 
-Похожие статьи: [Размещение и подключение двух дисплеев](/sns-affiliate-loop/2026/12/12/dual-display-setup-checklist/)
+Похожие статьи: [Размещение и подключение двух дисплеев](/sns-affiliate-loop/2026/12/12/dual-display-setup-checklist/), [Размещение и подключение двух дисплеев](/sns-affiliate-loop/ru/2026/12/12/dual-display-setup-checklist/)
 
 ## Источники
 

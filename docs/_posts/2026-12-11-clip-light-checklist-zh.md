@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 购买后检查光是否能照到想照的位置
 - 照不到时，改变夹持位置
 
+相关文章: [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/desk-light-checklist/), [购买除湿机前确认 — 摆放位置与水箱处理](/sns-affiliate-loop/zh-cn/2026/12/11/dehumidifier-checklist/), [购买厨房计时器前确认 — 计时范围与提示音的确认](/sns-affiliate-loop/zh-cn/2026/12/12/kitchen-timer-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

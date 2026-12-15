@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 提交前，重读每天的移动和支出是否对应，以及没有收据部分的说明
 - 确认提交对象的格式和审批顺序后再发送
 
+相关文章: [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/zh-cn/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/zh-cn/2026/12/11/estimate-sheet-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

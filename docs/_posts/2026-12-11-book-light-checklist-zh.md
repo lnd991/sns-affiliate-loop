@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认安装位置是否稳定
 - 如果看不清或线缆容易被挂住，请调整摆放位置或线缆的通过方式
 
-相关文章: [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/2026/12/11/shredder-checklist/), [使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/2026/12/11/footrest-checklist/)
+相关文章: [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/2026/12/11/shredder-checklist/), [使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/2026/12/11/footrest-checklist/), [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-light-bar-checklist/), [键盘托盘导入前确认 — 安装位置与高度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-tray-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)
 
 ## 参考资料
 

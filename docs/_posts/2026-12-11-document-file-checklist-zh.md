@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 放入文件之后，抽出一张，确认相邻的文件不会一起被带出
 - 难以抽出时，移动装订件的压住位置，或减少放入的张数
 
-相关文章: [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/), [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/), [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/2026/12/11/printer-checklist/)
+相关文章: [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/), [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/), [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/2026/12/11/printer-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/zh-cn/2026/12/11/document-tray-checklist/), [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-holder-checklist/), [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/printer-checklist/)
 
 ## 参考资料
 

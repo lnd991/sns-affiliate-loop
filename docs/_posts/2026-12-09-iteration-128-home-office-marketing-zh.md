@@ -39,7 +39,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 与居家环境和时间管理整合
 - 兼顾信任关系与营销
 
-相关文章: [居家副业的内容营销 — 信息发布的构思](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)
+相关文章: [居家副业的内容营销 — 信息发布的构思](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/), [居家副业的内容营销 — 信息发布的构思](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-132-home-office-content-marketing/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认在所使用设备上能否使用，以及充电状态
 - 如果不能使用或不能充电，请重新查看说明和充电方式
 
-相关文章: [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/2026/12/11/wireless-pointer-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/), [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/)
+相关文章: [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/2026/12/11/wireless-pointer-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/), [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-pointer-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/), [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/zh-cn/2026/12/11/kvm-switch-checklist/)
 
 ## 参考资料
 

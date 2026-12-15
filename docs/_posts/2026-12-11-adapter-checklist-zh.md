@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认是否正确连接到了连接目标的端子
 - 如果难以连接，请重新插接并重新检查连接方法
 
-相关文章: [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/), [引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认](/sns-affiliate-loop/2026/12/11/hdmi-splitter-checklist/)
+相关文章: [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/), [引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认](/sns-affiliate-loop/2026/12/11/hdmi-splitter-checklist/), [USB-C 集线器导入前确认 — 连接设备与接口的确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/), [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/zh-cn/2026/12/11/external-ssd-checklist/)
 
 ## 参考资料
 

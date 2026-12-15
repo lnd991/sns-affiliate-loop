@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 开始使用后，请先计时一次砂子落完所需的时间，确认是否与分段相合
 - 砂子停住时，请重新放到平坦的地方，并事先决定翻转的方向
 
-相关文章: [修正液购买前确认 — 涂抹方式与干燥方式](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/)
+相关文章: [修正液购买前确认 — 涂抹方式与干燥方式](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/), [修正液购买前确认 — 涂抹方式与干燥方式](/sns-affiliate-loop/zh-cn/2026/12/11/correction-fluid-checklist/)
 
 ## 参考资料
 

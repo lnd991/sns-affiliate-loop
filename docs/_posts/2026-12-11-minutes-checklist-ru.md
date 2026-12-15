@@ -37,7 +37,7 @@ image: /assets/img/post-404.svg
 - Перед отправкой пересмотрите решения, даты и имена
 - Если протокол слишком длинный, сначала поместите ключевые пункты
 
-Похожие статьи: [Перед введением еженедельного отчёта — какие цифры собирать и что проверить перед отправкой](/sns-affiliate-loop/ru/2026/12/11/weekly-report-checklist/), [Перед введением протоколов встреч с заказчиком](/sns-affiliate-loop/ru/2026/12/12/client-meeting-notes-checklist/), [Перед заполнением ведомости возмещения расходов — как наклеивать квитанции и проверять итог](/sns-affiliate-loop/ru/2026/12/11/expense-sheet-checklist/)
+Похожие статьи: [Перед введением еженедельного отчёта — какие цифры собирать и что проверить перед отправкой](/sns-affiliate-loop/ru/2026/12/11/weekly-report-checklist/), [Перед введением протоколов встреч с заказчиком](/sns-affiliate-loop/ru/2026/12/12/client-meeting-notes-checklist/), [Перед заполнением ведомости возмещения расходов — как наклеивать квитанции и проверять итог](/sns-affiliate-loop/ru/2026/12/11/expense-sheet-checklist/), [Фриланс: проверка перед отправкой анкеты для первого собеседования](/sns-affiliate-loop/ru/2026/12/12/freelance-client-questionnaire-checklist/), [Предварительная проверка текста напоминания об оплате для фрилансера](/sns-affiliate-loop/ru/2026/12/12/freelance-invoice-reminder-template-checklist/), [Фриланс: чек-лист перед публикацией отзывов клиентов](/sns-affiliate-loop/ru/2026/12/12/freelance-client-testimonial-checklist/)
 
 ## Источники
 

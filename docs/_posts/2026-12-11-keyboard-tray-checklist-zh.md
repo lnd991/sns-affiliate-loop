@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请放上键盘，确认高度和稳定性
 - 如果晃动，请调整安装位置
 
-相关文章: [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/), [引入阅读灯前的确认 — 安装位置与亮度的确认](/sns-affiliate-loop/2026/12/11/book-light-checklist/), [使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/2026/12/11/footrest-checklist/), [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-light-bar-checklist/), [引入阅读灯前的确认 — 安装位置与亮度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-light-checklist/), [使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)
+相关文章: [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/), [引入阅读灯前的确认 — 安装位置与亮度的确认](/sns-affiliate-loop/2026/12/11/book-light-checklist/), [使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/2026/12/11/footrest-checklist/), [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/), [引入阅读灯前的确认 — 安装位置与亮度的确认](/sns-affiliate-loop/2026/12/11/book-light-checklist/), [使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/2026/12/11/footrest-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后安装智能手机，确认可以连接
 - 如果安装困难，请在说明中再次确认安装方法；如果无法连接，请在说明中确认连接方法
 
-相关文章: [智能手机三脚架导入前确认 — 放置方式与高度](/sns-affiliate-loop/2026/12/11/smartphone-tripod-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/), [将二手PC用于工作之前 — 确认Windows 11的要求与支持期限](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)
+相关文章: [智能手机三脚架导入前确认 — 放置方式与高度](/sns-affiliate-loop/2026/12/11/smartphone-tripod-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/), [将二手PC用于工作之前 — 确认Windows 11的要求与支持期限](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/), [外置HDD引入前确认 — 要保存的数据与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/external-hdd-checklist/), [智能手机三脚架导入前确认 — 放置方式与高度](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-tripod-checklist/), [SD 读卡器导入前确认 — 读取的卡与连接方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/sd-card-reader-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 粘贴后确认是否浮起、盖子是否能合上
 - 如果浮起，就擦拭粘贴面后再贴一次
 
-相关文章: [理线槽的导入前确认 — 安装方式与穿过的电缆的确认](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cellophane-tape-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cellophane-tape-checklist/), [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cellophane-tape-checklist/), [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/kraft-paper-checklist/)
+相关文章: [理线槽的导入前确认 — 安装方式与穿过的电缆的确认](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cellophane-tape-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cellophane-tape-checklist/), [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cellophane-tape-checklist/), [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/)
 
 ## 参考资料
 

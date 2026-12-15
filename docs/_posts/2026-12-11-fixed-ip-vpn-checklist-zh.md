@@ -38,7 +38,7 @@ affiliate_advertiser: "インターリンク専用VPN"
 - 请将可以连接的对象控制在业务所需的范围内，并确定认证信息的保管场所
 - 变更线路或设备时，请一并确认连接方式
 
-相关文章: [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/), [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/)
+相关文章: [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/), [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)
 
 ## 参考资料
 

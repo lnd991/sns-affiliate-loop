@@ -35,7 +35,7 @@ image: /assets/img/post-398.svg
 - 导入后把笔记本电脑放进去，查看拉链能否闭合、口袋是否好用、挂在肩上时重量是否偏移
 - 如果打算在雨天使用，就用说明书确认防水标示的范围
 
-相关文章: [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/zh-cn/2026/12/11/gadget-pouch-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-lock-checklist/)
+相关文章: [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/)
 
 ## 参考资料
 

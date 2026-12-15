@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后实际粘贴，确认是否容易粘贴、能否放入放置位置
 - 如果不易粘贴，请重新审视粘贴范围
 
-相关文章: [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/2026/12/11/scissors-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/), [购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/2026/12/11/ruler-checklist/)
+相关文章: [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/2026/12/11/scissors-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/), [购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/2026/12/11/ruler-checklist/), [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/scissors-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/double-sided-tape-checklist/), [购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)
 
 ## 参考资料
 

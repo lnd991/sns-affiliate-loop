@@ -35,7 +35,7 @@ Setelah selesai ditulis, mintalah orang yang belum pernah melakukan pekerjaan it
 - Setelah selesai ditulis, mintalah orang yang tidak mengenal pekerjaan itu membacanya dan pastikan tidak ada yang terlewat atau urutan yang melompat
 - Sebelum dibagikan, tinjau apakah penanggung jawab pembaruan dan cara menunjukkan versi terbaru sudah jelas dari isi dokumen
 
-Artikel terkait: [Pengaturan penyortiran email kerja — dari desain folder hingga urutan aturan](/sns-affiliate-loop/2026/12/12/email-filter-rules/)
+Artikel terkait: [Pengaturan penyortiran email kerja — dari desain folder hingga urutan aturan](/sns-affiliate-loop/2026/12/12/email-filter-rules/), [Pemeriksaan sebelum mengumpulkan calon pelanggan untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-lead-generation-checklist/), [Daftar periksa sebelum mencatat jam kerja freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-time-tracking-checklist/), [Pengaturan penyortiran email kerja — dari desain folder hingga urutan aturan](/sns-affiliate-loop/id/2026/12/12/email-filter-rules/)
 
 ## Referensi
 

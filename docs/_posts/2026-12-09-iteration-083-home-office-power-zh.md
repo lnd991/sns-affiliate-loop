@@ -47,7 +47,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 遵守延长线的额定值，防止电线缠绕、悬垂
 - 如有异常（异味、变形、断路器跳闸），立即咨询专家
 
-相关文章: [在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/), [在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-085-home-office-cable-management/)
+相关文章: [在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/), [在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)
 
 ## 参考资料
 

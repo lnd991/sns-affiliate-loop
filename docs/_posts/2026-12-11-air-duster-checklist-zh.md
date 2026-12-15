@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，擦掉附近堆积的灰尘
 - 灰尘再次回来时，请在吹之前先用吸尘器轻轻清理
 
-相关文章: [电子备忘板导入前确认 — 书写位置与擦除方式的确认](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/)
+相关文章: [电子备忘板导入前确认 — 书写位置与擦除方式的确认](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/), [电子备忘板导入前确认 — 书写位置与擦除方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/), [电缆固定架导入前确认 — 要固定的电缆与位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-holder-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 寄出之前，复查收件人与期限的填写、数量与单价的核对、合计的计算
 - 超过期限的报价单不要重复使用，决定是否重新开具
 
-相关文章: [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [引入打印机支架前的确认 — 要摆放的打印机与摆放位置的确认](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/)
+相关文章: [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [引入打印机支架前的确认 — 要摆放的打印机与摆放位置的确认](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/zh-cn/2026/12/11/greeting-letter-checklist/), [引入打印机支架前的确认 — 要摆放的打印机与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/printer-stand-checklist/), [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/inquiry-form-checklist/)
 
 ## 参考资料
 

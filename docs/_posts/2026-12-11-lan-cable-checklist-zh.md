@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认连接设备是否可用，以及线缆长度是否足够
 - 如长度不合适，请重新考虑存放位置
 
-相关文章: [HDMI线缆安装前确认 — 接口种类和长度确认](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/), [购买 DisplayPort 线缆前确认 — 接口形状与长度](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/), [HDMI线缆安装前确认 — 接口种类和长度确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-cable-checklist/), [购买 DisplayPort 线缆前确认 — 接口形状与长度](/sns-affiliate-loop/zh-cn/2026/12/11/displayport-cable-checklist/)
+相关文章: [HDMI线缆安装前确认 — 接口种类和长度确认](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/), [购买 DisplayPort 线缆前确认 — 接口形状与长度](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/), [HDMI线缆安装前确认 — 接口种类和长度确认](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/), [购买 DisplayPort 线缆前确认 — 接口形状与长度](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/)
 
 ## 参考资料
 

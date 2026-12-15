@@ -49,6 +49,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 彻底做好更新和安全性，守护信任
 - 通过分析与改善，将网站打造为成长的据点
 
+相关文章: [副业开设主页之前确认事项 — 主页制作清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“景品表示法”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-10)

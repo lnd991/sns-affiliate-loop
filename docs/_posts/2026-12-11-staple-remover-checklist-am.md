@@ -35,6 +35,8 @@ image: /assets/img/post-379.svg
 - ከገዙ በኋላ የወጡት ቀለቦች በሰነዱ ላይ አለመቀራታቸውን፣ የበረሩ ቀለቦች አለመውደቃቸውን ይመልከቱ
 - ለመያዝ አስቸጋሪ ከሆነ አያያዙንና የጫፍ ቅርጹን ይከልሱ
 
+ተዛማጅ ጽሑፎች: [የሰማያዊ ቀለም ማሳወቂያ የመዝገብ አያያዝ ማረጋገጫ ዝርዝር](/sns-affiliate-loop/am/2026/12/12/blue-return-bookkeeping-checklist/)
+
 ## ምንጮች
 
 - የጃፓን የሸማቾች ጉዳዮች ኤጀንሲ «የሽልማት ማሳወቂያ ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

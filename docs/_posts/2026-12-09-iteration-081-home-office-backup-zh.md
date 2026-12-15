@@ -47,7 +47,7 @@ affiliate_advertiser: "PC WRAP"
 - 尽早创建启动修复光盘
 - 设置定期确认和创建的计划
 
-相关文章: [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/), [居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/)
+相关文章: [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/), [居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/), [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-100-home-office-pc-maintenance/), [居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-099-home-office-blue-light/)
 
 ## 参考资料
 

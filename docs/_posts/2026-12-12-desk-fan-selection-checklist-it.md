@@ -39,6 +39,8 @@ Come articoli correlati, puoi consultare anche i controlli prima di introdurre u
 - Se i valori non sono nella pagina del prodotto, non decidere finché non li puoi verificare
 - All'arrivo, verificare concretamente lo scambio di potenza, l'ampiezza dell'oscillazione, il rumore e le procedure di pulizia
 
+Articoli simili: [Controlli prima di introdurre uno scaldabevande da scrivania — tazze compatibili, temperatura, consumo, funzioni di sicurezza, protezione dalle fuoriuscite e prezzo](/sns-affiliate-loop/it/2026/12/12/desk-mug-warmer-checklist/), [Controlli prima di introdurre un temperamatite elettrico — diametro della mina, impostazione di tempera, rumore, capienza residui, alimentazione, prezzo](/sns-affiliate-loop/it/2026/12/12/desk-pencil-sharpener-checklist/)
+
 ## Fonti
 
 - NITE (Istituto nazionale per la tecnologia e la valutazione dei prodotti) «Sicurezza dei prodotti»: [Pagina](https://www.nite.go.jp/) (verificato il: 2026-12-12)

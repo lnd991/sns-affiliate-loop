@@ -51,7 +51,7 @@ affiliate_advertiser: "PC WRAP"
 - 调整与屏幕的距离和高度，以及与照明的明暗差
 - 如果疼痛或发花持续，请咨询医疗机构
 
-相关文章: [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/2026/12/09/iteration-097-home-office-privacy-filter/), [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/2026/12/09/iteration-097-home-office-privacy-filter/), [居家办公的桌面照明 — 护眼的亮度与摆放](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/)
+相关文章: [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/2026/12/09/iteration-097-home-office-privacy-filter/), [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/2026/12/09/iteration-097-home-office-privacy-filter/), [居家办公的桌面照明 — 护眼的亮度与摆放](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/), [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-097-home-office-privacy-filter/), [居家办公的桌面照明 — 护眼的亮度与摆放](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-089-home-office-lighting/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-091-home-office-chair/)
 
 ## 参考资料
 

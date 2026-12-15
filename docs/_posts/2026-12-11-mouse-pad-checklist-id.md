@@ -35,7 +35,7 @@ Setelah diletakkan, gerakkan mouse dan lihat apakah tersangkut di tepi. Jika ter
 - Setelah memakai, gerakkan mouse dan lihat apakah tersangkut di tepi
 - Jika tersangkut, geser posisi pad ke arah belakang
 
-Artikel terkait: [Pemeriksaan sebelum memakai bantalan duduk — memeriksa kekerasan dan ukuran permukaan duduk](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [Pemeriksaan sebelum memakai bantalan duduk — memeriksa kekerasan dan ukuran permukaan duduk](/sns-affiliate-loop/id/2026/12/12/floor-cushion-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai bantalan duduk — memeriksa kekerasan dan ukuran permukaan duduk](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [Pemeriksaan sebelum memakai bantalan duduk — memeriksa kekerasan dan ukuran permukaan duduk](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/)
 
 ## Referensi
 
