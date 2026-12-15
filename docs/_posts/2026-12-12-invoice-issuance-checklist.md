@@ -39,7 +39,7 @@ affiliate_advertiser: "楽天市場"
 
 送付後は、控えに送付日と入金予定日を書き添え、入金が確認できたら支払済みの印を付けます。期日を過ぎても入金がないときは、請求書の再送か連絡かを決め、同じ番号のまま記録を残します。控えは端末の中だけでなく、クラウドや外部媒体にも一つ置いておくと、端末が故障したときにも番号と金額をたどれます。保存期間は税務上の必要年数と取引先の求めに合わせて決め、期限が来るまで消さないようにします。
 
-関連する記事として、[フリーランスのiDeCo受け取りチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-ideco-receiving-checklist/)、[フリーランスの作業時間を記録するチェックリスト](/sns-affiliate-loop/2026/12/12/time-tracking-checklist/)、[フリーランスの国民年金の任意加入チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-pension-voluntary-join-checklist/)も合わせて確認できます。
+関連する記事として、[フリーランスのiDeCo受け取りチェックリスト](/sns-affiliate-loop/2026/12/12/home-office-ideco-receiving-checklist/)、[フリーランスの作業時間を記録するチェックリスト](/sns-affiliate-loop/2026/12/12/time-tracking-checklist/)、[フリーランスの国民年金の任意加入チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-pension-voluntary-join-checklist/)、[請求書の再発行を頼まれたとき — 二重請求を防ぐ確認手順](/sns-affiliate-loop/2026/12/15/iteration-175-business-reissue-invoice/)、[請求書の送付方法とタイミング — 郵送・メール・PDFの使い分け](/sns-affiliate-loop/2026/12/15/iteration-172-business-invoice-sending/)も合わせて確認できます。
 
 ## まとめ
 

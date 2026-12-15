@@ -37,6 +37,8 @@ translation_key: video-editing-storyboard-checklist
 - 構図は絵のうまさより情報量を優先し、素材の番号をカットに添える
 - 書き終えたら通しで読み、尺と未撮影のカットを確認して版を分けて保存する
 
+あわせて読みたい: [本と動画講座の使い分け — 目的と内容から選ぶ判断軸](/sns-affiliate-loop/2026/12/15/iteration-164-learn-book-vs-video/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

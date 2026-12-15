@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [ノートPCが充電されないとき — 電源・ケーブル・温度・設定の順に切り分ける](/sns-affiliate-loop/2026/12/15/iteration-148-device-laptop-not-charging/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

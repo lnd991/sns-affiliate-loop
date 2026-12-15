@@ -48,6 +48,8 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [デスク周りのカビ・結露対策 — 湿気の源を減らして乾かす順番](/sns-affiliate-loop/2026/12/15/iteration-155-desk-mold-condensation/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

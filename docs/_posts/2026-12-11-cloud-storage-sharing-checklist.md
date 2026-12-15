@@ -40,6 +40,8 @@ affiliate_advertiser: "XServerドライブ"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [スマホとPCの間でファイルを移す方法 — USB・クラウド・近距離共有の使い分け](/sns-affiliate-loop/2026/12/15/iteration-153-device-smartphone-pc-transfer/)
+
 ## 参考資料
 
 - 個人情報保護委員会: [ページ](https://www.ppc.go.jp/) (確認日: 2026-12-11)

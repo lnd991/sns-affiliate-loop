@@ -58,6 +58,8 @@ affiliate_advertiser: "楽天市場"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [開業届を提出した後の手続き — 青色申告・年金・保険の期限順チェックリスト](/sns-affiliate-loop/2026/12/15/iteration-173-business-post-opening-procedures/)
+
 ## 参考資料
 
 - 国税庁「確定申告の手続き」: [ページ](https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm) (確認日: 2026-12-12)

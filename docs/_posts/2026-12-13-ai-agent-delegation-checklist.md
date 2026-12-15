@@ -95,6 +95,8 @@ AIエージェントは、調べる、下書きする、ファイルを操作す
 - 停止と復旧の方法を決めておく
 - 出力を確認し、定期的に権限を見直す
 
+あわせて読みたい: [AIの回答が長すぎるときの頼み方](/sns-affiliate-loop/2026/12/15/iteration-177-ai-answer-too-long/)、[AIに任せる仕事と任せない仕事の分け方](/sns-affiliate-loop/2026/12/15/iteration-185-ai-good-bad-tasks/)、[AIに任せてはいけない仕事の判断 — 任せる範囲を決める基準](/sns-affiliate-loop/2026/12/15/iteration-181-ai-not-delegate/)
+
 ## 参考資料
 
 - OpenAI「Enterprise Privacy」: [ページ](https://openai.com/enterprise-privacy/) (確認日: 2026-12-13)

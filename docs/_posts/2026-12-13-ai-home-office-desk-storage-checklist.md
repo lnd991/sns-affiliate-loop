@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50183-ai-home-office-desk-storage-checklist.svg
 translation_key: ai-home-office-desk-storage-checklist
+affiliate: true
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 
 
 
@@ -124,6 +127,8 @@ translation_key: ai-home-office-desk-storage-checklist
 - ケーブルの逃げ道を決める
 - AIには氏名・住所・書類の中身を入れない
 - 1か月後に使い勝手を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

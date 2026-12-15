@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [無料の学習教材を探すときの確認 — 「無料」の範囲と利用条件を見る](/sns-affiliate-loop/2026/12/15/iteration-166-learn-free-materials/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

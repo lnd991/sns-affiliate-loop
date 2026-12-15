@@ -30,6 +30,9 @@ RSS: {{ '/feed.xml' | absolute_url }}
 - [在宅ワーク用語集]({{ '/glossary.html' | relative_url }}): 基本用語の定義と関連記事へのリンク
 - [在宅ワークのよくある質問]({{ '/qa.html' | relative_url }}): 代表的な質問と回答を関連記事付きでまとめたページ
 - [在宅ワーク便利ツール]({{ '/tools.html' | relative_url }}): 経費の判定フローと開業準備チェック（入力はブラウザ内のみ）
+- [動画編集者の在宅ワークロードマップ]({{ '/video-editor.html' | relative_url }}): ソフト選び、学習、作品づくり、依頼対応と納品の順序
+- [ライターの在宅ワークロードマップ]({{ '/writer.html' | relative_url }}): 校正、AIツールの安全な使い方、仕事の文章の準備
+- [プログラミングを在宅で学ぶ・働く準備ガイド]({{ '/programmer.html' | relative_url }}): 機材と環境、開発の実務、学習の継続
 - [運営者情報]({{ '/about.html' | relative_url }}): サイトの運営者と編集方針
 
 {% for category in site.data.editorial.categories %}

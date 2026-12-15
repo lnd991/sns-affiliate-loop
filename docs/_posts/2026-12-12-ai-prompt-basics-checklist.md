@@ -75,6 +75,8 @@ AIの出力は完成品ではなく下書きです。数字、固有名詞、日
 - 一度に一つずつ頼む
 - 数字・固有名詞・出典は一次情報で検証する
 
+あわせて読みたい: [使えるプロンプトを保存・再利用する — 型にする前に確かめる5つのこと](/sns-affiliate-loop/2026/12/15/iteration-178-ai-prompt-library/)
+
 ## 参考資料
 
 - OpenAI「Prompt engineering」: [ページ](https://platform.openai.com/docs/guides/prompt-engineering) (確認日: 2026-12-13)

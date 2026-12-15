@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [見積もりが合わないときの再提案 — 値引きより先に条件をそろえ直す](/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

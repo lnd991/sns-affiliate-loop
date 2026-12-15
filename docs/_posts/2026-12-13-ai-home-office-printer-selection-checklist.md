@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50187-ai-home-office-printer-selection-checklist.svg
 translation_key: ai-home-office-printer-selection-checklist
+affiliate: true
+affiliate_link: "https://yahoo.jp/PXTYqV"
+affiliate_advertiser: "Yahoo!ショッピング"
 
 
 
@@ -129,6 +132,8 @@ translation_key: ai-home-office-printer-selection-checklist
 - 本体価格よりランニングコストを見る
 - Wi-Fi の初期パスワードを変え、更新する
 - AIには書類の中身・氏名・住所を入れない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

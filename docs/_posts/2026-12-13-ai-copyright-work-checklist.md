@@ -82,6 +82,8 @@ affiliate_advertiser: "文賢"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [AI画像生成で構図を指定するコツ — 主役・配置・比率を言葉にする](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/)
+
 ## 参考資料
 
 - 文化庁「AIと著作権について」: [ページ](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html) (確認日: 2026-12-13)

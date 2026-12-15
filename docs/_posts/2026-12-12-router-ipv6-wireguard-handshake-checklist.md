@@ -51,6 +51,8 @@ WireGuardのハンドシェイクは、時刻を用いて古い通信の再利�
 - 成立しないときは鍵・エンドポイント・UDPの許可・時計のずれを順に確認する
 - 転送量やDNSまで見て切り分け、変更前の設定を保存してから元に戻せるようにする
 
+あわせて読みたい: [プロバイダ障害かどうかを確かめる手順](/sns-affiliate-loop/2026/12/15/iteration-161-network-provider-outage/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

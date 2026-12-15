@@ -1,0 +1,70 @@
+---
+layout: post
+title: "モニターアームが傾く・グラつくとき — 荷重・調整・固定部の順に確かめる"
+description: "モニターアームが傾く、少しずつ下がる、触れるとグラつくときに、耐荷重の範囲、リフトとチルトの調整、クランプ・VESAプレートの固定、ケーブルの引っ張りを順に確認する手順を整理します。"
+category: desk
+translation_key: iteration-156-desk-monitor-arm-loose
+date: 2026-12-15 00:00:00 +0900
+image: /assets/img/post-51012.svg
+---
+
+モニターアームは、画面を動かすたびに位置が少しずつ変わります。「気づくと画面が下を向いている」「触れると関節が揺れる」といった症状は、多くの場合、荷重と調整のバランス、または固定部の緩みのどれかに由来します。ここでは、傾きとグラつきを分けて原因を絞り込み、調整と固定を順に見直す手順を整理します。
+
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="モニターアームの傾きとグラつきは、荷重、リフトとチルトの調整、クランプとVESAの固定、ケーブルと位置の順に確認する">
+<defs><marker id="arr156" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="90" y="82" text-anchor="middle" fill="#ffffff" font-size="16">1. 荷重と重さ</text>
+<path d="M175 75H205" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr156)"/>
+<rect x="215" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="295" y="82" text-anchor="middle" fill="#ffffff" font-size="16">2. リフト・チルト</text>
+<path d="M380 75H410" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr156)"/>
+<rect x="420" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="500" y="82" text-anchor="middle" fill="#ffffff" font-size="16">3. クランプ・VESA</text>
+<path d="M585 75H615" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr156)"/>
+<rect x="625" y="45" width="160" height="60" rx="10" fill="#312e81"/>
+<text x="705" y="82" text-anchor="middle" fill="#ffffff" font-size="16">4. ケーブルと位置</text>
+</svg>
+<figcaption>上から順に確認すると、調整で直るものと固定を見直すものを切り分けやすくなります。</figcaption>
+</figure>
+
+## 傾きとグラつきを分けて考える
+
+まず症状を二つに分けます。傾きは「設定した角度や高さが保持されない」状態、グラつきは「触れたときに関節や天板が揺れる」状態です。保持できないのか、揺れるのかで、見る場所が変わります。
+
+| 症状 | よくある原因の候補 | 最初に見る場所 |
+| --- | --- | --- |
+| 画面が前へ傾く | チルトの摩擦・調整不足 | ヘッドのチルト調整 |
+| 画面が少しずつ下がる | 荷重に対するリフトの調整不足 | アームのリフト調整 |
+| 関節が左右に揺れる | パン（左右）の摩擦不足、ネジの緩み | 関節部 |
+| アームごと揺れる・天板がたわむ | クランプの緩み、天板の厚み不足 | クランプと天板 |
+| 画面だけガタつく | VESAプレートやネジの緩み | VESAプレート |
+
+## 耐荷重とモニターの重さを確認する
+
+最初に確認したいのは、アームが想定している重さの範囲に収まっているかです。Ergotronのデスクモニターアーム（Heavy Duty Tilt付き）の取扱説明書では、耐荷重は28〜42ポンド（約12.7〜19kg）と案内されています。モニター本体に加えて、VESAアダプターやトレーなども荷重になります。上限を超えると危険なので、仕様と実際の重さを比べます。アームの選び方の考え方は[モニターアームとデスク周りのエルゴノミクスの記事](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)でも扱っています。
+
+## リフトとチルトを調整し直す
+
+重さの範囲内でも、調整がずれていれば画面は下がります。取扱説明書では、上げた位置で保持できないときはリフトの力を強め、下げた位置で保持できないときは弱めるよう案内されています。調整は一度に大きく変えず、変化に気づくまで少しずつ回します。チルトの調整では、ネジを外すと破損につながるとして、外さないよう注意されています。モニターを交換・増減したときは、同じ調整をやり直します。
+
+## クランプとVESAプレートの固定を見直す
+
+次に固定部です。クランプやグロメット固定は天板の厚みの対応範囲があるため、取扱説明書の寸法と天板を照らし合わせます。天板が薄い、中が空洞、反りやすい素材の場合は揺れやたわみが出やすく、取扱説明書でも振動を抑えるには25mm以上の厚みが推奨されています。クランプの当たりを確認し、VESAプレート（75×75mm・100×100mm対応）のネジが緩んでいないかも見ます。ネジはプレートが動かない程度に、確実に留めます。
+
+## ケーブルと画面の位置を整える
+
+最後に、ケーブルの引き回しです。太いケーブルが張った状態だと、アームは常に引っ張られ、動かすたびに角度がずれます。余長を残して固定し、画面を動かしたときに突っ張らないようにします。位置は、画面の上端が目線と同じか少し下、画面中心が水平から15〜20度下、チルトは10〜20度以内、距離は50〜100cmが目安です（OSHA）。高すぎる画面は首を反らす姿勢につながるため、[姿勢の記事](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も合わせて確認してください。チルトを戻すと天井の照明が映り込みやすくなるので、[モニターの映り込みを減らす工夫](/sns-affiliate-loop/2026/12/13/monitor-glare-reduction-checklist/)も参考にします。
+
+## まとめ
+
+- 傾く（保持できない）とグラつく（揺れる）を分けて原因を絞る
+- まず耐荷重の範囲内か、モニターとアダプターの重さを確認する
+- リフトは保持できない方向に合わせて少しずつ調整し、チルトのネジは外さない
+- クランプの対応厚みとVESAプレートのネジを確認する
+- ケーブルの張りを緩め、画面の高さ・角度・距離を合わせる
+
+## 参考資料
+
+- Ergotron「Desk Monitor Arm With Heavy Duty Tilt ユーザーガイド（888-45-418-W-00 rev. G）」: [PDF](https://media.ergotron.com/reserved/resources/888-45-418-w-orig.pdf) (確認日: 2026-12-15)
+- OSHA「Computer Workstations eTool – Monitors」: [ページ](https://www.osha.gov/etools/computer-workstations/components/monitors) (確認日: 2026-12-15)

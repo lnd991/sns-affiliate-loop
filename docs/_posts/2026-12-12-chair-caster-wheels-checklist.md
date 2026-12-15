@@ -46,6 +46,8 @@ affiliate_advertiser: "楽天市場"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [椅子のキャスターが固い・回らないときの切り分け](/sns-affiliate-loop/2026/12/15/iteration-157-desk-caster-stuck/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

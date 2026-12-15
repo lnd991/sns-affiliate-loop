@@ -34,7 +34,7 @@ affiliate_advertiser: "楽天市場"
 
 届いたら、毛先を軽く手で払ってみて、抜け毛がないかを確認します。キーボードの電源を切ってから使い、毛先をキーの間にまっすぐ入れ、奥へ押し込まずに短い動きでほこりを払い出します。払ったほこりはエアダスターや掃除機で吸い取ると、隙間に戻りにくくなります。洗えるブラシは、洗ったあとよく乾かし、完全に乾いてから使います。湿った毛先で使うと、キーに水分が残ることがあります。毛先が広がってきたら、無理に力を入れず、メーカーの案内を確認してください。
 
-関連する記事として、[キーボード用アビエーションコネクタの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-aviation-connector-checklist/)、[ホットスワップ対応キーボード基板の確認](/sns-affiliate-loop/2026/12/12/keyboard-pcb-hotswap-checklist/)も合わせて確認できます。
+関連する記事として、[キーボード用アビエーションコネクタの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-aviation-connector-checklist/)、[ホットスワップ対応キーボード基板の確認](/sns-affiliate-loop/2026/12/12/keyboard-pcb-hotswap-checklist/)、[キーボードに水をこぼしたときの対応 — 電源を切って乾かすまでの手順](/sns-affiliate-loop/2026/12/15/iteration-152-device-keyboard-wet/)も合わせて確認できます。
 
 ## まとめ
 

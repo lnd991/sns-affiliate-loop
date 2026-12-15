@@ -78,6 +78,8 @@ TP-Linkは、大型家電や公衆Wi-Fiの近くでは設置場所を変える�
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [IPアドレスが取得できないときの切り分け手順](/sns-affiliate-loop/2026/12/15/iteration-162-network-ip-not-assigned/)
+
 ## 参考資料
 
 - 総務省「インターネット接続サービスの品質の測定等に関すること」: [総務省「インターネット接続サービスの品質の測定等に関すること」](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (確認日: 2026-12-12)

@@ -80,6 +80,8 @@ AIチャットは、文章の下書きや要約、調べ物に便利です。一
 - 出力は事実と権利を確認してから使う
 - 不明な点は勤務先と各サービスの公式情報で確認する
 
+あわせて読みたい: [AIチャットの履歴を整理する — 残す・消す・持ち出すを分ける手順](/sns-affiliate-loop/2026/12/15/iteration-179-ai-chat-history/)
+
 ## 参考資料
 
 - OpenAI「Enterprise Privacy」: [ページ](https://openai.com/enterprise-privacy/) (確認日: 2026-12-13)

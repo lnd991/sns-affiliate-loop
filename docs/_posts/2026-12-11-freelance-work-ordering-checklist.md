@@ -46,6 +46,8 @@ Webサイト制作、デザイン、ライティング、動画制作などを�
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [納期が遅れそうなときの連絡 — 早めに伝え、選択肢を出す手順](/sns-affiliate-loop/2026/12/15/iteration-176-business-delay-contact/)、[消費税を請求するときの表示 — 税率ごとの区分と端数処理の整え方](/sns-affiliate-loop/2026/12/15/iteration-174-business-consumption-tax-billing/)、[仕事を断るときの伝え方 — 結論・理由・代替案・お礼の順で書く](/sns-affiliate-loop/2026/12/15/iteration-170-business-decline-work/)
+
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

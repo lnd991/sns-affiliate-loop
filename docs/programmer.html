@@ -1,0 +1,137 @@
+---
+layout: null
+title: プログラミングを在宅で学ぶ・働く準備ガイド
+permalink: /programmer.html
+sitemap: true
+---
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>プログラミングを在宅で学ぶ・働く準備ガイド | {{ site.title }}</title>
+  <meta name="description" content="プログラミングを在宅で学び、仕事として始めるための機材・環境、開発の実務、学習の継続方法をまとめた案内ページです。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="プログラミングを在宅で学ぶ・働く準備ガイド | {{ site.title }}">
+  <meta property="og:description" content="プログラミングを在宅で学び始めるための準備と実務の流れをまとめた案内ページです。">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }} - プログラミングを在宅で学ぶ・働く準備ガイド">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="プログラミングを在宅で学ぶ・働く準備ガイド | {{ site.title }}">
+  <meta name="twitter:description" content="プログラミングを在宅で学び始めるための準備と実務の流れをまとめた案内ページです。">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta name="twitter:image:alt" content="{{ site.title }} - プログラミングを在宅で学ぶ・働く準備ガイド">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "プログラミングの在宅ワークに必要な機材は何ですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "PCとモニター、接続まわりの周辺機器を先にそろえ、画面の大きさと端子を確認します。モニターの導入前確認と周辺機器の整理とUSBハブの選び方の記事が参考になります。" }
+      },
+      {
+        "@type": "Question",
+        "name": "アプリ開発を発注するときに確認することは何ですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "必要な機能を整理し、確認項目をそろえてから発注手順を進めます。アプリ開発の発注手順が参考になります。" }
+      },
+      {
+        "@type": "Question",
+        "name": "AIコーディング補助はどう使えばよいですか？",
+        "acceptedAnswer": { "@type": "Answer", "text": "AIでコードやWebページを直す際の確認手順を踏み、内容を確認してから反映します。AIでコード・Webページを直すチェックリストが参考になります。" }
+      }
+    ]
+  }
+  </script>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261214">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/search.html' | relative_url }}">記事検索</a><a href="{{ site.baseurl }}/privacy.html">プライバシー</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>プログラミングを在宅で学ぶ・働く準備ガイド</h1>
+      <p>プログラミングを在宅で学び、仕事として始めるための準備を、機材と環境、開発の実務、学習の継続の順に整理しました。開業や請求の手続きは<a href="{{ '/open-business.html' | relative_url }}">開業・税金の準備ガイド</a>も参照してください。</p>
+    </div>
+
+    <h2>機材と作業環境</h2>
+    <ul>
+      <li><a href="{{ '/2026/12/09/iteration-066-used-pc-windows11/' | relative_url }}">中古PCを業務に使う前に</a> — OSのサポート状況と購入前の確認</li>
+      <li><a href="{{ '/2026/12/09/iteration-078-home-office-pc-choice/' | relative_url }}">ノートPCとデスクトップPCの選び方</a> — 用途別の考え方</li>
+      <li><a href="{{ '/2026/12/11/monitor-checklist/' | relative_url }}">モニターの導入前確認</a> — 画面の大きさと端子の確認</li>
+      <li><a href="{{ '/2026/12/09/iteration-105-home-office-peripherals/' | relative_url }}">周辺機器の整理とUSBハブの選び方</a> — デスクの配線を減らす</li>
+    </ul>
+
+    <h2>開発の実務</h2>
+    <ul>
+      <li><a href="{{ '/2026/12/11/app-development-ordering-checklist/' | relative_url }}">アプリ開発の発注手順</a> — 必要な機能の整理と確認項目</li>
+      <li><a href="{{ '/2026/12/09/iteration-080-home-office-website-checklist/' | relative_url }}">副業でHPを開設する前に確認すること</a> — ホームページ制作のチェックリスト</li>
+      <li><a href="{{ '/2026/12/13/ai-coding-assistant-checklist/' | relative_url }}">AIでコード・Webページを直すチェックリスト</a> — AI補助の確認手順</li>
+    </ul>
+
+    <h2>学習の継続</h2>
+    <ul>
+      <li><a href="{{ '/2026/12/09/iteration-114-home-office-learning/' | relative_url }}">在宅ワークと副業の学習習慣</a> — 学びを続ける時間の作り方</li>
+      <li><a href="{{ '/2026/12/09/iteration-140-home-office-learning-plan/' | relative_url }}">在宅ワークの学習計画</a> — 計画の立て方と週次の見直し</li>
+    </ul>
+
+    <h2>事業としての手続き</h2>
+    <ul>
+      <li><a href="{{ '/open-business.html' | relative_url }}">開業・税金の準備ガイド</a> — 開業届から確定申告までを束ねた案内</li>
+      <li><a href="{{ '/2026/12/09/iteration-134-home-office-invoicing/' | relative_url }}">副業の請求書と支払い管理</a> — 入金までを安定させる手順</li>
+    </ul>
+
+    <h2>よくある質問</h2>
+
+    <h3>プログラミングの在宅ワークに必要な機材は何ですか？</h3>
+    <p>PCとモニター、接続まわりの周辺機器を先にそろえ、画面の大きさと端子を確認します。<a href="{{ '/2026/12/11/monitor-checklist/' | relative_url }}">モニターの導入前確認</a>と<a href="{{ '/2026/12/09/iteration-105-home-office-peripherals/' | relative_url }}">周辺機器の整理とUSBハブの選び方</a>の記事が参考になります。</p>
+
+    <h3>アプリ開発を発注するときに確認することは何ですか？</h3>
+    <p>必要な機能を整理し、確認項目をそろえてから発注手順を進めます。<a href="{{ '/2026/12/11/app-development-ordering-checklist/' | relative_url }}">アプリ開発の発注手順</a>が参考になります。</p>
+
+    <h3>AIコーディング補助はどう使えばよいですか？</h3>
+    <p>AIでコードやWebページを直す際の確認手順を踏み、内容を確認してから反映します。<a href="{{ '/2026/12/13/ai-coding-assistant-checklist/' | relative_url }}">AIでコード・Webページを直すチェックリスト</a>が参考になります。</p>
+
+    <p class="back"><a href="{{ '/writer.html' | relative_url }}">← ライターのロードマップ</a> / <a href="{{ '/video-editor.html' | relative_url }}">動画編集者のロードマップ →</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
+        <a href="{{ '/start.html' | relative_url }}">始め方</a>
+        <a href="{{ '/open-business.html' | relative_url }}">開業・税金</a>
+        <a href="{{ '/video-editor.html' | relative_url }}">動画編集者</a>
+        <a href="{{ '/writer.html' | relative_url }}">ライター</a>
+        <a href="{{ '/programmer.html' | relative_url }}">プログラマー</a>
+        <a href="{{ '/tools.html' | relative_url }}">便利ツール</a>
+        <a href="{{ '/glossary.html' | relative_url }}">用語集</a>
+        <a href="{{ '/qa.html' | relative_url }}">よくある質問</a>
+        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
+        <a href="{{ '/about.html' | relative_url }}">運営者情報</a>
+        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

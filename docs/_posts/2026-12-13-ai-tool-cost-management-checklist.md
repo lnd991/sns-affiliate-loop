@@ -96,7 +96,7 @@ AIツールは無料で試せても、使い続けると料金が増えます。
 - 年1回: ツール全体
 - 見直した結果を記録する
 
-関連する記事として、[AIでAIツールの利用規約を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-ai-tool-terms-review-checklist/)も合わせて確認できます。
+関連する記事として、[AIでAIツールの利用規約を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-ai-tool-terms-review-checklist/)、[AIツールの料金改定が届いたときの見直し手順](/sns-affiliate-loop/2026/12/15/iteration-182-ai-price-review/)も合わせて確認できます。
 
 ## まとめ
 

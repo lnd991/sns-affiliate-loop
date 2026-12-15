@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-565.svg
 translation_key: video-editing-learning-plan-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+60WN6"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画編集を学ぶときは、編集ソフトを入れてから何となく触り始めるより、先に「何を作れるようになりたいか」「いつ練習するか」を書き出しておくほうが続きやすくなります。使うPCの確認は[動画編集用のPC](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)、スクールに申し込むか迷っている場合は[動画編集スクールの導入前確認](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)、学習時間の組み立ては[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: video-editing-learning-plan-checklist
 - 始める前に、目標、使うソフト、学習時間、練習素材、成果物、料金の6項目を書き出す
 - 練習を始めたら、1週間ごとに時間を確保できたか振り返り、作品の長さや覚える操作を調整する
 - 無料期間の終了日と自動更新の有無を記録し、解約の手順と期限を確認しておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

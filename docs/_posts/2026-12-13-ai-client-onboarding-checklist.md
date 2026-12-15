@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1404.svg
 translation_key: ai-client-onboarding-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CIP5PU+5UY6+5YJRM"
+affiliate_advertiser: "freee予約"
 ---
 
 
@@ -103,6 +106,8 @@ translation_key: ai-client-onboarding-checklist
 - ヒアリング項目の抜けをAIで確認する
 - 契約・資料・キックオフ・連絡ルールを揃える
 - 記録を残し、テンプレートを改善する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
