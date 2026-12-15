@@ -29,6 +29,7 @@ RSS: {{ '/feed.xml' | absolute_url }}
 - [開業・税金の準備ガイド]({{ '/open-business.html' | relative_url }}): 開業届・請求とインボイス・経費記録・税金準備を束ねた案内
 - [在宅ワーク用語集]({{ '/glossary.html' | relative_url }}): 基本用語の定義と関連記事へのリンク
 - [在宅ワークのよくある質問]({{ '/qa.html' | relative_url }}): 代表的な質問と回答を関連記事付きでまとめたページ
+- [在宅ワーク便利ツール]({{ '/tools.html' | relative_url }}): 経費の判定フローと開業準備チェック（入力はブラウザ内のみ）
 - [運営者情報]({{ '/about.html' | relative_url }}): サイトの運営者と編集方針
 
 {% for category in site.data.editorial.categories %}

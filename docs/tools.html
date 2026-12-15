@@ -1,0 +1,161 @@
+---
+layout: null
+title: 在宅ワーク便利ツール
+permalink: /tools.html
+sitemap: true
+---
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>在宅ワーク便利ツール | {{ site.title }}</title>
+  <meta name="description" content="経費にできるかを確認する判定フローと、開業準備の進行度をチェックするツールをまとめたページです。入力内容はブラウザ内のみで扱います。">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="在宅ワーク便利ツール | {{ site.title }}">
+  <meta property="og:description" content="経費の判定フローと開業準備チェックをまとめたツールページです。">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }} - 在宅ワーク便利ツール">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="在宅ワーク便利ツール | {{ site.title }}">
+  <meta name="twitter:description" content="経費の判定フローと開業準備チェックをまとめたツールページです。">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta name="twitter:image:alt" content="{{ site.title }} - 在宅ワーク便利ツール">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="describedby" type="text/plain" href="{{ '/llms.txt' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261214">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/search.html' | relative_url }}">記事検索</a><a href="{{ site.baseurl }}/privacy.html">プライバシー</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>在宅ワーク便利ツール</h1>
+      <p>経費にできるかを確認する判定フローと、開業準備の進行度チェックを用意しました。入力内容はブラウザ内のみで扱い、外部に送信されません。判定結果は目安であり、最終的な扱いは税務署・税理士等の専門家にも確認してください。</p>
+    </div>
+
+    <h2>経費にできる？判定フロー</h2>
+    <p>支出の種類を選ぶと、考え方の目安と関連記事を表示します。</p>
+    <div class="tool-buttons" role="group" aria-label="支出の種類">
+      <button type="button" data-expense="pc">ノートPC・モニター等の機器</button>
+      <button type="button" data-expense="internet">インターネット回線料金</button>
+      <button type="button" data-expense="books">書籍・セミナー・講座</button>
+      <button type="button" data-expense="home">自宅の家賃・光熱費の一部</button>
+      <button type="button" data-expense="clothes">普段着の被服費</button>
+      <button type="button" data-expense="private">プライベート中心の趣味の支出</button>
+    </div>
+    <div id="expense-result" aria-live="polite">
+      <p>支出の種類を選んでください。</p>
+    </div>
+
+    <h2>開業準備チェック</h2>
+    <p>準備項目にチェックを入れると、進行度を表示します。チェック状態はこのブラウザにのみ保存されます。</p>
+    <p><progress id="startup-progress" max="100" value="0">0%</progress> <span id="startup-progress-text">0%</span></p>
+    <ul class="startup-checks">
+      <li><label><input type="checkbox" id="startup-1"> 事業内容と収入の見通しを書き出した</label></li>
+      <li><label><input type="checkbox" id="startup-2"> <a href="{{ '/2026/12/12/opening-notification-checklist/' | relative_url }}">開業届の提出前確認</a>をした</label></li>
+      <li><label><input type="checkbox" id="startup-3"> <a href="{{ '/2026/12/12/invoice-issuance-checklist/' | relative_url }}">請求書の発行方法</a>を決めた</label></li>
+      <li><label><input type="checkbox" id="startup-4"> <a href="{{ '/2026/12/13/side-job-expense-record-checklist/' | relative_url }}">経費の記録方法</a>を決めた</label></li>
+      <li><label><input type="checkbox" id="startup-5"> 口座と書類の保管場所を決めた</label></li>
+      <li><label><input type="checkbox" id="startup-6"> <a href="{{ '/2026/12/13/consumption-tax-taxable-status-checklist/' | relative_url }}">消費税の課税事業者になるか</a>を確認した</label></li>
+      <li><label><input type="checkbox" id="startup-7"> <a href="{{ '/2026/12/12/tax-filing-preparation-checklist/' | relative_url }}">確定申告の準備手順</a>を確認した</label></li>
+      <li><label><input type="checkbox" id="startup-8"> <a href="{{ '/open-business.html' | relative_url }}">開業・税金の準備ガイド</a>を通読した</label></li>
+    </ul>
+    <p><button type="button" id="startup-reset">チェックをリセット</button></p>
+
+    <p class="back"><a href="{{ '/guide.html' | relative_url }}">← 環境づくりガイド</a> / <a href="{{ '/open-business.html' | relative_url }}">開業・税金の準備ガイド →</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="{{ site.baseurl }}/">記事一覧</a>
+        <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
+        <a href="{{ '/start.html' | relative_url }}">始め方</a>
+        <a href="{{ '/open-business.html' | relative_url }}">開業・税金</a>
+        <a href="{{ '/tools.html' | relative_url }}">便利ツール</a>
+        <a href="{{ '/glossary.html' | relative_url }}">用語集</a>
+        <a href="{{ '/qa.html' | relative_url }}">よくある質問</a>
+        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
+        <a href="{{ '/about.html' | relative_url }}">運営者情報</a>
+        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    var expenseResults = {
+      pc: { level: '経費として扱える場合があります', text: '業務で使う機器は、業務使用割合などを確認したうえで経費として扱える場合があります。', url: "{{ '/2026/12/09/iteration-070-home-office-expenses/' | relative_url }}", linkText: '在宅ワークの経費' },
+      internet: { level: '使用割合に応じて扱える場合があります', text: 'インターネット回線料金は、業務での使用割合に応じて経費として扱える場合があります。私用との区分を確認してください。', url: "{{ '/2026/12/09/iteration-070-home-office-expenses/' | relative_url }}", linkText: '在宅ワークの経費' },
+      books: { level: '経費として扱える場合があります', text: '業務に関連する書籍・セミナー・講座は、経費として扱える場合があります。記録の残し方を確認してください。', url: "{{ '/2026/12/13/side-job-expense-record-checklist/' | relative_url }}", linkText: '副業の経費記録チェックリスト' },
+      home: { level: '確認が必要です', text: '自宅の家賃・光熱費の一部は、仕事で使うスペースや使用割合など、条件の確認が必要です。一律には判定できません。', url: "{{ '/2026/12/09/iteration-070-home-office-expenses/' | relative_url }}", linkText: '在宅ワークの経費' },
+      clothes: { level: '確認が必要です', text: '普段着の被服費は、業務用として明確に区別できる場合に限られることがあります。扱いは支出内容ごとに確認してください。', url: "{{ '/2026/12/13/side-job-expense-record-checklist/' | relative_url }}", linkText: '副業の経費記録チェックリスト' },
+      private: { level: '原則として対象外です', text: 'プライベート中心の支出は、業務との関連性がなければ一般に経費の対象外です。', url: "{{ '/2026/12/09/iteration-070-home-office-expenses/' | relative_url }}", linkText: '在宅ワークの経費' }
+    };
+    var resultBox = document.getElementById('expense-result');
+    document.querySelectorAll('[data-expense]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var r = expenseResults[btn.getAttribute('data-expense')];
+        if (!r) return;
+        resultBox.innerHTML = '';
+        var head = document.createElement('p');
+        var strong = document.createElement('strong');
+        strong.textContent = r.level;
+        head.appendChild(strong);
+        var body = document.createElement('p');
+        body.textContent = r.text;
+        var linkPara = document.createElement('p');
+        var a = document.createElement('a');
+        a.href = r.url;
+        a.textContent = r.linkText;
+        linkPara.appendChild(document.createTextNode('関連記事: '));
+        linkPara.appendChild(a);
+        var note = document.createElement('p');
+        note.textContent = '判定は目安です。最終的な扱いは税務署・税理士等の専門家に確認してください。';
+        resultBox.appendChild(head);
+        resultBox.appendChild(body);
+        resultBox.appendChild(linkPara);
+        resultBox.appendChild(note);
+      });
+    });
+
+    var KEY = 'loop-startup-check-v1';
+    var boxes = Array.prototype.slice.call(document.querySelectorAll('.startup-checks input[type="checkbox"]'));
+    var progress = document.getElementById('startup-progress');
+    var progressText = document.getElementById('startup-progress-text');
+    function updateProgress() {
+      var done = boxes.filter(function (b) { return b.checked; }).length;
+      var pct = boxes.length ? Math.round(done / boxes.length * 100) : 0;
+      progress.value = pct;
+      progress.textContent = pct + '%';
+      progressText.textContent = pct + '%（' + done + '/' + boxes.length + '項目）';
+      try { localStorage.setItem(KEY, JSON.stringify(boxes.map(function (b) { return b.checked; }))); } catch (e) {}
+    }
+    try {
+      var saved = JSON.parse(localStorage.getItem(KEY) || '[]');
+      boxes.forEach(function (b, i) { b.checked = !!saved[i]; });
+    } catch (e) {}
+    boxes.forEach(function (b) { b.addEventListener('change', updateProgress); });
+    document.getElementById('startup-reset').addEventListener('click', function () {
+      boxes.forEach(function (b) { b.checked = false; });
+      updateProgress();
+    });
+    updateProgress();
+  </script>
+</body>
+</html>
