@@ -79,7 +79,7 @@ image: /assets/img/post-52150.svg
 
 ## 参考資料
 
-- 国税庁「No.2080 白色申告者の記帳・帳簿等保存制度」: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2080.htm (確認日: 2026-12-15)
-- 国税庁「No.2070 青色申告制度」: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm (確認日: 2026-12-15)
-- 国税庁「インボイス制度について」: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm (確認日: 2026-12-15)
-- 国税庁「電子帳簿保存法の概要」: https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/02.htm (確認日: 2026-12-15)
+- 国税庁「No.2080 白色申告者の記帳・帳簿等保存制度」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2080.htm) (確認日: 2026-12-15)
+- 国税庁「No.2070 青色申告制度」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm) (確認日: 2026-12-15)
+- 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)
+- 国税庁「電子帳簿保存法の概要」: [ページ](https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/02.htm) (確認日: 2026-12-15)
