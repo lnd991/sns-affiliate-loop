@@ -40,6 +40,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 与居家环境和压力管理结合起来
 - 通过动力维持与持续，实现可持续的居家办公
 
+相关文章: [居家办公的专注力 — 避免多任务、营造专注环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-117-home-office-focus/), [居家办公的客户应对 — 维护信任的联系与记录](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/), [居家办公的工作与生活平衡 — 区分工作和家庭时间](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/)
+
 ## 参考资料
 
 - 日本厚生劳动省“副业·兼业”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (确认日期: 2026-12-10)

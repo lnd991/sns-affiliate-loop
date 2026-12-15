@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际粘贴一下，确认端头是否容易找到、是否适合粘贴面
 - 端头不易分辨时，重新检查剪切的参考长度
 
-相关文章: [复印纸的导入前确认 — 用途与纸张厚度的确认](/sns-affiliate-loop/2026/12/11/copy-paper-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/2026/12/11/cork-board-checklist/), [智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/2026/12/11/smart-home-device-checklist/)
+相关文章: [复印纸的导入前确认 — 用途与纸张厚度的确认](/sns-affiliate-loop/2026/12/11/copy-paper-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/2026/12/11/cork-board-checklist/), [智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/2026/12/11/smart-home-device-checklist/), [智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/zh-cn/2026/12/11/smart-home-device-checklist/)
 
 ## 参考资料
 

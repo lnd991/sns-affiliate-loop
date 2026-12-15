@@ -38,6 +38,8 @@ affiliate_advertiser: "いろぷり"
 - 交货后，请确认成品尺寸和内容是否符合指定要求
 - 原稿数据和下单内容要为下次下单妥善保管
 
+相关文章: [视频制作委托流程 — 目的与素材准备、确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/video-production-ordering-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/internet-fax-usage-checklist/), [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/inquiry-form-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

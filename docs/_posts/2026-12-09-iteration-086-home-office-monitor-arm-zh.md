@@ -39,6 +39,8 @@ affiliate_advertiser: "PC WRAP"
 - 与线缆管理结合起来，保持整洁的工作空间
 - 选择可动范围适合自己身体的设备
 
+相关文章: [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-097-home-office-privacy-filter/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业中的劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-10)

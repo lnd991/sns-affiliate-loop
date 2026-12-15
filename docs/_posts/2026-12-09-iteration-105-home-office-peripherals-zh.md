@@ -48,6 +48,8 @@ affiliate_advertiser: "PC WRAP"
 - 还要确认连接设备一侧的规格
 - 用托盘和夹子整理布线，确保脚边安全
 
+相关文章: [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-110-home-office-workstation-assessment/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-09)

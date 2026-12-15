@@ -40,6 +40,8 @@ affiliate_advertiser: "XServerドライブ"
 - 共享对象或负责人变更时，重新审视设置，并根据信息的种类决定共享范围
 - 并用云端文件和终端侧备份，确保恢复手段
 
+相关文章: [整理书桌抽屉 — 按使用频率决定收纳的规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/)
+
 ## 参考资料
 
 - 日本个人信息保护委员会: [页面](https://www.ppc.go.jp/) (确认日期: 2026-12-11)

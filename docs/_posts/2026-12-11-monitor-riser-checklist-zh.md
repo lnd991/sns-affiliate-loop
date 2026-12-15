@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 引入后，请放上显示器，确认屏幕高度和稳定性
 - 如果晃动，请调整摆放位置
 
+相关文章: [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookshelf-checklist/), [引入书挡前确认 — 所放图书尺寸与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/bookend-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

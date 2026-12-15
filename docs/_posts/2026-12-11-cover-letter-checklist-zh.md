@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 寄送前，将随附物的数量和收件人与信封对照
 - 如果紧急，用简短的一句话补充事由
 
+相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/zh-cn/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

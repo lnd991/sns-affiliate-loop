@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 购买后，请确认光盘的读取和设备能否识别
 - 如果连接不稳定，请重新查看连接方式
 
+相关文章: [SD 读卡器导入前确认 — 读取的卡与连接方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/sd-card-reader-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品标示法等相关法律”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

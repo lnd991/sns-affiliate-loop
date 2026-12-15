@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 粘贴之后，查看端头是否翘起、切口是否变斜
 - 剥离时，为避免损伤表面，以较低角度慢慢拉
 
-相关文章: [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/)
+相关文章: [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/), [复印纸的导入前确认 — 用途与纸张厚度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/copy-paper-checklist/)
 
 ## 参考资料
 

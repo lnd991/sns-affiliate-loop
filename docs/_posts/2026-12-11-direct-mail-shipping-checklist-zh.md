@@ -38,6 +38,8 @@ affiliate_advertiser: "一括.jp"
 - 确认寄送物品的数量和收件人数据是否符合指定要求
 - 仅在业务所需的范围内共享收件人数据，并重新审视不再需要的数据的处理方式
 
+相关文章: [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/zh-cn/2026/12/11/business-new-year-card-printing/)
+
 ## 参考资料
 
 - 日本个人信息保护委员会“个人信息保护法及相关规则”: [页面](https://www.ppc.go.jp/personalinfo/) (确认日期: 2026-12-11)

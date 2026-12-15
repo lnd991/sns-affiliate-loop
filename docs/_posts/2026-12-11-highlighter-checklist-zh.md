@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际做一次标记，确认在放置的位置上是否好用
 - 难以标记时，重新审视标记范围
 
-相关文章: [油性马克笔的导入前确认 — 标记对象与放置位置的确认](/sns-affiliate-loop/2026/12/11/oil-marker-checklist/), [书签的导入前确认 — 夹入的书本与放置位置的确认](/sns-affiliate-loop/2026/12/11/bookmark-checklist/), [圆规的导入前确认 — 所画圆与放置位置的确认](/sns-affiliate-loop/2026/12/11/compass-checklist/)
+相关文章: [油性马克笔的导入前确认 — 标记对象与放置位置的确认](/sns-affiliate-loop/2026/12/11/oil-marker-checklist/), [书签的导入前确认 — 夹入的书本与放置位置的确认](/sns-affiliate-loop/2026/12/11/bookmark-checklist/), [圆规的导入前确认 — 所画圆与放置位置的确认](/sns-affiliate-loop/2026/12/11/compass-checklist/), [书签的导入前确认 — 夹入的书本与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookmark-checklist/), [圆规的导入前确认 — 所画圆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/compass-checklist/), [便签的导入前确认 — 粘贴位置与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)
 
 ## 参考资料
 

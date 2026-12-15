@@ -40,6 +40,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 与环境和时间整合，保障质量
 - 通过持续改进提升质量
 
+相关文章: [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-130-home-office-self-management/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-10)

@@ -38,6 +38,8 @@ affiliate_advertiser: "インスタベース"
 - 设备是否需要，请在运营方的指南中确认，向参加者提供的信息请在所示范围内共享
 - 使用后，请确认设备和使用时间，并留下记录
 
+相关文章: [使用租赁办公室和出租会议室前的确认 — 会面地点的决定方法](/sns-affiliate-loop/zh-cn/2026/12/11/rental-office-meeting-checklist/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

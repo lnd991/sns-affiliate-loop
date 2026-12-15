@@ -47,6 +47,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 避免多任务，通过分阶段推进来支持专注
 - 通过专注后的休息与回顾，持续提高专注力
 
+相关文章: [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-136-home-office-motivation/), [居家办公的椅子 — 桌面环境的安全措施](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-077-home-office-chair/), [在居家办公的桌上摆放观叶植物 — 选择与养护](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-101-home-office-plants/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-10)

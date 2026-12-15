@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认是否能放进摆放位置，以及位置是否便于书写
 - 如果妨碍使用，请调整摆放位置
 
+相关文章: [电子备忘板导入前确认 — 书写位置与擦除方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

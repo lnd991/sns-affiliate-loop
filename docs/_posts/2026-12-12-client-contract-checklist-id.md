@@ -47,6 +47,8 @@ Setelah kontrak, bandingkan versi yang ditandatangani dan salinannya, lampiran a
 - Tanyakan poin yang belum diputuskan sebelum mulai, dan simpan isi kesepakatan dalam satu dokumen
 - Setelah kontrak, simpan salinan dan catatan perubahan, lalu cocokkan faktur dengan pembayaran yang masuk
 
+Artikel terkait: [Daftar periksa sebelum kontrak retainer atau kontrak berkelanjutan](/sns-affiliate-loop/id/2026/12/12/freelance-client-retainer-checklist/), [Daftar periksa saat mengakhiri kerja sama wiraswasta — dari pengiriman akhir hingga pengembalian hak akses](/sns-affiliate-loop/id/2026/12/12/freelance-client-offboarding-checklist/)
+
 ## Referensi
 
 - Komisi Perdagangan yang Adil Jepang «Situs resmi Komisi Perdagangan yang Adil Jepang»: [halaman](https://www.jftc.go.jp/) (diperiksa: 2026-12-12)

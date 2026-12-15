@@ -55,6 +55,8 @@ affiliate_advertiser: "オフィスコム"
 - 配合桌子高度进行调整，保持脚底整体接触地面的姿势
 - 长时间坐着时，结合休息和姿势改变
 
+相关文章: [打造居家办公桌面环境的检查清单 — 从厚生劳动省指南看6个项目](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-067-home-desk-checklist/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-135-home-office-security-policy/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业劳动卫生指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-09)

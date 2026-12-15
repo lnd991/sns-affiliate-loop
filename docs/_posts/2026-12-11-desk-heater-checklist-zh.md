@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 开始使用时，请从较低温度开始尝试，查看操作部的显示和定时器的运行情况
 - 电源线被挂住时，请先调整放置位置和布线
 
-相关文章: [暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/2026/12/11/cup-warmer-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/)
+相关文章: [暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/2026/12/11/cup-warmer-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/), [暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cup-warmer-checklist/), [购买厨房计时器前确认 — 计时范围与提示音的确认](/sns-affiliate-loop/zh-cn/2026/12/12/kitchen-timer-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后装入电缆，确认是否便于取出、能否放进摆放位置
 - 如果不易取出，就重新审视装入电缆的范围
 
-相关文章: [卡片座的导入前确认 — 要立起的卡片与放置位置的确认](/sns-affiliate-loop/2026/12/11/card-stand-checklist/), [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/)
+相关文章: [卡片座的导入前确认 — 要立起的卡片与放置位置的确认](/sns-affiliate-loop/2026/12/11/card-stand-checklist/), [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/), [平板支架导入前确认 — 大小与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-stand-checklist/), [理线槽的导入前确认 — 安装方式与穿过的电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tray-checklist/)
 
 ## 参考资料
 

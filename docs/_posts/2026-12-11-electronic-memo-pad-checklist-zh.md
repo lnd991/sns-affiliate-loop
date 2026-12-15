@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认能否放在书写位置，以及擦除方式
 - 如果步骤不明确，请重新阅读产品说明，并调整摆放方式
 
+相关文章: [气吹导入前确认 — 要吹的位置与喷嘴处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/air-duster-checklist/), [打孔锥导入前确认 — 使用场景与尖端处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/awl-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

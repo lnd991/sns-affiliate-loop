@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后实际试着取出夹子，确认在放置的位置是否好用
 - 若难以取出，就重新审视要放入的夹子范围
 
+相关文章: [笔盒的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/), [抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/drawer-organizer-checklist/), [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/letter-case-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

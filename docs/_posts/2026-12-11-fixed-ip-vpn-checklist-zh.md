@@ -38,6 +38,8 @@ affiliate_advertiser: "インターリンク専用VPN"
 - 请将可以连接的对象控制在业务所需的范围内，并确定认证信息的保管场所
 - 变更线路或设备时，请一并确认连接方式
 
+相关文章: [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

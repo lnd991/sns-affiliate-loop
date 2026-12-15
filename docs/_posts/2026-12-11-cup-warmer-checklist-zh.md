@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认能否放置杯子、线缆是否不会碍事
 - 如果放置位置不合适，请调整位置
 
+相关文章: [小型空气净化器导入前确认 — 放置位置与保养方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/air-purifier-checklist/), [购买桌面取暖器前确认 — 放置位置与电源](/sns-affiliate-loop/zh-cn/2026/12/11/desk-heater-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

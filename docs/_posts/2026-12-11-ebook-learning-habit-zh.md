@@ -51,7 +51,7 @@ affiliate_advertiser: "いつでも書店"
 - 笔记用“要点、在工作中的应用、接下来要确认的内容”这三项记录
 - 订阅服务要在申请前确认免费期间、自动续订和解约条件
 
-相关文章: [居家办公的学习计划 — 如何组织持续提升技能](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/), [资格学习的推进方法 — 学习对象的选择与确认事项](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/)
+相关文章: [居家办公的学习计划 — 如何组织持续提升技能](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/), [资格学习的推进方法 — 学习对象的选择与确认事项](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/), [资格学习的推进方法 — 学习对象的选择与确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/qualification-learning-habit/)
 
 ## 参考资料
 

@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 购买后，请翻动卡片，确认能否按装订的顺序放回
 - 如果难以放回，请在装订前确认顺序
 
+相关文章: [购买笔记本前确认 — 书写内容与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品标示法等相关法律”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

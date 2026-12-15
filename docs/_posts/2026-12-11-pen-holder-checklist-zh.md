@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 引入后，请放入书写工具，确认是否容易取出
 - 若容易倒下，请调整放置位置
 
+相关文章: [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-133-home-office-invoice/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

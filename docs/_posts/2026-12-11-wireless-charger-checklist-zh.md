@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后确认在放置的状态下是否开始充电
 - 如果摆放位置不合适，请调整位置
 
-相关文章: [音频接口导入前确认 — 输入端子和摆放位置的确认](/sns-affiliate-loop/2026/12/11/audio-interface-checklist/), [屏幕保护膜导入前确认 — 适配设备与粘贴方法的确认](/sns-affiliate-loop/2026/12/11/screen-film-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/)
+相关文章: [音频接口导入前确认 — 输入端子和摆放位置的确认](/sns-affiliate-loop/2026/12/11/audio-interface-checklist/), [屏幕保护膜导入前确认 — 适配设备与粘贴方法的确认](/sns-affiliate-loop/2026/12/11/screen-film-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/), [充电站导入前确认 — 要充电的设备与摆放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/charging-station-checklist/), [音频接口导入前确认 — 输入端子和摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/audio-interface-checklist/), [屏幕保护膜导入前确认 — 适配设备与粘贴方法的确认](/sns-affiliate-loop/zh-cn/2026/12/11/screen-film-checklist/)
 
 ## 参考资料
 

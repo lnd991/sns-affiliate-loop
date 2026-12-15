@@ -44,6 +44,8 @@ Microsoft 于 2025年10月14日终止了 Windows 10 的支持，不再提供常�
 - 软件更新后进行备份和运行确认
 - 定期确认维护事项（修复驱动器、初始化）
 
+相关文章: [用于视频编辑的 PC 的要求确认 — 从官方系统要求判断](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-074-video-edit-pc/)
+
 ## 参考资料
 
 - 微软“Windows 11 的规格与系统要求”: [页面](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (确认日期: 2026-12-09)

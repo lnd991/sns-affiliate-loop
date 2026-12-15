@@ -65,6 +65,8 @@ Yang ditulis di sini adalah informasi umum, bukan nasihat hukum. Penerapan hukum
 - Pisahkan «bisa dilihat» dan «bisa dipakai», lalu periksa kredit, penggunaan komersial, pengolahan, distribusi ulang, dan jangka waktu
 - Untuk penggunaan yang tidak ada di syarat, tanyakan secara tertulis kepada pemegang hak; jika ragu, konsultasikan dengan ahli
 
+Artikel terkait: [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-bookkeeping-routine-checklist/), [Daftar periksa sebelum menayangkan testimoni klien bagi pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-client-testimonial-checklist/), [Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga](/sns-affiliate-loop/id/2026/12/12/estimate-tax-display-checklist/)
+
 ## Referensi
 
 - Badan Urusan Kebudayaan Jepang «Halaman panduan menyeluruh kebijakan hak cipta»: [halaman](https://www.bunka.go.jp/seisaku/chosakuken/) (diperiksa: 2026-12-12)

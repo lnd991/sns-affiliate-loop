@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 引入后，请安装并确认画面是否正常显示、盖子能否打开和关闭
 - 如果位置偏移，请调整安装位置
 
+相关文章: [居家工作的网络摄像头与视频通话环境 — 以画质和音质赢得好印象](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

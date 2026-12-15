@@ -38,6 +38,8 @@ affiliate_advertiser: "オンスク.JP"
 - 学习后，请记录已完成的范围，并据此选择下一次的学习范围
 - 学习对象发生变化时，请确认教材范围后再切换
 
+相关文章: [在家学习技术课程 — 持续学习函授课程的步骤与确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/technical-course-learning-habit/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

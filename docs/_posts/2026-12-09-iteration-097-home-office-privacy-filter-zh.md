@@ -49,6 +49,8 @@ affiliate_advertiser: "PC WRAP"
 - 确认亮度和色调的变化后再使用
 - 结合屏幕锁定、确认共享范围等其他对策使用
 
+相关文章: [桌垫与腕托 — 支撑手腕的工具选购方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业中的劳动卫生管理指南”： [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-09)

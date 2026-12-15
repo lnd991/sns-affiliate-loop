@@ -47,6 +47,8 @@ affiliate_advertiser: "PC WRAP"
 - 不要堵住排气口，如果出现异响或断电，请停止使用
 - 确定每周、每月和每年的参考标准，持续进行备份和检修
 
+相关文章: [在家办公 PC 的更新与维护 — 操作系统与软件的定期更新](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-09)

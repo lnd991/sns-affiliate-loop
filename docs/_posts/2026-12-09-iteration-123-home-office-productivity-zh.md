@@ -46,6 +46,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 通过持续改进来提升工作流程
 - 与居家环境整合，兼顾生产力与质量
 
+相关文章: [远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-124-home-office-stress/), [远程办公作业环境的综合设计 — 兼顾专注与创造的场所](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/), [远程办公的数据管理 — 保管、共享与废弃的整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-126-home-office-data/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业中的劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-10)

@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 开始书写后，在正反面确认渗透情况
 - 起皱时夹起来晾干，并保存在平整处
 
+相关文章: [绘画纸购买前确认 — 绘制内容与纸张厚度](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-paper-checklist/), [修改带的购买前确认 — 胶带宽度与带头的使用](/sns-affiliate-loop/zh-cn/2026/12/11/correction-tape-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-12)

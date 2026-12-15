@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认电脑声音是否能发出，以及音量是否可以调节
 - 如果放置位置不合适，请调整位置
 
+相关文章: [扫描仪导入前确认 — 连接方法与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/scanner-checklist/), [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-keyboard-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-monitor-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

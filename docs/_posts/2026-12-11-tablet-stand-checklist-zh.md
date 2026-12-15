@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请放置平板并确认角度和稳定性
 - 如果容易倒下，请调整放置位置
 
+相关文章: [智能手机支架导入前确认 — 放置方式与充电的取放](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/), [书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/), [引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/handheld-cleaner-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“景品表示法等”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

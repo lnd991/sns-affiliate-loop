@@ -57,7 +57,7 @@ affiliate_advertiser: "PC WRAP"
 - 收纳工具应量好要收纳物品的尺寸后再挑选
 - 决定作业结束时的归位地点，每周检查一次
 
-相关文章: [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/), [在家办公的打印成本管理 — 墨水的选择与确认步骤](/sns-affiliate-loop/2026/12/11/printer-ink-cost-management/), [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)
+相关文章: [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/), [在家办公的打印成本管理 — 墨水的选择与确认步骤](/sns-affiliate-loop/2026/12/11/printer-ink-cost-management/), [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/), [居家办公的桌面照明 — 护眼的亮度与摆放](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-089-home-office-lighting/), [在家办公的打印成本管理 — 墨水的选择与确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/printer-ink-cost-management/), [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)
 
 ## 参考资料
 

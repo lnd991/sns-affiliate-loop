@@ -38,7 +38,7 @@ affiliate_advertiser: "KANBEI SIGN"
 - 签名人的权限和本人确认的方法，在手续之前与对方确认
 - 缔结后记录保管场所和保存期间，并保持可以检索的状态
 
-相关文章: [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/)
+相关文章: [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/), [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/zh-cn/2026/12/11/logistics-warehouse-checklist/)
 
 ## 参考资料
 

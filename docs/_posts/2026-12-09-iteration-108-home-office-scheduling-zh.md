@@ -51,7 +51,7 @@ affiliate_advertiser: "PC WRAP"
 - 通过通知、桌面和与家人共享，减少打扰
 - 记录一周，根据日程与实际的差异回顾安排方式
 
-相关文章: [居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/), [居家工作的工作习惯 — 开始工作与结束工作的例行安排](/sns-affiliate-loop/2026/12/09/iteration-104-home-office-productivity/)
+相关文章: [居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/), [居家工作的工作习惯 — 开始工作与结束工作的例行安排](/sns-affiliate-loop/2026/12/09/iteration-104-home-office-productivity/), [居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-099-home-office-blue-light/), [居家工作的工作习惯 — 开始工作与结束工作的例行安排](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-104-home-office-productivity/)
 
 ## 参考资料
 

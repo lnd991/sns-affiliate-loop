@@ -46,6 +46,8 @@ affiliate_advertiser: "PC WRAP"
 - Windows 10 已结束支持，用于视频编辑时应确认 Windows 11
 - 最低要求是下限，应根据用途提高配置
 
+相关文章: [将二手PC用于工作之前 — 确认Windows 11的要求与支持期限](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-066-used-pc-windows11/)
+
 ## 参考资料
 
 - Microsoft“Windows 11 的规格与系统要求”: [页面](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (确认日期: 2026-12-09)

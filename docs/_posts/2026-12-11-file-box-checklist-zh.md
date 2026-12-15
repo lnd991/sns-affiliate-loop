@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后把文件立起来，确认是否能不倒而收纳、是否容易取出
 - 若容易倒下，就调整放入的文件数量
 
-相关文章: [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/box-file-checklist/), [扁平文件夹的导入前确认 — 装订的文件与装订件的确认](/sns-affiliate-loop/2026/12/11/flat-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/)
+相关文章: [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/box-file-checklist/), [扁平文件夹的导入前确认 — 装订的文件与装订件的确认](/sns-affiliate-loop/2026/12/11/flat-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/), [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/box-file-checklist/), [文件盒的导入前确认 — 扣具与内容物错位的确认](/sns-affiliate-loop/zh-cn/2026/12/11/case-file-checklist/), [扁平文件夹的导入前确认 — 装订的文件与装订件的确认](/sns-affiliate-loop/zh-cn/2026/12/11/flat-file-checklist/)
 
 ## 参考资料
 

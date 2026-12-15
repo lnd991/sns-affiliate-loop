@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认可以充电的设备组合
 - 如果线缆不足，请备齐适合设备的线缆
 
+相关文章: [USB-C 集线器导入前确认 — 连接设备与接口的确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/), [便携式电源导入前确认 — 充电设备与存放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-power-checklist/), [外围设备整理与 USB 集线器选购 — 减少桌面布线](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

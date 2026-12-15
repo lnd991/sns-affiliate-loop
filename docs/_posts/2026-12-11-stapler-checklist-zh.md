@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后装订文件，确认装订位置是否合适、能否放进放置位置
 - 若位置不合适，就重新审视使用方法
 
+相关文章: [导入文件架前确认 — 要放置的文件与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)
