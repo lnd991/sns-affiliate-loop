@@ -217,7 +217,7 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
 ### 6.4 公開後の必須手作業
 
 - **有料プロモーション申告**: APIからは設定できない（YouTube Data API v3 の `videos` リソースに paid promotion 用フィールドは存在しない。`status.containsSyntheticMedia` のようなAI開示とは別項目）
-  - **標準手順（2026-12-15〜）: LoopSiteブラウザでの自動操作**。動画編集画面 `studio.youtube.com/video/<id>/edit` を開き、「詳細」タブ下部の「有料プロモーション、コラボレーションなど」セクションでチェック→保存し、スクリーンショットで検証する。UI変更等で自動操作に失敗した場合は手動フォールバックとしてユーザーに知らせる
+  - **標準手順（2026-12-15〜）: LoopSiteブラウザでの自動操作**。動画編集画面 `studio.youtube.com/video/<id>/edit` を開き、「詳細設定を表示」でセクションを展開→「はい、この動画には有料プロモーションが含まれています」を選んで保存し、リロード後に選択が維持されるか検証する。注意: このラジオ（`tp-yt-paper-radio-button`）はスナップショットの通常クリックではチェックが入らないことがあるため、要素の `click()` を直接実行して `aria-checked=true` を確認すること（2026-12-15実測）。UI変更等で自動操作に失敗した場合は手動フォールバックとしてユーザーに知らせる
   - PRエンドカードやアフィリエイトを含む動画は申告対象。概要欄冒頭の【広告・PR】開示とセットで行う
 
 ---
@@ -288,10 +288,10 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
 - 外付けSSD 80秒版（旧・横型キャラ版）: https://youtu.be/nnu75w-oaqs はユーザー判断により削除済み（APIで not found を確認）
 - 自宅Wi-Fi 5分版（通常動画・品質テンプレート初適用）: https://youtu.be/OVyOwTDpqfE
   - `home-wifi-security-longform`、23シーン・約4分07秒。カテゴリ担当フクロウ登場、BGM=`bgm-bright`、丸みフォント（Zen Maru Gothic / M PLUS Rounded 1c）適用。概要欄に記事URL＋Amazon直接リンク＋開示＋チャプター適用済み
-  - 有料プロモーション申告: **未実施**（2026-12-15公開直後。ブラウザ側でGoogleログインが必要だったため保留。ログイン後にStudioでONにすること）
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 自宅Wi-Fi ショート版（縦型・66秒）: https://youtu.be/KlS9jFQmHaA
   - `home-wifi-security-short`、1080×1920。字幕はプラットフォームUI回避のため `bottomOffset: 620`
-  - 有料プロモーション申告: **未実施**（上記と同時に対応すること）
+  - 有料プロモーション申告: 実施済み（2026-12-15、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - 制作ペース方針（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。機械的上限は通常6〜8本＋ショート10本/日（8時間フル稼働換算）だが、公開ペースは抑える
 - 次の展開案: 柱記事の5分版を数本 → 同じ台本の縦型ショート版（60秒前後）で集客、という二段構成
 
