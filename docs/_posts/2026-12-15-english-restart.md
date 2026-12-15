@@ -86,6 +86,8 @@ image: /assets/img/post-52123.svg
 - 記録は1行で残し、週に一度だけ量・教材・時間帯のどれか1つを調整する
 - 検定は通過点として使い、期限を決めてから申し込む
 
+あわせて読みたい: [読書の挫折からの再開 — 1冊・10分から読み直す](/sns-affiliate-loop/2026/12/15/reading-restart/)
+
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)

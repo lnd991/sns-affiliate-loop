@@ -69,6 +69,8 @@ SSIDは、初期値や「linksys」「buffalo」のような一般的な名前�
 - 帯域とチャンネル幅は端末の対応と使い方で決める
 - 変更は一度に一つ、端末で確認して悪化したら戻す
 
+あわせて読みたい: [Wi-Fiの設定を元に戻せるようにする — 変更前の控えと切り戻しの順序](/sns-affiliate-loop/2026/12/15/wifi-rollback/)
+
 ## 参考資料
 
 - 総務省「無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について」: [ページ](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (確認日: 2026-12-15)

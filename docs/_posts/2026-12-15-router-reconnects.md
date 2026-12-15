@@ -67,6 +67,8 @@ WindowsのノートPCなどでは、省電力のためにWi-Fiアダプターが
 
 自宅Wi-Fi全体の設定は[自宅Wi-Fiのセキュリティ設定](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
 
+あわせて読みたい: [夜だけWi-Fiが遅く感じるとき — 同じ条件で確認する順序](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)
+
 ## 参考資料
 
 - Microsoft サポート「Fix Wi-Fi connection issues in Windows」: [ページ](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) (確認日: 2026-12-15)

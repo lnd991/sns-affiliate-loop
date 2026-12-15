@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg52106" x1="0" y1="0" x2="1200" y2="675">
+      <stop stop-color="#1e1b4b"/>
+      <stop offset="0.5" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="ac52106" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="gl52106" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg52106)"/>
+  <circle cx="790" cy="414" r="300" fill="url(#gl52106)"/>
+  <g fill="none" stroke="url(#ac52106)" stroke-linecap="round">
+    <path d="M720 414 A70 70 0 0 1 790 344" stroke-width="3.0" opacity="0.55"/>
+    <path d="M688 414 A102 102 0 0 1 790 312" stroke-width="2.8" opacity="0.51"/>
+    <path d="M656 414 A134 134 0 0 1 790 280" stroke-width="2.6" opacity="0.46"/>
+    <path d="M624 414 A166 166 0 0 1 790 248" stroke-width="2.5" opacity="0.42"/>
+    <path d="M592 414 A198 198 0 0 1 790 216" stroke-width="2.3" opacity="0.37"/>
+    <path d="M560 414 A230 230 0 0 1 790 184" stroke-width="2.1" opacity="0.33"/>
+    <path d="M528 414 A262 262 0 0 1 790 152" stroke-width="1.9" opacity="0.28"/>
+    <path d="M496 414 A294 294 0 0 1 790 120" stroke-width="1.7" opacity="0.24"/>
+    <path d="M464 414 A326 326 0 0 1 790 88" stroke-width="1.6" opacity="0.19"/>
+  </g>
+  <g fill="url(#ac52106)">
+    <circle cx="790" cy="414" r="8" opacity="1.0"/>
+    <circle cx="790" cy="414" r="5" opacity="0.7"/>
+    <circle cx="790" cy="414" r="4" opacity="0.6"/>
+    <circle cx="790" cy="414" r="3" opacity="0.4"/>
+  </g>
+  <g stroke="#fff" stroke-width="1" opacity="0.15">
+    <line x1="790" y1="414" x2="560" y2="414"/>
+    <line x1="790" y1="414" x2="790" y2="184"/>
+  </g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">106</text>
+  <text x="72" y="80" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#c084fc" opacity="0.8" letter-spacing="0.4em">LEARNING</text>
+</svg>

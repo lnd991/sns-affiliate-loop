@@ -66,6 +66,8 @@ image: /assets/img/post-52141.svg
 - 登録番号は公表サイトで検索し、発行者名と一致するか見る
 - 発行した控えと受け取った請求書を、区分して保存する
 
+あわせて読みたい: [契約書の書類チェック — ページ・数字・明示事項を突き合わせる](/sns-affiliate-loop/2026/12/15/contract-document-check/)
+
 ## 参考資料
 
 - 国税庁「インボイス制度について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (確認日: 2026-12-15)

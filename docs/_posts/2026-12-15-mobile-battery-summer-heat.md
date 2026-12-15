@@ -69,6 +69,8 @@ image: /assets/img/post-52022.svg
 - 充電と高負荷を重ねず、熱が下がってから使う
 - 膨張・異臭・変形があれば押さえず、使用を止めて相談する
 
+あわせて読みたい: [スマートフォンが夏に熱くなるときの対策 — 置き場所・充電・負荷を分けて整える](/sns-affiliate-loop/2026/12/15/smartphone-summer-heat/)
+
 ## 参考資料
 
 - 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: [ページ](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (確認日: 2026-12-15)
