@@ -143,6 +143,17 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 py -3.15 render_demo.py <slug>   # または .venv の python（標準ライブラリのみ使用）
 ```
 
+#### GPU併用レンダリング（2026-12-15〜標準）
+
+- 標準構成: `npx remotion render ... --codec h264 --gl=angle --hardware-acceleration=if-possible`
+  - `--gl=angle`: ChromiumのラスタライズをANGLE（WindowsではD3D11経由の実GPU）で実行。CPUワーカーは従来どおりフレーム進行を駆動（CPU+GPUのバランス構成）
+  - `--hardware-acceleration=if-possible`: 符号化をNVENC（system ffmpegに `h264_nvenc` がある場合）に自動選択。無ければlibx264へ自動フォールバック
+  - `render_demo.py` には上記フラグを標準で付与済み。純CPUへ戻す場合は環境変数 `OPENMONTAGE_CPU_ONLY=1`
+- 実測（同一props・600フレーム、2026-12-15）: CPU版 105.1秒 → GPU併用版 30.3秒（約3.5倍）。全1437フレーム版も45.7秒で完了
+- 品質検証: GPU版とCPU版の同フレーム平均画素差は各チャンネル1未満（0〜255尺度）で目視差なし。ファイルサイズはNVENC側が約5%大きい（20.2MB vs 19.2MB）
+- GPU使用実測: VRAM使用量が約0.9GB→2.3GBへ増加、利用率約33%・電力13〜15W（DOMラスタライズ中心のため3D負荷より軽い）
+- 注意: 旧RemotionではANGLEにメモリリークの報告があった（v2.4時代）。長編（5分級）で初回使用する際はフレーム抽出で異常がないか必ず確認すること。異常時はCPU版へフォールバック
+
 検証チェックリスト:
 - バリエーション確認: `meta.json` の `variation` 記録があり、開始キャラ・ヒーロー背景が直前動画と異なること（§5.5c）
 - `ffprobe` で映像/音声ストリーム・尺・サイズを確認
