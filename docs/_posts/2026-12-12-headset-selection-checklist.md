@@ -52,8 +52,6 @@ Web会議や通話で一日中使うヘッドセットは、音の良し悪し�
 
 この記事にはアフィリエイト広告を含みます。
 
-あわせて読みたい: [ヘッドセットのマイクが使われないとき — 入力デバイスから順に確認する](/sns-affiliate-loop/2026/12/15/iteration-149-device-headset-mic-not-used/)
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

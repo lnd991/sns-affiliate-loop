@@ -52,8 +52,6 @@ Web会議や録音でマイクを使うと、息が当たる「パ」「バ」�
 
 この記事にはアフィリエイト広告を含みます。
 
-あわせて読みたい: [ブルースクリーンが出たときの記録の残し方](/sns-affiliate-loop/2026/12/15/iteration-151-device-bsod-record/)
-
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
