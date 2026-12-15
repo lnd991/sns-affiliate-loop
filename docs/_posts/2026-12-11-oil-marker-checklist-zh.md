@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际做一次标记，确认在放置的位置上是否好用
 - 难以标记时，重新审视标记对象的范围和用法
 
-相关文章: [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)
+相关文章: [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-069-video-school-checklist/)
 
 ## 参考资料
 

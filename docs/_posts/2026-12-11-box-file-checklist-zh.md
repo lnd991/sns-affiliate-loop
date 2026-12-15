@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后看看底部是否翘起、侧面是否膨胀过度
 - 膨胀时，就减少放入的数量，或增加箱子分开存放
 
-相关文章: [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/), [索引标签的导入前确认 — 加标题的范围与粘贴位置的确认](/sns-affiliate-loop/2026/12/11/index-tab-checklist/)
+相关文章: [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/), [索引标签的导入前确认 — 加标题的范围与粘贴位置的确认](/sns-affiliate-loop/2026/12/11/index-tab-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-folder-checklist/), [索引标签的导入前确认 — 加标题的范围与粘贴位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/index-tab-checklist/)
 
 ## 参考资料
 

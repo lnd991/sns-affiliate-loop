@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 拉出试试，查看胶带是否浮起、文字是否被遮盖
 - 浮起时，将带头垂直对准后重新拉
 
-相关文章: [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/), [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/)
+相关文章: [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/), [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/zh-cn/2026/12/12/colored-pencil-checklist/), [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/triangle-ruler-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-template-checklist/)
 
 ## 参考资料
 

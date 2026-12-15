@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后实际剪一剪，确认是否好用、能否放进放置位置
 - 如果不好剪，请重新考虑剪切对象的范围
 
-相关文章: [购买固体胶前确认 — 粘贴对象与放置位置](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/), [购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/2026/12/11/ruler-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/)
+相关文章: [购买固体胶前确认 — 粘贴对象与放置位置](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/), [购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/2026/12/11/ruler-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/), [购买固体胶前确认 — 粘贴对象与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/glue-stick-checklist/), [购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/double-sided-tape-checklist/)
 
 ## 参考资料
 

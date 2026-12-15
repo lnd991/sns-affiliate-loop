@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 合上装订件后，确认提起时文件是否会滑落
 - 封面翘起时，分开装订的张数并重新检查书脊宽度
 
-相关文章: [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/2026/12/11/ring-file-checklist/), [文件盒的导入前确认 — 竖放的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/)
+相关文章: [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/2026/12/11/ring-file-checklist/), [文件盒的导入前确认 — 竖放的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/), [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ring-file-checklist/), [文件盒的导入前确认 — 竖放的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-box-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clipboard-checklist/)
 
 ## 参考资料
 

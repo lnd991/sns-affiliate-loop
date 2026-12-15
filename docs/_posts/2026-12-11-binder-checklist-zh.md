@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 选用后，请装订文件，确认能否开合，以及是否能放入存放位置
 - 如果放不下，请重新考虑要装订的文件范围
 
-相关文章: [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/2026/12/11/document-file-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/)
+相关文章: [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/2026/12/11/document-file-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/envelope-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请塑封文件，确认步骤是否能顺利进行，以及是否能放入摆放位置
 - 如果步骤不清楚，请重新确认使用方法
 
-相关文章: [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/2026/12/11/printer-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/), [引入裁纸机前确认 — 所裁用纸与摆放位置](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/), [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/2026/12/11/printer-checklist/), [引入打印机支架前的确认 — 要摆放的打印机与摆放位置的确认](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/)
+相关文章: [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/2026/12/11/printer-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/), [引入裁纸机前确认 — 所裁用纸与摆放位置](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/), [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/2026/12/11/printer-checklist/), [引入打印机支架前的确认 — 要摆放的打印机与摆放位置的确认](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/), [引入裁纸机前确认 — 所裁用纸与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/), [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/printer-checklist/), [引入打印机支架前的确认 — 要摆放的打印机与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/printer-stand-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后连接设备，确认能否打印、是否能放进摆放位置
 - 如果无法打印，重新审视连接方式和纸张种类
 
-相关文章: [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/), [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/)
+相关文章: [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/), [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/), [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/zh-cn/2026/12/11/calculator-checklist/), [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/zh-cn/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/zh-cn/2026/12/12/scale-checklist/)
 
 ## 参考资料
 

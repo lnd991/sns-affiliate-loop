@@ -49,7 +49,7 @@ affiliate_advertiser: "楽天市場"
 - 通过工作间隔期和对加班劳动的事先设定来防止长时间劳动
 - 长时间劳动对健康的影响，是事业者进行健康管理和提醒注意的对象
 
-相关文章: [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/), [副业的收支管理与资金计划 — 从数字看事业的基础](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)
+相关文章: [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/), [副业的收支管理与资金计划 — 从数字看事业的基础](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/), [副业的收支管理与资金计划 — 从数字看事业的基础](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-120-home-office-finance/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "秒速FAX Plus"
 - ከቅንብር በኋላ በሙከራ መላክና መቀበል ይዘቱ ሊነበብ በሚችል ሁኔታ መድረሱን ያረጋግጡ
 - የተቀበሉትን ውሂብ መቀመጫና የማከማቻ ጊዜ ወስነው ያደራጁ
 
-ተዛማጅ ጽሑፎች: [ወደ AI ፕሮምፕት ከመጻፍ በፊት የሚረጋገጡ ስድስት ነገሮች](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
+ተዛማጅ ጽሑፎች: [ወደ AI ፕሮምፕት ከመጻፍ በፊት የሚረጋገጡ ስድስት ነገሮች](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/), [ወደ AI ፕሮምፕት ከመጻፍ በፊት የሚረጋገጡ ስድስት ነገሮች](/sns-affiliate-loop/am/2026/12/12/ai-prompt-basics-checklist/)
 
 ## ምንጮች
 

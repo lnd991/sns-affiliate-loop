@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请连接设备，确认是否供电、是否能放入放置位置
 - 如果无法连接，请重新确认连接方法
 
-相关文章: [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/), [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/)
+相关文章: [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/), [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/), [引入KVM切换器前的确认事项 — 连接设备与切换方法的确认](/sns-affiliate-loop/zh-cn/2026/12/11/kvm-switch-checklist/)
 
 ## 参考资料
 

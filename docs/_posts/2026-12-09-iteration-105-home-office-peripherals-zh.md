@@ -48,7 +48,7 @@ affiliate_advertiser: "PC WRAP"
 - 还要确认连接设备一侧的规格
 - 用托盘和夹子整理布线，确保脚边安全
 
-相关文章: [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/2026/12/09/iteration-110-home-office-workstation-assessment/)
+相关文章: [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/2026/12/09/iteration-110-home-office-workstation-assessment/), [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-110-home-office-workstation-assessment/)
 
 ## 参考资料
 

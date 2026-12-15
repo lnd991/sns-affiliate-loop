@@ -37,7 +37,7 @@ Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai ste
 - Sebelum menyegel, periksa apakah dokumen tidak terlipat dan bagian perekat mencukupi
 - Untuk amplop berjendela, periksa posisi alamat; jika salah menulis, tentukan dulu posisinya untuk berikutnya
 
-Artikel terkait: [Pemeriksaan sebelum memakai templat kontrak kerja sama](/sns-affiliate-loop/2026/12/12/freelance-contract-template-checklist/), [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-expense-categorization-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai templat kontrak kerja sama](/sns-affiliate-loop/2026/12/12/freelance-contract-template-checklist/), [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-expense-categorization-checklist/), [Pemeriksaan sebelum memakai templat kontrak kerja sama](/sns-affiliate-loop/id/2026/12/12/freelance-contract-template-checklist/), [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-expense-categorization-checklist/)
 
 ## Referensi
 

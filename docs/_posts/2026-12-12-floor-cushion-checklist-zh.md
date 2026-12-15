@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 坐下片刻后，确认下陷程度和是否容易滑动
 - 出汗的日子晾干后，放回湿气较少的地方
 
-相关文章: [切割垫的购买前确认 — 刻度与尺寸的确认](/sns-affiliate-loop/2026/12/11/cutting-mat-checklist/)
+相关文章: [切割垫的购买前确认 — 刻度与尺寸的确认](/sns-affiliate-loop/2026/12/11/cutting-mat-checklist/), [切割垫的购买前确认 — 刻度与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cutting-mat-checklist/)
 
 ## 参考资料
 

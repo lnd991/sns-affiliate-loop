@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认能否连接、能否放置在放置位置
 - 如果连接或放置位置不合适，请重新考虑摆放方式和线缆的走线方式
 
-相关文章: [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/2026/12/11/wireless-pointer-checklist/), [PC 扬声器导入前确认 — 连接方式与放置位置确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/2026/12/11/wireless-pointer-checklist/), [安全密钥导入前确认 — 支持的服务与连接方法确认](/sns-affiliate-loop/2026/12/11/security-key-checklist/)
+相关文章: [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/2026/12/11/wireless-pointer-checklist/), [PC 扬声器导入前确认 — 连接方式与放置位置确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/2026/12/11/wireless-pointer-checklist/), [安全密钥导入前确认 — 支持的服务与连接方法确认](/sns-affiliate-loop/2026/12/11/security-key-checklist/), [PC 扬声器导入前确认 — 连接方式与放置位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-speaker-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-pointer-checklist/), [安全密钥导入前确认 — 支持的服务与连接方法确认](/sns-affiliate-loop/zh-cn/2026/12/11/security-key-checklist/)
 
 ## 参考资料
 

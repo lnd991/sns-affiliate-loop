@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请放上显示器，确认屏幕高度和稳定性
 - 如果晃动，请调整摆放位置
 
-相关文章: [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/), [引入书挡前确认 — 所放图书尺寸与摆放位置](/sns-affiliate-loop/2026/12/11/bookend-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/2026/12/11/shredder-checklist/), [引入电源接线板前的确认 — 确认要插的设备与摆放位置](/sns-affiliate-loop/2026/12/11/power-tap-checklist/), [导入笔记本电脑支架前确认 — 摆放方式与高度确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)
+相关文章: [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/), [引入书挡前确认 — 所放图书尺寸与摆放位置](/sns-affiliate-loop/2026/12/11/bookend-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/2026/12/11/shredder-checklist/), [引入电源接线板前的确认 — 确认要插的设备与摆放位置](/sns-affiliate-loop/2026/12/11/power-tap-checklist/), [导入笔记本电脑支架前确认 — 摆放方式与高度确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/), [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookshelf-checklist/), [引入书挡前确认 — 所放图书尺寸与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/bookend-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)
 
 ## 参考资料
 

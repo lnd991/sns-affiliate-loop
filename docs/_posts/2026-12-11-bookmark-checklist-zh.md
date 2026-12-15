@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后夹进书里，确认能否分辨位置、能否放进放置位置
 - 若不易分辨，就重新审视要夹入的书本范围
 
-相关文章: [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/2026/12/11/japanese-dictionary-checklist/), [页面标记的导入前确认 — 夹入页面与保管的确认](/sns-affiliate-loop/2026/12/11/page-marker-checklist/), [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/2026/12/11/japanese-dictionary-checklist/)
+相关文章: [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/2026/12/11/japanese-dictionary-checklist/), [页面标记的导入前确认 — 夹入页面与保管的确认](/sns-affiliate-loop/2026/12/11/page-marker-checklist/), [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/2026/12/11/japanese-dictionary-checklist/), [页面标记的导入前确认 — 夹入页面与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/page-marker-checklist/), [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/japanese-dictionary-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "一括.jp"
 - 内容变更时，在委托前确认范围和收费条件
 - 发布后，确认介绍文的表述和链接目标是否一致
 
-相关文章: [数据录入代行委托流程 — 业务范围确认与推进方法](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/), [DM寄送代办的委托流程 — 寄送物品的确认与推进方法](/sns-affiliate-loop/2026/12/11/direct-mail-shipping-checklist/), [副业开设主页之前确认事项 — 主页制作清单](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)
+相关文章: [数据录入代行委托流程 — 业务范围确认与推进方法](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/), [DM寄送代办的委托流程 — 寄送物品的确认与推进方法](/sns-affiliate-loop/2026/12/11/direct-mail-shipping-checklist/), [副业开设主页之前确认事项 — 主页制作清单](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/), [数据录入代行委托流程 — 业务范围确认与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/data-entry-outsourcing-checklist/), [DM寄送代办的委托流程 — 寄送物品的确认与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/direct-mail-shipping-checklist/), [副业开设主页之前确认事项 — 主页制作清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)
 
 ## 参考资料
 

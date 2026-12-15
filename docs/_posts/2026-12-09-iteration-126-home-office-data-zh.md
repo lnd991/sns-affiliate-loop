@@ -40,7 +40,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 整合工作设计与数据管理
 - 整合环境、数据与工作
 
-相关文章: [远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/2026/12/09/iteration-124-home-office-stress/), [远程团队协作 — 联系、共享与会议规则](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)
+相关文章: [远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/2026/12/09/iteration-124-home-office-stress/), [远程团队协作 — 联系、共享与会议规则](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/), [远程团队协作 — 联系、共享与会议规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-131-home-office-collaboration/)
 
 ## 参考资料
 

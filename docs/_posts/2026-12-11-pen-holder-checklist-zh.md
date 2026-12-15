@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请放入书写工具，确认是否容易取出
 - 若容易倒下，请调整放置位置
 
-相关文章: [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/)
+相关文章: [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/), [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-133-home-office-invoice/)
 
 ## 参考资料
 

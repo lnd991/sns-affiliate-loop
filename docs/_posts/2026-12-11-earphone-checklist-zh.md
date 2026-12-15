@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 戴上后试用一段时间，查看耳朵是否疼痛、线缆是否绷紧
 - 痛时，更换耳塞的尺寸
 
-相关文章: [网络摄像头保护盖购买前确认 — 安装方法与开合确认](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)
+相关文章: [网络摄像头保护盖购买前确认 — 安装方法与开合确认](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/), [网络摄像头保护盖购买前确认 — 安装方法与开合确认](/sns-affiliate-loop/zh-cn/2026/12/11/webcam-cover-checklist/)
 
 ## 参考资料
 

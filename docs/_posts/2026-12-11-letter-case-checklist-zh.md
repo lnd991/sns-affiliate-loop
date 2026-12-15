@@ -35,7 +35,7 @@ image: /assets/img/post-276.svg
 - 导入后放入邮件，确认是否便于取出、能否放进摆放位置
 - 如果不易取出，就重新审视要放入的邮件范围
 
-相关文章: [夹子盒的导入前确认 — 放入的夹子与放置位置的确认](/sns-affiliate-loop/2026/12/11/clip-case-checklist/), [双夹的导入前确认 — 整理的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/), [卡片座的导入前确认 — 要立起的卡片与放置位置的确认](/sns-affiliate-loop/2026/12/11/card-stand-checklist/)
+相关文章: [夹子盒的导入前确认 — 放入的夹子与放置位置的确认](/sns-affiliate-loop/2026/12/11/clip-case-checklist/), [双夹的导入前确认 — 整理的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/), [卡片座的导入前确认 — 要立起的卡片与放置位置的确认](/sns-affiliate-loop/2026/12/11/card-stand-checklist/), [夹子盒的导入前确认 — 放入的夹子与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clip-case-checklist/), [双夹的导入前确认 — 整理的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-clip-checklist/), [卡片座的导入前确认 — 要立起的卡片与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/card-stand-checklist/)
 
 ## 参考资料
 

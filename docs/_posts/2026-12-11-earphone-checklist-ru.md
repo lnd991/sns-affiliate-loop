@@ -35,7 +35,7 @@ image: /assets/img/post-420.svg
 - Надев, попробуйте некоторое время и посмотрите на боль в ушах и натяжение провода
 - Если болят, смените размер амбушюр
 
-Похожие статьи: [Вводная проверка приложения-сканера документов](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/), [Вводная проверка перед покупкой наушников для удалённой работы](/sns-affiliate-loop/2026/12/12/earbuds-selection-checklist/), [Вводная проверка перед покупкой док-станции — как выбрать](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/), [Вводная проверка приложения-сканера документов](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/)
+Похожие статьи: [Вводная проверка приложения-сканера документов](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/), [Вводная проверка перед покупкой наушников для удалённой работы](/sns-affiliate-loop/2026/12/12/earbuds-selection-checklist/), [Вводная проверка перед покупкой док-станции — как выбрать](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/), [Вводная проверка приложения-сканера документов](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/), [Вводная проверка приложения-сканера документов](/sns-affiliate-loop/ru/2026/12/12/document-scanner-app-checklist/)
 
 ## Источники
 

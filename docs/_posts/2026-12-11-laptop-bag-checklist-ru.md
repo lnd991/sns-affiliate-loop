@@ -35,7 +35,7 @@ image: /assets/img/post-398.svg
 - После покупки положите ноутбук и проверьте, закрывается ли молния, удобны ли карманы и не перекашивается ли вес на плече
 - Если планируете носить в дождь, уточните по инструкции охват заявленной защиты от воды
 
-Похожие статьи: [Вводная проверка перед покупкой наушников для удалённой работы](/sns-affiliate-loop/2026/12/12/earbuds-selection-checklist/), [Проверка перед покупкой кабеля DisplayPort](/sns-affiliate-loop/2026/12/12/displayport-cable-selection-checklist/)
+Похожие статьи: [Вводная проверка перед покупкой наушников для удалённой работы](/sns-affiliate-loop/2026/12/12/earbuds-selection-checklist/), [Проверка перед покупкой кабеля DisplayPort](/sns-affiliate-loop/2026/12/12/displayport-cable-selection-checklist/), [Проверка перед покупкой кабеля DisplayPort](/sns-affiliate-loop/ru/2026/12/12/displayport-cable-selection-checklist/), [Вводная проверка перед покупкой наушников для удалённой работы](/sns-affiliate-loop/ru/2026/12/12/earbuds-selection-checklist/)
 
 ## Источники
 

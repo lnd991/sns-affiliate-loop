@@ -37,7 +37,7 @@ image: /assets/img/post-285.svg
 - ከመጠቀም በኋላ የሚለጠፍበትን ቦታና መጠን ያረጋግጡ
 - ካልተስማማ፣ የሚለጠፍበትን ቦታ ወይም ብዛቱን ያስተካክሉ
 
-ተዛማጅ ጽሑፎች: [የትሬሲንግ ወረቀት ከመጠቀም በፊት ማረጋገጫ — የሚገለበጥ ክልልና የወረቀት መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/tracing-paper-checklist/), [የጽሕፈት መሠረት ከመጠቀም በፊት ማረጋገጫ — የሚጻፍበት ወረቀትና ጥንካሬ](/sns-affiliate-loop/2026/12/11/writing-board-checklist/)
+ተዛማጅ ጽሑፎች: [የትሬሲንግ ወረቀት ከመጠቀም በፊት ማረጋገጫ — የሚገለበጥ ክልልና የወረቀት መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/tracing-paper-checklist/), [የጽሕፈት መሠረት ከመጠቀም በፊት ማረጋገጫ — የሚጻፍበት ወረቀትና ጥንካሬ](/sns-affiliate-loop/2026/12/11/writing-board-checklist/), [የጽሕፈት መሠረት ከመጠቀም በፊት ማረጋገጫ — የሚጻፍበት ወረቀትና ጥንካሬ](/sns-affiliate-loop/am/2026/12/11/writing-board-checklist/)
 
 ## ምንጮች
 

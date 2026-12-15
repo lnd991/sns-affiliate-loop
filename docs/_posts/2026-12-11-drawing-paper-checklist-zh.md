@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后等干燥后再查看纸张是否翘曲或透背
 - 如果有晕染或起皱，请重新考虑下次使用的纸张厚度与画材的组合
 
-相关文章: [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/), [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/)
+相关文章: [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/), [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/), [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/zh-cn/2026/12/12/sketchbook-checklist/)
 
 ## 参考资料
 

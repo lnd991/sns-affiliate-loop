@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后确认每一层是否容易查看，以及合上时会不会错位
 - 如果不容易查看，就改变各层的用途
 
-相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/2026/12/11/contract-checklist/)
+相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/2026/12/11/contract-checklist/), [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/contract-checklist/)
 
 ## 参考资料
 

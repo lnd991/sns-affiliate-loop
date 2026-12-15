@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后放上书籍，确认能否放进摆放位置、是否便于取出
 - 如果放不下，就重新审视要放的书籍范围
 
-相关文章: [显示器支架引入前确认 — 高度与摆放位置的确认](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/), [卡片环的导入前确认 — 要归拢的卡片与直径的确认](/sns-affiliate-loop/2026/12/11/card-ring-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/2026/12/11/cork-board-checklist/)
+相关文章: [显示器支架引入前确认 — 高度与摆放位置的确认](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/), [卡片环的导入前确认 — 要归拢的卡片与直径的确认](/sns-affiliate-loop/2026/12/11/card-ring-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/2026/12/11/cork-board-checklist/), [显示器支架引入前确认 — 高度与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-riser-checklist/), [卡片环的导入前确认 — 要归拢的卡片与直径的确认](/sns-affiliate-loop/zh-cn/2026/12/11/card-ring-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cork-board-checklist/)
 
 ## 参考资料
 

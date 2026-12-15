@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 提交前，数一数收据的张数与行数是否相符
 - 零头的处理，事先决定是按行还是按合计
 
-相关文章: [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)
+相关文章: [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/), [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-070-home-office-expenses/)
 
 ## 参考资料
 

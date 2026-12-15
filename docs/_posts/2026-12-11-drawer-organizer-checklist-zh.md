@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后放入小物件，确认是否容易取出、能否放入抽屉
 - 如果难以取出，重新考虑放入的小物件范围
 
-相关文章: [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/2026/12/11/letter-case-checklist/), [笔插的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/)
+相关文章: [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/2026/12/11/letter-case-checklist/), [笔插的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/), [笔插的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-pot-checklist/)
 
 ## 参考资料
 

@@ -42,7 +42,7 @@ affiliate_advertiser: "レアジョブ英会話"
 - 上课中确认听力和发言的状态，并记录不懂的表达
 - 上课后回顾记录下来的表达，并决定下次上课时要使用的说法
 
-相关文章: [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/), [居家办公的学习计划 — 如何组织持续提升技能](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/)
+相关文章: [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/), [居家办公的学习计划 — 如何组织持续提升技能](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/), [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/zh-cn/2026/12/11/audiobook-learning-habit/), [居家办公的学习计划 — 如何组织持续提升技能](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-140-home-office-learning-plan/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/english-app-practice-habit/)
 
 ## 参考资料
 

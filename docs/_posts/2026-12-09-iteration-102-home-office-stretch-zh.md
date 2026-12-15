@@ -51,7 +51,7 @@ affiliate_advertiser: "PC WRAP"
 - 准备每小时一次的定时器，以及脚边可以起身的富余空间
 - 如果疼痛或麻木持续，请停止并咨询
 
-相关文章: [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)
+相关文章: [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/), [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-090-standing-desk-converter/)
 
 ## 参考资料
 

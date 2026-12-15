@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请确认光盘的读取和设备能否识别
 - 如果连接不稳定，请重新查看连接方式
 
-相关文章: [SD 读卡器导入前确认 — 读取的卡与连接方式确认](/sns-affiliate-loop/2026/12/11/sd-card-reader-checklist/)
+相关文章: [SD 读卡器导入前确认 — 读取的卡与连接方式确认](/sns-affiliate-loop/2026/12/11/sd-card-reader-checklist/), [SD 读卡器导入前确认 — 读取的卡与连接方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/sd-card-reader-checklist/)
 
 ## 参考资料
 
