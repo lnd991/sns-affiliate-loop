@@ -72,6 +72,8 @@ image: /assets/img/post-52006.svg
 - ドライバーのリセット・ロールバック・再インストールを試す
 - 別ケーブル・別端子・別モニター・別PCで、モニター側かPC側かを決める
 
+あわせて読みたい: [キーボードの接続が切れるときの切り分け — 有線・無線・省電力の順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-connection-drops/)
+
 ## 参考資料
 
 - Microsoft サポート「Windows での画面のちらつきのトラブルシューティング」: [ページ](https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-screen-flickering-in-windows) (確認日: 2026-12-15)

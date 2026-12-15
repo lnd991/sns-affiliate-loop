@@ -39,6 +39,8 @@ translation_key: video-editing-practice-material-checklist
 - 入手後は、再生できるかを確かめ、入手先と条件をメモに残す
 - 使い回すときは、変換や公開の前に元の条件をもう一度読む
 
+あわせて読みたい: [動画編集の教材の選び方 — 工程ごとに足りない部分を補う](/sns-affiliate-loop/2026/12/15/video-editing-materials/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

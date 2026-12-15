@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg55020" x1="0" y1="0" x2="1200" y2="675">
+      <stop stop-color="#1e1b4b"/>
+      <stop offset="0.5" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="ac55020" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="gl55020" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg55020)"/>
+  <circle cx="754" cy="400" r="300" fill="url(#gl55020)"/>
+  <g fill="none" stroke="url(#ac55020)" stroke-linecap="round">
+    <path d="M684 400 A70 70 0 0 1 754 330" stroke-width="3.0" opacity="0.55"/>
+    <path d="M652 400 A102 102 0 0 1 754 298" stroke-width="2.8" opacity="0.51"/>
+    <path d="M620 400 A134 134 0 0 1 754 266" stroke-width="2.6" opacity="0.46"/>
+    <path d="M588 400 A166 166 0 0 1 754 234" stroke-width="2.5" opacity="0.42"/>
+    <path d="M556 400 A198 198 0 0 1 754 202" stroke-width="2.3" opacity="0.37"/>
+    <path d="M524 400 A230 230 0 0 1 754 170" stroke-width="2.1" opacity="0.33"/>
+    <path d="M492 400 A262 262 0 0 1 754 138" stroke-width="1.9" opacity="0.28"/>
+    <path d="M460 400 A294 294 0 0 1 754 106" stroke-width="1.7" opacity="0.24"/>
+    <path d="M428 400 A326 326 0 0 1 754 74" stroke-width="1.6" opacity="0.19"/>
+  </g>
+  <g fill="url(#ac55020)">
+    <circle cx="754" cy="400" r="8" opacity="1.0"/>
+    <circle cx="754" cy="400" r="5" opacity="0.7"/>
+    <circle cx="754" cy="400" r="4" opacity="0.6"/>
+    <circle cx="754" cy="400" r="3" opacity="0.4"/>
+  </g>
+  <g stroke="#fff" stroke-width="1" opacity="0.15">
+    <line x1="754" y1="400" x2="524" y2="400"/>
+    <line x1="754" y1="400" x2="754" y2="170"/>
+  </g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">55020</text>
+  <text x="72" y="80" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#c084fc" opacity="0.8" letter-spacing="0.4em">AI</text>
+</svg>

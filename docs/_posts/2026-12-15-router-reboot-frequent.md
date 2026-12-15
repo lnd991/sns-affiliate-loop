@@ -62,7 +62,7 @@ image: /assets/img/post-52013.svg
 
 回線自体の見直しは[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
-あわせて読みたい: [ルーターのランプの意味を確認する — 電源・回線・Wi-Fi・LANの順に見る](/sns-affiliate-loop/2026/12/15/router-led-meanings/)
+あわせて読みたい: [ルーターのランプの意味を確認する — 電源・回線・Wi-Fi・LANの順に見る](/sns-affiliate-loop/2026/12/15/router-led-meanings/), [スマホのWi-Fi自動接続を切るときの確認 — 保存済みネットワークと設定から見る](/sns-affiliate-loop/2026/12/15/smartphone-wifi-auto-connect-off/)、[スマホのデータ通信量を確認するとき — 端末の表示とアプリ別内訳から見る](/sns-affiliate-loop/2026/12/15/mobile-data-usage-check/)、[回線契約の更新時期を確認するとき — 契約書面とマイページから順に見る](/sns-affiliate-loop/2026/12/15/internet-contract-renewal-check/)
 
 ## 参考資料
 

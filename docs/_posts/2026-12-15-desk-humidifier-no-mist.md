@@ -66,6 +66,8 @@ image: /assets/img/post-54012.svg
 
 あわせて、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、[デスク上の配置の見直し](/sns-affiliate-loop/2026/12/15/desk-top-layout/)も参考にしてください。
 
+あわせて読みたい: [加湿器の水タンクのぬめり対策の確認 — 水の交換と説明書どおりの手入れから見る](/sns-affiliate-loop/2026/12/15/humidifier-tank-slime-check/)
+
 ## 参考資料
 
 - Panasonic「窓に結露ができる原因は？結露対策8選をご紹介」: [ページ](https://panasonic.jp/joshitsu/contents/condensation.html) (確認日: 2026-12-15)

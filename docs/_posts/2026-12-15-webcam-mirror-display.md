@@ -60,6 +60,8 @@ Web会議で自分の姿が左右反転して見えると、相手側にも反�
 
 映像の明るさに問題がある場合は[Webカメラの映像が暗いときの確認](/sns-affiliate-loop/2026/12/15/webcam-dark-image/)、会議の音声まで含めた準備は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
+あわせて読みたい: [Webカメラの映像が固まるとき — 接続とアプリの順に確認する](/sns-affiliate-loop/2026/12/15/webcam-image-freezes/)
+
 ## 参考資料
 
 - Google Meet ヘルプ「Connect your video & audio」: [ページ](https://support.google.com/meet/answer/10409699) (確認日: 2026-12-15)

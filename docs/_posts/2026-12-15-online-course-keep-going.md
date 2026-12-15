@@ -74,6 +74,8 @@ image: /assets/img/post-52106.svg
 - 終わりに次回の開始位置を1行で記録する
 - 月に1回、目的と講座の相性を見直し、修了条件も確認する
 
+あわせて読みたい: [動画編集を続けるコツ — 小さな習慣で学習を途切れさせない](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)
+
 ## 参考資料
 
 - Microsoft Learn「トレーニング - コース、ラーニング パス、モジュール」: [ページ](https://learn.microsoft.com/ja-jp/training/) (確認日: 2026-12-15)
