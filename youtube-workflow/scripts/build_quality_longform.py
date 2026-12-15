@@ -228,6 +228,11 @@ def main() -> None:
             # Calm, low-clutter backdrop so URL/QR/disclosure stay legible
             cut["backgroundImage"] = "bg/light-sky.jpg"
             cut["backgroundOverlay"] = 0.30
+        if scene["type"] == "stat_card":
+            # Stat subtitles are light-coloured; keep them on the calm
+            # sky backdrop so busy desk/shelf art cannot swallow them.
+            cut["backgroundImage"] = "bg/light-sky.jpg"
+            cut["backgroundOverlay"] = 0.30
         if scene["type"] in ("callout", "comparison", "stat_card", "pr_endcard"):
             cut.setdefault("accentColor", LIGHT_ACCENT)
         if scene["type"] in ("callout", "comparison", "text_card", "pr_endcard", "hero_title"):

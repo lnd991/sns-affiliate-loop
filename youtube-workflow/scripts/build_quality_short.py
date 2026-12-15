@@ -149,6 +149,11 @@ def main() -> None:
         if scene["type"] == "pr_endcard":
             cut["backgroundImage"] = "bg/light-sky.jpg"
             cut["backgroundOverlay"] = 0.30
+        if scene["type"] == "stat_card":
+            # Same legibility rule as the longform template: stat
+            # subtitles stay on the calm sky backdrop.
+            cut["backgroundImage"] = "bg/light-sky.jpg"
+            cut["backgroundOverlay"] = 0.30
         if scene["type"] in ("callout", "stat_card", "pr_endcard"):
             cut.setdefault("accentColor", LIGHT_ACCENT)
         if scene["type"] in ("callout", "stat_card", "text_card", "pr_endcard", "hero_title"):
