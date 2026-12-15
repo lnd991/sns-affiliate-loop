@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后翻动标签确认是否与相邻重叠，开关抽屉确认是否脱落
 - 标签被遮挡时，重新分隔文件或调整排列顺序
 
+相关文章: [扁平文件夹的导入前确认 — 装订的文件与装订件的确认](/sns-affiliate-loop/zh-cn/2026/12/11/flat-file-checklist/), [透明文件夹的导入前确认 — 装入文档与取出方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/hole-punch-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

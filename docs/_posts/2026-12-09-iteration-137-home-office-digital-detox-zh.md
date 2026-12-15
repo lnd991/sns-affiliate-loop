@@ -41,6 +41,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 充实模拟爱好和面对面的时间
 - 改善睡眠环境，与数字设备取得平衡
 
+相关文章: [居家办公的椅子 — 桌面环境的安全措施](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-077-home-office-chair/), [在居家办公的桌上摆放观叶植物 — 选择与养护](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-101-home-office-plants/), [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-109-home-office-communication-tools/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-10)

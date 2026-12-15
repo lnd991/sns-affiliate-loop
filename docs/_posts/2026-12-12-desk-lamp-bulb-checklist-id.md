@@ -35,7 +35,7 @@ Setelah diganti, pertama pastikan bohlam menyala dan tidak berkelip. Pada lampu 
 - Pada lampu bertipe peredupan, pastikan melalui keterangan bahwa lampu dan bohlam keduanya mendukung
 - Setelah penggantian, periksa nyala, kelipan, kecerahan minimum, dan warna; jika ada masalah, tinjau soket dan rentang produk yang didukung
 
-Artikel terkait: [Persiapan sebelum memilih footrest](/sns-affiliate-loop/id/2026/12/12/footrest-selection-checklist/)
+Artikel terkait: [Persiapan sebelum memilih footrest](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)
 
 ## Referensi
 

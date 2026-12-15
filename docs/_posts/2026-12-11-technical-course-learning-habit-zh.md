@@ -38,6 +38,8 @@ affiliate_advertiser: "JTEX"
 - 记录学习的日子和内容，保持能清楚了解剩余范围的状态
 - 繁忙的星期即使时间较短，也优先坚持记录
 
+相关文章: [资格学习的推进方法 — 学习对象的选择与确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/qualification-learning-habit/), [持续在线英语会话的诀窍 — 远程办公间隙的学习步骤](/sns-affiliate-loop/zh-cn/2026/12/11/online-english-conversation-habit/), [居家办公的学习计划 — 如何组织持续提升技能](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-140-home-office-learning-plan/)
+
 ## 参考资料
 
 - 日本厚生劳动省“远程办公相关信息”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (确认日期: 2026-12-11)

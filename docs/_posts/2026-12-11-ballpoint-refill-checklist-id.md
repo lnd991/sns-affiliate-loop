@@ -35,6 +35,8 @@ Setelah diganti, cobalah menulis dan lihat apakah tinta keluar serta apakah isin
 - Setelah diganti, cobalah menulis dan lihat apakah tinta keluar serta apakah isinya goyah
 - Jika tinta tidak keluar, pastikan isi sudah masuk sampai dalam
 
+Artikel terkait: [Pemeriksaan sebelum memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-listening-habit-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

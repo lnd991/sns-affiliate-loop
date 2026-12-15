@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请翻动卡片，确认能否按装订的顺序放回
 - 如果难以放回，请在装订前确认顺序
 
-相关文章: [购买笔记本前确认 — 书写内容与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)
+相关文章: [购买笔记本前确认 — 书写内容与尺寸](/sns-affiliate-loop/2026/12/11/notebook-checklist/)
 
 ## 参考资料
 

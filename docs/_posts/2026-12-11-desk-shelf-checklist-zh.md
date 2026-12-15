@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购入后检查是否晃动、是否好取
 - 晃动时调整支脚的位置
 
-相关文章: [画架购买前确认 — 放置物品与设置场所](/sns-affiliate-loop/2026/12/11/easel-checklist/), [画架购买前确认 — 放置物品与设置场所](/sns-affiliate-loop/zh-cn/2026/12/11/easel-checklist/)
+相关文章: [画架购买前确认 — 放置物品与设置场所](/sns-affiliate-loop/2026/12/11/easel-checklist/), [画架购买前确认 — 放置物品与设置场所](/sns-affiliate-loop/2026/12/11/easel-checklist/)
 
 ## 参考资料
 

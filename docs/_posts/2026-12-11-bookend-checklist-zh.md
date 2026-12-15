@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认放上图书时是否有倾斜
 - 如果出现倾斜，请重新考虑所放图书的排列方式和安装位置
 
+相关文章: [显示器支架引入前确认 — 高度与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-riser-checklist/), [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookshelf-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

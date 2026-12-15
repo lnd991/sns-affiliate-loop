@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后查看竖立起来时内容物是否会滑落
 - 如果滑落，就用内隔板分开
 
+相关文章: [文件盒的导入前确认 — 竖放的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-box-checklist/), [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/box-file-checklist/), [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ring-file-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

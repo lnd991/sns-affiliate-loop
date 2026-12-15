@@ -35,6 +35,8 @@ image: /assets/img/post-354.svg
 - 导入后查看耳垫的变形和线缆的绷紧
 - 出现变形时，改变挂载的位置
 
+相关文章: [卡片环的导入前确认 — 要归拢的卡片与直径的确认](/sns-affiliate-loop/zh-cn/2026/12/11/card-ring-checklist/), [智能手机支架导入前确认 — 放置方式与充电的取放](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/), [理线槽的导入前确认 — 安装方式与穿过的电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tray-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

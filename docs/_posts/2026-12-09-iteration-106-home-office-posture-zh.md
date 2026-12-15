@@ -58,7 +58,7 @@ affiliate_advertiser: "PC WRAP"
 - 屏幕与眼睛保持40厘米以上距离，将上端对齐视线高度
 - 手腕不悬空，每小时改变一次姿势
 
-相关文章: [办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-102-home-office-stretch/)
+相关文章: [办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)
 
 ## 参考资料
 

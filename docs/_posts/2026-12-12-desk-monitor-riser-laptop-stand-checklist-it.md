@@ -43,6 +43,8 @@ Come articoli correlati si possono consultare anche la lista di controllo prima 
 - La portata cambia a seconda che il supporto sia appoggiato direttamente sulla scrivania o sul ripiano inferiore del rialzo. Per inclinazione e ventilazione verificare anche la posizione delle prese d'aria nel manuale
 - Dopo l'installazione, verificare l'oscillamento a rialzo vuoto, caricare poco alla volta e rivedere calore e altezza dello schermo da seduti
 
+Articoli simili: [Supporto per monitor che ospita un portaforbici sotto il piano: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-scissors-holder-checklist/), [Controlli prima dell'acquisto di un supporto per monitor che ospita un tablet sotto il ripiano](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-tablet-checklist/), [Supporto per monitor che ospita router e ONU sotto il piano: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-router-checklist/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-13)

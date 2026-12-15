@@ -47,6 +47,8 @@ affiliate_advertiser: "クラウディア"
 - 从小实绩开始，逐步扩大规模
 - 在保持副业与本职工作平衡的同时持续下去
 
+相关文章: [开业届提交手续 — 个人事业主的开业准备](/sns-affiliate-loop/zh-cn/2026/12/11/business-opening-notification-checklist/), [副业的收支管理与资金计划 — 从数字看事业的基础](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-120-home-office-finance/), [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-070-home-office-expenses/)
+
 ## 参考资料
 
 - 日本厚生劳动省“副业、兼业”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (确认日期: 2026-12-10)

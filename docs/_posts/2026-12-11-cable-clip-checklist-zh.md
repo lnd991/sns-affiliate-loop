@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后穿过电缆，查看是否会脱落
 - 如果会掉落，就把粘贴面重新擦净后再贴一次
 
-相关文章: [配线槽的导入前确认 — 穿过的电缆与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cable-cover-checklist/), [布基胶带的导入前确认 — 粘贴面与剪切方式的确认](/sns-affiliate-loop/2026/12/11/cloth-tape-checklist/), [布基胶带的导入前确认 — 粘贴面与剪切方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cloth-tape-checklist/)
+相关文章: [配线槽的导入前确认 — 穿过的电缆与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cable-cover-checklist/), [布基胶带的导入前确认 — 粘贴面与剪切方式的确认](/sns-affiliate-loop/2026/12/11/cloth-tape-checklist/), [布基胶带的导入前确认 — 粘贴面与剪切方式的确认](/sns-affiliate-loop/2026/12/11/cloth-tape-checklist/)
 
 ## 参考资料
 

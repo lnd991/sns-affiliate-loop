@@ -38,6 +38,8 @@ affiliate_advertiser: "Value AI Writer"
 - 将事实核对和文章修改分开进行，不留下没有依据的断定
 - 包含广告的文章，也要一并确认标示和合作条件
 
+相关文章: [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/zh-cn/2026/12/10/iteration-142-affiliate-advertising-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“景品表示法等”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

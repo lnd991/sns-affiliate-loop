@@ -39,6 +39,8 @@ Come articoli correlati si possono consultare anche il controllo prima dell'intr
 - Per la portata considerare non solo il monitor, ma anche il peso degli oggetti appoggiati sopra
 - Alla consegna verificare oscillamento e antiscivolo sia a vuoto sia con il monitor caricato
 
+Articoli simili: [Controlli prima dell'acquisto di un supporto per monitor alto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-thick-checklist/), [Controlli prima dell'acquisto di un supporto per monitor impilabile](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-stackable-checklist/), [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请连接到设备，确认能否输入，以及能否放入放置位置
 - 如果无法连接，请重新检查连接方式
 
-相关文章: [智能手机三脚架导入前确认 — 放置方式与高度](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-tripod-checklist/)
+相关文章: [智能手机三脚架导入前确认 — 放置方式与高度](/sns-affiliate-loop/2026/12/11/smartphone-tripod-checklist/)
 
 ## 参考资料
 

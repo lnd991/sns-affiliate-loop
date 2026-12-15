@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 开始使用后，确认叠涂时的视觉效果
 - 笔芯折断时，检查是否削得过多
 
+相关文章: [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/zh-cn/2026/12/12/sketchbook-checklist/), [购买沙漏前确认 — 计时长短与砂量观察方式](/sns-affiliate-loop/zh-cn/2026/12/12/hourglass-checklist/), [副业的信息收集与市场调研 — 调查顺序与信息甄别](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-119-home-office-research/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-12)

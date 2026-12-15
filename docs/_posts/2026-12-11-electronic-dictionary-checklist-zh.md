@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认从放置的位置操作查询词语是否方便，以及文字是否看得清
 - 如果难以查询，请调整放置位置；如果充电方式使用不便，请重新考虑位置
 
+相关文章: [圆规的导入前确认 — 所画圆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/compass-checklist/), [用电子书坚持学习的方法 — 居家办公的阅读与笔记](/sns-affiliate-loop/zh-cn/2026/12/11/ebook-learning-habit/), [在家学习技术课程 — 持续学习函授课程的步骤与确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/technical-course-learning-habit/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

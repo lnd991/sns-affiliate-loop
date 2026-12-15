@@ -48,7 +48,7 @@ affiliate_advertiser: "弥生シリーズ"
 - 明确付款的追踪以及本职、副业的费用区分
 - 获取专家的建议，保持合规
 
-相关文章: [请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-071-invoice-practice/), [开业届提交手续 — 个人事业主的开业准备](/sns-affiliate-loop/zh-cn/2026/12/11/business-opening-notification-checklist/)
+相关文章: [请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/), [开业届提交手续 — 个人事业主的开业准备](/sns-affiliate-loop/2026/12/11/business-opening-notification-checklist/)
 
 ## 参考资料
 

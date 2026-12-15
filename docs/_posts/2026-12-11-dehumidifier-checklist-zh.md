@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 购买后，请放在摆放位置，确认能否运行、能否处理水箱
 - 如果不好处理，请调整摆放位置
 
+相关文章: [购买桌面时钟前确认 — 摆放位置与显示确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/), [足温器选用前确认 — 摆放位置与电源确认](/sns-affiliate-loop/zh-cn/2026/12/11/foot-warmer-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-fan-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品标示法等相关法律”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

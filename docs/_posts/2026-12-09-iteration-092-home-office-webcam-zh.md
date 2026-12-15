@@ -43,6 +43,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 通过静音习惯和背景调整，支持商务场景中的好印象
 - 通过光线环境与背景的平衡，制作易于向对方传达的画面
 
+相关文章: [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-110-home-office-workstation-assessment/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-10)

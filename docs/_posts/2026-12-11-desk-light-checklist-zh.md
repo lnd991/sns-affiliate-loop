@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 安装后确认光线是否能照到手边和资料、调光与色温操作是否方便
 - 线缆容易被挂住时，先整理走线再使用
 
-相关文章: [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/zh-cn/2026/12/11/clip-light-checklist/)
+相关文章: [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/2026/12/11/clip-light-checklist/)
 
 ## 参考资料
 

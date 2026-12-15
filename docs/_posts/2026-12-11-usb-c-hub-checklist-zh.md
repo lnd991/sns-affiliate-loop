@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认要连接的设备是否全部能够使用
 - 如果所使用的设备发生变化，请重新确认所需接口
 
-相关文章: [USB-C 充电器导入前确认 — 充电设备与线缆确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-charger-checklist/), [USB-C 线缆导入前确认 — 长度与接口的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-cable-checklist/), [转换适配器导入前确认 — 要连接的端子与对应设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/adapter-checklist/)
+相关文章: [USB-C 充电器导入前确认 — 充电设备与线缆确认](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/), [USB-C 线缆导入前确认 — 长度与接口的选择方法](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/), [转换适配器导入前确认 — 要连接的端子与对应设备的确认](/sns-affiliate-loop/2026/12/11/adapter-checklist/)
 
 ## 参考资料
 

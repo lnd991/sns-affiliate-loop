@@ -35,6 +35,8 @@ image: /assets/img/post-375.svg
 - 包好之后查看角部的破损和胶带的翘起
 - 破损时，按包裹物的大小重新裁剪
 
+相关文章: [布基胶带的导入前确认 — 粘贴面与剪切方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cloth-tape-checklist/), [复印纸的导入前确认 — 用途与纸张厚度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/copy-paper-checklist/), [配线槽的导入前确认 — 穿过的电缆与粘贴面的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-cover-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

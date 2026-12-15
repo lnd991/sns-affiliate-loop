@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 更换后试着书写，查看墨水是否顺畅、是否晃动
 - 不出墨时，确认笔芯是否装到底
 
+相关文章: [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/english-app-practice-habit/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

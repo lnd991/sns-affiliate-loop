@@ -38,7 +38,7 @@ Pertama, pastikan dokumen target dan pihak lain, lalu sepakati dengan pihak lain
 - Kewenangan penanda tangan dan cara verifikasi identitas dikonfirmasi dengan pihak lain sebelum prosedur dijalankan
 - Setelah penandatanganan, catat lokasi penyimpanan dan masa simpan, lalu jaga agar dokumen dapat dicari
 
-Artikel terkait: [Pemeriksaan sebelum memakai pengiriman email — cara menjalankan buletin email dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/mail-delivery-checklist/), [Cara mengatur jadwal rapat — cara mengusulkan tanggal dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/meeting-scheduling-checklist/), [Pemeriksaan sebelum memasang PBX cloud — prosedur memeriksa nomor dan ekstensi](/sns-affiliate-loop/id/2026/12/11/cloud-pbx-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai pengiriman email — cara menjalankan buletin email dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/mail-delivery-checklist/), [Cara mengatur jadwal rapat — cara mengusulkan tanggal dan hal yang perlu diperiksa](/sns-affiliate-loop/id/2026/12/11/meeting-scheduling-checklist/), [Pemeriksaan sebelum memasang PBX cloud — prosedur memeriksa nomor dan ekstensi](/sns-affiliate-loop/id/2026/12/11/cloud-pbx-checklist/), [Pemeriksaan sebelum mengumpulkan calon pelanggan untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-lead-generation-checklist/), [Pemeriksaan sebelum memperkenalkan perjanjian kerahasiaan (NDA) untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-nda-checklist/), [Daftar periksa sebelum memperbarui kontrak kerja sama untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-contract-renewal-checklist/)
 
 ## Referensi
 

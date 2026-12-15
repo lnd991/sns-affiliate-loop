@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后试着书写，确认是否好写、是否能放进摆放位置
 - 如果不好写，重新审视书写内容的范围
 
-相关文章: [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/2026/12/11/flashcard-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/), [绘画纸购买前确认 — 绘制内容与纸张厚度](/sns-affiliate-loop/2026/12/11/drawing-paper-checklist/), [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/zh-cn/2026/12/11/flashcard-checklist/), [方格纸的购买前确认 — 格线间距与书写内容的确认](/sns-affiliate-loop/zh-cn/2026/12/11/graph-paper-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/masking-tape-checklist/)
+相关文章: [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/2026/12/11/flashcard-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/), [绘画纸购买前确认 — 绘制内容与纸张厚度](/sns-affiliate-loop/2026/12/11/drawing-paper-checklist/), [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/2026/12/11/flashcard-checklist/), [方格纸的购买前确认 — 格线间距与书写内容的确认](/sns-affiliate-loop/2026/12/11/graph-paper-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)
 
 ## 参考资料
 

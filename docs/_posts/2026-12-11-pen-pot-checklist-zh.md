@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后放入较长的物品看是否到达底部，用较高的物品看是否倾斜
 - 若出现倾斜或不易取出，调整放入物品的长度和支数
 
+相关文章: [笔盒的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/), [订书机的导入前确认 — 装订的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/stapler-checklist/), [卡片座的导入前确认 — 要立起的卡片与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/card-stand-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 引入后，请放入文件，确认能否开合、能否放入保管场所
 - 如果放不下，请重新确认放入文件的范围
 
+相关文章: [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/zh-cn/2026/12/11/cushion-envelope-checklist/), [引入云PBX前的确认事项 — 号码与分机的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/cloud-pbx-checklist/), [副业开设主页之前确认事项 — 主页制作清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

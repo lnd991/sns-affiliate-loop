@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 安装后，请移动椅子，确认椅子不会滚出椅垫
 - 如果位置偏移，请调整位置
 
+相关文章: [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/zh-cn/2026/12/11/clip-light-checklist/), [购买厨房计时器前确认 — 计时范围与提示音的确认](/sns-affiliate-loop/zh-cn/2026/12/12/kitchen-timer-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

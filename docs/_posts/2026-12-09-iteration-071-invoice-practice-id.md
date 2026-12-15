@@ -56,6 +56,8 @@ Terkait hal ini, silakan lihat juga [hal yang perlu diperiksa sebelum membuat si
 - Untuk penjualan kepada banyak pembeli tak tertentu, invoice sederhana bisa digunakan
 - Untuk pembukaan usaha dan pelaporan pajak tahunan yang melibatkan penagihan, periksa terpisah di halaman prosedur Badan Pajak Nasional Jepang
 
+Artikel terkait: [Daftar periksa sebelum memperkenalkan perangkat lunak faktur untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-invoice-software-checklist/), [Jadwal pajak tahunan wiraswasta dan pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/12/freelance-annual-tax-schedule/)
+
 ## Referensi
 
 - Badan Pajak Nasional Jepang, «Tentang sistem invoice»: [Tentang sistem invoice](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm) (diperiksa: 2026-12-09)

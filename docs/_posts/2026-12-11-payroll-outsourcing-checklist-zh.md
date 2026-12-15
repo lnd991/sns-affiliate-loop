@@ -38,7 +38,7 @@ affiliate_advertiser: "EMEAO!"
 - 业务范围发生变化时，请在委托之前确认范围和收费条件
 - 个人信息应在业务所需的范围内处理，并重新审视已不再需要的信息的处理方式
 
-相关文章: [数据录入代行委托流程 — 业务范围确认与推进方法](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/), [工作用名片的订购流程 — 确认记载信息与入稿数据](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/), [应用开发发包流程 — 必要功能的整理与确认项目](/sns-affiliate-loop/2026/12/11/app-development-ordering-checklist/)
+相关文章: [数据录入代行委托流程 — 业务范围确认与推进方法](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/), [工作用名片的订购流程 — 确认记载信息与入稿数据](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/), [应用开发发包流程 — 必要功能的整理与确认项目](/sns-affiliate-loop/2026/12/11/app-development-ordering-checklist/), [工作用名片的订购流程 — 确认记载信息与入稿数据](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-ordering-checklist/), [应用开发发包流程 — 必要功能的整理与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/app-development-ordering-checklist/), [委托外包工作前的确认流程 — 整理要求、工期与修改条件](/sns-affiliate-loop/zh-cn/2026/12/11/freelance-work-ordering-checklist/)
 
 ## 参考资料
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "める配くん"
 - 收件人仅限已获得同意的范围，妥善处理数据，如果获取渠道含糊不清，请重新审视
 - 对于退订的希望，请按照已说明的手续进行处理
 
-相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-contract-checklist/), [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/phone-forwarding-checklist/), [日程调整的推进方法 — 会议候选日期的提出方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/meeting-scheduling-checklist/)
+相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/electronic-contract-checklist/), [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/), [日程调整的推进方法 — 会议候选日期的提出方式与确认项目](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/)
 
 ## 参考资料
 

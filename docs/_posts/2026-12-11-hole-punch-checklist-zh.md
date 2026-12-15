@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 试着打孔，看看孔是否整齐、纸张是否被撕破
 - 若位置偏移，就把纸张对齐后重新打孔
 
+相关文章: [悬挂文件夹的导入前确认 — 标签位置与抽屉的组合](/sns-affiliate-loop/zh-cn/2026/12/11/hanging-file-checklist/), [文件盒的导入前确认 — 扣具与内容物错位的确认](/sns-affiliate-loop/zh-cn/2026/12/11/case-file-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-folder-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

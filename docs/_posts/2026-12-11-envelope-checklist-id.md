@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai ste
 - Sebelum menyegel, periksa apakah dokumen tidak terlipat dan bagian perekat mencukupi
 - Untuk amplop berjendela, periksa posisi alamat; jika salah menulis, tentukan dulu posisinya untuk berikutnya
 
+Artikel terkait: [Pemeriksaan sebelum memakai templat kontrak kerja sama](/sns-affiliate-loop/id/2026/12/12/freelance-contract-template-checklist/), [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-expense-categorization-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Larangan Hadiah dan Klaim yang Menyesatkan, dll.»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

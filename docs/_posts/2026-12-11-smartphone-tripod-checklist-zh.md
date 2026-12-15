@@ -39,6 +39,8 @@ affiliate_advertiser: "Amazon"
 - 如果晃动，请调整放置位置或脚的张开方式
 - 如果充电线缆的整理方式造成妨碍，请重新考虑布线的位置
 
+相关文章: [智能手机云台引入前确认 — 确认要安装的智能手机与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-gimbal-checklist/), [环形灯导入前确认 — 放置位置与亮度调节方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ring-light-checklist/), [SD 读卡器导入前确认 — 读取的卡与连接方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/sd-card-reader-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

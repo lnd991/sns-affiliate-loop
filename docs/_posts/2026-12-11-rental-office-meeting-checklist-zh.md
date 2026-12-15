@@ -38,7 +38,7 @@ affiliate_advertiser: "Regus"
 - 地址是否可以使用，应确认运营商的条件，不要超范围指引
 - 利用后确认设备和利用时间，并留下记录
 
-相关文章: [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/2026/12/11/rental-space-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/2026/12/11/virtual-office-address-checklist/), [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/zh-cn/2026/12/11/rental-space-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/virtual-office-address-checklist/), [远程办公的劳动时间管理与防止长时间劳动](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-072-telework-work-hours/)
+相关文章: [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/2026/12/11/rental-space-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/2026/12/11/virtual-office-address-checklist/), [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/2026/12/11/rental-space-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/2026/12/11/virtual-office-address-checklist/), [远程办公的劳动时间管理与防止长时间劳动](/sns-affiliate-loop/2026/12/09/iteration-072-telework-work-hours/)
 
 ## 参考资料
 

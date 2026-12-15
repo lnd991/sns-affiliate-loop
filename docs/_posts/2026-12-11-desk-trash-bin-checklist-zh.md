@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认是否能放入放置位置，以及位置是否便于丢弃垃圾
 - 如果碍事，请调整放置位置
 
+相关文章: [引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/handheld-cleaner-checklist/), [购买回形针前确认 — 整理的文件与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/paper-clip-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

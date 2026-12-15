@@ -56,6 +56,8 @@ Cara menjalankan rapat dibahas di [artikel rapat online](/sns-affiliate-loop/id/
 - Tentukan proses yang bermasalah lebih dulu, lalu uji dalam skala kecil
 - Tentukan aturan sarana komunikasi dan tinjau dalam setengah sampai satu tahun
 
+Artikel terkait: [Cara memilih BGM dan white noise untuk fokus saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/focus-bgm-white-noise/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman untuk promosi pengenalan dan pelaksanaan telework yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-09)

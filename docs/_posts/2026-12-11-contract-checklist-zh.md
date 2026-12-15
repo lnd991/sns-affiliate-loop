@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 保管后，用标签和目录记录场所，打开确认附件是否在同一组中
 - 纸质与电子副本用相同名称对齐，事先确定以哪一份为原件
 
+相关文章: [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/zh-cn/2026/12/11/logistics-warehouse-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

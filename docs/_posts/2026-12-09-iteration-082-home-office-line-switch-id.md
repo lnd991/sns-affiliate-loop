@@ -66,6 +66,8 @@ Terkait hal ini, silakan lihat juga [Sumber daya listrik dan stopkontak saat bek
 - Jangan lupa memindahkan pengaturan jaringan dan menyimpan dokumen
 - Gunakan daftar periksa pemeriksaan isi kontrak untuk mencegah masalah
 
+Artikel terkait: [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/id/2026/12/12/fiber-optic-installation-checklist/)
+
 ## Referensi
 
 - Kementerian Urusan Dalam Negeri dan Komunikasi Jepang, «Panduan perpindahan saluran fiber untuk konsumen»: [Panduan](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (diperiksa: 2026-12-09)

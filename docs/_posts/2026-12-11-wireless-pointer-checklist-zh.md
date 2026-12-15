@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认是否能连接到所使用的设备，以及充电方法
 - 如果操作不方便，请调整摆放位置或握持方式
 
+相关文章: [安全密钥导入前确认 — 支持的服务与连接方法确认](/sns-affiliate-loop/zh-cn/2026/12/11/security-key-checklist/), [引入UPS前确认事项 — 连接的设备与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/ups-checklist/), [转换适配器导入前确认 — 要连接的端子与对应设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/adapter-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

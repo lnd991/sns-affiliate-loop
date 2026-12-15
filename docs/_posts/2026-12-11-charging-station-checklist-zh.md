@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认要充电的设备能否摆放，以及是否开始充电
 - 如果摆放位置不合适，请调整位置
 
+相关文章: [便携式电源导入前确认 — 充电设备与存放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-power-checklist/), [引入触控笔前确认 — 兼容设备与充电的确认](/sns-affiliate-loop/zh-cn/2026/12/11/stylus-pen-checklist/), [USB-C 充电器导入前确认 — 充电设备与线缆确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-charger-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

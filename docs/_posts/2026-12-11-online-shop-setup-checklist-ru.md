@@ -38,7 +38,7 @@ affiliate_advertiser: "おちゃのこネット"
 - После открытия проверьте, идёт ли процесс от заказа до отправки так, как указано
 - Также пересмотрите обработку обращений и границы хранения персональных данных
 
-Похожие статьи: [Как заказать печать в интернете — подготовка макета и что проверить](/sns-affiliate-loop/ru/2026/12/11/online-printing-checklist/), [Перед началом email-рассылки — как вести рассылку и что проверить](/sns-affiliate-loop/ru/2026/12/11/mail-delivery-checklist/), [Арендный сервер для сайта подработки — что проверить перед договором](/sns-affiliate-loop/ru/2026/12/11/rental-server-contract-checklist/)
+Похожие статьи: [Как заказать печать в интернете — подготовка макета и что проверить](/sns-affiliate-loop/ru/2026/12/11/online-printing-checklist/), [Перед началом email-рассылки — как вести рассылку и что проверить](/sns-affiliate-loop/ru/2026/12/11/mail-delivery-checklist/), [Арендный сервер для сайта подработки — что проверить перед договором](/sns-affiliate-loop/ru/2026/12/11/rental-server-contract-checklist/), [Деловой банковский счёт и торговое название при открытии фриланса](/sns-affiliate-loop/ru/2026/12/12/freelance-business-bank-account/)
 
 ## Источники
 

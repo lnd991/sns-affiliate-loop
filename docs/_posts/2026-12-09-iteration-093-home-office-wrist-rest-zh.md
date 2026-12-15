@@ -56,6 +56,8 @@ affiliate_advertiser: "PC WRAP"
 - 调整到肘部约成 90 度的高度，并保持手腕的自然角度
 - 如果疼痛或麻木持续存在，应停止使用并咨询
 
+相关文章: [桌子高度与坐姿 — 减轻肩部、腰部和手腕负担的调整](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-106-home-office-posture/), [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-090-standing-desk-converter/), [居家工作的工作习惯 — 开始工作与结束工作的例行安排](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-104-home-office-productivity/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-09)

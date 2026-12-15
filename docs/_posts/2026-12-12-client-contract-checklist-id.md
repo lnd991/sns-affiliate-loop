@@ -47,7 +47,7 @@ Setelah kontrak, bandingkan versi yang ditandatangani dan salinannya, lampiran a
 - Tanyakan poin yang belum diputuskan sebelum mulai, dan simpan isi kesepakatan dalam satu dokumen
 - Setelah kontrak, simpan salinan dan catatan perubahan, lalu cocokkan faktur dengan pembayaran yang masuk
 
-Artikel terkait: [Daftar periksa sebelum kontrak retainer atau kontrak berkelanjutan](/sns-affiliate-loop/id/2026/12/12/freelance-client-retainer-checklist/), [Daftar periksa saat mengakhiri kerja sama wiraswasta — dari pengiriman akhir hingga pengembalian hak akses](/sns-affiliate-loop/id/2026/12/12/freelance-client-offboarding-checklist/), [Daftar periksa sebelum memperbarui kontrak kerja sama untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-contract-renewal-checklist/)
+Artikel terkait: [Daftar periksa sebelum kontrak retainer atau kontrak berkelanjutan](/sns-affiliate-loop/2026/12/12/freelance-client-retainer-checklist/), [Daftar periksa saat mengakhiri kerja sama wiraswasta — dari pengiriman akhir hingga pengembalian hak akses](/sns-affiliate-loop/2026/12/12/freelance-client-offboarding-checklist/), [Daftar periksa sebelum memperbarui kontrak kerja sama untuk pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-contract-renewal-checklist/)
 
 ## Referensi
 

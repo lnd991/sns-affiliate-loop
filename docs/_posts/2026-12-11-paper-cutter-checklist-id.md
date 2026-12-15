@@ -38,7 +38,7 @@ Setelah membelinya, potong kertas dan periksa cara memotong serta apakah pemoton
 - Setelah membeli, potong kertas dan periksa cara memotong serta apakah pemotong kertas muat di tempat meletakkannya
 - Jika cara memotongnya sulit dipahami, tinjau kembali cara memotong
 
-Artikel terkait: [Konfirmasi sebelum membeli laminator - dokumen yang akan dilaminasi dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/)
+Artikel terkait: [Konfirmasi sebelum membeli laminator - dokumen yang akan dilaminasi dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/laminator-checklist/), [Daftar periksa sebelum menayangkan testimoni klien bagi pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-client-testimonial-checklist/)
 
 ## Referensi
 

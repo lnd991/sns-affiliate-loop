@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - ከመግጠም በኋላ መሣሪያዎችን አገናኝተው መገናኘታቸውንና በማስቀመጫው ቦታ መግባታቸውን ያረጋግጡ
 - ካልተገናኙ የግንኙነት ዘዴውን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የWi-Fi ሪፒተር ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታና የሚገናኙ መሣሪያዎች](/sns-affiliate-loop/am/2026/12/11/wifi-repeater-checklist/), [የገመድ አልባ LAN አስምር ከመግዛት በፊት ማረጋገጫ — የሚደገፉ ደረጃዎችና የመሰካቻ ቦታ](/sns-affiliate-loop/am/2026/12/11/wireless-lan-adapter-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

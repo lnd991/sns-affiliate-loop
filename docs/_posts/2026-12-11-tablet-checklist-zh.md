@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认要连接的设备能否使用，以及是否能在摆放位置使用
 - 如果摆放位置不合适，请调整位置
 
-相关文章: [购买平板电脑保护套前确认 — 适配尺寸与放入方式确认](/sns-affiliate-loop/2026/12/11/tablet-case-checklist/)
+相关文章: [购买平板电脑保护套前确认 — 适配尺寸与放入方式确认](/sns-affiliate-loop/2026/12/11/tablet-case-checklist/), [购买平板电脑保护套前确认 — 适配尺寸与放入方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-case-checklist/), [引入图形平板前的确认 — 确认兼容设备与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/graphics-tablet-checklist/), [数字小键盘购买前确认 — 按键布局与连接确认](/sns-affiliate-loop/zh-cn/2026/12/11/numeric-keypad-checklist/)
 
 ## 参考资料
 

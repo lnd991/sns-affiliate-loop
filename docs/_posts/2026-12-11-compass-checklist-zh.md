@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后实际画一个圆，确认针不偏移、能保持圆心，以及半径刻度是否一致
 - 笔芯容易折断时，调整笔芯的伸出方式和立针的位置
 
+相关文章: [书签的导入前确认 — 夹入的书本与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookmark-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-sharpener-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

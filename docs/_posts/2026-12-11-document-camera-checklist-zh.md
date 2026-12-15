@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请确认在放置位置的安装情况以及在已连接设备上的运行情况
 - 如果碍事，请调整线缆布线
 
-相关文章: [购买外置DVD光驱前确认 — 读取的光盘与连接方式](/sns-affiliate-loop/2026/12/11/external-dvd-drive-checklist/), [数字小键盘购买前确认 — 按键布局与连接确认](/sns-affiliate-loop/2026/12/11/numeric-keypad-checklist/), [安全密钥导入前确认 — 支持的服务与连接方法确认](/sns-affiliate-loop/2026/12/11/security-key-checklist/), [购买外置DVD光驱前确认 — 读取的光盘与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/external-dvd-drive-checklist/), [数字小键盘购买前确认 — 按键布局与连接确认](/sns-affiliate-loop/zh-cn/2026/12/11/numeric-keypad-checklist/), [购买平板电脑保护套前确认 — 适配尺寸与放入方式确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-case-checklist/)
+相关文章: [购买外置DVD光驱前确认 — 读取的光盘与连接方式](/sns-affiliate-loop/2026/12/11/external-dvd-drive-checklist/), [数字小键盘购买前确认 — 按键布局与连接确认](/sns-affiliate-loop/2026/12/11/numeric-keypad-checklist/), [安全密钥导入前确认 — 支持的服务与连接方法确认](/sns-affiliate-loop/2026/12/11/security-key-checklist/), [购买外置DVD光驱前确认 — 读取的光盘与连接方式](/sns-affiliate-loop/2026/12/11/external-dvd-drive-checklist/), [数字小键盘购买前确认 — 按键布局与连接确认](/sns-affiliate-loop/2026/12/11/numeric-keypad-checklist/), [购买平板电脑保护套前确认 — 适配尺寸与放入方式确认](/sns-affiliate-loop/2026/12/11/tablet-case-checklist/)
 
 ## 参考资料
 

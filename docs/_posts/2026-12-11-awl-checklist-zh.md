@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 使用后，请确认尖端的朝向
 - 难以开孔时，请将下面垫的东西换成较硬的表面
 
+相关文章: [气吹导入前确认 — 要吹的位置与喷嘴处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/air-duster-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

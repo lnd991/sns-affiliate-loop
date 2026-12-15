@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 安装后，请安装面板，确认是否可以安装、是否不会造成妨碍
 - 如果安装困难，请重新考虑安装方法
 
+相关文章: [购买挂钟前确认 — 安装位置与显示的确认](/sns-affiliate-loop/zh-cn/2026/12/12/wall-clock-checklist/), [引入书挡前确认 — 所放图书尺寸与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/bookend-checklist/), [引入阅读灯前的确认 — 安装位置与亮度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-light-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

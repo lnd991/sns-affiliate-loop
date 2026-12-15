@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后连接到线缆上，确认检查的步骤是否能推进
 - 如果无法确认，请重新考虑连接方法
 
-相关文章: [引入交换机前确认 — 确认连接设备与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/switching-hub-checklist/), [引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mesh-wifi-checklist/), [移动Wi-Fi路由器引入前确认 — 合同内容与使用场所](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-wifi-router-checklist/)
+相关文章: [引入交换机前确认 — 确认连接设备与摆放位置](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/), [引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/), [移动Wi-Fi路由器引入前确认 — 合同内容与使用场所](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)
 
 ## 参考资料
 

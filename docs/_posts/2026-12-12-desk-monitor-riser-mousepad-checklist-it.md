@@ -54,6 +54,8 @@ Dopo l'assemblaggio, guardare prima l'oscillazione senza appoggiare nulla. Mette
 - Considerare separatamente la portata per il monitor sopra e per gli oggetti sotto, e verificare anche quella della scrivania
 - Dopo l'installazione controllare gli urti muovendo il mouse, lo scivolamento, l'oscillazione e il calore
 
+Articoli simili: [Controlli prima dell'acquisto di un supporto per monitor che ospita i foglietti adesivi sotto il ripiano](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-sticky-note-checklist/), [Verifica della ventilazione del rialzo monitor prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-ventilation-checklist/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per la promozione dell'introduzione e dell'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-13)

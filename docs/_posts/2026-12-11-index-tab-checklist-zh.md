@@ -35,6 +35,8 @@ image: /assets/img/post-330.svg
 - 粘贴后翻动页面，查看标题是否容易找到、标签是否不重叠
 - 出现起翘或重叠时，调整粘贴位置和文字长度
 
+相关文章: [附函的导入前确认 — 随附物与收件人的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cover-letter-checklist/), [名片夹导入前确认 — 装入的名片与保管位置](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-case-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

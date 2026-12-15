@@ -49,7 +49,7 @@ affiliate_advertiser: "CJ School"
 - 用回顾与记录构建支撑学习持续的机制
 - 保持学习与休息、工作之间的平衡，使之成为可持续的习惯
 
-相关文章: [副业的信息收集与市场调研 — 调查顺序与信息甄别](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-119-home-office-research/), [远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)
+相关文章: [副业的信息收集与市场调研 — 调查顺序与信息甄别](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/), [远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)
 
 ## 参考资料
 

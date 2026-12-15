@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，请固定电缆，确认电缆是否会移位，以及是否能拆卸
 - 如果移位，请调整固定位置
 
+相关文章: [桌面加湿器导入前确认 — 桌面周围的放置位置与保养](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/), [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headset-stand-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

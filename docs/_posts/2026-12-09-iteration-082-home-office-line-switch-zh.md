@@ -66,6 +66,8 @@ affiliate_advertiser: "とくとくBB光 mini"
 - 不要忘记网络设置的承接与书面资料的保管
 - 使用合同内容确认清单，防患于未然
 
+相关文章: [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/zh-cn/2026/12/11/vpn-for-remote-work-checklist/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-076-home-office-fraud/)
+
 ## 参考资料
 
 - 日本总务省“面向消费者的光纤线路更换指南”: [指南](https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/) (确认日期: 2026-12-09)

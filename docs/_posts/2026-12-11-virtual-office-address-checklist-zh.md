@@ -38,6 +38,8 @@ affiliate_advertiser: "Karigoバーチャルオフィス"
 - 地址标注应控制在运营商所示范围内，并确认各用途的可否
 - 根据业务量重新审视邮件转发频次和收取方法
 
+相关文章: [使用租赁办公室和出租会议室前的确认 — 会面地点的决定方法](/sns-affiliate-loop/zh-cn/2026/12/11/rental-office-meeting-checklist/), [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/zh-cn/2026/12/11/rental-space-checklist/), [副业网站的域名取得 — 注册与续期确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/domain-registration-checklist/)
+
 ## 参考资料
 
 - 日本个人信息保护委员会“个人信息保护法等”: [页面](https://www.ppc.go.jp/personalinfo/) (确认日期: 2026-12-11)

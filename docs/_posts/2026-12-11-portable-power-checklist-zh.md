@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认是否能够充电
 - 如有问题，请调整存放位置和线缆走线
 
-相关文章: [LAN线缆导入前确认 — 长度与布线确认](/sns-affiliate-loop/zh-cn/2026/12/11/lan-cable-checklist/), [引入移动电源前确认 — 容量与端子的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-battery-checklist/)
+相关文章: [LAN线缆导入前确认 — 长度与布线确认](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/), [引入移动电源前确认 — 容量与端子的选择方法](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)
 
 ## 参考资料
 

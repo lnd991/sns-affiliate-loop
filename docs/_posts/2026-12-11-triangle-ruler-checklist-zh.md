@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 画完线条后，确认直角是否偏移
 - 平行线弯曲时，改变两把的摆放方式
 
+相关文章: [方格纸的购买前确认 — 格线间距与书写内容的确认](/sns-affiliate-loop/zh-cn/2026/12/11/graph-paper-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/masking-tape-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

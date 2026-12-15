@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 购买后查看支脚是否晃动、是否会倒下
 - 晃动时，调整支脚展开的位置
 
+相关文章: [切割垫的购买前确认 — 刻度与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cutting-mat-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后实际擦除一下，确认在放置的位置是否好用
 - 难以擦除时，重新审视要修正的内容范围
 
+相关文章: [铅笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/), [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/), [油性马克笔的导入前确认 — 标记对象与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/oil-marker-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

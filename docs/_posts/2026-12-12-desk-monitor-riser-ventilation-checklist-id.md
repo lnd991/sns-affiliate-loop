@@ -56,6 +56,8 @@ Bandingkan total harga barang ditambah ongkos kirim, pajak, aksesori, kabel ekst
 - Ketinggian: pilih dalam rentang tepi atas layar setinggi mata atau lebih rendah
 - Harga: bandingkan total termasuk ongkos kirim dan ketentuan pengembalian
 
+Artikel terkait: [Merapikan notifikasi untuk menjaga waktu fokus](/sns-affiliate-loop/id/2026/12/12/focus-notifications/)
+
 ## Referensi
 
 - [OSHA Computer Workstations eTool: Monitors](https://www.osha.gov/etools/computer-workstations/components/monitors) (diperiksa: 2026-12-13)

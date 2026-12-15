@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 购买后，请先临时装入，查看是否放得下和厚度，然后再封口
 - 封口后，请按压确认胶粘剂或胶带是否溢出以及边角是否翘起
 
+相关文章: [索引标签的导入前确认 — 加标题的范围与粘贴位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/index-tab-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/virtual-office-address-checklist/), [日程调整的推进方法 — 会议候选日期的提出方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/meeting-scheduling-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品标示法等相关法律”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

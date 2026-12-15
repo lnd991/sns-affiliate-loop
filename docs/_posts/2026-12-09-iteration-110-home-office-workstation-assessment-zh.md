@@ -58,6 +58,8 @@ affiliate_advertiser: "PC WRAP"
 - 将数值作为参考，优先考虑身体的感受
 - 如果疼痛或麻木持续，应咨询医疗机构
 
+相关文章: [居家工作的网络摄像头与视频通话环境 — 以画质和音质赢得好印象](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/), [外围设备整理与 USB 集线器选购 — 减少桌面布线](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/), [人体工学配件 — 决定从什么开始配备](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业中的劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-09)

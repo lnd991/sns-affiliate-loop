@@ -38,6 +38,8 @@ affiliate_advertiser: "EMEAO!"
 - 功能的新增或变更，请在委托前确认范围和收费条件
 - 同时重新审视发布后的咨询应对流程
 
+相关文章: [数据录入代行委托流程 — 业务范围确认与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/data-entry-outsourcing-checklist/), [使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/mail-delivery-checklist/), [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/phone-forwarding-checklist/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)

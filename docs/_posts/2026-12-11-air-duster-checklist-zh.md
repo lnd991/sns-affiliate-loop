@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，擦掉附近堆积的灰尘
 - 灰尘再次回来时，请在吹之前先用吸尘器轻轻清理
 
+相关文章: [电子备忘板导入前确认 — 书写位置与擦除方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后确认粘贴位置和大小
 - 不合适时，调整粘贴位置或张数
 
-相关文章: [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-cover-checklist/), [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/fountain-pen-ink-checklist/), [圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-refill-checklist/)
+相关文章: [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/2026/12/11/book-cover-checklist/), [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/), [圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/)
 
 ## 参考资料
 

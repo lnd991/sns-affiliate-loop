@@ -46,6 +46,8 @@ Setelah produksi dimulai, periksa hasil kerja di setiap tahap penting, dan sampa
 - Tuliskan ketentuan secara ringkas dalam teks permintaan, dan periksa apakah ada perbedaan antara tampilan dan ketentuan sebenarnya
 - Selama pengerjaan, periksa di setiap tahap penting, dan untuk pekerjaan tambahan, minta setelah memeriksa dampaknya terhadap biaya dan tenggat
 
+Artikel terkait: [Panduan Pensiun Nasional untuk Pekerja Lepas dan Pekerjaan Sampingan: Prosedur Nomor 1, Pembebasan, Pembayaran di Muka, dan Pemeriksaan di Nenkin Net](/sns-affiliate-loop/id/2026/12/12/freelance-national-pension-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Panduan promosi penerapan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)

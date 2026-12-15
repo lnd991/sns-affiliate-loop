@@ -41,6 +41,8 @@ Jika hasil pindai kurang baik, tinjau pencahayaan dan bayangan, kemiringan kerta
 - Karena dokumen bisnis memuat informasi pribadi, ketahui apakah diproses di perangkat atau dikirim ke luar, lalu putuskan sesuai aturan internal
 - Setelah dipasang, coba alur lengkap dengan dokumen nyata: pindai, ekspor, bagikan, dan hapus
 
+Artikel terkait: [Persiapan sebelum memakai foot massager](/sns-affiliate-loop/id/2026/12/12/foot-massager-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang "UU Representasi Hadiah dan sebagainya": [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

@@ -35,6 +35,8 @@ image: /assets/img/post-400.svg
 - ከጨረሱ በኋላ ቀኑንና ስምዎን፣ ፎቶው በትክክል መለጠፉን ያረጋግጡ
 - ክፍሎች ሲያጥሩ፣ በተጨማሪ ወረቀት ላይ ማጠቃለልን በመመሪያው ያረጋግጡ
 
+ተዛማጅ ጽሑፎች: [የሥራ ልምድ ማመልከቻ ከማዘጋጀት በፊት ማረጋገጫ — የሚጻፉ ነጥቦችና የጊዜ ዝርዝር](/sns-affiliate-loop/am/2026/12/11/work-history-checklist/), [በAI የስብሰባ ማስታወሻ ከማዘጋጀት በፊት ማረጋገጫ](/sns-affiliate-loop/am/2026/12/12/ai-meeting-notes-checklist/), [የሥራ መመሪያ መጽሐፍ ከማዘጋጀት በፊት ማረጋገጫ — የማጠቃለያ ሂደትና የማደሻ ዘዴ](/sns-affiliate-loop/am/2026/12/11/work-manual-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

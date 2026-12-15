@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后确认是否方便从口袋取放、封面是否容易闭合
 - 担心翘起或偏移时，重新检查一个口袋放入的量和分类方式
 
-相关文章: [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/zh-cn/2026/12/11/document-tray-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)
+相关文章: [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/2026/12/11/document-case-checklist/)
 
 ## 参考资料
 

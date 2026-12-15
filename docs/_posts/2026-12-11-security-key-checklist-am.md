@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - ከመግጠም በኋላ ከአገልግሎቱ ጋር ተገናኝተው የማረጋገጫ ሂደቱ ይካሄድ እንደሆነ ያረጋግጡ
 - መገናኘት ካልቻሉ የሚደግፉትን አገልግሎቶችና የመገናኛ ዘዴን እንደገና ይመልከቱ
 
-ተዛማጅ ጽሑፎች: [ሞኒተር ከመጠቀም በፊት ማረጋገጫ — የስክሪን መጠንና የመገናኛ ቀዳዳዎችን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/monitor-checklist/)
+ተዛማጅ ጽሑፎች: [ሞኒተር ከመጠቀም በፊት ማረጋገጫ — የስክሪን መጠንና የመገናኛ ቀዳዳዎችን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/monitor-checklist/), [AI ምስሎችን ከመፍጠር በፊት የደኅንነት ማረጋገጫ ዝርዝር](/sns-affiliate-loop/am/2026/12/12/ai-image-generation-safety-checklist/)
 
 ## ምንጮች
 

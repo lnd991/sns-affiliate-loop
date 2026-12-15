@@ -56,6 +56,8 @@ Apple рекомендует ставить компьютер на «устой
 - Высота: верхний край экрана должен быть не выше уровня глаз
 - Цена: сравнивайте итоговую сумму с доставкой и условиями возврата
 
+Похожие статьи: [Как упорядочить уведомления и защитить время концентрации](/sns-affiliate-loop/ru/2026/12/12/focus-notifications/)
+
 ## Источники
 
 - OSHA, «Computer Workstations eTool: Monitors»: [Страница](https://www.osha.gov/etools/computer-workstations/components/monitors) (проверено: 2026-12-13)

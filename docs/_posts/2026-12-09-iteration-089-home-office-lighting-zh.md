@@ -53,7 +53,7 @@ affiliate_advertiser: "PC WRAP"
 - 白天利用自然光，夜晚将桌面灯与间接照明组合起来
 - 每20分钟休息一次，并注意眨眼，如果疼痛持续则进行咨询
 
-相关文章: [居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-091-home-office-chair/), [居家办公的时间管理 — 一天的安排与保持专注](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)
+相关文章: [居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/), [居家办公的时间管理 — 一天的安排与保持专注](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)
 
 ## 参考资料
 

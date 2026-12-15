@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 引入后安装智能手机，确认可以连接
 - 如果安装困难，请在说明中再次确认安装方法；如果无法连接，请在说明中确认连接方法
 
+相关文章: [智能手机三脚架导入前确认 — 放置方式与高度](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-tripod-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/zh-cn/2026/12/11/home-nas-backup-checklist/), [将二手PC用于工作之前 — 确认Windows 11的要求与支持期限](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-066-used-pc-windows11/)
+
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

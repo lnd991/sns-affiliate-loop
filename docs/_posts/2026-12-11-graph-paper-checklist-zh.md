@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 购买后查看所画的线是否沿刻度、擦除痕迹是否破坏了格子
 - 不用的部分不要折叠，避开湿气平放保管
 
+相关文章: [购买笔记本前确认 — 书写内容与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/), [修改带的购买前确认 — 胶带宽度与带头的使用](/sns-affiliate-loop/zh-cn/2026/12/11/correction-tape-checklist/), [绘画纸购买前确认 — 绘制内容与纸张厚度](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-paper-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品标示法等相关法律”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

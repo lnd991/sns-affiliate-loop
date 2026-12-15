@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后，穿过卡片并翻动，查看孔的边缘是否会卡住
 - 如果环错位或难以合上，就调整直径、孔的位置和叠放的张数
 
+相关文章: [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-clip-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

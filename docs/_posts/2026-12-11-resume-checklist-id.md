@@ -35,6 +35,8 @@ Setelah selesai menulis, tinjau kembali tanggal dan nama, serta pastikan foto ti
 - Setelah selesai menulis, pastikan tanggal, nama, dan penempelan foto
 - Jika kolomnya kurang, periksa ketentuan untuk merangkumnya di lembar terpisah
 
+Artikel terkait: [Daftar periksa sebelum membiasakan pembukuan wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-bookkeeping-routine-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Representasi yang Adil»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

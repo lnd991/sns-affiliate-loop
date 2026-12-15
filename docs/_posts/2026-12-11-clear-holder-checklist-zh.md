@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - 导入后查看扣件是否能扣合、在包里是否会弯曲
 - 松动时，减少放入的张数
 
+相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/contract-checklist/)
+
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

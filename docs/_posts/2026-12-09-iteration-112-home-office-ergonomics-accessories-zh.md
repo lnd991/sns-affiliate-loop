@@ -59,6 +59,8 @@ affiliate_advertiser: "PC WRAP"
 - 显示器支架确认承重，桌垫确认厚度，椅子确认调节范围
 - 以出现疼痛的部位为基准，决定配备顺序
 
+相关文章: [居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)
+
 ## 参考资料
 
 - 日本厚生劳动省“信息设备作业中的劳动卫生管理指南”: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (确认日期: 2026-12-09)

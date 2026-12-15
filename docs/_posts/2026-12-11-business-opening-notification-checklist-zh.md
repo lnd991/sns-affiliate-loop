@@ -38,7 +38,7 @@ affiliate_advertiser: "弥生のかんたん開業届"
 - 提交后，请保管副本，并与事业记录一起整理
 - 如果填写内容发生变更，请确认是否需要办理相关手续
 
-相关文章: [在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-118-home-office-side-business/), [自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/)
+相关文章: [在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), [自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)
 
 ## 参考资料
 

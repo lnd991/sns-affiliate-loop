@@ -38,6 +38,8 @@ affiliate_advertiser: "LanCul"
 - 练习后，记录涉及的话题和在意的表达，用于选择下次的话题
 - 练习时间请配合工作流程，重新调整到不勉强的时间段
 
+相关文章: [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/zh-cn/2026/12/11/audiobook-learning-habit/)
+
 ## 参考资料
 
 - 日本厚生劳动省“促进适当引进和实施远程办公的指南”: [页面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (确认日期: 2026-12-11)
