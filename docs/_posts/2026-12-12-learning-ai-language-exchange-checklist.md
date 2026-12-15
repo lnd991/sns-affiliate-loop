@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1333.svg
 translation_key: learning-ai-language-exchange-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B5A6IA+428Q+62U36"
+affiliate_advertiser: "キャンブリー"
 ---
 
 AIを語学の会話相手にすると、相手の都合を気にせず何度でも話せます。ただし指示が曖昧なままだと「なんとなく通じた」会話で終わり、何が身についたのか分かりません。英語の音に慣れる練習は[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、聞いて繰り返す練習は[聞いて繰り返す学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-listen-and-repeat-checklist/)、学習全体の進め方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と組み合わせると、会話を記録と復習につなげやすくなります。
@@ -52,6 +55,8 @@ AIを語学の会話相手にすると、相手の都合を気にせず何度で
 - 始める前に、場面・レベル・直し方・言い換え・日本語の扱い・記録・見直しを決める
 - 訂正は会話の後でまとめて受け取り、AIの直しも辞書や教材で確かめる
 - フレーズは1回5〜10件に絞って残し、翌日と1週間後に自分で言い直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

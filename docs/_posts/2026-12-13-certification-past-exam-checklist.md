@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1209.svg
 translation_key: certification-past-exam-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CZDANM+3T6C+60WN6"
+affiliate_advertiser: "SEO検定"
 ---
 
 過去問は「何点取れたか」より「なぜ間違えたか」を見る教材です。解く回数と、間違いの扱い方を決めておくと、同じ問題で同じミスを繰り返しにくくなります。
@@ -58,6 +61,8 @@ translation_key: certification-past-exam-checklist
 ## まとめ
 
 過去問は、時間を測って解く → 間違いを分類する → 間違えた問題を間隔を空けて解き直す、の順で使います。点数より、間違いの理由と次の対策を残します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
