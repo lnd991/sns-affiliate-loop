@@ -37,6 +37,8 @@ translation_key: freelance-lead-generation-checklist
 - 頻度は使える時間から逆算し、一次返信は短い文面で返答の目安を伝える
 - 問い合わせは一行ずつ記録し、月に一度、数の偏りと返信の遅れを見直す
 
+あわせて読みたい: [事業用口座を分ける前の確認 — 入出金を私用と混ぜない整え方](/sns-affiliate-loop/2026/12/15/business-bank-account-separation/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

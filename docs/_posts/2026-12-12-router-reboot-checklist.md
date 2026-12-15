@@ -52,6 +52,8 @@ translation_key: router-reboot-checklist
 - 電源は管理画面の再起動を優先し、切る場合は数十秒待ってから入れ直し、ランプが安定するまで待つ
 - 再起動後は設定と各端末の接続を確認し、同じ症状が戻るなら定期再起動ではなく原因を調べる
 
+あわせて読みたい: [ルーターの再起動が頻発するときの確認 — 電源と設置環境から見る](/sns-affiliate-loop/2026/12/15/router-reboot-frequent/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

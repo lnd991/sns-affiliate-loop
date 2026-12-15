@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [資格試験当日の持ち物と流れの確認 — 受験案内で前日に揃える](/sns-affiliate-loop/2026/12/15/learn-qualification-exam-day/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

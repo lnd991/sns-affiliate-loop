@@ -46,6 +46,8 @@ Web会議では、話す内容と同じくらい、顔がどう映るかが見�
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [Web会議で背景が映り込むときの整理 — 画角と背景効果を使う](/sns-affiliate-loop/2026/12/15/webcam-background-tidy/)、[夕方の部屋の暗さと照明の工夫 — 手元の明るさから整える](/sns-affiliate-loop/2026/12/15/evening-room-lighting/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

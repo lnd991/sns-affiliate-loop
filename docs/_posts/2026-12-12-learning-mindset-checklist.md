@@ -33,6 +33,8 @@ translation_key: learning-mindset-checklist
 - 記録を読み返して「次にすること」が思い浮かぶかを確かめ、多すぎる項目は減らす
 - うまくいかなかった回は原因を一つに絞り、次に変える行動を一つ決めて続ける
 
+あわせて読みたい: [学習の振り返りノートを続ける方法 — 短く書く・次の一歩を残す](/sns-affiliate-loop/2026/12/15/learn-review-notes-method/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

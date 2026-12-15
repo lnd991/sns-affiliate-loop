@@ -40,6 +40,8 @@ affiliate_advertiser: "楽天市場"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [請求書の送り方と控えの管理 — 送付前確認と保存の手順](/sns-affiliate-loop/2026/12/15/invoice-sending-and-filing/)
+
 ## 参考資料
 
 - 財務省「消費税、酒税など（消費課税）」: [ページ](https://www.mof.go.jp/tax_policy/summary/consumption/index.htm) (確認日: 2026-12-12)

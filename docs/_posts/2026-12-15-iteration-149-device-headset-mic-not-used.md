@@ -64,6 +64,8 @@ Chromeは「設定」→「プライバシーとセキュリティ」→「サ�
 
 マイク選びは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、聞き取りにくさの切り分けは[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、PC側の確認は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)も参考にしてください。
 
+あわせて読みたい: [スキャナが読み取らないとき — 電源・接続・アプリの順に確認する](/sns-affiliate-loop/2026/12/15/scanner-wont-scan/)、[マウスが途切れる・カーソルが飛ぶとき — 接続と設定から順に確認する](/sns-affiliate-loop/2026/12/15/mouse-disconnects/)、[ヘッドホンの片耳だけ聞こえるとき — 挿し込みと左右バランスから確認する](/sns-affiliate-loop/2026/12/15/headset-one-ear/)
+
 ## 参考資料
 
 - Google Meet ヘルプ「Fix audio issues in Google Meet」: [ページ](https://support.google.com/meet/answer/10620276) (確認日: 2026-12-15)

@@ -47,6 +47,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [契約更新の前に確認すること — 条件と連絡方法のチェック](/sns-affiliate-loop/2026/12/15/contract-renewal-check/)、[入金確認の案内文面を準備するときに確認すること](/sns-affiliate-loop/2026/12/15/payment-confirmation-email/)
+
 ## 参考資料
 
 - 消費者庁「特定商取引法」: [特定商取引法](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (確認日: 2026-12-09)

@@ -102,6 +102,8 @@ affiliate_advertiser: "楽天市場"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [AIでメール返信の下書きを作るときの確認 — 要件と宛先を自分で締める](/sns-affiliate-loop/2026/12/15/ai-email-reply-draft-check/)、[AIに表を作らせるときの確認 — 元データと合計を検算する](/sns-affiliate-loop/2026/12/15/ai-data-table-check/)、[AIでプレゼン資料の構成を作るときの確認 — 目的と根拠を自分で並べる](/sns-affiliate-loop/2026/12/15/ai-presentation-outline-check/)
+
 ## 参考資料
 
 - 個人情報保護委員会「個人情報保護」: [ページ](https://www.ppc.go.jp/personalinfo/) (確認日: 2026-12-13)

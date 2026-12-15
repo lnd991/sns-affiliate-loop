@@ -48,6 +48,8 @@ affiliate_advertiser: "楽天市場"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [バッテリーが膨らんだとき — 使用を止めてメーカーに相談する安全な対処](/sns-affiliate-loop/2026/12/15/laptop-battery-swelling/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

@@ -62,6 +62,8 @@ Microsoftは、Windows Updateで推奨ドライバーを自動入手できると
 - プレビューに映像が出れば、カメラ本体より設定を疑う
 - 別のPCで試した結果をメモし、買い替えは最後に判断する
 
+あわせて読みたい: [USB機器が認識しないとき — ポートとケーブルから順に切り分ける](/sns-affiliate-loop/2026/12/15/usb-device-not-recognized/)、[キーボード入力が遅れる・勝手に繰り返すとき — 接続から順に切り分ける](/sns-affiliate-loop/2026/12/15/keyboard-input-lag/)、[スマホテザリングが不安定なとき — 電波と再接続から順に切り分ける](/sns-affiliate-loop/2026/12/15/smartphone-tethering-unstable/)
+
 ## 参考資料
 
 - Microsoft Support「カメラのアプリ権限」: [ページ](https://support.microsoft.com/en-us/windows/privacy/manage-app-permissions-for-a-camera-in-windows) (確認日: 2026-12-15)
