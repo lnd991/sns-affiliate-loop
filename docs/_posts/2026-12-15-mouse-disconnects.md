@@ -62,7 +62,7 @@ image: /assets/img/post-52002.svg
 
 周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC自体の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
-あわせて読みたい: [マウスカーソルが勝手に動くとき — センサーと設定から順に確認する](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、[スピーカーのノイズ・ハム音が気になるとき — ケーブルと電源から順に確認する](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)、[キーボード入力が繰り返されるとき — リピート設定とキーの詰まりから確認する](/sns-affiliate-loop/2026/12/15/keyboard-key-repeat/)
+あわせて読みたい: [マウスカーソルが勝手に動くとき — センサーと設定から順に確認する](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、[スピーカーのノイズ・ハム音が気になるとき — ケーブルと電源から順に確認する](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)、[キーボード入力が繰り返されるとき — リピート設定とキーの詰まりから確認する](/sns-affiliate-loop/2026/12/15/keyboard-key-repeat/), [マウスのスクロールが飛ぶとき — 設定と接続、ホイール周りから順に確認する](/sns-affiliate-loop/2026/12/15/mouse-scroll-jump/)、[マウスのクリックが二重になるとき — 設定と別マウスで順に確認する](/sns-affiliate-loop/2026/12/15/mouse-double-click/)、[PCの時計がずれたとき — 自動設定とタイムゾーンから順に確認する](/sns-affiliate-loop/2026/12/15/pc-time-drift/)
 
 ## 参考資料
 

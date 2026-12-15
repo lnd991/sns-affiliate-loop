@@ -62,6 +62,8 @@ image: /assets/img/post-53035.svg
 
 経費まわりの整理は[AI経費・記帳チェックリスト](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)、作業の自動化まわりは[AIコーディングアシスタント・チェックリスト](/sns-affiliate-loop/2026/12/13/ai-coding-assistant-checklist/)も参考にしてください。
 
+あわせて読みたい: [AI文字起こしの原稿を直すときの確認](/sns-affiliate-loop/2026/12/15/ai-transcript-proofread-check/)
+
 ## 参考資料
 
 - OpenAI Help Center「Uploading files, audio, and videos to ChatGPT」: [ページ](https://help.openai.com/en/articles/8555545-sharing-and-publishing-chatgpt-conversations) (確認日: 2026-12-15)

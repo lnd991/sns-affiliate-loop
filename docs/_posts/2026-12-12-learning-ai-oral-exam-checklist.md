@@ -48,6 +48,8 @@ translation_key: learning-ai-oral-exam-checklist
 - 答えは録音か文字起こしで残し、観点を指定して指摘をもらう
 - 指摘から直す質問を一つに絞り、答え直して前回と比べる
 
+あわせて読みたい: [過去問を時間配分つきで解くときの確認](/sns-affiliate-loop/2026/12/15/past-exam-timing-practice/)
+
 ## 参考資料
 
 - 文部科学省: [ページ](https://www.mext.go.jp/) (確認日: 2026-12-13)

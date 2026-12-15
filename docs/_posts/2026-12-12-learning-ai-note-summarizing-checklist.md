@@ -59,7 +59,7 @@ AIを閉じて、要約を見ずに3行で書き直します。詰まった箇�
 
 この記事にはアフィリエイト広告を含みます。
 
-あわせて読みたい: [スキルシートを準備するときの確認 — 経験に根拠を添えて言い換えすぎない](/sns-affiliate-loop/2026/12/15/learn-skill-sheet/)
+あわせて読みたい: [スキルシートを準備するときの確認 — 経験に根拠を添えて言い換えすぎない](/sns-affiliate-loop/2026/12/15/learn-skill-sheet/), [間違いノートを付けるときの確認](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)、[学んだことを文章にアウトプットするときの確認](/sns-affiliate-loop/2026/12/15/learn-output-writing-method/)
 
 ## 参考資料
 

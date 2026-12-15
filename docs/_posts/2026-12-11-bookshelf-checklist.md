@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [本棚の転倒・落下を防ぐ前の確認 — 置き場所・積み方・固定の順に見る](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

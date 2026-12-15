@@ -60,6 +60,8 @@ image: /assets/img/post-52025.svg
 
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
+あわせて読みたい: [振込依頼をする前の確認 — 宛先・口座・金額を元書類と照合する](/sns-affiliate-loop/2026/12/15/bank-transfer-check/)、[打ち合わせ後のフォロー連絡を送る前の確認 — 決まったことと宿題を分ける](/sns-affiliate-loop/2026/12/15/meeting-followup-send-check/)
+
 ## 参考資料
 
 - 国税庁「個人で事業を行っている方の記帳・帳簿等の保存について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/index.htm) (確認日: 2026-12-15)

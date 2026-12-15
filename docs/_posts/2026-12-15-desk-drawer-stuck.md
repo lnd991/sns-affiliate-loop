@@ -62,6 +62,8 @@ image: /assets/img/post-53015.svg
 
 デスクまわりの整え方は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢を見直すときは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
+あわせて読みたい: [デスク周りの空気の流れが止まるときの確認 — 吹き出し・家具・換気の順に見る](/sns-affiliate-loop/2026/12/15/desk-airflow-check/)、[デスクマットがずれて気になるときの確認 — 天板・裏面・置き物の順に見直す](/sns-affiliate-loop/2026/12/15/desk-mat-sliding/)、[窓際のデスクでカーテン・ブラインドを調整するときの確認 — 光・画面・時間帯の順に見る](/sns-affiliate-loop/2026/12/15/desk-window-shade-adjust/)
+
 ## 参考資料
 
 - OSHA「Computer Workstations eTool – Desks」: [ページ](https://www.osha.gov/etools/computer-workstations/components/desks) (確認日: 2026-12-15)

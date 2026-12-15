@@ -62,6 +62,8 @@ PCを壁際や棚の中に押し込むと、排気の熱がこもります。周
 
 PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
+あわせて読みたい: [デスクトップPCを夏に使うときの熱対策 — 置き場所・吸排気・ファン・負荷を順に確認する](/sns-affiliate-loop/2026/12/15/desktop-pc-summer-heat/)
+
 ## 参考資料
 
 - Microsoft サポート「Fan behavior and fan noise in a Surface device」: [ページ](https://support.microsoft.com/en-us/surface/performance/fan-behavior-and-fan-noise-in-a-surface-device) (確認日: 2026-12-15)

@@ -40,6 +40,8 @@ affiliate_advertiser: "楽天市場"
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [昇降デスクの高さが合わないときの確認 — 座位と立位を分けて調整する](/sns-affiliate-loop/2026/12/15/standing-desk-height-adjust/)
+
 ## 参考資料
 
 - 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)

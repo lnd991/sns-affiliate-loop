@@ -62,6 +62,8 @@ image: /assets/img/post-53022.svg
 
 請求書まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)、発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
 
+あわせて読みたい: [発送伝票に書く前の確認 — 宛先・差出人・内容品を順に見る](/sns-affiliate-loop/2026/12/15/shipping-label-check/)、[仕事の締切忘れを防ぐ確認 — 一覧化と前倒しの順に見る](/sns-affiliate-loop/2026/12/15/deadline-miss-prevention/)
+
 ## 参考資料
 
 - 国税庁 タックスアンサー「No.7100 課税文書に該当するかどうかの判断」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7100.htm) (確認日: 2026-12-15)

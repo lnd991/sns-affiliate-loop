@@ -52,6 +52,8 @@ AIに手順書を渡すときは、「1枚に1つの動作か判断」「答え�
 
 この記事にはアフィリエイト広告を含みます。
 
+あわせて読みたい: [教科書を読む順番を決めるときの確認](/sns-affiliate-loop/2026/12/15/textbook-reading-order-check/)
+
 ## 参考資料
 
 - Dunlosky, J. et al. (2013)「Improving Students' Learning With Effective Learning Techniques」: [ページ](https://journals.sagepub.com/doi/10.1177/1529100612453266) (確認日: 2026-12-13)

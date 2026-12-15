@@ -66,7 +66,7 @@ Windowsでは、管理者権限のコマンドプロンプトで `ipconfig /rele
 - 別端末や有線で試して、端末側か回線側かを切り分ける
 - リセットは設定が初期化されるため、控えてから最後に行う
 
-あわせて読みたい: [名前解決ができないときの切り分け — DNSから順に確認する](/sns-affiliate-loop/2026/12/15/dns-not-resolving/)、[夜に回線が遅くなるときの切り分け — 有線とWi-Fiを比べる](/sns-affiliate-loop/2026/12/15/evening-internet-slow/), [IPアドレスの競合が疑われるときの確認 — 同じ番号が重なっていないか見る](/sns-affiliate-loop/2026/12/15/ip-address-conflict/)
+あわせて読みたい: [名前解決ができないときの切り分け — DNSから順に確認する](/sns-affiliate-loop/2026/12/15/dns-not-resolving/)、[夜に回線が遅くなるときの切り分け — 有線とWi-Fiを比べる](/sns-affiliate-loop/2026/12/15/evening-internet-slow/), [IPアドレスの競合が疑われるときの確認 — 同じ番号が重なっていないか見る](/sns-affiliate-loop/2026/12/15/ip-address-conflict/), [モバイルルーターの再接続が頻発するときの切り分け手順](/sns-affiliate-loop/2026/12/15/mobile-router-reconnects/)
 
 ## 参考資料
 

@@ -56,7 +56,7 @@ image: /assets/img/post-52033.svg
 
 文章の整え方は[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、数字の扱いは[AIで経費を整理するときのチェック](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)も参考にしてください。
 
-あわせて読みたい: [AIでマニュアルを作成するときの確認 — 手順と責任者](/sns-affiliate-loop/2026/12/15/ai-manual-creation-check/)
+あわせて読みたい: [AIでマニュアルを作成するときの確認 — 手順と責任者](/sns-affiliate-loop/2026/12/15/ai-manual-creation-check/), [AIに表からグラフを作らせる前の確認](/sns-affiliate-loop/2026/12/15/ai-chart-creation-check/)、[AIに調べものを頼む前に条件を揃える確認](/sns-affiliate-loop/2026/12/15/ai-research-brief-check/)
 
 ## 参考資料
 

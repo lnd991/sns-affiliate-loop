@@ -38,7 +38,7 @@ affiliate_advertiser: "LanCul"
 
 この記事にはアフィリエイト広告を含みます。
 
-あわせて読みたい: [学習時間の記録方法の確認 — 続けるための最小記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)
+あわせて読みたい: [学習時間の記録方法の確認 — 続けるための最小記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/), [話す練習を録音して聞き直すときの確認](/sns-affiliate-loop/2026/12/15/learn-speaking-recording-review/)
 
 ## 参考資料
 

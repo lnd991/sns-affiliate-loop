@@ -62,6 +62,8 @@ image: /assets/img/post-52015.svg
 
 椅子と姿勢の関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、部屋全体の環境は[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 
+あわせて読みたい: [卓上加湿器から霧が出ないときの確認 — 電源・水まわり・フィルターの順に見る](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/)
+
 ## 参考資料
 
 - IKEA「組み立てのコツ」: [ページ](https://www.ikea.com/jp/ja/customer-service/product-support/assembly-guides/) (確認日: 2026-12-15)

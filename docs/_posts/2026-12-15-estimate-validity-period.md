@@ -58,6 +58,8 @@ image: /assets/img/post-53026.svg
 
 請求書の発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
+あわせて読みたい: [発注書を送る前の確認 — 内容・期日・金額を書面でそろえる](/sns-affiliate-loop/2026/12/15/purchase-order-check/)
+
 ## 参考資料
 
 - e-Gov法令検索「民法（明治二十九年法律第八十九号）」: [ページ](https://laws.e-gov.go.jp/law/411AC0000000089) (確認日: 2026-12-15)

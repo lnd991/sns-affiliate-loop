@@ -58,6 +58,8 @@ image: /assets/img/post-53024.svg
 
 請求書の連絡先まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)、発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
 
+あわせて読みたい: [休暇中の自動応答メールの準備と確認 — 期間と連絡先を見直してから有効にする](/sns-affiliate-loop/2026/12/15/email-autoresponder-setup/)
+
 ## 参考資料
 
 - Google Gmail ヘルプ「Create a Gmail signature - Computer」: [ページ](https://support.google.com/mail/answer/8395) (確認日: 2026-12-15)
