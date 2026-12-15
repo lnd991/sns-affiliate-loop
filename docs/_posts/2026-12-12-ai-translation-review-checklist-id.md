@@ -94,6 +94,8 @@ ISO 17100:2015 adalah standar yang menetapkan persyaratan mutu layanan terjemaha
 - Gunakan terjemahan balik untuk memeriksa pergeseran makna, bukan untuk menilai gaya bahasa
 - Untuk ungkapan kultural, periksa sampai bagaimana hal itu dipahami pembaca setempat
 
+Artikel terkait: [Pemeriksaan sebelum membuat catatan rapat dengan AI](/sns-affiliate-loop/id/2026/12/12/ai-meeting-notes-checklist/)
+
 ## Referensi
 
 - ISO «ISO 17100:2015 Translation services — Requirements for translation services»: [Halaman](https://www.iso.org/standard/59149.html) (diperiksa: 2026-12-13)

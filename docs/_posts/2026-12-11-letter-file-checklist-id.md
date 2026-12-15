@@ -35,6 +35,8 @@ Setelah memasukkan dokumen, pastikan tumpukan tidak berantakan saat pembatas dig
 - Setelah memasukkan dokumen, pastikan tumpukan tidak berantakan saat pembatas digeser dan punggung tetap tegak
 - Jika pembatas kurang, buat pembagian lebih kasar dan periksa apakah lebar punggung masih cukup
 
+Artikel terkait: [Pemeriksaan sebelum memakai file jilid tali — tali penjilid dan cara memasukkan](/sns-affiliate-loop/id/2026/12/11/string-file-checklist/), [Periksa sebelum memakai map ring — diameter ring dan pelubangan](/sns-affiliate-loop/id/2026/12/11/ring-file-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

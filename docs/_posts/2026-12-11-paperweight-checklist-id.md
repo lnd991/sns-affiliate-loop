@@ -35,6 +35,8 @@ Setelah membeli, letakkan di atas dokumen dan pastikan dokumen tidak bergeser se
 - Setelah membeli, letakkan di atas dokumen dan pastikan dokumen tidak bergeser serta muat di tempat penempatan
 - Jika dokumen mudah bergeser, tinjau kembali cakupan dokumen yang ditahan
 
+Artikel terkait: [Pemeriksaan sebelum membeli rak buku — buku yang diletakkan dan tempat penempatannya](/sns-affiliate-loop/id/2026/12/11/bookshelf-checklist/), [Pemeriksaan sebelum membeli kertas HVS — penggunaan dan ketebalan kertas](/sns-affiliate-loop/id/2026/12/11/copy-paper-checklist/), [Pemeriksaan sebelum membeli kertas kraft — benda yang dibungkus dan cara memotong](/sns-affiliate-loop/id/2026/12/11/kraft-paper-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

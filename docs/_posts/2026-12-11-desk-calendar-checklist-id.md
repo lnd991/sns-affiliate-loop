@@ -38,7 +38,7 @@ Setelah memakainya, periksa apakah tanggal dan tulisan dapat dibaca dari tempat 
 - Setelah memakainya, periksa apakah tanggal dan tulisan dapat dibaca dari tempat meletakkannya dan apakah operasi membuka lembaran mudah dilakukan
 - Jika sulit terbaca, sesuaikan posisinya; jika arah membuka lembaran sulit dipakai, tinjau kembali arahnya
 
-Artikel terkait: [Sebelum memakai termohigrometer — periksa tempat meletakkan dan cara membaca tampilan](/sns-affiliate-loop/id/2026/12/11/thermo-hygrometer-checklist/), [Pemeriksaan sebelum memasang lampu baca — periksa tempat pemasangan dan tingkat kecerahan](/sns-affiliate-loop/id/2026/12/11/book-light-checklist/)
+Artikel terkait: [Sebelum memakai termohigrometer — periksa tempat meletakkan dan cara membaca tampilan](/sns-affiliate-loop/id/2026/12/11/thermo-hygrometer-checklist/), [Pemeriksaan sebelum memasang lampu baca — periksa tempat pemasangan dan tingkat kecerahan](/sns-affiliate-loop/id/2026/12/11/book-light-checklist/), [Pemeriksaan sebelum memakai papan kalender meja](/sns-affiliate-loop/id/2026/12/12/desk-calendar-board-checklist/), [Pemeriksaan sebelum memakai trackpad — tempat meletakkan dan cakupan operasi](/sns-affiliate-loop/id/2026/12/11/trackpad-checklist/), [Pemeriksaan sebelum memilih jam meja — keterbacaan tampilan, jarak pandang, sumber daya, tingkat kebisingan, tempat meletakkan, dan harga](/sns-affiliate-loop/id/2026/12/12/desk-clock-selection-checklist/)
 
 ## Referensi
 

@@ -35,6 +35,8 @@ Dopo il montaggio controlla che il fondo non si sollevi e che i lati non si gonf
 - Dopo l'acquisto controllare che il fondo non si sollevi e che i lati non si gonfino troppo
 - Se si gonfia, ridurre la quantità inserita oppure aggiungere una scatola e dividere
 
+Articoli simili: [Controlli prima di acquistare una perforatrice — verificare posizione dei fori e gestione degli scarti](/sns-affiliate-loop/it/2026/12/11/hole-punch-checklist/), [Controlli prima di acquistare un vassoio per documenti — verificare i documenti da appoggiare e il numero di scomparti](/sns-affiliate-loop/it/2026/12/11/document-tray-checklist/), [Verifica prima di acquistare un porta blocchi: documenti da fissare e dimensioni](/sns-affiliate-loop/it/2026/12/11/clipboard-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

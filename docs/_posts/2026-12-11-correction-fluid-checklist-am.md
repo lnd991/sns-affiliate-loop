@@ -37,6 +37,8 @@ image: /assets/img/post-385.svg
 - ቀብተው አድርቀው፣ ፊደሉ መዘለቁንና አለመበጠሱን ያዩ
 - ሲዘልቅ፣ በቀጭኑ ተደራራቢ አድርገው ይቀቡ
 
+ተዛማጅ ጽሑፎች: [የፋውንቴን ብዕር ቀለም ከመግዛት በፊት ማረጋገጫ — የመሙላት ዘዴና የማከማቻ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/fountain-pen-ink-checklist/), [የፕሮትራክተር ከመግዛት በፊት ማረጋገጫ — መለኪያዎችን የማንበብ እና መሃሉን የማስተካከል ዘዴ](/sns-affiliate-loop/am/2026/12/11/protractor-checklist/), [የቀይ ሉህ ከማስተዋወቅ በፊት ማረጋገጫ — የሚሸፍኑትን ወሰንና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/red-sheet-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

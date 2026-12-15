@@ -35,6 +35,8 @@ Dopo averla montata e appoggiata, controlla che non traballi e che gli oggetti c
 - Dopo l'acquisto controllare che non traballi e che sia facile da prendere
 - Se traballa, regolare la posizione dei piedini
 
+Articoli simili: [Controlli prima di acquistare un riscaldatore da scrivania — verificare il luogo di installazione e l'alimentazione](/sns-affiliate-loop/it/2026/12/11/desk-heater-checklist/), [Controlli prima di acquistare un contenitore sotto il monitor — verificare gli oggetti da riporre e l'altezza](/sns-affiliate-loop/it/2026/12/11/under-monitor-storage-checklist/), [Verifiche prima di introdurre una mensola angolare da scrivania — decidere prima cosa appoggiare, portata e superficie di installazione](/sns-affiliate-loop/it/2026/12/12/desk-corner-shelf-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

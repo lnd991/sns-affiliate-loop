@@ -35,6 +35,8 @@ Dopo averlo introdotto, inserisci davvero una matita e scrivi, controllando che 
 - Inserire e scrivere, controllando che non giochi e che la lunghezza sia adatta
 - Se è difficile da impugnare, cambiare la profondità di inserimento o lo spessore della matita
 
+Articoli simili: [Controlli prima di acquistare un portamina (matita meccanica) — spessore della mina e fuoriuscita](/sns-affiliate-loop/it/2026/12/11/mechanical-pencil-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

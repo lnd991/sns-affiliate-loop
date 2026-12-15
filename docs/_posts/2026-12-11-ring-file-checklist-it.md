@@ -35,6 +35,8 @@ Dopo aver rilegato i documenti, aprilo e chiudilo per vedere se gli anelli scorr
 - Dopo l'introduzione aprirlo e chiuderlo per vedere se gli anelli scorrono senza intoppi
 - Se i fori iniziano a strapparsi, applicare un rinforzo adesivo e poi rilegare
 
+Articoli simili: [Controlli prima di introdurre un classificatore a tubi — apertura dei tubi e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/pipe-file-checklist/), [Controlli prima di introdurre un rapporto settimanale — i numeri da raccogliere e i controlli prima di condividerlo](/sns-affiliate-loop/it/2026/12/11/weekly-report-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

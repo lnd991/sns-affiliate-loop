@@ -35,6 +35,8 @@ image: /assets/img/post-345.svg
 - ሰነዶችን ካስገቡ በኋላ አንድ ወረቀት አውጥተው በጎን ያለው ሰነድ አብሮ እንዳይወጣ ያረጋግጡ
 - ለማውጣት አስቸጋሪ ሲሆን የማያያዣውን የመያዝ ቦታ ያንቀሳቅሱ ወይም የሚኖሩ ቅጂዎችን ይቀንሱ
 
+ተዛማጅ ጽሑፎች: [የኪስ ፋይል ከመግዛት በፊት ማረጋገጫ — የኪሶች ብዛትና የማውጣት ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/pocket-file-checklist/), [የሰነድ ትሪ ከመግዛት በፊት ማረጋገጫ — የሚቀመጡ ሰነዶችንና የፎቅ ቁጥርን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/document-tray-checklist/), [የጎማ ማህተም ከመግዛት በፊት ማረጋገጫ — የመያዣው አያያዝና እንክብካቤ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/rubber-stamp-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

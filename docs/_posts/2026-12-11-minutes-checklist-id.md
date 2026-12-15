@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum menulis l
 - Sebelum dibagikan, periksa ulang keputusan serta tanggal dan nama
 - Jika terlalu panjang, letakkan poin penting lebih dahulu
 
+Artikel terkait: [Pemeriksaan sebelum membuat laporan penjualan — item yang dijumlahkan dan pemeriksaan sebelum dibagikan](/sns-affiliate-loop/id/2026/12/11/sales-report-checklist/), [Pemeriksaan sebelum membuat laporan mingguan — angka yang dikumpulkan dan pemeriksaan sebelum dibagikan](/sns-affiliate-loop/id/2026/12/11/weekly-report-checklist/), [Pemeriksaan sebelum menyiapkan dokumen riwayat pekerjaan — item yang ditulis dan penyusunan periode](/sns-affiliate-loop/id/2026/12/11/work-history-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

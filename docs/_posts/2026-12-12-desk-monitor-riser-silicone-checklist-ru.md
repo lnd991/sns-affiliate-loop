@@ -53,6 +53,8 @@ image: /assets/img/post-1066.svg
 - Уход за кабельным лотком
 - Предельная нагрузка на коврик для стула
 
+Похожие статьи: [Круглая и изогнутая подставка под монитор: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-round-checklist/), [Подставка под монитор с полками: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-shelf-checklist/), [Комбинированная подставка под монитор: что проверить до покупки](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-convertible-checklist/)
+
 ## Источники
 
 - Агентство по делам потребителей Японии, «Закон о наградах и представлениях и соответствующие нормы»: [Страница](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (проверено: 2026-12-12)

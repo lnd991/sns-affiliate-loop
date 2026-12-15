@@ -35,6 +35,8 @@ Setelah selesai menulis, coba telusuri sebenarnya dari atas ke bawah. Dengan mem
 - Setelah selesai menulis, telusuri sebenarnya dan periksa nomor serta posisi pemeriksaan
 - Pada bagian yang macet, tambahkan catatan di tempat itu agar pembaca berikutnya tidak bingung
 
+Artikel terkait: [Pemeriksaan sebelum menyusun manual kerja — langkah merangkum dan cara memperbarui](/sns-affiliate-loop/id/2026/12/11/work-manual-checklist/), [Memisahkan browser untuk pekerjaan dan pribadi](/sns-affiliate-loop/id/2026/12/12/browser-profile-separation/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

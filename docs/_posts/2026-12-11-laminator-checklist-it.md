@@ -38,7 +38,7 @@ Dopo averla introdotta, plastifica un documento e verifica che la procedura d'us
 - Dopo l'introduzione plastificare un documento e verificare che la procedura proceda e che entri nel luogo di collocazione
 - Se la procedura non è chiara, rivedere il metodo d'uso
 
-Articoli simili: [Controlli prima di introdurre un raccoglitore ad anelli — documenti da rilegare e formato](/sns-affiliate-loop/it/2026/12/11/binder-checklist/), [Verifiche prima di usare un magazzino logistico: stoccaggio e spedizione](/sns-affiliate-loop/it/2026/12/11/logistics-warehouse-checklist/), [Procedure di verifica per l'apertura di un negozio online — controlli prima di iniziare a vendere prodotti](/sns-affiliate-loop/it/2026/12/11/online-shop-setup-checklist/)
+Articoli simili: [Controlli prima di introdurre un raccoglitore ad anelli — documenti da rilegare e formato](/sns-affiliate-loop/it/2026/12/11/binder-checklist/), [Verifiche prima di usare un magazzino logistico: stoccaggio e spedizione](/sns-affiliate-loop/it/2026/12/11/logistics-warehouse-checklist/), [Procedure di verifica per l'apertura di un negozio online — controlli prima di iniziare a vendere prodotti](/sns-affiliate-loop/it/2026/12/11/online-shop-setup-checklist/), [Controlli prima di introdurre una stampante — luogo di collocazione e metodo di connessione](/sns-affiliate-loop/it/2026/12/11/printer-checklist/), [Verifiche prima di introdurre appunti delle riunioni con i clienti](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/)
 
 ## Fonti
 

@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum memakai j
 - Setelah dipakai, pastikan panjang kabel dan posisi colokan, lalu lihat tampilan dan pengaturan resolusi
 - Sesuaikan tinggi dan sudut dudukan dengan ketinggian mata saat duduk
 
+Artikel terkait: [Pemeriksaan sebelum memakai kain pembersih](/sns-affiliate-loop/id/2026/12/12/cleaning-cloth-checklist/), [Pemeriksaan sebelum memakai kacamata pemotong cahaya biru](/sns-affiliate-loop/id/2026/12/12/blue-light-glasses-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

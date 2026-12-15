@@ -37,6 +37,8 @@ image: /assets/img/post-422.svg
 - ከለጠፉ በኋላ የጫፉን መነሳትና የተቆረጠውን ጫፍ መዘንበል ይመልከቱ
 - ሲያነሱ ገጽታው እንዳይጎዳ ቀስ ብለው በዝቅተኛ ማዕዘን ይጎትቱ
 
+ተዛማጅ ጽሑፎች: [የክራፍት ወረቀት ከመግዛት በፊት ማረጋገጫ — የሚጠቀለል ነገርና የመቁረጫ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/kraft-paper-checklist/), [የመቁረጫ ምንጣፍ ከመግዛት በፊት ማረጋገጫ — ሚዛንና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cutting-mat-checklist/), [ኮርክ ቦርድ ከመግዛት በፊት ማረጋገጫ — የሚለጠፉ ነገሮችና የገጽታ እንክብካቤ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cork-board-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

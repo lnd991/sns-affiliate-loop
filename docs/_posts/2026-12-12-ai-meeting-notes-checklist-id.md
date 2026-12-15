@@ -85,6 +85,8 @@ Bagian yang diperbaiki ditambahkan tanpa menghapus kalimat asli, dengan tanggal 
 
 Bacaan terkait: Prosedur pemeriksaan terjemahan AI — menyelaraskan istilah, angka, dan akhiran kalimat dengan teks asli, Pemeriksaan saat membuat teks alternatif gambar dengan AI
 
+Artikel terkait: [Daftar periksa keamanan sebelum membuat gambar dengan AI](/sns-affiliate-loop/id/2026/12/12/ai-image-generation-safety-checklist/), [Daftar periksa sebelum memakai terjemahan AI](/sns-affiliate-loop/id/2026/12/12/ai-translation-review-checklist/), [Enam hal yang perlu diperiksa sebelum menulis prompt untuk AI](/sns-affiliate-loop/id/2026/12/12/ai-prompt-basics-checklist/)
+
 ## Referensi
 
 - Komisi Perlindungan Informasi Pribadi Jepang «Undang-Undang Perlindungan Informasi Pribadi: peraturan dan pedoman»: [Halaman](https://www.ppc.go.jp/personalinfo/legal/) (diperiksa: 2026-12-13)

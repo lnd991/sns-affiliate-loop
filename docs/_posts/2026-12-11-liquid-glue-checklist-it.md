@@ -35,6 +35,8 @@ Finito di incollare, asciuga leggermente le fuoriuscite con un panno umido e con
 - Dopo aver incollato, asciugare le fuoriuscite e controllare l'arricciatura della carta e le irregolarità di asciugatura
 - Finito l'uso, sciacquare il pennello e pulire bocca e scanalatura del tappo prima di chiudere
 
+Articoli simili: [Controlli prima di usare nastro da mascheratura: superficie e durata di applicazione](/sns-affiliate-loop/it/2026/12/11/masking-film-tape-checklist/), [Controlli prima di acquistare la colla per legno — come stendere e come asciugare](/sns-affiliate-loop/it/2026/12/11/wood-glue-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

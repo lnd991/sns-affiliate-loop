@@ -38,6 +38,8 @@ Setelah dipakai, pasang pelindung, lalu pastikan tombol terlihat dan pelindung d
 - Setelah dipakai, pasang pelindung, lalu pastikan tombol terlihat dan pelindung dapat dilepas
 - Jika ukurannya tidak cocok, tinjau kembali cara meletakkannya
 
+Artikel terkait: [Sebelum memakai selotip pelindung — periksa permukaan dan lama penempelannya](/sns-affiliate-loop/id/2026/12/11/masking-film-tape-checklist/), [Pemeriksaan sebelum memakai mouse pad — permukaan dan ukuran](/sns-affiliate-loop/id/2026/12/11/mouse-pad-checklist/), [Pemeriksaan sebelum memakai lem kayu — cara mengoles dan mengeringkan](/sns-affiliate-loop/id/2026/12/11/wood-glue-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

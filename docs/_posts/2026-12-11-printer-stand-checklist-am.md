@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - ከመግጠም በኋላ ፕሪንተሩን አስቀምጠው በቦታው ውስጥ መግባቱንና እንደማይንሸራተት ያረጋግጡ
 - ከተንሸራተተ የማስቀመጫ ቦታውን ያስተካክሉ
 
+ተዛማጅ ጽሑፎች: [የፕሪንተር ከመግዛት በፊት ማረጋገጫ — የማስቀመጫ ቦታና የማገናኘት ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/printer-checklist/), [የአሰራር መመሪያ ከመዘጋጀት በፊት ማረጋገጫ — የሚጻፉ እርምጃዎችና የማረጋገጫ ነጥቦች አቀማመጥ](/sns-affiliate-loop/am/2026/12/11/procedure-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

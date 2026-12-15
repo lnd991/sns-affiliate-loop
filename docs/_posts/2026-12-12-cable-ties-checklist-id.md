@@ -37,6 +37,8 @@ Setelah dipakai, periksa apakah kabel tidak berubah bentuk dan tidak menjadi pan
 - Kabel daya jangan diikat terlalu kencang; sisakan kelonggaran agar panas dapat keluar
 - Ujung yang dipotong tajam, jadi hadapkan potongannya ke dalam
 
+Artikel terkait: [Pemeriksaan sebelum memakai pemberat kabel](/sns-affiliate-loop/id/2026/12/12/cable-weight-checklist/), [Pemeriksaan sebelum memakai pembuat label untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-label-maker-checklist/), [Pemeriksaan sebelum memakai pisau cutter — cara mengeluarkan mata pisau dan penanganan mata pisau cadangan](/sns-affiliate-loop/id/2026/12/11/utility-knife-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

@@ -35,6 +35,8 @@ Dopo averla incollata, passa i cavi e controlla che non si sollevi e che il cope
 - Dopo averla incollata, controllare che non si sollevi e che il coperchio si chiuda
 - Se si solleva, pulire la superficie e riapplicare
 
+Articoli simili: [Controlli prima di acquistare una colla liquida: superficie da incollare e asciugatura](/sns-affiliate-loop/it/2026/12/11/liquid-glue-checklist/), [Controlli prima di acquistare un cancellino per lavagna bianca — superficie da cancellare e manutenzione](/sns-affiliate-loop/it/2026/12/11/whiteboard-eraser-checklist/), [Lista di controllo per quando il cilindro a gas della sedia si abbassa](/sns-affiliate-loop/it/2026/12/12/chair-gas-cylinder-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

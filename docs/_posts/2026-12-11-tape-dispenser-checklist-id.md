@@ -35,6 +35,8 @@ Setelah memakainya, pasang selotip lalu periksa apakah bisa diletakkan di tempat
 - Setelah memakai, pasang selotip lalu periksa apakah bisa diletakkan di tempatnya dan mudah diambil
 - Jika cara menggantinya sulit dipahami, tinjau kembali keterangannya
 
+Artikel terkait: [Pemeriksaan sebelum memakai stand memo — periksa memo yang ditegakkan dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/memo-stand-checklist/), [Pemeriksaan sebelum memakai bungee mouse — periksa kabel yang difiksasi dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/mouse-bungee-checklist/), [Pemeriksaan sebelum memakai penutup stopkontak — lubang yang ditutup dan buka-tutupnya](/sns-affiliate-loop/id/2026/12/11/outlet-cover-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

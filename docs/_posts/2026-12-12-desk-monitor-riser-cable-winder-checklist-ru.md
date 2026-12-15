@@ -67,6 +67,8 @@ image: /assets/img/post-50049-desk-monitor-riser-cable-winder-checklist.svg
 - Нагрузку оцениваем вместе с весом того, что лежит на подставке, и смотки; при нагреве не пользуемся
 - Цену сравниваем по общей сумме с крепежом, доставкой и налогом
 
+Похожие статьи: [Подставка для монитора с кабельной трубкой снизу: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-cable-tube-checklist/), [Подставка для монитора с кабельным лотком снизу: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-cable-tray-checklist/), [Подставка для монитора с кабельной лентой-липучкой снизу: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/desk-monitor-riser-cable-wrap-checklist/)
+
 ## Источники
 
 - Управление по охране труда США (OSHA), «Computer Workstations eTool: Monitors»: [Страница](https://www.osha.gov/etools/computer-workstations/components/monitors) (проверено: 2026-12-13)

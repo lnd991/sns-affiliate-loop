@@ -35,6 +35,8 @@ Setelah mulai memakainya, buka halaman yang sudah ditandai dan pastikan apakah A
 - Setelah memakai, buka halaman yang ditandai dan pastikan apakah bisa langsung kembali ke halaman yang dituju
 - Jika daya tahan sisipnya lemah, tinjau posisi sisip atau rentang halaman, dan periksa noda atau lipatan sebelum disimpan
 
+Artikel terkait: [Pemeriksaan sebelum memakai pensil mekanik — periksa ketebalan isi dan cara mengeluarkannya](/sns-affiliate-loop/id/2026/12/11/mechanical-pencil-checklist/), [Pemeriksaan sebelum memakai alas tulis — kertas yang ditulis dan kekerasannya](/sns-affiliate-loop/id/2026/12/11/writing-board-checklist/), [Sebelum memakai tinta pulpen fountain — cara mengisi ulang dan menyimpan](/sns-affiliate-loop/id/2026/12/11/fountain-pen-ink-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

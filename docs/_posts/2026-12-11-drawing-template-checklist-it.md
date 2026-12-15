@@ -35,6 +35,8 @@ Alla consegna, disegna la stessa figura una volta con la matita e una volta con 
 - Alla consegna disegnare la stessa figura con la matita e con la penna a tratto sottile, e osservare lo spessore della linea e gli impuntamenti negli angoli
 - Se le giunture non coincidono, cambiare il modo di premere e l'angolo, e pulire le bave dei fori
 
+Articoli simili: [Controlli prima di acquistare carta da disegno — verificare ciò che si disegna e lo spessore del foglio](/sns-affiliate-loop/it/2026/12/11/drawing-paper-checklist/), [Controlli prima di acquistare una squadra triangolare — come applicare l'angolo retto e leggere le graduazioni](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/), [La gestione della bibliografia nella stesura di una relazione: raccogliere le fonti, citarle e verificarle prima della consegna](/sns-affiliate-loop/it/2026/12/12/citation-manager/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

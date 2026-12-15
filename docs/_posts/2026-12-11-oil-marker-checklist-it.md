@@ -35,6 +35,8 @@ Dopo l'acquisto prova a marcare davvero qualcosa e controlla se è facile da usa
 - Dopo l'acquisto provare a marcare davvero e controllare se è facile da usare nel luogo in cui lo tieni
 - Se è difficile da usare per marcare, rivedere l'ambito degli oggetti da marcare o il modo d'uso
 
+Articoli simili: [Controlli prima di acquistare inchiostro per penna stilografica — metodo di rabbocco e conservazione](/sns-affiliate-loop/it/2026/12/11/fountain-pen-ink-checklist/), [Controlli prima di acquistare fogli mobili: spaziatura dei fori e anelli](/sns-affiliate-loop/it/2026/12/11/loose-leaf-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

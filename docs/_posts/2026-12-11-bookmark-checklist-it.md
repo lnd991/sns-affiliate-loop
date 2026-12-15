@@ -35,6 +35,8 @@ Dopo l'acquisto inseriscilo nel libro e controlla che si ritrovi il punto e che 
 - Dopo l'acquisto inserirlo nel libro e controllare che si ritrovi il punto e che entri nel suo posto
 - Se è difficile da individuare, rivedere l'ambito dei libri da segnare
 
+Articoli simili: [Controlli prima di acquistare un segnapagina: pagine da inserire e conservazione](/sns-affiliate-loop/it/2026/12/11/page-marker-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

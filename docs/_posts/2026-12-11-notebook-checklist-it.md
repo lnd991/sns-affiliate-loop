@@ -37,6 +37,8 @@ Tra gli articoli correlati puoi consultare anche: controlli prima dell'acquisto 
 - Dopo l'acquisto provare a scrivere e controllare se è comodo e se entra nel luogo dove lo tieni
 - Se è scomodo, rivedere l'ambito di ciò che scriverai
 
+Articoli simili: [Controlli prima di introdurre un quaderno ad anelli — contenuti da scrivere e modo di aprirlo](/sns-affiliate-loop/it/2026/12/11/ring-notebook-checklist/), [Controlli prima di acquistare un sottomano rigido — carta su cui scrivi e durezza](/sns-affiliate-loop/it/2026/12/11/writing-board-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

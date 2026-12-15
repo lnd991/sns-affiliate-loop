@@ -38,6 +38,8 @@ Dopo l'acquisto verifica che lo schermo si accenda e che il cavo di collegamento
 - Dopo l'acquisto verificare che lo schermo si accenda e che il cavo sia abbastanza lungo
 - Se la posizione non è adatta, regolare la posizione
 
+Articoli simili: [Controlli prima di acquistare un monitor — dimensioni dello schermo e porte](/sns-affiliate-loop/it/2026/12/11/monitor-checklist/), [Controlli prima di acquistare un mouse — dimensioni adatte alla mano e connessione](/sns-affiliate-loop/it/2026/12/11/mouse-checklist/), [Controlli prima dell'acquisto di un masterizzatore DVD esterno: dischi da leggere e modalità di collegamento](/sns-affiliate-loop/it/2026/12/11/external-dvd-drive-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

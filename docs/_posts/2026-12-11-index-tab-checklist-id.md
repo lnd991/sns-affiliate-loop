@@ -35,6 +35,8 @@ Setelah selesai menempel, balik halaman sebenarnya dan pastikan penanda yang dit
 - Setelah ditempel, balik halaman dan lihat apakah penanda mudah ditemukan dan tab tidak saling menumpuk
 - Jika ada bagian yang mengangkat atau menumpuk, sesuaikan posisi tempel dan panjang teksnya
 
+Artikel terkait: [Pemeriksaan sebelum memakai indeks tempel — urutan pemasangan dan tinggi penempelan](/sns-affiliate-loop/id/2026/12/11/tack-index-checklist/), [Pemeriksaan sebelum membeli pembolong kertas — posisi lubang dan penanganan sisa kertas](/sns-affiliate-loop/id/2026/12/11/hole-punch-checklist/), [Sebelum memakai file gantung — periksa posisi tab dan kombinasi laci](/sns-affiliate-loop/id/2026/12/11/hanging-file-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

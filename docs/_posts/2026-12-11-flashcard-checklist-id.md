@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum membeli 
 - Setelah membeli, balik kartu dan pastikan dapat dikembalikan sesuai urutan jilid
 - Jika sulit dikembalikan, pastikan urutannya sebelum menjilid
 
+Artikel terkait: [Periksa sebelum memakai buku catatan ring — isi yang ditulis dan cara membukanya](/sns-affiliate-loop/id/2026/12/11/ring-notebook-checklist/), [Pemeriksaan sebelum membeli gagang pensil — pensil yang dimasukkan dan cara menggenggam](/sns-affiliate-loop/id/2026/12/11/pencil-holder-checklist/), [Pemeriksaan sebelum membeli kamus bahasa Jepang (kokugo) — kata yang dicari dan cara mencari](/sns-affiliate-loop/id/2026/12/11/japanese-dictionary-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

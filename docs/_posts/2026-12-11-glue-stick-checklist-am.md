@@ -35,6 +35,8 @@ image: /assets/img/post-292.svg
 - ከመግዛት በኋላ በትክክል አጣብቀው፣ ለማጣበቅ ቀላል መሆኑንና በማስቀመጫው ቦታ ውስጥ መግባቱን ያረጋግጡ
 - ለማጣበቅ አስቸጋሪ ከሆነ የሚያጣብቁትን ነገር ክልል እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የሁለት ጎን ቴፕ ከመግዛት በፊት ማረጋገጫ — የሚለጠፍ ነገርና የማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/double-sided-tape-checklist/), [የኮፒ ወረቀት ከመግዛት በፊት ማረጋገጫ — የአጠቃቀም ዓላማና የወረቀቱ ውፍረት ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/copy-paper-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

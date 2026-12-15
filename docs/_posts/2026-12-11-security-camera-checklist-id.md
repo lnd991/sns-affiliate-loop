@@ -35,7 +35,7 @@ Setelah dipasang, periksa apakah perangkat bisa terhubung tanpa masalah di tempa
 - Setelah membeli, periksa apakah perangkat bisa terhubung tanpa masalah di tempat penempatan
 - Jika mengganggu, sesuaikan tempat pemasangan dan penataan kabel
 
-Artikel terkait: [Pemeriksaan sebelum memasang kamera dokumen — lokasi penempatan dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/document-camera-checklist/), [Pemeriksaan sebelum memakai lampu webcam — area yang diterangi dan cara pemasangan](/sns-affiliate-loop/id/2026/12/11/webcam-light-checklist/), [Pemeriksaan sebelum membeli drive DVD eksternal — memastikan disk yang dibaca dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/external-dvd-drive-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memasang kamera dokumen — lokasi penempatan dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/document-camera-checklist/), [Pemeriksaan sebelum memakai lampu webcam — area yang diterangi dan cara pemasangan](/sns-affiliate-loop/id/2026/12/11/webcam-light-checklist/), [Pemeriksaan sebelum membeli drive DVD eksternal — memastikan disk yang dibaca dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/external-dvd-drive-checklist/), [Pemeriksaan sebelum memakai mouse — periksa ukuran yang pas di tangan dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/mouse-checklist/), [Pemeriksaan sebelum membeli audio interface — terminal input dan tempat penempatan](/sns-affiliate-loop/id/2026/12/11/audio-interface-checklist/), [Sebelum membeli pouch gadget — periksa isi dan sekatnya](/sns-affiliate-loop/id/2026/12/11/gadget-pouch-checklist/)
 
 ## Referensi
 

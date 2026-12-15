@@ -35,6 +35,8 @@ Dopo aver inserito i documenti, controlla che i fascicoli non si sfascino muoven
 - Dopo aver inserito i documenti, controllare che i fascicoli non si sfascino muovendo i divisori e che il dorso resti in piedi
 - Se i divisori sono pochi, rendere la suddivisione più grossolana e verificare il margine nella larghezza del dorso
 
+Articoli simili: [Controlli prima di introdurre un raccoglitore a cordoncino — cordoncino e inserimento dei documenti](/sns-affiliate-loop/it/2026/12/11/string-file-checklist/), [Controlli prima di acquistare un supporto per cartellini: cartellini da inserire e angolazione](/sns-affiliate-loop/it/2026/12/11/name-card-stand-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

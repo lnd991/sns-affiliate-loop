@@ -35,6 +35,8 @@ Setelah tiba, tarik garis dengan ketebalan yang sama berjajar di tepi kertas gam
 - Setelah tiba, tarik garis dengan ketebalan yang sama berjajar, lalu bandingkan tingkat kekeringan dan kepekatannya
 - Jika muncul garis pudar atau melebar, cuci ujung pena, keringkan, isi ulang tinta, lalu tarik garis kembali
 
+Artikel terkait: [Pemeriksaan sebelum memakai pensil warna — memastikan jumlah warna dan kekerasan inti](/sns-affiliate-loop/id/2026/12/12/colored-pencil-checklist/), [Pemeriksaan sebelum memakai penggaris segitiga — cara menempelkan sudut siku-siku dan membaca skala](/sns-affiliate-loop/id/2026/12/11/triangle-ruler-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Larangan Hadiah dan Klaim yang Menyesatkan, dll.»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

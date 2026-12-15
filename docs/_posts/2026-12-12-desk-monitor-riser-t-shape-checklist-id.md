@@ -45,6 +45,8 @@ Setelah tiba, cocokkan jumlah dan jenis komponen dengan daftar di petunjuk, peri
 - Membersihkan baki kabel
 - Batas beban keset kursi
 
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor bambu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-bamboo-checklist/), [Pemeriksaan sebelum memasang penopang monitor berbentuk L](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-l-shape-checklist/), [Pemeriksaan sebelum memakai penyangga untuk dua monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-dual-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-12)

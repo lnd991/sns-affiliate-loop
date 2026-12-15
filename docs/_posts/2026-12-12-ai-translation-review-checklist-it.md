@@ -94,6 +94,8 @@ La ISO 17100:2015 è la norma che definisce i requisiti di qualità dei servizi 
 - Usare la ritraduzione per controllare gli scostamenti di significato, non per giudicare lo stile
 - Per le espressioni culturali, vedere anche come arrivano al lettore locale
 
+Articoli simili: [Checklist di sicurezza prima di generare immagini con l'IA](/sns-affiliate-loop/it/2026/12/12/ai-image-generation-safety-checklist/), [Cosa verificare prima di creare le note di riunione con l'IA](/sns-affiliate-loop/it/2026/12/12/ai-meeting-notes-checklist/), [Sei cose da verificare prima di scrivere un prompt per l'IA](/sns-affiliate-loop/it/2026/12/12/ai-prompt-basics-checklist/)
+
 ## Fonti
 
 - ISO «ISO 17100:2015 Translation services — Requirements for translation services»: [Pagina](https://www.iso.org/standard/59149.html) (verificato il: 2026-12-13)

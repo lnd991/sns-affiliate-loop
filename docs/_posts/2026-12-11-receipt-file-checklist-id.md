@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga dapat memeriksa [Periksa sebelum memakai map 
 - Setelah memakai, pastikan tidak tercampur lintas bulan dan pastikan kuitansi yang dicari mudah ditemukan
 - Jika bingung, tinjau kembali judul pembatas atau urutan pengambilan
 
+Artikel terkait: [Persiapan pelaporan pajak tahunan — dokumen yang dikumpulkan dan cara menyimpannya](/sns-affiliate-loop/id/2026/12/11/tax-return-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Representasi yang Adil»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

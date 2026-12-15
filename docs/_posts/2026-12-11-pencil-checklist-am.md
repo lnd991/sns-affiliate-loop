@@ -37,6 +37,8 @@ image: /assets/img/post-298.svg
 - ከገዙ በኋላ በትክክል ጽፈው፣ ለመጻፍ ቀላል መሆኑንና በማስቀመጫ ቦታው ውስጥ መግባቱን ያረጋግጡ
 - ለመጻፍ አስቸጋሪ ከሆነ፣ የሚጽፉት ይዘት ስፋትን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የላስቲክ ማጥፊያ ከመግዛት በፊት ማረጋገጫ — የሚስተካከሉ ነገሮችና የማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/eraser-checklist/), [የእርሳስ መያዣ ከመግዛት በፊት ማረጋገጫ — የሚያስገቡት እርሳስና የመያዝ ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/pencil-holder-checklist/), [የእርሳስ ክዳን ከመግዛት በፊት ማረጋገጫ — መጠንና የመያዝ ጥንካሬ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/pencil-cap-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -37,6 +37,8 @@ image: /assets/img/post-403.svg
 
 ይህንንም ያንብቡ፡ የዋጋ ግምት የማለቂያ ጊዜን እንዴት ማሳወቅ እንደሚቻል — ጊዜውንና ውሎችን በጽሑፍ ማሟላት፣ የዋጋ ግምት ከተላከ በኋላ የመገናኛ ማረጋገጫ — መልስ የሚጠበቅበት ጊዜና ቀጣዩን መገናኛ መወሰን
 
+ተዛማጅ ጽሑፎች: [የወጪ ክፍያ ሰነድ ከማዘጋጀት በፊት ማረጋገጫ — የደረሰኝ መለጠፊያና ጠቅላላ ድምር ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/expense-sheet-checklist/), [የውል ሰነድ ከማከማቸት በፊት ማረጋገጫ — የፊርማ ቦታና የማከማቻ ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/contract-checklist/), [የሲቪ ከማዘጋጀት በፊት ማረጋገጫ — የሚጽፉት ነገርና የፎቶ አያያዝ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/resume-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

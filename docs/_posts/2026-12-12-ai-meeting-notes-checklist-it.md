@@ -85,6 +85,8 @@ Le parti corrette non vanno cancellate, ma aggiunte con data e versione. Condivi
 
 Leggi anche: Procedura di verifica delle traduzioni con l'IA — correggere termini, numeri e desinenze confrontando con l'originale, Verifica quando si creano testi alternativi per le immagini con l'IA
 
+Articoli simili: [Checklist di verifica prima di usare la traduzione con l'IA](/sns-affiliate-loop/it/2026/12/12/ai-translation-review-checklist/)
+
 ## Fonti
 
 - Commissione giapponese per la protezione delle informazioni personali (Personal Information Protection Commission) «Legge sulla protezione delle informazioni personali — leggi e linee guida»: [Pagina](https://www.ppc.go.jp/personalinfo/legal/) (verificato il: 2026-12-13)

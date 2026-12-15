@@ -65,6 +65,8 @@ Bandingkan total harga termasuk ongkos kirim, pajak, aksesori, kabel perpanjanga
 - Untuk batas beban, sisakan ruang dari total monitor, dudukan, penahan, dan isinya
 - Bandingkan harga dari total termasuk ongkos kirim dan aksesori
 
+Artikel terkait: [Pemeriksaan sebelum memasang dudukan monitor yang dapat menampung label kabel di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-cable-label-checklist/), [Pemeriksaan sebelum memasang dudukan monitor yang dapat mengalirkan jalur kabel di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-cable-route-checklist/), [Pemeriksaan sebelum memasang penyangga monitor yang dapat menampung tablet di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-tablet-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, "Pedoman untuk promosi penerapan dan pelaksanaan telework yang tepat": [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)

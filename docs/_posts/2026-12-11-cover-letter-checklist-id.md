@@ -37,6 +37,8 @@ Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum menulis d
 - Sebelum mengirim, cocokkan jumlah lampiran dan alamat tujuan dengan amplop
 - Untuk urusan mendesak, tambahkan satu kalimat singkat tentang keperluannya
 
+Artikel terkait: [Pemeriksaan sebelum menulis surat ucapan terima kasih — isi dan waktu pengiriman](/sns-affiliate-loop/id/2026/12/11/thank-you-letter-checklist/), [Pemeriksaan sebelum membuat surat pemberitahuan — tanggal, waktu, dan alamat balasan](/sns-affiliate-loop/id/2026/12/11/notice-letter-checklist/), [Pemeriksaan sebelum mengisi formulir penggantian biaya — cara menempel tanda terima dan memastikan total](/sns-affiliate-loop/id/2026/12/11/expense-sheet-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

@@ -35,6 +35,8 @@ Setelah membeli, masukkan cap, lalu periksa apakah kotak bisa dibuka dan ditutup
 - Setelah membeli, masukkan cap dan periksa apakah bisa dibuka dan ditutup serta muat di tempat penyimpanan
 - Jika sulit membuka dan menutup, tinjau kembali cara membuka dan menutupnya
 
+Artikel terkait: [Pemeriksaan sebelum membeli tinta cap — kemudahan isi ulang dan penyimpanan](/sns-affiliate-loop/id/2026/12/11/seal-ink-checklist/), [Pemeriksaan sebelum membeli stempel karet — cara memegang gagang dan perawatannya](/sns-affiliate-loop/id/2026/12/11/rubber-stamp-checklist/), [Pemeriksaan sebelum membeli papan klip — dokumen yang dijepit dan ukurannya](/sns-affiliate-loop/id/2026/12/11/clipboard-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

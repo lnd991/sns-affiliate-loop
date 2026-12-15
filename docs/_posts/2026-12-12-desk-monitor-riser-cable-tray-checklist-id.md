@@ -58,6 +58,8 @@ Sebagai artikel terkait, Anda juga dapat melihat [pemeriksaan sebelum memasang p
 - Pastikan ventilasi karena panas mudah terperangkap di bawah penyangga dan dalam baki; jangan pakai jika panas atau baunya tidak wajar
 - Setelah pemasangan, periksa kegoyahan, panas, kabel yang tertekuk, dan tinggi layar
 
+Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor dengan tabung kabel di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-cable-tube-checklist/), [Pemeriksaan sebelum memasang penyangga monitor dengan penggulung kabel di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-cable-winder-checklist/), [Pemeriksaan sebelum memasang penyangga monitor dengan pita gulung kabel (velcro) di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-cable-wrap-checklist/)
+
 ## Referensi
 
 - Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, "Panduan untuk penerapan dan pelaksanaan kerja jarak jauh yang tepat": [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-13)
