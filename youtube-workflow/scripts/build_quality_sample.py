@@ -125,7 +125,7 @@ def main() -> None:
         cuts.append(cut)
 
         if label:
-            presenter = vr.presenter_for(SLUG, i, salt=VARIANT_SALT)
+            presenter = vr.presenter_for(SLUG, i, salt=VARIANT_SALT, category="device")
             overlays.append(
                 {
                     "type": "presenter",
@@ -151,7 +151,7 @@ def main() -> None:
         "audio": {
             "narration": {"src": f"{SLUG}-narration.wav", "volume": 1.0},
             "music": {
-                "src": "bgm-loop.wav",
+                "src": vr.music_track(SLUG, VARIANT_SALT),
                 "volume": vr.video_variant(SLUG, VARIANT_SALT)["music_volume"],
                 "offsetSeconds": vr.video_variant(SLUG, VARIANT_SALT)["music_offset_seconds"],
                 "fadeInSeconds": 1.5,
@@ -163,7 +163,7 @@ def main() -> None:
     props_path = ROOT / "remotion-composer" / "public" / "demo-props" / f"{SLUG}.json"
     props_path.write_text(json.dumps(props, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    meta = {"slug": SLUG, "durations": durations, "starts": starts, "total": total, "captions": captions, "variation": vr.variation_record(SLUG, VARIANT_SALT)}
+    meta = {"slug": SLUG, "durations": durations, "starts": starts, "total": total, "captions": captions, "variation": vr.variation_record(SLUG, VARIANT_SALT, category="device")}
     (proj / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print("props:", props_path)
 

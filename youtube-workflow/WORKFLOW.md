@@ -103,7 +103,9 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 ### 5.5 プレゼンターキャラ（口パク擬似同期・複数キャラ交代制）
 
 - 実装: `remotion-composer/src/components/PresenterMascot.tsx`（SVG）。揺れ・瞬き・腕振り＋吹き出しラベル付き
-- **キャラは4種をシーン毎に交代させる**（`variant`: `robot` / `cat` / `fox` / `penguin`、overlayの `character` フィールドで指定）。配置（`position`: 左下/右下）も交互に変えて見飽きを防ぐ。キャラ毎のアクセント色も変える
+- **キャラは全13種を用意しシーン毎に交代させる**（`variant`: `robot` / `cat` / `fox` / `penguin` / `dog` / `rabbit` / `bear` / `owl` / `human` / `ai` / `panda` / `turtle` / `pigeon`、overlayの `character` フィールドで指定）。配置（`position`: 左下/右下）も交互に変えて見飽きを防ぐ。キャラ毎のアクセント色も変える
+- **カテゴリ担当キャラ**（ブログ6カテゴリ `docs/_data/editorial.yml`、§5.5c参照）: デスク環境=`bear`／PC・機器=`robot`／回線・通信=`owl`／学び・スキル=`human`／実務・事業=`fox`／AI活用=`ai`。担当キャラが動画の最初に登場し、以降は全ロースターを回転する
+- 全キャラのプレビュー: `character-catalog-v2.mp4`（ビルドは `build_character_catalog.py`）
 - 口の開き具合: **ナレーションWAVのフレーム毎RMS音量**（30fps、平滑化、正規化）を `envelope` としてpropsに渡し、無音区間では口が閉じる
   - 検証方法: 音量最大フレームと最小フレームを抽出して口の開きを目視比較（`verify_lipsync.py`）
 - サイズ: `scale` 指定（ヒーロー・統計・テキストシーン1.38、それ以外1.18）
@@ -114,15 +116,16 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 
 - **明るい背景**: 暗色グラデーションではなく、記事に関連した明るいイラスト背景をPILで生成（`make_light_backgrounds.py`: 空と山の景色／デスク＋ノートPC＋SSD／コネクタのフラットデザイン／棚と収納）。`backgroundOverlayColor: "255,255,255"` の白ウォッシュ＋濃色文字（`#1F2937`）＋白カード（`rgba(255,255,255,0.94)`）で可読性を確保。テーマは `themeConfig` で明色化（`backgroundColor: #F0F9FF` 等）
 - **句切り字幕（焼き込み）**: ナレーション文を「、」「。」で割った句ごとに1ページ表示（`WordCaption`、`pageBreakAfter: true` 全句、`wordSeparator: ""`）。タイミングはセグメント内を文字数比例で按分（Piperの単語時刻は無いため）。`captionStyle` は横型 `fontSize:44 / bottomOffset:72`、縦型ショートはプラットフォームUIを避けるため `bottomOffset` を大きく取ること
-- **手続き的BGM**: `generate_bgm.py` がコードパッド（Am7-Fmaj7-Cmaj7-G）＋アルペジオの60秒ループWAVを合成（著作権フリー自作）。propsの `audio.music` で `volume: 0.18 / fadeIn 1.5s / fadeOut 2s / loop: true`。ナレーション平均-16dBに対しBGMは無音区間で-27dB程度を確認
+- **手続き的BGM（複数バリエーション・明るい系が標準）**: `generate_bgm.py` が著作権フリーの自作ループWAVを生成する。旧来のAm起点で暗い曲（`mellow`）は通常使わず、明るい系から動画毎に選ぶ（`variation.music_track()`）: `bright`（爽やかポップ C-G-Am-F）／`sunny`（陽気）／`playful`（弾む五音階メロディ）／`calm`（穏やかで明るい）／`news`（情報番組風）。propsの `audio.music` で `volume: 0.16〜0.20 / offsetSeconds: 0〜15 / fadeIn 1.5s / fadeOut 2s / loop: true`。ナレーション平均-16dBに対しBGMは無音区間で-27dB程度を確認。サンプルv4は `sunny` を使用
 - **場面転換フェード**: `Explainer.tsx` の `SceneFade` ラッパーで各シーンを0.25秒フェードイン/アウト（最初はインのみ、最後はアウトのみ）。硬いカット切り替えを廃止
-- サンプル: `external-ssd-quality-sample-v2.mp4`（冒頭4シーン・約48秒、ロボット→猫→キツネ→ペンギン、背景4種、字幕＋BGM＋フェード入り）。ビルドは `build_quality_sample.py`
+- サンプル: `external-ssd-quality-sample-v4.mp4`（冒頭4シーン・約48秒、PC・機器カテゴリ担当ロボット登場、背景4種、句字幕＋明るいBGM `sunny`＋フェード入り、GPU併用描画）。ビルドは `build_quality_sample.py`
 
 ### 5.5c バリエーション規則（見飽き防止・必須、2026-12-15 ルール化）
 
 - **動画ごとにキャラと背景を変えること**。同じ顔・同じ背景のまま量産しない
 - 決定方式: `projects/blog-videos/variation.py` が動画slugから決定的に決める（`presenter_for` / `background_for` / `video_variant`）。同じslugでは再現され、別slugでは通常別の組み合わせになる
-  - キャラ: 4種（ロボット/猫/キツネ/ペンギン）の開始キャラと回転順、左右配置の開始側、BGM開始オフセット（0/5/10/15秒）と音量（0.16〜0.20）
+  - キャラ: 記事カテゴリの担当キャラが冒頭に登場（`CATEGORY_CHARACTERS`: desk=bear / device=robot / network=owl / learn=human / business=fox / ai=ai）。カテゴリ未指定時はslug由来の開始キャラ。以降は13種ロースターを順に回転し、左右配置の開始側も動画毎に変える
+  - BGM: トラック名（bright/sunny/playful/calm/news の重み付き選択）、開始オフセット（0/5/10/15秒）、音量（0.16〜0.20）
   - 背景: 明るい背景プール（空/デスク/コネクタ/棚）の順序を動画毎に回転。ヒーロー背景は記事トピック優先（`TOPIC_HERO`）＋回転で調整
 - **動画内でも交代させる**: キャラは原則シーン毎に交代、配置も左右交互。背景は連続シーンで同一にしない（`background_for` が保証）
 - **直前動画との照合**: 制作前に前回制作動画の `meta.json` の `variation` 記録と比較する。開始キャラと初背景の両方が前回と同一の場合は `VARIANT_SALT` を1ずつ増やして回避し、使用したsaltをmetaに記録する
@@ -145,11 +148,13 @@ py -3.15 render_demo.py <slug>   # または .venv の python（標準ライブ�
 
 #### GPU併用レンダリング（2026-12-15〜標準）
 
-- 標準構成: `npx remotion render ... --codec h264 --gl=angle --hardware-acceleration=if-possible`
+- 標準構成: `npx remotion render ... --codec h264 --gl=angle --hardware-acceleration=if-possible --concurrency=16`
+  - `--concurrency=16`: このPCの論理コア数（上限値。Remotionはコア数超えをエラーにするため、これ以上は増やせない。既定値からの増速実測あり）
   - `--gl=angle`: ChromiumのラスタライズをANGLE（WindowsではD3D11経由の実GPU）で実行。CPUワーカーは従来どおりフレーム進行を駆動（CPU+GPUのバランス構成）
   - `--hardware-acceleration=if-possible`: 符号化をNVENC（system ffmpegに `h264_nvenc` がある場合）に自動選択。無ければlibx264へ自動フォールバック
   - `render_demo.py` には上記フラグを標準で付与済み。純CPUへ戻す場合は環境変数 `OPENMONTAGE_CPU_ONLY=1`
-- 実測（同一props・600フレーム、2026-12-15）: CPU版 105.1秒 → GPU併用版 30.3秒（約3.5倍）。全1437フレーム版も45.7秒で完了
+- 実測（同一props・600フレーム、2026-12-15）: CPU版 105.1秒 → GPU併用版（既定並行数）30.3秒 → GPU併用＋`--concurrency=16` 25.4秒。Vulkan描画も25.4秒で同等（採用は実績のあるANGLE）。全1437フレーム版も45〜50秒で完了
+- GPU利用率をこれ以上上げる手段: 並行数の上限はコア数（16）で頭打ちで、スポット実測は約25〜34%。利用率100%に寄せる人工的な負荷（遅いNVENCプリセット等）は総時間を延ばすため採用しない。複数動画の並列実行で複合的に上げる場合は各 `--concurrency=8` に分割する（未検証）
 - 品質検証: GPU版とCPU版の同フレーム平均画素差は各チャンネル1未満（0〜255尺度）で目視差なし。ファイルサイズもほぼ同一（CPU版 20,182,875B / NVENC版 20,179,317B）
 - GPU使用実測: VRAM使用量が約0.9GB→2.3GBへ増加、利用率約33%・電力13〜15W（DOMラスタライズ中心のため3D負荷より軽い）
 - 注意: 旧RemotionではANGLEにメモリリークの報告があった（v2.4時代）。長編（5分級）で初回使用する際はフレーム抽出で異常がないか必ず確認すること。異常時はCPU版へフォールバック

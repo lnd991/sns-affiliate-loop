@@ -105,7 +105,9 @@ def render_demo(name: str, props_path: Path, npx_cmd: str) -> None:
     import os
 
     if not os.environ.get("OPENMONTAGE_CPU_ONLY"):
-        cmd += ["--gl=angle", "--hardware-acceleration=if-possible"]
+        # --concurrency=16 is this PC's logical core count (Remotion rejects
+        # values above the core count); measured fastest on 2026-12-15.
+        cmd += ["--gl=angle", "--hardware-acceleration=if-possible", "--concurrency=16"]
     subprocess.run(cmd, cwd=COMPOSER_DIR, check=True)
 
     if output_path.exists():

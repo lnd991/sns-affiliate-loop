@@ -14,13 +14,35 @@ recorded in the video's meta.json (see `variation_record`).
 
 from pathlib import Path
 
-# (character variant, body accent color)
+# (character variant, body accent color) — 9 mascots prepared in advance
+# (PresenterMascot.tsx) so productions rarely need to reuse the same few.
 CHARACTERS = [
     ("robot", "#0284C7"),
     ("cat", "#EC4899"),
     ("fox", "#0D9488"),
     ("penguin", "#2563EB"),
+    ("dog", "#DC2626"),
+    ("rabbit", "#9333EA"),
+    ("bear", "#059669"),
+    ("owl", "#D97706"),
+    ("human", "#4F46E5"),
+    ("ai", "#7C3AED"),
+    ("panda", "#38BDF8"),
+    ("turtle", "#65A30D"),
+    ("pigeon", "#78716C"),
 ]
+
+# One representative mascot per blog category (docs/_data/editorial.yml).
+# The representative opens every video in that category; later scenes
+# rotate through the full roster (see presenter_for).
+CATEGORY_CHARACTERS = {
+    "desk": ("bear", "#059669"),      # デスク環境: 力持ちのクマ
+    "device": ("robot", "#0284C7"),   # PC・機器: 技術担当ロボット
+    "network": ("owl", "#D97706"),    # 回線・通信: 見守り担当フクロウ
+    "learn": ("human", "#4F46E5"),    # 学び・スキル: 講座担当の人間
+    "business": ("fox", "#0D9488"),   # 実務・事業: 賢いキツネ
+    "ai": ("ai", "#7C3AED"),          # AI活用: AIオーブ
+}
 
 # Light illustrated background pool (make_light_backgrounds.py)
 BACKGROUND_POOL = [
@@ -29,6 +51,10 @@ BACKGROUND_POOL = [
     "bg/light-connector.jpg",
     "bg/light-shelf.jpg",
 ]
+
+# BGM tracks (generate_bgm.py). Bright tracks are weighted; the dark
+# legacy "mellow" track is only used when explicitly requested.
+MUSIC_VARIANTS = ["bright", "sunny", "playful", "bright", "calm", "news", "playful"]
 
 # Topic -> preferred hero (first-scene) background
 TOPIC_HERO = {
@@ -48,26 +74,46 @@ def video_variant(slug: str, salt: int = 0) -> dict:
     # (same opening character AND same first background), rebuild with
     # salt=1, 2, ... until it differs. Record the used salt in meta.json.
     seed = _seed(slug) + salt * 10131
+    music_name = MUSIC_VARIANTS[(seed // 11) % len(MUSIC_VARIANTS)]
     return {
         "seed": seed,
         "character_offset": seed % len(CHARACTERS),
         "background_offset": (seed // 3) % len(BACKGROUND_POOL),
         "start_side": (seed // 7) % 2,
+        "music_name": music_name,
+        "music_track": f"bgm-{music_name}.wav",
         "music_offset_seconds": (seed % 4) * 5.0,
         "music_volume": round(0.16 + (seed % 3) * 0.02, 2),
     }
 
 
-def presenter_for(slug: str, scene_index: int, salt: int = 0) -> dict:
-    """Character/accent/position for one scene of one video."""
+def music_track(slug: str, salt: int = 0) -> str:
+    return video_variant(slug, salt)["music_track"]
+
+
+def presenter_for(slug: str, scene_index: int, salt: int = 0, category: str | None = None) -> dict:
+    """Character/accent/position for one scene of one video.
+
+    If a blog category is given, its representative character opens the
+    video (scene 0) and the roster rotates from there; otherwise the
+    rotation starts at the slug-derived offset.
+    """
     v = video_variant(slug, salt)
-    character, accent = CHARACTERS[(v["character_offset"] + scene_index) % len(CHARACTERS)]
     left_first = v["start_side"] == 0
     is_left = (scene_index % 2 == 0) == left_first
+    position = "bottom-left" if is_left else "bottom-right"
+    if category in CATEGORY_CHARACTERS:
+        rep_name, rep_accent = CATEGORY_CHARACTERS[category]
+        if scene_index == 0:
+            return {"character": rep_name, "accentColor": rep_accent, "position": position}
+        rep_idx = [c[0] for c in CHARACTERS].index(rep_name)
+        character, accent = CHARACTERS[(rep_idx + scene_index) % len(CHARACTERS)]
+        return {"character": character, "accentColor": accent, "position": position}
+    character, accent = CHARACTERS[(v["character_offset"] + scene_index) % len(CHARACTERS)]
     return {
         "character": character,
         "accentColor": accent,
-        "position": "bottom-left" if is_left else "bottom-right",
+        "position": position,
     }
 
 
@@ -93,12 +139,14 @@ def hero_background(slug: str, topic: str | None = None, salt: int = 0) -> str:
     return background_for(slug, 0, topic=topic, salt=salt)
 
 
-def variation_record(slug: str, salt: int = 0) -> dict:
+def variation_record(slug: str, salt: int = 0, category: str | None = None) -> dict:
     """Serializable record written into meta.json for each production."""
     v = video_variant(slug, salt)
     return {
         **v,
         "salt": salt,
+        "category": category,
+        "category_representative": CATEGORY_CHARACTERS.get(category, (None, None))[0],
         "character_order": [CHARACTERS[(v["character_offset"] + i) % len(CHARACTERS)][0] for i in range(len(CHARACTERS))],
         "background_pool_order": BACKGROUND_POOL[v["background_offset"]:] + BACKGROUND_POOL[:v["background_offset"]],
     }

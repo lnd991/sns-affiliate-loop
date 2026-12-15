@@ -1,9 +1,18 @@
-"""Generate a procedural, royalty-free background music loop.
+"""Generate procedural, royalty-free background music loops (bright set).
 
-A soft pad (Am7 - Fmaj7 - Cmaj7 - G) plus a gentle decaying arpeggio,
-synthesized with plain sine waves (no assets, no licensing). The loop
-length is an exact multiple of every note period, so it repeats
-seamlessly. Intended to sit under narration at low volume.
+Several moods, all synthesized from plain sine partials (no assets, no
+licensing, no dark minor-key pad as the default):
+
+  bright   -爽やかポップ   C-G-Am-F, sparkling arpeggio (default)
+  sunny    -陽気            F-C-G-Em, warm and open
+  playful  -弾む            fast pentatonic pluck melody over C-F-C-G
+  calm     -穏やかで明るい  slow Cmaj7/Fmaj7 pad, sparse plucks
+  news     -情報番組風      clean steady plucks, light pad
+  mellow   -旧来の落ち着いた曲 (Am7起点。暗めなので通常は選ばれない)
+
+Each track is an exact loop (integer number of chord cycles), intended
+to sit under narration at low volume via Remotion's audio.music.
+Select per video with variation.music_track().
 """
 
 import math
@@ -12,47 +21,105 @@ import wave
 from pathlib import Path
 
 SR = 44100
-CHORD_SECONDS = 5.0  # 4 chords -> 20s loop
-CHORDS = [
-    [110.00, 164.81, 220.00, 261.63],  # Am7: A2 E3 A3 C4
-    [87.31, 130.81, 174.61, 220.00],   # Fmaj7: F2 C3 F3 A3
-    [98.00, 146.83, 196.00, 246.94],   # Cmaj7: G2 D3 G3 B3 (voiced low)
-    [130.81, 164.81, 196.00, 293.66],  # Gadd: C3 E3 G3 D4
-]
-ARP_INTERVAL = 0.625  # 8th-note-ish plucks, 8 per chord, 32 per loop
 
 
-def generate(path: Path, loop_repeats: int = 3) -> None:
-    total_seconds = CHORD_SECONDS * len(CHORDS) * loop_repeats
+def mf(midi: float) -> float:
+    return 440.0 * 2 ** ((midi - 69) / 12)
+
+
+# chord tables are MIDI note numbers
+VARIANTS = {
+    "bright": {
+        "chords": [[48, 52, 55, 59], [43, 50, 55, 59], [45, 52, 57, 60], [41, 48, 53, 57]],
+        "chord_seconds": 5.0,
+        "arp_interval": 0.625,
+        "arp_pattern": "up",
+        "pad_root": 0.12, "pad_chord": 0.070,
+        "arp_amp": 0.095, "arp_decay": 6.0,
+        "sparkle": 0.50,
+    },
+    "sunny": {
+        "chords": [[41, 48, 53, 57], [48, 52, 55, 59], [43, 50, 55, 62], [40, 47, 52, 55]],
+        "chord_seconds": 5.0,
+        "arp_interval": 0.625,
+        "arp_pattern": "up",
+        "pad_root": 0.15, "pad_chord": 0.085,
+        "arp_amp": 0.060, "arp_decay": 5.0,
+        "sparkle": 0.30,
+    },
+    "playful": {
+        "chords": [[48, 52, 55], [41, 48, 53], [48, 52, 55], [43, 50, 55]],
+        "chord_seconds": 4.0,
+        "arp_interval": 0.5,
+        "arp_pattern": "bounce",
+        "pad_root": 0.10, "pad_chord": 0.060,
+        "arp_amp": 0.090, "arp_decay": 8.0,
+        "sparkle": 0.25,
+    },
+    "calm": {
+        "chords": [[48, 52, 55, 59], [41, 48, 53, 57], [48, 52, 55, 59], [43, 50, 55, 60]],
+        "chord_seconds": 6.0,
+        "arp_interval": 0.75,
+        "arp_pattern": "up",
+        "pad_root": 0.16, "pad_chord": 0.090,
+        "arp_amp": 0.045, "arp_decay": 4.0,
+        "sparkle": 0.20,
+    },
+    "news": {
+        "chords": [[48, 52, 55, 59], [41, 48, 53, 57], [48, 52, 55, 59], [43, 50, 55, 59]],
+        "chord_seconds": 5.0,
+        "arp_interval": 0.625,
+        "arp_pattern": "pingpong",
+        "pad_root": 0.09, "pad_chord": 0.050,
+        "arp_amp": 0.075, "arp_decay": 4.5,
+        "sparkle": 0.40,
+    },
+    "mellow": {
+        "chords": [[45, 52, 57, 60], [41, 48, 53, 57], [43, 50, 55, 59], [48, 52, 55, 62]],
+        "chord_seconds": 5.0,
+        "arp_interval": 0.625,
+        "arp_pattern": "up",
+        "pad_root": 0.16, "pad_chord": 0.090,
+        "arp_amp": 0.050, "arp_decay": 6.0,
+        "sparkle": 0.30,
+    },
+}
+
+# Pentatonic bounce melody (MIDI), C major
+BOUNCE = [72, 76, 79, 84, 79, 76, 74, 76]
+
+
+def generate(path: Path, cfg: dict, loop_repeats: int = 2) -> None:
+    chords = [[mf(m) for m in chord] for chord in cfg["chords"]]
+    chord_seconds = cfg["chord_seconds"]
+    loop_seconds = chord_seconds * len(chords)
+    total_seconds = loop_seconds * loop_repeats
     n = int(total_seconds * SR)
     samples = [0.0] * n
 
-    def add_tone(freq, start, dur, amp, decay=None):
+    def add_tone(freq, start, dur, amp, decay):
         s0 = int(start * SR)
-        count = int(dur * SR)
-        for i in range(count):
+        for i in range(int(dur * SR)):
             idx = s0 + i
             if idx >= n:
                 break
             t = i / SR
-            env = math.exp(-t * decay) if decay else 1.0
-            # gentle attack/release for pad tones handled by caller envelope
+            env = math.exp(-t * decay)
             samples[idx] += amp * env * math.sin(2 * math.pi * freq * t)
+            samples[idx] += amp * cfg["sparkle"] * env * math.sin(4 * math.pi * freq * t)
 
-    loop_seconds = CHORD_SECONDS * len(CHORDS)
     for rep in range(loop_repeats):
         base = rep * loop_seconds
-        for ci, chord in enumerate(CHORDS):
-            chord_start = base + ci * CHORD_SECONDS
-            # Pad: root + chord tones, triangular envelope within the chord
+        for ci, chord in enumerate(chords):
+            chord_start = base + ci * chord_seconds
+            count = int(chord_seconds * SR)
+            attack = int(1.2 * SR)
+            release = int(1.2 * SR)
             for fi, freq in enumerate(chord):
-                amp = 0.16 if fi == 0 else 0.09
-                s0 = int(chord_start * SR)
-                count = int(CHORD_SECONDS * SR)
-                attack = int(1.2 * SR)
-                release = int(1.2 * SR)
+                amp = cfg["pad_root"] if fi == 0 else cfg["pad_chord"]
+                phase0 = ci * 1.7 + fi * 0.9  # detune per chord to avoid repeats
                 for i in range(count):
-                    idx = s0 + i
+                    idx = int(chord_start * SR) + i
                     t = i / SR
                     if i < attack:
                         env = i / attack
@@ -60,21 +127,27 @@ def generate(path: Path, loop_repeats: int = 3) -> None:
                         env = (count - i) / release
                     else:
                         env = 1.0
-                    # slow beating between partials keeps it from sounding static
-                    wobble = 0.85 + 0.15 * math.sin(2 * math.pi * 0.25 * t + fi)
+                    wobble = 0.85 + 0.15 * math.sin(2 * math.pi * 0.25 * t + phase0)
                     samples[idx] += amp * env * wobble * math.sin(2 * math.pi * freq * t)
-                    samples[idx] += (amp * 0.3) * env * wobble * math.sin(4 * math.pi * freq * t)
-            # Arpeggio plucks: chord tones up two octaves, soft decay
-            arp_notes = chord + [chord[1] * 2, chord[2] * 2]
-            for step in range(8):
-                freq = arp_notes[step % len(arp_notes)] * 2
-                add_tone(freq, chord_start + step * ARP_INTERVAL, 0.6, 0.05, decay=6.0)
-                add_tone(freq * 2, chord_start + step * ARP_INTERVAL, 0.4, 0.012, decay=10.0)
+                    samples[idx] += amp * cfg["sparkle"] * env * wobble * math.sin(4 * math.pi * freq * t)
+            steps = int(chord_seconds / cfg["arp_interval"])
+            for step in range(steps):
+                start = chord_start + step * cfg["arp_interval"]
+                if cfg["arp_pattern"] == "bounce":
+                    freq = mf(BOUNCE[(step + ci * 2) % len(BOUNCE)])
+                    add_tone(freq, start, 0.6, cfg["arp_amp"], cfg["arp_decay"])
+                elif cfg["arp_pattern"] == "pingpong":
+                    seq = chord + chord[::-1]
+                    freq = seq[step % len(seq)] * 2
+                    add_tone(freq, start, 0.6, cfg["arp_amp"], cfg["arp_decay"])
+                else:  # up
+                    seq = chord + [chord[1] * 2]
+                    freq = seq[step % len(seq)] * 2
+                    add_tone(freq, start, 0.6, cfg["arp_amp"], cfg["arp_decay"])
 
-    # Normalize to a safe ceiling; narration mix happens in Remotion (volume ~0.12)
     peak = max(abs(s) for s in samples) or 1.0
     gain = 0.8 / peak
-    # Stereo: identical channels (mono source widened) keeps file small/simple
+    path.parent.mkdir(parents=True, exist_ok=True)
     with wave.open(str(path), "wb") as w:
         w.setnchannels(2)
         w.setsampwidth(2)
@@ -84,9 +157,14 @@ def generate(path: Path, loop_repeats: int = 3) -> None:
             v = int(max(-1.0, min(1.0, s * gain)) * 32767)
             frames += struct.pack("<hh", v, v)
         w.writeframes(bytes(frames))
-    print(f"bgm: {path} ({total_seconds:.0f}s, peak normalized gain={gain:.2f})")
+    print(f"bgm[{path.stem}]: {total_seconds:.0f}s loop={loop_seconds:.0f}s")
+
+
+def main() -> None:
+    out_dir = Path(__file__).resolve().parents[2] / "remotion-composer" / "public"
+    for name, cfg in VARIANTS.items():
+        generate(out_dir / f"bgm-{name}.wav", cfg)
 
 
 if __name__ == "__main__":
-    out = Path(__file__).resolve().parents[2] / "remotion-composer" / "public" / "bgm-loop.wav"
-    generate(out)
+    main()
