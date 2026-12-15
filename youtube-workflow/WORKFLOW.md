@@ -449,6 +449,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - AI記事ライティングショート版（縦型・72秒）: https://youtu.be/MVM9yYIGTXw
   - `ai-article-writing-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-sunny`、ナレーターは通常版と共通の `piper-male`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- AI文章推敲通常動画（3分14秒）: https://youtu.be/aIpaIFe41T0
+  - `ai-writing-revision-longform`、18シーン。構成E（ビフォーアフター型: 全部書き換えると自分の文章が消える→提案を一つずつ選ぶ）。カテゴリ担当AIオーブ登場、BGM=`bgm-bright`、ヒーロー背景はconnector。概要欄に記事URL＋チャプター適用済み（広告開示なし）。ナレーターは `piper-female-brisk`（Piper女性・length_scale 0.84）
+  - 有料プロモーション申告: なし（対象外。2026-12-16確認）
+- AI文章推敲ショート版（縦型・58秒）: https://youtu.be/poPlEd5nlWM
+  - `ai-writing-revision-short`、1080×1920、tips-progress構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `piper-female-brisk`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
+  - 有料プロモーション申告: なし（対象外。2026-12-16確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
