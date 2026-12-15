@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FT3NG4TC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果想整理桌面下的电缆，先确定理线槽安装在哪里、怎么安装，会更容易挑选。确认固定到桌面背面的方法，以及要穿过的电缆的粗细和根数之后，再比较尺寸。桌面周围的收纳可参考[理线盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-box-checklist/)，捆扎电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)。本文章包含联盟广告（产品链接）。
+如果想整理桌面下的电缆，先确定理线槽安装在哪里、怎么安装，会更容易挑选。确认固定到桌面背面的方法，以及要穿过的电缆的粗细和根数之后，再比较尺寸。桌面周围的收纳可参考[理线盒的导入前确认](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)，捆扎电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-想把卡片叠在一起随身携带时，穿在卡片环上归拢的方法可以作为候选。购买之前，先确认想归拢的卡片的孔的大小与环的直径是否合适。如果要收纳夹子或小物件，可参考[夹子盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clip-case-checklist/)；如果要夹住纸张，[双夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-clip-checklist/)的归拢方式则不同。本文章包含联盟广告（产品链接）。
+想把卡片叠在一起随身携带时，穿在卡片环上归拢的方法可以作为候选。购买之前，先确认想归拢的卡片的孔的大小与环的直径是否合适。如果要收纳夹子或小物件，可参考[夹子盒的导入前确认](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)；如果要夹住纸张，[双夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/)的归拢方式则不同。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

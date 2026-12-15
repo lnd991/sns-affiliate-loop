@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在外出或移动中需要互联网连接时，有时会考虑引入移动Wi-Fi路由器。在选择之前，确认合同内容和使用场所很重要。关于便携设备的充电，请参考移动电源引入前确认；关于带屏幕设备的确认，请参考[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)。本文章包含联盟广告（产品链接）。
+在外出或移动中需要互联网连接时，有时会考虑引入移动Wi-Fi路由器。在选择之前，确认合同内容和使用场所很重要。关于便携设备的充电，请参考移动电源引入前确认；关于带屏幕设备的确认，请参考[平板电脑引入前确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认在使用场所设备是否能连接，并确认充电方法
 - 如果放置位置有困难，请重新考虑保管方法
 
-相关文章: [引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mesh-wifi-checklist/), [LAN测试仪引入前确认 — 确认要检查的线缆与连接方法](/sns-affiliate-loop/zh-cn/2026/12/11/lan-tester-checklist/), [引入交换机前确认 — 确认连接设备与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/switching-hub-checklist/)
+相关文章: [引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/), [LAN测试仪引入前确认 — 确认要检查的线缆与连接方法](/sns-affiliate-loop/2026/12/11/lan-tester-checklist/), [引入交换机前确认 — 确认连接设备与摆放位置](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)
 
 ## 参考资料
 

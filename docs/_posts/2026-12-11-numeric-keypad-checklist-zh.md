@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-数字输入工作较多时，有时会考虑购买数字小键盘。在选择之前，确认按键布局和连接方式很重要。关于金额确认，请参考[计算器购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/calculator-checklist/)；关于输入设备的选择方法，请参考居家办公的鼠标和键盘。本文章包含联盟广告（产品链接）。
+数字输入工作较多时，有时会考虑购买数字小键盘。在选择之前，确认按键布局和连接方式很重要。关于金额确认，请参考[计算器购买前确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/)；关于输入设备的选择方法，请参考居家办公的鼠标和键盘。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请实际输入数字，确认按键和连接
 - 如果线缆妨碍工作，请重新考虑线缆整理方式
 
-相关文章: [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-checklist/)
+相关文章: [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-临时固定便条或文件时，可能会考虑购买美纹纸胶带。选择之前，确认粘贴位置和尺寸很重要。相关确认可参考[购买便利贴前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)和[购买笔记本前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
+临时固定便条或文件时，可能会考虑购买美纹纸胶带。选择之前，确认粘贴位置和尺寸很重要。相关确认可参考[购买便利贴前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)和[购买笔记本前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

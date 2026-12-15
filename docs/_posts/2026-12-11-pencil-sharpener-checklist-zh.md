@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果削铅笔的机会较多，选择前确认要削的铅笔和放置位置，作业会更顺利。铅笔笔芯和笔杆的处理可参考[铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/)，擦除写错的工具可参考[橡皮的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/eraser-checklist/)。也一并确认放置位置是否容易积落笔屑。本文章包含联盟广告（产品链接）。
+如果削铅笔的机会较多，选择前确认要削的铅笔和放置位置，作业会更顺利。铅笔笔芯和笔杆的处理可参考[铅笔的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-checklist/)，擦除写错的工具可参考[橡皮的导入前确认](/sns-affiliate-loop/2026/12/11/eraser-checklist/)。也一并确认放置位置是否容易积落笔屑。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际削一下，确认能削到什么程度、笔屑是否散落
 - 刀刃的处理或笔屑的丢弃方式不合适时，调整放置位置和削法
 
-相关文章: [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-holder-checklist/)
+相关文章: [铅笔延长器导入前确认 — 插入的铅笔与握持方式的确认](/sns-affiliate-loop/2026/12/11/pencil-holder-checklist/)
 
 ## 参考资料
 

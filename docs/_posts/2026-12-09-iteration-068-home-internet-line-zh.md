@@ -46,7 +46,7 @@ affiliate_advertiser: "とくとくBB光 mini"
 - 当前线路的解约条件
 - 使用电脑的LAN规格
 
-另外，请参考远程办公的光纤更换和事务手续以及[远程办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)。
+另外，请参考远程办公的光纤更换和事务手续以及[远程办公的信息安全对策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)。
 
 ## 总结
 

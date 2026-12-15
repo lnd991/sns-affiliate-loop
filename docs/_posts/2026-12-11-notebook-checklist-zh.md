@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在纸上书写整理时，可能会考虑购买笔记本。在选择之前，重要的是先确认书写内容的范围和尺寸。用电子设备书写的方法可参考[电子备忘板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/)，装订文件的方法可参考[活页夹购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
+在纸上书写整理时，可能会考虑购买笔记本。在选择之前，重要的是先确认书写内容的范围和尺寸。用电子设备书写的方法可参考[电子备忘板购买前确认](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/)，装订文件的方法可参考[活页夹购买前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后试着书写，确认是否好写、是否能放进摆放位置
 - 如果不好写，重新审视书写内容的范围
 
-相关文章: [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/zh-cn/2026/12/11/flashcard-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/masking-tape-checklist/), [绘画纸购买前确认 — 绘制内容与纸张厚度](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-paper-checklist/)
+相关文章: [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/2026/12/11/flashcard-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/), [绘画纸购买前确认 — 绘制内容与纸张厚度](/sns-affiliate-loop/2026/12/11/drawing-paper-checklist/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您将文件作为电子数据处理，可能会考虑导入扫描仪。在选择之前，请确认连接方法和放置位置。关于所处理数据的保存，请参考PC备份与恢复，关于连接周边的设备，请参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。
+如果您将文件作为电子数据处理，可能会考虑导入扫描仪。在选择之前，请确认连接方法和放置位置。关于所处理数据的保存，请参考PC备份与恢复，关于连接周边的设备，请参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认能否连接、能否放置在放置位置
 - 如果连接或放置位置不合适，请重新考虑摆放方式和线缆的走线方式
 
-相关文章: [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-keyboard-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-monitor-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-pointer-checklist/)
+相关文章: [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/), [导入无线指针设备前确认 — 连接方法与充电确认](/sns-affiliate-loop/2026/12/11/wireless-pointer-checklist/)
 
 ## 参考资料
 

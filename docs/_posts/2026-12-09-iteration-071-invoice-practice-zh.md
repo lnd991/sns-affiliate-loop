@@ -47,7 +47,7 @@ affiliate_advertiser: "弥生シリーズ"
 4. 保存已开具的请求书副本，接收的请求书也要一并保管
 5. 抵扣是否可用或特例的适用，请按交易形态在日本国税厅的信息中确认
 
-相关内容请参考[副业创建网站前需要确认的事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)和自由职业者的经费计入与请求手续。
+相关内容请参考[副业创建网站前需要确认的事项](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)和自由职业者的经费计入与请求手续。
 
 ## 总结
 

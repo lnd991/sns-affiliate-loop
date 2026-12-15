@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-需要集中放置书籍时，有时会考虑引入书架。选择之前，先确认要放的书籍范围和摆放位置很重要。把书立起来的工具可参考[书挡的引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookend-checklist/)，竖放文档的收纳可参考[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
+需要集中放置书籍时，有时会考虑引入书架。选择之前，先确认要放的书籍范围和摆放位置很重要。把书立起来的工具可参考[书挡的引入前确认](/sns-affiliate-loop/2026/12/11/bookend-checklist/)，竖放文档的收纳可参考[文件架的导入前确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

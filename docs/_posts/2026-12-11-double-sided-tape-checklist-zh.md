@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-粘贴物体时，可能会考虑使用双面胶。选择之前，先确认粘贴物的范围和放置位置很重要。粘贴并做标记的方法请参考遮蔽胶带的购买前确认，涂抹粘贴的方法请参考[固体胶的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/glue-stick-checklist/)。本文章包含联盟广告（产品链接）。
+粘贴物体时，可能会考虑使用双面胶。选择之前，先确认粘贴物的范围和放置位置很重要。粘贴并做标记的方法请参考遮蔽胶带的购买前确认，涂抹粘贴的方法请参考[固体胶的购买前确认](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后实际粘贴，确认是否容易粘贴，以及是否能放进放置位置
 - 如果不易粘贴，就重新审视粘贴物的范围
 
-相关文章: [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/scissors-checklist/)
+相关文章: [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/2026/12/11/scissors-checklist/)
 
 ## 参考资料
 

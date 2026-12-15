@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%83%E3%83%81%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-在划分工作与休息的节点时，手边放一件计时工具会让切换更顺畅。厨房计时器如果事先确认好可计时的长度和响铃时的音量，就不必挑使用地点。想随时查看时间的工具，可参考[购买桌面时钟前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/)；如何安排节奏，也可参考[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)。本文章包含联盟广告（产品链接）。
+在划分工作与休息的节点时，手边放一件计时工具会让切换更顺畅。厨房计时器如果事先确认好可计时的长度和响铃时的音量，就不必挑使用地点。想随时查看时间的工具，可参考[购买桌面时钟前确认](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)；如何安排节奏，也可参考[居家办公的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

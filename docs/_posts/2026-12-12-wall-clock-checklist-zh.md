@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%81%E6%8E%9B%E3%81%91%E6%99%
 affiliate_advertiser: "Amazon"
 ---
 
-挂钟只需在工作时抬头便能知道时间，适合希望把桌面空间留宽的人。不过，如果不事先决定安装的高度和朝向，光线反射可能会让时间难以看清。想在手边看时间的工具，可参考[购买桌面时钟前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/)；安排一天的时间，也可参考[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)。本文章包含联盟广告（产品链接）。
+挂钟只需在工作时抬头便能知道时间，适合希望把桌面空间留宽的人。不过，如果不事先决定安装的高度和朝向，光线反射可能会让时间难以看清。想在手边看时间的工具，可参考[购买桌面时钟前确认](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)；安排一天的时间，也可参考[居家办公的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 安装之后，请从坐下的位置确认能否看清时间
 - 请记下电池的更换时间
 
-相关文章: [键盘托盘导入前确认 — 安装位置与高度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-tray-checklist/), [吸音板安装前确认 — 安装位置和尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/sound-absorption-panel-checklist/), [购买厨房计时器前确认 — 计时范围与提示音的确认](/sns-affiliate-loop/zh-cn/2026/12/12/kitchen-timer-checklist/)
+相关文章: [键盘托盘导入前确认 — 安装位置与高度的确认](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/), [吸音板安装前确认 — 安装位置和尺寸确认](/sns-affiliate-loop/2026/12/11/sound-absorption-panel-checklist/), [购买厨房计时器前确认 — 计时范围与提示音的确认](/sns-affiliate-loop/2026/12/12/kitchen-timer-checklist/)
 
 ## 参考资料
 

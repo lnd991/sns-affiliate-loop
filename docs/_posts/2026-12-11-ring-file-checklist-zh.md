@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果经常需要打开文档一边查看，用环装订的形式更合适。环形文件夹是否便于翻页，取决于环径和打孔位置是否与文档匹配。打孔前如何保管文档，可参考文档文件夹的导入前确认；装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
+如果经常需要打开文档一边查看，用环装订的形式更合适。环形文件夹是否便于翻页，取决于环径和打孔位置是否与文档匹配。打孔前如何保管文档，可参考文档文件夹的导入前确认；装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后开合查看环是否顺畅移动
 - 如果孔开始撕裂，就先贴上加固贴，再重新装订
 
-相关文章: [附函的导入前确认 — 随附物与收件人的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cover-letter-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/)
+相关文章: [附函的导入前确认 — 随附物与收件人的确认](/sns-affiliate-loop/2026/12/11/cover-letter-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/)
 
 ## 参考资料
 

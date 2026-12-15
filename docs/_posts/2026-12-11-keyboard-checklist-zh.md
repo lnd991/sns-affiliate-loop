@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-393.svg
 ---
 
-如果要长时间输入文字，按键的排列是否贴合手指，会改变疲劳的程度。键盘只要先定下布局和键距，选择起来就会更轻松。无线键盘的选择方法可参考[无线键盘的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-keyboard-checklist/)，手腕的支撑可参考[桌垫与腕托](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)。本中文版不包含日文版的联盟广告链接。
+如果要长时间输入文字，按键的排列是否贴合手指，会改变疲劳的程度。键盘只要先定下布局和键距，选择起来就会更轻松。无线键盘的选择方法可参考[无线键盘的导入前确认](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/)，手腕的支撑可参考[桌垫与腕托](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 
@@ -29,7 +29,7 @@ image: /assets/img/post-393.svg
 
 试着打字，查看手指能否够到目标按键、手腕是否没有悬空。不易够到时，重新确认键距是否合适。手腕悬空时，调整放置的高度。
 
-相关文章方面，[数字小键盘的导入前确认 — 按键配置与连接的确认](/sns-affiliate-loop/zh-cn/2026/12/11/numeric-keypad-checklist/)也请一并确认。
+相关文章方面，[数字小键盘的导入前确认 — 按键配置与连接的确认](/sns-affiliate-loop/2026/12/11/numeric-keypad-checklist/)也请一并确认。
 
 ## 总结
 

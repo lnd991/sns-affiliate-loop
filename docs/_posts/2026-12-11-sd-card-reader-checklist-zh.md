@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZHB3897/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果需要将 SD 卡中的照片或数据读入设备，可以考虑导入 SD 读卡器。在选择之前，确认要读取的卡的类型和连接方式很重要。关于保存目标的准备，请参考[外部 SSD 的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/external-ssd-checklist/)；关于要连接的设备的确认，请参考平板电脑的导入前确认。本文章包含联盟广告（产品链接）。
+如果需要将 SD 卡中的照片或数据读入设备，可以考虑导入 SD 读卡器。在选择之前，确认要读取的卡的类型和连接方式很重要。关于保存目标的准备，请参考[外部 SSD 的导入前确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)；关于要连接的设备的确认，请参考平板电脑的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

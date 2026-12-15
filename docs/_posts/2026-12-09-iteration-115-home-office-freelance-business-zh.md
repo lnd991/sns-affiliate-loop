@@ -17,15 +17,15 @@ affiliate_advertiser: "弥生シリーズ"
 
 ## 费用记账的基本
 
-- **费用的掌握**：掌握居家工作中使用的桌子、椅子、PC、周边设备、显示器、照明、书籍、软件等与事业相关的支出。购买前确认“能否作为经费使用”的观点很重要（另请参阅[人体工学配件](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)、[外设整理与 USB 集线器的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)）。
+- **费用的掌握**：掌握居家工作中使用的桌子、椅子、PC、周边设备、显示器、照明、书籍、软件等与事业相关的支出。购买前确认“能否作为经费使用”的观点很重要（另请参阅[人体工学配件](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)、[外设整理与 USB 集线器的选择方法](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)）。
 - **收据的保存**：对于与业务相关的支出，整理并保存收据和付款记录。没有收据的支出可能难以作为经费记账。
 - **费用的分类**：按照模具费、差旅费、通信费、消耗品费等税务上的费用类别进行分类整理。可以同时考虑使用会计软件或电子表格。
 
 ## 居家工作中的支出管理
 
-- **办公环境的支出**：确认居家工作中购买的 PC、显示器、椅子、桌子、配件（另请参阅[人体工学配件](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）等是否用于事业，并判断能否作为经费记账。
+- **办公环境的支出**：确认居家工作中购买的 PC、显示器、椅子、桌子、配件（另请参阅[人体工学配件](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）等是否用于事业，并判断能否作为经费记账。
 - **家电、家具的购买**：用于改善业务的支出是否能成为事业经费，要根据个人使用和事业使用的比例来判断。有时需要进行按比例分摊计算。
-- **通信费**：将高额通信环境（另请参阅[申请家庭光纤线路前确认的 4 点](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/)）和互联网线路、移动通信的事业使用部分计入费用。
+- **通信费**：将高额通信环境（另请参阅[申请家庭光纤线路前确认的 4 点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)）和互联网线路、移动通信的事业使用部分计入费用。
 
 ## 开票手续的实务
 

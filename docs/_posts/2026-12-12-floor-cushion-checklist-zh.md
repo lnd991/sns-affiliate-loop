@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-长时间坐着工作时，座面高度哪怕略有差异，腰部和膝盖的感觉也会不同。加一张坐垫会抬高座面，所以最好先看一下与桌子高度的组合。整理脚下的工具可以参考[脚踏的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)，手边的支撑还可以参考[桌垫与腕托](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)。本文章包含联盟广告（产品链接）。
+长时间坐着工作时，座面高度哪怕略有差异，腰部和膝盖的感觉也会不同。加一张坐垫会抬高座面，所以最好先看一下与桌子高度的组合。整理脚下的工具可以参考[脚踏的购买前确认](/sns-affiliate-loop/2026/12/11/footrest-checklist/)，手边的支撑还可以参考[桌垫与腕托](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

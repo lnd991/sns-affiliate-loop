@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您想在桌面上确认时间，可以考虑购买桌面时钟。在选择之前，请确认摆放位置和显示的可见性。桌面上的布局可参考在家办公的桌面整理，备忘录的摆放位置可参考[桌面白板引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本文章包含联盟广告（产品链接）。
+如果您想在桌面上确认时间，可以考虑购买桌面时钟。在选择之前，请确认摆放位置和显示的可见性。桌面上的布局可参考在家办公的桌面整理，备忘录的摆放位置可参考[桌面白板引入前确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认从坐着的位置是否能看清时间，以及时间是否准确
 - 如果看不清，请调整摆放位置
 
-相关文章: [购买挂钟前确认 — 安装位置与显示的确认](/sns-affiliate-loop/zh-cn/2026/12/12/wall-clock-checklist/), [购买除湿机前确认 — 摆放位置与水箱处理](/sns-affiliate-loop/zh-cn/2026/12/11/dehumidifier-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-fan-checklist/), [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/desk-light-checklist/), [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/zh-cn/2026/12/11/clip-light-checklist/)
+相关文章: [购买挂钟前确认 — 安装位置与显示的确认](/sns-affiliate-loop/2026/12/12/wall-clock-checklist/), [购买除湿机前确认 — 摆放位置与水箱处理](/sns-affiliate-loop/2026/12/11/dehumidifier-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/2026/12/11/desk-fan-checklist/), [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/), [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/2026/12/11/clip-light-checklist/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果要为多台设备集中充电，有时可以考虑导入充电站。在选择之前，确认要充电的设备和摆放位置很重要。线缆充电请参考[USB-C 充电器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-charger-checklist/)，放置式充电请参考[放置式充电导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-charger-checklist/)。本文章包含联盟广告（产品链接）。
+如果要为多台设备集中充电，有时可以考虑导入充电站。在选择之前，确认要充电的设备和摆放位置很重要。线缆充电请参考[USB-C 充电器导入前确认](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)，放置式充电请参考[放置式充电导入前确认](/sns-affiliate-loop/2026/12/11/wireless-charger-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

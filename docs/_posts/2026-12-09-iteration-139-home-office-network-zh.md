@@ -18,7 +18,7 @@ affiliate_advertiser: "とくとくBB光 mini"
 ## 线路选定的标准
 
 - **速度与稳定性**：确保视频会议和文件传输所需的速度，并重视连接的稳定性。
-- **运营商更换、线路转换**：当前线路不稳定时，考虑更换运营商或转换线路（[申请家庭光纤线路前确认的4个要点](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/)、居家办公的光纤线路转换与事务手续也请参照）。
+- **运营商更换、线路转换**：当前线路不稳定时，考虑更换运营商或转换线路（[申请家庭光纤线路前确认的4个要点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、居家办公的光纤线路转换与事务手续也请参照）。
 - **有线与无线的分开使用**：重要工作使用有线LAN，移动终端使用Wi-Fi，分开使用。
 
 ## Wi-Fi环境的整备
@@ -31,7 +31,7 @@ affiliate_advertiser: "とくとくBB光 mini"
 
 - **Wi-Fi密码**：设置强固的密码，并定期更换。
 - **访客网络**：为访客设备单独划分访客网络。
-- **固件更新**：将路由器的固件保持为最新版本，并做好漏洞对策（[居家办公的网络安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-116-home-office-network-security/)也请参照）。
+- **固件更新**：将路由器的固件保持为最新版本，并做好漏洞对策（[居家办公的网络安全](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/)也请参照）。
 
 ## 按症状排查
 

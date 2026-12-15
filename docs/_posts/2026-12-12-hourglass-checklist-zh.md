@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A0%82%E6%99%82%E8%A8%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-在决定专注一段多少分钟时，以沙漏砂子落完所需的时间为参考，就能用砂子的减少而不是数字来看剩余时间。沙漏既不用电池也不发声，翻转过来便可重复同样的时长，只要在桌上放一个，就能成为分段的信号。关于整理工作环境，可参考[居家办公的数字排毒](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-137-home-office-digital-detox/)；安排一天的时间，也可参考[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)。本文章包含联盟广告（产品链接）。
+在决定专注一段多少分钟时，以沙漏砂子落完所需的时间为参考，就能用砂子的减少而不是数字来看剩余时间。沙漏既不用电池也不发声，翻转过来便可重复同样的时长，只要在桌上放一个，就能成为分段的信号。关于整理工作环境，可参考[居家办公的数字排毒](/sns-affiliate-loop/2026/12/09/iteration-137-home-office-digital-detox/)；安排一天的时间，也可参考[居家办公的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

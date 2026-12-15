@@ -39,7 +39,7 @@ affiliate_advertiser: "PC WRAP"
 - **小分类收纳盒**：对回形针和线缆等细小物品进行分类。
 - **标签**：贴上能看清内容物的标签，可以减少寻找时间。
 
-不要先买收纳工具，而是量好要收纳物品的尺寸再挑选，这样不会增加多余物品。抽屉的整理在[抽屉整理的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/)中详细介绍，外围设备的整理在[外围设备的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)中详细介绍。
+不要先买收纳工具，而是量好要收纳物品的尺寸再挑选，这样不会增加多余物品。抽屉的整理在[抽屉整理的文章](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)中详细介绍，外围设备的整理在[外围设备的文章](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)中详细介绍。
 
 ## 维持整理状态
 
@@ -57,7 +57,7 @@ affiliate_advertiser: "PC WRAP"
 - 收纳工具应量好要收纳物品的尺寸后再挑选
 - 决定作业结束时的归位地点，每周检查一次
 
-相关文章: [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-091-home-office-chair/), [在家办公的打印成本管理 — 墨水的选择与确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/printer-ink-cost-management/), [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)
+相关文章: [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/), [在家办公的打印成本管理 — 墨水的选择与确认步骤](/sns-affiliate-loop/2026/12/11/printer-ink-cost-management/), [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)
 
 ## 参考资料
 

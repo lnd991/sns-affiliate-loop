@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GBTT3CVM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-集中放置夹子时，有时会考虑引入夹子盒。选择之前，先确认要放入的夹子范围和放置位置很重要。相关确认可参考[笔盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/)和[桌面托盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)。本文章包含联盟广告（产品链接）。
+集中放置夹子时，有时会考虑引入夹子盒。选择之前，先确认要放入的夹子范围和放置位置很重要。相关确认可参考[笔盒的导入前确认](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)和[桌面托盘购买前确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

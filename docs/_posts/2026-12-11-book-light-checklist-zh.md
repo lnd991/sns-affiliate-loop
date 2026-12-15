@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-考虑引入阅读灯时，在选择之前，确认安装位置和亮度调节非常重要。根据书籍的摆放位置，还可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。关于整个桌面的照明思路，还可参考居家办公的桌面照明。本文章包含联盟广告（产品链接）。
+考虑引入阅读灯时，在选择之前，确认安装位置和亮度调节非常重要。根据书籍的摆放位置，还可参考[书立导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。关于整个桌面的照明思路，还可参考居家办公的桌面照明。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

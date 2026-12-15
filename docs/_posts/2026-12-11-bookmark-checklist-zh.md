@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在需要分辨书本阅读位置时，有时会考虑引入书签。选择之前，先确认要夹入的书本范围和放置位置很重要。书写位置的准备可参考笔记本的导入前确认，把书立起来阅读的方法也可参考[读书架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
+在需要分辨书本阅读位置时，有时会考虑引入书签。选择之前，先确认要夹入的书本范围和放置位置很重要。书写位置的准备可参考笔记本的导入前确认，把书立起来阅读的方法也可参考[读书架的导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后夹进书里，确认能否分辨位置、能否放进放置位置
 - 若不易分辨，就重新审视要夹入的书本范围
 
-相关文章: [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/japanese-dictionary-checklist/)
+相关文章: [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/2026/12/11/japanese-dictionary-checklist/)
 
 ## 参考资料
 

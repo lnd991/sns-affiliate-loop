@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-量角器需要将中心对准要测量的角的顶点，而0度刻度与哪条边重合会影响读法。首先确定要测量的角度范围，把用半圆还是整圆、使用内圈还是外圈刻度写进图里，就不容易混淆。画直线的工具可参考[购买直尺前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)，绘制示意图的纸张可参考[购买方格纸前确认](/sns-affiliate-loop/zh-cn/2026/12/11/graph-paper-checklist/)。本文章包含联盟广告（产品链接）。
+量角器需要将中心对准要测量的角的顶点，而0度刻度与哪条边重合会影响读法。首先确定要测量的角度范围，把用半圆还是整圆、使用内圈还是外圈刻度写进图里，就不容易混淆。画直线的工具可参考[购买直尺前确认](/sns-affiliate-loop/2026/12/11/ruler-checklist/)，绘制示意图的纸张可参考[购买方格纸前确认](/sns-affiliate-loop/2026/12/11/graph-paper-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

@@ -17,7 +17,7 @@ affiliate_advertiser: "ココナラ"
 
 ## 确认外包的前提
 
-首先，明确委托工作的目的和成果物。关于主页的制作与改善，请参考副业建站前需要确认的事项；关于内容传播的策划，请参考[内容营销的推进方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-132-home-office-content-marketing/)。副业作为接单方的推进方法在副业入门方法中进行了说明。
+首先，明确委托工作的目的和成果物。关于主页的制作与改善，请参考副业建站前需要确认的事项；关于内容传播的策划，请参考[内容营销的推进方法](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)。副业作为接单方的推进方法在副业入门方法中进行了说明。
 
 ## 下单前需要整理的项目
 
@@ -46,7 +46,7 @@ affiliate_advertiser: "ココナラ"
 - 委托文中简洁地写明条件，确认标示内容与实际条件是否不一致
 - 进行过程中在各个节点确认，追加作业应先确认对费用和工期的影响再委托
 
-相关文章: [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/zh-cn/2026/12/11/business-new-year-card-printing/), [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/zh-cn/2026/12/10/iteration-142-affiliate-advertising-checklist/)
+相关文章: [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/), [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/)
 
 ## 参考资料
 

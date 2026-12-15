@@ -28,7 +28,7 @@ affiliate_advertiser: "名刺通販ドットコム"
 | 数量、交货期 | 是否为所需数量，以及从开始使用时期倒推的交货期 |
 | 入稿形式 | 是否确认了印刷公司指定的数据形式和入稿方法 |
 
-将域名和联系方式的表记与[副业网站域名注册](/sns-affiliate-loop/zh-cn/2026/12/11/domain-registration-checklist/)中处理的内容统一起来，可以实现信息的统一。
+将域名和联系方式的表记与[副业网站域名注册](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)中处理的内容统一起来，可以实现信息的统一。
 
 ## 入稿数据的确认
 

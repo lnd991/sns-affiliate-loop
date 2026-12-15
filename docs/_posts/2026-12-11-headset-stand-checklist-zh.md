@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-354.svg
 ---
 
-耳机一直放在桌上，线缆容易缠绕。有了支架就能挂着收纳，放置位置也能固定下来。耳机的选择方法可参考[居家办公的耳机选择](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-098-home-office-headset/)，线缆的整理可参考[理线盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-box-checklist/)。本中文版不包含日文版的联盟广告链接。
+耳机一直放在桌上，线缆容易缠绕。有了支架就能挂着收纳，放置位置也能固定下来。耳机的选择方法可参考[居家办公的耳机选择](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)，线缆的整理可参考[理线盒的导入前确认](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 

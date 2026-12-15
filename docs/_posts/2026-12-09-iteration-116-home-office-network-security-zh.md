@@ -36,7 +36,7 @@ affiliate_advertiser: "とくとくBB光 mini"
 
 ## 家庭网络的检视
 
-- **线路的检视**：根据业务量考虑增强线路（也可参考[申请家庭光纤线路前需要确认的4点](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/)），确保充足的带宽和稳定性。
+- **线路的检视**：根据业务量考虑增强线路（也可参考[申请家庭光纤线路前需要确认的4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)），确保充足的带宽和稳定性。
 - **移动环境**：活用移动设备和智能手机，提高网络环境的灵活性。
 - **定期检视**：定期检视网络构成和安全对策，以应对新的威胁。
 
@@ -46,9 +46,9 @@ affiliate_advertiser: "とくとくBB光 mini"
 - 分离访客网络并更新固件
 - 活用VPN，确保业务数据加密和远程访问
 - 通过定期备份和访问管理强化数据保护
-- 活用线路（也可参考[申请家庭光纤线路前需要确认的4点](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/)）和移动环境，维持安全的居家办公网络
+- 活用线路（也可参考[申请家庭光纤线路前需要确认的4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)）和移动环境，维持安全的居家办公网络
 
-相关文章: [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/zh-cn/2026/12/11/vpn-for-remote-work-checklist/), [居家办公的线路选择与Wi-Fi — 兼顾稳定与安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-139-home-office-network/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-076-home-office-fraud/)
+相关文章: [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/), [居家办公的线路选择与Wi-Fi — 兼顾稳定与安全](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/)
 
 ## 参考资料
 

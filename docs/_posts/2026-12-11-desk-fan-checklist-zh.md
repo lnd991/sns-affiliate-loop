@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DSL6VZML/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果在炎热时期在书桌前工作，可以考虑导入桌面风扇。在选择之前，确认摆放位置和风向非常重要。书桌周边的设备请参考桌面加湿器导入前确认，脚边的设备请参考[足温器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/foot-warmer-checklist/)。本文章包含联盟广告（产品链接）。
+如果在炎热时期在书桌前工作，可以考虑导入桌面风扇。在选择之前，确认摆放位置和风向非常重要。书桌周边的设备请参考桌面加湿器导入前确认，脚边的设备请参考[足温器导入前确认](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 画线之后，检查接缝处是否出现台阶
 - 出现台阶时，改变贴合位置重新画
 
-相关文章: [修正液购买前确认 — 涂抹方式与干燥方式](/sns-affiliate-loop/zh-cn/2026/12/11/correction-fluid-checklist/), [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/zh-cn/2026/12/11/flash-card-checklist/), [购买秒表前确认 — 计时单位与记录方式](/sns-affiliate-loop/zh-cn/2026/12/12/stopwatch-checklist/)
+相关文章: [修正液购买前确认 — 涂抹方式与干燥方式](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/), [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/2026/12/11/flash-card-checklist/), [购买秒表前确认 — 计时单位与记录方式](/sns-affiliate-loop/2026/12/12/stopwatch-checklist/)
 
 ## 参考资料
 

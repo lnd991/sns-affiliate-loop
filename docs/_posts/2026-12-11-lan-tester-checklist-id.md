@@ -38,7 +38,7 @@ Setelah dipasang, sambungkan ke kabel dan periksa apakah langkah pemeriksaan ber
 - Setelah dipasang, sambungkan ke kabel dan periksa apakah langkah pemeriksaan berjalan
 - Jika tidak bisa diperiksa, tinjau kembali cara menyambungkan
 
-Artikel terkait: [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/id/2026/12/12/ethernet-wall-port-checklist/), [Langkah memeriksa pengaturan DNS saat situs tidak terbuka atau lambat](/sns-affiliate-loop/id/2026/12/12/dns-settings-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai soket LAN dinding](/sns-affiliate-loop/2026/12/12/ethernet-wall-port-checklist/), [Langkah memeriksa pengaturan DNS saat situs tidak terbuka atau lambat](/sns-affiliate-loop/id/2026/12/12/dns-settings-checklist/)
 
 ## Referensi
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - **断路器跳闸时**：拔掉所有可能成为原因的设备的插头，重置一次，然后逐个连接设备，同时确认负载。
 - **插座有异味或变形**：立即拔掉设备插头，委托电气工事士进行检查。自行修理很危险。
 
-相关地，请参考居家工作的光纤线路更换与事务手续，以及[居家工作的线缆整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-085-home-office-cable-management/)。
+相关地，请参考居家工作的光纤线路更换与事务手续，以及[居家工作的线缆整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)。
 
 ## 总结
 

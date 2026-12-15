@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果不想绕线管理键盘线缆，可以考虑导入无线键盘。在选择之前，确认连接方式和放置位置很重要。键盘托盘的摆放调整请参考键盘托盘导入前确认，键盘保护请参考[键盘盖导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-cover-checklist/)。本文章包含联盟广告（产品链接）。
+如果不想绕线管理键盘线缆，可以考虑导入无线键盘。在选择之前，确认连接方式和放置位置很重要。键盘托盘的摆放调整请参考键盘托盘导入前确认，键盘保护请参考[键盘盖导入前确认](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认事项
 

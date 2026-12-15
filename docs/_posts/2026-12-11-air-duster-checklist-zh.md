@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-键盘的缝隙和通风口里堆积的灰尘，有时只靠擦拭很难清除。使用气吹时，先确定要吹的位置和喷嘴的方向，就不容易让灰尘飞散到周围。关于键盘的处理，也可以参考[键盘保护盖的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-cover-checklist/)，桌面周围的清洁可以参考显示器清洁剂的导入前确认。本文章包含联盟广告（产品链接）。
+键盘的缝隙和通风口里堆积的灰尘，有时只靠擦拭很难清除。使用气吹时，先确定要吹的位置和喷嘴的方向，就不容易让灰尘飞散到周围。关于键盘的处理，也可以参考[键盘保护盖的导入前确认](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)，桌面周围的清洁可以参考显示器清洁剂的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

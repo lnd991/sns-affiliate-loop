@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H5HWVP58/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在线会议或观看视频听声音时，耳机是否贴合耳朵，会改变长时间使用的舒适度。先确认佩戴的便利性和接口形状，会更容易选择。头戴式类型可参考[头戴耳机的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-checklist/)；把声音从桌面放出的方法，也可参考[PC音箱的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-speaker-checklist/)。本文章包含联盟广告（产品链接）。
+在线会议或观看视频听声音时，耳机是否贴合耳朵，会改变长时间使用的舒适度。先确认佩戴的便利性和接口形状，会更容易选择。头戴式类型可参考[头戴耳机的购买前确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/)；把声音从桌面放出的方法，也可参考[PC音箱的购买前确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

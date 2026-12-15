@@ -30,7 +30,7 @@ affiliate_advertiser: "MillenVPN"
 | 自动连接 | 连接Wi-Fi时，是否设置为自动启用VPN |
 | 通信速度 | 连接VPN时和断开时，会议或文件传输是否不受影响 |
 
-使用公共Wi-Fi时，请确认连接的接入点是否正确，并同时使用HTTPS通信。关于Wi-Fi本身的设置，也请参阅[设置家庭Wi-Fi安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
+使用公共Wi-Fi时，请确认连接的接入点是否正确，并同时使用HTTPS通信。关于Wi-Fi本身的设置，也请参阅[设置家庭Wi-Fi安全](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)。
 
 ## 故障时的排查
 
@@ -41,7 +41,7 @@ affiliate_advertiser: "MillenVPN"
 3. 更换线路（家庭线路和移动线路等），确认症状是否变化
 4. 在会议等重要工作时，优先保证连接稳定，必要时切换到有线连接或在家工作
 
-网络整体的对策请参阅居家办公的网络安全，最低限度的对策请参阅[居家办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)。
+网络整体的对策请参阅居家办公的网络安全，最低限度的对策请参阅[居家办公的信息安全对策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)。
 
 ## 总结
 
@@ -49,7 +49,7 @@ affiliate_advertiser: "MillenVPN"
 - 连接前确认连接目标、认证信息、自动连接设置和对通信速度的影响
 - 故障时按认证信息、断开时的通信、切换线路的顺序排查
 
-相关文章: [固定IP与专用VPN使用前确认 — 远程连接家庭网络](/sns-affiliate-loop/zh-cn/2026/12/11/fixed-ip-vpn-checklist/), [居家办公的光纤线路更换与事务手续 — 运营商变更清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-082-home-office-line-switch/)
+相关文章: [固定IP与专用VPN使用前确认 — 远程连接家庭网络](/sns-affiliate-loop/2026/12/11/fixed-ip-vpn-checklist/), [居家办公的光纤线路更换与事务手续 — 运营商变更清单](/sns-affiliate-loop/2026/12/09/iteration-082-home-office-line-switch/)
 
 ## 参考资料
 

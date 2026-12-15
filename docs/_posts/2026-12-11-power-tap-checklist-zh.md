@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在桌面周围使用电源接线板时，首先确认要插的设备和摆放位置，再进行选择很重要。事先整理要插的设备的种类和台数、摆放位置的余量，会更容易选择。整体配线思路请参考在家办公的电源与插座，另一处电源周边请参考[便携电源引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-power-checklist/)。本文章包含联盟广告（产品链接）。
+在桌面周围使用电源接线板时，首先确认要插的设备和摆放位置，再进行选择很重要。事先整理要插的设备的种类和台数、摆放位置的余量，会更容易选择。整体配线思路请参考在家办公的电源与插座，另一处电源周边请参考[便携电源引入前确认](/sns-affiliate-loop/2026/12/11/portable-power-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

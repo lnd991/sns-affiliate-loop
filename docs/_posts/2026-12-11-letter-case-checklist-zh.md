@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-276.svg
 ---
 
-想把邮件和信封集中放置时，有时会考虑引入信件收纳盒。挑选之前，先确认要放入的邮件范围和放置位置很重要。让文件立起来收纳可参考[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)，小物的放置处可参考[桌面托盘的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)。本中文版不包含日文版的联盟广告链接。
+想把邮件和信封集中放置时，有时会考虑引入信件收纳盒。挑选之前，先确认要放入的邮件范围和放置位置很重要。让文件立起来收纳可参考[文件架的导入前确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)，小物的放置处可参考[桌面托盘的导入前确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 

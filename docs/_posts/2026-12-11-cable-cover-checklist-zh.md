@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BHPB9XKX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-沿墙布设电缆，会让脚边更整洁，也更容易打扫。配线槽是否容易浮起，取决于要穿过的电缆根数与粘贴面材质是否匹配。捆扎电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)，桌下的整理可参考理线托盘的导入前确认。本文章包含联盟广告（产品链接）。
+沿墙布设电缆，会让脚边更整洁，也更容易打扫。配线槽是否容易浮起，取决于要穿过的电缆根数与粘贴面材质是否匹配。捆扎电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)，桌下的整理可参考理线托盘的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 粘贴后确认是否浮起、盖子是否能合上
 - 如果浮起，就擦拭粘贴面后再贴一次
 
-相关文章: [理线槽的导入前确认 — 安装方式与穿过的电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tray-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cellophane-tape-checklist/)
+相关文章: [理线槽的导入前确认 — 安装方式与穿过的电缆的确认](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/), [理线夹的导入前确认 — 粘贴面与穿过电缆的确认](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cellophane-tape-checklist/)
 
 ## 参考资料
 

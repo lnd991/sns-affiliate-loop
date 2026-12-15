@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
 ---
 
-包礼物或文件时，有牛皮纸就能轻松包好。先确定包裹物的大小与纸张厚度是否相配，就不容易起皱。包裹用的信封可参考[信封的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/envelope-checklist/)，包好之后的保管可参考[文件盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-box-checklist/)。本中文版不包含日文版的联盟广告链接。
+包礼物或文件时，有牛皮纸就能轻松包好。先确定包裹物的大小与纸张厚度是否相配，就不容易起皱。包裹用的信封可参考[信封的导入前确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/)，包好之后的保管可参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 

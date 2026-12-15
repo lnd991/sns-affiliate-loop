@@ -38,7 +38,7 @@ affiliate_advertiser: "PC WRAP"
 - 将台灯的光调整到不会直接反射到屏幕上的角度
 - 房间不要过暗，减小与屏幕的明暗差
 
-照明的思路请参考[桌面照明的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-089-home-office-lighting/)，姿势和屏幕高度请参考[桌面高度与姿势](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-106-home-office-posture/)。
+照明的思路请参考[桌面照明的文章](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)，姿势和屏幕高度请参考[桌面高度与姿势](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)。
 
 ## 需要注意的事项
 
@@ -51,7 +51,7 @@ affiliate_advertiser: "PC WRAP"
 - 调整与屏幕的距离和高度，以及与照明的明暗差
 - 如果疼痛或发花持续，请咨询医疗机构
 
-相关文章: [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-097-home-office-privacy-filter/)
+相关文章: [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/2026/12/09/iteration-097-home-office-privacy-filter/)
 
 ## 参考资料
 

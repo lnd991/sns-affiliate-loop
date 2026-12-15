@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在考虑购买外置DVD光驱时，事先确认要读取的光盘类型和连接方式很重要。关于连接方面的准备，可参考[USB闪存盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-memory-checklist/)；关于读取方面的整理，可参考[SD卡读卡器购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sd-card-reader-checklist/)。本文章包含联盟广告（产品链接）。
+在考虑购买外置DVD光驱时，事先确认要读取的光盘类型和连接方式很重要。关于连接方面的准备，可参考[USB闪存盘购买前确认](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/)；关于读取方面的整理，可参考[SD卡读卡器购买前确认](/sns-affiliate-loop/2026/12/11/sd-card-reader-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

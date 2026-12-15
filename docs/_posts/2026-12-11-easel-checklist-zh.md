@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-想立起资料来展示时，有画架就不必用手拿着。放置物品的大小和设置场所的宽度是否匹配，是选择的关键。关于立起阅读的方法，可参考[书立的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)；关于展示的巧思，也可参考名牌架的购买前确认。本文章包含联盟广告（产品链接）。
+想立起资料来展示时，有画架就不必用手拿着。放置物品的大小和设置场所的宽度是否匹配，是选择的关键。关于立起阅读的方法，可参考[书立的购买前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)；关于展示的巧思，也可参考名牌架的购买前确认。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

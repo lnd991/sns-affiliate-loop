@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-要把文件立起来收纳在桌旁时，有时会考虑引入文件盒。选择之前，先确认要竖放的文件范围和盒子的深度很重要。分类文件的方法可参考透明文件夹的导入前确认，竖着阅读文件的方法可参考[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
+要把文件立起来收纳在桌旁时，有时会考虑引入文件盒。选择之前，先确认要竖放的文件范围和盒子的深度很重要。分类文件的方法可参考透明文件夹的导入前确认，竖着阅读文件的方法可参考[文件架的导入前确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后把文件立起来，确认是否能不倒而收纳、是否容易取出
 - 若容易倒下，就调整放入的文件数量
 
-相关文章: [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/box-file-checklist/), [扁平文件夹的导入前确认 — 装订的文件与装订件的确认](/sns-affiliate-loop/zh-cn/2026/12/11/flat-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/hole-punch-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/zh-cn/2026/12/11/document-tray-checklist/)
+相关文章: [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/box-file-checklist/), [扁平文件夹的导入前确认 — 装订的文件与装订件的确认](/sns-affiliate-loop/2026/12/11/flat-file-checklist/), [打孔机的导入前确认 — 孔的位置与纸屑处理的确认](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/)
 
 ## 参考资料
 

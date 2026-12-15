@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在桌面上将文件竖立整理时，可以考虑导入文件架。在选择之前，确认要放置文件的大小和摆放位置很重要。桌面周围的整理请参考在宅工作的桌面整理，竖立阅读的设备请参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
+在桌面上将文件竖立整理时，可以考虑导入文件架。在选择之前，确认要放置文件的大小和摆放位置很重要。桌面周围的整理请参考在宅工作的桌面整理，竖立阅读的设备请参考[书立导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认事项
 

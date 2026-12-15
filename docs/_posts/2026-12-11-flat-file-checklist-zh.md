@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果要按较厚的文件束保管文件，先查看扁平文件夹的装订件与封面硬度，会更容易选择。扁平的装订件是在文件叠放的状态下夹住的，因此请先确定装订的文件厚度与范围，再寻找合适的产品。相关的确认事项也整理在[活页夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)与[透明资料册的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-book-checklist/)中。本文章包含联盟广告（产品链接）。
+如果要按较厚的文件束保管文件，先查看扁平文件夹的装订件与封面硬度，会更容易选择。扁平的装订件是在文件叠放的状态下夹住的，因此请先确定装订的文件厚度与范围，再寻找合适的产品。相关的确认事项也整理在[活页夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)与[透明资料册的导入前确认](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)中。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

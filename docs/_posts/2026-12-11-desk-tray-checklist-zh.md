@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果要将小物件集中放在桌面上，可以考虑购买桌面托盘。在选择之前，确认摆放物品的范围和摆放位置很重要。关于桌面上的布局，请参考居家办公的桌面整理；关于书写用具的收纳，请参考[笔筒购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)。本文章包含联盟广告（产品链接）。
+如果要将小物件集中放在桌面上，可以考虑购买桌面托盘。在选择之前，确认摆放物品的范围和摆放位置很重要。关于桌面上的布局，请参考居家办公的桌面整理；关于书写用具的收纳，请参考[笔筒购买前确认](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

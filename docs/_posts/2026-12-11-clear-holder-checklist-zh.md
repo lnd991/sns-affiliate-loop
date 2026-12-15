@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-想直接携带分发的资料时，有了透明资料夹，文件就不容易散开。由于要把多张文件汇总在一起，厚度和有无扣件会影响使用是否方便。将文件逐张分开的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)，不占空间携带文件的方法可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
+想直接携带分发的资料时，有了透明资料夹，文件就不容易散开。由于要把多张文件汇总在一起，厚度和有无扣件会影响使用是否方便。将文件逐张分开的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)，不占空间携带文件的方法可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

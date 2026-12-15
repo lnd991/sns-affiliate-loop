@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您要在桌面上放着饮料，可能会考虑导入暖杯器。在选择之前，请确认放置位置和电源的接取方式。关于桌面周边的设备，请参考[桌面加湿器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)，关于桌面上的摆放，请参考居家办公的桌面整理。本文章包含联盟广告（产品链接）。
+如果您要在桌面上放着饮料，可能会考虑导入暖杯器。在选择之前，请确认放置位置和电源的接取方式。关于桌面周边的设备，请参考[桌面加湿器的导入前确认](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)，关于桌面上的摆放，请参考居家办公的桌面整理。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

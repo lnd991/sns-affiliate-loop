@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H13VQPKC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在抽屉里分隔小物件时，可能会考虑引入抽屉收纳。选择之前，先确认放入的小物件范围与放置位置很重要。关于放置小物件的方法，请参考[桌面托盘的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)；关于书写工具的收纳，也请参考[笔盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/)。本文章包含联盟广告（产品链接）。
+在抽屉里分隔小物件时，可能会考虑引入抽屉收纳。选择之前，先确认放入的小物件范围与放置位置很重要。关于放置小物件的方法，请参考[桌面托盘的导入前确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)；关于书写工具的收纳，也请参考[笔盒的导入前确认](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后放入小物件，确认是否容易取出、能否放入抽屉
 - 如果难以取出，重新考虑放入的小物件范围
 
-相关文章: [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/letter-case-checklist/)
+相关文章: [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/2026/12/11/letter-case-checklist/)
 
 ## 参考资料
 

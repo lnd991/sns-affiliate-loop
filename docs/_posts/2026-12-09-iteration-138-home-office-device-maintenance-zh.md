@@ -29,7 +29,7 @@ affiliate_advertiser: "PC WRAP"
 
 ## 与外围设备的配合
 
-- **显示器和外围设备**：整理显示器支架、键盘、鼠标等直接关系到作业效率的外围设备（参见[远程办公的显示器支架与桌面周围人机工学](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)、[外围设备的整理与 USB 集线器的选购方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)）。
+- **显示器和外围设备**：整理显示器支架、键盘、鼠标等直接关系到作业效率的外围设备（参见[远程办公的显示器支架与桌面周围人机工学](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)、[外围设备的整理与 USB 集线器的选购方法](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)）。
 - **线缆管理**：整理线缆，注意不要误拔或损伤线缆（参见“远程办公的线缆整理”）。
 - **电源管理**：关闭不必要的设备电源等，彻底进行电源管理。
 
@@ -40,7 +40,7 @@ affiliate_advertiser: "PC WRAP"
 - 通过外围设备和线缆管理提高作业效率
 - 通过备份和电源管理降低风险
 
-相关文章: [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-100-home-office-pc-maintenance/)
+相关文章: [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/)
 
 ## 参考资料
 

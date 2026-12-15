@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在网络会议或通话中使用时，可能会考虑引入PC麦克风。在选购之前，确认摆放位置和连接方法非常重要。关于试音方法，请参考网络会议音频检查，关于一同使用的设备，请参考[购买耳机前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-checklist/)。本文章包含联盟广告（产品链接）。
+在网络会议或通话中使用时，可能会考虑引入PC麦克风。在选购之前，确认摆放位置和连接方法非常重要。关于试音方法，请参考网络会议音频检查，关于一同使用的设备，请参考[购买耳机前的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认摆放位置和连接方法是否符合步骤
 - 如果线缆妨碍使用，请调整配线位置
 
-相关文章: [麦克风支架导入前的确认 — 安装位置与兼容麦克风的指引确认](/sns-affiliate-loop/zh-cn/2026/12/11/microphone-arm-checklist/), [引入图形平板前的确认 — 确认兼容设备与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/graphics-tablet-checklist/), [将二手PC用于工作之前 — 确认Windows 11的要求与支持期限](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-066-used-pc-windows11/)
+相关文章: [麦克风支架导入前的确认 — 安装位置与兼容麦克风的指引确认](/sns-affiliate-loop/2026/12/11/microphone-arm-checklist/), [引入图形平板前的确认 — 确认兼容设备与连接方式](/sns-affiliate-loop/2026/12/11/graphics-tablet-checklist/), [将二手PC用于工作之前 — 确认Windows 11的要求与支持期限](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)
 
 ## 参考资料
 

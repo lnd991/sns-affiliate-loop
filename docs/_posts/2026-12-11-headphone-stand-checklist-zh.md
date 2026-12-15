@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在书桌上使用耳机时，可能会考虑导入耳机支架。在选择之前，确认摆放位置和尺寸很重要。关于耳机的处理，请参考居家办公耳机选择；关于桌面周围的设备，请参考[PC 音箱导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-speaker-checklist/)。本文章包含联盟广告（产品链接）。
+在书桌上使用耳机时，可能会考虑导入耳机支架。在选择之前，确认摆放位置和尺寸很重要。关于耳机的处理，请参考居家办公耳机选择；关于桌面周围的设备，请参考[PC 音箱导入前确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认能否放在摆放位置上，以及线缆是否会妨碍工作
 - 如果尺寸不合适，请重新考虑摆放位置
 
-相关文章: [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headset-stand-checklist/)
+相关文章: [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/)
 
 ## 参考资料
 

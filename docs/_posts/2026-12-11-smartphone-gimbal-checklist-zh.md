@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果在拍摄或直播中使用智能手机，可能会考虑引入智能手机云台。在选择之前，确认要安装的智能手机的大小和连接方式很重要。固定拍摄的方法请参考[智能手机三脚架引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-tripod-checklist/)，使用电脑的拍摄环境请参考在家办公的网络摄像头。本文章包含联盟广告（产品链接）。
+如果在拍摄或直播中使用智能手机，可能会考虑引入智能手机云台。在选择之前，确认要安装的智能手机的大小和连接方式很重要。固定拍摄的方法请参考[智能手机三脚架引入前确认](/sns-affiliate-loop/2026/12/11/smartphone-tripod-checklist/)，使用电脑的拍摄环境请参考在家办公的网络摄像头。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认项目
 

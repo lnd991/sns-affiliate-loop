@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-书写细小的文字或图形时，有时会考虑导入自动铅笔。选择之前，确认对应笔芯的粗细和按动出芯量非常重要。普通铅笔可参考[铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/)，书写场所的准备可参考笔记本的导入前确认。本文章包含联盟广告（产品链接）。
+书写细小的文字或图形时，有时会考虑导入自动铅笔。选择之前，确认对应笔芯的粗细和按动出芯量非常重要。普通铅笔可参考[铅笔的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-checklist/)，书写场所的准备可参考笔记本的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

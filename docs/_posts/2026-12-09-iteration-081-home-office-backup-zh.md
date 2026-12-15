@@ -38,7 +38,7 @@ affiliate_advertiser: "PC WRAP"
 3. **从文件历史记录恢复**
    - 从“设置”→“更新和安全”→“备份”→“文件历史记录”中点击“还原个人文件”，从保存位置选择所需文件进行还原。
 
-另请参考[居家办公电脑的更新与维护](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/)和[桌面抽屉整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/)。
+另请参考[居家办公电脑的更新与维护](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)和[桌面抽屉整理](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)。
 
 ## 总结
 

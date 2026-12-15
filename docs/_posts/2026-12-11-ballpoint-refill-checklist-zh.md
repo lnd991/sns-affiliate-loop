@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-持续书写导致墨水变淡时，有不变换笔身、只更换笔芯的方法。替芯能否顺利装入，取决于笔芯型号与笔身是否匹配、笔芯长度是否合适。笔身的选择方法可参考[圆珠笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/)，墨水补充可参考钢笔墨水的导入前确认。本文章包含联盟广告（产品链接）。
+持续书写导致墨水变淡时，有不变换笔身、只更换笔芯的方法。替芯能否顺利装入，取决于笔芯型号与笔身是否匹配、笔芯长度是否合适。笔身的选择方法可参考[圆珠笔的导入前确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)，墨水补充可参考钢笔墨水的导入前确认。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

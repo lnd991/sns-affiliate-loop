@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果要导入安装在显示器上方的灯条，确认安装位置和亮度调节是很重要的。安装之前，请确认与显示器的组合以及电源接法。关于照明整体的布置，请参考在宅工作的照明；关于脚边环境，请参考[脚踏板使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)。本文章包含联盟广告（产品链接）。
+如果要导入安装在显示器上方的灯条，确认安装位置和亮度调节是很重要的。安装之前，请确认与显示器的组合以及电源接法。关于照明整体的布置，请参考在宅工作的照明；关于脚边环境，请参考[脚踏板使用前确认](/sns-affiliate-loop/2026/12/11/footrest-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

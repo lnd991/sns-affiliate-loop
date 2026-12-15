@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-把便条或日程表贴在墙上展示，能增加看到的次数。软木板会因所固定物品的重量与图钉种类是否匹配，而影响使用感受。图钉的选择，可参考图钉的导入前确认；便条的巧用，可参考[便利贴的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)。本文章包含联盟广告（产品链接）。
+把便条或日程表贴在墙上展示，能增加看到的次数。软木板会因所固定物品的重量与图钉种类是否匹配，而影响使用感受。图钉的选择，可参考图钉的导入前确认；便条的巧用，可参考[便利贴的导入前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后放置几天，查看固定的物品是否会掉落
 - 掉落时，把图钉扎深一些，或改变粘贴的位置
 
-相关文章: [标签打印机引入前确认 — 待打印物品与胶带确认](/sns-affiliate-loop/zh-cn/2026/12/11/label-printer-checklist/)
+相关文章: [标签打印机引入前确认 — 待打印物品与胶带确认](/sns-affiliate-loop/2026/12/11/label-printer-checklist/)
 
 ## 参考资料
 

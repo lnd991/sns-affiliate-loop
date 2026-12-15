@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果要用薄膜包裹文件，有时可以考虑导入塑封机。在选择之前，确认要塑封的文件范围和摆放位置很重要。文件的保管请参考[文件收纳盒导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)，工作名片的准备请参考工作名片订购流程。本文章包含联盟广告（产品链接）。
+如果要用薄膜包裹文件，有时可以考虑导入塑封机。在选择之前，确认要塑封的文件范围和摆放位置很重要。文件的保管请参考[文件收纳盒导入前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)，工作名片的准备请参考工作名片订购流程。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请塑封文件，确认步骤是否能顺利进行，以及是否能放入摆放位置
 - 如果步骤不清楚，请重新确认使用方法
 
-相关文章: [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/printer-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/envelope-checklist/)
+相关文章: [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/2026/12/11/printer-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/)
 
 ## 参考资料
 

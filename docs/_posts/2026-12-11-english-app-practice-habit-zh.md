@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D9HNXU+4FL0+BWVTE"
 affiliate_advertiser: "LanCul"
 ---
 
-英语会话应用可以在工作间隙用短时间进行口语练习。为了坚持下去，预先确定练习时间段和复习方法非常重要。关于授课型学习，请参考在线英语会话的持续方法，关于听力学习，请参考[通过有声书学习的方法](/sns-affiliate-loop/zh-cn/2026/12/11/audiobook-learning-habit/)。本文章包含联盟广告（产品链接）。
+英语会话应用可以在工作间隙用短时间进行口语练习。为了坚持下去，预先确定练习时间段和复习方法非常重要。关于授课型学习，请参考在线英语会话的持续方法，关于听力学习，请参考[通过有声书学习的方法](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/)。本文章包含联盟广告（产品链接）。
 
 ## 开始前的确认项目
 

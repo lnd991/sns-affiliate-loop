@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-选择信封时，先确认要寄的文书能否好好装入，封口之后就不必重新装。写出想装入的文书种类和张数，决定是不折叠装入还是折叠装入，再与信封的尺寸对照。关于整理文书的方法，也可参考[透明文件夹的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)；关于把文书立起来保管的方法，也可参考[文件盒的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
+选择信封时，先确认要寄的文书能否好好装入，封口之后就不必重新装。写出想装入的文书种类和张数，决定是不折叠装入还是折叠装入，再与信封的尺寸对照。关于整理文书的方法，也可参考[透明文件夹的使用前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)；关于把文书立起来保管的方法，也可参考[文件盒的使用前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 封口之前，查看文书是否折了、封口余量是否足够
 - 带窗口的，确认收件人的位置；写错时，下一份先定好位置再写
 
-相关文章: [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/zh-cn/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/zh-cn/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/zh-cn/2026/12/11/expense-sheet-checklist/)
+相关文章: [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)
 
 ## 参考资料
 

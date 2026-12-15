@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-395.svg
 ---
 
-挑选笔记本电脑时，先写下要用它做什么、要带到哪里，就更容易锁定必要条件。使用用途会改变屏幕尺寸和端子种类，携带的频率会改变重量和充电方式的优先顺序。桌面上的布置可参考[笔记本电脑支架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)，长时间使用时的摆放方式可参考[散热垫的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-cooling-pad-checklist/)。本中文版不包含日文版的联盟广告链接。
+挑选笔记本电脑时，先写下要用它做什么、要带到哪里，就更容易锁定必要条件。使用用途会改变屏幕尺寸和端子种类，携带的频率会改变重量和充电方式的优先顺序。桌面上的布置可参考[笔记本电脑支架的导入前确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)，长时间使用时的摆放方式可参考[散热垫的导入前确认](/sns-affiliate-loop/2026/12/11/laptop-cooling-pad-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 
@@ -35,7 +35,7 @@ image: /assets/img/post-395.svg
 - 导入后称一下机身的重量，把使用的设备连接到端子，确认是否缺少转换
 - 充电器按携带的天数来准备
 
-相关文章: [笔记本电脑包的导入前确认 — 收纳尺寸与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-bag-checklist/)
+相关文章: [笔记本电脑包的导入前确认 — 收纳尺寸与携带方式的确认](/sns-affiliate-loop/2026/12/11/laptop-bag-checklist/)
 
 ## 参考资料
 

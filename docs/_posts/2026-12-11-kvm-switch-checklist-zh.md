@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认显示情况和操作情况
 - 若未显示，请调整连接顺序和操作位置
 
-相关文章: [引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-splitter-checklist/), [引入UPS前确认事项 — 连接的设备与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/ups-checklist/)
+相关文章: [引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认](/sns-affiliate-loop/2026/12/11/hdmi-splitter-checklist/), [引入UPS前确认事项 — 连接的设备与放置位置](/sns-affiliate-loop/2026/12/11/ups-checklist/)
 
 ## 参考资料
 

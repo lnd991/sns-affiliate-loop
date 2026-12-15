@@ -23,8 +23,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 ## 居家作业中的动力维持
 
-- **定期复盘**：定期进行复盘，实感成长（[居家办公的自我管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-130-home-office-self-management/)也请参考）。
-- **与伙伴的联系**：通过在线社区或与伙伴联系，减轻孤独感（[远程团队的协作](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-131-home-office-collaboration/)也请参考）。
+- **定期复盘**：定期进行复盘，实感成长（[居家办公的自我管理](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/)也请参考）。
+- **与伙伴的联系**：通过在线社区或与伙伴联系，减轻孤独感（[远程团队的协作](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)也请参考）。
 - **学习与成长**：学习新技能，实感成长（居家办公与副业的学习习惯也请参考）。
 
 ## 居家环境与动力维持

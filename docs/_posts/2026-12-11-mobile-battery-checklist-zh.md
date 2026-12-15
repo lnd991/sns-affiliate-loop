@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-外出时使用智能手机或平板电脑时，可能会考虑引入移动电源。选择之前，确认容量的查看方法和充电端子、便携性很重要。连接环境的确认请参考[USB-C 集线器引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)，摆放方式的复核请参考[智能手机支架引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/)。本文章包含联盟广告（产品链接）。
+外出时使用智能手机或平板电脑时，可能会考虑引入移动电源。选择之前，确认容量的查看方法和充电端子、便携性很重要。连接环境的确认请参考[USB-C 集线器引入前确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)，摆放方式的复核请参考[智能手机支架引入前确认](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前的确认事项
 
