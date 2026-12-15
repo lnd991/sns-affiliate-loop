@@ -37,7 +37,7 @@ CONFIG_DIR = Path.home() / ".config" / "social-upload"
 CLIENT_FILE = CONFIG_DIR / "instagram_client.json"
 TOKEN_FILE = CONFIG_DIR / "instagram_token.json"
 GRAPH = "https://graph.facebook.com/v21.0"
-SCOPES = "instagram_basic,instagram_content_publish,pages_show_list,pages_read_engagement"
+SCOPES = "business_management,instagram_basic,instagram_content_publish,pages_show_list,pages_read_engagement"
 
 
 def load_json(path: Path) -> dict:
@@ -51,16 +51,40 @@ def save_json(path: Path, data: dict) -> None:
     path.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
 
+def _check(r, path: str) -> dict:
+    # Never raise_for_status(): its message embeds the request URL, which
+    # contains the access_token query parameter.
+    if not r.ok:
+        raise SystemExit(f"Graph {path} failed status={r.status_code} body={r.text[:1000]}")
+    return r.json()
+
+
 def graph_get(path: str, token: str, params: dict | None = None) -> dict:
     r = requests.get(f"{GRAPH}/{path}", params={"access_token": token, **(params or {})}, timeout=60)
-    r.raise_for_status()
-    return r.json()
+    return _check(r, path)
 
 
 def graph_post(path: str, token: str, data: dict) -> dict:
     r = requests.post(f"{GRAPH}/{path}", data={"access_token": token, **data}, timeout=120)
-    r.raise_for_status()
-    return r.json()
+    return _check(r, path)
+
+
+def get_page_token() -> str:
+    """Facebook Page access token for the linked Page.
+
+    The Instagram API with Facebook Login expects a Page access token
+    (docs: Content Publishing, token table). The long-lived *user* token
+    from OAuth is exchanged here per run via the page's access_token
+    field; /me/accounts no longer lists the Page after it was moved
+    under a business portfolio, but the direct field query works.
+    """
+    client = load_json(CLIENT_FILE)
+    user_token = get_token()
+    page = graph_get(client["page_id"], user_token, {"fields": "access_token"})
+    token = page.get("access_token")
+    if not token:
+        raise SystemExit("Could not obtain Page access token (page_id/access mismatch?)")
+    return token
 
 
 def auth_url(client: dict) -> str:
@@ -138,6 +162,9 @@ def upload_reel(file: Path, caption: str, dry_run: bool) -> None:
         return
     client = load_json(CLIENT_FILE)
     ig_id = client["ig_user_id"]
+    # Meta's sample app uses the (long-lived) user token for container
+    # creation, rupload and publishing; the Page token obtained via
+    # get_page_token() is kept only as a diagnostic fallback.
     token = get_token()
 
     container = graph_post(
@@ -151,21 +178,26 @@ def upload_reel(file: Path, caption: str, dry_run: bool) -> None:
         },
     )
     creation_id = container["id"]
-    print(f"container={creation_id}")
+    # The container response carries the exact rupload URI to use
+    # (its API version may differ from GRAPH's; do not hand-build it).
+    upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v21.0/{creation_id}"
+    print(f"container={creation_id} upload_uri={upload_uri.split('?')[0]}")
 
     size = file.stat().st_size
     with open(file, "rb") as f:
         data = f.read()
     r = requests.post(
-        f"https://rupload.facebook.com/ig-api-upload/{creation_id}",
+        upload_uri,
         headers={
             "Authorization": f"OAuth {token}",
-            "Offset": "0",
+            "offset": "0",
             "file_size": str(size),
         },
         data=data,
         timeout=1800,
     )
+    if not r.ok:
+        print(f"upload failed status={r.status_code} body={r.text[:2000]}")
     r.raise_for_status()
     print(f"upload response: {r.json()}")
 
