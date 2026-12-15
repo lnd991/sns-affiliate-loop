@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg52239" x1="0" y1="0" x2="1200" y2="675">
+      <stop stop-color="#1e1b4b"/><stop offset="0.5" stop-color="#312e81"/><stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="ac52239" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+    <radialGradient id="gl52239" cx="50%" cy="50%" r="50%"><stop stop-color="#a855f7" stop-opacity="0.22"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg52239)"/>
+  <circle cx="790" cy="456" r="300" fill="url(#gl52239)"/>
+  <g fill="none" stroke="url(#ac52239)" stroke-linecap="round">
+    <path d="M720 456 A70 70 0 0 1 790 386" stroke-width="3.0" opacity="0.55"/>
+    <path d="M688 456 A102 102 0 0 1 790 354" stroke-width="2.8" opacity="0.51"/>
+    <path d="M656 456 A134 134 0 0 1 790 322" stroke-width="2.6" opacity="0.46"/>
+    <path d="M624 456 A166 166 0 0 1 790 290" stroke-width="2.5" opacity="0.42"/>
+    <path d="M592 456 A198 198 0 0 1 790 258" stroke-width="2.3" opacity="0.37"/>
+    <path d="M560 456 A230 230 0 0 1 790 226" stroke-width="2.1" opacity="0.33"/>
+    <path d="M528 456 A262 262 0 0 1 790 194" stroke-width="1.9" opacity="0.28"/>
+    <path d="M496 456 A294 294 0 0 1 790 162" stroke-width="1.7" opacity="0.24"/>
+    <path d="M464 456 A326 326 0 0 1 790 130" stroke-width="1.6" opacity="0.19"/>
+  </g>
+  <g fill="url(#ac52239)">
+    <circle cx="790" cy="456" r="8" opacity="1.0"/>
+    <circle cx="790" cy="456" r="5" opacity="0.7"/>
+    <circle cx="790" cy="456" r="4" opacity="0.6"/>
+    <circle cx="790" cy="456" r="3" opacity="0.4"/>
+  </g>
+  <g stroke="#fff" stroke-width="1" opacity="0.15">
+    <line x1="790" y1="456" x2="560" y2="456"/>
+    <line x1="790" y1="456" x2="790" y2="226"/>
+  </g>
+  <text x="72" y="640" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="900" fill="#fff" opacity="0.08">239</text>
+  <text x="72" y="80" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#c084fc" opacity="0.8" letter-spacing="0.4em">BUSINESS</text>
+</svg>
