@@ -37,6 +37,8 @@ Tempelkan lembar pada materi belajar Anda dan lihat apakah huruf yang ingin dise
 
 Bacaan terkait: pemeriksaan saat mencari materi belajar gratis — melihat cakupan «gratis» dan ketentuan penggunaannya.
 
+Artikel terkait: [Pemeriksaan sebelum memakai kertas jiplak — cakupan yang dijiplak dan ukuran kertas](/sns-affiliate-loop/id/2026/12/11/tracing-paper-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Representasi yang Adil»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

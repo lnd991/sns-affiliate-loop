@@ -35,6 +35,8 @@ Setelah dipasang, periksa pemasangan di lokasi penempatan dan kerja perangkat ya
 - Setelah dipasang, periksa pemasangan di lokasi penempatan dan kerja perangkat yang terhubung
 - Jika mengganggu, sesuaikan jalur kabelnya
 
+Artikel terkait: [Pemeriksaan sebelum membeli kamera pengawas — tempat pemasangan dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/security-camera-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

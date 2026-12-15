@@ -35,6 +35,8 @@ Setelah selesai menulis, baca ulang apakah kesimpulan dan dasar saling bersesuai
 - Sebelum menyerahkan, baca ulang kesimpulan dan dasar, serta angka pada teks dan tabel
 - Jika laporannya panjang, tambahkan ringkasan di awal
 
+Artikel terkait: [Periksa sebelum membuat dokumen ringi (ringisho) — pemegang keputusan dan lampiran](/sns-affiliate-loop/id/2026/12/11/ringi-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang «Undang-Undang tentang Representasi yang Adil»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

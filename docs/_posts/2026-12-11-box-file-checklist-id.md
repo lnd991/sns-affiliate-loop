@@ -35,6 +35,8 @@ Setelah dirakit, periksa apakah bagian bawah tidak melayang dan apakah sisi samp
 - Setelah membeli, periksa apakah bagian bawah tidak melayang dan sisi samping tidak terlalu menggembung
 - Jika menggembung, kurangi jumlah dokumen atau tambah kotak dan pisahkan
 
+Artikel terkait: [Pemeriksaan sebelum membeli file pipa — buka-tutup pipa dan tempat penyimpanan](/sns-affiliate-loop/id/2026/12/11/pipe-file-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

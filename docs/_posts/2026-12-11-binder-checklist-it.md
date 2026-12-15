@@ -38,6 +38,8 @@ Una volta introdotto, rilega i documenti e verifica che il raccoglitore si apra 
 - Dopo l'acquisto rilegare i documenti e controllare che si apra e chiuda e che entri nel luogo di conservazione
 - Se non entra, rivedere l'intervallo dei documenti da rilegare
 
+Articoli simili: [Controlli prima di introdurre un raccoglitore ad anelli — diametro degli anelli e foratura](/sns-affiliate-loop/it/2026/12/11/ring-file-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

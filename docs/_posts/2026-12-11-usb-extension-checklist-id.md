@@ -35,6 +35,8 @@ Setelah dihubungkan, periksa apakah perangkat dikenali dan apakah mencabut-memas
 - Setelah dihubungkan, periksa apakah perangkat dikenali dan apakah mencabut-memasang tidak terlalu keras
 - Jika tidak dikenali, pastikan bentuk terminalnya sesuai
 
+Artikel terkait: [Pemeriksaan sebelum memakai kabel VGA — penguncian terminal dan panjangnya](/sns-affiliate-loop/id/2026/12/11/vga-cable-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

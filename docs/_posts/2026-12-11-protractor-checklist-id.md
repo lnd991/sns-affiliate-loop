@@ -35,6 +35,8 @@ Setelah membeli, pertama tempelkan pada sudut yang nilainya diketahui seperti su
 - Setelah membeli, tempelkan pada sudut yang nilainya diketahui dan lihat apakah pembacaan dengan skala dalam atau luar yang sesuai
 - Pastikan perubahan pembacaan saat bergeser dari pusat dan goresan atau kekeruhan badan sebelum terus digunakan
 
+Artikel terkait: [Manajemen referensi saat menulis laporan — langkah mengumpulkan sumber, mengutip, dan memeriksa sebelum menyerahkan](/sns-affiliate-loop/id/2026/12/12/citation-manager/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

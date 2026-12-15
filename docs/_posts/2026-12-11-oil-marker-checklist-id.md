@@ -35,6 +35,8 @@ Setelah memakainya, coba memberi tanda dan pastikan apakah nyaman dipakai di tem
 - Setelah memakai, coba memberi tanda dan pastikan apakah nyaman dipakai di tempat penyimpanannya
 - Jika sulit memberi tanda, tinjau kembali rentang benda yang ditandai atau cara pakainya
 
+Artikel terkait: [Pemeriksaan sebelum memakai penanda halaman — halaman yang disisipi dan penyimpanannya](/sns-affiliate-loop/id/2026/12/11/page-marker-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

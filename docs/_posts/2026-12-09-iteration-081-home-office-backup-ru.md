@@ -47,6 +47,8 @@ affiliate_advertiser: "PC WRAP"
 - Диск восстановления при загрузке создайте заранее
 - Настройте регулярную проверку и график создания
 
+Похожие статьи: [Чек-лист учебного восстановления из резервной копии](/sns-affiliate-loop/ru/2026/12/12/backup-restore-drill-checklist/)
+
 ## Источники
 
 - Microsoft, «Резервное копирование и восстановление Windows 11»: [Страница](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (проверено: 2026-12-09)

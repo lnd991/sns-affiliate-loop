@@ -35,6 +35,8 @@ Setelah menempel, diamkan beberapa hari dan lihat apakah benda yang ditempel jat
 - Setelah membeli, diamkan beberapa hari dan lihat apakah benda yang ditempel jatuh atau tidak
 - Jika jatuh, tancapkan paku lebih dalam atau ubah tempat menempel
 
+Artikel terkait: [Pemeriksaan sebelum memakai penghapus papan tulis putih — permukaan yang dihapus dan perawatan](/sns-affiliate-loop/id/2026/12/11/whiteboard-eraser-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

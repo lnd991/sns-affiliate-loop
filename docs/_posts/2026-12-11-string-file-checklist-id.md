@@ -35,6 +35,8 @@ Setelah memasukkan dokumen dan memasang tali, periksa apakah dokumennya bergeser
 - Setelah memakai, periksa apakah dokumennya bergeser
 - Jika bergeser, rapikan dokumen sebelum memasang tali
 
+Artikel terkait: [Pemeriksaan sebelum membeli file saku — jumlah saku dan cara mengambilnya](/sns-affiliate-loop/id/2026/12/11/pocket-file-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

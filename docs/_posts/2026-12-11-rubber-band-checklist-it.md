@@ -37,6 +37,8 @@ Come articoli correlati puoi consultare anche i [controlli prima di acquistare u
 - Dopo l'acquisto provare a raccogliere davvero gli oggetti e verificare se è facile usarli nel luogo in cui li si ripone
 - Se tendono a slegarsi, rivedere l'ambito degli oggetti da raccogliere e il modo d'uso
 
+Articoli simili: [Controlli prima di acquistare delle forbici — cosa tagliare e dove riporle](/sns-affiliate-loop/it/2026/12/11/scissors-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

@@ -35,6 +35,8 @@ Dopo averla acquistata, verifica l'installazione nel luogo previsto e il funzion
 - Dopo l'acquisto verificare l'installazione nel luogo previsto e il funzionamento con il dispositivo collegato
 - Se è d'intralcio, regolare il percorso del cavo
 
+Articoli simili: [Controlli prima di installare una telecamera di sicurezza — luogo di installazione e metodo di connessione](/sns-affiliate-loop/it/2026/12/11/security-camera-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)
