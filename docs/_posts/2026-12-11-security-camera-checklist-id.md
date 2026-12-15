@@ -35,6 +35,8 @@ Setelah dipasang, periksa apakah perangkat bisa terhubung tanpa masalah di tempa
 - Setelah membeli, periksa apakah perangkat bisa terhubung tanpa masalah di tempat penempatan
 - Jika mengganggu, sesuaikan tempat pemasangan dan penataan kabel
 
+Artikel terkait: [Pemeriksaan sebelum memasang kamera dokumen — lokasi penempatan dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/document-camera-checklist/), [Pemeriksaan sebelum memakai lampu webcam — area yang diterangi dan cara pemasangan](/sns-affiliate-loop/id/2026/12/11/webcam-light-checklist/), [Pemeriksaan sebelum membeli drive DVD eksternal — memastikan disk yang dibaca dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/external-dvd-drive-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

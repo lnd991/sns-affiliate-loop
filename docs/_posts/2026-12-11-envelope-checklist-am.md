@@ -37,6 +37,8 @@ image: /assets/img/post-366.svg
 - ከመዝጋት በፊት ሰነዱ አለመታጠፉን፣ ሙጫው በቂ መሆኑን ይመልከቱ
 - መስኮት ካለው የአድራሻውን ቦታ ያረጋግጡ፣ ቢሳሳቱ በሚቀጥለው ጊዜ ቦታውን አስቀድመው ወስነው ይጻፉ
 
+ተዛማጅ ጽሑፎች: [የክሊፕቦርድ ከመግዛት በፊት ማረጋገጫ — የሚያስሩት ሰነድና መጠን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/clipboard-checklist/), [የክሊር ሆልደር ከመግዛት በፊት ማረጋገጫ — የሰነዶች ውፍረትና የመያዣ ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/clear-holder-checklist/), [የለስላሳ ኤንቨሎፕ ከመግዛት በፊት ማረጋገጫ — የሚከተቱት ነገርና የመዝጊያ ዘዴ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/cushion-envelope-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

@@ -37,6 +37,8 @@ Come articoli correlati, puoi consultare anche i controlli prima dell'acquisto d
 - Dopo l'acquisto inserire i documenti e controllare che sia facile metterli e toglierli e che le etichette aiutino a trovarli
 - Se è difficile trovarli, regolare il modo di mettere le etichette
 
+Articoli simili: [Verifica prima di acquistare una cartellina trasparente: spessore dei documenti e come portarli con sé](/sns-affiliate-loop/it/2026/12/11/clear-holder-checklist/), [Controlli prima di introdurre una cartella a tasche — numero di tasche e modo di estrarre i documenti](/sns-affiliate-loop/it/2026/12/11/pocket-file-checklist/), [Controlli prima di acquistare cartelle sospese — posizione delle linguette e abbinamento con il cassetto](/sns-affiliate-loop/it/2026/12/11/hanging-file-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

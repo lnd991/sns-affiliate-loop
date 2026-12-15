@@ -38,7 +38,7 @@ Setelah dipasang, periksa apakah pelindung dapat ditempelkan pada layar perangka
 - Setelah dipasang, periksa apakah pelindung dapat ditempelkan pada layar perangkat yang dituju
 - Jika perlu ditempel ulang, tinjau kembali langkah pemasangannya
 
-Artikel terkait: [Pemeriksaan sebelum memasang sakelar KVM — periksa perangkat yang dihubungkan dan cara beralih](/sns-affiliate-loop/id/2026/12/11/kvm-switch-checklist/), [Pemeriksaan sebelum membeli headphone — cara memakai dan perangkat yang didukung](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/), [Catatan dan rekaman rapat daring — langkah pemeriksaan sebelum memakai perekam suara](/sns-affiliate-loop/id/2026/12/11/voice-recorder-meeting-notes-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memasang sakelar KVM — periksa perangkat yang dihubungkan dan cara beralih](/sns-affiliate-loop/id/2026/12/11/kvm-switch-checklist/), [Pemeriksaan sebelum membeli headphone — cara memakai dan perangkat yang didukung](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/), [Catatan dan rekaman rapat daring — langkah pemeriksaan sebelum memakai perekam suara](/sns-affiliate-loop/id/2026/12/11/voice-recorder-meeting-notes-checklist/), [Pemeriksaan sebelum membeli adaptor konversi — terminal sambungan dan perangkat yang didukung](/sns-affiliate-loop/id/2026/12/11/adapter-checklist/), [Pemeriksaan sebelum membeli smartwatch — ukuran layar dan cara mengisi daya](/sns-affiliate-loop/id/2026/12/11/smartwatch-checklist/), [Pemeriksaan sebelum memakai monitor — periksa ukuran layar dan port](/sns-affiliate-loop/id/2026/12/11/monitor-checklist/)
 
 ## Referensi
 
