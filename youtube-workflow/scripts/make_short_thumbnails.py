@@ -37,6 +37,7 @@ THUMBS = {
     "wifi-slow-speed-short": ("回線・通信", ["Wi-Fiが遅いときの", "切り分け4ステップ"], "4手順"),
     "ai-source-verification-short": ("AI活用", ["AIの出典確認", "4ステップ"], "4点"),
     "wifi-slow-at-night-short": ("回線・通信", ["夜だけWi-Fiが遅いときの", "確認順序"], "4手順"),
+    "ai-article-writing-short": ("実務・事業", ["AI記事作成の", "公開前確認6項目"], "6項目"),
 }
 
 W, H = 1080, 1920

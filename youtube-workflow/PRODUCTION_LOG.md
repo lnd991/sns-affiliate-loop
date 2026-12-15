@@ -30,6 +30,7 @@
 | 14 | AIでプロンプトを管理・再利用するチェックリスト `2026-12-13-ai-prompt-library-checklist.md` | ai | 公開済み https://youtu.be/BGE5WOkwhyo （21シーン・3分59秒、2026-12-16） | 公開済み https://youtu.be/A85cp8ugMXQ （縦型74秒・tips-progress構成、2026-12-16） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-news`／ショート `bgm-playful`。ヒーロー背景は connector。ナレーターは `edge-nanami`（Edge女性・+10%、salt=1）。アフィリエイトは楽天市場（メモ帳検索）・申告実施済み |
 | 15 | Wi-Fiの速度が出ないときに確認すること `2026-12-15-wifi-slow-speed.md` | network | 公開済み https://youtu.be/VzN0wi9lLzE （22シーン・4分06秒、2026-12-16） | 公開済み https://youtu.be/4TIwvMqwPCw （縦型53秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: owl（network）。BGM: 通常 `bgm-bright`／ショート `bgm-news`。ヒーロー背景は sky。ナレーターは `piper-female-brisk`（Piper女性・0.84）。カテゴリスポンサー（フレッツ光）フォールバックでPRエンドカード使用・申告実施済み |
 | 16 | 夜だけWi-Fiが遅く感じるとき `2026-12-15-wifi-slow-at-night.md` | network | 公開済み https://youtu.be/m5RGEC5h2Ig （20シーン・4分01秒、2026-12-16） | 公開済み https://youtu.be/pt92KCdM4PA （縦型74秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: owl（network）。BGM: 通常 `bgm-bright`／ショート `bgm-playful`。ヒーロー背景は connector。ナレーターは `edge-keita`（Edge男性・+10%、salt=3）。構成は問題提起型（症状text_card→原因→比較→手順）。カテゴリスポンサー（フレッツ光）フォールバックでPRエンドカード使用・申告実施済み |
+| 17 | AI記事作成ツールの確認手順 `2026-12-11-ai-article-writing-checklist.md` | business | 公開済み https://youtu.be/hT0v-R3QYTE （18シーン・3分05秒、2026-12-16） | 公開済み https://youtu.be/MVM9yYIGTXw （縦型72秒・hero-tips-stat構成、2026-12-16） | 担当キャラ: fox（business）。BGM: 通常 `bgm-calm`／ショート `bgm-sunny`。ヒーロー背景は desk。ナレーターは `piper-male`（Piper男性・0.88、salt=1）。構成C（チェックリスト順行型）。アフィリエイトはA8（Value AI Writer）・申告実施済み |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -64,8 +65,10 @@
 - Wi-Fi速度ショート: `C:\Users\chi\Downloads\blog-videos\wifi-slow-speed-short.mp4`
 - Wi-Fi夜通常: `C:\Users\chi\Downloads\blog-videos\wifi-slow-at-night-longform.mp4`
 - Wi-Fi夜ショート: `C:\Users\chi\Downloads\blog-videos\wifi-slow-at-night-short.mp4`
+- AI記事ライティング通常: `C:\Users\chi\Downloads\blog-videos\ai-article-writing-longform.mp4`
+- AI記事ライティングショート: `C:\Users\chi\Downloadslog-videosi-article-writing-short.mp4`
 
-有料プロモーション申告: 申告対象の26本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。
+有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -84,7 +87,7 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| AI記事ライティングチェックリスト（`ai-article-writing-checklist`） | ai | ai（AIオーブ） |
+| AIライティング推敲チェックリスト（`ai-writing-revision-checklist`） | ai | ai（AIオーブ） |
 
 公開ペース（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。
 
