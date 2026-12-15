@@ -17,7 +17,7 @@
   → PRエンドカード（開示 + 記事URL + QRコード）を末尾に追加
   → 概要欄文面を生成（広告適用ルール §7）
   → YouTube Data APIでアップロード（非公開→処理完了→公開）
-  → YouTube Studioで「有料プロモーション」申告（手作業・API不可）
+  → YouTube Studioで「有料プロモーション」申告（LoopSiteブラウザ自動操作・API不可）
   → 固定コメントで記事URLをクリック可能にする
 ```
 
@@ -178,8 +178,8 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
 
 ### 6.4 公開後の必須手作業
 
-- **有料プロモーション申告**: APIからは設定できない（YouTube Data API v3 の `videos` リソースに paid promotion 用フィールドは存在しない。`status.containsSyntheticMedia` のようなAI開示とは別項目）。Studio → コンテンツ → 動画 → 詳細（Show more）→ 有料プロモーション「はい」
-  - 自動化する場合はAPIではなく、ログイン済みブラウザ（LoopSite）でのStudio操作になる: 編集画面で「有料プロモーション、コラボレーションなど」セクションを展開しチェック→保存。UI依存のため都度スクリーンショットで検証する
+- **有料プロモーション申告**: APIからは設定できない（YouTube Data API v3 の `videos` リソースに paid promotion 用フィールドは存在しない。`status.containsSyntheticMedia` のようなAI開示とは別項目）
+  - **標準手順（2026-12-15〜）: LoopSiteブラウザでの自動操作**。動画編集画面 `studio.youtube.com/video/<id>/edit` を開き、「詳細」タブ下部の「有料プロモーション、コラボレーションなど」セクションでチェック→保存し、スクリーンショットで検証する。UI変更等で自動操作に失敗した場合は手動フォールバックとしてユーザーに知らせる
   - PRエンドカードやアフィリエイトを含む動画は申告対象。概要欄冒頭の【広告・PR】開示とセットで行う
 
 ---
@@ -243,10 +243,10 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
 
 - 外付けSSD 5分版（通常動画）: https://youtu.be/1K9IRuJVTvw
   - `external-ssd-longform`、28シーン・約4分48秒。概要欄に記事URL＋Amazon直接リンク＋開示＋チャプター適用済み。サムネイル設定済み
-  - 残作業: Studioでの有料プロモーション申告（未実施なら実施すること）
+  - 有料プロモーション申告: 実施済み（2026-12-15、ユーザー操作。今後はLoopSiteブラウザ自動操作が標準）
 - 外付けSSD ショート版（縦型）: https://youtu.be/m95QGMWRw_A
   - `external-ssd-short`、1080×1920・約61秒（`ExplainerVertical` コンポジション使用）。タイトルに `#Shorts` を付与
-  - 残作業: Studioでの有料プロモーション申告（未実施なら実施すること）
+  - 有料プロモーション申告: 実施済み（2026-12-15、ユーザー操作。今後はLoopSiteブラウザ自動操作が標準）
 - 外付けSSD 80秒版（旧・横型キャラ版）: https://youtu.be/nnu75w-oaqs はユーザー判断により削除済み（APIで not found を確認）
 - 次の展開案: 柱記事の5分版を数本 → 同じ台本の縦型ショート版（60秒前後）で集客、という二段構成
 
