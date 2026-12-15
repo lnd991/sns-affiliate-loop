@@ -25,6 +25,7 @@
 | 9 | 中古PCを業務に使う前に `2026-12-09-iteration-066-used-pc-windows11.md` | device | 公開済み https://youtu.be/2dhzzBt7tds （22シーン・3分57秒、2026-12-15） | 公開済み https://youtu.be/13GCC5QV8zY （縦型71秒・hero-tips-stat構成、2026-12-15） | 担当キャラ: robot（device）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ヒーロー背景は sky（本棚背景でサブタイトルが埋没したため変更）。ナレーターは `edge-keita-brisk`（Edge男性・+20%）。統計シーン背景は空に固定するテンプレ修正込み。アフィリエイトはA8（PC WRAP） |
 | 10 | テレワークの労働時間管理と長時間労働の防止 `2026-12-09-iteration-072-telework-work-hours.md` | business | 公開済み https://youtu.be/k7nYfrrh-o4 （21シーン・4分37秒、2026-12-15） | 公開済み https://youtu.be/2a09dvSAN6g （縦型71秒・hook-compare-tips構成、2026-12-15） | 担当キャラ: fox（business）。BGM: 通常 `bgm-sunny`／ショート `bgm-bright`。ヒーロー背景は desk。ナレーターは `edge-nanami-calm`（Edge女性・+0%）。アフィリエイトは楽天市場（タイムカード検索） |
 | 11 | AIへのプロンプトを書く前に確認する6つのこと `2026-12-12-ai-prompt-basics-checklist.md` | ai | 公開済み https://youtu.be/8XKvt3cuTJo （21シーン・4分00秒、2026-12-15） | 公開済み https://youtu.be/jKeH_AuHJ5c （縦型69秒・hero-tips-stat構成、2026-12-15） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-news`／ショート `bgm-bright`。ヒーロー背景は connector。ナレーターは `piper-female-brisk`（Piper女性・0.84）。**アフィリエイト・カテゴリスポンサーなし**のためPRエンドカードではなく記事案内カードを使用し、有料プロモーション申告なし（概要欄の広告開示も省略） |
+| 12 | AIチャットを安全に使う確認 `2026-12-15-ai-chat-safety-check.md` | ai | 公開済み https://youtu.be/sn8AJMP5618 （22シーン・3分51秒、2026-12-15） | 公開済み https://youtu.be/vzNYcfOlr34 （縦型55秒・hook-compare-tips構成、2026-12-15） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-bright`／ショート `bgm-news`。ヒーロー背景は sky。ナレーターは `edge-keita-brisk`（Edge男性・+20%）。キャラ順序は新ローテーション（逆方向2つ飛ばし）。アフィリエイトなしのため記事案内カードで終了・申告なし |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -49,8 +50,10 @@
 - テレワーク労働時間ショート: `C:\Users\chi\Downloads\blog-videos\telework-work-hours-short.mp4`
 - AIプロンプト基礎通常: `C:\Users\chi\Downloads\blog-videos\ai-prompt-basics-longform.mp4`
 - AIプロンプト基礎ショート: `C:\Users\chi\Downloads\blog-videos\ai-prompt-basics-short.mp4`
+- AIチャット安全通常: `C:\Users\chi\Downloads\blog-videos\ai-chat-safety-longform.mp4`
+- AIチャット安全ショート: `C:\Users\chi\Downloads\blog-videos\ai-chat-safety-short.mp4`
 
-有料プロモーション申告: 申告対象の20本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎ペア2本はアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。
+有料プロモーション申告: 申告対象の20本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -69,7 +72,6 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| AIチャットを安全に使う確認（`ai-chat-safety-check`） | ai | ai（AIオーブ） |
 | AIの出力を事実確認するチェックリスト（`ai-fact-checking-checklist`） | ai | ai（AIオーブ） |
 
 公開ペース（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。

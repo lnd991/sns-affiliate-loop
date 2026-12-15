@@ -1,0 +1,14 @@
+■ 元記事
+https://lnd991.github.io/sns-affiliate-loop/2026/12/15/ai-chat-safety-check/
+
+
+■ 動画の内容
+AIチャットの返答を安全に扱う4ステップを短く解説します。詳しい内容はブログ記事と通常動画で紹介しています。
+
+■ チャプター
+0:00 読む ・ 確かめる ・ 実行しない ・ 記録する
+0:24 コードは読んでから実行する
+0:45 記事で詳しく解説 ・ リンクは概要欄から
+
+■ ブログ
+Loop Blog: https://lnd991.github.io/sns-affiliate-loop/
