@@ -461,6 +461,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - 文章校正ショート版（縦型・61秒）: https://youtu.be/l3f0saND2ds
   - `proofreading-writing-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-calm`、ナレーターは通常版と共通の `piper-male`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- ファイル共有通常動画（2分50秒）: https://youtu.be/2XrxFY2znrw
+  - `cloud-storage-sharing-longform`、15シーン。構成A（標準型）。カテゴリ担当ロボット登場、BGM=`bgm-bright`、ヒーロー背景はdesk。概要欄に記事URL＋A8リンク（XServerドライブ）＋開示＋チャプター適用済み。ナレーターは `edge-keita`（Edge Keita、salt=2）。音量は平均-17.8dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- ファイル共有ショート版（縦型・71秒）: https://youtu.be/yeSDXLZ_O90
+  - `cloud-storage-sharing-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-keita`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 

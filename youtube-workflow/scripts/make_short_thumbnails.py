@@ -40,6 +40,7 @@ THUMBS = {
     "ai-article-writing-short": ("実務・事業", ["AI記事作成の", "公開前確認6項目"], "6項目"),
     "ai-writing-revision-short": ("AI活用", ["AIで文章を推敲する", "5つの確認"], "5点"),
     "proofreading-writing-short": ("実務・事業", ["文章の推敲と校正", "確認の手順"], "6項目"),
+    "cloud-storage-sharing-short": ("PC・機器", ["ファイル共有の", "確認6項目"], "6項目"),
 }
 
 W, H = 1080, 1920
