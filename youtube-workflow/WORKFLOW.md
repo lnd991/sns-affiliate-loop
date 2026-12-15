@@ -244,6 +244,24 @@ $desc = Get-Content "C:\Users\chi\Downloads\blog-videos\youtube-upload\external-
 - Studioの一括アップロードは15ファイルまで（API経由の当フローには無関係）
 - 対応フォーマットにMP4あり（現行のH.264 MP4で問題なし）
 
+### 6.4b 他プラットフォームへの自動投稿（2026-12-15調査メモ）
+
+YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿できる公式APIは両方にある。ただし審査・監査が前提で、登録作業が先に必要（未実施）。
+
+**Instagram（Meta Graph API / Instagram Platform・Content Publishing）**
+- 前提: プロアカウント（クリエイター/ビジネス）＋（方式によりFacebookページ連携）。権限 `instagram_content_publish`（Instagramログイン方式では `instagram_business_content_publish`）
+- 手順: メディアコンテナ作成（`media_type=REELS`）→（ローカルファイルは `rupload.facebook.com` へのレジューム可能アップロード、または公開URL方式）→ ステータス確認 → `media_publish` で公開。スクリプト化可能
+- レート制限: 24時間あたりAPI公開100投稿まで（`GET /<IG_ID>/content_publishing_limit` で現在使用量を確認できる）
+- 注意: 公開利用にはAdvanced Access（アプリ審査）が必要。自分のアカウントでのテストはアプリロール範囲で可能。広告開示は `is_paid_partnership` / `branded_content_sponsor_ids`（Facebookログイン方式のみ）
+
+**TikTok（Content Posting API・Direct Post）**
+- 前提: Developer Portalでアプリ登録＋Content Posting API（Direct Post有効化）＋ `video.publish` スコープでユーザーの認可（アクセストークン）
+- 手順: Creator Info取得 → `post/publish/video/init`（`FILE_UPLOAD` でチャンクアップロード、または検証済みドメインからのURL取得）→ ファイル送信 → ステータス確認。スクリプト化可能
+- **重要**: アプリが監査（audit）に合格するまで、直接投稿はすべて非公開（本人のみ表示）に制限される。公開投稿には監査合格が必要
+- 投稿前にCreator Info取得と、ユーザーの同意（投稿内容・公開範囲の確認）がガイドライン上必要
+
+**結論**: どちらも技術的にはコマンド一発化できる。着手前に必要なのは (1) InstagramはMetaアプリ作成＋プロアカウント連携、(2) TikTokは開発者アプリ登録＋監査対応。YouTubeと違い「登録すれば即公開」にはならない点が最大の差。
+
 ### 6.4 公開後の必須手作業
 
 - **有料プロモーション申告**: APIからは設定できない（YouTube Data API v3 の `videos` リソースに paid promotion 用フィールドは存在しない。`status.containsSyntheticMedia` のようなAI開示とは別項目）
