@@ -32,6 +32,7 @@
 | 16 | 夜だけWi-Fiが遅く感じるとき `2026-12-15-wifi-slow-at-night.md` | network | 公開済み https://youtu.be/m5RGEC5h2Ig （20シーン・4分01秒、2026-12-16） | 公開済み https://youtu.be/pt92KCdM4PA （縦型74秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: owl（network）。BGM: 通常 `bgm-bright`／ショート `bgm-playful`。ヒーロー背景は connector。ナレーターは `edge-keita`（Edge男性・+10%、salt=3）。構成は問題提起型（症状text_card→原因→比較→手順）。カテゴリスポンサー（フレッツ光）フォールバックでPRエンドカード使用・申告実施済み |
 | 17 | AI記事作成ツールの確認手順 `2026-12-11-ai-article-writing-checklist.md` | business | 公開済み https://youtu.be/hT0v-R3QYTE （18シーン・3分05秒、2026-12-16） | 公開済み https://youtu.be/MVM9yYIGTXw （縦型72秒・hero-tips-stat構成、2026-12-16） | 担当キャラ: fox（business）。BGM: 通常 `bgm-calm`／ショート `bgm-sunny`。ヒーロー背景は desk。ナレーターは `piper-male`（Piper男性・0.88、salt=1）。構成C（チェックリスト順行型）。アフィリエイトはA8（Value AI Writer）・申告実施済み |
 | 18 | AIで自分の文章を推敲するチェックリスト `2026-12-13-ai-writing-revision-checklist.md` | ai | 公開済み https://youtu.be/aIpaIFe41T0 （18シーン・3分14秒、2026-12-16） | 公開済み https://youtu.be/poPlEd5nlWM （縦型58秒・tips-progress構成、2026-12-16） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-bright`／ショート `bgm-playful`。ヒーロー背景は connector。ナレーターは `piper-female-brisk`（Piper女性・0.84）。構成E（ビフォーアフター型）。アフィリエイトなしのため記事案内カードで終了・申告なし |
+| 19 | 文章の推敲と校正の手順 `2026-12-11-proofreading-writing-checklist.md` | business | 公開済み https://youtu.be/o-_OMtn0V7c （17シーン・3分07秒、2026-12-16） | 公開済み https://youtu.be/l3f0saND2ds （縦型61秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: fox（business）。BGM: 通常 `bgm-sunny`／ショート `bgm-calm`。ヒーロー背景は desk。ナレーターは `piper-male`（Piper男性・0.88、salt=3）。構成D（Q&A型）。アフィリエイトはA8（文賢）・申告はブラウザ再接続後に実施予定 |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -70,8 +71,10 @@
 - AI記事ライティングショート: `C:\Users\chi\Downloadslog-videosi-article-writing-short.mp4`
 - AI文章推敲通常: `C:\Users\chi\Downloads\blog-videos\ai-writing-revision-longform.mp4`
 - AI文章推敲ショート: `C:\Users\chi\Downloads\blog-videos\ai-writing-revision-short.mp4`
+- 文章校正通常: `C:\Users\chi\Downloads\blog-videos\proofreading-writing-longform.mp4`
+- 文章校正ショート: `C:\Users\chi\Downloads\blog-videos\proofreading-writing-short.mp4`
 
-有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。
+有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本はアフィリエイト（文賢）のため申告対象だが、2026-12-16時点では未実施（ブラウザ再接続後に実施しリロード確認する）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -90,7 +93,7 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| 文章校正の基本チェックリスト（`proofreading-writing-checklist`） | learn | human（人間） |
+| 在宅ワークのファイル共有（`cloud-storage-sharing-checklist`） | device | robot（ロボット） |
 
 公開ペース（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。
 
