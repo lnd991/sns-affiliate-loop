@@ -1,0 +1,80 @@
+---
+layout: post
+title: "光回線の速度が出ないときに確認すること"
+description: "光回線の「最大1Gbps」は規格上の値で、実測は大きく下回ることもあります。測定条件をそろえ、時間帯・宅内の上限・契約の順に切り分ける確認手順を整理します。"
+category: network
+translation_key: fiber-line-slow-speed
+date: 2026-12-15 00:00:00 +0900
+image: /assets/img/post-52090.svg
+---
+
+光回線に切り替えたのに、動画が止まる、会議の画面がぼやける。そんなとき、いきなりルーターや機器を買い替える前に、「実際にどこまで出ているのか」と「どこで詰まっているのか」を分けて確認します。光回線はベストエフォート型のサービスで、最大速度と実測値は同じではありません。
+
+<figure class="article-figure">
+<svg viewBox="0 0 800 150" width="100%" role="img" aria-label="光回線の速度が出ないときは、測定条件、時間帯、有線での測定、宅内の上限、契約と相談の順に確認する">
+<defs><marker id="arr-fiber-line-slow-speed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect x="10" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="80" y="82" text-anchor="middle" fill="#ffffff" font-size="14">1. 測定条件</text>
+<path d="M150 75H166" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-fiber-line-slow-speed)"/>
+<rect x="168" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="238" y="82" text-anchor="middle" fill="#ffffff" font-size="14">2. 時間帯</text>
+<path d="M308 75H324" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-fiber-line-slow-speed)"/>
+<rect x="326" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="396" y="82" text-anchor="middle" fill="#ffffff" font-size="14">3. 有線で測定</text>
+<path d="M466 75H482" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-fiber-line-slow-speed)"/>
+<rect x="484" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="554" y="82" text-anchor="middle" fill="#ffffff" font-size="14">4. 宅内の上限</text>
+<path d="M624 75H640" stroke="#a855f7" stroke-width="3" fill="none" marker-end="url(#arr-fiber-line-slow-speed)"/>
+<rect x="642" y="45" width="140" height="60" rx="10" fill="#312e81"/>
+<text x="712" y="82" text-anchor="middle" fill="#ffffff" font-size="14">5. 契約と相談</text>
+</svg>
+<figcaption>速い順ではなく、測り方をそろえてから、宅内と回線のどちらが詰まっているかを絞ります。</figcaption>
+</figure>
+
+## 「最大1Gbps」は実効速度ではない
+
+NTT東日本は、フレッツ 光ネクストはベストエフォート型のサービスで、最大概ね1Gbpsとは技術規格上の最大値であり、実効速度を示すものではないと案内しています。最低通信速度の保証もなく、実際の速度は利用環境やネットワーク、通信相手のサーバーの混雑などで大きく低下することがあります。「契約したのに半分以下」という結果も、故障と決めつけずに判断できます。
+
+## 測定の条件をそろえる
+
+同じ端末、同じ測定サイト、同じ時間帯で測ります。NTT東日本の「サービス情報サイト」では、端末からフレッツ網までの速度を確認できます。測定中はクラウド同期、OSの更新、動画の再生などを止め、1回で決めず数回測って幅を見ます。速度テストはMbps（メガビット毎秒）、ダウンロード表示はMB/s（メガバイト毎秒）のことが多く、TP-Linkは両者に8倍の差があると説明しています。比べる数字は単位をそろえてください。
+
+## 時間帯を変えて測る
+
+総務省の2021年度のモニター調査では、最大1Gbpsの固定ブロードバンドサービスの平均実測値は、規格上の最大速度に対して2〜3割程度でした。下り速度は4〜7時に最大、20〜24時に最小になる傾向も確認されています。夜だけ遅いなら、宅内の故障よりも回線や通信相手の混雑が候補になります。朝と夜、平日と休日で同じ測定をして、差が大きいかを見ます。
+
+## 有線で測り、宅内の上限を確かめる
+
+Wi-Fi経由の結果だけで回線を疑うと、原因を取り違えます。できるだけLANケーブルで直接つないで測ります。NTT東日本は、ルーター、ハブ、LANケーブル、LANカードのどれかが10BASE-Tまたは100BASE-TXだけなら、最大は10Mbpsか100Mbpsになると案内しています。ケーブルはカテゴリー5e以上のストレート、パソコンのLANポートは1000BASE-Tが目安です。USB変換アダプターを使う場合は、製品の規格も確認します。切り分けは[有線LANの速度が出ないときに確認すること](/sns-affiliate-loop/2026/12/15/wired-lan-slow-speed/)に、無線側は[Wi-Fiの速度が出ないときに確認すること](/sns-affiliate-loop/2026/12/15/wifi-slow-speed/)にまとめています。
+
+## 契約と機器の設定を確認し、記録して相談する
+
+宅内を有線で測っても遅い場合は、契約内容と回線側を確認します。プランの最大速度、プロバイダーの設定、二重ルーター、ファームウェアの更新状況を見直します。NTT東日本も更新を勧めています。TP-Linkは、実際のインターネット速度は契約の種類、接続方式、ルーターの性能、回線の混み具合、ケーブルの特性などに左右され、ルーターの機種によってNATの処理能力も異なると説明しています。
+
+測定サイトを変えると数字が変わることもあるため、公式の測定を基準に、日時・有線か無線か・端末・結果をメモしてから問い合わせます。
+
+## 症状から切り分ける
+
+| 症状 | 疑う場所 | 次にすること |
+| --- | --- | --- |
+| 夜だけ遅い | 回線・相手先の混雑 | 朝と夜に同じ条件で測る |
+| 1台だけ遅い | 端末・Wi-Fi | 有線や別端末で比べる |
+| 有線でも遅い | 宅内の機器・ケーブル | リンク速度と規格を確認する |
+| いつも遅い | 契約・回線 | プランを確認し、記録して相談する |
+
+測定の準備は[速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)も参考にしてください。
+
+## まとめ
+
+- 最大1Gbpsは規格上の値で、ベストエフォート。実効速度は保証されない
+- 同じ端末・サイト・時間帯で測り、単位と裏の通信をそろえる
+- 夜だけ遅いなら混雑を疑い、朝と夜で比べる
+- Wi-Fiではなく有線で測り、機器やケーブルが100Mbps上限になっていないか見る
+- それでも遅ければ、プラン・設定・ファームウェアを確認し、条件を記録して相談する
+
+## 参考資料
+
+- NTT東日本「通信速度の改善ポイント」: [ページ](https://web113.ntt-east.co.jp/selfcheck/internet/speed.html) (確認日: 2026-12-15)
+- NTT東日本「サービス情報サイト」: [ページ](https://flets.com/square/) (確認日: 2026-12-15)
+- 総務省「インターネット接続サービスの品質の測定等に関すること」: [ページ](https://www.soumu.go.jp/menu_seisaku/ictseisaku/quality_measurement/02kiban04_04000347.html) (確認日: 2026-12-15)
+- TP-Link「ルーターの速度に関して」: [ページ](https://www.tp-link.com/jp/support/faq/690/) (確認日: 2026-12-15)

@@ -80,7 +80,7 @@ image: /assets/img/post-52164.svg
 - 元の請求書の写しと修正版をセットで保存する
 - 受け取った側は、交付を求めるか、確認済みの仕入明細書で対応する
 
-あわせて読みたい: [見積書の間違いに気づいたとき — 送信後に訂正を伝える手順](/sns-affiliate-loop/2026/12/15/estimate-mistake/)、[請求書のトラブル対応 — 未入金・宛先違い・二重請求を切り分ける手順](/sns-affiliate-loop/2026/12/15/invoice-trouble/), [契約書の間違いに気づいたとき — 修正の依頼と記録の残し方](/sns-affiliate-loop/2026/12/15/contract-mistake/)
+あわせて読みたい: [見積書の間違いに気づいたとき — 送信後に訂正を伝える手順](/sns-affiliate-loop/2026/12/15/estimate-mistake/)、[請求書のトラブル対応 — 未入金・宛先違い・二重請求を切り分ける手順](/sns-affiliate-loop/2026/12/15/invoice-trouble/)
 
 ## 参考資料
 

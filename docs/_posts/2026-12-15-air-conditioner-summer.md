@@ -67,8 +67,6 @@ image: /assets/img/post-52064.svg
 - 短時間の外出はつけっぱなしも選択肢にし、除湿は目的で使い分ける
 - めまい、頭痛、吐き気があれば作業を中断し、涼しい場所で休む
 
-あわせて読みたい: [エアコンの冬の対策 — 暖房の効きを確かめ、乾燥と換気を両立する](/sns-affiliate-loop/2026/12/15/air-conditioner-winter/)
-
 ## 参考資料
 
 - ダイキン工業「エアコンの電気代を節約する方法」: [ページ](https://www.daikin.co.jp/air/life/electricbill) (確認日: 2026-12-15)

@@ -76,8 +76,6 @@ image: /assets/img/post-52126.svg
 - 添削や質問は回数・期限の上限を読む
 - 受講期間・視聴期限・修了条件は申込ページと利用規約の両方で確認する
 
-あわせて読みたい: [資格試験の教材の選び方 — 公式情報から逆算して絞る](/sns-affiliate-loop/2026/12/15/exam-materials/)、[英語教材の選び方 — 目的・現在地・続けられる形で絞る](/sns-affiliate-loop/2026/12/15/english-materials/)
-
 ## 参考資料
 
 - マナビDX（経済産業省・IPA）: [ページ](https://manabi-dx.ipa.go.jp/) (確認日: 2026-12-15)
