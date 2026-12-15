@@ -38,7 +38,7 @@ Setelah dipakai, pastikan kipas angin dapat diletakkan di atas meja dan arah ang
 - Setelah memakai, pastikan dapat diletakkan di atas meja dan arah angin dapat diatur
 - Jika lokasi atau arah angin tidak sesuai, sesuaikan posisi dan arahnya
 
-Artikel terkait: [Pemeriksaan sebelum memasang pembersih udara kecil — lokasi penempatan dan perawatan](/sns-affiliate-loop/id/2026/12/11/air-purifier-checklist/), [Pemeriksaan sebelum memakai penahan kabel — kabel yang diikat dan lokasinya](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/), [Pemeriksaan sebelum memakai baki keyboard — lokasi pemasangan dan tinggi](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memasang pembersih udara kecil — lokasi penempatan dan perawatan](/sns-affiliate-loop/id/2026/12/11/air-purifier-checklist/), [Pemeriksaan sebelum memakai penahan kabel — kabel yang diikat dan lokasinya](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/), [Pemeriksaan sebelum memakai baki keyboard — lokasi pemasangan dan tinggi](/sns-affiliate-loop/id/2026/12/11/keyboard-tray-checklist/), [Pemeriksaan sebelum memasang pemanas meja — lokasi penempatan dan sumber daya](/sns-affiliate-loop/id/2026/12/11/desk-heater-checklist/), [Pemeriksaan sebelum memasang dehumidifier — lokasi penempatan dan penanganan tangki](/sns-affiliate-loop/id/2026/12/11/dehumidifier-checklist/), [Pemeriksaan sebelum memakai penyimpanan bawah meja — benturan dengan kaki dan cara membuka laci](/sns-affiliate-loop/id/2026/12/11/under-desk-storage-checklist/)
 
 ## Referensi
 

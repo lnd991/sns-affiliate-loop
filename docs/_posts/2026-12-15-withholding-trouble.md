@@ -75,4 +75,3 @@ image: /assets/img/post-52149.svg
 - 国税庁 No.2507「復興特別所得税の源泉徴収」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2507.htm) (確認日: 2026-12-15)
 - 国税庁 No.9205「延滞税について」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9205.htm) (確認日: 2026-12-15)
 - 国税庁 No.9206「国税を期限内に納付できないとき」: [ページ](https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9206.htm) (確認日: 2026-12-15)
-

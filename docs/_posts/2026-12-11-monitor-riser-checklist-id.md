@@ -38,7 +38,7 @@ Setelah dipasang, letakkan monitor dan periksa tinggi layar serta kestabilannya.
 - Setelah dipasang, letakkan monitor dan periksa tinggi layar serta kestabilannya
 - Jika goyang, sesuaikan tempat meletakkannya
 
-Artikel terkait: [Pemeriksaan sebelum memakai papan memo elektronik — periksa area menulis dan cara menghapus](/sns-affiliate-loop/id/2026/12/11/electronic-memo-pad-checklist/), [Sebelum memasang bilah lampu monitor — posisi pemasangan dan pengaturan kecerahan](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai papan memo elektronik — periksa area menulis dan cara menghapus](/sns-affiliate-loop/id/2026/12/11/electronic-memo-pad-checklist/), [Sebelum memasang bilah lampu monitor — posisi pemasangan dan pengaturan kecerahan](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/), [Pemeriksaan sebelum memakai pemotong selotip — selotip yang dipakai dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/tape-dispenser-checklist/), [Pemeriksaan sebelum memakai pembersih monitor — periksa layar yang dibersihkan dan tempat menyimpannya](/sns-affiliate-loop/id/2026/12/11/monitor-cleaner-checklist/), [Pemeriksaan sebelum memakai penyimpanan bawah monitor — barang kecil yang dimasukkan dan ketinggiannya](/sns-affiliate-loop/id/2026/12/11/under-monitor-storage-checklist/)
 
 ## Referensi
 

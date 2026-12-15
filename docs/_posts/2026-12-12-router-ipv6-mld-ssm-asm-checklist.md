@@ -47,4 +47,3 @@ MLDv2の INCLUDE/EXCLUDE は MLDv1 の扱いと互換性がある一方、送信
 
 - IETF「RFC 3810 Multicast Listener Discovery Version 2 (MLDv2) for IPv6」: [テキスト](https://www.rfc-editor.org/rfc/rfc3810.txt) (確認日: 2026-12-13)
 - IETF「RFC 4604（IPv6における Source-Specific Multicast）」: [テキスト](https://www.rfc-editor.org/rfc/rfc4604.txt) (確認日: 2026-12-13)
-

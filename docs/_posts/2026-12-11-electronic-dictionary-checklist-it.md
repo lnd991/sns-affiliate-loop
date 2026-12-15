@@ -38,6 +38,8 @@ Una volta acquistato, controlla se dalla posizione in cui l'hai collocato è fac
 - Dopo l'acquisto controllare se dalla posizione in cui è collocato è facile cercare le parole e se i caratteri sono leggibili
 - Se la ricerca è scomoda, regolare la posizione; se il modo di ricaricarlo è poco pratico, rivedere il luogo
 
+Articoli simili: [Controlli prima di acquistare un dizionario monolingue giapponese (kokugo jiten) — verificare parole da cercare e metodo di consultazione](/sns-affiliate-loop/it/2026/12/11/japanese-dictionary-checklist/), [Verifica prima di acquistare un compasso: cerchi da tracciare e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/compass-checklist/), [Controlli prima di acquistare una copertina per libri — verificare i libri da coprire e l'applicazione](/sns-affiliate-loop/it/2026/12/11/book-cover-checklist/)
+
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge contro le rappresentazioni ingannevoli ecc.»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-11)

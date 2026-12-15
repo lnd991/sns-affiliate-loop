@@ -38,6 +38,8 @@ Setelah dipakai, pastikan kartu nama muat dan dapat masuk ke tempat penyimpanan.
 - Setelah dipakai, pastikan kartu nama muat dan dapat masuk ke tempat penyimpanan
 - Jika sulit dibuka-tutup atau dikeluarkan, tinjau kembali urutan memasukkan dan cara meletakkannya
 
+Artikel terkait: [Pemeriksaan sebelum memakai dudukan kartu nama — kartu yang disisipkan dan sudut pandang](/sns-affiliate-loop/id/2026/12/11/name-card-stand-checklist/), [Pemeriksaan sebelum membeli printer — tempat meletakkan dan cara menghubungkan](/sns-affiliate-loop/id/2026/12/11/printer-checklist/), [Pemeriksaan sebelum penanganan pertama klien baru](/sns-affiliate-loop/id/2026/12/12/client-onboarding-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

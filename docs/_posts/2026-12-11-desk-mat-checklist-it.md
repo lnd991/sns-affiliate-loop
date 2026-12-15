@@ -38,6 +38,8 @@ Dopo l'acquisto controlla che il tappetino non si sposti e che il lavoro sia pi�
 - Dopo l'acquisto controllare che il tappetino non si sposti e che il lavoro sia più agevole
 - Se le dimensioni non sono adatte, rivedere l'area di posizionamento
 
+Articoli simili: [Controlli prima di acquistare un tappetino per mouse: superficie e dimensioni](/sns-affiliate-loop/it/2026/12/11/mouse-pad-checklist/), [Controlli prima di acquistare carta abrasiva — come scegliere la grana e come gestire la polvere](/sns-affiliate-loop/it/2026/12/11/sandpaper-checklist/), [Controlli prima di acquistare un contenitore sotto la scrivania — verificare l'interferenza con le gambe e l'apertura dei cassetti](/sns-affiliate-loop/it/2026/12/11/under-desk-storage-checklist/)
+
 ## Fonti
 
 - Ministero giapponese della salute, del lavoro e del welfare «Linee guida per l'introduzione e l'attuazione adeguate del telelavoro»: [Pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-11)

@@ -1,0 +1,43 @@
+---
+layout: post
+title: "Pemeriksaan sebelum memakai organizer laci — memeriksa barang kecil yang dimasukkan dan tempat penyimpanan"
+description: "Sebelum memakai organizer laci, kami merangkum langkah-langkah untuk memeriksa rentang barang kecil yang dimasukkan, tempat penyimpanan, ukuran, jumlah sekat, cara mengambil, dan ketentuan harga."
+category: desk
+translation_key: drawer-organizer-checklist
+lang: id
+permalink: /id/2026/12/11/drawer-organizer-checklist/
+date: 2026-12-11 00:00:00 +0900
+image: /assets/img/post-300.svg
+---
+
+Saat memisahkan barang kecil di dalam laci, Anda mungkin mempertimbangkan penggunaan organizer laci. Sebelum memilih, penting untuk memastikan rentang barang kecil yang akan dimasukkan dan tempat penyimpanannya. Untuk cara menempatkan barang kecil, lihat juga pemeriksaan sebelum memakai baki meja; untuk penyimpanan alat tulis, lihat juga pemeriksaan sebelum memakai kotak pena. Edisi bahasa Indonesia ini tidak menyertakan tautan afiliasi dari edisi bahasa Jepang.
+
+## Item pemeriksaan sebelum digunakan
+
+Sebelum digunakan, periksa item berikut.
+
+| Item pemeriksaan | Yang diperiksa |
+| --- | --- |
+| Rentang barang kecil yang dimasukkan | Apakah jenis dan jumlah barang kecil yang dimasukkan sudah ditentukan |
+| Tempat penyimpanan | Apakah laci untuk menempatkan organizer sudah tersedia |
+| Ukuran | Apakah ukuran yang muat di laci dapat diketahui dari panduan |
+| Jumlah sekat | Apakah jumlah sekat dapat diketahui dari panduan |
+| Cara mengambil | Apakah cara mengambil barang kecil sudah dipahami |
+| Ketentuan harga | Apakah cara penampilan harga dan total pembayaran sebenarnya dapat diketahui |
+
+## Pemeriksaan setelah digunakan
+
+Setelah digunakan, masukkan barang kecil dan periksa apakah mudah diambil dan apakah muat di laci. Jika sulit diambil, tinjau kembali rentang barang kecil yang dimasukkan. Jika ukurannya tidak cocok, sesuaikan tempat memasukkannya.
+
+Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai kotak surat — memeriksa surat yang dimasukkan dan tempat penyimpanan, pemeriksaan sebelum memakai penyimpanan di bawah monitor — memeriksa barang kecil yang dimasukkan dan ketinggian, serta pemeriksaan sebelum memakai penyimpanan di bawah meja — memeriksa benturan dengan kaki dan cara membuka laci.
+
+## Ringkasan
+
+- Sebelum digunakan, periksa rentang barang kecil, tempat penyimpanan, ukuran, jumlah sekat, cara mengambil, dan ketentuan harga
+- Setelah digunakan, masukkan barang kecil dan periksa apakah mudah diambil dan muat di laci
+- Jika sulit diambil, tinjau kembali rentang barang kecil yang dimasukkan
+
+## Referensi
+
+- Badan Urusan Konsumen Jepang, «Undang-Undang tentang Larangan Hadiah dan Klaim yang Menyesatkan, dll.»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)
+- Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, «Pedoman untuk promosi pengenalan dan pelaksanaan kerja jarak jauh yang tepat»: [Halaman](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (diperiksa: 2026-12-11)

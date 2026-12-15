@@ -38,6 +38,8 @@ affiliate_advertiser: "Amazon"
 - ከመግዛት በኋላ ካስቀመጡበት ቦታ ቃላትን ለመፈለግ ቀላል እንደሆነና ፊደሉ ሊነበብ እንደሚችል ያረጋግጡ
 - ለመፈለግ አስቸጋሪ ከሆነ የማስቀመጫ ቦታውን ያስተካክሉ፤ የኃይል መሙያ ዘዴው ምቹ ካልሆነ ቦታውን እንደገና ይመልከቱ
 
+ተዛማጅ ጽሑፎች: [የጃፓንኛ መዝገበ ቃላት ከመግዛት በፊት ማረጋገጫ — የሚፈልጉት ቃልና የመፈለጊያ ዘዴን ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/japanese-dictionary-checklist/), [የእርሳስ ከመግዛት በፊት ማረጋገጫ — የሚጽፉት ይዘትና የማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/pencil-checklist/), [የእርሳስ ማሾሪያ ከመግዛት በፊት ማረጋገጫ — የሚሳሱት እርሳስና የማስቀመጫ ቦታ ማረጋገጥ](/sns-affiliate-loop/am/2026/12/11/pencil-sharpener-checklist/)
+
 ## ምንጮች
 
 - የጃፓን መንግሥት የሸማቾች ጉዳዮች ኤጀንሲ «ስለ ሽልማትና ውክልና ሕግ ወዘተ»: [ገጽ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (የተረጋገጠበት ቀን: 2026-12-11)

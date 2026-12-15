@@ -29,7 +29,7 @@ translation_key: online-course-selection-checklist
 
 申し込んだ直後に、領収書と規約の控えを保存し、返金の期限をカレンダーに入れておきます。受講を始めたら最初の1〜2回を早めに視聴し、説明と内容がずれている、難易度が合わないと感じたら、期限の前に問い合わせ窓口へ連絡します。視聴期限と自分の学習記録も、週に一度は見直します。
 
-関連する記事として、[画面録画の準備と確認 — 教材・オンライン講座を撮る前のチェック項目](/sns-affiliate-loop/2026/12/12/screen-recording-checklist/)、[オンライン講座の倍速視聴を使いこなすチェックリスト](/sns-affiliate-loop/2026/12/13/online-course-playback-speed-checklist/)、[講座申込み前の確認 — 内容・期間・解約条件を揃える](/sns-affiliate-loop/2026/12/15/learn-course-enrollment-check/)も合わせて確認できます。
+関連する記事として、[画面録画の準備と確認 — 教材・オンライン講座を撮る前のチェック項目](/sns-affiliate-loop/2026/12/12/screen-recording-checklist/)、[オンライン講座の倍速視聴を使いこなすチェックリスト](/sns-affiliate-loop/2026/12/13/online-course-playback-speed-checklist/)、[講座申込み前の確認 — 内容・期間・解約条件を揃える](/sns-affiliate-loop/2026/12/15/learn-course-enrollment-check/)、[オンライン講座の教材の選び方 — 中身・形式・利用条件を確認する](/sns-affiliate-loop/2026/12/15/online-course-materials/)、[オンライン講座を続けるコツ — 週のリズムと小さな達成で学習を途切れさせない](/sns-affiliate-loop/2026/12/15/online-course-keep-going/)も合わせて確認できます。
 
 ## まとめ
 
