@@ -421,10 +421,10 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
   - 有料プロモーション申告: なし（対象外。2026-12-15確認）
 - AI事実確認通常動画（4分17秒）: https://youtu.be/QNUtm2Muwnc
   - `ai-fact-checking-longform`、22シーン。カテゴリ担当AIオーブ登場、BGM=`bgm-playful`、ヒーロー背景はdesk。概要欄に記事URL＋チャプター適用済み（広告開示なし）。ナレーターは `piper-female`（Piper女性・length_scale 0.88、salt=3）。アフィリエイトなしのため記事案内カードで終了
-  - 有料プロモーション申告: なし（対象外。対象外のため申告不要。Studioでの「いいえ」確認は未実施（ブラウザ再接続後に確認））
+  - 有料プロモーション申告: なし（対象外。Studioで「はい」未選択を確認）
 - AI事実確認ショート版（縦型・71秒）: https://youtu.be/QDrifv-i5bM
   - `ai-fact-checking-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-bright`、ナレーターは通常版と共通の `piper-female`
-  - 有料プロモーション申告: なし（対象外。対象外のため申告不要。Studioでの「いいえ」確認は未実施（ブラウザ再接続後に確認））
+  - 有料プロモーション申告: なし（対象外。Studioで「はい」未選択を確認）
 - AIプロンプト管理通常動画（3分59秒）: https://youtu.be/BGE5WOkwhyo
   - `ai-prompt-library-longform`、21シーン。カテゴリ担当AIオーブ登場、BGM=`bgm-news`、ヒーロー背景はconnector。概要欄に記事URL＋楽天市場アフィリエイトリンク＋開示＋チャプター適用済み。ナレーターは `edge-nanami`（Edge Nanami女性・rate+10%、salt=1）
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
@@ -451,10 +451,10 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 - AI文章推敲通常動画（3分14秒）: https://youtu.be/aIpaIFe41T0
   - `ai-writing-revision-longform`、18シーン。構成E（ビフォーアフター型: 全部書き換えると自分の文章が消える→提案を一つずつ選ぶ）。カテゴリ担当AIオーブ登場、BGM=`bgm-bright`、ヒーロー背景はconnector。概要欄に記事URL＋チャプター適用済み（広告開示なし）。ナレーターは `piper-female-brisk`（Piper女性・length_scale 0.84）
-  - 有料プロモーション申告: なし（対象外。対象外のため申告不要。Studioでの「いいえ」確認は未実施（ブラウザ再接続後に確認））
+  - 有料プロモーション申告: なし（対象外。Studioで「はい」未選択を確認）
 - AI文章推敲ショート版（縦型・58秒）: https://youtu.be/poPlEd5nlWM
   - `ai-writing-revision-short`、1080×1920、tips-progress構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `piper-female-brisk`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
-  - 有料プロモーション申告: なし（対象外。対象外のため申告不要。Studioでの「いいえ」確認は未実施（ブラウザ再接続後に確認））
+  - 有料プロモーション申告: なし（対象外。Studioで「はい」未選択を確認）
 - 文章校正通常動画（3分07秒）: https://youtu.be/o-_OMtn0V7c
   - `proofreading-writing-longform`、17シーン。構成D（Q&A型）。カテゴリ担当キツネ登場、BGM=`bgm-sunny`、ヒーロー背景はdesk。概要欄に記事URL＋A8リンク（文賢）＋開示＋チャプター適用済み。ナレーターは `piper-male`（Piper男性・length_scale 0.88、salt=3）
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
