@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50184-ai-home-office-keyboard-mouse-checklist.svg
 translation_key: ai-home-office-keyboard-mouse-checklist
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 
 
 
@@ -128,6 +131,8 @@ translation_key: ai-home-office-keyboard-mouse-checklist
 - 椅子と机との組み合わせも見る
 - 店で長めに試し、返品条件を確認する
 - AIには氏名・病名を入れず、1か月後に調子を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
