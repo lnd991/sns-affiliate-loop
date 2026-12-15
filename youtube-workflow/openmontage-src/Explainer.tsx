@@ -237,6 +237,7 @@ interface Cut {
   backgroundVideo?: string; // Video clip rendered behind the component (takes priority over backgroundImage)
   backgroundVideoStart?: number; // Seek position in seconds for background video (default 0)
   backgroundOverlay?: number; // Opacity of dark overlay on backgroundImage/backgroundVideo (0-1, default 0.55)
+  backgroundOverlayColor?: string; // e.g. "255,255,255" for a light wash over bright scenes
   color?: string;
   accentColor?: string;
   fontSize?: number;
@@ -290,6 +291,7 @@ interface Overlay {
   envelope?: number[];
   startFrame?: number;
   scale?: number;
+  character?: string; // robot | cat | fox | penguin (PresenterMascot variant)
 }
 
 interface AudioLayer {
@@ -499,8 +501,9 @@ const VideoScene: React.FC<{
 const BackgroundImageLayer: React.FC<{
   src: string;
   overlayOpacity?: number;
+  overlayColor?: string;
   children: React.ReactNode;
-}> = ({ src, overlayOpacity = 0.55, children }) => {
+}> = ({ src, overlayOpacity = 0.55, overlayColor = "15, 23, 42", children }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
 
@@ -527,7 +530,7 @@ const BackgroundImageLayer: React.FC<{
       {/* Dark overlay for readability */}
       <AbsoluteFill
         style={{
-          background: `rgba(15, 23, 42, ${overlayOpacity})`,
+          background: `rgba(${overlayColor}, ${overlayOpacity})`,
         }}
       />
       {/* Component content on top */}
@@ -608,6 +611,7 @@ const SceneRenderer: React.FC<{ cut: Cut; theme: ThemeConfig; captionSafeBottom?
         <BackgroundImageLayer
           src={cut.backgroundImage}
           overlayOpacity={cut.backgroundOverlay ?? 0.55}
+          overlayColor={cut.backgroundOverlayColor}
         >
           {element}
         </BackgroundImageLayer>
@@ -831,6 +835,43 @@ const SceneRenderer: React.FC<{ cut: Cut; theme: ThemeConfig; captionSafeBottom?
 };
 
 // ---------------------------------------------------------------------------
+// Scene fade wrapper — soft dip-to-background at scene boundaries
+// ---------------------------------------------------------------------------
+// Sequences are placed back-to-back (no overlap), so fading each scene
+// in/out over ~0.4s reads as a gentle crossfade against the animated
+// background instead of a hard cut. First scene only fades in, last only out.
+
+const SceneFade: React.FC<{
+  children: React.ReactNode;
+  fadeIn?: boolean;
+  fadeOut?: boolean;
+}> = ({ children, fadeIn = true, fadeOut = true }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const fadeFrames = Math.round(fps * 0.25);
+
+  const fadeInOpacity = fadeIn
+    ? interpolate(frame, [0, fadeFrames], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      })
+    : 1;
+  const fadeOutStart = Math.max(0, durationInFrames - fadeFrames);
+  const fadeOutOpacity = fadeOut
+    ? interpolate(frame, [fadeOutStart, durationInFrames], [1, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      })
+    : 1;
+
+  return (
+    <AbsoluteFill style={{ opacity: fadeInOpacity * fadeOutOpacity }}>
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------------------
 // Overlay renderer
 // ---------------------------------------------------------------------------
 
@@ -881,6 +922,7 @@ const OverlayRenderer: React.FC<{ overlay: Overlay; theme: ThemeConfig }> = ({
         envelope={overlay.envelope}
         startFrame={overlay.startFrame}
         scale={overlay.scale}
+        variant={overlay.character}
       />
     );
   }
@@ -916,13 +958,15 @@ export const Explainer: React.FC<ExplainerProps> = (props) => {
       <AnimatedBackground theme={theme} />
 
       {/* Layer 1: Visual scenes */}
-      {cuts.map((cut) => {
+      {cuts.map((cut, i) => {
         const from = Math.round(cut.in_seconds * fps);
         const duration = Math.round((cut.out_seconds - cut.in_seconds) * fps);
 
         return (
           <Sequence key={cut.id} from={from} durationInFrames={duration}>
-            <SceneRenderer cut={cut} theme={theme} captionSafeBottom={captionSafeBottom} />
+            <SceneFade fadeIn={i > 0} fadeOut={i < cuts.length - 1}>
+              <SceneRenderer cut={cut} theme={theme} captionSafeBottom={captionSafeBottom} />
+            </SceneFade>
           </Sequence>
         );
       })}

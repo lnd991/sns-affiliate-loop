@@ -100,14 +100,23 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 - 背景: PILでシーンごとに生成（斜めグラデーション＋円のぼかし＋波＋ドット柄）。`backgroundImage` + `backgroundOverlay: 0.32–0.4` で敷く。単色の使い回しをしない
 - 日本語フォント: 同梱フォントはLatinのみだが、Chromeのフォールバックで日本語は正常描画される（フレーム抽出で毎回確認）
 
-### 5.5 プレゼンターキャラ（口パク擬似同期）
+### 5.5 プレゼンターキャラ（口パク擬似同期・複数キャラ交代制）
 
-- 実装: `remotion-composer/src/components/PresenterMascot.tsx`（SVGロボット）。揺れ・瞬き・指し棒＋吹き出しラベル付き
+- 実装: `remotion-composer/src/components/PresenterMascot.tsx`（SVG）。揺れ・瞬き・腕振り＋吹き出しラベル付き
+- **キャラは4種をシーン毎に交代させる**（`variant`: `robot` / `cat` / `fox` / `penguin`、overlayの `character` フィールドで指定）。配置（`position`: 左下/右下）も交互に変えて見飽きを防ぐ。キャラ毎のアクセント色も変える
 - 口の開き具合: **ナレーションWAVのフレーム毎RMS音量**（30fps、平滑化、正規化）を `envelope` としてpropsに渡し、無音区間では口が閉じる
   - 検証方法: 音量最大フレームと最小フレームを抽出して口の開きを目視比較（`verify_lipsync.py`）
 - サイズ: `scale` 指定（ヒーロー・統計・テキストシーン1.38、それ以外1.18）
 - 非表示シーン: `comparison` と `bar_chart` と `pr_endcard`（カード/QRを隠さないため）
 - 音素単位のリップシンクではない（音量連動のみ）。その旨は視聴者に見える範囲では問題なし
+
+### 5.5b 品質テンプレート（2026-12-15〜の標準、サンプル検証済み）
+
+- **明るい背景**: 暗色グラデーションではなく、記事に関連した明るいイラスト背景をPILで生成（`make_light_backgrounds.py`: 空と山の景色／デスク＋ノートPC＋SSD／コネクタのフラットデザイン／棚と収納）。`backgroundOverlayColor: "255,255,255"` の白ウォッシュ＋濃色文字（`#1F2937`）＋白カード（`rgba(255,255,255,0.94)`）で可読性を確保。テーマは `themeConfig` で明色化（`backgroundColor: #F0F9FF` 等）
+- **句切り字幕（焼き込み）**: ナレーション文を「、」「。」で割った句ごとに1ページ表示（`WordCaption`、`pageBreakAfter: true` 全句、`wordSeparator: ""`）。タイミングはセグメント内を文字数比例で按分（Piperの単語時刻は無いため）。`captionStyle` は横型 `fontSize:44 / bottomOffset:72`、縦型ショートはプラットフォームUIを避けるため `bottomOffset` を大きく取ること
+- **手続き的BGM**: `generate_bgm.py` がコードパッド（Am7-Fmaj7-Cmaj7-G）＋アルペジオの60秒ループWAVを合成（著作権フリー自作）。propsの `audio.music` で `volume: 0.18 / fadeIn 1.5s / fadeOut 2s / loop: true`。ナレーション平均-16dBに対しBGMは無音区間で-27dB程度を確認
+- **場面転換フェード**: `Explainer.tsx` の `SceneFade` ラッパーで各シーンを0.25秒フェードイン/アウト（最初はインのみ、最後はアウトのみ）。硬いカット切り替えを廃止
+- サンプル: `external-ssd-quality-sample-v2.mp4`（冒頭4シーン・約48秒、ロボット→猫→キツネ→ペンギン、背景4種、字幕＋BGM＋フェード入り）。ビルドは `build_quality_sample.py`
 
 ### 5.6 PRエンドカード（広告＋URL導線）
 
