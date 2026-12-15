@@ -68,6 +68,8 @@ GoogleのGeminiでは、無料プランにも「画像の生成と編集」が�
 - 依頼を絞り、会話を分け、出力を保存して無駄な生成を減らす
 - 透かしや商用利用など、出力の扱いも確認項目に含める
 
+あわせて読みたい: [AI翻訳の無料枠を把握する — 文字数・機能・データの扱いで比べる](/sns-affiliate-loop/2026/12/15/ai-translation-free-tier/)
+
 ## 参考資料
 
 - OpenAI「ChatGPT Pricing」: [ページ](https://openai.com/chatgpt/pricing/) (確認日: 2026-12-15)

@@ -73,6 +73,8 @@ AIに渡す前に、会議の目的と、残したいものを一行で決めま
 - 個人情報は伏せ、外部サービスの学習利用と保存期間を確認する
 - 長い会議は区切り、不明点は不明と書くよう指示する
 
+あわせて読みたい: [AI翻訳に渡すデータの整理 — 原文・用語・記号を整える手順](/sns-affiliate-loop/2026/12/15/ai-translation-data-prep/)
+
 ## 参考資料
 
 - Google Meet ヘルプ「Use Transcripts with Google Meet」: [ページ](https://support.google.com/meet/answer/12849897) (確認日: 2026-12-15)
