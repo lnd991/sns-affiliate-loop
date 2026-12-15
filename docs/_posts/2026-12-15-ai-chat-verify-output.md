@@ -74,6 +74,8 @@ OpenAIの解説は、言語モデルが次の語を予測する形で学習す�
 - 同じAIに確認させず、検索・表計算・実行・人の目を挟む
 - 気づきにくく取り返せないものから優先し、使う範囲を決める
 
+あわせて読みたい: [AI議事録の出力を検証する — 要約・決定事項・数値・話者を原文と照合する](/sns-affiliate-loop/2026/12/15/ai-minutes-verify-output/)
+
 ## 参考資料
 
 - Anthropic「Reduce hallucinations」: [ページ](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) (確認日: 2026-12-15)

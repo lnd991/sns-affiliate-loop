@@ -68,6 +68,8 @@ image: /assets/img/post-52113.svg
 - 書式と置き場所は1つに固定し、月に一度バックアップする
 - 見直しは週1回15分、合計より「次に変えること」を決める
 
+あわせて読みたい: [オンライン講座の記録の残し方 — 修了証・領収書・学習メモを1か所にまとめる](/sns-affiliate-loop/2026/12/15/online-course-record/)、[動画編集の記録の残し方 — あとで再現・修正できる作業メモの作り方](/sns-affiliate-loop/2026/12/15/video-editing-record/)
+
 ## 参考資料
 
 - Council of Europe「The CEFR Levels」: [ページ](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) (確認日: 2026-12-15)

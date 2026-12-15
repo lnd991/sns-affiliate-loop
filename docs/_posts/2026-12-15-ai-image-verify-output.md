@@ -69,6 +69,8 @@ AI画像生成で作った画像は、ぱっと見た目が整っていても、
 - 文字・数字・数えられる形は、拡大して一つずつ照合する
 - 指示との一致、端の不自然さ、来歴の記録までを1セットにする
 
+あわせて読みたい: [AI画像生成の間違いを見つける — 数・文字・光・意味の順に確認する](/sns-affiliate-loop/2026/12/15/ai-image-find-errors/)、[AIコーディングの出力を検証する — 動く・正しい・安全を分けて確かめる手順](/sns-affiliate-loop/2026/12/15/ai-coding-verify-output/)、[AI翻訳の出力を検証する — 合格基準と誤りの分類から始める評価手順](/sns-affiliate-loop/2026/12/15/ai-translation-verify-output/)
+
 ## 参考資料
 
 - OpenAI「Image generation」: [ページ](https://platform.openai.com/docs/guides/image-generation) (確認日: 2026-12-15)

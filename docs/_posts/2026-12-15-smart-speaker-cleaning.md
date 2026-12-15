@@ -78,6 +78,8 @@ Appleは、HomePodは屋内の硬い表面に置き、ラジエーターやエ�
 
 手元の機器をまとめて手入れするなら、[ヘッドセットの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/headset-cleaning/)も合わせて参考にしてください。音そのものに違和感があるときは[スピーカーのノイズを減らす](/sns-affiliate-loop/2026/12/15/speaker-noise-reduction/)、買い替えを検討するときは[Bluetoothスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-speaker-selection-checklist/)にまとめています。
 
+あわせて読みたい: [モニターの清掃で壊さないコツ — 布・液・拭き方をメーカー案内から整理](/sns-affiliate-loop/2026/12/15/monitor-cleaning/)、[マイクの清掃で壊さないコツ — 素子に触れず、外せる部品だけ洗う](/sns-affiliate-loop/2026/12/15/microphone-cleaning/)
+
 ## 参考資料
 
 - Google Home and Nest ヘルプ「Google Home / Google Nest デバイスのお手入れ」: [ページ](https://support.google.com/googlehome/answer/9254377?hl=ja) (確認日: 2026-12-15)
