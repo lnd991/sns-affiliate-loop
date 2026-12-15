@@ -35,6 +35,8 @@ Masukkan dokumen dan tutup pengait, lalu lihat apakah isi tidak melorot ke bawah
 - Setelah digunakan, lihat apakah isi melorot saat ditegakkan
 - Jika melorot, pisahkan dengan sekat
 
+Artikel terkait: [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/id/2026/12/12/file-encryption-checklist/)
+
 ## Referensi
 
 - Badan Urusan Konsumen Jepang, «Undang-Undang tentang Hadiah dan Representasi serta ketentuan terkait»: [Halaman](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (diperiksa: 2026-12-11)

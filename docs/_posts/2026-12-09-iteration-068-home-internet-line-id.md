@@ -55,6 +55,8 @@ Terkait hal ini, silakan lihat juga «Peralihan internet serat optik dan prosedu
 - Hitung mundur dari jadwal pemasangan aktivasi
 - Pahami bahwa «kecepatan maksimum» bukan hasil pengukuran nyata
 
+Artikel terkait: [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/id/2026/12/12/fiber-optic-installation-checklist/)
+
 ## Referensi
 
 - NTT East Jepang, «Pendaftaran baru Flets Hikari»: [Halaman](https://flets.com/flets-hikari/application/) (diperiksa: 2026-12-09)
