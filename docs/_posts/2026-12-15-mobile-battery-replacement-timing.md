@@ -61,6 +61,8 @@ image: /assets/img/post-56001.svg
 - 替えるときは PSE マークとリコール情報を確認する
 - スマホ本体の電池は、設定画面の最大容量とパフォーマンス表示で別に確認する
 
+あわせて読みたい: [電源タップの買い替え時期の見極め — 劣化のサインを状態と使い方から確認する](/sns-affiliate-loop/2026/12/15/power-strip-replacement-timing/)、[タブレットスタンドの買い替え時期の見極め](/sns-affiliate-loop/2026/12/15/tablet-stand-replacement-timing/)
+
 ## 参考資料
 
 - 経済産業省「リチウムイオン蓄電池搭載製品の事故に気をつけましょう！」: [ページ](https://www.meti.go.jp/product_safety/consumer/lithium_ion_battery.html) (確認日: 2026-12-15)

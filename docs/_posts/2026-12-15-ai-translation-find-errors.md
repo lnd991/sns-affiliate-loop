@@ -73,6 +73,8 @@ MQM は翻訳品質を評価するための枠組みで、誤りを7つの大き
 
 原文を渡す前の準備は[AI翻訳を使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/ai-translation-review-checklist/)を参照してください。
 
+あわせて読みたい: [AI議事録の間違いを見つける — 決定・数字・名前・否定を原文と照合する手順](/sns-affiliate-loop/2026/12/15/ai-minutes-find-errors/)
+
 ## 参考資料
 
 - MQM Council「The MQM Error Typology」: [ページ](https://themqm.org/mqm-pillars/typology/) (確認日: 2026-12-15)
