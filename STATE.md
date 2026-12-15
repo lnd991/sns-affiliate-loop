@@ -85,7 +85,7 @@
   - KPI: GA4の記事別広告クリックを先行指標、ネットワークの確定成果を別指標として管理
 - metrics:
   - analytics: GA4 `G-K4MZLQ3E15` (2026-12-01 導入・送信確認済み)
-  - published_posts: 134 (2026-12-04に62本、2026-12-09に新テーマ37本、2026-12-09に追加34本、2026-12-10に追加1本)
+  - published_posts: 134 (2026-12-10時点のスナップショット。最新値は `ADS.md` 冒頭を参照。)
   - local_source_posts: 79 (公開済み)
   - source_checked_posts: 79 (一次資料URL・確認日を記載)
   - reviewed_posts: 79 (独立レビューPASS)
@@ -109,10 +109,12 @@
   - `ANTHROPIC_API_KEY` をSecretとして登録した後、手動実行で独立レビューとHuman Gateを検証する
   - Improve: 計測データの十分な蓄積後、記事の有用性を損なわない改善仮説をひとつ実行する
 
-## Final checkpoint (2026-12-10)
+## Final checkpoint (2026-12-10) [アーカイブ]
 
-- **記事追加停止。** 現在の公開記事134本。今回追加した `iteration-142` 以外の新規記事は追加しない。既存未追跡ドラフト・reviewは触れない。
-- 現在の正確な広告棚卸し、実測値、掲載割当、許可済み範囲、未確認項目、停止条件は `ADS.md` 冒頭。`published_posts: 134`, `affiliate_link` 付き65記事、`affiliate_advertiser` 65記事、`affiliate` 不整合なし。
+> これは2026-12-10時点でのチェックポイントです。以降の記事追加・多言語対応・広告棚卸しの最新状況は `ADS.md` 冒頭および `STATE.md` の `findings` 以降の記録を参照してください。本セクションの「134本」などは2026-12-10時点のスナップショットであり、最新値ではありません。
+
+- **記事追加停止（2026-12-10時点）。** 公開記事134本。今回追加した `iteration-142` 以外の新規記事は追加しない。既存未追跡ドラフト・reviewは触れない。
+- 現在の正確な広告棚卸し、実測値、掲載割当、許可済み範囲、未確認項目、停止条件は `ADS.md` 冒頭。`published_posts: 134`, `affiliate_link` 付き65記事、`affiliate_advertiser` 65記事、`affiliate` 不整合なしは2026-12-10時点の値。
 - 現在 `Verify site content` + `pages-build-deployment` PASS。最終整理前の最終 pushed HEAD `37e7f5a`; 本ファイル変更は `ADS.md` / `STATE.md` / `HANDOFF.md` の整理のみ。
 - **repo内の整理は完了。** advertiser/product/program の permission record、`ADS.md`, `sponsor-unit`, category mapping, article disclosure, source + checked date, rendered, CI/Pages, pushed HEAD, no-revenue / no-CV / no-product-recommendation checks は確認済み。
 - **外部承認の確認は完了（2026-12-11）。** A8管理画面にログインし、現在配置中の9プログラムが全て提携中であること、成果報酬・成果条件・否認条件・再訪問期間（90日）・成果確定目安・支払条件（月末締め翌々月15日振込）を確認した。詳細は `ADS.md`「A8管理画面での確認結果」。広告掲載URL146件も2026-12-11に提出完了。**GA4実績（`affiliate_click` と購入・申込みCVの突合）は引き続き未確認。** A8の確定成果は2026-12-11時点で0件・振込予定なし・繰越0円（12月発生レポートは日次集計中の値）。
