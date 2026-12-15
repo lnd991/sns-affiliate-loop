@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
+affiliate_advertiser: "Plaud"
 ---
 
-When recording the content of a web meeting, deciding in advance how to take notes and how to handle the recording makes it easier to check the content later. For audio checks for web meetings, see also Web meeting audio check. This English edition does not carry the Japanese edition's affiliate link.
+When recording the content of a web meeting, deciding in advance how to take notes and how to handle the recording makes it easier to check the content later. For audio checks for web meetings, see also Web meeting audio check. This article contains affiliate advertising (product links).
 
 ## Items to check before use
 

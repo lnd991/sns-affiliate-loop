@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/flat-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-334.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you keep documents as a thick bundle, it is easier to choose a flat file if you first look at its binding mechanism and cover stiffness. A flat binding mechanism holds documents by sandwiching stacked sheets, so decide the thickness and range of documents to bind before looking for one that fits. Related checks are gathered in the [binder buying guide](/sns-affiliate-loop/en/2026/12/11/binder-checklist/) and the [clear book buying guide](/sns-affiliate-loop/en/2026/12/11/clear-book-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you keep documents as a thick bundle, it is easier to choose a flat file if you first look at its binding mechanism and cover stiffness. A flat binding mechanism holds documents by sandwiching stacked sheets, so decide the thickness and range of documents to bind before looking for one that fits. Related checks are gathered in the [binder buying guide](/sns-affiliate-loop/en/2026/12/11/binder-checklist/) and the [clear book buying guide](/sns-affiliate-loop/en/2026/12/11/clear-book-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

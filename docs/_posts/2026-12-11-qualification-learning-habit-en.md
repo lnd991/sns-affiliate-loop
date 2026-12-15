@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
-If you are aiming to obtain a qualification, it is important to decide in advance which qualification to target and how you will make time to keep studying. Before enrolling, check the subject of study, the pricing terms, and the cancellation procedure. For technical courses, also see [Learning a technical course from home](/sns-affiliate-loop/en/2026/12/11/technical-course-learning-habit/), and for structuring a study plan, see Home-office learning plan. This English edition does not carry the Japanese edition's affiliate link.
+If you are aiming to obtain a qualification, it is important to decide in advance which qualification to target and how you will make time to keep studying. Before enrolling, check the subject of study, the pricing terms, and the cancellation procedure. For technical courses, also see [Learning a technical course from home](/sns-affiliate-loop/en/2026/12/11/technical-course-learning-habit/), and for structuring a study plan, see Home-office learning plan. This article contains affiliate advertising (product links).
 
 ## Before you start: items to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CJALBM+1N1U+HV7V6"
+affiliate_advertiser: "Toones"
 ---
 
-When you are concentrating on work from home, responses to work calls can end up being put off. If you use phone forwarding, deciding the forwarding destination, reception hours, and how to record messages beforehand can help prevent missed call handling. For how to handle clients while working from home, see "Client handling when working from home," and for scheduling, see [How to schedule meetings](/sns-affiliate-loop/en/2026/12/11/meeting-scheduling-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you are concentrating on work from home, responses to work calls can end up being put off. If you use phone forwarding, deciding the forwarding destination, reception hours, and how to record messages beforehand can help prevent missed call handling. For how to handle clients while working from home, see "Client handling when working from home," and for scheduling, see [How to schedule meetings](/sns-affiliate-loop/en/2026/12/11/meeting-scheduling-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you use it: what to check
 

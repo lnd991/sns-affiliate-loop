@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you check the date at your desk, you may consider introducing a desk calendar. Before choosing one, it is important to check the placement and the size of the display. For devices to check the time, see [Desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/), and for organizing around your desk, see home-office desk organization. This English edition does not carry the Japanese edition's affiliate link.
+If you check the date at your desk, you may consider introducing a desk calendar. Before choosing one, it is important to check the placement and the size of the display. For devices to check the time, see [Desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/), and for organizing around your desk, see home-office desk organization. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

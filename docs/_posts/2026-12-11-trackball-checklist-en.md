@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you are considering introducing a trackball for computer operation, it is important to check the placement and connection method before choosing one. Also see the wireless pointer checklist and the PC microphone checklist. Check the following items in order, according to your desk space and connection environment. This English edition does not carry the Japanese edition's affiliate link.
+If you are considering introducing a trackball for computer operation, it is important to check the placement and connection method before choosing one. Also see the wireless pointer checklist and the PC microphone checklist. Check the following items in order, according to your desk space and connection environment. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

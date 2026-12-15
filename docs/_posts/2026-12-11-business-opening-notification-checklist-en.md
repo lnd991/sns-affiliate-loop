@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
+affiliate_advertiser: "弥生のかんたん開業届"
 ---
 
-If you are starting work as a sole proprietor, you will need to prepare the notifications that accompany opening your business. Before submitting, checking the items to fill in, where to submit them, and how to keep your copy makes the procedure easier to proceed with. For how to start a side business at home, see Starting a side business at home, and for organizing invoicing, see Freelance expense accounting and invoicing procedures. This English edition does not carry the Japanese edition's affiliate link.
+If you are starting work as a sole proprietor, you will need to prepare the notifications that accompany opening your business. Before submitting, checking the items to fill in, where to submit them, and how to keep your copy makes the procedure easier to proceed with. For how to start a side business at home, see Starting a side business at home, and for organizing invoicing, see Freelance expense accounting and invoicing procedures. This article contains affiliate advertising (product links).
 
 ## Items to check before submitting
 

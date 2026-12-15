@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/screen-film-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-264.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you are considering a screen protector film, it is important to check first which device it is compatible with and how to apply it before choosing. Checking the size, how to remove it, and where to store it as well will make it easier to understand the steps after installation. For placement in relation to other peripherals, please also refer to the pre-installation check for tablet cases and the pre-installation check for webcam covers. This English edition does not carry the Japanese edition's affiliate link.
+If you are considering a screen protector film, it is important to check first which device it is compatible with and how to apply it before choosing. Checking the size, how to remove it, and where to store it as well will make it easier to understand the steps after installation. For placement in relation to other peripherals, please also refer to the pre-installation check for tablet cases and the pre-installation check for webcam covers. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-There are times when you punch holes to file documents. With a hole punch, whether it punches cleanly depends on whether the hole positions and the number of sheets match your documents. For binding tools, see the ring file check before buying, and for a way to gather punched documents, see the [binder check before buying](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+There are times when you punch holes to file documents. With a hole punch, whether it punches cleanly depends on whether the hole positions and the number of sheets match your documents. For binding tools, see the ring file check before buying, and for a way to gather punched documents, see the [binder check before buying](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

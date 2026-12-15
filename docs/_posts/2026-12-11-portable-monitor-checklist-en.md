@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/portable-monitor-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-201.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0D1K8H4F5/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you want to expand your laptop screen sideways for your work, you may consider adding a portable monitor. Before choosing one, it is important to check the connection method and placement. For how to place your laptop, see [checking before you buy a laptop stand](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/), and for arranging around the screen, see also home telework monitor arm and desk ergonomics. This English edition does not carry the Japanese edition's affiliate link.
+If you want to expand your laptop screen sideways for your work, you may consider adding a portable monitor. Before choosing one, it is important to check the connection method and placement. For how to place your laptop, see [checking before you buy a laptop stand](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/), and for arranging around the screen, see also home telework monitor arm and desk ergonomics. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

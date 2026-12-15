@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-If you earn income from working from home or a side job, income and expense management and funding plans are important for protecting your business. This article proposes ways to establish an economic foundation for your side job and aim for sustainable management. This English edition does not carry the Japanese edition's affiliate link.
+If you earn income from working from home or a side job, income and expense management and funding plans are important for protecting your business. This article proposes ways to establish an economic foundation for your side job and aim for sustainable management. This article contains affiliate advertising (product links).
 
 ## Basics of income and expense management
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBA+F1SH9U+50+2HU3GX"
+affiliate_advertiser: "お名前.com"
 ---
 
-When you have a website for side work or a sole proprietorship, you need to decide on a domain early on. Obtaining one is itself simple, but mishandling the scope of published registrant information or renewal deadlines can mean extra work later. Here, we organise the steps to check at registration and in subsequent management. This English edition does not carry the Japanese edition's affiliate link.
+When you have a website for side work or a sole proprietorship, you need to decide on a domain early on. Obtaining one is itself simple, but mishandling the scope of published registrant information or renewal deadlines can mean extra work later. Here, we organise the steps to check at registration and in subsequent management. This article contains affiliate advertising (product links).
 
 ## Choosing a domain name
 

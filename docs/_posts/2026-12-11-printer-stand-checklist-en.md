@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/printer-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you need space to place a printer, you may consider a printer stand. Before choosing one, it is important to check the size of the printer you will place on it and where it will go. For handling unwanted documents, see [Shredder before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/); for storing documents, see [Document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you need space to place a printer, you may consider a printer stand. Before choosing one, it is important to check the size of the printer you will place on it and where it will go. For handling unwanted documents, see [Shredder before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/); for storing documents, see [Document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

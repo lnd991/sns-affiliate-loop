@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-As you add peripherals such as a mouse, keyboard, external drive, and camera, your cables multiply too. A USB hub can bring your connections together, but choosing the wrong one can leave you with slow speeds or devices that will not charge. Here, we organize the steps for tidying up and the points to check for a hub. This English edition does not carry the Japanese edition's affiliate link.
+As you add peripherals such as a mouse, keyboard, external drive, and camera, your cables multiply too. A USB hub can bring your connections together, but choosing the wrong one can leave you with slow speeds or devices that will not charge. Here, we organize the steps for tidying up and the points to check for a hub. This article contains affiliate advertising (product links).
 
 ## Steps to organize your peripherals
 

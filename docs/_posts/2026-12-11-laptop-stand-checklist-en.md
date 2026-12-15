@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/laptop-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-183.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When you use a laptop at a desk, how you place it changes the position of the screen. Before buying a stand, check the placement types and height, and make sure heat can dissipate. For lighting placement, also see the Home Office Lighting guide; for setting up your overall work environment, also see the Comprehensive Home Office Environment Design guide. This English edition does not carry the Japanese edition's affiliate link.
+When you use a laptop at a desk, how you place it changes the position of the screen. Before buying a stand, check the placement types and height, and make sure heat can dissipate. For lighting placement, also see the Home Office Lighting guide; for setting up your overall work environment, also see the Comprehensive Home Office Environment Design guide. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

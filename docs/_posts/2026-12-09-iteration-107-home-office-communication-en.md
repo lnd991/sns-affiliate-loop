@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-In online meetings, facial expressions and pauses differ from face-to-face meetings, and problems arise such as voices being hard to hear and not knowing when to speak. In addition to setting up equipment and tools, you need ideas for how to run the meeting. Here, preparation through to follow-up after the meeting is organized. This English edition does not carry the Japanese edition's affiliate link.
+In online meetings, facial expressions and pauses differ from face-to-face meetings, and problems arise such as voices being hard to hear and not knowing when to speak. In addition to setting up equipment and tools, you need ideas for how to run the meeting. Here, preparation through to follow-up after the meeting is organized. This article contains affiliate advertising (product links).
 
 ## Preparation before the meeting
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When marking documents or notebooks, you may consider getting a highlighter. Before choosing one, it helps to check the range you will mark and where you will keep it. For related checks, see Notebook before you buy and Sticky notes before you buy. This English edition does not carry the Japanese edition's affiliate link.
+When marking documents or notebooks, you may consider getting a highlighter. Before choosing one, it helps to check the range you will mark and where you will keep it. For related checks, see Notebook before you buy and Sticky notes before you buy. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

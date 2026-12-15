@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When you organize things by writing on paper, you may consider getting a notebook. Before choosing one, it helps to check the range of what you'll write and the size. For writing on an electronic device, see [Electronic memo pad before you buy](/sns-affiliate-loop/en/2026/12/11/electronic-memo-pad-checklist/); for binding documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you organize things by writing on paper, you may consider getting a notebook. Before choosing one, it helps to check the range of what you'll write and the size. For writing on an electronic device, see [Electronic memo pad before you buy](/sns-affiliate-loop/en/2026/12/11/electronic-memo-pad-checklist/); for binding documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

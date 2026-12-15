@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-121-home-office-knowledge/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-121.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-Information and knowledge handled in working from home and a side job become an important asset that accumulates over time. Systematic information management and knowledge management build an environment that improves learning, work, and creativity. This English edition does not carry the Japanese edition's affiliate link.
+Information and knowledge handled in working from home and a side job become an important asset that accumulates over time. Systematic information management and knowledge management build an environment that improves learning, work, and creativity. This article contains affiliate advertising (product links).
 
 ## Fundamentals of information management
 

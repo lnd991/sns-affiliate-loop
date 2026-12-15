@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A drawing template is a tool for passing a writing instrument through holes shaped like circles, triangles, squares, and so on, and tracing the outline along the edge. Writing out the shapes you want to draw first, and testing on paper whether the barrel of the pen you'll use goes through a hole and whether a hole is so large that the line wobbles, makes choosing easier. For tools that measure straight lines and angles, see also what to check before buying a triangle ruler and what to check before buying a protractor. This English edition does not carry the Japanese edition's affiliate link.
+A drawing template is a tool for passing a writing instrument through holes shaped like circles, triangles, squares, and so on, and tracing the outline along the edge. Writing out the shapes you want to draw first, and testing on paper whether the barrel of the pen you'll use goes through a hole and whether a hole is so large that the line wobbles, makes choosing easier. For tools that measure straight lines and angles, see also what to check before buying a triangle ruler and what to check before buying a protractor. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

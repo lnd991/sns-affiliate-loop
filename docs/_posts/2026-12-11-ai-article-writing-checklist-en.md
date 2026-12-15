@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
-Even when you draft with an AI article-writing tool, a person still needs to carry out the pre-publication checks. In particular, confirm the basis for numbers and proper nouns, and review whether wording about displays and conditions matches the actual details. For planning what to publish, see also how to proceed with content marketing, and for articles that include advertising, see also checking display, content, and partnership terms before adding affiliate advertising to an article. This English edition does not carry the Japanese edition's affiliate link.
+Even when you draft with an AI article-writing tool, a person still needs to carry out the pre-publication checks. In particular, confirm the basis for numbers and proper nouns, and review whether wording about displays and conditions matches the actual details. For planning what to publish, see also how to proceed with content marketing, and for articles that include advertising, see also checking display, content, and partnership terms before adding affiliate advertising to an article. This article contains affiliate advertising (product links).
 
 ## Before publishing: what to check
 

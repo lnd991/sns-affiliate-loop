@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-As home-based work becomes established, the boundary between work and private life tends to blur. By not only fixing your desk as your work place, but also organizing how you spend time with your family and use your time, you can keep your concentration at work while maintaining good relationships with your family. This English edition does not carry the Japanese edition's affiliate link.
+As home-based work becomes established, the boundary between work and private life tends to blur. By not only fixing your desk as your work place, but also organizing how you spend time with your family and use your time, you can keep your concentration at work while maintaining good relationships with your family. This article contains affiliate advertising (product links).
 
 ## The boundary between work and private life
 

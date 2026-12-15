@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/business-card-folder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-324.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Business cards you receive from clients are worth organizing so you can find them later. When choosing a business card folder, deciding the order in which you add cards, on top of whether the cards fit and whether there are enough tiers, makes it less confusing. For how to take a card out quickly, see the [business card case check before buying](/sns-affiliate-loop/en/2026/12/11/business-card-case-checklist/); for storing whole documents, the [clear file check before buying](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/) is also helpful. This English edition does not carry the Japanese edition's affiliate link.
+Business cards you receive from clients are worth organizing so you can find them later. When choosing a business card folder, deciding the order in which you add cards, on top of whether the cards fit and whether there are enough tiers, makes it less confusing. For how to take a card out quickly, see the [business card case check before buying](/sns-affiliate-loop/en/2026/12/11/business-card-case-checklist/); for storing whole documents, the [clear file check before buying](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/) is also helpful. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

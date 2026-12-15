@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AYQEUQ+5GDG+5ZEMQ"
+affiliate_advertiser: "シンレンタルサーバー"
 ---
 
-When opening a side-business website, check the contract terms for the rental server where it will be hosted, together with obtaining a domain. For points to check for the website itself, see what to check before opening a website for a side business; for the steps to obtain a domain, see obtaining a domain for a side-business website. This English edition does not carry the Japanese edition's affiliate link.
+When opening a side-business website, check the contract terms for the rental server where it will be hosted, together with obtaining a domain. For points to check for the website itself, see what to check before opening a website for a side business; for the steps to obtain a domain, see obtaining a domain for a side-business website. This article contains affiliate advertising (product links).
 
 ## Before you sign up: what to check
 

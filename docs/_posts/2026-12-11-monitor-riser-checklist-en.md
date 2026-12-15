@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/monitor-riser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you want to adjust the height at which you place your monitor, you may consider a monitor riser. Before choosing one, check its height and placement. For arrangement around the screen, also refer to Home-office monitor arms and desk ergonomics, and for laptop placement, refer to Laptop stand before you buy. This English edition does not carry the Japanese edition's affiliate link.
+If you want to adjust the height at which you place your monitor, you may consider a monitor riser. Before choosing one, check its height and placement. For arrangement around the screen, also refer to Home-office monitor arms and desk ergonomics, and for laptop placement, refer to Laptop stand before you buy. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/12/wall-clock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%81%E6%8E%9B%E3%81%91%E6%99%82%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A wall clock lets you check the time just by looking up while you work, so it suits people who want to keep their desk space clear. However, if you don't decide the mounting height and orientation beforehand, light can reflect off it and make it hard to read. For a device to check the time at hand, see [desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This English edition does not carry the Japanese edition's affiliate link.
+A wall clock lets you check the time just by looking up while you work, so it suits people who want to keep their desk space clear. However, if you don't decide the mounting height and orientation beforehand, light can reflect off it and make it hard to read. For a device to check the time at hand, see [desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

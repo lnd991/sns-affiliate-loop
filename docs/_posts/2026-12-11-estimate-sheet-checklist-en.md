@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-An estimate sheet is a document that conveys, on one page, the breakdown and amount per item, the addressee, and the validity period. Deciding the items to write in advance helps reduce missing breakdowns and forgotten validity dates. Decide in advance whether the validity period will be written as a number of days counted from the issue date or as the deadline date itself. For how to express amounts, see also the invoice and invoice system check, and for organizing received documents, the receipt file pre-send checklist. This English edition does not carry the Japanese edition's affiliate link.
+An estimate sheet is a document that conveys, on one page, the breakdown and amount per item, the addressee, and the validity period. Deciding the items to write in advance helps reduce missing breakdowns and forgotten validity dates. Decide in advance whether the validity period will be written as a number of days counted from the issue date or as the deadline date itself. For how to express amounts, see also the invoice and invoice system check, and for organizing received documents, the receipt file pre-send checklist. This article contains affiliate advertising (product links).
 
 ## Before you write: what to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/online-english-conversation-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-152.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
+affiliate_advertiser: "レアジョブ英会話"
 ---
 
-When continuing online English conversation lessons between work-from-home tasks, deciding the lesson time slot and preparation steps in advance makes it easier to keep learning without disrupting the flow of work. Here, the items to check before, during, and after lessons are set out. This English edition does not carry the Japanese edition's affiliate link. For how to structure study time, see the working from home learning plan, and for reading and note-taking habits, also see keeping learning going with ebooks.
+When continuing online English conversation lessons between work-from-home tasks, deciding the lesson time slot and preparation steps in advance makes it easier to keep learning without disrupting the flow of work. Here, the items to check before, during, and after lessons are set out. This article contains affiliate advertising (product links). For how to structure study time, see the working from home learning plan, and for reading and note-taking habits, also see keeping learning going with ebooks.
 
 ## Decide before the lesson
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/headphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-249.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you need to listen to sound for web meetings or music playback, you may consider buying headphones. Before choosing one, check how they are worn and which devices they support. For where to keep them, see also the headphone stand pre-purchase check, and for how sound is played, see also the PC speaker pre-purchase check. This English edition does not carry the Japanese edition's affiliate link.
+If you need to listen to sound for web meetings or music playback, you may consider buying headphones. Before choosing one, check how they are worn and which devices they support. For where to keep them, see also the headphone stand pre-purchase check, and for how sound is played, see also the PC speaker pre-purchase check. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/stylus-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-232.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you take notes or do work on a tablet, you may consider adopting a stylus pen. Before choosing one, it is important to check the guidance on compatible devices and how to charge it. For preparing a tablet, see [Tablet pre-purchase check](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/); for placement, see book stand pre-purchase check. This English edition does not carry the Japanese edition's affiliate link.
+If you take notes or do work on a tablet, you may consider adopting a stylus pen. Before choosing one, it is important to check the guidance on compatible devices and how to charge it. For preparing a tablet, see [Tablet pre-purchase check](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/); for placement, see book stand pre-purchase check. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

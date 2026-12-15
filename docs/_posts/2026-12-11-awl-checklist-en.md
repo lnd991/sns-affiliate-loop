@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-An awl is useful when you want to make small holes in paper or add fold lines. Whether the thinness of the tip and your grip are well balanced changes how easily you can hit the spot you aim for. For tools that make holes, a hole punch before-you-buy check is helpful; for cutting tools, a utility knife before-you-buy check is helpful too. This English edition does not carry the Japanese edition's affiliate link.
+An awl is useful when you want to make small holes in paper or add fold lines. Whether the thinness of the tip and your grip are well balanced changes how easily you can hit the spot you aim for. For tools that make holes, a hole punch before-you-buy check is helpful; for cutting tools, a utility knife before-you-buy check is helpful too. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

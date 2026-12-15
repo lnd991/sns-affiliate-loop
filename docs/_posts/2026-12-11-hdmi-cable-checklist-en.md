@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/hdmi-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-202.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When connecting equipment to a display, the HDMI cable's connector type and length affect how easy it is to use. Before choosing one, it is important to check the distance between the equipment you will connect and where it will be placed. For other cables, see also [the USB-C cable pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/), and for checking your connection setup, see also [the USB-C hub pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When connecting equipment to a display, the HDMI cable's connector type and length affect how easy it is to use. Before choosing one, it is important to check the distance between the equipment you will connect and where it will be placed. For other cables, see also [the USB-C cable pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/), and for checking your connection setup, see also [the USB-C hub pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

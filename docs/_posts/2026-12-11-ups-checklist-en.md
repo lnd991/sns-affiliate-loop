@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%90%E8%A3%85%E7%BD%AE&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you want to keep devices running during a power outage, you may consider a UPS. Before choosing one, check the devices you will connect and where you will place it. For general checks around power, also refer to Home-office power and outlets, and for another way to place a power source, refer to Portable power station before you buy. This English edition does not carry the Japanese edition's affiliate link.
+If you want to keep devices running during a power outage, you may consider a UPS. Before choosing one, check the devices you will connect and where you will place it. For general checks around power, also refer to Home-office power and outlets, and for another way to place a power source, refer to Portable power station before you buy. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

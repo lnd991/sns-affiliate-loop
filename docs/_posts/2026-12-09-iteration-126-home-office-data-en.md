@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-126-home-office-data/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-When working from home, including as a side job, business data tends to accumulate. Managing that data systematically helps maintain efficiency and quality at work. This English edition does not carry the Japanese edition's affiliate link.
+When working from home, including as a side job, business data tends to accumulate. Managing that data systematically helps maintain efficiency and quality at work. This article contains affiliate advertising (product links).
 
 ## Basic principles of data management
 

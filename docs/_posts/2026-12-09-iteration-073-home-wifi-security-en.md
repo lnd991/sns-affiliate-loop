@@ -8,7 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-073-home-wifi-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-073.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+This article contains affiliate advertising (product links).
 
 When doing work over Wi-Fi at home, check connected-device management and encryption settings. Wireless LAN, being used in place of cables, carries a risk that communications content will be intercepted. Unlike a company office, there is no facility manager to inspect it for you, so in practice you check the settings yourself.
 

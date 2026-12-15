@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Paper used for printing and notes is easier to choose when you have decided what you will use it for. With copy paper, whether the thickness matches the situation you use it in changes how likely show-through and jams are. For checking the device you print with, the printer check before buying and, for choosing paper to write on, the notebook check before buying are also worth a look. This English edition does not carry the Japanese edition's affiliate link.
+Paper used for printing and notes is easier to choose when you have decided what you will use it for. With copy paper, whether the thickness matches the situation you use it in changes how likely show-through and jams are. For checking the device you print with, the printer check before buying and, for choosing paper to write on, the notebook check before buying are also worth a look. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

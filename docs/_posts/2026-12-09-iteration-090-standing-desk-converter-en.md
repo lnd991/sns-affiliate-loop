@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-090-standing-desk-converter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-A standing desk converter is a device you place on your existing desk to change its height. It lets you switch between sitting and standing without buying a new desk, but its purpose is not to keep you standing for long periods. Here, we organize how to choose one and points to watch when switching between the two. This English edition does not carry the Japanese edition's affiliate link.
+A standing desk converter is a device you place on your existing desk to change its height. It lets you switch between sitting and standing without buying a new desk, but its purpose is not to keep you standing for long periods. Here, we organize how to choose one and points to watch when switching between the two. This article contains affiliate advertising (product links).
 
 ## How to choose one
 

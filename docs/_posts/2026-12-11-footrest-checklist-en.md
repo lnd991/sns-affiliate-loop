@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/footrest-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When working at a desk for long periods, you may consider adding a footrest to provide a place for your feet. Before placing one, check your chair height and how you place your feet, as well as how the angle is adjusted. For choosing a chair, see the article on home office chairs, and for reviewing your posture, see the article on home office posture. This English edition does not carry the Japanese edition's affiliate link.
+When working at a desk for long periods, you may consider adding a footrest to provide a place for your feet. Before placing one, check your chair height and how you place your feet, as well as how the angle is adjusted. For choosing a chair, see the article on home office chairs, and for reviewing your posture, see the article on home office posture. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

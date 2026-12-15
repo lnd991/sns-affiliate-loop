@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Weighing documents or parcels before you send them saves the trouble of adding extra stamps or postage later. With a scale, usability changes depending on whether what you weigh matches its range and display units, so before setting it down, write out what you plan to weigh. For organizing documents, see envelopes before you buy; for sending fragile items, see cushion envelopes before you buy. This English edition does not carry the Japanese edition's affiliate link.
+Weighing documents or parcels before you send them saves the trouble of adding extra stamps or postage later. With a scale, usability changes depending on whether what you weigh matches its range and display units, so before setting it down, write out what you plan to weigh. For organizing documents, see envelopes before you buy; for sending fragile items, see cushion envelopes before you buy. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

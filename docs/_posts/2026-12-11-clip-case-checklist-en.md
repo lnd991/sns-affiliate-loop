@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/clip-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-301.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0GBTT3CVM/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When keeping clips together, you may consider a clip case. Before choosing, it is important to check the scope of clips to store and where you will keep them. For related checks, see the [pen case check before buying](/sns-affiliate-loop/en/2026/12/11/pen-case-checklist/) and the [desk tray check before buying](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When keeping clips together, you may consider a clip case. Before choosing, it is important to check the scope of clips to store and where you will keep them. For related checks, see the [pen case check before buying](/sns-affiliate-loop/en/2026/12/11/pen-case-checklist/) and the [desk tray check before buying](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

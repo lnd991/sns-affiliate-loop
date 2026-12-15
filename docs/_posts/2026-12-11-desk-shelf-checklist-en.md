@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CBFB9CLL/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When things on your desk start to multiply, you may want to add a shelf and store them vertically. With a desk shelf, whether it matches the weight of what you'll put on it and the installation method changes how usable your desk is. For storage on the desktop, see also [what to check before buying a pen pot](/sns-affiliate-loop/en/2026/12/11/pen-pot-checklist/); for screen height, [what to check before buying a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When things on your desk start to multiply, you may want to add a shelf and store them vertically. With a desk shelf, whether it matches the weight of what you'll put on it and the installation method changes how usable your desk is. For storage on the desktop, see also [what to check before buying a pen pot](/sns-affiliate-loop/en/2026/12/11/pen-pot-checklist/); for screen height, [what to check before buying a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

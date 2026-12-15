@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/vpn-for-remote-work-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-149.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AI29WY+3JTE+HV7V6"
+affiliate_advertiser: "MillenVPN"
 ---
 
-When doing remote work from a place other than home, or using public Wi-Fi, it is important to check the communication path. A VPN creates an encrypted communication path between your device and the destination, and deciding how to check things before using it helps you avoid confusion on the spot. Here, I organize the items to check before connecting and how to narrow down problems when trouble occurs. This English edition does not carry the Japanese edition's affiliate link.
+When doing remote work from a place other than home, or using public Wi-Fi, it is important to check the communication path. A VPN creates an encrypted communication path between your device and the destination, and deciding how to check things before using it helps you avoid confusion on the spot. Here, I organize the items to check before connecting and how to narrow down problems when trouble occurs. This article contains affiliate advertising (product links).
 
 ## Check the prerequisites for use
 

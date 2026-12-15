@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/virtual-office-address-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-166.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
+affiliate_advertiser: "Karigoバーチャルオフィス"
 ---
 
-When working from home, you may hesitate to give your home address to business contacts. A virtual office can be used for address presentation and receiving mail, but it is important to check what uses are permitted before applying. For using meeting rooms, see [Checking rental offices and meeting rooms before use](/sns-affiliate-loop/en/2026/12/11/rental-office-meeting-checklist/); for recording client interactions, see Client interactions when working from home. This English edition does not carry the Japanese edition's affiliate link.
+When working from home, you may hesitate to give your home address to business contacts. A virtual office can be used for address presentation and receiving mail, but it is important to check what uses are permitted before applying. For using meeting rooms, see [Checking rental offices and meeting rooms before use](/sns-affiliate-loop/en/2026/12/11/rental-office-meeting-checklist/); for recording client interactions, see Client interactions when working from home. This article contains affiliate advertising (product links).
 
 ## Before you use it: what to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/tablet-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-198.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When you want to place a tablet for work or viewing, you may consider a tablet stand. Before choosing one, it is important to check the tablet's size and placement. For how to place small devices, see also [smartphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/), and for how to place documents, see also [book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you want to place a tablet for work or viewing, you may consider a tablet stand. Before choosing one, it is important to check the tablet's size and placement. For how to place small devices, see also [smartphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/), and for how to place documents, see also [book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

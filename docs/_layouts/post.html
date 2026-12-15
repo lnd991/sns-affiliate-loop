@@ -176,10 +176,10 @@
       <img class="hero-img" src="{{ page.image | relative_url }}?v=20261211" alt="" width="720" height="405" fetchpriority="high">
       {% endif %}
 
-      {% comment %}Japanese affiliate/sponsor units are Japan-only (A8/Amazon.co.jp). Non-ja articles never inherit them, even by category.{% endcomment %}
+      {% comment %}An explicit affiliate_link is shown in every language. The Japanese-only sponsor fallback and the AdMax unit below stay Japan-only (A8/Amazon.co.jp).{% endcomment %}
       {% assign has_ad = false %}
-      {% if page_lang == "ja" %}
       {% if page.affiliate_link %}{% assign has_ad = true %}{% endif %}
+      {% if page_lang == "ja" %}
       {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
         {% unless page.url contains 'affiliate-advertising-checklist' %}{% assign has_ad = true %}{% endunless %}
       {% endif %}
@@ -215,14 +215,14 @@
 
       {{ intro_part }}
 
-      {% unless page_lang != "ja" or page.url contains 'affiliate-advertising-checklist' %}
+      {% unless page.url contains 'affiliate-advertising-checklist' %}
       {% if intro_part != body_main %}
         {% if page.affiliate_link %}
-      <aside class="cta-strip" aria-label="広告">
-        <p class="cta-strip-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}この記事の紹介先{% endif %} <span class="cta-pr">(PR)</span></p>
-        <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-top" class="cta-strip-link">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}の詳細を確認する{% else %}紹介先を確認する{% endif %} <span aria-hidden="true">→</span></a>
+      <aside class="cta-strip" aria-label="{{ ui.ad_label | default: '広告' }}">
+        <p class="cta-strip-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}{{ ui.ad_label | default: '広告' }}{% endif %} <span class="cta-pr">(PR)</span></p>
+        <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-top" class="cta-strip-link">{% if page_lang == "ja" %}{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}の詳細を確認する{% else %}紹介先を確認する{% endif %}{% else %}{{ ui.ad_details | default: "Learn more" }}{% if page.affiliate_advertiser %} · {{ page.affiliate_advertiser }}{% endif %}{% endif %} <span aria-hidden="true">→</span></a>
       </aside>
-        {% else %}
+        {% elsif page_lang == "ja" %}
         {% case page.category %}
           {% when "desk" %}{% assign strip_name = 'オフィスコム' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH' %}{% assign strip_ad = 'sponsor-top-fhv' %}
           {% when "device" %}{% assign strip_name = 'PC WRAP' %}{% assign strip_href = 'https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH' %}{% assign strip_ad = 'sponsor-top-dx' %}
@@ -243,17 +243,17 @@
 
       {{ rest_part }}
 
-      {% if page_lang == "ja" %}{% if page.affiliate_link %}
+      {% if page.affiliate_link %}
       {% unless content contains 'data-affiliate="1"' %}
       <div class="cta-card">
-        <p class="cta-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}この記事の広告主{% endif %} <span class="cta-pr">(PR)</span></p>
+        <p class="cta-kicker">{% if page.affiliate_advertiser %}{{ page.affiliate_advertiser }}{% else %}{{ ui.ad_label | default: '広告' }}{% endif %} <span class="cta-pr">(PR)</span></p>
         <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta" class="cta-link">
-          <span class="cta-title">紹介先を確認する</span>
+          <span class="cta-title">{% if page_lang == "ja" %}紹介先を確認する{% else %}{{ ui.ad_details | default: "Learn more" }}{% endif %}</span>
           <span class="cta-arrow" aria-hidden="true">→</span>
         </a>
       </div>
       {% endunless %}
-      {% else %}
+      {% elsif page_lang == "ja" %}
       {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
       {% unless page.url contains 'affiliate-advertising-checklist' %}
       <aside class="inline-sponsor article-sponsor" aria-label="広告">
@@ -267,7 +267,6 @@
         {% endcase %}
       </aside>
       {% endunless %}
-      {% endif %}
       {% endif %}
       {% endif %}
 

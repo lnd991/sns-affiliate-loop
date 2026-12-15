@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/ring-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-347.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you often refer to documents while they are open, a ring-bound format suits you. With a ring file, how easily pages turn depends on whether the ring diameter and hole positions match your documents. For how to store documents before punching holes, see the document file check before buying; for binding methods, see the [binder check before buying](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you often refer to documents while they are open, a ring-bound format suits you. With a ring file, how easily pages turn depends on whether the ring diameter and hole positions match your documents. For how to store documents before punching holes, see the document file check before buying; for binding methods, see the [binder check before buying](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

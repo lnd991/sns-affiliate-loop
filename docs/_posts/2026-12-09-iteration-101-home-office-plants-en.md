@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Having greenery on your desk can make it easier to switch your mood when you look away from the screen. On the other hand, choosing the wrong placement or mishandling watering can damage the leaves or dirty your desk with soil and water. Here, we organise how to think about placing a plant on your home-office desk. This English edition does not carry the Japanese edition's affiliate link.
+Having greenery on your desk can make it easier to switch your mood when you look away from the screen. On the other hand, choosing the wrong placement or mishandling watering can damage the leaves or dirty your desk with soil and water. Here, we organise how to think about placing a plant on your home-office desk. This article contains affiliate advertising (product links).
 
 ## Before you place a plant
 

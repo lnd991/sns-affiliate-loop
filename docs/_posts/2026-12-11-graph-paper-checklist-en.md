@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-With graph paper, the grid spacing itself becomes the reference for the dimensions of diagrams and tables, so deciding in advance what you'll draw and how precise it needs to be reduces the work of rewriting later. First measure the grid spacing, and it's reassuring to check in a draft whether what you'll write fits in one square and how many squares you'll use before choosing. For choosing how to use the grid, see also the notebook before-you-buy checklist, and for reading dimensions, the ruler before-you-buy checklist. This English edition does not carry the Japanese edition's affiliate link.
+With graph paper, the grid spacing itself becomes the reference for the dimensions of diagrams and tables, so deciding in advance what you'll draw and how precise it needs to be reduces the work of rewriting later. First measure the grid spacing, and it's reassuring to check in a draft whether what you'll write fits in one square and how many squares you'll use before choosing. For choosing how to use the grid, see also the notebook before-you-buy checklist, and for reading dimensions, the ruler before-you-buy checklist. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

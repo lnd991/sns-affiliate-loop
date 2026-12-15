@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When using a smartphone or tablet when out, you may consider adopting a mobile battery. Before choosing one, it is important to check how to read its capacity, the connector used for charging, and how easy it is to carry. For checking your connection setup, see also the [USB-C hub before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/), and for reviewing placement, the [smartphone stand before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When using a smartphone or tablet when out, you may consider adopting a mobile battery. Before choosing one, it is important to check how to read its capacity, the connector used for charging, and how easy it is to carry. For checking your connection setup, see also the [USB-C hub before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/), and for reviewing placement, the [smartphone stand before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

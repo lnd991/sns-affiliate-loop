@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When choosing an envelope, checking in advance whether the documents you send fit properly saves you from having to reinsert them after sealing. Write out the types and number of documents you want to enclose, decide whether they go in unfolded or folded, and then compare with the envelope's dimensions. For how to organize documents, see also [the clear file pre-use check](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/), and for how to store documents upright, [the document case pre-use check](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When choosing an envelope, checking in advance whether the documents you send fit properly saves you from having to reinsert them after sealing. Write out the types and number of documents you want to enclose, decide whether they go in unfolded or folded, and then compare with the envelope's dimensions. For how to organize documents, see also [the clear file pre-use check](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/), and for how to store documents upright, [the document case pre-use check](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you start: what to check
 

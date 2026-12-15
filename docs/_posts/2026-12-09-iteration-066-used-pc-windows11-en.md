@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-Even for the same model number, a used PC's usable period changes depending on its OS state and support status. Before deciding on price alone, check the OS deadline and the Windows 11 requirements. This English edition does not carry the Japanese edition's affiliate link.
+Even for the same model number, a used PC's usable period changes depending on its OS state and support status. Before deciding on price alone, check the OS deadline and the Windows 11 requirements. This article contains affiliate advertising (product links).
 
 ## First, check the support deadline
 

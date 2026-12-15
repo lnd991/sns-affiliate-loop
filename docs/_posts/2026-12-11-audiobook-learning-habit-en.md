@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
+affiliate_advertiser: "Audible"
 ---
 
-An audiobook is a way to listen to the contents of a book while commuting or between tasks. To avoid simply finishing listening without retaining anything, deciding in advance when you will listen and how you will take notes makes it easier to apply the contents to your work. For paper and ebook reading habits, see Tips for continuing to learn with ebooks, and for a study plan, see the learning plan for working from home. This English edition does not carry the Japanese edition's affiliate link.
+An audiobook is a way to listen to the contents of a book while commuting or between tasks. To avoid simply finishing listening without retaining anything, deciding in advance when you will listen and how you will take notes makes it easier to apply the contents to your work. For paper and ebook reading habits, see Tips for continuing to learn with ebooks, and for a study plan, see the learning plan for working from home. This article contains affiliate advertising (product links).
 
 ## Before you listen: what to check
 

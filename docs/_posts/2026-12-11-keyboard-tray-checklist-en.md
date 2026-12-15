@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When placing a keyboard underneath your desk, you may consider buying a keyboard tray. Before choosing one, it is important to check the mounting location and height. For how to choose input devices, see Mice and keyboards for telework, and for checking your desk setup, see also the checklist for setting up a telework desk environment. This English edition does not carry the Japanese edition's affiliate link.
+When placing a keyboard underneath your desk, you may consider buying a keyboard tray. Before choosing one, it is important to check the mounting location and height. For how to choose input devices, see Mice and keyboards for telework, and for checking your desk setup, see also the checklist for setting up a telework desk environment. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

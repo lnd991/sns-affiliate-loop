@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-125-home-office-quality/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-Quality management is important for home-based work, including telework and side work. This article proposes quality management methods to protect the results of that work. This English edition does not carry the Japanese edition's affiliate link.
+Quality management is important for home-based work, including telework and side work. This article proposes quality management methods to protect the results of that work. This article contains affiliate advertising (product links).
 
 ## Basic principles of quality management
 

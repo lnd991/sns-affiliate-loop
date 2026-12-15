@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D3JBW2+4NMG+5YJRM"
+affiliate_advertiser: "formrun"
 ---
 
-On side-business websites and work information pages, an inquiry form is used as a means of contact. Before installing a form, it is important to decide in advance which items to collect, how personal information will be handled, and how to respond after submission. For checks before opening a website, see "Checks before opening a website for a side business"; for recording client correspondence, see "Client correspondence for remote work" as well. This English edition does not carry the Japanese edition's affiliate link.
+On side-business websites and work information pages, an inquiry form is used as a means of contact. Before installing a form, it is important to decide in advance which items to collect, how personal information will be handled, and how to respond after submission. For checks before opening a website, see "Checks before opening a website for a side business"; for recording client correspondence, see "Client correspondence for remote work" as well. This article contains affiliate advertising (product links).
 
 ## Before setup: items to check
 

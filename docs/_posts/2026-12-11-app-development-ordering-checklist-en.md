@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
-You may outsource app development as a way to promote a side business or business venture. Before ordering, it is important to organize the required features, usage environment, and maintenance scope in advance. For how general outsourcing works, also see the checklist for outsourcing work, and for server contracts, see the checklist before contracting a rental server for a side-business website. This English edition does not carry the Japanese edition's affiliate link.
+You may outsource app development as a way to promote a side business or business venture. Before ordering, it is important to organize the required features, usage environment, and maintenance scope in advance. For how general outsourcing works, also see the checklist for outsourcing work, and for server contracts, see the checklist before contracting a rental server for a side-business website. This article contains affiliate advertising (product links).
 
 ## Before ordering: items to check
 

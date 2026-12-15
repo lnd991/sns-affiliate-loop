@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/meeting-scheduling-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
+affiliate_advertiser: "bookrun"
 ---
 
-When working from home, scheduling meetings with clients and other stakeholders can take time. Deciding how to propose candidate times and the confirmation steps in advance can reduce the number of exchanges. For structuring your day, see the article on time management for working from home, and for recording client interactions, see the article on client communication for working from home. This English edition does not carry the Japanese edition's affiliate link.
+When working from home, scheduling meetings with clients and other stakeholders can take time. Deciding how to propose candidate times and the confirmation steps in advance can reduce the number of exchanges. For structuring your day, see the article on time management for working from home, and for recording client interactions, see the article on client communication for working from home. This article contains affiliate advertising (product links).
 
 ## Items to check before proposing candidates
 

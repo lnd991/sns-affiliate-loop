@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/triangle-ruler-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-436.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%8F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When drawing figures, whether you can draw right angles and parallel lines straight depends on how you align the tool. With a triangle ruler, ease of use changes depending on whether you can read the markings and whether the angles match when you combine the two pieces. For a tool that measures straight, see [Ruler before you buy](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/); for a tool that measures angles, see Protractor before you buy as well. This English edition does not carry the Japanese edition's affiliate link.
+When drawing figures, whether you can draw right angles and parallel lines straight depends on how you align the tool. With a triangle ruler, ease of use changes depending on whether you can read the markings and whether the angles match when you combine the two pieces. For a tool that measures straight, see [Ruler before you buy](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/); for a tool that measures angles, see Protractor before you buy as well. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-During long hours of seated work, even a slight difference in seat height changes how your lower back and knees feel. Adding one floor cushion raises the seat, so it is worth checking the height combination with your desk first. For sorting out your feet, see [footrest before you buy](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); for supporting your hands, see [desk mats and wrist rests](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/) as well. This English edition does not carry the Japanese edition's affiliate link.
+During long hours of seated work, even a slight difference in seat height changes how your lower back and knees feel. Adding one floor cushion raises the seat, so it is worth checking the height combination with your desk first. For sorting out your feet, see [footrest before you buy](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); for supporting your hands, see [desk mats and wrist rests](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/) as well. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

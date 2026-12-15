@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If your laptop has few ports, you may consider a USB-C hub to add more connection points. Before introducing one, it is important to check the devices you will connect, the ports you need, and how to supply power. For reviewing your setup, also see the pre-purchase check for a laptop stand, and for the peripherals overall, see home office peripherals for telework. This English edition does not carry the Japanese edition's affiliate link.
+If your laptop has few ports, you may consider a USB-C hub to add more connection points. Before introducing one, it is important to check the devices you will connect, the ports you need, and how to supply power. For reviewing your setup, also see the pre-purchase check for a laptop stand, and for the peripherals overall, see home office peripherals for telework. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

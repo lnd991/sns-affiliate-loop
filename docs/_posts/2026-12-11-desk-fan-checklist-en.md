@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/desk-fan-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DSL6VZML/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you work at a desk during hot periods, you may consider bringing in a desk fan. Before choosing one, it is important to check the placement and airflow direction. For equipment around your desk, also see [the desk humidifier before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/), and for equipment at your feet, [the foot warmer before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you work at a desk during hot periods, you may consider bringing in a desk fan. Before choosing one, it is important to check the placement and airflow direction. For equipment around your desk, also see [the desk humidifier before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/), and for equipment at your feet, [the foot warmer before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

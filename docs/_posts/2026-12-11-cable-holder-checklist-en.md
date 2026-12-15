@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If cables become scattered on your desk, you may consider introducing a cable holder. Before choosing one, it is important to check the range of cables to secure and the location. For charging-related placement, see [Charging station before you buy](/sns-affiliate-loop/en/2026/12/11/charging-station-checklist/), and for choosing cables, see [USB-C cable before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If cables become scattered on your desk, you may consider introducing a cable holder. Before choosing one, it is important to check the range of cables to secure and the location. For charging-related placement, see [Charging station before you buy](/sns-affiliate-loop/en/2026/12/11/charging-station-checklist/), and for choosing cables, see [USB-C cable before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When working from home around a desk, you may consider bringing in a desk humidifier. Before placing one, it is important to check the placement, refilling method, and care frequency. For lighting arrangement, see home-office lighting, and for assembling your overall work environment, see the comprehensive design for a home-office work environment. This English edition does not carry the Japanese edition's affiliate link.
+When working from home around a desk, you may consider bringing in a desk humidifier. Before placing one, it is important to check the placement, refilling method, and care frequency. For lighting arrangement, see home-office lighting, and for assembling your overall work environment, see the comprehensive design for a home-office work environment. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

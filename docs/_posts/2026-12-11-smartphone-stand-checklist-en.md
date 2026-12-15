@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/smartphone-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-188.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you use a smartphone for web meetings or filming, you may consider introducing a stand. Before placing your phone, it is important to check the type of stand and how the charging cable is routed. For choosing a camera, also refer to Webcam for remote work, and for checking audio, also refer to Web meeting audio check. This English edition does not carry the Japanese edition's affiliate link.
+If you use a smartphone for web meetings or filming, you may consider introducing a stand. Before placing your phone, it is important to check the type of stand and how the charging cable is routed. For choosing a camera, also refer to Webcam for remote work, and for checking audio, also refer to Web meeting audio check. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

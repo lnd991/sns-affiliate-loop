@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/hanging-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-343.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A hanging file is storage that divides documents with tabs and hangs them in a drawer. If you check where the tabs sit and whether the rails fit your existing drawer before buying, you will not have to swap it out later. For ways to stand documents upright, see the [file box buying guide](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/); for dividing the inside of a drawer, the [drawer organizer buying guide](/sns-affiliate-loop/en/2026/12/11/drawer-organizer-checklist/) is also helpful. This English edition does not carry the Japanese edition's affiliate link.
+A hanging file is storage that divides documents with tabs and hangs them in a drawer. If you check where the tabs sit and whether the rails fit your existing drawer before buying, you will not have to swap it out later. For ways to stand documents upright, see the [file box buying guide](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/); for dividing the inside of a drawer, the [drawer organizer buying guide](/sns-affiliate-loop/en/2026/12/11/drawer-organizer-checklist/) is also helpful. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

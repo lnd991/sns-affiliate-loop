@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-129-home-office-tool/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "CJ School"
 ---
 
-For work from home, including side work, using remote-work tools can raise productivity and efficiency. This article proposes ways to use remote-work tools. This English edition does not carry the Japanese edition's affiliate link.
+For work from home, including side work, using remote-work tools can raise productivity and efficiency. This article proposes ways to use remote-work tools. This article contains affiliate advertising (product links).
 
 ## Basic principles for remote-work tools
 

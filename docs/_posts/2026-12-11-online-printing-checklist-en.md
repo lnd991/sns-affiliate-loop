@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/online-printing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
+affiliate_advertiser: "いろぷり"
 ---
 
-When ordering printed items such as flyers, you may use online printing. Before placing an order, it is important to decide how to prepare your manuscript data and how to check the finished product. For New Year's card printing, see the check steps for business New Year's card printing, and for business cards, see the ordering steps for business cards. This English edition does not carry the Japanese edition's affiliate link.
+When ordering printed items such as flyers, you may use online printing. Before placing an order, it is important to decide how to prepare your manuscript data and how to check the finished product. For New Year's card printing, see the check steps for business New Year's card printing, and for business cards, see the ordering steps for business cards. This article contains affiliate advertising (product links).
 
 ## Before ordering: what to check
 

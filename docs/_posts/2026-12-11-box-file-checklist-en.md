@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-Keeping documents together in a box on a shelf takes up less space than laying them flat. How easy a box file is to use depends on whether its assembled dimensions fit the storage place. For a way to store documents upright, see the file box check before buying, and for a way to bind documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+Keeping documents together in a box on a shelf takes up less space than laying them flat. How easy a box file is to use depends on whether its assembled dimensions fit the storage place. For a way to store documents upright, see the file box check before buying, and for a way to bind documents, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

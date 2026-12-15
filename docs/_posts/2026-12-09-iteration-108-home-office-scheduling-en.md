@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-When working from home, there is no commute or clocking-out boundary, so how you use your time is left to you. Packing your schedule too full, or deciding nothing at all, both make it hard to stay focused. Here, we organize how to structure your day and how to reduce distractions that break your focus. This English edition does not carry the Japanese edition's affiliate link.
+When working from home, there is no commute or clocking-out boundary, so how you use your time is left to you. Packing your schedule too full, or deciding nothing at all, both make it hard to stay focused. Here, we organize how to structure your day and how to reduce distractions that break your focus. This article contains affiliate advertising (product links).
 
 ## Setting priorities
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/charging-station-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-221.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you charge several devices together, you may consider introducing a charging station. Before choosing one, it is important to check the devices you will charge and where it will be placed. For cable charging, also see [USB-C charger pre-installation checklist](/sns-affiliate-loop/en/2026/12/11/usb-charger-checklist/), and for drop-on charging, also see [wireless charging pre-installation checklist](/sns-affiliate-loop/en/2026/12/11/wireless-charger-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+If you charge several devices together, you may consider introducing a charging station. Before choosing one, it is important to check the devices you will charge and where it will be placed. For cable charging, also see [USB-C charger pre-installation checklist](/sns-affiliate-loop/en/2026/12/11/usb-charger-checklist/), and for drop-on charging, also see [wireless charging pre-installation checklist](/sns-affiliate-loop/en/2026/12/11/wireless-charger-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

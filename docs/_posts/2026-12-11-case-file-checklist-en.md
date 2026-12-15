@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When carrying documents, there are times when you want something that closes so the contents do not scatter. With a case file, ease of use depends on whether the fastener type and the presence of dividers match your needs. For bundling thin documents, the clear holder check before buying is also helpful; for storing a lot, the [document case check before buying](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/) is worth a look. This English edition does not carry the Japanese edition's affiliate link.
+When carrying documents, there are times when you want something that closes so the contents do not scatter. With a case file, ease of use depends on whether the fastener type and the presence of dividers match your needs. For bundling thin documents, the clear holder check before buying is also helpful; for storing a lot, the [document case check before buying](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/) is worth a look. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

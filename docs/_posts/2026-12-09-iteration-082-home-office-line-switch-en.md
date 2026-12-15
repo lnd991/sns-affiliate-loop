@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-082-home-office-line-switch/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-082.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-To maintain and improve communication quality when working from home, this article organizes the paperwork and points to check when switching to a new fiber-optic line. When switching from your current provider to a new provider, mistakes in the procedures can temporarily make the line unusable, so preparation in advance is important. This English edition does not carry the Japanese edition's affiliate link.
+To maintain and improve communication quality when working from home, this article organizes the paperwork and points to check when switching to a new fiber-optic line. When switching from your current provider to a new provider, mistakes in the procedures can temporarily make the line unusable, so preparation in advance is important. This article contains affiliate advertising (product links).
 
 ## Flow of switching
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-071-invoice-practice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-071.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
-When freelancers start issuing and receiving invoices, it is time to confirm how to handle the qualified invoice system. Japan's consumption tax invoice system began on 1 October 2023. This English edition does not carry the Japanese edition's affiliate link.
+When freelancers start issuing and receiving invoices, it is time to confirm how to handle the qualified invoice system. Japan's consumption tax invoice system began on 1 October 2023. This article contains affiliate advertising (product links).
 
 ## Why an invoice becomes necessary
 

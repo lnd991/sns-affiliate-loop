@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/wireless-charger-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-193.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%91%E5%85%85%E9%9B%BB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you want to set up an environment where you can charge your smartphone just by placing it down, it is important to check supported devices and placement. Before introducing it, check the device to charge and how to obtain power. For cable charging, see USB-C charger checklist, and for charging when out, also refer to mobile battery checklist. This English edition does not carry the Japanese edition's affiliate link.
+If you want to set up an environment where you can charge your smartphone just by placing it down, it is important to check supported devices and placement. Before introducing it, check the device to charge and how to obtain power. For cable charging, see USB-C charger checklist, and for charging when out, also refer to mobile battery checklist. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

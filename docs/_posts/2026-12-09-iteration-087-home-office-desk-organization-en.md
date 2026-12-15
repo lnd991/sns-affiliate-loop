@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-In remote work, a PC, monitor, stationery, materials, and other items tend to spread across the desk. When the workspace becomes narrow, time spent searching for documents increases, and concentration is more easily interrupted. Here, I organize how to tidy the desktop based on frequency of use. This English edition does not carry the Japanese edition's affiliate link.
+In remote work, a PC, monitor, stationery, materials, and other items tend to spread across the desk. When the workspace becomes narrow, time spent searching for documents increases, and concentration is more easily interrupted. Here, I organize how to tidy the desktop based on frequency of use. This article contains affiliate advertising (product links).
 
 ## Assess the current situation
 

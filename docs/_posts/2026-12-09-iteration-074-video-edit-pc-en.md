@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-For a PC used for video editing, you need to confirm the editing software's operating requirements before deciding to buy it. Here, this is organized from the perspective of checking OS support status and the editing software's system requirements. This English edition does not carry the Japanese edition's affiliate link.
+For a PC used for video editing, you need to confirm the editing software's operating requirements before deciding to buy it. Here, this is organized from the perspective of checking OS support status and the editing software's system requirements. This article contains affiliate advertising (product links).
 
 ## OS and software requirements for video editing
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/document-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-238.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When storing documents together, you may consider introducing a document case. Before choosing one, it is important to check the range of documents it will hold and its size. For storing documents upright, see also the file stand checklist before you buy, and for handling documents you no longer need, see also the shredder checklist before you buy. This English edition does not carry the Japanese edition's affiliate link.
+When storing documents together, you may consider introducing a document case. Before choosing one, it is important to check the range of documents it will hold and its size. For storing documents upright, see also the file stand checklist before you buy, and for handling documents you no longer need, see also the shredder checklist before you buy. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

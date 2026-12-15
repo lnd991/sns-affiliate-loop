@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
+affiliate_advertiser: "XServerドライブ"
 ---
 
-When sharing files while working from home, checking the sharing scope and permission settings for cloud storage can help prevent unnecessary sharing and accidental disclosure. Here, the items to check before use and the review steps during operation are set out. This English edition does not carry the Japanese edition's affiliate link.
+When sharing files while working from home, checking the sharing scope and permission settings for cloud storage can help prevent unnecessary sharing and accidental disclosure. Here, the items to check before use and the review steps during operation are set out. This article contains affiliate advertising (product links).
 
 ## Items to check before use
 

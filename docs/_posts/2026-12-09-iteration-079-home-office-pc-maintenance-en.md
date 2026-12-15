@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
-When you use a work PC at home, OS and software updates are important as a security measure. Especially after support for Windows 10 ends, you will need to migrate to Windows 11 and check updates. Here, based on Microsoft's support status and update policy, this article organizes the steps for updating a PC used for working from home. This English edition does not carry the Japanese edition's affiliate link.
+When you use a work PC at home, OS and software updates are important as a security measure. Especially after support for Windows 10 ends, you will need to migrate to Windows 11 and check updates. Here, based on Microsoft's support status and update policy, this article organizes the steps for updating a PC used for working from home. This article contains affiliate advertising (product links).
 
 ## OS updates and end of support
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When storing data such as photos and documents, you may consider introducing an external HDD. Before choosing one, it is important to check the scope of the data to store and how to connect it. For a comparison of external storage, also refer to external SSD before you buy, and for handling data on your computer, home-office PC backup. This English edition does not carry the Japanese edition's affiliate link.
+When storing data such as photos and documents, you may consider introducing an external HDD. Before choosing one, it is important to check the scope of the data to store and how to connect it. For a comparison of external storage, also refer to external SSD before you buy, and for handling data on your computer, home-office PC backup. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

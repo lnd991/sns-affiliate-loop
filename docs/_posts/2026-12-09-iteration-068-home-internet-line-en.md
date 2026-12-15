@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-068-home-internet-line/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-068.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "とくとくBB光 mini"
 ---
 
-When working from home, if your connection goes down, your work stops. If you decide based only on the monthly price shown on comparison sites, the activation date or the actual speed may turn out differently from what you expected. Check the following four points before applying. This English edition does not carry the Japanese edition's affiliate link.
+When working from home, if your connection goes down, your work stops. If you decide based only on the monthly price shown on comparison sites, the activation date or the actual speed may turn out differently from what you expected. Check the following four points before applying. This article contains affiliate advertising (product links).
 
 ## 1. Coverage area and building conditions
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you want to collect trash around your desk, you may consider a desk trash bin. Before choosing one, it is important to check its size and placement. For desk arrangement, see also the work-from-home desk organization; for handling paper, see also the shredder pre-purchase check. This English edition does not carry the Japanese edition's affiliate link.
+If you want to collect trash around your desk, you may consider a desk trash bin. Before choosing one, it is important to check its size and placement. For desk arrangement, see also the work-from-home desk organization; for handling paper, see also the shredder pre-purchase check. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

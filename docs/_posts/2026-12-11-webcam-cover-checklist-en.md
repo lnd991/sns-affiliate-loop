@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/webcam-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-229.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-After finishing a call, you may consider introducing a webcam cover to cover the camera. Before choosing one, it is important to check how it attaches and how it opens and closes. For checking the camera around your workspace, see Webcam for remote work, and for handling information, see Information security measures for remote work. This English edition does not carry the Japanese edition's affiliate link.
+After finishing a call, you may consider introducing a webcam cover to cover the camera. Before choosing one, it is important to check how it attaches and how it opens and closes. For checking the camera around your workspace, see Webcam for remote work, and for handling information, see Information security measures for remote work. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

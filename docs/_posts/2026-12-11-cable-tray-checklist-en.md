@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0FT3NG4TC/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When bundling cables under the desk, deciding where and how to mount the tray first makes the choice easier. Compare sizes after checking the method of fixing it to the underside of the desk top and the thickness and number of cables you will route. For desk storage, see the [cable box check before buying](/sns-affiliate-loop/en/2026/12/11/cable-box-checklist/); for how to bundle cables, the [cable tie check before buying](/sns-affiliate-loop/en/2026/12/11/cable-tie-checklist/) is also helpful. This English edition does not carry the Japanese edition's affiliate link.
+When bundling cables under the desk, deciding where and how to mount the tray first makes the choice easier. Compare sizes after checking the method of fixing it to the underside of the desk top and the thickness and number of cables you will route. For desk storage, see the [cable box check before buying](/sns-affiliate-loop/en/2026/12/11/cable-box-checklist/); for how to bundle cables, the [cable tie check before buying](/sns-affiliate-loop/en/2026/12/11/cable-tie-checklist/) is also helpful. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

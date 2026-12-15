@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B89CJ6+KF0+25EKCX"
+affiliate_advertiser: "JTEX"
 ---
 
-When learning with a technical course or correspondence course in between telework tasks, checking the course period and how to work through the materials in advance helps you avoid stopping midway. This article organizes the items to check before enrolling and how to keep records as you continue. For how to structure study time, also see Home-office learning plan. This English edition does not carry the Japanese edition's affiliate link.
+When learning with a technical course or correspondence course in between telework tasks, checking the course period and how to work through the materials in advance helps you avoid stopping midway. This article organizes the items to check before enrolling and how to keep records as you continue. For how to structure study time, also see Home-office learning plan. This article contains affiliate advertising (product links).
 
 ## Before you enroll: items to check
 

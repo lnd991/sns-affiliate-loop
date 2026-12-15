@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-If you open a website for a side business or sole proprietorship, organizing first what it is for, who it is for, and what you want to convey — not just the design — can reduce having to catch up later in production and operation. This English edition does not carry the Japanese edition's affiliate link.
+If you open a website for a side business or sole proprietorship, organizing first what it is for, who it is for, and what you want to convey — not just the design — can reduce having to catch up later in production and operation. This article contains affiliate advertising (product links).
 
 ## Purpose and structure
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-When working from home, including as a side job, self-management and the ability to keep going determine the results. Unlike in an office, where self-management is entirely your own responsibility, it is important to put self-management systems in place. This English edition does not carry the Japanese edition's affiliate link.
+When working from home, including as a side job, self-management and the ability to keep going determine the results. Unlike in an office, where self-management is entirely your own responsibility, it is important to put self-management systems in place. This article contains affiliate advertising (product links).
 
 ## Basic principles of self-management
 

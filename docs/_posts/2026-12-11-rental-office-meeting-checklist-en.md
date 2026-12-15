@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/rental-office-meeting-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-163.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
+affiliate_advertiser: "Regus"
 ---
 
-You may use a rental office or a rental meeting room as a place to meet with a client or to concentrate on work. Checking the purpose and the terms of use before applying can help prevent trouble on the day. For how to proceed with client correspondence, also refer to Client communication for working from home, and for organizing records, also refer to Freelance expense accounting and invoicing procedures. This English edition does not carry the Japanese edition's affiliate link.
+You may use a rental office or a rental meeting room as a place to meet with a client or to concentrate on work. Checking the purpose and the terms of use before applying can help prevent trouble on the day. For how to proceed with client correspondence, also refer to Client communication for working from home, and for organizing records, also refer to Freelance expense accounting and invoicing procedures. This article contains affiliate advertising (product links).
 
 ## Before you use it: what to check
 

@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-For a side job done at home, a website becomes your base for publishing information. Here, we organize the flow from deciding your purpose and audience, to planning the structure, to reviewing the site after publication. This English edition does not carry the Japanese edition's affiliate link.
+For a side job done at home, a website becomes your base for publishing information. Here, we organize the flow from deciding your purpose and audience, to planning the structure, to reviewing the site after publication. This article contains affiliate advertising (product links).
 
 ## Purpose and approach for building a website
 

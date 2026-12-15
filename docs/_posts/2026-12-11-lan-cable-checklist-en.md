@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When you connect devices by wire, the length of a LAN cable and its routing affect usability. Before choosing one, it is important to check the distance between the devices you will connect and where you will place them. For checking your connection, please also refer to Home office line selection and Wi-Fi, and for other cables, [USB-C cable before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you connect devices by wire, the length of a LAN cable and its routing affect usability. Before choosing one, it is important to check the distance between the devices you will connect and where you will place them. For checking your connection, please also refer to Home office line selection and Wi-Fi, and for other cables, [USB-C cable before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

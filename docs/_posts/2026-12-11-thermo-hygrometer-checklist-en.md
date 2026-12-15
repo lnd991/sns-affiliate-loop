@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you want to check room temperature and humidity, you may consider introducing a thermo-hygrometer. Before choosing one, it is important to check where you will place it and how to read its display. For humidity-related appliances, see also the desk humidifier checklist before you buy; for air-related appliances, see also the small air purifier checklist before you buy. This English edition does not carry the Japanese edition's affiliate link.
+If you want to check room temperature and humidity, you may consider introducing a thermo-hygrometer. Before choosing one, it is important to check where you will place it and how to read its display. For humidity-related appliances, see also the desk humidifier checklist before you buy; for air-related appliances, see also the small air purifier checklist before you buy. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

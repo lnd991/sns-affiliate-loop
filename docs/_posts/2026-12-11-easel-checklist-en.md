@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/easel-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-341.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When you want to stand up materials to show them, an easel saves you from holding them by hand. Whether the size of what you'll display matches the space where you'll set it up is the key to choosing one. For standing things up to read, see also the [book stand buying guide](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/); for display ideas, see also the name card stand buying guide. This English edition does not carry the Japanese edition's affiliate link.
+When you want to stand up materials to show them, an easel saves you from holding them by hand. Whether the size of what you'll display matches the space where you'll set it up is the key to choosing one. For standing things up to read, see also the [book stand buying guide](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/); for display ideas, see also the name card stand buying guide. This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

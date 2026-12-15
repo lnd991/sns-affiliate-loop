@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/greeting-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-413.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-A greeting letter is a document that sends a short message of seasonal words and respect for the recipient. Before you start writing, deciding what you will write and when you will send it helps the wording and the timing match. For how to put the wording together, see also the thank-you letter pre-send checklist, and for the elements of a notice, the notice letter pre-send checklist. This English edition does not carry the Japanese edition's affiliate link.
+A greeting letter is a document that sends a short message of seasonal words and respect for the recipient. Before you start writing, deciding what you will write and when you will send it helps the wording and the timing match. For how to put the wording together, see also the thank-you letter pre-send checklist, and for the elements of a notice, the notice letter pre-send checklist. This article contains affiliate advertising (product links).
 
 ## Before you write: what to check
 

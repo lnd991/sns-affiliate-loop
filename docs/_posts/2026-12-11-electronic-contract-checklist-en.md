@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/electronic-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-164.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
+affiliate_advertiser: "KANBEI SIGN"
 ---
 
-When you work with customers from home, sending and exchanging contracts takes effort. When using electronic contracts, it is also important to confirm before concluding them the content agreed with the other party, the identity verification method, and how documents will be stored after conclusion. For how to handle customer correspondence, see home-office client correspondence; for organizing invoicing, see also freelance expense recording and invoicing procedures. This English edition does not carry the Japanese edition's affiliate link.
+When you work with customers from home, sending and exchanging contracts takes effort. When using electronic contracts, it is also important to confirm before concluding them the content agreed with the other party, the identity verification method, and how documents will be stored after conclusion. For how to handle customer correspondence, see home-office client correspondence; for organizing invoicing, see also freelance expense recording and invoicing procedures. This article contains affiliate advertising (product links).
 
 ## Before you use them: what to check
 

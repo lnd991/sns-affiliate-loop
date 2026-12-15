@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you are considering introducing a KVM switch, it is important to check the devices you will connect and the switching method before choosing one. For how to connect peripherals, also see Pre-purchase checks for a USB-C hub, and for how to connect to a screen, also see Pre-purchase checks for an HDMI cable. This English edition does not carry the Japanese edition's affiliate link.
+If you are considering introducing a KVM switch, it is important to check the devices you will connect and the switching method before choosing one. For how to connect peripherals, also see Pre-purchase checks for a USB-C hub, and for how to connect to a screen, also see Pre-purchase checks for an HDMI cable. This article contains affiliate advertising (product links).
 
 ## Before you introduce it: items to check
 

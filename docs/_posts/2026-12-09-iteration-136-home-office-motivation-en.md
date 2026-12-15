@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
-When working from home, including as a side job, staying motivated and keeping going greatly affects your results. Unlike in an office, self-management is entirely your own responsibility, so it is important to put systems in place to maintain motivation. This English edition does not carry the Japanese edition's affiliate link.
+When working from home, including as a side job, staying motivated and keeping going greatly affects your results. Unlike in an office, self-management is entirely your own responsibility, so it is important to put systems in place to maintain motivation. This article contains affiliate advertising (product links).
 
 ## Basic principles of staying motivated
 

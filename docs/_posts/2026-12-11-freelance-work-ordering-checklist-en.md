@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
+affiliate_advertiser: "ココナラ"
 ---
 
-When outsourcing website production, design, writing, video production, and similar work, clarifying your requirements and terms before ordering can help prevent misunderstandings. Here, we organize the items to confirm when ordering and what to write in your request. This English edition does not carry the Japanese edition's affiliate link.
+When outsourcing website production, design, writing, video production, and similar work, clarifying your requirements and terms before ordering can help prevent misunderstandings. Here, we organize the items to confirm when ordering and what to write in your request. This article contains affiliate advertising (product links).
 
 ## Confirm the premise of the outsourcing
 

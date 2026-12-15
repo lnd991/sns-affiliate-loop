@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-If you will browse or enter information on a tablet, you may consider introducing one. Before choosing one, it is important to check its size and connection method. For placement, see Tablet stand before you buy, and for placing small devices, see Smartphone stand before you buy. This English edition does not carry the Japanese edition's affiliate link.
+If you will browse or enter information on a tablet, you may consider introducing one. Before choosing one, it is important to check its size and connection method. For placement, see Tablet stand before you buy, and for placing small devices, see Smartphone stand before you buy. This article contains affiliate advertising (product links).
 
 ## Items to check before introducing one
 

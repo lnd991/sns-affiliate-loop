@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/data-entry-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-175.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
+affiliate_advertiser: "EMEAO!"
 ---
 
-When document data entry work increases, you may consider asking an outside provider to do it. Before ordering, it is important to decide the scope of work, the input format, and the verification method. For how to proceed with outsourcing in general, see the check steps when outsourcing work, and for organizing data, see data management for home-based work. This English edition does not carry the Japanese edition's affiliate link.
+When document data entry work increases, you may consider asking an outside provider to do it. Before ordering, it is important to decide the scope of work, the input format, and the verification method. For how to proceed with outsourcing in general, see the check steps when outsourcing work, and for organizing data, see data management for home-based work. This article contains affiliate advertising (product links).
 
 ## Before ordering: what to check
 

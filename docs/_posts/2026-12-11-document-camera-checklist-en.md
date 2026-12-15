@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-When you want to show documents or objects on screen, you may consider a document camera. Before choosing one, it is important to check where you will place it and how you will connect it. For choosing devices to connect, see the home-office webcam guide; for preparing to read documents, see the [scanner before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/scanner-checklist/). This English edition does not carry the Japanese edition's affiliate link.
+When you want to show documents or objects on screen, you may consider a document camera. Before choosing one, it is important to check where you will place it and how you will connect it. For choosing devices to connect, see the home-office webcam guide; for preparing to read documents, see the [scanner before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/scanner-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

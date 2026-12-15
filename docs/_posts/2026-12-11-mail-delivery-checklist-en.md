@@ -8,9 +8,12 @@ lang: en
 permalink: /en/2026/12/11/mail-delivery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-168.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
+affiliate_advertiser: "める配くん"
 ---
 
-When publishing for remote work or a side job, you may deliver announcements to readers or customers by email. Before using email delivery, it is important to check how you obtained your recipient list and how you obtained consent, and the unsubscribe procedure. For planning your publishing, see How to proceed with content marketing, and for recording customer correspondence, see Client communication for remote work. This English edition does not carry the Japanese edition's affiliate link.
+When publishing for remote work or a side job, you may deliver announcements to readers or customers by email. Before using email delivery, it is important to check how you obtained your recipient list and how you obtained consent, and the unsubscribe procedure. For planning your publishing, see How to proceed with content marketing, and for recording customer correspondence, see Client communication for remote work. This article contains affiliate advertising (product links).
 
 ## What to check before you start using it
 
