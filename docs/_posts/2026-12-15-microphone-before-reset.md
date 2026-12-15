@@ -70,6 +70,8 @@ image: /assets/img/post-52018.svg
 - 初期化の前に症状をメモし、ミュート、既定の入力機器、許可、音の強調を確認する
 - 戻したい設定を記録してから初期化し、設定の入れ直しとテスト録音までを1組として行う
 
+あわせて読みたい: [モニターの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/monitor-before-reset/)
+
 ## 参考資料
 
 - Microsoft サポート「Fix microphone problems」: [ページ](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) (確認日: 2026-12-15)

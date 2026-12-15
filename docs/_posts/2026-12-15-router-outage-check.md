@@ -69,6 +69,8 @@ NTT東日本は、通信サービスの故障・障害・災害に関するお�
 - 事業者の障害情報を見てから、直結との比較で原因の場所を絞る
 - 再起動は一度ずつ結果を確かめ、直らなければ型番と経緯を添えて相談する
 
+あわせて読みたい: [有線LANの障害かどうかを確かめる — ケーブル・ポート・回線を順に切り分ける](/sns-affiliate-loop/2026/12/15/wired-lan-outage-check/)、[光回線の障害かどうかを確かめる — ONUのランプと工事・故障情報で切り分ける](/sns-affiliate-loop/2026/12/15/fiber-line-outage-check/)、[VPNの障害かどうかを確かめる — 切り分けの順番と記録する項目](/sns-affiliate-loop/2026/12/15/vpn-outage-check/)
+
 ## 参考資料
 
 - NTT東日本「故障・障害・災害について」: [ページ](https://www.ntt-east.co.jp/info/trouble.html) (確認日: 2026-12-15)

@@ -59,6 +59,8 @@ Windowsでは、`powercfg /batteryreport` を実行するとバッテリー使�
 - `powercfg /batteryreport` と `/energy` で状態を確認する
 - 膨らみや異常な熱があれば使用を中止し、メーカーに相談する
 
+あわせて読みたい: [モバイルバッテリーを長持ちさせる使い方 — 熱・充電・保管・衝撃を見直す](/sns-affiliate-loop/2026/12/15/mobile-battery-long-life/)、[プロジェクターを長持ちさせる使い方 — 熱・ほこり・設置環境を整える](/sns-affiliate-loop/2026/12/15/projector-long-life/)、[電源タップを長持ちさせる使い方 — 発熱・ホコリ・コードの負担を減らす点検の習慣](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)
+
 ## 参考資料
 
 - Apple「バッテリーの駆動時間と耐用年数を最大限に延ばす」: [ページ](https://www.apple.com/jp/batteries/maximizing-performance/) (確認日: 2026-12-15)

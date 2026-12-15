@@ -70,6 +70,8 @@ image: /assets/img/post-56014.svg
 - 画面が出ない、暗い、残像が出るといった症状は、入力・ケーブル・OS設定など別の原因を先に切り分ける
 - 初期化後は入力端子と画質設定を戻し、変化がなければメーカーの修理案内を確認する
 
+あわせて読みたい: [キーボードの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/keyboard-before-reset/)、[マイクの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/microphone-before-reset/)、[マウスの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/mouse-before-reset/)
+
 ## 参考資料
 
 - Microsoft「Change your screen resolution and layout in Windows」: [ページ](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (確認日: 2026-12-15)

@@ -64,6 +64,8 @@ image: /assets/img/post-52067.svg
 - 加湿器は窓・モニター・温風から離し、水とフィルターは説明書どおりに手入れする
 - 換気で湿気を逃がしてから加湿し、暖房は20℃前後を目安にする
 
+あわせて読みたい: [エアコンの冬の対策 — 暖房の効きを確かめ、乾燥と換気を両立する](/sns-affiliate-loop/2026/12/15/air-conditioner-winter/)、[加湿器の結露・カビ対策 — 湿度を上げすぎず、水滴を残さない使い方](/sns-affiliate-loop/2026/12/15/humidifier-condensation/)
+
 ## 参考資料
 
 - パナソニック 加湿機「意外と知らない快適な湿度の話」: [ページ](https://panasonic.jp/kashitsu/contents/humidity.html) (確認日: 2026-12-15)

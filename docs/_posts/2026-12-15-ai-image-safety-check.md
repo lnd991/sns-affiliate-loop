@@ -63,6 +63,8 @@ C2PAは、デジタルコンテンツの出所と編集を記録するための�
 - 出力は文字・数字・類似・偏りを見る
 - 来歴と生成記録を残し、公開前に権利を再確認する
 
+あわせて読みたい: [AI翻訳を安全に使う確認 — 入れる情報・出てくる訳文・残す根拠を分けて見る](/sns-affiliate-loop/2026/12/15/ai-translation-safety-check/)、[AI議事録を安全に使う確認 — 渡す前・出た後・共有する前に見るポイント](/sns-affiliate-loop/2026/12/15/ai-minutes-safety-check/)
+
 ## 参考資料
 
 - OpenAI「Usage policies」: [ページ](https://openai.com/policies/usage-policies/) (確認日: 2026-12-15)
