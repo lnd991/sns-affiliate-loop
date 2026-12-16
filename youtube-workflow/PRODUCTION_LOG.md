@@ -67,6 +67,9 @@
 | 51 | 在宅ワークのウェブカメラとビデオ通話環境 `2026-12-09-iteration-092-home-office-webcam.md` | device | 制作済み・未公開（12シーン・3分40秒） | 制作済み・未公開（縦型2分30秒・hero-tips-stat構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-bright`。ナレーターは `piper-male`（meta実測）。アフィリエイトは記事リンク（BSP Design系）。公開後にStudioで申告「はい」が必要。検証・整音・C保存済み |
 | 52 | 在宅ワークのリストレストとデスクマット `2026-12-09-iteration-093-home-office-wrist-rest.md` | device | 制作済み・未公開（12シーン・3分16秒） | 制作済み・未公開（縦型2分01秒・tips-progress構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ナレーターは `edge-keita-brisk`（meta実測）。検証・整音（平均-17.7dB/-17.2dB）・C保存済み。Rドライブ満杯で初回レンダリング失敗後、再レンダリング成功。公開後にStudioで申告「はい」が必要 |
 | 53 | モニタプライバシーフィルターの選び方 `2026-12-09-iteration-097-home-office-privacy-filter.md` | device | 制作済み・未公開（12シーン・4分23秒） | 制作済み・未公開（縦型2分15秒・hook-compare-tips構成） | 担当キャラ: robot（device）。BGM: 通常・ショートとも `bgm-sunny`。ナレーターは `edge-nanami-calm`（構成C・salt=1）。アフィリエイトはA8（PC WRAP）。検証・整音（平均-16.7dB/-16.5dB）・C保存済み。公開後にStudioで申告「はい」が必要 |
+| 54 | 在宅ワークのヘッドセット選び `2026-12-09-iteration-098-home-office-headset.md` | device | 制作済み・未公開（12シーン・3分22秒） | 制作済み・未公開（縦型1分57秒・hero-tips-stat構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-playful`／ショート `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）。ナレーターは `edge-keita`（構成A・salt=0、meta実測）。アフィリエイトはA8（e☆イヤホン）。検証・整音（平均-17.1dB/-17.3dB）・C保存済み。公開後にStudioで申告「はい」が必要 |
+| 55 | 在宅ワークの眼の疲れとブルーライトカット `2026-12-09-iteration-099-home-office-blue-light.md` | device | 制作済み・未公開（12シーン・3分51秒） | 制作済み・未公開（縦型2分23秒・hero-tips-stat構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ナレーターは `piper-male-calm`（構成B・salt=2、meta実測）。アフィリエイトはA8（PC WRAP）。検証・整音（平均-16.8dB/-16.3dB）・C保存済み。公開後にStudioで申告「はい」が必要 |
+| 56 | 在宅ワークの作業習慣とルーティン `2026-12-09-iteration-104-home-office-productivity.md` | device | 制作済み・未公開（12シーン・3分40秒） | 制作済み・未公開（縦型1分45秒・hook-compare-tips構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-bright`／ショート `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）。ナレーターは `piper-male`（構成D・salt=3、meta実測）。アフィリエイトはA8（PC WRAP）。検証済み（平均-18.2dB/-17.7dBのため整音不要）・C保存済み。公開後にStudioで申告「はい」が必要 |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -177,7 +180,14 @@
 - プライバシーフィルター通常: `C:\Users\chi\Downloads\blog-videos\home-office-privacy-filter-longform.mp4`
 - プライバシーフィルターショート: `C:\Users\chi\Downloads\blog-videos\home-office-privacy-filter-short.mp4`
 
-有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。キーボード・モニターライトバー各ペア2本も2026-12-16に申告実施済み。オンライン講座ペア2本も2026-12-16に申告実施済み。ワイヤレスキーボードペア2本も申告実施済み。デスクマットペア2本も2026-12-16に申告実施済み（Studioで「はい」・リロード維持を確認）。オンライン英会話ペア2本も2026-12-16に申告実施済み。椅子ペア2本も2026-12-16に申告実施済み。モニターアームペア2本も2026-12-16に申告実施済み。バックアップペア2本も2026-12-16に申告実施済み。ケーブル整理ペア2本も2026-12-16に申告実施済み。インボイスペア2本も2026-12-16に申告実施済み。2026-12-16のStudio手動投入26本（行35ショート〜行48通常版）もすべて有料プロモーション申告「はい」を実施済み（リロード維持確認済み）。行49（AI出典確認ペア）はアフィリエイト・スポンサーなしのため申告なし。行50〜53および行48ショートは未公開のため、公開後に申告「はい」が必要（行48ショートは通常版のみ実施済み）。
+- ヘッドセット通常: `C:\Users\chi\Downloads\blog-videos\home-office-headset-longform.mp4`
+- ヘッドセットショート: `C:\Users\chi\Downloads\blog-videos\home-office-headset-short.mp4`
+- ブルーライトカット通常: `C:\Users\chi\Downloads\blog-videos\home-office-blue-light-longform.mp4`
+- ブルーライトカットショート: `C:\Users\chi\Downloads\blog-videos\home-office-blue-light-short.mp4`
+- 作業習慣通常: `C:\Users\chi\Downloads\blog-videos\home-office-productivity-longform.mp4`
+- 作業習慣ショート: `C:\Users\chi\Downloads\blog-videos\home-office-productivity-short.mp4`
+
+有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。キーボード・モニターライトバー各ペア2本も2026-12-16に申告実施済み。オンライン講座ペア2本も2026-12-16に申告実施済み。ワイヤレスキーボードペア2本も申告実施済み。デスクマットペア2本も2026-12-16に申告実施済み（Studioで「はい」・リロード維持を確認）。オンライン英会話ペア2本も2026-12-16に申告実施済み。椅子ペア2本も2026-12-16に申告実施済み。モニターアームペア2本も2026-12-16に申告実施済み。バックアップペア2本も2026-12-16に申告実施済み。ケーブル整理ペア2本も2026-12-16に申告実施済み。インボイスペア2本も2026-12-16に申告実施済み。2026-12-16のStudio手動投入26本（行35ショート〜行48通常版）もすべて有料プロモーション申告「はい」を実施済み（リロード維持確認済み）。行49（AI出典確認ペア）はアフィリエイト・スポンサーなしのため申告なし。行50〜56および行48ショートは未公開のため、公開後に申告「はい」が必要（行48ショートは通常版のみ実施済み）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
