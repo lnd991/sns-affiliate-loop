@@ -57,6 +57,8 @@ image: /assets/img/post-2113.svg
 - 景気は実質で足踏みだが、内需と雇用者報酬は増加しており、急変の兆しは統計上みられない
 - 判断は「求人の推移」「収入の確からしさ」「制度面の確認」の3点で行う
 
+自営業主と雇用者の人口構造のデータは [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) に、申告期の実務データは [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) にまとめています。
+
 ## 参考資料
 
 - 厚生労働省「一般職業紹介状況 令和8年10月分」: [厚生労働省](https://www.mhlw.go.jp/stf/newpage_77601.html)（確認日: 2026-12-16）

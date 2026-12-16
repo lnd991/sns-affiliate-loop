@@ -62,6 +62,15 @@ image: /assets/img/post-2108.svg
 
 統計の出典はすべて政府公表資料です。数値は公表時点のもので、毎月更新されるため最新値は各リンクから確認してください。
 
+## 関連する市場データ記事
+
+同じ政府統計から読み取れるテーマを、個別の記事に分けて整理しています。
+
+- [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/) — 国土交通省テレワーク人口実態調査
+- [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) — 労働力調査の人口構造
+- [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) — 民間給与実態統計調査
+- [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) — e-Tax利用状況
+
 ## 参考資料
 
 - 総務省「労働力調査（基本集計）2026年10月分」: [統計局](https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html)（確認日: 2026-12-16）

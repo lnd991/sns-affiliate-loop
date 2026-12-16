@@ -54,6 +54,8 @@ image: /assets/img/post-2111.svg
 - 利用場所は職場より外出先が多く、通信が「個人持ちの環境」になる流れが続いている
 - 仕事用には速度・有線接続・機器の分離など、品質面の確認が別途必要
 
+テレワークの普及度合いそのものの数字は [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/) で確認できます。
+
 ## 参考資料
 
 - 総務省「通信利用動向調査」: [統計データ](https://www.soumu.go.jp/johotsusintokei/statistics/statistics05.html)（確認日: 2026-12-16）

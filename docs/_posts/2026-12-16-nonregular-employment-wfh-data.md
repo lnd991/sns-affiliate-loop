@@ -57,6 +57,8 @@ image: /assets/img/post-2109.svg
 - 女性では育児・介護との両立需要も増加しており、在宅ワーク需要の下支えになっている
 - 始める前には勤務時間・場所・報酬・保険の条件を確認する
 
+雇用と自営の人口構造（労働力調査基本集計）は [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) にまとめています。
+
 ## 参考資料
 
 - 総務省「労働力調査詳細集計 2026年7〜9月期平均」: [統計局](https://www.stat.go.jp/data/roudou/sokuhou/4hanki/dt/index.html)（確認日: 2026-12-16）
