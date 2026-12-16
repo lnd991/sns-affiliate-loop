@@ -485,6 +485,18 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - デスクライトショート版（縦型・58秒）: https://youtu.be/IUETzs8UtoA
   - `desk-light-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-news`、ナレーターは通常版と共通の `edge-keita-brisk`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み。音量は平均-18.1dBに整音済み
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- キーボード通常動画（2分19秒）: https://youtu.be/hf4kckO6ckA
+  - `keyboard-checklist-longform`、15シーン。構成E（ビフォーアフター型: なんとなく選ぶ→先に決めて選ぶ）。カテゴリ担当ロボット登場、BGM=`bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY、概要欄にクレジット記載）、ヒーロー背景はdesk。概要欄に記事URL＋Amazonリンク＋開示＋チャプター適用済み。ナレーターは `piper-female-brisk`（Piper女性・0.84、salt=1）。音量は平均-17.3dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- キーボードショート版（縦型・52秒）: https://youtu.be/huHvAT6zBwE
+  - `keyboard-checklist-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `piper-female-brisk`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み。音量は平均-17.6dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- モニターライトバー通常動画（2分18秒）: https://youtu.be/ld5exc9AprU
+  - `monitor-light-bar-longform`、14シーン。構成A（標準型）。カテゴリ担当クマ登場、BGM=`bgm-pop1`（Carefree / Kevin MacLeod, CC BY、概要欄にクレジット記載）、ヒーロー背景はdesk。概要欄に記事URL＋Amazonリンク＋開示＋チャプター適用済み。ナレーターは `piper-female`（Piper女性・0.88、salt=2）。音量は平均-17.4dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- モニターライトバーショート版（縦型・55秒）: https://youtu.be/jYaa623RB9Y
+  - `monitor-light-bar-short`、1080×1920、tips-progress構成、BGM=`bgm-bright`、ナレーターは通常版と共通の `piper-female`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み。音量は平均-17.5dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
