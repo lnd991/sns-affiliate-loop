@@ -44,3 +44,7 @@ categories:
     label: 便利アプリ
     description: 在宅ワーク向けの無料アプリや自宅サーバー系ツール、効率化ツールを紹介する記事の一覧です。
     search_query: 便利アプリ 無料
+  - key: market
+    label: 市場・データ
+    description: 在宅ワーク市場の動向を、雇用・賃金などの政府統計データに基づいて分析する記事の一覧です。
+    search_query: 在宅ワーク 統計 データ

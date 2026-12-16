@@ -38,3 +38,5 @@ categories:
     label: Negocios básicos
   - key: ai
     label: Uso de IA
+  - key: market
+    label: Mercado y datos

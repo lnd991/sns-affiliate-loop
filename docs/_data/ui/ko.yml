@@ -1,0 +1,41 @@
+skip_to_content: 본문으로 건너뛰기
+nav_articles: 기사
+nav_search: 기사 검색
+nav_guide: 가이드
+nav_about: 소개
+nav_privacy: 개인정보 처리방침
+article_label: 기사
+summary_label: 핵심 요약
+toc_label: 목차
+toc_aria: 목차
+reading_suffix: 분 소요
+references_anchor: 출처
+disclosure: 이 기사에는 제휴 광고(상품 링크)가 포함되어 있습니다.
+ad_label: 광고
+share_label: 이 기사 공유하기
+copy_link: 링크 복사
+copied: 복사됨
+print: 인쇄
+prev_article: 이전 기사
+next_article: 다음 기사
+related_title: 관련 기사
+back_to_list: 기사 목록으로 돌아가기
+footer_menu_aria: 하단 메뉴
+back_to_top_aria: 맨 위로
+language_suggestion: 이 페이지를 한국어로 보고 있습니다.
+language_switch_label: 언어 전환
+categories:
+  - key: desk
+    label: 책상 환경
+  - key: device
+    label: PC 및 기기
+  - key: network
+    label: 연결
+  - key: learn
+    label: 학습
+  - key: business
+    label: 비즈니스 기초
+  - key: ai
+    label: AI 도구
+  - key: market
+    label: 시장·데이터

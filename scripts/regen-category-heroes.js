@@ -13,6 +13,7 @@ const STYLE = {
   business: { bg: ['#1f0808', '#4a1212', '#1f0808'], glow: '#dc2626', ac: ['#dc2626', '#ef4444'], label: 'BUSINESS', labelColor: '#ef4444', title: 'ビジネス実務', sub: '手続きを確実に', chip: false },
   learn:    { bg: ['#08120b', '#0a2d1a', '#060c08'], glow: '#059669', ac: ['#059669', '#10b981'], label: 'LEARNING', labelColor: '#10b981', title: '学び・スキル', sub: '学びを続ける', chip: true },
   ai:       { bg: ['#051018', '#062028', '#08121a'], glow: '#0891b2', ac: ['#0891b2', '#06b6d4'], label: 'AI TOOLS', labelColor: '#06b6d4', title: 'AI活用', sub: '在宅ワークと学びに取り入れる', chip: true },
+  market:   { bg: ['#1a0812', '#3d0f24', '#16060e'], glow: '#db2777', ac: ['#db2777', '#f472b6'], label: 'MARKET DATA', labelColor: '#f472b6', title: '市場・データ', sub: '統計から読み解く', chip: false },
 };
 
 function textBlock(n, s) {

@@ -38,3 +38,5 @@ categories:
     label: कारोबार की बुनियादी जानकारी
   - key: ai
     label: AI उपयोग
+  - key: market
+    label: बाज़ार और डेटा

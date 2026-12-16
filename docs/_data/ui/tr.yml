@@ -1,0 +1,41 @@
+skip_to_content: İçeriğe geç
+nav_articles: Makaleler
+nav_search: Makale ara
+nav_guide: Rehber
+nav_about: Hakkında
+nav_privacy: Gizlilik Politikası
+article_label: Makale
+summary_label: Önemli noktalar
+toc_label: İçindekiler
+toc_aria: İçindekiler tablosu
+reading_suffix: dk okuma
+references_anchor: kaynaklar
+disclosure: Bu makale satış ortaklığı reklamı (ürün bağlantıları) içerir.
+ad_label: Reklam
+share_label: Bu makaleyi paylaş
+copy_link: Bağlantıyı kopyala
+copied: Kopyalandı
+print: Yazdır
+prev_article: Önceki makale
+next_article: Sonraki makale
+related_title: İlgili makaleler
+back_to_list: Makale listesine dön
+footer_menu_aria: Alt bilgi menüsü
+back_to_top_aria: Başa dön
+language_suggestion: Bu sayfayı Türkçe görüntülüyorsunuz.
+language_switch_label: Dil değiştir
+categories:
+  - key: desk
+    label: Çalışma masası düzeni
+  - key: device
+    label: PC ve cihazlar
+  - key: network
+    label: Bağlantı
+  - key: learn
+    label: Öğrenme
+  - key: business
+    label: İş temelleri
+  - key: ai
+    label: Yapay zeka araçları
+  - key: market
+    label: Pazar ve veri

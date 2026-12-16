@@ -13,6 +13,8 @@ const EXPECT = {
   business: { accent: '#dc2626', label: 'BUSINESS' },
   learn:    { accent: '#059669', label: 'LEARNING' },
   ai:       { accent: '#0891b2', label: 'AI TOOLS' },
+  apps:     { accent: '#d97706', label: 'USEFUL APPS' },
+  market:   { accent: '#db2777', label: 'MARKET DATA' },
 };
 
 const errors = [];

@@ -38,3 +38,5 @@ categories:
     label: Business basics
   - key: ai
     label: AI tools
+  - key: market
+    label: Market & Data

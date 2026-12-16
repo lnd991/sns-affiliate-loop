@@ -38,3 +38,5 @@ categories:
     label: ব্যবসা ও ব্যবহারিক বিষয়
   - key: ai
     label: AI ব্যবহার
+  - key: market
+    label: বাজার ও ডেটা

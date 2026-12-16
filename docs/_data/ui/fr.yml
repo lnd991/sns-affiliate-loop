@@ -38,3 +38,5 @@ categories:
     label: Bases du travail indépendant
   - key: ai
     label: Outils IA
+  - key: market
+    label: Marché et données

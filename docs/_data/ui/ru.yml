@@ -38,3 +38,5 @@ categories:
     label: Дело и рабочие процедуры
   - key: ai
     label: Работа с ИИ
+  - key: market
+    label: Рынок и данные
