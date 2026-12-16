@@ -47,6 +47,8 @@ THUMBS = {
     "keyboard-checklist-short": ("PC・機器", ["キーボードの", "導入前確認"], "6項目"),
     "monitor-light-bar-short": ("デスク環境", ["モニターライトバーの", "導入前確認"], "6項目"),
     "online-course-keep-going-short": ("学び・スキル", ["オンライン講座を", "続けるコツ"], "5ステップ"),
+    "wireless-keyboard-short": ("PC・機器", ["ワイヤレスキーボードの", "導入前確認"], "6項目"),
+    "desk-mat-short": ("デスク環境", ["デスクマットの", "導入前確認"], "6項目"),
 }
 
 W, H = 1080, 1920

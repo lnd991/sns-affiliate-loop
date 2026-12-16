@@ -503,6 +503,18 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - オンライン講座ショート版（縦型・74秒）: https://youtu.be/-ITmPUPNOhk
   - `online-course-keep-going-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-nanami`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み。音量は平均-17.1dBに整音済み
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- ワイヤレスキーボード通常動画（2分09秒）: https://youtu.be/NVHY1pBQ0Hw
+  - `wireless-keyboard-longform`、14シーン。構成C（チェックリスト順行型）。カテゴリ担当ロボット登場、BGM=`bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY、概要欄にクレジット記載）、ヒーロー背景はdesk。概要欄に記事URL＋Amazonリンク＋開示＋チャプター適用済み。ナレーターは `piper-male`（Piper男性・0.88、salt=0）
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- ワイヤレスキーボードショート版（縦型・66秒）: https://youtu.be/PXPrgOFZIUI
+  - `wireless-keyboard-short`、1080×1920、hero-tips-stat構成、BGM=`bgm-bright`、ナレーターは通常版と共通の `piper-male`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- デスクマット通常動画（2分37秒）: https://youtu.be/TS8NYpr-3dk
+  - `desk-mat-longform`、15シーン。構成D（Q&A型）。カテゴリ担当クマ登場、BGM=`bgm-pop1`（Carefree / Kevin MacLeod, CC BY、概要欄にクレジット記載）、ヒーロー背景はdesk。概要欄に記事URL＋Amazonリンク＋開示＋チャプター適用済み。ナレーターは `edge-nanami`（Edge Nanami、salt=0）。音量は平均-17.4dBに整音済み
+  - 有料プロモーション申告: 未実施（対象。ブラウザ再接続後に実施予定）
+- デスクマットショート版（縦型・55秒）: https://youtu.be/vGDfsfd6hvE
+  - `desk-mat-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-nanami`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み。音量は平均-17.0dBに整音済み
+  - 有料プロモーション申告: 未実施（対象。ブラウザ再接続後に実施予定）
 
 ### チャンネルブランディング（2026-12-15変更）
 
