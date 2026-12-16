@@ -41,7 +41,9 @@
 | 25 | モニターライトバーの導入前確認 `2026-12-11-monitor-light-bar-checklist.md` | desk | 公開済み https://youtu.be/ld5exc9AprU （14シーン・2分18秒、2026-12-16） | 公開済み https://youtu.be/jYaa623RB9Y （縦型55秒・tips-progress構成、2026-12-16） | 担当キャラ: bear（desk）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-bright`。ヒーロー背景は desk。ナレーターは `piper-female`（Piper女性・0.88、salt=2）。構成A（標準型）。アフィリエイトはAmazon・申告実施済み。音量は平均-17.4dB/-17.5dBに整音済み |
 | 26 | オンライン講座を続けるコツ `2026-12-15-online-course-keep-going.md` | learn | 公開済み https://youtu.be/krH9jx-6eEQ （13シーン・3分15秒、2026-12-16） | 公開済み https://youtu.be/-ITmPUPNOhk （縦型74秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: human（learn）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ヒーロー背景は desk。ナレーターは `edge-nanami`（Edge Nanami、salt=2）。構成B（問題提起型）。広告はカテゴリスポンサー（CJ School、概要欄はTinyURL短縮）・申告実施済み。音量は平均-17.3dB/-17.1dBに整音済み |
 | 27 | ワイヤレスキーボードの導入前確認 `2026-12-11-wireless-keyboard-checklist.md` | device | 公開済み https://youtu.be/NVHY1pBQ0Hw （14シーン・2分09秒、2026-12-16） | 公開済み https://youtu.be/PXPrgOFZIUI （縦型66秒・hero-tips-stat構成、2026-12-16） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）／ショート `bgm-bright`。ヒーロー背景は desk。ナレーターは `piper-male`（Piper男性・0.88、salt=0）。構成C（チェックリスト順行型）。アフィリエイトはAmazon・申告実施済み |
-| 28 | デスクマットの導入前確認 `2026-12-11-desk-mat-checklist.md` | desk | 公開済み https://youtu.be/TS8NYpr-3dk （15シーン・2分37秒、2026-12-16） | 公開済み https://youtu.be/vGDfsfd6hvE （縦型55秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: bear（desk）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ヒーロー背景は desk。ナレーターは `edge-nanami`（Edge Nanami、salt=0）。構成D（Q&A型）。アフィリエイトはAmazon・申告はブラウザ再接続後に実施予定。音量は平均-17.4dB/-17.0dBに整音済み |
+| 28 | デスクマットの導入前確認 `2026-12-11-desk-mat-checklist.md` | desk | 公開済み https://youtu.be/TS8NYpr-3dk （15シーン・2分37秒、2026-12-16） | 公開済み https://youtu.be/vGDfsfd6hvE （縦型55秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: bear（desk）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ヒーロー背景は desk。ナレーターは `edge-nanami`（Edge Nanami、salt=0）。構成D（Q&A型）。アフィリエイトはAmazon・申告実施済み（2026-12-16、Studioで「はい」・リロード維持を確認）。Instagram・TikTok（自分のみ）も投入済み（TikTokはキャプションのハッシュタグ「#テレワーク」の「レ」が欠落した表示。非公開のため公開化時に要修正）。音量は平均-17.4dB/-17.0dBに整音済み |
+| 29 | オンライン英会話を続けるコツ `2026-12-15-online-english-keep-going.md` | learn | 公開済み https://youtu.be/hp9o4YfcnvU （11シーン・2分46秒、2026-12-16） | 公開済み https://youtu.be/YA4pudriZbM （縦型81秒・tips-progress構成、2026-12-16） | 担当キャラ: human（learn）。BGM: 通常 `bgm-bright`／ショート `bgm-playful`。ナレーターは `piper-male-calm`（Piper男性・0.94、salt=0）。構成E（ビフォーアフター型）。カテゴリスポンサー（CJ School系learn枠）フォールバックでPRエンドカード使用・申告実施済み（2026-12-16）。Instagram・TikTok（自分のみ）投入済み（TikTokキャプションは入力順が乱れた表示。審査中ロックで編集不可のため公開化時に要修正）。音量は平均-18.1dB/-18.2dB |
+| 30 | 在宅ワークの椅子の安全策 `2026-12-09-iteration-077-home-office-chair.md` | desk | 公開済み https://youtu.be/XEI9kSuraB8 （12シーン・2分30秒、2026-12-16） | 公開済み https://youtu.be/WxsxWfBYA9Q （縦型77秒・hero-tips-stat構成、2026-12-16） | 担当キャラ: bear（desk）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ナレーターは `piper-male`（Piper男性・0.88、salt=0）。構成A（標準型）。アフィリエイトはA8（オフィスコム）・申告実施済み（2026-12-16、リロード維持確認）。Instagram・TikTok（自分のみ）投入済み（TikTokキャプションは入力順が乱れた表示、公開化時に要修正）。音量は平均-18.5dB/-18.4dB |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -100,8 +102,12 @@
 - ワイヤレスキーボードショート: `C:\Users\chi\Downloads\blog-videos\wireless-keyboard-short.mp4`
 - デスクマット通常: `C:\Users\chi\Downloads\blog-videos\desk-mat-longform.mp4`
 - デスクマットショート: `C:\Users\chi\Downloads\blog-videos\desk-mat-short.mp4`
+- オンライン英会話通常: `C:\Users\chi\Downloads\blog-videos\online-english-keep-going-longform.mp4`
+- オンライン英会話ショート: `C:\Users\chi\Downloads\blog-videos\online-english-keep-going-short.mp4`
+- 椅子通常: `C:\Users\chi\Downloads\blog-videos\home-office-chair-longform.mp4`
+- 椅子ショート: `C:\Users\chi\Downloads\blog-videos\home-office-chair-short.mp4`
 
-有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。キーボード・モニターライトバー各ペア2本も2026-12-16に申告実施済み。オンライン講座ペア2本も2026-12-16に申告実施済み。ワイヤレスキーボードペア2本も申告実施済み（計46本）。デスクマットペア2本は申告対象だがブラウザ再接続後に実施予定。
+有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。キーボード・モニターライトバー各ペア2本も2026-12-16に申告実施済み。オンライン講座ペア2本も2026-12-16に申告実施済み。ワイヤレスキーボードペア2本も申告実施済み。デスクマットペア2本も2026-12-16に申告実施済み（Studioで「はい」・リロード維持を確認）。オンライン英会話ペア2本も2026-12-16に申告実施済み。椅子ペア2本も2026-12-16に申告実施済み。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
@@ -120,7 +126,7 @@
 
 | 記事 | カテゴリ | 担当キャラ |
 |---|---|---|
-| オンライン英会話を続けるコツ（`online-english-keep-going`） | learn | human（人間） |
+| （次作候補は未使用記事から選定中。オンライン英会話は制作済み） | — | — |
 
 公開ペース（2026-12-15合意）: 制作はまとめて行い、公開は通常1日1本＋ショート2〜3本に間引く。
 
