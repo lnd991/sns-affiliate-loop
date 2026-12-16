@@ -497,6 +497,12 @@ YouTubeのData APIアップロードと同等の「コマンド1つ」で投稿�
 - モニターライトバーショート版（縦型・55秒）: https://youtu.be/jYaa623RB9Y
   - `monitor-light-bar-short`、1080×1920、tips-progress構成、BGM=`bgm-bright`、ナレーターは通常版と共通の `piper-female`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み。音量は平均-17.5dBに整音済み
   - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- オンライン講座通常動画（3分15秒）: https://youtu.be/krH9jx-6eEQ
+  - `online-course-keep-going-longform`、13シーン。構成B（問題提起型: 開かなくなりがち→仕組みを決める）。カテゴリ担当人間登場、BGM=`bgm-pop1`（Carefree / Kevin MacLeod, CC BY、概要欄にクレジット記載）、ヒーロー背景はdesk。概要欄に記事URL＋カテゴリスポンサー（CJ School、TinyURL短縮）＋開示＋チャプター適用済み。ナレーターは `edge-nanami`（Edge Nanami、salt=2）。音量は平均-17.3dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
+- オンライン講座ショート版（縦型・74秒）: https://youtu.be/-ITmPUPNOhk
+  - `online-course-keep-going-short`、1080×1920、hook-compare-tips構成、BGM=`bgm-playful`、ナレーターは通常版と共通の `edge-nanami`。専用サムネイル（`make_short_thumbnails.py` 生成）を設定済み。音量は平均-17.1dBに整音済み
+  - 有料プロモーション申告: 実施済み（2026-12-16、LoopSiteブラウザ自動操作。リロード後も「はい」選択が維持されることを確認）
 
 ### チャンネルブランディング（2026-12-15変更）
 
