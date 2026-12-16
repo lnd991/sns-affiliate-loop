@@ -48,9 +48,9 @@
   </script>
 </head>
 <body>
-  {% assign ja_posts = site.posts | where: "lang", "ja" %}
+  {% assign lang_posts = site.posts | where: "lang", page_lang %}
   {% assign cat_key = page.category | default: page.title %}
-  {% assign cat_posts = ja_posts | where: "category", cat_key %}
+  {% assign cat_posts = lang_posts | where: "category", cat_key %}
   {% assign display_limit = 36 %}
   {% assign total_pages = cat_posts.size | divided_by: display_limit %}
   {% assign remainder = cat_posts.size | modulo: display_limit %}
@@ -71,10 +71,14 @@
   <main id="main" tabindex="-1">
     <div class="hero fade-in">
       <h1>{{ page.title }}</h1>
+      {% if page_lang == "ja" %}
       {% capture default_category_description %}カテゴリ「{{ page.title }}」の記事一覧です。{% endcapture %}
+      {% else %}
+      {% capture default_category_description %}{{ page.title }}{% endcapture %}
+      {% endif %}
       <p>{{ page.description | default: default_category_description }}</p>
       <div class="site-stats" aria-label="カテゴリ状況">
-        {% if page.index %}{% assign hero_count = ja_posts | size %}{% else %}{% assign hero_count = cat_posts | size %}{% endif %}
+        {% if page.index %}{% assign hero_count = lang_posts | size %}{% else %}{% assign hero_count = cat_posts | size %}{% endif %}
         <div><strong>{{ hero_count }}</strong><span>記事</span></div>
         <div><strong>{{ site.data.editorial.categories | size }}</strong><span>カテゴリ</span></div>
       </div>
@@ -84,34 +88,46 @@
     </div>
 
     <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
-      <a href="{{ site.baseurl }}/">すべて <span>{{ ja_posts | size }}</span></a>
+      <a href="{{ site.baseurl }}{{ lang_prefix }}/">{% if page_lang == "ja" %}すべて{% else %}All{% endif %} <span>{{ lang_posts | size }}</span></a>
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
-      {% assign cat_count = ja_posts | where: "category", category.key | size %}
-      <a class="category-{{ category.key }} {% if category.key == cat_key %}active{% endif %}" href="{{ site.baseurl }}/categories/{{ category.key }}/">{{ category.label }} <span>{{ cat_count }}</span></a>
+      {% assign cat_label = category.label %}
+      {% for ui_cat in ui.categories %}{% if ui_cat.key == category.key %}{% assign cat_label = ui_cat.label %}{% endif %}{% endfor %}
+      {% assign cat_count = lang_posts | where: "category", category.key | size %}
+      <a class="category-{{ category.key }} {% if category.key == cat_key %}active{% endif %}" href="{{ site.baseurl }}{{ lang_prefix }}/categories/{{ category.key }}/">{{ cat_label }} <span>{{ cat_count }}</span></a>
       {% endunless %}
       {% endfor %}
     </nav>
 
     {% if page.index %}
-    <p>全{{ ja_posts | size }}記事を{{ site.data.editorial.categories | size }}つのカテゴリーに分けています。カードから各カテゴリーの記事一覧へ移動できます。</p>
+    {% if page_lang == "ja" %}
+    <p>全{{ lang_posts | size }}記事を{{ site.data.editorial.categories | size }}つのカテゴリーに分けています。カードから各カテゴリーの記事一覧へ移動できます。</p>
+    {% else %}
+    <p>{{ lang_posts | size }} articles in {{ site.data.editorial.categories | size }} categories.</p>
+    {% endif %}
     <ul class="category-index fade-in">
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
-      {% assign cat_count = ja_posts | where: "category", category.key | size %}
+      {% assign cat_label = category.label %}
+      {% for ui_cat in ui.categories %}{% if ui_cat.key == category.key %}{% assign cat_label = ui_cat.label %}{% endif %}{% endfor %}
+      {% assign cat_count = lang_posts | where: "category", category.key | size %}
       <li class="category-index-card category-{{ category.key }}">
-        <a href="{{ site.baseurl }}/categories/{{ category.key }}/">
-          <span class="category-index-label">{{ category.label }}</span>
+        <a href="{{ site.baseurl }}{{ lang_prefix }}/categories/{{ category.key }}/">
+          <span class="category-index-label">{{ cat_label }}</span>
           <span class="category-index-count">{{ cat_count }} 記事</span>
-          <span class="category-index-desc">{{ category.description }}</span>
-          <span class="category-index-more">記事を見る →</span>
+          {% if page_lang == "ja" %}<span class="category-index-desc">{{ category.description }}</span>{% endif %}
+          <span class="category-index-more">{% if page_lang == "ja" %}記事を見る →{% else %}View articles →{% endif %}</span>
         </a>
       </li>
       {% endunless %}
       {% endfor %}
     </ul>
     {% else %}
+    {% if page_lang == "ja" %}
     <p>「{{ page.title }}」の日本語記事 {{ cat_posts | size }} 件を新しい順に表示しています（1ページ {{ display_limit }} 件）。下部のページ送りで切り替えられます。<a href="{{ '/search.html' | relative_url }}?category={{ cat_key }}">キーワードで絞り込む</a></p>
+    {% else %}
+    <p>{{ cat_posts | size }} articles in {{ page.title }}, newest first ({{ display_limit }} per page). Use the pagination below to browse.</p>
+    {% endif %}
 
     <ul class="post-list fade-in" id="category-posts" tabindex="-1">
       {% for post in cat_posts %}
