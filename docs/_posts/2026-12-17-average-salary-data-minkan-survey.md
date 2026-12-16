@@ -49,7 +49,7 @@ image: /assets/img/post-2116.svg
 | 上乗せの形 | 副業・業務委託で追加できる収入の単価と時間 |
 | 税務 | 副業所得の申告と控除の影響 |
 
-賃金と物価の動きの月次データは [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/) に、家計側の支出データは [家計調査の家計データで見る支出の変化](/sns-affiliate-loop/2026/12/16/household-budget-environment-investment/) にまとめています。
+賃金と物価の動きの月次データは [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/) に、年齢階級別の賃金カーブは [年齢別賃金のカーブは45〜49歳でピーク](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/) に、世帯所得の分布は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/) にまとめています。
 
 ## まとめ
 

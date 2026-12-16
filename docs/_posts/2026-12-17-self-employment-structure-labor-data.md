@@ -48,7 +48,7 @@ image: /assets/img/post-2115.svg
 | 手続 | 開業届・青色申告承認申請などの要否 |
 | 申告 | 確定申告のタイミングと控除の適用 |
 
-開業や税務の準備手順は [フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/) に、雇用形態ごとの需要の読み方は [非正規雇用のデータで見る在宅ワークの需要](/sns-affiliate-loop/2026/12/16/nonregular-employment-wfh-data/) にまとめています。
+開業や税務の準備手順は [フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/) に、開業と撤退の市場データは [開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/) に、雇用形態ごとの需要の読み方は [非正規雇用のデータで見る在宅ワークの需要](/sns-affiliate-loop/2026/12/16/nonregular-employment-wfh-data/) にまとめています。
 
 ## まとめ
 

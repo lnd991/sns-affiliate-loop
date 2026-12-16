@@ -59,7 +59,7 @@ translation_key: freelance-annual-tax-schedule
 - 消費税とインボイスは所得税と分けて管理する
 - 源泉徴収・支払調書は毎月と1月に照合する
 
-申告方法の実際（e-Tax・自宅申告の広がり）は [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) にまとめています。
+申告方法の実際（e-Tax・自宅申告の広がり）は [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) に、開業と撤退の市場データは [開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/) にまとめています。
 
 ## 参考資料
 

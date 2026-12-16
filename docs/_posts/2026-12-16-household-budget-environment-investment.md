@@ -42,7 +42,7 @@ image: /assets/img/post-2112.svg
 - 支出を抑える局面では、不調の列挙と影響の見積もりを先にして、長く使う道具に支出を集中する
 - 環境への支出は「投資」として効果を数ヶ月後に確認する
 
-収入側の年間データは [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) を参考にしてください。
+収入側の年間データは [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) を、食料など費目別の物価データは [食料の物価データで読む生活コスト](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/) を参考にしてください。
 
 ## 参考資料
 
