@@ -75,6 +75,8 @@
 | 59 | オンラインミーティングの進め方 `2026-12-09-iteration-107-home-office-communication.md` | desk | 制作済み・未公開（12シーン・3分29秒） | 制作済み・未公開（縦型2分04秒・tips-progress構成） | 担当キャラ: bear（desk）。BGM: 通常 `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ナレーターは `piper-male`（構成B・salt=4、meta実測）。アフィリエイトはA8（BSP Design まるなげHP）。検証済み（平均-17.4dB/-17.8dBのため整音不要）・C保存済み。公開後にStudioで申告「はい」が必要 |
 | 60 | 在宅ワークの時間管理 `2026-12-09-iteration-108-home-office-scheduling.md` | device | 制作済み・未公開（12シーン・3分37秒） | 制作済み・未公開（縦型1分56秒・hero-tips-stat構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-playful`／ショート `bgm-sunny`。ナレーターは `edge-keita`（構成C・salt=3、meta実測）。アフィリエイトはA8（PC WRAP）。検証・整音（平均-16.9dB/-16.8dB）・C保存済み。公開後にStudioで申告「はい」が必要 |
 | 61 | 在宅ワークのコミュニケーションツール `2026-12-09-iteration-109-home-office-communication-tools.md` | desk | 制作済み・未公開（12シーン・3分50秒） | 制作済み・未公開（縦型2分21秒・hero-tips-stat構成） | 担当キャラ: bear（desk）。BGM: 通常 `bgm-bright`／ショート `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）。ナレーターは `piper-female-brisk`（構成D・salt=1、meta実測）。アフィリエイトはA8（BSP Design まるなげHP）。検証・整音（平均-17.0dB/-16.6dB）・C保存済み。公開後にStudioで申告「はい」が必要 |
+| 62 | ワークステーションの見直し `2026-12-09-iteration-110-home-office-workstation-assessment.md` | device | 制作済み・未公開（12シーン・3分31秒） | 制作済み・未公開（縦型1分35秒・hook-compare-tips構成） | 担当キャラ: robot（device）。BGM: 通常・ショートとも `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）。ナレーターは `piper-female`（構成E・salt=5、meta実測）。アフィリエイトはA8（PC WRAP）。検証・整音（平均-16.7dB/-16.8dB）・C保存済み。公開後にStudioで申告「はい」が必要 |
+| 63 | エルゴノミクスアクセサリー `2026-12-09-iteration-112-home-office-ergonomics-accessories.md` | device | 制作済み・未公開（12シーン・4分11秒） | 制作済み・未公開（縦型2分30秒・tips-progress構成） | 担当キャラ: robot（device）。BGM: 通常・ショートとも `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）。ナレーターは `edge-nanami`（構成A・salt=5、meta実測）。アフィリエイトはA8（PC WRAP）。検証・整音（平均-16.4dB/-16.6dB）・C保存済み。公開後にStudioで申告「はい」が必要。2026-12-16に区切りとして制作を一時停止（次作は未着手） |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -204,7 +206,12 @@
 - コミュニケーションツール通常: `C:\Users\chi\Downloads\blog-videos\home-office-communication-tools-longform.mp4`
 - コミュニケーションツールショート: `C:\Users\chi\Downloads\blog-videos\home-office-communication-tools-short.mp4`
 
-有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。キーボード・モニターライトバー各ペア2本も2026-12-16に申告実施済み。オンライン講座ペア2本も2026-12-16に申告実施済み。ワイヤレスキーボードペア2本も申告実施済み。デスクマットペア2本も2026-12-16に申告実施済み（Studioで「はい」・リロード維持を確認）。オンライン英会話ペア2本も2026-12-16に申告実施済み。椅子ペア2本も2026-12-16に申告実施済み。モニターアームペア2本も2026-12-16に申告実施済み。バックアップペア2本も2026-12-16に申告実施済み。ケーブル整理ペア2本も2026-12-16に申告実施済み。インボイスペア2本も2026-12-16に申告実施済み。2026-12-16のStudio手動投入26本（行35ショート〜行48通常版）もすべて有料プロモーション申告「はい」を実施済み（リロード維持確認済み）。行49（AI出典確認ペア）はアフィリエイト・スポンサーなしのため申告なし。行50〜61および行48ショートは未公開のため、公開後に申告「はい」が必要（行48ショートは通常版のみ実施済み）。
+- ワークステーション見直し通常: `C:\Users\chi\Downloads\blog-videos\home-office-workstation-assessment-longform.mp4`
+- ワークステーション見直しショート: `C:\Users\chi\Downloads\blog-videos\home-office-workstation-assessment-short.mp4`
+- エルゴノミクスアクセサリー通常: `C:\Users\chi\Downloads\blog-videos\home-office-ergonomics-accessories-longform.mp4`
+- エルゴノミクスアクセサリーショート: `C:\Users\chi\Downloads\blog-videos\home-office-ergonomics-accessories-short.mp4`
+
+有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。キーボード・モニターライトバー各ペア2本も2026-12-16に申告実施済み。オンライン講座ペア2本も2026-12-16に申告実施済み。ワイヤレスキーボードペア2本も申告実施済み。デスクマットペア2本も2026-12-16に申告実施済み（Studioで「はい」・リロード維持を確認）。オンライン英会話ペア2本も2026-12-16に申告実施済み。椅子ペア2本も2026-12-16に申告実施済み。モニターアームペア2本も2026-12-16に申告実施済み。バックアップペア2本も2026-12-16に申告実施済み。ケーブル整理ペア2本も2026-12-16に申告実施済み。インボイスペア2本も2026-12-16に申告実施済み。2026-12-16のStudio手動投入26本（行35ショート〜行48通常版）もすべて有料プロモーション申告「はい」を実施済み（リロード維持確認済み）。行49（AI出典確認ペア）はアフィリエイト・スポンサーなしのため申告なし。行50〜63および行48ショートは未公開のため、公開後に申告「はい」が必要（行48ショートは通常版のみ実施済み）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
