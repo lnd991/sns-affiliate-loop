@@ -107,7 +107,8 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt piper-tts "
 ### 5.4 映像（Remotion）
 
 - 方式: 同梱コンポジション `Explainer` に自作props JSONを流す（`render_demo.py <slug>` が `remotion-composer/public/demo-props/<slug>.json` をレンダリング）
-- ショート版は縦型コンポジション `ExplainerVertical`（1080×1920）を `Root.tsx` に追加し、`npx remotion render` で直接レンダリングする。`PrEndCard` は幅1400px未満で縦積みレイアウトに切り替わる（QR 280px）
+- ショート版は縦型コンポジション `ExplainerVertical`（1080×1920）を `Root.tsx` に追加し、`npx remotion render` で直接レンダリングする。`PrEndCard` は幅1400px未満で縦積みレイアウトに切り替わる（QR 280px）。`render_demo.py` は横型 `Explainer` 固定なのでショートには使わない
+  - **公開前の必須確認（2026-12-16追加）**: レンダリング後に `ffprobe` で 1080×1920 であることを確認し、アップロード後は `https://www.youtube.com/shorts/<動画ID>` が 200 のまま（`/watch?v=` へリダイレクトされない）であることを確認する。横型のままアップすると Shorts として認定されず通常動画扱いになる（市場ショート4本で発生）
 - シーン種別: `hero_title` / `callout` / `comparison` / `stat_card` / `bar_chart` / `text_card` / `pr_endcard`
 - 背景: PILでシーンごとに生成（斜めグラデーション＋円のぼかし＋波＋ドット柄）。`backgroundImage` + `backgroundOverlay: 0.32–0.4` で敷く。単色の使い回しをしない
 - 日本語フォント: 同梱フォントはLatinのみだが、Chromeのフォールバックで日本語は正常描画される（フレーム抽出で毎回確認）
