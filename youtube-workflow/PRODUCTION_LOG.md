@@ -48,6 +48,25 @@
 | 32 | 在宅ワークのPCバックアップと復旧 `2026-12-09-iteration-081-home-office-backup.md` | device | 公開済み https://youtu.be/MYP_Riico1M （13シーン・2分55秒、2026-12-16） | 公開済み https://youtu.be/XtRtuuKBB2c （縦型80秒・hook-compare-tips構成、2026-12-16） | 担当キャラ: robot（device）。BGM: 通常 `bgm-sunny`／ショート `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）。ナレーターは `piper-male`（Piper男性・0.88、salt=0）。構成C（チェックリスト順行型）。アフィリエイトはA8（PC WRAP）・申告実施済み（2026-12-16、リロード維持確認）。Instagram・TikTok（自分のみ）投入済み。音量は平均-18.2dB/-17.6dB |
 | 33 | 在宅ワークのケーブル整理 `2026-12-09-iteration-085-home-office-cable-management.md` | network | 公開済み https://youtu.be/JatTCFIKoSo （12シーン・2分46秒、2026-12-16） | 公開済み https://youtu.be/QUPwdkpygcc （縦型94秒・hero-tips-stat構成、2026-12-16） | 担当キャラ: owl（network）。BGM: 通常 `bgm-bright`／ショート `bgm-playful`。ナレーターは `piper-male-calm`（Piper男性・0.94、salt=0）。構成D（Q&A型）。アフィリエイトはA8（BSP Design）・申告実施済み（2026-12-16、リロード維持確認）。Instagram・TikTok（自分のみ）投入済み。音量は元平均-22.1dB/-22.2dBを+4dB整音し平均-17.1dB/-17.2dBで公開 |
 | 34 | 請求書とインボイス制度 `2026-12-09-iteration-071-invoice-practice.md` | business | 公開済み https://youtu.be/ySqTi-28jaI （12シーン・2分37秒、2026-12-16） | 公開済み https://youtu.be/MMokDGLLsP0 （縦型80秒・tips-progress構成、2026-12-16） | 担当キャラ: fox（business）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ナレーターは `edge-keita-brisk`（Edge Keita +20%、salt=0）。構成E（ビフォーアフター型）。アフィリエイトはA8（弥生シリーズ）・申告実施済み（2026-12-16、リロード維持確認）。Instagram・TikTok（自分のみ）投入済み。音量は元平均-22.2dBを+4dB整音し平均-17.2dBで公開 |
+| 35 | 副業でHPを開設する前に確認すること `2026-12-09-iteration-080-home-office-website-checklist.md` | business | 公開済み https://youtu.be/auFW9chBnzI （12シーン・3分05秒） | 公開済み https://youtu.be/6uE8RB_UIHg （縦型1分38秒・tips-progress構成、2026-12-16手動投入） | 担当キャラ: fox（business）。BGM: 通常 `bgm-playful`／ショート `bgm-sunny`。ナレーターは `piper-male`。アフィリエイトはA8（BSP Design まるなげHP）・申告実施済み。通常版は公開済みだった分、ショートは2026-12-16にStudio手動投入し申告「はい」を設定。重複していた非公開HPショート2本は削除済み |
+| 36 | 在宅ワークの電源とコンセント `2026-12-09-iteration-083-home-office-power.md` | network | 公開済み https://youtu.be/x5oYhD6WGYI （12シーン・3分13秒、2026-12-16手動投入） | 公開済み https://youtu.be/W5PEmVcx0aE （縦型1分32秒・hook-compare-tips構成、2026-12-16手動投入） | 担当キャラ: owl（network）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ナレーターは `piper-male`。アフィリエイトは記事リンク（BSP Design系）・申告実施済み（2026-12-16） |
+| 37 | 光回線乗り換えと事務手続き `2026-12-09-iteration-082-home-office-line-switch.md` | network | 公開済み https://youtu.be/ld7ONoxow90 （12シーン・3分37秒、2026-12-16手動投入） | 公開済み https://youtu.be/klMkkVRiufU （縦型1分57秒・tips-progress構成、2026-12-16手動投入） | 担当キャラ: owl（network）。BGM: 通常 `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）／ショート `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）。ナレーターは `edge-nanami`。アフィリエイトはA8（とくとくBB光 mini）・申告実施済み（2026-12-16） |
+| 38 | ノートPCかデスクトップPCか `2026-12-09-iteration-078-home-office-pc-choice.md` | device | 公開済み https://youtu.be/TNsiWVdW_fY （12シーン・2分57秒、2026-12-16手動投入） | 公開済み https://youtu.be/6O-U8ZqyGDY （縦型1分39秒・hero-tips-stat構成、2026-12-16手動投入） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ナレーターは `piper-female`。アフィリエイトはA8（PC WRAP）・申告実施済み（2026-12-16） |
+| 39 | 在宅ワークの情報セキュリティ対策 `2026-12-09-iteration-075-home-office-security.md` | network | 公開済み https://youtu.be/Om60ChxWSIU （12シーン・3分06秒、2026-12-16手動投入） | 公開済み https://youtu.be/X74xXb_Yz5A （縦型1分36秒・tips-progress構成、2026-12-16手動投入） | 担当キャラ: owl（network）。BGM: 通常・ショートとも `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）。ナレーターは `piper-male-calm`。広告はカテゴリスポンサー（network枠）フォールバックでPRエンドカード使用・申告実施済み（2026-12-16） |
+| 40 | 在宅ワークのフィッシング対策 `2026-12-09-iteration-076-home-office-fraud.md` | network | 公開済み https://youtu.be/-_aKIRflDg （12シーン・3分19秒、2026-12-16手動投入） | 公開済み https://youtu.be/9618g8BgRFY （縦型1分33秒・hook-compare-tips構成、2026-12-16手動投入） | 担当キャラ: owl（network）。BGM: 通常 `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ナレーターは `piper-female`。アフィリエイトは楽天市場・申告実施済み（2026-12-16） |
+| 41 | PCのアセットと保守 `2026-12-09-iteration-079-home-office-pc-maintenance.md` | device | 公開済み https://youtu.be/0jLNj-6kR8M （12シーン・3分26秒、2026-12-16手動投入） | 公開済み https://youtu.be/x-BQVz1IdJ0 （縦型1分45秒・hero-tips-stat構成、2026-12-16手動投入） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ナレーターは `edge-nanami`。アフィリエイトはA8（PC WRAP）・申告実施済み（2026-12-16） |
+| 42 | デスクに観葉植物を置く `2026-12-09-iteration-101-home-office-plants.md` | desk | 公開済み https://youtu.be/UQg3Pomrn-o （12シーン・2分38秒、2026-12-16手動投入） | 公開済み https://youtu.be/uuLwMesZGss （縦型1分34秒・tips-progress構成、2026-12-16手動投入） | 担当キャラ: bear（desk）。BGM: 通常 `bgm-sunny`／ショート `bgm-playful`。ナレーターは `edge-keita-brisk`。アフィリエイトは記事リンク（BSP Design系）・申告実施済み（2026-12-16） |
+| 43 | デスクの引き出し整理 `2026-12-09-iteration-103-home-office-drawer-organization.md` | device | 公開済み https://youtu.be/BP_b5cV0p9w （12シーン・2分51秒、2026-12-16手動投入） | 公開済み https://youtu.be/Mx5i2JxAYGM （縦型1分10秒・hook-compare-tips構成、2026-12-16手動投入） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-bright`。ナレーターは `piper-male`。アフィリエイトはA8（PC WRAP）・申告実施済み（2026-12-16） |
+| 44 | デスク作業の合間のストレッチ `2026-12-09-iteration-102-home-office-stretch.md` | device | 公開済み https://youtu.be/TQl0pFsSpa4 （12シーン・2分57秒、2026-12-16手動投入） | 公開済み https://youtu.be/1y3ATPYJGXw （縦型1分46秒・tips-progress構成、2026-12-16手動投入） | 担当キャラ: robot（device）。BGM: 通常・ショートとも `bgm-playful`。ナレーターは `edge-keita`。アフィリエイトはA8（PC WRAP）・申告実施済み（2026-12-16） |
+| 45 | 在宅ワークのデスク整理 `2026-12-09-iteration-087-home-office-desk-organization.md` | device | 公開済み https://youtu.be/PykcC4bU0Wo （12シーン・3分22秒、2026-12-16手動投入） | 公開済み https://youtu.be/ewo0SoihOLM （縦型2分02秒・hero-tips-stat構成、2026-12-16手動投入） | 担当キャラ: robot（device）。BGM: 通常 `bgm-playful`／ショート `bgm-sunny`。ナレーターは `piper-male`。アフィリエイトはA8（PC WRAP）・申告実施済み（2026-12-16） |
+| 46 | 在宅ワークのマウスとキーボード `2026-12-09-iteration-088-home-office-input-devices.md` | device | 公開済み https://youtu.be/YW0Cd0xfPZo （12シーン・3分09秒、2026-12-16手動投入） | 公開済み https://youtu.be/gsjh1Ac81RQ （縦型1分30秒・hook-compare-tips構成、2026-12-16手動投入） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-bright`。ナレーターは `edge-keita-brisk`。アフィリエイトはA8（PC WRAP）・申告実施済み（2026-12-16） |
+| 47 | 在宅ワークのデスク照明 `2026-12-09-iteration-089-home-office-lighting.md` | device | 公開済み https://youtu.be/4jvcyh6f6OM （12シーン・3分30秒、2026-12-16手動投入） | 公開済み https://youtu.be/GGYXmqR2rlE （縦型2分21秒・tips-progress構成、2026-12-16手動投入） | 担当キャラ: robot（device）。BGM: 通常 `bgm-playful`／ショート `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）。ナレーターは `piper-female-brisk`。アフィリエイトはA8（PC WRAP）・申告実施済み（2026-12-16） |
+| 48 | スタンディングデスクコンバーターの選び方 `2026-12-09-iteration-090-standing-desk-converter.md` | device | 公開済み https://youtu.be/eJ-7OV0A15I （12シーン・3分43秒、2026-12-16手動投入） | 制作済み・未公開（12→5シーン・縦型1分52秒・hook-compare-tips構成）。2026-12-16にStudio手動投入を試行したが1日アップロード上限到達で破棄され未公開。手動枠リセット後に再投入予定 | 担当キャラ: robot（device）。BGM: 通常 `bgm-bright`／ショート `bgm-pop2`（Local Forecast / Kevin MacLeod, CC BY）。ナレーターは `edge-nanami`。アフィリエイトはA8（PC WRAP）・通常版は申告実施済み（2026-12-16）。ショートは公開時に申告要 |
+| 49 | AIの回答の出典確認を習慣にする方法 `2026-12-15-ai-source-verification-habit.md` | ai | 公開済み https://youtu.be/QO5KxPlN-NA （21シーン・4分12秒） | 公開済み https://youtu.be/yBENW61pAZU （縦型1分00秒・tips-progress構成） | 担当キャラ: ai（AIオーブ）。BGM: 通常 `bgm-playful`／ショート `bgm-bright`。ナレーターは `edge-nanami`。アフィリエイト・カテゴリスポンサーなしのため記事案内カードで終了・申告なし。2026-12-16にアップロード一覧とAPIで公開済みを確認（以前「未公開」と誤記していた分を訂正） |
+| 50 | 在宅ワークのデスクチェアとエルゴノミクス `2026-12-09-iteration-091-home-office-chair.md` | device | 制作済み・未公開（12シーン・3分29秒） | 制作済み・未公開（縦型2分12秒・tips-progress構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-sunny`／ショート `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）。ナレーターは `piper-female`（meta実測）。アフィリエイトはA8（PC WRAP）。公開後にStudioで申告「はい」が必要。検証・整音・C保存済み |
+| 51 | 在宅ワークのウェブカメラとビデオ通話環境 `2026-12-09-iteration-092-home-office-webcam.md` | device | 制作済み・未公開（12シーン・3分40秒） | 制作済み・未公開（縦型2分30秒・hero-tips-stat構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-bright`。ナレーターは `piper-male`（meta実測）。アフィリエイトは記事リンク（BSP Design系）。公開後にStudioで申告「はい」が必要。検証・整音・C保存済み |
+| 52 | 在宅ワークのリストレストとデスクマット `2026-12-09-iteration-093-home-office-wrist-rest.md` | device | 制作済み・未公開（12シーン・3分16秒） | 制作済み・未公開（縦型2分01秒・tips-progress構成） | 担当キャラ: robot（device）。BGM: 通常 `bgm-pop1`（Carefree / Kevin MacLeod, CC BY）／ショート `bgm-playful`。ナレーターは `edge-keita-brisk`（meta実測）。検証・整音（平均-17.7dB/-17.2dB）・C保存済み。Rドライブ満杯で初回レンダリング失敗後、再レンダリング成功。公開後にStudioで申告「はい」が必要 |
+| 53 | モニタプライバシーフィルターの選び方 `2026-12-09-iteration-097-home-office-privacy-filter.md` | device | 制作済み・未公開（12シーン・4分23秒） | 制作済み・未公開（縦型2分15秒・hook-compare-tips構成） | 担当キャラ: robot（device）。BGM: 通常・ショートとも `bgm-sunny`。ナレーターは `edge-nanami-calm`（構成C・salt=1）。アフィリエイトはA8（PC WRAP）。検証・整音（平均-16.7dB/-16.5dB）・C保存済み。公開後にStudioで申告「はい」が必要 |
 
 ローカル原本の場所（永続側）:
 - 外付けSSD通常: `C:\Users\chi\Downloads\blog-videos\external-ssd-longform.mp4`
@@ -119,7 +138,46 @@
 - インボイス通常: `C:\Users\chi\Downloads\blog-videos\invoice-practice-longform.mp4`
 - インボイスショート: `C:\Users\chi\Downloads\blog-videos\invoice-practice-short.mp4`
 
-有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。キーボード・モニターライトバー各ペア2本も2026-12-16に申告実施済み。オンライン講座ペア2本も2026-12-16に申告実施済み。ワイヤレスキーボードペア2本も申告実施済み。デスクマットペア2本も2026-12-16に申告実施済み（Studioで「はい」・リロード維持を確認）。オンライン英会話ペア2本も2026-12-16に申告実施済み。椅子ペア2本も2026-12-16に申告実施済み。モニターアームペア2本も2026-12-16に申告実施済み。バックアップペア2本も2026-12-16に申告実施済み。ケーブル整理ペア2本も2026-12-16に申告実施済み。インボイスペア2本も2026-12-16に申告実施済み。
+- HP開設前確認通常: `C:\Users\chi\Downloads\blog-videos\home-office-website-longform.mp4`
+- HP開設前確認ショート: `C:\Users\chi\Downloads\blog-videos\home-office-website-short.mp4`
+- 電源通常: `C:\Users\chi\Downloads\blog-videos\home-office-power-longform.mp4`
+- 電源ショート: `C:\Users\chi\Downloads\blog-videos\home-office-power-short.mp4`
+- 光回線乗り換え通常: `C:\Users\chi\Downloads\blog-videos\home-office-line-switch-longform.mp4`
+- 光回線乗り換えショート: `C:\Users\chi\Downloads\blog-videos\home-office-line-switch-short.mp4`
+- PC選び通常: `C:\Users\chi\Downloads\blog-videos\home-office-pc-choice-longform.mp4`
+- PC選びショート: `C:\Users\chi\Downloads\blog-videos\home-office-pc-choice-short.mp4`
+- 情報セキュリティ通常: `C:\Users\chi\Downloads\blog-videos\home-office-security-longform.mp4`
+- 情報セキュリティショート: `C:\Users\chi\Downloads\blog-videos\home-office-security-short.mp4`
+- フィッシング対策通常: `C:\Users\chi\Downloads\blog-videos\home-office-fraud-longform.mp4`
+- フィッシング対策ショート: `C:\Users\chi\Downloads\blog-videos\home-office-fraud-short.mp4`
+- PC保守通常: `C:\Users\chi\Downloads\blog-videos\home-office-pc-maintenance-longform.mp4`
+- PC保守ショート: `C:\Users\chi\Downloads\blog-videos\home-office-pc-maintenance-short.mp4`
+- 観葉植物通常: `C:\Users\chi\Downloads\blog-videos\home-office-plants-longform.mp4`
+- 観葉植物ショート: `C:\Users\chi\Downloads\blog-videos\home-office-plants-short.mp4`
+- 引き出し整理通常: `C:\Users\chi\Downloads\blog-videos\home-office-drawer-longform.mp4`
+- 引き出し整理ショート: `C:\Users\chi\Downloads\blog-videos\home-office-drawer-short.mp4`
+- ストレッチ通常: `C:\Users\chi\Downloads\blog-videos\home-office-stretch-longform.mp4`
+- ストレッチショート: `C:\Users\chi\Downloads\blog-videos\home-office-stretch-short.mp4`
+- デスク整理通常: `C:\Users\chi\Downloads\blog-videos\home-office-desk-organization-longform.mp4`
+- デスク整理ショート: `C:\Users\chi\Downloads\blog-videos\home-office-desk-organization-short.mp4`
+- マウスとキーボード通常: `C:\Users\chi\Downloads\blog-videos\home-office-input-devices-longform.mp4`
+- マウスとキーボードショート: `C:\Users\chi\Downloads\blog-videos\home-office-input-devices-short.mp4`
+- デスク照明通常: `C:\Users\chi\Downloads\blog-videos\home-office-lighting-longform.mp4`
+- デスク照明ショート: `C:\Users\chi\Downloads\blog-videos\home-office-lighting-short.mp4`
+- コンバーター通常: `C:\Users\chi\Downloads\blog-videos\standing-desk-converter-longform.mp4`
+- コンバーターショート: `C:\Users\chi\Downloads\blog-videos\standing-desk-converter-short.mp4`
+- AI出典確認通常: `C:\Users\chi\Downloads\blog-videos\ai-source-verification-longform.mp4`
+- AI出典確認ショート: `C:\Users\chi\Downloads\blog-videos\ai-source-verification-short.mp4`
+- デスクチェア（エルゴノミクス）通常: `C:\Users\chi\Downloads\blog-videos\home-office-chair-ergonomics-longform.mp4`
+- デスクチェア（エルゴノミクス）ショート: `C:\Users\chi\Downloads\blog-videos\home-office-chair-ergonomics-short.mp4`
+- ウェブカメラ通常: `C:\Users\chi\Downloads\blog-videos\home-office-webcam-longform.mp4`
+- ウェブカメラショート: `C:\Users\chi\Downloads\blog-videos\home-office-webcam-short.mp4`
+- リストレスト通常: `C:\Users\chi\Downloads\blog-videos\home-office-wrist-rest-longform.mp4`
+- リストレストショート: `C:\Users\chi\Downloads\blog-videos\home-office-wrist-rest-short.mp4`
+- プライバシーフィルター通常: `C:\Users\chi\Downloads\blog-videos\home-office-privacy-filter-longform.mp4`
+- プライバシーフィルターショート: `C:\Users\chi\Downloads\blog-videos\home-office-privacy-filter-short.mp4`
+
+有料プロモーション申告: 申告対象の28本すべて実施済み（2026-12-15、LoopSiteブラウザ操作・リロード後維持を確認）。AIプロンプト基礎・AIチャット安全・AI事実確認の各ペア2本ずつはアフィリエイト・スポンサーなしのため申告なし（Studioで「はい」未選択=デフォルト「いいえ」を確認）。文章校正ペア2本も申告対象だったが、2026-12-16に実施済み（リロード後も「はい」選択の維持を確認）。ファイル共有ペア2本も2026-12-16に申告実施済み（リロード後も「はい」選択の維持を確認）。オーディオブックペア2本も2026-12-16に申告実施済み。デスクライトペア2本も2026-12-16に申告実施済み。キーボード・モニターライトバー各ペア2本も2026-12-16に申告実施済み。オンライン講座ペア2本も2026-12-16に申告実施済み。ワイヤレスキーボードペア2本も申告実施済み。デスクマットペア2本も2026-12-16に申告実施済み（Studioで「はい」・リロード維持を確認）。オンライン英会話ペア2本も2026-12-16に申告実施済み。椅子ペア2本も2026-12-16に申告実施済み。モニターアームペア2本も2026-12-16に申告実施済み。バックアップペア2本も2026-12-16に申告実施済み。ケーブル整理ペア2本も2026-12-16に申告実施済み。インボイスペア2本も2026-12-16に申告実施済み。2026-12-16のStudio手動投入26本（行35ショート〜行48通常版）もすべて有料プロモーション申告「はい」を実施済み（リロード維持確認済み）。行49（AI出典確認ペア）はアフィリエイト・スポンサーなしのため申告なし。行50〜53および行48ショートは未公開のため、公開後に申告「はい」が必要（行48ショートは通常版のみ実施済み）。
 
 ## 2. ブログ記事以外でチャンネルに公開されている動画（台帳対象外）
 
