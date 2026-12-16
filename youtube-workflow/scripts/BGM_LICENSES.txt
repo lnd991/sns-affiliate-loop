@@ -1,0 +1,28 @@
+External BGM tracks used in Loop Blog videos (downloaded 2026-12-16)
+====================================================================
+
+1) Carefree
+   Artist: Kevin MacLeod
+   Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3
+   License: Creative Commons BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+   Credit line used in video descriptions:
+   Carefree by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+   Local files: carefree-kevin-macleod.mp3 / bgm-pop1.wav (in Remotion public dir)
+
+2) Local Forecast
+   Artist: Kevin MacLeod
+   Source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast.mp3
+   License: Creative Commons BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+   Credit line used in video descriptions:
+   Local Forecast by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+   Local files: local-forecast-kevin-macleod.mp3 / bgm-pop2.wav
+
+License confirmation: Incompetech licenses page states the Creative Commons
+option is free and requires crediting the music:
+https://incompetech.com/music/royalty-free/licenses/
+
+Notes:
+- Tracks are used as background music inside edited videos (not sold/distributed standalone).
+- Procedural tracks (bgm-bright/sunny/playful) are generated locally (generate_bgm.py).
+- Pixabay license (free use, no attribution required) was also reviewed
+  (https://pixabay.com/service/license-summary/) as a future source if needed.

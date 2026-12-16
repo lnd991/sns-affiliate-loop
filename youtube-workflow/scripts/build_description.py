@@ -31,6 +31,13 @@ CATEGORY_SPONSORS = {
 }
 
 
+# External BGM credits (CC BY requires attribution in the description).
+MUSIC_CREDITS = {
+    "pop1": "Carefree by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "pop2": "Local Forecast by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+}
+
+
 def parse_frontmatter(path: Path) -> dict:
     text = path.read_text(encoding="utf-8")
     m = re.search(r"^---\n(.*?)\n---", text, re.S)
@@ -134,6 +141,9 @@ def main() -> None:
         chapters = build_chapters(meta, props)
         if len(chapters) >= 3:
             parts += ["■ チャプター"] + chapters + [""]
+        credit = MUSIC_CREDITS.get((meta.get("variation") or {}).get("music_name", ""))
+        if credit:
+            parts += ["■ BGM", credit, ""]
 
     parts += ["■ ブログ", f"Loop Blog: {BLOG_TOP}"]
     description = "\n".join(parts) + "\n"

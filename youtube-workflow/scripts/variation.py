@@ -54,7 +54,7 @@ BACKGROUND_POOL = [
 
 # BGM tracks (generate_bgm.py). Bright tracks are weighted; the dark
 # legacy "mellow" track is only used when explicitly requested.
-MUSIC_VARIANTS = ["bright", "sunny", "playful", "bright", "calm", "news", "playful"]
+MUSIC_VARIANTS = ["pop1", "bright", "pop2", "playful", "sunny", "pop1", "playful"]
 
 # Accent colors rotated per video (callout borders, progress, PR card).
 ACCENTS = ["#0284C7", "#9333EA", "#059669", "#D97706", "#DB2777", "#2563EB"]

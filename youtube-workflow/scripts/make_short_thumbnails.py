@@ -44,6 +44,8 @@ THUMBS = {
     "audiobook-learning-short": ("学び・スキル", ["オーディオブックで", "学ぶ工夫"], "5項目"),
     "mesh-wifi-short": ("回線・通信", ["メッシュWi-Fiの", "導入前確認"], "6項目"),
     "desk-light-short": ("デスク環境", ["デスクライトの", "導入前確認"], "6項目"),
+    "keyboard-checklist-short": ("PC・機器", ["キーボードの", "導入前確認"], "6項目"),
+    "monitor-light-bar-short": ("デスク環境", ["モニターライトバーの", "導入前確認"], "6項目"),
 }
 
 W, H = 1080, 1920
