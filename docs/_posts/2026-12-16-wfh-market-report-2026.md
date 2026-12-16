@@ -70,7 +70,7 @@ image: /assets/img/post-2108.svg
 - [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) — 労働力調査の人口構造
 - [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) — 民間給与実態統計調査
 - [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) — e-Tax利用状況
-- [年齢別賃金のカーブは45〜49歳でピーク](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/) — 賃金構造基本統計調査
+- [年齢別賃金のカーブは55〜59歳でピーク](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/) — 賃金構造基本統計調査
 - [入職率と離職率のデータで読む労働移動](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/) — 雇用動向調査
 - [家計の収入と貯蓄・負債](/sns-affiliate-loop/2026/12/17/household-assets-income-survey/) — 全国家計構造調査
 - [開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/) — 中小企業白書
