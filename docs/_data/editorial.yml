@@ -40,3 +40,7 @@ categories:
     label: AI活用
     description: AIツールを在宅ワークや学びに取り入れる
     search_query: AI 在宅ワーク
+  - key: apps
+    label: 便利アプリ
+    description: 在宅ワーク向けの無料アプリや自宅サーバー系ツール、効率化ツールを紹介する記事の一覧です。
+    search_query: 便利アプリ 無料

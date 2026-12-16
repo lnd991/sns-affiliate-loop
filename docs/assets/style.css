@@ -18,6 +18,7 @@
   --cat-learn: #059669;
   --cat-business: #dc2626;
   --cat-ai: #0891b2;
+  --cat-apps: #d97706;
 
   --accent: var(--cat-desk);
   --accent-2: #1e40af;
@@ -1405,6 +1406,7 @@ article.post .back,
 .category-learn { --accent: var(--cat-learn); --accent-2: #047857; }
 .category-business { --accent: var(--cat-business); --accent-2: #b91c1c; }
 .category-ai { --accent: var(--cat-ai); --accent-2: #0e7490; }
+.category-apps { --accent: var(--cat-apps); --accent-2: #92400e; }
 
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(20px); }
