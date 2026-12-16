@@ -94,7 +94,7 @@
     </nav>
 
     {% if page.index %}
-    <p>全{{ ja_posts | size }}記事を6つのカテゴリーに分けています。カードから各カテゴリーの記事一覧へ移動できます。</p>
+    <p>全{{ ja_posts | size }}記事を{{ site.data.editorial.categories | size }}つのカテゴリーに分けています。カードから各カテゴリーの記事一覧へ移動できます。</p>
     <ul class="category-index fade-in">
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
