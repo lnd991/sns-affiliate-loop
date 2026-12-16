@@ -6,6 +6,9 @@ category: learn
 translation_key: online-english-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52233.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 オンライン英会話は、レッスンが終わると「今日は話した」という事実だけが残りがちです。記録は感想ではなく、次のレッスンで使う材料として残します。ここでは、レッスン中・直後・週次・月次の4段階に分けて、負担の少ない残し方を整理します。
@@ -89,6 +92,8 @@ image: /assets/img/post-52233.svg
 - レッスン中はメモ3件まで、直後の5分で1行ずつ書き直す
 - 週に一度は同じ直しだけを見て、条件を1つ変える
 - 月に一度はCEFRや英検Can-doリストの「できること」で現在地を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

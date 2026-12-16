@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-music-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52249.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 AI音楽生成は数秒でそれらしい曲が返るぶん、間違いが「不快な音」として現れにくい道具です。音割れや歌詞のずれがあっても、曲として成立して聞こえます。動画素材や配信のBGMに使う前に、確かめる順番を整理します。
@@ -81,6 +84,8 @@ AI音楽生成は数秒でそれらしい曲が返るぶん、間違いが「不
 - 透かしと規約を確認し、作った条件を記録する
 
 あわせて読みたい: [動画編集のBGM選びの確認項目](/sns-affiliate-loop/2026/12/12/video-editing-music-selection-checklist/)、[AI画像生成の出力を検証する](/sns-affiliate-loop/2026/12/15/ai-image-verify-output/)、[AIチャットの出力を検証する](/sns-affiliate-loop/2026/12/15/ai-chat-verify-output/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

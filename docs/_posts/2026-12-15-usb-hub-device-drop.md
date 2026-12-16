@@ -6,6 +6,9 @@ category: device
 translation_key: usb-hub-device-drop
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53007.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ハブにつないだ機器だけが途中で切れるときは、機器本体の故障とは限りません。ハブ経由の接続が、給電や転送の面で不安定になっている場合があります。まずハブを外して、PC本体に直接つなぐ切り分けをします。
@@ -61,6 +64,8 @@ ACアダプター付きのハブでは、アダプターが正しく接続され
 - デバイスマネージャーのエラーを確認し、再現条件をメモする
 
 周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC側の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

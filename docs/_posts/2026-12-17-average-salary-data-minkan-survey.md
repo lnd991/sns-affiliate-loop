@@ -6,6 +6,9 @@ category: market
 translation_key: average-salary-data-minkan-survey
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2116.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークと収入を考えるとき、最初の基準になるのが「日本の給与の平均水準」です。ここでは、国税庁「民間給与実態統計調査」（令和7年分、2026年9月29日公表）の数字を使って、給与の全体像と差の構造を読み解きます。
@@ -56,6 +59,8 @@ image: /assets/img/post-2116.svg
 - 平均給与は487万円（+1.9%）で、人数同水準のまま総額が増える底上げ構造
 - 正社員539万円と正社員以外210万円の差は大きく、在宅ワークと相性のよい層ほど収入の上乗せ設計が重要
 - 規模・業種で分布が大きく動くため、平均値ではなく自分の層の水準で判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

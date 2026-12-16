@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1010.svg
 translation_key: learning-brainstorming-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 「何を学ぶか」を決めるとき、思いついたテーマをそのまま並べるだけでは、どれから手を付けるか決められません。ブレインストーミングは候補を広げる作業ですが、広げたあとに問いを整え、分類し、絞り込み、調べる順番を決めるところまでを一度に設計しておくと、あとで迷いにくくなります。頭の中を書き出す方法は[ブレインダンプ学習を始める前の確認](/sns-affiliate-loop/2026/12/12/learning-brain-dump-checklist/)、出した候補を関係で整理する方法は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、学びたいことを問いの形にする方法は[自分で問題を作る学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-question-generation-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: learning-brainstorming-checklist
 - 始める前に、問いの設定、量を出す、分類する、絞り込む、調べる順番、記録の六項目を決める
 - 始めた後は、答えを探せる問いに直し、分類の偏りを補い、優先順位を付け直す
 - 記録を見返して候補を統合し、一度に調べる数を絞ると続けやすい
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

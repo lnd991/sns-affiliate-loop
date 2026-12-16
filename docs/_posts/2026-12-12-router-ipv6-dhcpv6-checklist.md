@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1041.svg
 translation_key: router-ipv6-dhcpv6-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6のアドレスやDNSを端末に配るとき、ルーター広告（RA）と並んで関係するのがDHCPv6です。どちらが何を配るのかを決めずに設定を変えると、端末によってアドレスが取れない、DNSだけ届かないといった差が出ます。RAの意味は[IPv6ルーター広告（RA）の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、DNSの配布方法は[IPv6用DNS設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、アドレス範囲の考え方は[自宅ネットワークのIPアドレス設計の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)もあわせて読むと、変更する場所が整理できます。
@@ -48,6 +51,8 @@ MフラグとOフラグはRAに入っており、DHCPv6サーバー側の設定�
 - DHCPv6はアドレスやDNSを配る仕組み。RAとの分担を決め、ステートフル（Mフラグ）とステートレス（Oフラグ）のどちらを使うか明確にする。
 - M/OフラグはRA側、配布範囲や貸出期間はDHCPv6サーバー側。フラグとサーバーの両方を確認する。
 - 変更前の値と戻し手順を控え、端末をWi-Fiと有線で分けて確認する。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

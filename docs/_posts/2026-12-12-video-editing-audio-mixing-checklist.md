@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-620.svg
 translation_key: video-editing-audio-mixing-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画の印象は、映像だけでなく音で大きく変わります。声が小さい、BGMがうるさい、空調の音が残るといった問題は、編集の終盤に気づくと直す手間が増えます。音声調整を始める前に「どの音量を基準にするか」「どの環境で聴き比べるか」を決めておくと、作業中に迷いません。動画編集ソフトの準備は[動画編集ソフトの導入前確認](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)、学習の進め方は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、録音機材は[マイクの選び方](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: video-editing-audio-mixing-checklist
 - 始める前に、音量の基準、ノイズ除去、BGMと声のバランス、書き出し設定、モニター環境、練習素材の6項目を確認する
 - 調整は目的を1つに絞り、短い素材で1つずつ試して変化を聴き分ける
 - 書き出し後は別の機器でも再生し、元の素材を残してやり直せる状態にしておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

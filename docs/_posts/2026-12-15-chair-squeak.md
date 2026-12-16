@@ -6,6 +6,9 @@ category: desk
 translation_key: chair-squeak
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52015.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 座るたびに「ギシギシ」と音がすると、静かな会議の最中にも気になるものです。軋み音の多くは、ネジの緩みや部品同士の擦れが原因です。交換する前に、締め付けから順に確認します。
@@ -63,6 +66,8 @@ image: /assets/img/post-52015.svg
 椅子と姿勢の関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、部屋全体の環境は[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
 
 あわせて読みたい: [卓上加湿器から霧が出ないときの確認 — 電源・水まわり・フィルターの順に見る](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/), [引き出しの中身にラベルを付けるときの確認 — 中身の分類と貼る位置から見る](/sns-affiliate-loop/2026/12/15/desk-drawer-labeling/)、[観葉植物を植え替えるときの確認 — 根詰まり・時期・鉢と土から見る](/sns-affiliate-loop/2026/12/15/plant-repotting-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

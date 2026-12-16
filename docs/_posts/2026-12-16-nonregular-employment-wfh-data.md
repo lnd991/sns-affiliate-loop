@@ -6,6 +6,9 @@ category: market
 translation_key: nonregular-employment-wfh-data
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2109.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークと相性のよい働き方として、パートタイムや契約職員などの非正規雇用があります。ここでは、総務省「労働力調査詳細集計」（2026年7〜9月期平均、2026年11月10日公表）の数字を使って、非正規で働く人が何を重視しているかを読み解きます。
@@ -58,6 +61,8 @@ image: /assets/img/post-2109.svg
 - 始める前には勤務時間・場所・報酬・保険の条件を確認する
 
 雇用と自営の人口構造（労働力調査基本集計）は [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) に、育児との両立のデータは [育児休業取得率と管理職データ](/sns-affiliate-loop/2026/12/17/childcare-leave-ratio-data/) にまとめています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

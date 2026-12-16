@@ -6,6 +6,9 @@ category: device
 translation_key: smart-speaker-firmware-update
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52211.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 スマートスピーカーは、気づかないうちにファームウェアが更新されています。Googleのスピーカーやディスプレイは、アップデートが利用可能になると無線（OTA）で自動的にダウンロードされ、HomePodも初期設定のままなら自動でインストールされます。公式案内をもとに、更新の前後の確認順を整理します。
@@ -68,6 +71,8 @@ HomePodを手動更新する場合、Appleは、iPhone、iPad、Macを最新のi
 - 前に電源、回線、版、連携先を確認
 - 更新中は電源を抜かず、回線を切らない
 - 後は音声、再生、家電操作を試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

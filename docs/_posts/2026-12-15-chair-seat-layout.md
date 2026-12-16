@@ -6,6 +6,9 @@ category: desk
 translation_key: chair-seat-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52042.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 椅子に座っていて「なんとなく疲れる」「腰が丸くなる」「脚がしびれる」と感じるとき、原因は背もたれよりも座面の位置にあることがあります。座面は体の土台なので、数センチのずれが姿勢全体に影響します。ここでは、高さ、奥行き、傾き、デスクとの関係の順に、今ある椅子で見直せるポイントを整理します。
@@ -69,6 +72,8 @@ image: /assets/img/post-52042.svg
 - 奥行きは、太ももを支えながら膝の裏と前縁が当たらない長さにする
 - 傾きは水平に近づけて骨盤を立て、前縁の当たりと硬さも確認する
 - 最後にデスクと足置きを調整し、肘と手首、目の高さを続けて確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

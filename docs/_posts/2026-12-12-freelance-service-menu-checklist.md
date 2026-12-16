@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-874.svg
 translation_key: freelance-service-menu-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 サービスメニューは、できることを並べるだけの一覧ではなく、依頼する人が「何を、いくらで、いつまでに受け取れるか」を判断する材料です。作り始める前に、[単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)で自分の下限を出し、[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)で金額の見せ方を揃え、条件面は[契約の確認](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)と照らし合わせておくと、後から「これは含まれていたのか」で揉めにくくなります。
@@ -38,6 +41,8 @@ translation_key: freelance-service-menu-checklist
 - 書き始める前に、提供内容・価格の下限・含む範囲と含まない範囲・納期・表記・見直しの時期を決める
 - 税込か税抜か、修正の回数、打ち合わせの回数、素材の用意は同じ言葉で明記する
 - 公開後は問い合わせの重複を見て書き足し、価格と納期は決めた時期に案件と照らして見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

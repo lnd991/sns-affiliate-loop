@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-954.svg
 translation_key: wifi-ssid-naming-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSIDは、近くにある機器から見えるネットワークの名前です。名前を変えると、家族のスマートフォンからプリンターまで、接続先を選び直す作業が一度に発生します。慌てないために、変更前に名前の案と再接続の段取りを決めておきます。SSIDを非表示にする設定は[SSIDを隠す設定の確認](/sns-affiliate-loop/2026/12/12/wifi-hidden-ssid-checklist/)、来客用の回線は[ゲストWi-Fiの設定確認](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、管理画面への入り方は[ルーターの管理画面の確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)にまとめています。
@@ -40,6 +43,8 @@ SSIDは、近くにある機器から見えるネットワークの名前です�
 - 名前は用途が分かる言葉にし、氏名・住所・電話番号などの個人情報を入れない
 - 周波数帯とゲスト用は、表記のルールを決めて別の名前にする
 - 変更前に古い名前でつながる機器を書き出し、変更後に一台ずつ再接続して、名前・パスワード・日時を記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

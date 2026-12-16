@@ -6,6 +6,9 @@ category: device
 translation_key: headset-one-ear
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52003.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ヘッドホンの片側だけ音が聞こえないとき、ケーブルの断線をまず疑いがちですが、プラグの半挿しや左右バランスの設定でも同じ症状になります。Bluetoothでは片チャンネルだけ再生される不具合も報告されています。負担の少ない順に確認します。
@@ -61,6 +64,8 @@ Bluetoothヘッドホンで片耳だけ聞こえる場合は、Microsoftも専�
 - 別の機器でも再現する場合は断線や本体故障を考え、メーカーに問い合わせる
 
 ヘッドホン選びは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、会議音声の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

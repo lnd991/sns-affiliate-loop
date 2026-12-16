@@ -6,6 +6,9 @@ category: device
 translation_key: scanner-wont-scan
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56033.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スキャナで読み取りが始まらないとき、原因はスキャナ本体とは限りません。電源が入っていない、PCに機器として追加されていない、読み取りアプリが選ばれていない、のどれかであることが多くあります。負担の少ない順に確認します。
@@ -67,6 +70,8 @@ Windowsの「Windows Fax and Scan」やメーカー製アプリで読み取り�
 PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
 あわせて読みたい: [スキャンが暗くて読み取れないときの確認 — 設定と原稿の置き方から直す](/sns-affiliate-loop/2026/12/15/scanner-contrast-dark/), [プリンターの印刷が遅いとき — キュー・接続・設定の順に確認する](/sns-affiliate-loop/2026/12/15/printer-printing-slow/)、[モニターの画面が暗いまま戻らないとき — 明るさ設定と接続から順に確認する](/sns-affiliate-loop/2026/12/15/monitor-too-dark/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

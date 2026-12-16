@@ -6,6 +6,9 @@ category: learn
 translation_key: reading-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52115.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 読書の記録は、感想を長く書こうとするほど続きません。読み終えたあとに「何が書いてあったか」を思い出せず、同じ本をまた最初から開いてしまうなら、必要なのは詳しい要約ではなく、未来の自分への短い手がかりです。ここでは、1冊につき1枚のメモを無理なく残し、あとから使える形にする手順を整理します。
@@ -74,6 +77,8 @@ image: /assets/img/post-52115.svg
 - 1冊1枚に5項目、読みながらは印だけ
 - 読み終わりは本を閉じて3行書き、そのあと本文で照合する
 - 週に一度見返し、次に使うものを1つ決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

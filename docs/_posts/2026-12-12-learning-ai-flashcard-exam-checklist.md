@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50049-learning-ai-flashcard-exam-checklist.svg
 translation_key: learning-ai-flashcard-exam-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは短時間で大量の一問一答や選択問題を作れますが、試験の範囲外の内容や、もっともらしいだけの誤った正解を混ぜることもあります。作らせて終わりにせず、カードを1枚ずつ確かめる前提で使うのが安全です。問いの形は[問いの形を工夫するフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-question-checklist/)、AI学習ツール全般の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、試験対策全体の組み立ては[試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)も参考にしてください。
@@ -55,6 +58,8 @@ AIは短時間で大量の一問一答や選択問題を作れますが、試験
 - 正解と解説は一次資料と照合し、食い違うカードは保留にする
 - 難易度は本番の配分に合わせ、解いた結果で調整する
 - 解いた後に曖昧なカード・重複・古い内容を定期的に直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

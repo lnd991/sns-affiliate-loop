@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50015.svg
 translation_key: ai-project-retrospective-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -102,6 +105,8 @@ translation_key: ai-project-retrospective-checklist
 - AIには個人名・顧客名・金額を渡さない
 - 人ではなく仕組みの原因を考える
 - 次の行動を少なく、具体的に決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

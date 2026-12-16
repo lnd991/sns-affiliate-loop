@@ -6,6 +6,9 @@ category: device
 translation_key: bluetooth-audio-delay
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54009.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bluetoothイヤホンで動画の口元と音がずれたり、Web会議で相手の反応が遅れて感じたりすると不便です。遅れには無線で音を送ること自体によるものと、接続や設定で改善できるものがあります。まず場面を比べて切り分け、出力デバイス、ペアリング、設定の順に確認します。
@@ -59,6 +62,8 @@ Windowsでは「設定」→「システム」→「サウンド」→「出力�
 - アプリ側の設定やドライバー更新を確認し、直らなければメーカーに相談する
 
 ノイズが混ざる場合は[スピーカーのノイズ・ハム音が気になるとき](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)、会議全体の聞き取り方は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

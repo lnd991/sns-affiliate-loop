@@ -6,6 +6,9 @@ category: device
 translation_key: external-hdd-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52210.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A4%96%E4%BB%98%E3%81%91HDD%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 外付けHDDは、バックアップや動画の保存先として長く使う機器です。表面のほこりを落としたいだけでも、通電したまま拭いたり、アルコールで強くこすったりすると、かえって傷みを早めることがあります。ここでは、メーカーの取扱説明書に沿って、外側だけを安全に手入れする順番を整理します。
@@ -67,6 +70,8 @@ IODATAの取扱説明書は、本体の持ち運びやお手入れの前に電�
 - 異音や不調があれば、掃除より先にバックアップする
 
 あわせて読みたい: [マウスの清掃で壊さないコツ — 拭く前に外すもの、避ける洗剤](/sns-affiliate-loop/2026/12/15/mouse-cleaning/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

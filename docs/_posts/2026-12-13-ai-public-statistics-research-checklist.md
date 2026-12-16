@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9079.svg
 translation_key: ai-public-statistics-research-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8D%93&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -104,6 +107,8 @@ translation_key: ai-public-statistics-research-checklist
 - AIには公開情報だけを渡す
 - 定義・調査年・単位・速報値を確認する
 - 出典を記録し、AIの要約と元の表を照合する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-chart-creation-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54041.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIに表からグラフを作らせるときは、作らせる前に元の表の範囲と意味をそろえておかないと、数字やラベルの間違いに気づきにくくなります。グラフの種類には向き不向きがあり、Google Sheetsのヘルプでも、傾向を見るなら折れ線図、比較するなら棒グラフなど、種類ごとに用途が示されています。表の確認→条件の指定→生成→照合の順で進めます。
@@ -61,6 +64,8 @@ AIに表からグラフを作らせるときは、作らせる前に元の表の
 - 数字が合わないときは差異を指摘して修正させる
 
 表の整え方は[AIに表の整備を頼むときの確認](/sns-affiliate-loop/2026/12/15/ai-data-cleaning-check/)、出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

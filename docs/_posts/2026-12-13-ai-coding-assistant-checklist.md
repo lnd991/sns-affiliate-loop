@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1347.svg
 translation_key: ai-coding-assistant-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
 
@@ -90,6 +93,8 @@ AIは、小さなサイトの修正やエラーの原因の説明に役立ちま
 - 認証情報を貼り付けない
 - 生成コードは意味を確認してから使う
 - テストとロールバックの準備をして本番に反映する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

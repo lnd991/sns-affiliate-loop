@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1087.svg
 translation_key: learning-flashcard-drawing-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 手書きの絵やイラストを添えたフラッシュカードは、写真を探す時間をかけずに、覚えたい形や流れを自分で描いて残せるのが利点です。ただし、描くのに時間をかけすぎると、肝心の復習まで手が回らなくなります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像と文字の役割分担を確認し、図の描き方は[学習の図解の使い方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-visual-aids-checklist/)を参考にすると、後から描き直す手間が減ります。
@@ -42,6 +45,8 @@ translation_key: learning-flashcard-drawing-checklist
 - 始める前に、描く手間と効果、図の分かりやすさ、色の意味、文字との組合せ、見直し、量を決めておく
 - 文字だけで足りる内容は絵を描かず、混同するものだけに絵を足す
 - 作成後は表示画面で見やすさを確かめ、絵が答えになっていないかと作る量を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

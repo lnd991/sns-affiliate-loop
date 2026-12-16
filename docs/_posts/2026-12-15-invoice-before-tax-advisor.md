@@ -6,6 +6,9 @@ category: business
 translation_key: invoice-before-tax-advisor
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52169.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書のことで税務相談をしたくなっても、請求書の控え、領収書、入金の記録が散らばっていると、相談の場で「まず何から見ればいいか」を説明するうちに時間が過ぎてしまいがちです。目的・資料・数字・質問の4つを先に整えておけば、短い時間でも判断しやすくなります。ここでは、個人事業や副業で請求書を扱う人が、税理士や税務の相談窓口へ行く前の準備を整理します。
@@ -65,6 +68,8 @@ image: /assets/img/post-52169.svg
 - 目的を1文にし、優先順位を決めてから資料をそろえる
 - 請求額・入金済み・未入金を分け、差額の理由をメモする
 - 質問は5つ程度に絞り、前提も添え、回答は条件とセットで残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: iteration-179-ai-chat-history
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51035.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIチャットの履歴は、放っておくと「なんとなく残っている」状態になりがちです。残す会話、消す会話、そもそも残したくない会話が混ざると、探すのも削除するのも難しくなります。履歴・一時チャット・記憶を分けて、月に一度で終わる整理の手順をまとめます。
@@ -72,6 +75,8 @@ ChatGPTの Settings > Data controls では、「Improve the model for everyone�
 - 設定を確認し、変えた内容を記録する
 - 書き出してから仕分け、消す
 - 削除は復元できない前提で行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

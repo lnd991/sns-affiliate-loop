@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1390.svg
 translation_key: learning-ai-flashcard-typing-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは短時間で何十枚ものカードを作れますが、そのぶん表記のゆれや、もっともらしいだけの間違いが混ざります。入力式は答えを自分で打ち込むため、表記の違いがそのまま不正解になります。入力式の基本は[入力式フラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-typing-checklist/)、綴りの出題は[スペルを覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-spelling-checklist/)、AIの答えの確かめ方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -49,6 +52,8 @@ AIは親切に「（ヒント：…）」や「（2文字）」と問題文へ�
 - スペル・固有名詞・単位・桁は数字とセットで元の資料と見比べる
 - 問題文にヒントを残さず、一枚ずつ元の内容と照合し、確認できないものは使わない
 - 使った後も、間違い続けるカードと重複を洗い出して直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

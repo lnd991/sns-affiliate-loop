@@ -6,6 +6,9 @@ category: device
 translation_key: printer-color-shift
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53004.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
+affiliate_advertiser: "インク革命.com"
 ---
 
 印刷物だけ色がずれて見えたり、文字がところどころかすれたりするときは、プリンターの不調だけでなく、用紙の設定やインク残量の可能性もあります。まずテスト印刷で、どの色や範囲に出ているかを見ます。
@@ -63,6 +66,8 @@ image: /assets/img/post-53004.svg
 - クリーニングやアライメントはメーカー手順に従い、結果を比べる
 
 PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

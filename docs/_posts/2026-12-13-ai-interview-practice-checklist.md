@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1413.svg
 translation_key: ai-interview-practice-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -106,6 +109,8 @@ AIは、面接官の役を演じたり、回答の弱点を指摘したりする
 - 回答は自分の言葉で作り、数字を確認する
 - 録音・録画とフィードバックで改善する
 - 個人情報の扱い、逆質問、本番環境を準備する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

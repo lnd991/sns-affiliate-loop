@@ -6,6 +6,9 @@ category: device
 translation_key: external-ssd-before-disposal
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52024.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91SSD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 外付けSSDは写真や作業データ、バックアップなど、役割が重なりやすい機器です。売却、譲渡、廃棄、返却と手放し方はさまざまですが、順序は「移す・確かめる・消す」で同じです。残すべきでないものが残っていないことを確かめてから手放します。
@@ -89,6 +92,8 @@ BitLocker To Goは、USBメモリ、SDカード、外付けハードディスク
 - コピーは件数・容量・開けるかで検証し、消去方法は暗号化キーの破棄も含めて選ぶ
 
 あわせて読みたい: [外付けHDDを手放す前のデータ整理 — バックアップを確かめてから消す](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

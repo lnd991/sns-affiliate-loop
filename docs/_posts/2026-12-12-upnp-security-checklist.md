@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-755.svg
 translation_key: upnp-security-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 UPnPは、家庭内の機器がルーターに「このポートを開けてほしい」と自動で依頼できる仕組みです。設定なしで通信を始められる一方、何が開いているかを把握しにくい面もあります。ルーター全体の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、管理画面の初期設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を参考にしてください。
@@ -34,6 +37,8 @@ UPnPを切ったら、一覧が空か、想定した機器だけになってい�
 - 変える前に、UPnPを使っている機器とアプリ、開いているポートを書き出す
 - 切った後は、必要な通信を一つずつ試し、止まった機能の代替設定を確認する
 - 変更前の値を控え、再起動後の設定と戻し方を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

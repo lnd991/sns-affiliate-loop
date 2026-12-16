@@ -6,6 +6,9 @@ category: business
 translation_key: estimate-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52142.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書は金額だけを見て承認しがちですが、宛名の誤りや作業範囲のずれは、あとから追加請求や納品物の食い違いとして現れます。とくにフリーランスや副業では、見積書がそのまま発注の前提になるため、受け取った段階で読む項目を決めておくと安心です。ここでは、発注や承認の前に見積書を1枚ずつ点検する順序を整理します。
@@ -59,6 +62,8 @@ image: /assets/img/post-52142.svg
 - 見積番号と版を、請求書の照合まで引き継ぐ
 
 あわせて読みたい: [業務マニュアルの書類チェック — 配布前に版・手順・図・用語を確かめる](/sns-affiliate-loop/2026/12/15/work-manual-document-check/)、[単価表の書類チェック — 単位・税・範囲・版をそろえる手順](/sns-affiliate-loop/2026/12/15/rate-card-document-check/)、[屋号の書類チェック — 名義の表記ゆれを洗い出す手順](/sns-affiliate-loop/2026/12/15/trade-name-document-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

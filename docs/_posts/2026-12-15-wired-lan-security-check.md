@@ -6,6 +6,9 @@ category: network
 translation_key: wired-lan-security-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52093.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 有線LANは電波が漏れにくいぶん「安全」と思われがちですが、ケーブルを挿せば同じネットワークに入れる経路でもあります。差し込み口に触れられる場所にあれば、その先の機器と設定も含めて確認が必要です。ここでは机まわりを想定し、配線、接続機器、ルーター、PCの順に点検します。
@@ -68,6 +71,8 @@ Windowsの「設定 > ネットワークとインターネット」で接続の�
 - 変更は記録し、不明点は会社やメーカーに確認する
 
 あわせて読みたい: [光回線のセキュリティ確認 — ONU・接続情報・契約を順に点検する](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)、[VPNのセキュリティ確認 — 守れる範囲・認証・通信の漏れ・更新を順に点検する](/sns-affiliate-loop/2026/12/15/vpn-security-check/), [ONUのセキュリティ確認 — 設置場所・設定画面・接続情報を順に点検する](/sns-affiliate-loop/2026/12/15/onu-security-check/)、[Wi-Fi中継機のセキュリティ確認 — 管理画面・暗号化・動作モードを順に点検する](/sns-affiliate-loop/2026/12/15/repeater-security-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

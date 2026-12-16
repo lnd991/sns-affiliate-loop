@@ -6,6 +6,9 @@ category: device
 translation_key: webcam-dark-image
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53009.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%E3%82%AB%E3%83%A1%E3%83%A9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 Webカメラで自分の顔だけ暗く写るときは、カメラの性能よりも、照明の当たる方向が原因のことがあります。まず光の位置を見て、次にアプリ側の映像を確認します。
@@ -63,6 +66,8 @@ Webカメラで自分の顔だけ暗く写るときは、カメラの性能よ�
 - アプリのカメラ選択と許可、ドライバーを確認してから切り分ける
 
 会議の映り方の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、聞き取り環境は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

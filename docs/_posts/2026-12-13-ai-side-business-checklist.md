@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1321.svg
 translation_key: ai-side-business-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -94,6 +97,8 @@ AIは、受注から納品、経理まで副業の作業を短縮できます。
 - 顧客情報を入力せず、学習利用の設定を確認する
 - ツールの費用と請求・入金を管理する
 - 出力は確認し、判断は自分で行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-839.svg
 translation_key: learning-milestone-review-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 学習は長く続くので、区切りを決めずに進めると、どこまで来たのか、次に何をするのかが分からなくなります。マイルストーンは期限だけでなく「何ができたら達成か」まで決めておくと、振り返りのたびに判断がぶれません。計画の立て方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、振り返りの習慣化は[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)、記録の残し方は[学習の振り返りジャーナルを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-reflection-journal-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: learning-milestone-review-checklist
 - 区切りは期限と範囲を具体的にし、達成の判断基準を成果物や行動で決める
 - 未達のときは原因を一つ選び、区切りの大きさや基準を見直して次の目標を決める
 - 記録は短くても続け、同じ曜日に見返して、達成・未達の両方から次の行動を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

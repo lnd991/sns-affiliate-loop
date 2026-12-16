@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9057.svg
 translation_key: learning-ai-flashcard-sentence-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 例文カードは、単語と意味を一対一で覚えるのではなく、語が文の中でどう使われるかごと覚える方法です。AIは短時間で例文を大量に出すので便利ですが、不自然な言い回しや、覚えたい語が文脈から推測できない文も平気で混ざります。作る前に[例文で覚えるフラッシュカードの作り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-sentence-checklist/)で空所と訳の基本を、[例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-example-checklist/)で例と定義の対応を押さえておくと、AIの出力をどこで疑うべきかが分かります。AIの答えをそのまま覚えない姿勢は、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でも扱っています。
@@ -55,6 +58,8 @@ AIは同じ語で似た文を量産するので、同じ語のカードが複数
 - 覚える語以外は既知語中心にし、長すぎる文は短く分ける
 - 場面の文脈を残し、全文の訳とその語の意味を対応させる
 - 使った後も、答えが曖昧・不自然・難しすぎるカードを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50106-learning-ai-flashcard-template-checklist.svg
 translation_key: learning-ai-flashcard-template-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 カードのひな形を一度決めれば、以後は同じ形で作れて、タグや出典の抜けも減ります。AIに作らせる場合も、渡す情報と守らせる約束を先に決めることが大切です。作り方は[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)、頼み方の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ AIが作ったひな形はそのまま使わず、数枚の見本で試します
 - タグは渡した一覧から選ばせ、空欄は「未確認」と埋めさせる
 - 出力の形（表やCSV）を固定すると、取り込み時の手直しが減る
 - 数枚の見本と数週間の使用で見直し、変える前の版を残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-image-when-to-use
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52182.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AI画像生成は、ブログのアイキャッチや資料の挿絵を短時間で用意できる便利な道具です。ただし、どんな画像でもAIに任せてよいわけではありません。手順を説明する図や、機器の外観、画面の操作説明は、少しの誤りでも読者を迷わせます。ここでは、在宅ワークや副業で画像を用意するときに、AI画像生成・図解・写真・画面写真のどれを選ぶかを、画像が伝えるべき情報の種類から整理します。
@@ -70,6 +73,8 @@ AI画像生成は、ブログのアイキャッチや資料の挿絵を短時間
 - 公開前に権利・類似・個人情報を確認する
 
 あわせて読みたい: [AI動画生成の使い分け — 雰囲気はAI、実演と証拠は撮影・画面収録で](/sns-affiliate-loop/2026/12/15/ai-video-when-to-use/)、[AI音楽生成の使い分け — BGM・効果音・曲づくりで任せる範囲を決める](/sns-affiliate-loop/2026/12/15/ai-music-when-to-use/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

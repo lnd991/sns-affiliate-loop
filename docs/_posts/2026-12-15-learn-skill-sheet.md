@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-skill-sheet
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56018.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スキルシートは、経験を盛るための書類ではなく、根拠と一緒に伝えるための書類です。使ったことがあるツール、担当した範囲、成果の出し方を分けると、読み手が判断しやすくなります。言い換えで大きく見せると、面談で説明できなくなるため注意します。
@@ -53,6 +56,8 @@ image: /assets/img/post-56018.svg
 - ツールは使った作業と範囲を添え、成果は確認できる数字だけを書く
 - チーム作業と自分の担当を分け、言い換えすぎない
 - 資格は証明書で確認できるものだけを載せ、学習中は分けて書く
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

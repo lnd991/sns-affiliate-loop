@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-671.svg
 translation_key: video-editing-script-writing-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 台本は、セリフを思いついた順に並べるだけでは、収録時に尺が足りなくなったり、話す内容と画面の文字が重なったりします。書き始める前に「誰に、何を、どのくらいの長さで伝えるか」を決め、読み上げと保管の方法まで用意しておくと、後の修正が減ります。動画編集を学び始めたばかりなら[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、字幕やテロップの入れ方は[動画編集の字幕](/sns-affiliate-loop/2026/12/12/video-editing-subtitles-checklist/)、人前で話す準備は[プレゼン準備](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: video-editing-script-writing-checklist
 - 目的と視聴者を先に決め、尺と構成をそこから逆算する
 - 話し言葉とテロップの役割を分け、数字や固有名詞は画面に任せる
 - 書いた後は声に出して時間を測り、版を残して保管する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

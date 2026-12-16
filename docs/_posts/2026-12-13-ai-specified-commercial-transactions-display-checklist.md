@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1449.svg
 translation_key: ai-specified-commercial-transactions-display-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A2%B1%E5%8C%85%E8%B3%87%E6%9D%90&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -111,6 +114,8 @@ translation_key: ai-specified-commercial-transactions-display-checklist
 - 項目を洗い出し、実際の価格・送料・返品対応と一致させる
 - 問い合わせ先が確実につながるか確認する
 - 公式情報と専門家で最終確認し、変更時は更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 translation_key: iteration-160-desk-static-electricity
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51016.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%A0%E6%B9%BF%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 冬は、椅子から立ち上がったりドアノブに触れたりしたときに、静電気を感じる機会が増えます。静電気は「パチッ」とするだけの不快なものと思われがちですが、PCや周辺機器の電子部品にとっては故障の原因になりうる現象です。EOS/ESD Associationは、静電気放電（ESD）が部品をその場で壊すこともあれば、気づかれないまま潜在的な傷を残し、後に早い故障につながることもあると説明しています。ここでは、帯電を減らす工夫と、機器に触れる前の手順を整理します。
@@ -71,6 +74,8 @@ ESD Associationは、静電気敏感な部品を、低帯電で導電性・静�
 - 乾燥した季節は、加湿と摩擦を減らす
 - 機器を触る前は金属に触れて逃がし、端子には直接触れない
 - 部品は帯電防止袋に入れ、静電気を帯びにくい面で作業する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

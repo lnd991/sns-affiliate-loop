@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1091.svg
 translation_key: learning-flashcard-multiple-choice-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 選択式フラッシュカードは、表に問いを出し、いくつかの選択肢から答えを選ぶ形式です。思い出しながら自分の迷いを記録しやすい一方で、選択肢の作り方を誤ると、消去法だけで当たったり、紛らわしい誤答に引っかかった理由が残りません。作り始める前に、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で出題の形を整理し、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)でカードの役割の分け方を押さえ、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を確認しておくと、後から作り直す手間が減ります。
@@ -44,6 +47,8 @@ translation_key: learning-flashcard-multiple-choice-checklist
 - 選択肢は長さと言い回しをそろえ、正解だけが目立たないようにする
 - 正解の位置は固定せず、誤答はよくある勘違いに対応させる
 - 選んだ後は理由まで確認し、思い出せるようになったら通常カードに切り替える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

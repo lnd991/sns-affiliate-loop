@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50046-router-ipv6-mld-ssm-query-checklist.svg
 translation_key: router-ipv6-mld-ssm-query-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSM（送信元指定マルチキャスト）で映像が止まる、あるいは再生は続くのにルーターの（S,G）が消えるとき、原因はデータ経路ではなくMLDv2クエリへの応答にあることがあります。クエリは「誰が受けているか」を聞くだけで、SSMかどうかを直接伝えるものではありません。ここでは、クエリの種類とQRVの読み方、送信元固有クエリへの応答の決まり、確認と戻し方を整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリの各フィールドは[IPv6のMLDv2クエリ（Listener Query）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-listener-query-checklist/)、用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
@@ -71,6 +74,8 @@ SSMのアプリは通常INCLUDE(S)で参加するため、クエリの送信元�
 - INCLUDEのホストは、クエリの送信元との共通部分があるときだけ応答する
 - MLDv1クエリアの混在は互換モードでSSMを崩すため、バージョンも確認する
 - 変更前の値を記録し、一つずつ戻してから再生を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

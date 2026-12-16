@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1063.svg
 translation_key: learning-flashcard-image-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 フラッシュカードに画像を添えると、形や配置のように言葉だけでは思い出しにくい内容を、一目で区別できるようになります。ただし、画像を入れれば覚えやすくなるわけではありません。文字と画像が同じことを二重に示していたり、画像が大きすぎて読み込みに時間がかかったりすると、かえって復習の流れが止まります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[学習の図解の使い方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-visual-aids-checklist/)で図と言葉の組み合わせ方を確認し、保存先は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)を参考に決めておくと、後から作り直す手間が減ります。
@@ -42,6 +45,8 @@ translation_key: learning-flashcard-image-checklist
 - 画像は形・配置・手順など、言葉で説明すると長くなる場面に使い、文字で足りる内容には足さない
 - 出典・権利・クレジットの要否を記録し、表示する画面で大きさと読みやすさを確かめる
 - 表だけで答えられるかを見直し、画像が答えになっていないか、元画像とカードが保管されているかを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

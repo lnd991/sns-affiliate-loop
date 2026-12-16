@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1015.svg
 translation_key: router-syslog-server-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターのログは、再起動や一定期間で消えることが多く、トラブルや不審な接続を後から調べたいときに残っていないことがあります。syslogで外部の機器に送っておけば記録を長く残せますが、送信先の用意や保存期間を決めずに始めると、容量不足や個人情報の置き忘れにつながります。まずは[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)で見る項目を決め、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で管理画面の設定を整理し、[自宅ネットワークの監視を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-monitoring-checklist/)とあわせて、何を残すかを決めておきましょう。
@@ -46,6 +49,8 @@ syslogは、機器がログをネットワーク経由で送るための古く�
 - 目的、機種の対応、送信先、保存期間、ログの見方、プライバシーへの配慮と戻し方を決めてから始める
 - syslogは平文で認証もないため、LAN内にとどめ、常時稼働の送信先と保護した保管場所を用意する
 - 設定後は受信、時刻、容量を確認し、やめるときは送信停止と保存ファイルの扱いまで決めておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

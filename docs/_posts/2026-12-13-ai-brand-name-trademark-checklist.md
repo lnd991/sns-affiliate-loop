@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1401.svg
 translation_key: ai-brand-name-trademark-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%85%AD%E6%B3%95&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -90,6 +93,8 @@ AIは、屋号や商品名の候補をたくさん出せます。ただし、既
 - J-PlatPat で商標を検索する
 - ドメイン・SNS・既存店との類似を確認する
 - 登録や類似の判断は専門家に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

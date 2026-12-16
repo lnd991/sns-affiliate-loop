@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-coding-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52180.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIが書いたコードは、多くの場合「動いてしまいます」。構文が通り、画面が表示され、エラーも出ない。しかし、動くこと、依頼した内容になっていること、安全であることは、それぞれ別の確認です。OWASPは、AIの出力を下流の仕組みに渡す前の検証不足を「Improper Output Handling」、もっともらしい誤情報とそれへの過信を「Misinformation」として挙げています。ここでは、在宅ワークや副業で小さなサイトやツールを直す人向けに、生成されたコードを公開前に確かめる順番を整理します。
@@ -66,6 +69,8 @@ AIは、実在しないパッケージ名を、実在するものと同じ調子
 - AIのコードは「動く」「正しい」「安全」を分けて確かめる
 - 実行は隔離した場所で行い、テストは失敗することまで確認する
 - 依存パッケージの存在と出所を公式レジストリで確かめ、戻し方を残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-474.svg
 translation_key: smartphone-security-settings-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -54,6 +57,8 @@ IPAは定期的なバックアップを対策の一つに挙げています。�
 ## まとめ
 
 画面ロックと短いロック時間、最新のOSとアプリ、最小限の権限、戻せるバックアップ、公衆Wi-Fiでの慎重な扱い。この5点を確認してから、仕事用のアカウントを端末に載せます。設定の名前や場所は機種やOSの版で変わるため、迷ったら端末メーカーの公式ヘルプを見てください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

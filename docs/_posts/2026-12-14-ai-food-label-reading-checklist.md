@@ -9,7 +9,9 @@ translation_key: ai-food-label-reading-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -126,6 +128,8 @@ translation_key: ai-food-label-reading-checklist
 - 100gあたりか1個あたりかを確かめる
 - AIには氏名・病名・アレルギーの詳細・商品写真を入れすぎない
 - 食べてよいかの判断はAIに任せない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 translation_key: online-course-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52106.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 オンライン講座は、申し込むところまでは勢いで進めても、仕事や家事の合間に見ているうちに開かなくなりがちです。続けるコツは気合を足すことではなく、1回を小さくし、決まった枠で進み、ずれを記録で戻すことです。続けるための組み立てを順に整理します。
@@ -73,6 +76,8 @@ image: /assets/img/post-52106.svg
 - 週2〜3回の固定枠をカレンダーに入れ、休んだ週もゼロに戻さない
 - 終わりに次回の開始位置を1行で記録する
 - 月に1回、目的と講座の相性を見直し、修了条件も確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

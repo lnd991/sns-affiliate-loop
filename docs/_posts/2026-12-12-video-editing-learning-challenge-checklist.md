@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-714.svg
 translation_key: video-editing-learning-challenge-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画編集は、機能の数が多いぶん「何から手をつけるか」で迷いやすい学習です。一度に大きな作品を作ろうとすると途中で止まりやすいので、小さな課題を1つずつ終わらせるほうが進みます。学習全体の組み立ては[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、練習の記録は[動画編集の学習ログの確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/)、教材の選び方は[動画編集の学習教材の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: video-editing-learning-challenge-checklist
 - 課題は1回の練習で終わる大きさに切り、作業と完成物を1文で説明できるようにする
 - 新しい操作は1課題1〜2個までを目安にし、期限を過ぎたら延ばさず課題を分け直す
 - 終えたら3点だけ振り返り、その記録から次の課題と続け方を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1111.svg
 translation_key: learning-flashcard-handwriting-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 手書きのフラッシュカードは、覚えたい言葉を自分の字で書けるため、後から読み返したときに内容を思い出しやすいのが利点です。一方で、丁寧に書こうとするほど時間がかかり、作った枚数だけ増えて復習がおろそかになることもあります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)で書いた内容の残し方を確認し、図を添えたい場合は[手書き・イラスト付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-drawing-checklist/)も参考にすると、後から書き直す手間が減ります。
@@ -46,6 +49,8 @@ translation_key: learning-flashcard-handwriting-checklist
 - 始める前に、書く量、読みやすさ、書く時間とのバランス、デジタルとの使い分け、整理、見直しを決めておく
 - 1枚に1問、答えは短く、文字の大きさと位置をそろえて後から読めるようにする
 - 作成後は表だけで答えられるか試し、重複と読みにくさを直し、次に見直す日を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

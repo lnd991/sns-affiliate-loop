@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1100.svg
 translation_key: router-ipv6-openvpn-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 自宅のルーターにVPNサーバーを置き、外出先から家のネットワークに入れるようにする場合、IPv6では接続先の指定やファイアウォールの許可がIPv4とは違う形になります。OpenVPNは証明書と鍵で相手を認証するため、設定を始める前に用途、鍵の保管、接続先、許可範囲、速度の測り方、戻し方を決めておくと作業が安定します。IPv6の基本項目は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、トンネル全般の考え方は[IPv6トンネル設定の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、入口の制御は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。
@@ -40,6 +43,8 @@ translation_key: router-ipv6-openvpn-checklist
 - 用途と接続端末、IPv6のみか併用かを決め、証明書と鍵の保管場所と失効の手順を先に決める
 - エンドポイントはAAAAのDDNS、ポート、プロトコルまで具体的に決め、ファイアウォールは対象を絞って許可し、ICMPv6を丸ごと止めない
 - 速度は導入前後で測って記録し、設定のバックアップと戻す順番を用意してから変更する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

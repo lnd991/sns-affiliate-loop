@@ -10,6 +10,9 @@ translation_key: ai-pet-disaster-preparation-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9A%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -120,6 +123,8 @@ translation_key: ai-pet-disaster-preparation-checklist
 - ペット同行の避難先を自治体の公式で確認する
 - AIには氏名・住所・マイクロチップ番号を入れない
 - 半年ごとに備品と避難先を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

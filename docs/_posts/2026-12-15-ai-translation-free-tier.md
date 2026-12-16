@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-translation-free-tier
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52194.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI翻訳の「無料で使える」という言葉は、サービスによって中身がまったく違います。画面から使う翻訳ツールは月の文字数と機能で区切られ、APIは月の無料分や1時間あたりの上限で区切られています。数字だけの比較では、機能や上限の違いを見落とします。ここでは、各社の公式ページで確認できた範囲から、無料枠の読み方と足りるかを確かめる手順を整理します。
@@ -59,6 +62,8 @@ APIにも無料分があります。Google Cloud Translationの料金ページ�
 - 文字数の数え方はサービスごとに違い、訳す言語の数や空白で消費が変わる
 - 自分の資料の文字数と月の回数から見積もり、上限が近ければ分割・併用で対処する
 - 機密文書は無料版に貼る前に、学習利用の設定と規約を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

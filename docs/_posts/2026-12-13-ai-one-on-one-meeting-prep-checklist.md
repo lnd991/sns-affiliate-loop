@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9074.svg
 translation_key: ai-one-on-one-meeting-prep-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -100,6 +103,8 @@ translation_key: ai-one-on-one-meeting-prep-checklist
 - 前回のおさらいと話題の一覧を作る
 - 開いた質問と具体的な質問を用意する
 - 決めたことと次の行動を記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

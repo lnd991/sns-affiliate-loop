@@ -6,6 +6,9 @@ category: learn
 translation_key: online-course-restart
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52121.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 オンライン講座は、仕事や家事の合間に見ていると、数週間で開かなくなることがあります。気合で最初からやり直すのではなく、どこで止まったかを確かめ、再開できる大きさに切り直すのが近道です。挫折後に再開するまでの手順を整理します。
@@ -81,6 +84,8 @@ image: /assets/img/post-52121.svg
 - 初日は10分だけにして、終わりに次回の開始位置を残す
 
 あわせて読みたい: [資格試験の挫折からの再開 — 勉強が止まったあと、小さく始め直す手順](/sns-affiliate-loop/2026/12/15/exam-restart/)、[動画編集の挫折からの再開 — 1分の完成品から流れを取り戻す手順](/sns-affiliate-loop/2026/12/15/video-editing-restart/)、[オンライン講座を最後まで終える確認](/sns-affiliate-loop/2026/12/15/learn-course-finish-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

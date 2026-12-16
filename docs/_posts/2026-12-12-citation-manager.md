@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-932.svg
 translation_key: citation-manager
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 レポートでは、主張の数だけ出典が増えます。書き終えてから参考文献を集め直すと、どの主張がどの資料に基づくのか分からなくなります。読んだ時点で記録し、引用するときに元の資料へ戻れる状態を作っておくのが基本です。
@@ -60,6 +63,8 @@ translation_key: citation-manager
 | リンク | すべて開けて、内容と閲覧日が合っている |
 
 参考文献の整理は、[仕事のPDF書類を整理する](/sns-affiliate-loop/2026/12/12/pdf-file-organization/) の保存規則や、[文章の推敲と校正の手順](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/) の最終確認と組み合わせると、提出前の見落としを減らせます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

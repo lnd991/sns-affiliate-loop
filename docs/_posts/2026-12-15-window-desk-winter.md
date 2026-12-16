@@ -6,6 +6,9 @@ category: desk
 translation_key: window-desk-winter
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52065.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%99%A4%E6%B9%BF%E5%89%A4&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 窓際のデスクは、冬になると一日で表情を変えます。朝は窓と天板が濡れ、昼は低い日差しが画面に回り込み、夕方は冷気が下りてきます。我慢するのではなく、朝に拭く、冷気を遮る、光を調整する、暖房と換気を両立する、の順で整えます。
@@ -65,6 +68,8 @@ PCやモニターも窓辺の環境をそのまま受けます。AppleはMacノ�
 - 暖房中は1時間に1〜2度の換気を目安にし、湿度は40〜60%を意識する
 - 機器は結露せず、通気の良い安定した場所に置く
 - 頭痛・吐き気など体調の変化があれば作業をやめ、窓を開けて相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

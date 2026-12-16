@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1363.svg
 translation_key: router-ipv6-hop-by-hop-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅のLANでも、IPv6の拡張ヘッダーをファイアウォールで「まとめて遮断」することがあります。その先頭に来るのがHop-by-Hopオプションです。普段のWeb閲覧にはほとんど現れませんが、マルチキャストなど一部の仕組みが依存しています。設定を変える前に、経路の考え方は[IPv6のホップリミット確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-limit-checklist/)、ICMPv6の扱いは[IPv6のICMPフィルタリング確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)、ヘッダー内の別フィールドは[IPv6のフローラベル確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-flow-label-checklist/)も参考にしてください。
@@ -52,6 +55,8 @@ Jumbo Payloadオプション（型番号0xC2）は、16ビットのPayload Lengt
 - Hop-by-HopはIPv6ヘッダー直後の拡張ヘッダーで、経路上の各ルーターが処理の対象。今は明示設定されたノードだけが処理すればよい
 - Router AlertはMLDで必須。遮断するとマルチキャストの登録が止まり、環境によってはルーター広告の受信にも影響し得る
 - ジャンボペイロードはMTUが65,575バイト超の環境向けで、自宅では不要。遮断を戻すときは追加した規則を削除し、MLD・既定ルート・通信を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

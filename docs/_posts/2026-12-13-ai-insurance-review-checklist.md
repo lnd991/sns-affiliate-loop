@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9066.svg
 translation_key: ai-insurance-review-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -110,6 +113,8 @@ translation_key: ai-insurance-review-checklist
 - 保障の重複と不足を確認する
 - 解約前に返戻金・告知義務・健康状態を確認する
 - 必要なら公式情報と専門家に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

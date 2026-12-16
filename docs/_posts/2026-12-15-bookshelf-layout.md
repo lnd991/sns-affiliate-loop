@@ -6,6 +6,9 @@ category: desk
 translation_key: bookshelf-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52212.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 本棚は、本をしまうためだけの家具ではありません。在宅ワークの部屋では、資料を出し入れする作業台であり、デスクの背後に立つ壁でもあります。なんとなく詰め込んだままにすると、必要な本が届かない高さにあったり、重い段が上に寄って倒れやすくなったりします。買い足す前に、いまある本棚の中身と置き場所を、取りやすさ、重さ、通路の順に見直します。
@@ -68,6 +71,8 @@ image: /assets/img/post-52212.svg
 - よく使う本は手の届く段、重い物は下の段に置く
 - 倒れる方向に人とデスクを置かず、固定は建物とメーカーの指示に従う
 - 壁から少し離し、背面を見る習慣を作る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

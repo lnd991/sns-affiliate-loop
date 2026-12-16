@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1156.svg
 translation_key: router-ipv6-wireguard-multiple-peers-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 1台の端末をつなぐだけなら設定は短く済みますが、ノートPC、スマホ、事務所のルーターと相手が増えると、どのピアに何を書いたか分からなくなりがちです。基本は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)、拠点をまたぐ場合は[拠点間接続を組む前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-site-to-site-checklist/)で整理しています。
@@ -42,6 +45,8 @@ translation_key: router-ipv6-wireguard-multiple-peers-checklist
 - ピアごとに鍵を分け、公開鍵・端末名・アドレスの対応表を残す
 - AllowedIPsは重ねず、ハブ＆スポークでは各ピアのアドレスを`/32`・`/128`で書く
 - 設定はピア単位に分け、1台ずつ追加し、控えと戻し方を用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

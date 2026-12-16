@@ -6,6 +6,9 @@ category: device
 translation_key: mobile-battery-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52013.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モバイルバッテリーは、スマホと同じリチウムイオン蓄電池を使った消耗品です。寿命は時間だけでなく、熱・充電・衝撃・保管のしかたで変わります。Appleのバッテリーの案内と、経済産業省・NITE（製品評価技術基盤機構）の安全の注意を手がかりに、長く使うための見直し方を整理します。
@@ -64,6 +67,8 @@ Appleは、リチウムイオンバッテリーの化学的な経年劣化には
 - 膨らみ・異臭・変形があれば使わない。買い替え時期は[モバイルバッテリーの買い替え時期の見極め](/sns-affiliate-loop/2026/12/15/mobile-battery-replacement-timing/)を参考に
 
 あわせて読みたい: [タブレットスタンドを長持ちさせる使い方 — 荷重・角度・接地面・配線・置き場所の順に見直す](/sns-affiliate-loop/2026/12/15/tablet-stand-long-life/)、[電源コードを長持ちさせる使い方 — 折れ・熱・ホコリから守る日常の扱い](/sns-affiliate-loop/2026/12/15/power-cord-long-life/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

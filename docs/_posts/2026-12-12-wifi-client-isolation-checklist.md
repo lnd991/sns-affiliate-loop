@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-809.svg
 translation_key: wifi-client-isolation-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークの仕事用PCと家族の端末、スマート家電が同じWi-Fiにつながっていると、端末どうしが見えてしまう範囲が広がります。端末間通信の分離（クライアント分離、APアイソレーションなど）は、同じWi-Fiの端末どうしの通信を遮断する設定です。来客用の回線を分ける方法は[自宅のゲストWi-Fiを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、ルーターの安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、管理画面の操作は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
@@ -48,6 +51,8 @@ translation_key: wifi-client-isolation-checklist
 - 設定前に、分離の目的、影響を受ける機器、プリンターやNASの扱い、ゲスト回線との違いを書き出す。
 - 設定後は、遮断したい通信が届かないことと、使いたい連携が止まっていないことを実際に試す。
 - 戻せるように設定を控え、変更は一つずつ、機器の前で行う。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

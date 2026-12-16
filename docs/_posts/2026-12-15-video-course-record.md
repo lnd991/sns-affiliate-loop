@@ -6,6 +6,9 @@ category: learn
 translation_key: video-course-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52234.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 動画講座は、見ている間は分かったつもりになれますが、数日たつと「どこで何を説明していたか」だけが残りがちです。動画は流れていくので、あとで使えるのは自分で残した記録だけです。ここでは、見ながら・見終わった後に、無理なく続けられる記録の残し方を整理します。
@@ -67,6 +70,8 @@ image: /assets/img/post-52234.svg
 - 章ごとに「できた・不明・次に試す」の3行を書く
 - 演習の成果物はファイル名と設定まで記録する
 - 見終えたら復習リストに移し、週に一度1章だけ見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

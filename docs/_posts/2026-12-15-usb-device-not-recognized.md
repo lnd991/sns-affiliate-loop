@@ -6,6 +6,9 @@ category: device
 translation_key: usb-device-not-recognized
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56024.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USB機器を挿しても反応がないとき、機器の故障とは限らず、ポートやケーブル、ハブが原因であることが多くあります。まず別のポートに直接つなぐなど、負担の少ない切り分けから試します。デバイスマネージャーで状態を見ると、原因の絞り込みがしやすくなります。
@@ -63,6 +66,8 @@ USBハブを使っている場合はハブを外し、PC本体のポートに直
 PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
 あわせて読みたい: [USBハブ経由で機器が切れるときの確認 — ハブを外して直接つなぐ切り分け](/sns-affiliate-loop/2026/12/15/usb-hub-device-drop/)、[スマホの充電が遅いときの確認 — ケーブル・充電器と温度から順に分ける](/sns-affiliate-loop/2026/12/15/smartphone-charging-slow/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-694.svg
 translation_key: video-editing-learning-log-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画編集は、覚えた操作が増えるほど「前にどうやったか」を思い出しにくくなります。学習ログを残しておくと、同じつまずきを繰り返さず、練習の進み具合も見えるようになります。まず学習全体の組み立てを確認するなら[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、ノートのまとめ方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: video-editing-learning-log-checklist
 - 記録は、日付、素材、覚えた操作、つまずき、次に試すことの5点に絞る
 - 失敗は症状と試したことを書き、同じ文言で検索できるように残す
 - 保存先の同期とバックアップを確認し、記録の形式は1つに保つ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

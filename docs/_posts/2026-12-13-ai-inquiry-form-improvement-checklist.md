@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1446.svg
 translation_key: ai-inquiry-form-improvement-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
 
@@ -100,6 +103,8 @@ translation_key: ai-inquiry-form-improvement-checklist
 - 質問文を短く具体的にし、エラー表示を分かりやすくする
 - 利用目的と保存期間を説明する
 - スマートフォンでテストし、離脱や問い合わせの傾向を見て改善する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

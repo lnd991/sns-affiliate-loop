@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-970.svg
 translation_key: learning-read-aloud-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 音読は、黙読では流してしまう語の読み方や文の区切りを、声に出して確かめる学習です。目的を決めずに始めると、速く読むことだけが目標になり、どこを直せばよいか分からなくなります。似た練習として、英語の音を追う[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、録音を学習に使う[音声ノートで学ぶときの導入前確認](/sns-affiliate-loop/2026/12/12/learning-audio-notes-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: learning-read-aloud-checklist
 - 始める前に、目的、読む素材、声に出すペース、分からない語の扱い、録音の使い方、継続の6項目を確認する
 - 読み終えた録音を聞き、次に直す点を1つに絞ってからもう一度読む
 - 分からない語は読みを止めずに印を付け、段落の区切りでまとめて調べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

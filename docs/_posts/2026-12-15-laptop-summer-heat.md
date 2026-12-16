@@ -6,6 +6,9 @@ category: device
 translation_key: laptop-summer-heat
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56015.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 夏にノートPCを使うと、ファンの音が大きくなったり、底面が熱くなったりします。室温の高さに、放熱しにくい置き方や充電中の負荷が重なるためです。ここでは原因を「置き場所」「通気」「室温」「充電と負荷」に分け、順に確認する手順を整理します。
@@ -63,6 +66,8 @@ image: /assets/img/post-56015.svg
 - 膨張・異臭・煙があれば使用をやめてメーカーに相談する
 
 あわせて読みたい: [プロジェクターを夏に使うときの熱対策 — 置き場所・通気・室温・手入れの順に整える](/sns-affiliate-loop/2026/12/15/projector-summer-heat/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

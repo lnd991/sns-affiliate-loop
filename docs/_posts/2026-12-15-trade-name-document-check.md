@@ -6,6 +6,9 @@ category: business
 translation_key: trade-name-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52240.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 屋号は、個人事業主が会社名のように使える事業の通称です。ただし、法的な主体はあくまで個人である事業主自身なので、書類によって「屋号だけ」「屋号と氏名」「氏名だけ」が混ざりやすいという特徴があります。入金の照合や口座の申込みで迷わないように、名義の表記を一度洗い出してそろえておきましょう。
@@ -70,6 +73,8 @@ image: /assets/img/post-52240.svg
 - 名義の一覧を作り、場面ごとに「屋号+氏名」などの形を決める
 - 口座・請求書・Webサイトは、必要書類と表示義務を公式情報で確認する
 - 屋号を変えたら関連する書類を同時に更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

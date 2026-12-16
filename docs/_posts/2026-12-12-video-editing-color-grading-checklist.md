@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-613.svg
 translation_key: video-editing-color-grading-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 カラー調整は、明るさや色を勘で動かす前に「見える環境」と「直す順番」を決めておくと迷いにくくなります。学び始めの計画は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、操作の効率は[動画編集のショートカット](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/)、画面の見え方は[モニターの色調整](/sns-affiliate-loop/2026/12/12/monitor-calibration-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: video-editing-color-grading-checklist
 - 調整前に、部屋の明るさ、モニターとOSの設定、動画の目的を決めておく
 - 黒と白の範囲、ホワイトバランス、コントラスト、彩度の順で小さく動かす
 - 色かぶりは無彩色・肌色・スコープで確認し、書き出しは再生端末で見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1014.svg
 translation_key: learning-visual-aids-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 図解は、文章だけではつかみにくい関係や流れを、形で見えるようにする学習の道具です。ただし、何でも図にすれば分かりやすくなるわけではありません。要素が増えるほど線が込み入り、後から読めない図になりがちです。使い始める前にルールを決めておくと、1回の学習で「描く・確かめる・見直す・残す」の流れが毎回同じになります。関係の整理に使う場合は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、書き出しながら考える場合は[ホワイトボード学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-whiteboard-study-checklist/)、図に残す前のメモの取り方は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: learning-visual-aids-checklist
 - 始める前に、何を図にするか、図の種類、要素の上限、言葉の添え方、見直し、記録を決めておく
 - 最初の1枚は覚えている範囲で描き、教材と照らして足りない関係を別の色で書き足す
 - 図を閉じて描き直せるかで復習し、日付とテーマを付けて残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

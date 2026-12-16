@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1243.svg
 translation_key: learning-flashcard-progressive-hint-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 答えが浮かばないときに少しずつ手がかりを出す「段階的なヒント」は、最後まで自分で答えを言い切るための助走です。ヒントを一度にまとめて出したり、最初から答えに近い情報を見せたりすると、思い出す練習になりません。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-fill-in-blank-checklist/)で空欄と文脈の残し方を、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の基本を押さえておくと、段の設計を後から作り直さずに済みます。
@@ -42,6 +45,8 @@ translation_key: learning-flashcard-progressive-hint-checklist
 - 段は2〜4段を目安に、各段の役割と弱い順の並びを先に決める
 - 1段目は最小限の手がかりにし、最後の段でも答えそのものは書かない
 - 上限とヒント使用時の扱いを決め、使った後は止まった段を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

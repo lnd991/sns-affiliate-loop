@@ -6,6 +6,9 @@ category: network
 translation_key: repeater-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52223.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 家中のWi-Fiを延ばすために置いた中継機が不調になると、親機も回線も疑いたくなります。しかし中継機は「親機と端末の間」に挟まった1ホップにすぎません。切り分けは、中継機につながっているのか、親機から電波を受けられているのか、回線側なのか、の順に進めると近道です。
@@ -67,6 +70,8 @@ image: /assets/img/post-52223.svg
 - 直らなければ型番、ファームウェアの版、発生時刻、試した手順を添えて相談する
 
 あわせて読みたい: [中継機の置き場所を決める — 親機との距離・高さ・障害物を順に確認](/sns-affiliate-loop/2026/12/15/repeater-placement/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

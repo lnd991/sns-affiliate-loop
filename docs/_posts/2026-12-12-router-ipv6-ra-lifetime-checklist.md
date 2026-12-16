@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1266.svg
 translation_key: router-ipv6-ra-lifetime-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6のルーター広告（RA）には「寿命（ライフタイム）」がいくつか入っています。これを変えると、スマートフォンや仕事用PCのアドレスや既定ルーターが、いつまで有効かがまとめて変わります。RA全体の項目は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、アドレス自動生成は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)で整理しています。
@@ -58,6 +61,8 @@ RAは定期的に届き、受信のたびに寿命がリセットされます。
 - Preferredが切れると非推奨、Validが切れると通信不可。Validを短くするときは2時間ルールに注意する。
 - 短すぎは接続断と不安定、長すぎは古い情報の残存につながる。
 - 変更前の値と戻し方を控え、端末ごとに確認してから元に戻す。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

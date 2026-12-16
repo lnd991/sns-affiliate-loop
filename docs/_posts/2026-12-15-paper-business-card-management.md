@@ -6,6 +6,9 @@ category: business
 translation_key: paper-business-card-management
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53023.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%90%8D%E5%88%BA%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 名刺は受け取るだけなら簡単ですが、後で「誰の名刺か分からない」「連絡先が見つからない」と困ることがあります。受け取り直後のメモ、分類と保管場所、定期的な見直しの順で管理すると、必要なときにすぐ探せます。名刺には個人情報が含まれるため、扱い方も含めて確認します。
@@ -57,6 +60,8 @@ image: /assets/img/post-53023.svg
 - イベント後や定期的に見直し、不要分を確実に処分する
 
 経費として記録する書類の整理は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、在宅費用の考え方は[在宅ワークの経費の整理](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

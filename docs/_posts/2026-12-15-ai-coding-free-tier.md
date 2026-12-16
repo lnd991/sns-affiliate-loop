@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-coding-free-tier
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52195.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIコーディングツールの「無料プラン」は、どれも同じ意味ではありません。コード補完は使えるがエージェントは限定、チャットは使えるがモデルは自動選択だけ、といった差があります。ここでは、GitHub Copilot・OpenAI Codex・Claude・Gemini Code Assist の公式ページで確認できる範囲をもとに、無料枠の読み方と、足りなくなったときの対処を整理します。回数や価格は2026年12月時点のもので、変わることがあります。
@@ -63,6 +66,8 @@ Google Cloud の Gemini Code Assist のように、1日あたりのリクエス�
 - 長い会話や大きなファイルは消費が大きいので、短く分けて渡す
 - 無料枠でも、学習利用の設定と入力する情報は自分で確認する
 - 有料に上げるかは、止まる頻度と必要な機能で判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

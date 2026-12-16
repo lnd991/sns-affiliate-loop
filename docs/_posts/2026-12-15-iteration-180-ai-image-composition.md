@@ -6,6 +6,9 @@ category: ai
 translation_key: iteration-180-ai-image-composition
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51036.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AI画像生成で「思った場所に主役がない」「背景に埋もれる」と感じたとき、原因はモデルの限界だけとは限りません。公式ドキュメントが共通して勧めるのは、構図を雰囲気の言葉ではなく、主役・配置・比率・視点といった具体的情報に分けて書くことです。仕事や資料づくりで画像を使う人向けに、指定する順序を整理します。
@@ -80,6 +83,8 @@ OpenAIのガイドは、モデルの限界として、レイアウトに敏感�
 - 構図は主役、配置、比率、視点、制約に分けて書く
 - アスペクト比を先に決め、入る範囲と矛盾しない構図にする
 - 直すときは一度に一つの変更にし、残したい要素を明示する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

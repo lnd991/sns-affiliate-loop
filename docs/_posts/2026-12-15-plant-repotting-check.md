@@ -6,6 +6,9 @@ category: desk
 translation_key: plant-repotting-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55006.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%A6%B3%E8%91%89%E6%A4%8D%E7%89%A9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 鉢底から根が出てきたのを見ると、すぐに植え替えを急ぎたくなります。しかし、生育が緩やかな時期や株が弱っているときに無理に植え替えると、かえって回復が遅くなることがあります。時期と株の状態、根の様子、鉢と土の順に確認してから決めます。
@@ -63,6 +66,8 @@ image: /assets/img/post-55006.svg
 季節ごとの管理は[観葉植物の冬の対策](/sns-affiliate-loop/2026/12/15/plant-winter/)、[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)も参考にしてください。
 
 あわせて読みたい: [卓上扇風機のほこりを取るときの確認 — 電源を抜いてから羽根とガードを見る](/sns-affiliate-loop/2026/12/15/desk-fan-dust-cleaning/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 translation_key: health-insurance-switching
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56012.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9B%BD%E6%B0%91%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 会社を退職して独立したときや、被用者保険の資格を失ったときは、国民健康保険への切り替えが必要になる場合があります。手続きの窓口や必要書類は自治体ごとに案内が異なるため、自分の住所の市町村の情報を確認してから動くことが大切です。ここでは、切り替え前に確認する項目を順に整理します。
@@ -63,6 +66,8 @@ image: /assets/img/post-56012.svg
 - 保険証の受け取り方と保険料・納付方法を通知で確認する
 
 関連する記事として、[開業届の準備チェック](/sns-affiliate-loop/2026/12/12/opening-notification-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

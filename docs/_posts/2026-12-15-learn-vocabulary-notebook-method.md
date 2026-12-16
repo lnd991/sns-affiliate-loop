@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-vocabulary-notebook-method
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55017.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 単語ノートは、書き写す回数よりも、後で見返して思い出せるかが大事です。付け直すときに、意味がずれたまま例文を付けたり、出典のない訳を覚えたりすると、復習の手間が増えます。単語の形、意味と例文、出典、覚えた印の順にそろえます。
@@ -59,6 +62,8 @@ image: /assets/img/post-55017.svg
 - 思い出せた日と迷った日を記録し、次に見る単語を絞る
 
 学習時間の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)、間違えた内容の残し方は[間違いノートの付け方](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

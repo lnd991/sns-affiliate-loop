@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-minutes-free-tier
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52193.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI議事録ツールの「無料で使える」は、会議を何時間でも文字起こしできるという意味ではありません。無料枠は「1か月に何分」「1回に何分」「AI要約は何回」が別々に決まっていることが多く、機能によっては有料プランだけの場合もあります。ここでは、各サービスの公式ページで確認できる範囲をもとに、無料枠を読む順番と、上限に当たる前にできることを整理します。
@@ -76,6 +79,8 @@ Google Meetのヘルプでは、会議の録画はBusiness Standardなどの対�
 - 無料枠は「月の分数・1回の上限・回数・条件」を分けて確認する
 - 会議ツール付属の録画や文字起こしが、無料プランにあるとは限らない
 - 数字は改定されるため、契約直前に公式ページで再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

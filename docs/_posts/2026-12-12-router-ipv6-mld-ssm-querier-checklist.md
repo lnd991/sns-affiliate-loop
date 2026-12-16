@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50111-router-ipv6-mld-ssm-querier-checklist.svg
 translation_key: router-ipv6-mld-ssm-querier-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 SSMの映像が急に止まる、または（S,G）が消えるときは、クエリアが1台に定まっているかを疑います。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDv2クエリとSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)です。
@@ -60,6 +63,8 @@ SSMでは離脱が遅れると不要な（S,G）転送が残るため、設定�
 - クエリアはリンクごとに1台の問い合わせ役で、止まるとSSMの（S,G）が期限切れになる
 - QRVは0〜7で、0は未指定。大きいほどMALIが延び離脱の反映が遅れる
 - MLDv1クエリアが混在すると互換モードになり、SSMの送信元情報が失われる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

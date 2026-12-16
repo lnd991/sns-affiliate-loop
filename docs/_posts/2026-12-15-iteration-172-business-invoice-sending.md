@@ -6,6 +6,9 @@ category: business
 translation_key: iteration-172-business-invoice-sending
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51028.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書は、作るところまでは集中できても、「送ったかどうか」「いつ送ったか」「届いたか」の管理が抜けやすい書類です。特に在宅ワークでは、ポスト投函やメール送信の結果が見えにくく、確認のタイミングを決めておかないと支払期日を過ぎてから気づくことになります。ここでは、送付方法の選び方と、送るタイミング、届かないときの手順を整理します。
@@ -67,6 +70,8 @@ image: /assets/img/post-51028.svg
 - 特定記録は引受けと配達状況を確認できるが、補償や土日祝の配達はない
 - メールで送った請求書も送信控えと電子データの保存を残す
 - 締め日と支払期日から逆算し、期日の1週間前にも一度確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

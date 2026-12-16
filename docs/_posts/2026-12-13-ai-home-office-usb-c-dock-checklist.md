@@ -10,6 +10,9 @@ translation_key: ai-home-office-usb-c-dock-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%8F%E3%83%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -125,6 +128,8 @@ USB-Cドックは、モニター・プリンター・キーボードなどを1�
 - 発熱と接続の安定を長時間試す
 - AIには型番・会社端末の情報を入れない
 - 1か月後に端子と発熱を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

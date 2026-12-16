@@ -6,6 +6,9 @@ category: business
 translation_key: receipt-retention-period
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56016.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 領収書は受け取ったときは少なくとも、後から探すと見つからないことがあります。収入や経費の書類は、日付順にそろえるだけでなく、種類ごとに分けて保管場所を決めておくことが大切です。ここでは、国税庁の案内をもとに、保管期間の確認の仕方と整理の手順を整理します。
@@ -65,6 +68,8 @@ image: /assets/img/post-56016.svg
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
 あわせて読みたい: [紙の名刺の保管と管理を確認する — 受け取り直後と定期整理の順で見る](/sns-affiliate-loop/2026/12/15/paper-business-card-management/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

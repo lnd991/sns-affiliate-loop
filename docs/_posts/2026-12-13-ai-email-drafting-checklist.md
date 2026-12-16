@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1408.svg
 translation_key: ai-email-drafting-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -79,6 +82,8 @@ translation_key: ai-email-drafting-checklist
 - 日付・金額・約束は人が確認する
 - 宛先・件名・添付を送信前に見直す
 - 契約に関わる内容は上司や担当者に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

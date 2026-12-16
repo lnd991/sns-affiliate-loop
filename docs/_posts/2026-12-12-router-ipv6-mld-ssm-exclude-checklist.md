@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50029-router-ipv6-mld-ssm-exclude-checklist.svg
 translation_key: router-ipv6-mld-ssm-exclude-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSMで映像を再生しているのにパケットが届かないとき、端末が送っているMLDv2レポートがEXCLUDEモードになっていることがあります。EXCLUDEはASM向けの「除外」の意味を持ち、SSM範囲ではルーターに無視されます。ここでは、[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[(S,G)チャンネルの管理](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて、EXCLUDEに絞って整理します。
@@ -73,6 +76,8 @@ RFC 4604の3.1節では、SSM対応ルーターはSSM宛先に対する `MODE_IS
 - 無視されても、同じレポート内の他のレコードは処理される
 - 切り替えはINCLUDE(S)へ行い、送信元なしの参加や別アプリが残っていないか確認する
 - 戻すときはアプリを止めてから設定を戻し、レポートを再取得して確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

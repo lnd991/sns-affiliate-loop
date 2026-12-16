@@ -9,7 +9,9 @@ translation_key: ai-quarterly-goal-review-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -124,6 +126,8 @@ translation_key: ai-quarterly-goal-review-checklist
 - 時間の配分を予定表に入れる
 - AIには氏名・顧客名・金額・家族の病名を入れない
 - 1か月ごとに1つだけ変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

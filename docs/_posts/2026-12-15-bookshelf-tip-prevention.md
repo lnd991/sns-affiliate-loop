@@ -6,6 +6,9 @@ category: desk
 translation_key: bookshelf-tip-prevention
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54018.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 本棚は、背が高く中身が重い分、倒れたときの影響が大きくなります。日常の小さな揺れや、重い本を上の段に寄せる置き方でも、転倒のきっかけになります。設置場所、積み方、固定の要否、地震後の点検の順に確認します。固定の施工自体は、建物の構造やメーカーの指示を守ることが前提です。
@@ -65,6 +68,8 @@ image: /assets/img/post-54018.svg
 - 地震後は棚のずれと電源コードの状態を確認し、異常があれば無理に戻さない
 
 あわせて、[収納ラックの耐荷重確認](/sns-affiliate-loop/2026/12/15/storage-rack-load-limit/)、[デスク上の引き出しの確認](/sns-affiliate-loop/2026/12/15/desk-drawer-stuck/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

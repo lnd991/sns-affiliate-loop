@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50146-usb-c-to-rs232-adapter-port-checklist.svg
 translation_key: usb-c-to-rs232-adapter-port-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=RS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのコンソール接続、PLCの保守、測定器のログ取りなど、USB-C→RS-232アダプターを使う場面は在宅の作業環境でもあります。ポート構成は「挿せば使える」と思われがちですが、複数の機器を同時につなぐと、COM番号の食い違いやハブの電力不足でつまずくことがあります。アダプター本体の選び方は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ドライバの入れ方は[USB-C→RS-232アダプターのドライバ導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-driver-install-checklist/)も参考にしてください。
@@ -48,6 +51,8 @@ translation_key: usb-c-to-rs232-adapter-port-checklist
 - ポート数は同時につなぐ機器数から決め、1ポート型＋ハブと複数ポート型を単価・省スペースで比べる
 - COM番号は割り当てが変わり得る前提で、接続する端子と順番を固定し、ソフト側の指定番号をメモする
 - ハブはセルフパワーを基本にし、1つのポートを複数ソフトで同時に開かないようにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

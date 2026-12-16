@@ -6,6 +6,9 @@ category: device
 translation_key: keyboard-input-lag
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52001.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 キーボードを打つと反応が遅れたり、同じ文字が勝手に繰り返されたりするとき、原因はキーボード本体の故障とは限りません。接続が不安定、キーリピートの設定、干渉や電池の消耗がよくある理由です。負担の少ない順に確認します。
@@ -63,6 +66,8 @@ image: /assets/img/post-52001.svg
 周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC自体の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
 あわせて読みたい: [モニターの接続が切れるときの切り分け — 一瞬消える・繰り返す場合の確認順](/sns-affiliate-loop/2026/12/15/monitor-connection-drops/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1033.svg
 translation_key: router-ipv6-nd-proxy-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6のNDプロキシ（近隣探索プロキシ）は、上流から配られたアドレスを家庭内の端末にそのまま使わせたいときに検討する機能です。回線終端装置が1つのプレフィックスしか渡さず、プレフィックス委任（PD）が使えない場面で、NATを使わずにIPv6を通す選択肢になります。RAやPDと密接に関わるため、何を変えるかを先に整理します。ルーター広告は[IPv6のルーター広告（RA）の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、アドレス配布は[プレフィックス委任（PD）の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、二重ルーターは[ブリッジモードの確認](/sns-affiliate-loop/2026/12/12/router-bridge-mode-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ NDプロキシは、LAN側の端末が上流のプレフィックスを持ちな
 - NDプロキシは上流のプレフィックスをLAN端末に使わせたいときに検討するが、PDが使えるならPDを優先する
 - 設定前に、役割、使う場面、RAとPDとの関係、対応機器、設定場所、戻し方を確認する
 - 設定後は端末のアドレスと通信を確認し、問題があれば無効化して再起動し、端末側も更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

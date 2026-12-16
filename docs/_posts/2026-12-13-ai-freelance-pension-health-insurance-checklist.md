@@ -10,6 +10,9 @@ translation_key: ai-freelance-pension-health-insurance-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -128,6 +131,8 @@ translation_key: ai-freelance-pension-health-insurance-checklist
 - 引っ越しのときに住所変更を確認する
 - AIには氏名・基礎年金番号・保険証番号を入れない
 - 金額や加入の最終判断は公式の窓口で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

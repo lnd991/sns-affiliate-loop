@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-458.svg
 translation_key: freelance-business-bank-account
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -48,6 +51,8 @@ translation_key: freelance-business-bank-account
 5. 月1回、通帳と帳簿を照合する
 
 事業用口座を分けるだけで完璧ではありませんが、記録の手間は確実に減ります。まずは屋号の決め方と、開業届の控え・本人確認書類の準備から始めましょう。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

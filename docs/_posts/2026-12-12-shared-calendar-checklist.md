@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-916.svg
 translation_key: shared-calendar-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 家族の用事と仕事の締切が同じカレンダーに混ざると、見落としや二重予約が起きます。共有は「全部を一つに入れる」のではなく、用途ごとに分けて権限を絞るのが基本です。日程調整は[日程調整の進め方](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/)、チームの共有ルールは[リモートチームのコラボレーション](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)も参考になります。
@@ -51,6 +54,8 @@ PC で設定した共有は同じアカウントのスマホにも反映され�
 | 共有する相手 | 設定と共有 → 共有する相手 → ユーザーやグループを追加 | Calendar → 予定表の共有 → 相手を入力 |
 | 権限 | 表示のみ／詳細／変更／共有管理から選ぶ | 取り込み中／タイトルと場所／すべての詳細から選ぶ |
 | 確認 | スマホで表示・通知・編集をテスト | 招待メールを承諾し、共有予定表を表示 |
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

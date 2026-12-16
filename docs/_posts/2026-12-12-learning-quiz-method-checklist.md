@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-747.svg
 translation_key: learning-quiz-method-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 覚えた内容を読み返すだけでは、分かった気になりやすく、いざ思い出そうとすると出てこないことがあります。クイズのように自分へ問いかけて答えを引き出す復習は、記憶に残りやすい方法として知られています。ただし、問題の作り方や間隔を決めずに始めると、簡単すぎる問題ばかりになったり、間違えた問題を同じやり方でくり返したりしがちです。始める前に、次の点を決めておくと、後から記録を見比べて調整しやすくなります。出題に使う教材を整理するなら[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)、学習全体の計画は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、復習の振り返り方は[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: learning-quiz-method-checklist
 - 始める前に、出題の作り方、出題範囲、復習の間隔、間違えた問題の扱い、記録する項目、続け方を決める
 - 始めた後は、あいまいな問いを書き直し、正解が続くなら間隔を空け、間違えるなら間隔を短くして問いを分ける
 - 1回の結果で判断せず、数日後に同じ問題を出して思い出せるかで覚えたかを確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

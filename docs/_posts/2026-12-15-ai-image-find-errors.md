@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-image-find-errors
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52197.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI画像は一見きれいに見えても、よく見ると指が多い、文字が違う、影の向きが合わないといった誤りが残っています。公式ドキュメントも、文字の描画や一貫性、構図の制御はまだ完全ではないとしています。ここでは、在宅ワークや資料づくりで画像を使う前に、誤りを見つける順番と確認項目を整理します。
@@ -68,6 +71,8 @@ AI画像は一見きれいに見えても、よく見ると指が多い、文字
 - 直せない誤りは無理に編集で隠さず、作り直すか図解ツールに切り替える
 
 あわせて読みたい: [AI画像生成を仕事で使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-image-generation-work-checklist/)、[AI画像生成の使い分け](/sns-affiliate-loop/2026/12/15/ai-image-when-to-use/)、[AI画像生成で構図を指定するコツ](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/), [AI画像生成の出力を検証する — 用途・文字・形・指示・来歴の順に確かめる](/sns-affiliate-loop/2026/12/15/ai-image-verify-output/)、[AI翻訳の間違いを見つける — 反転・抜け・数字を優先して原文と照合する](/sns-affiliate-loop/2026/12/15/ai-translation-find-errors/)、[AIチャットの間違いを見つける — もっともらしい回答を疑う確認手順](/sns-affiliate-loop/2026/12/15/ai-chat-find-errors/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

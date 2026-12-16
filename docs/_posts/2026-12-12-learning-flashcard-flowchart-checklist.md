@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1155.svg
 translation_key: learning-flashcard-flowchart-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 「エラーが出たら元に戻す」「入力が空なら確認画面へ」のように、条件によって次の行動が変わる知識は、表裏の一問一答だけでは抜けやすいところが残ります。フローチャート型のフラッシュカードは、判断の枝を図でたどる形なので、どの条件でどの道に進むかをまとめて確認できます。手順全体の分け方は[手順・プロセスを覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)、言葉のつながりを整理する場合は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、覚え方の工夫は[記憶術を使うフラッシュカードを作る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-mnemonic-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: learning-flashcard-flowchart-checklist
 - 1つの判断は選択肢2〜3個までにし、条件は画面や書類で確かめられる言葉で書く
 - すべての枝の行き止まりと戻り先を確認し、図が大きくなったら2枚に分ける
 - 形と向きをそろえ、枝を隠したたどり直しと逆順の説明で見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

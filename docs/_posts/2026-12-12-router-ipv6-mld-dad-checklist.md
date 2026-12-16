@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9046.svg
 translation_key: router-ipv6-mld-dad-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6では、アドレスを使い始める前に「同じアドレスが他にないか」を確かめる重複アドレス検出（DAD）が動きます。DADが止まると、アドレスが付かない、または重複したまま通信が不安定になるため、マルチキャストの設定を変えたときは合わせて確認したい項目です。MLDの基本は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、近隣テーブルは[IPv6のNDPキャッシュを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ndp-cache-checklist/)、アドレスの自動生成は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)も参考にしてください。
@@ -54,6 +57,8 @@ DADを無効化（`dad_transmits=0` など）して「つながった」よう�
 - DADはNS/NAと要請ノードマルチキャストでアドレスの重複を確かめる。MLDレポートが届かないと誤判定しうる
 - Duplicate表示は、実際の重複とマルチキャスト経路の両方を疑う
 - 変更は一つずつ、前の値を記録して行い、DADの無効化で終わらせず原因を直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

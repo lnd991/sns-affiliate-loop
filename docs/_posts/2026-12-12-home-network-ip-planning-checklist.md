@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-793.svg
 translation_key: home-network-ip-planning-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークでPCやNAS、プリンター、スマート家電が増えると、IPアドレスが再起動のたびに変わって、共有フォルダやプリンターが見えなくなることがあります。アドレスを固定すれば安定しますが、範囲や記録を決めずに始めると、あとで重複や「つながらない」の原因になります。作業の前に[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)で機器を洗い出し、設定画面の入口は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、NASを固定する場合は[NASの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/nas-selection-checklist/)もあわせて読んでおくと、決めることが整理されます。
@@ -40,6 +43,8 @@ DHCPの範囲は、たとえば自動割り当てが`100`〜`200`なら、固定
 - 固定する機器とDHCPの範囲を先に決め、固定用の帯を自動割り当てから離す
 - 使う前に既存の利用状況を確認し、機器名・MACアドレス・設定日を1枚の記録に残す
 - 変更は1か所ずつ行い、影響範囲と戻し方を用意してから設定し、終わったら記録を更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

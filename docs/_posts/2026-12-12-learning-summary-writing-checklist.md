@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1001.svg
 translation_key: learning-summary-writing-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 要約を書いて学ぶとき、つい教材の文を短く切り貼りして満足してしまいがちです。要約は「短く写す」作業ではなく、読んだ内容から要点を選び、自分の言葉で組み直す学習なので、書き始める前に決めておくことがいくつかあります。読む段階の区切り方は[読解の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-reading-comprehension-checklist/)で、説明への言い換えは[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で、書いた要約の見直しは[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)で押さえておくと、この記事の確認項目がつながります。
@@ -47,6 +50,8 @@ translation_key: learning-summary-writing-checklist
 - 要約する範囲を内容のまとまりで区切り、最後まで読んでから書き始める
 - 教材を閉じて自分の言葉で書き、結論と理由を優先して要点を選ぶ
 - 書き終えたら元と照合し、ずれを直してから、範囲と詰まった箇所を一行で記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

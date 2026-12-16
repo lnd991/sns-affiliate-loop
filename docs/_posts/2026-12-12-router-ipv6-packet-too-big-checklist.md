@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1375.svg
 translation_key: router-ipv6-packet-too-big-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6では途中のルーターがパケットを分割しません。通せない大きさのパケットを受け取ったルーターは、ICMPv6の「Packet Too Big」（type 2）で送信元に知らせます。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、ICMPv6とMTUの関係は[IPv6のMTUとICMPv6の関係確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-icmp-checklist/)、フィルタ全体の見直しは[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
@@ -52,6 +55,8 @@ Packet Too Bigを遮断すると、小さい通信は通るのに大きい通信
 - Packet Too Big（type 2）は、通せないルーターがMTU値とともに返す通知で、IPv6の経路MTUはこれで決まる
 - 遮断すると、小さい通信は通るのに大きい通信だけ止まる。NATやステートフルなファイアウォールでも同じ症状になる
 - 分割禁止pingで境目を測り、type 2 とNDを通し、変更は一度に一か所、元の値と戻し方を記録して4点で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

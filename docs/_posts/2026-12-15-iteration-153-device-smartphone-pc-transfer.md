@@ -6,6 +6,9 @@ category: device
 translation_key: iteration-153-device-smartphone-pc-transfer
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51009.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 スマートフォンで撮った写真、PCで作った資料、外出先で受け取ったPDF。端末をまたぐたびに「どうやって渡すか」で迷います。方法は、ケーブルでつなぐ、クラウドを経由する、近くの機器へ無線で送る、の3系統に分かれます。選び方は、ファイルの量、相手の端末、中身の機密性で変わります。
@@ -82,6 +85,8 @@ Windows の「スマートフォン連携」アプリは、Android や iPhone �
 - Android と Windows は Quick Share、Apple 同士は AirDrop、写真中心なら連携アプリ
 - クラウドは空き容量と同名ファイルの上書き、共有範囲に注意する
 - 移した後は件数とサイズを確認してから元のファイルを消す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

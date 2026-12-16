@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1244.svg
 translation_key: learning-flashcard-question-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 フラッシュカードは、表に問い、裏に答えを書くだけの道具ですが、覚えられるかどうかは問いの形で大きく変わります。「〜について説明せよ」のような広い問いでは、答えを見るたびに違う説明が浮かび、正解したのか分からなくなります。逆に問いを絞りすぎると、答えを丸暗記するだけで理由を説明できません。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)で問いを深める順序を参考にし、復習の間隔は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で決めておくと、後からカードを作り直す手間が減ります。
@@ -40,6 +43,8 @@ why は理由や因果を確かめたいときに使いますが、「なぜ重�
 - 1枚につき聞き方の種類を1つ決め、定義・理由・手順・比較・条件を使い分ける
 - why は対象と場面を、how は段階を、what if は変える条件を一つに絞って問いに含める
 - 答えの数と表記をそろえ、別の答えが浮かぶ問いは観点を絞って書き直し、使った後も見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

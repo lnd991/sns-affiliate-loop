@@ -9,7 +9,9 @@ translation_key: ai-transcription-tool-selection-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -126,6 +128,8 @@ translation_key: ai-transcription-tool-selection-checklist
 - 音声の保存期間と学習利用を確認する
 - AIには音声・氏名・顧客名・未公開の内容を入れない
 - 1か月後に誤りと時間の短縮を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

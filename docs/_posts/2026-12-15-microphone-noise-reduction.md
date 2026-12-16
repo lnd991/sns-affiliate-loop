@@ -6,6 +6,9 @@ category: device
 translation_key: microphone-noise-reduction
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56000.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 会議中に「ザーッ」「ブーン」が乗る、キーボード音が相手に響く、息づかいばかりが入る。マイクのノイズは本体の故障とは限らず、部屋の音、電気的なノイズ、入力レベルの設定が重なっていることが多いものです。録音で症状を記録しながら、順に切り分けます。
@@ -75,6 +78,8 @@ Windowsは「設定」→「システム」→「サウンド」→「入力」�
 - ノイズは「部屋の音・電気・入力レベルと設定」の3層に分ける
 - テスト録音で条件を記録し、位置と向き、入力レベル、ケーブルとUSB、許可と抑制機能の順に確認する
 - どのPCでも同じ症状なら、試した内容を添えてメーカーに相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

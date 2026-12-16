@@ -6,6 +6,9 @@ category: desk
 translation_key: iteration-159-desk-summer-heat
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51015.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%82%A2%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 夏は、暑さで集中しづらくなるうえ、PCも熱を持ちやすくなります。人の暑さ対策とPCの熱対策は確認する場所が違うため、室温を測る、冷房と日射を整える、PCの通気を確保する、負荷を下げる、の順に分けて考えます。
@@ -62,6 +65,8 @@ Appleは、Macノートブックを周辺温度10〜35℃、相対湿度0〜95%�
 - 暑い日は重い処理を分割し、異常な発熱が続く場合はメーカーに相談する
 
 あわせて読みたい: [ケーブルに引っ掛けて落とさない配線の工夫 — 余裕と固定の順に整える](/sns-affiliate-loop/2026/12/15/cable-fall-prevention/)、[換気不足で眠くなるときの対策 — 空気の入れ替えから整える](/sns-affiliate-loop/2026/12/15/ventilation-drowsiness/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

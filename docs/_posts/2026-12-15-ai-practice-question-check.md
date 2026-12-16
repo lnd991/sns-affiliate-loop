@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-practice-question-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55020.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 AIに作らせた練習問題は、問題の形が整っていても、答えが間違っていることがあります。解説まで自然に書かれていると、間違いに気付きにくくなります。使う前に、出題範囲、問題文の条件、答えの出典、間違えた場合の記録の順に確認します。
@@ -59,6 +62,8 @@ AIに作らせた練習問題は、問題の形が整っていても、答えが
 - 間違えた理由を分けて残し、次に見る問題を絞る
 
 出典確認は[AIの回答の出典確認を習慣にする方法](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、間違いの残し方は[間違いノートの付け方](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)、学習の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-730.svg
 translation_key: freelance-expense-allocation-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 自宅で仕事をしていると、家賃や電気代の一部は仕事にも使っています。家事按分は、その割合を合理的な根拠で分け、事業分だけを経費にする考え方です。
@@ -58,6 +61,8 @@ translation_key: freelance-expense-allocation-checklist
 ## まとめ
 
 按分は「対象の経費・割合の根拠・記録」の3点で決まります。面積や時間の記録を残し、割合は定期的に見直し、迷う場合は専門家に確認します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

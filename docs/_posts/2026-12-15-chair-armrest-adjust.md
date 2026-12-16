@@ -6,6 +6,9 @@ category: desk
 translation_key: chair-armrest-adjust
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53014.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 アームレストは腕を置く場所ですが、高すぎれば肩がすくみ、低すぎれば役に立ちません。椅子の座面の高さやデスクの高さとの関係で調整し、実際に座って腕を置いたときに力が抜けるかで判断します。数値で合わせるより、座った感覚で確かめる方が実用的です。
@@ -61,6 +64,8 @@ image: /assets/img/post-53014.svg
 - 調整後は数日使って肩や腕の疲れの変化を見る
 
 姿勢全体の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、作業環境全体は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

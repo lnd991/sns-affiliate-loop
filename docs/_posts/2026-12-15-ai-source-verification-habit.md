@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-source-verification-habit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53032.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIの回答は、文章として自然でも、出典が存在しない場合があります。とくにリンク、統計、法令や規格の番号は、もっともらしい形で誤っていることがあります。回答を1回で採用せず、出典を開いて照合する習慣を手順にしてまとめます。
@@ -61,6 +64,8 @@ AIの回答は、文章として自然でも、出典が存在しない場合が
 - 開けない出典の回答は資料の根拠にせず、機密情報は検証に渡さない
 
 記事づくりの確認は[AI記事ライティングチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、推敲時の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

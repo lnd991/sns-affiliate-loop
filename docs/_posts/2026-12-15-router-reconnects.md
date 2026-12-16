@@ -6,6 +6,9 @@ category: network
 translation_key: router-reconnects
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52101.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wi-Fiが数分おきに切れてはつながり直すと、Web会議やオンライン作業が途中で止まります。ルーターのランプが消えて点き直すなら「再起動」、ランプが点いたまま端末だけが切れるなら「再接続」で、疑う場所が違います。負担の少ない順に切り分ける手順を整理します。
@@ -68,6 +71,8 @@ WindowsのノートPCなどでは、省電力のためにWi-Fiアダプターが
 自宅Wi-Fi全体の設定は[自宅Wi-Fiのセキュリティ設定](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
 
 あわせて読みたい: [夜だけWi-Fiが遅く感じるとき — 同じ条件で確認する順序](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

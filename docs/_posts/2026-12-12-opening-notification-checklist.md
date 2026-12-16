@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-576.svg
 translation_key: opening-notification-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%96%8B%E6%A5%AD%E5%B1%8A&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 開業届は、個人が事業を始めたことを税務署に知らせる届出です。用紙の記入そのものは難しくありませんが、提出先や期限、屋号と事業内容の書き方をあいまいにしたまま出すと、あとで銀行口座や請求書の名前と食い違ったり、申告の方法を選び直せなくなったりします。提出の流れは[開業届の提出手順](/sns-affiliate-loop/2026/12/11/business-opening-notification-checklist/)を、開業後の資金管理は[フリーランス開業時の事業用銀行口座](/sns-affiliate-loop/2026/12/12/freelance-business-bank-account/)を、仕事の見積もりは[フリーランスの見積書テンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: opening-notification-checklist
 - 提出前に、提出先、期限、書類、屋号と事業内容、併せて検討する届出、費用の6点を確認する
 - 屋号と事業内容は、実際の仕事と口座・請求書の表記に合わせて具体的に書く
 - 提出後は控えを保管し、変更や廃業のときの届出も確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

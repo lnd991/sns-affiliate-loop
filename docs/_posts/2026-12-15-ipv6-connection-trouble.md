@@ -6,6 +6,9 @@ category: network
 translation_key: ipv6-connection-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54024.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 「IPv6を有効にしたのに一部のページが開かない」「IPv6にしたら遅くなった」という声があります。IPv6は回線事業者とルーターの両方で対応している必要があります。端末の設定だけをいじってもつながらない場合は、回線側の対応状況から確認します。
@@ -63,6 +66,8 @@ IPv6を無効に戻して安定するかも試せますが、戻す前に設定�
 - 契約回線がIPv6に対応しているか事業者に確認する
 
 アドレスの競合は[IPアドレスの競合](/sns-affiliate-loop/2026/12/15/ip-address-conflict/)、有線側の確認は[LANケーブルのリンク状態](/sns-affiliate-loop/2026/12/15/lan-cable-link-light/)、再接続の繰り返しは[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50040-router-ipv6-mld-ssm-filter-checklist.svg
 translation_key: router-ipv6-mld-ssm-filter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSMの映像が再生できないのに参加は出ている、というときは、フィルタモードと送信元リストをセットで確認します。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[送信元指定](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)、[EXCLUDEの扱い](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)です。
@@ -48,6 +51,8 @@ EXCLUDEが1つでもあればモードはEXCLUDEで、リストは「EXCLUDE各�
 
 - フィルタモードはインターフェースとグループごとの状態で、空リストの意味がINCLUDEとEXCLUDEで逆になる
 - ALLOW/BLOCKは現在のモードで効果が逆なので、モードとセットで読む
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1147.svg
 translation_key: learning-flashcard-table-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 用語が増えてくると、1枚1問のカードを並べるだけでは、似た項目同士の関係が見えにくくなります。行と列に情報を並べる表形式のカードは、複数の項目を同じ目線で見比べられるのが利点です。作る前に、[比較で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-comparison-checklist/)で比べる軸の絞り方を、[因果関係を覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-cause-effect-checklist/)で問いと答えの向きを、[コンセプトマップで整理する学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)で項目同士の関係の整理を確認しておくと、表の設計がぶれません。
@@ -38,6 +41,8 @@ translation_key: learning-flashcard-table-checklist
 - 行と列に何を並べるかを先に決め、1マスには1つの情報だけを入れる
 - 比べる項目は同じ行か列にそろえ、並び順を固定する
 - 空欄は手がかりが残る範囲で作り、作成後は詰まった行だけを見直して量を抑える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

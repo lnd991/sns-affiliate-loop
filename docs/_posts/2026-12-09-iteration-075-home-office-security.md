@@ -6,6 +6,9 @@ category: network
 translation_key: iteration-075-home-office-security
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-075.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅で仕事をする場合、パソコンやスマートフォン、家庭内のWi-Fiを使って業務用の情報処理を行います。オフィスとは異なり、端末の管理や通信の保護を自分で行う必要があるため、情報セキュリティ対策を確認することが大切です。
@@ -52,6 +55,8 @@ image: /assets/img/post-075.svg
 - パスワード、リンク、サポート切れソフトウェア、セキュリティ対策ソフト、古い機器、情報公開の管理を最低限行う
 - メール誤送信・データ保護・バックアップ・廃棄にも対策を入れる
 - テレワーク端末ではソフトウェアの最新化とマルウェア対策を行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

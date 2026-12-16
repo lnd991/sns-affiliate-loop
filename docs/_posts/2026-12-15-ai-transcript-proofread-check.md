@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-transcript-proofread-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54043.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIの文字起こしは、速く読める原稿を作る下書きとしては便利ですが、そのままでは誤字や聞き間違いが残ります。YouTubeのヘルプでも、自動字幕よりも手で確認した文字起こしの方が正確だと案内されています。聞き直し→固有名詞→話し言葉の整理→発言者の確認の順で直します。
@@ -63,6 +66,8 @@ AIに直させる場合も、「意味を変えずに読みやすくして」と
 文章の推敲は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、記事作成前の確認は[AI記事作成チェック](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)も参考にしてください。
 
 あわせて読みたい: [AIで書いたメール文の口調を直すときの確認 — 相手・事実・約束の順に見る](/sns-affiliate-loop/2026/12/15/ai-email-tone-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

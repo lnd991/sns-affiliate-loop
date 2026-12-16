@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-564.svg
 translation_key: online-course-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 オンライン講座は、申し込みの数クリックで受講が始まる分、買う前の確認が後回しになりがちです。まず「何をできるようになりたいのか」を一枚のメモに書き出し、講座の説明と照らし合わせると、選ぶ基準がぶれにくくなります。学習を続けるコツは[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、語学を続ける工夫は[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、通信講座の進め方は[在宅の技術講座学習](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: online-course-selection-checklist
 - 申し込む前に、目的、講師の経歴、カリキュラム、期間、返金条件、料金を順に確認する
 - 講師の経歴はサイト外の情報でも確かめ、料金は追加費用を含めた総額で見る
 - 購入後は規約と領収書を保存し、返金の期限を控えてから受講を始める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

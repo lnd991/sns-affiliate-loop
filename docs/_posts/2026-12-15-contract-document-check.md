@@ -6,6 +6,9 @@ category: business
 translation_key: contract-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52144.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 契約書は、署名や押印の前だけでなく、受け取った時点での確認が大切です。本文だけを読んでいても、別紙の欠落や金額の食い違いには気づきにくいものです。ここでは、書類一式を机に広げ、ページ・数字・明示事項・版の順に突き合わせる手順を整理します。
@@ -70,6 +73,8 @@ image: /assets/img/post-52144.svg
 - 修正箇所と版を記録し、最終版の保管場所を決める
 
 押印前の最終確認は[契約書の押印前に確認すること](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)、AIで読むときの注意点は[AIで契約書を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-contract-review-work-checklist/)、保管の手順は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

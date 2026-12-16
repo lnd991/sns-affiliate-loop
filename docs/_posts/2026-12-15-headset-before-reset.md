@@ -6,6 +6,9 @@ category: device
 translation_key: headset-before-reset
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52017.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ヘッドセットがつながらない、片側から音が出ない、会議でマイクが認識されない。そんなときに最初に試したくなるのが初期化です。ただ初期化すると、ペアリングの記録や音に合わせた設定が消え、やり直しの手間がかかります。原因が充電切れやPCの設定なら、初期化しても症状は変わりません。公式情報をもとに、初期化の前に確認する順序を整理します。
@@ -65,6 +68,8 @@ AppleのAirPodsの案内でも、接続できないときはOSの更新、充電
 - 先に症状をメモし、別の機器で同じ症状が出るか確かめる
 - PCとアプリの機器選択、Bluetooth設定、ドライバーを先に見る
 - 初期化後は全機器で再ペアリングし、直らなければサポートへ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

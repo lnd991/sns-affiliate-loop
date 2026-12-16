@@ -6,6 +6,9 @@ category: network
 translation_key: mobile-data-usage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55011.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スマホで通信量が増えたかどうかは、感覚ではなく端末の表示で確かめられます。ただし端末の集計と通信事業者の集計は測り方が異なるため、両方を見比べる必要があります。合計、期間、アプリ別、事業者表示の順に確認します。
@@ -63,6 +66,8 @@ image: /assets/img/post-55011.svg
 夜間に遅くなる場合の切り分けは[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、帯域が見えない場合は[5GHzが見えないときの確認](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)、回線選びの基本は[自宅のインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)も参考にしてください。
 
 あわせて読みたい: [回線契約の更新時期を確認するとき — 契約書面とマイページから順に見る](/sns-affiliate-loop/2026/12/15/internet-contract-renewal-check/)、[スマホのWi-Fi自動接続を切るときの確認 — 保存済みネットワークと設定から見る](/sns-affiliate-loop/2026/12/15/smartphone-wifi-auto-connect-off/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

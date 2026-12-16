@@ -6,6 +6,9 @@ category: business
 translation_key: iteration-170-business-decline-work
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51026.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 仕事の依頼を断る連絡は、断ること自体よりも「どう伝えるか」で後の関係が変わります。理由を長く説明するほど読み手は判断に困り、返事が遅れるほど相手の予定も動かせません。ここでは、断る前に決めておくこと、文面の順序、相手別の違い、断った後に残す記録を整理します。
@@ -77,6 +80,8 @@ image: /assets/img/post-51026.svg
 - 断った後の記録と代替案の期限を残し、困ったときは無料の相談窓口を使う
 
 あわせて読みたい: [仕事を断る前の確認と伝え方 — 契約と納期を見てから連絡する](/sns-affiliate-loop/2026/12/15/declining-work-checklist/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

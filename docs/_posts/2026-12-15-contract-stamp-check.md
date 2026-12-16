@@ -6,6 +6,9 @@ category: business
 translation_key: contract-stamp-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53022.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 契約書は、押してから内容の間違いに気づくと直しにくくなります。押印の前に、文書の内容と当事者、印紙の要否、日付と署名欄、控えの保管先の順に確認しておくと、後からの修正や紛失の心配を減らせます。印紙の要否は文書の実質で判断されるため、公式情報で確認しながら進めます。
@@ -63,6 +66,8 @@ image: /assets/img/post-53022.svg
 請求書まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)、発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
 
 あわせて読みたい: [発送伝票に書く前の確認 — 宛先・差出人・内容品を順に見る](/sns-affiliate-loop/2026/12/15/shipping-label-check/)、[仕事の締切忘れを防ぐ確認 — 一覧化と前倒しの順に見る](/sns-affiliate-loop/2026/12/15/deadline-miss-prevention/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

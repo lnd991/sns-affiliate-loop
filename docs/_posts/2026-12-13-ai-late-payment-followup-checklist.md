@@ -10,6 +10,9 @@ translation_key: ai-late-payment-followup-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -118,6 +121,8 @@ translation_key: ai-late-payment-followup-checklist
 - AIには顧客名・口座番号・契約書全文を入れない
 - 法的な判断は専門家と公式の窓口に確認する
 - 続けるかどうかは記録を見て決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

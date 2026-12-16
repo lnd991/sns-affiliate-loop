@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-644.svg
 translation_key: wifi-extender-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 部屋を移るたびにWi-Fiが切れたり、動画が止まったりするときは、中継機（エクステンダー）の買い足しを考えます。中継機は親機の電波を受けて、もう一度発信する機器です。親機との組み合わせや置き場所を間違えると、つながっても速度が出にくくなるため、買う前に何を確認するかを決めておきます。中継機そのものの選び方は[Wi-Fi中継器の導入前確認](/sns-affiliate-loop/2026/12/11/wifi-repeater-checklist/)、親機を置く位置は[自宅Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)、メッシュWi-Fiと迷うときは[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)もあわせて読んでください。
@@ -45,6 +48,8 @@ translation_key: wifi-extender-checklist
 - 買う前に、親機との互換、置き場所、速度低下、メッシュとの違い、設定、料金の6項目を確認する
 - 置き場所は弱い場所ではなく親機との中間を選び、速度は中継区間で落ちうると知っておく
 - 設置後は速度と安定性を測り、問題があれば置き場所と設定を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 translation_key: smartphone-before-disposal
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52028.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 スマートフォンには、写真や連絡先だけでなく、SMSの認証コード、認証アプリ、電子マネー、メールのログインまで入っています。初期化を先にすると、次の端末で二段階認証を通せず、サービスに入れなくなることがあります。認証の移行、データの退避、アカウント解除、消去の順で進めます。
@@ -65,6 +68,8 @@ Googleは、リセットで全データが消えるため、先にGoogleアカ�
 - 初期化の前に、SMS・認証アプリ・パスキー・リカバリーコードを新しい環境へ移す
 - 残すデータは2か所へ退避し、別の端末で復元まで確認する
 - アカウント、サブスクリプション、eSIM、電子マネーを整理してから消去し、元のアカウントが残っていないか確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

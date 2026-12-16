@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1233.svg
 translation_key: exam-application-procedure-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%A8%BC%E6%98%8E%E5%86%99%E7%9C%9F%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 申込は試験日より前に締め切られます。人気の試験は定員や会場が早く埋まるため、日程を先に決めて逆算します。
@@ -56,6 +59,8 @@ translation_key: exam-application-procedure-checklist
 ## まとめ
 
 日程・資格・方式・写真・支払い・書類を先に確認し、申込完了の画面と番号を保存します。CBTは予約、会場は経路を別途確認します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 translation_key: exam-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52109.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 資格試験の勉強は、始めるときより、仕事や家事の合間に続けるほうが難しいものです。まとまった時間を待っていると、試験日だけが近づきます。この記事では、1回の量、やる時間、復習の間隔、使う教材、残す記録の順に、続けるための仕組みを整理します。
@@ -76,6 +79,8 @@ image: /assets/img/post-52109.svg
 - 1回は15分＋1問。終わりに次の開始位置を残す
 - 週の固定枠と、翌日・3日後・1週間後の解き直しを予定に入れる
 - 公式の範囲と過去問を軸にし、記録3行で週1回見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

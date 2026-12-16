@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9069.svg
 translation_key: ai-kpi-design-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8D%93&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -105,6 +108,8 @@ KPIは、頑張りを見せるための数字ではなく、次に何をする�
 - AIには顧客名や売上明細を渡さない
 - 分母・分子・期間を決めて測れる形にする
 - 週に一度見て、行動を一つ変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

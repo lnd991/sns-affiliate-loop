@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-794.svg
 translation_key: learning-interleaving-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ひとつの単元をまとめて解き続けると、手順を覚えやすくはなりますが、問題の種類が切り替わったときに「どれを使うか」を判断する練習にはなりにくいことがあります。交互学習（インターリービング）は、似ているけれど解き方が異なる題材を意図的に混ぜて解く方法です。ただし、何でもかき混ぜればよいわけではなく、題材の選び方や1回の量を決めずに始めると、ただ混乱して終わりがちです。始める前に、次の点を決めておくと、後から記録を見比べて調整しやすくなります。復習の間隔は[間隔反復を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)、自分への問いかけ方は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、学習全体の計画は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: learning-interleaving-checklist
 - 導入前に、混ぜる題材、組み合わせの根拠、1回の時間配分、混乱したときの戻し方、記録、続け方を確認する
 - 使い始めたら、まず題材名を声に出し、正答率が下がったら混ぜる数を減らして戻す
 - 週の終わりに記録を見比べ、迷いが多かった題材を中心に次の組み合わせを決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

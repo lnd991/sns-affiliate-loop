@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-921.svg
 translation_key: freelance-lead-generation-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 見込み客集めは、発信の回数を増やすことから始めると長続きしません。先に「どこで発信し、どこから相談が来て、返信をどう残すか」を決めておくと、問い合わせが来たときに慌てずに対応できます。発信の入り口を整えるなら[ポートフォリオ準備の導入前確認](/sns-affiliate-loop/2026/12/12/portfolio-preparation-checklist/)、何を提供するかを先に決めるなら[サービスメニューの確認](/sns-affiliate-loop/2026/12/12/freelance-service-menu-checklist/)、定期的な接点を持つなら[ニュースレター導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-newsletter-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: freelance-lead-generation-checklist
 - 問い合わせは一行ずつ記録し、月に一度、数の偏りと返信の遅れを見直す
 
 あわせて読みたい: [事業用口座を分ける前の確認 — 入出金を私用と混ぜない整え方](/sns-affiliate-loop/2026/12/15/business-bank-account-separation/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

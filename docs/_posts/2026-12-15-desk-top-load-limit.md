@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-top-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52057.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 デスクの上にモニターアームやプリンター、スピーカーを載せるかどうかは、置き場所があるかだけで決めると危険です。天板には支えられる重さの上限があり、表示の読み方も載せる物の重さの出し方も製品ごとに違います。ここでは、説明書の数字を探すところから、合計・偏り・余裕の確認までを順に整理します。
@@ -59,6 +62,8 @@ image: /assets/img/post-52057.svg
 天板の日々の手入れは[デスク天板を長持ちさせる](/sns-affiliate-loop/2026/12/15/desk-top-long-life/)、載せる機器の整理は[デスク天板の耐荷重と上置き家電チェックリスト](/sns-affiliate-loop/2026/12/12/desk-load-capacity-checklist/)も参考にしてください。
 
 あわせて読みたい: [本棚の耐荷重の確認 — 本の重さを段ごとに見積もる手順](/sns-affiliate-loop/2026/12/15/bookshelf-load-limit/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

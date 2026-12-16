@@ -6,6 +6,9 @@ category: ai
 translation_key: iteration-177-ai-answer-too-long
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51033.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIチャットの回答が長すぎるとき、読み飛ばす前に「何を残してほしいか」を伝えると、たいてい一度で短くなります。長さはAIの性格ではなく、指示の不足で決まることが多いためです。OpenAI、Google、Anthropicの公式ガイドでも、出力の形式や制約を具体的に指定することが勧められています。ここでは、最初から短く頼む方法と、返ってきた回答を削る方法を分けて整理します。
@@ -108,6 +111,8 @@ Anthropicのガイドは「〜するな」より「〜の形で書いて」と�
 - 残す情報（数字・期限・例外）を先に決める
 - 返ってきた回答は「要約」「重複削除」で段階的に削る
 - 短すぎたら、足りない観点だけを名指しで追加する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

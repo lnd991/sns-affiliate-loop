@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1339.svg
 translation_key: router-ipv6-mtu-icmp-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6では途中のルーターがパケットを分割しません。大きすぎるパケットを捨てたルーターは、ICMPv6の「Packet Too Big」（type 2）で送信元に知らせる決まりです。この通知が届かないと、送信元は同じ大きさで送り続け、通信が止まります。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、止まる症状の切り分けは[IPv6でMTUブラックホールを疑うときの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-blackhole-checklist/)、ICMPv6全体の許可範囲は[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
@@ -59,6 +62,8 @@ IPv6は、どのリンクも1280バイト以上のMTUを持つことを前提に
 - IPv6ではルーターが分割しないため、経路MTUはICMPv6のPacket Too Bigで送信元に伝わる。ICMPv6はMTU調整の本体の仕組み
 - type 2 を遮断すると、小さい通信は通るのに大きい通信だけ止まる。NATやステートフルなファイアウォールでも同じ症状になる
 - 最小MTUは1280（pingのデータで1232）。分割禁止pingで境目を測り、type 2 とNDを通し、変更は一度に一か所、元の値と戻し方を記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

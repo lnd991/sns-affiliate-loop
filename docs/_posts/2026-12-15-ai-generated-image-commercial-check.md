@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-generated-image-commercial-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52036.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI生成画像を仕事や販売に使うとき、「作れたから使える」とは限りません。権利の帰属や利用範囲はサービスごとに規約で決まり、プランや用途で条件が変わることもあります。この記事は特定サービスを推奨するものではなく、使うたびに規約と権利元を確認する手順を整理します。
@@ -55,6 +58,8 @@ AI生成画像を仕事や販売に使うとき、「作れたから使える」
 - 判断に迷う用途は、推測で使わず権利者や公式サポートに確認する
 
 画像を使う記事の作り方は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、公開前の見直しは[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

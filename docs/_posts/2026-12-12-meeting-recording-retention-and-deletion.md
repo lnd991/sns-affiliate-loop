@@ -6,6 +6,9 @@ category: business
 date: "2026-12-12 00:00:00 +0900"
 translation_key: meeting-recording-retention-and-deletion
 image: /assets/img/post-451.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -53,6 +56,8 @@ Web会議の録画・録音は、会議の記録に便利ですが、音声、�
 ## まとめ
 
 「残す理由、誰に見せるか、どこにあるか、いつ消すか、どう確認するか」を先に決めます。会議終了と、原本・文字起こし・共有コピー・バックアップの削除完了は別の状態です。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

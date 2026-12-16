@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1311.svg
 translation_key: ai-workplace-rules-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -95,6 +98,8 @@ AIツールを業務で使うと、便利さの一方で「誰が何を入力し
 - 出力の最終責任は人が負う
 - 記録・共有・事故対応をルール化する
 - 定期的に見直し、公式の指針も確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: iteration-183-ai-share-context
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51039.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIへの依頼がかみ合わないとき、言い回しを変えるより先に、AIが知らない前提を渡すほうが効くことがあります。AIはあなたの仕事内容や読者、締切、手元の資料を知りません。主要なAI各社の公式ガイドも、指示と一緒に文脈や制約を渡すことを勧めています。ここでは、前提を整理して渡す順番をまとめます。
@@ -61,6 +64,8 @@ AIへの依頼がかみ合わないとき、言い回しを変えるより先に
 - 目的は最初の1文、長い資料は先、頼みごとは後ろに置く
 - 指示と資料はタグや見出しで区切り、禁止より希望を書く
 - うまくいった前提は残して再利用する（[プロンプト管理のチェックリスト](/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/)）
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-826.svg
 translation_key: freelance-proposal-writing-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 提案書は、相手の課題をどう理解し、何をどこまで変えられるのかを一枚で伝える文書です。読み手は提案の中身だけでなく、こちらの見積りや契約条件とも突き合わせて判断します。金額の根拠は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、書式の整え方は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、着手後の条件は[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)と合わせて読むと、抜けを減らせます。
@@ -40,6 +43,8 @@ PDFに変換したら一度開き直し、レイアウトの崩れ、画像の�
 - 書き出す前に、課題、道筋、根拠、見積りとの対応、読みやすさ、送付前チェックの6点を確かめる
 - 課題は事実と推測を分け、作業名は提案書と見積書で同じ言葉にそろえる
 - 送る前に、宛先、金額、残留情報、PDFの表示、ファイル名を読み返す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

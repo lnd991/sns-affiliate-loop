@@ -6,6 +6,9 @@ category: device
 translation_key: pc-time-drift
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54005.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 PCの時計がずれると、会議の予定やファイルの更新時刻、証明書の確認に影響します。大きくずれた場合は設定が手動になっていることが多く、少しずつずれる場合は同期できていない可能性があります。設定から順に確認します。
@@ -61,6 +64,8 @@ PCの時計がずれると、会議の予定やファイルの更新時刻、証
 - 電源オフで大きくずれる場合は本体側をメーカーに相談する
 
 PCの日常点検は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、電源まわりの不具合は[PCがスリープから復帰しないとき](/sns-affiliate-loop/2026/12/15/pc-sleep-wake-fail/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

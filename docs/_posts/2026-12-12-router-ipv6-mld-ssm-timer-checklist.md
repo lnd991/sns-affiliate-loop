@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50086-router-ipv6-mld-ssm-timer-checklist.svg
 translation_key: router-ipv6-mld-ssm-timer-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 SSMでチャンネルを切り替えたのに前の映像が残る、視聴をやめたのに（S,G）がなかなか消えない、といった症状は、MLDv2の2種類のタイマーのどちらが効いているかで見方が変わります。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、状態が作られ消える流れは[MLDv2のSSMで（S,G）状態を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-state-checklist/)、ロバストネス変数の詳細は[MLDv2のロバストネス変数とSSMの状態保持を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-robustness-checklist/)とあわせて読むとつながります。
@@ -73,6 +76,8 @@ SSMのINCLUDEでは、送信元をリストから外すブロックの報告を�
 - QRVは0〜7で、0は未指定、上げると両方のタイマーが延びる
 - 報告でグループタイマー、特定クエリで送信元タイマーが更新される
 - 消えるまでの時間が2秒か260秒かで、どちらのタイマーかを切り分けられる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

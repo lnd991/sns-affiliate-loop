@@ -9,7 +9,9 @@ translation_key: ai-work-smartphone-selection-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -130,6 +132,8 @@ translation_key: ai-work-smartphone-selection-checklist
 - 料金と解約方法を比べる
 - AIには氏名・端末の型番・契約書全文を入れない
 - 半年ごとに更新と電池を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

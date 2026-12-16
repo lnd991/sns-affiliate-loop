@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-601.svg
 translation_key: receipt-management-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 フリーランスになりたての頃は、領収書をひとつの箱に入れたままにし、確定申告の直前にまとめて見返すことになりがちです。枚数が増えるほど、どの領収書が何の経費の根拠なのかを思い出す手間も膨らみます。管理を始める前に、1か月で何枚くらい受け取るのかを見積もり、保存と記録の流れを決めておくと、あとが格段に楽になります。経費のまとめ方は[経費精算書の導入前確認](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)、申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、売上の書類は[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: receipt-management-checklist
 - 導入前に、受け取る枚数、保存方法、電子化、経費との紐付け、保管期間、費用の6点を確認する
 - 使い始めたら、毎月の締めに枚数と件数を数え合わせ、明細と突き合わせる
 - 感熱紙は早めに撮影し、ファイル名をそろえ、控えを別の場所にも残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

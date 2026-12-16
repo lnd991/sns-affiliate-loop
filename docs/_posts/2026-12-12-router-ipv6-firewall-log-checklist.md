@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1245.svg
 translation_key: router-ipv6-firewall-log-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6のファイアウォールは、外から機器へ入る通信を通すか止めるかを決める場所です。ログには、その判断の記録が残ります。ただし家庭用ルーターのログは保持期間が短く、再起動で消えることもあるため、見る項目と残し方を先に決めておきます。設定の全体像は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で、ログの残し方は[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)、自宅全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)で整理しています。
@@ -52,6 +55,8 @@ IPv6のファイアウォールは、外から機器へ入る通信を通すか�
 - 見る前に、記録される項目、遮断と許可の区別、誤検知、保存方法、対応の順番、プライバシーを確認する
 - 遮断の多さだけで判断せず、時刻・端末・宛先を照らし、1行ではなくまとまりで見る
 - 対応は記録の保存を先に行い、公開せず、パスワード保護した場所に保管する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-language-learning-support
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53038.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 AIは、語学学習の添削や例文づくりの相手として便利ですが、表現が自然に見えても文法や語感がずれていることがあります。添削結果を鵜呑みにせず、教材や辞書で裏取りする手順をまとめます。
@@ -61,6 +64,8 @@ AIが出した例文や訳は、辞書や教科書で裏取りします。とく
 - 個人情報は伏字にし、発音の判定は教材と比較する
 
 学びの始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、文章の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

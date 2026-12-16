@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-780.svg
 translation_key: learning-group-study-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 グループ学習は、一人では詰まりやすいところを互いに説明し合えるのが利点です。ただし、目的や進め方が曖昧なまま始めると、雑談や日程調整だけで時間が過ぎたり、発言する人と聞くだけの人が分かれたりします。始める前に確認する項目を書き出しておくと、後から「思っていたのと違う」となりにくくなります。参加先を探す段階なら[学習コミュニティの選び方](/sns-affiliate-loop/2026/12/12/learning-community-selection-checklist/)、作品や課題を見せ合うなら[学習の相互レビューを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)、継続の仕組みづくりは[学習を続ける仕組みを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-accountability-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: learning-group-study-checklist
 - 初回から数回は試運転とし、合わなければ進め方を変え、離れるときは引き継ぎを伝える
 
 あわせて読みたい: [学習計画を始める前の確認 — 目的・現在地・教材・時間を揃える](/sns-affiliate-loop/2026/12/15/study-plan-before-start/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

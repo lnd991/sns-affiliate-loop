@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50037.svg
 translation_key: ai-rental-move-out-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%AE%B5%E3%83%9C%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -111,6 +114,8 @@ translation_key: ai-rental-move-out-checklist
 - 入居時と退去時の写真を残す
 - 立ち会いの指摘をメモし、精算の明細を確認する
 - 鍵・ライフライン・郵便を忘れずに手続きする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

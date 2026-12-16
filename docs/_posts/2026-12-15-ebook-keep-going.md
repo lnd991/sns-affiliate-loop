@@ -6,6 +6,9 @@ category: learn
 translation_key: ebook-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52232.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 電子書籍は買うのは簡単でも、読み始めると「続きが分からない」「文字が見づらい」「別の端末で位置が違う」といった小さなつまずきで止まりがちです。紙の栞がなくても、アプリの設定と記録を整えれば続けやすくなります。ここでは見直す順番を整理します。
@@ -67,6 +70,8 @@ image: /assets/img/post-52232.svg
 - 試し読みと「読みかけ上限」で積読を止める
 
 続けるコツは気合いを足すことではなく、読むまでの距離を短くすることです。設定を10分見直すだけでも、開くハードルは下がります。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

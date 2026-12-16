@@ -6,6 +6,9 @@ category: business
 translation_key: invoice-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52141.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書は金額だけを確認して終わりにしがちですが、宛名の誤りや税率の区分漏れは、あとから気づきにくいまま残ります。とくに消費税のインボイス制度では、請求書に書かれた事項が仕入税額控除の前提になるため、受け取ったときと発行するときの両方で、見る項目を決めておくことが大切です。ここでは、国税庁の資料で確認できる内容をもとに、請求書を1枚ずつ点検する順序を整理します。
@@ -67,6 +70,8 @@ image: /assets/img/post-52141.svg
 - 発行した控えと受け取った請求書を、区分して保存する
 
 あわせて読みたい: [契約書の書類チェック — ページ・数字・明示事項を突き合わせる](/sns-affiliate-loop/2026/12/15/contract-document-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50092-router-ipv6-mld-ssm-mtu-checklist.svg
 translation_key: router-ipv6-mld-ssm-mtu-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSMで一部の送信元だけ受信される、ルーターの（S,G）が欠ける、といった症状は、MLDv2のメッセージがリンクのMTUに収まらないことが原因のことがあります。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDv2クエリとSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、[IPv6のMTU・MSS](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)です。
@@ -64,6 +67,8 @@ MTUやMLDの設定を変えていたら、控えた値に一つずつ戻し、�
 - 収まらないレコードは分割されるが、IS_EXとTO_EXは切り捨てられる
 - MRCは応答を分散するタイミングの値で、MTUや送信元数の上限を変えない
 - 変更前の値を記録し、一つずつ戻して参加と再生を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

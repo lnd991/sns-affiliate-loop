@@ -6,6 +6,9 @@ category: network
 translation_key: vpn-slow-speed
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52089.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 VPNをつなぐと遅く感じるのは、暗号化と、接続先を経由する分だけ通信の条件が増えるからです。いきなり暗号方式やMTUを変える前に、測り方をそろえ、VPNのオンとオフ、接続先、プロトコルとMTU、端末と回線の順に切り分けます。
@@ -61,6 +64,8 @@ MTU（一度に送れるパケットの最大サイズ）が合わないと、�
 - 差があれば接続先、UDPとTCP、MTUの順に確認する
 - 差がなければ回線・Wi-Fi・端末を疑う
 - 変更前の値を記録し、一度に一つだけ変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

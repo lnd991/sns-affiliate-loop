@@ -6,6 +6,9 @@ category: device
 translation_key: audio-output-device-switch
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54006.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ヘッドセットで聞いているつもりがモニターのスピーカーから音が出たり、会議中に切り替わったりすることがあります。多くの場合は故障ではなく、既定の出力デバイスが変わっているか、アプリ側で別の機器が選ばれています。順に確認します。
@@ -61,6 +64,8 @@ Bluetoothヘッドセットでは、電源の入り直しやスリープ復帰�
 - Bluetoothは切断と再接続で既定を固定し直す
 
 ヘッドセット選びは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、マイク側は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、全体の点検は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

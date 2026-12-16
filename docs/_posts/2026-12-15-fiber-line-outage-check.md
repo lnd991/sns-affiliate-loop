@@ -6,6 +6,9 @@ category: network
 translation_key: fiber-line-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52080.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 光回線が止まると、ケーブルが悪いのか、プロバイダが落ちているのか分からず、あれこれ触ってしまいがちです。回線はONU（光回線終端装置）、ルーター、回線事業者、プロバイダの層に分かれます。症状を記録し、ランプ、公式情報、直結比較の順に確かめれば、触る場所と待つ場所を分けられます。
@@ -77,6 +80,8 @@ Wi-Fi経由の結果だけで判断しないのがコツです。ルーター経
 - 電源の再起動と配線の差し込み直しを1回ずつ試す
 - 回線事業者とプロバイダの情報は別々に、地域とサービスを合わせて見る
 - ONU直結と比較し、直らなければ型番と経緯を添えて相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

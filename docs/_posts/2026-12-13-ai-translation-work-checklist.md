@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1324.svg
 translation_key: ai-translation-work-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -88,6 +91,8 @@ AI翻訳は、発注の仕方と納品物の確認で品質が変わります。
 - 発注文に用語集・文体・書式・対象範囲を書く
 - 納品物はファイルの欠落・数字・版を確認する
 - 言語面の確認は既存記事の手順と専門家の確認に任せる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

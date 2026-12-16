@@ -6,6 +6,9 @@ category: business
 translation_key: iteration-176-business-delay-contact
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51032.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 納期に間に合わないかもしれない、と気づいたときは、その時点が連絡の一番早いタイミングです。締切を過ぎてから謝るより、遅れそうだという見込みを早く共有した方が、相手は予定を組み直せます。この記事では、連絡前に整理しておくこと、文面の型、相手に選んでもらう項目、記録の残し方を順にまとめます。
@@ -94,6 +97,8 @@ image: /assets/img/post-51032.svg
 - 事実・原因・見込み・影響を整理し、日付と残量で書く
 - 新しい期日だけでなく、部分納品や優先順位の変更など選択肢を添える
 - 口頭のやり取りもメールで記録し、変更後の納期を共有する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

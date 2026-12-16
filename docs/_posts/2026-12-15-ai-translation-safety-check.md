@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-translation-safety-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52174.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI翻訳は原文を貼るだけで速く訳せますが、「何を入れたか」「何が出てきたか」「何を根拠に残すか」を確認しないまま使うと、情報の漏えいや誤訳による事故につながります。ここでは、貼る前・訳した後・共有する前の順に、安全のための確認を整理します。
@@ -63,6 +66,8 @@ AI翻訳は原文を貼るだけで速く訳せますが、「何を入れたか
 - 危ない文書は人に渡し、公開前に権利と記録を残す
 
 チャットツール全体の注意点は[在宅ワークでAIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 translation_key: mouse-double-click
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54013.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 1回だけ押したつもりが、フォルダが開いたり文字が選択されたりすることがあります。ただちにマウスの故障とは限らず、ダブルクリックとして扱われる速度の設定や、指の置き方、接続の状態が関係していることもあります。設定から比べ、最後に機器側を疑う順序で確認します。
@@ -59,6 +62,8 @@ Windowsでは「設定」→「Bluetoothとデバイス」→「マウス」を�
 - 直らないときは条件と結果を整理してメーカーのサポートに相談する
 
 ポインタの移動や追従の確認は[マウスのポインタがずれる・ドリフトするときの確認](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、認識しない場合の切り分けは[マウスが認識されないときの確認](/sns-affiliate-loop/2026/12/15/mouse-not-detected/)、周辺機器全体の選び直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

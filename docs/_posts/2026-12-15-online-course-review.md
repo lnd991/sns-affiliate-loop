@@ -6,6 +6,9 @@ category: learn
 translation_key: online-course-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52131.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 オンライン講座は、動画を見終えた時点では、まだ手元に何も残っていません。振り返りは長時間の復習ではなく、見た直後に思い出し、演習で使い、短く記録し、後日見返す、という短い手順の繰り返しで十分です。
@@ -65,6 +68,8 @@ image: /assets/img/post-52131.svg
 講座を続けるための組み立ては[オンライン講座を続けるコツ](/sns-affiliate-loop/2026/12/15/online-course-keep-going/)にまとめています。
 
 あわせて読みたい: [読書の振り返り方 — 思い出す・使う・見返すを短く回す](/sns-affiliate-loop/2026/12/15/reading-review/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

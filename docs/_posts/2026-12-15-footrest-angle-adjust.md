@@ -6,6 +6,9 @@ category: desk
 translation_key: footrest-angle-adjust
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54020.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%83%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 フットレストの角度が合わないと、足が滑る、膝裏が圧迫される、といった不具合が出ます。角度だけを変えても、椅子の高さが合っていなければ直らない場合があります。足の置き方、椅子とデスクの高さ、滑りと位置の順に確認します。
@@ -65,6 +68,8 @@ image: /assets/img/post-54020.svg
 - 本体が滑る場合は床との滑り止めと置く位置を見直す
 
 あわせて、[椅子の座面配置の確認](/sns-affiliate-loop/2026/12/15/chair-seat-layout/)、[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

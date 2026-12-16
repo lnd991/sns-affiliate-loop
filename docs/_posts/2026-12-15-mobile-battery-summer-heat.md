@@ -6,6 +6,9 @@ category: device
 translation_key: mobile-battery-summer-heat
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56009.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 夏の外出先や窓際では、モバイルバッテリーが熱くなりがちです。熱がこもると劣化や事故のリスクが上がるため、置き場所、充電、使用中、異常のサインの順に確認します。製品の選び方は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)で触れています。
@@ -70,6 +73,8 @@ image: /assets/img/post-56009.svg
 - 膨張・異臭・変形があれば押さえず、使用を止めて相談する
 
 あわせて読みたい: [スマートフォンが夏に熱くなるときの対策 — 置き場所・充電・負荷を分けて整える](/sns-affiliate-loop/2026/12/15/smartphone-summer-heat/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

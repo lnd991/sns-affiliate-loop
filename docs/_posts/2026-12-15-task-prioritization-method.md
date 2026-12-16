@@ -6,6 +6,9 @@ category: business
 translation_key: task-prioritization-method
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53025.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 やることが頭の中に散らばっていると、思い出した順に手を付けがちで、大事な仕事が後回しになります。まず一覧に洗い出し、期限と次の一歩を書き、優先順位を付けてから着手する順にすると、今日何から始めるかがはっきりします。道具は紙でもアプリでもよく、続けられる形で構いません。
@@ -57,6 +60,8 @@ image: /assets/img/post-53025.svg
 - 朝・夕・週末の見直しを習慣にして、一覧を更新し続ける
 
 経費まわりの用事の洗い出しは[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、申告前の準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

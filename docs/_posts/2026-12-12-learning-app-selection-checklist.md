@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-655.svg
 translation_key: learning-app-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学び直しや資格の勉強を始めるとき、教材と並んで迷うのが学習アプリの選び方です。同じ分野でも、できることと料金の形はアプリごとに違います。先に目的を決めておくと選びやすくなります。目指す資格が決まっているなら[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、講座で学ぶなら[在宅の技術講座学習](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)、1週間の学習時間の置き方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
@@ -43,6 +46,8 @@ translation_key: learning-app-selection-checklist
 1. 学習目的を先に決め、アプリの扱う範囲が合うかを照らし合わせる。
 2. 無料版と有料版の差、復習機能、オフライン利用、広告の有無を入れる前に確認する。
 3. 料金は総額と解約の期限まで把握し、購入後はレシートと学習記録を保存する。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

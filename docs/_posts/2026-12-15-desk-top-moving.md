@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-top-moving
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52074.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 引っ越しの荷造りで最後まで残りがちなのが、デスクの天板です。大きく、重く、角が傷みやすく、一度の無理な扱いで反りや欠けが残ります。運び出す前に、測る、外す、包む、運ぶ、組み直すの順で段取りを決めておくと、作業は短く、天板も痛みにくくなります。荷造り全体の段取りは[AIで引っ越しの手続きを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-moving-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ image: /assets/img/post-52074.svg
 - ネジと部品は部位ごとに袋分けし、写真と説明書を一緒にする
 - 運搬は平らに、角を保護して二人以上で持つ
 - 組み直したら、ネジ・机の高さ・ぐらつきを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

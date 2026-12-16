@@ -6,6 +6,9 @@ category: device
 translation_key: usb-memory-before-disposal
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56006.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%A1%E3%83%A2%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USBメモリは小さく、引き出しの奥に何本もたまりがちです。仕事のPDFや請求書、パスワードの控えなど、中身を覚えていないまま手放すと、あとで困るのは自分です。どの場合も「中身を知る → 残すものを取り出す → 消す」の順で進めます。
@@ -78,6 +81,8 @@ X はUSBメモリのドライブ文字です。/P は全セクターを0で埋�
 - 消せない場合や会社の機器は、回収や会社の手順に従う
 
 あわせて読みたい: [外付けSSDを手放す前のデータ整理 — 移す・確かめる・消すの順に進める](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/), [ノートPCを手放す前のデータ整理 — 退避・サインアウト・消去の順に進める](/sns-affiliate-loop/2026/12/15/laptop-before-disposal/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

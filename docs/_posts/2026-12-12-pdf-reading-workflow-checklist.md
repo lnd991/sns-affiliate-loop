@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-740.svg
 translation_key: pdf-reading-workflow-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 PDFは配布しやすい反面、長い資料では「どこを読んだか」「何をメモしたか」が散らかりやすい形式です。読む前の整理と、読んだ後の記録を決めておきます。
@@ -53,6 +56,8 @@ PDFは配布しやすい反面、長い資料では「どこを読んだか」�
 ## まとめ
 
 PDFは、名前を整える → 目次と検索で全体を見る → 注釈に理由を書く → 要約と原本を分けて保存、の順で扱うと後から使えます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

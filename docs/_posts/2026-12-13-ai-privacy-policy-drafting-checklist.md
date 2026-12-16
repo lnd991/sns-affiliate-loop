@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1421.svg
 translation_key: ai-privacy-policy-drafting-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -101,6 +104,8 @@ translation_key: ai-privacy-policy-drafting-checklist
 - 項目を洗い出し、利用目的を具体的に書く
 - ポリシーと実際の運用を一致させる
 - 公式のガイドラインと専門家で最終確認し、変更時は更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

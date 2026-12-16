@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-top-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52041.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 天板の上は、つい「置けるかどうか」で決めてしまいがちです。けれど同じ道具でも、置く位置によって見る角度、腕の届き方、天板の余り方が変わり、作業中の姿勢にも影響します。ここでは、モニター、キーボードとマウス、奥行き、天板の端と高さ、配線の順に、天板の配置を見直す手順を整理します。距離や角度の目安は、米国労働安全衛生庁（OSHA）のコンピュータワークステーション資料を参考にしています。厚生労働省のテレワークガイドラインにも、自宅の作業環境を確認するチェックリストがあるので、あわせて照らし合わせてください。
@@ -66,6 +69,8 @@ image: /assets/img/post-52041.svg
 - 天板の端と下の空間を確認し、配線は裏へ逃がす
 
 天板の上に置くものを減らしたい場合は、[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)もあわせて参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

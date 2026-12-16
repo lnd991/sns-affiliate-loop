@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1075.svg
 translation_key: learning-flashcard-sentence-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 例文で覚えるフラッシュカードは、語が文の中でどう使われるかを覚える方法です。作り始める前に、[穴埋めカードの確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の基本を、[フラッシュカードの確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえると、作り直す手間が減ります。音読と組み合わせるなら[英語シャドーイングの確認項目](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)も参考になります。
@@ -42,6 +45,8 @@ translation_key: learning-flashcard-sentence-checklist
 - 例文は短く、覚えたい語が自然に使われ、出典が分かるものを選ぶ
 - 空所は1つ。前後の文脈と、この文での語の意味を裏に残す
 - 作った後も見直し、1日の枚数と復習量に上限を決めて続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

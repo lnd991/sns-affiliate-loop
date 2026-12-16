@@ -6,6 +6,9 @@ category: network
 translation_key: onu-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52222.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 ONU（光回線終端装置）は、光ケーブルを終端し、家のインターネットやひかり電話をまとめる入口の機器です。NTT西日本も、ONUやホームゲートウェイは同社が提供する機器だと説明しています。つながらなくなるとONUを疑いたくなりますが、原因は電源、ケーブル、回線側、ルーター以降に分かれます。ONU本体の障害かどうかを確かめる順番を整理します。
@@ -71,6 +74,8 @@ NTT西日本は、まず再起動を案内しています。電源プラグの�
 - ランプが消灯・赤なら事業者へ、点灯していてもつながらないなら障害情報と設定を確認する
 
 あわせて読みたい: [光回線の障害かどうかを確かめる](/sns-affiliate-loop/2026/12/15/fiber-line-outage-check/)、[ルーターの障害かどうかを確かめる](/sns-affiliate-loop/2026/12/15/router-outage-check/)、[光回線のセキュリティ確認](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

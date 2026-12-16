@@ -6,6 +6,9 @@ category: desk
 translation_key: monitor-arm-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52044.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターアームを付けたものの、画面が高すぎる、近すぎる、アームを動かすとケーブルが引っ張られる。そんなときは、新しいアームを買う前に配置を順番に見直します。基準になるのはアームの可動域ではなく、自分の座り位置と画面の見え方です。
@@ -71,6 +74,8 @@ image: /assets/img/post-52044.svg
 - ケーブルは余長を残し、クランプは天板を痛めない範囲で固定する
 
 あわせて読みたい: [モニター台の配置を見直す — 高さ・距離・安定性を順に確かめる](/sns-affiliate-loop/2026/12/15/monitor-stand-layout/)、[キーボードトレーの配置を見直す — 高さ・角度・幅・足元の順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-tray-layout/)、[本棚の配置を見直す — 取りやすさ・重さ・通路の順に整える](/sns-affiliate-loop/2026/12/15/bookshelf-layout/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 translation_key: power-strip-replacement-timing
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56010.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E6%BA%90%E3%82%BF%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 電源タップの買い替えは、使用年数よりプラグや差込口の状態、使い方、異変の有無で判断しやすいです。NITE（製品評価技術基盤機構）は、配線器具の事故防止のチェックポイントを挙げています。ほこりの除去、プラグの変形・変色・焦げがある場合の使用中止、定格を超える使い方の見直しなどです。買い替えを考えるサインを順に整理します。
@@ -64,6 +67,8 @@ image: /assets/img/post-56010.svg
 - 変形・変色・焦げ、異常発熱、異臭があれば、そのタップは使わない
 - ほこりと湿気を取り除き、たこ足配線やコードを束ねた使い方をやめる
 - コードを踏んだり挟んだりしない置き方に変え、それでも改善しなければ交換する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 translation_key: storage-rack-condensation
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52070.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 収納ラックは壁に寄せ、箱や本を詰めて使うため、空気の通り道がふさがりやすい家具です。冬の朝に背板が濡れていた、箱の底がしっとりしていた、といった結露は、窓だけで起きるわけではありません。水滴の場所を探し、乾かし、再発しにくい置き方に戻すまでを整理します。
@@ -73,6 +76,8 @@ image: /assets/img/post-52070.svg
 - 見つけたら拭き、カビはエタノールで消毒し、布は袋に入れて捨てる
 - 壁から離して空気を通し、密閉箱は乾燥剤と時々の開放で乾かす
 - 湿度は60%以下を目標に測り、冬も温度差の境界とよどみを疑う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

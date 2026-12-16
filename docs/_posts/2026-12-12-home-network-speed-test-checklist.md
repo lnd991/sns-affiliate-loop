@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-676.svg
 translation_key: home-network-speed-test-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークでWeb会議が途切れる、ファイルの送受信に時間がかかると感じたとき、まず速度を測りたくなります。ただし、目的を決めずに測ると、数字だけが出て何を直せばよいか分かりません。測定は、回線全体なのか、Wi-Fiなのか、特定の時間帯なのかを切り分けるための材料として使います。切り分けの考え方は[回線が遅いときの切り分け手順](/sns-affiliate-loop/2026/12/12/home-network-slow-troubleshooting/)、Wi-Fi側が疑わしいときは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)、機器の買い替えを検討する段階になったら[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。
@@ -56,6 +59,8 @@ translation_key: home-network-speed-test-checklist
 - 測定は目的を決めてから。数字を出すこと自体が目的ではない
 - 有線と無線、時間帯、端末をそろえ、条件の違う結果を比べない
 - 日時と条件を記録し、変更は一つずつ行って前後を比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

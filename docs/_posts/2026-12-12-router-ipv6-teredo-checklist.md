@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1281.svg
 translation_key: router-ipv6-teredo-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 Teredoは、IPv4のNAT（アドレス変換）の内側からIPv6通信を通すためのトンネル方式です。IPv6を直接提供していない回線でも使えますが、現在はIPoEなどネイティブIPv6が選べるため、まずそちらを確認します。トンネル全体は[IPv6トンネル接続を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、上流機器に任せる方式は[IPv6パススルーを使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-passthrough-checklist/)、自宅の防御は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。
@@ -45,6 +48,8 @@ Windowsでは`netsh interface teredo show state`で状態を確認できます�
 - まずネイティブIPv6の有無を確認し、Teredoは目的がある場合だけ使う
 - NATの種類・MTU・更新間隔を理解し、安定性が要る用途では使わない
 - 管理されたネットワークでは無理に有効化せず、変更前の状態を控えて戻せるようにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

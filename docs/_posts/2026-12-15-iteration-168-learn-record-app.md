@@ -6,6 +6,9 @@ category: learn
 translation_key: iteration-168-learn-record-app
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51024.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学習した内容は、その場では覚えていても、数週間たつと「どこまでやったか」「何でつまずいたか」が曖昧になります。記録を残しておくと、次に学ぶ範囲を短い時間で決められ、同じ失敗を繰り返しにくくなります。ここでは、続けられる学習の記録の作り方と、あとから役に立つ見返し方を整理します。
@@ -63,6 +66,8 @@ image: /assets/img/post-51024.svg
 - 週に1回15分だけ見返し、次の学習範囲を決める
 - つまずきは症状と試したことを残し、同じ文言で検索できるようにする
 - 続かないときは欄を減らし、1行から再開する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

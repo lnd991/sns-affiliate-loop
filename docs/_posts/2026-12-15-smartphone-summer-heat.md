@@ -6,6 +6,9 @@ category: device
 translation_key: smartphone-summer-heat
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56037.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 夏の外出先や窓際のデスクで、スマートフォンが熱くなることがあります。本体が温かくなること自体は珍しくありません。ただ、暑い環境で使い続けると、バッテリーの劣化が早まったり、充電や画面表示が一時的に制限されたりします。ここでは、症状の見分け方から、置き場所、充電、負荷と冷却の順に確認します。
@@ -72,6 +75,8 @@ Appleはこの手順を案内しており、警告中でも緊急電話は発信
 - 膨張・異臭・長引く異常な熱は、メーカーに相談する
 
 あわせて読みたい: [モバイルバッテリーを夏に使うときの熱対策 — 置き場所・充電・異常のサインを分けて確認](/sns-affiliate-loop/2026/12/15/mobile-battery-summer-heat/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

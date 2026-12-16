@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-top-condensation
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52069.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 在宅ワークのデスクは、窓・壁・ノートPC・充電器など、冷たいものと湿気の出るものが同じ天板の上に集まる場所です。結露は窓ガラスだけにできるとは限らず、天板の上でも、マットや台の下など目の届きにくいところに水滴がたまります。放っておくとカビの原因になるため、場所を特定し、乾かし、再発しない配置に戻す、の順で確認します。
@@ -76,6 +79,8 @@ image: /assets/img/post-52069.svg
 - カビはエタノールで拭き、塩素系は水で流せる場所でだけ使う。
 - 湿度60%以下、暖房20℃前後、換気は1日1〜2回を目安にする。
 - マットを外す・PCを浮かせる・窓と壁から離す配置で再発を防ぐ。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

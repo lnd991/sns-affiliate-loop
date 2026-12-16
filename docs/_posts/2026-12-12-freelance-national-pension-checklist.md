@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-460.svg
 translation_key: freelance-national-pension-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -60,6 +63,8 @@ translation_key: freelance-national-pension-checklist
 ## まとめ
 
 フリーランス・副業の年金は、退職後14日以内の第1号手続きから始まります。扶養に入るなら第3号で保険料は不要、入らないなら前納や免除・納付猶予で負担を調整します。付加年金は余裕があるときの上乗せ、ねんきんネットは記録確認に使います。個別の免除可否や税務上の扱いは、年金事務所や税理士などの専門家に確認してください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

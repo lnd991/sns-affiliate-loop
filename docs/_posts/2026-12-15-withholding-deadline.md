@@ -6,6 +6,9 @@ category: business
 translation_key: withholding-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52140.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 源泉徴収は、支払うたびに税を預かり、あとで国に納める仕組みです。預かった税の納期限は支払いのたびに動くため、「なんとなく月末」で覚えていると漏れやすくなります。ここでは期限を「毎月の納付」「納期の特例」「年次の確認」に分けて整理します。
@@ -61,6 +64,8 @@ image: /assets/img/post-52140.svg
 - 納期の特例は対象税目が限られ、原稿料・講演料は特例の対象外
 - 支払う前に源泉徴収の要否を判定し、税額と納付方法を決める
 - 期限は種類ごとに一覧にし、支払日とセットで登録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

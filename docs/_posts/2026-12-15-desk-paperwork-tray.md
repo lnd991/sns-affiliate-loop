@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-paperwork-tray
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53018.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 書類が散らかる原因は、収納用品の不足だけではありません。今日使う書類と保留中の書類が同じ山になっていると、探す手間が毎日発生します。置き場の場所、出す順序、残す条件を最初に決めておくと、山の作られ方が変わります。
@@ -59,6 +62,8 @@ image: /assets/img/post-53018.svg
 - 紙として残す条件と期限を決めて量を抑える
 
 デスク全体の整え方は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、座り方の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 translation_key: contract-record-copy
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52153.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A5%91%E7%B4%84%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 契約書は締結して終わりではなく、後から「いつ、誰と、どの条件で合意したか」を確認する場面で使います。控えは、原本と取り違えず、必要なときに同じ内容を取り出せる状態にしておきます。紙と電子データでは残し方が異なるため、順に整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52153.svg
 - 紙は相手別か年度別に整理し、保存期間と廃棄方法を決める
 - 電子は真実性・可視性の要件を確認し、バックアップとサービス終了時の持ち出しに備える
 - 一覧表で更新時期と保存場所を管理し、定期的に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-472.svg
 translation_key: remote-work-community-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -84,6 +87,8 @@ translation_key: remote-work-community-checklist
 - 録音・スクショ・顧客情報の扱いに注意する
 - 合わない場は理由を説明せずにやめてよい
 - つらさが続くときは「こころの耳」「まもろうよ こころ」や勤務先・自治体に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

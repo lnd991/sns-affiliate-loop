@@ -10,6 +10,9 @@ translation_key: ai-new-year-card-address-book-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B9%B4%E8%B3%80%E7%8A%B6%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -124,6 +127,8 @@ translation_key: ai-new-year-card-address-book-checklist
 - 喪中は家族に確認し、迷ったら出さない
 - 住所録は安全な場所に保管する
 - AIには氏名・住所・住所録ファイルを入れない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

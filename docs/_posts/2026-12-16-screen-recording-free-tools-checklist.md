@@ -6,6 +6,9 @@ category: apps
 translation_key: screen-recording-free-tools-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2103.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 作業手順の共有や会議の記録には、画面録画が役立ちます。無料で使えるツールも多いため、録画の範囲と音声、保存先を先に確認しておくと、録り直しや映り込みの事故を減らせます。ここでは、無料の画面録画・共有ツールを選ぶときの確認項目を整理します。
@@ -40,6 +43,8 @@ image: /assets/img/post-2103.svg
 - 軽い録画なら OS の標準機能、高機能な録画なら専用ツールを比較する
 
 あわせて読みたい: [無料クラウドストレージの使い分け](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

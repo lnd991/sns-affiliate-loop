@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-study-note-method
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56023.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 学習ノートは、きれいに写すことより、後で思い出せる形に残すことが大事です。板書や資料をそのまま写すと、読む量は増えても理解したか分かりません。目的と要点を絞り、自分の言葉で短くまとめ直す習慣が、復習の効率を上げます。
@@ -55,6 +58,8 @@ image: /assets/img/post-56023.svg
 - 見返す日をノートに先に書いて、復習の入口を作る
 
 あわせて読みたい: [単語ノートを付け直すときの確認 — 意味・例文・出典の順にそろえる](/sns-affiliate-loop/2026/12/15/learn-vocabulary-notebook-method/)、[学習メモを写真に撮って残すときの確認 — 読める・探せる・見返せる形にする](/sns-affiliate-loop/2026/12/15/learn-note-photo-organizing/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

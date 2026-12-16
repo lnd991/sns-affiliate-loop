@@ -6,6 +6,9 @@ category: desk
 translation_key: ventilation-drowsiness
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56017.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 会議が続く午後や、閉め切った部屋で作業していると、眠気が強くなることがあります。眠さの原因は一つではありませんが、空気がこもった部屋では換気の見直しが始めやすい手当です。
@@ -61,6 +64,8 @@ image: /assets/img/post-56017.svg
 - 改善しない眠気は、休憩と体調の側面からも見直す
 
 部屋全体の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢と休憩の関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

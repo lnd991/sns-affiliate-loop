@@ -6,6 +6,9 @@ category: learn
 translation_key: exam-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52134.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 試験が終わった直後は、「できた気がする」「落ちたかもしれない」という手応えだけが残りがちです。けれど、その感覚は点数と一致するとは限りません。振り返りは反省会ではなく、次の学習で変えることを1つ決める作業です。ここでは、試験直後から合格発表後までを、記録、公式の成績、間違いの分類、次の一手の順に整理します。
@@ -80,6 +83,8 @@ IPAの情報処理技術者試験では、合格発表・成績照会のペー�
 - 次回に変えるのは1点だけに絞り、行動で書く
 
 あわせて読みたい: [過去問を時間配分つきで解くときの確認](/sns-affiliate-loop/2026/12/15/past-exam-timing-practice/)、[間違いノートを付けるときの確認](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)、[資格試験の再受験準備の確認](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/), [英語学習の振り返り方 — 1行の記録を次の1週間に変える手順](/sns-affiliate-loop/2026/12/15/english-review/)、[資格試験の学習記録の残し方 — 振り返りに使える記録の設計](/sns-affiliate-loop/2026/12/15/exam-record/)、[動画編集の振り返り方 — 書き出した1本を工程ごとに見直す](/sns-affiliate-loop/2026/12/15/video-editing-review/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-614.svg
 translation_key: estimate-revision-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書は一度送って終わりではなく、作業範囲の追加や素材の変更で金額と納期が変わることがあります。そのときに新しい金額だけを送ると、相手は「どこが、なぜ変わったのか」を自力で比べることになります。改訂前の基本項目は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、様式の選び方は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、条件面の確認は[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: estimate-revision-checklist
 - 改訂の理由を一行で書き、元の依頼の日付と対応づけておく
 - 旧版を残したまま版番号と日付を付け、変更点は旧版との差分で示す
 - 期限は発行日から数え直し、再送後に最新版と差額を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

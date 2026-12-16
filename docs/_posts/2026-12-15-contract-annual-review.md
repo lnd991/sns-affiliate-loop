@@ -6,6 +6,9 @@ category: business
 translation_key: contract-annual-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52157.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 契約書は、結んだときに一度読んだきり、棚やフォルダにしまったままになりがちです。一年分を並べると、自動更新のまま使っていないサービス、終わった取引の契約書、古い連絡先や支払条件が見つかります。年一回、同じ日にまとめて点検する手順を整理します。
@@ -65,6 +68,8 @@ image: /assets/img/post-52157.svg
 - 一契約一フォルダにまとめ、一覧と次回の見直し日を保存する
 
 あわせて読みたい: [見積書を年1回見直す — 単価・記載事項・条件・版をまとめて点検](/sns-affiliate-loop/2026/12/15/estimate-annual-review/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

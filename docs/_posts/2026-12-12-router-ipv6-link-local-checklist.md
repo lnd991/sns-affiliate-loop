@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1364.svg
 translation_key: router-ipv6-link-local-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6には、インターネットに出なくても同じ回線内だけで使える「リンクローカルアドレス」があります。ルーターの管理画面や端末のアドレス一覧に `fe80::` で始まる行が並び、確認や設定のときに戸惑うことがあります。IPv6全体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、アドレスの自動生成は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)、近隣キャッシュの見方は[IPv6のNDPキャッシュを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ndp-cache-checklist/)で整理しています。
@@ -70,6 +73,8 @@ IPv6には、インターネットに出なくても同じ回線内だけで使�
 - ゾーンIDは端末内でインターフェースを指定する表記で、パケットには載らない
 - RA・NDPの土台であり、ルーターへのpingで届いてもインターネット接続の証明にはならない
 - アドレスの変化はMACアドレスやアダプター構成に左右される。現在値をコマンドで確認し、固定先には使わない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

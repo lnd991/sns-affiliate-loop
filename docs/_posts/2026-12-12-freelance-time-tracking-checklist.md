@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-912.svg
 translation_key: freelance-time-tracking-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 作業時間の記録は、タイマーを押すだけでは続きません。何を1件として数えるか、どの案件に付けるか、たまった数字を何に使うかを先に決めておくと、月末に「合計は出たけれど使い道がない」状態を避けられます。時間から単価を出す考え方は[フリーランスの単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)、工数を請求に反映する流れは[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、見積りの作り方は[フリーランスの見積書テンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: freelance-time-tracking-checklist
 - 記録の目的を一つに絞り、単位と休憩の扱いを先に決める
 - 案件ごとに同じルールで分け、見積りと実績を同じ表で比べる
 - 週次で見直し、記録漏れ・バックアップ・顧客情報の扱いを決めて続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

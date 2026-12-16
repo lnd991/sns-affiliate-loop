@@ -6,6 +6,9 @@ category: market
 translation_key: wage-price-environment-investment-timing
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2110.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクや椅子、PC、回線といった作業環境への投資は「いつ出すか」で同じ支出でも満足度が変わります。ここでは、厚生労働省「毎月勤労統計調査」（2026年9月分確報、2026年11月25日公表）と総務省「消費者物価指数」（2026年10月分、11月20日公表）をもとに、環境投資のタイミングを考える手順を整理します。
@@ -52,6 +55,8 @@ image: /assets/img/post-2110.svg
 投資先の選び方の詳細は [モニターアームの選び方](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/) や [充電建て替えの確認](/sns-affiliate-loop/2026/12/12/usb-hub-checklist/) も参考にしてください。
 
 年間の給与水準（民間給与実態統計調査）の読み方は [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、年齢階級別の賃金カーブは [年齢別賃金のカーブは45〜49歳でピーク](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/) にまとめています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

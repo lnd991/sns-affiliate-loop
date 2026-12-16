@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-review-notes-method
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52040.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 振り返りノートが続かない原因は、たいてい「長く書こうとする」ことです。短い型を決めて、つまずいた点と次の一歩だけを残すと、忙しい日でも続けられます。書いた内容は週に一度見返し、次の学習に反映します。
@@ -53,6 +56,8 @@ image: /assets/img/post-52040.svg
 - つまずきは問題・用語・手順まで具体的に残す
 - 最後に次の一歩を一つだけ書き、次の学習に変える
 - 週に一度見返し、同じつまずきへの対処を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

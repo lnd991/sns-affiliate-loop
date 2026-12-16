@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50033.svg
 translation_key: ai-pet-adoption-preparation-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9A%E3%83%83%E3%83%88%E7%94%A8%E5%93%81%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -113,6 +116,8 @@ translation_key: ai-pet-adoption-preparation-checklist
 - AIには氏名・住所・詳しい予算を入れない
 - 必要な物は最初から増やしすぎない
 - 迎えたあとは記録して見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

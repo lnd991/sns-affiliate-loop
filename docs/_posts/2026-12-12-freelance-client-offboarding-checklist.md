@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-891.svg
 translation_key: freelance-client-offboarding-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 取引の終わりは、納品物を送って終わりではありません。最終の成果物、請求の残り、借りたアカウント、次の連絡までを一度に片付けると、後から探し直す手間が減ります。契約時の条件は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、請求前の項目は[請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、やり取りの記録は[取引先との打ち合わせメモ](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)と照合しながら進めます。
@@ -34,6 +37,8 @@ translation_key: freelance-client-offboarding-checklist
 - 終了前に、6項目（納品物・未請求・ファイル・権限・お礼・控え）を確認する
 - 納品は受け取り返信を記録し、未請求は金額と期限を送って入金まで追う
 - アクセス権の解除は先方にも確認し、控えは保存期間を決めて保管する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

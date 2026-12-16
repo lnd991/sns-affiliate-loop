@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1439.svg
 translation_key: ai-remote-job-search-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%B1%A5%E6%AD%B4%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -104,6 +107,8 @@ AIは、求人票の要約や自分のスキルの整理に使えます。ただ
 - 先払い・高収入・面接なしなどの求人を疑う
 - 会社名、報酬、支払い、契約形態を確認する
 - 応募と面接の記録を残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

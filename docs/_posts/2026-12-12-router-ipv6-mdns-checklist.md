@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1249.svg
 translation_key: router-ipv6-mdns-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 プリンターやNAS、スマート家電が見つからないとき、IPv6を有効にした直後なら、mDNS（マルチキャストDNS）の通信が止まっている可能性があります。mDNSは同じネットワーク内で機器の名前を解決する仕組みで、インターネット接続そのものとは別です。IPv6のマルチキャスト設定は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、ルーター側の入口は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、全体の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
@@ -70,6 +73,8 @@ Windowsでは、ネットワークの種類が「プライベート」になっ�
 - 変える前に、同一セグメントか、端末分離、MLDスヌーピング、ファイアウォールを確認する
 - 見えないときは名前解決、5353の待ち受け、パケットの順で切り分ける
 - 設定は一つずつ変え、記録した値に戻して再起動後に再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

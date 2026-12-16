@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-983.svg
 translation_key: router-ipv6-firewall-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6を有効にすると、IPv4のようにルーターが住所を変換して中継する場面が減り、PCやスマートフォンなどの機器がそれぞれグローバルアドレスを持つことがあります。外から到達できる住所が機器に直接割り当たるため、「何を通すか」を決めるファイアウォールの役割が大きくなります。IPv6自体の設定項目は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、ルール全般の考え方は[ルーターのファイアウォール設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-firewall-rules-checklist/)、自宅全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)で整理しています。
@@ -38,6 +41,8 @@ IPv6では、多くのルーターが「外から新規に入る通信は既定�
 - IPv6では機器にグローバルアドレスが付くことがあるため、NAT任せにせずファイアウォールの既定遮断を確認する
 - 許可は用途・端末・ポートを絞り、ICMPv6を丸ごと止めない。変更前に設定を記録して戻し方を決める
 - 変更後は内外から到達を試し、ログと照らして不要な許可を閉じ、元の状態と比較する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

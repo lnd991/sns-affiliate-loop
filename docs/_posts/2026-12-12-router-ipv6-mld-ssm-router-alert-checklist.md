@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50163-router-ipv6-mld-ssm-router-alert-checklist.svg
 translation_key: router-ipv6-mld-ssm-router-alert-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSM（送信元指定マルチキャスト）の映像が急に止まる、端末は参加しているのにルーターの一覧に出ない、といったとき、ホップリミットや送信元アドレスばかりを見てRouter Alertを見落とすことがあります。MLD全体は[IPv6のMLD確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMの基本は[MLDv2のSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ホップリミットとの関係は[MLDv2のホップリミット確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-hop-limit-checklist/)、拡張ヘッダー全体は[IPv6のHop-by-Hop確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-by-hop-checklist/)で扱っています。
@@ -88,6 +91,8 @@ Router Alertが付いているのに止まる場合は、値が0か、Hop-by-Hop
 - 受け取る側は三つを検査し、どれかが欠けると破棄する
 - ファイアウォールやスイッチがHop-by-Hopを落とすと、映像が止まることがある
 - 変更前の値を記録し、一度に一つ戻してから再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

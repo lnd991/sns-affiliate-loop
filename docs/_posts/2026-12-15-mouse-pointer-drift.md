@@ -6,6 +6,9 @@ category: device
 translation_key: mouse-pointer-drift
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53002.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 手を離しているのにカーソルが少しずつ動くときは、センサー面の問題や設定の影響が疑われます。故障と判断する前に、置き場所、電源と接続、マウスの設定という順で軽い確認をします。
@@ -65,6 +68,8 @@ Windowsの「設定」→「Bluetoothとデバイス」→「マウス」でポ�
 周辺機器選びは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC側の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
 
 あわせて読みたい: [スマホの画面が勝手に暗くなるとき — 自動調整と温度から確認する](/sns-affiliate-loop/2026/12/15/smartphone-auto-brightness-trouble/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -10,6 +10,9 @@ translation_key: ai-family-calendar-sharing-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -116,6 +119,8 @@ translation_key: ai-family-calendar-sharing-checklist
 - 週に15分、家族で来週を見る
 - AIには氏名・学校名・病院名・予定の全部を入れない
 - 月ごとに1つだけ見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

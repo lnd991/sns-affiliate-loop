@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-997.svg
 translation_key: router-ipv6-dns-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6を有効にすると、IPv4とは別の経路でDNSの情報が端末に配られることがあります。値を変える前に、何がどこで配られているかを把握しておくと、つながらなくなったときの切り分けが楽になります。IPv6自体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、DNS全般の考え方は[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)、変更後の速度の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)もあわせて参考にしてください。
@@ -49,6 +52,8 @@ IPv6用DNSの役割は、IPv4のDNSと基本的に同じで、www.example.comの
 - IPv6のDNSは、引く対象と問い合わせの経路を分けて考え、配布方法（RAのRDNSSかDHCPv6か）を確認する
 - WAN側とLAN側、端末側の上書きを分けて現在値を記録し、設定場所を決めてから変える
 - 変更前の値と戻し手順を控え、設定後は名前解決と速度を端末・接続方法ごとに確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 translation_key: air-conditioner-winter
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52068.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A8%E3%82%A2%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 冬の在宅ワークでは、暖房をつけても「足元だけ冷える」「喉が乾く」「窓が結露する」といった悩みが重なりがちです。暖房の効きは設定温度だけでなく、風の向き、フィルターや室外機の状態、換気、湿度のバランスで変わります。
@@ -66,6 +69,8 @@ image: /assets/img/post-52068.svg
 - 加湿は湿度40〜60%を目安にし、結露が出たら加湿を弱める
 - 冬の換気は部屋を暖めてから、エアコンから離れた窓で短時間を2回
 - 短時間の外出はつけっぱなしも選択肢にし、温度調節はエアコンに任せる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

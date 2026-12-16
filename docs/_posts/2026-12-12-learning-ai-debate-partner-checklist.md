@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1285.svg
 translation_key: learning-ai-debate-partner-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIを討論相手にすると、一人では思いつかない反論や別の観点を出してくれるので、考えを鍛える相手になります。ただし、曖昧に「どう思う？」と聞くだけでは、もっともらしい賛同が返ってきて終わりがちです。問いの立て方を[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)で練習し、返ってきた指摘の扱い方は[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)に沿い、会話の記録と要約は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)の手順で残すと、討論がその場限りにならずに済みます。
@@ -47,6 +50,8 @@ AIの返答は、事実の説明と評価が同じ段落に混ざりがちです
 - 根拠は「成り立つ条件」と「反例」をセットで求め、出典は必ず自分で開く
 - 事実・相手の解釈・自分の意見を分けて書き、結論は前後を並べて残す
 - 未確認の根拠と答えられなかった反論は、翌日以降の課題として見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1308.svg
 translation_key: ai-deliverable-disclosure-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%A1%E3%83%A2%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -86,6 +89,8 @@ AIを使って成果物を作るときは、作る技術よりも「納品でき
 - 記録を残し、修正に対応できるようにする
 
 あわせて読みたい: [AIが作った表の数値を検算する手順 — 合計・件数・単位の確かめ方](/sns-affiliate-loop/2026/12/15/iteration-184-ai-check-table-numbers/), [AIで長い資料を要約するときの確認 — 出典と数字を原文に戻して確かめる](/sns-affiliate-loop/2026/12/15/ai-document-summary-check/)、[AI生成画像の商用利用を確認するときの注意 — サービスごとに規約を見る](/sns-affiliate-loop/2026/12/15/ai-generated-image-commercial-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

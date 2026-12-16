@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-900.svg
 translation_key: learning-motivation-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学習を始めたばかりのときは気持ちが高くても、仕事や家事が重なると、次第に手が止まりがちです。モチベーションは気合いで補うものではなく、目的・達成感・環境・記録といった続けられる形を先に整えておくことで保ちやすくなります。目標の決め方は[学習目標を設定する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-goal-setting-checklist/)、記録と締切の仕組みは[学習を続ける仕組みを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-accountability-checklist/)、気持ちの向け方は[学習のマインドセットの確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: learning-motivation-checklist
 - 始める前に、目的の言語化、小さな達成、環境の整備、記録、行き詰まったときの立て直し、続け方を決める
 - 目的は「できるようになる」形で書き、1回で終わる小さな課題を一つ用意する
 - 記録を見返して上がった回と下がった回を比べ、原因を一つに絞って次の行動を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

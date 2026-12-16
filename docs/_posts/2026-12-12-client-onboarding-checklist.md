@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-475.svg
 translation_key: client-onboarding-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 新しい取引先との最初のやり取りは、あとからの行き違いを減らす大切な場面です。名刺を交換して終わりではなく、誰が何を決めるのか、請求はどこに出すのかを最初にそろえておくと、仕事が進んでから確認し直す回数が減ります。契約の保管は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、請求の準備は[請求書の実践の確認](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: client-onboarding-checklist
 - 初回対応の前に、取引の範囲、窓口、請求情報、契約と秘密保持、共有資料、料金条件を確認する
 - 指示を出す人と請求を確認する人を分けて記録する
 - 打ち合わせ後は議事録を送り、契約と請求の宛名・金額を読み返す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

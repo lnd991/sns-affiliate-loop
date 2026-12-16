@@ -6,6 +6,9 @@ category: device
 translation_key: projector-replacement-timing
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52206.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 プロジェクターは、ある日突然使えなくなるというより、映りが薄くなる、ファンの音が大きくなる、警告表示が増える、といった小さな変化が重なって寿命に近づく機器です。最初の不調で新機種を探す前に、清掃や設定で戻る不具合かを見極める順番を整理します。
@@ -89,6 +92,8 @@ image: /assets/img/post-52206.svg
 - 光源の種類（ランプ/LED・レーザー）で、見るポイントと交換の選択肢が違う
 - 修理見積り、後継機種、処分方法を同時に比べてから決める
 - 異臭・過熱・落下のおそれがあるときは、買い替えの検討より先に使用を中止しメーカーへ相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

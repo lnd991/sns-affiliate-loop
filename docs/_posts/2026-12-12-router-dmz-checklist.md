@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-720.svg
 translation_key: router-dmz-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークで自宅のNASやVPN機器、ゲーム機を外部から使いたいとき、ルーターのDMZ（公開ホスト）設定を検討することがあります。DMZは、指定した1台の機器をインターネットにほぼそのまま公開する設定です。必要なポートだけを開けるポート開放より手軽な一方、公開範囲は広くなります。まずは[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)と[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を読み、本当にDMZが必要かを判断してください。
@@ -40,6 +43,8 @@ translation_key: router-dmz-checklist
 - 導入前に、用途、対象機器の固定IP、公開される範囲、ファームウェア、ログ、戻し方を確認する
 - 公開する機器はパスワードを強くし、不要なサービスを止め、IPアドレスを固定してからDMZをオンにする
 - 使用後はDMZをオフに戻し、ログと設定のバックアップを定期的に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

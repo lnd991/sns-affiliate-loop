@@ -6,6 +6,9 @@ category: device
 translation_key: external-hdd-before-disposal
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52205.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 外付けHDDは、買い替えや引っ越しのたびに増えていきます。バックアップの保存先や写真の原本など、役割が重なったまま何年も置かれがちです。中身を確かめずに初期化すると、唯一の控えを自分で消してしまうことがあります。HDDは機械式の媒体です。順序は、棚卸し、切り離し、退避、健康確認、消去か破壊です。
@@ -78,6 +81,8 @@ X は手放すHDDのドライブ文字です。容量が大きいと何時間も
 - 異音や認識不良があるときは消去せず、回収や専門窓口に相談する
 
 あわせて読みたい: [外付けSSDを手放す前のデータ整理](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/)、[在宅ワークの情報の安全な廃棄と共有解除](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50004.svg
 translation_key: router-ipv6-mld-ssm-mapping-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSM（Source-Specific Multicast）は、マルチキャストグループGだけでなく、送信元Sとの組（S,G）をチャネルとして受信する方式です。IPv6ではMLDv2が送信元リストを運びますが、実際に詰まるのは「アドレスがSSM用になっているか」「SとGの対応が意図どおりか」の確認です。SSMの基本用語は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、MLD全般は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
@@ -77,6 +80,8 @@ SSMのアプリは通常、対象Sだけを入れたINCLUDEで参加します。
 - チャネルは（S,G）で識別され、同じGでもSが違えば別。アプリが指定するSと実際の送信元を一致させる
 - MLDv2レポートは種別と送信元リストで状態を表し、空のINCLUDEとEXCLUDEは意味が逆
 - 確認はGの範囲とスコープ、Sの一致、RPF、ルーターの（S,G）エントリの順に行い、変更は記録して一つずつ戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

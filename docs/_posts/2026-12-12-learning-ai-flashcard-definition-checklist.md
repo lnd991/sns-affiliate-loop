@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50014-learning-ai-flashcard-definition.svg
 translation_key: learning-ai-flashcard-definition-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは、用語とその説明をすぐにカードの形にしてくれます。ただし、出来上がった定義をそのまま覚えると、条件を詰め込みすぎた長い説明や、似た用語と少しずれた定義が混ざりやすくなります。作り始める前に、[定義を問うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)で定義の基本を押さえ、[非例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-non-example-checklist/)で境界の書き方を見ておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提も大切です。
@@ -52,6 +55,8 @@ AIが作る定義は、「〜のことをいう」という言い回しや、例
 - 定義の根拠を資料から引用させ、数字・範囲の言葉を一つずつ照合する
 - 同義語は1枚にまとめ、近い用語は違いを一行書いた別カードにする
 - 使った後の誤りをもとに定義を短く分け、古いカードを定期的に整理する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 translation_key: reading-before-start
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52117.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 「本を読もう」と思ったのに、数ページで止まってしまう。原因は気力だけではなく、始める前の準備不足にあることが多いです。読む目的、使える時間、読む場所を先に決めておけば、本を開いたあとに迷いません。ここでは、読書を始める前に確認しておきたい項目を整理します。
@@ -65,6 +68,8 @@ image: /assets/img/post-52117.svg
 - メモと引用のルールを先に決めておく
 
 準備は5分もあれば終わります。本を開く前にこれだけ決めておくと、途中で止まったときも、どこから再開すればよいかが分かります。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

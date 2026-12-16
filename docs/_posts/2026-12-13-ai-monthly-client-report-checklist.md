@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9072.svg
 translation_key: ai-monthly-client-report-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -98,6 +101,8 @@ translation_key: ai-monthly-client-report-checklist
 - AIには顧客情報や契約金額を入れない
 - 成果・課題・次の計画を具体的に書く
 - 誤りを確認してから送り、記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

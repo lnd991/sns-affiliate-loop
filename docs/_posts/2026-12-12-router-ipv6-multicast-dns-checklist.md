@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1303.svg
 translation_key: router-ipv6-multicast-dns-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 プリンターやNAS、スマートスピーカーが見つからないとき、IPv6を有効にした直後ならmDNS（マルチキャストDNS）の通信を疑う場面があります。ただし、いきなりルーターやファイアウォールの設定を変える前に、「mDNSは何をする仕組みで、どこまで届くのか」を押さえておくと、切り分けが早くなります。mDNSの基本的な確認項目は[IPv6環境でmDNSを設定する前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mdns-checklist/)、マルチキャスト制御は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、全体的な切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
@@ -70,6 +73,8 @@ MLDスヌーピングは、未知のマルチキャストを落とす設定だ�
 - 変える前に、同一セグメント、端末分離、MLDスヌーピング、UDP 5353の許可を確認する
 - 見えないときは名前解決、5353の待ち受け、パケットの順で切り分ける
 - 設定は一つずつ変え、記録した値に戻して再起動後に再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

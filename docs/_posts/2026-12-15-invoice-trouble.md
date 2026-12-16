@@ -6,6 +6,9 @@ category: business
 translation_key: invoice-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52145.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書まわりのトラブルは、原因がひとつとは限りません。「請求書が届いていない」「支払期日を過ぎても入金がない」「金額が合わないと言われた」といった症状ごとに、確認する場所と連絡の順序が変わります。慌てて作り直したり催促を繰り返したりする前に、症状を分けて事実を記録します。
@@ -72,6 +75,8 @@ image: /assets/img/post-52145.svg
 - 解決しなければ、記録を揃えて法テラスや裁判所の手続を検討する
 
 あわせて読みたい: [見積書のトラブル対応 — 追加費用・発注ずれ・口頭合意を整理する手順](/sns-affiliate-loop/2026/12/15/estimate-trouble/), [領収書のトラブル対応 — 不備・二重計上・保存・再発行を切り分ける手順](/sns-affiliate-loop/2026/12/15/receipt-trouble/)、[源泉徴収のトラブル対応 — 納付遅れ・納期の特例・金額の不一致を切り分ける](/sns-affiliate-loop/2026/12/15/withholding-trouble/)、[契約書のトラブル対応 — 支払い遅れ・範囲のずれ・一方的な変更を整理する手順](/sns-affiliate-loop/2026/12/15/contract-trouble/), [e-Taxのトラブル対応 — ログイン・送信・電子証明書のエラーを切り分ける順序](/sns-affiliate-loop/2026/12/15/e-tax-trouble/)、[会計ソフトのトラブル対応 — 症状の切り分けからデータ保護、相談まで](/sns-affiliate-loop/2026/12/15/accounting-software-trouble/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

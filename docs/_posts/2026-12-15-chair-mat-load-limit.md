@@ -6,6 +6,9 @@ category: desk
 translation_key: chair-mat-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52059.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%81%E3%82%A7%E3%82%A2%E3%83%9E%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 チェアマットは床を守る薄い板ですが、椅子と人、そして座面に載る荷物の重さを一日中受けています。ひび割れや欠け、へこみは、耐荷重と使い方の食い違いが表れたサインかもしれません。ここでは、製品情報のどこを見て、何と比べるかを順番に整理します。
@@ -74,6 +77,8 @@ FloortexのAFS-TEX向け手入れガイドは、家具や重い物でマット�
 - ひび・欠け・へこみが出たら、補修で延命せず見直す
 
 チェアマット全体の選び方と手入れは[チェアマットを長持ちさせる](/sns-affiliate-loop/2026/12/15/chair-mat-long-life/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

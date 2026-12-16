@@ -6,6 +6,9 @@ category: desk
 translation_key: air-conditioner-summer
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52064.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A8%E3%82%A2%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークの夏は、エアコンを「つけるか我慢するか」で悩みがちです。しかし我慢して作業を続けるのは、集中力の問題ではなく熱中症の危険につながります。環境省も、電気代を気にせず、夜間や就寝中も含めて適正に使うよう呼びかけています。効きが悪いまま設定温度だけを下げても、電気代が増えて冷えすぎるだけです。測る、手入れする、風を整える、使い方を決める、の順で整理します。
@@ -66,6 +69,8 @@ image: /assets/img/post-52064.svg
 - 冷房時は風向きを上向きか水平にし、扇風機を併用して温度ムラを減らす
 - 短時間の外出はつけっぱなしも選択肢にし、除湿は目的で使い分ける
 - めまい、頭痛、吐き気があれば作業を中断し、涼しい場所で休む
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

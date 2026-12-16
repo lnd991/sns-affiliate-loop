@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-975.svg
 translation_key: router-spanning-tree-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 有線のスイッチを2台つないだり、同じ機器にケーブルを2本差したりすると、フレームが経路を回り続ける「ループ」が起きることがあります。一度ループができると、数秒で通信が極端に遅くなり、全体が止まることもあります。STP（スパニングツリー）は、スイッチ同士の経路の一部を自動的に止めて、こうしたループを防ぐ仕組みです。
@@ -42,6 +45,8 @@ STPは主にスイッチの機能で、家庭用ルーターでは項目自体�
 - 設定前に、ループが起きる場所、STPが防ぐ範囲、有効化による一時的な切断を書き出して把握しておく。
 - 設定後は、ポートの状態と予備経路への切り替えを実際に試し、全端末の通信を確認する。
 - 戻せるように、設定のバックアップ、有線やコンソールでの接続、初期化と再設定の情報を先に用意しておく。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

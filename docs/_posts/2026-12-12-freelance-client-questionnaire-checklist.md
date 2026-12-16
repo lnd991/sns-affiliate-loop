@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-803.svg
 translation_key: freelance-client-questionnaire-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 初回のヒアリングは、案件の全体像を一度でつかむ場です。しかし質問を思いつく順に並べただけのシートでは、相手は答えに詰まり、こちらも後から同じことを聞き直すことになります。シートを作る前に、何を聞き、どの順で聞き、回答をどう残すかを決めておくと、やり取りの回数を減らせます。条件面のすり合わせは[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、打ち合わせの記録の取り方は[取引先との打ち合わせメモの導入前確認](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)、見積もりを送った後の追いかけ方は[見積書フォローの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: freelance-client-questionnaire-checklist
 - 導入前に、聞く項目、順番、相手の負担を減らす工夫、回答の残し方、見積もりへのつなげ方、共有範囲を確認する
 - 回答後は、空欄と未定の項目のうち金額に影響するものだけを、前回の回答を引用して聞き直す
 - 見積もりの前提条件と共有範囲を相手と合わせ、終了後の削除まで決めておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

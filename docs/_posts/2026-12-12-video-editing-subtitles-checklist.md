@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-623.svg
 translation_key: video-editing-subtitles-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 字幕は、音声を聞けない人への情報保障だけでなく、音を出せない場所で見る人や、内容を早くつかみたい人にも役立ちます。先に「誰に、何のために見せるか」を決めると、必要な精度と作業量が変わります。動画編集を学び始めたばかりなら[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、操作を減らしたいなら[動画編集のショートカット](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/)、使うソフトは[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: video-editing-subtitles-checklist
 - 用途を先に決め、文字起こしは固有名詞・数字を中心に音声と照らして直す
 - 体裁とタイミングは試作で確認し、1行の文字数と表示時間を調整する
 - 表記ゆれを検索で統一し、書き出し後に全編を再生して確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

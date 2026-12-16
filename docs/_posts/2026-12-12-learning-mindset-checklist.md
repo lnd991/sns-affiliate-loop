@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-708.svg
 translation_key: learning-mindset-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学習を進めても振り返りをしないまま次に進むと、同じつまずきをくり返します。振り返りは記録を増やすことよりも、気づいた内容を次の行動に変えられるかで効果が決まります。始める前に、どのくらいの頻度で、何を残し、どう見返すのかを決めておけば、忙しい時期でも続けやすくなります。学習計画の立て方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、学んだ内容の残し方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、日々の記録の例は[動画編集の学習ログを記録する前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: learning-mindset-checklist
 - うまくいかなかった回は原因を一つに絞り、次に変える行動を一つ決めて続ける
 
 あわせて読みたい: [学習の振り返りノートを続ける方法 — 短く書く・次の一歩を残す](/sns-affiliate-loop/2026/12/15/learn-review-notes-method/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

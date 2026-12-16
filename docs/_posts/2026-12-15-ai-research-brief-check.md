@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-research-brief-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54044.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIに調べものを頼むとき、条件があいまいだと、的外れな回答や出典のない断定が返ってきます。目的と範囲、期間、出典の条件、出力の形を先に揃え、回答後に裏取りをする習慣が必要です。NISTのAIリスクマネジメントでも、結果を確認し評価する考え方が示されています。条件→依頼→照合→絞り込みの順で進めます。
@@ -59,6 +62,8 @@ AIに調べものを頼むとき、条件があいまいだと、的外れな回
 - 回答後は数値と引用元を公式ページで照合し、未確認は分ける
 
 出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、記事作成前の確認は[AI記事作成チェック](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

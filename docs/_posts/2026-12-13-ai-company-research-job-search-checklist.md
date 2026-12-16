@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9092.svg
 translation_key: ai-company-research-job-search-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B1%A5%E6%AD%B4%E6%9B%B8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -102,6 +105,8 @@ translation_key: ai-company-research-job-search-checklist
 - 公式情報とニュースを一次資料で確認する
 - 事業・働き方・数字・リスクを比べる
 - 面接で聞くことを作り、記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -10,6 +10,9 @@ translation_key: ai-appliance-manual-warranty-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -127,6 +130,8 @@ translation_key: ai-appliance-manual-warranty-checklist
 - ファイル名のルールをそろえる
 - AIには氏名・住所・レシート画像・シリアル番号を入れない
 - 1年に1回、期限とリコールを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

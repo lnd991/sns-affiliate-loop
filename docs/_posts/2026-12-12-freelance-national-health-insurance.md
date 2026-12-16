@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-459.svg
 translation_key: freelance-national-health-insurance
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -64,6 +67,8 @@ translation_key: freelance-national-health-insurance
 - 所得・世帯・住所の変更は届出が必要
 - 保険証はマイナ保険証か資格確認書で、資格情報を確認する
 - 支払った国民健康保険料は確定申告の社会保険料控除の対象
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

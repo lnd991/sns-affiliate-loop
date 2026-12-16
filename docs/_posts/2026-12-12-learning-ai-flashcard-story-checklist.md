@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1342.svg
 translation_key: learning-ai-flashcard-story-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは、用語の並びを渡すと、短い物語に仕立ててくれます。ただし、出来上がった話をそのまま覚えると、元の内容にはない設定が混ざったり、覚えたい要素が話の中に埋もれたりします。前に[物語で覚えるフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-story-checklist/)で話の骨組みを決め、[記憶術（ニーモニック）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で覚える単位を短くしておくと、AIへの指示が具体的になります。AI学習アシスタント全体の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -47,6 +50,8 @@ AIの文をそのまま覚えると、読んで分かったつもりになりや
 - 前の場面の結果が次につながる形にして、順番も元の手順と合わせる
 - 用語・数字・人名・否定・手順を元の資料と照合し、推測は混ぜない
 - 自分の言葉で説明し直し、表を見て思い出せるかを試して、数日後に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

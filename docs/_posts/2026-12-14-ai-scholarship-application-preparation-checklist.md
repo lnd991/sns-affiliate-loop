@@ -9,7 +9,9 @@ translation_key: ai-scholarship-application-preparation-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -127,6 +129,8 @@ translation_key: ai-scholarship-application-preparation-checklist
 - 締め切りに予備日を取る
 - AIには氏名・マイナンバー・所得・成績を入れない
 - 控えを保管し、結果後の手続きも確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

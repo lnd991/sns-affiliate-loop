@@ -6,6 +6,9 @@ category: market
 translation_key: job-entry-exit-rate-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2119.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 転職や副業を考えるとき、「人の動きは活発か」が市場の温度感を知る手がかりになります。ここでは、厚生労働省「雇用動向調査」（令和7年＝2025年の労働移動）の数字を使って、入職と離職の構造を読み解きます。
@@ -54,6 +57,8 @@ image: /assets/img/post-2119.svg
 - 入職率14.7%・離職率13.7%で入職超過率は+1.0ポイントに拡大、雇用は増える方向
 - 転職者の40.8%が賃金増、31.0%が減少で、「増える前提」の設計はリスクがある
 - パート型の労働移動は一般より活発で、時間の都合が働き方の選択を左右している
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

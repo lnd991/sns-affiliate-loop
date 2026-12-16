@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-translation-find-errors
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52199.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI翻訳は、文法的に自然な日本語を返してくることが多くあります。しかし自然に読めることと、原文の意味を正しく伝えていることは別です。誤りは、意味が反転する、条件が抜ける、数字が変わるといった形で静かに紛れ込みます。ここでは、訳文を最初から最後まで均等に読み直すのではなく、誤りが出やすい場所から順に、見つけて分類する手順を整理します。
@@ -74,6 +77,8 @@ MQM は翻訳品質を評価するための枠組みで、誤りを7つの大き
 原文を渡す前の準備は[AI翻訳を使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/ai-translation-review-checklist/)を参照してください。
 
 あわせて読みたい: [AI議事録の間違いを見つける — 決定・数字・名前・否定を原文と照合する手順](/sns-affiliate-loop/2026/12/15/ai-minutes-find-errors/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

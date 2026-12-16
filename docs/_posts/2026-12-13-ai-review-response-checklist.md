@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9083.svg
 translation_key: ai-review-response-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -102,6 +105,8 @@ translation_key: ai-review-response-checklist
 - お礼・確認・対応・連絡方法の順に短く書く
 - 悪質な投稿は記録して相談する
 - 不満の傾向を商品や説明の改善に活かす
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 translation_key: note-before-start
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52118.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ノートを取ろうとして、最初の数分で手が止まる。何を書けばいいか迷う、道具選びで悩む、書いたのに一度も読み返さない。こうしたつまずきは、書き始めてからではなく、始める前の決めごとを減らしておくことで防げます。ここでは、学習のためのノートを始める前に確認しておきたい項目を整理します。
@@ -72,6 +75,8 @@ image: /assets/img/post-52118.svg
 準備は数分で終わります。最初の1ページだけ、この項目に沿って書いてみて、合わなければその場で直せば十分です。
 
 あわせて読みたい: [オーディオブックを始める前の確認 — 目的・端末・料金・音量を先に決める](/sns-affiliate-loop/2026/12/15/audiobook-before-start/)、[電子書籍を始める前の確認 — 端末・アカウント・料金条件を先に決める](/sns-affiliate-loop/2026/12/15/ebook-before-start/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

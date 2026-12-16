@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-note-photo-organizing
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55018.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 紙のメモは、撮ったままでは「あるはず」でも探せないことがあります。文字が読めること、探せること、見返せることがそろって、ようやく残した意味があります。撮る前の整え方から、保存名と見返し確認までを順に確認します。
@@ -59,6 +62,8 @@ image: /assets/img/post-55018.svg
 - 保存後に見返し、読めない写真はその場で撮り直す
 
 学習時間の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)、間違いの残し方は[間違いノートの付け方](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 translation_key: iteration-163-network-router-password
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51019.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターの管理画面は、Wi-Fiやファームウェアなど自宅ネットワークの設定をまとめて変える入口です。初期パスワードのままにすると、説明書や本体シールの値を使って第三者に設定を変えられるおそれがあります。ここでは、変更前の準備から変更後の確認までを整理します。
@@ -83,6 +86,8 @@ IPAはパスワードを「できるだけ長く」「複雑で」「使い回�
 - 管理画面のパスワードは初期値から変え、Wi-Fiのパスワードとは別にする
 - 変更前に管理画面のアドレス、ログイン情報、Wi-Fi設定、バックアップ、リセットボタンの位置を控える
 - 変更後は再ログインを確認し、バックアップと保管をやり直す。入れないときは初期化の影響を理解してから実行する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

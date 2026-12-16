@@ -6,6 +6,9 @@ category: business
 translation_key: payment-confirmation-email
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52021.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 入金があったのに案内を送っていない、金額が請求書と一致していない、といった小さなずれは、後から探す手間になります。入金確認の連絡は、通帳や画面で金額を見たときに、請求書と突き合わせてから送るのが基本です。文面を毎回新しく書かず、確認項目を決めておくと、相手への連絡と自分の記録の両方に使えます。
@@ -63,6 +66,8 @@ image: /assets/img/post-52021.svg
 - 金額が合わないときは推測で消込せず、相手に確認する
 
 関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

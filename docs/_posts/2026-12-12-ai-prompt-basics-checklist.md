@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
 translation_key: ai-prompt-basics-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AIへの指示がうまくいかないとき、原因はAIの能力より「渡した情報の足りなさ」にあることが多いです。送信ボタンを押す前に、次の6点を上から順に確認すると、やり直しが減ります。
@@ -76,6 +79,8 @@ AIの出力は完成品ではなく下書きです。数字、固有名詞、日
 - 数字・固有名詞・出典は一次情報で検証する
 
 あわせて読みたい: [使えるプロンプトを保存・再利用する — 型にする前に確かめる5つのこと](/sns-affiliate-loop/2026/12/15/iteration-178-ai-prompt-library/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

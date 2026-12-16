@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1331.svg
 translation_key: ai-document-summary-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -94,6 +97,8 @@ AIは、長い資料を短時間で要約できます。ただし、都合よく
 - 章ごとに分け、具体的に指示する
 - 数字・日付・否定・条件を原文と照合する
 - 要約は地図として使い、判断は原文で行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

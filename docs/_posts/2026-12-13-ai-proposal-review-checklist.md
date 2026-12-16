@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50035.svg
 translation_key: ai-proposal-review-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -118,6 +121,8 @@ translation_key: ai-proposal-review-checklist
 - AIには顧客名・未公開情報・個人情報を入れない
 - 数字と実績は自分で確認する
 - 送信前に宛名・添付・金額・期限を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

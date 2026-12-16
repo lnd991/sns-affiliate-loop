@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-661.svg
 translation_key: wifi-qos-setting-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 テレビ会議が途切れる、動画の読み込みが遅いと感じたとき、ルーターのQoS（Quality of Service、優先設定）を試すことがあります。QoSは特定の通信を優先して帯域を配分する機能で、契約している回線の速度そのものを上げるものではありません。まずは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で原因を切り分け、買い替えを考える場合は[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。管理画面を触るついでに安全設定も見直すなら、[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)をあわせて読むと、変更する項目を整理できます。
@@ -42,6 +45,8 @@ QoSは、何を優先したいのかが決まっていないと効果を判断�
 - 導入前に、目的・優先する機器・設定場所・速度測定・副作用・戻し方を書き出す
 - 速度は同じ場所・時間帯で、有線と無線を変更前後で比べる
 - 設定は一度に一つ変え、戻せるように控えてから、家族の端末への影響も確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

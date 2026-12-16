@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-summary-safety-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52247.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIの要約は、長い資料を読む時間を大きく短くします。ただし、元の文章が持っていた条件や例外、留保が落ちることがあり、逆に原文にない推測が足されることもあります。要約を読んだだけで判断したり共有したりせず、何が消えて何が増えたかを確かめる手順を整理します。
@@ -66,6 +69,8 @@ AIの要約は、長い資料を読む時間を大きく短くします。ただ
 - 判断に使う要約ほど、原文と公式情報に戻る
 
 あわせて読みたい: [AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

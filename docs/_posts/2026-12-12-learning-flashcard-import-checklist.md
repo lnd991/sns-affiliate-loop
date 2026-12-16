@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1036.svg
 translation_key: learning-flashcard-import-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 フラッシュカードを別のアプリや表計算ソフトから取り込めると、手で作り直す手間を省けます。ただし、元データの形が崩れていると、問いと答えが1枚にまとまったり、文字化けしたりして、後から直すのに時間がかかります。取り込みの前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で取り込みと書き出しの手段を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で「1枚に1問」の原則を確かめ、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)で取り込み先を決めておくと、作業がぶれません。
@@ -38,6 +41,8 @@ translation_key: learning-flashcard-import-checklist
 - 取り込む前に、元データの形式、文字コード、区切りの扱い、重複、取り込み先、バックアップの6項目を確認する
 - 文字化けや列のずれは先頭の数行で見つけ、答えの中の区切り文字は引用符などで区別する
 - 取り込んだ後は枚数と重複を見直し、少量の学習で試してから、控えから戻せるかも確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

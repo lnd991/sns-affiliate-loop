@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-dead-zone
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56038.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 1台のルーターで家全体をまかなおうとすると、部屋の隅や廊下の先でWi-Fiが弱くなることがあります。買い替える前に、設置場所と障害物の見直しから順に確認します。原因の切り分け方を、負担の少ない順にまとめました。
@@ -57,6 +60,8 @@ image: /assets/img/post-56038.svg
 - 設定を変える前に、まず置き場所と周りの物を見直す
 
 複数台でカバーする考え方は[メッシュWi-Fiのチェックリスト](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、家全体の回線環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

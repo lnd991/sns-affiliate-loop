@@ -6,6 +6,9 @@ category: business
 translation_key: withholding-annual-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52158.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 源泉徴収は、毎月の請求書で一度計算したら終わりではありません。1年の終わりに、引かれた税・納めた税・残した記録をまとめて照合すると、翌年の請求や申告がぐっと楽になります。ここでは、フリーランスや副業の人が年1回行う見直しを、引かれる側と支払う側に分けて整理します。
@@ -69,6 +72,8 @@ image: /assets/img/post-52158.svg
 - 入金明細と支払調書を照合し、差額の内訳をメモする
 - 確定申告で過不足を精算し、納め過ぎは5年の時効に注意して早めに請求する
 - 支払う側は納期の特例の期限と対象、10人以上の届出を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

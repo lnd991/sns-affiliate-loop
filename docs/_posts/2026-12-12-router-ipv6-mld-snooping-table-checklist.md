@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9058.svg
 translation_key: router-ipv6-mld-snooping-table-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 MLDスヌーピングを有効にすると、スイッチはグループごとに「どのポートへ流すか」をテーブルで管理します。映像が途中で止まる、端末が見つからない、といった症状は、このテーブルの中身で切り分けられます。仕組みの前提は[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)、クエリアの確認は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、IPv4側は[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)も参考にしてください。
@@ -79,6 +82,8 @@ MLDスヌーピングを有効にすると、スイッチはグループごと�
 - 転送テーブルは、スイッチがVLANごとにグループと受信ポートを管理するレイヤー2の一覧
 - クエリアとレポートの流れを確認し、エイジングによる項目の消失と容量不足を区別する
 - クリアは一時的に配信を止めうるため、記録と再確認をセットで行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

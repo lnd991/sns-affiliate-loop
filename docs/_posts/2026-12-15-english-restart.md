@@ -6,6 +6,9 @@ category: learn
 translation_key: english-restart
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52123.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E5%B8%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 英語学習が止まるのは、意志が弱いからとは限りません。目標が大きすぎた、教材が合わなかった、まとまった時間が取れなかったなど、続けられなくなった理由は人によって違います。再開するときは、最初からやり直すのではなく、止まった理由を分けて、今の生活に合う大きさに作り直すのが近道です。
@@ -87,6 +90,8 @@ image: /assets/img/post-52123.svg
 - 検定は通過点として使い、期限を決めてから申し込む
 
 あわせて読みたい: [読書の挫折からの再開 — 1冊・10分から読み直す](/sns-affiliate-loop/2026/12/15/reading-restart/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

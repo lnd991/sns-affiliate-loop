@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-question-asking-method
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53037.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 仕事で質問するとき、相手の時間を取る代わりに、自分の準備が伝わっていると答えやすくなります。調べた内容と困っている箇所を先に整理しておくと、質問は短く、的確になります。聞く前に行う準備を順にまとめます。
@@ -61,6 +64,8 @@ image: /assets/img/post-53037.svg
 - 回答はメモに残し、次回の質問に活かす
 
 学習の進め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、学習計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

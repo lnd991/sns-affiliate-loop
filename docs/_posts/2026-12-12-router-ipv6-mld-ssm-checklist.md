@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9031.svg
 translation_key: router-ipv6-mld-ssm-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 SSM（Source-Specific Multicast、送信元指定マルチキャスト）は、「このグループ」だけでなく「この送信元からのこのグループ」を指定して受信する方式です。IPv4のIGMPv3と同じく、IPv6ではMLDv2が送信元の指定を運びます。ホームネットワークでは映像配信や社内配信で使われることが多く、設定を誤ると再生できないのにpingは通る、という分かりにくい状態になります。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、クエリの詳細は[IPv6のMLDv2クエリを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-listener-query-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
@@ -61,6 +64,8 @@ Sフラグ（Suppress Router-Side Processing）は、クエリ内の1ビット�
 - 送信元指定クエリとSフラグはルーター側の制御に関わり、ホスト処理を止めるものではない
 - MLDv2・スヌーピング・PIM-SSM・RPFのどこが欠けているかを分けて確認する
 - 変更前の値を記録し、一度に一つ戻してから再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

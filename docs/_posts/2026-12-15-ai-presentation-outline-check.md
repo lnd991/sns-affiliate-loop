@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-presentation-outline-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52035.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 プレゼン構成の下書きはAIが速く出せますが、「何を判断してもらうか」が曖昧だと、見出しだけ整った資料になります。目的を一文で固定し、根拠資料と見出しを対応させてから時間配分を確認します。構成は骨組みであり、中身の数字や事例は一次情報で裏付けます。
@@ -55,6 +58,8 @@ image: /assets/img/post-52035.svg
 - 機密情報は貼る前にルールを確認し、配分を章ごとに付ける
 
 見出しの作り方は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、整えた後の見直しは[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

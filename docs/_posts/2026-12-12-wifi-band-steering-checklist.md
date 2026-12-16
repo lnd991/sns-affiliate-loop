@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-672.svg
 translation_key: wifi-band-steering-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 自宅のWi-Fiで2.4GHz帯と5GHz帯を同じSSIDにまとめ、端末を自動で振り分けるのがバンドステアリングです。有効にする前に、[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で遅さの原因を切り分け、会議の安定を狙うなら[QoS（優先設定）の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)、買い替えを考えるなら[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: wifi-band-steering-checklist
 - 導入前に、目的、両帯域の特性、設定箇所、対応機器、切替の弊害、戻し方を確認する
 - 設定直後は、各端末の接続帯域と、普段使う場所での切れ・速度を比べる
 - 症状が出たら無効化してSSIDを分け、控えた設定に戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

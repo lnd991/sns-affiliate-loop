@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50026.svg
 translation_key: ai-food-loss-reduction-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E4%BF%9D%E5%AD%98%E5%AE%B9%E5%99%A8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -105,6 +108,8 @@ translation_key: ai-food-loss-reduction-checklist
 - AIには氏名・住所・アレルギーの詳細を入れない
 - 期限の近いものから使い、保存を工夫する
 - 1か月後に見直して無理なく続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

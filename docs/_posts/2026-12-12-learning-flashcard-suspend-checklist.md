@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1051.svg
 translation_key: learning-flashcard-suspend-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 フラッシュカードを続けていると、今は復習したくないカードや、内容が古くなったカードが出てきます。そのたびに削除してしまうと、後で必要になったときに作り直すことになります。一時停止（suspended）は、カードを消さずに復習の出題から外しておく機能です。アプリの設定項目に含まれることが多く、使い方を決めておかないと、止めたまま忘れてしまうカードも増えます。アプリごとの機能差は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、カードが増えたときの整理は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)、復習の間隔は[復習スケジュールを始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: learning-flashcard-suspend-checklist
 - 一時停止は出題から外すだけ。カードと履歴を残したい場面で使い、不要なら書き出しを残して削除する
 - 止める理由と再開の条件を決め、デッキ整理では停止→様子見→必要なら削除の順に進める
 - 止めた後は、一覧表示・再開・間隔の扱いを1枚で試し、見直す日を記録しておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

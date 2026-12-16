@@ -6,6 +6,9 @@ category: market
 translation_key: food-price-cpi-breakdown
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2126.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークでは食費や通信費が生活コストの中核になります。ここでは、総務省「消費者物価指数」（2025年基準、令和8年10月分・2026年11月20日公表）の数字を使って、物価の内訳を読み解きます。
@@ -51,6 +54,8 @@ image: /assets/img/post-2126.svg
 - 総合+2.3%、生鮮食品・エネルギーを除いても+2.2%で上昇は続いている
 - 寄与の中心は食料（調理食品+4.2%・生鮮野菜+8.1%・外食+2.4%）
 - 生活コストの管理は「費目を分解して、賃金の伸びと実質で照合する」
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

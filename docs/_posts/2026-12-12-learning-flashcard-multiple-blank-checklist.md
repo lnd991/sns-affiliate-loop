@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1180.svg
 translation_key: learning-flashcard-multiple-blank-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 1枚のカードに空欄を2つ以上置くと、単語ひとつを覚えるだけでなく、文の流れや前後の関係まで思い出す練習になります。ただし、空欄を増やせば増やすほど良いカードになるわけではありません。答えが別の空欄に依存していたり、ヒントを出す順番が決まっていなかったりすると、間違えたときに「何が分からなかったのか」を説明できないカードになります。作る前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の基本を押さえ、[問題を作り始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-question-generation-checklist/)で問いの形を決め、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で答え合わせの方法をそろえておくと、後から直しやすくなります。
@@ -42,6 +45,8 @@ translation_key: learning-flashcard-multiple-blank-checklist
 - 空欄は、それぞれが独立した知識を問うときだけ増やし、1つで他が決まる組み合わせは避ける
 - ヒントの順番と部分点の扱いは、作り始める前に規則として決めておく
 - 作った後は、止まった空欄の番号を記録し、同じ空欄で止まるならカードを分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

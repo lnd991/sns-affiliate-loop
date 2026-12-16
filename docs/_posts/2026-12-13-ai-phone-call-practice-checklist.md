@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9076.svg
 translation_key: ai-phone-call-practice-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -104,6 +107,8 @@ translation_key: ai-phone-call-practice-checklist
 - 復唱とメモを練習する
 - 保留・折り返し・クレームの対応を決める
 - 録音を聞いて次の練習に活かす
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

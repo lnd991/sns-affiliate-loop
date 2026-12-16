@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-680.svg
 translation_key: estimate-followup-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書は送った時点で終わりではなく、相手が検討している間にどう連絡し、返事をどう記録するかで、次の受注や改訂の判断が変わります。フォロー（送付後の連絡）の文面を考える前に、[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)で件名や宛名の基本を整えておくと、連絡のたびに書き直す手間が減ります。条件が変わりそうなら[見積書を改訂して再送する前のチェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)、元の見積書に載せる項目は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: estimate-followup-checklist
 - 送付日と返事がほしい日を先に決め、一度目と二度目の連絡時期を相手の締切に合わせる
 - 返事は日付・内容・次の行動を案件ごとに記録し、期限切れは再発行か見直しで処理する
 - 改訂したら旧版を無効にして連絡予定も更新し、送付版と返信の控えを版ごとに残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

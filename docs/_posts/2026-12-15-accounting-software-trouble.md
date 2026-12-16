@@ -6,6 +6,9 @@ category: business
 translation_key: accounting-software-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52243.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 会計ソフトのトラブルは、締めの時期や確定申告の直前に見つかると、焦って操作を重ねてしまいがちです。まず大切なのは、直そうとする前に「何が起きたか」を記録し、データを守ることです。ここでは、症状の切り分けから公式情報の確認、サポートや専門家への相談までの順序を整理します。
@@ -66,6 +69,8 @@ image: /assets/img/post-52243.svg
 - データの異変では操作を止め、コピーと履歴を確かめる
 - 数字の不一致は、入力・期間・区分に分けて一つずつ絞る
 - 相談時は、症状・再現手順・環境・試したことをそろえる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50145-learning-ai-flashcard-definition-vs-example-checklist.svg
 translation_key: learning-ai-flashcard-definition-vs-example-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIに「用語のカードを作って」と頼むと、表に用語、裏に定義と例がまとめて入ったカードが返ってくることがあります。情報は多いのに、めくったときに何を答えればよいか分からず、覚えた気だけが残ります。定義と例は役割が違うので、作らせる前に分ける約束を決めておくと、後から直す手間が減ります。
@@ -54,6 +57,8 @@ AIが作った例は、もっともらしく見えても、定義の条件を一
 - 当てはまる例と、一条件だけ違う反例を、外れる理由つきで添える
 - 定義も例も元の資料と突き合わせ、数字と範囲の言葉を確認する
 - 使った後の誤りをもとに、カードを分けるか定義を直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

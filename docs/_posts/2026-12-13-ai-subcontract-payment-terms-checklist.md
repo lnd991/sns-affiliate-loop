@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9084.svg
 translation_key: ai-subcontract-payment-terms-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -105,6 +108,8 @@ translation_key: ai-subcontract-payment-terms-checklist
 - 支払い日・方法・手形・相殺を確認する
 - 支払い遅延は記録して丁寧に問い合わせる
 - 値下げは合意を書面にし、専門家や公式情報を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

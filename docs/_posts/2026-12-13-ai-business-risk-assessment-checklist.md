@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1445.svg
 translation_key: ai-business-risk-assessment-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -104,6 +107,8 @@ translation_key: ai-business-risk-assessment-checklist
 - リスクを挙げ、起こりやすさと影響で並べる
 - 予防策と起きたときの対応を決める
 - 小さく試し、記録して定期的に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 translation_key: projector-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52201.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 プロジェクターは、点いている間は熱を作り続ける機器です。不調は本体の故障より、熱・ほこり・油煙と置き方の重なりで起きやすくなります。公式案内で確認できる注意点をもとに、長く使うための置き方と手入れを整理します。自分の機種の説明書を優先してください。
@@ -62,6 +65,8 @@ image: /assets/img/post-52201.svg
 - 金具とランプは純正品・説明書を基準に点検する
 
 長く使う考え方は[ノートPCを長持ちさせる使い方](/sns-affiliate-loop/2026/12/15/laptop-long-life/)にも共通します。置き場所と空気の通り道を見直すと、不調の原因を絞りやすくなります。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

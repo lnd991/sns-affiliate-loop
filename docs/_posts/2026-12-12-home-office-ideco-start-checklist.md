@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-852.svg
 translation_key: home-office-ideco-start-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -85,6 +88,8 @@ iDeCo（個人型確定拠出年金）は、将来の年金資金を自分で積
 - 運用商品と金融機関を、手数料とサービスで比較する
 - 控除証明書を確定申告の書類と一緒に保管する
 - 他の老後資金の制度と目的を比べてから決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

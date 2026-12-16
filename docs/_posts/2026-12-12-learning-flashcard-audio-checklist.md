@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1083.svg
 translation_key: learning-flashcard-audio-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 音声付きのフラッシュカードは、単語や例文の発音を耳で確かめながらくり返せるため、文字だけのカードより記憶に残りやすい学習方法です。ただし、音声をただ貼るだけでは、聞き取れないまま次へ進んだり、同じ録音が増えたりします。作る前に、どこで音を使うのか、聞き取れないときにどうするのかを決めておくと、あとから直す手間が減ります。カードアプリの基本機能は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、発音の練習と組み合わせるなら[英語発音練習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)、音声メモの扱いは[音声ノートで学ぶときの導入前確認](/sns-affiliate-loop/2026/12/12/learning-audio-notes-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: learning-flashcard-audio-checklist
 - 作る前に、音声を使う場面、録音の質、再生速度、文字との組合せ、聞き取れないときの扱い、保管の6点を決める
 - 録音はカード1枚につき1つの語か短い文に区切り、速さを変えて聞き返して確かめる
 - 聞き取れないカードは、スクリプトの表示・速度・文の長さを見直し、音声は重複をまとめて別の場所にも保管する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 translation_key: iteration-162-network-ip-not-assigned
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51018.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワーク中にWeb会議へ入ろうとしたら「インターネットなし」と表示され、接続情報を見ると169.254.で始まるアドレスが付いていた、ということがあります。Microsoftのサポート情報でも、169.254.x.xは「WindowsがルーターからIPアドレスを取得できなかった」ことを示すと説明されています。機器を買い替える前に、確認する順序を決めておくと、原因の切り分けが早くなります。
@@ -67,6 +70,8 @@ Windowsでは、管理者権限のコマンドプロンプトで `ipconfig /rele
 - リセットは設定が初期化されるため、控えてから最後に行う
 
 あわせて読みたい: [名前解決ができないときの切り分け — DNSから順に確認する](/sns-affiliate-loop/2026/12/15/dns-not-resolving/)、[夜に回線が遅くなるときの切り分け — 有線とWi-Fiを比べる](/sns-affiliate-loop/2026/12/15/evening-internet-slow/), [IPアドレスの競合が疑われるときの確認 — 同じ番号が重なっていないか見る](/sns-affiliate-loop/2026/12/15/ip-address-conflict/), [モバイルルーターの再接続が頻発するときの切り分け手順](/sns-affiliate-loop/2026/12/15/mobile-router-reconnects/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

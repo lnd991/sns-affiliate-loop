@@ -10,6 +10,9 @@ translation_key: ai-online-meeting-tool-selection-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -129,6 +132,8 @@ translation_key: ai-online-meeting-tool-selection-checklist
 - 料金と解約方法を比べる
 - AIには招待リンク・参加者名・録画を入れない
 - 1か月後に参加者の感想で見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1235.svg
 translation_key: side-job-expense-record-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 副業の経費は、副業の収入を得るために直接必要だったものに限られます。私用と同じ財布・口座のままだと、後から説明できません。
@@ -55,6 +58,8 @@ translation_key: side-job-expense-record-checklist
 ## まとめ
 
 副業用の支払い方法を分け、領収書に用途を書き、按分の根拠を残します。申告の要否と住民税の扱いは、条件を確認して判断します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

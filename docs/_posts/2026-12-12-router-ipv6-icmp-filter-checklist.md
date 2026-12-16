@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1060.svg
 translation_key: router-ipv6-icmp-filter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ICMPv6はIPv4のICMPに相当しますが、単なる疎通確認のためだけのものではありません。IPv6ではアドレス解決の近隣探索（ND）、経路の大きさを調整するPMTUD、ルーターの発見、マルチキャストへの参加などがICMPv6のメッセージで行われます。フィルタを変える前に、IPv6ファイアウォールの既定方針は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、大きい通信の不調は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、ルーター広告の役割は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)で整理しています。
@@ -38,6 +41,8 @@ Webページの表示や名前解決も確認し、ルーターのログでICMPv
 - ICMPv6はND・PMTUD・RAなどIPv6の基本動作に使われるため、丸ごと遮断せず種別と方向で絞る
 - 特にND（133〜136）と Packet Too Big（2）は止めない。外からのEcho Requestなどは必要最小限にする
 - 変更前後に設定を記録し、アドレス・ゲートウェイ・小さい通信・大きい通信を試して、問題があれば元に戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

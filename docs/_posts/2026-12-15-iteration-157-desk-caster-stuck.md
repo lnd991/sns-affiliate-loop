@@ -6,6 +6,9 @@ category: desk
 translation_key: iteration-157-desk-caster-stuck
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51013.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 椅子のキャスターは小さな部品ですが、回りが悪くなると、座ったまま少し動くたびに力がいるようになります。無理に引くと床を傷めたり、車輪が削れたりすることもあります。新しい椅子やキャスターを買う前に、原因を「床との相性」「ゴミの巻き込み」「ストッパー」「軸の差し込み・破損」の4つに分けて順番に確認すると、直せる箇所が見えてきます。
@@ -67,6 +70,8 @@ image: /assets/img/post-51013.svg
 - 動かないときはストッパーのロックを確認する
 - ぐらつく・抜けるときは軸の寸法とリング、メーカーの案内を確認する
 - 買い替え前には実測し、床の保護と掃除も合わせて見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

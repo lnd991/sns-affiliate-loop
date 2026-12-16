@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-881.svg
 translation_key: wifi-6ghz-troubleshooting-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 6GHz帯は、近隣のWi-Fiや家電の電波が少なく、広いチャンネル幅を使いやすい帯域です。一方で、ルーターと端末の両方が対応していることが前提で、壁や距離にも弱いため、ルーターだけを新しくした、隣の部屋ではつながらない、という形でつまずきがちです。買い替え前の確認は[Wi-Fi 6E/7への買い替え前確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-6e-compatibility-checklist/)、帯域ごとの設定は[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)、複数のアクセスポイントを使うときは[Wi-Fiローミングの設定前確認](/sns-affiliate-loop/2026/12/12/wifi-roaming-checklist/)も参考にしてください。
@@ -43,6 +46,8 @@ translation_key: wifi-6ghz-troubleshooting-checklist
 - 端末とルーターの両方が6GHzに対応しているかを先に確認する
 - つながらないときはルーターの近くで試し、距離と障害物の影響を切り分ける
 - 設定は一度に一つ変えて変更前の値を控え、悪化したらすぐ戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

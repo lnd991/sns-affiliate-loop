@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-893.svg
 translation_key: learning-error-log-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 間違いをメモしても、あとから読んで「なぜ間違えたのか」が分からなければ、同じつまずきをくり返してしまいます。エラーログは、間違いを責めるためではなく、原因を見つけて次の練習に変えるための記録です。始める前に、何を残し、どう分類し、いつ見返すかを決めておくと、記録が行動につながります。復習の間隔は[想起練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)、振り返りの習慣は[学習の振り返りジャーナルを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-reflection-journal-checklist/)、区切りの見直しは[学習マイルストーンを振り返る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-milestone-review-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: learning-error-log-checklist
 - 記録する項目と分類を先に決め、毎回同じ並びで短く残す
 - 原因は一つに絞り、同じ種類の間違いが減ったかを前回と比べる
 - 見返す日を決め、負担が増えたら項目を減らして続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

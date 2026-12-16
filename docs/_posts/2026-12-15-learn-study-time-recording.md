@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-study-time-recording
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53033.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学習時間の記録は、正確さよりも「続けられること」が先です。細かいタグや科目分類を増やしすぎると、記録自体が負担になって続きません。開始と終了だけを残し、週に一度だけ見直す最小の方法をまとめます。
@@ -57,6 +60,8 @@ image: /assets/img/post-53033.svg
 - 続かなければ記録を減らし、正確さより継続を優先する
 
 学習の始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

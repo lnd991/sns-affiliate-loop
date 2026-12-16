@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50153-usb-c-to-rs232-adapter-case-checklist.svg
 translation_key: usb-c-to-rs232-adapter-case-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは小さな筐体に変換基板とコネクタを収めた製品が多く、見た目が同じでも筐体の素材、ネジ、ケーブルの保持、絶縁の扱いが違います。通信の設定は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、絶縁の考え方は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)、給電は[USB-C→RS-232アダプターの電源確認チェックリスト](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-power-checklist/)と合わせて確認してください。
@@ -66,6 +69,8 @@ USB-シリアルはOS上ではCOMポートなどの通信リソースとして�
 - 筐体は金属と樹脂の長所・短所を分け、放熱と絶縁の記載を説明書で確認する
 - 金属筐体とシェルの導通は、絶縁型の意味を左右するため購入前に接地の記載を読む
 - ネジ止めとケーブルの固定をしておくと、抜け・断線・持ち運び時の破損を減らせる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

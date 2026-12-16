@@ -6,6 +6,9 @@ category: business
 translation_key: receipt-annual-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52156.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 領収書は毎月見ていても、一年分を並べると抜けや重なりが見つかります。確定申告の準備を始める前や年末など、年に一度の決まった日に一年分を集め、帳簿や明細と照合して、残すものと捨てるものを決める手順を整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52156.svg
 - 私用との区分は根拠をメモし、重複と分からないものは保留にする
 - 保存期間を自分の区分で確認してから、残すものと捨てるものを決める
 - 見つかった原因を来年の短いルールに変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

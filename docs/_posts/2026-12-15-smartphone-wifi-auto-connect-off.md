@@ -6,6 +6,9 @@ category: network
 translation_key: smartphone-wifi-auto-connect-off
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55010.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 外出先や駅前で、心当たりのないWi-Fiに勝手につながっていたことがあります。自動接続は、端末に保存されたネットワークを順に試す仕組みのため、保存済みの一覧を見直すことが近道です。総務省も、自宅以外のWi-Fiを使う場面では接続先を確認するよう案内しています。保存済みネットワークの確認から、削除と設定の順に整理します。
@@ -63,6 +66,8 @@ iPhoneでは、ネットワークの詳細画面で「自動接続」をオフ�
 夜間に遅くなるときは[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、外出先での注意は[公共Wi-Fiを使うときの確認](/sns-affiliate-loop/2026/12/15/public-wifi-caution-check/)も参考にしてください。
 
 あわせて読みたい: [スマホのWi-Fi設定を見直す — 保存ネットワーク・自動接続・プライベートアドレス](/sns-affiliate-loop/2026/12/15/smartphone-wifi-settings-review/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

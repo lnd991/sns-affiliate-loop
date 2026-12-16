@@ -6,6 +6,9 @@ category: business
 translation_key: email-signature-setup
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53024.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 メール署名は、相手に名前と連絡先を正しく伝えるための基本装備です。項目を載せすぎると読みにくく、逆に連絡先が欠けると相手が困ります。載せる項目を決め、作成手順を確認し、送信前に表示をテストする順で準備すると、安心して使えます。
@@ -59,6 +62,8 @@ image: /assets/img/post-53024.svg
 請求書の連絡先まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)、発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
 
 あわせて読みたい: [休暇中の自動応答メールの準備と確認 — 期間と連絡先を見直してから有効にする](/sns-affiliate-loop/2026/12/15/email-autoresponder-setup/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

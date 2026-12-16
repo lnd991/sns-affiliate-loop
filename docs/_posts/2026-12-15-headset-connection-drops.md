@@ -6,6 +6,9 @@ category: device
 translation_key: headset-connection-drops
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52009.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 会議の途中で音が消える。マイクだけ切れる。スリープから戻すと毎回切れている。同じ「接続が切れる」でも、有線かBluetoothか、音声かマイクかで見る場所は変わります。買い替える前に、切れ方と接続方式を手がかりに原因を絞る手順を整理します。
@@ -78,6 +81,8 @@ OS上では接続が続いているのに会議中だけ落ちる場合は、ア
 - 別ヘッドセット・別PC・ハブの有無で切り分ける
 
 あわせて読みたい: [マイクの接続が切れるときの切り分け](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/)、[マウスの接続が切れるときの切り分け — 切れ方と接続方式から原因を絞る](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/)、[キーボードの接続が切れるときの切り分け — 有線・無線・省電力の順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-connection-drops/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9090.svg
 translation_key: ai-bgm-generation-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 
@@ -98,6 +101,8 @@ BGMは動画の印象を大きく変えます。AIで作れますが、商用利
 - 商用利用とクレジットの条件を確認する
 - 既存曲やアーティストを真似しない
 - 動画と合わせて音量・ループを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

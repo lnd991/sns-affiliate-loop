@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50169-usb-c-to-rs232-adapter-led-checklist.svg
 translation_key: usb-c-to-rs232-adapter-led-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=RS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USB-C→RS-232アダプターのLEDは、ルーターのコンソールや測定器のログ取りの切り分けに役立ちますが、「通信できている」証明にはなりません。ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ループバックは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-loopback-checklist/)も参考にしてください。
@@ -59,6 +62,8 @@ LEDの数、絶縁型かどうか、正規品のチップを積むか、ケー�
 - TX/RXの点滅はデータの流れの目安。速いと常時点灯に見え、中身の正しさは分からない
 - RS-232は負論理で、LEDの点灯を信号線の電圧や極性の判断に使わない
 - 対応OSはチップ型番から公式対応表で確認し、料金は付属品・送料込みで比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1409.svg
 translation_key: ai-email-inbox-triage-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -93,6 +96,8 @@ translation_key: ai-email-inbox-triage-checklist
 - 返信は事実・宛先を人に確認する
 - 誤分類を定期的に見直す
 - 処理の時間を決めてアーカイブする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

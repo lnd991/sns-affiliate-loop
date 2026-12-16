@@ -6,6 +6,9 @@ category: device
 translation_key: pc-fan-noise
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56035.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%86%B7%E5%8D%B4%E3%83%95%E3%82%A1%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 PCのファン音が急に大きくなったとき、故障とは限らず、CPUの負荷が高いだけのことも多くあります。逆に、負荷が低いのに異音が続く場合は、ほこりやファンの劣化も考えられます。まず負荷と吸排気を確認し、異音の種類を見分けます。
@@ -63,6 +66,8 @@ PCを壁際や棚の中に押し込むと、排気の熱がこもります。周
 PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
 あわせて読みたい: [デスクトップPCを夏に使うときの熱対策 — 置き場所・吸排気・ファン・負荷を順に確認する](/sns-affiliate-loop/2026/12/15/desktop-pc-summer-heat/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

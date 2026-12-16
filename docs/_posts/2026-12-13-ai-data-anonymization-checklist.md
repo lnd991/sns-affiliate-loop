@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1348.svg
 translation_key: ai-data-anonymization-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -100,6 +103,8 @@ AIに資料を渡すと便利ですが、個人情報が含まれていると漏
 - 送信設定と記録・削除まで行う
 
 あわせて読みたい: [AIに前提を共有する頼み方 — 目的・制約・素材を順に渡す](/sns-affiliate-loop/2026/12/15/iteration-183-ai-share-context/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

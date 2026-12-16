@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1140.svg
 translation_key: router-ipv6-wireguard-handshake-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 WireGuardでつないだつもりでも、実際には相手と通信できていないことがあります。この記事では、ハンドシェイクと転送量の表示を手がかりに、つながっているかどうかを判断し、つながらない場合に確認する順番を整理します。接続の基本設定は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、つながった後の名前解決は[WireGuard接続時のDNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-checklist/)、入口の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。
@@ -52,6 +55,8 @@ WireGuardのハンドシェイクは、時刻を用いて古い通信の再利�
 - 転送量やDNSまで見て切り分け、変更前の設定を保存してから元に戻せるようにする
 
 あわせて読みたい: [プロバイダ障害かどうかを確かめる手順](/sns-affiliate-loop/2026/12/15/iteration-161-network-provider-outage/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

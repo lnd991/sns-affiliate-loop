@@ -6,6 +6,9 @@ category: market
 translation_key: household-budget-environment-investment
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2112.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 賃金が増えていても、家計の支出が増えていれば環境投資に回す余力は生まれません。ここでは、総務省「家計調査報告」（2026年9月分、2026年11月10日公表）の勤労世帯データを使って、支出の動きを確認し、作業環境への支出の考え方を整理します。
@@ -43,6 +46,8 @@ image: /assets/img/post-2112.svg
 - 環境への支出は「投資」として効果を数ヶ月後に確認する
 
 収入側の年間データは [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) を、食料など費目別の物価データは [食料の物価データで読む生活コスト](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/) を参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

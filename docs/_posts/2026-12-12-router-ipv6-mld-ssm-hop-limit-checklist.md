@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50146-router-ipv6-mld-ssm-hop-limit-checklist.svg
 translation_key: router-ipv6-mld-ssm-hop-limit-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 マルチキャストの映像が急に止まる、ルーターの参加一覧に端末が出ない、といった症状は、MLDv2メッセージのホップリミットが1以外になっていることが原因のことがあります。MLD全体は[IPv6のMLD確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMの受信は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ルーター側の転送は[IPv6マルチキャストルーティング](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、ホップリミットの基本は[IPv6のホップリミット確認](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-limit-checklist/)で扱っています。
@@ -70,6 +73,8 @@ Router AlertはHop-by-Hopオプションの一種で、ルーターに「自分�
 - Router Alertは、ルーターに関心のない宛先でも中身を調べさせるために必要
 - 値が違うと参加が反映されず、映像やSSMが止まることがある
 - 変更前の値を記録し、原因の設定を一つずつ戻して再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

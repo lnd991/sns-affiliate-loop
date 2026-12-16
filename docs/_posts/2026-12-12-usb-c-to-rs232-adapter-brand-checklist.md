@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50167-usb-c-to-rs232-adapter-brand-checklist.svg
 translation_key: usb-c-to-rs232-adapter-brand-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=RS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 USB-C→RS-232アダプターは外観が同じでも、中のUSBシリアル変換チップが違うと、必要なドライバ、対応OS、通信の安定性が変わります。商品ページの「FTDI搭載」といった文言ではなく、ハードウェアIDで見分けるのが基本です。アダプターの選び方は[USB-C→RS-232アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ドライバの入れ方は[USB-C→RS-232アダプターのドライバ導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-driver-install-checklist/)、LEDは[USB-C→RS-232アダプターのLED表示の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-led-checklist/)も参考にしてください。
@@ -63,6 +66,8 @@ USB-C→RS-232アダプターは外観が同じでも、中のUSBシリアル変
 - ドライバは各メーカーの公式サイトから入手し、更新ツールを使わない
 - Prolificは世代、WCHはOS別ドライバ、FTDIは模造品対策の歴史に注意する
 - 料金はチップ名だけで決めず、絶縁・付属品・保証込みで比較する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

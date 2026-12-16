@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1403.svg
 translation_key: ai-business-plan-drafting-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -104,6 +107,8 @@ translation_key: ai-business-plan-drafting-checklist
 - 売上・費用・資金繰りの根拠を自分で確認する
 - リスクとやめる基準も書く
 - 数字を検算してから、読み手に合わせて説明する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

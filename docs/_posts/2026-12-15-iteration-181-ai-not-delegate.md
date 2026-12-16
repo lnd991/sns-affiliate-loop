@@ -6,6 +6,9 @@ category: ai
 translation_key: iteration-181-ai-not-delegate
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51037.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは下書き、要約、整理、比較の材料づくりに向いていますが、すべての作業を任せてよいわけではありません。任せるかどうかは、AIの賢さよりも「失敗したときに何が起きるか」で決めると判断しやすくなります。ここでは、在宅ワークや副業でAIを使うときに、任せる前に分けておきたい基準を整理します。
@@ -63,6 +66,8 @@ AIは下書き、要約、整理、比較の材料づくりに向いています
 - 個人情報や機密情報は、入力前に扱いと設定を確認する
 - 権利・契約・金額・最終判断は人が持ち、AIは材料づくりに使う
 - 小さな作業から試し、出力の確認と記録を続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

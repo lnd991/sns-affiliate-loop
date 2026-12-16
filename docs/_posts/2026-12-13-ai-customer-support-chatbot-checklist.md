@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1329.svg
 translation_key: ai-customer-support-chatbot-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
 
@@ -99,6 +102,8 @@ AIチャットボットは、問い合わせの一次対応や受付を自動化
 - ログを確認し、誤回答を訂正する体制を作る
 
 あわせて読みたい: [AIチャットに渡すデータの整理 — 目的を絞り、除いて、区切る](/sns-affiliate-loop/2026/12/15/ai-chat-data-prep/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

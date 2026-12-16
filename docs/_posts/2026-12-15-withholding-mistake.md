@@ -6,6 +6,9 @@ category: business
 translation_key: withholding-mistake
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52168.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 源泉徴収は書類が多く、誤りに気づきにくい税目です。まず「どの立場の、どの書類か」を決めると、直す先が絞れます。
@@ -65,6 +68,8 @@ image: /assets/img/post-52168.svg
 関連記事：[フリーランス・副業の源泉徴収](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)、[源泉徴収のデジタル化](/sns-affiliate-loop/2026/12/15/withholding-digitization/)、[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参照。
 
 あわせて読みたい: [契約書の間違いに気づいたとき — 修正の依頼と記録の残し方](/sns-affiliate-loop/2026/12/15/contract-mistake/)、[源泉徴収の期限管理 — 翌月10日と納期の特例を分けて覚える](/sns-affiliate-loop/2026/12/15/withholding-deadline/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

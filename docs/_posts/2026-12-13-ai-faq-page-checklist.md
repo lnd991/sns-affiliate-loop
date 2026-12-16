@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1437.svg
 translation_key: ai-faq-page-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
+affiliate_advertiser: "BSP Design まるなげHP"
 ---
 
 
@@ -104,6 +107,8 @@ FAQは、問い合わせを減らし、顧客が自分で解決できるよう�
 - 回答は結論・手順・条件・窓口の順に書く
 - 料金・期限・仕様は公式情報で確認する
 - 更新日と担当者を決め、効果を見て改善する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

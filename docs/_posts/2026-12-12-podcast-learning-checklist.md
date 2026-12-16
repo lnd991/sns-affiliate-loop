@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-612.svg
 translation_key: podcast-learning-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ポッドキャストは、通勤や家事の合間に耳だけで学べるため、始めるまでの手間がほとんどありません。一方で、聞き流すだけでは「聞いた気になる」状態で終わり、後から内容を思い出せないことが多くあります。何を学びたいのか、聞いた後にどうするのかを先に決めておくと、同じ時間でも身につき方が変わります。英語の聞き取りを伸ばしたいなら[英語リスニング習慣の始め方](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/)、学んだ内容を残すコツは[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、学習を続ける計画は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: podcast-learning-checklist
 - 始める前に、目的、番組の選び方、再生速度、メモ、復習、継続の6項目を書き出して決める
 - 聞いた後は要点を1つに絞り、説明できなかった部分を次の注目点として残す
 - 速度を上げたままにせず定期的に元の速さで聞き直し、番組数と聞く時間帯は定期的に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-846.svg
 translation_key: freelance-expense-categorization-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 確定申告の準備で経費の整理を始めると、同じ買い物をどの科目に入れるかで手が止まりがちです。科目分けは一度決めて終わりではなく、翌年も同じ判断を繰り返せるように、決めた理由を残しておくことが大切です。領収書の保管方法は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。売上と経費から税金の見当をつける方法は、フリーランスの税金シミュレーションの記事で扱っています。
@@ -40,6 +43,8 @@ translation_key: freelance-expense-categorization-checklist
 - 科目は名前ではなく、支出の目的を一文で書いてから選ぶ
 - 生活と重なる支出は、割合と根拠を決めて毎月同じ計算で事業分だけを計上する
 - 会計ソフトの科目表と消費税の設定を確認し、迷う項目は領収書と理由を添えて税理士に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

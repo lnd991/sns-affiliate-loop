@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1440.svg
 translation_key: ai-video-script-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 
@@ -104,6 +107,8 @@ AIは、動画の構成案や話し言葉の下書きを短時間で作れます
 - 事実と数字を元の資料で確認する
 - 声に出して読み、話し言葉に直す
 - 音楽・映像・出演者の権利を確認してから公開する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

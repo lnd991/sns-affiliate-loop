@@ -6,6 +6,9 @@ category: network
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1215.svg
 translation_key: pocket-wifi-vs-home-router-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 どちらも「Wi-Fiを出す機器」ですが、向き不向きは用途で変わります。持ち歩く頻度と、自宅で使う時間・台数を先に決めます。
@@ -54,6 +57,8 @@ translation_key: pocket-wifi-vs-home-router-checklist
 ## まとめ
 
 持ち歩くならポケットWi-Fi、自宅で複数台を使うならホームルーターが基本です。通信量・電波・契約期間・電源を確認し、必要なら役割を分けて併用します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

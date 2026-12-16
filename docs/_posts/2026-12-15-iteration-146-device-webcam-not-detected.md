@@ -6,6 +6,9 @@ category: device
 translation_key: iteration-146-device-webcam-not-detected
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51002.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 カメラが映らないときは、故障と決めつけず、接続 → 権限 → アプリ → ドライバーの順に確認します。
@@ -63,6 +66,8 @@ Microsoftは、Windows Updateで推奨ドライバーを自動入手できると
 - 別のPCで試した結果をメモし、買い替えは最後に判断する
 
 あわせて読みたい: [USB機器が認識しないとき — ポートとケーブルから順に切り分ける](/sns-affiliate-loop/2026/12/15/usb-device-not-recognized/)、[キーボード入力が遅れる・勝手に繰り返すとき — 接続から順に切り分ける](/sns-affiliate-loop/2026/12/15/keyboard-input-lag/)、[スマホテザリングが不安定なとき — 電波と再接続から順に切り分ける](/sns-affiliate-loop/2026/12/15/smartphone-tethering-unstable/), [Webカメラの映像が暗いときの確認 — 照明と逆光の位置から直す](/sns-affiliate-loop/2026/12/15/webcam-dark-image/)、[タッチパッドが反応しないときの確認 — 有効・無効の設定とドライバーから直す](/sns-affiliate-loop/2026/12/15/touchpad-not-responding/)、[PCがスリープから復帰しないときの確認 — 電源状態と外付け機器から順に見る](/sns-affiliate-loop/2026/12/15/pc-sleep-wake-fail/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50003.svg
 translation_key: learning-ai-flashcard-comparison-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIに「AとBの違いをカードにして」と頼むと、それらしい比較がすぐに出てきます。ただし、観点が混ざっていたり、違いだけが長く並んでいたり、元の資料にない違いが足されていたりすると、間違った形で覚えてしまいます。まず[比較で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-comparison-checklist/)で比べる軸の基本を、[表形式のフラッシュカードの確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-table-checklist/)で行と列のそろえ方を、[AI学習アシスタントを使う前の確認](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIの答えを確かめる順番を押さえておくと、出てきたカードをそのまま覚えずに済みます。
@@ -49,6 +52,8 @@ AIが書いた違いは、必ず元の資料と照らします。数字・条件
 - 違いは1文1つで短く書き、条件や場面を添える
 - 共通点を1行残し、違いだけの暗記にしない
 - AIの記述は元の資料と照合し、表だけ見て言い直せるかで見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-825.svg
 translation_key: learning-brain-dump-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ブレインダンプは、あるテーマについて覚えていることを、教材を見ずに紙や画面へ書き出す学習法です。書き出すと、理解しているつもりだった部分と、実は抜けている部分がはっきり分かれます。書いた内容を図で関係づけたいときは[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、抜けた部分を自分の言葉で説明し直したいときは[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)、書き出したメモを残して見返したいときは[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: learning-brain-dump-checklist
 - 始める前に、書き出す量、時間、分類、分からない印、教材への戻り方、復習へのつなげ方を決めておく
 - 時間内は教材を開かず、絞ったテーマで書き出し、終わってから「?」と空欄から照合する
 - 書き出したメモに日付を残し、同じテーマを隠して書き直して、増えた語と残った印を比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 translation_key: iteration-166-learn-free-materials
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51022.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 無料の学習教材は、動画講座、大学の公開授業、PDFテキストなど形がさまざまです。ただし「無料」と書かれていても、使える範囲や期間、登録の要否は教材ごとに違います。目的を決めてから、提供元・利用条件・続けやすさの順に確認しておくと、後から「思っていた内容と違う」となりにくくなります。
@@ -70,6 +73,8 @@ image: /assets/img/post-51022.svg
 - 提供元と更新日を見て、公式・公共機関の情報を優先する
 - 「無料」の範囲とライセンスを読み、配布や商用利用の可否を確かめる
 - 登録で求める情報と、続けられる仕組みを見て決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

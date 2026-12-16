@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-856.svg
 translation_key: home-office-pension-exemption-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -88,6 +91,8 @@ translation_key: home-office-pension-exemption-checklist
 - 納付期限から2年以内に申請する
 - 失業等の特例免除も検討する
 - 承認後も毎年度の申請と、10年以内の追納を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1371.svg
 translation_key: router-ipv6-ipsec-transport-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 トランスポートモードは、通信する2台の機器（ホスト同士）の間を保護する方式で、元のIPv6ヘッダはそのまま残り、AHまたはESPのヘッダがTCPやUDP、ICMPv6などの上位プロトコルの手前に挿入されます。拠点間VPNのように、パケット全体を新しいヘッダで包み直すのはトンネルモードです。導入前の全般的な準備は[IPsecをIPv6で使う前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-ipsec-checklist/)、ICMPv6の絞り込みは[IPv6のICMPフィルタ設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)、自宅全体の方針は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)が参考になります。
@@ -62,6 +65,8 @@ ICMPv6を止めると、名前解決以前に通信が成立しません。最�
 - 暗号化が目的ならESPを基本にし、AHはNATとの相性と必要性を確認してから選ぶ
 - ポリシーとSAを両方確認し、ICMPv6（NDP・Packet Too Big・Echo）を止めない
 - 変更前に設定と現地操作の手段を残し、戻した後は同じコマンドで状態を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

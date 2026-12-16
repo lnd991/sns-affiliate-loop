@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1435.svg
 translation_key: ai-agent-delegation-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -96,6 +99,8 @@ AIエージェントは、調べる、下書きする、ファイルを操作す
 - 出力を確認し、定期的に権限を見直す
 
 あわせて読みたい: [AIの回答が長すぎるときの頼み方](/sns-affiliate-loop/2026/12/15/iteration-177-ai-answer-too-long/)、[AIに任せる仕事と任せない仕事の分け方](/sns-affiliate-loop/2026/12/15/iteration-185-ai-good-bad-tasks/)、[AIに任せてはいけない仕事の判断 — 任せる範囲を決める基準](/sns-affiliate-loop/2026/12/15/iteration-181-ai-not-delegate/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

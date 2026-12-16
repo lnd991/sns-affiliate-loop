@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1250.svg
 translation_key: ai-chat-work-safety-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -81,6 +84,8 @@ AIチャットは、文章の下書きや要約、調べ物に便利です。一
 - 不明な点は勤務先と各サービスの公式情報で確認する
 
 あわせて読みたい: [AIチャットの履歴を整理する — 残す・消す・持ち出すを分ける手順](/sns-affiliate-loop/2026/12/15/iteration-179-ai-chat-history/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

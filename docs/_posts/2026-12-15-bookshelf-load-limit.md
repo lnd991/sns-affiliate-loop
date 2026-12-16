@@ -6,6 +6,9 @@ category: desk
 translation_key: bookshelf-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52221.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 本棚は「何冊入るか」で選びがちですが、棚板が支えているのは冊数ではなく重さです。耐荷重を見落としたまま詰め込むと、棚板のたわみや背板の外れ、転倒につながります。載せる前に確認したい順序を整理します。
@@ -72,6 +75,8 @@ image: /assets/img/post-52221.svg
 - 本は段ごとに重さを量り、機器や書類も合計する
 - 左右・前後の偏りを避け、重い物は下の段に置く
 - たわみ・異音・ゆるみが出たら、減らすか移す。固定は耐荷重の代わりにはならない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

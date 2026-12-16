@@ -6,6 +6,9 @@ category: desk
 translation_key: under-desk-condensation
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52071.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%99%A4%E6%B9%BF%E5%89%A4&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 冬の朝、デスクの脚元だけが冷えて、床や壁際がしっとりしている。足元は、上半身より冷たい床や外壁に近く、椅子や収納箱で空気が滞りやすいため、結露やカビが残りやすい場所です。見つけて拭くだけで終わらせず、空気の通り道と湿度を戻すところまでを、順番に整理します。
@@ -69,6 +72,8 @@ image: /assets/img/post-52071.svg
 - 壁から離し、換気とサーキュレーターで風を通す
 - 湿度は60%以下を目安にし、湿度計は足元の高さで読む
 - カビはエタノールで拭き、使った布は袋ごと捨てる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

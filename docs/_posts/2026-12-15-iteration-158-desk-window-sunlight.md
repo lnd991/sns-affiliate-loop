@@ -6,6 +6,9 @@ category: desk
 translation_key: iteration-158-desk-window-sunlight
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51014.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 窓際のデスクは明るく見えますが、日差しは「画面の見にくさ」と「機器の熱」という2つの形で作業に影響します。窓との距離や遮光、機器の置き方を少し変えるだけで軽くできます。メーカーの公開情報をもとに、確認する順番を整理します。
@@ -91,6 +94,8 @@ iPhoneやiPadについても、充電は0〜35℃の環境で行い、直射日�
 - Macノートブックは10〜35℃、バッテリーは35℃を超える環境を避けるのが目安
 - 直射を避け、排気口をふさがず、熱が下がってから充電する
 - 遮光と配置を変えても続く場合は、機器の異常も疑いサポートに相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

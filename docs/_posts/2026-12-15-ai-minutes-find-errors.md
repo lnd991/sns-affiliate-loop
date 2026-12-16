@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-minutes-find-errors
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52198.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI議事録は、会議の音声から文字起こしと要約を作り、決定事項やToDoまで整えてくれます。いちばん困るのは、間違いが「間違いらしい見た目」をしていないことです。文は自然で、箇条書きも整っているため、読むだけでは誤りに気づきにくい。ここでは、AI議事録の誤りを疑う順番と、原文に戻って確かめる方法を整理します。
@@ -71,6 +74,8 @@ AI議事録は、会議の音声から文字起こしと要約を作り、決定
 - 用語のヒントは便利だが、話していない語が増えないかも見る
 
 全体の確認項目は[AI議事録を仕事で使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-meeting-minutes-checklist/)にまとまっています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

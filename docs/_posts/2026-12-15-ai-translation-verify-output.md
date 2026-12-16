@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-translation-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52179.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI翻訳の訳文は、自然に見えても意味が反転していたり、数字が一つ抜けていたりします。逆に少しくだけた言い回しでも、読み手が理解して正しく行動できるなら十分です。そこで「良さそうか」ではなく、用途ごとの合格基準を先に決め、誤りを分類して数え、毎回同じ手順で比べられる形にします。
@@ -71,6 +74,8 @@ MQMのガイドラインは、全文評価が最も安全だが、費用の面�
 - サンプルは抜き方を記録し、毎回同じ条件にする
 - 数字と構造は機械的に照合し、人の評価と分けて残す
 - 設定を変えたら同じテストセットで前後を比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

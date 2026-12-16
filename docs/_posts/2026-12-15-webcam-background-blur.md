@@ -6,6 +6,9 @@ category: desk
 translation_key: webcam-background-blur
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53017.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 背景ぼかしは会議アプリ側の映像効果であり、部屋そのものを片付ける代わりにはなりません。効果がうまく効かないときは、アプリの設定だけでなく、カメラの画質や照明、顔周りの輪郭の見え方まで含めて確認すると、直すべき場所が見えやすくなります。
@@ -59,6 +62,8 @@ Microsoft Teamsでは、会議の参加前または会議中に背景とフィ�
 - 崩れが直らないときは効果に頼らず画角で対応する
 
 音声側の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、姿勢と環境は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

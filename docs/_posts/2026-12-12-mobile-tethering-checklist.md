@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-739.svg
 translation_key: mobile-tethering-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 テザリングは、スマートフォンの回線をPCなどに分ける機能です。設定自体は簡単ですが、通信量・バッテリー・セキュリティを見落とすと、気づかないうちに使いすぎたり、接続が不安定になったりします。
@@ -55,6 +58,8 @@ translation_key: mobile-tethering-checklist
 ## まとめ
 
 テザリングは「契約・通信量・バッテリー・接続方法・パスワード」を確認してから使います。緊急時の手段として準備し、重要な作業は固定回線を優先します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

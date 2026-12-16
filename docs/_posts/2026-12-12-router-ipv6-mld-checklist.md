@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1037.svg
 translation_key: router-ipv6-mld-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6では、アドレス解決やルーターの発見、DHCPv6のやり取りにもマルチキャストが使われます。MLD（Multicast Listener Discovery）は、端末が「このグループを受信したい」とルーターやスイッチに伝えるための仕組みで、IPv4のIGMPに相当します。MLDスヌーピングを有効にすると、スイッチは必要なポートにだけマルチキャストを転送しますが、設定を誤るとIPv6そのものがつながらなくなります。IPv4側の考え方は[IGMPスヌーピングの確認](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)、ルーター広告の設定は[IPv6ルーター広告の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、有線の機器構成は[ネットワークスイッチの選び方](/sns-affiliate-loop/2026/12/12/network-switch-selection-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ MLDクエリアは、受信者がまだ参加しているかを定期的に問�
 - IPv6は近隣探索やDHCPv6でもマルチキャストを使うため、MLDスヌーピングはIPv4のとき以上に慎重に扱う
 - 設定する場所とクエリアの有無、未知マルチキャストの扱いを事前に決め、止まると困る機能を書き出す
 - 変更は一つずつ行い、端末の参加グループと主要機能を確認して、記録した値に戻せるようにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

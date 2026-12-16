@@ -6,6 +6,9 @@ category: business
 translation_key: e-tax-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52239.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 e-Taxを使うと、書類はいつでも送れるように感じます。けれども税金には申告の期限と納付の期限があり、手続によって時期も回数も違います。期限の日だけを覚えるのではなく、「何の期限か」を分けて一覧にしておくと、見落としを減らせます。
@@ -71,6 +74,8 @@ e-Taxはメンテナンス時間を除いて24時間使えますが、手続に�
 - 予定納税は夏と秋の2回。通知と納期限をカレンダーに入れる
 - 振替納税は引落し日と口座残高まで確認する
 - e-Taxは期限日を避けて余裕をもって送信し、結果を保存する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: apps
 translation_key: meeting-transcription-apps-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2105.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 会議の録音から文字起こし、要約までを一つのアプリで行えると、議事録づくりの手間を減らせます。一方で、会議の内容を扱うため、共有範囲や保存期間の確認が欠かせません。ここでは、会議メモ・文字起こしアプリを選ぶときの確認項目を整理します。
@@ -42,6 +45,8 @@ image: /assets/img/post-2105.svg
 - 要約は下書きとして使い、決定事項や数字は原文と照合する
 
 あわせて読みたい: [デザイン・動画編集の無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

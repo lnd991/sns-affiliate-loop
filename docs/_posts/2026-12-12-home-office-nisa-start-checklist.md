@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-855.svg
 translation_key: home-office-nisa-start-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNISA%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -94,6 +97,8 @@ NISAは、投資で得た運用益が非課税になる制度です。通常、�
 - 口座は1人1口座、金融機関は年単位で変更できる
 - 生活費の備えを先に確保し、余裕資金で運用する
 - iDeCo・小規模企業共済とは目的と引き出し条件で使い分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

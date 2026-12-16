@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-minutes-data-prep
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52188.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 会議の音声や資料をそのままAI議事録に渡すと、要点がぼやけたり、話していない内容が補われたりします。AI議事録の出来は、要約の指示よりも入力データで大きく変わります。ここでは、会議の前後にそろえておきたいデータと、渡す前に見直す順番を整理します。
@@ -74,6 +77,8 @@ AIに渡す前に、会議の目的と、残したいものを一行で決めま
 - 長い会議は区切り、不明点は不明と書くよう指示する
 
 あわせて読みたい: [AI翻訳に渡すデータの整理 — 原文・用語・記号を整える手順](/sns-affiliate-loop/2026/12/15/ai-translation-data-prep/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

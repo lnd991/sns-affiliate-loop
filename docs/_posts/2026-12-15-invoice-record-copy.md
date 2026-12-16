@@ -6,6 +6,9 @@ category: business
 translation_key: invoice-record-copy
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52150.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書は送って終わりではありません。金額の根拠を確かめるとき、入金を照合するとき、再発行を頼まれたとき、頼りになるのは手元の控えです。控えが散らばっていると、同じ請求書を二度作ったり、入金済みのものをもう一度督促したりといった取り違えが起きます。ここでは、控えを「そろえる・名前を付ける・突き合わせる・守る」の順で整理します。
@@ -76,6 +79,8 @@ image: /assets/img/post-52150.svg
 - 保存期間は区分で異なる（帳簿7年、請求書など5年が目安）
 - 請求書番号を軸に命名し、入金の照合で控えを閉じる
 - 2か所に保存し、失ったときは記録から再構成する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

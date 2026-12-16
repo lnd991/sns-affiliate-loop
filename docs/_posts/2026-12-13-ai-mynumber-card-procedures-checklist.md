@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50030.svg
 translation_key: ai-mynumber-card-procedures-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -77,6 +80,8 @@ AIの答えは、公式ページと照らし合わせてから使います。AI�
 - カード本体と電子証明書の期限を分けて確認する
 - 引っ越し・紛失は早めに公式情報を見る
 - 家族の分の期限を記録して見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

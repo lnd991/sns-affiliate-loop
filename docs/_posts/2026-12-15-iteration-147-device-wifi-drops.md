@@ -6,6 +6,9 @@ category: device
 translation_key: iteration-147-device-wifi-drops
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51003.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wi-Fiが時々切れる、会議中だけ途切れる、特定の部屋で遅い。原因はひとつとは限らないため、買い替える前に「どの範囲で起きているか」を狭めます。
@@ -92,6 +95,8 @@ Wi-Fiが時々切れる、会議中だけ途切れる、特定の部屋で遅い
 - 無線だけか、有線でも切れるかで電波と回線を分ける
 - ファームウェア・設置場所・省電力設定を順に確認する
 - 設定を変えた日時と項目を残し、一つずつ戻して比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

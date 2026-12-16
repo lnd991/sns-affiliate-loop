@@ -6,6 +6,9 @@ category: network
 translation_key: vpn-security-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52094.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 VPNは「つなげば安全」という道具ではありません。暗号化されるのは、端末とVPNの接続先の間です。その先のサイトや社内システム、VPNの提供元が通信をどう扱うかまでは変わりません。IPAも、テレワークでは所属先の規程に従い、VPNを使う場合でも日常のセキュリティ対策を別に行うよう案内しています。ここでは、守れる範囲を押さえたうえで、点検する順番を整理します。
@@ -61,6 +64,8 @@ CISAは、VPNは24時間動き続けるため更新が後回しになりがち�
 - 仕事用は組織の指定に従い、MFAと認証情報の期限を点検する
 - DNS・IPv6・分割トンネリング・キルスイッチの挙動を確認する
 - VPNアプリ、OS、ルーターを更新し、更新後に接続を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

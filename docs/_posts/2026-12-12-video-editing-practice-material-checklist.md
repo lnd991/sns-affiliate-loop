@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-690.svg
 translation_key: video-editing-practice-material-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 練習素材は、数をそろえることより、あとで編集の練習に使えるかを先に見極めるほうが近道です。学習の順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)で決め、教材との組み合わせは[動画編集の学習リソースの選び方](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/)を参考にしてください。本編に差し込む映像を集めるときは[Bロールの確認](/sns-affiliate-loop/2026/12/12/video-editing-broll-checklist/)も役立ちます。
@@ -38,6 +41,8 @@ translation_key: video-editing-practice-material-checklist
 - 入手前に、配布元、利用条件、尺と内容、難易度、保存、使い回しの6点を確認する
 - 入手後は、再生できるかを確かめ、入手先と条件をメモに残す
 - 使い回すときは、変換や公開の前に元の条件をもう一度読む
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

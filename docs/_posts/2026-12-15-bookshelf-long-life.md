@@ -6,6 +6,9 @@ category: desk
 translation_key: bookshelf-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52218.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 本棚は、一度置いたら何年もそのまま使う家具です。ほこりを拭くだけでなく、湿気・重さ・ゆるみをときどき見ると、買い替えずに長く使えます。木の棚板、金属のフレーム、ガラス戸など、材質によって弱いところは違います。日々の手入れと季節ごとの点検を、順番に整理します。
@@ -66,6 +69,8 @@ image: /assets/img/post-52218.svg
 - 湿気と直射日光を避け、壁から少し離して置く
 - 重い本は下の段に置き、ネジは本を降ろしてから増し締めする
 - 梅雨・冬・模様替えのときに、棚板・背板・金具を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

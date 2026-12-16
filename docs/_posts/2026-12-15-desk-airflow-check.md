@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-airflow-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54017.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスク周りだけ空気がよどむと、顔まわりが重く感じたり、機器の熱がこもったりします。部屋全体の空気ではなく、自分の周りの流れに問題がある場合があります。吹き出し、家具、換気、排熱の順に確認します。
@@ -65,6 +68,8 @@ PCやモニター、電源タップの熱がデスク周りにこもると、空
 - 機器の排気口を塞がず、熱源を直射から離して置く
 
 あわせて、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、[窓際のデスクの夏の対策](/sns-affiliate-loop/2026/12/15/window-desk-summer/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

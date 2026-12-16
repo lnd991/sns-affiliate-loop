@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9082.svg
 translation_key: ai-red-teaming-plan-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -103,6 +106,8 @@ translation_key: ai-red-teaming-plan-checklist
 - 事実と推測を分ける
 - 反対意見と失敗のシナリオを出す
 - 反論に対応し、変更点と理由を記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

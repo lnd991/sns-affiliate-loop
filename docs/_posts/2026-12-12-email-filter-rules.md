@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-844.svg
 translation_key: email-filter-rules
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 問い合わせ、請求、納品、通知が同じ受信トレイに集まると、読むべきメールが埋もれます。先に分類を決め、ルールを絞って作り、テストする順番を整理します。
@@ -77,6 +80,8 @@ Outlookのルールは一覧の上から順に適用され、「その他のル�
 - 狭い条件から作り、1週間はテストする
 
 あわせて読みたい: [メールの検索とフォルダ分けの工夫 — ラベルと検索条件を使い分ける](/sns-affiliate-loop/2026/12/15/email-folder-organization/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

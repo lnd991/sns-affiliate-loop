@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-922.svg
 translation_key: home-office-ideco-receiving-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -87,6 +90,8 @@ iDeCoは、掛け金を積み立てて老後に受け取る制度です。受け
 - 年金・一時金・併用から選べ、75歳までに請求する
 - 障害給付金・死亡一時金・脱退一時金は要件が異なる
 - 受取時の税は税理士などにも確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50119-usb-c-to-rs232-tester-checklist.svg
 translation_key: usb-c-to-rs232-tester-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターのコンソール、測定器のログ取り、PLCの保守など、RS-232機器の配線を切り分けるときに役立つのが、ケーブルテスターとLED付きブレークアウトボードです。どちらもRS-232側の道具で、USB-C側の認識やドライバまでは見られません。ピン配置は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)、ループバックは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-loopback-checklist/)、ボードの選び方は[USB-C→RS-232ブレークアウトボードの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-breakout-checklist/)も参考にしてください。
@@ -74,6 +77,8 @@ D-subのオスはピンが突き出した側、メスは穴の側です。間に
 - LEDは点灯＝アサートが基本。データ線は点滅で見るが、高速では追えず、浮いた線でも光ることがある
 - 導通は電源を切って全ピンと隣接ピンを測り、変換コネクタで向きが変わらないかも確認する
 - ループバックで全体、テスターで個別、の順に使い分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

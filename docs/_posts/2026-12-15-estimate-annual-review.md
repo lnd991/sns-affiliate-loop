@@ -6,6 +6,9 @@ category: business
 translation_key: estimate-annual-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52155.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書は、案件ごとに作り直す書類なので、ひな形や単価をそのまま何年も使い続けてしまいがちです。しかし、作業の内容、材料やソフトの費用、消費税の扱い、取引先の担当者は、一年の間に少しずつ変わります。年に一度、日付を決めてまとめて点検しておくと、毎回の見積もりで迷う時間が減り、金額や条件のずれにも早く気づけます。ここでは、個人事業や副業で見積書を出す人が、無理なく続けられる見直しの順序を整理します。
@@ -56,6 +59,8 @@ image: /assets/img/post-52155.svg
 - 版を分けて保存し、受注・失注を翌年に引き継ぐ
 
 あわせて読みたい: [請求書を年1回見直す](/sns-affiliate-loop/2026/12/15/invoice-annual-review/)、[見積書の書類チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、[見積書の作り方チェックリスト](/sns-affiliate-loop/2026/12/13/freelance-estimate-sheet-checklist/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

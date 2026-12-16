@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1426.svg
 translation_key: ai-spreadsheet-formula-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -93,6 +96,8 @@ AIは、やりたい集計を伝えると関数や数式の候補を出してく
 - 数式の意味を確認し、小さな範囲で試す
 - 手計算や別の方法で検算する
 - 個人情報は置き換える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

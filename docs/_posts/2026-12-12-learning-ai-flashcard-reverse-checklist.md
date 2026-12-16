@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50150-learning-ai-flashcard-reverse-checklist.svg
 translation_key: learning-ai-flashcard-reverse-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIは「逆カードも作って」と頼むと、既存カードの表と裏を入れ替えただけのカードをすぐに量産します。ただし、入れ替えた結果として答えが複数になったり、長すぎて思い出せない問いになったりしても、そのまま出力されます。作り始める前に、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で基本の流れを押さえ、[1枚1問のカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-question-checklist/)で問いの形を確認しておくと、後から直す枚数が減ります。
@@ -75,6 +78,8 @@ AIに作らせた答えを鵜呑みにしない姿勢は、[AI学習アシスタ
 - 表裏が対称でないなら、無理に逆にせず別の角度の問いに書き換える
 - 表裏・穴埋め・定義カードとの重複を作らない
 - 逆向きだけ間違えるカードは、ヒント追加・片方向化・削除で処理する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

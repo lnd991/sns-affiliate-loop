@@ -6,6 +6,9 @@ category: network
 translation_key: router-rollback
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52103.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターの設定変更は、うまくいけば数分で終わりますが、つながらなくなると作業が止まります。在宅ワークではWeb会議もファイルのやり取りもルーター1台に乗るため、戻せる状態を先に作ることが変更より大事です。変更前の記録、バックアップ、変更の進め方、戻し方の順に整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52103.svg
 - 変更は一度に一つ、影響の小さい項目から進める
 - つながらないときは有線で入り直し、復元か初期化と再設定に備える
 - 戻したあとも接続と設定を確認し、記録を更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

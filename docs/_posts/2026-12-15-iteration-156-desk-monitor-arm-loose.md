@@ -6,6 +6,9 @@ category: desk
 translation_key: iteration-156-desk-monitor-arm-loose
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51012.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニターアームは、画面を動かすたびに位置が少しずつ変わります。「気づくと画面が下を向いている」「触れると関節が揺れる」といった症状は、多くの場合、荷重と調整のバランス、または固定部の緩みのどれかに由来します。ここでは、傾きとグラつきを分けて原因を絞り込み、調整と固定を順に見直す手順を整理します。
@@ -63,6 +66,8 @@ image: /assets/img/post-51012.svg
 - リフトは保持できない方向に合わせて少しずつ調整し、チルトのネジは外さない
 - クランプの対応厚みとVESAプレートのネジを確認する
 - ケーブルの張りを緩め、画面の高さ・角度・距離を合わせる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

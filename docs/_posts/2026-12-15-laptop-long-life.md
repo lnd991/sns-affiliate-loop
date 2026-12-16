@@ -6,6 +6,9 @@ category: device
 translation_key: laptop-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56013.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ノートPCの寿命は、置き場所や充電のしかた、設定、手入れの積み重ねで変わります。熱を逃がすことから始め、充電、設定、手入れの順に見直すと、どこに無理がかかっているか分かりやすくなります。
@@ -60,6 +63,8 @@ Windowsでは、`powercfg /batteryreport` を実行するとバッテリー使�
 - 膨らみや異常な熱があれば使用を中止し、メーカーに相談する
 
 あわせて読みたい: [モバイルバッテリーを長持ちさせる使い方 — 熱・充電・保管・衝撃を見直す](/sns-affiliate-loop/2026/12/15/mobile-battery-long-life/)、[プロジェクターを長持ちさせる使い方 — 熱・ほこり・設置環境を整える](/sns-affiliate-loop/2026/12/15/projector-long-life/)、[電源タップを長持ちさせる使い方 — 発熱・ホコリ・コードの負担を減らす点検の習慣](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

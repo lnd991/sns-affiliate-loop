@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1289.svg
 translation_key: router-ipv6-dhcpv6-stateless-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6でアドレスは自動設定のまま、DNSや検索ドメインだけを配りたいときに候補になるのがステートレスDHCPv6です。アドレスはSLAAC、その他の設定はDHCPv6という分担になりますが、RAのM/Oフラグとサーバー側の設定がかみ合わないと、端末によって受け取ったり受け取らなかったりします。DHCPv6全体の項目は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、RAでDNSを配る方法は[IPv6のRAでDNSを配る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ra-dns-checklist/)、アドレスの自動設定は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)もあわせて確認してください。
@@ -66,6 +69,8 @@ DNSサーバーの情報だけなら、RAのRDNSSのほうが対応端末が多�
 - M/OフラグはRA側、DNSの値はDHCPv6サーバー側。M=0・O=1・A=1の組み合わせを確認する
 - AndroidなどDHCPv6を使わない端末もあるため、RDNSSとの併用と配る値の重複に注意する
 - 変更前の値と戻し手順を控え、Information-request/Replyと端末表示の両方で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

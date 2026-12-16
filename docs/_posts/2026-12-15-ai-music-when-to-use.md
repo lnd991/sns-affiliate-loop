@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-music-when-to-use
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52252.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 音が欲しい場面は「動画のBGM」「配信の冒頭ジングル」「歌詞付きの曲の下書き」などさまざまで、必要な手段もそれぞれ違います。AI音楽生成は、文章の指示からそれらしい曲を短時間で出せるのが強みですが、長さ・歌詞・編集のしやすさ・権利の扱いによっては、既存のフリー音源や録音のほうが向くこともあります。ここでは、用途を書き出してから手段を選ぶ順番を整理します。
@@ -79,6 +82,8 @@ AIで作るとしても、次の3つを先に決めると選び直しが減り�
 - 公開前に権利と利用条件を確認し、作った条件を記録する
 
 あわせて読みたい: [AI要約の使い分け — 把握・判断・共有で任せ方を変える](/sns-affiliate-loop/2026/12/15/ai-summary-when-to-use/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 translation_key: pension-consultation-prep
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53029.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 年金事務所へ行く前に、窓口の場所・受付時間・持ち物を確認しておくと、待ち時間や手戻りを減らせます。相談できる内容や必要な書類は手続きによって異なるため、日本年金機構の公式案内を見ながら準備します。本記事は準備の手順だけを扱い、年金の金額や支給条件そのものは扱いません。
@@ -59,6 +62,8 @@ image: /assets/img/post-53029.svg
 - 聞きたいことと経緯をメモにして持参する
 
 開業後の手続きの流れは[開業届チェックリスト](/sns-affiliate-loop/2026/12/12/opening-notification-checklist/)、申告前の準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

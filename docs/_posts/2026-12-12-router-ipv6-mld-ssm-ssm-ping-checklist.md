@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50135-router-ipv6-mld-ssm-ssm-ping-checklist.svg
 translation_key: router-ipv6-mld-ssm-ssm-ping-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSM（Source-Specific Multicast）の動作確認で `ping` を使うと、「応答がある＝届いている」「応答がない＝壊れている」と早合点しやすくなります。しかしpingは受信アプリの (S,G) 参加を作らず、マルチキャスト宛てのICMPv6にはエラーも返りにくいため、疎通確認としては補助的な位置づけです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、転送経路は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、MLDの基礎は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)と合わせて読むとつながります。
@@ -98,6 +101,8 @@ IPv6のSSM範囲は `ff3x::/32`（xはスコープ）です。`ff32::/32` はリ
 - 送信元・インターフェース・zone IDをSと一致させ、`ff3x::/32` のスコープを意識する
 - 応答がないときは、参加、スヌーピング、mroute、RPF、フィルター、戻り経路を分けて確認する
 - 変更前の値を記録し、一時変更は必ず戻してから再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

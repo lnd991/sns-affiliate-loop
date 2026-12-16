@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1172.svg
 translation_key: router-ipv6-wireguard-peer-config-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 WireGuardのピア設定は数行で書けますが、公開鍵を取り違えたり、AllowedIPsを広げすぎたりすると、つながらないだけでなく、意図しない通信までトンネルに入ることがあります。まず設定全体の考え方を[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で、端末が増える場合は[複数ピアを管理する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-multiple-peers-checklist/)で、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)で押さえてください。
@@ -36,6 +39,8 @@ WireGuardのピア設定は数行で書けますが、公開鍵を取り違え�
 - ピア設定の前に、公開鍵・Endpoint・AllowedIPs・Keepaliveを端末名と役割の対応表で確認する
 - 秘密鍵は配らず、変更前の設定を保存してから一度にひとつのピアだけを編集する
 - 適用後は`wg show`でハンドシェイクとカウンタを見て、戻す手順と現地操作の手段も用意しておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

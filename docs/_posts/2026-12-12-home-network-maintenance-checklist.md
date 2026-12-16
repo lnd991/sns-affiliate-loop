@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-897.svg
 translation_key: home-network-maintenance-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワーク中に回線が不安定になると、会議や作業がその場で止まってしまいます。自宅のネットワークは、不具合が起きてから直すよりも、定期的に見ておくほうが結果的に手間が少なく済みます。ただし、確認のつもりで設定画面を開いたまま、元の値を控えずに触ってしまうと、戻せなくて困ることがあります。作業を始める前に、[自宅ネットワーク機器の棚卸し前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-device-inventory-checklist/)で機器を洗い出し、[ルーターのファームウェア更新前チェックリスト](/sns-affiliate-loop/2026/12/12/router-firmware-update-checklist/)と[ルーター設定のバックアップ前チェックリスト](/sns-affiliate-loop/2026/12/12/router-backup-config-checklist/)で、何を控えてから触るかを決めておきましょう。
@@ -36,6 +39,8 @@ translation_key: home-network-maintenance-checklist
 - 作業前に、ファームウェアの版、設定のバックアップ、速度の記録条件、機器一覧、ケーブルの状態、作業の間隔を確認する
 - 作業後は、更新後の版、測定値、機器の増減、交換の有無を同じ記録に残す
 - 間隔は随時・月次・半年次に分け、カレンダーに予定として入れておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

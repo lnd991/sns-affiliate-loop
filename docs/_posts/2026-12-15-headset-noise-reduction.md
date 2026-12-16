@@ -6,6 +6,9 @@ category: device
 translation_key: headset-noise-reduction
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56005.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 会議で「キーボードの音がうるさい」「エアコンの音が入る」と言われても、原因はヘッドセットとは限りません。マイクの位置、アプリの設定、部屋の音が重なるため、買い替える前に切り分けます。相手に届く音と自分が聞く音に分けて、減らす手順を整理します。
@@ -77,6 +80,8 @@ Windowsでは「設定」→「システム」→「サウンド」で入力デ�
 - まず録音し、黙っている間・話している間・キーボード操作で症状を比べる
 - マイクの位置、イヤーパッドの密着、既定デバイス、入力レベル、拡張機能の順に確認する
 - 残る分は部屋の音を減らし、最後に機器の交換を検討する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

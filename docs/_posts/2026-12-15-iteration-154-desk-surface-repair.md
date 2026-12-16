@@ -6,6 +6,9 @@ category: desk
 translation_key: iteration-154-desk-surface-repair
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51010.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 在宅ワークのデスクは、毎日使うぶん傷が増えます。天板の傷は、見た目だけでなく、ささくれが手に引っかかる、はがれが広がるといった実害につながることもあります。一方で、すべてを完璧に元どおりにしようとすると、かえって表面を傷めることがあります。ここでは、傷の種類を見分け、自分でできる範囲とメーカーに相談したほうがよい範囲を分ける手順を整理します。
@@ -77,6 +80,8 @@ image: /assets/img/post-51010.svg
 - 浅い木部の傷は薄く重ねて調整し、化粧板は研磨しすぎない
 - はげ・欠けは悪化を止め、保証書と型番を揃えて相談する
 - ぐらつきや広がるはがれは、使用を控えてメーカーへ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

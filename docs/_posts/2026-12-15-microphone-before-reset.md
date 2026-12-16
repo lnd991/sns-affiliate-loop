@@ -6,6 +6,9 @@ category: device
 translation_key: microphone-before-reset
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52018.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 マイクの調子が悪いとき、「設定を初期化」は手早い解決策に見えます。しかし初期化は元に戻す操作ではなく、既定値に置き換える操作です。入力機器、音量、アプリごとの許可、音の強調まで変わり、直らないまま設定だけを失うこともあります。初期化の前に済ませたい確認を、MicrosoftとGoogleの公式サポートから整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52018.svg
 - 戻したい設定を記録してから初期化し、設定の入れ直しとテスト録音までを1組として行う
 
 あわせて読みたい: [モニターの設定を初期化する前に確認すること](/sns-affiliate-loop/2026/12/15/monitor-before-reset/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

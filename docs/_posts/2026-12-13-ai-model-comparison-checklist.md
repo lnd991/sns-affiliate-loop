@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9071.svg
 translation_key: ai-model-comparison-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -104,6 +107,8 @@ translation_key: ai-model-comparison-checklist
 - 数字・固有名詞・制度は事実確認する
 - 個人情報を入れず、料金と速さも記録する
 - 用途ごとの使い分けを決めて見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -10,6 +10,9 @@ translation_key: ai-remote-work-room-cleaning-routine-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%83%E9%99%A4%E6%A9%9F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -124,6 +127,8 @@ translation_key: ai-remote-work-room-cleaning-routine-checklist
 - 5分・10分で区切る
 - 家族の分担を決める
 - AIには氏名・病名・間取りの写真を入れない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

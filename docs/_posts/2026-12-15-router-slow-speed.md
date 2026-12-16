@@ -6,6 +6,9 @@ category: network
 translation_key: router-slow-speed
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52086.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターの箱に「1200」や「3000」と書いてあるのに、速度テストではその数字に届かない。これは故障とは限りません。表示されている数字と、実際のインターネット速度が別物であることが多いためです。ここでは、ルーターの速度が出ないときに確認する順番を整理します。
@@ -68,6 +71,8 @@ TP-Linkは、2.4GHzなら1・6・11チャンネルでチャンネル幅を20MHz�
 - 実測値は最大速度の2〜3割程度のことがある。条件を記録して相談する
 
 あわせて読みたい: [自宅の光回線を申し込む前に確認する4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

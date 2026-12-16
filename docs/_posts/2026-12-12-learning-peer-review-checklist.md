@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-726.svg
 translation_key: learning-peer-review-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 相互レビューは、同じ教材や課題に取り組む相手と作品や記録を見せ合い、指摘を返し合う学習方法です。一人で読み返すだけでは気づきにくい、説明の分かりにくさや前提の抜けを見つけやすい一方で、目的や範囲を決めずに始めると、感想の交換で終わったり、指摘が多すぎて手が止まったりします。始める前に、何のために見てもらうのか、どこまで見てもらうのかを決めておくと、もらった言葉を次の行動に変えやすくなります。学びを続ける土台は[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)、一緒に学ぶ相手の探し方は[学習コミュニティの選び方](/sns-affiliate-loop/2026/12/12/learning-community-selection-checklist/)、もらった指摘の整理は[動画編集の修正依頼への対応前チェック](/sns-affiliate-loop/2026/12/12/video-editing-feedback-handling-checklist/)も参考にしてください。
@@ -47,6 +50,8 @@ translation_key: learning-peer-review-checklist
 1. 目的・見てもらう範囲・依頼の仕方・返す側の書き方・反映の仕方・続け方を、始める前に決める。
 2. 見る観点は2〜3個に絞り、指摘は位置・理由・提案をセットで書く。
 3. 指摘は採るか採らないかを理由つきで残し、短い時間と決めた頻度で続ける。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

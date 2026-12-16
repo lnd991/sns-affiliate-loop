@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-qualification-exam-day
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52038.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%85%95%E6%99%82%E8%A8%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 試験当日の失敗は、勉強不足よりも持ち物や時刻の確認漏れで起こりがちです。必要な書類、筆記用具、会場までの時間は、試験ごとに公式の受験案内で決まっています。前日に案内と照らして揃え、当日の流れを一度なぞっておくと、落ち着いて受験できます。
@@ -55,6 +58,8 @@ image: /assets/img/post-52038.svg
 - 不明点は公式の案内と問い合わせ先で確認する
 
 あわせて読みたい: [資格試験の再受験準備の確認 — 成績と要項から見直す](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

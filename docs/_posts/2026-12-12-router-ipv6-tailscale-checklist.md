@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1113.svg
 translation_key: router-ipv6-tailscale-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Tailscaleは、複数の端末をひとつの仮想的なネットワークにつなぐVPNで、土台にWireGuardを使っています。IPv6が有効な回線では各端末にグローバルアドレスが付くため、接続先の指定やファイアウォールの許可の考え方がIPv4と少し変わります。WireGuard自体の確認は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、入口の絞り方は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、IPv6側の基本設定は[ルーターのIPv6設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で整理しています。
@@ -38,6 +41,8 @@ MagicDNSを使っている場合は、名前で引けるかと、引けないと
 - 用途とつなぐ範囲を先に決め、キーの有効期限と不要になった端末の扱いまで決めておく
 - サブネットルーターは経路の承認と転送設定を確認し、MagicDNSは名前とアドレスを分けて切り分ける
 - 変更前の設定と戻し方を残し、速度は同じ条件で前後を測って比較する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

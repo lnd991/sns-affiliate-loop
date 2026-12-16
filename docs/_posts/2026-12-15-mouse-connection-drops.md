@@ -6,6 +6,9 @@ category: device
 translation_key: mouse-connection-drops
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56036.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 マウスが突然止まる。切れたまま戻らない。スリープ復帰後だけ切れる。同じ「接続が切れる」でも原因は違います。買い替える前に、切れ方と接続方式から絞ります。
@@ -73,6 +76,8 @@ Microsoftは原因として省電力設定、古いドライバー、一時的�
 - 切れ方を記録してから確認する
 - 接続方式ごとに見る場所を分ける
 - 別のマウス・別のPC・ハブの有無で切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

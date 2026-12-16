@@ -6,6 +6,9 @@ category: learn
 translation_key: reading-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52110.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 読書は、始めることより続けることのほうが難しい習慣です。忙しい週にまとめて読めないと、そのまま本から離れてしまいます。続けるために必要なのは気力ではなく、忙しい日でも実行できる小さな設計です。ここでは、読む量・時間・記録を小さく保つコツを整理します。
@@ -72,6 +75,8 @@ image: /assets/img/post-52110.svg
 間をあけた復習や、思い出して使う練習も知識の定着に役立ちます。自分に合うペースで続けてください。
 
 あわせて読みたい: [電子書籍を続けるコツ — 読む位置と表示設定を整える](/sns-affiliate-loop/2026/12/15/ebook-keep-going/)、[動画講座を続けるコツ — 見るだけで終わらせない視聴の組み立て](/sns-affiliate-loop/2026/12/15/video-course-keep-going/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

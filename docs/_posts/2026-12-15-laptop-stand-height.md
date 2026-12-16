@@ -6,6 +6,9 @@ category: desk
 translation_key: laptop-stand-height
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53016.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ノートPCスタンドは画面を見上げる負担を減らす道具ですが、高さが合わなければキーボードが遠くなったり、逆に首が疲れたりします。画面の高さだけでなく、外付けキーボードやマウスをどう置くかまで含めて1セットで調整します。
@@ -61,6 +64,8 @@ image: /assets/img/post-53016.svg
 - 調整後は座り直して数日使い、首や肩の変化を見る
 
 姿勢全体の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、作業環境は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

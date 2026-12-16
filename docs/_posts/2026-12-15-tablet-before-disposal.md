@@ -6,6 +6,9 @@ category: device
 translation_key: tablet-before-disposal
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56022.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 タブレットには、写真や動画、仕事のPDF、メモ、ブラウザのログインがまとめて入っています。家族に譲る、下取りに出す、自治体で回収してもらう、どれを選んでも、先に中身を整理すれば「残すデータを失った」「見られたくない情報が残った」という失敗を避けられます。
@@ -71,6 +74,8 @@ NISTのガイドラインは、媒体サニタイズを、想定される努力�
 - 故障した端末や会社の機器は、無理に消さず回収や管理者の手順に従う
 
 あわせて読みたい: [スマートフォンを手放す前のデータ整理 — 認証の移行・退避・消去の順に進める](/sns-affiliate-loop/2026/12/15/smartphone-before-disposal/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

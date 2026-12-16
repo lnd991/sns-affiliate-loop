@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1277.svg
 translation_key: learning-ai-reading-comprehension-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 読解の途中でAIに頼ると、分からない文の言い換えや要約がすぐ手に入ります。ただし、読んだ気になるだけで終わりやすいのもこの使い方です。読む目的と精読の仕方は[読解の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-reading-comprehension-checklist/)、要約の書き方は[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で整理しています。ここでは、本文を読ませるときに確かめたい6点をまとめます。
@@ -54,6 +57,8 @@ AIの答えは、自信ありげな口調でも誤りを含みます。特に、
 - 要約は数字・否定・条件を原文と照合する
 - 語は本文での使われ方まで聞き、最後はAIを閉じて自分の言葉で説明し直す
 - 確かめられない断定は未確認として残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

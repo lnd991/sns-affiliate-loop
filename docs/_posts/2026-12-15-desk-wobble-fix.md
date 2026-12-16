@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-wobble-fix
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52016.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 デスクがぐらつくと、キーボードの打鍵やマウスの動きがそのまま画面に伝わるように感じます。直す前に、ぐらつきの出ている脚と接点を特定すると、手当の範囲が見えてきます。
@@ -61,6 +64,8 @@ image: /assets/img/post-52016.svg
 - 締め直しても直らない場合は、交換部品やメーカー相談を検討する
 
 机と椅子の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢との関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

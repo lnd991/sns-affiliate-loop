@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-email-reply-draft-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52034.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 メール返信の下書きはAIに任せられますが、送信の責任は自分に残ります。約束していない納期や金額が文章に紛れ込んだり、相手の名前を取り違えたりすることがあります。先に要件を箇条書きで固定し、下書きは整形として使い、最後は自分の言葉で締めます。
@@ -57,6 +60,8 @@ image: /assets/img/post-52034.svg
 文面の作り方は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、送信前の推敲は[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
 あわせて読みたい: [AIで日程調整の下書きを作るときの確認 — 条件と送信前チェック](/sns-affiliate-loop/2026/12/15/ai-schedule-coordination/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

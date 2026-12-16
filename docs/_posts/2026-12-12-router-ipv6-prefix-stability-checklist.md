@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1327.svg
 translation_key: router-ipv6-prefix-stability-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 自宅のIPv6アドレスが再起動のたびに変わったり、逆にいつまでも同じだったりすると、「どちらが正常なのか」が分かりにくくなります。ここでは、払い出しの仕組み、変わる原因、固定したい場合の考え方、確認と戻し方を順にまとめます。PDの設定手順は[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、RAの寿命は[IPv6のRAライフタイムを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ra-lifetime-checklist/)、IPv6設定全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で整理しています。
@@ -56,6 +59,8 @@ PDのリースにも、RAと同様に preferred lifetime と valid lifetime が�
 - 再起動、要求長、DUID、下流ルーター、事業者側の事情が変化の主な原因。
 - 固定したいなら、事業者の提供有無を確認し、DUID・要求長を変えず、DNSやULAで名前と内部アドレスを安定させる。
 - 変更前の値を控え、前後で比較し、端末を再接続してから戻す。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: market
 translation_key: wfh-market-report-2026
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2108.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークを続ける・始める判断には、「市場がどう動いているか」を数字で押さえておくと迷いが減ります。ここでは、総務省・厚生労働省の政府統計（2026年10〜11月に公表された分）をもとに、働き方と所得環境の変化を整理します。
@@ -80,6 +83,8 @@ image: /assets/img/post-2108.svg
 - [有給休暇取得率66.9%のデータ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) — 就労条件総合調査
 - [食料の物価データで読む生活コスト](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/) — 消費者物価指数
 - [介護と仕事の両立を示すデータ](/sns-affiliate-loop/2026/12/17/nursing-care-work-balance-data/) — 国民生活基礎調査（介護）
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

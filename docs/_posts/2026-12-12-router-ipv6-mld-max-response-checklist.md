@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9011.svg
 translation_key: router-ipv6-mld-max-response-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 MLD（Multicast Listener Discovery）の問い合わせ（Query）には、「応答までの最大待ち時間」を表すMax Response Codeというフィールドがあります。端末はこれを見てすぐには応答せず、ランダムな待ち時間の後にレポートを返します。この値を変えると、離脱の反映速度とレポートの集中具合が変わります。ここでは、意味と既定値、端末の待ち方、短く・長くしたときの影響、確認方法、戻し方を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、再送回数との関係は[IPv6のMLDロバストネス変数を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-robustness-checklist/)も参考にしてください。
@@ -60,6 +63,8 @@ RFC 3810も、レポートの平均レートは「応答する端末数÷最大�
 - 短くすると離脱は速いがレポートが集中し、長くすると分散するが離脱が遅れる
 - 値が大きくなるほど刻みが粗くなり、MALI＝RV×QI+QRIも連動する
 - 変更前の値を記録し、一つずつ戻して主要機能を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

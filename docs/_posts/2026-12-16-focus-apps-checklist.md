@@ -6,6 +6,9 @@ category: apps
 translation_key: focus-apps-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2107.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 集中時間を守るには、意志力よりも「気が散るものを先に止める」仕組みが有効です。集中タイマーやブロック機能のあるアプリも多いため、無料で使える範囲と有料プランの違いを確認してから選びましょう。ここでは、集中力を保つアプリを選ぶときの確認項目を整理します。
@@ -40,6 +43,8 @@ Freedom については誤解のないよう明記します。**Freedom はす�
 - 必要な連絡まで止まらないよう、対象を見直しながら運用する
 
 あわせて読みたい: [会議メモ・文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

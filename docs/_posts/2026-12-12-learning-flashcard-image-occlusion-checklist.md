@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1079.svg
 translation_key: learning-flashcard-image-occlusion-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 画像穴埋めカードは、図や写真の一部を隠し、隠れた部分の名称や位置を答えるカードです。解剖図の器官名、地図の地名、機器の差し込み口など、言葉だけでは対応が取りにくい内容に向きます。ただし、隠し方を誤ると、答えが推測できたり、逆に手がかりが足りず答えられなくなります。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像の扱いを押さえ、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の絞り方を確認し、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を決めておくと、後から作り直す手間が減ります。
@@ -44,6 +47,8 @@ translation_key: learning-flashcard-image-occlusion-checklist
 - 図と名称の対応など、画像が必要な場面にだけ使い、隠すのは要点1か所にする
 - 出典・権利・クレジットの要否を記録し、表示する画面で見やすさを確かめる
 - 使った後に難易度を見直し、答えが1つに決まる表記と元画像の保管を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

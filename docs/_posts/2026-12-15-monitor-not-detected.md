@@ -6,6 +6,9 @@ category: device
 translation_key: monitor-not-detected
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56025.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターをつないだのに Windows の画面設定に表示が出ない、2台目だけ認識されない――こうした状態は、故障とは限りません。ケーブルや端子、入力切替、PC側の設定のどこかで接続が成立していないだけのこともあります。上流から確認する順番を整理します。
@@ -69,6 +72,8 @@ PCは動いているのにモニターが出てこないときは、Windows側�
 - ドックやアダプターを外し、ケーブルと端子（Type-Cの映像対応を含む）を見る
 - 別のモニター・別のPCで、モニター側かPC側かを切り分ける
 - Windowsキー + P、ドライバーのリセット・更新・再起動を試し、直らなければ記録してサポートへ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 translation_key: touchpad-not-responding
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53008.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 タッチパッドがまったく動かないときは、ハードウェアの故障だけでなく、「無効」の設定が残っている場合があります。まず設定での有効・無効を確認し、切り替えキーの状態を見ます。
@@ -63,6 +66,8 @@ Microsoftの「Fix touchpad problems in Windows」では、タッチパッドが
 - 設定で直らないときはドライバーの更新と再インストールを試す
 
 PCの状態確認は[中古PCのWindows 11確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)、維持の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 translation_key: estimate-followup-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54032.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書を送った後の連絡は、早すぎると催促のように受け取られ、遅すぎると案件の検討から外れてしまいます。送った日と回答を待つ期間を記録しておくと、連絡のタイミングを感情ではなく記録で決められます。文面は短く、確認事項だけを伝える形にします。
@@ -52,6 +55,8 @@ image: /assets/img/post-54032.svg
 - 条件変更時は新しい見積書として出し直し、版を分ける
 
 見積もりの有効期間は[見積書の有効期間](/sns-affiliate-loop/2026/12/15/estimate-validity-period/)、発行前の確認は[見積書の発行前チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、支払いの催促は[入金督促の電話](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

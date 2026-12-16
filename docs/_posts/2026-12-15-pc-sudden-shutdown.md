@@ -6,6 +6,9 @@ category: device
 translation_key: pc-sudden-shutdown
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54008.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 作業中に電源が落ちると、保存前のデータを失うだけでなく、機器の異常が疑われます。原因は電源まわりから熱、ドライバーや更新まで幅広いため、順番に切り分けることが大切です。ただし本体が異常に熱い、焦げたようなにおいがする、バッテリーが膨らんでいるなどの症状がある場合は、確認を続ける前に使用を中止してください。
@@ -59,6 +62,8 @@ Windowsのイベントビューアーで、電源が落ちた時刻の前後に�
 - 落ちた時刻と症状から疑う場所を絞り、繰り返す場合はサポートに問い合わせる
 
 スリープからの復帰で止まる場合は[PCがスリープから復帰しないときの確認](/sns-affiliate-loop/2026/12/15/pc-sleep-wake-fail/)、作業環境全体の見直しは[周辺機器の整理とUSBハブの選び方](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

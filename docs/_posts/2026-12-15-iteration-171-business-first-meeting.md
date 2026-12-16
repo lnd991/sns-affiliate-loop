@@ -6,6 +6,9 @@ category: business
 translation_key: iteration-171-business-first-meeting
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51027.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 初回の打ち合わせは、名刺を交わして話を聞くだけで終わらせると、後から「聞いていた話と違う」が起きやすい場面です。フリーランスや副業で仕事を受けるときは、話を聞きながら、決まったこと・決まっていないこと・誰が決めるのかを分けて残しておくと、見積もりや契約の行き違いを減らせます。ここでは、初回で確認する項目を順番に整理します。
@@ -70,6 +73,8 @@ image: /assets/img/post-51027.svg
 - 窓口と連絡手段を決め、決まったことを当日中に送る
 
 全部を初回で決める必要はありません。決めることと持ち帰ることを分け、持ち帰った項目に期限を付けるだけでも、次の連絡が楽になります。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

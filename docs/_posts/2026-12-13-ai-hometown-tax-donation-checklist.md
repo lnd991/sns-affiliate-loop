@@ -10,6 +10,9 @@ translation_key: ai-hometown-tax-donation-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -124,6 +127,8 @@ translation_key: ai-hometown-tax-donation-checklist
 - 証明書は自治体ごとに保管する
 - AIには氏名・マイナンバー・証明書画像・所得を入れない
 - 限度と控除の最終判断は公式情報で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

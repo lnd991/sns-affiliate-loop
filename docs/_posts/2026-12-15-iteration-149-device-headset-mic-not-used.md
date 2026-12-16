@@ -6,6 +6,9 @@ category: device
 translation_key: iteration-149-device-headset-mic-not-used
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51005.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ヘッドセットを付けているのに声が届かないとき、原因は機器の故障とは限りません。別のマイクが選ばれている、権限が許可されていない、ミュートが残っている、のどれかであることが多くあります。負担の少ない順に確認します。
@@ -65,6 +68,8 @@ Chromeは「設定」→「プライバシーとセキュリティ」→「サ�
 マイク選びは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、聞き取りにくさの切り分けは[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、PC側の確認は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)も参考にしてください。
 
 あわせて読みたい: [スキャナが読み取らないとき — 電源・接続・アプリの順に確認する](/sns-affiliate-loop/2026/12/15/scanner-wont-scan/)、[マウスが途切れる・カーソルが飛ぶとき — 接続と設定から順に確認する](/sns-affiliate-loop/2026/12/15/mouse-disconnects/)、[ヘッドホンの片耳だけ聞こえるとき — 挿し込みと左右バランスから確認する](/sns-affiliate-loop/2026/12/15/headset-one-ear/), [タッチパッドのジェスチャーが効かないとき — 設定のオン・オフからドライバまで順に確認する](/sns-affiliate-loop/2026/12/15/touchpad-gesture-not-working/)、[音の出力先が勝手に切り替わるとき — 既定デバイスとアプリ側の選択から確認する](/sns-affiliate-loop/2026/12/15/audio-output-device-switch/)、[PCの起動が遅いとき — スタートアップアプリからクリーンブートまで順に確認する](/sns-affiliate-loop/2026/12/15/pc-boot-slow/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

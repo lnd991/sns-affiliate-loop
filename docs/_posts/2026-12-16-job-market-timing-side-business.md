@@ -6,6 +6,9 @@ category: market
 translation_key: job-market-timing-side-business
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2113.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 転職や副業のタイミングは「労働市場の求人」と「景気の方向」の2つを分けて読むと判断しやすくなります。ここでは、厚生労働省「一般職業紹介状況」と内閣府のGDP・景気動向指数（いずれも2026年10〜11月公表分）をもとに整理します。
@@ -58,6 +61,8 @@ image: /assets/img/post-2113.svg
 - 判断は「求人の推移」「収入の確からしさ」「制度面の確認」の3点で行う
 
 自営業主と雇用者の人口構造のデータは [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) に、申告期の実務データは [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) に、若手の定着データは [新卒3年以内離職率のデータで読むキャリア設計](/sns-affiliate-loop/2026/12/17/new-graduate-turnover-data/) にまとめています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-570.svg
 translation_key: business-email-template-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 テンプレートは、空欄を埋めて送るだけの便利な雛形ではありません。どこを毎回差し替え、どこを固定しておくかを先に決めておくと、宛名違いや件名の付け忘れ、添付の入れ忘れを減らせます。メールの文面は相手とのやり取りの記録にもなるので、送る前に一度読み返せる形にしておくことが大切です。書類を送る前の確認は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、見積書の雛形の作り方は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: business-email-template-checklist
 - 導入前に、件名、宛名、用件の冒頭、締め、署名、送信前チェックの6項目を確認する
 - 場面ごとに必要な雛形の数を決め、固定する部分と差し替える部分を分けておく
 - 送信後は送信済みフォルダで宛先と添付を確かめ、使わない雛形は整理する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

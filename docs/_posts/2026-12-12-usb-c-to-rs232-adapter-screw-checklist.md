@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50164-usb-c-to-rs232-adapter-screw-checklist.svg
 translation_key: usb-c-to-rs232-adapter-screw-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターのコンソール操作や測定器のログ取りなど、RS-232機器を机の上で使うとき、DB9コネクタの両脇にあるネジでアダプターを固定します。ネジは規格や長さが合わないとかみ合わない、緩む、相手側を傷めるといったトラブルにつながります。ここでは購入前と取り付け前の確認順をまとめます。ケーブル全体の選び方は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、筐体と設置は[USB-C→RS-232アダプターの筐体と設置の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-case-checklist/)、信号の向きは[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)も参考にしてください。
@@ -74,6 +77,8 @@ D-subには、ピンとソケットの性別とは別に、ネジの性別があ
 - オス・メスの組み合わせが逆なら、変換スタンドオフやジェンダーチェンジャーを使う
 - ネジの長さは相手の深さに合わせ、抵抗を感じたら締めるのをやめる
 - 対応OSはチップ型番から公式対応表で確認し、料金は送料・保証込みで比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

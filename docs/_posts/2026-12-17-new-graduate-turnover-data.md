@@ -6,6 +6,9 @@ category: market
 translation_key: new-graduate-turnover-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2124.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 「新卒で入った会社、3年でどれくらいの人が続けているのか」は、キャリア設計の現実的な基準になります。ここでは、厚生労働省「新規学卒就職者の離職状況」（令和5年3月卒業者、2026年10月23日公表）の数字を使って、定着の構造を確認します。
@@ -51,6 +54,8 @@ image: /assets/img/post-2124.svg
 - 大卒の3年以内離職率は31.2%（▲2.6pt）と低下傾向だが、3人に1人は3年で離職する
 - 規模差が大きく、5人未満の事業所では約6割が3年以内に離職する
 - 定着は「環境の整備＋自分での学習設計」で補える部分が大きい
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

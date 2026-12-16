@@ -6,6 +6,9 @@ category: device
 translation_key: microphone-connection-drops
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52010.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 会議中にマイクだけが使えなくなる。スリープから戻すと入力が消える。同じ「接続が切れる」でも、ケーブル、USBの省電力、Bluetooth、アプリの取り合いで原因は違います。買い替える前に、切れ方の記録から順に絞ります。
@@ -90,6 +93,8 @@ Bluetoothのマイクは、ほかのPCやスマートフォンと接続された
 - 接続方式ごとにポート・端子・Bluetoothを確認する
 - 省電力、ドライバー、アプリ、Bluetooth接続先の順に見る
 - 別マイク・別PC・ハブで、機器側かPC側かを分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

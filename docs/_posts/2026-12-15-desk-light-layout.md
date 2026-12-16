@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-light-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52045.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクライトは「置ける場所」で決めてしまいがちです。けれど同じライトでも、画面に光が映り込む位置、手元に影を落とす位置、目に光が入る高さでは、作業のしやすさが変わります。ここでは、画面の映り込み、手元の影、高さと角度、部屋の明かりとの差の順に、配置を見直す手順を整理します。
@@ -72,6 +75,8 @@ image: /assets/img/post-52045.svg
 作業環境全体の点検には、厚生労働省のテレワークガイドラインにある作業環境確認用のチェックリストも使えます。
 
 あわせて読みたい: [モニターアームの配置を見直す — 画面の高さ・距離・干渉を順に確認する](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

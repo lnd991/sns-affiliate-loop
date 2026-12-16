@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9035.svg
 translation_key: router-ipv6-mld-report-suppression-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6のマルチキャストでは、同じグループを受信する端末が複数いると、同じ内容のレポートが重なって流れます。MLDv1には、この重複を減らすために他人のレポートを聞いたら自分の送信を取りやめる「レポート抑制」があります。抑制はルーターにとっては無駄を減らす仕組みですが、スヌーピングや端末単位の追跡とは相性が悪いことがあります。ここでは、仕組み、抑制される条件、クエリアがいるときの動き、無効にしたい場面、確認方法、戻し方を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、スイッチ側は[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)も参考にしてください。
@@ -67,6 +70,8 @@ MLDv2の端末がMLDv1の端末と同じリンクにいる場合、v1のレポ�
 - クエリアのバージョンによって端末の動作モードが変わる
 - スヌーピングや端末単位の追跡と相性が悪く、必要なら設定で無効にする
 - 変更前の値を記録し、一つずつ戻して受信を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

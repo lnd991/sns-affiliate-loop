@@ -6,6 +6,9 @@ category: device
 translation_key: keyboard-key-repeat
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53001.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 1回だけ押したはずの文字が「あああ」のように続くとき、キーの故障と決めつけなくても切り分けられます。押している間だけ繰り返す場合と、離しても続く場合では見る場所が変わります。軽い確認から順に試します。
@@ -63,6 +66,8 @@ image: /assets/img/post-53001.svg
 - 設定と接続で直らないときはドライバーを確認し、メーカーに相談する
 
 周辺機器全体の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC側の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

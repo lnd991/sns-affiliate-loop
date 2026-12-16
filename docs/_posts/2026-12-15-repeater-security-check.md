@@ -6,6 +6,9 @@ category: network
 translation_key: repeater-security-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52229.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wi-Fi中継機は、親機の電波が届きにくい部屋を手軽に補える機器です。ただ、ルーター本体だけを点検し、中継機は設定したときのまま、という家庭は少なくありません。中継機もネットワークに入る「もう一台の入口」であり、独自の管理画面を持ちます。ここでは中継機ならではの確認点を、影響の大きい順に整理します。
@@ -60,6 +63,8 @@ Wi-Fi中継機は、親機の電波が届きにくい部屋を手軽に補える
 - 暗号化を親機とそろえ、WEPや暗号化なしを残さない
 - 動作モードの取り違えによる二重ルーター・二重DHCPを確認する
 - SSIDの見せ方とファームウェア、サポート期間を定期的に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

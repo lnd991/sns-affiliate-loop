@@ -6,6 +6,9 @@ category: desk
 translation_key: chair-seat-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52058.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 椅子は、一日の多くの時間を体重ごと預ける道具です。座面がへたる、きしむ、脚がぐらつくといった変化は、耐荷重と使い方のバランスが崩れているサインかもしれません。耐荷重は「壊れるまで耐えられる重さ」ではなく、メーカーが示す使用上の上限の目安です。ここでは、自分の椅子の表示を探し、体重や座り方と照らし合わせる手順を整理します。
@@ -80,6 +83,8 @@ image: /assets/img/post-52058.svg
 - 傷みや異音があれば使用をやめ、メーカーに相談する
 
 あわせて読みたい: [チェアマットの耐荷重の確認 — 表示の数字を椅子と体重に照らし合わせる](/sns-affiliate-loop/2026/12/15/chair-mat-load-limit/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

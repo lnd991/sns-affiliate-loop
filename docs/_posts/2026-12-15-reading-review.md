@@ -6,6 +6,9 @@ category: learn
 translation_key: reading-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52135.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 読書の振り返りというと、感想文を長く書くことを思い浮かべがちです。しかし、忙しい日々の中で長い記録を続けるのは難しく、書くこと自体が目的になってしまいます。大切なのは、読んだ内容を自分の知識や行動に変えることです。ここでは「思い出す・一行で残す・使う・見返す」の四つを、短く回す方法を整理します。
@@ -67,6 +70,8 @@ The Learning Scientists が紹介する間隔練習（spaced practice）のよ�
 - 週に一度、短く見返して次の一つを選ぶ
 
 あわせて読みたい: [オンライン講座の振り返り方 — 思い出す・使う・見返すを短く回す](/sns-affiliate-loop/2026/12/15/online-course-review/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

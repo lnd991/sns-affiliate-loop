@@ -6,6 +6,9 @@ category: network
 translation_key: router-replacement
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52099.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターが遅い、つながらない、と感じたとき、最初に思いつくのが買い替えです。ただし原因が回線や端末、置き場所にあることも多いため、先に切り分けをしておくと、買った後の「直らなかった」を減らせます。交換が必要だと決まったら、設定の控えと手順を用意しておきます。
@@ -66,6 +69,8 @@ image: /assets/img/post-52099.svg
 - 新機器が安定するまで旧機器を残し、交換後は端末ごとに確認する
 
 あわせて読みたい: [モバイルルーターの機器を買い替える前に — 契約・バッテリー・設定の引き継ぎを確認する](/sns-affiliate-loop/2026/12/15/mobile-router-replacement/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

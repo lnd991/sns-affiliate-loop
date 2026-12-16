@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-806.svg
 translation_key: learning-concept-map-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 コンセプトマップは、学習した内容を単語だけでなく、単語どうしの関係まで図にして残す方法です。中心になるテーマを紙や画面の真ん中に書き、関連する言葉を線でつないでいきます。手順を決めずに始めると、線が増えるほど読みにくくなり、図を作ること自体が目的になってしまいます。講義のメモを整理する場合は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、書き込み先を選ぶ場合は[ノートアプリの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/note-app-selection-checklist/)、学習を続けるコツは[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: learning-concept-map-checklist
 - 始める前に、中心テーマ、関係の書き方、ノードの数の上限、見直し、復習、続け方を決めておく
 - 最初の1枚は覚えている範囲で描き、教材と照らして足りない関係を別の色で書き足す
 - 閉じた地図から描き直せるかで復習し、1回1枚・10〜15分を目安に続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

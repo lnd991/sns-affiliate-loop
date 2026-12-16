@@ -6,6 +6,9 @@ category: ai
 translation_key: iteration-182-ai-price-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51038.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIツールの料金改定の通知が届いたとき、そのまま更新するのも、慌てて解約するのも早すぎます。何がいくら変わるかを確認し、実際の使い方と照らして、続ける・変える・やめるを決めます。ここでは判断までの順番を整理します。
@@ -81,6 +84,8 @@ AIツールの料金改定の通知が届いたとき、そのまま更新する
 - 解約や変更は購入した場所（公式サイト・App Store・Google Play）で行う
 - 利用実績と重複を並べ、継続・変更・乗り換え・解約の4択で決める
 - 請求日の直前ではなく、期限に余裕を持って手続きし、結果を記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

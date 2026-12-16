@@ -6,6 +6,9 @@ category: desk
 translation_key: under-desk-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52051.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%83%A2%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 デスク下は、PCの排気、床のほこり、電源タップ、椅子のキャスターが重なる場所です。見えにくいぶん、ほこりが固まってから気づきがちです。掃除機をかけるだけでなく、電気を扱う場所として順番を決めておくと安全に手入れできます。
@@ -70,6 +73,8 @@ image: /assets/img/post-52051.svg
 - 床は月に一度、配線とプラグは季節の変わり目に点検する
 
 あわせて読みたい: [ケーブルトレーの掃除と手入れ — ほこりと発熱をチェックする手順](/sns-affiliate-loop/2026/12/15/cable-tray-cleaning/), [モニター台の掃除と手入れ — 天板・下のすき間・配線を傷めずに整える](/sns-affiliate-loop/2026/12/15/monitor-stand-cleaning/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

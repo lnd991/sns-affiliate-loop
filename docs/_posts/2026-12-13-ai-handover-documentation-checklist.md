@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1438.svg
 translation_key: ai-handover-documentation-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%90%E3%82%A4%E3%83%B3%E3%83%80%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -98,6 +101,8 @@ translation_key: ai-handover-documentation-checklist
 - 現状・未完了・連絡先・判断基準を書く
 - AIに抜けを指摘させ、相手に実際にやってもらう
 - アクセス権と秘密情報を最後に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

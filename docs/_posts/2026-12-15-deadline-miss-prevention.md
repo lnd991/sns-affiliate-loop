@@ -6,6 +6,9 @@ category: business
 translation_key: deadline-miss-prevention
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54029.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 締切を忘れるのは、やる気の問題というより、締切が頭の中に散らばっていることが原因になりがちです。まずはすべての締切を一か所に集め、次に順番を付け直します。道具はカレンダーでも一覧表でもよく、大切なのは見直すタイミングを決めることです。
@@ -52,6 +55,8 @@ image: /assets/img/post-54029.svg
 - 定期的に一覧を見直し、進んでいないものには次の一手を書く
 
 メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)、請求まわりの日程は[請求書の発行チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

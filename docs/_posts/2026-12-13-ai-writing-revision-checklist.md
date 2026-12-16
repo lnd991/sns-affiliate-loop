@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9089.svg
 translation_key: ai-writing-revision-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -97,6 +100,8 @@ AIは文章の誤りや分かりにくい部分を指摘できます。ただし
 - 一度に一つの観点で頼む
 - 数字と固有名詞は元の資料で確認する
 - 提案を選び、自分の文体を残して最終確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

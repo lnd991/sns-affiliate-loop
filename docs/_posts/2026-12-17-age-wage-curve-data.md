@@ -6,6 +6,9 @@ category: market
 translation_key: age-wage-curve-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2118.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 転職や副業で収入を考えるとき、「今の年齢で市場の賃金はどの水準か」が判断の基準になります。ここでは、厚生労働省「賃金構造基本統計調査」（令和7年、2025年賃金）の数字を使って、年齢別の賃金カーブと差の構造を読み解きます。
@@ -53,6 +56,8 @@ image: /assets/img/post-2118.svg
 - 賃金は340.6千円（+3.1%）で、女性の伸びが男性を上回り格差は縮小方向
 - 男性の賃金カーブは55〜59歳がピーク（20代の1.8倍、60歳以降は下降）、女性は緩やかな上昇
 - 企業規模で約80千円の差があり、収入設計は自分の層の水準で行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

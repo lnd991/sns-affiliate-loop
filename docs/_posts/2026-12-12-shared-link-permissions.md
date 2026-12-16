@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-967.svg
 translation_key: shared-link-permissions
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 顧客に資料を渡すときは、リンクを送る前に、相手・範囲・期限・解除方法の4点を決めます。
@@ -58,6 +61,8 @@ Google ドライブの有効期限は仕事用・学校用アカウントで1年
 リンクを消しても、ダウンロード済みのコピーは消えません。渡した情報を記録し、必要なら顧客への連絡と認証情報の変更まで行います。
 
 全般的な共有前チェックは[機密ファイルの外部共有前に確認すること](/sns-affiliate-loop/2026/12/12/secure-file-sharing-for-remote-work/)、クラウドストレージの選び方は[クラウドストレージでファイルを共有する前の確認](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

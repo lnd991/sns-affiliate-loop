@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-781.svg
 translation_key: router-access-schedule-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 家庭で子どもの利用時間を区切ったり、特定の機器だけを夜間に制限したりするとき、いきなり設定画面を開くと「どの端末を、何時から何時まで止めるのか」が曖昧なまま進みがちです。目的と対象を先に決めておくと、設定後の確認や解除がずっと楽になります。管理画面の基本操作は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、自宅全体の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の回線分けは[自宅のゲストWi-Fiを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)も参考にしてください。
@@ -48,6 +51,8 @@ MACアドレスは端末ごとの識別子ですが、スマートフォンで�
 - 目的と対象機器を先に決め、止めたいことと許したいことを家族で共有する
 - 時間帯とMACアドレスの扱いを確認し、端末側のランダム化にも注意する
 - 解除の手順と管理者パスワードの保管場所を決めてから設定する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

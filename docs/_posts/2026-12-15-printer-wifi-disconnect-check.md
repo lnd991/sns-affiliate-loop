@@ -6,6 +6,9 @@ category: device
 translation_key: printer-wifi-disconnect-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55005.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/PXTYqV"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 昨日まで印刷できていたプリンターが急に見つからなくなると、Wi-Fiの故障ではないかと心配になります。実際には、プリンター側のWi-Fiが切れている、PCと違うネットワークにつながっている、一度再起動すれば戻る、といった理由が多くあります。順に確認します。
@@ -61,6 +64,8 @@ image: /assets/img/post-55005.svg
 - 見つからなければWindowsから削除して再追加する
 
 色ずれが気になる場合は[プリンターの色がずれて見えるときの確認](/sns-affiliate-loop/2026/12/15/printer-color-shift/)、印刷自体が遅い場合は[プリンターの印刷が遅いときの確認](/sns-affiliate-loop/2026/12/15/printer-printing-slow/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

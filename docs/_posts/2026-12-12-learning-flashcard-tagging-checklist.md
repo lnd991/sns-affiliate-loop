@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1027.svg
 translation_key: learning-flashcard-tagging-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 カードが増えてくると、同じ内容を別のデッキでも復習したい、苦手な項目だけを集めて見たい、といった場面が出てきます。タグは、カードを1か所に置いたまま、別の切り口でまとめ直せる仕組みです。ただし、付ける前に決めておかないと、似たタグが散らばって、結局絞り込みに使えなくなります。まずは[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で、検索や絞り込みができるアプリかを確認し、[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の間隔の考え方を押さえておくと、タグに何を任せるかが決めやすくなります。紙のカードを併用する場合は[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: learning-flashcard-tagging-checklist
 - タグは分類ではなく検索の目印とし、デッキは学習のまとまり、タグは横断して探す印と役割を分ける
 - 1枚あたり2〜3個を目安にし、付ける前に検索で代用できないかを考える
 - 使い始めたら絞り込みを実際に試し、月に一度タグを整理し、変更前にはバックアップを取る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

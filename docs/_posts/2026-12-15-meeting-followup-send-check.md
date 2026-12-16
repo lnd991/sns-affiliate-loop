@@ -6,6 +6,9 @@ category: business
 translation_key: meeting-followup-send-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54028.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 打ち合わせ直後のフォロー連絡は、決まったこととまだ決まっていないことを混ぜると、相手との認識がずれやすくなります。送る前に、メモを見返しながら内容を仕分けします。短い文面でも、項目が分かれているだけで確認しやすくなります。
@@ -52,6 +55,8 @@ image: /assets/img/post-54028.svg
 - 次回の予定と返信方法を一つに絞ってから送る
 
 署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

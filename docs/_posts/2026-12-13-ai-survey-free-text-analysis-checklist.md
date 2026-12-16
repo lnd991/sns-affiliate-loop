@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1450.svg
 translation_key: ai-survey-free-text-analysis-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -100,6 +103,8 @@ translation_key: ai-survey-free-text-analysis-checklist
 - AIの分類を人が一部確認する
 - 集計を検算し、代表例は匿名化してまとめる
 - 保存期間と削除を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

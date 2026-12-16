@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-609.svg
 translation_key: wifi-6e-compatibility-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wi-Fi 6Eや7という規格名を見て買い替えを考えても、手持ちの端末が対応していなければ速さは体感できません。まずは今つないでいる機器がどの規格・周波数帯に対応しているかを書き出し、そのうえで候補のルーターを比べます。機器の選び方全般は[自宅Wi-Fiルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、置き場所は[Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)、つながりにくいときの切り分けは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)も参考にしてください。
@@ -56,6 +59,8 @@ Wi-Fi 6Eや7という規格名を見て買い替えを考えても、手持ち�
 - 買い替え前に、対応端末・周波数帯・ルーターと子機の組み合わせ・設定の引き継ぎ・体感差の確認方法・料金の6点を書き出す
 - 6GHz帯は壁や距離に弱いため、使う場所と優先する機器を先に決める
 - 購入後は同じ条件で速度を測り直し、端末ごとの接続と数日の安定性を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

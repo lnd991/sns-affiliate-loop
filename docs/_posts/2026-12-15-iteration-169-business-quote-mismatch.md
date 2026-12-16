@@ -6,6 +6,9 @@ category: business
 translation_key: iteration-169-business-quote-mismatch
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51025.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積もりを出したあと「予算と合わない」「思ったより高い」と言われると、つい金額を下げたくなります。ただし、何がずれているのかを確かめずに値引きすると、作業範囲はそのままに単価だけが下がり、あとから追加請求や納品物の変更をめぐる行き違いにもつながります。ずれの正体を分けてから、条件をそろえた再提案を作る流れを整理します。
@@ -68,6 +71,8 @@ image: /assets/img/post-51025.svg
 - 値引きの前に、範囲・仕様・分割の3案を並べ、できることとできないことを添える
 - 変更は版と日付を入れて書面で残し、支払期日や差し引く費用も明記して合意する
 - 断られた理由を分けて記録し、次の見積もりか打ち手に反映する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1031.svg
 translation_key: learning-flashcard-sharing-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 自分で作ったフラッシュカードは、勉強会の仲間や家族に渡すと、お互いに作り直す手間が省けます。ただし、共有のしかたはアプリによって違い、範囲や更新の扱いを決めずに渡すと、相手のデッキが勝手に変わったり、元のデータを失ったりします。渡す前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で共有と書き出しの機能を、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)でデッキの分け方を確かめておくと、渡す単位がはっきりします。以下では、渡す前と渡した後に分けて確認項目をまとめます。
@@ -34,6 +37,8 @@ translation_key: learning-flashcard-sharing-checklist
 - 共有の前に、範囲・受け渡し方法・編集の可否を決めてメモする
 - 他人の資料からの転載がないかを見直し、引用には出典を残す
 - 渡す前と後にバックアップを取り、相手の環境で表示と復習を一度試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

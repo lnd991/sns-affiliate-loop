@@ -6,6 +6,9 @@ category: network
 translation_key: router-reboot-frequent
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56034.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 つながっていたのに急に切れて、ランプが最初から点き直すことが繰り返されると、仕事の途中で回線が落ちます。再起動が頻発するときは、設定より先に電源と設置環境を確認します。
@@ -63,6 +66,8 @@ image: /assets/img/post-56034.svg
 回線自体の見直しは[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
 あわせて読みたい: [ルーターのランプの意味を確認する — 電源・回線・Wi-Fi・LANの順に見る](/sns-affiliate-loop/2026/12/15/router-led-meanings/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

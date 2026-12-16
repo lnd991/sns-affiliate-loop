@@ -6,6 +6,9 @@ category: device
 translation_key: mobile-battery-replacement-timing
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56001.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 モバイルバッテリーの買い替えは、使用年数より本体の状態と充電の変化で判断します。経済産業省は、蓄電池が強い衝撃や高温で損傷すると発熱・発火につながる場合があるとして、充電中や使用中に異常な熱を感じたら、すぐ電源を切り充電を中止するよう呼びかけています。ここでは、すぐ替えるべきサインから順に確認します。
@@ -62,6 +65,8 @@ image: /assets/img/post-56001.svg
 - スマホ本体の電池は、設定画面の最大容量とパフォーマンス表示で確認する
 
 あわせて読みたい: [電源タップの買い替え時期の見極め — 劣化のサインを状態と使い方から確認する](/sns-affiliate-loop/2026/12/15/power-strip-replacement-timing/)、[タブレットスタンドの買い替え時期の見極め](/sns-affiliate-loop/2026/12/15/tablet-stand-replacement-timing/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-chat-safety-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52171.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIチャットの返答には、リンク、コード、実行コマンド、ファイル作成の手順まで含まれることがあります。内容が誤っていたり、思わぬ結果を招いたりする可能性もあるため、使う前の確認を整理します。
@@ -57,6 +60,8 @@ OWASPは、ウェブサイトやファイルなど外部入力から起きる「
 - コードやコマンドは読んでから実行する
 - 外部の文章に含まれる命令を疑う
 - 事故のときは、記録・変更・報告を行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

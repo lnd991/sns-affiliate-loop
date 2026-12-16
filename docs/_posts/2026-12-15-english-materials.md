@@ -6,6 +6,9 @@ category: learn
 translation_key: english-materials
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52128.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 英語の教材は、書籍、アプリ、動画講座、検定対策と種類が多く、どれを選んでもよさそうに見えます。しかし基準を持たずに増やしていくと、どれも途中で止まり、お金と時間だけが残りがちです。ここでは、教材を買う前に決めておきたいことと、無料のものから試して絞る手順を整理します。
@@ -78,6 +81,8 @@ image: /assets/img/post-52128.svg
 - 1か月後に日数・できたこと・詰まりの3点で見直し、必要なら方向を変える
 
 あわせて読みたい: [資格試験の教材の選び方 — 公式情報から逆算して絞る](/sns-affiliate-loop/2026/12/15/exam-materials/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

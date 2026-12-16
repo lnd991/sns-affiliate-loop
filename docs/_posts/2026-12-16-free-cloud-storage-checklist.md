@@ -6,6 +6,9 @@ category: apps
 translation_key: free-cloud-storage-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2104.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A4%96%E4%BB%98%E3%81%91HDD%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 クラウドストレージは、ファイルを預ける場所と、相手と共有する場所を兼ねられます。無料で始められるサービスも多いため、用途に合わせて使い分けると安心です。ここでは、無料クラウドストレージを使うときの確認項目を整理します。
@@ -38,6 +41,8 @@ image: /assets/img/post-2104.svg
 - 置く情報の種類に応じて、保存場所と共有範囲を使い分ける
 
 あわせて読みたい: [画面録画・共有ツールの選び方](/sns-affiliate-loop/2026/12/16/screen-recording-free-tools-checklist/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

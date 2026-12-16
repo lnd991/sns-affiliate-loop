@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-course-enrollment-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53034.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 受講したい講座を見つけても、申込みの前に内容と条件を確認しておかないと、途中で必要機材が足りない、期間が短いといった問題が出ます。価格の安さだけで決めず、公式ページの条件を順に照合してから申し込む手順をまとめます。
@@ -61,6 +64,8 @@ image: /assets/img/post-53034.svg
 - 必要機材と週の学習時間を確保してから申し込む
 
 学習の始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-883.svg
 translation_key: home-office-fixed-sum-pension-addon-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -81,6 +84,8 @@ iDeCoに加入予定の場合は、拠出額と付加年金の併用が可能か
 - iDeCoとは拠出限度額次第で併用できない場合がある
 - 申出月から開始し、遡って納付はできない
 - 200円×納付月数が上乗せ額の目安
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

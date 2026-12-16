@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-drawer-labeling
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55008.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 引き出しを開けるたびに中身を探していると、ラベルを付けたくなります。ただ、中身が乱れたままラベルだけ貼ると、「小物」「その他」のような曖昧な言葉が増えて、結局分からなくなりがちです。貼る前に中身を出して分類し、ラベルの言葉を決めてから貼る順番が大切です。
@@ -61,6 +64,8 @@ image: /assets/img/post-55008.svg
 - 仕切りの区画とラベルの範囲を一致させ、中身が増えたときの置き方を決める
 
 引き出しが動きにくいときは[引き出しが引っかかるときの確認](/sns-affiliate-loop/2026/12/15/desk-drawer-stuck/)、引き出し全体の整理は[在宅ワークの引き出し整理](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

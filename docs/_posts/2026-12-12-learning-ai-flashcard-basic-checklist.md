@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50129-learning-ai-flashcard-basic-checklist.svg
 translation_key: learning-ai-flashcard-basic-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIは教材を渡すだけで、表に問い、裏に答えを並べた基本カードを短時間で作ります。ただ、そのまま覚えると、1枚に複数の問いが入ったり、答えが長すぎたり、資料にない説明が混ざったりします。作り始める前に[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の原則を、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で元資料の絞り方を押さえておくと、後から直す枚数が減ります。AIの答えを疑う姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -55,6 +58,8 @@ AIには「この資料に書かれていることだけから作り、足りな
 - 曖昧な問いは条件を足すか、形を変える
 - 資料にない内容は削るか「未確認」として分ける
 - 表記を揃え、裏から表へも見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

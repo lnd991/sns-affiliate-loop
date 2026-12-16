@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-manual-creation-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53040.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 マニュアルの下書きをAIに作らせると、手順の文章は整いますが、実際の画面や社内ルールと合っているとは限りません。元の資料を照合し、公開前の確認者を決める手順をまとめます。
@@ -61,6 +64,8 @@ AIが出した手順は、実際の画面や道具で1つずつ検証します�
 - 責任者の確認と版管理を行ってから公開する
 
 記事づくりの確認は[AI記事ライティングチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、推敲の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

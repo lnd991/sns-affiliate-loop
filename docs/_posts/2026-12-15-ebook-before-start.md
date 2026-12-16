@@ -6,6 +6,9 @@ category: learn
 translation_key: ebook-before-start
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52236.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 電子書籍は、アプリを入れて本を買えばすぐ読めます。ただし、始める前に決めておかないと、別の端末で読めない、意図せず料金が続く、メモが見つからない、といった困りごとが出てきます。ここでは、読み始める前と申し込み前に確認したい項目を整理します。
@@ -67,6 +70,8 @@ image: /assets/img/post-52236.svg
 - 端末・アプリ・対応形式を購入前に確かめ、表示設定も試す
 - アカウントと支払い方法を1つに決め、購入履歴から再取得できるようにする
 - サブスクは無料期間・自動更新・解約方法を確認して控え、メモと著作権の扱いも先に決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

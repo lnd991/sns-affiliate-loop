@@ -6,6 +6,9 @@ category: market
 translation_key: household-income-survey-2026
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2123.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 自分の家計を評価するとき、「平均」と「中央値」のどちらで見るかで印象が変わります。ここでは、厚生労働省「2025年国民生活基礎調査」（2024年所得、2026年公表）の数字を使って、世帯所得の現在地を確認します。
@@ -60,6 +63,8 @@ image: /assets/img/post-2123.svg
 - 平均所得575.2万円に対し中央値451万円で、平均以下が61.5%と分布は下に偏っている
 - 所得のピークは40〜49歳の814.6万円で、30代〜40代の伸びが大きい
 - 比較は「中央値＋自分の年齢階級」が実態に近い基準になる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

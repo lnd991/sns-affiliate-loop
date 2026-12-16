@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-958.svg
 translation_key: router-ntp-settings-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークでは、ルーターのログ、接続機器の一覧、オンライン会議やクラウドの操作履歴を突き合わせて「いつ何が起きたか」を確かめる場面があります。このとき基準になるのがルーターの時計です。まず[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で管理画面の全体像を押さえ、[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)と[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて読むと、時刻を直したあとに何を見るかが決めやすくなります。
@@ -34,6 +37,8 @@ translation_key: router-ntp-settings-checklist
 - 時刻のずれはログの順序や機器との突き合わせを崩すため、変更前に現在の時刻と表示を確認する
 - 自動同期、タイムゾーン、参照先を一つずつ確かめ、変更前の値を控えてから変える
 - 変更後は時計の表示、新しいログ、再起動後の保持を確認し、問題があれば控えた値に戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

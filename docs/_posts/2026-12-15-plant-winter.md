@@ -6,6 +6,9 @@ category: desk
 translation_key: plant-winter
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52066.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%A6%B3%E8%91%89%E6%A4%8D%E7%89%A9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 冬の観葉植物は、寒さに「水のやりすぎ」と「暖房による乾燥」が重なって弱ります。夏と同じ手入れを続けると、生育が緩やかな株に負担をかけることになります。原因を分けてから、置き場所、水やり、乾燥と結露、休ませ方の順に確認します。
@@ -82,6 +85,8 @@ image: /assets/img/post-52066.svg
 - 肥料と植え替えは控え、春の生育期まで休ませる
 
 夏の手入れとの違いは[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)でも整理しています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1231.svg
 translation_key: ipv4-over-ipv6-method-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 IPv6でつなぐ方式は1つではありません。方式によって、IPv4のサイトが使えるか、設定が自動か手動か、使える機器が変わります。
@@ -45,6 +48,8 @@ IPv6でつなぐ方式は1つではありません。方式によって、IPv4�
 ## まとめ
 
 方式はプロバイダごとに異なり、ルーターの対応と設定が必要です。IPv6とIPv4の両方のサイトを試し、変更前の設定を控えてから切り替えます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

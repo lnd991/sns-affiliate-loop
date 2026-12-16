@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-907.svg
 translation_key: freelance-capacity-planning-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 稼働計画は「やる気」ではなく、使える時間の見積もりから始めます。単価を決める前に[単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)で請求できる時間を出しておくと、ここで決める上限とも食い違いません。見積もりを出したあとの連絡は[見積書フォローの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)、新しい取引先との条件の確認は[取引先の初回対応の導入前確認](/sns-affiliate-loop/2026/12/12/client-onboarding-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: freelance-capacity-planning-checklist
 - 使える作業時間を実測し、案件の平均所要時間から請けられる量の上限を出す
 - 納期の山場をずらし、確認・修正・入金の余白と休みを先に確保する
 - 案件ごとに記録し、月末や四半期ごとに基準を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

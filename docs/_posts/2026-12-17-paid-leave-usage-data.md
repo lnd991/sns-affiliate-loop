@@ -6,6 +6,9 @@ category: market
 translation_key: paid-leave-usage-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2125.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークと休みの設計は直結します。「休みが取れないから在宅にしたい」のか「在宅で時間を自分で管理したい」のか、どちらの課題でも、全国の休暇データが基準になります。ここでは、厚生労働省「令和7年就労条件総合調査」（2026年12月9日公表）の数字を使って、休日と有給の現在地を確認します。
@@ -51,6 +54,8 @@ image: /assets/img/post-2125.svg
 - 有給の取得率は66.9%（取得日数12.1日）で過去最多、付与18.1日の7割を使えている
 - 年間休日総数は企業平均112.4日と過去最多で、休みの土台は増える方向
 - 休みの設計は「分散利用＋在宅との組み合わせ」で実用性を上げられる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

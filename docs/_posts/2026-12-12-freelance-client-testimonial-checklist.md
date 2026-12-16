@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-882.svg
 translation_key: freelance-client-testimonial-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 お客様の声は、仕事の雰囲気を伝える材料になる一方、許可の範囲や個人情報の扱いをあいまいにしたまま載せると、後から修正や取り下げの対応が必要になります。掲載する事例を選ぶ段階では、[ポートフォリオを公開する前の確認](/sns-affiliate-loop/2026/12/12/portfolio-preparation-checklist/)と同じように、「公開してよい情報か」「数字を出してよいか」を分けて考えます。守秘義務や著作権の扱いは[契約前の確認](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)で決めた内容が基準になるので、声を掲載する前に契約書ややり取りを読み返しておきます。サービスメニューの説明と声の内容が食い違わないかも、あわせて見ておきたいところです。
@@ -36,6 +39,8 @@ translation_key: freelance-client-testimonial-checklist
 - 掲載前に、媒体、期間、氏名の表記、編集の可否を書面で確認し、返事を保存する
 - 個人情報と表現を見直し、声の内容が実際の実績と対応しているかを確かめる
 - 掲載後は表示を確認し、期限や取り下げの依頼に備えて連絡先と記録を残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

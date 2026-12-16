@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-693.svg
 translation_key: powerline-adapter-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPLC%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 Wi-Fiが届きにくい部屋へ有線を引きたいが、壁に穴を開けるのは避けたい。そんなときに候補になるのが、家中のコンセント配線を使ってデータを送るPLC（電力線通信）アダプターです。ただし、電気の配線は建物ごとに分かれているため、使えるかどうかは住まいの配電の構成に左右されます。導入前に、[Wi-Fi中継機を買い足す前の確認](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/)、[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)も読み、無線の延長・有線化・構成の整理という選択肢を並べてから決めるとよいです。
@@ -48,6 +51,8 @@ PLCアダプターはふつう2台1組で使い、1台をルーターの近く�
 - 買う前に、仕組み、同じ配電盤内か、速度の目安、コンセントの条件、セキュリティ設定、料金の6項目を確認する
 - 速度は規格の最大値ではなく実測で判断し、壁のコンセントへ直接差すようにする
 - 購入後はペアリングと暗号化キーを確認し、引っ越しや譲渡の前に初期化する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

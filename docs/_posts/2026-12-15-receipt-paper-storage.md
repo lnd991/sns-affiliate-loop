@@ -6,6 +6,9 @@ category: business
 translation_key: receipt-paper-storage
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53030.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 紙の領収書は、受け取ったときは小さな紙でも、月がたつと探しにくくなります。受領時の確認、日付順の整理、帳簿との照合、保管場所と保存期間の確認の順でそろえると、申告のときに慌てずに済みます。保存期間は申告区分などで異なるため、公式情報で確認しながら扱います。
@@ -54,6 +57,8 @@ image: /assets/img/post-53030.svg
 経費の記録方法は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、在宅費用の整理は[在宅ワークの経費の整理](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
 
 あわせて読みたい: [領収書を税理士に相談する前に整理しておきたいこと](/sns-affiliate-loop/2026/12/15/receipt-before-tax-advisor/)、[領収書の年次見直し — 一年分を集め、帳簿と照合し、残すものを決める](/sns-affiliate-loop/2026/12/15/receipt-annual-review/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-981.svg
 translation_key: freelance-invoice-reminder-template-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 入金が遅れている相手にリマインダーを送るとき、いきなり強い言葉で書き始めると、その後のやり取りが難しくなることがあります。まずは請求書の控えと契約内容を手元に置き、伝えるべき事実を整理してから文面を作ります。督促の進め方は[入金督促の導入前チェック](/sns-affiliate-loop/2026/12/12/payment-reminder-checklist/)、遅延したときの扱いは[遅延損害金の確認](/sns-affiliate-loop/2026/12/12/invoice-late-fee-checklist/)、メールの型は[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: freelance-invoice-reminder-template-checklist
 - 送る前に、時期・件名・金額と期日・丁寧さ・再送間隔・記録の6項目を確認する
 - 数字は請求書と一致させ、初回はお願い、再送は前回からの経過を添えて事実を書く
 - 送信日と相手の返答を残し、入金確認後は明細と突き合わせて一覧を更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

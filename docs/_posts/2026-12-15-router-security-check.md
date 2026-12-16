@@ -6,6 +6,9 @@ category: network
 translation_key: router-security-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52091.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターは、自宅のPCもスマートフォンもスマート家電も通る「入口」です。設置したときの設定のまま何年も使っていると、管理画面のパスワードが初期値のままだったり、昔のゲーム機のために開けたポートが残っていたりします。セキュリティ確認は、全部を一度に変える作業ではなく、影響の大きい項目から順に「今どうなっているか」を見て、必要なものだけ変える作業です。
@@ -68,6 +71,8 @@ Wi-Fiの暗号化は、WPA3 Personal を第一候補にし、古い端末があ�
 - 接続機器の一覧を照合し、半年に一度の確認を習慣にする
 
 あわせて読みたい: [Wi-Fiの接続機器が増えてきたとき — 一覧と利用状況から順に確認する](/sns-affiliate-loop/2026/12/15/wifi-many-devices-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

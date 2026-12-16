@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50019.svg
 translation_key: ai-car-cost-management-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%A4%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -115,6 +118,8 @@ translation_key: ai-car-cost-management-checklist
 - 車検と点検の期限をカレンダーに入れる
 - 修理代と維持費を比べて買い替えを考える
 - 年に一度、保険と費用を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

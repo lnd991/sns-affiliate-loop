@@ -6,6 +6,9 @@ category: market
 translation_key: internet-usage-telework-foundation
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2111.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 在宅ワークは「自宅の通信環境」が前提になります。ここでは、総務省「通信利用動向調査」（令和7年調査、2026年公表分）をもとに、その土台がどのくらい整っているかを確認します。
@@ -55,6 +58,8 @@ image: /assets/img/post-2111.svg
 - 仕事用には速度・有線接続・機器の分離など、品質面の確認が別途必要
 
 テレワークの普及度合いそのものの数字は [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/) で確認できます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

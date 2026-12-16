@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9063.svg
 translation_key: ai-financial-statements-reading-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -105,6 +108,8 @@ translation_key: ai-financial-statements-reading-checklist
 - 単位・桁・期間を元の書類と確認する
 - 利益だけでなく現金と借入を見る
 - AIの解釈は専門家と照合し、記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

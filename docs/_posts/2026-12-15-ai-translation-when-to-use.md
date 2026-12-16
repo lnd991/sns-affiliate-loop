@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-translation-when-to-use
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52184.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI翻訳は「とりあえず訳す」道具としては便利ですが、用途によって求められる正確さは大きく違います。海外の記事を読むだけなら、多少の不自然さは問題になりません。一方、顧客に送るメール、契約書、公開する案内文では、ひとつの取り違えがそのまま事故になります。ここでは、訳す目的を「読む・伝える・残す」の3つに分け、AIに任せる範囲と人が確認する範囲を整理します。
@@ -72,6 +75,8 @@ AI翻訳は「とりあえず訳す」道具としては便利ですが、用途
 - 伝える文はAIの下訳にし、逆翻訳と音読で確かめる
 - 契約・申請・公開文は人や専門家に渡す
 - 機密情報は無料版に貼らず、版と規約を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

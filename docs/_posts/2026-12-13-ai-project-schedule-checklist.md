@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50016.svg
 translation_key: ai-project-schedule-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -104,6 +107,8 @@ translation_key: ai-project-schedule-checklist
 - 依存関係と待ち時間を入れる
 - 予備の日と遅れたときの対応を決める
 - 週に一度見直して更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

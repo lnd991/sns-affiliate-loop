@@ -6,6 +6,9 @@ category: business
 translation_key: email-attachment-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54031.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 メールは本文を直したつもりで、添付ファイルを古い版のまま送ってしまうことがあります。逆に、添付するはずのファイルを付け忘れたまま送信することもあります。送信ボタンを押す前に、ファイルの中身と宛先を順に見直します。
@@ -54,6 +57,8 @@ image: /assets/img/post-54031.svg
 署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、メール全体の整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
 
 あわせて読みたい: [年末の挨拶メールを送る前の確認 — 宛先・日程・署名の順に見る](/sns-affiliate-loop/2026/12/15/year-end-greeting-send-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

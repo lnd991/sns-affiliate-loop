@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1265.svg
 translation_key: learning-ai-mind-map-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIは、中心テーマを1つ渡すだけで、関連する言葉を枝分かれさせたマインドマップの下書きを短時間で作ります。ただし、そのまま使うと、同じ意味の言葉が別の枝に並んだり、元資料にない項目が混ざったりして、図を見るほど迷うことがあります。枝を広げる作業はAIに任せ、階層・重複・根拠を確かめる作業は自分で行う分担にすると扱いやすくなります。図の作り方は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、書き込み先は[マインドマップソフトの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-mind-map-software-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -54,6 +57,8 @@ AIは、中心テーマを1つ渡すだけで、関連する言葉を枝分か�
 - 同じ意味のノードを統合し、親子関係と矢印の向きをそろえる
 - 数字・固有名詞・否定・条件を照合し、余計な枝と抜けの両方を見る
 - AIを閉じて説明し直し、数日後に元資料とセットで見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

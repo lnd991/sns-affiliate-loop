@@ -6,6 +6,9 @@ category: desk
 translation_key: wrist-rest-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52050.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 リストレストは手首に直接触れる道具なので、汗や皮脂、ほこりが少しずつたまります。表面がべたつくと作業しにくくなるだけでなく、素材によっては拭き方を誤ると傷みが早まります。ここでは、素材を見分けてから拭き、しっかり乾かすまでの手順を整理します。
@@ -66,6 +69,8 @@ image: /assets/img/post-52050.svg
 - 陰干しで完全に乾かし、ひび・べたつき・においが残るなら交換する
 
 あわせて読みたい: [フットレストの掃除と手入れ — 素材別の拭き方と滑り・緩みの点検](/sns-affiliate-loop/2026/12/15/footrest-cleaning/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

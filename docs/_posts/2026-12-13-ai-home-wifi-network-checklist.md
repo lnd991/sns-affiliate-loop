@@ -10,6 +10,9 @@ translation_key: ai-home-wifi-network-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -117,6 +120,8 @@ Wi-Fiの不調は、回線そのものより、置き場所や設定、端末の
 - 家電や来客用は別のネットワークを検討する
 - AIにはパスワード・契約情報・住所を入れない
 - 変えた設定を記録して1か月後に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

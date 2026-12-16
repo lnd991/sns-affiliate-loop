@@ -6,6 +6,9 @@ category: device
 translation_key: scanner-contrast-dark
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53005.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 スキャンはできても画像が暗く、文字がつぶれて読めないことがあります。その場合は、スキャン自体ではなく、読み取り設定や原稿の置き方が原因のことが多くあります。まずプレビューで見え方を確認します。
@@ -63,6 +66,8 @@ Microsoftの「Install and use a scanner in Windows」では、Windowsへのス�
 - 置き方、蓋、ガラスの汚れを確認し、メーカー手順の範囲で清掃する
 
 PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

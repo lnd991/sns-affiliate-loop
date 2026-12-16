@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-settings-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52082.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wi-Fiの設定は、ルーターを設置したときのまま何年も使われがちです。端末が増えた、引っ越した、Web会議で切れることが増えた、といった変化があったときは、管理画面のWi-Fi設定を一度見直します。ただし、見直しはすべてを初期化することではありません。今の状態を記録し、影響の大きい項目から一つずつ確認します。ルーター全体の設定を点検する場合は[ルーターの設定を見直す記事](/sns-affiliate-loop/2026/12/15/router-settings-review/)が参考になります。
@@ -70,6 +73,8 @@ SSIDは、初期値や「linksys」「buffalo」のような一般的な名前�
 - 変更は一度に一つ、端末で確認して悪化したら戻す
 
 あわせて読みたい: [Wi-Fiの設定を元に戻せるようにする — 変更前の控えと切り戻しの順序](/sns-affiliate-loop/2026/12/15/wifi-rollback/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

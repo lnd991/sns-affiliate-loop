@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1407.svg
 translation_key: ai-decision-support-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -92,6 +95,8 @@ AIは、選択肢を並べたり、比較表を作ったり、反対意見を出
 - 事実と意見を分け、数字を確認する
 - AIに弱点・反対意見を出させる
 - 決定と理由を記録し、後で見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

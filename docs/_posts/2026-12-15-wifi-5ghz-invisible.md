@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-5ghz-invisible
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54022.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 2.4GHzのSSIDは見えるのに、5GHzのSSIDだけ一覧に出てこないことがあります。端末側が5GHzに対応していない、ルーター側で5GHzのSSIDが無効になっている、名前の付け方が区別しにくい、といった理由が考えられます。端末とルーターの両方から順に確認します。
@@ -63,6 +66,8 @@ SSID名やパスワードを変更した場合は、つながっている端末�
 - 近くに寄せて一覧を更新し、必要に応じて再起動する
 
 設定全体の見直しは[ルーター設定の見直し](/sns-affiliate-loop/2026/12/15/router-settings-review/)、届きにくさは[メッシュWi-Fiの確認リスト](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、自宅Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

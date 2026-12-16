@@ -6,6 +6,9 @@ category: network
 translation_key: smartphone-wifi-settings-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52227.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スマホのWi-Fi設定は、使うたびに保存先が増え、気づかないうちに自動でつながる相手が変わっていきます。在宅ワーク中の切断や外出先での意図しない接続を減らすには、機器を買い替える前に設定を棚卸しするのが近道です。見直す順番を整理します。
@@ -67,6 +70,8 @@ Appleのサポート情報では、iOS 18以降は「オフ」「固定」「ロ
 - プライベートWi-Fiアドレスは理解し、つながらないときだけオフを検討する
 - 自宅はルーターの暗号化・ファームウェア・電波帯も点検する
 - 設定は1つずつ変え、接続し直して効果を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 translation_key: focus-before-start
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52120.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 「集中しよう」と思って机に向かったものの、何から手を付けるか決めていない。スマートフォンが気になって開いてしまう。眠いまま長く座って、結局何も進まない。こうした状態は、意志の弱さというより、始める前の準備が足りないことで起こります。始める前の数分で、作業・時間・通知・体の4点を決めておくと、途中で迷う回数が減ります。
@@ -76,6 +79,8 @@ image: /assets/img/post-52120.svg
 - スマートフォンとPCの通知を止め、人の割り込みも先に伝える
 - 水・姿勢・換気・睡眠を確認してから座る
 - 手が動かない日は2分の一歩から始める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

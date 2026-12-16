@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-drawer-stuck
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53015.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 引き出しが引っかかるとき、いきなり力を入れて引くのは逆効果です。中に物が詰まっているだけの場合も多く、レールの汚れや緩んだねじが原因のこともあります。開けられる範囲で先に中身を確認し、無理のない順序で原因を切り分けます。
@@ -63,6 +66,8 @@ image: /assets/img/post-53015.svg
 デスクまわりの整え方は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢を見直すときは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
 
 あわせて読みたい: [デスク周りの空気の流れが止まるときの確認 — 吹き出し・家具・換気の順に見る](/sns-affiliate-loop/2026/12/15/desk-airflow-check/)、[デスクマットがずれて気になるときの確認 — 天板・裏面・置き物の順に見直す](/sns-affiliate-loop/2026/12/15/desk-mat-sliding/)、[窓際のデスクでカーテン・ブラインドを調整するときの確認 — 光・画面・時間帯の順に見る](/sns-affiliate-loop/2026/12/15/desk-window-shade-adjust/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

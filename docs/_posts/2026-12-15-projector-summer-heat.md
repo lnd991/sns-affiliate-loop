@@ -6,6 +6,9 @@ category: device
 translation_key: projector-summer-heat
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52204.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 夏にプロジェクターを使うと、本体が熱くなったり、ファンの音が大きくなったりします。部屋の暑さに、放熱しにくい置き方やほこりの詰まりが重なるためです。機種によっては、熱がこもると映像が暗くなったり、保護のために電源が切れたりします。ここでは原因を「置き場所」「通気」「室温」「手入れ」に分け、順に確認する手順を整理します。
@@ -62,6 +65,8 @@ image: /assets/img/post-52204.svg
 - フィルターは電源を切ってから手入れし、内部の掃除は分解しない
 - 急に暗くなる・切れるときは温度保護を疑い、休ませてから再投入する
 - 異臭・煙・破裂音があれば使用をやめてメーカーに相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

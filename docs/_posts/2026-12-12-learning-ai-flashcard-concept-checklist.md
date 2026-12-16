@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50039-learning-ai-flashcard-concept-checklist.svg
 translation_key: learning-ai-flashcard-concept-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 概念カードは、1つの概念について「何であるか（定義）」「どんな特徴があるか」「当てはまる例と当てはまらない例」「近い概念との違い」を1枚にまとめたカードです。AIはこれらを短時間で下書きしてくれますが、そのまま覚えると、定義と特徴が混ざったり、似た概念が1枚に合流したりします。作り始める前に、[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)で概念のつながりを整理し、[定義を覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)で定義の書き方を押さえ、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)の「答えを鵜呑みにしない」前提を置いておくと、AIに任せる範囲と自分で直す範囲が分かれます。
@@ -54,6 +57,8 @@ AIに作らせる前に、次の項目を決めておきます。
 - 当てはまる例と一条件だけ違う反例を、外れる理由つきで添える
 - 近い概念には違いを一行で書き、別名はまとめ、別物は分ける
 - 根拠を資料から引用させて照合し、使った後の誤りをもとにカードを分けて見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

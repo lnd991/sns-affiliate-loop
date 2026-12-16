@@ -6,6 +6,9 @@ category: business
 translation_key: contract-renewal-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52022.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A5%91%E7%B4%84%E6%9B%B8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 契約は、更新の時期が近づいてから条件を確認すると、変更したくても間に合わないことがあります。自動更新の有無、金額や作業範囲、連絡方法を確認しておくと、更新するか見直すかを落ち着いて判断できます。ここでは、更新前に見直す項目と、相手に確認するときの記録の残し方を整理します。
@@ -61,6 +64,8 @@ image: /assets/img/post-52022.svg
 関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[在宅ワークの請求実務を確認](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
 あわせて読みたい: [契約書の押印前に確認すること — 内容・印紙・保管先を順に見る](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)、[入金督促の電話をする前に確認すること — 請求書と入金状況から順に見る](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-562.svg
 translation_key: freelance-quote-template-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書のテンプレートは、雛形を選んで終わりではなく、自分の仕事に合う項目と表記になっているかを先に確かめる必要があります。とくに消費税の表示と値引きの書き方は、合計金額の読み取りに直結するので、使い始める前に一度計算を突き合わせておきます。書く項目の基本は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、税の扱いは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、条件面の読み返しは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: freelance-quote-template-checklist
 - 使い始める前に、項目、税の表示、有効期限、値引き、送付方法、料金の6点を確かめる
 - 税抜きか税込かと値引きの位置を決め、合計が計算と合うか一件ずつ突き合わせる
 - 送る前に、宛先、期限、ファイル名を見直し、再送は版を分けて残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-931.svg
 translation_key: router-wake-on-lan-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 離れた場所からデスクトップPCを起動したい、宅内のNASに外出先から接続したい、という場面で使われるのがWake-on-LAN（WoL）です。WoLは、起動したい機器のMACアドレスを含む「マジックパケット」を送り、機器側が受け取って電源を入れる仕組みです。PC側とネットワーク側の両方で条件がそろう必要があり、片方だけでは動かないことがあります。ルーターの入口は[管理画面の初期設定](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、IPの固定は[DHCP予約](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)、外部公開の範囲は[自宅ネットワークの安全設定](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)を先に確認すると判断しやすくなります。
@@ -40,6 +43,8 @@ MACアドレスは有線アダプターのものを控えます。`ipconfig /all
 - PC側のBIOS/UEFIとアダプター設定、起動する状態を先に整理する
 - 有線LANのMACアドレスを正しい表記で控え、同一ネットワーク内で試してから外部からの起動を検討する
 - 外部からの起動はVPNやルーター内蔵機能を優先し、転送を開ける場合は固定IPと戻し方を用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

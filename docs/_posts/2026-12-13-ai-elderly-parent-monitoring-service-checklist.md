@@ -10,6 +10,9 @@ translation_key: ai-elderly-parent-monitoring-service-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%A6%8B%E5%AE%88%E3%82%8A%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -130,6 +133,8 @@ translation_key: ai-elderly-parent-monitoring-service-checklist
 - 費用・契約期間・解約方法を比べてから決める
 - AIには氏名・住所・病名・映像・位置情報を入れない
 - 半年ごとに本人の気持ちと通知の多さを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

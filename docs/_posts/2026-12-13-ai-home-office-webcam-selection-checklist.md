@@ -10,6 +10,9 @@ translation_key: ai-home-office-webcam-selection-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -125,6 +128,8 @@ Webカメラは、画質より「相手に自分がどう見えるか」と「�
 - カバーとアプリの権限を確認する
 - AIには映像・音声・同僚の名前を入れない
 - 1か月後に見え方を家族や同僚に聞く
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

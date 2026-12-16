@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-939.svg
 translation_key: learning-chunking-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 電話番号や英文を覚えるとき、一文字ずつではなく数文字ずつのまとまりで区切ると覚えやすい、という経験はないでしょうか。チャンク化は、ばらばらの情報を意味のあるまとまりに分け、一度に扱う数を減らして覚える方法です。人の記憶は、短い時間に保持できる「まとまりの数」に限界があるとされ、中の要素を増やすより、まとまりの数を減らすほうが効きやすいと考えられています。始める前に、[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の日を決め、[記憶術（ニーモニック）を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で思い出しやすい手がかりの作り方を押さえておくと、覚えたまとまりを長く保ちやすくなります。仕組みとして理解したい場合は、[メンタルモデルとして学ぶための導入前確認](/sns-affiliate-loop/2026/12/12/learning-mental-model-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: learning-chunking-checklist
 - 分ける基準を一つに決め、名前だけ見て中身を言えるかでまとまりの大きさを調整する
 - 名前は中身の関係が想像できる形にし、例と非例、まとまり同士のつながりで境界を確かめる
 - 名前を隠した復習を日を空けて行い、思い出せた日と理由を記録して次の調整に使う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

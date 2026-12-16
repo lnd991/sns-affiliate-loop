@@ -6,6 +6,9 @@ category: device
 translation_key: keyboard-connection-drops
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52007.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 作業中にキーボードの反応が急に止まり、数秒後に戻る。しばらくするとまた切れる。こうした「つながったり切れたりする」症状は、まったく認識されない場合とは原因の見当が違います。Microsoftのサポート情報でも、接続・電池・電波・省電力・ドライバーを順に確認する手順が案内されています。ここでは切れ方を記録しながら、負担の少ない順に切り分けます。
@@ -77,6 +80,8 @@ Bluetoothの場合は、Microsoftのサポートで、近くのUSB 3.0ポート�
 - 省電力は全体を切らず、個別デバイスの電源管理を見る
 - 無線は電池・レシーバー・電波干渉を確認する
 - ドライバーを更新し、再現条件をメモしてサポートに相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

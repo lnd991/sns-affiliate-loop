@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50085-learning-ai-flashcard-suspend-reason-checklist.svg
 translation_key: learning-ai-flashcard-suspend-reason-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIに頼むと、フラッシュカードは短時間で何十枚も増えます。そのぶん、何度復習しても落とすカードや、内容が古くなったカードも混ざりやすくなります。止める操作そのものは数クリックで終わりますが、理由を残さないと、数週間後に自分でも「なぜ止めたのか」が分からなくなります。停止の基本は[AIで一時停止するフラッシュカードを見極めるときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)も参考にしてください。
@@ -73,6 +76,8 @@ AIが出した理由がもっともらしくても、それが正しい原因と
 - 日付・目印・理由の分類・やったこと・再開条件を一行で残す
 - AIには履歴を渡して分類させ、理由と答えは自分で確かめる
 - 再開は日付か出来事で決め、月1回は見直して止めっぱなしを防ぐ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

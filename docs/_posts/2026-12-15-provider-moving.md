@@ -6,6 +6,9 @@ category: network
 translation_key: provider-moving
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52098.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 「プロバイダの引っ越し」と一口に言っても、実際には三つの場面があります。プロバイダを乗り換える、フレッツ光からコラボ光へ切り替える、住まいを移す、という場面です。窓口も工事の有無も違うため、最初にどれなのかを決めないと、解約と申し込みの順番を間違えやすくなります。
@@ -79,6 +82,8 @@ image: /assets/img/post-52098.svg
 - 事業者変更は「承諾番号を受け取る → 新しい事業者へ申し込む」の順番。有効期限に注意する
 - 引っ越しは提供エリア・工事費・希望日を先に確認し、開通を確かめてから旧回線を終了する
 - 料金や条件は改定される。申し込み前に公式ページを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

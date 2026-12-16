@@ -6,6 +6,9 @@ category: desk
 translation_key: monitor-arm-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52060.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターアームを選ぶとき、つい「何kgまで耐えられるか」だけを見てしまいがちです。けれど製品ページの数字は上限だけではなく、下限や天板の厚みまで含めて一組の条件になっています。取り付けてから気づくのを避けるために、表示をどこまで読めばよいかを順に整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52060.svg
 - 範囲に余裕を持たせ、傾きや異音が出たら使用をやめて見直す
 
 取り付けた後の点検項目は[モニターアームを長持ちさせる](/sns-affiliate-loop/2026/12/15/monitor-arm-long-life/)にまとめています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

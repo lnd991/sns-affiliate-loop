@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50156-router-ipv6-mld-ssm-interface-index-checklist.svg
 translation_key: router-ipv6-mld-ssm-interface-index-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSMの参加やpingの確認で `fe80::1%12` や `fe80::1%eth0` の `%` 以降を指定したとき、「この番号は何を指すのか」「なぜ別の端末では違うのか」で迷うことがあります。MLDv2の基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、pingでの注意は[MLDv2のSSMでpingを使って疎通確認するときの注意](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-ssm-ping-checklist/)、リンクローカルの基本は[IPv6のリンクローカルアドレスを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-link-local-checklist/)と合わせて読むとつながります。
@@ -75,6 +78,8 @@ Windowsの番号は端末ごとに違い、VPN（Tailscale、WireGuard、OpenVPN
 - 番号はVPNや仮想アダプターの増減で変わるため、別端末の値を流用しない
 - 指定を誤ると、ping・参加・キャプチャのすべてが別インターフェースを指し得る
 - 確認は「名前・アドレス・参加・キャプチャ」を同じインターフェースでそろえる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

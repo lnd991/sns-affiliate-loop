@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50155-learning-ai-flashcard-image-answer-checklist.svg
 translation_key: learning-ai-flashcard-image-answer-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 画像を答えとして使うカードは記憶に残りやすい反面、画像が曖昧だと別の正解が生まれます。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で出典と大きさの扱いを押さえ、[画像穴埋めカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-occlusion-checklist/)で答えを隠す範囲を確認し、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を疑う習慣を付けておくと安心です。
@@ -56,6 +59,8 @@ AIに作らせた場合も、既存のキャラクターや作家の画風に似
 - 権利・ライセンス・作者・取得日・AI利用条件を記録する
 - 表示サイズと拡大後の見やすさで解像度を判断する
 - 使った後に、曖昧・簡単すぎ・読みにくいカードを直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

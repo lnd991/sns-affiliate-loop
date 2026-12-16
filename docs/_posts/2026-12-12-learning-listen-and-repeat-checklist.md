@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-974.svg
 translation_key: learning-listen-and-repeat-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 音声を聞いて同じ部分を繰り返す学習は、短い区間を何度も往復するうちに、聞き取れる音と発音できる音が少しずつ増えていきます。ただし、素材や回数を決めずに始めると、ただ聞き流す時間になり、上達したかどうかも分かりにくくなります。英語の音に慣れるところから始めるなら[英語リスニング習慣の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/)、声に重ねる練習は[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、練習した内容を残す方法は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ translation_key: learning-listen-and-repeat-checklist
 - 始める前に、素材、聞く回数、区切り、繰り返す長さ、録音、記録の6項目を決める
 - 練習は、通して聞く、印の箇所を聞く、スクリプトを見て声に出す、外して声に出す、録音で比べる、の順で行う
 - 1週間ごとに記録を見返し、詰まるなら区間を短く、簡単すぎるなら長さを増やす
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

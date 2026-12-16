@@ -6,6 +6,9 @@ category: device
 translation_key: printer-ink-not-detected
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54010.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
+affiliate_advertiser: "インク革命.com"
 ---
 
 インクカートリッジを交換したのに「認識しない」や「供給できません」と表示されると、印刷を続けられません。原因は装着不良から型番の違い、本体側の表示までさまざまです。電源と表示、装着し直し、型番と残量、本体の順に確認します。手順は機種によって異なるため、最終的にはお使いのプリンターの説明書を優先してください。
@@ -59,6 +62,8 @@ image: /assets/img/post-54010.svg
 - 全色認識しない場合や繰り返す場合は、着脱を繰り返さずメーカーに相談する
 
 色ずれやかすれが残る場合は[プリンターの色ずれ・かすれの確認](/sns-affiliate-loop/2026/12/15/printer-color-shift/)、周辺機器全体の整理は[周辺機器の整理とUSBハブの選び方](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

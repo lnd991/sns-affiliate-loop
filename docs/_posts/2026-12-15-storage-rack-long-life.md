@@ -6,6 +6,9 @@ category: desk
 translation_key: storage-rack-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52056.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 収納ラックは、木の棚板・金属のフレーム・キャスターが一つの製品に混ざっています。汚れを落とすだけでなく、緩み・重さ・湿気を点検すると、買い替えずに長く使えます。日々の手入れと月に一度の点検を、拭く・締める・支える・乾かすの順に整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52056.svg
 - 物を降ろしてから軽く増し締めする
 - 耐荷重を守り、重い物は下に置く
 - 壁から離し、固定とキャスターを点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

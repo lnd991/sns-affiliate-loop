@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50055-learning-ai-flashcard-error-log-checklist.svg
 translation_key: learning-ai-flashcard-error-log-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 間違えた問題をそのままカードにすると、「正解はこれ」と覚えるだけで、次も同じところでつまずきます。AIに誤答ログからカードを作ってもらうときは、何を間違えたかだけでなく、なぜ間違えたかを一緒に渡すのが出発点です。記録の形は[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を参考にしてください。
@@ -48,6 +51,8 @@ AIが作ったカードは、答えを教材や公式ページと照らしてか
 - 正解だけを写さず、理由や違いを問う形で再出題する
 - 苦手ばかりにせず、できている範囲も混ぜる
 - 数日後に解き直し、再発件数で効果を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

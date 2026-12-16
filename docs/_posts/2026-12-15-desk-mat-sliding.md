@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-mat-sliding
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54015.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%9E%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクマットがずれる原因は、マット自体だけでなく、天板の表面、裏面の状態、マットの上に置く物の動き方が重なっていることが多くあります。滑り止めを足す前に、どこで滑っているかを確認します。天板、裏面、置き物、サイズの順に見直します。
@@ -65,6 +68,8 @@ image: /assets/img/post-54015.svg
 - サイズが合わない場合は配置から見直し、粘着での固定は素材を確認してから選ぶ
 
 あわせて、[デスク上の配置の見直し](/sns-affiliate-loop/2026/12/15/desk-top-layout/)、[チェアマットの配置確認](/sns-affiliate-loop/2026/12/15/chair-mat-layout/)、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

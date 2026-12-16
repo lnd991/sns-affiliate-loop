@@ -6,6 +6,9 @@ category: learn
 translation_key: iteration-164-learn-book-vs-video
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51020.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 本で読んだのに手が動かない、動画を見たのに説明できない。そんなときは、教材の質より先に、目的と教材の種類が噛み合っているかを見直します。在宅ワークや副業で学ぶときは、本と動画講座を対立させず、何ができるようになりたいかから逆算して使い分けると迷いが減ります。
@@ -69,6 +72,8 @@ image: /assets/img/post-51020.svg
 - 動画は操作の流れ、本は読み返しと整理に向く。必要なら併用する
 - 買う前に、対応バージョン、視聴期限、演習、費用と支援制度を確認する
 - 学んだ後は要約、再演習、用語の思い出しで定着させる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

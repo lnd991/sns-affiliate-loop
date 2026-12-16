@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1099.svg
 translation_key: learning-flashcard-ordering-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 歴史の年表、作業の手順、条文の並びなど、順序そのものを覚えたい場面があります。このとき、項目を一枚ずつ独立したカードにすると、一つひとつは言えても「次はどれか」で詰まることがあります。順序を覚えるカードは、前後のつながりを問いの中に入れるのが出発点です。長い列を覚えるときのまとまりの作り方は[チャンク化で覚える学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-chunking-checklist/)、自己テストの形は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、復習の間隔は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で押さえておくと、作ったカードが続きやすくなります。
@@ -45,6 +48,8 @@ translation_key: learning-flashcard-ordering-checklist
 - 問いは「何の次か」の形にし、前の項目から答えが一つに絞れる手がかりを置く
 - 理由・まとまり・紛らわしいペアを組み合わせ、順番を説明しながら覚える
 - 白紙や並べ替えで見直し、結果に応じて枚数と問い方を調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

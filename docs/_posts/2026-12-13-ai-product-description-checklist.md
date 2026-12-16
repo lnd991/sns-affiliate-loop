@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1422.svg
 translation_key: ai-product-description-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -101,6 +104,8 @@ AIは、商品説明文の下書きを短時間で作れます。ただし、事
 - 誇大表現・比較表現・健康表現に注意する
 - 著作権と商標を確認する
 - 価格・在庫・写真と照合してから公開する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-output-writing-method
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54045.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 学んだことを文章に書くと、理解できているつもりだった部分が見つかります。文部科学省の学習指導要領でも、学んだことを表現し活用することが重視されています。目的→要点→言い換え→読み直しの順で書き、書けない場所を次の学習に戻すことで、学びが深まります。
@@ -61,6 +64,8 @@ image: /assets/img/post-54045.svg
 - 時間を置いて読み直し、理解の穴を次の学習に戻す
 
 学習計画は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、文章の推敲は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

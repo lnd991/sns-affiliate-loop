@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-chat-free-tier
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52191.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIチャットの「無料で使える」という言葉は、すべての機能が無制限に使えるという意味ではありません。基本のチャットは広く使える一方で、画像生成・音声・ファイルの添付・調査機能などには回数の上限が設けられていることがあります。ここでは、主要3サービスの公式ページで確認できる範囲をもとに、無料枠の読み方と、上限に当たったときの対処を整理します。
@@ -64,6 +67,8 @@ AIチャットの「無料で使える」という言葉は、すべての機能
 - 無料枠でも学習利用の設定と入力する情報は確認する
 
 あわせて読みたい: [AIコーディングの無料枠を把握する — 何ができて、何が足りないか](/sns-affiliate-loop/2026/12/15/ai-coding-free-tier/)、[AI画像生成の無料枠を把握する — 機能・回数・条件の3層で読む](/sns-affiliate-loop/2026/12/15/ai-image-free-tier/)、[AI議事録の無料枠を把握する — 分数・回数・条件を分けて読む](/sns-affiliate-loop/2026/12/15/ai-minutes-free-tier/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

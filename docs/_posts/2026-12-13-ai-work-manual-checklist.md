@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1355.svg
 translation_key: ai-work-manual-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -97,6 +100,8 @@ AIは、バラバラのメモを手順書の形に整えるのが得意です。
 - AIで手順を整理し、抜けを指摘させる
 - 人が実際に実行して検証する
 - 版と更新の担当を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

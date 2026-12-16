@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-940.svg
 translation_key: wifi-dfs-channel-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 5GHz帯のWi-Fiが、決まった時間帯だけ突然切れ、しばらくすると別のチャンネルで復帰することがあります。故障ではなく、DFS（Dynamic Frequency Selection）がレーダー波を検出してチャンネルを退避した可能性があります。設定を触る前に、まず[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で他の原因を切り分け、帯域幅を広げる予定なら[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)、複数の機器を切り替えて使うなら[Wi-Fiローミングの設定前確認](/sns-affiliate-loop/2026/12/12/wifi-roaming-checklist/)もあわせて読んでください。
@@ -46,6 +49,8 @@ DFSチャンネルを選んで適用すると、レーダー波の確認が終�
 - DFSはレーダーと5GHz帯を共用するための仕組みで、検出するとチャンネルを移り、端末は一時的に切断される
 - 変更前に、使用中のチャンネル、レーダー源との距離、ログの見方、現在値と戻し方を確認する
 - 設定後は切断時刻とログを数日突き合わせ、頻発するなら非DFSのW52や狭い幅に戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

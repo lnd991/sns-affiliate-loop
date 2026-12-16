@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1263.svg
 translation_key: router-ipv6-mtu-blackhole-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6では途中のルーターがパケットを分割せず、大きすぎるパケットは黙って捨てられます。捨てたことを知らせるICMPv6の「Packet Too Big」が届かないと、送信元は同じ大きさで送り続け、通信が止まります。これがMTUブラックホールです。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、トンネル内の不調は[WireGuardの経路上のMTU探索を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-mtu-discovery-checklist/)、ICMPv6の許可範囲は[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
@@ -50,6 +53,8 @@ MSSクランプはTCPのSYNにあるMSSを書き換え、TCPのセグメント�
 - 小さい通信は通り大きい通信だけ止まるなら、ICMPv6のPacket Too Bigが届いていないMTUブラックホールを疑う
 - 分割禁止のpingで境目を測り、データ量に40＋8バイトを足してMTUと比べる
 - MSSクランプはTCPだけに効く。変更は一度に一か所、元の値と戻し方を記録し、戻した後は両方の通信で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

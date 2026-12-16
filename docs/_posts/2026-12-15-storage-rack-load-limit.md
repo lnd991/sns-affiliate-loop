@@ -6,6 +6,9 @@ category: desk
 translation_key: storage-rack-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52061.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 収納ラックは「何段あるか」より「どれだけ支えられるか」で選ぶと、置いた後の不安が減ります。機器や本を載せてからたわみに気づくのでは遅いので、載せる前に耐荷重の表示を読みましょう。ここでは、表示の読み方と設置前の確認手順を整理します。
@@ -69,6 +72,8 @@ image: /assets/img/post-52061.svg
 - 載せる物の合計重量を出し、上限に対して余裕を残す
 - 重い物は下の段に、左右に偏らせず配置する
 - 転倒防止の固定まで含めて設置し、たわみやぐらつきが出たら使い方を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

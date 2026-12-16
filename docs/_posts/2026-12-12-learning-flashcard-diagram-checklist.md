@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1150.svg
 translation_key: learning-flashcard-diagram-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 図解を入れたフラッシュカードは、用語どうしの関係や手順の流れを一目で思い出せるのが利点です。一方で、要素を詰め込みすぎた図は、読み解くだけで復習の時間を使ってしまいます。作り始める前に、[手書き・イラスト付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-drawing-checklist/)で描く手間と効果のバランスを押さえ、[学習の図解の使い方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-visual-aids-checklist/)で図そのものの読みやすさを確認し、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像と文字の役割分担を決めておくと、後から作り直す手間が減ります。
@@ -44,6 +47,8 @@ translation_key: learning-flashcard-diagram-checklist
 - 図に向く内容かを見極め、文字で足りるものには図を使わない
 - 1枚に主役を1つ決め、色の意味と文字との役割分担を先に決めておく
 - 作成後は表示画面で読みやすさを確かめ、間違えやすい図を直して記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

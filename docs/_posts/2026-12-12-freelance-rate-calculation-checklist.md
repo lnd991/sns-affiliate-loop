@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-832.svg
 translation_key: freelance-rate-calculation-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 単価は相場より先に、自分の数字で下限を出します。作業時間・経費と税・稼働日数・予備費が決まっていないと、提示額の高低は判断できません。値上げは[値上げの進め方の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-price-increase-checklist/)、見積もりは[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、税は[確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: freelance-rate-calculation-checklist
 - 作業時間は対応や修正、準備まで含めて実測する
 - 経費と税、稼働日数、予備費から年間の必要売上を出す
 - 必要売上を請求可能時間で割って下限を出し、見直し時期を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

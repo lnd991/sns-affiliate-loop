@@ -6,6 +6,9 @@ category: network
 translation_key: wired-lan-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52078.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 有線LANでインターネットが使えないとき、「ケーブルが悪い」「ルーターが壊れた」と決めつけると原因を見失います。障害は、物理的な接続、端末の設定、ルーター、回線事業者という層に分かれます。症状を分けて内側から確かめれば、買い替えずに直せる箇所が見えます。
@@ -85,6 +88,8 @@ image: /assets/img/post-52078.svg
 - ケーブル、ポート、ハブを一つずつ替えて比べる
 - Wi-FiやONU直結と比較し、ルーター側か回線側かを絞る
 - 障害情報を確認し、だめなら型番と経緯を添えて相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

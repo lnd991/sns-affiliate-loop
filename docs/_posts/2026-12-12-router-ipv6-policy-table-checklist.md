@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1064.svg
 translation_key: router-ipv6-policy-table-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 PCにIPv6アドレスが複数付いていると、通信のたびにOSが送信元を一つ選び、宛先を試す順番も決めています。この振り分けの土台がポリシーテーブル（宛先の優先順位）とラベルテーブル（送信元との対応付け）です。まずは[SLAACの設定確認](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)でアドレスの付き方を、[自宅ネットワークのIP設計](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で全体の並びを、[自宅ネットワークの切り分け](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で症状の絞り込みを確認しておくと、触る必要があるかを判断しやすくなります。
@@ -43,6 +46,8 @@ PCにIPv6アドレスが複数付いていると、通信のたびにOSが送信
 - ポリシーテーブルは宛先の優先順位、ラベルテーブルは送信元の対応付け。まず表示コマンドで既定値を確認する
 - 変更はVPN・ULAとグローバルの併存・待ち受けアドレスの固定など限られた場面に絞り、通信不良はまず広告やファイアウォール、DNSを疑う
 - 変更前の出力と設定ファイルを控え、一行ずつ戻して切り分け、再起動後の永続性まで確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

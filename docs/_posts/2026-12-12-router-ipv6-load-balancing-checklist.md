@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1092.svg
 translation_key: router-ipv6-load-balancing-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークで回線を2本以上使い、片方が切れても作業を続けたい、会議とファイル転送を同時にさばきたい——そんなときに検討するのが複数回線の負荷分散です。IPv4は比較的情報が多い一方、IPv6はアドレスの配り方が回線ごとに異なるため、同じつもりで設定しても期待どおりに動かないことがあります。まず全体像として[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)を読み、アドレスの配布は[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、効果の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)とあわせて確認しておくと、変更後の判断がしやすくなります。
@@ -45,6 +48,8 @@ translation_key: router-ipv6-load-balancing-checklist
 - 負荷分散の目的を一つに絞り、方式（重み付け・優先・フェイルオーバー）とIPv6での挙動を説明書で確認する
 - 回線ごとのプレフィックスと、アドレス変化で止まる機器、切れると困るセッションを先に洗い出す
 - 変更前の値を控え、変更は一つずつ、問題があれば戻して両回線の通信を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

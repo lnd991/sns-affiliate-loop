@@ -6,6 +6,9 @@ category: business
 translation_key: withholding-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52149.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 源泉徴収は「報酬から税を引く」「国へ納める」「書類と記録を残す」という別々の作業に分かれます。トラブルが起きたときは、どれが崩れたのかを先に決めると、直す場所が見えてきます。ここでは、納付が遅れた場合、納期の特例を勘違いした場合、入金額が合わない場合の順に、確認する手順を整理します。
@@ -68,6 +71,8 @@ image: /assets/img/post-52149.svg
 - 納付が遅れたら早めに納付し、難しいときは税務署の徴収担当へ相談する
 - 納期の特例は対象となる税と期限を確認し、要件を外れたら届出を出す
 - 金額の差は源泉徴収・手数料・消費税・相殺を分け、計算式と端数まで見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

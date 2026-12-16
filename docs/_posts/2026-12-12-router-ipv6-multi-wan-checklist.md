@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1088.svg
 translation_key: router-ipv6-multi-wan-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 回線を2本にすると、IPv4は比較的単純に負荷分散や予備系として扱えますが、IPv6はアドレスの塊（プレフィックス）が回線ごとに配られるため、少し事情が異なります。設定を触る前に、[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)を読み、用語と今の構成を揃えておきます。
@@ -51,6 +54,8 @@ IPv6のマルチWANでは、それぞれの回線から別々のプレフィッ�
 - 2本目の目的を決め、プレフィックスを両方広告するか決める
 - 回線ごとのプレフィックスの広告先、経路の優先度と送信元、切り替えの条件を確認する
 - 変更前の値とバックアップを控え、切り替え後の古いアドレスと戻し方まで確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

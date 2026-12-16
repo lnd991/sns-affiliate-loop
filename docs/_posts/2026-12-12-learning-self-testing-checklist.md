@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-996.svg
 translation_key: learning-self-testing-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 教材を読み返すだけでは、分かった気になったまま、いざ思い出そうとすると出てこないことがあります。自分にテストを出して答えを引き出す学習は、記憶の定着を確かめながら進められる方法です。ただし、問題の作り方や採点の基準を決めずに始めると、簡単すぎる問題ばかりになったり、間違えた問題を同じやり方でくり返したりしがちです。始める前に、次の点を決めておくと、後から記録を見比べて調整しやすくなります。問題の形を整えるなら[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、答えを見るタイミングは[想起練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)、出題をカードにまとめるなら[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: learning-self-testing-checklist
 - 問題は1問1答で答えが一意になる形にし、答える前に考える時間の目安を決める
 - 採点は「答えを見ずに言えた」を基準にし、迷った問題は正解にしない
 - 間違えた問題は日を空けて出し直し、正誤・日付・次に出す日を記録して調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

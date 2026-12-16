@@ -9,7 +9,9 @@ translation_key: ai-online-shopping-return-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%80%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -128,6 +130,8 @@ translation_key: ai-online-shopping-return-checklist
 - 連絡した日と返送の追跡番号を記録する
 - 返金を明細で確認する
 - AIには氏名・住所・注文番号・カード番号を入れない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

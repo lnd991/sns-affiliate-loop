@@ -6,6 +6,9 @@ category: device
 translation_key: smartphone-auto-brightness-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55004.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スマホを見ている途中に画面が暗くなると、見えにくさだけでなく、故障ではないかと不安になります。実際には、自動で明るさを調整する機能が働いている、本体が熱を持っている、特定の条件下で画面が暗く調整される、といった理由が多くあります。順に確認します。
@@ -61,6 +64,8 @@ image: /assets/img/post-55004.svg
 - 特定のアプリだけならアプリ側、全体なら本体側から直す
 
 PCの画面の明るさの確認は[モニターの画面が暗いまま戻らないときの確認](/sns-affiliate-loop/2026/12/15/monitor-too-dark/)、周辺機器全体の整理は[在宅ワークの周辺機器](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

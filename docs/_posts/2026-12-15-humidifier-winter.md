@@ -6,6 +6,9 @@ category: desk
 translation_key: humidifier-winter
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52067.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%A0%E6%B9%BF%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 冬の在宅ワークでは、暖房をつけると空気が乾き、加湿器をつけると今度は窓が結露する。加湿器は「つけっぱなし」でも「使わない」でもなく、湿度を見ながら調整するのが基本です。ここでは、デスク周りで使う加湿器を冬にどう扱うかを、測る、調整する、置く、手入れする、の順に整理します。
@@ -65,6 +68,8 @@ image: /assets/img/post-52067.svg
 - 換気で湿気を逃がしてから加湿し、暖房は20℃前後を目安にする
 
 あわせて読みたい: [エアコンの冬の対策 — 暖房の効きを確かめ、乾燥と換気を両立する](/sns-affiliate-loop/2026/12/15/air-conditioner-winter/)、[加湿器の結露・カビ対策 — 湿度を上げすぎず、水滴を残さない使い方](/sns-affiliate-loop/2026/12/15/humidifier-condensation/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

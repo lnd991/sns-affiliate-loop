@@ -6,6 +6,9 @@ category: desk
 translation_key: window-desk-condensation
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52072.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%99%A4%E6%B9%BF%E5%89%A4&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 窓際のデスクは、冷える窓と暖かい室内の境界です。冬の朝はガラスだけでなく、サッシの溝、窓台、壁際の天板まで濡れます。水滴は下へ伝い、デスクの端やマットの下にたまるため、ガラスだけ拭くとカビが残ります。水の道をたどり、乾かし、配置を戻す順に整理します。
@@ -68,6 +71,8 @@ image: /assets/img/post-52072.svg
 - 天板の端、マットの下、背板、引き出しの底板まで触る。
 - カビはエタノールで消毒し、布は袋ごと捨てる。
 - 完全に乾くまで物を戻さず、壁から離して湿度60%以下を保つ。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

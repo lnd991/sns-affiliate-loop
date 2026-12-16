@@ -9,7 +9,9 @@ translation_key: ai-year-end-tax-adjustment-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -123,6 +125,8 @@ translation_key: ai-year-end-tax-adjustment-checklist
 - 期限より早めに出し、控えを残す
 - AIには氏名・マイナンバー・源泉徴収票画像・金額を入れない
 - 還付額と判断は会社の担当者や税務署に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

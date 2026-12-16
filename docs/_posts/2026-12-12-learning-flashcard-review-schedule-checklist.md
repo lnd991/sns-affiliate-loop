@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1039.svg
 translation_key: learning-flashcard-review-schedule-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 フラッシュカードは、作った枚数が増えるほど「今日はどれを復習するか」の判断が難しくなります。アプリを選ぶ段階では[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)を確認し、復習の考え方は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)にまとめています。クイズのように自分へ問いかける形式と組み合わせるなら[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: learning-flashcard-review-schedule-checklist
 - 復習の間隔、1日の枚数、苦手カードの扱い、時間帯、間違えたときの処理、記録の6点を始める前に決める
 - 間違いが続くカードは分割し、1回の時間が長ければ1日の枚数を減らす
 - カードごとに次回の日付を記録し、毎日同じ時間帯に復習を置く
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

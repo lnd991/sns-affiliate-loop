@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1163.svg
 translation_key: learning-flashcard-summary-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 まとめカードは、章や節の内容を1枚に集約するカードです。個別の用語カードと並べて使うと復習の流れをつかみやすくなりますが、要点を詰め込みすぎると「読むだけのカード」になり、思い出す練習になりません。作る前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の基本を、[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)で要点の選び方を、[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)で見直しのタイミングを確認しておくと、この記事の項目がつながります。
@@ -38,6 +41,8 @@ translation_key: learning-flashcard-summary-checklist
 - 要点は章ごとに上限を決め、細部は個別カードに分ける
 - 箇条書きは並列の項目だけに使い、手順は番号付きで書く
 - 関連カードと重複させず、作る量と見直す日を先に決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

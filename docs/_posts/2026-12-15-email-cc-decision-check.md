@@ -6,6 +6,9 @@ category: business
 translation_key: email-cc-decision-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55014.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 CCは、入れ忘れると後で困ることも、入れすぎると返信が混乱することもあります。相手の名前を並べる前に、その人に何をしてほしいかを決めます。対応が必要な人はTo、経緯の共有が必要な人はCC、不要な人は入れない、という順で整理します。
@@ -59,6 +62,8 @@ CCは、入れ忘れると後で困ることも、入れすぎると返信が混
 - 経緯の共有が必要な相手をCCに絞り、理由を本文で一言添える
 - 共有済みや対応終了の相手は入れず、Bccは社内ルールを確認してから使う
 - 送信前にTo・Cc・Bccの全員と役割を見直し、全員返信の範囲を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1398.svg
 translation_key: router-ipv6-mld-version-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6のマルチキャスト受信を管理するMLDには、MLDv1（RFC 2710）とMLDv2（RFC 3810）の2つのバージョンがあります。家庭内の機器では自動で選ばれることが多く、普段は意識しませんが、ルーターやスイッチの管理画面に「MLD Version」の項目があると、切り替えで映像配信や端末検出が変わる可能性があります。ここでは、両者の違い、混在したときの動き、確認方法、戻し方を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役の設定は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、スイッチ側は[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)も参考にしてください。
@@ -73,6 +76,8 @@ Linuxでは `net.ipv6.conf.<インターフェース>.force_mld_version` で強�
 - バージョン項目を変える前に、古い端末の有無と使いたい機能を整理する
 - Wiresharkの報告タイプ（131・132・143）と端末の参加グループで実際の動作を確認する
 - 変更前の値を記録し、一つずつ戻して主要機能を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

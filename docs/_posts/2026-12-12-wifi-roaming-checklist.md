@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-820.svg
 translation_key: wifi-roaming-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 部屋を移動するたびにWi-Fiが切れる、オンライン会議で一瞬止まる、というときは、複数のアクセスポイント（AP）の間を端末が切り替える「ローミング」の挙動を疑います。設定を触る前に、電波の届く範囲を[メッシュWi-Fiの子機の置き方の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)で整理し、中継機を使っているなら[Wi-Fi中継機の購入前確認](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/)、帯域ごとの設定は[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)もあわせて読んでください。
@@ -38,6 +41,8 @@ translation_key: wifi-roaming-checklist
 - ローミングは端末が主導するため、AP側の案内（802.11k/v/r）と端末の対応を両方確認する
 - 切れの原因は電波の重なり、チャンネル重複、暗号化の不一致、古い端末など複数が重なる
 - 変更は一つずつ行い、歩きながら測定し、悪化したら控えた設定に戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-762.svg
 translation_key: learning-flashcard-app-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 覚えたい内容をカードに分けてくり返す学習では、紙のカードだけでなくアプリを使うと、めくる手間を省いて復習の間隔を管理しやすくなります。ただし、アプリごとにできることと料金の形は違い、見た目だけで選ぶと、後から「書き出せない」「オフラインで使えない」といった不便が出ます。紙のカードとの使い分けは[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)、自分への問いかけ方を工夫するなら[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)も参考にしてください。復習の間隔を空けてくり返す考え方は、アプリを選ぶときの判断基準にもなります。先に目的を決めておくと、必要な機能だけを比べられます。
@@ -32,6 +35,8 @@ translation_key: learning-flashcard-app-checklist
 - 導入前に、カード作成、復習の間隔設定、同期、オフライン、書き出し、料金の6点を確認する
 - 使い始めたら、別端末での同期、通信を切った状態、書き出したファイルを実際に試す
 - 無料版で足りる機能を確かめてから、有料版の料金と解約条件を見比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

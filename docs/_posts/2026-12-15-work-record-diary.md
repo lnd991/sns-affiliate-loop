@@ -6,6 +6,9 @@ category: business
 translation_key: work-record-diary
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56039.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 作業の記録は、その場でメモしても、後から請求書や経費の根拠を聞かれたときに役立ちます。仕事の内容だけでなく、日時、成果物、相手との連絡をそろえておくと、振り返りやすくなります。ここでは、負担が少なく続けやすい記録の形を整理します。
@@ -59,6 +62,8 @@ image: /assets/img/post-56039.svg
 - 週に一度見直し、抜けや持ち越し作業を補う
 
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[在宅ワークの経費整理を確認](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

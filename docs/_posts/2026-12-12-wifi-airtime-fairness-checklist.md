@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-949.svg
 translation_key: wifi-airtime-fairness-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅でWeb会議をしながら家族が動画を見ると、急に音声が途切れることがあります。回線に余裕があるのに遅く感じるなら、Wi-Fiの電波を複数の機器で共有していることが原因かもしれません。この記事では、電波の使用時間であるエアタイムの考え方と、設定を変える前の確認項目を整理します。原因の切り分けは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)、数値の取り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、優先設定との違いは[自宅Wi-FiのQoS（優先設定）を導入する前の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)もあわせて読むと、変更する項目を絞りやすくなります。
@@ -42,6 +45,8 @@ translation_key: wifi-airtime-fairness-checklist
 - Wi-Fiは電波を共有するため、データ量ではなく使用時間（エアタイム）の偏りで全体が遅くなる
 - エアタイムの配分とQoSの優先設定は役割が違い、どちらも回線速度を上げるものではない
 - 端末数と同時利用の時間帯を把握し、同じ条件で測定してから、設定を一つずつ変えて戻せるように記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

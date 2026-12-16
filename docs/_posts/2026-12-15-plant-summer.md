@@ -6,6 +6,9 @@ category: desk
 translation_key: plant-summer
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52063.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%A6%B3%E8%91%89%E6%A4%8D%E7%89%A9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 夏の観葉植物は、暑さそのものよりも「鉢の中の温度上昇」「水切れ」「蒸れ」で弱ることがあります。冷房や窓際の日差しは、同じ部屋にある植物にも影響します。ここでは、症状を分けたうえで、置き場所、水やり、鉢まわりと室温、弱った株の回復、の順に確認します。デスクに植物を置くときの基本は[在宅ワークのデスクに観葉植物を置く](/sns-affiliate-loop/2026/12/09/iteration-101-home-office-plants/)にまとめています。
@@ -97,6 +100,8 @@ image: /assets/img/post-52063.svg
 - 弱った株は日陰と水を優先し、施肥・植えかえ・強剪定は控える
 
 あわせて読みたい: [観葉植物の冬の対策 — 寒さ・水やり・乾燥を順に整える](/sns-affiliate-loop/2026/12/15/plant-winter/)、[エアコンの夏の対策 — 我慢せずに効率よく涼むための確認手順](/sns-affiliate-loop/2026/12/15/air-conditioner-summer/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

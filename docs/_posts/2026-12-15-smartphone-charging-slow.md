@@ -6,6 +6,9 @@ category: device
 translation_key: smartphone-charging-slow
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53010.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%85%85%E9%9B%BB%E5%99%A8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 以前より充電に時間がかかるときは、ケーブルや充電器の組み合わせ、接続先の電源、本体の温度が関係していることがあります。新しい充電器を買う前に、手元の組み合わせを変えて比べます。
@@ -65,6 +68,8 @@ PCのUSBポートやハブからの充電は、コンセントからの充電と
 - 本体が熱いときは充電が遅れる場合があるため、温度が戻るまで待つ
 
 周辺機器の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

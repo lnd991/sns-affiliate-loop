@@ -6,6 +6,9 @@ category: apps
 translation_key: jellyfin-home-server-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2101.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=NAS&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 映画や音楽、写真を自宅サーバーにまとめておくと、家の中の端末から同じライブラリを再生できます。Jellyfin は無料・オープンソース（GNU GPL ライセンス）のメディアサーバーで、公式サイトではサーバーと公式クライアントを無料でダウンロードできると案内されています。ここでは、導入前に確認する項目を整理します。
@@ -42,6 +45,8 @@ image: /assets/img/post-2101.svg
 - NAS やレンタルサーバーなど、置き場所の選択肢と比較して決める
 
 あわせて読みたい: [無料のタスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

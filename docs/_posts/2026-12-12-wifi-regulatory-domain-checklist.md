@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1017.svg
 translation_key: wifi-regulatory-domain-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターの設定画面には「地域」「リージョン」「国」といった項目があります。引っ越しや買い替え、海外製・中古の機器を導入したときに目にしますが、これは表示だけの設定ではありません。電波を出す条件そのものに関わります。設定画面の場所が分からない場合は[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、6GHz帯がつながらないときは[Wi-Fi 6GHz帯がつながらないときの確認](/sns-affiliate-loop/2026/12/12/wifi-6ghz-troubleshooting-checklist/)、チャンネル幅との関係は[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)もあわせて読んでください。
@@ -38,6 +41,8 @@ translation_key: wifi-regulatory-domain-checklist
 - 地域設定は使えるチャンネルと送信出力の上限に関わる設定で、表示だけの項目ではない
 - 他国の設定で電波を出すと電波法に触れるおそれがあるため、自己判断で変更しない
 - 変更前に現在値と戻し方を控え、変更後は接続・速度・DFSの切替を確認し、悪化したら戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

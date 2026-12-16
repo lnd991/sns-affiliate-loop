@@ -6,6 +6,9 @@ category: device
 translation_key: speaker-hum-noise
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53003.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 音楽を止めているのに「ブー」という音が聞こえたり、音量を上げたときだけザラついたりするときは、スピーカー本体の故障とは限らず、ケーブルの取り回しや接続方法が原因のことがあります。音の出方を観察してから順に確認します。
@@ -67,6 +70,8 @@ Windowsの「設定」→「システム」→「サウンド」で、出力デ�
 聞き取り環境は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、音声の切り分けは[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
 あわせて読みたい: [Bluetoothイヤホンで音が遅れるとき — 接続モードと音声設定から順に確認する](/sns-affiliate-loop/2026/12/15/bluetooth-audio-delay/)、[Web会議で自分の映像が反転して見えるとき — プレビューの仕様からカメラ設定まで順に確認する](/sns-affiliate-loop/2026/12/15/webcam-mirror-display/)、[PCが勝手にシャットダウンするとき — 異常な熱やにおいがある場合の対応から順に確認する](/sns-affiliate-loop/2026/12/15/pc-sudden-shutdown/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

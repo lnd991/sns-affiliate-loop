@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1096.svg
 translation_key: router-ipv6-wireguard-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 WireGuardは、少ない設定項目で動くVPNの仕組みで、外出先の端末から自宅の機器やネットワークにつなぐ用途などに使われます。IPv6では各機器にグローバルアドレスが付くため、接続先の指定や許可の考え方がIPv4と少し変わります。IPv6側の入口をどう扱うかは[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しているので、あわせて読むと判断しやすくなります。また、後述する秘密鍵の保管方法は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)の考え方が参考になります。
@@ -38,6 +41,8 @@ WireGuardは、少ない設定項目で動くVPNの仕組みで、外出先の�
 - 用途とつなぐ範囲を先に決め、公開鍵だけを共有して秘密鍵は限られた場所で管理する
 - エンドポイントは `[IPv6アドレス]:ポート` の形で書き、待ち受ける側はUDPの許可だけに絞る
 - 変更前の設定を残し、速度は同じ条件で前後を測り、アドレスが変わったときの見直し手順も決めておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

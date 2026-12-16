@@ -6,6 +6,9 @@ category: learn
 translation_key: online-course-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52111.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 オンライン講座は、修了証はメール、領収書はカードの明細、ノートは別のアプリ、という状態になりがちです。後で「何を学んだか」を仕事や申告の説明に使うとき、記録が散らばっていると探すだけで時間がかかります。残すものを先に決め、受講前・受講中・修了後の順に整理します。
@@ -78,6 +81,8 @@ image: /assets/img/post-52111.svg
 - ファイル名と保存場所を統一し、半年に一度は実際に開いて確かめる
 
 あわせて読みたい: [動画講座の記録の残し方 — 見ただけにしないメモと復習の整理](/sns-affiliate-loop/2026/12/15/video-course-record/)、[オンライン英会話の記録の残し方 — 直された表現を次の1回につなげる](/sns-affiliate-loop/2026/12/15/online-english-record/)、[電子書籍の記録の残し方 — ハイライト・メモ・購入履歴を手元に集める](/sns-affiliate-loop/2026/12/15/ebook-record/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

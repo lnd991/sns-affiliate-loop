@@ -6,6 +6,9 @@ category: desk
 translation_key: keyboard-tray-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52216.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 机の下に取り付けたキーボードトレーは、ほこりやパンくず、手あかがたまりやすい場所です。引き出し式のレールには髪の毛やほこりが巻き付き、出し入れが重くなることがあります。掃除は、高さや傾き、ネジの緩みを点検する機会にもなります。ここでは、安全に進める順番を整理します。
@@ -65,6 +68,8 @@ image: /assets/img/post-52216.svg
 - ほこりは乾拭きと掃除機で取り、濡れ拭きは最後にする
 - レールの異物を取り除き、注油は説明書の範囲にとどめる
 - 掃除のついでに高さ・傾き・ネジ・引き出しの重さを点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

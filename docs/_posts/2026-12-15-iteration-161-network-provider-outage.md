@@ -6,6 +6,9 @@ category: network
 translation_key: iteration-161-network-provider-outage
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51017.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 在宅勤務中にインターネットがつながらなくなったとき、原因が自分の機器にあるのか、外の障害なのかを先に分けたいところです。原因はルーター、回線事業者、プロバイダなどに分かれるため、確認する順番と公式情報の見方を整理します。
@@ -84,6 +87,8 @@ NTT西日本のページでは、都道府県・市区町村とサービスを�
 - 端末・ルーター・回線のどこまでが影響範囲かを分けて記録する
 - 回線事業者とプロバイダの公式情報は別々に確認する
 - 情報がなくても断定せず、記録をそろえてサポートに相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

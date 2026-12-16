@@ -6,6 +6,9 @@ category: device
 translation_key: display-resolution-changed
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55001.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 画面が急に小さく見えたり、文字が荒く見えたりすると、モニターの故障ではないかと心配になります。実際には、解像度の設定が変わっている、拡大率だけが変わっている、接続や入力が切り替わった、といった理由が多くあります。直しやすい順に確認します。
@@ -61,6 +64,8 @@ Windows Updateやグラフィックスドライバーの更新の直後から変
 - 更新直後ならドライバーを疑い、最後はメーカーに相談する
 
 モニター選びの全体像は[モニターの購入前チェックリスト](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、画面が暗いままの場合の確認は[モニターの画面が暗いまま戻らないときの確認](/sns-affiliate-loop/2026/12/15/monitor-too-dark/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

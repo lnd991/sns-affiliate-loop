@@ -6,6 +6,9 @@ category: device
 translation_key: laptop-before-disposal
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52026.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCは、仕事の書類だけでなく、ブラウザに残ったログイン、メールの下書き、会計ソフトのデータまで、思った以上に多くの情報を抱えています。そのまま売却や回収に出せば、必要なデータを失うだけでなく、見られたくない情報を残すことにもなりかねません。手放す日を決めたら、次の順で進めます。
@@ -65,6 +68,8 @@ image: /assets/img/post-52026.svg
 - アカウントとライセンスを外し、パスワードの控えは端末の外に置く
 - 削除やフォーマットだけに頼らず、暗号消去・専用ソフト・物理破壊から状況に合う方法を選ぶ
 - 手放し方に合わせて、最後に確認項目を点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 translation_key: webcam-mirror-display
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54007.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%E3%82%AB%E3%83%A1%E3%83%A9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 Web会議で自分の姿が左右反転して見えると、相手側にも反転して映っているのではないかと気になります。しかし自分にだけ見えるプレビューは鏡のように反転して表示される仕様のアプリも多く、相手側の画面とは見え方が異なります。まず相手側でどう見えているかを確認し、次にアプリの設定とカメラを確認します。
@@ -61,6 +64,8 @@ Web会議で自分の姿が左右反転して見えると、相手側にも反�
 映像の明るさに問題がある場合は[Webカメラの映像が暗いときの確認](/sns-affiliate-loop/2026/12/15/webcam-dark-image/)、会議の音声まで含めた準備は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
 
 あわせて読みたい: [Webカメラの映像が固まるとき — 接続とアプリの順に確認する](/sns-affiliate-loop/2026/12/15/webcam-image-freezes/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50033-learning-ai-flashcard-summary-checklist.svg
 translation_key: learning-ai-flashcard-summary-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIに章や資料を渡すと、要約カードの下書きは数秒でできます。ただし、出来上がった要約は読みやすくても、大事な一文が抜けていたり、原文に無い説明が自然に混ざっていたりします。カードは後で何度も見返す前提なので、作る前に[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIとの付き合い方の基本を押さえ、[まとめカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-summary-checklist/)と[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)の要点の絞り方と合わせて使うと、判断しやすくなります。
@@ -67,6 +70,8 @@ AIの要約をそのままカードにすると、読んでも思い出せませ
 - 長さと要点の数を先に指定し、入りきらない分は個別カードに分ける
 - 見出し・数字・否定・条件を元の文章と照合し、原文に無い補足は区別する
 - 画面を閉じて自分の言葉で書き直し、見直し日と修正の基準を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

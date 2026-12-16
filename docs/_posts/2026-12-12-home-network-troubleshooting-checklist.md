@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-908.svg
 translation_key: home-network-troubleshooting-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワーク中にWeb会議が途切れる、ファイル転送が遅い、特定の部屋だけWi-Fiが弱い、といった不調は、原因が回線なのか、ルーターなのか、端末なのかで対処が変わります。先に再起動を繰り返すと、症状の手がかりが消えてしまうこともあります。切り分けの前に、何が起きているかを書き出しておくと、後の判断がぐっと楽になります。速度を測る段階になったら[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、ルーターの再起動を検討するときは[ルーターの再起動の判断と手順チェックリスト](/sns-affiliate-loop/2026/12/12/router-reboot-checklist/)、6GHz帯だけつながらないときは[Wi-Fi 6GHz帯がつながらないときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-6ghz-troubleshooting-checklist/)も参考にしてください。
@@ -56,6 +59,8 @@ translation_key: home-network-troubleshooting-checklist
 - 切り分けの前に、症状、有線と無線の差、影響する端末、機器のどこで止まっているかを書き出す
 - 再起動は端末からONUへ順に行い、入れ直しはONUから。更新中は電源を切らない
 - 日時と変更内容を記録し、設定は一度に一つだけ変えて、改善しないときは記録を添えて相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

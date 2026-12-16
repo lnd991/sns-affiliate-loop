@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1349.svg
 translation_key: ai-health-information-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BD%93%E6%B8%A9%E8%A8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -90,6 +93,8 @@ AIは、体調や医療の情報を調べる助けになります。ただし、
 - 出典と情報の新しさを確認する
 - 個人情報を入れず、受診の準備に使う
 - 薬や子ども・高齢者の判断は専門家に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

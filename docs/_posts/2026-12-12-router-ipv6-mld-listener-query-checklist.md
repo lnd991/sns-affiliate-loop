@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9024.svg
 translation_key: router-ipv6-mld-listener-query-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6のマルチキャストでは、ルーター（クエリア）が「誰がどのグループを受けているか」を問い合わせ、端末がレポートで応答します。この問い合わせがMLDv2のListener Query（ICMPv6タイプ130）で、全体に聞く一般クエリと、グループや送信元を絞った特定クエリがあります。ここでは、クエリの種類、送信元指定、Sフラグ、確認方法、元に戻す手順を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、応答時間は[IPv6のMLD最大応答時間を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-max-response-checklist/)、再送回数は[IPv6のMLDロバストネス変数を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-robustness-checklist/)、バージョン判定は[IPv6のMLDバージョンを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-version-checklist/)も参考にしてください。
@@ -62,6 +65,8 @@ Sフラグは1ビットで、ルーター側のタイマー更新を抑える意
 - Sフラグはルーターのタイマー更新を抑えるが、クエリア選出やホスト処理は抑えない
 - 24オクテットと28オクテット以上でMLDv1とMLDv2を見分ける
 - 変更前の値を記録し、戻した後に主要機能と離脱時間を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

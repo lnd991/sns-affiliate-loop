@@ -6,6 +6,9 @@ category: device
 translation_key: power-cord-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52202.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%9B%BB%E6%BA%90%E3%82%B3%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークの机の下で、電源コードは毎日見えないまま通電されています。断線は外から分かりにくく、気づいたときには被覆が熱で変色していた、ということもあります。コードの寿命を縮めるのは、主に「無理な力」「たまる熱」「ホコリと湿気」の三つです。順に、今日から変えられる扱いを整理します。
@@ -67,6 +70,8 @@ image: /assets/img/post-52202.svg
 - ホコリと湿気を取り、熱・変色・においがあれば交換する
 
 電源タップ側の点検は[電源タップを長持ちさせる使い方](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)、机まわりの配線は[在宅ワークのケーブル整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)、買い替えの判断は[電源タップの買い替え時期](/sns-affiliate-loop/2026/12/15/power-strip-replacement-timing/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

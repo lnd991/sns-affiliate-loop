@@ -6,6 +6,9 @@ category: learn
 translation_key: exam-materials
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52129.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 教材を選ぶときは、表紙の「これ1冊で合格」という言葉よりも、試験を主催する団体が公開している出題範囲と過去問のほうが頼りになります。教材は目的ごとに役割が違い、全部を揃える必要はありません。ここでは、公式情報を基準にして、必要な教材だけを買い足していく順番を整理します。受験する資格そのものの絞り方は[学び直しの資格の選び方](/sns-affiliate-loop/2026/12/15/iteration-165-learn-certificate-choice/)にまとめています。
@@ -65,6 +68,8 @@ image: /assets/img/post-52129.svg
 - 教材は役割ごとに1つを目安にし、同じ役割を重ねて買わない
 - 「公式認定」などの表示は公式サイトで裏を取り、講座は給付条件と総額で比べる
 - 買い足しは1冊ずつ、使った結果を見てから決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

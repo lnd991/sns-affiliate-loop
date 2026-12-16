@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-698.svg
 translation_key: video-editing-portfolio-project-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 作品づくりは、素材を集めて編集ソフトを開く前に、何を作るかを決めておくと迷いが減ります。学習の順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、素材の集め方は[動画編集の練習素材の選び方](/sns-affiliate-loop/2026/12/12/video-editing-practice-material-checklist/)、仕上げの設定は[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)を参考にしてください。
@@ -40,6 +43,8 @@ translation_key: video-editing-portfolio-project-checklist
 - 作り始める前に、目的、尺と題材、素材の権利、工程の区切り、公開先、振り返りの6項目を書き出す
 - 作業中は区切りごとに保存し、粗編集の時点で一度書き出して通しで確認する
 - 公開後はかかった時間と迷った箇所を記録し、次の作品で直す点を1つか2つに絞る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

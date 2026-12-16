@@ -6,6 +6,9 @@ category: business
 translation_key: receipt-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52143.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 領収書は受け取った時点では安心しがちですが、申告の準備で並べると、日付の抜けや金額の読み違い、内容の分からない但し書きが見つかります。後から店舗へ問い合わせても補えないことがあるため、受け取った日のうちに、または月に一度まとめて点検します。ここでは、国税庁の案内で確認できる内容をもとに、領収書とレシートのチェック順序を整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52143.svg
 - カード明細や帳簿と並べ、重複と支払日のずれを確認する
 - 私用と混ざる費用は按分の根拠を一覧に残す
 - 保存期間は申告区分ごとに公式の案内で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

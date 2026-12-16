@@ -6,6 +6,9 @@ category: market
 translation_key: nursing-care-work-balance-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2127.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 育児と並んで在宅ワークが効く場面が多いのが介護です。ここでは、厚生労働省「2025年国民生活基礎調査」（2026年公表）の介護の状況を使って、「誰が、どこで、介護しているか」の構造を確認します。
@@ -51,6 +54,8 @@ image: /assets/img/post-2127.svg
 - 主な介護者は女性66.9%、配偶者22.5%・子18.2%で、家族内・在宅介護が中心
 - 介護が必要になる原因は認知症23.6%に加え、骨折・転倒14.8%と突発型が多い
 - 在宅ワークは介護との両立手段になり得るが、突発時の手順と分担の設計が前提
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

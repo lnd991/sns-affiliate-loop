@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1350.svg
 translation_key: ai-local-ai-privacy-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -93,6 +96,8 @@ translation_key: ai-local-ai-privacy-checklist
 - PCの性能・発熱・電力を確認する
 - 保存場所・暗号化・バックアップ・更新を決める
 - 出力は人と一次情報で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

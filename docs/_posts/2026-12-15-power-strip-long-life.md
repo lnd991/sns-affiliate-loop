@@ -6,6 +6,9 @@ category: device
 translation_key: power-strip-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52011.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%9B%BB%E6%BA%90%E3%82%BF%E3%83%83%E3%83%97%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークのデスク周りでは、PC、モニター、充電器などが一か所の電源タップに集まりがちです。毎日通電して熱を持つ部品なので、使い方しだいで劣化が早まります。危険につながる順に、確認項目を整理します。
@@ -73,6 +76,8 @@ PCやモニターは比較的消費電力が小さく、ドライヤー、電気
 - 発熱・変形・焦げ臭・ぐらつきがあれば交換する
 
 選び方とコンセント全体の考え方は[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、周辺機器のノイズ対策は[スピーカーのノイズ・ハム音](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

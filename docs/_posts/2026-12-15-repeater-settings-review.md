@@ -6,6 +6,9 @@ category: network
 translation_key: repeater-settings-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52225.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 中継機（リピーター）は、設置したときの設定のまま長く使われがちです。親機の買い替え、引っ越し、セキュリティ設定の変更、接続する端末の増加があると、中継機だけが昔の設定を引きずっていることがあります。ここでは、中継機の設定を見直すときに確認する順番を整理します。画面の項目名や表示される情報は機種によって異なるため、各社のマニュアルを手元に置いて進めてください。
@@ -65,6 +68,8 @@ image: /assets/img/post-52225.svg
 - メッシュとの併用は、メーカーの接続確認情報と制限事項で型番ごとに確認する
 
 あわせて読みたい: [メッシュWi-Fi機器の設定を見直す — ノードの配置からローミングまで点検する](/sns-affiliate-loop/2026/12/15/mesh-device-settings-review/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

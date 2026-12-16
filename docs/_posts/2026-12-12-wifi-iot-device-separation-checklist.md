@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-936.svg
 translation_key: wifi-iot-device-separation-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スマートスピーカー、カメラ、照明、ロボット掃除機といったIoT機器は、気づくと自宅のWi-Fiに何台もつながっています。仕事用のPCやNASと同じネットワークに置いたままにすると、機器の不具合や更新の影響がどこまで及ぶのか分かりにくくなります。分離の考え方は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の回線は[ゲストWi-Fiの設定前チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、より細かい分割は[ルーターのVLAN設定前チェックリスト](/sns-affiliate-loop/2026/12/12/router-vlan-checklist/)も参考にしてください。
@@ -39,6 +42,8 @@ translation_key: wifi-iot-device-separation-checklist
 - 設定前に、分ける目的、対象機器、ゲスト回線かVLANか、必要な通信、スマホの接続先、戻し方を書き出す。
 - 設置後は、スマホからの操作と、PCから機器へ届かないことを両方実際に試す。
 - 設定は一つずつ変え、うまくいかないときは控えておいた元の設定に戻す。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

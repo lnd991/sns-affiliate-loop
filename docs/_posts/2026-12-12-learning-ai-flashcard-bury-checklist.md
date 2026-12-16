@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50078-learning-ai-flashcard-bury-checklist.svg
 translation_key: learning-ai-flashcard-bury-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIでカードをまとめて作ると、似たカードが何枚も出たり、今日は読み切れない量になったりします。そんなときに使うのが「保留（bury）」です。翌日まで隠すだけの軽い操作で、削除でも停止でもありません。
@@ -59,6 +62,8 @@ AIには候補の分類や、保留した理由の要約を頼み、押す前に
 - 保留の基準を先に決め、覚えられないカードは修正・分割・停止を優先する
 - AIには候補の整理を頼み、最終判断と操作は自分で行う
 - 翌日の戻りを確認し、月1回は保留中を棚卸しする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1188.svg
 translation_key: router-ipv6-firewall-zone-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6ではNATによる住所変換が減り、PCやスマートフォンなどの機器がそれぞれグローバルアドレスを持つことがあります。住所が機器に直接届くぶん、どのネットワークからどこへ通信を通すかを決めるファイアウォールの役割が大きくなります。ゾーンは、インターフェースを「同じ扱いをするまとまり」に分けたもので、ゾーンとゾーンの間を通信が通れるかどうかをルールで決めます。IPv6側の入口の考え方は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、ルールの読み方は[ルーターのファイアウォール設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-firewall-rules-checklist/)、宅内全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて参考にしてください。
@@ -36,6 +39,8 @@ IPv6ではNATによる住所変換が減り、PCやスマートフォンなど�
 - 変更前に、ゾーンの割り当て、既定ポリシー、許可ルールの範囲、ICMPv6の扱い、設定の記録、戻し方を確認する
 - 変更後は、LANからの通常通信、GuestからLANへの遮断、外からの到達を順に確かめる
 - つながらないときはログで原因を切り分け、一時的な許可を閉じてから、控えた値に戻して再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

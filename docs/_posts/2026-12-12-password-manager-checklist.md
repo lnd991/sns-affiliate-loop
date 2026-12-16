@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-571.svg
 translation_key: password-manager-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークでは、仕事用のメール、クラウドストレージ、請求システムなど、ログインする場所が増えていきます。同じパスワードを使い回すと、1か所の漏えいが他のサービスにも広がるため、保管と入力の手間を減らす仕組みとしてパスワード管理アプリが検討されます。導入を決める前に、[セキュリティキーの導入前確認](/sns-affiliate-loop/2026/12/11/security-key-checklist/)と[仕事用スマートフォンの安全設定チェックリスト](/sns-affiliate-loop/2026/12/12/smartphone-security-settings-checklist/)を読み、認証の全体像を押さえておくと判断しやすくなります。保管したデータの控えをどう取るかは、[自宅NASのバックアップ](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)の考え方も参考になります。
@@ -34,6 +37,8 @@ translation_key: password-manager-checklist
 - 導入前に、対応端末、同期、マスターパスワード、自動入力、バックアップ、料金の6項目を確認する
 - 使い始めたら、1件を実際にログインして試し、2台目の端末で同期を確かめる
 - データの控えは暗号化するか鍵のかかる場所に保管し、マスターパスワードを変えたら作り直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

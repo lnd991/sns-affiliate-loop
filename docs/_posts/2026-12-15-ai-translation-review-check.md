@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-translation-review-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52032.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI翻訳は速く下訳を作れますが、契約書や案内文では、用語のずれや主語の取り違えがそのまま残ります。流暢さだけで判断せず、原文と並べて、意味が反転していないか、用語が揃っているかを確認します。短い文に分けて見比べると、間違いに気づきやすくなります。
@@ -55,6 +58,8 @@ AI翻訳は速く下訳を作れますが、契約書や案内文では、用語
 - 機密情報を貼る前に取り扱いを確認し、重要文は一次情報で裏付ける
 
 下書きの段階は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、整えた後の見直しは[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

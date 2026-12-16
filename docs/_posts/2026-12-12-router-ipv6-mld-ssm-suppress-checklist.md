@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50124-router-ipv6-mld-ssm-suppress-checklist.svg
 translation_key: router-ipv6-mld-ssm-suppress-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 同じ(S,G)を受ける端末が2台あるのに片方のレポートしか見えないとき、レポート抑制を疑います。ただしMLDv2とSSMでは扱いがMLDv1と違います。基本は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、抑制の概要は[IPv6のMLDレポート抑制を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-report-suppression-checklist/)を参照してください。
@@ -54,6 +57,8 @@ MLDv2のホストは、マルチキャストを受けるすべてのインター
 - SSMは端末ごとに送信元が違うため抑制で情報が失われ、SSM対応ホストはv1レポートでの抑制を禁止している
 - 抑制がなくても、応答はMRC/LLQIの範囲でランダムに遅れる
 - 抑制はインターフェース単位で、片方のレポートが見えないときは参加方法・バージョン・スヌーピングも分けて確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

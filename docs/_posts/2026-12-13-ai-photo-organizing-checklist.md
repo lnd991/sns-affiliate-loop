@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1418.svg
 translation_key: ai-photo-organizing-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -91,6 +94,8 @@ translation_key: ai-photo-organizing-checklist
 - 顔写真・位置情報・顧客情報に注意する
 - ファイル名と保存先を統一する
 - 定期的に整理し、削除まで行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

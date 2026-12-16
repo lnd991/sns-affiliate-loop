@@ -6,6 +6,9 @@ category: learn
 translation_key: online-course-materials
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52126.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 オンライン講座と一口に言っても、届く教材は動画だけではありません。読み物、演習用のファイル、テンプレート、音声、字幕、確認問題など、形も量も講座ごとに違います。申し込む前と受講中に「何が、どの形で、いつまで使えるか」を確かめておくと、途中で「思っていた教材と違う」となりにくくなります。ここでは、中身・形式・利用条件の順に確認する手順を整理します。
@@ -75,6 +78,8 @@ image: /assets/img/post-52126.svg
 - サンプルは序盤ではなく中盤を見て、自分の環境で開けるかを確かめる
 - 添削や質問は回数・期限の上限を読む
 - 受講期間・視聴期限・修了条件は申込ページと利用規約の両方で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

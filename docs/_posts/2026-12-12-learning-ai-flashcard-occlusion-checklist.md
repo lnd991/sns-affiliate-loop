@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50120-learning-ai-flashcard-occlusion-checklist.svg
 translation_key: learning-ai-flashcard-occlusion-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIに下絵を作らせ、一部を隠して名称や位置を答えるカードにすると、図の準備から隠す候補の洗い出しまで短時間で済みます。ただし、隠す位置のずれ、別の場所から答えが分かる状態、元図と向きや数が違う画像が残りやすい作業でもあります。作り始める前に、[画像穴埋めカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-occlusion-checklist/)で基本を、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像の扱いを、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力の検証を押さえておくと、作り直す枚数が減ります。
@@ -52,6 +55,8 @@ Ankiの画像隠しには、全部の範囲を隠して1つずつ答える「Hid
 - 覚え始めは1つ隠し、復習は全部隠し。まとめる範囲は1つの答えにつながるものだけにする
 - 出典・作者・ライセンスを記録し、改変が許されない画像は使わない
 - 数・向き・順番・名称を元資料と照合し、使った後の難しさで直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

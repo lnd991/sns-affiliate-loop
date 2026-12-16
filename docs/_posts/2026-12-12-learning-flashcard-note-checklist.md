@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1119.svg
 translation_key: learning-flashcard-note-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 フラッシュカードは、表の問いと裏の答えだけで完結させると、思い出す練習がぶれません。ところが学習を進めると、用例や注意点、出典を添えたくなり、メモが増えていきます。メモが多すぎるカードは、1枚で覚えることが増え、復習のたびに読む量が膨らみます。メモは「思い出せなかったときの手がかり」と割り切り、付ける前にルールを決めておきます。カードの作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、書いた内容の整理は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、たまったメモの手入れは[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: learning-flashcard-note-checklist
 - 付ける場面、長さ、置く位置、出典、見直し、量の6項目を先に決める
 - 付けた後は、表だけで答えを連想できないか、出典をたどれるか、重複がないかを確かめる
 - 見直しのたびに不要なメモを消し、増えすぎたらノートに移してカードを問いと答えに戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

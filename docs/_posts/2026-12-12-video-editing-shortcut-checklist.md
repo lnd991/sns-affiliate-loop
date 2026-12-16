@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-605.svg
 translation_key: video-editing-shortcut-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画編集はマウスだけでも進められますが、同じ操作を繰り返すなら、ショートカットで作業時間が変わります。学び始めの計画は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、使うソフトは[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)、動作の重さが気になる場合は[動画編集用のPC](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: video-editing-shortcut-checklist
 - 覚える順番は保存・取り消しから始め、再生と移動、カット、選択へ進む
 - OSや版でキーが違うため、公式の一覧で確認する
 - 記録と計測を残し、速さと間違いの両方で続けるか判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

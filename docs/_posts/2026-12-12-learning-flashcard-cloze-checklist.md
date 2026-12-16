@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1059.svg
 translation_key: learning-flashcard-cloze-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 穴埋めカードは、短い文の一部を空所にして、前後の文脈から言葉を思い出す練習です。用語だけを問う表裏のカードと違い、文の中での使い方を覚えやすい一方で、空所の作り方を誤ると、文脈だけで答えが分かったり、手がかりが足りず答えられなくなります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を決めておくと、後から作り直す手間が減ります。
@@ -40,6 +43,8 @@ translation_key: learning-flashcard-cloze-checklist
 - 隠すのは要点1つ。前後の文脈で答えを絞れるようにする
 - 空所は1枚に1〜2か所。答えが1つに決まるか声に出して確かめる
 - 意味は通常カード、使い方は穴埋め。使った後も見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

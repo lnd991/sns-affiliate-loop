@@ -10,6 +10,9 @@ translation_key: ai-desk-mat-selection-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 
@@ -124,6 +127,8 @@ translation_key: ai-desk-mat-selection-checklist
 - 椅子のキャスターと配線も考える
 - AIには氏名・住所・間取りの詳細を入れすぎない
 - 1か月後にずれと掃除のしやすさを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

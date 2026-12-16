@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-image-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52177.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI画像生成で作った画像は、ぱっと見た目が整っていても、文字が崩れていたり、指や物の数が合っていなかったりします。資料やブログに使うなら、「きれいかどうか」ではなく「伝えたいことが正しく写っているか」で判断する必要があります。ここでは、在宅ワークや副業で作った画像を公開・納品する前に、上から順に確かめる手順を整理します。
@@ -70,6 +73,8 @@ AI画像生成で作った画像は、ぱっと見た目が整っていても、
 - 指示との一致、端の不自然さ、来歴の記録までを1セットにする
 
 あわせて読みたい: [AI画像生成の間違いを見つける — 数・文字・光・意味の順に確認する](/sns-affiliate-loop/2026/12/15/ai-image-find-errors/)、[AIコーディングの出力を検証する — 動く・正しい・安全を分けて確かめる手順](/sns-affiliate-loop/2026/12/15/ai-coding-verify-output/)、[AI翻訳の出力を検証する — 合格基準と誤りの分類から始める評価手順](/sns-affiliate-loop/2026/12/15/ai-translation-verify-output/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: iteration-184-ai-check-table-numbers
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51040.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIが表の形で数字を出してくると、見た目が整っているぶん、ついそのまま使いたくなります。しかし生成AIは、合計が内訳と合わない、行が抜けている、円と千円を取り違えるといった間違いを、自然な文章と一緒に出すことがあります。数字は文章と違って「読んで違和感がない」だけでは正しさを確かめられません。ここでは、AIが作った表を仕事で使う前に、上から順に行う検算の手順を整理します。
@@ -62,6 +65,8 @@ AIが表の形で数字を出してくると、見た目が整っているぶん
 - 合計・内訳・件数を、表計算など決定的な方法で別々に計算する
 - 円と千円、%とポイント、日付の桁と順序を照合する
 - 並べ替えやフィルタなど別の手順でもう一度出し、差を説明できてから使う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-video-safety-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52245.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 AI動画生成は、短い指示から数秒の映像を作れ、在宅ワークや副業でも使いやすい道具になりました。一方で、渡した素材、指示、出来上がった映像、公開のしかたのそれぞれに確認すべき点があります。生成の前後で見るポイントを「素材・指示・出力・公開」の四つに分けて整理します。ツールの画面や機能はサービスごとに異なるため、共通して判断できる考え方を扱います。
@@ -61,6 +64,8 @@ AI動画生成は、短い指示から数秒の映像を作れ、在宅ワーク
 - 出力は不自然さと事実の両方を見て、公開前にAI利用の表示と記録を整える
 
 あわせて読みたい: [AI画像生成を安全に使う確認](/sns-affiliate-loop/2026/12/15/ai-image-safety-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

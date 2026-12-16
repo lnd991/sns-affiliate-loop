@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1248.svg
 translation_key: learning-ai-study-assistant-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AI学習アシスタントは、分からない用語をその場で説明してくれたり、練習問題を作ってくれたりするので、学習の入口をとても軽くしてくれます。一方で、出てきた答えを読んで「分かったつもり」になるだけでは、自分で思い出す力は育ちません。まず[自己テスト（思い出して確かめる復習）を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-self-testing-checklist/)で手を動かす復習の基本を押さえ、[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)のように問いを立てる形を頭に置き、[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)で説明するつもりで理解を確かめると、AIとのやり取りを学習に変えやすくなります。
@@ -43,6 +46,8 @@ AIは流暢で自信ありげに答えるため、間違いが混ざっていて
 - 結論だけでなく理由・前提・反例まで説明してもらう
 - 数字や固有名詞は一次情報で確かめ、未確認はまとめに混ぜない
 - 会話の後はAIを閉じ、自分の言葉でまとめてから、後日見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

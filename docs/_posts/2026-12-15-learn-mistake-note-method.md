@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-mistake-note-method
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54037.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 間違いノートは、間違えた問題を書き写すだけでは効果が薄くなります。なぜ間違えたのか、正しくはどう考えるのかまでを1組で残すと、同じ間違いを繰り返しにくくなります。負担が増えない範囲で、問題・自分の答え・理由・直し方の4点で記録します。
@@ -59,6 +62,8 @@ image: /assets/img/post-54037.svg
 - 数日後に類題で確認し、繰り返したら直し方を細かくする
 
 学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)、分からないときの質問の仕方は[質問するときの確認](/sns-affiliate-loop/2026/12/15/learn-question-asking-method/)、再受験の計画は[資格試験の再挑戦の確認](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

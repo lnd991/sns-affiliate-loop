@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1399.svg
 translation_key: ai-accessibility-work-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -93,6 +96,8 @@ AIツールは、読み上げ・字幕・音声入力など、使い方によっ
 - 200%拡大とコントラスト比を確認する
 - 字幕・音声・色だけに頼らない表示・点滅を確認する
 - 本人に試してもらってから契約する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

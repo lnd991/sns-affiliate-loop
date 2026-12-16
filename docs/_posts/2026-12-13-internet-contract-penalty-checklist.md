@@ -6,6 +6,9 @@ category: network
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1222.svg
 translation_key: internet-contract-penalty-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 乗り換えの損得は、月額の差だけで決まりません。違約金・工事費の残り・端末代・キャンペーンの返還が重なると、数万円単位で変わります。
@@ -55,6 +58,8 @@ translation_key: internet-contract-penalty-checklist
 ## まとめ
 
 契約期間・違約金・工事費残債・端末代・キャンペーン条件を合計し、開通と解約の日付を決めます。申し込み前に、条件を書面か画面で保存しておきます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

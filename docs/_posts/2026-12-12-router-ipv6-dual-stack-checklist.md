@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1334.svg
 translation_key: router-ipv6-dual-stack-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv4とIPv6を同時に使える状態を「デュアルスタック」と呼びます。自宅の回線がIPv6に対応していると、PCやスマートフォンは多くの場合、両方のアドレスを持ちます。ただし両方が使えるからといって常に安定するとは限らず、片方だけが失敗すると「サイトによってつながる・つながらない」という分かりにくい症状になります。IPv6自体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、名前解決の確認は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、全般的な切り分けは[自宅ネットワークのトラブル切り分けチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
@@ -45,6 +48,8 @@ Happy Eyeballsは、IPv6の接続を待ち続けず、一定時間でIPv4の接�
 - デュアルスタックはIPv4とIPv6を別々に確認する。優先順位はOSのアドレス選択とアプリの実装で決まる
 - Happy Eyeballsは失敗を隠すことがあるため、遅さの原因はプロトコルを指定して切り分ける
 - 変更前の値と戻し手順を控え、A/AAAAの名前解決、経路、テストページ、アプリごとの通信を順に確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

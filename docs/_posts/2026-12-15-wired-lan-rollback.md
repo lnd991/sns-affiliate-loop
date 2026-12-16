@@ -6,6 +6,9 @@ category: network
 translation_key: wired-lan-rollback
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52105.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 有線LANの設定は、一度変えると「前はどうだったか」を思い出せなくなりがちです。特にPC側のアダプター設定は、DHCPの有効・無効、固定IP、メトリック、省電力など、画面の奥に散らばっています。在宅ワーク中に接続が怪しくなって戻したくても、元の値が分からなければ戻せません。ここでは、有線LANの設定を変える前に控えておく項目と、切り戻しの順序を整理します。
@@ -72,6 +75,8 @@ Microsoftのドキュメントでも、Get-NetAdapterはアダプターの基本
 - Set-NetIPInterfaceは対象を絞り、-WhatIfで確認してから実行する
 - メトリックを戻すときはAutomaticMetricの状態も戻す
 - 戻した値と結果を記録し、次の切り分けに使う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

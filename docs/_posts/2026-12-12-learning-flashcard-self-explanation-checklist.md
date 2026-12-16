@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1187.svg
 translation_key: learning-flashcard-self-explanation-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 カードの裏に答えだけを書くと、正誤は分かっても「なぜそうなるのか」は残りません。表に問い、裏に答え、さらに自分の言葉での説明を書く欄を足すと、覚えたかどうかを確かめるだけでなく、説明できるかどうかを試せます。この記事では、自己説明を使うカードを作り始める前に確認したい点を整理します。まず[精緻化の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で、覚える内容をどう言い換えるかを決めておくと、説明欄が空のままになりにくくなります。説明を短くまとめる練習は[フェインマン法の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)が参考になります。カードの基本の形は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で先に整えておくと、あとから欄を増やしたときに困りません。
@@ -34,6 +37,8 @@ translation_key: learning-flashcard-self-explanation-checklist
 - 裏面に答えとは別の「説明欄」を用意し、2〜3文で書く
 - 問いは「なぜ」の形にし、資料を閉じて自分の言葉で書く
 - 書けない部分に印を付け、資料に戻って直し、数日後に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

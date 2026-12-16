@@ -9,7 +9,9 @@ translation_key: ai-standing-desk-selection-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 
@@ -127,6 +129,8 @@ translation_key: ai-standing-desk-selection-checklist
 - 挟み込みなどの安全機能を確認する
 - AIには氏名・病名・間取りの詳細を入れすぎない
 - 座ると立つを切り替え、1か月後に調子を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

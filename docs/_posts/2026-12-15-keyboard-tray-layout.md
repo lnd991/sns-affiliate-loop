@@ -6,6 +6,9 @@ category: desk
 translation_key: keyboard-tray-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52214.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 キーボードを天板に直置きしていると、肩が上がる、手首が反る、マウスが遠いといった違和感が出ることがあります。キーボードトレーはこうしたときの調整手段の一つですが、取り付ければ解決するわけではなく、高さや幅が合わなければ別の無理が出ます。ここでは、OSHA（米国労働安全衛生庁）のコンピュータワークステーション資料をもとに、高さ、角度、幅、干渉、足元の順に確認する手順を整理します。
@@ -66,6 +69,8 @@ OSHA のキーボードの資料は、椅子の高さと作業面の高さを調
 作業環境の点検項目全体は[在宅ワークのデスク環境チェックリスト](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)にまとめています。痛みが続く場合は、自分で判断せず医療機関に相談してください。
 
 あわせて読みたい: [キーボードトレーの掃除と手入れ — ほこり・レール・高さを順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-tray-cleaning/)、[キーボードトレーを長持ちさせる — 固定・可動部・清掃の順に点検する](/sns-affiliate-loop/2026/12/15/keyboard-tray-long-life/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

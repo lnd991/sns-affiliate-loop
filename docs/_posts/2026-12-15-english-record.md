@@ -6,6 +6,9 @@ category: learn
 translation_key: english-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52113.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E5%B8%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 英語の学習記録は、残すこと自体が目的になると長続きしません。大切なのは、後から見返したときに「次は何をするか」を決められる記録です。書く項目を絞り、技能ごとに分け、週に一度だけ見直す形にすれば、負担を増やさずに続けられます。
@@ -69,6 +72,8 @@ image: /assets/img/post-52113.svg
 - 見直しは週1回15分、合計より「次に変えること」を決める
 
 あわせて読みたい: [オンライン講座の記録の残し方 — 修了証・領収書・学習メモを1か所にまとめる](/sns-affiliate-loop/2026/12/15/online-course-record/)、[動画編集の記録の残し方 — あとで再現・修正できる作業メモの作り方](/sns-affiliate-loop/2026/12/15/video-editing-record/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

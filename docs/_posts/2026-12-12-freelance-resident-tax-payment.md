@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-461.svg
 translation_key: freelance-resident-tax-payment
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -55,6 +58,8 @@ translation_key: freelance-resident-tax-payment
 - 納付書が届いたら期別の期限を記録し、口座振替の残高を確認する
 - 引っ越し・退職の年は未納分を確認する
 - 不明点は市区町村の住民税担当課へ問い合わせる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-translation-data-prep
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52189.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI翻訳の結果が不自然になるとき、原因は訳文側だけでなく、渡した原文にあることが少なくありません。原文を短く整え、用語を決め、記号の位置を守るだけでも、訳文の確認は楽になります。AI翻訳に渡す前の整理手順をまとめます。
@@ -70,6 +73,8 @@ AI翻訳は、1文が長く、主語が省略され、指示語が多いほど�
 - 送信前に個人情報を確認し、訳後は原文と並べて確認する
 
 AIに渡す前の一般的なデータ整理は[AIチャットに渡すデータの整理](/sns-affiliate-loop/2026/12/15/ai-chat-data-prep/)、訳文の確認は[AI翻訳文の確認手順](/sns-affiliate-loop/2026/12/15/ai-translation-review-check/)を参照してください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

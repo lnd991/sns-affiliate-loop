@@ -6,6 +6,9 @@ category: device
 translation_key: desktop-pc-noise-reduction
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56004.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%86%B7%E5%8D%B4%E3%83%95%E3%82%A1%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 デスクトップPCの音が気になるとき、いきなりファンやケースを買い替える前に、音の種類と発生源を分けると効果の見込みが立てやすくなります。設定・通気・設置の順で見直す手順を整理します。擦れる音や異音がある場合は、[PCファンの異音が気になるとき](/sns-affiliate-loop/2026/12/15/pc-fan-noise/)の切り分けも参考にしてください。
@@ -70,6 +73,8 @@ BIOS/UEFIには、ファンカーブや静音寄りのプリセットがある�
 - 電源を切ってから、ほこりと吸排気の通り道を確保する
 - 置き場所を離し、振動と共鳴をひとつずつ試して減らす
 - 機械的な異音は設定で消さず、バックアップとサポート相談を優先する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

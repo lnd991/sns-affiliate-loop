@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1047.svg
 translation_key: learning-flashcard-stats-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 フラッシュカードを続けていると、アプリの画面に正答率や復習回数が並び、ついその数字で一喜一憂してしまいます。統計は、次に何を直すかを決めるための材料です。数字そのものを上げることが目的にならないように、見る前に「何を判断したいのか」を決めておきます。アプリの選び方は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、復習の間隔は[復習スケジュールを始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、間隔を空ける考え方は[間隔を空けた復習を始める前の確認](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ translation_key: learning-flashcard-stats-checklist
 - 統計を見る前に、正答率の分母・復習回数の意味・苦手カードの判断基準を決めておく
 - 1日の数字ではなく1週間の傾向で見て、見直したら具体的な行動を一つ決める
 - 記録は日付・正答率・枚数・苦手カードの数だけに絞り、設定を変えた前後で比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

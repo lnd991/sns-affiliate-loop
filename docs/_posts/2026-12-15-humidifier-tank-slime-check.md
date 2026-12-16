@@ -6,6 +6,9 @@ category: desk
 translation_key: humidifier-tank-slime-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55009.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8A%A0%E6%B9%BF%E5%99%A8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 水を足し続けたまま使っていると、タンクや給水部にぬめりが出やすくなります。洗い方を誤ると部品を傷めることもあるため、流しで洗う前に電源を抜き、機種の説明書で手入れ方法を確認します。Panasonicの加湿機サポートでも、品番ごとに取扱説明書を確認できるようになっています。
@@ -61,6 +64,8 @@ image: /assets/img/post-55009.svg
 - 洗った部品は乾かしてから戻し、湿度と置き場所も見直す
 
 霧の出方が弱いときは[デスクの加湿器の確認](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/)、冬の湿度と結露は[観葉植物の冬の対策](/sns-affiliate-loop/2026/12/15/plant-winter/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9034.svg
 translation_key: learning-ai-flashcard-sync-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIにフラッシュカードを作らせると、同じ問いが少し違う言い回しで何枚もできたり、作り直したときに前のカードが残ったりします。その状態で複数の端末から使い始めると、重複が増えるだけでなく、片方で直した答えや削除したカードが同期のたびに戻ることがあります。まず[フラッシュカードの同期を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-sync-checklist/)で基本を、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で同期と書き出しの手段を押さえておくと、ここで決めることが絞れます。
@@ -59,6 +62,8 @@ AIにフラッシュカードを作らせると、同じ問いが少し違う言
 - 全端末を同期→一台で作業→すぐ同期→他端末は同期してから開く
 - 自動バックアップは端末内で付属ファイルを含まないことがある。学習履歴込みの書き出しを別の場所に
 - 同期後は枚数・重複・削除・学習履歴を確認し、テスト用デッキで反映を試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

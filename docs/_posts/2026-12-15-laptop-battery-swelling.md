@@ -6,6 +6,9 @@ category: device
 translation_key: laptop-battery-swelling
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56019.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ノートPCの底面が浮く、タッチパッドの周囲が盛り上がるなど、バッテリーの膨らみが疑われるときは、使い続ける前に使用を止めるのが安全です。強く押したり、無理に分解したりすると危険なため、メーカーの公式な案内に従って対応します。この記事では、最初に取るべき行動を順に整理します。
@@ -61,6 +64,8 @@ image: /assets/img/post-56019.svg
 - 処分や返送はメーカーや自治体の案内に従う
 
 PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

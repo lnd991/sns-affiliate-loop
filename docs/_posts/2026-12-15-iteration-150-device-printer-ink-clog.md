@@ -6,6 +6,9 @@ category: device
 translation_key: iteration-150-device-printer-ink-clog
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51006.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
+affiliate_advertiser: "インク革命.com"
 ---
 
 在宅ワークの書類を印刷しようとして、文字が薄い、色が出ない、白紙で出てきた――プリンターの不調は、印刷の直前に気づきがちです。ここでは家庭用のインクジェットプリンターを前提に、買い替えや修理の前に自分で確認できる順番を整理します。レーザープリンターはインクではなくトナーを使うため、確認する場所が異なる点に注意してください。
@@ -66,6 +69,8 @@ image: /assets/img/post-51006.svg
 - 直らないときは型番を控えてメーカーサポートへ相談する
 
 あわせて読みたい: [プリンターの紙詰まりと再発防止 — 電源を切ってから取る順に確認する](/sns-affiliate-loop/2026/12/15/printer-paper-jam/), [プリンターの色ずれ・かすれの確認 — インク残量と印刷設定から順に直す](/sns-affiliate-loop/2026/12/15/printer-color-shift/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

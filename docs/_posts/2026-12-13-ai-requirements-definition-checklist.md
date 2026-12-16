@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50038.svg
 translation_key: ai-requirements-definition-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
 
@@ -110,6 +113,8 @@ translation_key: ai-requirements-definition-checklist
 - 機能と非機能を分けて具体的に書く
 - 優先順位と「やらないこと」を決める
 - 変更は理由と影響を記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

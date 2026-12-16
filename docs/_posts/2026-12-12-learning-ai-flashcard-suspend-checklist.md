@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1383.svg
 translation_key: learning-ai-flashcard-suspend-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 フラッシュカードを続けていると、何度復習しても頭に入らないカードや、内容が古くなったカードが出てきます。学習履歴をAIに渡して「止めたほうがいいカードを選んで」と頼むと、それらしい一覧が返ってきますが、AIはなぜそのカードで間違えるのかまでは知りません。最後の判断は自分でする必要があります。停止の基本操作は[フラッシュカードを一時停止する前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-suspend-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、AIとの役割分担は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -49,6 +52,8 @@ AIに渡すときは、カードごとに「問い・正しい答え・自分が
 - AIには履歴を渡して分類させ、問いの曖昧さや混同は停止より修正を優先する
 - 大きなカードは分割し、答えを確かめてから元を止める・消す
 - 理由と再開の条件を記録し、月1回は見直して止めっぱなしを防ぐ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

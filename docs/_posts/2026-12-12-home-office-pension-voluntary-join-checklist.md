@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-898.svg
 translation_key: home-office-pension-voluntary-join-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -78,6 +81,8 @@ translation_key: home-office-pension-voluntary-join-checklist
 - 保険料は口座振替が原則
 - 加入中は免除・納付猶予・学生納付特例を申請できない
 - 増える年金額と保険料総額を比較して判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

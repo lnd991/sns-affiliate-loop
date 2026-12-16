@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-slow-speed
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52087.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 Wi-Fiが遅いと感じたとき、いきなりルーターを買い替えるのは得策ではありません。速さは回線、ルーター、電波、端末のどこで詰まっているかで変わり、測り方の条件が違うと比較もできません。条件をそろえて測り、有線と比べて遅い場所を絞り、設定を見直します。
@@ -64,6 +67,8 @@ Wi-Fiが遅いと感じたとき、いきなりルーターを買い替えるの
 - 距離・障害物・電子機器・接続中の帯域を確認する
 - 端末の更新、常駐ソフト、省電力設定も速度に影響する
 - ルーターはファームウェア、チャンネル、二重ルーターの順に見て、変更は一つずつ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

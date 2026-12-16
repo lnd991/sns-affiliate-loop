@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50021.svg
 translation_key: ai-consumer-dispute-record-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -113,6 +116,8 @@ translation_key: ai-consumer-dispute-record-checklist
 - 法的な判断は相談窓口や専門家に確認する
 - 事業者とのやり取りは日時と内容を残す
 - 期限をカレンダーで管理する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

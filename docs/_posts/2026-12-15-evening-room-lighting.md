@@ -6,6 +6,9 @@ category: desk
 translation_key: evening-room-lighting
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52019.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 夕方に日が落ちると、昼は問題なかった部屋が急に暗く感じられます。照明を工夫するときは、部屋全体を一度に明るくするより、手元の明るさから順に整えると無理がありません。
@@ -61,6 +64,8 @@ image: /assets/img/post-52019.svg
 - 照明器具を替える前に、位置と影の入り方を見直す
 
 部屋全体の環境は[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢との関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

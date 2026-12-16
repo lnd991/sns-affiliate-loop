@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-slow-at-night
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54021.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 昼は問題ないのに、夜になるとWi-Fiが重く感じられることがあります。家族の利用が重なる時間帯、端末が遠い部屋に移動している、バックグラウンドで同期や更新が走るといった理由も考えられます。思い当たる順ではなく、同じ条件で比べながら確認します。
@@ -63,6 +66,8 @@ image: /assets/img/post-54021.svg
 - 有線と比較し、Wi-Fi側か回線側かを切り分ける
 
 回線そのものの確認は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、電波の届きにくさは[メッシュWi-Fiの確認リスト](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、途切れる症状は[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

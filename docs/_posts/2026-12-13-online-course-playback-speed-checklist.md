@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1214.svg
 translation_key: online-course-playback-speed-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 倍速視聴は時間を短縮できますが、すべての内容に向くわけではありません。手順の説明や計算、初めての概念は、等速の方が理解しやすいことがあります。
@@ -51,6 +54,8 @@ translation_key: online-course-playback-speed-checklist
 ## まとめ
 
 導入と復習は速く、手順と初めての概念は等速か一時停止で見ます。章ごとの要約と翌日の確認をセットにすると、倍速でも定着しやすくなります。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

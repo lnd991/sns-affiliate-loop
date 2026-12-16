@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1274.svg
 translation_key: learning-ai-concept-explanation-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは概念の説明を、長所も短所も同じ形で返してくれます。読みやすく筋の通った説明でも、細部が違っていたり、用語を別の言い方に置き換えただけだったりします。説明を受ける前に、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIとの付き合い方の基本を押さえ、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)と[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)の「説明し直す」手順を組み合わせると、読むだけで終わりにくくなります。
@@ -66,6 +69,8 @@ AIの画面を閉じて、何も見ずに3〜5行で説明し直します。人�
 - 例えは限界とセットで受け取り、反例で範囲を確かめる
 - 数字・固有名詞・否定・条件は元資料と照合し、未確認は区別する
 - AIを閉じて自分の言葉で説明し直し、誤りの兆候があれば同じ質問を言い換えて再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

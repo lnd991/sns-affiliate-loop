@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-567.svg
 translation_key: wifi-interference-check-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅でテレビ会議やファイル転送をしていると、回線は契約しているのに通信が途切れることがあります。原因のひとつが電波干渉です。[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)や[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)とあわせて、[Wi-Fi中継機の導入前確認](/sns-affiliate-loop/2026/12/11/wifi-repeater-checklist/)も読んでおくと、機器を増やす前に整理すべき点が見えてきます。ルーターの置き場所は、新しい機器を買う前に見直せる基本のポイントです。
@@ -34,6 +37,8 @@ translation_key: wifi-interference-check-checklist
 - 導入前に、周波数帯、周辺のアクセスポイント、家電との距離、チャンネル、測定方法、料金を確認する
 - 測定は同じ場所・時間帯で有線と無線を比べ、電波強度も記録する
 - 設置後は電子レンジ使用時や時間帯ごとの変化を見て、チャンネルと置き場所を調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

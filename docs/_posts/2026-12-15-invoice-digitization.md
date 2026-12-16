@@ -6,6 +6,9 @@ category: business
 translation_key: invoice-digitization
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52159.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書のデジタル化と聞くと、PDFにしてメールで送ることだけを思い浮かべがちです。しかし実際には、作る、送る、受け取る、保存する、入金と突き合わせる作業があり、場面ごとに確認するポイントが違います。在宅ワークや副業では、自分が発行する側にも受け取る側にもなるため、場面を分けて考えると迷いません。
@@ -71,6 +74,8 @@ image: /assets/img/post-52159.svg
 - 命名規則と一覧表を用意し、入金の突合までを一件の流れとして閉じる
 
 あわせて読みたい: [見積書のデジタル化 — 作る・送る・残すを分けて整える](/sns-affiliate-loop/2026/12/15/estimate-digitization/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

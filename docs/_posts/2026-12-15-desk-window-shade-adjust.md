@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-window-shade-adjust
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54019.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 窓際のデスクでは、カーテンやブラインドの開け具合で、画面の見やすさと目の疲れ方が大きく変わります。朝は問題なくても、午後には日差しが画面に映ることがあります。画面への映り込み、目線への光、時間帯の変化、部屋の明るさの順に調整します。
@@ -65,6 +68,8 @@ image: /assets/img/post-54019.svg
 - 遮光しすぎず、デスクライトで手元を照らして明暗差を抑える
 
 あわせて、[窓際のデスクの夏の対策](/sns-affiliate-loop/2026/12/15/window-desk-summer/)、[デスク上の配置の見直し](/sns-affiliate-loop/2026/12/15/desk-top-layout/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1120.svg
 translation_key: router-ipv6-wireguard-roadwarrior-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 外出先のノートPCやスマートフォンから自宅の機器へつなぐWireGuardの使い方を、ロードウォリアーと呼ぶことがあります。接続元のアドレスが決まらないため、自宅側は「待ち受ける」、外出先は「接続先を指定する」という役割の違いを意識すると、設定の見直しがしやすくなります。WireGuardの基本は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、入口の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、鍵の保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)で整理しています。
@@ -36,6 +39,8 @@ AllowedIPs は「どの通信をトンネルに通すか」を決める項目で
 - 目的とつなぐ範囲を先に決め、端末ごとに鍵を作って公開鍵だけをサーバーに登録する
 - 接続先は `[IPv6アドレス]:ポート` で書き、AllowedIPs とMTU、DNSの扱いを用途に合わせて決める
 - ハンドシェイクと通信量で状態を確かめ、変更前の設定を残し、アドレスが変わったときの見直し手順も用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

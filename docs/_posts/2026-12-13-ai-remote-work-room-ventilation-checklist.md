@@ -10,6 +10,9 @@ translation_key: ai-remote-work-room-ventilation-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8A%A0%E6%B9%BF%E5%99%A8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -115,6 +118,8 @@ translation_key: ai-remote-work-room-ventilation-checklist
 - 光・座る位置・休憩・水分も一緒に整える
 - AIには氏名・病名・間取りの詳細を入れない
 - 1つだけ変えて1週間後に見直し、不調が続くなら医師に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

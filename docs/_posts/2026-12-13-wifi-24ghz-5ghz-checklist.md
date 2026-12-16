@@ -6,6 +6,9 @@ category: network
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1240.svg
 translation_key: wifi-24ghz-5ghz-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 2.4GHzは届きやすく混みやすい、5GHzは速いが届きにくい、という違いがあります。部屋と機器に合わせて使い分けます。
@@ -52,6 +55,8 @@ translation_key: wifi-24ghz-5ghz-checklist
 ## まとめ
 
 近くて速度が必要な機器は5GHz、遠い場所とIoTは2.4GHzを基本にします。SSIDの分け方と中継機の位置を確認し、変更後は機器ごとに接続を試します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

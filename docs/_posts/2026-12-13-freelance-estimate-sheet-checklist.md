@@ -6,6 +6,9 @@ category: business
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1242.svg
 translation_key: freelance-estimate-sheet-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書は、金額を伝えるだけでなく、作業の範囲を合意する書類です。曖昧な項目は、後からの追加請求や値引きの原因になります。
@@ -59,6 +62,8 @@ translation_key: freelance-estimate-sheet-checklist
 ## まとめ
 
 内訳・数量・単価・条件・有効期限を書き、含む作業と含まない作業を分けます。承認の連絡を保存し、請求時に見積と照合します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-course-finish-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54036.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 オンライン講座は、再生ボタンを押しただけでは終わりません。全体の単元数と所要時間、修了条件、期限の3点を先に把握しておくと、途中で迷いにくくなります。開始前に全体像を見て、受講中に記録し、最後に修了条件を確かめる順で確認します。
@@ -65,6 +68,8 @@ image: /assets/img/post-54036.svg
 - 最後に修了条件と進捗表示を公式ページで確かめる
 
 受講前の選び方は[オンライン講座の申込前確認](/sns-affiliate-loop/2026/12/15/learn-course-enrollment-check/)、止まった講座の再開は[オンライン講座を再開する確認](/sns-affiliate-loop/2026/12/15/online-course-restart/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50168-router-ipv6-mld-ssm-checksum-checklist.svg
 translation_key: router-ipv6-mld-ssm-checksum-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 マルチキャストの映像が数分で止まる、ルーターのグループ一覧に端末が出ない、といった症状は、MLDv2メッセージのチェックサム不正が原因のことがあります。MLDv2の基本は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDの確認項目](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、snoopingは[MLD snooping](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)も参照してください。
@@ -81,6 +84,8 @@ ethtoolは `tx on rx on`、Windowsは `Enable-NetAdapterChecksumOffload`、Wires
 - 受信側は検証してから処理し、不正なら黙って捨てる
 - [invalid]の多くは送信側のチェックサムオフロードによる見かけ
 - オフロードを一時的に切って手計算と照合し、最後は設定を元に戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

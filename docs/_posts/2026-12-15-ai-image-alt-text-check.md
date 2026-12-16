@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-image-alt-text-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54042.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIで画像の説明文を作るときは、きれいな文よりも「重要な情報が抜けていないか」「画像にないことを勝手に書いていないか」の確認が大切です。Microsoftのアクセシビリティのヘルプでも、画像や音声の情報を文字で伝える工夫が案内されています。目的→生成→照合→調整の順で進めます。
@@ -61,6 +64,8 @@ AIで画像の説明文を作るときは、きれいな文よりも「重要な
 - 長さと表現は置く場所に合わせ、事実だけを基本にする
 
 文章の直し方は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

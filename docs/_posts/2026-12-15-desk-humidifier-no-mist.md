@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-humidifier-no-mist
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54012.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%A0%E6%B9%BF%E5%99%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 卓上加湿器から霧が出ないとき、故障と決めつける前に基本の確認から始めます。水が入っていない、タンクがずれている、フィルターが汚れているといった単純な原因で止まっていることが少なくありません。電源まわり、水まわり、手入れ、置き場所の順に、説明書の手順に沿って確認します。
@@ -67,6 +70,8 @@ image: /assets/img/post-54012.svg
 あわせて、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、[デスク上の配置の見直し](/sns-affiliate-loop/2026/12/15/desk-top-layout/)も参考にしてください。
 
 あわせて読みたい: [加湿器の水タンクのぬめり対策の確認 — 水の交換と説明書どおりの手入れから見る](/sns-affiliate-loop/2026/12/15/humidifier-tank-slime-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

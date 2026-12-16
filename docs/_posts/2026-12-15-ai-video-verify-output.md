@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-video-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52248.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 AI動画生成は、短いクリップでも1秒に何十枚ものフレームが連続します。1枚ずつは自然に見えても、途中で指が増えたり、背景の看板の文字が別の文字に変わったりすることがあります。在宅ワークや副業で動画を作って公開・納品する前に、「きれいかどうか」ではなく「伝えたいことが正しく使える形で入っているか」で出力を確かめる手順を整理します。
@@ -68,6 +71,8 @@ AI動画生成は、短いクリップでも1秒に何十枚ものフレーム�
 - 音声・字幕・尺・書き出し・来歴までを1セットで確認する
 
 あわせて読みたい: [AI画像生成の出力を検証する — 用途・文字・形・指示・来歴の順に確かめる](/sns-affiliate-loop/2026/12/15/ai-image-verify-output/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

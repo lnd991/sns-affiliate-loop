@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1052.svg
 translation_key: router-ipv6-hop-limit-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークでVPNやリモート接続を使うと、「LAN内は届くのにインターネットだけ届かない」「特定のサーバーにだけつながらない」ことがあります。原因の一つがIPv6のホップリミットです。経路の大きさは[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、切り分けの順番は[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)、遅延とあわせて見たいときは[自宅ネットワークの遅延（ping値）の測り方と読み方の前確認](/sns-affiliate-loop/2026/12/12/home-network-latency-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ traceroute（Windowsは`tracert -6`、Linuxは`traceroute -6`、macOSは`tracero
 - ホップリミットはルーター通過ごとに減る8ビットの値で、0になると破棄されICMPv6 Time Exceededが返る。IPv4のTTLと役割はほぼ同じ
 - tracerouteは値を増やしながら経路を描く。`*`は応答なしの意味で、それだけで経路断とは判断しない
 - 初期値で足りないことは少ない。変更は根拠があるときだけ一か所ずつ行い、元の値と戻し方を記録して、LAN・インターネット・tracerouteで確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

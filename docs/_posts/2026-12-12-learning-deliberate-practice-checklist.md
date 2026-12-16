@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-884.svg
 translation_key: learning-deliberate-practice-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 同じ作業を何回も繰り返しているのに上達を感じないときは、練習の量より中身を見直したほうがよいかもしれません。意図的な練習は、うまくいかない部分を特定し、少しだけ難易度の高い課題に当て、結果をすぐ確かめながらやり直す進め方です。先に集中して取り組む環境を整えるなら[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)、覚えたことを繰り返し定着させるなら[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)、成果を定期的に見返すなら[学習マイルストーンを振り返る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-milestone-review-checklist/)も参考にしてください。
@@ -52,6 +55,8 @@ translation_key: learning-deliberate-practice-checklist
 - 弱点は再現できる作業まで絞り、少し背伸びした課題を一つ選ぶ
 - 結果はすぐ確かめ、直す点を一つに絞って間を空けて反復する
 - 集中時間と記録を決めておき、週次で難易度とフィードバックを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

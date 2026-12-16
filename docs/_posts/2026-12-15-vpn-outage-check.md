@@ -6,6 +6,9 @@ category: network
 translation_key: vpn-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52079.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 VPNが突然つながらなくなると、設定を変えたくなります。しかし先に「障害かどうか」を確かめれば、触る必要のない箇所を変えずに済みます。材料は、VPNなしの回線、別の端末や回線での再現、提供元や勤務先の障害情報の3つです。仕事用のVPNは、所属組織の案内を最優先にします。
@@ -76,6 +79,8 @@ VPNはインターネット回線の上に作る接続です。最初に、Wi-Fi
 - 別の端末・回線で再現するかで、端末側かVPN側かを分ける
 - 公式の障害情報を確認し、会社のVPNは管理者の案内に従う
 - エラー文と試した手順を記録し、設定の変更は一度に一つにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

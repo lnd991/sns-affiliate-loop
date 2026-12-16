@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1323.svg
 translation_key: ai-presentation-slides-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -88,6 +91,8 @@ AIは、スライドの構成案や文章、図の説明を短時間で作れま
 - 数字と出典は必ず確認する
 - 画像の権利と文字の崩れを確認する
 - 通しで読んで時間と表示を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

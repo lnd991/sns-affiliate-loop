@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1320.svg
 translation_key: ai-fact-checking-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -93,6 +96,8 @@ AIは、もっともらしい文章で誤った情報を出すことがありま
 - 確認の記録を残す
 
 あわせて読みたい: [AIの回答の出典確認を習慣にする方法 — 一次情報に戻る手順](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

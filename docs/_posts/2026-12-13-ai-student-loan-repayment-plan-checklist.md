@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50040.svg
 translation_key: ai-student-loan-repayment-plan-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -109,6 +112,8 @@ translation_key: ai-student-loan-repayment-plan-checklist
 - 返還額を固定費として家計に入れる
 - 減額・猶予は条件と期限を確認して早めに申し込む
 - 住所変更などで連絡が取れるようにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

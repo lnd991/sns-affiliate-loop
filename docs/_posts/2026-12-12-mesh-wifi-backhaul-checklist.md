@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-709.svg
 translation_key: mesh-wifi-backhaul-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 メッシュWi-Fiでは、親機と子機の間をつなぐ通信経路をバックホールと呼びます。子機が親機とやり取りするこの区間が細いと、子機の近くで電波が強く見えても速度が出ないことがあります。構成の全体像は[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、子機の置き場所は[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、機器のつながりは[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)で整理しています。ここではバックホールに絞って、購入前に決めておきたいことを確認します。
@@ -58,6 +61,8 @@ translation_key: mesh-wifi-backhaul-checklist
 - バックホールは無線と有線で性質が違い、ケーブルを引けるかで選び方が変わる
 - 対応機種、配線経路、速度への影響、設定、費用を購入前に書き出す
 - 設置後は同じ条件で測り、変更は一度に一つだけ行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

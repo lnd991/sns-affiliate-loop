@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-818.svg
 translation_key: learning-socratic-questioning-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ソクラテス式問答は、答えを教わるのではなく「なぜそう言えるのか」を問い返しながら、自分の理解の穴をあぶり出す学び方です。相手が講師でも友人でも、問いに答えるのは自分なので、準備をせずに始めると、雰囲気は良くても何が分かっていないのか残りません。まずは[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)のように自分の言葉で説明する練習を頭に置き、[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)で問答する相手との目的をすり合わせ、終わったら[学習の振り返りジャーナルを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-reflection-journal-checklist/)の形で記録を残すと、一問一答が次の学習につながります。
@@ -40,6 +43,8 @@ translation_key: learning-socratic-questioning-checklist
 - 問いは「なぜ・どうやって・反例」の順に広げ、前提を確かめる問いから始める
 - 答えを急がず、根拠を自分にも相手にも尋ね、詰まったら定義・教材・例に戻る
 - 問い・答え・根拠・未解決の点を記録し、同じ問いで止まるなら問いを小さく分けて続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

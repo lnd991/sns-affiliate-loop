@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-636.svg
 translation_key: wifi-guest-network-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワーク中に来客があると、自宅のWi-Fiをそのまま教えてよいか迷います。仕事用のPCやネットワーク機器が同じ回線につながっているため、相手に何を見せてよいかを先に決めておくと、あとから慌てずに済みます。ルーター側の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、機器の選び直しは[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、パスワードの管理は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: wifi-guest-network-checklist
 - 導入前に、分離の目的、パスワード、有効期間、速度制限、見せる範囲、料金の6点を決めておく。
 - 設定後は、ゲスト端末から共有フォルダ・プリンター・管理画面に届かないことを実際に試して確認する。
 - 来客が帰ったらパスワード変更か回線停止を行い、次に使うときに同じ手順を繰り返す。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

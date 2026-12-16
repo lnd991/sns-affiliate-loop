@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-top-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52052.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 デスクの天板は、毎日の掃除や移動で少しずつ傷みます。補修するより原因を先に減らすほうが、手間も費用も抑えられます。ここでは、影響する要因を五つに分け、日々の使い方と月1回の点検の順に整理します。
@@ -74,6 +77,8 @@ image: /assets/img/post-52052.svg
 - 拭いたあとは乾かし、換気で湿気を逃がす
 - 滑り止めを付け、移動は持ち上げる
 - 月1回、めくれ・緩み・水滴を点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

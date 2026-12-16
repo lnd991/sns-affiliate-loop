@@ -6,6 +6,9 @@ category: desk
 translation_key: standing-desk-height-adjust
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54014.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 昇降デスクは、高さを変えられること自体が目的ではなく、座位と立位の両方で無理のない姿勢を保てることが大切です。座ったときに合っていても、立つと合わないことがあります。座位、立位、設定の保存、椅子との組み合わせの順に確認します。
@@ -65,6 +68,8 @@ image: /assets/img/post-54014.svg
 - 痛みが出る高さでは無理に続けず、位置を変えて様子を見る
 
 あわせて、[ノートPCスタンドの高さ確認](/sns-affiliate-loop/2026/12/15/laptop-stand-height/)、[椅子の座面配置の確認](/sns-affiliate-loop/2026/12/15/chair-seat-layout/)、[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

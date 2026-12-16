@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52077.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 インターネットがつながらなくなると「Wi-Fiが壊れた」と感じますが、実際の原因は無線区間とは限りません。Wi-Fiはつながっているのに回線側が止まっていることも、逆に回線は生きていて端末だけが無線につながらないこともあります。まずは症状を層に分け、どこまで通信が届いているかを順に確かめます。
@@ -68,6 +71,8 @@ NTT東日本などは、通信サービスの故障・障害・災害に関す�
 - 別端末と別の帯域で試し、1台だけか全部かを確かめる
 - 接続済みでも、IPアドレス取得と有線での通信可否を見て外側かどうかを判断する
 - 回線事業者とプロバイダの障害情報を確認し、Wi-Fiだけなら干渉と設定を1つずつ変える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

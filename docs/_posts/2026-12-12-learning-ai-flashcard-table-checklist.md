@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1361.svg
 translation_key: learning-ai-flashcard-table-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIに表形式のフラッシュカードを作らせると、行と列がそろった表がすぐに出てきます。ただし、列が多すぎたり、1マスに説明を詰め込んだりすると、どこを見るカードなのか分からなくなります。まず[表形式で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-table-checklist/)で行と列の基本を、[比較で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-comparison-checklist/)で比べる軸の絞り方を、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIの答えを確かめる順番を押さえておくと、後から直す手間が減ります。
@@ -51,6 +54,8 @@ AIが埋めたマスは、必ず元の内容と照合します。各マスが資
 - 1マス1情報にして短く書き、長い説明は表の外へ移す
 - 隠した空欄と「該当なし」「不明」は記号で書き分ける
 - AIのマスは元資料と照合し、表の崩れと使った後の見直しまで確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

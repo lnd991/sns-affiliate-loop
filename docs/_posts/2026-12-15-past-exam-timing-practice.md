@@ -6,6 +6,9 @@ category: learn
 translation_key: past-exam-timing-practice
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54040.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 過去問は、時間を計らず解いても本番の感覚はつかめません。制限時間を設定し、各問題の目安時間を決め、見直し時間を残して解く練習をすると、本番での配分が身につきます。設定→解く→見直し→振り返りの順で進めます。
@@ -63,6 +66,8 @@ image: /assets/img/post-54040.svg
 - 終わったら配分の癖を振り返り、間違いはノートに回す
 
 再挑戦の計画は[資格試験の再挑戦の確認](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

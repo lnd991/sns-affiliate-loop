@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-927.svg
 translation_key: freelance-referral-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 紹介で回ってきた案件は、条件があいまいなまま話が進みやすいものです。最初に依頼内容を文書にし、[業務範囲・報酬・著作権を確認する契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)の項目と照らし合わせます。金額のやり取りの前に、[見積書フォローの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)で回答期限を決め、見積書は[フリーランスの見積書テンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)で整えます。お礼の扱いも先に決めておきます。
@@ -32,6 +35,8 @@ translation_key: freelance-referral-checklist
 - 紹介の経緯、お礼、依頼内容、見積り、契約の相手、情報共有の範囲を6項目で確認する
 - 依頼内容は紹介者でなく依頼者本人に確かめ、曖昧な段階では見積りを出さない
 - 変更と共有の同意は文面で残し、納品後に請求書・契約書・お礼を突き合わせる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

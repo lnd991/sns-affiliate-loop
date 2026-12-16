@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50167-learning-ai-flashcard-fill-blank-checklist.svg
 translation_key: learning-ai-flashcard-fill-blank-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIは、渡した短文の一部を隠して空欄補充カードにする作業をすぐにこなします。ただし、出来上がった空欄をそのまま覚えると、文脈を消しすぎて答えられないカードや、複数の語が入る曖昧なカードが混ざりやすくなります。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空欄の基本を押さえ、[AIで穴埋め（cloze）カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-cloze-deletion-checklist/)と見比べておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
@@ -45,6 +48,8 @@ AIに作らせる前に、次の六点を一枚ずつ決めておきます。
 - 答えが一意か、表記ゆれがないかを声に出して確かめる
 - 空欄の外の前後の文と照合し、長すぎる文は分ける
 - 使った後の難しさを見て、空欄と文を直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

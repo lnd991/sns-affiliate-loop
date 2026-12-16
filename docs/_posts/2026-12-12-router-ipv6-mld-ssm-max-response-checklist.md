@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50098-router-ipv6-mld-ssm-max-response-checklist.svg
 translation_key: router-ipv6-mld-ssm-max-response-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSMで映像を止めたのに（S,G）が残る、といった症状は、MLDv2クエリの最大応答コード（MRC）と端末の待ち時間の関係で説明できることがあります。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリの読み方は[MLDv2クエリを受けたときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、タイマーは[MLDv2のSSMでMALIとLLQIのタイマーを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-timer-checklist/)と合わせて読むとつながります。
@@ -72,6 +75,8 @@ MLDv1と違い、MLDv2には他の端末のレポートを見て自分の応答�
 - MRCはQRVで変わらないが、LLQT = RV × LLQI、MALI = RV × QI + QRI はRVに比例する
 - MLDv2にホスト抑制はなく、統合されるのは1台の中の保留応答だけ
 - 変更前の値を記録し、一つずつ戻して参加と再生を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

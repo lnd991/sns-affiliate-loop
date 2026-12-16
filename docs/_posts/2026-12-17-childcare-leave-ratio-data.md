@@ -6,6 +6,9 @@ category: market
 translation_key: childcare-leave-ratio-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2122.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 育児と仕事の両立は、在宅ワークが効く場面が多い一方で、制度と職場の理解がないと使いにくいものです。ここでは、厚生労働省「令和7年度雇用均等基本調査」（令和7年10月1日現在）の数字を使って、育児休業と男女の働き方の現在地を確認します。
@@ -49,6 +52,8 @@ image: /assets/img/post-2122.svg
 - 男性の育児休業取得率は50.9%と初めて5割超え（+10.4pt）、女性は88.3%
 - 管理職の女性割合は課長13.2%・部長9.2%で、課長までは改善中
 - 女性正社員の総合職比率が初めて一般職を上回り、キャリアコースの多様化が進んでいる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

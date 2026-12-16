@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-725.svg
 translation_key: wifi-hidden-ssid-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSID非表示は、ルーターが自分のネットワーク名を周囲に知らせないようにする設定です。管理画面から切り替えられますが、「名前が見えなくなる」ことと「安全になる」ことは別なので、切り替える前に目的と副作用を整理しておきます。ルーター管理画面の基本は[ルーター管理画面の初期設定チェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、来客用の回線は[ゲストWi-Fi設定前の確認](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、家全体の守り方は[自宅ネットワークの安全設定](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ SSID非表示は、ルーターが自分のネットワーク名を周囲に知�
 - 非表示にする前に、目的、端末のつながりにくさ、手動接続の手間、実際の安全性、来客への影響、戻し方を確認する
 - 名前を隠すだけでは通信は守られないため、暗号化・パスワード・更新を優先する
 - 設定後は古い機器から順に接続を試し、管理画面に戻れる手段を残しておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

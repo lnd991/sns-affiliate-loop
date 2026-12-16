@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1107.svg
 translation_key: learning-flashcard-typing-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 入力式フラッシュカードは、答えを自分で打ち込むぶん、覚えていないのか打ち間違えたのかが分かりにくくなります。作る前に、何を正解とみなすかを決めておくと、学習の記録がぶれません。カードの基本の作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、スペルを問う形は[スペルを覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-spelling-checklist/)、入力の速さと正確さは[タッチタイピング練習の導入前確認](/sns-affiliate-loop/2026/12/12/typing-practice-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: learning-flashcard-typing-checklist
 - 入力の許容範囲と表記ゆれを先に決め、別解を許すのは意味が同じ場合に限る
 - ヒントは少しずつ出し、間違えたら正解を見せて打ち直してから復習に戻す
 - タイピングの負担を見積もり、見直しの日を決めて正解・誤字・重複を直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

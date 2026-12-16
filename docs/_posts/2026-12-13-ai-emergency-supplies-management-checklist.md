@@ -10,6 +10,9 @@ translation_key: ai-emergency-supplies-management-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%98%B2%E7%81%BD%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -122,6 +125,8 @@ translation_key: ai-emergency-supplies-management-checklist
 - 置き場所を家族全員で共有する
 - AIには住所・氏名・持病の詳細を入れない
 - 半年ごとに期限と不足を点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

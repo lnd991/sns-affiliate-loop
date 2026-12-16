@@ -9,7 +9,9 @@ translation_key: ai-sole-proprietor-business-succession-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -132,6 +134,8 @@ translation_key: ai-sole-proprietor-business-succession-checklist
 - 書類と連絡先の場所を家族に伝える
 - AIには顧客名・借入金・口座・マイナンバー・契約書全文を入れない
 - 年1回、承継の準備を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

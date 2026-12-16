@@ -6,6 +6,9 @@ category: learn
 translation_key: video-editing-restart
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52122.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画編集は、覚える機能が多く、最初に作る作品が長いほど途中で手が止まりやすい学習です。挫折したあとに「最初からやり直す」と、また同じ場所で止まりがちです。ここでは、動画編集を再開するときに、短い完成品から流れを取り戻す手順を整理します。
@@ -80,6 +83,8 @@ image: /assets/img/post-52122.svg
 - 最初は1分の作品を1本、書き出しまで通す
 - 素材はコピーして整理し、操作は1回に1つ、固定枠で再開して終わりに記録する
 - 講座を使うなら、期限と修了条件を先に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

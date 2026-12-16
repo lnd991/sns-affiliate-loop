@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1270.svg
 translation_key: router-ipv6-rapid-commit-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6アドレスの配布を短時間で終えたいときに候補になるのがDHCPv6のRapid Commitです。ただしこれはメッセージ交換を短縮する機能で、アドレスが取れない、DNSが届かないといった問題を解決するものではありません。DHCPv6全体の設定は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、貸出期間の考え方は[DHCPのリース期間を変更する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-lease-time-checklist/)、つながらないときの切り分けは[自宅ネットワークの不調時のチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)もあわせて読むと整理しやすくなります。
@@ -55,6 +58,8 @@ Windowsなら `ipconfig /all`、macOSなら `ifconfig` と `scutil --dns`、Linu
 - Rapid CommitはDHCPv6の交換を4メッセージから2メッセージに短縮する機能で、配布内容は変わらない。
 - サーバーとクライアントの両方が対応し、端末が要求した場合にだけ成立する。
 - 有効化前に現在値と戻し方を控え、不具合時は無効に戻して通常交換で動くかを比べる。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 translation_key: year-end-greeting-send-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55016.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 年末の挨拶メールは、短い文面だからこそ宛先違いや日付の誤りが目立ちます。書けたら終わりではなく、送る前に項目を分けて見直します。宛先と件名、本文の挨拶、休業期間、署名の順に確認すると、相手に合わせた文面にできます。
@@ -61,6 +64,8 @@ image: /assets/img/post-55016.svg
 署名の作り方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、打ち合わせ後の文面の分け方は[フォロー連絡を送る前の確認](/sns-affiliate-loop/2026/12/15/meeting-followup-send-check/)も参考にしてください。
 
 あわせて読みたい: [打ち合わせのキャンセル連絡を送る前の確認 — 日時・相手・代替案から順に見る](/sns-affiliate-loop/2026/12/15/meeting-cancellation-notice/)、[メールでCCに入れる相手を決めるとき — 役割から順に確認する](/sns-affiliate-loop/2026/12/15/email-cc-decision-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

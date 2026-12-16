@@ -6,6 +6,9 @@ category: device
 translation_key: microphone-not-detected
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52005.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 「マイクが認識されない」といっても、一覧にすら出ない、一覧には出るがメーターが動かない、特定のアプリだけ使えない、では見る場所が変わります。買い替えの前に、接続、Windowsの許可、アプリ、ドライバーの順に切り分けると、直せる箇所が見つかります。MicrosoftとGoogleの公式サポートに沿って整理します。
@@ -73,6 +76,8 @@ Windows側で許可されていても、アプリ側に権限がないと使え�
 - ハブを外して直結し、ピンクのマイク端子と既定の入力先を確認する
 - Windowsの許可と、アプリ・サイトごとの許可の両方を見る
 - ドライバーを入れ直し、別PC・別マイクで切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

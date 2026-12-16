@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-many-devices-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55013.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 機器が増えると、つながらない機器や遅く感じる場面が出てきます。いきなり買い替えを考える前に、実際に何がつながっているか、今も使っている機器か、どこでつながっているかを順に確認します。一覧、不要な機器、帯域と配置、設定の順に見ます。
@@ -61,6 +64,8 @@ image: /assets/img/post-55013.svg
 - ファームウェアの更新とセキュリティ設定を確認し、改善しなければメーカーに相談する
 
 夜間に遅くなる場合は[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、帯域が見えない場合は[5GHzが見えないときの確認](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

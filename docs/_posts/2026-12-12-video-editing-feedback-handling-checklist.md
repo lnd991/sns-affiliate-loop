@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-701.svg
 translation_key: video-editing-feedback-handling-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 修正依頼は、短い一言で届くことが少なくありません。「ここを直して」という指摘でも、対象のカット、時間位置、画面や音声のどこを指すのかは人によって違います。そのまま作業を始めると、直したつもりでも意図とずれていたり、古い版を納品してしまったりします。受け取った時点で一度立ち止まり、作業に入る前の確認をそろえておきます。プロジェクト全体の保管ルールは[動画編集プロジェクト管理の導入前確認](/sns-affiliate-loop/2026/12/12/video-editing-project-management-checklist/)、打ち合わせの記録は[オンライン会議メモの確認項目](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)、納品前の書き出しは[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。
@@ -32,6 +35,8 @@ translation_key: video-editing-feedback-handling-checklist
 - 受け取った直後に、指摘を対象・位置・内容つきで番号を振って整理する
 - 必須・確認・次回の区分と、修正に含まれる範囲を依頼者と共有する
 - 修正前の版を残し、納品前に新旧を見比べて変更点の一覧を送る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

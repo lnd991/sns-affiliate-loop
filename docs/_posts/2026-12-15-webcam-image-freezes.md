@@ -6,6 +6,9 @@ category: device
 translation_key: webcam-image-freezes
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55003.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%E3%82%AB%E3%83%A1%E3%83%A9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 会議の途中で映像だけ止まってしまうと、相手に伝わっているのか分かりにくくなります。カメラが認識されていない場合は画面に出ませんが、映像が固まる場合は、接続、アプリ、PCの負荷のどれかが止まっていることが多くあります。範囲を切り分けてから順に確認します。
@@ -61,6 +64,8 @@ image: /assets/img/post-55003.svg
 - カメラの許可と、使用中のほかのアプリを見直す
 
 映像の暗さが気になる場合は[Webカメラの映像が暗いときの確認](/sns-affiliate-loop/2026/12/15/webcam-dark-image/)、自分が映る向きの確認は[Webカメラの映像が鏡のように見えるときの確認](/sns-affiliate-loop/2026/12/15/webcam-mirror-display/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

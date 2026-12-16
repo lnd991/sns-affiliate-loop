@@ -6,6 +6,9 @@ category: business
 translation_key: payment-reminder-call
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53021.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 入金期限を過ぎても入金が確認できないとき、すぐに電話をかけたくなりますが、準備なしだと「もう払ったはずだ」という食い違いのまま話が進みやすくなります。電話の前に、請求書・入金状況・連絡先・伝える要点の順で確認すると、事実に基づいた短い電話にできます。
@@ -63,6 +66,8 @@ image: /assets/img/post-53021.svg
 請求書の発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
 あわせて読みたい: [会計ソフトを乗り換える前に確認すること](/sns-affiliate-loop/2026/12/15/accounting-software-migration/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

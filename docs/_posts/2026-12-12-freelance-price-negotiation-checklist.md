@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-896.svg
 translation_key: freelance-price-negotiation-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 価格交渉は金額を伝える場面から始まるように見えて、実際の準備はその前に決まります。自分の下限が曖昧なまま値引きに応じると後から作業量で苦しくなり、根拠を用意していないと「もう少し安く」の一言で押し切られやすくなります。単価の出し方は[単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)、提示額の書き方は[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、条件の読み返しは[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ translation_key: freelance-price-negotiation-checklist
 - 交渉の前に、断る金額の下限と、金額に影響する根拠を書き出しておく
 - 譲れる条件と譲れない条件を分け、値引きの代わりに出せる代替案を用意する
 - 合意内容は書面に残して相手の確認を取り、断られた理由と次の時期も記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

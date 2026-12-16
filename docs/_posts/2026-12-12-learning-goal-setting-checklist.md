@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-834.svg
 translation_key: learning-goal-setting-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学習を始めるとき、「英語を頑張る」「動画編集を覚える」のような目標を立てると、何から手を付けるかが決まらず、途中で止まりがちです。目標は、後から「できたかどうか」を自分で判断できる形にしておくと、学習の進め方が見えやすくなります。計画の組み立ては[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、学んだ後の振り返りは[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)、動画編集の例は[動画編集の学習計画を立てる前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: learning-goal-setting-checklist
 - 目標は「終わったときの状態」を一文で書き、期限と数えられる指標を添える
 - 大きな目標は週単位の中間目標に分け、最初の一つを今週できる大きさにする
 - 2週間ごとに見直し、進みが悪いときは刻みか時間を調整して続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

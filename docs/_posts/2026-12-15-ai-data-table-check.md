@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-data-table-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52033.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 表は見た目が整っているほど、数字の間違いに気づきにくくなります。AIに作らせる場合は、元データを先に固定し、列の意味と単位を決めてから、合計や比率を自分で検算します。表の数字は、生成結果ではなく元データから再計算したものだけを採用します。
@@ -57,6 +60,8 @@ image: /assets/img/post-52033.svg
 文章の整え方は[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、数字の扱いは[AIで経費を整理するときのチェック](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)も参考にしてください。
 
 あわせて読みたい: [AIでマニュアルを作成するときの確認 — 手順と責任者](/sns-affiliate-loop/2026/12/15/ai-manual-creation-check/), [AIに表からグラフを作らせる前の確認](/sns-affiliate-loop/2026/12/15/ai-chart-creation-check/)、[AIに調べものを頼む前に条件を揃える確認](/sns-affiliate-loop/2026/12/15/ai-research-brief-check/), [AIに作らせた練習問題の答えを確認するときの確認 — 範囲・条件・出典の順に照らす](/sns-affiliate-loop/2026/12/15/ai-practice-question-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

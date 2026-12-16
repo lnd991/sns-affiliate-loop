@@ -6,6 +6,9 @@ category: learn
 translation_key: video-editing-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52132.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画編集は、書き出して終わりではなく、出来上がりを見直して初めて学びになります。ただし「なんとなく見返す」だけでは、直す場所が絞れません。ここでは、1本の作品を工程ごとに分けて振り返る手順を整理します。
@@ -74,6 +77,8 @@ image: /assets/img/post-52132.svg
 - 最初は止めずに通しで1回見て、気づきは時刻と短い言葉でメモする
 - 内容、音、字幕、画面、書き出しを別の工程として分けて確認する
 - 直す量を絞り、振り返りは3行で記録して次回に1つだけ活かす
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

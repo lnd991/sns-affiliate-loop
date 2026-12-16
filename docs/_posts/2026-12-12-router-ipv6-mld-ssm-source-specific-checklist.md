@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50073-router-ipv6-mld-ssm-source-specific-checklist.svg
 translation_key: router-ipv6-mld-ssm-source-specific-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSM（送信元指定マルチキャスト）で映像が止まる、または再生は続くのにルーターの（S,G）が消えるとき、送信元固有クエリへの応答が関係していることがあります。このクエリは「その送信元をまだ受けたい端末がいるか」を確認するためにクエリアが送るもので、応答が出ない原因はクエリの送信元とホストの受信元の不一致などです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリ全体の読み方は[MLDv2クエリを受けたときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、送信元リストの意味は[MLDv2のSSM送信元指定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)と合わせて読むとつながります。
@@ -69,6 +72,8 @@ MLDメッセージ自身のIPv6送信元アドレス（通常はリンクロー�
 - 応答はMODE_IS_INCLUDEの現在状態レコードで、遅延と統合により「無応答に見える」ことがある
 - Sフラグはルーター側のタイマー制御で、ホストの送信元リストとは別
 - 変更前の値を記録し、一つずつ戻してから再生を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

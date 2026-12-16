@@ -6,6 +6,9 @@ category: business
 translation_key: estimate-validity-period
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53026.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書の金額は、材料費や人件費の変動で時間とともに合いません。有効期限を書面に明記しておくと、相手もいつまでに返事をすればよいか分かります。期限の置き場所、前提条件の書き方、期限が近づいたときの連絡の順でそろえます。
@@ -59,6 +62,8 @@ image: /assets/img/post-53026.svg
 請求書の発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
 あわせて読みたい: [発注書を送る前の確認 — 内容・期日・金額を書面でそろえる](/sns-affiliate-loop/2026/12/15/purchase-order-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

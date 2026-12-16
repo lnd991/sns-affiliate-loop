@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1416.svg
 translation_key: ai-negotiation-prep-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -100,6 +103,8 @@ translation_key: ai-negotiation-prep-checklist
 - 代替案と譲れる点を準備する
 - AIに反論を出させ、回答を用意する
 - 合意内容は書面で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1025.svg
 translation_key: router-ipv6-radvd-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6で端末がアドレスを自動設定するときの中心が、ルーター広告（RA）です。RAを変えると、スマートフォンや仕事用PC、IoT機器のつながり方がまとめて変わります。IPv6全体の設定は[IPv6設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、DNSは[DNS設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、上流のプレフィックスは[プレフィックス委任の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ Mフラグ（Managed）はアドレスをDHCPv6で取る印、Oフラグ（Other
 - RAはプレフィックス、ゲートウェイ、DNS、M/Oフラグを配る。MはDHCPv6のアドレス、Oはその他の情報だが、従うかはOS次第。
 - 設定場所はLAN側のRA・DHCPv6が中心。WAN側やパススルー、プレフィックス委任との連動も見る。
 - 変更前の値と戻し手順を控え、端末をWi-Fiと有線で分けて確認する。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

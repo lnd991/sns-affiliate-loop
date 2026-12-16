@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1254.svg
 translation_key: learning-ai-flashcard-generation-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIは、教材の一文を数枚のカードに分けたり、穴埋めの形に直したりする作業をすぐにこなします。ただし、出来上がったカードをそのまま覚えると、元資料にない説明や、同じ内容を聞き方だけ変えて繰り返すカードが混ざりやすくなります。作り始める前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の原則を押さえ、[自分で問題を作る学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-question-generation-checklist/)で答えが一意になる問いの形を確認しておくと、後から直す枚数が減ります。
@@ -49,6 +52,8 @@ AIの文章をそのままカードにすると、読んで分かったつもり
 - 先に概念を整理して1概念1枚にし、答えでも重複を確認する
 - 答えは元資料と照らし、数字・名前・手順を一つずつ確かめる
 - 自分の言葉に直し、出典と確認日を残して、使った後も見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

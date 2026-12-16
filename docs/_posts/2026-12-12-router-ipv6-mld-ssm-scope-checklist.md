@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50138-router-ipv6-mld-ssm-scope-checklist.svg
 translation_key: router-ipv6-mld-ssm-scope-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSMで映像が別セグメントに届かない、あるいは逆に想定より広い範囲に流れているとき、原因がグループアドレスの「スコープ」にあることがあります。スコープはアドレスの1桁に過ぎませんが、ルーターはその境界を越えて転送しません。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、転送経路は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、MLD全体は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)と合わせて読むとつながります。
@@ -67,6 +70,8 @@ SSMの参加はインターフェース単位です（RFC 4607のSubscribeはint
 - スコープIDはインターフェース番号であって、スコープ値ではない
 - 送信元アドレスのスコープも到達範囲を狭める
 - 変更前の値を記録し、一つずつ戻して参加と再生を再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

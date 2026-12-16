@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1286.svg
 translation_key: router-ipv6-isatap-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ISATAP（Intra-Site Automatic Tunnel Addressing Protocol）は、社内のIPv4ネットワークの上にIPv6を通す仕組みです。インターネット接続ではなく、IPv4網をIPv6のリンクに見立てて端末とルーターをつなぎます。トンネル全般は[IPv6トンネル接続を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、ネットワークの安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。
@@ -75,6 +78,8 @@ netsh interface isatap set state disabled
 - アドレスにIPv4が埋め込まれ、PRLでルーターを発見してRAを直接受け取る
 - PRLと境界のプロトコル41フィルタを守り、MTUとIPv4への影響を確認する
 - Windowsは既定で無効。有効化・無効化の前に現状値と戻し方を控える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

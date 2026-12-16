@@ -9,7 +9,9 @@ translation_key: ai-product-recall-check-checklist
 
 
 
-
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E9%9B%BB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -125,6 +127,8 @@ translation_key: ai-product-recall-check-checklist
 - 危険があれば使用をやめ、連絡する
 - AIにはシリアル番号・レシート画像・氏名を入れない
 - 連絡の記録を残し、半年ごとに確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

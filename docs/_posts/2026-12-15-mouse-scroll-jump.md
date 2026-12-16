@@ -6,6 +6,9 @@ category: device
 translation_key: mouse-scroll-jump
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54003.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 ホイールを少し回しただけなのに画面が大きく飛ぶと、読みかけの位置を見失います。原因は設定が大きすぎる場合もあれば、電池や接続が不安定な場合、ホイール周りの汚れの場合もあります。設定から順に確認します。
@@ -61,6 +64,8 @@ Windowsでは「設定」→「Bluetoothとデバイス」→「マウス」で�
 - ホイールは電源を切って乾拭きし、分解しない
 
 ポインターの動きの不安定さは[マウスポインターがdriftするとき](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、認識しない場合は[マウスが認識されないとき](/sns-affiliate-loop/2026/12/15/mouse-not-detected/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

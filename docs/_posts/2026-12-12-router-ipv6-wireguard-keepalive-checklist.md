@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1136.svg
 translation_key: router-ipv6-wireguard-keepalive-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 WireGuardは、通信がないときにはパケットを送らないのが基本です。そのため、間にNATや状態を持つファイアウォールがあると、しばらく使わないうちに変換の記録が消え、外からつなぎ直せなくなることがあります。これを補うのが`PersistentKeepalive`です。まずは[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で設定全体を、[IPv6でNAT66を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-nat66-checklist/)でNATの考え方を、[WireGuardで外出先から自宅につなぐ前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)で外出先からつなぐ構成の前提を押さえてください。
@@ -36,6 +39,8 @@ IPv6でNATを挟まない構成なら、値を入れなくてもつながるか�
 - PersistentKeepaliveはNATやファイアウォールの状態を保つための定期送信で、相手の生死を監視するものではない
 - IPv6ではNATがない構成も多く、必要な場面（NATの内側から外へ、モバイル回線など）を先に見極める
 - 設定値は保持時間と電池・データの影響を考えて決め、`wg show`で確認し、値を戻す手順を用意しておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

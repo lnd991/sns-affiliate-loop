@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-957.svg
 translation_key: learning-mind-wandering-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学習中に集中が途切れるのは、ほぼ必ず起きることです。問題は切れること自体より、切れたあとに何をするかが決まっていないことです。戻る手順が頭に入っていないと、教科書を閉じてスマートフォンを手に取る流れがそのまま続きます。先に[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)で作業と休憩の区切りを、[学習中の休憩の取り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-study-break-checklist/)で休憩の過ごし方を整えておくと判断しやすくなります。先延ばしが続く場合は[学習の先延ばし対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-procrastination-checklist/)も参考にしてください。
@@ -52,6 +55,8 @@ translation_key: learning-mind-wandering-checklist
 - 気づくきっかけ・戻る手順・中断メモ・誘惑・休憩との区別・記録を、始める前に書き出して決める
 - 切れたときは短い動作で戻り、思い出した用事はメモして後回しにする
 - 記録を見て、切れやすい場面と戻りやすい手順を1つずつ調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

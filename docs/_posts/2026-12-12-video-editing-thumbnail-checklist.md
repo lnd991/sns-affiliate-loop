@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-643.svg
 translation_key: video-editing-thumbnail-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 サムネイルは、動画の内容を一覧画面で伝える最初の接点です。開いてもらえるかどうかは、動画の中身だけでなく、小さく表示されたときに何が伝わるかで変わります。作る前に「誰に、何を一目で伝えたいか」を1行で書き出しておくと、文字や色を足しすぎずに済みます。動画編集の流れ全体は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、文字の見せ方は[動画編集のテロップアニメーションの確認](/sns-affiliate-loop/2026/12/12/video-editing-text-animation-checklist/)、書き出しの基礎は[動画編集の書き出し設定の確認](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ translation_key: video-editing-thumbnail-checklist
 - 作る前に、文字の大きさと量、コントラスト、構図、画像サイズ、確認方法、著作権の6項目を決める
 - 実際の一覧画面の大きさで見て、読めないときは色を足すより言葉を削って大きくする
 - 素材の利用条件と出典をメモに残し、公開後は複数案と指標を比べて判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

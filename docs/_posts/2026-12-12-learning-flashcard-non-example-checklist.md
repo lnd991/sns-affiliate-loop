@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1169.svg
 translation_key: learning-flashcard-non-example-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 非例（当てはまらない例）を使うフラッシュカードは、「これは違う」と分かる場面を通して、用語の境界をはっきりさせるのに役立ちます。正しい例だけを覚えると、条件が一つ変わったときに判断を誤りやすくなります。作る前に、その非例がどの条件で外れているのかを決めておくと、あいまいなカードが増えません。例を使うカードの基本は[例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-example-checklist/)で、定義の書き方は[定義を問うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)にまとめています。説明の練習と組み合わせたいときは[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)も参考にしてください。
@@ -43,6 +46,8 @@ translation_key: learning-flashcard-non-example-checklist
 - 非例は正しい例と一条件だけ違う場面を選び、裏には定義・条件・外れる理由を残す
 - 紛らわしい境界例は一つに絞り、迷った理由を一語で添えてカードを分ける
 - 使った後の誤りをもとに非例を見直し、復習できる量に抑える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

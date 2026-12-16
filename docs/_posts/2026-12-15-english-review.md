@@ -6,6 +6,9 @@ category: learn
 translation_key: english-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52133.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 英語学習の振り返りは、ノートをきれいに埋めることが目的ではありません。やったことを記録し、できなかった理由を見分け、次の1週間に試すことを1つ決めるためにあります。ここでは、短い時間で続けられる振り返りの手順を、記録、仕分け、次の一手、月1回の現在地確認の順に整理します。
@@ -86,6 +89,8 @@ image: /assets/img/post-52133.svg
 - 現在地の確認は月1回。Can-doの結果は点数ではなく、偏りのヒントとして使う
 
 あわせて読みたい: [資格試験の振り返り方 — 成績と手応えを次の学習に変える手順](/sns-affiliate-loop/2026/12/15/exam-review/)、[英語学習の記録の残し方 — 5項目を1行で書き、週に一度見直す](/sns-affiliate-loop/2026/12/15/english-record/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

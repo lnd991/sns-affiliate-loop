@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1159.svg
 translation_key: learning-flashcard-example-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 例を使うフラッシュカードは、抽象的な用語を身近な場面に結びつけて覚えるのに役立ちます。ただ、例だけを覚えると「この場面ではこう」という一つの印象が残り、条件が変わったときに応用が利きません。作る前に、その例が何を補い、何を補わないかを決めておくと、後から直す手間が減ります。例の作り方の基本は[例え話を使うフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-analogy-checklist/)で、説明の練習と組み合わせたいときは[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)が参考になります。カードの表と裏の役割は、フラッシュカードの基本構造を押さえておくと整理しやすくなります。
@@ -47,6 +50,8 @@ translation_key: learning-flashcard-example-checklist
 - 例は「働き・具体的な場面・当てはまらない場面」の順に作り、裏には定義を残す
 - 例外は一つに絞るか、例外ごとにカードを分ける
 - 一つの例を使い回さず、使った後の誤りをもとに見直し、復習できる量に抑える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

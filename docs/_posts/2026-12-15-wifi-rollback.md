@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-rollback
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52104.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wi-Fiの設定を変えると、家中の端末が一斉に切断され、作業中のPCまでつながらなくなることがあります。在宅ワークでは戻す手段を失うと仕事が止まるため、変更前の控え方と切り戻しの順序を整理します。
@@ -65,6 +68,8 @@ Appleは、変更前のバックアップと、変更後に各端末でネット
 - 作業は有線LANのPCから、一度に一つの変更だけ
 - つながらないときは端末で「忘れる」→有線で管理画面→初期化の順
 - 戻したあとに接続を確認し、メモと設定ファイルを更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

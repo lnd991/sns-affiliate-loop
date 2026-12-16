@@ -6,6 +6,9 @@ category: learn
 translation_key: video-course-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52231.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 動画講座は、始めるのは簡単でも続けるのは難しい学習です。再生ボタンを押している間は「学んでいる」気になりますが、1本見終えても、操作や判断ができるようになるとは限りません。続けるコツは、視聴を「見た時間」ではなく「手を動かした回数」で数えることです。
@@ -76,6 +79,8 @@ image: /assets/img/post-52231.svg
 - 1本を1つの操作に絞り、10分見たら止めて1回やる
 - メモは時刻と次に試すことだけ。見直しは止まった所に絞る
 - 週の固定枠と1日の上限を決め、修了条件と給付の有無も確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

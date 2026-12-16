@@ -6,6 +6,9 @@ category: device
 translation_key: projector-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52208.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 プロジェクターは、レンズや吸気口にほこりが付くと、映像がぼやけたり、本体に熱がこもりやすくなったりします。一方で、レンズはデリケートで、拭き方を誤ると傷が付きます。メーカーの案内でも、使うものと避けるものが機種ごとに示されています。思い込みで掃除する前に、説明書の手順を確認しておきましょう。置き場所や接続の確認は[プロジェクターの導入前確認](/sns-affiliate-loop/2026/12/11/projector-checklist/)にまとめています。
@@ -61,6 +64,8 @@ image: /assets/img/post-52208.svg
 - 電源を切り、電源コードを抜いて、本体が冷えてから作業する
 - レンズは乾いた柔らかい布で軽く拭き、アルコール類・研磨剤・化学ぞうきんは使わない
 - フィルターは掃除機・ブラシ・手動エアブロアーで手入れし、水洗いとエアスプレー式ダスターは避ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

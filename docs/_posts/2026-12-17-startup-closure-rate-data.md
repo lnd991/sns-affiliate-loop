@@ -6,6 +6,9 @@ category: market
 translation_key: startup-closure-rate-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2121.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 独立や開業を考えるとき、「毎年どれくらいの会社が生まれて、どれくらいがやめているか」が市場の回転の速さを示します。ここでは、中小企業庁「2026年版中小企業白書」（2025年度動向）の数字を使って、開業と撤退のデータを読み解きます。
@@ -48,6 +51,8 @@ image: /assets/img/post-2121.svg
 - 開業率3.8%・廃業率3.7%で、市場は参入と撤退がほぼ釣り合う置き換わりの状態
 - 倒産は10,300件と増加基調、休廃業7,949件は黒字でも起きる
 - 独立・副業は「置き換え競争に勝つ差別化」と「続けられる収支計画」の2点で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

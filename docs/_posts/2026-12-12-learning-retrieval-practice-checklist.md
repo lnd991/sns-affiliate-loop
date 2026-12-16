@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-877.svg
 translation_key: learning-retrieval-practice-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 覚えた内容を読み返すだけでは、分かった気になりやすく、いざ思い出そうとすると出てこないことがあります。答えを隠して自分に問いかけ、思い出してから答え合わせをする復習は、記憶に残りやすい方法として知られています。ただし、問題の作り方や答えを見るタイミングを決めずに始めると、すぐ答えを開いてしまったり、間違えた問題を同じやり方でくり返したりしがちです。始める前に、次の点を決めておくと、後から記録を見比べて調整しやすくなります。出題の形を整えるなら[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、復習の間隔は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)、問題をカードにする方法は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: learning-retrieval-practice-checklist
 - 問題は1問1答で答えが一意になる形にし、思い出す手がかりを問いに残す
 - 答えは考えた時間の目安が来たら見て、間違えた問題は日を空けて出し直す
 - 記録は正誤・間違えた回数・次に出す日に絞り、1回の量と時間を決めて続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

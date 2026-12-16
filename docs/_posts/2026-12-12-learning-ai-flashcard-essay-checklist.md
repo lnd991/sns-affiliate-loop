@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50162-learning-ai-flashcard-essay-checklist.svg
 translation_key: learning-ai-flashcard-essay-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 記述式・論述式の問題は、選択式のように正解が一つではありません。何をどこまで書くかで点が変わるため、AIに下書きを作らせたり採点させたりするときも、範囲と基準を先に決めておくことが答案の質を左右します。AIを学習に使う前の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、一問一答の作り方は[AIでフラッシュカードを作るときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で整理しています。ここでは記述式に絞り、次の6点を上から順に確かめます。
@@ -50,6 +53,8 @@ AIの採点は、同じ答案でも言い回しや頼み方を変えると点が
 - AIの採点は理由まで確認し、根拠のない評価は保留する
 - 抜けは要素だけを足し、説明できない一文は削る
 - 最後はAIを閉じ、問い・結論・根拠・用語・字数を読み直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

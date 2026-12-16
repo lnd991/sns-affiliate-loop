@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50127-usb-c-to-rs232-null-modem-cable-checklist.svg
 translation_key: usb-c-to-rs232-null-modem-cable-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232のヌルモデムケーブルは、同じ「クロス」でもTXとRXだけを入れ替えるもの、制御線まで交差・折り返すもの、両端がオスかメスかなどが製品ごとに異なります。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ヌルモデムのアダプター型は[USB-C→RS-232ヌルモデムアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-adapter-checklist/)、DTE/DCEの見分けは[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)も参考にしてください。
@@ -70,6 +73,8 @@ USB-C側は形だけで、内部にUSB-シリアル変換チップと、RS-232�
 - ケーブル型は接続点が少なく、アダプター型は組み替えやすい。最終的な結線を把握して選ぶ
 - 2番と3番の入れ替えと5番の共通化が基本で、制御線の扱いは製品ごとに違う
 - 3線で足りるかは機器のフロー制御設定で決め、オス・メス、チップとOS対応、総額を購入前に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

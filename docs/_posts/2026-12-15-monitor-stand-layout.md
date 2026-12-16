@@ -6,6 +6,9 @@ category: desk
 translation_key: monitor-stand-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52213.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E5%8F%B0&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニター台は画面を一段上げる道具に見えますが、数センチのずれで首の角度や目との距離が変わります。買い替える前に、配置を「座る・置く・高さ・距離・安定性」の順に確かめます。
@@ -80,6 +83,8 @@ image: /assets/img/post-52213.svg
 - 画面の上端を目の高さか少し下に合わせ、傾きで代用しない
 - 目との距離は50〜100cmを目安にし、椅子の位置から調整する
 - 最後にぐらつき、はみ出し、通気とケーブルの余長を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

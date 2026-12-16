@@ -6,6 +6,9 @@ category: desk
 translation_key: chair-mat-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52043.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%81%E3%82%A7%E3%82%A2%E3%83%9E%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 チェアマットは一度敷けば終わりと思いがちです。けれど椅子やデスクの位置が変わると、端が足に当たる、椅子が外れて床を傷つける、端でつまずく、といったずれが生まれます。買い替える前に配置を見直す手順を整理します。
@@ -59,6 +62,8 @@ OSHA の資料では、キャスターは床の種類に合ったものを選ぶ
 - マット表面とキャスターの相性で、滑りすぎ・重すぎを分けて考える
 
 写真に残すと、椅子を替えた後に比べられます。キャスターを替える場合は[椅子のキャスター交換前チェック](/sns-affiliate-loop/2026/12/12/chair-caster-wheels-checklist/)も参考にしてください。韓国語・トルコ語版のチェアマット記事（[ko](/sns-affiliate-loop/ko/2026/12/11/chair-mat-checklist/)、[tr](/sns-affiliate-loop/tr/2026/12/11/chair-mat-checklist/)）も同じ内容を扱っています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

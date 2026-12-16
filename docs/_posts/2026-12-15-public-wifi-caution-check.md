@@ -6,6 +6,9 @@ category: network
 translation_key: public-wifi-caution-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54025.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 外出先のフリーWi-Fiは便利ですが、似た名前のSSIDが並んでいることもあります。接続する前に、店や施設が案内している公式のSSIDかを確認し、重要なパスワードや支払い情報の入力は避けることが基本になります。使う前・使う中・使い終わるときの順に確認します。
@@ -61,6 +64,8 @@ SSIDの一覧で似た名前が並んでいるときは、店頭の案内、ス�
 - 使い終わったら切断し、ネットワークを削除する
 
 自宅Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)、外出先からの接続は[VPNにつながらないとき](/sns-affiliate-loop/2026/12/15/vpn-connection-fails/)、在宅環境全体は[在宅ワークのネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

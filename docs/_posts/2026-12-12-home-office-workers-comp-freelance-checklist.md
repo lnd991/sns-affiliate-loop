@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-909.svg
 translation_key: home-office-workers-comp-freelance-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%B4%E7%81%BD%E4%BF%9D%E9%99%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -78,6 +81,8 @@ translation_key: home-office-workers-comp-freelance-checklist
 - 消費者のみから委託を受ける場合は対象外
 - 加入は特別加入団体を通して行い、住所地に関係なく申し込める
 - 給付基礎日額・保険料・給付内容を確認してから決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

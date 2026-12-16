@@ -6,6 +6,9 @@ category: network
 translation_key: wifi-security-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52092.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 自宅のWi-Fiは、一度設定したまま何年も触らないことが多いものです。暗号化方式やパスワード、ルーターの機能が初期設定のまま安全とは限りません。在宅ワークの前に、管理画面で順に点検します。
@@ -70,6 +73,8 @@ image: /assets/img/post-52092.svg
 - 変更は一度に一つ、現在の設定をメモしてから進める
 - 暗号化方式はWPA2以上、できればWPA3を選ぶ
 - 2つのパスワードを初期値から変え、不要な機能と更新も見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

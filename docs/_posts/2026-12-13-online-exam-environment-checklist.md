@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1223.svg
 translation_key: online-exam-environment-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=WEB%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 オンライン試験は、知識より先に「受けられる環境」でつまずくことがあります。受験要項を読み、前日までに機材と部屋を試します。
@@ -57,6 +60,8 @@ translation_key: online-exam-environment-checklist
 ## まとめ
 
 要項の条件を確認し、回線・PC・音・部屋・本人確認を前日までに試します。当日は余裕を持って開始し、トラブルは記録して要項の連絡先へ連絡します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

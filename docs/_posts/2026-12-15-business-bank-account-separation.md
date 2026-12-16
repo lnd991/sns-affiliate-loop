@@ -6,6 +6,9 @@ category: business
 translation_key: business-bank-account-separation
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52025.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 個人の口座で事業の入金と私用の支払いが混ざると、後から経費と生活費を分ける作業が増えます。事業用口座を分けると、入金の確認も経費の整理も進めやすくなります。ここでは、口座を分ける前に確認しておきたい用途の決め方と、切り替えの手順を整理します。
@@ -61,6 +64,8 @@ image: /assets/img/post-52025.svg
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
 
 あわせて読みたい: [振込依頼をする前の確認 — 宛先・口座・金額を元書類と照合する](/sns-affiliate-loop/2026/12/15/bank-transfer-check/)、[打ち合わせ後のフォロー連絡を送る前の確認 — 決まったことと宿題を分ける](/sns-affiliate-loop/2026/12/15/meeting-followup-send-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

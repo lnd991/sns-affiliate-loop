@@ -6,6 +6,9 @@ category: learn
 translation_key: video-editing-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52107.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画編集は、始めることより続けることのほうが難しい学習です。新しい機能を知るほど「まだ足りない」と感じやすく、仕事や家事が立て込むと、タイムラインを開かない週が続きます。気合に頼るのをやめ、1回の量、やる時間、残す記録を先に決めておくと、途切れても戻ってこられます。
@@ -76,6 +79,8 @@ image: /assets/img/post-52107.svg
 - 学習ログに1行、休む日も決め、講座は給付と修了条件を確認する
 
 あわせて読みたい: [資格試験の勉強を続けるコツ — 忙しい週でも細く長く続ける仕組み](/sns-affiliate-loop/2026/12/15/exam-keep-going/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

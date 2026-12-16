@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9070.svg
 translation_key: ai-legal-research-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%85%AD%E6%B3%95&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -96,6 +99,8 @@ AIは法令の用語を説明したり、条文を要約したりできます。
 - 用語・改正・例外を見る
 - AIの解説は根拠の条文と比べる
 - 重要な判断は専門家に相談し、記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50056-router-ipv6-mld-ssm-robustness-checklist.svg
 translation_key: router-ipv6-mld-ssm-robustness-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSMでチャンネルを切り替えても前の映像が残る、逆に1回の取りこぼしで再生が止まる、といった症状は、MLDv2のロバストネス変数（RV）が関係していることがあります。RVは再送回数の基準であると同時に、状態を保持するタイマーの式に入るため、SSMの（S,G）の寿命に直接影響します。SSMの基本は[MLDv2のSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、送信元固有クエリは[MLDv2クエリとSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、RV単体の詳細は[MLDのロバストネス変数の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-robustness-checklist/)、用語は[IPv6のMLDの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)とあわせて読むとつながります。
@@ -66,6 +69,8 @@ MLDv2は、参加・離脱のレポートや特定のクエリを1回で終え�
 - QRVは0〜7で、0は未指定、8以上は0として送られる
 - RVを上げるとSSMの離脱が遅れ、下げると1回のロスで（S,G）が消えやすい
 - 変更前の値を記録し、一つずつ戻してから再生と切り替えを再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

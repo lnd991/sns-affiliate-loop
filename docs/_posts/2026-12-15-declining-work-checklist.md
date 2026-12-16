@@ -6,6 +6,9 @@ category: business
 translation_key: declining-work-checklist
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52029.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 仕事を断るときは、引き受けられないと分かった時点で早く伝えることが基本です。同時に、すでに契約や見積りで合意した内容がある場合は、その扱いを確認してから連絡する必要があります。ここでは、断る前の確認項目と、相手に伝える手順を整理します。
@@ -59,6 +62,8 @@ image: /assets/img/post-52029.svg
 - 引き継ぎ資料と費用の精算方法を相手と確認する
 
 関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

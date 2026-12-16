@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1392.svg
 translation_key: router-ipv6-mld-proxy-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6の映像配信や端末検出でマルチキャストを使うとき、ルーターの管理画面に「MLDプロキシ」「IGMP/MLDプロキシ」という項目が出てくることがあります。MLDプロキシは、下流の端末が希望するグループへの参加を上流へまとめて伝え、上流から届いたマルチキャストを必要な下流へ複製する機能です。設定の前後で何を見るかを、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IPv6でIGMP/MLDプロキシを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-igmp-proxy-checklist/)、[MLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)と合わせて整理します。
@@ -68,6 +71,8 @@ RFC 4605では、上流は1つ、下流は複数が基本です。向きを逆�
 - MLDプロキシは上流でホスト、下流でルーターのように振る舞い、参加情報を取り次ぐ
 - 上流1つ・下流複数が基本で、向き、MLDバージョン、クエリアの重複を先に確認する
 - 端末の参加グループと主要機能を一つずつ試し、設定値を記録して戻せるようにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

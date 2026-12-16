@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50060-router-ipv6-mld-ssm-listener-checklist.svg
 translation_key: router-ipv6-mld-ssm-listener-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SSMの映像が再生できないとき、端末が送っているMLDv2のリスナー報告（Listener Report）の中身まで見ると原因が分かることがあります。参加は出ているのに届かないなら、レコード種別と送信元リストの読み違いが疑わしいところです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、フィルタのまとまり方は[MLDv2のフィルタモードと送信元リストの変化](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-filter-checklist/)、EXCLUDEの扱いは[EXCLUDEモードが無視される理由](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)で扱っています。
@@ -67,6 +70,8 @@ Number of Sources（N）は1レコードに入る送信元の数です。同じ�
 - SSM範囲（ff3x::/32）では種別2・4はルーターに無視され、他のレコードは処理される
 - 複数送信元はソケット間でまとめられ、MTUを超えると複数の報告に分割される
 - 報告・実データ・端末・ルーターの（S,G）を突き合わせ、戻すときはアプリを止めてから設定を戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

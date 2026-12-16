@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50141-learning-ai-flashcard-mcq-checklist.svg
 translation_key: learning-ai-flashcard-mcq-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIは、用語と説明の一覧を渡すと、選択肢つきのカードをすぐに作ってくれます。ただし、出来上がった問いをそのまま覚えると、正解が二つあったり、明らかに変な選択肢だけで消去できたり、正解の根拠が元の資料とずれていたりします。前に[選択式フラッシュカードを作り始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-multiple-choice-checklist/)で選択肢の基本を、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)でAIへの指示の整え方を押さえておくと、ここで確認する点が絞れます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
@@ -48,6 +51,8 @@ AIに作らせる前に、次の項目を決めておきます。
 - 選択肢は長さと詳しさをそろえ、否定や極端な語を避ける
 - 正解・誤答・根拠を元の資料と照合し、未確認は外す
 - 正答率と選ばれた誤答を見て、問いと選択肢を直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-data-cleaning-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53035.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 表データの整理はAIに頼ると速くなりますが、元のファイルを上書きしたり、個人情報を含んだまま渡したりすると取り返しがつきません。元データを保全し、処理条件を明示し、結果を検算する手順をまとめます。
@@ -63,6 +66,8 @@ image: /assets/img/post-53035.svg
 経費まわりの整理は[AI経費・記帳チェックリスト](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)、作業の自動化まわりは[AIコーディングアシスタント・チェックリスト](/sns-affiliate-loop/2026/12/13/ai-coding-assistant-checklist/)も参考にしてください。
 
 あわせて読みたい: [AI文字起こしの原稿を直すときの確認](/sns-affiliate-loop/2026/12/15/ai-transcript-proofread-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

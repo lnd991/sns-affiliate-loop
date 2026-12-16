@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-887.svg
 translation_key: freelance-newsletter-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ニュースレターは、見込み客や既存の顧客と定期的に接点を持つための手段です。配信は一度始めるとやめにくく、登録してくれた人のアドレスも預かることになるため、始める前に「何のために、誰に、どのくらいの間隔で送るか」を決めておきます。文面の基本は[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)、読者の知り方は[フリーランスの顧客アンケート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-client-questionnaire-checklist/)、発信の入り口は[ポートフォリオ準備の導入前チェック](/sns-affiliate-loop/2026/12/12/portfolio-preparation-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: freelance-newsletter-checklist
 - 始める前に、目的、読者、配信間隔、ネタの集め方、配信サービス、費用の6項目を書き出す
 - 配信間隔は1通書くのにかかる時間から決め、ネタは質問や気づきをメモに残してためる
 - サービスは登録解除の導線とデータの持ち出しを優先し、開始後はテスト送信とリンクの動作を確かめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

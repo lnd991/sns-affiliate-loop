@@ -6,6 +6,9 @@ category: desk
 translation_key: footrest-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52049.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%83%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 フットレストは足元に置くぶん、ほこりや髪の毛、靴下の繊維がたまりやすい道具です。表面が汚れると滑りやすくなったり、においの原因になったりします。ここでは、ほこりを取るところから、素材別の拭き方、乾かし方、滑り止めとネジの点検までを順に整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52049.svg
 - メッシュ・合皮・木・金属など素材ごとに拭き方を変え、洗剤は固く絞って使う
 - 拭いたあとは陰干しで完全に乾かし、半乾きで戻さない
 - 滑り止めの汚れ、ゴムの劣化、ネジの緩みを定期的に点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

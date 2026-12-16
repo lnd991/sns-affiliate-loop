@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1143.svg
 translation_key: router-ipv6-wireguard-preshared-key-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 WireGuardは公開鍵と秘密鍵で通信を暗号化するVPNです。事前共有鍵（PSK）は任意で足せる32バイトの鍵で、なくても通信できますが、入れておくと鍵のやり取りにもう一段の保護を重ねられます。基本の設定は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で整理しています。PSKの保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)の考え方が参考になります。
@@ -34,6 +37,8 @@ PSKは補助的な保護で、両端の値が揃って初めて機能します�
 - PSKは公開鍵を補う追加の保護で、両端で同じ値を使って初めて機能する
 - 生成は信頼できる端末で、保管は限られた場所、受け渡しは安全な経路に限る
 - 変更前の設定を控え、切り替えは両端で同時に行い、不要な値は破棄する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

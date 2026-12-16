@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-978.svg
 translation_key: home-network-latency-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 Web会議で声が途切れる、操作がワンテンポ遅れる、といった不調は、下り・上りの速度だけでは説明できません。ここで見るのが遅延（ping値）と、そのばらつき（ジッター）です。ping値は、小さなデータの往復時間をミリ秒（ms）で表したもので、小さいほど応答が速いことを意味します。速度を測る手順は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、不調の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)、Wi-Fiが疑わしいときは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)もあわせて読んでください。
@@ -38,6 +41,8 @@ Web会議で声が途切れる、操作がワンテンポ遅れる、といっ�
 - 向き先をルーター・外部サーバー・利用サービスの3段階に決め、条件をそろえてから測る
 - 平均値だけでなく、最大・最小の差（ジッター）とパケット損失も見る
 - 差が出た場所を疑い、設定は一つずつ変えて前後を同じ条件で比べ、記録を残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1167.svg
 translation_key: router-ipv6-wireguard-client-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 外出先や自宅の端末からWireGuardへつなぐとき、クライアント側の設定は数行で済みます。一行の誤りが「つながらない」「名前が引けない」に直結するため、全体像は[WireGuardの基本確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、外出先からの構成は[自宅へつなぐ構成の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)、入口の許可は[IPv6ファイアウォール設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で押さえておきます。
@@ -36,6 +39,8 @@ IPv6アドレスは再起動で変わります。名前でEndpointを指定し�
 - 端末ごとに鍵を作り、公開鍵だけを登録して秘密鍵は限定した場所で管理する
 - Endpointは `[IPv6アドレス]:ポート` で書き、AllowedIPs とDNSを決める
 - ハンドシェイクと通信量を確かめ、変更前の設定と戻し手順を用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

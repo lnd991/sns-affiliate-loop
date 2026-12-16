@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1354.svg
 translation_key: ai-video-captioning-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 
@@ -101,6 +104,8 @@ AIは、動画の音声を文字にして字幕の下書きを作れます。た
 - 字幕は文字数・表示時間・改行を整える
 - 固有名詞・数字・否定を人が確認する
 - ファイル形式・公開先の制限・権利を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

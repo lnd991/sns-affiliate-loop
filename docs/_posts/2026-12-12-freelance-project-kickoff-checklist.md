@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-903.svg
 translation_key: freelance-project-kickoff-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 契約を結んで仕事を受けたあとも、着手直前に条件を読み直す「前確認」をしないまま作業に入ると、納品間際になって「これは契約に含まれていたのか」「素材がまだ来ていない」といった行き違いが出ます。契約の段階で確認する項目は[クライアント契約チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、打ち合わせの記録の残し方は[取引先との打ち合わせメモの導入前確認](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)、見積もり送付後のやり取りは[見積書フォローの導入前確認](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)で整理しています。この記事では、案件を開始する直前に、受注後の前提を6項目で確認する手順をまとめます。
@@ -40,6 +43,8 @@ translation_key: freelance-project-kickoff-checklist
 - 着手前に、契約内容、窓口、納品物と期限、素材、進め方、記録の6項目を確認する
 - 初回連絡で前提を復唱し、素材の受領日時と決定事項を記録に残す
 - 変更依頼は影響を書き出してから受け、納品前に納品物リストと照合する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

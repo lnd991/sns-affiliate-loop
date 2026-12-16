@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-947.svg
 translation_key: learning-elaborative-interrogation-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 精査的質問は、覚えたい事実に対して「なぜそうなるのか」「どうして成り立つのか」を自分に問い、その答えを説明する学び方です。用語や年号を覚えるだけでは、聞き方を少し変えたときに答えられないことがありますが、理由まで説明できるようにしておくと、知識どうしがつながりやすくなります。始める前に、[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で自分の言葉に直す練習の形を押さえ、[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)で「なぜ」を深掘りする問い方を確認し、[想起練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)で思い出してから答え合わせをする流れを決めておくと、質問と確認が一続きになります。
@@ -44,6 +47,8 @@ translation_key: learning-elaborative-interrogation-checklist
 - 題材は理由を説明できる概念を選び、理由を問えないものは暗記に回す
 - 教材を開く前に自分で理由を書き、問いをずらして候補を増やす
 - 答えは教材・定義・具体例で根拠を確かめ、記録は詰まった題材と未確認の根拠に絞って続ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

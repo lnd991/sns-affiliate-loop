@@ -6,6 +6,9 @@ category: network
 translation_key: repeater-placement
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52256.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 中継機（リピーター）は親機の電波を送り直す機器です。置き場所を間違えると効果が出ません。メーカーの案内をもとに、決める順番を整理します。
@@ -58,6 +61,8 @@ TP-Linkは、鏡や大きな金属、壁、キャビネットを避け、電子�
 - 親機と使う部屋の間、親機の電波が届く範囲内に置く
 - 床や隅を避け、親機と同じ高さで正面を向ける
 - 金属・水・電子レンジを避け、条件は1つずつ変えて比べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

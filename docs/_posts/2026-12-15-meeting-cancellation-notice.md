@@ -6,6 +6,9 @@ category: business
 translation_key: meeting-cancellation-notice
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55015.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 キャンセル連絡は、送る前に対象を間違えると取り返しがつきにくくなります。日時、相手、理由と代替案、カレンダー側の操作を順に確かめてから送ります。迷ったら、まず対象の予定を開いて内容を確認します。
@@ -59,6 +62,8 @@ image: /assets/img/post-55015.svg
 - 理由と代替案を文面に含め、期限は組織のルールや約束に沿って決める
 - 主催者だけがキャンセルを送れる場合があるため、ツール側の扱いを確認する
 - 送信後は自分のカレンダーで削除結果を確認し、表示の反映も見守る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

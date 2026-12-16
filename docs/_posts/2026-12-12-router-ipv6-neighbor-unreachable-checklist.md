@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1346.svg
 translation_key: router-ipv6-neighbor-unreachable-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6で「Neighbor Unreachable」と表示されるとき、多くは宛先のMACアドレスを解決できていないか、解決の応答が途中で捨てられています。キャッシュの見方は[IPv6のNDPキャッシュを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ndp-cache-checklist/)、マルチキャストは[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、家庭内の切り分け全体は[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で整理しています。
@@ -60,6 +63,8 @@ REACHABLEは最近応答を確認できた項目、STALEは再確認が必要な
 - 近隣テーブルの状態とMACアドレス、インターフェース、リンクローカルのゾーンIDを確認する
 - スヌーピング、端末分離、ICMPv6の135・136のフィルタはNS/NAを静かに落とす
 - NS/NAのパケット、IPv4との比較、有線との比較で切り分け、変更は一つずつ戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

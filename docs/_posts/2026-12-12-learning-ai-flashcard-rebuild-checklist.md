@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50091-learning-ai-flashcard-rebuild-checklist.svg
 translation_key: learning-ai-flashcard-rebuild-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIにフラッシュカードの整理を頼むと、問いと答えを短時間で書き直せます。ただし、作り直しは「新しいカードを増やす」作業でもあります。元のカードを消してしまうと、積み上げた復習の記録まで一緒に失われかねません。作るときの基本は[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、何度も落とすカードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)も参考にしてください。
@@ -69,6 +72,8 @@ AIには、変更してよい範囲をはっきり伝えます。
 - AIには変える項目・変えない項目・出力形式を指定する
 - 削除と再作成は学習履歴が切れると知っておく
 - 古いカードは停止とタグで保留し、確認後に削除する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

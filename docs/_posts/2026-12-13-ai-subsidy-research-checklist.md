@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1427.svg
 translation_key: ai-subsidy-research-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -101,6 +104,8 @@ AIは、自分の課題を言葉にしたり、公募要領の長い文章を要
 - 候補は公式サイトで探し、対象要件を原文で確認する
 - 公募要領の要約は原文と照合し、締切と金額は必ず公式情報を見る
 - 事業計画はAIを下書きに使い、数字は自分で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

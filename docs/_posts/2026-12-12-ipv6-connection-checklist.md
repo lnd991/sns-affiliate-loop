@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-743.svg
 translation_key: ipv6-connection-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 「IPv6対応」と聞いても、実際にIPv6で通信しているとは限りません。ルーターの表示と測定結果を分けて確認します。
@@ -44,6 +47,8 @@ translation_key: ipv6-connection-checklist
 ## まとめ
 
 IPv6は「契約」「ルーター設定」「端末の測定」を分けて確認します。速度は1回の結果で判断せず、有線・時間帯・端末を変えて記録します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

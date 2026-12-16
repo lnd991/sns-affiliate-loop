@@ -10,6 +10,9 @@ translation_key: ai-remote-work-backup-plan-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -126,6 +129,8 @@ translation_key: ai-remote-work-backup-plan-checklist
 - 定期的に復元を試す
 - AIにはファイルの中身・顧客名・パスワードを入れない
 - 半年ごとに保存先と復元の結果を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

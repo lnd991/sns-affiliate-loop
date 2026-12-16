@@ -10,6 +10,9 @@ translation_key: ai-remote-work-sleep-routine-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9E%95&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -118,6 +121,8 @@ translation_key: ai-remote-work-sleep-routine-checklist
 - 朝は光を浴び、夜は照明を落とす
 - AIには氏名・病名・健康数値を入れない
 - 2週間記録し、1つだけ変え、続くなら医師に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

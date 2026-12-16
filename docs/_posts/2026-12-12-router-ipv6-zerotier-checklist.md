@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1108.svg
 translation_key: router-ipv6-zerotier-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅勤務で自宅の機器や別拠点のネットワークにつなぐとき、ZeroTierは仮想的なLANを作る選択肢のひとつです。IPv6では、インターネット側の経路と、ZeroTier内で端末に割り当てるアドレスの両方を見る必要があります。VPNの入口をどう扱うかは[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。WireGuardとの違いは[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、OpenVPNの証明書管理は[OpenVPN over IPv6の前確認](/sns-affiliate-loop/2026/12/12/router-ipv6-openvpn-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: router-ipv6-zerotier-checklist
 - 用途とつなぐ端末を先に決め、ネットワークID、承認者、APIトークンの保管場所を管理する
 - インターネット側のIPv6とZeroTier内のIPv6を分けて確認し、アドレスの重複を作らない
 - UDP 9993の許可を必要な端末に絞り、速度は直接通信と中継を分けて測り、戻す順番を用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1164.svg
 translation_key: router-ipv6-wireguard-lan-access-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 外出先から自宅のNAS、プリンター、ルーターの管理画面までまとめて使いたいときは、LAN全体へのアクセスを許可します。通信が通らない原因はクライアント側だけにあるとは限らず、サーバー側のピア設定、IP転送、ファイアウォールの転送許可がそろって初めて届きます。行き先の振り分けは[WireGuardのスプリットトンネルを設定する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/)、AllowedIPsの考え方は[WireGuardのAllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)、自宅側のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で整理しています。
@@ -40,6 +43,8 @@ IPv6では、転送を有効にするとルーター広告（RA）の受信が�
 - LAN全体へのアクセスは、クライアントのAllowedIPs、サーバー側のピア設定、IP転送、ファイアウォールの転送許可がそろって初めて通る
 - サーバー側にはクライアントのトンネルアドレスを書き、LANの範囲はクライアント側に書く。IPv6はRAと転送の干渉も確認する
 - 設定後は `wg show`、経路表、両方向のpingで確かめ、変更前の設定と遠隔時の戻し手段を用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

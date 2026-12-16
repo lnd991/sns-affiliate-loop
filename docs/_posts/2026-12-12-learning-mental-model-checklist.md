@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-888.svg
 translation_key: learning-mental-model-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 メンタルモデルとして学ぶとは、用語や手順を一つずつ暗記するのではなく、「何が何に影響し、なぜそうなるのか」という仕組みのつながりとして理解することです。仕組みで捉えておくと、初めて見る問題でも、覚えた知識のどこを使うかを判断しやすくなります。始める前に、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で説明の練習の形を押さえ、[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)で関係を図に残す方法を決めておくと、理解の抜けを見つけやすくなります。人に説明を聞いてもらう場合は、[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: learning-mental-model-checklist
 - 構造・例と非例・図・説明・応用問題・見直しの6項目を始める前に決める
 - 説明は教材を閉じて行い、詰まった箇所に印を付けて、そこから戻る
 - 応用問題は条件を一つ変えて作り、予想と結果のずれを次の見直しに使う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

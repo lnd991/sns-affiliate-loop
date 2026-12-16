@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-chat-sharing-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53036.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIとの会話をリンクで共有したり、引用して資料に載せたりする機会が増えました。便利な反面、会話の中には個人情報や社内情報、確認されていない回答が混ざることがあります。共有する前に、内容と公開範囲を順に確認する手順をまとめます。
@@ -61,6 +64,8 @@ AIとの会話をリンクで共有したり、引用して資料に載せたり
 - 公開範囲と取り消し方法を確認してから共有する
 
 文章づくりの確認は[AI記事ライティングチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、推敲の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

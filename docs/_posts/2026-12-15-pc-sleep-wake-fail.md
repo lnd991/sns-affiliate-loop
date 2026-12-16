@@ -6,6 +6,9 @@ category: device
 translation_key: pc-sleep-wake-fail
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53006.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 スリープから戻らないように見えるときは、完全に停止している場合と、画面だけ映っていない場合があります。データが残っている可能性もあるため、長押しで強制終了する前に、電源状態と復帰方法から順に確認します。
@@ -63,6 +66,8 @@ Windows Updateで推奨ドライバーを確認し、ディスプレイやチッ
 - 再現する条件を記録し、powercfgとドライバーを確認してから相談する
 
 PCの維持確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、PCの状態確認は[中古PCのWindows 11確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

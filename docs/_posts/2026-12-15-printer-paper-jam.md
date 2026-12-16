@@ -6,6 +6,9 @@ category: device
 translation_key: printer-paper-jam
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56020.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/PXTYqV"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 プリンターの紙詰まりは、無理に引っ張ると紙片が残って再発の原因になります。先に電源を切り、取扱説明書の手順どおりにカバーを開けて取り除くのが基本です。詰まりを取り除いたら、用紙の入れ方を見直すことで再発を防げます。
@@ -60,6 +63,8 @@ image: /assets/img/post-56020.svg
 - 繰り返し詰まる場合は無理に分解せず、メーカーに点検を相談する
 
 PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

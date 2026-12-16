@@ -6,6 +6,9 @@ category: learn
 translation_key: english-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52108.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 英語学習が続かないのは、意志が弱いからとは限りません。1回の量が大きすぎる、何をやるかを毎回決めている、できたことを記録していない、といった仕組みの側に原因があることが多いです。ここでは、短い時間を習慣にして、記録で調整しながら続けるためのコツを整理します。
@@ -63,6 +66,8 @@ image: /assets/img/post-52108.svg
 - 4技能を1日1つずつ回し、全部を毎日やろうとしない
 - 1行の記録で小さな変化を残し、数か月ごとに現在地を確認する
 - 途切れたらゼロに戻さず、5分から再開する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1260.svg
 translation_key: router-ipv6-ra-dns-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6では、DNSサーバーの情報もルーター広告（RA）に載せて配れます。アドレスやゲートウェイと同じ広告にDNSを入れておくと、端末ごとの設定なしで名前解決の設定がそろう一方、意図しない値が広まると切り分けが難しくなります。RAの基本は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、DNS全般は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、アドレスの自動設定は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)、DHCPv6側の設定は[ルーターのIPv6 DHCPv6設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)も参考にしてください。
@@ -45,6 +48,8 @@ DHCPv6との併用では、RAのMフラグ（アドレスをDHCPv6で取る）�
 - RAのRDNSSはDNSサーバー、DNSSLは検索ドメインを配る拡張。有効期間があるため、配るのをやめても端末に残る
 - 端末が受け取れるかはOSと機器次第。DHCPv6と併用するときは、どちらが配るDNSを使うか決める
 - 変更前の値と戻し手順を控え、端末ごとに実際に使われているDNSを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

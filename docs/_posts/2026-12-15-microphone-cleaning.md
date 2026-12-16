@@ -6,6 +6,9 @@ category: device
 translation_key: microphone-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56030.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅会議や配信で毎日使うマイクは、口元の飛沫や皮脂、ほこりがグリルにたまります。見た目が汚れていても、洗ってよいのは一部の部品だけで、音を拾う素子（カプセル）は触れるだけで音質が変わり得る繊細な部分です。ここでは、Shureの公式クリーニング案内に沿って、掃除の順番と避けるべき洗剤・道具を整理します。
@@ -67,6 +70,8 @@ Shureは、製品を液体でびしょびしょにしないこと、透明なプ
 - 洗った部品は完全に乾かしてから戻す
 
 ヘッドセットのイヤーパッドやメッシュの手入れは[ヘッドセットの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/headset-cleaning/)に、掃除のあと音が聞き取りにくいときは[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)にまとめています。マイクの置き場所を見直すなら[マイクアームの導入前確認](/sns-affiliate-loop/2026/12/11/microphone-arm-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

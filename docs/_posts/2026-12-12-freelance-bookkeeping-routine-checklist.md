@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-937.svg
 translation_key: freelance-bookkeeping-routine-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 記帳が長続きしない原因は、やる気よりも「決めていないこと」にある場合が多くあります。領収書をどこに置くか、いつ何をするか、科目で迷ったら何を見るか。これらを先に決めておくと、毎回立ち止まる時間が減ります。証憑の扱いは[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、科目の判断は[フリーランスの経費の科目分けの前確認](/sns-affiliate-loop/2026/12/12/freelance-expense-categorization-checklist/)、データの保存は[電子帳簿保存法の電子保存チェックリスト](/sns-affiliate-loop/2026/12/12/electronic-bookkeeping-storage-checklist/)も参考にしてください。
@@ -40,6 +43,8 @@ translation_key: freelance-bookkeeping-routine-checklist
 - 記録の頻度と1回の作業内容を先に決め、カレンダーに入れる
 - 証憑は受け取った場所と処理する場所を分け、月別に保管する
 - 科目で迷った理由をメモに残し、月末には明細との突き合わせとバックアップの確認をする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1072.svg
 translation_key: router-ipv6-dns64-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6のみの回線では、IPv4のアドレスしか持たないサイトにそのままでは届きません。そこで名前解決を補うDNS64と、通信を変換するNAT64が使われます。設定前に、何が変換され、何がされないかを把握しておくと、一部のアプリだけつながらないときに慌てずに済みます。IPv6自体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、DNSの配布方法は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、不調時の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
@@ -52,6 +55,8 @@ IPv4のみのサイトに繋ぐ場面は、回線やLANがIPv6のみで、相手
 - DNS64は名前を補い、NAT64は通信を変換する。両方が必要で、AAAAがあるサイトやIPv4アドレスを直接指定するアプリには効かないことがある
 - ルーターの対応だけでなく、端末、プリンター、IoT機器、VPNまで含めて対応状況を確認し、設定場所を特定してから変える
 - 変更前の値と戻し手順を控え、IPv6のみのサイト、IPv4のみのサイト、普段使うアプリ、速度を比べてから判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1048.svg
 translation_key: router-ipv6-ndp-cache-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6の通信は、宛先のIPv6アドレスから実際のMACアドレスを引く「近隣探索（NDP）」と、その結果を一時的に覚えるキャッシュに支えられています。つながらない、特定の機器だけ届かない、といったときにキャッシュを見ると、原因が端末側かルーター側かの手がかりになります。IPv6設定の全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、ルーター広告の扱いは[IPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、不調時の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で整理しています。
@@ -51,6 +54,8 @@ Windowsは管理者権限で `netsh interface ipv6 show neighbors` を実行し�
 - NDPキャッシュはIPv6アドレスとMACアドレスの対応を状態付きで持つ一時的な表。コマンドと管理画面で確認できる
 - 古い項目は残り時間だけでなく、状態（STALE・FAILEDなど）、MACアドレス、接続の実態で見分ける
 - クリアは設定を変えず、再問い合わせの分だけ一時的な遅れが出る。個別に消し、pingや再接続で再登録させ、改善しなければ別の原因を調べる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

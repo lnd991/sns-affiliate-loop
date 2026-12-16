@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9064.svg
 translation_key: ai-freelance-bcp-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -105,6 +108,8 @@ translation_key: ai-freelance-bcp-checklist
 - データは二重に保存し、復元を試す
 - AIには個人情報や契約の詳細を渡さない
 - 半年ごとに訓練して更新する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

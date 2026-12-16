@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50019-router-ipv6-mld-ssm-source-checklist.svg
 translation_key: router-ipv6-mld-ssm-source-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 SSM（Source-Specific Multicast）で映像が再生できないとき、グループへの参加自体はできているのに「指定した送信元」だけが実際の送信元とずれていることがあります。ここでは送信元指定の読み方と、送信元アドレスが変わった場合の確認に絞って整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、チャンネル状態の残り方は[MLDv2のSSMチャンネル（S,G）の管理を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
@@ -70,6 +73,8 @@ Sフラグ（Suppress Router-Side Processing）はクエリ単位の1ビット�
 - プレフィックス変更、サーバー再起動、CDN、VPNでSは変わり、古いSのINCLUDEは届かなくなる
 - Sフラグはルーター側のタイマー制御で、送信元リストを書き換えるものではない
 - 確認はレポートと実データのSを突き合わせ、戻すときはアプリの参加先を先に直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: "2026-12-12 00:00:00 +0900"
 translation_key: screen-sharing-safety-checklist
 image: /assets/img/post-449.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -52,6 +55,8 @@ image: /assets/img/post-449.svg
 ## 判断の目安
 
 機密性が高い会議では、画面共有や録画をせず、安全な経路で事前配布して読んでもらう方法が向いています。一方、一般公開の講習や機密性が低い会議では、資料共有や録画を使う場合でも、会議パスワード、待機室、参加者確認、データの保管場所、削除方法を先に決めます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

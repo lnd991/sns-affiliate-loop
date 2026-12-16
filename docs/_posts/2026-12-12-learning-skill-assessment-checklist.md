@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-914.svg
 translation_key: learning-skill-assessment-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 「自分の学習スキルを評価する」と言うと、なんとなく点数を付けることだと考えがちですが、目的は順位付けではなく、次に何を学ぶかを決めることにあります。評価の前に目標をどこに置くかは[学習目標を設定する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-goal-setting-checklist/)、つまずきの残し方は[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)、区切りでの振り返りは[学習マイルストーンを振り返る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-milestone-review-checklist/)も参考にしてください。
@@ -38,6 +41,8 @@ translation_key: learning-skill-assessment-checklist
 - 評価する項目は3〜6個に絞り、各項目に段階付きの「できる」基準を一文で書く
 - 苦手は感覚ではなく、詰まった場面・時間・同じ間違いの記録から見つける
 - 次の学習では苦手一つに練習を絞り、週次で記録を見直して基準を調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

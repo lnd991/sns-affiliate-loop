@@ -6,6 +6,9 @@ category: market
 translation_key: household-assets-income-survey
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2120.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークと家計を考えるとき、「収入」と「資産」を分けて見ると判断しやすくなります。ここでは、総務省「令和6年全国家計構造調査」（2024年調査、2026年8月28日公表）の数字を使って、世帯の収入と貯蓄・負債の構造を読み解きます。
@@ -59,6 +62,8 @@ image: /assets/img/post-2120.svg
 - 勤労世帯の年間収入は671.9万円で、勤め先収入が9割近く、上位階級は最下位の約5.1倍
 - 金融資産1,527.2万円は5年前比+19.3%で、負債の伸びを上回る資産増
 - 収入の分散（複数の収入源）と資産の全体像を分けて確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

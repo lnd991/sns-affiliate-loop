@@ -6,6 +6,9 @@ category: ai
 translation_key: iteration-178-ai-prompt-library
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51034.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 「うまくいったプロンプトをメモしたのに、次に使うと結果が違う」。珍しいことではありません。生成AIの出力は毎回同じにならず、モデルやツールの更新で同じ指示でも反応が変わります。一度の成功をそのまま「使える型」として保存せず、再現性を確かめてから保存し、使うたびに見直す仕組みが必要です。在宅ワークや副業でよく使う指示を、再利用できる形に育てる手順を整理します。
@@ -86,6 +89,8 @@ OpenAIは、本番のアプリではモデルを特定のスナップショッ�
 - 固定する部分と変数に分け、データは区切って渡す
 - モデルが変わったら、保存した型を新しい条件で試し直す
 - 個人情報は入れず、ダミーで試す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

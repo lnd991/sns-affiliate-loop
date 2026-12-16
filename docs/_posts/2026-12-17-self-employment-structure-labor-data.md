@@ -6,6 +6,9 @@ category: market
 translation_key: self-employment-structure-labor-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2115.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 副業や独立を考えるとき、「同じように考えている人は増えているのか」という人口構造の数字が判断材料になります。ここでは、総務省統計局「労働力調査（基本集計）」（2026年10月分、2026年11月末公表）をもとに、自営業主と雇用者の増減を読み解きます。
@@ -55,6 +58,8 @@ image: /assets/img/post-2115.svg
 - 自営業主・家族従業者は605万人と前年同月より19万人減り、雇用者（+55万人）との差が開いた
 - 10年間の流れでも雇用者は600万人超の増加、自営業主は微減で、雇用軸＋副業の形が構造的に大きい
 - 副業・独立の検討では「雇用の土台の上に上乗せする」設計が現実的かを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

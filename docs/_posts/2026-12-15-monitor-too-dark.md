@@ -6,6 +6,9 @@ category: device
 translation_key: monitor-too-dark
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54002.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 画面が暗くて文字が読みにくいまま戻らないとき、モニター本体の故障とは限りません。明るさの設定が下がっている、別の入力が選ばれている、ケーブルや電源の接触が悪い、といった原因が多くあります。直しやすい順に確認します。
@@ -65,6 +68,8 @@ image: /assets/img/post-54002.svg
 モニター選びの基本は[モニターの導入前チェック](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、真っ暗で映らない場合は[モニターが認識されないとき](/sns-affiliate-loop/2026/12/15/monitor-not-detected/)も参考にしてください。
 
 あわせて読みたい: [画面の解像度が勝手に変わるとき — 設定と接続から順に確認する](/sns-affiliate-loop/2026/12/15/display-resolution-changed/)、[モニター内蔵スピーカーから音が出ないとき — 出力先と接続から確認する](/sns-affiliate-loop/2026/12/15/monitor-speaker-no-sound/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

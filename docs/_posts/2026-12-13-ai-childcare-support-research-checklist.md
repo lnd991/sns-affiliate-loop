@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50020.svg
 translation_key: ai-childcare-support-research-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%AF%8D%E5%AD%90%E6%89%8B%E5%B8%B3%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -107,6 +110,8 @@ translation_key: ai-childcare-support-research-checklist
 - 自治体の公式サイトと窓口で条件を確認する
 - 期限と必要書類をカレンダーに入れる
 - 問い合わせた内容を記録する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

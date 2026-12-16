@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1102.svg
 translation_key: learning-flashcard-mixed-deck-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 複数の科目や単元のカードを1つのデッキにまとめた「混在デッキ」は、1科目ずつ順番に復習するより、目の前のカードがどれなのかを判断する練習になります。ただし、何でも混ぜればよいわけではありません。混ぜる基準や復習の順番を決めずに始めると、科目が切り替わるたびに混乱し、復習がただの読み返しになりがちです。始める前に、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)でデッキとタグの役割を、[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の間隔を、[交互学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-interleaving-checklist/)で混ぜる題材の選び方を確かめておくと、判断がぶれません。
@@ -40,6 +43,8 @@ translation_key: learning-flashcard-mixed-deck-checklist
 - 混ぜる前に、混ぜる基準、復習の順番、苦手だけ残す方法、科目の分け方、記録、見直しの6点を決める
 - 使い始めた1週間は、1回の時間、間違えた回数、外したカードの数を毎回振り返る
 - 週の終わりに記録を見比べ、迷いが多ければ混ぜる科目を減らし、苦手な科目から順番を組み直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

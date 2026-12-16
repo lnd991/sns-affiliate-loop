@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-634.svg
 translation_key: video-editing-transitions-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画のカットをつなぐときに、フェードやスライドなどのトランジションを入れると、場面の切り替わりが分かりやすくなります。一方で、入れる場所や長さを決めずに作業を進めると、後から「どこに何を入れたか分からない」「全体が落ち着かない」状態になりがちです。入れる作業を始める前に、使う場面とルールを書き出しておくと、編集後の見直しが楽になります。編集の基本を学ぶ順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、音声とのバランスは[動画編集の音声調整の確認](/sns-affiliate-loop/2026/12/12/video-editing-audio-mixing-checklist/)、書き出し前の確認は[動画編集の書き出し設定の確認](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。
@@ -36,6 +39,8 @@ translation_key: video-editing-transitions-checklist
 - 入れる前に、使う場面、種類、長さ、上限、音との合わせ方、確認方法を決めておく
 - 入れた後は通しで再生し、目立つ切り替えは短くするか控えめな種類に変える
 - 音は映像と別に聴き、最後にトランジションを外した状態とも比べて残すものを決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

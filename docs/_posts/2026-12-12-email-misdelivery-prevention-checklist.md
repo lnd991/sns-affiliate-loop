@@ -6,6 +6,9 @@ category: business
 date: "2026-12-12 00:00:00 +0900"
 translation_key: email-misdelivery-prevention-checklist
 image: /assets/img/post-453.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -64,6 +67,8 @@ image: /assets/img/post-453.svg
 ## まとめ
 
 宛先1人ずつ、Cc・Bcc、本文、添付、リンク、送信元、送信後の記録を確認します。誤送信を消せないという前提で、リンク権限、コピー、認証情報、報告の確認へ進みます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

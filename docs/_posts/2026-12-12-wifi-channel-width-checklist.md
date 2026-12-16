@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-776.svg
 translation_key: wifi-channel-width-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 自宅のWi-Fiが遅い、または会議中に切れると感じたら、次に目を付けるのがチャンネル幅（帯域幅）です。変更する前に、[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で原因を切り分け、複数端末をまとめているなら[バンドステアリングの導入前確認](/sns-affiliate-loop/2026/12/12/wifi-band-steering-checklist/)、設定画面の探し方に迷うなら[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)もあわせて読んでください。
@@ -46,6 +49,8 @@ translation_key: wifi-channel-width-checklist
 - 変更前に、目的、周波数帯、現在値、周辺の混雑、対応端末、戻し方を確認する
 - 幅を広げると速度の上限は上がるが、干渉しやすく安定性は下がることがある
 - 変更後は同じ場所で速度と切れを比べ、悪化したら一段狭い値か元の設定に戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

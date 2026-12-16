@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50023.svg
 translation_key: ai-elderly-driving-conversation-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -110,6 +113,8 @@ translation_key: ai-elderly-driving-conversation-checklist
 - 免許の手続きは警察庁と免許センターで確認する
 - 代わりの移動手段を先に探す
 - 決めたことを記録し、3か月後に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 translation_key: work-file-naming
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54030.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A4%96%E4%BB%98%E3%81%91HDD%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ファイル名が「新しい資料」とか「コピー」のままだと、後で探すときに困ります。保存場所もフォルダごとにバラバラだと、送る直前に探すことになります。名前と場所のルールを一つにそろえると、探す手間だけでなく、古い版を送る間違いも減ります。
@@ -59,6 +62,8 @@ image: /assets/img/post-54030.svg
 - 取引書類は案件フォルダにまとめ、保存要件は公式情報で確認する
 
 紙の整理は[領収書の保管方法](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/)、経費記録は[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、メール整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

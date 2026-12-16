@@ -6,6 +6,9 @@ category: device
 translation_key: keyboard-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52037.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 キーボードは、ほこりやパンくず、手あかがたまりやすい場所です。一方で、掃除のしかたを誤ると、キーの破損や液体の浸入など、汚れより大きなトラブルにつながることがあります。ここでは、AppleとLogitechの案内をもとに、壊さないための順番と注意点を整理します。
@@ -68,6 +71,8 @@ image: /assets/img/post-52037.svg
 - キーキャップは説明書に手順がある場合だけ外す
 
 手元まわりをまとめて掃除する場合は、[リストレストの清掃](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)もあわせて参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 translation_key: mobile-router-reconnects
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52102.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 モバイルルーターは、携帯回線を受けて手元の機器にWi-Fiを配ります。数分おきに切れてつながり直すと、Web会議や作業が止まります。原因が回線側かWi-Fi側かで対処が変わるため、症状の記録から始め、負担の少ない順に切り分けます。
@@ -80,6 +83,8 @@ DHCPでは、機器は一定のリース期間でアドレスを借り、期限�
 - 「インターネットなし」はIPアドレスを取り直す
 - 暗号化・パスワード・ファームウェアを最新にする
 - 直らないときは症状のメモを添えて相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

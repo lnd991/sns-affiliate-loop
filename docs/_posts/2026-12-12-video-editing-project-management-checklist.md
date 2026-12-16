@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-659.svg
 translation_key: video-editing-project-management-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 動画編集は、撮影素材、音声、テロップ、書き出したファイルが増えるほど、どれが最新か分からなくなります。作業を始める前に保存のルールを決めておくと、後からの探し直しや上書きを減らせます。編集の全体像は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、書き出しの数値は[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)、保存先の選び方は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)も参考にしてください。
@@ -44,6 +47,8 @@ translation_key: video-editing-project-management-checklist
 - フォルダは企画ごとに分けて番号付きで並べ、名前のルールは作業開始前に決める
 - 元の素材は残し、作業中と完成品を別の場所にバックアップして復元まで確認する
 - 書き出しは用途と版番号で分け、採用した1つを決めてから共有する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

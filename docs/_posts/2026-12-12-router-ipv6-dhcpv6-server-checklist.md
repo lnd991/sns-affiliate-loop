@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1314.svg
 translation_key: router-ipv6-dhcpv6-server-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 DHCPv6サーバーの設定は、プール、RAのフラグ、リース時間、予約、DNS配布が別画面に分かれ、一つ変えたつもりが別の設定と食い違うことがあります。DHCPv6全体の役割は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、固定割り当ては[DHCPの固定割り当て（予約）を設定する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)、RAでのDNS配布は[IPv6のRAでDNSを配る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ra-dns-checklist/)で整理しています。
@@ -62,6 +65,8 @@ DHCPv6ではDNSサーバー（オプション23）と検索ドメイン（オプ
 - プールはRAで広告する/64の中に収め、ISPのプレフィックス変更に追従させる。
 - M/OフラグはRA側、モードと配布内容はサーバー側。リース時間はRAの有効期間と比較する。
 - 予約はDUID単位で動的プールの外に置き、DNSはDHCPv6とRDNSS/DNSSLで値をそろえる。変更前の値と戻し手順を控える。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

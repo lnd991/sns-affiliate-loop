@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1241.svg
 translation_key: exam-score-weighting-study-priority-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 同じ1時間の学習でも、配点の高い分野と低い分野では、合格への影響が違います。ただし、配点だけで決めると、基礎が抜けます。
@@ -51,6 +54,8 @@ translation_key: exam-score-weighting-study-priority-checklist
 ## まとめ
 
 配点と正答率を表にし、高配点×低正答率から勉強します。足切りと記述の部分点を確認し、2週間ごとに配分を見直します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1313.svg
 translation_key: learning-ai-oral-exam-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 口頭試問は、答えを知っているかではなく、聞かれたことに対して短い時間で筋を通して話せるかを見られます。AIに質問を出してもらえば一人でも繰り返せますが、範囲を渡さなければ教材全体から浅い問題が並び、時間を計らなければ本番の速度が身につきません。練習の設計は[口頭試問・面接形式の試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-oral-exam-checklist/)、AIとの付き合い方の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、答えを思い出す練習は[自己テスト（思い出して確かめる復習）を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-self-testing-checklist/)と合わせて確認しておくと、やり取りがその場限りになりません。
@@ -49,6 +52,8 @@ translation_key: learning-ai-oral-exam-checklist
 - 指摘から直す質問を一つに絞り、答え直して前回と比べる
 
 あわせて読みたい: [過去問を時間配分つきで解くときの確認](/sns-affiliate-loop/2026/12/15/past-exam-timing-practice/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

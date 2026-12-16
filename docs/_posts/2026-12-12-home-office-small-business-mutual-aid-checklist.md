@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-859.svg
 translation_key: home-office-small-business-mutual-aid-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BC%81%E6%A5%AD%E5%85%B1%E6%B8%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -74,6 +77,8 @@ translation_key: home-office-small-business-mutual-aid-checklist
 - 掛金は所得控除の対象だが、必要経費ではないと理解する
 - 共済金の一括・分割の税の違いを知っておく
 - 貸付制度と家計・事業の区分を整理する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

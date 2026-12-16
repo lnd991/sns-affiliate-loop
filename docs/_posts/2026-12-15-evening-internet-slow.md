@@ -6,6 +6,9 @@ category: network
 translation_key: evening-internet-slow
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52014.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 昼は問題ないのに、夜になると動画が止まったり会議が途切れたりすることがあります。夜だけ遅い場合は、回線全体の問題なのか、Wi-Fi側の問題なのかを比べるのが出発点です。
@@ -61,6 +64,8 @@ image: /assets/img/post-52014.svg
 - 日時と接続方法を記録し、直らなければ回線業者に相談する
 
 回線選びの基本は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

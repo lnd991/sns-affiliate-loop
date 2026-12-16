@@ -10,6 +10,9 @@ translation_key: ai-remote-work-noise-reduction-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%80%B3%E6%A0%93&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -124,6 +127,8 @@ translation_key: ai-remote-work-noise-reduction-checklist
 - 耳鳴りや痛みがあれば医師に相談する
 - AIには氏名・病名・ご近所の人の名前を入れない
 - 1週間後に1つだけ変えて見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

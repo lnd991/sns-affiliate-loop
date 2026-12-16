@@ -6,6 +6,9 @@ category: market
 translation_key: telework-population-rate-2026
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2114.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークを含むテレワークが「広がった一時現象」なのか「定着した働き方」なのかは、毎年同じ方法で取られる政府調査の数字で確認できます。ここでは、国土交通省「テレワーク人口実態調査」（令和7年度、2026年3月4日公表）の数字を使って、テレワーク実施率の現在地を読み解きます。
@@ -57,6 +60,8 @@ image: /assets/img/post-2114.svg
 - 自営型のテレワーカー割合は30.7%と雇用型を上回り、在宅と相性のよい働き方を選ぶ人が一定数いる
 
 テレワーク環境が整ったら、転職・副業のタイミング判断は [有効求人倍率とGDPのデータで見る転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) を、休みの設計のデータは [有給休暇取得率66.9%のデータ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) を参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

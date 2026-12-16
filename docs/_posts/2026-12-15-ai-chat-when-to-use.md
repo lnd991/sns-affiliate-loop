@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-chat-when-to-use
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52181.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIチャットは、文章の下書きからアイデア出しまで幅広く使えますが、何でも聞けばよい道具ではありません。最新の事実、正確な計算、個人情報の扱いによって、向いている相手は変わります。ここでは、在宅ワークや副業で作業を頼む前に、AIチャット・検索・表計算・人（自分）のどれに振り分けるかを決める基準を整理します。
@@ -60,6 +63,8 @@ AIチャットを使うと決めたあとも、頼み方で結果は変わりま
 - 個人情報の入力と生成物の公開は、規約と権利を確認する
 
 あわせて読みたい: [AI画像生成の使い分け — 挿絵・図解・写真・画面写真の選び方](/sns-affiliate-loop/2026/12/15/ai-image-when-to-use/)、[AI議事録の使い分け — 向く会議と、人が書くべき会議](/sns-affiliate-loop/2026/12/15/ai-minutes-when-to-use/)、[AIコーディングの使い分け — 任せる作業と、人が確認する作業](/sns-affiliate-loop/2026/12/15/ai-coding-when-to-use/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

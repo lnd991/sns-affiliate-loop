@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1425.svg
 translation_key: ai-sns-content-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -97,6 +100,8 @@ AIは、SNS投稿の案や文章を短時間で作れます。ただし、誤っ
 - 広告表示と画像の権利を確認する
 - 個人情報と炎上リスクを見る
 - 投稿前に誤字・リンク・アカウントを確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

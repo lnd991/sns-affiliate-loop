@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50079-router-ipv6-mld-ssm-state-checklist.svg
 translation_key: router-ipv6-mld-ssm-state-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 SSM（Source-Specific Multicast）で映像が急に止まる、または視聴をやめたのにルーターの転送がしばらく続く、といった症状は「（S,G）の状態がどの層で作られ、いつ消えるか」を知ると切り分けやすくなります。基本用語は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、送信元の指定は[MLDv2のSSM送信元指定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
@@ -78,6 +81,8 @@ MLDで受信者が確認されると、ルーターはPIMで（S,G）のJoinを�
 - 応答がなくなるとGMI（既定260秒）などで消え、PIMはJoin/Pruneの保持時間で消える
 - 送信元指定クエリのSフラグはタイマー更新の抑止で、リストを書き換えるものではない
 - 確認はレポート→端末→スイッチ→ルーターの順に行い、戻すときはプロセスを止めてから設定を戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

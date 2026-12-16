@@ -10,6 +10,9 @@ translation_key: ai-desk-earthquake-preparation-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 
@@ -128,6 +131,8 @@ translation_key: ai-desk-earthquake-preparation-checklist
 - 賃貸では管理会社に相談する
 - AIには氏名・住所・間取り・契約内容を入れすぎない
 - 半年ごとに固定と避難経路を点検する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

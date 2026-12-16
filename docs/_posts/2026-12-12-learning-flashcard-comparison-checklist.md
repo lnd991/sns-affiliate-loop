@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1135.svg
 translation_key: learning-flashcard-comparison-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 覚えたい用語が増えてくると、「AとBの違いは？」と聞かれて答えに詰まることがあります。1つずつ覚えるカードだけでは、似ている用語同士が頭の中で混ざりやすいため、違いを比べる形のカードを混ぜておくと区別しやすくなります。まずは[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を整え、[精緻化の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で自分の言葉に言い換える練習を、[クイズ形式の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で思い出す回数の設計を確認しておくと、比べるカードも使い続けやすくなります。
@@ -36,6 +39,8 @@ translation_key: learning-flashcard-comparison-checklist
 - 1枚で比べる軸は1つに絞り、表には比べる2つを両方書く
 - 裏は共通点を短く述べ、違う点を1つに絞って具体例を添える
 - 混同しやすい点は「〜ではない」と残し、作った後に声に出して見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

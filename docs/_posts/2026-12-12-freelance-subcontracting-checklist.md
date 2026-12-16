@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-917.svg
 translation_key: freelance-subcontracting-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
+affiliate_advertiser: "EMEAO!"
 ---
 
 外注は、自分の手が回らない作業を任せられる一方で、指示があいまいなまま進めると、納品物の基準や支払いの条件で行き違いが起きます。発注の前に、何を・誰に・いくらで・いつまでに頼むのかを書き出し、相手と同じ内容を見られる形にしておくのが出発点です。契約全体の確認は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、秘密情報を渡すときの[フリーランスの秘密保持契約（NDA）の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-nda-checklist/)、報酬と入金は[フリーランスの支払い条件と入金確認チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-payment-terms-checklist/)も参考にしてください。
@@ -46,6 +49,8 @@ translation_key: freelance-subcontracting-checklist
 - 発注前に、発注内容・相手・契約と支払条件・納品物・責任・記録の6項目を書き出す
 - 納品物は、受け取る前に検収の基準と確認する人を決めておく
 - 見積書・契約書・メール・請求・入金の記録を案件ごとに一か所へまとめる
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

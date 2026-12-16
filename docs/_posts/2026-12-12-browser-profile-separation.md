@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-841.svg
 translation_key: browser-profile-separation
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
+affiliate_advertiser: "PC WRAP"
 ---
 
 在宅の仕事と私用を同じブラウザで使うと、ログインの取り違えや拡張機能・同期の混線が起きます。プロファイルを分けると、ブックマーク・履歴・パスワードを用途別に保てます。
@@ -58,6 +61,8 @@ Chrome のプロファイル削除は、ブックマーク・履歴・パスワ�
 - 名前・色・同期項目を分ける
 - 共有の PC は OS アカウントも分ける
 - 削除前にエクスポートする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

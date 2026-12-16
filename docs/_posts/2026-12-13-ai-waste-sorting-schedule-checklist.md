@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50042.svg
 translation_key: ai-waste-sorting-schedule-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%88%86%E5%88%A5%E3%82%B4%E3%83%9F%E7%AE%B1%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -113,6 +116,8 @@ translation_key: ai-waste-sorting-schedule-checklist
 - AIには住所・氏名を入れず、最終判断は公式で確認する
 - 電池やスプレー缶は分けて安全に出す
 - 引っ越し前後は回収日と粗大ごみを先に手続きする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

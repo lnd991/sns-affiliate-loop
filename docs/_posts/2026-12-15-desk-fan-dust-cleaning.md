@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-fan-dust-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55007.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%87%E9%A2%A8%E6%A9%9F&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 風が弱くなった、音が気になる、というときはガードや羽根についたほこりが原因のこともあります。ただ、扇風機は電源につながったまま羽根に触れるのが最も危険な作業です。掃除の前に必ず電源プラグを抜くところから始め、説明書で外せる部品を確認します。
@@ -61,6 +64,8 @@ image: /assets/img/post-55007.svg
 - 組み立て直したら固定とぐらつきを確認し、離れた場所で運転を見る
 
 デスクまわりの家電の手入れは[デスクの加湿器の確認](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/)、季節の室温対策は[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

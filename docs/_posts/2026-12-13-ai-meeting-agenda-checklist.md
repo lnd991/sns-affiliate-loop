@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1415.svg
 translation_key: ai-meeting-agenda-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -93,6 +96,8 @@ translation_key: ai-meeting-agenda-checklist
 - 1議題1目的で、決めたいことを書く
 - AIは抜けの確認と整形に使う
 - 決定事項と次アクションを議事録に引き継ぐ
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

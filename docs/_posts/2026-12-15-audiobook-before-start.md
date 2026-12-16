@@ -6,6 +6,9 @@ category: learn
 translation_key: audiobook-before-start
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52237.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 「オーディオブックを試したい」と思って登録したものの、聴く時間がなくて続かない。あるいは音量が合わず、耳が疲れてしまう。こうしたつまずきは、始める前の確認である程度防げます。申し込む前に決めたい目的・端末・料金・音の4点と、聴き始めてからのメモの残し方を整理します。
@@ -67,6 +70,8 @@ image: /assets/img/post-52237.svg
 - メモの残し方と共有しない範囲を決める
 
 準備に時間はかかりません。登録の前に10分だけ確認しておくと、聴き始めてから迷わずに済みます。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

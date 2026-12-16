@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1304.svg
 translation_key: ai-image-generation-safety-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AI画像は作り直せますが、公開すると検索結果やSNS、納品物に残ります。作る前と公開前の確認を分けると、出所と利用範囲を説明しやすくなります。
@@ -57,6 +60,8 @@ AI生成でも実在人物に似ていれば、肖像権やパブリシティ権
 公開後も、規約変更や権利者からの連絡に備え、画像一覧を作ってすぐ差し替え・削除できる状態にし、記録は必要な期間保存してください。
 
 用途と権利を先に決め、人物・商標を避け、表示と記録を残す。この順番で確認すると、安心して使える範囲がはっきりします。写真素材の整理は[写真整理チェックリスト](/sns-affiliate-loop/2026/12/12/photo-organizing-checklist/)も参考になります。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

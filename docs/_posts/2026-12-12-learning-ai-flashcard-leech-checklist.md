@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50069-learning-ai-flashcard-leech-checklist.svg
 translation_key: learning-ai-flashcard-leech-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 何度復習しても間違えるカードは「リーチ」と呼ばれ、復習の時間を吸い取り、学習全体のテンポを重くします。AIは問いの書き直しや分割の下書きを速く作れますが、意味を取り違えたまま整った文章を返すこともあります。AIに渡す前に、リーチの扱い方は[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を押さえておくと、自分で直す範囲と任せる範囲が分かれます。
@@ -52,6 +55,8 @@ translation_key: learning-ai-flashcard-leech-checklist
 - 2つ以上の内容が入るカードは1問1答に分割し、分けすぎない
 - 問いは短く答えを1つにし、AIの案は自分の言葉に直して照合する
 - 古い・誤り・出典不明・不要な内容は捨てるか休ませ、変更前後を記録して1〜2週間後に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

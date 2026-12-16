@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-685.svg
 translation_key: learning-community-selection-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 独学で詰まったときに頼りになるのが学習コミュニティです。ただし、雰囲気やルールは参加してからでないと分かりにくい面があります。入る前に確認したい項目を書き出しておくと、あとで「思っていたのと違う」となりにくくなります。アプリで学ぶなら[学習アプリの選び方](/sns-affiliate-loop/2026/12/12/learning-app-selection-checklist/)、講座で学ぶなら[オンライン講座の選び方](/sns-affiliate-loop/2026/12/12/online-course-selection-checklist/)、資格学習の続け方は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。
@@ -55,6 +58,8 @@ translation_key: learning-community-selection-checklist
 1. 目的・参加形式・費用・活動の頻度・運営の透明性・やめ方を、参加前に順に確認する。
 2. 費用は総額で把握し、活動の頻度は自分の使える時間と照らし合わせる。
 3. 参加後はルールと請求を確かめ、合わないときは期限を過ぎないうちに手続きをする。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

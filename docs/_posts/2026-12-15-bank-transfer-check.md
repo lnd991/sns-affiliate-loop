@@ -6,6 +6,9 @@ category: business
 translation_key: bank-transfer-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54034.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 振込は一度実行すると取り消しが難しく、宛先や金額の間違いはそのまま損失につながります。依頼画面に入力する前に、請求書などの元書類と、入力した内容を一項目ずつ照合します。急いでいるときほど、確認の順番を変えないことが大切です。
@@ -52,6 +55,8 @@ image: /assets/img/post-54034.svg
 - 確定前に四点を読み上げて再確認し、控えを書類と保管する
 
 請求書の確認は[請求書の発行チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、入金の催促は[入金督促の電話](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)、契約まわりの確認は[契約書と押印の確認](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

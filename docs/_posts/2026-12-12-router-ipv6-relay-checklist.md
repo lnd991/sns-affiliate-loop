@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1322.svg
 translation_key: router-ipv6-relay-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 端末とDHCPv6サーバーが別のネットワークにあるとき、間で転送するのがリレーです。設定を誤ると、端末だけアドレスが取れない、別のサブネットのアドレスが配られることがあります。基礎は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)で確認できます。
@@ -48,6 +51,8 @@ translation_key: router-ipv6-relay-checklist
 - リレーは中身を変えずに包みを足す。hop-countの上限は8
 - link-addressはクライアント側リンク。プールとサブネットを一致させる
 - 2台構成はプールの重複・重複転送・link-addressの誤りに注意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

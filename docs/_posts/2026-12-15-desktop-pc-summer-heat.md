@@ -6,6 +6,9 @@ category: device
 translation_key: desktop-pc-summer-heat
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52023.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%86%B7%E5%8D%B4%E3%83%95%E3%82%A1%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 夏の暑さは、使っている人の体だけでなく、デスクトップPCの筐体にも負担をかけます。ノートPCのように底面を浮かせるだけでは足りず、置き場所、吸気と排気、ファンやほこり、そして負荷と設定と、確認する場所が分かれています。ここでは、症状を記録するところから始め、順番に切り分ける手順を整理します。
@@ -67,6 +70,8 @@ image: /assets/img/post-52023.svg
 - 筐体の置き場所と、吸気・排気の向き、ほこりの詰まりを確認する
 - ファンと温度表示を見て、負荷やBIOS/UEFIの設定を戻す
 - 異臭や焦げ、繰り返す電源断は使用をやめ、メーカー製PCならメーカーのサポートに相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

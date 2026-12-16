@@ -6,6 +6,9 @@ category: device
 translation_key: smart-speaker-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52209.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 スマートスピーカーは机や棚に置きっぱなしにして、毎日声をかける機器です。ほこりや手あかはもちろん、キッチンの近くなら油の粒、夏は汗ばんだ手のあとが、メッシュやマイクの開口部にたまりがちです。表面のメッシュは薄い生地で、内側にはマイクやスピーカーが入っています。拭き方や洗剤の選び方を誤ると、汚れよりも大きな傷みにつながります。
@@ -77,6 +80,8 @@ Appleは、HomePodは屋内の硬い表面に置き、ラジエーターやエ�
 手元の機器をまとめて手入れするなら、[ヘッドセットの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/headset-cleaning/)も参考にしてください。音に違和感があるときは[スピーカーのノイズを減らす](/sns-affiliate-loop/2026/12/15/speaker-noise-reduction/)、買い替えを検討するときは[Bluetoothスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-speaker-selection-checklist/)にまとめています。
 
 あわせて読みたい: [スマートスピーカーのファームウェア更新前に確認すること — 版の確かめ方と更新中の注意](/sns-affiliate-loop/2026/12/15/smart-speaker-firmware-update/)、[マイクの清掃で壊さないコツ — 素子に触れず、外せる部品だけ洗う](/sns-affiliate-loop/2026/12/15/microphone-cleaning/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

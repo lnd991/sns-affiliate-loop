@@ -6,6 +6,9 @@ category: business
 translation_key: estimate-mistake
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52165.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書を送ったあとに、数量の掛け間違いや消費税の行ずれ、宛名の誤りに気づくことがあります。同じ番号のまま黙って作り直すと、相手の手元の版と食い違い、「いくらで合意したのか」が後から問題になります。気づいた時点からの訂正の順序を整理します。
@@ -78,6 +81,8 @@ image: /assets/img/post-52165.svg
 - 旧版を保存し、送信前の確認手順で再発を防ぐ
 
 あわせて読みたい: [領収書の間違いに気づいたときの直し方 — 書き直さず、発行者に訂正を頼む](/sns-affiliate-loop/2026/12/15/receipt-mistake/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

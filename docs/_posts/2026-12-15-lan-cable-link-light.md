@@ -6,6 +6,9 @@ category: network
 translation_key: lan-cable-link-light
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53013.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 有線LANのランプがつかないとき、ケーブルが抜けかけているだけの場合も珍しくありません。ただし、ポートの選び間違い、ケーブル自体の断線、PC側の設定が無効になっている場合もあります。挿し込みから順に、負担の少ない確認を積み重ねます。
@@ -59,6 +62,8 @@ image: /assets/img/post-53013.svg
 - それでも点かなければPC側のアダプター設定とUSBポートを見る
 
 回線全体の見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、ネットワーク環境の確認は[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

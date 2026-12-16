@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-image-data-prep
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52187.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AI画像生成は、プロンプトだけを渡すものではありません。既存の写真の編集や、人物・商品の参照画像の組み合わせなど、手元の素材を入力にする場面が増えています。素材の名前や形式がばらばらだと、どの画像が何の役割か分からず、作り直しが増えます。渡す前にデータを「用途と出力・素材の役割・形式とサイズ・権利と記録」の四つに分けて整理する手順をまとめます。
@@ -61,6 +64,8 @@ AIに渡す前に、形式、画素数、縦横比、ファイルサイズを確
 - 参照画像は役割ごとに分け、最新の1〜2枚に絞る
 - 形式・画素・サイズの制限を確認し、元ファイルは保全する
 - 人物・権利・個人情報の確認と、生成の記録をセットで残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

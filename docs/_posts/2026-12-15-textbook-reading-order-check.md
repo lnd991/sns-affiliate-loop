@@ -6,6 +6,9 @@ category: learn
 translation_key: textbook-reading-order-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54039.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
+affiliate_advertiser: "いつでも書店"
 ---
 
 教科書は最初から順に読むとは限りません。目次と学習目標を見て、前提知識を確認し、読む範囲を決めると、詰まる場所が減ります。文部科学省の学習指導要領のページでも、学ぶ内容と到達する力の関係が示されています。目次→前提→範囲→確認の順で順番を決めます。
@@ -63,6 +66,8 @@ image: /assets/img/post-54039.svg
 - 章末の確認問題を解き、解けない問題はノートに回す
 
 学習計画の立て方は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

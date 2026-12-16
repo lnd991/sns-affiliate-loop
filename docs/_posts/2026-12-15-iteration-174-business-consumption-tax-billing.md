@@ -6,6 +6,9 @@ category: business
 translation_key: iteration-174-business-consumption-tax-billing
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51030.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書の消費税は「合計に10%をかける」だけでは済みません。8%と10%が混ざる、1円未満の端数が出る、相手が消費者か事業者かで表示の考え方が変わる、といった場面があるからです。ここでは、請求書を作るときの確認順を、国税庁の一次資料に沿って整理します。
@@ -79,6 +82,8 @@ image: /assets/img/post-51030.svg
 - 税率ごとに対価と税額を分け、軽減税率の品目はその旨を示す
 - 端数処理は請求書ごと・税率ごとに1回。明細ごとに丸めない
 - 免税事業者の請求など個別の扱いは、税理士・税務署に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

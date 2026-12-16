@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-minutes-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52178.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI議事録は、文字起こしから要約、ToDo抽出までを短時間で下書きします。ただし出力は整った文章なので、間違っていても読みづらさとして現れません。人に配る前に、元の文字起こし・録音・配布資料に戻って確かめる手順を整理します。
@@ -79,6 +82,8 @@ AIに「どの発言を根拠にしたか」をタイムスタンプや引用付
 - 決定事項・ToDo・保留、数値、話者、否定を分けて照合する
 - 同じAIに確認させず、録音・資料・計算・参加者を使う
 - 修正は版と確認者を残し、未確認を明記して共有範囲を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

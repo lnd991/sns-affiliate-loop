@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1008.svg
 translation_key: freelance-tax-deduction-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 フリーランスは年末調整がないため、所得控除も自分で集めて確定申告に反映します。控除は種類が多く、あとから思い出しても証明書が見つからないことがあるので、申告書を書き始める前に一覧を作っておきます。確定申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、税額の見込みは[フリーランスの税額シミュレーション前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-tax-simulation-checklist/)、経費の根拠になる領収書は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)も参考にしてください。
@@ -34,6 +37,8 @@ translation_key: freelance-tax-deduction-checklist
 - 控除の種類を一覧にし、自分に関係するものと必要書類を先にそろえる
 - 申告時は第二表の内訳に転記し、金額の出どころと対象期間を突き合わせる
 - 見落としやすい医療費・寄附金を確認し、迷う項目は税理士に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1298.svg
 translation_key: router-ipv6-anycast-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6のアドレスにはユニキャスト、マルチキャスト、エニーキャストの3つの使い方があります。エニーキャストは「同じアドレスを複数の機器に割り当て、経路が近い1台に届ける」仕組みで、自宅では公開DNSやCDNを通じて間接的に関わります。設定を触る前に押さえたい違いと確認方法を整理します。[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、[ルーターのIPv6設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、[自宅ネットワークの不調時の切り分け](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)もあわせてどうぞ。
@@ -59,6 +62,8 @@ RFC 4291では、ユニキャストは「1つのインターフェース」、�
 - 見た目はユニキャストと同じで、明示的な設定とルーティングが必要
 - 自宅では公開DNSやCDNの形で恩恵を受ける
 - 家庭内で同じアドレスを手動で共有させず、確認はping・経路・DNS問い合わせの順に行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 translation_key: mouse-not-detected
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56021.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 マウスが反応しないとき、原因はマウス本体とは限りません。給電、USBポート、ハブ、電池、ペアリング、ドライバーのどこかで止まっていることが多くあります。ここでは、Microsoftのサポート情報をもとに、負担の少ない順に確認する手順を整理します。
@@ -76,6 +79,8 @@ image: /assets/img/post-56021.svg
 - 問い合わせ前に症状、試したこと、エラーコードを控える
 
 あわせて読みたい: [マイクが認識されないときの確認順 — 入力先・許可・アプリ・ドライバーを順に切り分ける](/sns-affiliate-loop/2026/12/15/microphone-not-detected/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

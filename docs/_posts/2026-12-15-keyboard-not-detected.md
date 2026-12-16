@@ -6,6 +6,9 @@ category: device
 translation_key: keyboard-not-detected
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52002.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 朝PCを開いたらキーボードが反応しない、キーを打っても画面が変わらない——そんなとき、原因はキーボードの故障とは限りません。USBの接続、電池、ワイヤレスのペアリング、ドライバーのどこかで止まっていることが多くあります。ここでは、負担の少ない順に切り分ける手順を整理します。
@@ -75,6 +78,8 @@ Bluetoothの場合は、設定の「Bluetoothとデバイス」で一度デバ�
 - ハブを外して直接つなぐ、別のUSBポートに変える、を最初に試す
 - Bluetoothは一度削除して再ペアリングし、レシーバーは10秒ほど抜き差しする
 - 直らないときはメーカーのサポートに相談し、保証条件を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 translation_key: ip-address-conflict
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53012.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 「IPアドレスの競合」という表示は、ネットワーク内に同じIPアドレスを使っている機器がもう1台あることを知らせています。すぐに設定を書き換える前に、どの機器がその番号を持っているかを確認し、固定設定と自動割り当ての重なりを解消します。
@@ -57,6 +60,8 @@ image: /assets/img/post-53012.svg
 - 設定を変えたら機器を再起動して再接続を確認する
 
 自宅ネットワーク全体の点検は[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)、Wi-Fiの安全な使い方は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

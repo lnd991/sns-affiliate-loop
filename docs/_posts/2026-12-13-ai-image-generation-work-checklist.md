@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1309.svg
 translation_key: ai-image-generation-work-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -90,6 +93,8 @@ AI画像生成は、資料の挿絵やSNS用の画像を短時間で作れます
 - 実在人物・ブランド・キャラクターに似せない
 - 指・文字・背景など画像特有の不自然さを確認する
 - AI生成であることの表示と記録を残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

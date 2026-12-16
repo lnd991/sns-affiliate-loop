@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1423.svg
 translation_key: ai-professional-consultation-prep-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -96,6 +99,8 @@ translation_key: ai-professional-consultation-prep-checklist
 - 論点と質問を5つ以内に絞る
 - 個人情報を最小限にする
 - 専門家の意見を優先し、次の行動を決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-910.svg
 translation_key: learning-teaching-log-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 人に教えると、自分の理解が浅い場所がはっきりします。ただし、教えた直後の「あれ、うまく説明できなかった」という感覚は数時間で薄れ、記録がなければ同じ穴を何度も踏み直すことになります。まずは[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)のように教える前提で説明する練習を思い浮かべ、[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)で見てもらう側の目的をそろえ、教えた内容は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)の要領で関係ごと残すと、教えた経験が次の学習につながります。
@@ -44,6 +47,8 @@ translation_key: learning-teaching-log-checklist
 - 週に一度読み返し、同じ質問が繰り返されるなら説明の順番と例を見直して続ける
 
 あわせて読みたい: [学習の記録を残す方法 — 記入する項目と週次の見返し方](/sns-affiliate-loop/2026/12/15/iteration-168-learn-record-app/)、[人に説明する練習で理解を深める](/sns-affiliate-loop/2026/12/15/iteration-167-learn-explain-practice/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 translation_key: estimate-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52137.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書は出して終わりではなく、有効期限、回答待ち、発注、納品、検査、支払と期限が続きます。案件が増えると「あれはいつまでだったか」が分からなくなります。期限を一つの表にまとめ、日付から逆算して予定に入れる流れを整理します。
@@ -84,6 +87,8 @@ image: /assets/img/post-52137.svg
 - 納期と支払期日から逆算し、余白を入れて予定にする
 - 期限の7日前・前日・3日前に、行動が決まる合図を入れる
 - 切れた見積書は出し直し、支払期日は具体的な日付で書類間を揃える
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

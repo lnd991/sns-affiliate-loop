@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9091.svg
 translation_key: ai-business-process-mapping-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -105,6 +108,8 @@ translation_key: ai-business-process-mapping-checklist
 - AIには個人情報や社外秘を渡さない
 - 手順・分岐・例外を言葉にしてから図にする
 - 関係者に確認し、改善案と変更履歴を残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

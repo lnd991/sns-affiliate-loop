@@ -6,6 +6,9 @@ category: business
 translation_key: email-autoresponder-setup
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54035.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 休暇中の自動応答は、期間と連絡先を間違えると、相手を困らせることがあります。送信前に、休む期間、文面の内容、緊急の連絡先、止めるタイミングを順に見直します。設定自体は数分で終わっても、確認まで含めて準備しておくと戻ってきたときに楽です。
@@ -52,6 +55,8 @@ image: /assets/img/post-54035.svg
 - 戻ってきたら自動応答が止まっているか設定画面で確認する
 
 署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

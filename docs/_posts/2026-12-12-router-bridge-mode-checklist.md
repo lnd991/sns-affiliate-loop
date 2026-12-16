@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1011.svg
 translation_key: router-bridge-mode-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 既存のルーターや回線終端装置の下にWi-Fiを増やしたいとき、追加の機器を「ブリッジモード（APモード）」で使うと、ネットワークを二重にせず電波だけを広げられます。ただし、切り替えた瞬間に管理画面へ入れなくなることがあるため、作業前の控えが大切です。子機を置く位置の考え方は[メッシュWi-Fiの子機を置く前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、アドレスの整理は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)、管理画面の基本操作は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)でまとめています。
@@ -38,6 +41,8 @@ translation_key: router-bridge-mode-checklist
 - 切替前に、用途、ルーターとの違い、IPアドレスの扱い、設定の引き継ぎ、管理画面への入り方、戻し方を確認する
 - 管理用アドレス、MACアドレス、SSID、パスワードは紙かメモに控えておく
 - 切替後は払い出されたアドレスと電波の改善を確かめ、戻すときはリセットと再設定の手順を用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

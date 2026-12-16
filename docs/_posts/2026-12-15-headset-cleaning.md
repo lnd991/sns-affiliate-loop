@@ -6,6 +6,9 @@ category: device
 translation_key: headset-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52039.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ヘッドセットは頭と耳につけるため、汗や皮脂、化粧品、ほこりがイヤーパッドやメッシュ、マイクの周りにたまりやすいものです。イヤーパッドの合成皮革やメッシュは繊細で、洗剤やアルコールを誤ると、汚れより大きな傷みにつながります。Logicool（ロジクール）、Apple、Sonyの公式案内をもとに、壊さない順番と、メーカーで判断が分かれる点を整理します。
@@ -74,6 +77,8 @@ Appleは、AirPodsが水分に触れたら、充電ケースに入れるなど�
 - 開口部に液体を入れず、完全に乾かしてから使う
 
 手元の道具をまとめて手入れするなら、[キーボードの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/keyboard-cleaning/)や[リストレストの掃除と手入れ](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)も参考にしてください。ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)にまとめています。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

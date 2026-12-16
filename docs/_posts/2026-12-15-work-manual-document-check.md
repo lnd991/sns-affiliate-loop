@@ -6,6 +6,9 @@ category: business
 translation_key: work-manual-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52241.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 業務マニュアルは、書いた人が知っている前提を読み手も知っているとは限りません。書き上げた直後は、足りない説明を無意識に補ってしまうため、配布前には「初めて読む人」の目で、版、手順、図、用語、共有範囲の順に確認します。書類としてのマニュアルを仕上げるチェック手順を整理します。
@@ -65,6 +68,8 @@ image: /assets/img/post-52241.svg
 - 画面写真は本文の参照と照合し、現在の画面と一致させる
 - 用語と表記を統一し、リンクと変更履歴の残りを確認する
 - 配布前に個人情報と共有範囲を見直し、必要なら伏字にする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

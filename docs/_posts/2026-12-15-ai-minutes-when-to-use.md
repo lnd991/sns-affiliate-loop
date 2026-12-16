@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-minutes-when-to-use
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52183.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 会議の記録づくりにAIを使うと、文字起こしから要約、ToDoの抽出までを短時間で下書きできます。ただし、すべての会議をAIに任せればよいわけではありません。発言の同意や情報の機密度、記録に求める正確さによって、向く会議とそうでない会議があります。ここでは、使い分けの判断軸と、任せる範囲の分け方を整理します。
@@ -65,6 +68,8 @@ AIに向くのは、量の多い作業です。文字起こし、発言ごとの
 - 録音と文字起こしは同意と設定を確認し、残す期間と削除を決める
 
 あわせて読みたい: [AI翻訳の使い分け — 読む・伝える・残すの3つで道具と人を分ける](/sns-affiliate-loop/2026/12/15/ai-translation-when-to-use/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

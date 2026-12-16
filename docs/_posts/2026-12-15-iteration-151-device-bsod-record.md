@@ -6,6 +6,9 @@ category: device
 translation_key: iteration-151-device-bsod-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51007.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ブルースクリーンは、Windows が安全に動作を続けられないと判断したときに処理を止める「バグチェック（停止コードエラー）」の画面です。多くは再起動で普段の操作に戻れますが、同じ停止コードで繰り返す場合は、原因を絞るための記録が役立ちます。ここでは、画面が出た直後から残しておきたい情報と、その保管場所・使い方を整理します。
@@ -88,6 +91,8 @@ Microsoft の分析では、停止エラーの原因はサードパーティ製�
 - 停止コードの画面は、日時・直前の操作とあわせて撮影して控える
 - 自動再起動を止め、`MEMORY.DMP` や `Minidump` のダンプを残す
 - イベントログと記録メモをそろえてから、ドライバー・ハードウェア・空き容量の順に切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

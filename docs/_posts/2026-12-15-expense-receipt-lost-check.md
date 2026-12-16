@@ -6,6 +6,9 @@ category: business
 translation_key: expense-receipt-lost-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54033.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 経費の領収書が見つからないとき、まず焦らず探し方を順番に試します。紙の領収書は財布やカバンに残っていることがありますし、電子の領収書ならメールに届いている場合もあります。何も見つからない場合に備えて、代替になる記録も合わせてそろえます。
@@ -52,6 +55,8 @@ image: /assets/img/post-54033.svg
 - 支払先へ再発行できるか確認し、探した経緯をメモに残す
 
 領収書の書式は[領収書の確認](/sns-affiliate-loop/2026/12/15/receipt-document-check/)、紙の保管は[領収書の保管方法](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/)、経費の考え方は[在宅ワークの経費](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

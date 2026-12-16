@@ -6,6 +6,9 @@ category: business
 translation_key: contract-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52139.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 契約書は、結んだときが管理の始まりです。更新日、解約を伝える期限、支払日、税金の納付日、書類の保存期間は、それぞれ別の数え方をします。日付だけをカレンダーに写すと、「何日前に何をするか」が抜け、期限の前日になって気づくことになります。ここでは、契約書から期限を抜き出し、一覧にして、逆算して予定に入れるまでを整理します。
@@ -76,6 +79,8 @@ image: /assets/img/post-52139.svg
 - 期限は種類ごとに分け、更新・通知・支払・納付・保存で行動を変える
 - 一覧表は「期限日」ではなく「行動日」と「根拠」を残す
 - 終わった契約も保存期間まで残し、時効や請求の期限は専門家に確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

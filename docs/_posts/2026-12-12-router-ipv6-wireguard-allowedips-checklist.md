@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1148.svg
 translation_key: router-ipv6-wireguard-allowedips-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 外出先や別拠点から自宅につなぐとき、WireGuardの設定で迷うのがAllowedIPsです。「つなぎたい相手」だけでなく「どの通信をトンネルに通すか」が入るため、間違えると、つながらない、あるいは意図しない通信までトンネルに入ります。方式は[スプリットトンネル](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/)、外出先からの構成は[外出先からの接続](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)、自宅側のアドレスは[IPアドレス設計](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で整理しています。
@@ -40,6 +43,8 @@ AllowedIPsは、ピアごとに持つIP範囲の一覧で、役割は2つあり�
 - AllowedIPsは振り分けと検査を兼ね、クライアント側では経路にもなる。範囲は用途から決める
 - 全通信は`0.0.0.0/0`と`::/0`、分割は実際のLAN範囲。DNSが範囲に入っているかも確かめる
 - 範囲は重ねず、優先順位を説明できるようにする。控えと経路を含む戻し方を用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

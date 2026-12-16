@@ -6,6 +6,9 @@ category: device
 translation_key: touchpad-gesture-not-working
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54004.svg
+affiliate: true
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 2本指スクロールや3本指スワイプが効かなくなると、タッチパッドの移動だけでは作業が進みにくくなります。原因はジェスチャー自体がオフになっている場合もあれば、マウスを接続したときに無効化される設定の場合もあります。設定から順に確認します。
@@ -61,6 +64,8 @@ image: /assets/img/post-54004.svg
 - 再起動とドライバ更新でも直らなければメーカーへ
 
 周辺機器全体の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、カーソルの不安定さは[マウスポインターがdriftするとき](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

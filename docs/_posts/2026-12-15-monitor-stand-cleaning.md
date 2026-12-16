@@ -6,6 +6,9 @@ category: desk
 translation_key: monitor-stand-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52215.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E5%8F%B0%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 モニター台は毎日目に入るのに、拭くのは天板の上だけになりがちです。下の収納スペースにはキーボードや書類、ケーブルが集まり、脚と接地面にはほこりがたまります。台の材質は木・金属・ガラスなどで手入れも異なるため、まず載っている物をどかし、乾拭き→部分拭き→乾燥の順で進めます。
@@ -80,6 +83,8 @@ Dellは、清掃の前に製品の電源を切り、電源コードを外し、�
 - 電源を切り、載っている物をどけてから作業する
 - モニターの台座と天板は、それぞれのメーカーの案内に従う
 - モニターを載せたまま台を持ち上げず、完全に乾かしてから戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

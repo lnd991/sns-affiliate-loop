@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-965.svg
 translation_key: learning-reading-comprehension-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 読解は、本をたくさん読むだけでは伸びにくい学習です。何のために読み、どこを正確に読み、何を残すのかを先に決めておくと、練習のたびに同じ迷いがなくなります。読む速さを上げたいときは[速読の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-speed-reading-checklist/)、読んだ内容を残す方法は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、ためたメモの整理は[学習ノートの見直しの導入前確認](/sns-affiliate-loop/2026/12/12/learning-note-review-checklist/)で整理しています。この記事では、練習を始める前の6項目を確認します。
@@ -50,6 +53,8 @@ translation_key: learning-reading-comprehension-checklist
 - 目的を先に決め、精読する部分と速く読む部分を分ける
 - 分からない語は止める基準を決め、要点は段落ごとに自分の言葉で残す
 - 問題で確かめ、間違いの種類を記録して次の練習に反映する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

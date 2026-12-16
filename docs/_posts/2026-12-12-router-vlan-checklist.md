@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-800.svg
 translation_key: router-vlan-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 在宅ワークの仕事用PC、スマート家電、来客の端末が同じネットワークにつながっていると、何かあったときに影響がどこまで及ぶのか分かりにくくなります。VLANは、ルーターやスイッチの中を論理的に複数のネットワークに分ける仕組みです。設定を触る前に、何のために分けるのかと、失敗したときにどう戻すかを決めておくと安心です。ルーター側の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の分離は[ゲストWi-Fiの設定前チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、機器の選び直しは[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ VLANの設定画面は機種によって項目名も、できることも大き�
 - 設定前に、分ける目的、セグメントの設計、ゲスト用との違い、機種の対応を書き出して決めておく。
 - 設定後は、各VLANの通信と遮断を有線・無線の両方で実際に試し、設定をバックアップする。
 - 戻せるように、有線接続や固定IPの手順、初期化と再設定の情報を先に用意しておく。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

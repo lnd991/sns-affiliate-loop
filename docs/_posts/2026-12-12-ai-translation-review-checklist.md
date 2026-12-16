@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
 translation_key: ai-translation-review-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 AI翻訳は資料やメールの下書きを短時間で作れる一方、意味の抜けや用語の揺れ、不自然な言い回しが残ります。取引先に送る文書や公開する文章では、使う前の確認順を決めておくと見落としが減ります。ツール選びは[AI文章作成ツールの選び方](/sns-affiliate-loop/2026/12/13/ai-writing-tool-selection-checklist/)、機密情報の扱いは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)も参考にしてください。
@@ -91,6 +94,8 @@ ISO 17100:2015は翻訳サービスの品質要件を定めた規格で、機械
 - 固有名詞と数字は原文と並べて照合する
 - 逆翻訳は意味のずれの確認に使い、文体の判断には使わない
 - 文化的な言い回しは、現地の読者にどう伝わるかまで見る
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

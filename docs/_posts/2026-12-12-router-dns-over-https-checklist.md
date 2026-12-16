@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-945.svg
 translation_key: router-dns-over-https-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 DNS over HTTPS（DoH）は、Webサイトの名前を住所に変換するDNSの問い合わせを、HTTPSの通信に包んで送る仕組みです。通常のDNSは問い合わせが平文で流れ、同じ回線を使う人や途中の経路から中身が見える可能性があります。DoHでは内容が暗号化されますが、何もかも匿名になるわけではなく、問い合わせを受け取るDNS提供元には名前が届きます。有効にする前に、何が変わり、どこで設定し、どう戻すのかを決めておきます。変更前の基本は[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)、管理画面の見直しは[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、日々の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)を参考にしてください。
@@ -45,6 +48,8 @@ DNS over HTTPS（DoH）は、Webサイトの名前を住所に変換するDNSの
 - DoHは問い合わせを暗号化するが、提供元には内容が届く。何を守りたいのかを先に決める
 - ルーター・OS・ブラウザのどこで設定するかを絞り、対応状況と優先順位を確認する
 - 速度・互換性・プライバシーへの影響を見積もり、戻し方を決めてから有効にする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

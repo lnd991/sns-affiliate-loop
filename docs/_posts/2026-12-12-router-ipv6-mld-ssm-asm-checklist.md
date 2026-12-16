@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50034-router-ipv6-mld-ssm-asm-checklist.svg
 translation_key: router-ipv6-mld-ssm-asm-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 MLDv2では、ASM（Any-Source Multicast）とSSM（Source-Specific Multicast）が混在すると、グループごとにモードも転送経路も変わります。アドレス範囲・レコード種別・ランデブーポイント（RP）の有無をグループごとに確認し、混線させないことが要点です。
@@ -42,6 +45,8 @@ MLDv2の INCLUDE/EXCLUDE は MLDv1 の扱いと互換性がある一方、送信
 - アドレス範囲、レコード種別（INCLUDE/EXCLUDE と送信元一覧）、RP の要否をグループごとに切り分ける
 - 機器側の MLD バージョンとスヌーピングのエントリ制限を確認してから設定を投入する
 - 送信元切り替えとエントリの消去まで試し、戻し方を記録に残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

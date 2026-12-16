@@ -6,6 +6,9 @@ category: network
 translation_key: wired-lan-settings-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52083.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 有線LANは「ケーブルを挿せば速くて安定する」と思われがちですが、実際の速度や安定性は、リンク速度、IPアドレスの取得方法、アダプターの省電力設定、ルーター側のポートなど、複数の要素の組み合わせで決まります。遅い・切れると感じたときは、設定を一気に変えず、現状を記録してから一つずつ確認するのが近道です。
@@ -71,6 +74,8 @@ IPアドレスが169.254で始まる場合、DHCPからアドレスを取得で�
 - 変更は一度に一つだけにして、元の値と結果を残す
 
 あわせて読みたい: [有線LANの設定を元に戻せるようにする — PC側アダプター設定の控え方と切り戻し](/sns-affiliate-loop/2026/12/15/wired-lan-rollback/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

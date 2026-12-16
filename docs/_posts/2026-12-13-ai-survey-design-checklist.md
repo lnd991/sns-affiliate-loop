@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1428.svg
 translation_key: ai-survey-design-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -103,6 +106,8 @@ AIは、アンケートの質問案や選択肢を短時間で作れます。た
 - AIの質問案は人が選ぶ
 - プレテストで分かりにくさを直す
 - 個人情報・同意・保存期間・集計時の特定に注意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: device
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50114-usb-c-to-rs232-shield-checklist.svg
 translation_key: usb-c-to-rs232-shield-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 ルーターのコンソール操作、PLCの保守、測定器のログ取りなど、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは、信号線（TX・RX）とGNDが合っていれば動くように見えますが、シールドとグランドの扱い方で通信の安定性が変わります。ケーブル型の基礎は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、絶縁型との比較は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)、GNDピンの位置は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)も参考にしてください。
@@ -80,6 +83,8 @@ USBシリアルは、OS上ではCOMポートなどの通信リソースとして
 - GNDピン、シェル、シールドの導通は配線図とテスタで確認する
 - 別電源・長距離・ノイズ源が重なるなら絶縁型を検討する
 - 対応OSはチップメーカー公式表、料金は総額で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

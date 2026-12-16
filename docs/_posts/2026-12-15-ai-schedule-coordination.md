@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-schedule-coordination
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53031.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 日程調整は、AIに下書きを作らせると速くなりますが、相手の都合や会議室の空きまでAIが知っているとは限りません。条件を渡して下書きを作り、送信前に人間が事実を照合する手順を分けると、行き違いを減らせます。
@@ -61,6 +64,8 @@ AIが出した日付と曜日、祝日、相手の参加可否、会議室やリ
 - 個人情報や社内情報は入力せず、送信前に公開範囲を再確認する
 
 学習計画と日程の組み立ては[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、文章の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

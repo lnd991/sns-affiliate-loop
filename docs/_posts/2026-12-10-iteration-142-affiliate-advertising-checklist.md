@@ -6,6 +6,9 @@ category: business
 translation_key: iteration-142-affiliate-advertising-checklist
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 アフィリエイト広告は、読者が自主的かつ合理的に選べる状態を保つことが重要です。記事に広告があること、事実確認できた範囲、推奨の根拠、未確認の条件を分けておきます。ここでは特定の商品・サービスを推奨せず、公開前の確認順を整理します。この記事自体にも広告が表示される場合は、その広告と記事の判断を分けて読んでください。

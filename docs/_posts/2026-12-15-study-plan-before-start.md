@@ -6,6 +6,9 @@ category: learn
 translation_key: study-plan-before-start
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52119.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学習計画は、表を先に作ると「予定だけ埋まって中身が進まない」ことが起きがちです。計画を始める前に、なぜ学ぶのか、今どこにいるのか、何で学ぶのか、どんな条件なら続くのかを確認しておくと、うまくいかない週があっても直す場所が分かります。スケジュールの組み方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で扱っています。ここでは、その前段として計画の前提を揃える手順をまとめます。
@@ -70,6 +73,8 @@ image: /assets/img/post-52119.svg
 - 記録は1行で残し、続かないときは計画より条件を見直す
 
 あわせて読みたい: [集中を始める前の確認 — 作業・時間・通知・体を先に整える](/sns-affiliate-loop/2026/12/15/focus-before-start/)、[ノートを始める前の確認 — 目的・範囲・道具を先に決める](/sns-affiliate-loop/2026/12/15/note-before-start/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

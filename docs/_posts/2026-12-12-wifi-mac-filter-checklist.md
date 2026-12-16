@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-787.svg
 translation_key: wifi-mac-filter-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 MACアドレスフィルタリングは、ルーターが端末ごとの識別番号（MACアドレス）を見て、接続を許可する端末を限定する機能です。許可した端末だけを通す許可リスト方式と、指定した端末だけを拒否する拒否リスト方式があり、家庭では「つないでよい機器だけを登録する」使い方が多いです。ただし、登録していない端末はすべて弾かれるため、設定前に影響の範囲を整理しておきます。家全体の守り方は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の回線分離は[ゲストWi-Fi設定前の確認](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、SSIDの扱いは[Wi-FiのSSID非表示の確認](/sns-affiliate-loop/2026/12/12/wifi-hidden-ssid-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ MACアドレスは端末の設定画面やルーターの接続機器一覧で�
 - 設定前に、仕組み（許可/拒否）、入力の手間、端末の買い替え、実際の効果、来客への配慮、戻し方を確認する
 - MACアドレスは偽装でき、端末によってはランダム化されるため、暗号化・パスワード・更新を優先する
 - 設定後は端末ごとに接続を試し、買い替え時の手順と登録一覧を控えて、いつでも元に戻せるようにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

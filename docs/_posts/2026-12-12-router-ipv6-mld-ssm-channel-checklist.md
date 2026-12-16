@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50007.svg
 translation_key: router-ipv6-mld-ssm-channel-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 SSM（Source-Specific Multicast）では、送信元SとグループGの組（S,G）を「チャンネル」として受信します。参加と離脱が思ったように反映されないときは、どの層に状態が残っているかを見分けるのが近道です。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、アドレスと(S,G)の対応は[MLDv2のSSMとマルチキャストアドレスの対応](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-mapping-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
@@ -70,6 +73,8 @@ SSM範囲ではEXCLUDEは使わず、SSM対応のルーターはMODE_IS_EXCLUDE�
 - 切り替えはBLOCK/ALLOWかCHANGE_TO_INCLUDEで行い、BLOCK後は送信元指定クエリで残りの受信者を確認する
 - チャンネルが残る原因は、別の受信者、EXCLUDEの参加、ソケットの残り、MLDとPIMの別々のタイマーに分けて考える
 - 確認はレポート→端末→スイッチ→ルーターの順に行い、戻すときはアプリを止めてから設定を戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

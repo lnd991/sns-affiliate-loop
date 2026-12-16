@@ -6,6 +6,9 @@ category: business
 translation_key: shipping-label-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54016.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BC%9D%E7%A5%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 伝票は出し直しがきかないため、書き始める前の確認がそのまま配達の確実さにつながります。よくある間違いは、郵便番号と住所の食い違い、電話番号の欠け、内容品の空欄などです。宛先から順に、書く前に見る項目を整理します。
@@ -63,6 +66,8 @@ image: /assets/img/post-54016.svg
 - 貼る前に通しで読み直し、見やすい位置に貼って控えを残す
 
 発送前後の書類の見直しは[請求書・納品書などの書類確認](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、納品書の控えの扱いは[納品書の確認と保管](/sns-affiliate-loop/2026/12/15/delivery-note-check/)、開業後の発送まわりの管理は[在宅ワークの請求・発送まわりの整理](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-999.svg
 translation_key: router-ipv6-prefix-delegation-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6では、回線ごとにプロバイダーからアドレスの塊（プレフィックス）が割り当てられ、ルーターがそれを家庭内の複数のネットワークに分けて配ります。この仕組みをプレフィックス委任（PD、Prefix Delegation）と呼びます。PDを変えると、家中のIPv6アドレスがまとめて変わる可能性があるため、目的と戻し方を先に決めておくことが大切です。IPv6設定全体の確認は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、家庭内のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)、DNSの配布方法は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)もあわせて参考にしてください。
@@ -38,6 +41,8 @@ PDでは、ルーターがWAN側で「この長さのプレフィックスをく
 - 設定前に、契約でPDが使えるか、必要な/64の数、下流ルーターの構成、影響する機器、設定場所、戻し方を確認する
 - 要求長は契約範囲を超えないようにし、各LANが/64になるように割り当てる
 - 変更後はWANの委任結果、端末のアドレス、下流の割り当て、ポート開放や固定アドレスの設定を見直し、問題があればIPv6を切って切り分ける
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

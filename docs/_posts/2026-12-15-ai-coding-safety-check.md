@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-coding-safety-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52175.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIコーディングツールは、ファイルを直接編集し、コマンドを実行し、パッケージを追加するところまで進めることがあります。便利な反面、確認を省くと、消してはいけない設定が消えたり、認証情報が外に出たり、動いて見えるだけで危ないコードが残ったりします。ここでは、在宅ワークや副業で小さなサイトやツールを触る人向けに、頼む前と受け取った後で見るポイントを順番に整理します。
@@ -69,6 +72,8 @@ OWASPのLLMアプリケーション向けTop 10も、AIの出力を検証せず�
 - 提案は差分で読み、削除・通信・動的実行・依存追加に注目する
 - テストと隔離環境で確かめ、コマンドと結果を記録する
 - 小さくコミットし、戻し方を用意してから反映する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

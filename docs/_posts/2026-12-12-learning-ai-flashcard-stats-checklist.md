@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9053.svg
 translation_key: learning-ai-flashcard-stats-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 フラッシュカードアプリの統計画面には正答率や復習回数が並びますが、数字の意味を取り違えたままAIに渡すと、文章は整っていても根拠のずれた分析が返ってきます。AIは流暢に説明する分、前提が間違っていても自信ありげに見えるため、渡す前の確認が大切です。統計の基本は[フラッシュカードの学習統計を見始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-stats-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
@@ -45,6 +48,8 @@ translation_key: learning-ai-flashcard-stats-checklist
 - 平均だけでなく枚数・中央値・最大値を見て、外れ値を確認する
 - 苦手カードは基準を一つに決めて候補を出させ、元のカードで判断する
 - 改善策は一つだけ試し、1週間後に同じ条件で見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1045.svg
 translation_key: router-ipv6-slaac-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SLAACは、IPv6で端末がルーターの広告するプレフィックスから自分のアドレスを自動で作る仕組みです。配布サーバーなしでつながる反面、広告と端末設定がかみ合わないと通信できません。触る前に[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で全体像を、[IPv6接続になっているか確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ipv6-connection-checklist/)で現状を確認し、固定割り当ては[ルーターのDHCP固定割り当ての確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)も見ておきます。
@@ -45,6 +48,8 @@ AフラグはRAのプレフィックス情報に含まれ、「このプレフ�
 - SLAACはRAのプレフィックスとAフラグに依存するため、A・M・Oフラグの組み合わせを先に確認する
 - プライバシーアドレスは追跡を減らすがアドレスが変わる。固定が必要な機器はDHCPv6の予約か静的設定にする
 - 変更前の値とバックアップを控え、設定後の通信確認と元に戻す手順まで決めてから作業する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

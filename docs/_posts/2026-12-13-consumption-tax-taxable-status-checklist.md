@@ -6,6 +6,9 @@ category: business
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1210.svg
 translation_key: consumption-tax-taxable-status-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 消費税は、売上だけでなく、取引先の求め、インボイス登録、前年の売上などで扱いが変わります。年度ごとに条件を確認します。
@@ -51,6 +54,8 @@ translation_key: consumption-tax-taxable-status-checklist
 ## まとめ
 
 基準期間・特定期間・インボイス登録・特例の4点を、年度ごとに確認します。判断に迷う場合は、税務署や税理士に相談し、根拠を記録します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

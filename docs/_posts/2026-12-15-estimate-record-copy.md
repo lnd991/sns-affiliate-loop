@@ -6,6 +6,9 @@ category: business
 translation_key: estimate-record-copy
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52151.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 見積書は送って終わりではなく、追客、再見積もり、請求書との照合、金額の行き違いが起きたときの説明まで使い続けます。ところが控えは、送ったPDF、押印して返ってきた版、訂正後の版、元の計算表と、ばらばらに残りがちです。どれが最新で、どれが合意済みかを対応付けられる形で残す手順を整理します。
@@ -82,6 +85,8 @@ image: /assets/img/post-52151.svg
 - 保存期間と廃棄のルールを決め、期限切れの版と混同しない
 
 あわせて読みたい: [領収書の控えの残し方 — 原本と分けて照合できる形にする](/sns-affiliate-loop/2026/12/15/receipt-record-copy/)、[請求書の控えの残し方 — 紙とデータの保存、入金照合までの整理](/sns-affiliate-loop/2026/12/15/invoice-record-copy/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

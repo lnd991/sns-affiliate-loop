@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-certificate-retake-plan
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53039.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 資格試験に落ちたあとの再受験は、同じ勉強を繰り返すだけでは伸びにくい場合があります。公式要項で条件を見直し、成績結果から弱点を特定し、学習計画を作り直す手順をまとめます。具体の試験名やルールは、必ず主催団体の公式ページで確認します。
@@ -61,6 +64,8 @@ image: /assets/img/post-53039.svg
 - 試験日から逆算して、模試を含む計画を立てる
 
 学習計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、学びの始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

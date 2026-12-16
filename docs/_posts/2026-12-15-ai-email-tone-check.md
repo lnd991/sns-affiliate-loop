@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-email-tone-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55019.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 AIが書いたメール文は、ていねいに見えても、相手との立場に合わないことがあります。口調の違和感は、事実の誤りや言い過ぎた約束と一緒に残りやすくなります。相手と立場、口調、事実、約束する内容の順に確認し、自分の文に直してから送ります。
@@ -52,6 +55,8 @@ AIが書いたメール文は、ていねいに見えても、相手との立場
 - 約束する内容を確認し、判断できないことは保留と書く
 
 推敲の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、出典確認は[AIの回答の出典確認を習慣にする方法](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、署名の確認は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

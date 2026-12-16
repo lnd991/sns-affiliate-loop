@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1269.svg
 translation_key: learning-ai-mnemonic-generation-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIは、用語の頭文字を拾ったり、短い物語や語呂にまとめたりする作業をすぐにこなします。ただし、出来上がった語呂をそのまま暗記すると、元の内容とずれていたり、覚えにくい音の並びだったり、意味が通らないまま残ったりします。作り始める前に、[記憶術を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で語呂の作り方の基本を押さえ、[記憶の宮殿の確認項目](/sns-affiliate-loop/2026/12/12/learning-mind-palace-checklist/)や[AI学習アシスタントの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と組み合わせておくと、後から直す手間が減ります。
@@ -47,6 +50,8 @@ AIの語呂をそのまま使うと、読んで分かったつもりになり、
 - 声に出して読み、言いにくさや別の意味に聞こえないかを確かめる
 - 語呂から元の内容を戻し、順番・数字・名前を照合する
 - 自分の言葉に直し、日を空けて思い出せるか見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

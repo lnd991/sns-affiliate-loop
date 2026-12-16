@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9085.svg
 translation_key: ai-tool-cost-management-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -105,6 +108,8 @@ AIツールは無料で試せても、使い続けると料金が増えます。
 - 同じ用途のツールをまとめる
 - 更新日と解約方法を決める
 - データの扱いと料金を定期的に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

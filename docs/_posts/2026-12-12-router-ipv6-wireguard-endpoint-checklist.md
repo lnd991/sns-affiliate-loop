@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1151.svg
 translation_key: router-ipv6-wireguard-endpoint-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 WireGuardの接続先を決めるのが Endpoint です。IPv6ではアドレスにコロンが含まれるため、ポートを付けるときは `[2001:db8::1]:51820` のように角かっこで囲みます。基本の確認項目は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、待ち受ける側の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、接続関係は[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)にまとめています。
@@ -40,6 +43,8 @@ WireGuardの接続先を決めるのが Endpoint です。IPv6ではアドレス
 - Endpointは `[IPv6アドレス]:ポート` と書き、`::` とリンクローカルアドレスに注意する
 - ポートはUDPで両側を揃え、IPv6ではファイアウォールの許可として扱う
 - ホスト名はAAAAレコードとDDNSの更新主体を確認し、変更後の再読み込みと切り戻しを用意する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

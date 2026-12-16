@@ -6,6 +6,9 @@ category: network
 translation_key: router-moving
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52096.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 引っ越しでは、回線とルーターの扱いを先に決めると当日が楽になります。回線は「移転・新規・解約」に分かれ、ルーターはレンタルか自前かで準備が変わります。確認から再接続までの順に整理します。
@@ -82,6 +85,8 @@ NTT東日本は、引っ越し前と同じパソコンやネットワーク機�
 - 開通と接続確認が済むまで旧回線は解約しない
 
 あわせて読みたい: [光回線の引っ越し手続き — 移転と新規・解約の選び方から開通確認まで](/sns-affiliate-loop/2026/12/15/fiber-line-moving/)、[プロバイダの引っ越し手続き — 事業者変更・転用・住所移転を分けて確認する](/sns-affiliate-loop/2026/12/15/provider-moving/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

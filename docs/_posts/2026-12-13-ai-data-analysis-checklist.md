@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1319.svg
 translation_key: ai-data-analysis-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8D%93&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -95,6 +98,8 @@ AIは、表データの集計や傾向の整理を手伝ってくれます。た
 - 条件と計算方法を具体的に指示する
 - 合計・件数・単位を必ず検算する
 - AIの分析は下書きとし、判断は人が行う
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

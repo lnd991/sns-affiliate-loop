@@ -6,6 +6,9 @@ category: network
 translation_key: mesh-device-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52224.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 メッシュWi-Fiで「子機がオフライン」「ネットワークにつながりません」と表示されると、まず機器の故障を疑いたくなります。しかし実際には、子機の電源や置き場所、親機との距離、回線事業者の停止、アプリ側のサービス停止など、原因はいくつかに分かれます。ここでは、1台だけか家全体かを見分けながら、機器の障害かどうかを確かめる順番を整理します。アプリの名称やメニューはメーカーごとに違うため、操作は利用中の機器の公式ヘルプに読み替えてください。
@@ -79,6 +82,8 @@ image: /assets/img/post-52224.svg
 - アプリのオフライン表示だけで故障と断定せず、メッシュテストと公式状況ページを合わせて見る
 - 再起動はモデム→親機→子機の順。設定変更は一つずつ記録する
 - 初期化は最後の手段にし、停止中は行わない
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

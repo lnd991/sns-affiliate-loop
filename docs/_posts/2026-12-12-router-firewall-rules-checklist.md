@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-920.svg
 translation_key: router-firewall-rules-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのファイアウォールは、外から入ってくる通信を通すか止めるかを決める仕組みです。設定を変える前に、いま何が許可されているのか、その許可が何のためにあるのかを確認しておくと、不要な穴を開けずに済みます。管理画面の基本操作は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、特定の機器へ通信を通す方法は[ポート開放（ポートフォワーディング）の前確認](/sns-affiliate-loop/2026/12/12/port-forwarding-basics-checklist/)、UPnPによる自動開放は[UPnPの安全設定を変える前の確認](/sns-affiliate-loop/2026/12/12/upnp-security-checklist/)もあわせて参考にしてください。
@@ -56,6 +59,8 @@ translation_key: router-firewall-rules-checklist
 - 変更前に、有効なルールと設定を記録し、ルーター本体以外の場所に保存する
 - 目的を説明できない許可は消し、必要なポートと宛先の機器だけに絞る
 - 転送と許可は別の設定だと意識し、変更後は通信とログを確認して、戻せるようにしておく
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

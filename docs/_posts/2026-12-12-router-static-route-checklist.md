@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-925.svg
 translation_key: router-static-route-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 静的ルートは、決まった宛先への通信を、指定した機器へ向けるための設定です。2台目のルーターやNAS、VPN、来客用の機器を自宅のネットワークにつなぐときに使いますが、既存の経路と宛先が重なると、つながらない・遅いといった原因になります。作業の前にアドレスの割り振りを[自宅ネットワークのIPアドレス設計の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で整理し、管理画面の入口は[ルーターの管理画面の初期設定チェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、固定アドレスの整理は[ルーターのDHCP固定割り当ての確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)とあわせて読むと、値の食い違いを減らせます。
@@ -44,6 +47,8 @@ translation_key: router-static-route-checklist
 - 宛先ネットワーク・ゲートウェイ・インターフェース・メトリックを書き出し、既存ルートと重ならないか確認する
 - 変更前のルーティングテーブルと戻し方を控え、pingとtracertで経路を確かめる
 - つながらないときは一度に一つずつ戻し、リセットは最後の手段にする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

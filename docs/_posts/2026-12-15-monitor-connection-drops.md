@@ -6,6 +6,9 @@ category: device
 translation_key: monitor-connection-drops
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52006.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 モニターの映像が一瞬消えてすぐ戻る、ケーブルに触れると切れる、特定の作業でだけ落ちる――この「切れる」症状は、画面がまったく映らないときとは原因の見当が違います。繰り返し切れる場合は、ケーブル、電源と周辺機器、ドライバー、モニター側かPC側か、の順に切り分けると絞れます。止めずに確認できる順番で整理します。
@@ -71,6 +74,8 @@ image: /assets/img/post-52006.svg
 - ドック・アダプター・周辺機器を外して変化を見る
 - ドライバーのリセット・ロールバック・再インストールを試す
 - 別ケーブル・別端子・別モニター・別PCで、モニター側かPC側かを決める
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

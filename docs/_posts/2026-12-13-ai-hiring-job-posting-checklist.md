@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9065.svg
 translation_key: ai-hiring-job-posting-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -107,6 +110,8 @@ translation_key: ai-hiring-job-posting-checklist
 - 労働条件は実際の雇用と一致させる
 - 誇張や差別的な表現を避ける
 - 掲載後の反応を見て見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

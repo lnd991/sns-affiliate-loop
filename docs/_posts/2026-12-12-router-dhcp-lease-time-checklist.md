@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-966.svg
 translation_key: router-dhcp-lease-time-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 DHCPのリース期間は、ルーターが端末にIPアドレスを貸し出す期限です。期限が切れるとアドレスは回収され、別の端末に割り当てられることがあります。変更前に、[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)でアドレス設計を、[DHCPの固定割り当て（予約）を設定する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)で予約との違いを、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で設定画面の場所を確認しておきます。
@@ -38,6 +41,8 @@ DHCPのリース期間は、ルーターが端末にIPアドレスを貸し出�
 - リース期間は貸し出しの期限であり、短くすると回収は早いが更新が増え、長くすると安定するが古い割り当てが残る
 - 端末の入れ替わりと台数を数え、アドレスが変わると困る機器は予約で固定する
 - 変更前の値を記録し、変更後は端末側の期限と割り当て先を確認し、必要なら戻す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

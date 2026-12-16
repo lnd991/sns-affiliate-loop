@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-chat-data-prep
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52186.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 資料をそのまま貼り付けて「まとめて」と頼むと、回答がそれるだけでなく、渡す必要のない情報まで送ってしまいます。AIチャットに渡すデータは、聞きたいことを絞り、除く・そろえる・区切るの順に整えると、回答の確認もしやすくなります。ここでは、送信前に見直す手順をまとめます。
@@ -64,6 +67,8 @@ image: /assets/img/post-52186.svg
 - 日付・単位・空欄の書き方をそろえる
 - 指示と資料をタグや見出しで分け、長い資料は先に置く
 - 出典と未確認の点を残し、回答は元資料と照合する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

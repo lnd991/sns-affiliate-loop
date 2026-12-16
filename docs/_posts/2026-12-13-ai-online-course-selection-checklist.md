@@ -10,6 +10,9 @@ translation_key: ai-online-course-selection-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
+affiliate_advertiser: "クリエイターズジャパン"
 ---
 
 
@@ -130,6 +133,8 @@ translation_key: ai-online-course-selection-checklist
 - 急がされる勧誘や高額な分割払いに注意する
 - AIには氏名・カード番号・契約書全文を入れない
 - 困ったら188や消費生活センターに相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

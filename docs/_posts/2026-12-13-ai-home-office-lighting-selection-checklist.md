@@ -10,6 +10,9 @@ translation_key: ai-home-office-lighting-selection-checklist
 
 
 
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 
@@ -122,6 +125,8 @@ translation_key: ai-home-office-lighting-selection-checklist
 - 画面と手元の明るさの差を小さくする
 - AIには氏名・病名・間取りの写真を入れない
 - 1週間使って目の疲れを見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

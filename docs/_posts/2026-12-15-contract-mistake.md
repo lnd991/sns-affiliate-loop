@@ -6,6 +6,9 @@ category: business
 translation_key: contract-mistake
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52167.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 契約書は、署名や押印のあとで間違いに気づくことがあります。金額の桁、宛名の法人名、契約日、作業範囲の一言など、読み飛ばしやすい箇所ほど後から効いてきます。黙って控えだけを直すと相手の版と食い違い、「どちらが合意した内容か」が分からなくなります。気づいた時点から修正版を保存するまでの順序を整理します。
@@ -69,6 +72,8 @@ image: /assets/img/post-52167.svg
 - 契約書の間違いは、まず該当条項と根拠書類を並べて事実を特定する
 - 原本は書き換えず、書面で連絡して、訂正印・覚書・変更契約書から方法を合意する
 - 修正版は旧版と一緒に保存し、判断に迷う場合は法テラスなどの窓口に相談する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-875.svg
 translation_key: home-office-business-safety-mutual-aid-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E7%B5%8C%E5%96%B6%E3%82%BB%E3%83%BC%E3%83%95%E3%83%86%E3%82%A3%E5%85%B1%E6%B8%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 
@@ -83,6 +86,8 @@ translation_key: home-office-business-safety-mutual-aid-checklist
 - 借入れは掛金の10倍（最高8,000万円）と売掛金の小さいほう
 - 対象になる倒産とならない倒産がある
 - 解約手当金と再加入の2年ルールを確認してから判断する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: desk
 translation_key: desk-light-safety-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52046.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 デスクライトは、在宅仕事の手元を照らす身近な道具です。毎日長時間点けるからこそ、明るさだけでなく、コードや発熱、ランプの組み合わせも定期的に見ておきます。電源を切った状態から、コード、発熱、ランプ、設置、製造年の順に確認します。
@@ -67,6 +70,8 @@ image: /assets/img/post-52046.svg
 - ランプは器具の指定を守り、蛍光灯器具へのLED取り付けは特に注意する
 - クランプの固定と、倒れたときの置き場所を確認する
 - 製造年を見て、10年・15年を目安に交換を検討する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1132.svg
 translation_key: router-ipv6-wireguard-mtu-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 WireGuardはUDPのVPNで、パケットを暗号化して包むため、トンネル内で使える大きさが小さくなります。包んだ後のパケットが経路上のMTUを超えると、ハンドシェイクや小さいpingは通るのに、Webページの読み込みやファイル転送だけが途中で止まることがあります。また、[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、[WireGuardのスプリットトンネルを設定する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/)も参考にしてください。
@@ -42,6 +45,8 @@ WireGuardはUDPのVPNで、パケットを暗号化して包むため、トン�
 - 外側回線のMTUからIPv6なら80、IPv4なら60バイトを引いた値がトンネルの上限。既定の1420は外側1500が前提
 - 小さいpingが通り大きい通信だけ止まるならMTUを疑い、分割禁止のpingと `tracepath` で境目を探す
 - MSSクランプはTCPだけに効く。変更は一度に一か所、元の値と戻し方を記録し、戻した後は両方の通信で確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

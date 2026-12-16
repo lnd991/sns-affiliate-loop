@@ -6,6 +6,9 @@ category: device
 translation_key: monitor-speaker-no-sound
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55002.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 映像はモニターに出ているのに、音だけモニターから出ないことがあります。多くの場合は、音の出力先が別の機器になっている、モニター側がミュートになっている、ケーブルで音声が渡っていない、のどれかです。負担の少ない順に確認します。
@@ -61,6 +64,8 @@ Windowsの出力先をモニターにしても、会議アプリや再生アプ�
 - 一覧にないときは検出とドライバーを確認し、最後はメーカーに相談する
 
 音の出力先が勝手に切り替わる場合は[音の出力先が勝手に切り替わるときの確認](/sns-affiliate-loop/2026/12/15/audio-output-device-switch/)、モニター導入時の確認は[モニターの購入前チェックリスト](/sns-affiliate-loop/2026/12/11/monitor-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

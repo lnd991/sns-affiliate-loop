@@ -6,6 +6,9 @@ category: network
 translation_key: router-led-meanings
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53011.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターのランプは、どの色がどの状態を表すかが機種ごとに違うため、一般論だけで判断すると見当違いになりがちです。まずは電源が入っているか、そのうえで回線側の接続、Wi-Fi、LANポートと順に絞り込み、最後に自分の型番の説明書でランプの意味を確認します。
@@ -59,6 +62,8 @@ Wi-Fiランプが消えているときは、無線機能が意図せず切れて
 - ランプの意味は機種ごとに違うため、必ず型番の説明書で照らす
 
 回線そのものの選び方は[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、自宅ネットワーク全体の確認は[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

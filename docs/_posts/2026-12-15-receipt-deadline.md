@@ -6,6 +6,9 @@ category: business
 translation_key: receipt-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52138.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 領収書は受け取って終わりではありません。電子の領収書には取得できる期間があり、紙の領収書も再発行、記帳、申告、保存と期限が続きます。まとめて覚えると見落とすので、種類ごとに分けて一覧にします。
@@ -84,6 +87,8 @@ image: /assets/img/post-52138.svg
 - 保存は帳簿7年・領収書等5年が目安。区分で変わるので公式情報で確認する
 
 あわせて読みたい: [契約書の期限管理 — 更新・通知・支払・保存の期限を一覧にする](/sns-affiliate-loop/2026/12/15/contract-deadline/)、[見積書の期限管理 — 有効期限・回答期限・支払期日を一覧で追う](/sns-affiliate-loop/2026/12/15/estimate-deadline/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

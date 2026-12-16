@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1055.svg
 translation_key: learning-flashcard-leech-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 フラッシュカードを続けていると、何度復習しても間違えるカードが残ります。こうした苦手カードは「リーチ」と呼ばれ、放っておくと復習の時間を奪い、学習全体のペースを重くします。アプリの基本機能は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、数字の読み方は[フラッシュカードの学習統計を見始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-stats-checklist/)も参考にしてください。カードを一時的に休ませる「一時停止」は、リーチを直す作業とは目的が違います。
@@ -40,6 +43,8 @@ translation_key: learning-flashcard-leech-checklist
 - リーチの基準を先に決め、難しいだけのカードと混同しない
 - 間違い回数と短い間隔で戻るカードから見分け、1週間単位で判断する
 - 書き直し・分解・一時停止を目的で分け、変更前後を記録に残す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

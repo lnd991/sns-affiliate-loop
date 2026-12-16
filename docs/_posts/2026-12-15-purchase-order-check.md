@@ -6,6 +6,9 @@ category: business
 translation_key: purchase-order-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54027.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 発注書は、相手に仕事を頼む側の条件を一つにまとめる書類です。内容や期日、金額が口頭の約束と食い違うと、後で「聞いていない」という行き違いが起きます。送る前に、見積書や打ち合わせのメモと照らし合わせて確認します。
@@ -52,6 +55,8 @@ image: /assets/img/post-54027.svg
 - 金額・支払期日・支払方法を事前の取り決めとそろえる
 
 受ける側の見積書は[見積書の発行前チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、請求書は[請求書の発行前チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、押印の扱いは[契約書と押印の確認](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

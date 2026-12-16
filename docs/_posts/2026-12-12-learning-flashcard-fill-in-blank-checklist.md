@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1175.svg
 translation_key: learning-flashcard-fill-in-blank-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 穴あきカード（fill-in-the-blank）は、短い文や問いの一部を空欄にして、入る語を思い出す練習です。用語だけを問う表裏のカードと違い、文の中での使い方や条件まで一緒に覚えられます。ただし、穴の位置や文脈の残し方を誤ると、文脈だけで答えが分かったり、逆に手がかりが足りず答えられなくなったりします。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の基本を押さえ、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を決めておくと、後から作り直す手間が減ります。1枚に1問という原則は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考になります。
@@ -42,6 +45,8 @@ translation_key: learning-flashcard-fill-in-blank-checklist
 - 穴は要点1つ。前後の文脈で答えを絞れるようにし、骨格は消さない
 - 空欄は1枚に1〜2か所。答えの候補と表記ゆれを裏にそろえる
 - ヒントは段階を決めて出し、使った後も難易度と重複を見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

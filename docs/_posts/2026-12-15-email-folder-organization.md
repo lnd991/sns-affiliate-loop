@@ -6,6 +6,9 @@ category: business
 translation_key: email-folder-organization
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53027.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 メールは、フォルダ分けを頑張るより「探すときの見つけやすさ」を考えたほうが続きます。分類の基準を少なく決め、ラベルと検索条件を使い分け、定期的に残す・消すを見直す順にすると、受信トレイが山にならずに済みます。
@@ -57,6 +60,8 @@ Gmailのラベルは、公式ヘルプ「Create & manage labels in Gmail」で�
 - 残すメールと消すメールの基準を決め、定期的に見直す
 
 申告に使う記録を探す準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、経費の記録方法は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

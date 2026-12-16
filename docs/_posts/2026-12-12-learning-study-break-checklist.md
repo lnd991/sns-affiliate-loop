@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-924.svg
 translation_key: learning-study-break-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 学習の合間の休憩は、集中を戻すための時間です。ただ「少し休む」と決めただけだと、休憩がだらだら延びたり、逆に休みきれずに次の学習へ入ったりします。先に[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)で作業と休憩の区切りを決め、[在宅ワークの目の疲れ対策チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-eye-strain-checklist/)で画面との距離や照明を整えておくと、休憩で何を休めるのかがはっきりします。
@@ -54,6 +57,8 @@ translation_key: learning-study-break-checklist
 - 休憩の長さ・切り替え・目と体・誘惑・再開の合図・記録を、始める前に書き出して決める
 - 休憩中は画面を切り替えず、遠くを見る・体を動かす時間にする
 - 記録を見て、延びやすい休憩と戻りやすい合図を1つずつ調整する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

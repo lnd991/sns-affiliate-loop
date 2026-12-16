@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50145-router-ipv6-mld-ssm-address-selection-checklist.svg
 translation_key: router-ipv6-mld-ssm-address-selection-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 MLDv2のレポート（ICMPv6タイプ143）には、「送信元アドレス」と呼ばれる値が2か所に現れます。IPv6ヘッダの送信元アドレスは受信端末自身のアドレスで、マルチキャストアドレスレコードの中のSource AddressはSSMで受信したい配信元（S）です。前者がリンクローカルでないとルーターはレポートごと破棄するため、SSMの参加が届かず再生できない、という状態になります。基本用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMのレコードの読み方は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むと区別しやすくなります。
@@ -65,6 +68,8 @@ SSMの参加は、レコード内のSとグループGの組で伝わります。
 - 複数アドレスでは、別インターフェースのリンクローカルやtentativeアドレスに注意する
 - 送信元を直しても、データ経路のRPF問題は別に確認する
 - 変更前の値を保存し、一つずつ戻してから再生まで再確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

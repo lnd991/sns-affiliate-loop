@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-image-safety-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52172.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI画像生成は手軽な一方、入力する素材、指示、出来上がった画像、その後の扱いのどこにも確認すべき点があります。在宅ワークや副業で画像を作るときに、生成の前後で何を確かめるかを「入力・指示・出力・来歴」の四つに分けて整理します。
@@ -64,6 +67,8 @@ C2PAは、デジタルコンテンツの出所と編集を記録するための�
 - 来歴と生成記録を残し、公開前に権利を再確認する
 
 あわせて読みたい: [AI翻訳を安全に使う確認 — 入れる情報・出てくる訳文・残す根拠を分けて見る](/sns-affiliate-loop/2026/12/15/ai-translation-safety-check/)、[AI議事録を安全に使う確認 — 渡す前・出た後・共有する前に見るポイント](/sns-affiliate-loop/2026/12/15/ai-minutes-safety-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

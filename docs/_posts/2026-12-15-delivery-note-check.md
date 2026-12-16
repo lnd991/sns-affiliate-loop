@@ -6,6 +6,9 @@ category: business
 translation_key: delivery-note-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54026.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 納品書は、取引先に「何を・いくつ・いくらで」納めたかを伝える書類です。数量や金額のずれがあると、請求書の段階で差し戻しや問い合わせが起きやすくなります。送る前に、発注書や見積書の控えと見比べながら順に確認します。
@@ -52,6 +55,8 @@ image: /assets/img/post-54026.svg
 - 納品場所・納品日・検収方法まで確認してから送る
 
 請求書側の確認は[請求書の発行前チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、領収書側は[領収書の確認](/sns-affiliate-loop/2026/12/15/receipt-document-check/)、押印まわりの扱いは[契約書と押印の確認](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

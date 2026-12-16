@@ -6,6 +6,9 @@ category: desk
 translation_key: keyboard-tray-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52220.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 キーボードトレーは、腕の重みを受け止めながら、何度も手前に引き出され、上下に動く部品です。調子が悪くなるときは、たいてい「固定が緩む」「可動部が重くなる」「汚れで滑らなくなる」のどれかに当てはまります。買い替える前に、この順で点検すると、調整で直せるものか、寿命と考えるべきものかを見分けやすくなります。
@@ -64,6 +67,8 @@ image: /assets/img/post-52220.svg
 - 調整しても直らないガタつきや落下は、メーカーに相談してから買い替える
 
 あわせて読みたい: [本棚を長持ちさせる手入れ — ほこり・湿気・重さ・ゆるみを順に点検する](/sns-affiliate-loop/2026/12/15/bookshelf-long-life/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

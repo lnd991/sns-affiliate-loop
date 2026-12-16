@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9081.svg
 translation_key: ai-recommendation-letter-request-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
+affiliate_advertiser: "Value AI Writer"
 ---
 
 
@@ -101,6 +104,8 @@ translation_key: ai-recommendation-letter-request-checklist
 - 依頼メールと材料をセットで渡す
 - AIの下書きは推薦者が確認・修正する
 - お礼をして、テンプレートを保存する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

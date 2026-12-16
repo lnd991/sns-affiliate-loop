@@ -6,6 +6,9 @@ category: learn
 translation_key: iteration-165-learn-certificate-choice
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51021.svg
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 学び直しを始めようとすると、資格の数が多いうえに、講座や教材の案内も目に入り、どれから手を付けるかで迷いがちです。資格は取った後も学習時間と費用がかかるので、思いつきで一つに決めるより、目的・公式情報・費用・時間の順に確かめて候補を絞るほうが、途中で止まりにくくなります。ここでは、申し込む前に済ませておきたい確認の手順をまとめます。
@@ -58,6 +61,8 @@ image: /assets/img/post-51021.svg
 - 費用は教材や講座を含めた総額で、学習時間は1週間の空き時間から見積もる
 - 講座は受講期間・解約・返金の条件を規約で読む
 - 公的支援は最新の公式ページで対象と要件を確認する
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

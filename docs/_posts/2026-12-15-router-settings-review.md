@@ -6,6 +6,9 @@ category: network
 translation_key: router-settings-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52081.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ルーターは、設置したときの設定のまま何年も使われることがあります。引っ越し、回線の乗り換え、端末の買い替え、来客用Wi-Fiの追加などが重なると、管理画面には「今も必要な設定」と「昔の名残」が混ざります。見直しは設定を全部変えることではなく、現状を記録し、優先度の高い項目から一つずつ確認することです。管理画面の基本は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、変更前の保存は[ルーター設定のバックアップ前チェックリスト](/sns-affiliate-loop/2026/12/12/router-backup-config-checklist/)、点検の観点は[自宅Wi-Fiのセキュリティ点検を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-security-audit-checklist/)も参考にしてください。
@@ -73,6 +76,8 @@ SSIDは初期値や「linksys」「buffalo」のような一般的な名前を�
 - 変更は一度に一つ、接続確認と記録の更新まで行う
 
 あわせて読みたい: [DNSの設定を見直す — 自宅の名前解決を点検する項目と戻し方](/sns-affiliate-loop/2026/12/15/dns-settings-review/)、[VPNの設定を見直す — 接続先・認証・通信範囲・名前解決を順に点検する](/sns-affiliate-loop/2026/12/15/vpn-settings-review/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

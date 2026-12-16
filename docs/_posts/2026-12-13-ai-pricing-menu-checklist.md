@@ -6,6 +6,9 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1448.svg
 translation_key: ai-pricing-menu-checklist
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 
@@ -105,6 +108,8 @@ translation_key: ai-pricing-menu-checklist
 - 顧客情報や機密の数字をAIに入れない
 - 含まれる範囲と追加費用をはっきり書く
 - 表示を確認し、定期的に見直す
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

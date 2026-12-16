@@ -6,6 +6,9 @@ category: business
 translation_key: invoice-annual-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52154.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 請求書は、一度ひな形を作ったら終わりではありません。消費税のインボイス制度、電子データの保存、取引先の担当者や支払条件は、年をまたぐうちに少しずつ変わります。年に一度、まとめて点検する日を決めておくと、細かい確認を毎月繰り返さずに済みます。ここでは、個人事業や副業で請求書を扱う人が、短時間で終えられる見直しの順序を整理します。
@@ -64,6 +67,8 @@ image: /assets/img/post-52154.svg
 - 締め日・支払日・送付先と入金を突き合わせ、未入金を早めに拾う
 
 関連する記事として、[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、[年末の事業棚卸し](/sns-affiliate-loop/2026/12/15/year-end-business-review/)、[税理士に相談する前の請求書整理](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

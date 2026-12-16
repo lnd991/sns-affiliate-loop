@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1294.svg
 translation_key: router-ipv6-multicast-routing-checklist
+affiliate: true
+affiliate_link: "https://af.moshimo.com/af/c/click?a_id=5987843&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
+affiliate_advertiser: "楽天市場"
 ---
 
 IPv6のマルチキャストは、ff02::のリンクローカルな通信であればスイッチ内で完結し、ルーターをまたぐ必要はありません。しかし、VLANや別のサブネットを越えて映像配信を届けたい、離れたセグメントの端末検出を中継したい、といった場面では、ルーター側でマルチキャストルーティングを動かす必要が出てきます。ここでは、設定前後に確認したい項目を、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IGMP/MLDプロキシの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-igmp-proxy-checklist/)、[IGMPスヌーピングの確認](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)と合わせて整理します。
@@ -67,6 +70,8 @@ RPは、全ルーターで同じアドレスとグループ範囲を指してい
 - PIMはルーター間、MLDは端末とルーターの間、と役割を分けて考える
 - SMはRPの統一と到達性が要、SSMはMLDv2とグループ範囲の確認が要
 - 設定後は隣接・RP対応・マルチキャスト経路・実機能の順に確認し、記録した値に戻せるようにする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

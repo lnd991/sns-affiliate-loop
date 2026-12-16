@@ -6,6 +6,9 @@ category: learn
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1232.svg
 translation_key: commute-time-learning-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 移動時間は、まとまった勉強には向きませんが、復習や耳からの学習には向いています。何を学ぶかを、移動の種類ごとに決めておきます。
@@ -57,6 +60,8 @@ translation_key: commute-time-learning-checklist
 ## まとめ
 
 移動の種類に合う教材を1つに絞り、最初に復習、最後に1つ要約します。安全と疲れを優先し、移動後5分で記録します。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

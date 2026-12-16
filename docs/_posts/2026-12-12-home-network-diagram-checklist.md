@@ -6,6 +6,9 @@ category: network
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-674.svg
 translation_key: home-network-diagram-checklist
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在宅ワークで回線やルーター、中継機が増えてくると、「どの機器が何にどうつながっているか」を思い出せなくなります。構成図を1枚作っておくと、通信が遅いときや機器を買い替えるときの切り分けが早くなります。作り始める前に、[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、[Wi-Fi中継機を買い足す前の確認](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/)に目を通して、機器と設定の観点を揃えておくと、図に残す情報がぶれません。
@@ -38,6 +41,8 @@ IPアドレスは、機器の再起動や買い替えで変わることがあり
 - 作り始める前に、機器の洗い出し、接続関係、IPアドレスの記録、更新方法、保管、共有時の注意の6項目を決める
 - 作った後は、管理画面の接続機器一覧と図を照合し、固定IPと自動割り当てを書き分ける
 - 更新は機器の追加・設定変更・引っ越しのときに行い、パスワードは図に書かず別管理にする
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

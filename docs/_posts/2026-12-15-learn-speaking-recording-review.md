@@ -6,6 +6,9 @@ category: learn
 translation_key: learn-speaking-recording-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54038.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 話す練習を録音しても、聞き返さなければ上達にはつながりません。録音前にはマイクが正しく選ばれているかを確認し、聞き直すときは「あと1点だけ直す」と決めて聞くと、練習が次につながります。録音・確認・聞き直し・直し方の順で進めます。
@@ -61,6 +64,8 @@ image: /assets/img/post-54038.svg
 - 直した部分だけを録音し直して、前後を聞き比べる
 
 英語の学び直しは[英語をやり直すときの確認](/sns-affiliate-loop/2026/12/15/english-restart/)、学習計画は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

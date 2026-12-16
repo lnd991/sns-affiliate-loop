@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-minutes-safety-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52173.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI議事録は、会議の音声や文字起こしをまとめて入力し、要点やToDoを短時間で作ります。一方で、会議には顧客名、健康の話、人事の評価、未公表の計画など、外に出したくない情報も含まれます。ここでは「渡す前」「出た後」「共有する前」の三段階で確認するポイントを整理します。
@@ -67,6 +70,8 @@ AIの議事録は、発言者の取り違え、話していない決定の追加
 - 共有相手、権限、削除の時期を決めてから議事録を配る
 
 あわせて読みたい: [AI要約を安全に使う確認 — 抜け・足し・数字・共有範囲を原文で見る](/sns-affiliate-loop/2026/12/15/ai-summary-safety-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 

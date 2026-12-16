@@ -6,6 +6,9 @@ category: ai
 translation_key: ai-document-summary-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52031.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AIの要約は、長い会議メモや報告書を短くまとめるのに便利ですが、原文にない内容が混ざったり、数字が入れ替わったりすることがあります。読む時間を短くする前に、短くなった分をどこで確かめるかを決めておくと安心です。出典をたどれる形で確認します。
@@ -57,6 +60,8 @@ AIの要約は、長い会議メモや報告書を短くまとめるのに便利
 要約の前に書く順序は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、短くした後の見直しは[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
 
 あわせて読みたい: [AIで語学学習を補助してもらうときの確認 — 添削と発音](/sns-affiliate-loop/2026/12/15/ai-language-learning-support/)、[AIに表データの整理を頼むときの確認 — 元データと検算](/sns-affiliate-loop/2026/12/15/ai-data-cleaning-check/)、[AIとの会話を共有する前の確認 — 公開範囲と内容](/sns-affiliate-loop/2026/12/15/ai-chat-sharing-check/)
+
+この記事にはアフィリエイト広告を含みます。
 
 ## 参考資料
 
