@@ -27,15 +27,18 @@ YouTubeワークフロー（`youtube-workflow/`）と同型の、TikTokへの自
 2. Direct Post audit の申請（`https://developers.tiktok.com/application/content-posting-api`。氏名・組織名・連絡先の入力が必要。Intended Use の条件を確認のうえ判断）
 3. 監査合格後に公開投稿（PUBLIC_TO_EVERYONE）を使う。監査前は下書き（受信箱）投稿を使う
 
-## アップロード手順（スクリプト完成後）
+## アップロード手順（2026-12-17 確認済み）
+
+認可済み（`tiktok_token.json` 保存済み・自動更新）なので、通常は下書き投稿だけ:
 
 ```powershell
-# 初回だけ: client_key/client_secret を ~/.config/social-upload/tiktok_client.json に保存
-python scripts\upload_to_tiktok.py --auth-url
-python scripts\upload_to_tiktok.py --exchange-code <認可コード>
-# 投稿（監査前は SELF_ONLY のみ実質有効）
-python scripts\upload_to_tiktok.py --file short.mp4 --title "タイトル #Shorts" --privacy SELF_ONLY
+py -3 tiktok-workflow\scripts\upload_to_tiktok.py --file short.mp4 --title "タイトル #Shorts" --draft
 ```
+
+成功時は `status: SEND_TO_USER_INBOX` で `@loopblog.telework` の受信箱に届く。TikTokアプリで仕上げて投稿する。
+
+- 再認可が必要なとき: `--auth-local`（`http://127.0.0.1:3455/callback/` で待ち受け、同意後に自動でトークン交換）
+- Direct Post（`--privacy`）は監査合格まで使わない。未監査では `SELF_ONLY` のみ・投稿時にアカウント非公開が条件
 
 ## 関連ファイル
 
