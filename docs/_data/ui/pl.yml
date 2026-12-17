@@ -1,0 +1,42 @@
+skip_to_content: Przejdź do treści
+nav_articles: Artykuły
+nav_search: Szukaj artykułów
+nav_guide: Przewodnik
+nav_about: O serwisie
+nav_privacy: Polityka prywatności
+article_label: Artykuł
+summary_label: Najważniejsze punkty
+toc_label: Spis treści
+toc_aria: Spis treści
+reading_suffix: min czytania
+references_anchor: źródła
+disclosure: Ten artykuł zawiera linki afiliacyjne (linki do produktów).
+ad_label: Reklama
+ad_details: Dowiedz się więcej
+share_label: Udostępnij ten artykuł
+copy_link: Skopiuj link
+copied: Skopiowano
+print: Drukuj
+prev_article: Poprzedni artykuł
+next_article: Następny artykuł
+related_title: Powiązane artykuły
+back_to_list: Wróć do listy artykułów
+footer_menu_aria: Menu stopki
+back_to_top_aria: Powrót na górę
+language_suggestion: Przeglądasz tę stronę w języku polskim.
+language_switch_label: Zmień język
+categories:
+  - key: desk
+    label: Biurko i ergonomia
+  - key: device
+    label: Komputer i urządzenia
+  - key: network
+    label: Internet i sieć
+  - key: learn
+    label: Nauka
+  - key: business
+    label: Podstawy działalności
+  - key: ai
+    label: Narzędzia AI
+  - key: market
+    label: Rynek i dane

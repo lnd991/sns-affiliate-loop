@@ -1,0 +1,72 @@
+---
+layout: null
+title: O serwisie i zasady redakcyjne
+lang: pl
+permalink: /pl/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>O serwisie i zasady redakcyjne | {{ site.title }}</title>
+  <meta name="description" content="O Loop Blog, zasady redakcyjne i weryfikacji oraz sposób oznaczania reklam.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="O serwisie i zasady redakcyjne | {{ site.title }}">
+  <meta property="og:description" content="O Loop Blog, zasady redakcyjne i weryfikacji oraz sposób oznaczania reklam.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/pl/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/pl/guide.html' | relative_url }}">Przewodnik</a><a href="{{ '/pl/search.html' | relative_url }}">Szukaj artykułów</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>O serwisie i zasady redakcyjne</h1>
+    </div>
+
+    <h2>O serwisie</h2>
+    <p>Loop Blog publikuje praktyczne, oparte na źródłach poradniki dla osób pracujących zdalnie lub prowadzących dodatkową działalność, a także dla początkujących: organizacja biurka, komputer i łączność, nauka oraz praktyczne strony pracy freelancera. Nazwa i adres operatora nie są publikowane. W sprawach kontaktowych korzystaj z Issues w repozytorium GitHub, zgodnie z polityką prywatności (Issues są publiczne, dlatego nie zamieszczaj tam danych osobowych).</p>
+
+    <h2>Zasady redakcyjne i weryfikacji</h2>
+    <ul>
+      <li>Fakty sprawdzamy w źródłach pierwotnych, takich jak instytucje publiczne; każdy artykuł podaje linki do źródeł oraz datę ich sprawdzenia</li>
+      <li>Niepotwierdzone specyfikacje, ceny, dostępność, rankingi i gwarancje ani wrażenia z użytkowania, których naprawdę nie przetestowano, nie są podawane jako fakty</li>
+      <li>Treści i reklamy są rozdzielone, a reklamy wyraźnie oznaczone</li>
+      <li>Znalezione błędy poprawiamy po sprawdzeniu źródeł</li>
+    </ul>
+
+    <h2>Języki</h2>
+    <p>Językiem źródłowym serwisu jest japoński i pozostaje on w katalogu głównym. Wersje w innych językach publikujemy stopniowo. Rejestr języków znajduje się w pliku <code>docs/_data/locales.yml</code> tego repozytorium. W przełączniku języków pojawiają się tylko języki z opublikowanymi treściami.</p>
+
+    <h2>Reklamy</h2>
+    <p>Serwis może zawierać linki afiliacyjne (np. A8.net) i piksele pomiarowe reklam. Programy publikujemy dopiero po sprawdzeniu ich statusu współpracy, warunków i wymaganych oznaczeń, a adresy publikacji zgłaszamy reklamodawcy. Pomiar kliknięć (GA4 <code>affiliate_click</code>) pokazuje wyłącznie działania w serwisie i nie oznacza dokonania zakupu ani rejestracji. Wyniki potwierdzamy osobno w panelu każdej sieci afiliacyjnej. Szczegóły: <a href="{{ '/pl/privacy.html' | relative_url }}">Polityka prywatności</a>. Jednostki reklamowe są wyświetlane niezależnie od języka strony.</p>
+
+    <p class="back"><a href="{{ '/pl/' | relative_url }}">← Wróć do listy artykułów</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Menu stopki">
+        <a href="{{ '/pl/' | relative_url }}">Artykuły</a>
+        <a href="{{ '/pl/guide.html' | relative_url }}">Przewodnik</a>
+        <a href="{{ '/pl/search.html' | relative_url }}">Szukaj artykułów</a>
+        <a href="{{ '/pl/about.html' | relative_url }}">O serwisie</a>
+        <a href="{{ '/pl/privacy.html' | relative_url }}">Polityka prywatności</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
