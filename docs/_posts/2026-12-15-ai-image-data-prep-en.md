@@ -32,7 +32,7 @@ AI image generation is not just about handing over a prompt. More and more, you 
 
 ## Decide the purpose and output format first
 
-First, decide what the image is for. A blog eyecatch, an illustration for a document, an SNS post and a product cutout each need a different aspect ratio and resolution. OpenAI's image generation guide lists output sizes such as 1024x1024 (square), 1536x1024 (landscape) and 1024x1536 (portrait); custom sizes must be multiples of 16 in both dimensions, with ratios from 1:3 to 3:1. Google Cloud's Imagen guide also sets out the 1:1, 4:3, 3:4, 16:9 and 9:16 ratios. If you need transparency, choose PNG or WebP. How to decide what kind of image to use AI for is covered in Using AI image generation for the right jobs.
+First, decide what the image is for. A blog eyecatch, an illustration for a document, an SNS post and a product cutout each need a different aspect ratio and resolution. OpenAI's image generation guide lists output sizes such as 1024x1024 (square), 1536x1024 (landscape) and 1024x1536 (portrait); custom sizes must be multiples of 16 in both dimensions, with ratios from 1:3 to 3:1. Google Cloud's Imagen guide also sets out the 1:1, 4:3, 3:4, 16:9 and 9:16 ratios. If you need transparency, choose PNG or WebP. How to decide what kind of image to use AI for is covered in [Using AI image generation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-image-when-to-use/).
 
 ## Separate assets by role
 
@@ -47,7 +47,7 @@ Do not hand over reference images all at once; decide a role for each one. OpenA
 
 ## Unify file format and size
 
-Before handing files to AI, check format, pixel count, aspect ratio and file size. In OpenAI's image generation guide, edit inputs are raster images such as PNG, JPEG and WebP; even when the output is SVG, the input is assumed to be raster. If you use a mask (a transparent image marking areas with circles), create a transparent PNG of the same width and height as the source image. The source and annotated images are each up to 16,777,216 pixels, and the annotation file is up to 50MB. Mask format and size differ by model and endpoint, so check the service specs. If you need transparency, prepare a PNG with the background cut out, and eyeball the output to confirm it did not come out opaque. Naming files "date_purpose_role_number" makes them easier to match with records. For specifying composition, tips on directing composition in AI image generation are also useful.
+Before handing files to AI, check format, pixel count, aspect ratio and file size. In OpenAI's image generation guide, edit inputs are raster images such as PNG, JPEG and WebP; even when the output is SVG, the input is assumed to be raster. If you use a mask (a transparent image marking areas with circles), create a transparent PNG of the same width and height as the source image. The source and annotated images are each up to 16,777,216 pixels, and the annotation file is up to 50MB. Mask format and size differ by model and endpoint, so check the service specs. If you need transparency, prepare a PNG with the background cut out, and eyeball the output to confirm it did not come out opaque. Naming files "date_purpose_role_number" makes them easier to match with records. For specifying composition, [tips on directing composition in AI image generation](/sns-affiliate-loop/en/2026/12/15/iteration-180-ai-image-composition/) are also useful.
 
 ## Check rights and personal information
 

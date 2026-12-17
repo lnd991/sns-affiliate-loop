@@ -50,7 +50,7 @@ At the end of study, write just one line in this form:
 
 `date / what I did / one thing I could do / one place I got stuck`
 
-An example is "12/15 read aloud 10min / could read present perfect examples / turned to past tense when making my own sentence." You don't need to write a lot, and adding the page or question number lets you return to the same place next time. For speaking, besides the record, recording the same text briefly and listening back lets you compare changes in pronunciation and pauses later. If you want to know more about keeping records, see also the notes on recording study time.
+An example is "12/15 read aloud 10min / could read present perfect examples / turned to past tense when making my own sentence." You don't need to write a lot, and adding the page or question number lets you return to the same place next time. For speaking, besides the record, recording the same text briefly and listening back lets you compare changes in pronunciation and pauses later. If you want to know more about keeping records, see also [the notes on recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/).
 
 ## Sort why you got stuck into three
 

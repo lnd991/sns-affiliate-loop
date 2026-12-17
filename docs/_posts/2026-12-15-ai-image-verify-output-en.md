@@ -35,7 +35,7 @@ An image made with AI may look tidy at a glance yet have broken text or the wron
 
 ## Decide what the image should convey first
 
-Make the criteria before you look at the image. For "a cute illustration," matching the impression is enough; for "a diagram showing three steps," you need to check that the number, order and labels of elements are correct. Writing the purpose and pass conditions in one line keeps later checks from wandering. How to decide what kind of image to use AI for is covered in Using AI image generation for the right jobs.
+Make the criteria before you look at the image. For "a cute illustration," matching the impression is enough; for "a diagram showing three steps," you need to check that the number, order and labels of elements are correct. Writing the purpose and pass conditions in one line keeps later checks from wandering. How to decide what kind of image to use AI for is covered in [Using AI image generation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-image-when-to-use/).
 
 ## Read text and numbers one at a time
 
@@ -63,7 +63,7 @@ Even if the whole image looks fine, the edges or background may still be unnatur
 
 ## Keep provenance and records
 
-Finally, keep a record of how the image was made. C2PA's Content Credentials is a standard for showing a piece of content's origin and edit history, and on supported tools the information is embedded in the image. Google's SynthID embeds an invisible watermark at generation time and is described as designed to survive modifications such as cropping and compression. However, some images carry no information, or lose it along the way. The absence of a watermark is not evidence that an image is not AI-generated, so note the prompt, model name, date and any edits yourself. For checks before publishing, Using AI image generation safely, and for specifying composition, tips on directing composition in AI image generation are also useful.
+Finally, keep a record of how the image was made. C2PA's Content Credentials is a standard for showing a piece of content's origin and edit history, and on supported tools the information is embedded in the image. Google's SynthID embeds an invisible watermark at generation time and is described as designed to survive modifications such as cropping and compression. However, some images carry no information, or lose it along the way. The absence of a watermark is not evidence that an image is not AI-generated, so note the prompt, model name, date and any edits yourself. For checks before publishing, [Using AI image generation safely](/sns-affiliate-loop/en/2026/12/15/ai-image-safety-check/), and for specifying composition, [tips on directing composition in AI image generation](/sns-affiliate-loop/en/2026/12/15/iteration-180-ai-image-composition/) are also useful.
 
 ## Summary
 

@@ -32,7 +32,7 @@ AI translation often returns grammatically natural text. But reading naturally a
 
 ## Fluency is not proof of correctness
 
-Because AI translation stitches plausible sentences from surrounding words, the result reads fluently even when it adds something the original did not say or drops a conditional clause. The more natural it feels as a reader, the easier errors are to miss. So rather than rereading only the translation, separate out the work of matching it to the original. How far a person checks, by use, is covered in Using AI translation for the right jobs.
+Because AI translation stitches plausible sentences from surrounding words, the result reads fluently even when it adds something the original did not say or drops a conditional clause. The more natural it feels as a reader, the easier errors are to miss. So rather than rereading only the translation, separate out the work of matching it to the original. How far a person checks, by use, is covered in [Using AI translation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-translation-when-to-use/).
 
 ## Decide which spots to look at first
 
@@ -64,7 +64,7 @@ Match sentence by sentence, mapping the original's elements onto the translation
 
 ## Probe weak spots with another translation
 
-Back-translating the same sentence into the source language is a method that tends to surface meaning shifts. But back-translation makes the same kind of mistake too, so it is no proof of correctness. Use it only as an aid to discovery, and make the final judgment from the original. With tools that let you fix terminology, set a glossary so the same word does not waver. Azure Translator's documentation describes layout-preserving document translation and Custom Translator, which builds your own translation system using a translation memory. Even as tools gain features, matching the translation against the original remains. Detailed checking steps are gathered in the procedure for reviewing AI translations.
+Back-translating the same sentence into the source language is a method that tends to surface meaning shifts. But back-translation makes the same kind of mistake too, so it is no proof of correctness. Use it only as an aid to discovery, and make the final judgment from the original. With tools that let you fix terminology, set a glossary so the same word does not waver. Azure Translator's documentation describes layout-preserving document translation and Custom Translator, which builds your own translation system using a translation memory. Even as tools gain features, matching the translation against the original remains. Detailed checking steps are gathered in [the procedure for reviewing AI translations](/sns-affiliate-loop/en/2026/12/15/ai-translation-review-check/).
 
 ## Summary
 
@@ -73,7 +73,7 @@ Back-translating the same sentence into the source language is a method that ten
 - Record errors sorted into reversal, omission, addition, terminology, formatting
 - Use back-translation as an aid to discovery; judge from the original
 
-For preparation before handing over the source, see the checklist before using AI translation.
+For preparation before handing over the source, see [the checklist before using AI translation](/sns-affiliate-loop/en/2026/12/12/ai-translation-review-checklist/).
 
 Also worth reading: Finding mistakes in AI minutes — matching decisions, numbers, names and negation against the original
 

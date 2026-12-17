@@ -52,7 +52,7 @@ Conversely, for images where text must be read exactly, diagrams where the spati
 
 ## Make diagrams and text with other tools
 
-Make step diagrams and graphs with a spreadsheet's chart features, a diagramming tool, or a Markdown table, and overlay text outside the image so it is easier to fix. A realistic division of labor is to use AI image generation as a draft for color schemes or the mood of icons, and to assemble the final diagram with another tool. Tips for specifying composition in words are gathered in Tips for directing composition in AI image generation.
+Make step diagrams and graphs with a spreadsheet's chart features, a diagramming tool, or a Markdown table, and overlay text outside the image so it is easier to fix. A realistic division of labor is to use AI image generation as a draft for color schemes or the mood of icons, and to assemble the final diagram with another tool. Tips for specifying composition in words are gathered in [Tips for directing composition in AI image generation](/sns-affiliate-loop/en/2026/12/15/iteration-180-ai-image-composition/).
 
 ## Choose photos when showing the real thing
 

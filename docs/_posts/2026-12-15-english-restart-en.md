@@ -66,13 +66,13 @@ Mixing in one output, like speaking aloud or writing, not just input, makes it e
 
 Rather than taking time in a burst on motivated days, put 10 minutes at the same time every day. Attaching it right after an existing habit makes it easy to remember.
 
-For busy days, also decide a minimum "place to return to": solve one question, listen to one minute of audio, or check three words. If you miss a day, do half the next day, and never miss two in a row. If you want to make listening a habit, see also the pre-start checklist for starting an English listening habit, and if you want to keep speaking practice going in an app, see also speaking practice with an English conversation app.
+For busy days, also decide a minimum "place to return to": solve one question, listen to one minute of audio, or check three words. If you miss a day, do half the next day, and never miss two in a row. If you want to make listening a habit, see also the pre-start checklist for starting an English listening habit, and if you want to keep speaking practice going in an app, see also [speaking practice with an English conversation app](/sns-affiliate-loop/en/2026/12/11/english-app-practice-habit/).
 
 ## Keep records short, and adjust just once a week
 
 Record only the date, what you did, one thing you can now do, one place you got stuck, and one thing to do next. Trying to write a lot doesn't last; one line is enough.
 
-Look back once a week and change just one of these: increase the amount, change the material, or change the time slot. Narrowing to one lets you later judge what worked. If you're learning with an online course, the steps in restarting after an online course setback work the same way.
+Look back once a week and change just one of these: increase the amount, change the material, or change the time slot. Narrowing to one lets you later judge what worked. If you're learning with an online course, the steps in [restarting after an online course setback](/sns-affiliate-loop/en/2026/12/15/online-course-restart/) work the same way.
 
 ## Use tests and qualifications as milestones
 

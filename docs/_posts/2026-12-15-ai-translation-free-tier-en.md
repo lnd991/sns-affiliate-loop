@@ -48,11 +48,11 @@ Character counting differs by service too. Google counts in characters (code poi
 
 ## Estimating whether it is enough for your use
 
-First, count the characters of the documents you often translate with your word processor's character count, and multiply the characters per session by the number of sessions per month. A 10,000-character document five times a month is 50,000 characters total, the same scale as DeepL Free's monthly allowance. File translation also consumes a per-use allowance separate from characters. As you approach a limit, deal with it in this order: split requests into shorter ones, narrow the languages you translate into, then use another service alongside. What to hand to which tool is gathered in Using AI translation for the right jobs, and how it differs from the free tier on the AI chat side in Understanding AI chat free tiers.
+First, count the characters of the documents you often translate with your word processor's character count, and multiply the characters per session by the number of sessions per month. A 10,000-character document five times a month is 50,000 characters total, the same scale as DeepL Free's monthly allowance. File translation also consumes a per-use allowance separate from characters. As you approach a limit, deal with it in this order: split requests into shorter ones, narrow the languages you translate into, then use another service alongside. What to hand to which tool is gathered in [Using AI translation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-translation-when-to-use/), and how it differs from the free tier on the AI chat side in [Understanding AI chat free tiers](/sns-affiliate-loop/en/2026/12/15/ai-chat-free-tier/).
 
 ## Data handling to check before using a free tier
 
-How your source text is handled is not necessarily the same on free and paid versions. In DeepL's comparison table, the free version lacks the "not used for training" item that paid plans have. For customer names, pre-contract documents or HR information, check your internal rules and privacy policy before pasting, and replace proper nouns if needed. The procedure for checking translations is gathered in the procedure for reviewing AI translations.
+How your source text is handled is not necessarily the same on free and paid versions. In DeepL's comparison table, the free version lacks the "not used for training" item that paid plans have. For customer names, pre-contract documents or HR information, check your internal rules and privacy policy before pasting, and replace proper nouns if needed. The procedure for checking translations is gathered in [the procedure for reviewing AI translations](/sns-affiliate-loop/en/2026/12/15/ai-translation-review-check/).
 
 ## Summary
 

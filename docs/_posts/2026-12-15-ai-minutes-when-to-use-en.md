@@ -32,7 +32,7 @@ Using AI for meeting records lets you draft transcription, summaries and To-dos 
 
 ## Split by why you keep the record
 
-The role of minutes is not just a copy of the conversation. The accuracy you need changes with the purpose: sharing what was decided, recording who does what, or being able to check the basis later. First decide "is it enough that the decisions are readable" or "do the remarks need to be kept verbatim." For the former, having AI summarize plus a person check fits; for the latter, use AI as a draft and keep the original audio or official record separately. The basics of what to write are covered in Checking minutes before introducing them.
+The role of minutes is not just a copy of the conversation. The accuracy you need changes with the purpose: sharing what was decided, recording who does what, or being able to check the basis later. First decide "is it enough that the decisions are readable" or "do the remarks need to be kept verbatim." For the former, having AI summarize plus a person check fits; for the latter, use AI as a draft and keep the original audio or official record separately. The basics of what to write are covered in [Checking minutes before introducing them](/sns-affiliate-loop/en/2026/12/11/minutes-checklist/).
 
 ## Meetings AI minutes suit and do not suit
 
