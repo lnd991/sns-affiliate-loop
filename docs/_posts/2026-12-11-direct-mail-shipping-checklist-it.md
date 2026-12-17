@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
 affiliate_advertiser: "一括.jp"
 ---
 
-Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche i controlli prima dell'utilizzo della consegna e-mail, e per la conservazione e la spedizione dei prodotti i controlli prima dell'utilizzo di un magazzino logistico. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si inviano insieme lettere di accompagnamento e simili, può capitare di affidare a un'azienda esterna le operazioni di spedizione. Prima di effettuare l'ordine è importante decidere il tipo di materiale da spedire, la gestione dei dati dei destinatari e i tempi di spedizione. Per l'invio di comunicazioni via e-mail consulta anche [Verifiche prima di usare un magazzino logistico: stoccaggio e spedizione](/sns-affiliate-loop/it/2026/12/11/logistics-warehouse-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'ordine
 

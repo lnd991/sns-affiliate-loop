@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1105.svg
 ---
 
-Il rialzo per monitor con ventole è un accessorio che tiene lo schermo in posizione elevata e, sotto, ospita il notebook dirigendo il flusso d'aria verso la base. Se il flusso non raggiunge il punto desiderato o la portata è insufficiente, ciò che doveva servire contro il calore può causare altri problemi. L'altezza dello schermo e il fissaggio sono trattati in Verifiche prima di introdurre un supporto per monitor; come dirigere le ventole verso il notebook è descritto in Verifiche prima di introdurre ventole per supporto da notebook: leggendoli insieme si capisce la differenza di ruolo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il rialzo per monitor con ventole è un accessorio che tiene lo schermo in posizione elevata e, sotto, ospita il notebook dirigendo il flusso d'aria verso la base. Se il flusso non raggiunge il punto desiderato o la portata è insufficiente, ciò che doveva servire contro il calore può causare altri problemi. L'altezza dello schermo e il fissaggio sono trattati in Verifiche prima di introdurre un supporto per monitor; come dirigere le ventole verso il notebook è descritto in Verifiche prima di introdurre ventole per supporto da notebook: leggendoli insieme si capisce la differenza di ruolo. 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -20,7 +20,7 @@ Prima di decidere l'acquisto si confrontano i punti seguenti con il proprio ambi
 | --- | --- |
 | Portata d'aria | Ci sono più velocità? A quali condizioni si riferisce il valore dichiarato? La struttura lascia passare l'aria dal basso verso l'alto? |
 | Rumore | Leggendo il livello sonoro dichiarato, è utilizzabile alla velocità minima durante riunioni o registrazioni? |
-| Alimentazione | È a USB o con alimentatore dedicato? Bastano il numero di porte e la lunghezza del cavo? |
+| Alimentazione | ÁEa USB o con alimentatore dedicato? Bastano il numero di porte e la lunghezza del cavo? |
 | Posizione rispetto allo scarico del notebook | Senza ostruire prese d'aria e scarichi del notebook, il flusso delle ventole arriva alla base? |
 | Portata | Il peso del monitor appoggiato rientra nella portata e il piano non si flette? |
 | Prezzo | Sono chiari l'importo totale dato dal prezzo più la spedizione e la presenza o meno di accessori? |

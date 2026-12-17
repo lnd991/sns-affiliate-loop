@@ -47,7 +47,7 @@ Sur l'écran de paramètres du routeur, vérifiez dans l'ordre suivant.
 
 Lorsque vous utilisez un Wi-Fi public, donnez la priorité à la vérification du point d'accès et des communications HTTPS, et revoyez aussi la désactivation de la fonction de partage de fichiers.
 
-À ce sujet, consultez aussi « Mesures de sécurité de l'information pour le travail à domicile » et « Mesures contre l'hameçonnage pour le travail à domicile ».
+À ce sujet, consultez aussi « [Mesures de sécurité de l'information pour le télétravail — les mesures minimales à appliquer](/sns-affiliate-loop/fr/2026/12/09/iteration-075-home-office-security/) » et « [Webcam et environnement de visioconférence pour le télétravail à domicile — une bonne impression grâce à l'image et au son](/sns-affiliate-loop/fr/2026/12/09/iteration-092-home-office-webcam/) ».
 
 ## Résumé
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Le marque-page fin est un outil que l'on glisse légèrement entre les pages d'un livre ou d'un document pour servir de repère. Avant de commencer à l'utiliser, décider sur quelles pages le glisser et comment le ranger lorsqu'on ne s'en sert pas permet d'hésiter moins. Pour les outils qui servent aussi de repère sur papier, consultez également la vérification avant achat d'un signet et la vérification avant achat de notes autocollantes. Cet article contient de la publicité d'affiliation (liens produits).
+Le marque-page fin est un outil que l'on glisse légèrement entre les pages d'un livre ou d'un document pour servir de repère. Avant de commencer à l'utiliser, décider sur quelles pages le glisser et comment le ranger lorsqu'on ne s'en sert pas permet d'hésiter moins. Pour les outils qui servent aussi de repère sur papier, consultez également [Vérification avant achat de notes autocollantes — zone de collage et taille](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

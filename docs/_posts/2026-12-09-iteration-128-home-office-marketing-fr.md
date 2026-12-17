@@ -24,7 +24,7 @@ Le marketing et l'acquisition de clients dans le cadre du travail à domicile, p
 ## Méthodes d'acquisition de clients
 
 - **Acquisition de clients en ligne** : envisager l'acquisition de clients en ligne au moyen d'un site web, d'un blog, des réseaux sociaux, de la publicité, etc. L'acquisition de clients en ligne est réalisable en télétravail.
-- **Recommandations et réseau** : utiliser les recommandations et le réseau pour attirer des clients sur la base de la confiance (voir aussi « Gestion des relations avec les clients en télétravail »).
+- **Recommandations et réseau** : utiliser les recommandations et le réseau pour attirer des clients sur la base de la confiance (voir aussi « [Gestion de la qualité en télétravail — critères et vérifications pour protéger les livrables](/sns-affiliate-loop/fr/2026/12/09/iteration-125-home-office-quality/) »).
 - **Marketing de contenu** : fournir des informations utiles pour construire la notoriété de la marque et la confiance (voir aussi « Collecte d'informations et étude de marché pour une activité secondaire »).
 
 ## Intégration du marketing et de l'environnement à domicile

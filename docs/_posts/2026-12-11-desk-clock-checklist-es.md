@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere consultar la hora desde el escritorio, puede plantearse instalar un reloj de escritorio. Antes de elegirlo, es importante comprobar la ubicación y la visibilidad de la hora. Para la disposición sobre el escritorio, consulte también «Organización del escritorio para el teletrabajo» y, para el lugar donde colocar las notas, [Comprobaciones antes de instalar una pizarra de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere consultar la hora desde el escritorio, puede plantearse instalar un reloj de escritorio. Antes de elegirlo, es importante comprobar la ubicación y la visibilidad de la hora. Para la disposición sobre el escritorio, consulte también [Organización de cables en el teletrabajo: consejos para mantener seguros el escritorio y la zona de los pies](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/) y, para el lugar donde colocar las notas, [Comprobaciones antes de instalar una pizarra de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

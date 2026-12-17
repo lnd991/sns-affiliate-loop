@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si copre la tastiera nei momenti in cui non la si usa, può capitare di valutare l'introduzione di una copertura per tastiera. Prima della scelta è importante verificare le dimensioni e il metodo di applicazione. Per la scelta dei dispositivi di input consulta anche mouse e tastiera per il lavoro da casa, e per la disposizione sulla scrivania anche l'organizzazione della scrivania per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si copre la tastiera nei momenti in cui non la si usa, può capitare di valutare l'introduzione di una copertura per tastiera. Prima della scelta è importante verificare le dimensioni e il metodo di applicazione. Per la scelta dei dispositivi di input consulta anche [Illuminazione della scrivania per il lavoro da casa: luminosità e disposizione a misura di occhi](/sns-affiliate-loop/it/2026/12/09/iteration-089-home-office-lighting/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

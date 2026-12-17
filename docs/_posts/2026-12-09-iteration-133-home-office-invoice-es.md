@@ -23,7 +23,7 @@ En el trabajo desde casa y en los trabajos secundarios, el sistema de facturas c
 
 ## Tratamiento de los gastos
 
-- **Registro de gastos**: Registre los gastos con exactitud y aplique el tratamiento fiscal adecuado (consulte también la contabilización de gastos y los trámites de facturación para autónomos).
+- **Registro de gastos**: Registre los gastos con exactitud y aplique el tratamiento fiscal adecuado (consulte también [Contabilización de gastos y procedimientos de facturación para autónomos: la práctica que protege sus ingresos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/).
 - **Planificación financiera y gastos**: Integre la planificación financiera (consulte también la gestión de ingresos y gastos y la planificación financiera de un trabajo secundario) con los gastos para gestionar el flujo de fondos.
 
 ## Trabajo desde casa y sistema de facturas cualificadas

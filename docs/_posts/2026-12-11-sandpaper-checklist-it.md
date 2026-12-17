@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare carta abrasiva — come scegliere la grana e come gestire la polvere"
+title: "Controlli prima di acquistare carta abrasiva  Ecome scegliere la grana e come gestire la polvere"
 description: "Riassumiamo i passi per verificare l'ambito degli oggetti da levigare, come scegliere la grana, come applicarla, la gestione della polvere, il metodo di conservazione e le condizioni di prezzo prima di introdurre la carta abrasiva."
 category: desk
 translation_key: sandpaper-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-382.svg
 ---
 
-Quando si rifiniscono gli angoli di carta o di legno, non si resta indecisi se prima si decidono l'ambito degli oggetti da levigare e la grana da cui partire. La grana si sceglie nell'ordine che va da quella grossa a quella fine, e se si toglie la polvere mentre si leviga il lavoro si porta avanti più facilmente. Per ciò che si mette sotto consulta anche i [controlli prima di acquistare un tappetino da taglio](/sns-affiliate-loop/it/2026/12/11/cutting-mat-checklist/), e per tracciare le linee e delimitare l'ambito i [controlli prima di acquistare un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si rifiniscono gli angoli di carta o di legno, non si resta indecisi se prima si decidono l'ambito degli oggetti da levigare e la grana da cui partire. La grana si sceglie nell'ordine che va da quella grossa a quella fine, e se si toglie la polvere mentre si leviga il lavoro si porta avanti più facilmente. Per ciò che si mette sotto consulta anche i [controlli prima di acquistare un tappetino da taglio](/sns-affiliate-loop/it/2026/12/11/cutting-mat-checklist/), e per tracciare le linee e delimitare l'ambito i [controlli prima di acquistare un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -22,7 +22,7 @@ Prima dell'acquisto verifica le seguenti voci.
 | Scelta della grana | Sono decise la grana iniziale e l'ordine di passaggio tra le grane? |
 | Come applicarla | Si capiscono la superficie su cui fissare la carta abrasiva e la direzione in cui applicare la forza? |
 | Gestione della polvere | Si capiscono il luogo in cui far cadere la polvere abrasiva e il modo di smaltirla? |
-| Metodo di conservazione | È deciso il luogo in cui riporla, al riparo da piegature e umidità, quando non la si usa? |
+| Metodo di conservazione | ÁEdeciso il luogo in cui riporla, al riparo da piegature e umidità, quando non la si usa? |
 | Condizioni di prezzo | Si capiscono il numero di fogli per grana, il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
 ---
 
-Per la carta usata per stampare o per prendere appunti, è più facile scegliere quando l'uso è già definito. Per la carta per copie, la facilità con cui si vede il testo in controluce o con cui si inceppa la stampante cambia a seconda che l'uso previsto e lo spessore della carta siano adatti. Per la verifica dell'apparecchio con cui stampare, consulta anche Verifica prima di acquistare una stampante, e per come scegliere la carta su cui scrivere, Verifica prima di acquistare un quaderno. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Per la carta usata per stampare o per prendere appunti, è più facile scegliere quando l'uso è già definito. Per la carta per copie, la facilità con cui si vede il testo in controluce o con cui si inceppa la stampante cambia a seconda che l'uso previsto e lo spessore della carta siano adatti. Per la verifica dell'apparecchio con cui stampare, consulta anche [Controlli prima di acquistare un quaderno: cosa scrivere e dimensioni](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
 
 ## Elementi da verificare prima dell'acquisto
 

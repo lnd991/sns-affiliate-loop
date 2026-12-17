@@ -1,0 +1,72 @@
+---
+layout: null
+title: Hakkında ve yayın ilkeleri
+lang: tr
+permalink: /tr/about.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>Hakkında ve yayın ilkeleri | {{ site.title }}</title>
+  <meta name="description" content="Loop Blog hakkında, yayın ve doğrulama ilkeleri ile reklamların nasıl ele alındığı.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Hakkında ve yayın ilkeleri | {{ site.title }}">
+  <meta property="og:description" content="Loop Blog hakkında, yayın ve doğrulama ilkeleri ile reklamların nasıl ele alındığı.">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/tr/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/tr/guide.html' | relative_url }}">Rehber</a><a href="{{ '/tr/search.html' | relative_url }}">Makale ara</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Hakkında ve yayın ilkeleri</h1>
+    </div>
+
+    <h2>Bu site hakkında</h2>
+    <p>Loop Blog; evden çalışanlar veya yan iş yürütenler ile yeni başlayanlar için pratik ve araştırmaya dayalı rehberler yayımlayan bir sitedir: çalışma masası düzeni, bilgisayarlar ve bağlantı, öğrenme ve serbest çalışmanın pratik yönleri. İşletmecinin adı ve adresi yayımlanmaz. Sorularınız için lütfen Gizlilik Politikası'nda açıklandığı gibi GitHub deposunun Issues bölümünü kullanın (Issues herkese açıktır, bu yüzden lütfen oraya kişisel bilgi yazmayın).</p>
+
+    <h2>Yayın ve doğrulama ilkeleri</h2>
+    <ul>
+      <li>Bilgiler, kamu kurumları gibi birincil kaynaklara göre kontrol edilir ve her makale kaynak bağlantılarını ve kontrol tarihini listeler</li>
+      <li>Doğrulanmamış teknik özellikler, fiyatlar, stok durumu, sıralamalar ve garanti koşulları ile gerçekten test edilmemiş deneyim izlenimleri olgu olarak sunulmaz</li>
+      <li>İçerik ve reklam ayrı tutulur ve reklamlar açıkça etiketlenir</li>
+      <li>Bir hata bulunduğunda, kaynaklar kontrol edildikten sonra düzeltilir</li>
+    </ul>
+
+    <h2>Diller</h2>
+    <p>Japonca bu sitenin özgün dilidir ve sitenin kök dizininde kalır. İngilizce baskılar kademeli olarak yayımlanır; diğer diller de büyük G20 ülkeleri arasındaki konuşan nüfus sırasına göre eklenecektir. Planlanan sıra için bu depodaki dil kaydına (<code>docs/_data/locales.yml</code>) bakın. Dil değiştirici yalnızca yayımlanmış içeriği olan dilleri gösterir.</p>
+
+    <h2>Reklam</h2>
+    <p>Bu sitede satış ortaklığı reklam bağlantıları (örneğin A8.net) ve reklam ölçüm pikselleri bulunabilir. Programlar yalnızca ortaklık durumları, koşulları ve gerekli açıklamaları kontrol edildikten sonra listelenir ve listeleme URL'leri reklamverene iletilir. Tıklama ölçümü (GA4 <code>affiliate_click</code>) yalnızca site içi eylemleri gösterir; bir satın alma veya kayıt gerçekleştiği anlamına gelmez. Sonuçlar, her satış ortaklığı ağının panosunda ayrıca doğrulanır. Ayrıntılar için <a href="{{ '/tr/privacy.html' | relative_url }}">Gizlilik Politikası</a>'na bakın. Japonca satış ortaklığı birimleri, Japonca olmayan sayfalarda gösterilmez.</p>
+
+    <p class="back"><a href="{{ '/tr/' | relative_url }}">← Makale listesine dön</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Alt bilgi menüsü">
+        <a href="{{ '/tr/' | relative_url }}">Makaleler</a>
+        <a href="{{ '/tr/guide.html' | relative_url }}">Rehber</a>
+        <a href="{{ '/tr/search.html' | relative_url }}">Makale ara</a>
+        <a href="{{ '/tr/about.html' | relative_url }}">Hakkında</a>
+        <a href="{{ '/tr/privacy.html' | relative_url }}">Gizlilik Politikası</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

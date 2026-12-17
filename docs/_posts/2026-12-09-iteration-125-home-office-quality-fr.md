@@ -19,7 +19,7 @@ Pour le travail à domicile et les activités annexes effectués depuis le domic
 
 - **Définition des critères de qualité** : définir clairement les critères de qualité du travail et le niveau de résultat attendu. Les critères de qualité varient selon la nature de l'activité ou du service.
 - **Contrôle de la qualité** : mettre en place une liste de contrôle ou un processus pour vérifier la qualité du travail. Le contrôle de la qualité s'effectue selon l'étape du travail.
-- **Boucle de rétroaction** : faire remonter les résultats du contrôle de la qualité et les intégrer aux améliorations (voir aussi la productivité et la qualité en télétravail).
+- **Boucle de rétroaction** : faire remonter les résultats du contrôle de la qualité et les intégrer aux améliorations (voir aussi [Productivité et qualité du télétravail — concevoir un travail qui donne des résultats](/sns-affiliate-loop/fr/2026/12/09/iteration-123-home-office-productivity/).
 
 ## Gestion de la qualité du travail à domicile
 

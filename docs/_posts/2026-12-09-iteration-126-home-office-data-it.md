@@ -19,7 +19,7 @@ Nel lavoro da casa, anche come attività secondaria, i dati di lavoro tendono ad
 
 - **Classificazione dei dati**: si classificano tipo e uso dei dati, come dati di lavoro, dati di apprendimento e dati creativi.
 - **Salvataggio e organizzazione**: si salvano i dati nel posto adeguato e li si mantiene in uno stato ricercabile. Si uniformano le regole di nomi dei file e tag.
-- **Backup**: si esegue regolarmente il backup dei dati importanti per proteggerli (vedi anche la sicurezza della rete nel lavoro da casa).
+- **Backup**: si esegue regolarmente il backup dei dati importanti per proteggerli (vedi anche [La sedia per il lavoro da casa: misure di sicurezza per l'ambiente della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/).
 
 ## Gestione dei dati nel lavoro da casa
 

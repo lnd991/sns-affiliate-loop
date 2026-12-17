@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
 affiliate_advertiser: "Plaud"
 ---
 
-Lorsque vous enregistrez le contenu d'une réunion en ligne, décider à l'avance de la prise de notes et du traitement des enregistrements facilite la vérification ultérieure du contenu. Pour la procédure de vérification du son, consultez aussi Vérification audio d'une réunion en ligne. Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous enregistrez le contenu d'une réunion en ligne, décider à l'avance de la prise de notes et du traitement des enregistrements facilite la vérification ultérieure du contenu. Pour la procédure de vérification du son, consultez aussi [Vérification audio en réunion web — étapes pour isoler ce qui rend la voix difficile à entendre](/sns-affiliate-loop/fr/2026/12/11/iteration-144-web-meeting-audio-check/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'utilisation : points à vérifier
 

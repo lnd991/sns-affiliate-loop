@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
 ---
 
-Il contratto è un documento che serve a controllare in seguito il contenuto concordato, quindi prima di riporlo verifichiamo «cosa abbiamo firmato» e «come lo conserviamo». Ricontrolla il campo firma e la data, e verifica di avere in mano una tua copia separata da quella consegnata alla controparte. Prima di decidere la scatola o il luogo in cui conservarlo, consulta [Verifica prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/) per come disporre e riporre i documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il contratto è un documento che serve a controllare in seguito il contenuto concordato, quindi prima di riporlo verifichiamo «cosa abbiamo firmato» e «come lo conserviamo». Ricontrolla il campo firma e la data, e verifica di avere in mano una tua copia separata da quella consegnata alla controparte. Prima di decidere la scatola o il luogo in cui conservarlo, consulta [Verifica prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/) per come disporre e riporre i documenti. 
 
 ## Elementi da verificare prima della conservazione
 

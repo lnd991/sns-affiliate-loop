@@ -30,7 +30,7 @@ Nel lavoro secondario da casa, un sito web diventa la base da cui diffondere le 
 ## Lavoro da casa e gestione del sito web
 
 - **Aggiornamento abituale**: aggiorna regolarmente i contenuti e cerca di non lasciare il sito inattivo.
-- **Sicurezza**: adotta misure di sicurezza minime come SSL e backup (vedi anche la politica di sicurezza per il lavoro da casa).
+- **Sicurezza**: adotta misure di sicurezza minime come SSL e backup (vedi anche [La politica di sicurezza del lavoro da casa — regole per dispositivi, dati e account](/sns-affiliate-loop/it/2026/12/09/iteration-135-home-office-security-policy/).
 - **Analisi e miglioramento**: controlla il comportamento dei visitatori e migliora le pagine poco alla volta.
 
 ## Procedura di revisione dopo la pubblicazione

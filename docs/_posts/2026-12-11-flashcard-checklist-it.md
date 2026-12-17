@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
 ---
 
-Se si divide ciò che si vuole imparare in piccole carte, diventa più facile portarle con sé e rileggerle. La comodità delle carte per vocaboli cambia a seconda che siano decisi la quantità da scrivere su ciascuna carta e il modo di rilegarle. Per come riassumere in un quaderno consulta anche i controlli prima dell'acquisto di un quaderno, e per come rivedere con dei segni i controlli prima dell'acquisto di un evidenziatore. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se si divide ciò che si vuole imparare in piccole carte, diventa più facile portarle con sé e rileggerle. La comodità delle carte per vocaboli cambia a seconda che siano decisi la quantità da scrivere su ciascuna carta e il modo di rilegarle. Per come riassumere in un quaderno consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -19,9 +19,9 @@ Prima dell'acquisto verifica i seguenti punti.
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Ambito di ciò che si scrive | Sono decisi contenuto e quantità da scrivere su ogni carta? |
-| Numero di carte | È deciso quante carte preparare? |
-| Come rilegarle | È chiaro l'ordine in cui inserire l'anello? |
-| Uso di fronte e retro | È deciso se scrivere la domanda sul davanti e la risposta sul retro? |
+| Numero di carte | ÁEdeciso quante carte preparare? |
+| Come rilegarle | ÁEchiaro l'ordine in cui inserire l'anello? |
+| Uso di fronte e retro | ÁEdeciso se scrivere la domanda sul davanti e la risposta sul retro? |
 | Posto in cui tenerle | C'è un posto dove appoggiare le carte? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 

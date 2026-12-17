@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un manuale di procedura — passi da scrivere e come inserire i punti di controllo"
+title: "Controlli prima di introdurre un manuale di procedura  Epassi da scrivere e come inserire i punti di controllo"
 description: "Riassumiamo come procedere per verificare, prima di scrivere un manuale di procedura, l'intervallo delle operazioni trattate, l'ordine dei passi, come inserire i punti di controllo, come scrivere in caso di errore, il metodo di aggiornamento e le condizioni di prezzo."
 category: business
 translation_key: procedure-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-411.svg
 ---
 
-Se si ripete più volte la stessa operazione, lasciandola in un manuale di procedura è più facile riprodurre lo stesso risultato anche quando cambia la persona responsabile. Prima di iniziare a scrivere, decidere fino a quale operazione considerare un unico procedimento e dove inserire i momenti di controllo riduce il lavoro di correzione successiva. Per come organizzare le registrazioni quotidiane consulta anche i [controlli prima di introdurre un rapporto giornaliero](/sns-affiliate-loop/it/2026/12/11/daily-report-checklist/), e per come costruire l'ordine con cui comunicare i controlli prima di introdurre un rapporto. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se si ripete più volte la stessa operazione, lasciandola in un manuale di procedura è più facile riprodurre lo stesso risultato anche quando cambia la persona responsabile. Prima di iniziare a scrivere, decidere fino a quale operazione considerare un unico procedimento e dove inserire i momenti di controllo riduce il lavoro di correzione successiva. Per come organizzare le registrazioni quotidiane consulta anche i [controlli prima di introdurre un rapporto giornaliero](/sns-affiliate-loop/it/2026/12/11/daily-report-checklist/), e per come costruire l'ordine con cui comunicare i controlli prima di introdurre un rapporto. 
 
 ## Punti da verificare prima della redazione
 
@@ -18,7 +18,7 @@ Prima di iniziare a scrivere si verificano dall'alto in basso i punti seguenti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Intervallo dei passi da scrivere | È deciso da quale operazione a quale si riuniscono in un unico documento? |
+| Intervallo dei passi da scrivere | ÁEdeciso da quale operazione a quale si riuniscono in un unico documento? |
 | Come assegnare l'ordine | Si numerano i passi in sequenza in modo che si legga il rapporto tra prima e dopo? |
 | Come inserire i punti di controllo | Si indica in quale punto di ogni passo verificare il risultato? |
 | Come scrivere in caso di errore | Si scrivono il punto di ritorno e il contatto in caso di problemi? |

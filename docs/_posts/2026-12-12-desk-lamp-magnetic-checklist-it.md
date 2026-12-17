@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-792.svg
 ---
 
-La lampada da scrivania magnetica si usa attaccandola alle superfici metalliche della scrivania o di uno scaffale senza base: se il materiale del punto di installazione non è adatto, può capitare che non si riesca a montarla dopo l'acquisto. Prima di tutto si parte da «si attacca con il magnete alla mia scrivania?» più che da «la luce è forte?». Per la scelta generale della lampada da scrivania si veda [Controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per i modelli a morsetto [Controlli prima di acquistare una lampada da scrivania a morsetto](/sns-affiliate-loop/it/2026/12/12/desk-lamp-clamp-checklist/), per la sostituzione della lampadina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+La lampada da scrivania magnetica si usa attaccandola alle superfici metalliche della scrivania o di uno scaffale senza base: se il materiale del punto di installazione non è adatto, può capitare che non si riesca a montarla dopo l'acquisto. Prima di tutto si parte da «si attacca con il magnete alla mia scrivania?» più che da «la luce è forte?». Per la scelta generale della lampada da scrivania si veda [Controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per i modelli a morsetto [Controlli prima di acquistare una lampada da scrivania a morsetto](/sns-affiliate-loop/it/2026/12/12/desk-lamp-clamp-checklist/), per la sostituzione della lampadina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/). 
 
 ## Punti da controllare prima dell'acquisto
 
@@ -18,8 +18,8 @@ Anzitutto si avvicina un magnete al punto in cui si vuole installarla e si verif
 
 | Voce da controllare | Cosa verificare |
 | --- | --- |
-| Materiale della superficie di montaggio | È una superficie a cui il magnete aderisce, come l'acciaio? Anche tra i metalli, l'alluminio e alcuni tipi di acciaio inossidabile non lo trattengono; per le superfici non magnetiche esistono modelli a cui si applica una piastra metallica in dotazione |
-| Forza magnetica | Il peso del braccio esteso non la fa scivolare né cadere? È indicata la portata? |
+| Materiale della superficie di montaggio | ÁEuna superficie a cui il magnete aderisce, come l'acciaio? Anche tra i metalli, l'alluminio e alcuni tipi di acciaio inossidabile non lo trattengono; per le superfici non magnetiche esistono modelli a cui si applica una piastra metallica in dotazione |
+| Forza magnetica | Il peso del braccio esteso non la fa scivolare né cadere? ÁEindicata la portata? |
 | Quantità di luce | L'indicazione della luminosità e i livelli di regolazione bastano per il lavoro sul piano? |
 | Temperatura di colore | Ci sono commutazioni tra bianco naturale, luce calda ecc., utilizzabili in modo diverso per lavoro e pausa? |
 | Alimentazione | USB, presa elettrica o a batteria? La lunghezza del cavo e la posizione della presa bastano a raggiungerla? |

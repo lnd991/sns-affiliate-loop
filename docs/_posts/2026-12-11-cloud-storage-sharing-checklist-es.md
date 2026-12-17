@@ -28,7 +28,7 @@ Antes de empezar a usarlo, confirme los siguientes puntos.
 | Copia de seguridad | Si está definida la distribución de funciones entre los archivos en la nube y la copia de seguridad en el terminal |
 | Tratamiento al finalizar el contrato | Si se conocen los procedimientos para extraer los datos o eliminarlos al finalizar el contrato |
 
-En cuanto a la copia de seguridad en el terminal, consulte también Copia de seguridad y recuperación de PC en el teletrabajo, y para la gestión de los datos en su conjunto, Gestión de datos en el teletrabajo.
+En cuanto a la copia de seguridad en el terminal, consulte también [Copia de seguridad y recuperación del PC para el teletrabajo: proteger los datos y prepararse ante problemas repentinos](/sns-affiliate-loop/es/2026/12/09/iteration-081-home-office-backup/).
 
 ## Comprobaciones durante el funcionamiento
 

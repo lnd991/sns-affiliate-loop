@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
 ---
 
-Quando si portano con sé documenti, può servire un prodotto che si chiuda per non farli sparpagliare. Per una cartella portadocumenti, l'usabilità dipende dal fatto che il tipo di fermaglio e la presenza di divisori interni siano adatti. Per raccogliere documenti sottili consulta anche i controlli prima dell'acquisto di una cartella trasparente, e per conservarne molti [i controlli prima dell'acquisto di una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si portano con sé documenti, può servire un prodotto che si chiuda per non farli sparpagliare. Per una cartella portadocumenti, l'usabilità dipende dal fatto che il tipo di fermaglio e la presenza di divisori interni siano adatti. Per raccogliere documenti sottili consulta anche i controlli prima dell'acquisto di una cartella trasparente, e per conservarne molti [i controlli prima dell'acquisto di una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -18,7 +18,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Tipo di fermaglio | È chiaro se è a scatto o a bottone e come si chiude? |
+| Tipo di fermaglio | ÁEchiaro se è a scatto o a bottone e come si chiude? |
 | Presenza di divisori | Ci sono divisori per separare i documenti? |
 | Trasparenza della copertina | La guida chiarisce se si vede il contenuto? |
 | Protezione dei documenti | Hai verificato che gli angoli non si pieghino? |

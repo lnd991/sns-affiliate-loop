@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50137-desk-monitor-riser-document-tray-checklist.svg
 ---
 
-Lo spazio sotto il rialzo per monitor è un'intercapedine comoda per mettere un vassoio per documenti. Tenendo lo schermo sollevato, si possono raccogliere a portata di mano posta e fatture in attesa di essere gestite. Tuttavia, se all'altezza del vassoio si sommano lo spessore dei documenti e il margine per le dita, lo spazio può non bastare, e il peso delle carte può far oscillare il supporto. Prima di acquistare, si misurano vassoio, documenti, monitor e scrivania. Per le basi del supporto si veda Verifiche prima di introdurre un supporto per monitor; per la scelta del solo vassoio, [Verifiche prima di introdurre un vassoio per documenti](/sns-affiliate-loop/it/2026/12/11/document-tray-checklist/); per l'ordine dei cavi, Verifiche prima di introdurre un vassoio portacavi per monitor. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Lo spazio sotto il rialzo per monitor è un'intercapedine comoda per mettere un vassoio per documenti. Tenendo lo schermo sollevato, si possono raccogliere a portata di mano posta e fatture in attesa di essere gestite. Tuttavia, se all'altezza del vassoio si sommano lo spessore dei documenti e il margine per le dita, lo spazio può non bastare, e il peso delle carte può far oscillare il supporto. Prima di acquistare, si misurano vassoio, documenti, monitor e scrivania. Per le basi del supporto si veda Verifiche prima di introdurre un supporto per monitor; per la scelta del solo vassoio, [Verifiche prima di introdurre un vassoio per documenti](/sns-affiliate-loop/it/2026/12/11/document-tray-checklist/); per l'ordine dei cavi, Verifiche prima di introdurre un vassoio portacavi per monitor. 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -31,7 +31,7 @@ Più scomparti non significano necessariamente più ordine. Aumentando gli scomp
 
 ## Il formato dei documenti ospitabili si verifica con le misure interne
 
-Anche se le misure esterne entrano nell'apertura, se quelle interne sono minori del foglio i documenti sporgono. L'A4 misura 210×297 mm, il B5 182×257 mm e l'A5 148×210 mm. Con una cartellina trasparente o una spillatura le dimensioni aumentano di qualche millimetro fino a circa 1 cm: si considera anche questo margine. Si verifica inoltre che il foglio più grande entri piatto sul fondo.
+Anche se le misure esterne entrano nell'apertura, se quelle interne sono minori del foglio i documenti sporgono. L'A4 misura 210ÁE97 mm, il B5 182ÁE57 mm e l'A5 148ÁE10 mm. Con una cartellina trasparente o una spillatura le dimensioni aumentano di qualche millimetro fino a circa 1 cm: si considera anche questo margine. Si verifica inoltre che il foglio più grande entri piatto sul fondo.
 
 ## La facilità di estrazione dipende dal verso in cui si estrae
 

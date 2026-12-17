@@ -25,7 +25,7 @@ En el trabajo desde casa, incluido el trabajo secundario, el tiempo dedicado a m
 
 - **Regla 20-20-20**: cada 20 minutos, mirar a unos 20 pies (aprox. 6 metros) durante 20 segundos reduce la fatiga visual.
 - **Medidas contra la luz azul**: por la noche, aproveche la función de reducción de la luz azul o el ajuste de la temperatura de color para reducir el efecto sobre el sueño.
-- **Postura y descansos**: evite el trabajo sentado prolongado y levántese periódicamente para estirar (consulte también Gestión del estrés en el trabajo desde casa).
+- **Postura y descansos**: evite el trabajo sentado prolongado y levántese periódicamente para estirar (consulte también [Gestión del estrés en el teletrabajo: cómo cuidar la salud física y mental](/sns-affiliate-loop/es/2026/12/09/iteration-124-home-office-stress/).
 
 ## Mejora de las actividades sin conexión
 

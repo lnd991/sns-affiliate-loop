@@ -36,7 +36,7 @@ Para reducir el impacto en el trabajo, proceda en el siguiente orden.
 3. Para estar preparado ante posibles problemas, tenga a mano medios de recuperación como una unidad de reparación
 4. Si usa un sistema operativo cuyo fin de soporte está próximo, confirme antes los requisitos del destino de migración
 
-Consulte también, en relación con esto, «Copia de seguridad y recuperación del PC para teletrabajo» y «Comprobación de los requisitos del PC para edición de vídeo».
+Consulte también, en relación con esto, [Copia de seguridad y recuperación del PC para el teletrabajo: proteger los datos y prepararse ante problemas repentinos](/sns-affiliate-loop/es/2026/12/09/iteration-081-home-office-backup/) y [Comprobación de requisitos de un PC para edición de vídeo: decisión a partir de los requisitos oficiales del sistema](/sns-affiliate-loop/es/2026/12/09/iteration-074-video-edit-pc/).
 
 ## Resumen
 

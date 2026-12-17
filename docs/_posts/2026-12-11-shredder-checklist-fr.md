@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsqu'il s'agit de traiter des documents devenus inutiles à domicile, l'installation d'un déchiqueteur peut être envisagée. Avant de choisir, il est important de vérifier le périmètre des documents à déchiqueter et l'emplacement. Pour le traitement de l'information, consultez aussi « Mesures de sécurité de l'information en télétravail », et pour la disposition du bureau, « L'organisation du bureau en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
+Lorsqu'il s'agit de traiter des documents devenus inutiles à domicile, l'installation d'un déchiqueteur peut être envisagée. Avant de choisir, il est important de vérifier le périmètre des documents à déchiqueter et l'emplacement. Pour le traitement de l'information, consultez aussi « [Mesures de sécurité de l'information pour le télétravail — les mesures minimales à appliquer](/sns-affiliate-loop/fr/2026/12/09/iteration-075-home-office-security/) », et pour la disposition du bureau, « [Organisation du bureau en télétravail — rangement et disposition pour garder le bureau dégagé](/sns-affiliate-loop/fr/2026/12/09/iteration-087-home-office-desk-organization/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'installation
 

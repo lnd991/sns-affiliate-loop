@@ -29,7 +29,7 @@ Les informations et les connaissances traitées dans le télétravail et les act
 
 ## Environnement à domicile et gestion des connaissances
 
-- **Environnement de concentration** : combiner la gestion des connaissances avec le travail dans un environnement de concentration (voir aussi « la concentration en télétravail à domicile ») permet un traitement en profondeur.
+- **Environnement de concentration** : combiner la gestion des connaissances avec le travail dans un environnement de concentration (voir aussi « [Gestion du temps en télétravail — structuration de la journée et concentration](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/) ») permet un traitement en profondeur.
 - **Gestion du temps** : réservez du temps pour la gestion des connaissances et cherchez l'équilibre avec l'activité principale et l'activité secondaire (voir aussi « la gestion des recettes et des dépenses et la planification financière pour une activité secondaire »).
 
 ## Résumé

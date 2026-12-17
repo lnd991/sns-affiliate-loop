@@ -29,7 +29,7 @@ La información y el conocimiento que se manejan en el teletrabajo y en el traba
 
 ## Gestión del conocimiento y entorno de teletrabajo
 
-- **Entorno de concentración**: cuando la gestión del conocimiento se combina con el trabajo en un entorno de concentración (véase también el artículo sobre la concentración en el teletrabajo), es posible un procesamiento profundo.
+- **Entorno de concentración**: cuando la gestión del conocimiento se combina con el trabajo en un entorno de concentración (véase [Concentración en el teletrabajo — cómo crear un entorno que evite la multitarea](/sns-affiliate-loop/es/2026/12/09/iteration-117-home-office-focus/).
 - **Gestión del tiempo**: se reserva tiempo para la gestión del conocimiento y se busca el equilibrio con el trabajo principal y el trabajo secundario (véase también el artículo sobre la gestión de ingresos y gastos y la planificación financiera del trabajo secundario).
 
 ## Resumen

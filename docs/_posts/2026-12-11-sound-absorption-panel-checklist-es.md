@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si la voz de una videoconferencia resuena en la habitación, puede plantearse instalar un panel de absorción acústica. Antes de elegirlo, es importante confirmar la ubicación de instalación y el tamaño. Consulte también la comprobación del audio de la videoconferencia para el audio en su conjunto y la concentración en el teletrabajo para delimitar el entorno de trabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si la voz de una videoconferencia resuena en la habitación, puede plantearse instalar un panel de absorción acústica. Antes de elegirlo, es importante confirmar la ubicación de instalación y el tamaño. Consulte también [Concentración en el teletrabajo — cómo crear un entorno que evite la multitarea](/sns-affiliate-loop/es/2026/12/09/iteration-117-home-office-focus/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

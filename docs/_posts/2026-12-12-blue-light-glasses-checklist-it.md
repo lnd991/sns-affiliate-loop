@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-479.svg
 ---
 
-Quando si guarda lo schermo fino a sera, si considerano occhiali con filtro per la luce blu allo scopo di ridurre l'affaticamento degli occhi. Più che inseguire solo il numero della percentuale di filtro, è più facile scegliere decidendo prima in quali situazioni usarli e se serve la gradazione. Per la luminosità dello schermo è utile anche la verifica preliminare per la barra luminosa per monitor, e per l'ambiente di lavoro la verifica preliminare per la lampada da scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si guarda lo schermo fino a sera, si considerano occhiali con filtro per la luce blu allo scopo di ridurre l'affaticamento degli occhi. Più che inseguire solo il numero della percentuale di filtro, è più facile scegliere decidendo prima in quali situazioni usarli e se serve la gradazione. Per la luminosità dello schermo è utile anche la verifica preliminare per la barra luminosa per monitor, e per l'ambiente di lavoro la verifica preliminare per la lampada da scrivania. 
 
 ## Voci da verificare prima dell'introduzione
 

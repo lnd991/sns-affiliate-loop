@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un dizionario monolingue giapponese (kokugo jiten) — verificare parole da cercare e metodo di consultazione"
+title: "Controlli prima di acquistare un dizionario monolingue giapponese (kokugo jiten)  Everificare parole da cercare e metodo di consultazione"
 description: "Riassumiamo i passi per verificare, prima di acquistare un dizionario monolingue giapponese, l'ambito delle parole da cercare, il metodo di consultazione, la dimensione dei caratteri, l'indicazione del numero di voci, il luogo di collocazione e le condizioni di prezzo."
 category: learn
 translation_key: japanese-dictionary-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
 ---
 
-Quando si incontra un kanji che non si sa leggere o una parola dal significato incerto, un dizionario monolingue giapponese permette di cercare seguendo le pagine con un dito. Se si annotano in anticipo le parole da cercare e si decide se consultare in ordine gojūon o per radicale del kanji, non si esita al momento della scelta. Se si vuole coprire un uso simile sul posto, consulta i [controlli prima di acquistare un dizionario elettronico](/sns-affiliate-loop/it/2026/12/11/electronic-dictionary-checklist/); se si vogliono aggiungere indizi per trovare le parole, consulta anche i controlli prima di acquistare le linguette indice. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si incontra un kanji che non si sa leggere o una parola dal significato incerto, un dizionario monolingue giapponese permette di cercare seguendo le pagine con un dito. Se si annotano in anticipo le parole da cercare e si decide se consultare in ordine gojūon o per radicale del kanji, non si esita al momento della scelta. Se si vuole coprire un uso simile sul posto, consulta i [controlli prima di acquistare un dizionario elettronico](/sns-affiliate-loop/it/2026/12/11/electronic-dictionary-checklist/); se si vogliono aggiungere indizi per trovare le parole, consulta anche [Controlli prima di acquistare le linguette indice  Everificare ambito e posizione di applicazione](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

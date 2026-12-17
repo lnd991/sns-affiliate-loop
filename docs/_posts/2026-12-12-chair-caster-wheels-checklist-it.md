@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-610.svg
 ---
 
-Quando le ruote della sedia diventano dure da muovere o ogni spostamento lascia graffi sul pavimento, si valuta la sostituzione delle ruote. Però se lo spessore del perno o la profondità di inserimento non corrispondono, anche una volta arrivate non riuscirai a montarle. Per prima cosa togli una delle ruote attuali e misurala, annotando le condizioni. Se vuoi proteggere il pavimento sotto la sedia consulta [le verifiche prima di acquistare un tappetino per sedia](/sns-affiliate-loop/it/2026/12/11/chair-mat-checklist/), se ti preoccupano i graffi sul piano della scrivania [le verifiche prima di acquistare un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), e se vuoi rivedere la comodità [le verifiche prima di acquistare un supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando le ruote della sedia diventano dure da muovere o ogni spostamento lascia graffi sul pavimento, si valuta la sostituzione delle ruote. Però se lo spessore del perno o la profondità di inserimento non corrispondono, anche una volta arrivate non riuscirai a montarle. Per prima cosa togli una delle ruote attuali e misurala, annotando le condizioni. Se vuoi proteggere il pavimento sotto la sedia consulta [le verifiche prima di acquistare un tappetino per sedia](/sns-affiliate-loop/it/2026/12/11/chair-mat-checklist/), se ti preoccupano i graffi sul piano della scrivania [le verifiche prima di acquistare un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), e se vuoi rivedere la comodità [le verifiche prima di acquistare un supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -23,7 +23,7 @@ Prima di comprare, controlla in ordine i sei punti seguenti.
 | Diametro della ruota | Hai capito come cambia l'altezza della seduta con la dimensione, e quanto è più facile superare i dislivelli? |
 | Compatibilità con il pavimento | Su parquet, piastrelle e moquette non danno fastidio graffi e rumore? |
 | Presenza del freno | La sedia originale aveva il freno? Hai deciso quanti pezzi con freno servono? |
-| Condizioni di prezzo | È un pezzo singolo o un set, e conosci l'importo totale incluse spedizione e condizioni di reso? |
+| Condizioni di prezzo | ÁEun pezzo singolo o un set, e conosci l'importo totale incluse spedizione e condizioni di reso? |
 
 Per il diametro del perno, misura con un calibro o un righello il perno della ruota smontata. Poiché il diametro varia da prodotto a prodotto, anche per la stessa sedia è fondamentale misurare davvero. Se il perno non esce, misura il bordo del foro della gamba come riferimento e, se hai dubbi, controlla la tabella di compatibilità del venditore insieme al numero di modello della sedia.
 

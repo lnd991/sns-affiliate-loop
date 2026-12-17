@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un raccoglitore a cordoncino — cordoncino e inserimento dei documenti"
+title: "Controlli prima di introdurre un raccoglitore a cordoncino  Ecordoncino e inserimento dei documenti"
 description: "Prima di introdurre un raccoglitore a cordoncino, riassumiamo i passi per verificare l'intervallo di documenti da rilegare, la gestione del cordoncino, il verso di inserimento, la rigidità della copertina, il luogo di collocazione e le condizioni di prezzo."
 category: business
 translation_key: string-file-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-349.svg
 ---
 
-Ci sono situazioni in cui si vogliono raccogliere documenti da conservare senza aprirli e chiuderli ogni volta. Con un raccoglitore a cordoncino, la facilità con cui i documenti si rovinano cambia a seconda di come si gestisce il cordoncino e del verso di inserimento. Per i modelli con fermaglio consulta anche i [controlli prima di introdurre un portadocumenti](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/), e per dividere i documenti in modo più dettagliato i [controlli prima di introdurre un indice](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Ci sono situazioni in cui si vogliono raccogliere documenti da conservare senza aprirli e chiuderli ogni volta. Con un raccoglitore a cordoncino, la facilità con cui i documenti si rovinano cambia a seconda di come si gestisce il cordoncino e del verso di inserimento. Per i modelli con fermaglio consulta anche i [controlli prima di introdurre un portadocumenti](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/), e per dividere i documenti in modo più dettagliato i [controlli prima di introdurre un indice](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -18,9 +18,9 @@ Prima di introdurlo verifica i seguenti punti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Intervallo di documenti da rilegare | È definito il tipo di documenti da rilegare? |
-| Gestione del cordoncino | È chiaro l'ordine con cui far passare il cordoncino? |
-| Verso di inserimento | È chiaro il verso in cui inserire i documenti? |
+| Intervallo di documenti da rilegare | ÁEdefinito il tipo di documenti da rilegare? |
+| Gestione del cordoncino | ÁEchiaro l'ordine con cui far passare il cordoncino? |
+| Verso di inserimento | ÁEchiaro il verso in cui inserire i documenti? |
 | Rigidità della copertina | Hai verificato che sia abbastanza rigida da proteggere il contenuto? |
 | Luogo di collocazione | Hai un posto dove impilarlo in piano? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |

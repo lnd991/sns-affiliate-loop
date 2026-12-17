@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lettera di accompagnamento: verifiche prima dell'invio — destinatario e documenti allegati"
+title: "Lettera di accompagnamento: verifiche prima dell'invio  Edestinatario e documenti allegati"
 description: "Prima di scrivere una lettera di accompagnamento, riassumiamo i passi per verificare le voci da includere, il destinatario, gli allegati, come scrivere la data, il metodo di invio e le condizioni di prezzo."
 category: business
 translation_key: cover-letter-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
 ---
 
-Quando si inviano documenti, una lettera di accompagnamento permette di capire a colpo d'occhio cosa si sta spedendo. Verificare in anticipo che destinatario e allegati coincidano riduce gli errori dopo l'invio. Per come avvolgere i documenti, consulta anche le verifiche prima dell'acquisto sulle buste; per organizzare i documenti prima dell'invio, le verifiche prima dell'acquisto sulle [cartelle trasparenti](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si inviano documenti, una lettera di accompagnamento permette di capire a colpo d'occhio cosa si sta spedendo. Verificare in anticipo che destinatario e allegati coincidano riduce gli errori dopo l'invio. Per come avvolgere i documenti, consulta anche le verifiche prima dell'acquisto sulle buste; per organizzare i documenti prima dell'invio, le verifiche prima dell'acquisto sulle [cartelle trasparenti](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -21,15 +21,15 @@ Prima di scriverla, verifica i punti seguenti.
 | Ambito delle voci da scrivere | Ci sono data, destinatario, mittente e allegati? |
 | Destinatario | Sono corretti il nome dell'azienda e della persona di riferimento? |
 | Allegati | Il numero e i nomi dei documenti corrispondono all'elenco? |
-| Come scrivere la data | È stato deciso se indicare la data di spedizione? |
-| Metodo di invio | È stato deciso se spedire per posta o consegnare a mano? |
+| Come scrivere la data | ÁEstato deciso se indicare la data di spedizione? |
+| Metodo di invio | ÁEstato deciso se spedire per posta o consegnare a mano? |
 | Condizioni di prezzo | Sono chiari i costi della carta e della spedizione? |
 
 ## Verifiche prima dell'invio
 
 Finito di scrivere, conta gli allegati e confrontali con l'elenco. Rileggi insieme alla busta l'indirizzo e il nome del destinatario. Se c'è urgenza, aggiungi una breve frase con l'oggetto prima di inviare.
 
-Come articolo correlato, puoi consultare anche le verifiche prima dell'acquisto sul documento di approvazione interno (ringi) — approvatore e documenti allegati.
+Come articolo correlato, puoi consultare anche le verifiche prima dell'acquisto sul documento di approvazione interno (ringi)  Eapprovatore e documenti allegati.
 
 ## In sintesi
 

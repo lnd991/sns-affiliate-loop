@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
 affiliate_advertiser: "いろぷり"
 ---
 
-Lorsque vous commandez des documents imprimés tels que des prospectus, vous pouvez utiliser l'impression en ligne. Avant de passer commande, il est important de décider comment préparer les données d'impression et comment vérifier la finition. Pour l'impression des cartes de vœux du Nouvel An, consultez également Procédure de vérification de l'impression des cartes de vœux du Nouvel An destinées au travail, et pour la commande de cartes de visite, Procédure de commande de cartes de visite destinées au travail. Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous commandez des documents imprimés tels que des prospectus, vous pouvez utiliser l'impression en ligne. Avant de passer commande, il est important de décider comment préparer les données d'impression et comment vérifier la finition. Pour l'impression des cartes de vœux du Nouvel An, consultez également [Commande de l'envoi de direct mail — vérification des envois et procédure](/sns-affiliate-loop/fr/2026/12/11/direct-mail-shipping-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant la commande
 

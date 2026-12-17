@@ -18,7 +18,7 @@ Si vous tirez des recettes d'un télétravail et d'une activité secondaire, la 
 ## Bases de la gestion des recettes et des dépenses
 
 - **Suivi des recettes** : Suivez régulièrement les recettes de l'activité secondaire et identifiez les tendances des ventes et des recettes. Suivez non seulement les ventes, mais aussi le solde (recettes − dépenses).
-- **Suivi des dépenses** : Suivez les dépenses liées à l'activité secondaire (équipement, frais de communication, frais de publicité, frais généraux, etc.) (voir aussi « Déduction des frais et procédures de facturation pour les travailleurs indépendants »).
+- **Suivi des dépenses** : Suivez les dépenses liées à l'activité secondaire (équipement, frais de communication, frais de publicité, frais généraux, etc.) (voir aussi « [Comptabilisation des frais et procédures de facturation pour les freelances — la pratique pour protéger vos revenus](/sns-affiliate-loop/fr/2026/12/09/iteration-115-home-office-freelance-business/) »).
 - **Calcul du solde** : Calculez le solde mensuel et annuel, et suivez la rentabilité et les flux de trésorerie.
 
 ## Planification financière

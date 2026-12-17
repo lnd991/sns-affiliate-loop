@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
 affiliate_advertiser: "ナイセンクラウド"
 ---
 
-Il centralino PBX cloud è usato come sistema che permette di utilizzare i numeri di telefono aziendali indipendentemente dal luogo. Prima di introdurlo, è importante verificare i numeri utilizzati, l'intervallo degli interni e il flusso di chiamate in entrata e in uscita. Per il modo di ricevere le chiamate consulta anche la procedura per l'uso del trasferimento di chiamata, e per la registrazione della gestione dei clienti la gestione dei clienti nel lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Il centralino PBX cloud è usato come sistema che permette di utilizzare i numeri di telefono aziendali indipendentemente dal luogo. Prima di introdurlo, è importante verificare i numeri utilizzati, l'intervallo degli interni e il flusso di chiamate in entrata e in uscita. Per il modo di ricevere le chiamate consulta anche [Guida alla gestione del rumore nel lavoro da casa 窶・l'ordine per chiamate, registrazioni e lavoro concentrato](/sns-affiliate-loop/it/2026/12/12/home-office-noise-control/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

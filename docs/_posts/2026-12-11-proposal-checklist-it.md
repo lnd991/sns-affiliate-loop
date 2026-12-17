@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre una proposta — voci da scrivere e struttura"
+title: "Controlli prima di introdurre una proposta  Evoci da scrivere e struttura"
 description: "Riassumiamo i passi per verificare, prima di scrivere una proposta, l'intervallo delle voci da includere, l'organizzazione dei problemi, le basi, come mostrare i costi, il metodo di invio e le condizioni di prezzo."
 category: business
 translation_key: proposal-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-407.svg
 ---
 
-La proposta è un documento che comunica, nello spazio limitato di carta, come si comprende il problema dell'altro e con quale soluzione lo si affronta. Prima di iniziare a scrivere, decidere cosa inserire e in quale ordine disporlo permette di far combaciare tesi e basi. Per come procedere a verificare le voci mancanti consulta anche i [controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per la rilettura dopo aver scritto i controlli prima di introdurre un rapporto. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+La proposta è un documento che comunica, nello spazio limitato di carta, come si comprende il problema dell'altro e con quale soluzione lo si affronta. Prima di iniziare a scrivere, decidere cosa inserire e in quale ordine disporlo permette di far combaciare tesi e basi. Per come procedere a verificare le voci mancanti consulta anche i [controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per la rilettura dopo aver scritto i controlli prima di introdurre un rapporto. 
 
 ## Punti da verificare prima della redazione
 

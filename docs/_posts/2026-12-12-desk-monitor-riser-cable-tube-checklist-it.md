@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50013-desk-monitor-riser-cable-tube-checklist.svg
 ---
 
-Far passare una canalina per cavi sotto il rialzo per monitor riduce i fili che sporgono sulla scrivania e permette di spostare tutto insieme durante la pulizia. Tuttavia, con un diametro interno fisso è difficile aggiungere cavi in seguito, e sotto il supporto il calore tende ad accumularsi. Prima dell'acquisto, misura dimensioni e peso di cavi da riunire, canalina, supporto e scrivania: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per la differenza rispetto alla guaina [Verifiche prima di introdurre una guaina per cavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/), per il tipo che sostiene lo schermo «Verifiche prima di installare un supporto per monitor», e per l'organizzazione dei cavi anche [Verifiche prima di introdurre un kit di gestione cavi da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Far passare una canalina per cavi sotto il rialzo per monitor riduce i fili che sporgono sulla scrivania e permette di spostare tutto insieme durante la pulizia. Tuttavia, con un diametro interno fisso è difficile aggiungere cavi in seguito, e sotto il supporto il calore tende ad accumularsi. Prima dell'acquisto, misura dimensioni e peso di cavi da riunire, canalina, supporto e scrivania: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per la differenza rispetto alla guaina [Verifiche prima di introdurre una guaina per cavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/), per il tipo che sostiene lo schermo «Verifiche prima di installare un supporto per monitor», e per l'organizzazione dei cavi anche [Verifiche prima di introdurre un kit di gestione cavi da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -39,7 +39,7 @@ La portata del rialzo può riferirsi al monitor sul piano, al supporto nel suo i
 
 ## Le dimensioni dipendono dall'altezza sotto il supporto e dallo spazio tra le gambe
 
-Se la distanza tra le gambe è inferiore al diametro della canalina, non puoi collocarla. Misura anche se la base sta sul piano e se lo spazio davanti alla tastiera non si riduce per la canalina. Alzando troppo il supporto si assume una postura con il collo sollevato: scegli un'altezza in cui il bordo superiore dello schermo non superi gli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi.
+Se la distanza tra le gambe è inferiore al diametro della canalina, non puoi collocarla. Misura anche se la base sta sul piano e se lo spazio davanti alla tastiera non si riduce per la canalina. Alzando troppo il supporto si assume una postura con il collo sollevato: scegli un'altezza in cui il bordo superiore dello schermo non superi gli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi.
 
 ## Prezzo
 

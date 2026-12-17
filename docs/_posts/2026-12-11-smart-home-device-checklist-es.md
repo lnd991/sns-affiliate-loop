@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BGLF02+4W9U+5ZEMP"
 affiliate_advertiser: "SwitchBot"
 ---
 
-Los dispositivos para el hogar inteligente también se pueden integrar en un entorno de teletrabajo como medio para automatizar el funcionamiento de la iluminación y los electrodomésticos. Si antes de la introducción decide el uso y el enfoque de configuración, podrá evitar funcionamientos erróneos o dificultades de uso. Para elegir la iluminación, consulte también la iluminación para el teletrabajo en casa; para organizar la cuestión de la alimentación eléctrica, consulte también la gestión de la alimentación eléctrica para el teletrabajo en casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Los dispositivos para el hogar inteligente también se pueden integrar en un entorno de teletrabajo como medio para automatizar el funcionamiento de la iluminación y los electrodomésticos. Si antes de la introducción decide el uso y el enfoque de configuración, podrá evitar funcionamientos erróneos o dificultades de uso. Para elegir la iluminación, consulte tam[Gestión de datos en el teletrabajo — organización del almacenamiento, el uso compartido y la eliminación](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

@@ -30,7 +30,7 @@ En un trabajo secundario desde casa, una página web se convierte en la base de 
 ## Trabajo desde casa y gestión de la página web
 
 - **Hábito de actualización**: Actualice los contenidos periódicamente y adopte medidas para que el sitio no quede abandonado.
-- **Seguridad**: Adopte medidas de seguridad mínimas, como la compatibilidad con SSL y las copias de seguridad (consulte también la política de seguridad para el trabajo desde casa).
+- **Seguridad**: Adopte medidas de seguridad mínimas, como la compatibilidad con SSL y las copias de seguridad (consulte también [Selección de la línea y el Wi-Fi para el trabajo desde casa: estabilidad y seguridad a la vez](/sns-affiliate-loop/es/2026/12/09/iteration-139-home-office-network/).
 - **Análisis y mejora**: Compruebe los movimientos de los visitantes y mejore la página poco a poco.
 
 ## Procedimiento de revisión después de la publicación

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Nastro correttore: verifiche prima dell'acquisto — larghezza del nastro e uso della testina"
+title: "Nastro correttore: verifiche prima dell'acquisto  Elarghezza del nastro e uso della testina"
 description: "Prima di introdurre il nastro correttore, riassumiamo i passi per verificare l'area da correggere, la larghezza del nastro, l'uso della testina, la pressione, la conservazione e le condizioni di prezzo."
 category: learn
 translation_key: correction-tape-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
 ---
 
-Quando si vuole cancellare un errore, il nastro correttore ha il pregio di permettere la correzione senza asciugatura. La facilità con cui il nastro resta dentro i bordi dipende dalla corrispondenza tra larghezza del nastro e area da correggere. Per il metodo di correzione a inchiostro, consulta anche le verifiche prima dell'acquisto sul correttore liquido; per gli strumenti di scrittura, le verifiche prima dell'acquisto sulla penna a sfera. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si vuole cancellare un errore, il nastro correttore ha il pregio di permettere la correzione senza asciugatura. La facilità con cui il nastro resta dentro i bordi dipende dalla corrispondenza tra larghezza del nastro e area da correggere. Per il metodo di correzione a inchiostro, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

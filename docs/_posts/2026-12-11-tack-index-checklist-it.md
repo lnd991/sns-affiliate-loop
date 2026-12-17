@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre le linguette adesive — ordine di applicazione e altezza"
+title: "Controlli prima di introdurre le linguette adesive  Eordine di applicazione e altezza"
 description: "Prima di introdurre le linguette adesive, riassumiamo i passi per verificare l'ordine delle pagine, l'altezza di applicazione, la lunghezza delle intestazioni, la facilità di sfogliare, la riapplicazione e le condizioni di prezzo."
 category: business
 translation_key: tack-index-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-335.svg
 ---
 
-Quando si sfoglia un fascicolo voluminoso, sapere dove si trova ogni capitolo riduce il tempo di ricerca. Con le linguette adesive, la facilità di sfogliare cambia a seconda che l'ordine di applicazione e l'altezza siano uniformi. Per dividere i documenti consulta anche i [controlli prima di introdurre un indice](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/), e per il metodo di rilegatura i [controlli prima di introdurre un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si sfoglia un fascicolo voluminoso, sapere dove si trova ogni capitolo riduce il tempo di ricerca. Con le linguette adesive, la facilità di sfogliare cambia a seconda che l'ordine di applicazione e l'altezza siano uniformi. Per dividere i documenti consulta anche i [controlli prima di introdurre un indice](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/), e per il metodo di rilegatura i [controlli prima di introdurre un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -18,11 +18,11 @@ Prima di introdurle verifica i seguenti punti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Ordine delle pagine | È definito l'ordine per capitolo? |
+| Ordine delle pagine | ÁEdefinito l'ordine per capitolo? |
 | Altezza di applicazione | Riesci ad applicarle alla stessa altezza su ogni pagina? |
 | Lunghezza delle intestazioni | Le istruzioni indicano una lunghezza che ci sta in breve? |
-| Facilità di sfogliare | È una dimensione che si può afferrare con le dita? |
-| Riapplicazione | È chiaro se si può correggere la posizione? |
+| Facilità di sfogliare | ÁEuna dimensione che si può afferrare con le dita? |
+| Riapplicazione | ÁEchiaro se si può correggere la posizione? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione

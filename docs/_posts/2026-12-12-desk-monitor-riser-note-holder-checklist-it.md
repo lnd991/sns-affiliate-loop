@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9001.svg
 ---
 
-Mettere un portanote sotto il rialzo del monitor permette di tenere appunti telefonici o ToDo in verticale vicino allo schermo, lasciando la scrivania più ordinata. Però lo spazio sotto il rialzo è buio e tende ad accumulare calore, per cui gli appunti possono diventare difficili da leggere o il portanote può urtare e inclinarsi. Prima di comprare, misuriamo appunti, monitor e scrivania e confrontiamoli con quanto indicato sul prodotto. Sono utili anche le guide di verifica del supporto per monitor e del portafoglietti adesivi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Mettere un portanote sotto il rialzo del monitor permette di tenere appunti telefonici o ToDo in verticale vicino allo schermo, lasciando la scrivania più ordinata. Però lo spazio sotto il rialzo è buio e tende ad accumulare calore, per cui gli appunti possono diventare difficili da leggere o il portanote può urtare e inclinarsi. Prima di comprare, misuriamo appunti, monitor e scrivania e confrontiamoli con quanto indicato sul prodotto. Sono utili anche le guide di verifica del supporto per monitor e del portafoglietti adesivi. 
 
 ## Punti da verificare prima dell'acquisto
 

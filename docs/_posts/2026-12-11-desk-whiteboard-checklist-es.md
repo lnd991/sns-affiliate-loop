@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere organizar notas o su agenda sobre el escritorio, puede plantearse instalar una pizarra blanca de escritorio. Antes de elegirla, es importante comprobar la ubicación y el material de escritura. Para la disposición sobre el escritorio, consulte Organización del escritorio para el teletrabajo; para organizar el entorno de escritura, consulte también Comprobaciones antes de comprar un soporte para libros. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere organizar notas o su agenda sobre el escritorio, puede plantearse instalar una pizarra blanca de escritorio. Antes de elegirla, es importante comprobar la ubicación y el material de escritura. Para la disposición sobre el escritorio, consulte Organización del escritorio para el teletrabajo; para organizar el entorno de escritura, consulte también [Comprobaciones antes de instalar un soporte para monitor: altura y ubicación](/sns-affiliate-loop/es/2026/12/11/monitor-riser-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

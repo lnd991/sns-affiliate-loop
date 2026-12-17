@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando trata en casa documentos que ya no necesita, puede plantearse instalar una destructora de documentos. Antes de elegirla, es importante comprobar el alcance de los documentos que va a triturar y el lugar de colocación. Consulte también Medidas de seguridad de la información en el trabajo en casa para el tratamiento de la información y Organización del escritorio en el trabajo en casa para la distribución sobre el escritorio. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando trata en casa documentos que ya no necesita, puede plantearse instalar una destructora de documentos. Antes de elegirla, es importante comprobar el alcance de los documentos que va a triturar y el lugar de colocación. Consulte también [La silla para trabajar desde casa — medidas de seguridad para el entorno de escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-077-home-office-chair/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

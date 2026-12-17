@@ -24,7 +24,7 @@ Al atender a clientes desde casa, los registros de la comunicación y las confir
 ## Atención al cliente en el trabajo desde casa
 
 - **Informes periódicos**: se realizan informes periódicos de avance y se mantiene la relación con el cliente.
-- **Recopilación de comentarios**: se recopilan los comentarios del cliente y se reflejan en las mejoras (véase también Información y estudio de mercado para trabajos secundarios).
+- **Recopilación de comentarios**: se recopilan los comentarios del cliente y se reflejan en las mejoras (véase también [Facturas y gestión de pagos en trabajos secundarios: estabilizar el proceso hasta el cobro](/sns-affiliate-loop/es/2026/12/09/iteration-134-home-office-invoicing/).
 - **Respuesta a problemas**: cuando surge un problema, se responde con rapidez y honestidad.
 
 ## Integración de la atención al cliente con el entorno de teletrabajo

@@ -28,7 +28,7 @@ Si usa el PC a diario en el teletrabajo, se acumula polvo, empeora la ventilaci�
 - **Espacio libre**: organice los archivos temporales y las aplicaciones que no use. Si el espacio libre es extremadamente reducido, las actualizaciones y el trabajo pueden verse afectados.
 - **Aplicaciones al inicio**: compruebe en el Administrador de tareas las aplicaciones que se inician automáticamente y desactive las innecesarias.
 - **Antivirus**: mantenga las definiciones actualizadas y analice periódicamente. Durante el análisis, el funcionamiento puede volverse más lento.
-- **Copia de seguridad**: guarde los archivos importantes en una unidad externa o en la nube. Sobre las copias de seguridad, consulte también el artículo sobre copias de seguridad.
+- **Copia de seguridad**: guarde los archivos importantes en una unidad externa o en la nube. Sobre las copias de seguridad, consulte también [Política de seguridad para el teletrabajo — reglas sobre dispositivos, datos y cuentas](/sns-affiliate-loop/es/2026/12/09/iteration-135-home-office-security-policy/).
 
 ## Precauciones sobre el calor y la alimentación eléctrica
 

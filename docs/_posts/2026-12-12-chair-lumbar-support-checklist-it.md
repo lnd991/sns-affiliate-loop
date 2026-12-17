@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-586.svg
 ---
 
-Quando lavori seduto e senti che la schiena tende a incurvarsi, può capitare di valutare l'introduzione di un supporto lombare (un cuscino per la zona lombare). Però se altezza e durezza non sono adatte alla tua sedia e alla tua postura, finisci anzi per stare peggio. Prima di comprare, misura la forma dello schienale e la posizione della zona lombare quando sei seduto. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il carico sui polsi le verifiche prima di acquistare un poggiapolsi per tastiera, e per l'altezza dei piedi [le verifiche prima di acquistare un poggiapiedi](/sns-affiliate-loop/it/2026/12/11/footrest-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando lavori seduto e senti che la schiena tende a incurvarsi, può capitare di valutare l'introduzione di un supporto lombare (un cuscino per la zona lombare). Però se altezza e durezza non sono adatte alla tua sedia e alla tua postura, finisci anzi per stare peggio. Prima di comprare, misura la forma dello schienale e la posizione della zona lombare quando sei seduto. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il carico sui polsi le verifiche prima di acquistare un poggiapolsi per tastiera, e per l'altezza dei piedi [le verifiche prima di acquistare un poggiapiedi](/sns-affiliate-loop/it/2026/12/11/footrest-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

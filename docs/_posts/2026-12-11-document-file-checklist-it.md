@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un raccoglitore per documenti — verificare il fermo e il modo di estrarre i fogli"
+title: "Controlli prima di acquistare un raccoglitore per documenti  Everificare il fermo e il modo di estrarre i fogli"
 description: "Riassumiamo i passi per verificare i documenti da inserire, il tipo di fermo, il materiale della copertina, il modo di estrarre i documenti, il luogo di conservazione e le condizioni di prezzo prima di acquistare un raccoglitore per documenti."
 category: business
 translation_key: document-file-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-345.svg
 ---
 
-Riunendo i documenti in un solo raccoglitore e allineandoli sullo scaffale, è più facile trovarli quando servono. Con un raccoglitore per documenti, la facilità di inserire ed estrarre i fogli ogni giorno cambia a seconda che il tipo di fermo e il modo di estrarre i documenti siano adeguati. Una volta decisa la quantità di documenti da inserire, verifica in anticipo il procedimento per aprire e chiudere il fermo e l'orientamento con cui inserire e togliere i fogli. Controlli correlati sono riassunti anche nei controlli prima di acquistare una cartella semplice (flat file) e nei [controlli prima di acquistare una cartella con custodia](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Riunendo i documenti in un solo raccoglitore e allineandoli sullo scaffale, è più facile trovarli quando servono. Con un raccoglitore per documenti, la facilità di inserire ed estrarre i fogli ogni giorno cambia a seconda che il tipo di fermo e il modo di estrarre i documenti siano adeguati. Una volta decisa la quantità di documenti da inserire, verifica in anticipo il procedimento per aprire e chiudere il fermo e l'orientamento con cui inserire e togliere i fogli. Controlli correlati sono riassunti anche nei controlli prima di acquistare una cartella semplice (flat file) e nei [controlli prima di acquistare una cartella con custodia](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

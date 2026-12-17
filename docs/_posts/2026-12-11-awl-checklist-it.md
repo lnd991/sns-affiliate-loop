@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un punteruolo — verificare le situazioni d'uso e la gestione della punta"
+title: "Controlli prima di acquistare un punteruolo  Everificare le situazioni d'uso e la gestione della punta"
 description: "Riassumiamo i passi per verificare l'ambito d'uso, il modo di impugnarlo, la gestione della punta, la posizione dei fori, la conservazione e le condizioni di prezzo prima di acquistare un punteruolo."
 category: desk
 translation_key: awl-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
 ---
 
-Un punteruolo è utile per praticare piccoli fori nella carta o per segnare le pieghe. La sottigliezza della punta e l'equilibrio con il modo di impugnarlo influiscono sulla facilità di centrare il punto desiderato. Per gli strumenti che praticano fori consulta anche i controlli prima di acquistare una perforatrice, e per gli strumenti da taglio i controlli prima di acquistare un taglierino. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Un punteruolo è utile per praticare piccoli fori nella carta o per segnare le pieghe. La sottigliezza della punta e l'equilibrio con il modo di impugnarlo influiscono sulla facilità di centrare il punto desiderato. Per gli strumenti che praticano fori consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -18,10 +18,10 @@ Prima dell'acquisto verifica le seguenti voci.
 
 | Voce da verificare | Cosa controllare |
 | --- | --- |
-| Ambito d'uso | È deciso se serve per praticare fori o per segnare pieghe? |
+| Ambito d'uso | ÁEdeciso se serve per praticare fori o per segnare pieghe? |
 | Modo di impugnarlo | Hai verificato che non scivoli quando lo impugni? |
-| Gestione della punta | È chiaro come riporlo senza appoggiarlo con la punta in verticale? |
-| Posizione dei fori | È deciso che cosa mettere sotto? |
+| Gestione della punta | ÁEchiaro come riporlo senza appoggiarlo con la punta in verticale? |
+| Posizione dei fori | ÁEdeciso che cosa mettere sotto? |
 | Metodo di conservazione | C'è un cappuccio ed è chiaro come riporlo? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
@@ -35,7 +35,7 @@ Dopo l'uso, verifica di non averlo lasciato con la punta rivolta verso la scriva
 - Dopo l'uso verificare la direzione della punta
 - Se è difficile praticare il foro, cambiare ciò che si mette sotto con una superficie dura
 
-Articoli simili: [Controlli prima di acquistare un taglierino — verificare come si estrae la lama e come gestire le lame di ricambio](/sns-affiliate-loop/it/2026/12/11/utility-knife-checklist/)
+Articoli simili: [Controlli prima di acquistare un taglierino  Everificare come si estrae la lama e come gestire le lame di ricambio](/sns-affiliate-loop/it/2026/12/11/utility-knife-checklist/)
 
 ## Fonti
 

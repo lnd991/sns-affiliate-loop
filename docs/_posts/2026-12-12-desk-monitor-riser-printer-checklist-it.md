@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1182.svg
 ---
 
-Mettere la stampante sotto il rialzo del monitor permette di usare più spazio sulla scrivania, ma la stampante occupa più posto di quanto sembri e vibra ogni volta che stampa. Bisogna misurare sia il peso del monitor appoggiato sopra sia le dimensioni della stampante sistemata sotto. Per scegliere il rialzo si veda Cosa verificare prima di introdurre un rialzo per monitor in legno, per regolare l'altezza dello schermo Cosa verificare prima di introdurre un supporto per monitor e, per confrontare le stampanti stesse, Cosa verificare prima di scegliere una stampante per il lavoro da casa. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Mettere la stampante sotto il rialzo del monitor permette di usare più spazio sulla scrivania, ma la stampante occupa più posto di quanto sembri e vibra ogni volta che stampa. Bisogna misurare sia il peso del monitor appoggiato sopra sia le dimensioni della stampante sistemata sotto. Per scegliere il rialzo si veda Cosa verificare prima di introdurre un rialzo per monitor in legno, per regolare l'altezza dello schermo Cosa verificare prima di introdurre un supporto per monitor e, per confrontare le stampanti stesse, Cosa verificare prima di scegliere una stampante per il lavoro da casa. 
 
 ## Elementi da verificare prima dell'acquisto
 

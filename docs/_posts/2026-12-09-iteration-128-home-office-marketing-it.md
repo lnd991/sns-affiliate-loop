@@ -24,7 +24,7 @@ Nel lavoro da casa e nel lavoro secondario, il marketing e l'acquisizione di cli
 ## Metodi di acquisizione clienti
 
 - **Acquisizione online**: valuta l'acquisizione online tramite sito web, blog, social network, pubblicità e così via. L'acquisizione online è realizzabile con il lavoro da casa.
-- **Passaparola e rete**: sfrutta passaparola e rete per un'acquisizione clienti basata sulla fiducia (vedi anche la gestione dei clienti per il lavoro da casa).
+- **Passaparola e rete**: sfrutta passaparola e rete per un'acquisizione clienti basata sulla fiducia (vedi anche [Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/).
 - **Content marketing**: offri informazioni utili e costruisci notorietà del brand e fiducia (vedi anche la raccolta di informazioni e la ricerca di mercato per il lavoro secondario).
 
 ## Integrazione tra marketing e ambiente di lavoro da casa

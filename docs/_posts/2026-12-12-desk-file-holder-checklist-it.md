@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-654.svg
 ---
 
-Quando fatture cartacee, contratti e documenti in corso si accumulano sulla scrivania, aumentano il tempo per cercare e la fatica per riordinare. Il porta-documenti è uno strumento che raccoglie i documenti in un unico posto, in verticale o divisi in scomparti, ma dopo l'acquisto capita spesso di scoprire che «non ci sta tutto», che «è difficile prenderli e rimetterli» o che «non c'è spazio». Annotando prima dell'acquisto la quantità e la forma dei documenti da riporre si riducono gli errori di scelta. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando fatture cartacee, contratti e documenti in corso si accumulano sulla scrivania, aumentano il tempo per cercare e la fatica per riordinare. Il porta-documenti è uno strumento che raccoglie i documenti in un unico posto, in verticale o divisi in scomparti, ma dopo l'acquisto capita spesso di scoprire che «non ci sta tutto», che «è difficile prenderli e rimetterli» o che «non c'è spazio». Annotando prima dell'acquisto la quantità e la forma dei documenti da riporre si riducono gli errori di scelta. 
 
 Prima tira fuori sulla scrivania tutti i documenti da mettere nel porta-documenti, dividili per tipo e conta per ciascun tipo il numero di fogli e il formato della carta. Anche per lo stesso spazio sulla scrivania, se raccogli in piano i piccoli oggetti consulta i controlli prima di introdurre un vassoio organizza-scrivania, se li sistemi in verticale i [controlli prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/). Per il porta-documenti si ragiona sull'uso di mettere e togliere i fogli in verticale, in base al numero e alla frequenza di estrazione.
 
@@ -33,7 +33,7 @@ Le dimensioni si giudicano non solo dai documenti da riporre, ma anche da se ent
 
 Quando arriva, inserisci provvisoriamente i documenti che userai davvero e verifica i seguenti tre punti: se i documenti usati più spesso sono in una posizione facile da prendere, se resta in piedi da solo con i documenti dentro e se, cercando quelli in fondo, non serve tirare fuori tutto. Poiché mettendo insieme documenti pesanti la parte davanti può inclinarsi, metti i più pesanti in basso o in fondo. Una volta iniziato a usarlo, attaccando un'etichetta per scomparto e decidendo dove rimettere le cose, il riordino dei giorni successivi diventa più breve.
 
-Come articoli correlati, puoi consultare anche i [controlli prima di introdurre un portabicchieri da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cup-holder-checklist/) e i controlli prima di introdurre un supporto per smartphone — punti da vedere prima di metterlo sulla scrivania.
+Come articoli correlati, puoi consultare anche i [controlli prima di introdurre un portabicchieri da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cup-holder-checklist/) e i controlli prima di introdurre un supporto per smartphone  Epunti da vedere prima di metterlo sulla scrivania.
 
 ## Riepilogo
 

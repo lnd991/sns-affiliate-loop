@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere que los equipos no se detengan durante un corte de electricidad, puede plantearse instalar un UPS. Antes de elegirlo, es importante comprobar los equipos a conectar y la ubicación. Como referencia, consulte también electricidad y enchufes para el trabajo desde casa para las comprobaciones generales de alimentación eléctrica y Comprobaciones antes de instalar una fuente de alimentación portátil para otra forma de suministro eléctrico. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere que los equipos no se detengan durante un corte de electricidad, puede plantearse instalar un UPS. Antes de elegirlo, es importante comprobar los equipos a conectar y la ubicación. Como referencia, consulte también [Comprobaciones antes de instalar una fuente de alimentación portátil: equipos que cargar y ubicación](/sns-affiliate-loop/es/2026/12/11/portable-power-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

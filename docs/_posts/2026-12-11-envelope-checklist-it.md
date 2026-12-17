@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare buste da lettera — verificare i documenti da inserire e le dimensioni"
+title: "Controlli prima di acquistare buste da lettera  Everificare i documenti da inserire e le dimensioni"
 description: "Riassumiamo i passi per verificare l'ampiezza dei documenti da inserire, le dimensioni, il margine per la colla, la presenza della finestra, il modo di scrivere e le condizioni di prezzo prima di acquistare buste da lettera."
 category: business
 translation_key: envelope-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
 ---
 
-Quando si scelgono le buste, se verifichi in anticipo che i documenti da spedire entrino correttamente, eviti di doverli reinserire dopo aver chiuso la busta. Annota il tipo e il numero di documenti da inserire, decidi se inserirli senza piegarli o piegati, e confrontali con le dimensioni della busta. Per il metodo di raccogliere i documenti consulta anche [i controlli prima di acquistare cartelle trasparenti](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/); per il metodo di conservare i documenti in verticale, anche [i controlli prima di acquistare un portadocumenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si scelgono le buste, se verifichi in anticipo che i documenti da spedire entrino correttamente, eviti di doverli reinserire dopo aver chiuso la busta. Annota il tipo e il numero di documenti da inserire, decidi se inserirli senza piegarli o piegati, e confrontali con le dimensioni della busta. Per il metodo di raccogliere i documenti consulta anche [i controlli prima di acquistare cartelle trasparenti](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/); per il metodo di conservare i documenti in verticale, anche [i controlli prima di acquistare un portadocumenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -29,7 +29,7 @@ Prima di prendere in mano la busta, verifica in ordine le seguenti voci.
 
 Prima di chiudere la busta, verifica che gli angoli dei documenti non siano piegati e che il margine per la colla non fuoriesca. Dopo averla chiusa, se è con finestra, controlla che il destinatario non sia spostato rispetto alla posizione della finestra. Se hai sbagliato a scrivere, per la prossima volta decidi prima la posizione del destinatario e poi scrivi.
 
-Come articoli correlati, puoi consultare anche i controlli prima di acquistare un timbro in gomma — verificare come si tiene la base e la manutenzione, i controlli prima di acquistare un portafoglio per documenti, e i controlli prima di acquistare un centralino PBX cloud — procedura per verificare numero ed interno.
+Come articoli correlati, puoi consultare anche i controlli prima di acquistare un timbro in gomma  Everificare come si tiene la base e la manutenzione, i controlli prima di acquistare un portafoglio per documenti, e i controlli prima di acquistare un centralino PBX cloud  Eprocedura per verificare numero ed interno.
 
 ## Riepilogo
 

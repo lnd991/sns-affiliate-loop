@@ -30,7 +30,7 @@ Lors d'une activité secondaire à domicile, un site web devient un point de dif
 ## Travail à domicile et exploitation du site web
 
 - **Prendre l'habitude des mises à jour** : Mettez régulièrement le contenu à jour et évitez de laisser le site à l'abandon.
-- **Sécurité** : Prenez les mesures de sécurité minimales, telles que la compatibilité SSL et les sauvegardes (voir aussi « Politique de sécurité du travail à domicile »).
+- **Sécurité** : Prenez les mesures de sécurité minimales, telles que la compatibilité SSL et les sauvegardes (voir aussi « [Politique de sécurité du télétravail — règles pour les terminaux, les données et les comptes](/sns-affiliate-loop/fr/2026/12/09/iteration-135-home-office-security-policy/) »).
 - **Analyse et amélioration** : Vérifiez le comportement des visiteurs et améliorez progressivement les pages.
 
 ## Procédure de révision après publication

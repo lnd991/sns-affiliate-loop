@@ -17,7 +17,7 @@ En el teletrabajo y el trabajo secundario, tratar de lograr al mismo tiempo conc
 
 ## Principios básicos del diseño del entorno
 
-- **Separación de funciones**: Considere separar el entorno según la función, como el trabajo de concentración, el trabajo creativo y el trabajo de gestión. Si se mezclan en un único lugar, aumenta el coste de cambiar entre funciones (véase también concentración en el teletrabajo).
+- **Separación de funciones**: Considere separar el entorno según la función, como el trabajo de concentración, el trabajo creativo y el trabajo de gestión. Si se mezclan en un único lugar, aumenta el coste de cambiar entre funciones (véase también [Gestión del tiempo en el teletrabajo: cómo organizar el día y asegurar la concentración](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/).
 - **Asegurar un lugar**: Asegure un lugar para el descanso y la creación, y facilite el cambio entre concentración y creación (véase también [equilibrio entre trabajo y vida personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Ajuste espacial**: Realice ajustes espaciales acordes con el contenido del trabajo, como la superficie necesaria, la iluminación y las medidas contra el ruido.
 

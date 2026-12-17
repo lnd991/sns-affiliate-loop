@@ -10,13 +10,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-742.svg
 ---
 
-Sulla scrivania bisogna guardare più a «regge?» che a «ci sta?». Il braccio per monitor concentra la forza sulla parte del morsetto, mentre diffusori e stampanti vibrano. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Sulla scrivania bisogna guardare più a «regge?» che a «ci sta?». Il braccio per monitor concentra la forza sulla parte del morsetto, mentre diffusori e stampanti vibrano. 
 
 ## Voci da controllare
 
 | Voce | Cosa verificare |
 | --- | --- |
-| Materiale e spessore del piano | Legno, compensato, vetro o metallo? È possibile il morsetto? |
+| Materiale e spessore del piano | Legno, compensato, vetro o metallo? ÁEpossibile il morsetto? |
 | Portata | Valore indicato dal produttore. Per l'intero piano e per singolo punto |
 | Gambe e telaio | Oscillazione, allentamento dei bulloni, planarità della superficie di appoggio |
 | Squilibrio del peso | Gli apparecchi non sono concentrati solo su un lato? |

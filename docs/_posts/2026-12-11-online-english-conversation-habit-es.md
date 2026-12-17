@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
 affiliate_advertiser: "レアジョブ英会話"
 ---
 
-Cuando siga con la conversación en inglés en línea durante el teletrabajo, si decide el horario de las clases y los procedimientos de preparación, le resultará más fácil continuar aprendiendo sin alterar el flujo del trabajo. Aquí se resumen los puntos que debe confirmar antes, durante y después de las clases. Para cómo organizar el tiempo de estudio, consulte también Plan de aprendizaje en el teletrabajo, y para el hábito de lectura y notas, Trucos para seguir aprendiendo con libros electrónicos. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando siga con la conversación en inglés en línea durante el teletrabajo, si decide el horario de las clases y los procedimientos de preparación, le resultará más fácil continuar aprendiendo sin alterar el flujo del trabajo. Aquí se resumen los puntos que debe confirmar antes, durante y después de las clases. Para cómo organizar el tiempo de estudio, consulte también [Cómo seguir aprendiendo con libros electrónicos: lectura y notas en el teletrabajo](/sns-affiliate-loop/es/2026/12/11/ebook-learning-habit/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Qué decidir antes de las clases
 

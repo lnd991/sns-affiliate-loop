@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez recouvrir votre caméra après un appel, vous pouvez envisager un cache pour webcam. Avant de choisir, il est important de vérifier le mode de fixation et le mode d'ouverture et de fermeture. Pour les vérifications autour de la caméra, voir aussi « La webcam en télétravail », et pour le traitement des informations, « Les mesures de sécurité de l'information en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
+Si vous souhaitez recouvrir votre caméra après un appel, vous pouvez envisager un cache pour webcam. Avant de choisir, il est important de vérifier le mode de fixation et le mode d'ouverture et de fermeture. Pour les vérifications autour de la caméra, voir aussi « [Webcam et environnement de visioconférence pour le télétravail à domicile — une bonne impression grâce à l'image et au son](/sns-affiliate-loop/fr/2026/12/09/iteration-092-home-office-webcam/) », et pour le traitement des informations, « [Mesures de sécurité de l'information pour le télétravail — les mesures minimales à appliquer](/sns-affiliate-loop/fr/2026/12/09/iteration-075-home-office-security/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

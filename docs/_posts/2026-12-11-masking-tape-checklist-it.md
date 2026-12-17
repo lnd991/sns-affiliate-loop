@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un nastro adesivo di carta (masking tape) — superfici da incollare e dimensioni"
+title: "Controlli prima di acquistare un nastro adesivo di carta (masking tape)  Esuperfici da incollare e dimensioni"
 description: "Riassumiamo i passi per verificare nelle istruzioni l'area da incollare, le dimensioni, il modo di rimozione, l'uso, la conservazione e le condizioni di prezzo prima di acquistare un nastro adesivo di carta."
 category: learn
 translation_key: masking-tape-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
 ---
 
-Quando si fissano provvisoriamente appunti o documenti, può capitare di valutare l'acquisto di un nastro adesivo di carta. Prima di sceglierlo, è importante verificare su quale superficie attaccarlo e quali dimensioni servono. Per i controlli correlati puoi consultare anche i controlli prima di acquistare post-it e i controlli prima di acquistare un quaderno. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si fissano provvisoriamente appunti o documenti, può capitare di valutare l'acquisto di un nastro adesivo di carta. Prima di sceglierlo, è importante verificare su quale superficie attaccarlo e quali dimensioni servono. Per i controlli correlati puoi consultare anche i controlli prima di acquistare post-it e i controlli prima di acquistare un quaderno. 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -20,7 +20,7 @@ Prima dell'acquisto verifica le seguenti voci.
 | --- | --- |
 | Area da incollare | Hai verificato nelle istruzioni l'area e lo stato della superficie su cui incollare? |
 | Dimensioni | Le dimensioni sono chiare nelle istruzioni? |
-| Modo di rimozione | È chiaro dalle istruzioni come rimuoverlo? |
+| Modo di rimozione | ÁEchiaro dalle istruzioni come rimuoverlo? |
 | Uso | L'uso è chiaro dalle istruzioni? |
 | Conservazione | Il metodo di conservazione è chiaro dalle istruzioni? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivo da pagare? |

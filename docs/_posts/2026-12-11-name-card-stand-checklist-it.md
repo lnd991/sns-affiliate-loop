@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-342.svg
 ---
 
-Poiché il supporto per cartellini si usa inserendo il cartellino in verticale, misurare in anticipo spessore e dimensioni del cartellino da inserire rende più facile la scelta. Verifica confrontando con le istruzioni se la larghezza della fessura ha margine e se l'angolazione permette di leggere dalla posizione seduta. Per il lato in cui riporre i biglietti da visita consulta i [controlli prima dell'acquisto di una cartelletta per biglietti da visita](/sns-affiliate-loop/it/2026/12/11/business-card-folder-checklist/), mentre per un supporto su cui appoggiare le schede trovi tutto nei [controlli prima dell'acquisto di un supporto per schede](/sns-affiliate-loop/it/2026/12/11/card-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Poiché il supporto per cartellini si usa inserendo il cartellino in verticale, misurare in anticipo spessore e dimensioni del cartellino da inserire rende più facile la scelta. Verifica confrontando con le istruzioni se la larghezza della fessura ha margine e se l'angolazione permette di leggere dalla posizione seduta. Per il lato in cui riporre i biglietti da visita consulta i [controlli prima dell'acquisto di una cartelletta per biglietti da visita](/sns-affiliate-loop/it/2026/12/11/business-card-folder-checklist/), mentre per un supporto su cui appoggiare le schede trovi tutto nei [controlli prima dell'acquisto di un supporto per schede](/sns-affiliate-loop/it/2026/12/11/card-stand-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

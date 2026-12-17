@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez regrouper vos instruments d'écriture sur le bureau, vous pouvez envisager un porte-stylos. Avant de choisir, il est important de vérifier l'étendue des objets à ranger et l'emplacement. Pour l'aménagement du bureau, consultez aussi l'organisation du bureau en télétravail à domicile, et pour le rangement des documents, la vérification avant l'installation du porte-documents. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous souhaitez regrouper vos instruments d'écriture sur le bureau, vous pouvez envisager un porte-stylos. Avant de choisir, il est important de vérifier l'étendue des objets à ranger et l'emplacement. Pour l'aménagement du bureau, consultez aussi [Vérification avant le début du télétravail — alimentation, communication et documents en 5 minutes](/sns-affiliate-loop/fr/2026/12/11/iteration-143-work-start-check/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

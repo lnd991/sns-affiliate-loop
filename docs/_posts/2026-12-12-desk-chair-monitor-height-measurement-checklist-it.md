@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-727.svg
 ---
 
-Anche se ti allinei al «il tavolo è alto circa 70 cm», se cambiano la tua seduta, le scarpe o il cuscino della sedia, la posizione dei gomiti non torna. Misurando in un ordine preciso scopri cosa puoi correggere senza cambiare scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Anche se ti allinei al «il tavolo è alto circa 70 cm», se cambiano la tua seduta, le scarpe o il cuscino della sedia, la posizione dei gomiti non torna. Misurando in un ordine preciso scopri cosa puoi correggere senza cambiare scrivania. 
 
 ## Cosa preparare prima di misurare
 - Un metro da sarto (o un righello lungo), un foglio per annotare appoggiato a terra, la tua sedia abituale
@@ -24,7 +24,7 @@ Anche se ti allinei al «il tavolo è alto circa 70 cm», se cambiano la tua sed
 | --- | --- | --- |
 | Altezza della seduta | Dal pavimento alla parte superiore della seduta | Le piante dei piedi appoggiano al pavimento (o al poggiapiedi) e le cosce sono quasi orizzontali |
 | Altezza dei gomiti | Rilascia le spalle, piega il gomito ad angolo retto e misura dal gomito al pavimento | Più o meno la stessa altezza della superficie di tastiera e mouse |
-| Altezza della scrivania | Dal pavimento alla faccia superiore del piano | È vicina ad altezza seduta + altezza gomiti? |
+| Altezza della scrivania | Dal pavimento alla faccia superiore del piano | ÁEvicina ad altezza seduta + altezza gomiti? |
 | Bordo superiore del monitor | Riferimento: altezza degli occhi o poco sotto | Non alzi il mento per guardare il bordo superiore |
 | Distanza visiva | Dagli occhi allo schermo | Come riferimento almeno 40 cm, una distanza a cui leggi senza sforzo |
 | Inclinazione del monitor | L'angolo dello schermo | Bordo superiore un po' verso di te, bordo inferiore più lontano (non troppo rivolto in alto) |
@@ -51,7 +51,7 @@ I numeri sono riferimenti generali. Conta di più riuscire a mantenere la stessa
 
 ## Riepilogo
 
-Misura cinque punti (seduta, gomiti, bordo superiore del monitor, distanza visiva, appoggio dei piedi) e regola nell'ordine sedia → piedi → monitor. Usa i numeri come riferimento e decidi alla fine con le tue sensazioni e una breve prova di lavoro.
+Misura cinque punti (seduta, gomiti, bordo superiore del monitor, distanza visiva, appoggio dei piedi) e regola nell'ordine sedia ↁEpiedi ↁEmonitor. Usa i numeri come riferimento e decidi alla fine con le tue sensazioni e una breve prova di lavoro.
 
 ## Fonti
 

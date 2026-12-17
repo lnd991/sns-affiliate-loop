@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Correttore liquido: verifiche prima dell'acquisto — come applicarlo e asciugarlo"
+title: "Correttore liquido: verifiche prima dell'acquisto  Ecome applicarlo e asciugarlo"
 description: "Prima di introdurre il correttore liquido, riassumiamo i passi per verificare l'area da correggere, il modo di applicarlo, l'asciugatura, la cura del pennellino, la conservazione e le condizioni di prezzo."
 category: learn
 translation_key: correction-fluid-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
 ---
 
-Quando si vuole cancellare un errore coprendolo, il correttore liquido è adatto anche alle zone strette. Decidere in anticipo come applicarlo e quanto lasciarlo asciugare riduce il rischio di sbavature quando si riscrive sopra. Per il metodo di correzione con nastro, consulta anche le verifiche prima dell'acquisto sul nastro correttore; per gli strumenti di scrittura, le verifiche prima dell'acquisto sulla penna a sfera. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si vuole cancellare un errore coprendolo, il correttore liquido è adatto anche alle zone strette. Decidere in anticipo come applicarlo e quanto lasciarlo asciugare riduce il rischio di sbavature quando si riscrive sopra. Per il metodo di correzione con nastro, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -18,7 +18,7 @@ Prima di acquistarlo, verifica i punti seguenti.
 
 | Voce da verificare | Cosa verificare |
 | --- | --- |
-| Area da correggere | È stata decisa l'area da ricoprire? |
+| Area da correggere | ÁEstata decisa l'area da ricoprire? |
 | Modo di applicazione | Sono chiari l'orientamento del pennellino e il numero di passate? |
 | Asciugatura | Le istruzioni indicano un tempo indicativo di asciugatura? |
 | Cura del pennellino | Si sa come pulire la punta? |
@@ -29,7 +29,7 @@ Prima di acquistarlo, verifica i punti seguenti.
 
 Dopo aver applicato il prodotto, lascialo asciugare e controlla che il testo sotto non traspaia e che, riscrivendo sopra, non sbavi. Se traspare, applica più strati sottili. Se sbava, aspetta che sia asciutto prima di scrivere.
 
-Come articolo correlato, puoi consultare anche [Righello curvo: verifiche prima dell'acquisto — come appoggiarlo e cura](/sns-affiliate-loop/it/2026/12/11/curve-ruler-checklist/).
+Come articolo correlato, puoi consultare anche [Righello curvo: verifiche prima dell'acquisto  Ecome appoggiarlo e cura](/sns-affiliate-loop/it/2026/12/11/curve-ruler-checklist/).
 
 ## In sintesi
 

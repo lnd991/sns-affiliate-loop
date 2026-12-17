@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-994.svg
 ---
 
-Restando a lungo nella stessa stanza lavorando da casa, è difficile accorgersi da soli dei cambiamenti dell'aria. Un monitor della qualità dell'aria rende visibili come numeri anidride carbonica, polvere (PM2.5 ecc.), composti organici volatili, temperatura e umidità, e diventa un indizio per decidere quando arieggiare o umidificare. Però le voci misurabili e la precisione variano molto tra i modelli, e «mostrare un numero» è diverso da «misurare con precisione». Prima di introdurlo, decidiamo cosa vogliamo misurare e come usare display e notifiche. Per i metodi generali per migliorare l'aria vedi le verifiche prima di introdurre la qualità dell'aria nel lavoro da casa, per le contromisure alla polvere [le verifiche prima di introdurre un purificatore d'aria da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-air-purifier-checklist/), e per il riscaldamento invernale le verifiche prima di introdurre un riscaldatore da scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Restando a lungo nella stessa stanza lavorando da casa, è difficile accorgersi da soli dei cambiamenti dell'aria. Un monitor della qualità dell'aria rende visibili come numeri anidride carbonica, polvere (PM2.5 ecc.), composti organici volatili, temperatura e umidità, e diventa un indizio per decidere quando arieggiare o umidificare. Però le voci misurabili e la precisione variano molto tra i modelli, e «mostrare un numero» è diverso da «misurare con precisione». Prima di introdurlo, decidiamo cosa vogliamo misurare e come usare display e notifiche. Per i metodi generali per migliorare l'aria vedi le verifiche prima di introdurre la qualità dell'aria nel lavoro da casa, per le contromisure alla polvere [le verifiche prima di introdurre un purificatore d'aria da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-air-purifier-checklist/), e per il riscaldamento invernale le verifiche prima di introdurre un riscaldatore da scrivania. 
 
 ## Voci da verificare prima dell'introduzione
 
@@ -19,7 +19,7 @@ Prima di scegliere il monitor, elenca e confronta i sei punti seguenti.
 | Voce da verificare | Cosa controllare |
 | --- | --- |
 | Voci misurabili | Tra anidride carbonica, polvere (PM2.5, PM10), composti organici volatili, temperatura e umidità, le voci che vuoi misurare sono visualizzate? |
-| Come leggere la precisione | È indicato il principio del sensore (ad esempio se la CO2 è misurata o stimata), se c'è calibrazione, l'errore di misura? |
+| Come leggere la precisione | ÁEindicato il principio del sensore (ad esempio se la CO2 è misurata o stimata), se c'è calibrazione, l'errore di misura? |
 | Collocazione | Dove può essere messo, su scrivania o a terra, e dove è la presa. Non è esposto direttamente a finestre, porte o aria condizionata? |
 | Come leggere il display | Unità dei numeri e su quale base cambiano i riferimenti di colore o faccine? |
 | Notifiche | Ci sono notifiche dell'app o allarmi, e si possono impostare le soglie? |

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Si pesa de antemano los documentos o paquetes que va a enviar, se ahorra el trabajo de añadir varios sellos o gastos de envío. En una balanza, la facilidad de uso cambia según si coinciden el peso de lo que medirá y la unidad mostrada, así que antes de colocarla anote qué va a pesar. Para organizar documentos, consulte también Antes de introducir sobres, y para enviar objetos frágiles, Antes de introducir sobres acolchados. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si pesa de antemano los documentos o paquetes que va a enviar, se ahorra el trabajo de añadir varios sellos o gastos de envío. En una balanza, la facilidad de uso cambia según si coinciden el peso de lo que medirá y la unidad mostrada, así que antes de colocarla anote qué va a pesar. Para organizar documentos, consulte también [Antes de introducir sobres acolchados: qué meter y cómo cerrarlos](/sns-affiliate-loop/es/2026/12/11/cushion-envelope-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

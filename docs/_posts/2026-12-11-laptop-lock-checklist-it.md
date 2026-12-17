@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0042IQRD0/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si decide dove collocare il notebook, può capitare di valutare l'installazione di un lucchetto per notebook. Prima della scelta è importante controllare la posizione della porta e la lunghezza del cavo. Consulta anche le misure di sicurezza informatica per il lavoro da casa, e per la scelta del supporto l'articolo sui controlli prima di installare un supporto per notebook. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si decide dove collocare il notebook, può capitare di valutare l'installazione di un lucchetto per notebook. Prima della scelta è importante controllare la posizione della porta e la lunghezza del cavo. Consulta anche [Sicurezza informatica nel lavoro da casa — le misure minime da adottare](/sns-affiliate-loop/it/2026/12/09/iteration-075-home-office-security/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'installazione
 

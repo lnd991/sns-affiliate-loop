@@ -17,7 +17,7 @@ Para aprender durante el teletrabajo, los libros electrónicos resultan práctic
 
 ## Cómo elegir libros
 
-Primero, decida un tema directamente relacionado con su trabajo actual. Mire el índice, compruebe si está incluido el ámbito que quiere conocer y si tiene una longitud que pueda terminar, y después elija. Si separa el período en el que lee libros de actualidad en general del período en el que lee para resolver un problema práctico concreto, le resultará más fácil elegir. Para la planificación misma del aprendizaje, consulte también el plan de aprendizaje para el teletrabajo.
+Primero, decida un tema directamente relacionado con su trabajo actual. Mire el índice, compruebe si está incluido el ámbito que quiere conocer y si tiene una longitud que pueda terminar, y después elija. Si separa el período en el que lee libros de actualidad en general del período en el que lee para resolver un problema práctico concreto, le resultará más fácil elegir. Para la planificación misma del aprendizaje, consulte también [Plan de aprendizaje para el teletrabajo: cómo organizarlo para seguir mejorando las habilidades](/sns-affiliate-loop/es/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Cómo tomar notas
 

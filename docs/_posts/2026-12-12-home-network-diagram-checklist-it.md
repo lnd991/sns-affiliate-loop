@@ -1,0 +1,47 @@
+﻿---
+layout: post
+title: "Verifica prima di creare lo schema della rete di casa"
+description: "Prima di creare lo schema della rete di casa, riassumiamo la procedura per verificare 6 punti: elenco dei dispositivi, relazioni di collegamento, registrazione degli indirizzi IP, metodo di aggiornamento, conservazione e attenzione alla condivisione."
+category: network
+translation_key: home-network-diagram-checklist
+lang: it
+permalink: /it/2026/12/12/home-network-diagram-checklist/
+date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-674.svg
+---
+
+Con il lavoro da casa aumentano linea, router e ripetitori, e non si ricorda piéｹ ﾂｫquale dispositivo éｨ collegato a cosa e comeﾂｻ. Preparare un solo schema rende piéｹ rapido isolare i problemi quando la connessione éｨ lenta o quando si sostituisce un dispositivo. Prima di iniziare, leggere Verifica delle impostazioni di sicurezza della rete di casa, la Checklist prima di sostituire il router e la Verifica prima di aggiungere un ripetitore Wi-Fi aiuta ad allineare i punti di vista su dispositivi e impostazioni, coséｬ le informazioni da riportare nello schema non cambiano.
+
+Per prima cosa si annotano i seguenti 6 punti.
+
+## Elementi da verificare prima dell'acquisto
+
+| Elemento da verificare | Cosa controllare |
+| --- | --- |
+| Elenco dei dispositivi | Sono stati indicati tutti i dispositivi in uso, come modem ONU, router, ripetitori, hub, NAS, stampante ed elettrodomestici smart? |
+| Relazioni di collegamento | Si puéｲ rappresentare con linee se ogni dispositivo éｨ via cavo o wireless, da quale a quale éｨ collegato e la distinzione tra unité principale e secondarie? |
+| Registrazione degli indirizzi IP | Sono stati scritti l'indirizzo IP di ogni dispositivo e la distinzione tra dispositivi con IP fisso (NAS, stampante ecc.) e quelli con assegnazione automatica? |
+| Metodo di aggiornamento | é・stato deciso chi e quando aggiorna lo schema quando si aggiunge un dispositivo o si cambia un'impostazione? |
+| Conservazione | A parte il memo delle password, sono stati decisi un luogo di salvataggio visibile alla famiglia e una destinazione di backup? |
+| Attenzione alla condivisione | Si evitano password Wi-Fi e credenziali della pagina di amministrazione nello schema, partendo dal presupposto di oscurarle quando lo si condivide esternamente? |
+
+## Verifica dopo la creazione
+
+Per verificare che lo schema corrisponda allo stato attuale, lo si confronta davanti ai dispositivi reali. Si apre l'elenco dei dispositivi connessi nella pagina di amministrazione, si confrontano quelli riportati nello schema e quelli assenti, e per i dispositivi dal nome sconosciuto ci si aiuta con il nome del produttore.
+
+Gli indirizzi IP possono cambiare con il riavvio o la sostituzione dei dispositivi. Scrivere ﾂｫfissoﾂｻ per i dispositivi impostati e ﾂｫautomaticoﾂｻ per quelli assegnati in automatico evita confusioni al prossimo aggiornamento. Si aggiorna lo schema quando si compra un dispositivo, quando si cambia un'impostazione e in caso di trasloco. La conservazione va fatta in due posti: una cartella condivisa e un backup come il cloud.
+
+Quando si condivide, si tolgono dallo schema password Wi-Fi, credenziali di accesso, numero di contratto e indirizzi IP fissi, e si mettono in un memo separato. Se lo si consegna a un tecnico o alla famiglia éｨ piéｹ sicuro creare una versione che sostituisce i nomi dei dispositivi con soprannomi semplici e nasconde quelli non necessari.
+
+Riguardo agli articoli correlati, si possono consultare anche Verifica prima di introdurre un rack per la rete di casa, Verifica prima della manutenzione periodica della rete di casa e [Verifica prima di etichettare i cavi di rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-cable-labeling-checklist/).
+
+## Riepilogo
+
+- Prima di iniziare, decidere 6 punti: elenco dei dispositivi, relazioni di collegamento, registrazione degli indirizzi IP, metodo di aggiornamento, conservazione e attenzione alla condivisione
+- Dopo la creazione, confrontare lo schema con l'elenco dei dispositivi connessi nella pagina di amministrazione e distinguere IP fisso e assegnazione automatica
+- Aggiornare quando si aggiungono dispositivi, si cambiano impostazioni o si trasloca, e gestire le password a parte senza scriverle nello schema
+
+## Fonti
+
+- Ministero degli affari interni e delle comunicazioni del Giappone (Ministry of Internal Affairs and Communications) ﾂｫSito del Ministero degli affari interni e delle comunicazioniﾂｻ: [Pagina](https://www.soumu.go.jp/) (verificato il: 2026-12-12)
+- JPCERT/CC ﾂｫJPCERT Coordination Centerﾂｻ: [Pagina](https://www.jpcert.or.jp/) (verificato il: 2026-12-12)

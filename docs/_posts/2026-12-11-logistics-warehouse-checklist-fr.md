@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+D0K5V6+2LHA+BX3J6"
 affiliate_advertiser: "一括.jp"
 ---
 
-Dans une activité de vente de produits, le stockage et l'expédition à domicile peuvent devenir une charge. Si vous envisagez d'utiliser un entrepôt logistique, il est important de vérifier à l'avance les produits à stocker, le flux d'entrée et de sortie et les conditions du contrat. Pour l'ouverture d'une boutique, consultez aussi la procédure de vérification avant l'ouverture d'une boutique en ligne ; pour les préparatifs concernant l'adresse, consultez aussi la vérification avant utilisation d'un bureau virtuel. Cet article contient de la publicité d'affiliation (liens produits).
+Dans une activité de vente de produits, le stockage et l'expédition à domicile peuvent devenir une charge. Si vous envisagez d'utiliser un entrepôt logistique, il est important de vérifier à l'avance les produits à stocker, le flux d'entrée et de sortie et les conditions du contrat. Pour l'ouverture d'une boutique, consultez aussi [Procédure de vérification avant l'ouverture d'une boutique en ligne — points à vérifier avant de commencer à vendre des produits](/sns-affiliate-loop/fr/2026/12/11/online-shop-setup-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'utilisation : points à vérifier
 

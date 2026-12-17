@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+GGZRAQ+2LHA+65ME9"
 affiliate_advertiser: "一括.jp"
 ---
 
-Si envía cartas de información de forma conjunta, es posible que encargue el trabajo de envío a un proveedor externo. Antes de contratarlo, es importante decidir el tipo de envío y el tratamiento de los datos de los destinatarios, y el momento de envío. En cuanto a la información por correo electrónico, consulte también la comprobación previa al uso de la distribución por correo electrónico, y en cuanto al almacenamiento y envío de productos, la comprobación previa al uso de un almacén logístico. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si envía cartas de información de forma conjunta, es posible que encargue el trabajo de envío a un proveedor externo. Antes de contratarlo, es importante decidir el tipo de envío y el tratamiento de los datos de los destinatarios, y el momento de envío. En cuanto a la información por correo electrónico, consulte t[Comprobaciones antes de utilizar un almacén logístico: almacenamiento y envíos](/sns-affiliate-loop/es/2026/12/11/logistics-warehouse-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la contratación
 

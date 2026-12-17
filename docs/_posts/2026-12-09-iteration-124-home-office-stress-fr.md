@@ -23,7 +23,7 @@ Le travail à domicile en télétravail et en activité secondaire peut présent
 
 ## Amélioration du bien-être
 
-- **Repos et récupération** : après un travail prolongé, assurer un repos et une récupération appropriés (voir aussi « Étirements entre deux sessions de travail au bureau »).
+- **Repos et récupération** : après un travail prolongé, assurer un repos et une récupération appropriés (voir aussi « [Étirements entre deux sessions au bureau — une habitude pour détendre les épaules, le cou et le bas du dos](/sns-affiliate-loop/fr/2026/12/09/iteration-102-home-office-stretch/) »).
 - **Exercice et rythme** : maintenir la santé physique et mentale grâce à un exercice et une activité physique réguliers.
 - **Pleine conscience** : intégrer des techniques telles que la pleine conscience et la méditation afin de gérer le stress.
 

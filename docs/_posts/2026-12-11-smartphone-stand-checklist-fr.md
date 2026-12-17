@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous utilisez un smartphone pour les visioconférences ou les prises de vue, vous pouvez envisager d'installer un support. Avant de le placer, il est important de vérifier le type de pose et la gestion du câble de charge. Pour le choix de la caméra, consultez aussi la webcam du poste de télétravail, et pour le contrôle du son, consultez aussi la vérification audio en visioconférence. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous utilisez un smartphone pour les visioconférences ou les prises de vue, vous pouvez envisager d'installer un support. Avant de le placer, il est important de vérifier le type de pose et la gestion du câble de charge. Pour le choix de la caméra, consultez [Webcam et environnement de visioconférence pour le télétravail à domicile — une bonne impression grâce à l'image et au son](/sns-affiliate-loop/fr/2026/12/09/iteration-092-home-office-webcam/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

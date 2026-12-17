@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoopBlog 全体チェック＆評価レポート — 2026-12-14</title>
+<style>
+  :root {
+    --bg: #f6f7fb; --card: #ffffff; --ink: #1f2430; --sub: #5b6472;
+    --line: #e3e7ef; --accent: #2563eb;
+    --ok: #16a34a; --ok-bg: #e9f9ef;
+    --warn: #b45309; --warn-bg: #fef3e2;
+    --pend: #64748b; --pend-bg: #eef1f6;
+    --bad: #dc2626; --bad-bg: #fdecec;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 20px 64px; }
+  header.hero { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; border-radius: 16px; padding: 28px 30px; margin-bottom: 24px; }
+  header.hero h1 { margin: 0 0 6px; font-size: 24px; }
+  header.hero .meta { opacity: .85; font-size: 13px; }
+  .grade-row { display: flex; align-items: center; gap: 18px; margin-top: 16px; flex-wrap: wrap; }
+  .grade-badge { width: 86px; height: 86px; border-radius: 50%; background: #fff; color: #1e3a8a; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 700; flex: none; }
+  .grade-badge .g { font-size: 34px; line-height: 1; }
+  .grade-badge .s { font-size: 13px; color: #5b6472; }
+  .grade-note { font-size: 13.5px; opacity: .92; max-width: 640px; }
+  h2 { font-size: 18px; margin: 34px 0 12px; border-left: 4px solid var(--accent); padding-left: 10px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+  .cat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 14px 12px; }
+  .cat .name { font-size: 12.5px; color: var(--sub); }
+  .cat .score { font-size: 26px; font-weight: 700; margin-top: 2px; }
+  .cat .bar { height: 6px; border-radius: 3px; background: var(--line); margin-top: 8px; overflow: hidden; }
+  .cat .bar i { display: block; height: 100%; }
+  .ok { color: var(--ok); } .warn { color: var(--warn); } .pend { color: var(--pend); } .bad { color: var(--bad); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 13.5px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f0f3f9; font-size: 12.5px; color: var(--sub); font-weight: 600; }
+  tr:last-child td { border-bottom: none; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .pill { display: inline-block; font-size: 11.5px; font-weight: 600; border-radius: 999px; padding: 1px 9px; white-space: nowrap; }
+  .p-ok { background: var(--ok-bg); color: var(--ok); }
+  .p-warn { background: var(--warn-bg); color: var(--warn); }
+  .p-pend { background: var(--pend-bg); color: var(--pend); }
+  .p-bad { background: var(--bad-bg); color: var(--bad); }
+  .note { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: 13.5px; }
+  .note ul { margin: 6px 0 0; padding-left: 20px; }
+  .alert { background: var(--bad-bg); border: 1px solid #f5c2c2; border-radius: 12px; padding: 14px 16px; font-size: 13.5px; }
+  .alert strong { color: var(--bad); }
+  code { background: #eef1f6; border-radius: 4px; padding: 1px 5px; font-size: 12.5px; }
+  footer { margin-top: 36px; font-size: 12px; color: var(--sub); border-top: 1px solid var(--line); padding-top: 14px; }
+  .small { font-size: 12px; color: var(--sub); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>🔍 LoopBlog 全体チェック＆評価レポート</h1>
+  <div class="meta">対象: lnd991/sns-affiliate-loop（HEAD <code style="background:rgba(255,255,255,.15);color:#fff">7e6e8ea6</code>）／ 検証日: 2026-12-14 ／ 検証方式: ローカル検証スクリプト + Jekyllビルド + GitHub API + ライブ取得</div>
+  <div class="grade-row">
+    <div class="grade-badge"><span class="g">A</span><span class="s">91.7 / 100</span></div>
+    <div class="grade-note">
+      サイトは<strong>公開可能な健全な状態</strong>です。全5つの自動検証に合格し、Pages配信・CI・アフィリエイトリンク・多言語導線すべて稼働中。
+      減点要因は (1) Content Loop ワークフローがクレジット不足で停止中、(2) <code>/links/</code> ページに収益導線がまだない、(3) ワーキングツリーに認証情報ファイル（<code>tiktok_cookies.json</code> 等）が混在 — の3点です。
+    </div>
+  </div>
+</header>
+
+<h2>📊 カテゴリ別評価</h2>
+<div class="cards">
+  <div class="cat"><div class="name">インフラ / CI</div><div class="score ok">98</div><div class="bar"><i style="width:98%;background:var(--ok)"></i></div></div>
+  <div class="cat"><div class="name">コンテンツ整合性</div><div class="score ok">97</div><div class="bar"><i style="width:97%;background:var(--ok)"></i></div></div>
+  <div class="cat"><div class="name">多言語対応</div><div class="score ok">92</div><div class="bar"><i style="width:92%;background:var(--ok)"></i></div></div>
+  <div class="cat"><div class="name">収益化リンク</div><div class="score ok">85</div><div class="bar"><i style="width:85%;background:var(--ok)"></i></div></div>
+  <div class="cat"><div class="name">SNS運用準備</div><div class="score warn">80</div><div class="bar"><i style="width:80%;background:var(--warn)"></i></div></div>
+  <div class="cat"><div class="name">リポジトリ健全性</div><div class="score warn">70</div><div class="bar"><i style="width:70%;background:var(--warn)"></i></div></div>
+</div>
+<p class="small">重み付け: インフラ30% / コンテンツ25% / 多言語15% / 収益化15% / SNS準備10% / 健全性5% → 総合 91.7</p>
+
+<h2>✅ 詳細チェック結果</h2>
+
+<h3 style="font-size:15px;margin:18px 0 8px;">A. インフラ / CI（98点）</h3>
+<table>
+  <tr><th>項目</th><th>結果</th><th>状態</th></tr>
+  <tr><td>GitHub Pages ビルド</td><td class="num">status: built @ 7e6e8ea6</td><td><span class="pill p-ok">✅ 合格</span></td></tr>
+  <tr><td>CI「Verify site content」</td><td class="num">直近複数回 success</td><td><span class="pill p-ok">✅ 合格</span></td></tr>
+  <tr><td>ローカル Jekyll ビルド</td><td class="num">成功 178.3秒・警告/エラー 0件・HTML 5,784ファイル</td><td><span class="pill p-ok">✅ 合格</span></td></tr>
+  <tr><td>ワークフロー稼働</td><td class="num">4本 active（Verify / Pages / IndexNow送信 / Content Loop）</td><td><span class="pill p-ok">✅ 正常</span></td></tr>
+  <tr><td>ANTHROPIC_API_KEY Secret</td><td class="num">登録済み（2026-12-13T22:45Z）</td><td><span class="pill p-ok">✅ 登録済</span></td></tr>
+  <tr><td>オープンIssue（Human Gate待ち）</td><td class="num">0件</td><td><span class="pill p-ok">✅ なし</span></td></tr>
+  <tr><td>IndexNow 送信</td><td class="num">直近 ping 5,728 URL 成功</td><td><span class="pill p-ok">✅ 稼働中</span></td></tr>
+  <tr><td>Blog Content Loop ワークフロー</td><td class="num">直近3回 failure — Anthropic クレジット残高不足（既知・利用者がスルー指示済み）</td><td><span class="pill p-pend">⏸ 待機中</span></td></tr>
+</table>
+
+<h3 style="font-size:15px;margin:18px 0 8px;">B. コンテンツ整合性（97点）</h3>
+<table>
+  <tr><th>項目</th><th>結果</th><th>状態</th></tr>
+  <tr><td>記事総数 / カテゴリ</td><td class="num">5,261本 / 6カテゴリ（desk 1,537・device 1,385・business 1,001・learn 726・network 419・ai 193）</td><td><span class="pill p-ok">✅ 正常</span></td></tr>
+  <tr><td>check-posts.js</td><td class="num">5,261本 全チェック PASS</td><td><span class="pill p-ok">✅ 合格</span></td></tr>
+  <tr><td>check-translations.js</td><td class="num">1,561翻訳グループ PASS（translation_key 涵蓋率 100%）</td><td><span class="pill p-ok">✅ 合格</span></td></tr>
+  <tr><td>check-duplicates.js</td><td class="num">16言語5,261本・類似度0.85以上のペア 0件</td><td><span class="pill p-ok">✅ 合格</span></td></tr>
+  <tr><td>内部リンク整備</td><td class="num">ja 765本＋多言語 2,880本追加・孤立記事 <strong>0本</strong>（全言語）</td><td><span class="pill p-ok">✅ 完了</span></td></tr>
+  <tr><td>壊れた/未審査の広告リンク</td><td class="num">プレースホルダー（rpx.a8.net/xxxxxxxx）0件</td><td><span class="pill p-ok">✅ ゼロ</span></td></tr>
+  <tr><td>sitemap.xml</td><td class="num">5,728 URL・200 OK</td><td><span class="pill p-ok">✅ 正常</span></td></tr>
+  <tr><td>サンプル記事の検証</td><td class="num">内部リンク7本・sponsored CTA 2本・参考資料付き</td><td><span class="pill p-ok">✅ 正常</span></td></tr>
+  <tr><td>記事の公開日分布</td><td class="num">全5,261本が 2026-12 に集中（大量生成の痕跡）</td><td><span class="pill p-warn">⚠️ 要観察</span></td></tr>
+</table>
+
+<h3 style="font-size:15px;margin:18px 0 8px;">C. 多言語対応（92点）</h3>
+<table>
+  <tr><th>項目</th><th>結果</th><th>状態</th></tr>
+  <tr><td>公開言語</td><td class="num">15言語（ja + en/zh-CN/hi/es/ar/fr/pt-BR/ru/id/de/it/ur/bn/am）</td><td><span class="pill p-ok">✅ 稼働中</span></td></tr>
+  <tr><td>言語切替（固定ページ74ページ）</td><td class="num">サーバー側で14リンク/ページを全描画・ライブ確認済み</td><td><span class="pill p-ok">✅ 完了</span></td></tr>
+  <tr><td>hreflang alternates</td><td class="num">トップ・記事で16リンク出力（noindexページは仕様どおり省略）</td><td><span class="pill p-ok">✅ 正常</span></td></tr>
+  <tr><td>RTL対応</td><td class="num">ar / ur で dir="rtl" 適用</td><td><span class="pill p-ok">✅ 適用済</span></td></tr>
+  <tr><td>language_test.js</td><td class="num">5 checks PASS</td><td><span class="pill p-ok">✅ 合格</span></td></tr>
+  <tr><td>404 / links ページの言語切替</td><td class="num">未搭載（単一目的ページのため。JSバナーはあり）</td><td><span class="pill p-pend">ℹ️ 任意</span></td></tr>
+  <tr><td>トルコ語・韓国語</td><td class="num">locales.yml で published: false（未翻訳）</td><td><span class="pill p-pend">⏸ 次タスク</span></td></tr>
+</table>
+
+<h3 style="font-size:15px;margin:18px 0 8px;">D. 収益化リンク（85点）</h3>
+<table>
+  <tr><th>項目</th><th>結果</th><th>状態</th></tr>
+  <tr><td>A8共通クリックリンク</td><td class="num">HTTP 200 → 広告主ページ（coreda.jp）へ正常リダイレクト</td><td><span class="pill p-ok">✅ 生きている</span></td></tr>
+  <tr><td>記事CTA</td><td class="num">審査済み実リンク（とくとくBB <code>a8mat=4BIGBC…</code>）＋ <code>rel="sponsored nofollow noopener"</code></td><td><span class="pill p-ok">✅ 正常</span></td></tr>
+  <tr><td>広告の一元管理</td><td class="num">post.html / sponsor-unit.html にカテゴリ別ストリップ（network=フレッツ光, business=EasyFactor 等）</td><td><span class="pill p-ok">✅ 適切</span></td></tr>
+  <tr><td>ads.txt</td><td class="num">200 OK — Ninja AdMax DIRECT宣言</td><td><span class="pill p-ok">✅ 配置済</span></td></tr>
+  <tr><td>robots.txt</td><td class="num">200 OK — 検索ページのみDisallow</td><td><span class="pill p-ok">✅ 正常</span></td></tr>
+  <tr><td>記事内A8リンク掲載</td><td class="num">115本（個別リンク方式の記事）</td><td><span class="pill p-ok">✅ 正常</span></td></tr>
+  <tr><td>/links/ ページの収益導線</td><td class="num">SNS4リンクのみ。A8リンクなし・Amazonストアはタグ無しURL</td><td><span class="pill p-warn">⚠️ 改善余地</span></td></tr>
+  <tr><td>A8副サイト登録 / Amazon X登録</td><td class="num">管理画面ログインが必要なユーザー操作</td><td><span class="pill p-pend">⏸ 保留中</span></td></tr>
+</table>
+
+<h3 style="font-size:15px;margin:18px 0 8px;">E. SNS運用準備（80点）</h3>
+<table>
+  <tr><th>項目</th><th>結果</th><th>状態</th></tr>
+  <tr><td>/links/ ページ（SNSプロフィールのリンク先）</td><td class="num">200 OK — YouTube / TikTok / Instagram / Amazonストア</td><td><span class="pill p-ok">✅ 公開済</span></td></tr>
+  <tr><td>X初回ポスト文案</td><td class="num"><code>drafts/sns/posts/first-posts-2026-12-14.md</code>（5本・Weighted Length検算済み）</td><td><span class="pill p-ok">✅ 準備完了</span></td></tr>
+  <tr><td>SNS掲載の規約確認</td><td class="num">ADS.md に記録済み</td><td><span class="pill p-ok">✅ 記録済</span></td></tr>
+  <tr><td>Xへの実際の投稿・プロフィール設定</td><td class="num">利用者の「X作業再開」指示待ち（タブはログイン維持）</td><td><span class="pill p-pend">⏸ 保留中</span></td></tr>
+  <tr><td>SNS自動投稿ツール群</td><td class="num">並行セッションが開発中（未コミット・多数のPython/JSファイル）</td><td><span class="pill p-pend">ℹ️ 進行中</span></td></tr>
+</table>
+
+<h2>🚨 要注意事項</h2>
+<div class="alert">
+  <strong>ワーキングツリーに認証情報系ファイルが混在しています（未追跡30ファイル）。</strong>
+  <code>tiktok_cookies.json</code>（セッションCookie）、<code>social_config.json</code>（設定値の可能性）、動画ファイル、base64ダンプ、<code>__pycache__/</code> 等が並行セッションの作業でルート直下に存在します。
+  誤って <code>git add .</code> → push すると<strong>認証情報が公開リポジトリに漏洩</strong>します。
+  対策: <code>tiktok_cookies.json</code> / <code>social_config.json</code> / <code>__pycache__/</code> / <code>outputs/</code> / <code>test_*</code> / <code>video_chunk_*</code> 等を .gitignore に追加するか、これらの作業をリポジトリ外のディレクトリへ移動してください。現状、コミットは個別 <code>git add</code> で運用中のため即時の漏洩はありません。
+</div>
+<div class="note" style="margin-top:12px;">
+  ℹ️ その他の観察
+  <ul>
+    <li>記事5,261本の公開日が2026-12に全量集中。検索エンジンの信頼シグナルとして不自然に見える可能性があるため、GA4 / Search Console のインデックス状況を要観察。</li>
+    <li>ソースページ監視v2の変更検知 5.3%（ support.google.com 等の動的要素に集中）は許容範囲。週次でベースライン再取得を推奨（STATE.md 記録どおり）。</li>
+    <li>管理記事は残り0（内部リンク整備は完遂）。次の一手は「再利用記事のタイタイトル変更」や「SVG画像の未コミット分」の消化が候補（STATE.md 記録）。</li>
+  </ul>
+</div>
+
+<h2>🧭 推奨アクション（優先度順）</h2>
+<table>
+  <tr><th>優先度</th><th>アクション</th><th>担当</th></tr>
+  <tr><td><span class="pill p-bad">1 高</span></td><td>機密ファイルの .gitignore 追加（tiktok_cookies.json / social_config.json / __pycache__ / outputs / 動画・base64ダンプ）</td><td>エージェント（並行セッションと調整）</td></tr>
+  <tr><td><span class="pill p-warn">2 中</span></td><td>🔵タスク2: トルコ語・韓国語 各200本（locales.yml 公開化 → 16本ずつ並列バッチ翻訳）</td><td>エージェント</td></tr>
+  <tr><td><span class="pill p-warn">3 中</span></td><td>X投稿・プロフィール設定の再開（初回ポスト文案5本は準備済み）</td><td>利用者指示待ち</td></tr>
+  <tr><td><span class="pill p-warn">4 中</span></td><td>/links/ ページに収益導線を追加（A8共通リンク or Amazonタグ付きURL。各ネットワークのSNS/リンク集規約を確認のうえ）</td><td>エージェント</td></tr>
+  <tr><td><span class="pill p-pend">5 低</span></td><td>Anthropicクレジット購入後に <code>gh workflow run "Blog Content Loop"</code> で疎通確認</td><td>利用者 → エージェント</td></tr>
+  <tr><td><span class="pill p-pend">6 低</span></td><td>継続監視: AdMax配信・GA4突合・Search Console反映・A8管理画面でのクリック計測</td><td>随時</td></tr>
+</table>
+
+<footer>
+  検証コマンド: <code>node scripts/check-posts.js</code> ／ <code>node scripts/check-translations.js</code> ／ <code>node scripts/check-duplicates.js</code> ／ <code>node tests/language_test.js</code> ／ <code>jekyll build --source docs --config docs/_config.yml</code> ／ <code>gh run list</code> ／ <code>gh api repos/lnd991/sns-affiliate-loop/pages/builds/latest</code> ／ ライブHTTP取得（主要9ページ + sitemap/feed/robots/ads.txt + A8クリックURL）<br>
+  このレポートは 2026-12-14 時点のスナップショットです。並行セッションの作業が続いているため、数値は変動します。
+</footer>
+
+</div>
+</body>
+</html>

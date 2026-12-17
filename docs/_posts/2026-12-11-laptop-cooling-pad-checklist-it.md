@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se usi il laptop per molte ore, può valere la pena valutare una base di raffreddamento. Prima di sceglierla è importante controllare la posizione delle prese d'aria del laptop e dove appoggiarla. Per verificare altezza e posizionamento consulta anche i controlli prima dell'acquisto di un supporto per laptop, e per la base su cui appoggiarla i controlli prima dell'acquisto di un tappetino da scrivania. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se usi il laptop per molte ore, può valere la pena valutare una base di raffreddamento. Prima di sceglierla è importante controllare la posizione delle prese d'aria del laptop e dove appoggiarla. Per verificare altezza e posizionamento consulta anche [Gancio da scrivania: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-hook-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'installazione
 

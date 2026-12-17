@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous utilisez un smartphone pour filmer ou diffuser, vous pouvez envisager un stabilisateur pour smartphone. Avant de choisir, vérifiez la taille du smartphone à fixer et le mode de connexion. Pour filmer en le fixant, consultez aussi « Vérifications avant l'achat d'un trépied pour smartphone », et pour un environnement de prise de vue avec ordinateur, « Webcam pour le travail à domicile ». Cet article contient de la publicité d'affiliation (liens produits).
+Si vous utilisez un smartphone pour filmer ou diffuser, vous pouvez envisager un stabilisateur pour smartphone. Avant de choisir, vérifiez la taille du smartphone à fixer et le mode de connexion. Pour filmer en le fixant, consultez aussi « [Trépied pour smartphone avant l'achat — vérifiez l'installation et la hauteur](/sns-affiliate-loop/fr/2026/12/11/smartphone-tripod-checklist/) », et pour un environnement de prise de vue avec ordinateur, « [Webcam et environnement de visioconférence pour le télétravail à domicile — une bonne impression grâce à l'image et au son](/sns-affiliate-loop/fr/2026/12/09/iteration-092-home-office-webcam/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

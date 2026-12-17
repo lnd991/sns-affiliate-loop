@@ -39,7 +39,7 @@ Guarde los equipos que no usa en un cajón o en otro lugar de almacenamiento. De
 - Mantenga los cables de alimentación y los de datos lo más separados posible.
 - Agrupe los cables sobrantes sin apretarlos demasiado y fíjelos.
 
-Para más detalles sobre el cableado, consulte también el artículo sobre la organización de cables, y para comprobar el entorno eléctrico, el artículo sobre la alimentación y las tomas de corriente.
+Para más detalles sobre el cableado, consulte tambié[Antes de instalar un calentador de tazas: comprobar el lugar de colocación y la alimentación](/sns-affiliate-loop/es/2026/12/11/cup-warmer-checklist/).
 
 ## Resumen
 

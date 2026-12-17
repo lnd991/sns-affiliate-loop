@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere consultar la fecha en el escritorio, puede plantearse instalar un calendario de escritorio. Antes de elegirlo, es importante comprobar la ubicación y el tamaño de la presentación. Para el equipo que muestra la hora, consulte [Comprobaciones antes de instalar un reloj de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-clock-checklist/), y para la organización alrededor del escritorio, véase también la organización del escritorio para el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere consultar la fecha en el escritorio, puede plantearse instalar un calendario de escritorio. Antes de elegirlo, es importante comprobar la ubicación y el tamaño de la presentación. Para el equipo que muestra la hora, consulte [Comprobaciones antes de instalar un reloj de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-clock-checklist/), y para la organización alrededor del escritorio, véase también [Organización de cables en el teletrabajo: consejos para mantener seguros el escritorio y la zona de los pies](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

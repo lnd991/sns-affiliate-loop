@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-669.svg
 ---
 
-Una lampada da scrivania a morsetto, a differenza dei modelli con base, non occupa spazio sul piano ma si fissa stringendo il bordo. Per questo, iniziare i controlli prima dell'acquisto da «si monta sulla mia scrivania?» anziché da «la luce è forte?» riduce gli errori. Per la scelta generale della lampada da scrivania si veda [Controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per la sostituzione della lampadina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/), per la luce attorno allo schermo si consulti anche Controlli prima di installare una barra luminosa per monitor. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Una lampada da scrivania a morsetto, a differenza dei modelli con base, non occupa spazio sul piano ma si fissa stringendo il bordo. Per questo, iniziare i controlli prima dell'acquisto da «si monta sulla mia scrivania?» anziché da «la luce è forte?» riduce gli errori. Per la scelta generale della lampada da scrivania si veda [Controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per la sostituzione della lampadina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/), per la luce attorno allo schermo si consulti anche Controlli prima di installare una barra luminosa per monitor. 
 
 ## Punti da controllare prima dell'acquisto
 

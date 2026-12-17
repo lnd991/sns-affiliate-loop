@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9033.svg
 ---
 
-Se metti una guaina portacavi sotto il rialzo per monitor, riduci i fili visibili sulla scrivania. Tuttavia, dopo aver fatto passare i cavi è difficile aggiungerne o toglierne dalla guaina, e lo spazio sotto il rialzo tende ad accumulare calore. Prima dell'acquisto, misura cavi da raggruppare, guaina, rialzo e scrivania (dimensioni e peso): ridurrai le correzioni dopo la consegna. Per la scelta del rialzo vedi [le verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per la guaina sola vedi [le verifiche prima di introdurre una guaina portacavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/); per il tipo che sostiene lo schermo vedi le verifiche prima di introdurre un supporto per monitor; per organizzare i fili vedi [le verifiche prima di introdurre un kit per la gestione dei cavi](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se metti una guaina portacavi sotto il rialzo per monitor, riduci i fili visibili sulla scrivania. Tuttavia, dopo aver fatto passare i cavi è difficile aggiungerne o toglierne dalla guaina, e lo spazio sotto il rialzo tende ad accumulare calore. Prima dell'acquisto, misura cavi da raggruppare, guaina, rialzo e scrivania (dimensioni e peso): ridurrai le correzioni dopo la consegna. Per la scelta del rialzo vedi [le verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per la guaina sola vedi [le verifiche prima di introdurre una guaina portacavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/); per il tipo che sostiene lo schermo vedi le verifiche prima di introdurre un supporto per monitor; per organizzare i fili vedi [le verifiche prima di introdurre un kit per la gestione dei cavi](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). 
 
 ## Voci da verificare prima dell'introduzione
 
@@ -39,7 +39,7 @@ La portata del rialzo può riferirsi al peso del monitor sul piano, al rialzo in
 
 ## Dimensioni e prezzo
 
-Se la distanza tra le gambe del rialzo è inferiore alla larghezza della guaina, non ci sta. Se il rialzo è troppo alto il collo si solleva: scegli un'altezza in cui il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi. Poiché la guaina si vende a metro, confronta il totale di lunghezza necessaria, prezzo del rialzo e spedizione.
+Se la distanza tra le gambe del rialzo è inferiore alla larghezza della guaina, non ci sta. Se il rialzo è troppo alto il collo si solleva: scegli un'altezza in cui il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi. Poiché la guaina si vende a metro, confronta il totale di lunghezza necessaria, prezzo del rialzo e spedizione.
 
 ## Verifiche dopo l'installazione
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere cubrir el teclado cuando no lo utiliza, puede plantearse instalar una cubierta para teclado. Antes de elegirla, es importante comprobar su tamaño y su método de instalación. Como referencia para elegir dispositivos de entrada, consulte también Ratón y teclado para trabajar desde casa, y para la disposición en el escritorio, Organización del escritorio para trabajar desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere cubrir el teclado cuando no lo utiliza, puede plantearse instalar una cubierta para teclado. Antes de elegirla, es importante comprobar su tamaño y su método de instalación. Como referencia para elegir dispositivos de entrada, consulte también [Organización de cables en el teletrabajo: consejos para mantener seguros el escritorio y la zona de los pies](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

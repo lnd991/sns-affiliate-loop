@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-327.svg
 ---
 
-Usare un quaderno sostituendo i fogli mobili rende più semplice riordinare le pagine o riscrivere. Nei fogli mobili il comfort di sfogliazione cambia a seconda che la spaziatura dei fori corrisponda all'anello. Per scegliere un quaderno nel suo insieme, consulta anche i controlli prima di acquistare un quaderno; per la penna con cui scrivere, consulta anche i [controlli prima di acquistare una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Usare un quaderno sostituendo i fogli mobili rende più semplice riordinare le pagine o riscrivere. Nei fogli mobili il comfort di sfogliazione cambia a seconda che la spaziatura dei fori corrisponda all'anello. Per scegliere un quaderno nel suo insieme, consulta anche i controlli prima di acquistare un quaderno; per la penna con cui scrivere, consulta anche i [controlli prima di acquistare una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -22,7 +22,7 @@ Prima di acquistare, verifica i punti seguenti.
 | Dimensioni della carta | Misure come A5 o B5 sono adatte al luogo dove la metti? |
 | Abbinamento con l'anello | Il numero di anelli corrisponde al numero di fori della carta? |
 | Ambito di ciò che si scrive | Sono decisi contenuto e quantità di ciò che scrivi su un foglio? |
-| Ordine di sostituzione | È chiaro il procedimento per sostituire le pagine? |
+| Ordine di sostituzione | ÁEchiaro il procedimento per sostituire le pagine? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

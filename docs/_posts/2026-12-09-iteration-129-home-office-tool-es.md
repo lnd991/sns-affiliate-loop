@@ -23,7 +23,7 @@ Al trabajar desde casa, en el teletrabajo y en trabajos secundarios, aprovechar 
 
 ## Cómo aprovechar las herramientas de trabajo remoto
 
-- **Colaboración**: se aprovechan herramientas adecuadas para colaborar con el equipo (véase también Herramientas de comunicación para el teletrabajo).
+- **Colaboración**: se aprovechan herramientas adecuadas para colaborar con el equipo (véase también [Herramientas de comunicación para el teletrabajo: cómo elegirlas según el objetivo](/sns-affiliate-loop/es/2026/12/09/iteration-109-home-office-communication-tools/).
 - **Intercambio de archivos**: se integran el intercambio de archivos y la gestión de documentos para que la información fluya sin problemas.
 - **Gestión de proyectos**: se aprovechan herramientas de gestión de proyectos para visualizar las tareas y los avances (véase también [La gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)).
 

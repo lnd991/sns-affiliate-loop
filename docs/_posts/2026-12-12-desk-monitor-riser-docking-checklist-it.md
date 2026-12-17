@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50105-desk-monitor-riser-docking-checklist.svg
 ---
 
-Sistemando una docking station sotto il rialzo per monitor, si può usare la superficie superiore per documenti e piccoli oggetti, e anche la scrivania resta più ordinata. Tuttavia, se si acquista senza misurare l'altezza e la profondità interne del supporto, può succedere che il dock non entri, che i cavi si pieghino o che il calore ristagni. Per le basi su come alzare lo schermo si veda [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per i requisiti del dock, Verifiche prima di introdurre una docking station; per l'ordine dei cavi, Verifiche prima di introdurre un vassoio portacavi per monitor; per il criterio sull'altezza, Verifiche prima di introdurre un supporto per monitor. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Sistemando una docking station sotto il rialzo per monitor, si può usare la superficie superiore per documenti e piccoli oggetti, e anche la scrivania resta più ordinata. Tuttavia, se si acquista senza misurare l'altezza e la profondità interne del supporto, può succedere che il dock non entri, che i cavi si pieghino o che il calore ristagni. Per le basi su come alzare lo schermo si veda [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per i requisiti del dock, Verifiche prima di introdurre una docking station; per l'ordine dei cavi, Verifiche prima di introdurre un vassoio portacavi per monitor; per il criterio sull'altezza, Verifiche prima di introdurre un supporto per monitor. 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -23,7 +23,7 @@ Prima dell'acquisto si dispongono sulla scrivania il corpo del dock, l'alimentat
 | Gestione dei cavi | Si riescono a garantire l'orientamento delle porte, la lunghezza dei cavi, il margine di piega e lo spazio per l'alimentatore? |
 | Portata | Il totale di monitor e oggetti appoggiati sul piano rientra nella portata del piano e dello scaffale? |
 | Dimensioni | Il dock entra tra le gambe del supporto e resta abbastanza profondità per mettere la tastiera davanti? |
-| Prezzo | È chiaro l'importo totale da pagare, compresi spedizione, accessori e condizioni di reso? |
+| Prezzo | ÁEchiaro l'importo totale da pagare, compresi spedizione, accessori e condizioni di reso? |
 
 Le dimensioni del dock si misurano non solo con i valori del catalogo, ma con la larghezza e l'altezza reali una volta appoggiato. Nei modelli con le porte sul retro, la profondità aumenta di quanto occupano i cavi inseriti: va quindi considerata anche la distanza dalla parete posteriore del supporto e dal muro. Per i dock che si possono mettere in verticale, si controlla che non si ribaltino e che le feritoie di ventilazione, rivolte verso l'alto o di lato, non restino ostruite.
 

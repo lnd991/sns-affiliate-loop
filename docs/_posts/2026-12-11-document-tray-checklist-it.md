@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un vassoio per documenti — verificare i documenti da appoggiare e il numero di scomparti"
+title: "Controlli prima di acquistare un vassoio per documenti  Everificare i documenti da appoggiare e il numero di scomparti"
 description: "Riassumiamo i passi per verificare i documenti da appoggiare, il numero di scomparti, la profondità di ciascuno, il fondo antiscivolo, il luogo di installazione e le condizioni di prezzo prima di acquistare un vassoio per documenti."
 category: business
 translation_key: document-tray-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-338.svg
 ---
 
-Poiché il vassoio per documenti permette di separare i fogli per scomparto, se scrivi prima il tipo e la quantità di documenti da appoggiare è più facile decidere il numero di scomparti. Dopo aver deciso cosa mettere in ciascuno scomparto, scegli confrontando la profondità e la presenza del fondo antiscivolo. Come candidati per il luogo di conservazione consulta anche i controlli prima di acquistare un organisatore per cassetti, e se lo metti sulla scrivania anche i [controlli prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Poiché il vassoio per documenti permette di separare i fogli per scomparto, se scrivi prima il tipo e la quantità di documenti da appoggiare è più facile decidere il numero di scomparti. Dopo aver deciso cosa mettere in ciascuno scomparto, scegli confrontando la profondità e la presenza del fondo antiscivolo. Come candidati per il luogo di conservazione consulta anche i controlli prima di acquistare un organisatore per cassetti, e se lo metti sulla scrivania anche i [controlli prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

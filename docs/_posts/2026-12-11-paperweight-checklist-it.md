@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un fermacarte — documenti da fermare e luogo di collocazione"
+title: "Controlli prima di acquistare un fermacarte  Edocumenti da fermare e luogo di collocazione"
 description: "Riassumiamo la procedura per verificare l'ambito dei documenti da fermare, il luogo di collocazione, le dimensioni, il peso indicativo, la gestione e le condizioni di prezzo prima di introdurre un fermacarte."
 category: desk
 translation_key: paperweight-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-304.svg
 ---
 
-Quando è necessario fermare dei documenti perché non si spostino, può essere utile valutare l'acquisto di un fermacarte. Prima di sceglierlo è importante verificare l'ambito dei documenti da fermare e il luogo in cui collocarlo. Per rilegare i documenti consulta anche i controlli prima di acquistare un raccoglitore ad anelli, e per sistemare i documenti i controlli prima di acquistare una taglierina per carta. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando è necessario fermare dei documenti perché non si spostino, può essere utile valutare l'acquisto di un fermacarte. Prima di sceglierlo è importante verificare l'ambito dei documenti da fermare e il luogo in cui collocarlo. Per rilegare i documenti consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

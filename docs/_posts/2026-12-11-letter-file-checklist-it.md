@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-336.svg
 ---
 
-La cartella raccoglitore tiene i documenti tra copertine rigide e acquista spessore sul dorso: per questo è più facile sceglierla se si decide prima cosa inserire e poi si abbinano numero di divisori e rigidità della copertina. Stabilire fino a che punto suddividere i documenti e controllare che lo spessore stia nella larghezza del dorso riduce il lavoro di sostituzione successivo. Per soluzioni di conservazione simili, consulta anche i [controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/) e i [controlli prima di acquistare una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+La cartella raccoglitore tiene i documenti tra copertine rigide e acquista spessore sul dorso: per questo è più facile sceglierla se si decide prima cosa inserire e poi si abbinano numero di divisori e rigidità della copertina. Stabilire fino a che punto suddividere i documenti e controllare che lo spessore stia nella larghezza del dorso riduce il lavoro di sostituzione successivo. Per soluzioni di conservazione simili, consulta anche i [controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/) e i [controlli prima di acquistare una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -19,7 +19,7 @@ Prima di acquistare, verifica in ordine i punti seguenti.
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Ambito dei documenti da inserire | Sono decisi i tipi di documenti da inserire e se servono per portarli sempre con te o solo per archiviarli? |
-| Numero di divisori | È deciso in base a cosa suddividere i documenti ed è possibile verificare il numero di divisori nelle istruzioni? |
+| Numero di divisori | ÁEdeciso in base a cosa suddividere i documenti ed è possibile verificare il numero di divisori nelle istruzioni? |
 | Rigidità della copertina | La copertina resta rigida anche in verticale e se ne percepisce la consistenza al tatto? |
 | Larghezza del dorso | Lo spessore dei documenti sta nella larghezza del dorso ed è stato confrontato con quanto indicato nelle istruzioni? |
 | Collocazione | C'è spazio su uno scaffale o sulla scrivania e le cartelle si possono disporre con il dorso visibile? |
@@ -35,7 +35,7 @@ Dopo aver inserito i documenti, controlla che i fascicoli non si sfascino muoven
 - Dopo aver inserito i documenti, controllare che i fascicoli non si sfascino muovendo i divisori e che il dorso resti in piedi
 - Se i divisori sono pochi, rendere la suddivisione più grossolana e verificare il margine nella larghezza del dorso
 
-Articoli simili: [Controlli prima di introdurre un raccoglitore a cordoncino — cordoncino e inserimento dei documenti](/sns-affiliate-loop/it/2026/12/11/string-file-checklist/), [Controlli prima di acquistare un supporto per cartellini: cartellini da inserire e angolazione](/sns-affiliate-loop/it/2026/12/11/name-card-stand-checklist/)
+Articoli simili: [Controlli prima di introdurre un raccoglitore a cordoncino  Ecordoncino e inserimento dei documenti](/sns-affiliate-loop/it/2026/12/11/string-file-checklist/), [Controlli prima di acquistare un supporto per cartellini: cartellini da inserire e angolazione](/sns-affiliate-loop/it/2026/12/11/name-card-stand-checklist/)
 
 ## Fonti
 

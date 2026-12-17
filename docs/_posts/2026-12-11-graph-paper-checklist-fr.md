@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Avec le papier quadrillé, l'espacement des carreaux sert directement de référence aux dimensions des schémas et des tableaux : en décidant d'abord quoi écrire et avec quelle précision, on réduit le travail de réécriture par la suite. Commencez par mesurer l'espacement des carreaux, puis vérifiez sur un brouillon si le contenu tient dans un carreau et combien de carreaux vous utilisez avant de choisir. Pour le choix des carreaux, consultez aussi la vérification avant l'achat d'un carnet ; pour la lecture des dimensions, consultez aussi la vérification avant l'achat d'une règle. Cet article contient de la publicité d'affiliation (liens produits).
+Avec le papier quadrillé, l'espacement des carreaux sert directement de référence aux dimensions des schémas et des tableaux : en décidant d'abord quoi écrire et avec quelle précision, on réduit le travail de réécriture par la suite. Commencez par mesurer l'espacement des carreaux, puis vérifiez sur un brouillon si le contenu tient dans un carreau et combien de carreaux vous utilisez avant de choisir. Pour le choix des carreaux, consultez aussi [Vérification avant l'achat d'un lecteur de cartes SD — confirmer la carte à lire et la méthode de connexion](/sns-affiliate-loop/fr/2026/12/11/sd-card-reader-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

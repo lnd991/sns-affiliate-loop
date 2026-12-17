@@ -47,7 +47,7 @@ En la pantalla de configuración del router, compruebe lo siguiente en este orde
 
 Al utilizar Wi-Fi público, priorice la comprobación del punto de acceso y de las comunicaciones HTTPS, y revise también la desactivación de la función de compartir archivos.
 
-Como referencia, consulte también las medidas de seguridad de la información en el teletrabajo desde casa y las medidas contra el phishing en el teletrabajo desde casa.
+Como referencia, consulte también [Seguridad de la información en el teletrabajo: medidas mínimas que debe adoptar](/sns-affiliate-loop/es/2026/12/09/iteration-075-home-office-security/).
 
 ## Resumen
 

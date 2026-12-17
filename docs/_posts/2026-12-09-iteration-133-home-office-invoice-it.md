@@ -23,7 +23,7 @@ Nel lavoro da casa e nel lavoro secondario, è importante il trattamento del sis
 
 ## Trattamento delle spese
 
-- **Registrazione delle spese**: registrare con precisione le spese ed effettuare il trattamento fiscale (vedi anche «Contabilizzazione delle spese e procedure di fatturazione per i freelance»).
+- **Registrazione delle spese**: registrare con precisione le spese ed effettuare il trattamento fiscale (vedi anche [Deduzione delle spese e fatturazione per i liberi professionisti: la pratica che protegge il reddito](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Piano finanziario e spese**: integrare il piano finanziario (vedi anche «Gestione delle entrate e delle uscite e piano finanziario per il lavoro secondario») con le spese e gestire la liquidità.
 
 ## Lavoro da casa e sistema delle fatture

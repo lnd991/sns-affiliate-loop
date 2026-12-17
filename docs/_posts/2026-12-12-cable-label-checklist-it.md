@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-522.svg
 ---
 
-Dietro la scrivania i cavi si aggrovigliano e ogni volta che ne sostituisci uno non capisci più quale sia quale, rischiando di staccare quello sbagliato. Con un'etichetta puoi distinguere a colpo d'occhio se è un caricabatterie o un cavo del monitor. Però se la attacchi senza pensare a posizione e materiale, si stacca subito o il testo è troppo piccolo per essere letto. Prima di riordinare i fili consulta le verifiche prima di introdurre un portacavi; se vuoi nascondere i fili sulla scrivania vedi le verifiche prima di introdurre una scatola per cavi da scrivania; per la parte elettrica può esserti utile anche la verifica prima di introdurre una ciabatta multipla. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Dietro la scrivania i cavi si aggrovigliano e ogni volta che ne sostituisci uno non capisci più quale sia quale, rischiando di staccare quello sbagliato. Con un'etichetta puoi distinguere a colpo d'occhio se è un caricabatterie o un cavo del monitor. Però se la attacchi senza pensare a posizione e materiale, si stacca subito o il testo è troppo piccolo per essere letto. Prima di riordinare i fili consulta le verifiche prima di introdurre un portacavi; se vuoi nascondere i fili sulla scrivania vedi le verifiche prima di introdurre una scatola per cavi da scrivania; per la parte elettrica può esserti utile anche la verifica prima di introdurre una ciabatta multipla. 
 
 ## Elementi da verificare prima dell'introduzione
 
@@ -19,7 +19,7 @@ Prima di comprare le etichette, prendi in mano i cavi da etichettare e verifica 
 | Elemento da verificare | Cosa controllare |
 | --- | --- |
 | Tipo di etichetta | Adesiva, a fascetta, stampata ecc.: la forma si adatta allo spessore del cavo e al punto in cui la attacchi? |
-| Posizione | È a pochi centimetri dal connettore che inserisci e stacchi, in un punto che vedi spesso? |
+| Posizione | ÁEa pochi centimetri dal connettore che inserisci e stacchi, in un punto che vedi spesso? |
 | Aderenza | L'adesivo non è troppo debole? Quando la togli non danneggia il cavo? |
 | Leggibilità del testo | Dimensione del carattere e contrasto di colore sono sufficienti per leggerla anche in un punto buio? |
 | Controllo dopo il riordino | Dopo averle attaccate, puoi confrontare in un elenco quale cavo va dove? |

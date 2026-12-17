@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere delimitar la zona de su escritorio, puede plantearse instalar una partición para escritorio. Antes de elegirla, compruebe la ubicación y el tamaño. Consulte también la concentración en el teletrabajo y la organización del escritorio en el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere delimitar la zona de su escritorio, puede plantearse instalar una partición para escritorio. Antes de elegirla, compruebe la ubicación y el tamaño. Consulte también [Organización de cables en el teletrabajo: consejos para mantener seguros el escritorio y la zona de los pies](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BZNACY+3SPO+BETB4I"
 affiliate_advertiser: "KANBEI SIGN"
 ---
 
-Cuando en el teletrabajo se avanza el trabajo con clientes, surgen las tareas de envío e intercambio de contratos. Incluso al utilizar la contratación electrónica, antes de celebrarla es importante confirmar con la otra parte el contenido acordado, el método de verificación de identidad y el método de conservación posterior. Consulte también el artículo sobre la atención al cliente en el teletrabajo para saber cómo avanzar la atención al cliente, y el artículo sobre la contabilización de gastos y los trámites de facturación para autónomos para organizar los aspectos relacionados con la facturación. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando en el teletrabajo se avanza el trabajo con clientes, surgen las tareas de envío e intercambio de contratos. Incluso al utilizar la contratación electrónica, antes de celebrarla es importante confirmar con la otra parte el contenido acordado, el método de verificación de identidad y el método de conservación posterior. Consulte también [Contabilización de gastos y procedimientos de facturación para autónomos: la práctica que protege sus ingresos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de su uso
 

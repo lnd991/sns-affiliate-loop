@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1018.svg
 ---
 
-Il rivestimento che si stende sul fondo del cassetto è un accessorio semplice che riduce lo scivolamento degli oggetti, i graffi sul fondo e il rumore alla chiusura. Tuttavia, se spessore e materiale non sono adatti, il cassetto si chiude con difficoltà oppure l'odore che si sente all'apertura si trasferisce al contenuto. Per i divisori consulta anche i [controlli prima di introdurre un vassoio divisorio per cassetti](/sns-affiliate-loop/it/2026/12/12/desk-drawer-divider-checklist/), per riordinare l'intero cassetto i [controlli prima di introdurre un vassoio organizza-cassetto](/sns-affiliate-loop/it/2026/12/12/desk-drawer-organizer-box-checklist/) e per l'ordine sulla scrivania i controlli prima di introdurre un vassoio organizza-scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il rivestimento che si stende sul fondo del cassetto è un accessorio semplice che riduce lo scivolamento degli oggetti, i graffi sul fondo e il rumore alla chiusura. Tuttavia, se spessore e materiale non sono adatti, il cassetto si chiude con difficoltà oppure l'odore che si sente all'apertura si trasferisce al contenuto. Per i divisori consulta anche i [controlli prima di introdurre un vassoio divisorio per cassetti](/sns-affiliate-loop/it/2026/12/12/desk-drawer-divider-checklist/), per riordinare l'intero cassetto i [controlli prima di introdurre un vassoio organizza-cassetto](/sns-affiliate-loop/it/2026/12/12/desk-drawer-organizer-box-checklist/) e per l'ordine sulla scrivania i controlli prima di introdurre un vassoio organizza-scrivania. 
 
 Quando si misura, si tolgono tutti gli oggetti dal cassetto e si misurano larghezza, profondità e altezza in più punti, sul fondo e davanti, ai bordi destro e sinistro, annotando il valore più piccolo. L'altezza serve a verificare se il cassetto si chiude anche sommando lo spessore del rivestimento e l'altezza degli oggetti che vi si appoggiano. Si controllano anche le teste delle viti, le guide e i dislivelli presenti sul fondo, e si valuta se si può stendere il rivestimento evitando quelle parti.
 
@@ -20,7 +20,7 @@ Quando si misura, si tolgono tutti gli oggetti dal cassetto e si misurano larghe
 | --- | --- |
 | Dimensioni interne | Hai misurato larghezza, profondità e altezza in più punti e annotato il valore minimo, i dislivelli e le viti del fondo? |
 | Necessità di taglio | Entra nelle misure di un prodotto pronto? Se lo tagli, hai deciso gli strumenti e come trattare il taglio? |
-| Antiscivolo | È solo sul lato inferiore o su entrambi? I bordi si arricciano quando è steso? |
+| Antiscivolo | ÁEsolo sul lato inferiore o su entrambi? I bordi si arricciano quando è steso? |
 | Materiale | Hai valutato le differenze tra tessuto, feltro e materiale espanso, se si pulisce con un panno umido e se lascia segni quando lo togli? |
 | Odore | L'odore all'apertura se ne va facilmente? Si può lavare? Non si trasferisce al contenuto? |
 | Condizioni di prezzo | Hai valutato dimensioni e spessore per pezzo, spedizione e totale considerando il numero di cassetti? |

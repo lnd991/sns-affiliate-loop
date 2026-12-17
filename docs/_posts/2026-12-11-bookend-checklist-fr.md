@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous réorganisez vos livres sur une étagère ou sur votre bureau, vous pouvez envisager d'installer un serre-livres. Avant de choisir, il est important de vérifier la taille des livres à ranger et l'emplacement. Consultez également la vérification avant installation d'un support de livre et la vérification avant installation d'un porte-documents. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous réorganisez vos livres sur une étagère ou sur votre bureau, vous pouvez envisager d'installer un serre-livres. Avant de choisir, il est important de vérifier la taille des livres à ranger et l'emplacement. Consultez également [Vérifications avant l'installation d'un porte-livres — documents à poser et angle de lecture](/sns-affiliate-loop/fr/2026/12/11/book-stand-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

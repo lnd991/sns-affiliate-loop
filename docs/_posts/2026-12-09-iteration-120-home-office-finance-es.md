@@ -18,7 +18,7 @@ Cuando obtiene ingresos con el teletrabajo y un trabajo secundario, la gestión 
 ## Bases de la gestión de ingresos y gastos
 
 - **Control de ingresos**: controle periódicamente los ingresos del trabajo secundario y comprenda el patrón de ventas e ingresos. Controle no solo las ventas, sino también el balance (ingresos menos gastos).
-- **Control de gastos**: controle los gastos relacionados con el trabajo secundario (equipamiento, gastos de comunicación, gastos de publicidad, gastos deducibles, etc.). Consulte también «Registro de gastos y trámites de facturación para autónomos».
+- **Control de gastos**: controle los gastos relacionados con el trabajo secundario (equipamiento, gastos de comunicación, gastos de publicidad, gastos deducibles, etc.). Consulte también [Contabilización de gastos y procedimientos de facturación para autónomos: la práctica que protege sus ingresos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/).
 - **Cálculo del balance**: calcule el balance mensual y anual para comprender la rentabilidad y el flujo de caja.
 
 ## Planificación de fondos

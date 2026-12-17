@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-777.svg
 ---
 
-Stendere un tappetino sul fondo del cassetto riduce lo scivolamento degli oggetti, i graffi sul fondo e il rumore, e rende più ordinato l'aspetto all'apertura. Però, se la misura non è giusta, i bordi si sollevano oppure lo spessore rende difficile chiudere il cassetto: i punti da misurare prima dell'acquisto sono in realtà molti. Per i divisori degli oggetti piccoli consulta anche i [controlli prima di introdurre un vassoio divisorio per cassetti](/sns-affiliate-loop/it/2026/12/12/desk-drawer-divider-checklist/), per l'ordine sulla scrivania i controlli prima di introdurre un vassoio organizza-scrivania e per lo spazio sulle mensole i [controlli prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Stendere un tappetino sul fondo del cassetto riduce lo scivolamento degli oggetti, i graffi sul fondo e il rumore, e rende più ordinato l'aspetto all'apertura. Però, se la misura non è giusta, i bordi si sollevano oppure lo spessore rende difficile chiudere il cassetto: i punti da misurare prima dell'acquisto sono in realtà molti. Per i divisori degli oggetti piccoli consulta anche i [controlli prima di introdurre un vassoio divisorio per cassetti](/sns-affiliate-loop/it/2026/12/12/desk-drawer-divider-checklist/), per l'ordine sulla scrivania i controlli prima di introdurre un vassoio organizza-scrivania e per lo spazio sulle mensole i [controlli prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/). 
 
 Prima togli tutto dal cassetto e misura le dimensioni interne nelle tre direzioni: larghezza, profondità e altezza. L'altezza serve a verificare se il cassetto si chiude anche sommando lo spessore del tappetino e l'altezza degli oggetti che vi si appoggiano. Misura in più punti, sul fondo e davanti, ai bordi destro e sinistro, e annota il valore più piccolo: così è più difficile sbagliare anche con cassetti che si restringono all'interno. Controlla anche che sul fondo non ci siano dislivelli, teste di viti o guide sporgenti.
 
@@ -21,7 +21,7 @@ Prima togli tutto dal cassetto e misura le dimensioni interne nelle tre direzion
 | Dimensioni interne del cassetto | Hai misurato larghezza, profondità e altezza in più punti e annotato il valore minimo e i dislivelli del fondo? |
 | Necessità di taglio | Entra nelle misure di un prodotto pronto? Se lo tagli, hai gli strumenti per trattare il taglio? |
 | Antiscivolo | Il lato inferiore è antiscivolo o serve un altro sistema di fissaggio, come il nastro biadesivo? |
-| Materiale | È adatto agli oggetti che ci metti? Come assorbe acqua o olio versati? |
+| Materiale | ÁEadatto agli oggetti che ci metti? Come assorbe acqua o olio versati? |
 | Odore | L'odore all'apertura se ne va? Puoi asciugarlo in un luogo ben ventilato? |
 | Pulizia e costo | Si pulisce con un panno o si lava con acqua? Il prezzo esposto include spedizione e il numero di pezzi necessario? |
 

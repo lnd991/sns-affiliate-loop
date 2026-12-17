@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Se durante il lavoro la connessione del puntatore si interrompe o la carica si esaurisce, è facile che l'attività si fermi. Prima di scegliere, è importante verificare il metodo di connessione e come si ricarica. Per i controlli relativi alle web conference consulta anche il controllo audio per web conference, e per le impostazioni della fotocamera la webcam per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se durante il lavoro la connessione del puntatore si interrompe o la carica si esaurisce, è facile che l'attività si fermi. Prima di scegliere, è importante verificare il metodo di connessione e come si ricarica. Per i controlli relativi alle web conference consulta [Lista di controllo per le contromisure al caldo e l'idratazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-office-heat-hydration-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

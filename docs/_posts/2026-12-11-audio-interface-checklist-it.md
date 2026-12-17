@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un'interfaccia audio — verificare gli ingressi e la posizione"
+title: "Controlli prima di acquistare un'interfaccia audio  Everificare gli ingressi e la posizione"
 description: "Riassumiamo i passi per verificare i dispositivi da collegare, gli ingressi e le uscite, la posizione, l'alimentazione e le condizioni di prezzo prima di acquistare un'interfaccia audio."
 category: device
 translation_key: audio-interface-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-430.svg
 ---
 
-Prima di acquistare un'interfaccia audio, per prima cosa annota che cosa vuoi collegare. I microfoni e gli strumenti musicali si collegano agli ingressi, mentre gli altoparlanti e le cuffie si collegano alle uscite: verificare in anticipo se il numero e la forma dei terminali sono sufficienti rende più facile la scelta. Per le basi dell'ingresso consulta anche i controlli prima di acquistare un microfono per PC, e per la verifica all'orecchio i controlli prima di acquistare degli auricolari. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Prima di acquistare un'interfaccia audio, per prima cosa annota che cosa vuoi collegare. I microfoni e gli strumenti musicali si collegano agli ingressi, mentre gli altoparlanti e le cuffie si collegano alle uscite: verificare in anticipo se il numero e la forma dei terminali sono sufficienti rende più facile la scelta. Per le basi dell'ingresso consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

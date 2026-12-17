@@ -23,7 +23,7 @@ Nel lavoro da casa, compreso quello svolto per attività secondarie, l'autogesti
 
 ## Gestione di sé nel lavoro da casa
 
-- **Blocchi di tempo**: suddividere il tempo di lavoro in blocchi e separare chiaramente i periodi di concentrazione da quelli di pausa (vedi anche la gestione del tempo nel lavoro da casa).
+- **Blocchi di tempo**: suddividere il tempo di lavoro in blocchi e separare chiaramente i periodi di concentrazione da quelli di pausa (vedi anche [Gestione del tempo nel lavoro da casa — organizzare la giornata e garantire la concentrazione](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/).
 - **Visualizzazione delle attività**: rendere visibili le attività con liste ToDo o bacheche kanban e tenere sotto controllo i progressi (vedi anche la [gestione dei dati nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/)).
 - **Revisione e miglioramento**: fare periodicamente il punto e individuare gli aspetti da migliorare nella gestione di sé.
 

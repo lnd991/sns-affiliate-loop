@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous rédigez des brouillons ou des notes, vous pouvez envisager l'achat d'un crayon. Avant de choisir, il est important de vérifier l'étendue de ce que vous écrivez et l'emplacement où vous le rangerez. Pour préparer le lieu d'écriture, consultez aussi la vérification avant achat d'un carnet, et pour l'instrument de marquage, la vérification avant achat d'un surligneur. Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous rédigez des brouillons ou des notes, vous pouvez envisager l'achat d'un crayon. Avant de choisir, il est important de vérifier l'étendue de ce que vous écrivez et l'emplacement où vous le rangerez. Pour préparer le lieu d'écriture, consultez aussi [Vérification avant achat d'un surligneur — zone à marquer et emplacement](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

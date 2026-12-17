@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C7ZCTU+IZW+62MDE"
 affiliate_advertiser: "める配くん"
 ---
 
-Dans la diffusion en télétravail ou en activité secondaire, il peut arriver que vous adressiez des informations à vos lecteurs ou clients par courriel. Avant d'utiliser la distribution de courriels, il est important de vérifier au préalable l'origine de la liste de destinataires et la façon d'obtenir le consentement, ainsi que la procédure de désinscription. Pour la planification de la diffusion, consultez aussi « Comment procéder au marketing de contenu », et pour le suivi de la relation client, « La relation client en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
+Dans la diffusion en télétravail ou en activité secondaire, il peut arriver que vous adressiez des informations à vos lecteurs ou clients par courriel. Avant d'utiliser la distribution de courriels, il est important de vérifier au préalable l'origine de la liste de destinataires et la façon d'obtenir le consentement, ainsi que la procédure de désinscription. Pour la planification de la diffusion, consultez aussi « [Marketing de contenu pour une activité complémentaire à domicile — structurer la diffusion d'informations](/sns-affiliate-loop/fr/2026/12/09/iteration-132-home-office-content-marketing/) », et pour le suivi de la relation client, « [Relation client en télétravail — communication et enregistrement pour préserver la confiance](/sns-affiliate-loop/fr/2026/12/09/iteration-127-home-office-client/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'utilisation
 

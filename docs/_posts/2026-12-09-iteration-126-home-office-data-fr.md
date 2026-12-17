@@ -19,7 +19,7 @@ Dans le travail à domicile, y compris en télétravail et en activité secondai
 
 - **Classification des données** : classer les données selon leur type et leur usage, par exemple données professionnelles, données d'apprentissage et données de création.
 - **Stockage et organisation** : enregistrer les données au bon endroit et les conserver dans un état permettant une recherche. Uniformiser les règles de nommage des fichiers et d'étiquetage.
-- **Sauvegarde** : sauvegarder régulièrement les données importantes pour les protéger (voir aussi la sécurité réseau du télétravail).
+- **Sauvegarde** : sauvegarder régulièrement les données importantes pour les protéger (voir aussi [Sécurité réseau du télétravail — protéger le VPN et la connexion à domicile](/sns-affiliate-loop/fr/2026/12/09/iteration-116-home-office-network-security/).
 
 ## Gestion des données dans le travail à domicile
 

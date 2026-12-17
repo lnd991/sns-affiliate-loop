@@ -8,7 +8,12 @@ lang: fr
 permalink: /fr/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Cet article contient de la publicité d'affiliation (liens produits).
 
 Pour la publicité d'affiliation, il est important de maintenir les lecteurs en mesure de choisir de manière autonome et rationnelle. Séparez le fait qu'un article comporte de la publicité, l'étendue des faits vérifiés, le fondement d'une recommandation et les conditions non vérifiées. Ici, sans recommander de produit ou de service précis, nous organisons l'ordre des vérifications avant publication. Si de la publicité s'affiche sur cet article lui-même, lisez cette publicité séparément des jugements formulés dans l'article.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un contenitore sotto la scrivania — verificare l'interferenza con le gambe e l'apertura dei cassetti"
+title: "Controlli prima di acquistare un contenitore sotto la scrivania  Everificare l'interferenza con le gambe e l'apertura dei cassetti"
 description: "Riassumiamo i passi per verificare l'interferenza con le gambe, l'altezza di installazione, l'apertura dei cassetti, il passaggio dei cavi e le condizioni di prezzo prima di acquistare un contenitore sotto la scrivania."
 category: desk
 translation_key: under-desk-storage-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-427.svg
 ---
 
-Lo spazio sotto la scrivania è un punto in cui il movimento della seduta e delle ginocchia si sovrappone facilmente all'apertura e chiusura dei cassetti. Se prima di collocare un contenitore misurate quanto spazio c'è all'interno delle gambe e quanto il cassetto fuoriesce verso di voi quando lo aprite, non avrete dubbi su dove metterlo. Per organizzare l'interno dei cassetti consultate anche [i controlli prima di acquistare un organizzatore per cassetti](/sns-affiliate-loop/it/2026/12/11/drawer-organizer-checklist/), e per raccogliere i cavi [quelli prima di acquistare un passacavi a canalina](/sns-affiliate-loop/it/2026/12/11/cable-tray-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Lo spazio sotto la scrivania è un punto in cui il movimento della seduta e delle ginocchia si sovrappone facilmente all'apertura e chiusura dei cassetti. Se prima di collocare un contenitore misurate quanto spazio c'è all'interno delle gambe e quanto il cassetto fuoriesce verso di voi quando lo aprite, non avrete dubbi su dove metterlo. Per organizzare l'interno dei cassetti consultate anche [i controlli prima di acquistare un organizzatore per cassetti](/sns-affiliate-loop/it/2026/12/11/drawer-organizer-checklist/), e per raccogliere i cavi [quelli prima di acquistare un passacavi a canalina](/sns-affiliate-loop/it/2026/12/11/cable-tray-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -35,7 +35,7 @@ Dopo l'installazione, sedetevi sulla sedia e aprite e chiudete i cassetti per ve
 - Dopo l'installazione, da seduti, aprite e chiudete i cassetti per verificare che non urtino contro le ginocchia o la punta dei piedi
 - Se urtano, cambiate posizione o altezza del contenitore per farlo uscire verso l'esterno delle gambe
 
-Leggi anche: Controlli prima di riparare l'oscillazione della scrivania — osservare in ordine i punti di contatto tra gambe e pavimento
+Leggi anche: Controlli prima di riparare l'oscillazione della scrivania  Eosservare in ordine i punti di contatto tra gambe e pavimento
 
 ## Fonti
 

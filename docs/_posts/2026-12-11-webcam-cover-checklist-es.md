@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere cubrir la cámara después de terminar una llamada, puede plantearse instalar una cubierta para cámara web. Antes de elegirla, es importante comprobar su método de instalación y su método de apertura y cierre. Como referencia para las comprobaciones del entorno de la cámara, consulte también Cámara web para trabajar desde casa, y para el manejo de la información, Seguridad de la información para trabajar desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere cubrir la cámara después de terminar una llamada, puede plantearse instalar una cubierta para cámara web. Antes de elegirla, es importante comprobar su método de instalación y su método de apertura y cierre. Como referencia para las comprobaciones del entorno de la cámara, consulte también [La silla para trabajar desde casa — medidas de seguridad para el entorno de escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-077-home-office-chair/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

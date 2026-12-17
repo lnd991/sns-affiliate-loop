@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Pour résumer ce que vous apprenez sous forme de schémas, un carnet où écrire dans l'ordre que vous voulez est pratique pour organiser vos idées. Avec un carnet de croquis, le confort d'écriture dépend de l'adéquation entre le matériel utilisé et l'épaisseur du papier, alors décidez-le à l'avance. Pour l'outil à placer sous le papier, consultez aussi Planche à écrire avant l'achat, et pour fixer les feuilles en cours, Porte-bloc avant l'achat. Cet article contient de la publicité d'affiliation (liens produits).
+Pour résumer ce que vous apprenez sous forme de schémas, un carnet où écrire dans l'ordre que vous voulez est pratique pour organiser vos idées. Avec un carnet de croquis, le confort d'écriture dépend de l'adéquation entre le matériel utilisé et l'épaisseur du papier, alors décidez-le à l'avance. Pour l'outil à placer sous le papier, con[Porte-cartes de visite avant l'achat — vérifiez les cartes à ranger et le lieu de conservation](/sns-affiliate-loop/fr/2026/12/11/business-card-case-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

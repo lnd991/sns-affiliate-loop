@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se lavori aprendo libri o documenti, può capitare di valutare l'acquisto di un supporto per libri. Prima della scelta è importante controllare le dimensioni dei materiali da appoggiare e il posto sulla scrivania. Per la disposizione attorno allo schermo consulta anche i controlli prima dell'acquisto di un supporto per smartphone, e per come proseguire lo studio l'articolo sulle abitudini di studio tra lavoro da casa e attività secondarie. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se lavori aprendo libri o documenti, può capitare di valutare l'acquisto di un supporto per libri. Prima della scelta è importante controllare le dimensioni dei materiali da appoggiare e il posto sulla scrivania. Per la disposizione attorno allo schermo consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

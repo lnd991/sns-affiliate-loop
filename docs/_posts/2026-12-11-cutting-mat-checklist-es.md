@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Al cortar papel, es tranquilizador contar con una base que evite arañar el escritorio. En una alfombrilla de corte, la facilidad de uso cambia según si la posición de la graduación coincide con el tamaño de su trabajo. Para el útil de corte, consulte también las comprobaciones antes de comprar un cúter, y para el útil de trazar líneas, las comprobaciones antes de comprar una regla. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al cortar papel, es tranquilizador contar con una base que evite arañar el escritorio. En una alfombrilla de corte, la facilidad de uso cambia según si la posición de la graduación coincide con el tamaño de su trabajo. Para el útil de corte, consulte también [Comprobaciones antes de comprar una regla de curvas: cómo apoyarla y su cuidado](/sns-affiliate-loop/es/2026/12/11/curve-ruler-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

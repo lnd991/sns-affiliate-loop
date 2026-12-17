@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous aménagez un environnement où un smartphone peut se recharger simplement en le posant, il est important de vérifier les appareils compatibles et l'emplacement. Avant l'adoption, vérifiez l'appareil à recharger et le mode d'alimentation électrique. Pour la recharge par câble, consultez aussi Vérifications avant l'adoption d'un chargeur USB-C, et pour la recharge en déplacement, Vérifications avant l'adoption d'une batterie externe. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous aménagez un environnement où un smartphone peut se recharger simplement en le posant, il est important de vérifier les appareils compatibles et l'emplacement. Avant l'adoption, vérifiez l'appareil à recharger et le mode d'alimentation électrique. Pour la recharge par câble, consultez aussi [Vérifications avant l'adoption d'une batterie externe — choisir la capacité et la borne](/sns-affiliate-loop/fr/2026/12/11/mobile-battery-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

@@ -1,0 +1,1174 @@
+{
+  "generated_from": "published sitemap + docs/_posts + sns-ops queue/log",
+  "total": 143,
+  "days": 15,
+  "perDay": 10,
+  "purchaseIntentCap": 120,
+  "countsByGroup": {
+    "top": 1,
+    "guide": 7,
+    "category": 6,
+    "sns": 9,
+    "purchase-intent": 120
+  },
+  "problems": [],
+  "excluded": [
+    {
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/privacy.html",
+      "reason": "not in published sitemap (possibly unintentional noindex / locale variant)"
+    },
+    {
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/terms.html",
+      "reason": "not in published sitemap (possibly unintentional noindex / locale variant)"
+    }
+  ],
+  "notInSitemap": [],
+  "rows": [
+    {
+      "level": 1,
+      "group": "top",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/",
+      "note": "Top page",
+      "day": 1,
+      "seq": 1
+    },
+    {
+      "level": 2,
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/guide.html",
+      "note": "Japanese guide page",
+      "day": 1,
+      "seq": 2
+    },
+    {
+      "level": 2,
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/start.html",
+      "note": "Japanese guide page",
+      "day": 1,
+      "seq": 3
+    },
+    {
+      "level": 2,
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/tools.html",
+      "note": "Japanese guide page",
+      "day": 1,
+      "seq": 4
+    },
+    {
+      "level": 2,
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/qa.html",
+      "note": "Japanese guide page",
+      "day": 1,
+      "seq": 5
+    },
+    {
+      "level": 2,
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/open-business.html",
+      "note": "Japanese guide page",
+      "day": 1,
+      "seq": 6
+    },
+    {
+      "level": 2,
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/about.html",
+      "note": "Japanese guide page",
+      "day": 1,
+      "seq": 7
+    },
+    {
+      "level": 2,
+      "group": "guide",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/glossary.html",
+      "note": "Japanese guide page",
+      "day": 1,
+      "seq": 8
+    },
+    {
+      "level": 3,
+      "group": "category",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/categories/desk/",
+      "note": "Category: desk",
+      "day": 1,
+      "seq": 9
+    },
+    {
+      "level": 3,
+      "group": "category",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/categories/device/",
+      "note": "Category: device",
+      "day": 1,
+      "seq": 10
+    },
+    {
+      "level": 3,
+      "group": "category",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/categories/network/",
+      "note": "Category: network",
+      "day": 2,
+      "seq": 11
+    },
+    {
+      "level": 3,
+      "group": "category",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/categories/learn/",
+      "note": "Category: learn",
+      "day": 2,
+      "seq": 12
+    },
+    {
+      "level": 3,
+      "group": "category",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/categories/business/",
+      "note": "Category: business",
+      "day": 2,
+      "seq": 13
+    },
+    {
+      "level": 3,
+      "group": "category",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/categories/ai/",
+      "note": "Category: ai",
+      "day": 2,
+      "seq": 14
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/",
+      "note": "SNS posted",
+      "day": 2,
+      "seq": 15
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/15/laptop-replacement-timing/",
+      "note": "SNS posted",
+      "day": 2,
+      "seq": 16
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/15/wifi-slow-speed/",
+      "note": "SNS posted",
+      "day": 2,
+      "seq": 17
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/",
+      "note": "SNS scheduled",
+      "day": 2,
+      "seq": 18
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/11/desk-light-checklist/",
+      "note": "SNS scheduled",
+      "day": 2,
+      "seq": 19
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/",
+      "note": "SNS scheduled",
+      "day": 2,
+      "seq": 20
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/11/desk-mat-checklist/",
+      "note": "SNS scheduled",
+      "day": 3,
+      "seq": 21
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/freelance-invoice-software-checklist/",
+      "note": "SNS scheduled",
+      "day": 3,
+      "seq": 22
+    },
+    {
+      "level": 4,
+      "group": "sns",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/11/keyboard-checklist/",
+      "note": "SNS scheduled",
+      "day": 3,
+      "seq": 23
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-business-card-management-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 3,
+      "seq": 24
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-client-onboarding-checklist/",
+      "note": "A8: freee予約 / ai",
+      "day": 3,
+      "seq": 25
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-contract-review-work-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 3,
+      "seq": 26
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-copyright-work-checklist/",
+      "note": "A8: 文賢 / ai",
+      "day": 3,
+      "seq": 27
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-credit-check-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 3,
+      "seq": 28
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-desk-cable-power-organization-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 3,
+      "seq": 29
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-document-digitization-checklist/",
+      "note": "A8: Amazon / ai",
+      "day": 3,
+      "seq": 30
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-eldercare-procedures-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 31
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-end-of-life-planning-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 32
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-event-operations-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 33
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 34
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-family-disaster-meeting-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 35
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-family-kids-use-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 36
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-family-tree-records-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 37
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-file-organization-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 38
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-focus-time-design-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 39
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-glossary-creation-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 4,
+      "seq": 40
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-home-maintenance-record-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 5,
+      "seq": 41
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-home-medicine-cabinet-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 5,
+      "seq": 42
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-home-office-chair-selection-checklist/",
+      "note": "A8: LiberNovo / ai",
+      "day": 5,
+      "seq": 43
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-home-office-desk-storage-checklist/",
+      "note": "A8: Yahoo!ショッピング / ai",
+      "day": 5,
+      "seq": 44
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-home-office-keyboard-mouse-checklist/",
+      "note": "A8: Yahoo!ショッピング / ai",
+      "day": 5,
+      "seq": 45
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-home-office-printer-selection-checklist/",
+      "note": "A8: Yahoo!ショッピング / ai",
+      "day": 5,
+      "seq": 46
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-home-security-family-review-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 5,
+      "seq": 47
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 5,
+      "seq": 48
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-inventory-management-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 5,
+      "seq": 49
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-invoice-creation-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 5,
+      "seq": 50
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-laptop-stand-selection-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 6,
+      "seq": 51
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-meeting-minutes-checklist/",
+      "note": "A8: Notta / ai",
+      "day": 6,
+      "seq": 52
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-moving-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 6,
+      "seq": 53
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-notes-organization-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 6,
+      "seq": 54
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-outsourcing-vendor-selection-checklist/",
+      "note": "A8: 発注ナビ / ai",
+      "day": 6,
+      "seq": 55
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-parent-home-decluttering-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 6,
+      "seq": 56
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-parent-smartphone-support-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 6,
+      "seq": 57
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-pet-health-record-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 6,
+      "seq": 58
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-photo-editing-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 6,
+      "seq": 59
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-portfolio-building-checklist/",
+      "note": "A8: ロリポップ！AIホームページ / ai",
+      "day": 6,
+      "seq": 60
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 61
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-reading-notes-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 62
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-remote-call-audio-checklist/",
+      "note": "A8: Amazon / ai",
+      "day": 7,
+      "seq": 63
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-resume-application-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 64
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-school-paperwork-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 65
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-service-contract-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 66
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-summer-research-project-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 67
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-tax-filing-prep-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 68
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-travel-itinerary-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 69
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-vegetable-garden-plan-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 7,
+      "seq": 70
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-weekly-meal-plan-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 8,
+      "seq": 71
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-weekly-review-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 8,
+      "seq": 72
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-workation-travel-checklist/",
+      "note": "A8: Amazon / ai",
+      "day": 8,
+      "seq": 73
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-workspace-sharing-family-checklist/",
+      "note": "A8: 楽天市場 / ai",
+      "day": 8,
+      "seq": 74
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/ai-writing-tool-selection-checklist/",
+      "note": "A8: Value AI Writer / ai",
+      "day": 8,
+      "seq": 75
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/business-document-retention-checklist/",
+      "note": "A8: 楽天市場 / business",
+      "day": 8,
+      "seq": 76
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/business-opening-costs-checklist/",
+      "note": "A8: GVA 会社設立 / business",
+      "day": 8,
+      "seq": 77
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/certification-past-exam-checklist/",
+      "note": "A8: SEO検定 / learn",
+      "day": 8,
+      "seq": 78
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/chair-caster-floor-protection-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 8,
+      "seq": 79
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/chair-seat-cushion-wear-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 8,
+      "seq": 80
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/desk-paperless-files-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 9,
+      "seq": 81
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/desk-surface-cleaning-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 9,
+      "seq": 82
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/external-drive-safe-removal-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 9,
+      "seq": 83
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/home-office-cold-hands-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 9,
+      "seq": 84
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/home-office-power-nap-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 9,
+      "seq": 85
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/invoice-rounding-tax-checklist/",
+      "note": "A8: 楽天市場 / business",
+      "day": 9,
+      "seq": 86
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/keyboard-jis-us-layout-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 9,
+      "seq": 87
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/laptop-battery-gauge-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 9,
+      "seq": 88
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/learning-note-index-checklist/",
+      "note": "A8: 楽天市場 / learn",
+      "day": 9,
+      "seq": 89
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/monitor-glare-reduction-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 9,
+      "seq": 90
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/monitor-refresh-rate-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 10,
+      "seq": 91
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/pc-disk-space-cleanup-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 10,
+      "seq": 92
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/printer-wifi-setup-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 10,
+      "seq": 93
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/screen-cleaning-checklist/",
+      "note": "A8: 楽天市場 / device",
+      "day": 10,
+      "seq": 94
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/screen-flicker-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 10,
+      "seq": 95
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/twenty-twenty-twenty-eye-rest-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 10,
+      "seq": 96
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/13/usb-wifi-adapter-checklist/",
+      "note": "A8: Amazon / network",
+      "day": 10,
+      "seq": 97
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/ai-meeting-notes-checklist/",
+      "note": "A8: Amazon / ai",
+      "day": 10,
+      "seq": 98
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/backup-restore-drill-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 10,
+      "seq": 99
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/blue-light-glasses-checklist/",
+      "note": "A8: 楽天市場 / device",
+      "day": 10,
+      "seq": 100
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/blue-return-bookkeeping-checklist/",
+      "note": "A8: 楽天市場 / business",
+      "day": 11,
+      "seq": 101
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/",
+      "note": "A8: 楽天市場 / device",
+      "day": 11,
+      "seq": 102
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/bluetooth-page-turner-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 11,
+      "seq": 103
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/bluetooth-receiver-selection-checklist/",
+      "note": "A8: Amazon / device",
+      "day": 11,
+      "seq": 104
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/bluetooth-speaker-selection-checklist/",
+      "note": "A8: 楽天市場 / device",
+      "day": 11,
+      "seq": 105
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/business-phone-number/",
+      "note": "A8: Amazon / business",
+      "day": 11,
+      "seq": 106
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/cable-label-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 11,
+      "seq": 107
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/cable-sleeve-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 11,
+      "seq": 108
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/cable-ties-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 11,
+      "seq": 109
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/cable-weight-checklist/",
+      "note": "A8: Amazon / desk",
+      "day": 11,
+      "seq": 110
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/chair-armrest-pad-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 12,
+      "seq": 111
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/chair-caster-wheels-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 12,
+      "seq": 112
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/chair-gas-cylinder-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 12,
+      "seq": 113
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/chair-headrest-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 12,
+      "seq": 114
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 12,
+      "seq": 115
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/cleaning-cloth-checklist/",
+      "note": "A8: 楽天市場 / device",
+      "day": 12,
+      "seq": 116
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/client-contract-checklist/",
+      "note": "A8: 楽天市場 / business",
+      "day": 12,
+      "seq": 117
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/",
+      "note": "A8: Amazon / business",
+      "day": 12,
+      "seq": 118
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/",
+      "note": "A8: Amazon / learn",
+      "day": 12,
+      "seq": 119
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/content-license-checklist/",
+      "note": "A8: イメージマート / business",
+      "day": 12,
+      "seq": 120
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-air-purifier-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 13,
+      "seq": 121
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-air-quality-monitor-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 13,
+      "seq": 122
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-anti-fatigue-mat-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 13,
+      "seq": 123
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-anti-slip-pad-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 13,
+      "seq": 124
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 13,
+      "seq": 125
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-bookstand-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 13,
+      "seq": 126
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 13,
+      "seq": 127
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-cable-grommet-checklist/",
+      "note": "A8: Amazon / desk",
+      "day": 13,
+      "seq": 128
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/",
+      "note": "A8: Amazon / desk",
+      "day": 13,
+      "seq": 129
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-calendar-board-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 13,
+      "seq": 130
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-chair-cushion-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 131
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-chair-monitor-height-measurement-checklist/",
+      "note": "A8: Amazon / desk",
+      "day": 14,
+      "seq": 132
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-clock-selection-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 133
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-corner-shelf-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 134
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-cup-holder-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 135
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-document-camera-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 136
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-document-stand-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 137
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-drawer-divider-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 138
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-drawer-liner-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 139
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-drawer-lock-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 14,
+      "seq": 140
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-drawer-mat-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 15,
+      "seq": 141
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-drawer-organizer-box-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 15,
+      "seq": 142
+    },
+    {
+      "level": 5,
+      "group": "purchase-intent",
+      "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/desk-drawing-tablet-stand-checklist/",
+      "note": "A8: 楽天市場 / desk",
+      "day": 15,
+      "seq": 143
+    }
+  ]
+}

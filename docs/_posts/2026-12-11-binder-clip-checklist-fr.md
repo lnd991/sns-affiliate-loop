@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsqu'il s'agit de regrouper et de rassembler des documents, on envisage parfois l'adoption d'une pince double. Avant de choisir, il est important de vérifier l'étendue des documents à regrouper et l'emplacement. Pour le rangement des pinces, consultez aussi la vérification avant adoption d'un boîtier à pinces, et pour la façon de fixer des documents, la vérification avant adoption d'une agrafeuse. Cet article contient de la publicité d'affiliation (liens produits).
+Lorsqu'il s'agit de regrouper et de rassembler des documents, on envisage parfois l'adoption d'une pince double. Avant de choisir, il est important de vérifier l'étendue des documents à regrouper et l'emplacement. Pour le rangement des pinces, consultez aussi [Vérification avant achat d'une agrafeuse — documents à agrafer et emplacement](/sns-affiliate-loop/fr/2026/12/11/stapler-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'adoption
 

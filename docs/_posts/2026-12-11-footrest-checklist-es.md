@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si trabaja durante mucho tiempo en un escritorio, puede plantearse introducir un reposapiés para organizar el lugar donde colocar los pies. Antes de colocarlo, es importante comprobar la altura de la silla, la colocación de los pies y el método de ajuste del ángulo. Como referencia, consulte también la silla para trabajar desde casa y la postura al trabajar desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si trabaja durante mucho tiempo en un escritorio, puede plantearse introducir un reposapiés para organizar el lugar donde colocar los pies. Antes de colocarlo, es importante comprobar la altura de la silla, la colocación de los pies y el método de ajuste del ángulo. Como referencia, consulte también [La silla para trabajar desde casa — medidas de seguridad para el entorno de escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-077-home-office-chair/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

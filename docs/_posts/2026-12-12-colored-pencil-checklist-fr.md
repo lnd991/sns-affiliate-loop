@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Utiliser des crayons de couleur pour distinguer vos notes ou colorier des schémas permet d'attribuer un sens à chaque couleur et de rendre le contenu plus facile à relire. Comme trop de couleurs finissent par compliquer le choix, commencez par décider des couleurs dont vous avez besoin avant de les réunir. Pour les outils qui affûtent la mine, consultez aussi Taille-crayon avant l'achat, et pour les outils de correction, Gomme avant l'achat. Cet article contient de la publicité d'affiliation (liens produits).
+Utiliser des crayons de couleur pour distinguer vos notes ou colorier des schémas permet d'attribuer un sens à chaque couleur et de rendre le contenu plus facile à relire. Comme trop de couleurs finissent par compliquer le choix, commencez par décider des couleurs dont vous avez besoin avant de les réunir. Pour les outils qui affûtent la mine, consultez [Cache pour clavier avant l'achat — vérifiez la taille et le mode de fixation](/sns-affiliate-loop/fr/2026/12/11/keyboard-cover-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

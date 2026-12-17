@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
 ---
 
-Quando si portano con sé documenti separati, può capitare di valutare l'acquisto di una cartella trasparente. Prima di scegliere è importante controllare le dimensioni dei documenti da inserire e il numero di tasche. Per rilegare i documenti consulta anche [i controlli prima dell'acquisto di un raccoglitore ad anelli](/sns-affiliate-loop/it/2026/12/11/binder-checklist/), e per riporre i documenti in verticale [i controlli prima dell'acquisto di un supporto per documenti](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si portano con sé documenti separati, può capitare di valutare l'acquisto di una cartella trasparente. Prima di scegliere è importante controllare le dimensioni dei documenti da inserire e il numero di tasche. Per rilegare i documenti consulta anche [i controlli prima dell'acquisto di un raccoglitore ad anelli](/sns-affiliate-loop/it/2026/12/11/binder-checklist/), e per riporre i documenti in verticale [i controlli prima dell'acquisto di un supporto per documenti](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -21,7 +21,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | Dimensioni dei documenti | La guida chiarisce le misure dei documenti, come A4 o B5? |
 | Numero di tasche | Bastano per il numero di documenti da separare? |
 | Come mettere le etichette | Hai deciso dove scrivere le etichette? |
-| Come estrarre | È chiaro il verso con cui sfilarli dalla tasca? |
+| Come estrarre | ÁEchiaro il verso con cui sfilarli dalla tasca? |
 | Posizione | Hai lo spazio per appoggiarla in piano? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
@@ -37,7 +37,7 @@ Come articoli correlati, puoi consultare anche i controlli prima dell'acquisto d
 - Dopo l'acquisto inserire i documenti e controllare che sia facile metterli e toglierli e che le etichette aiutino a trovarli
 - Se è difficile trovarli, regolare il modo di mettere le etichette
 
-Articoli simili: [Verifica prima di acquistare una cartellina trasparente: spessore dei documenti e come portarli con sé](/sns-affiliate-loop/it/2026/12/11/clear-holder-checklist/), [Controlli prima di introdurre una cartella a tasche — numero di tasche e modo di estrarre i documenti](/sns-affiliate-loop/it/2026/12/11/pocket-file-checklist/), [Controlli prima di acquistare cartelle sospese — posizione delle linguette e abbinamento con il cassetto](/sns-affiliate-loop/it/2026/12/11/hanging-file-checklist/), [Controlli prima di acquistare un timbro in gomma — come impugnare la base e la manutenzione](/sns-affiliate-loop/it/2026/12/11/rubber-stamp-checklist/), [Controlli per la preparazione della dichiarazione dei redditi — documenti da raccogliere e conservazione](/sns-affiliate-loop/it/2026/12/11/tax-return-checklist/), [Controlli prima di compilare una nota spese: come allegare le ricevute e verificare il totale](/sns-affiliate-loop/it/2026/12/11/expense-sheet-checklist/)
+Articoli simili: [Verifica prima di acquistare una cartellina trasparente: spessore dei documenti e come portarli con sé](/sns-affiliate-loop/it/2026/12/11/clear-holder-checklist/), [Controlli prima di introdurre una cartella a tasche  Enumero di tasche e modo di estrarre i documenti](/sns-affiliate-loop/it/2026/12/11/pocket-file-checklist/), [Controlli prima di acquistare cartelle sospese  Eposizione delle linguette e abbinamento con il cassetto](/sns-affiliate-loop/it/2026/12/11/hanging-file-checklist/), [Controlli prima di acquistare un timbro in gomma  Ecome impugnare la base e la manutenzione](/sns-affiliate-loop/it/2026/12/11/rubber-stamp-checklist/), [Controlli per la preparazione della dichiarazione dei redditi  Edocumenti da raccogliere e conservazione](/sns-affiliate-loop/it/2026/12/11/tax-return-checklist/), [Controlli prima di compilare una nota spese: come allegare le ricevute e verificare il totale](/sns-affiliate-loop/it/2026/12/11/expense-sheet-checklist/)
 
 ## Fonti
 

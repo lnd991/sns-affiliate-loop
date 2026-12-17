@@ -19,7 +19,7 @@ Nel lavoro da casa, anche come attività secondaria, la gestione della qualità 
 
 - **Definizione dei criteri di qualità**: Chiarire i criteri di qualità del lavoro e definire le aspettative sui risultati. I criteri di qualità variano in base alla natura dell'attività o del servizio.
 - **Controllo della qualità**: Predisporre checklist e processi per verificare la qualità del lavoro. Il controllo della qualità si effettua in base alle fasi del lavoro.
-- **Ciclo di feedback**: Restituire i risultati del controllo della qualità e rifletterli nel miglioramento (vedi anche Produttività e qualità nel lavoro da casa).
+- **Ciclo di feedback**: Restituire i risultati del controllo della qualità e rifletterli nel miglioramento (vedi anche [Produttività e qualità nel lavoro da casa: progettare il lavoro per ottenere risultati](/sns-affiliate-loop/it/2026/12/09/iteration-123-home-office-productivity/).
 
 ## Gestione della qualità del lavoro da casa
 

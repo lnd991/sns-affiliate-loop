@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una scatola portadocumenti — verificare il montaggio e la posizione"
+title: "Controlli prima di acquistare una scatola portadocumenti  Everificare il montaggio e la posizione"
 description: "Riassumiamo i passi per verificare, prima di acquistare una scatola portadocumenti, l'ambito dei documenti da inserire, il montaggio, le dimensioni, la posizione, il modo di estrarre e le condizioni di prezzo."
 category: business
 translation_key: box-file-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
 ---
 
-Raccogliere i documenti in una scatola e sistemarli sullo scaffale occupa meno spazio rispetto a tenerli piatti. Con una scatola portadocumenti la facilità d'uso cambia a seconda che le dimensioni da montata si adattino alla posizione. Per riporli in verticale consulta anche i controlli prima dell'acquisto di una scatola per documenti, e per rilegare i fogli i controlli prima dell'acquisto di un raccoglitore ad anelli. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Raccogliere i documenti in una scatola e sistemarli sullo scaffale occupa meno spazio rispetto a tenerli piatti. Con una scatola portadocumenti la facilità d'uso cambia a seconda che le dimensioni da montata si adattino alla posizione. Per riporli in verticale consulta anche [Controlli prima di introdurre un raccoglitore ad anelli — documenti da rilegare e formato](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -22,7 +22,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | Montaggio | Sono chiare le pieghe e la procedura di inserimento? |
 | Dimensioni | Le istruzioni indicano le misure per entrare nello scaffale? |
 | Posizione | Hai deciso se impilarla o metterla in verticale? |
-| Estrazione | È chiaro l'orientamento dell'apertura per estrarre i documenti? |
+| Estrazione | ÁEchiaro l'orientamento dell'apertura per estrarre i documenti? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
@@ -35,7 +35,7 @@ Dopo il montaggio controlla che il fondo non si sollevi e che i lati non si gonf
 - Dopo l'acquisto controllare che il fondo non si sollevi e che i lati non si gonfino troppo
 - Se si gonfia, ridurre la quantità inserita oppure aggiungere una scatola e dividere
 
-Articoli simili: [Controlli prima di acquistare una perforatrice — verificare posizione dei fori e gestione degli scarti](/sns-affiliate-loop/it/2026/12/11/hole-punch-checklist/), [Controlli prima di acquistare un vassoio per documenti — verificare i documenti da appoggiare e il numero di scomparti](/sns-affiliate-loop/it/2026/12/11/document-tray-checklist/), [Verifica prima di acquistare un porta blocchi: documenti da fissare e dimensioni](/sns-affiliate-loop/it/2026/12/11/clipboard-checklist/)
+Articoli simili: [Controlli prima di acquistare una perforatrice  Everificare posizione dei fori e gestione degli scarti](/sns-affiliate-loop/it/2026/12/11/hole-punch-checklist/), [Controlli prima di acquistare un vassoio per documenti  Everificare i documenti da appoggiare e il numero di scomparti](/sns-affiliate-loop/it/2026/12/11/document-tray-checklist/), [Verifica prima di acquistare un porta blocchi: documenti da fissare e dimensioni](/sns-affiliate-loop/it/2026/12/11/clipboard-checklist/)
 
 ## Fonti
 

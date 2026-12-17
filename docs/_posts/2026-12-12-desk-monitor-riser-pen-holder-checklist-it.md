@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1300.svg
 ---
 
-Il rialzo per monitor è uno strumento che solleva lo schermo e crea sotto spazio per tastiera e piccoli oggetti. Se ci si sistema sotto un portapenne, la scrivania si usa meglio, ma se l'altezza non basta le penne urtano, o è scomodo arrivarci ogni volta che si prende o si ripone qualcosa. Misurare prima dell'acquisto portapenne e misure interne del rialzo permette di evitare spiacevoli sorprese alla consegna. Per le basi del rialzo su cui appoggiare lo schermo vedere la guida di verifica del supporto per monitor, per scegliere il solo portapenne quella del portapenne da scrivania, e per i contenitori degli strumenti di scrittura quella del bicchiere portapenne. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il rialzo per monitor è uno strumento che solleva lo schermo e crea sotto spazio per tastiera e piccoli oggetti. Se ci si sistema sotto un portapenne, la scrivania si usa meglio, ma se l'altezza non basta le penne urtano, o è scomodo arrivarci ogni volta che si prende o si ripone qualcosa. Misurare prima dell'acquisto portapenne e misure interne del rialzo permette di evitare spiacevoli sorprese alla consegna. Per le basi del rialzo su cui appoggiare lo schermo vedere la guida di verifica del supporto per monitor, per scegliere il solo portapenne quella del portapenne da scrivania, e per i contenitori degli strumenti di scrittura quella del bicchiere portapenne. 
 
 ## Punti da verificare prima dell'acquisto
 

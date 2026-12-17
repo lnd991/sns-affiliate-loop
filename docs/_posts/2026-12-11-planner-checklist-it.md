@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un'agenda — impegni da annotare e formato"
+title: "Controlli prima di introdurre un'agenda  Eimpegni da annotare e formato"
 description: "Riassumiamo i passi per verificare, prima di introdurre un'agenda, l'intervallo di impegni da annotare, il formato, il modo di scrivere, il luogo di collocazione, il modo di trasporto e le condizioni di prezzo."
 category: learn
 translation_key: planner-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-286.svg
 ---
 
-Quando si gestiscono gli impegni, può capitare di valutare l'introduzione di un'agenda. Prima della scelta è importante verificare gli impegni da annotare e il formato. Per il modo di controllare le date consulta anche i [controlli prima di introdurre un calendario da tavolo](/sns-affiliate-loop/it/2026/12/11/desk-calendar-checklist/), e per la carta su cui scrivere i [controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si gestiscono gli impegni, può capitare di valutare l'introduzione di un'agenda. Prima della scelta è importante verificare gli impegni da annotare e il formato. Per il modo di controllare le date consulta anche i [controlli prima di introdurre un calendario da tavolo](/sns-affiliate-loop/it/2026/12/11/desk-calendar-checklist/), e per la carta su cui scrivere i [controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -19,10 +19,10 @@ Prima di introdurla si verificano i punti seguenti.
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Intervallo degli impegni da annotare | Il periodo e il tipo di impegni da annotare sono chiari nelle istruzioni? |
-| Formato | È chiaro dalle istruzioni un formato adatto al luogo di collocazione? |
+| Formato | ÁEchiaro dalle istruzioni un formato adatto al luogo di collocazione? |
 | Modo di scrivere | La disposizione degli spazi per annotare gli impegni è chiara nelle istruzioni? |
-| Luogo di collocazione | È stato assicurato uno spazio sulla scrivania o sullo scaffale? |
-| Modo di trasporto | È chiaro dalle istruzioni un formato che si possa mettere in borsa e portare con sé? |
+| Luogo di collocazione | ÁEstato assicurato uno spazio sulla scrivania o sullo scaffale? |
+| Modo di trasporto | ÁEchiaro dalle istruzioni un formato che si possa mettere in borsa e portare con sé? |
 | Condizioni di prezzo | Sono chiari l'indicazione del prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione

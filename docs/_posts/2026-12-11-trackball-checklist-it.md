@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Se si valuta l'uso di un trackball per controllare il computer, prima di sceglierlo è importante verificare la posizione e la modalità di connessione. Per approfondire, consulta anche i controlli prima dell'acquisto di un puntatore wireless e i controlli prima dell'acquisto di un microfono per PC. Verifica in ordine i punti di controllo in base allo spazio sulla scrivania e all'ambiente di connessione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se si valuta l'uso di un trackball per controllare il computer, prima di sceglierlo è importante verificare la posizione e la modalità di connessione. Per approfondire, consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). Verifica in ordine i punti di controllo in base allo spazio sulla scrivania e all'ambiente di connessione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

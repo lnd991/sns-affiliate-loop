@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous classez et conservez des documents, vous pouvez envisager d'installer un classeur. Avant de choisir, il est important de vérifier l'étendue des documents à classer et la taille. Pour la conservation des documents, consultez aussi la vérification avant l'achat d'un porte-documents, et pour le rangement vertical des documents, la vérification avant l'achat d'un porte-fichiers. Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous classez et conservez des documents, vous pouvez envisager d'installer un classeur. Avant de choisir, il est important de vérifier l'étendue des documents à classer et la taille. Pour la conservation des documents, consultez aussi [Vérifications avant l'achat d'une mallette pour documents — documents à ranger et taille](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

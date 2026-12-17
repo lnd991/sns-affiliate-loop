@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare graffette per carta — documenti da raccogliere e luogo di riposizione"
+title: "Controlli prima di acquistare graffette per carta  Edocumenti da raccogliere e luogo di riposizione"
 description: "Riassumiamo la procedura per verificare il tipo di forma, il numero di fogli da fermare, il verso di inserimento, come piegarle per rimuoverle, la gestione degli intrecci e il metodo di conservazione prima di introdurre le graffette."
 category: desk
 translation_key: paper-clip-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-311.svg
 ---
 
-Quando si devono tenere insieme fascicoli sottili di documenti, può essere utile valutare l'acquisto di graffette (paper clip). Prima di sceglierle è importante verificare il tipo di forma e il numero di fogli da fermare. Per le clip più grandi consulta anche i controlli prima di acquistare clip a molla, e per riporre le clip i controlli prima di acquistare un portamolle. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si devono tenere insieme fascicoli sottili di documenti, può essere utile valutare l'acquisto di graffette (paper clip). Prima di sceglierle è importante verificare il tipo di forma e il numero di fogli da fermare. Per le clip più grandi consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -19,11 +19,11 @@ Prima di introdurle, verifica i seguenti punti.
 | Punto da verificare | Cosa controllare |
 | --- | --- |
 | Tipo di forma | Il tipo di forma è chiaro nelle indicazioni? |
-| Numero di fogli da fermare | È stabilito un riferimento per il numero di fogli da fermare? |
-| Verso di inserimento | È chiaro in che verso inserirle nei documenti? |
-| Come piegarle per rimuoverle | È chiaro come rimuoverle senza piegarle? |
-| Gestione degli intrecci | È chiaro come separarle quando si intrecciano? |
-| Metodo di conservazione | È chiaro come riporle separatamente? |
+| Numero di fogli da fermare | ÁEstabilito un riferimento per il numero di fogli da fermare? |
+| Verso di inserimento | ÁEchiaro in che verso inserirle nei documenti? |
+| Come piegarle per rimuoverle | ÁEchiaro come rimuoverle senza piegarle? |
+| Gestione degli intrecci | ÁEchiaro come separarle quando si intrecciano? |
+| Metodo di conservazione | ÁEchiaro come riporle separatamente? |
 
 ## Verifica dopo l'acquisto
 

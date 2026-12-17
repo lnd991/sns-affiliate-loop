@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-816.svg
 ---
 
-Quando si usa una tavoletta grafica (pen tablet) sulla scrivania, tenendo il corpo piatto la postura per disegnare tende a essere curva in avanti. Prima di valutare un supporto che rialza lo schermo, chiarire cosa verificare con il proprio modello e l'ambiente della scrivania riduce gli errori dopo l'arrivo. Le basi dei supporti per tablet sono nei [controlli prima di introdurre un supporto per tablet](/sns-affiliate-loop/it/2026/12/11/tablet-stand-checklist/), il criterio per alzare lo schermo del PC nei [controlli prima di introdurre un supporto per notebook](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/) e il posizionamento sulla scrivania nei controlli prima di introdurre un supporto per tablet da scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si usa una tavoletta grafica (pen tablet) sulla scrivania, tenendo il corpo piatto la postura per disegnare tende a essere curva in avanti. Prima di valutare un supporto che rialza lo schermo, chiarire cosa verificare con il proprio modello e l'ambiente della scrivania riduce gli errori dopo l'arrivo. Le basi dei supporti per tablet sono nei [controlli prima di introdurre un supporto per tablet](/sns-affiliate-loop/it/2026/12/11/tablet-stand-checklist/), il criterio per alzare lo schermo del PC nei [controlli prima di introdurre un supporto per notebook](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/) e il posizionamento sulla scrivania nei controlli prima di introdurre un supporto per tablet da scrivania. 
 
 ## Punti da verificare prima dell'introduzione
 

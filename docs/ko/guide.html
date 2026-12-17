@@ -1,0 +1,72 @@
+---
+layout: null
+title: 홈 작업 공간 구성 가이드
+lang: ko
+permalink: /ko/guide.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>홈 작업 공간 구성 가이드 | {{ site.title }}</title>
+  <meta name="description" content="홈 작업 공간 구성에 관한 한국어 가이드를 주제별로 정리했습니다.">
+  <meta name="robots" content="noindex,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="홈 작업 공간 구성 가이드 | {{ site.title }}">
+  <meta property="og:description" content="홈 작업 공간 구성에 관한 한국어 가이드를 주제별로 정리했습니다.">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/ko/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav><a href="{{ '/ko/search.html' | relative_url }}">기사 검색</a><a href="{{ '/ko/privacy.html' | relative_url }}">개인정보 처리방침</a>{% include lang-switch.html %}</nav>
+    </div>
+  </header>
+  {% assign ko_posts = site.posts | where: "lang", "ko" %}
+  <main id="main">
+    <div class="hero">
+      <h1>홈 작업 공간 구성 가이드</h1>
+      <p>주제별로 묶은 한국어 기사입니다. 더 많은 번역이 게시되는 대로 이곳에 표시됩니다.</p>
+    </div>
+
+    {% for category in site.data.ui.ko.categories %}
+      {% assign cat_posts = ko_posts | where: "category", category.key %}
+      {% if cat_posts.size > 0 %}
+    <h2>{{ category.label }}</h2>
+    <ul>
+      {% for post in cat_posts %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %} — {{ post.description }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+      {% endif %}
+    {% endfor %}
+
+    <p class="back"><a href="{{ '/ko/' | relative_url }}">← 기사 목록으로 돌아가기</a></p>
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="하단 메뉴">
+        <a href="{{ '/ko/' | relative_url }}">기사</a>
+        <a href="{{ '/ko/guide.html' | relative_url }}">가이드</a>
+        <a href="{{ '/ko/search.html' | relative_url }}">기사 검색</a>
+        <a href="{{ '/ko/about.html' | relative_url }}">소개</a>
+        <a href="{{ '/ko/privacy.html' | relative_url }}">개인정보 처리방침</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

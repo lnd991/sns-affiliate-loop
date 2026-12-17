@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous corrigez des lettres ou des lignes, vous pouvez envisager l'achat d'une gomme. Avant de choisir, il est important de vérifier l'étendue de ce qu'il faut corriger et l'emplacement. Pour les vérifications associées, consultez aussi la vérification avant achat d'un carnet et la vérification avant achat d'un surligneur. Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous corrigez des lettres ou des lignes, vous pouvez envisager l'achat d'une gomme. Avant de choisir, il est important de vérifier l'étendue de ce qu'il faut corriger et l'emplacement. Pour les vérifications associées, consultez aussi [Vérification avant achat d'un surligneur — zone à marquer et emplacement](/sns-affiliate-loop/fr/2026/12/11/highlighter-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

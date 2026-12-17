@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1280.svg
 ---
 
-La stazione di ricarica è il posto dove caricare insieme smartphone, tablet, auricolari e altro. Sistemarla sotto il rialzo per monitor libera la scrivania, ma rispetto a un solo caricabatterie aumentano spine, alimentatori e cavi. Prima dell'acquisto, conta i dispositivi da caricare e misura dimensioni e peso dell'interno del supporto: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per le basi della stazione di ricarica [Verifiche prima di introdurre una stazione di ricarica](/sns-affiliate-loop/it/2026/12/11/charging-station-checklist/), e per il supporto che regge lo schermo «Verifiche prima di installare un supporto per monitor». Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+La stazione di ricarica è il posto dove caricare insieme smartphone, tablet, auricolari e altro. Sistemarla sotto il rialzo per monitor libera la scrivania, ma rispetto a un solo caricabatterie aumentano spine, alimentatori e cavi. Prima dell'acquisto, conta i dispositivi da caricare e misura dimensioni e peso dell'interno del supporto: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per le basi della stazione di ricarica [Verifiche prima di introdurre una stazione di ricarica](/sns-affiliate-loop/it/2026/12/11/charging-station-checklist/), e per il supporto che regge lo schermo «Verifiche prima di installare un supporto per monitor». 
 
 ## Prima conta il «numero» e il «totale»
 
@@ -42,7 +42,7 @@ A differenza di un solo dispositivo, si riuniscono molti cavi. Etichettali, riun
 
 ## Le dimensioni si misurano insieme al monitor
 
-Con il monitor appoggiato sul supporto, confronta la profondità del piano e della base. Se la base sporge, può causare oscillazioni o cadute. Misura anche che l'altezza sotto il supporto non si riduca per lo spazio occupato dalla stazione. L'altezza dello schermo ha come riferimento l'altezza degli occhi da seduti, e alzando troppo si assume una postura con il collo sollevato. Consulta anche le linee guida sul telelavoro del Ministero della salute, del lavoro e del welfare.
+Con il monitor appoggiato sul supporto, confronta la profondità del piano e della base. Se la base sporge, può causare oscillazioni o cadute. Misura anche che l'altezza sotto il supporto non si riduca per lo spazio occupato dalla stazione. L'altezza dello schermo ha come riferimento l'altezza degli occhi da seduti, e alzando troppo si assume una postura con il collo sollevato. Consulta anche [Checklist per organizzare la postazione di lavoro da casa: 6 punti secondo le linee guida del Ministero della salute, del lavoro e del welfare](/sns-affiliate-loop/it/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Controlli dopo l'installazione
 

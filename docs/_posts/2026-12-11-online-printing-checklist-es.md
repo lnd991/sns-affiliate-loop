@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
 affiliate_advertiser: "いろぷり"
 ---
 
-Al pedir materiales impresos como folletos, puede utilizarse la impresión en línea. Antes de hacer el pedido, es importante decidir la preparación de los datos del original y el método para comprobar el acabado. Consulte también el procedimiento de comprobación de la impresión de tarjetas de Año Nuevo para el trabajo y el procedimiento para pedir tarjetas de visita para el trabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al pedir materiales impresos como folletos, puede utilizarse la impresión en línea. Antes de hacer el pedido, es importante decidir la preparación de los datos del original y el método para comprobar el acabado. Consulte también [Procedimiento de comprobación para imprimir tarjetas de Año Nuevo laborales — preparar las direcciones, el texto y el plazo antes de externalizar](/sns-affiliate-loop/es/2026/12/11/business-new-year-card-printing/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes del pedido
 

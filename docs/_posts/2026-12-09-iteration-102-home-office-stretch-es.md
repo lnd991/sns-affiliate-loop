@@ -42,7 +42,7 @@ Cuando en el teletrabajo se mantiene la misma postura, la tensión tiende a acum
 - Si siente mareo o inestabilidad, siéntese y descanse
 - Si los síntomas continúan, consulte a una institución médica sin fiarse solo de su propio criterio
 
-Si desea revisar la permanencia prolongada en posición sentada, consulte también el convertidor a escritorio de pie y la altura del escritorio y la postura.
+Si desea revisar la permanencia prolongada en posición sentada, consulte también [Convertidor para escritorio de pie: cómo alternar la posición sentada y de pie sin forzar](/sns-affiliate-loop/es/2026/12/09/iteration-090-standing-desk-converter/).
 
 ## Resumen
 

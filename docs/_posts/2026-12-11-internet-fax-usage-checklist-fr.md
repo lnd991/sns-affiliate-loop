@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B8US4Y+1N1U+NXESX"
 affiliate_advertiser: "秒速FAX Plus"
 ---
 
-Si vous utilisez un fax pour envoyer et recevoir des documents, il existe, dans le cadre du télétravail, une méthode permettant d'utiliser le fax par Internet. Avant de commencer à l'utiliser, vérifiez la méthode d'obtention du numéro et la gestion des données reçues afin de stabiliser votre utilisation. Pour la gestion de documents tels que les factures, consultez également la facturation et la gestion des paiements dans le cadre d'une activité secondaire. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous utilisez un fax pour envoyer et recevoir des documents, il existe, dans le cadre du télétravail, une méthode permettant d'utiliser le fax par Internet. Avant de commencer à l'utiliser, vérifiez la méthode d'obtention du numéro et la gestion des données reçues afin de stabiliser votre utilisation. Pour la gestion de documents tels que les factures, consultez également [Facturation et gestion des paiements d'une activité complémentaire — stabiliser l'encaissement](/sns-affiliate-loop/fr/2026/12/09/iteration-134-home-office-invoicing/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'utilisation
 

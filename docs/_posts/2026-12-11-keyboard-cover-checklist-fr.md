@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez recouvrir votre clavier lorsque vous ne l'utilisez pas, vous pouvez envisager un cache pour clavier. Avant de choisir, il est important de vérifier la taille et le mode de fixation. Pour le choix des dispositifs de saisie, voir aussi « La souris et le clavier en télétravail », et pour l'agencement du bureau, « L'organisation du bureau en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
+Si vous souhaitez recouvrir votre clavier lorsque vous ne l'utilisez pas, vous pouvez envisager un cache pour clavier. Avant de choisir, il est important de vérifier la taille et le mode de fixation. Pour le choix des dispositifs de saisie, voir aussi « [Souris et clavier pour le télétravail — comment choisir en réduisant la charge sur les poignets et les épaules](/sns-affiliate-loop/fr/2026/12/09/iteration-088-home-office-input-devices/) », et pour l'agencement du bureau, « [Organisation du bureau en télétravail — rangement et disposition pour garder le bureau dégagé](/sns-affiliate-loop/fr/2026/12/09/iteration-087-home-office-desk-organization/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

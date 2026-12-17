@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CI3Q42+1N1U+626XV"
 affiliate_advertiser: "Karigoバーチャルオフィス"
 ---
 
-Quando si lavora da casa, può capitare di esitare a comunicare il proprio indirizzo di casa ai clienti. L'ufficio virtuale si usa per l'intestazione dell'indirizzo e la ricezione della posta, ma prima di sottoscrivere un contratto è importante verificare l'ambito di utilizzo. Per l'uso delle sale riunioni consulta anche i controlli prima dell'uso di un ufficio in affitto e di una sala riunioni a noleggio, e per la gestione dei rapporti con i clienti l'articolo sulla gestione dei clienti nel lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora da casa, può capitare di esitare a comunicare il proprio indirizzo di casa ai clienti. L'ufficio virtuale si usa per l'intestazione dell'indirizzo e la ricezione della posta, ma prima di sottoscrivere un contratto è importante verificare l'ambito di utilizzo. Per l'uso delle sale riunioni consulta anche [Controlli prima di introdurre la gestione dei numeri di fattura](/sns-affiliate-loop/it/2026/12/12/invoice-number-management-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'uso
 

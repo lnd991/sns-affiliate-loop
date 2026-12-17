@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez couper des feuilles alignées uniformément, vous pouvez envisager d'installer un massicot. Avant de choisir, il est important de vérifier l'étendue des feuilles à couper et l'emplacement. Consultez également la vérification avant installation d'un destructeur de documents pour le traitement des documents inutiles, et la vérification avant installation d'une boîte de rangement pour documents pour la conservation des documents. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous souhaitez couper des feuilles alignées uniformément, vous pouvez envisager d'installer un massicot. Avant de choisir, il est important de vérifier l'étendue des feuilles à couper et l'emplacement. Consultez également [Vérification avant achat d'une boîte de rangement pour documents — documents à dresser et emplacement](/sns-affiliate-loop/fr/2026/12/11/file-box-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

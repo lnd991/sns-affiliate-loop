@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare matite — cosa scrivere e luogo di riposizione"
+title: "Controlli prima di acquistare matite  Ecosa scrivere e luogo di riposizione"
 description: "Riassumiamo la procedura per verificare l'ambito di ciò che si scrive, il luogo di riposizione, come temperarle, le dimensioni, il metodo di conservazione e le condizioni di prezzo prima di introdurre le matite."
 category: learn
 translation_key: pencil-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-298.svg
 ---
 
-Quando si scrivono bozze o appunti, può essere utile valutare l'acquisto di matite. Prima di sceglierle è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporle. Per preparare il posto dove scrivere consulta anche i controlli prima di acquistare un quaderno, e per gli strumenti per dare risalto i controlli prima di acquistare un evidenziatore. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si scrivono bozze o appunti, può essere utile valutare l'acquisto di matite. Prima di sceglierle è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporle. Per preparare il posto dove scrivere consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -20,9 +20,9 @@ Prima di introdurle, verifica i seguenti punti.
 | --- | --- |
 | Ambito di ciò che si scrive | Sono stabiliti contenuto e quantità di ciò che si scrive? |
 | Luogo di riposizione | C'è uno spazio dove appoggiare le matite? |
-| Come temperarle | È chiaro come temperare la punta? |
+| Come temperarle | ÁEchiaro come temperare la punta? |
 | Dimensioni | Le indicazioni chiariscono le dimensioni che entrano nello spazio? |
-| Metodo di conservazione | È chiaro un metodo di conservazione che non rovini la punta? |
+| Metodo di conservazione | ÁEchiaro un metodo di conservazione che non rovini la punta? |
 | Condizioni di prezzo | Sono chiari il prezzo esposto e l'importo totale effettivo? |
 
 ## Verifica dopo l'acquisto

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando se corta papel o cinta, a veces se plantea comprar unas tijeras. Antes de elegirlas, es importante comprobar el rango de materiales que se van a cortar y el lugar donde se guardarán. Para cortar en bloque, consulte también [Antes de comprar una guillotina](/sns-affiliate-loop/es/2026/12/11/paper-cutter-checklist/); para cortar cinta, el artículo «Antes de comprar un dispensador de cinta» puede servirle de referencia. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando se corta papel o cinta, a veces se plantea comprar unas tijeras. Antes de elegirlas, es importante comprobar el rango de materiales que se van a cortar y el lugar donde se guardarán. Para cortar en bloque, consulte también [Antes de comprar una guillotina](/sns-affiliate-loop/es/2026/12/11/paper-cutter-checklist/); para cortar cinta, el artículo [Antes de comprar cinta correctora: ancho de la cinta y manejo del cabezal](/sns-affiliate-loop/es/2026/12/11/correction-tape-checklist/) puede servirle de referencia. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

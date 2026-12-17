@@ -29,7 +29,7 @@ Quando si inizia un lavoro da casa o un lavoro secondario, la raccolta di inform
 
 ## Integrazione tra ricerca e apprendimento
 
-- **Ciclo tra apprendimento e ricerca**: riflettere i temi e i bisogni emersi dalla ricerca nei temi di studio e apprendere le competenze necessarie (vedi anche abitudini di apprendimento per lavoro da casa e lavoro secondario).
+- **Ciclo tra apprendimento e ricerca**: riflettere i temi e i bisogni emersi dalla ricerca nei temi di studio e apprendere le competenze necessarie (vedi anche [Abitudini di apprendimento per il lavoro da casa e le attività secondarie — come ritagliare il tempo per continuare a imparare](/sns-affiliate-loop/it/2026/12/09/iteration-114-home-office-learning/).
 - **Pratica e feedback**: sulla base della ricerca e del piano, fare piccole pratiche (test), ottenere feedback e aggiornare il piano (vedi anche iniziare un lavoro secondario da casa).
 - **Ricerca continua**: svolgere raccolta di informazioni e ricerca in modo continuo in base ai cambiamenti del mercato e dei bisogni.
 

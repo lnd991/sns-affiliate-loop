@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se controlli l'ora sulla scrivania, può essere utile valutare l'acquisto di un orologio da tavolo. Prima della scelta è importante verificare la posizione e la leggibilità del display. Per la disposizione sulla scrivania consulta anche l'articolo sull'organizzazione della scrivania per il lavoro da casa, e per dove mettere i memo anche i controlli prima dell'acquisto di una lavagna bianca da scrivania. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se controlli l'ora sulla scrivania, può essere utile valutare l'acquisto di un orologio da tavolo. Prima della scelta è importante verificare la posizione e la leggibilità del display. Per la disposizione sulla scrivania consulta anche [Gancio da scrivania: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-hook-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

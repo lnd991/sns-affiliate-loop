@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un rapporto settimanale — i numeri da raccogliere e i controlli prima di condividerlo"
+title: "Controlli prima di introdurre un rapporto settimanale  Ei numeri da raccogliere e i controlli prima di condividerlo"
 description: "Riassumiamo i passi per verificare l'ambito delle voci da riassumere, come raccogliere i numeri, come scrivere l'avanzamento, l'organizzazione dei problemi, il metodo di condivisione e le condizioni di prezzo prima di scrivere un rapporto settimanale."
 category: business
 translation_key: weekly-report-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-409.svg
 ---
 
-Ripercorrendo il lavoro di una settimana emerge chiaramente a cosa dare priorità la settimana successiva. Per un rapporto settimanale, la durata della scrittura dipende dal fatto che il modo di raccogliere i numeri sia già deciso. Per la registrazione quotidiana consultate anche [i controlli prima di introdurre un rapporto giornaliero](/sns-affiliate-loop/it/2026/12/11/daily-report-checklist/), e per la condivisione dei dati raccolti [quelli prima di introdurre un rapporto scritto](/sns-affiliate-loop/it/2026/12/11/report-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Ripercorrendo il lavoro di una settimana emerge chiaramente a cosa dare priorità la settimana successiva. Per un rapporto settimanale, la durata della scrittura dipende dal fatto che il modo di raccogliere i numeri sia già deciso. Per la registrazione quotidiana consultate anche [i controlli prima di introdurre un rapporto giornaliero](/sns-affiliate-loop/it/2026/12/11/daily-report-checklist/), e per la condivisione dei dati raccolti [quelli prima di introdurre un rapporto scritto](/sns-affiliate-loop/it/2026/12/11/report-checklist/). 
 
 ## Punti da verificare prima di iniziare
 
@@ -35,7 +35,7 @@ Prima di condividere, verificate uno per uno la fonte dei numeri. Aggiungete anc
 - Prima di condividere, verificate la fonte dei numeri e l'esito dei problemi della settimana scorsa
 - Se è lungo, mettete all'inizio un riassunto di 3 righe
 
-Articoli simili: [Controlli prima di creare un manuale operativo — come raccogliere le procedure e come aggiornarlo](/sns-affiliate-loop/it/2026/12/11/work-manual-checklist/)
+Articoli simili: [Controlli prima di creare un manuale operativo  Ecome raccogliere le procedure e come aggiornarlo](/sns-affiliate-loop/it/2026/12/11/work-manual-checklist/)
 
 ## Fonti
 

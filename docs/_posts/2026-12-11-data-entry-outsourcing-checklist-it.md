@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
 affiliate_advertiser: "EMEAO!"
 ---
 
-Quando il lavoro di inserimento dei documenti aumenta, può capitare di valutare di affidarlo a un fornitore esterno. Prima di ordinare è importante decidere l'ambito delle attività, il formato di inserimento e il metodo di controllo. Per come procedere in generale con l'esternalizzazione consulta anche la procedura di verifica quando si esternalizza un lavoro, e per l'organizzazione dei dati anche la gestione dei dati nel lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando il lavoro di inserimento dei documenti aumenta, può capitare di valutare di affidarlo a un fornitore esterno. Prima di ordinare è importante decidere l'ambito delle attività, il formato di inserimento e il metodo di controllo. Per come procedere in generale con l'esternalizzazione consulta anche [Procedura di isolamento quando la linea éｨ lenta nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-network-slow-troubleshooting/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'ordine
 

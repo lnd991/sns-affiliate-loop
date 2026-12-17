@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
 affiliate_advertiser: "bookrun"
 ---
 
-En télétravail, la coordination des dates d'une réunion avec des clients ou des parties prenantes peut prendre du temps. Si vous définissez à l'avance comment proposer les dates et heures candidates et la procédure de confirmation, vous pouvez réduire le nombre d'échanges. Pour l'organisation d'une journée, consultez également la gestion du temps en télétravail à domicile ; pour l'enregistrement du suivi client, consultez également le suivi client en télétravail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
+En télétravail, la coordination des dates d'une réunion avec des clients ou des parties prenantes peut prendre du temps. Si vous définissez à l'avance comment proposer les dates et heures candidates et la procédure de confirmation, vous pouvez réduire le nombre d'échanges. Pour l'organisation d'une journée, consultez [Relation client en télétravail — communication et enregistrement pour préserver la confiance](/sns-affiliate-loop/fr/2026/12/09/iteration-127-home-office-client/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant de proposer des dates candidates
 

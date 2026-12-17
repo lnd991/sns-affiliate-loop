@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50044-desk-monitor-riser-cable-holder-checklist.svg
 ---
 
-Se metti un portacavi sotto il rialzo per monitor, puoi raccogliere cavi di alimentazione, cavi video e fili in eccesso e usare più liberamente la scrivania. Tuttavia non basta che «ci stiano»: nel portacavi si appoggiano più cavi, l'alimentatore AC scalda e il peso del monitor grava sul rialzo. Prima dell'acquisto, misura i cavi che hai, il monitor e le dimensioni della scrivania e confronta con la scheda prodotto: ridurrai le correzioni dopo la consegna. Per la scelta del supporto che sostiene lo schermo vedi le verifiche prima di introdurre un supporto per monitor; per le differenze rispetto al tipo a vaschetta vedi le verifiche prima di introdurre una vaschetta portacavi per monitor; se fissi con clip consulta anche [le verifiche prima di introdurre un rialzo per monitor con clip portacavi sotto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-cable-clip-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se metti un portacavi sotto il rialzo per monitor, puoi raccogliere cavi di alimentazione, cavi video e fili in eccesso e usare più liberamente la scrivania. Tuttavia non basta che «ci stiano»: nel portacavi si appoggiano più cavi, l'alimentatore AC scalda e il peso del monitor grava sul rialzo. Prima dell'acquisto, misura i cavi che hai, il monitor e le dimensioni della scrivania e confronta con la scheda prodotto: ridurrai le correzioni dopo la consegna. Per la scelta del supporto che sostiene lo schermo vedi le verifiche prima di introdurre un supporto per monitor; per le differenze rispetto al tipo a vaschetta vedi le verifiche prima di introdurre una vaschetta portacavi per monitor; se fissi con clip consulta anche [le verifiche prima di introdurre un rialzo per monitor con clip portacavi sotto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-cable-clip-checklist/). 
 
 ## Voci da verificare prima dell'introduzione
 
@@ -43,7 +43,7 @@ La portata del rialzo può riferirsi al monitor sul piano, al rialzo intero o al
 
 ## Le dimensioni: decidere con monitor e scrivania
 
-Scegli l'altezza del rialzo in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi. Se è troppo alto, il collo si solleva. Misura anche se la base entra nel piano, se la larghezza del rialzo sborda dalla scrivania e se lo spazio davanti alla tastiera si riduce per via del portacavi. Se la distanza tra le gambe è inferiore alla larghezza del portacavi, non ci sta.
+Scegli l'altezza del rialzo in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi. Se è troppo alto, il collo si solleva. Misura anche se la base entra nel piano, se la larghezza del rialzo sborda dalla scrivania e se lo spazio davanti alla tastiera si riduce per via del portacavi. Se la distanza tra le gambe è inferiore alla larghezza del portacavi, non ci sta.
 
 ## Prezzo
 

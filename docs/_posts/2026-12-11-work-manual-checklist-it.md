@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di creare un manuale operativo — come raccogliere le procedure e come aggiornarlo"
+title: "Controlli prima di creare un manuale operativo  Ecome raccogliere le procedure e come aggiornarlo"
 description: "Riassumiamo i passi per verificare ambito delle procedure, lettori, titoli, figure e foto, metodo di aggiornamento e condizioni di prezzo prima di creare un manuale operativo, e come rivederlo dopo la stesura dal punto di vista del lettore."
 category: business
 translation_key: work-manual-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-410.svg
 ---
 
-Un manuale operativo non finisce quando è creato: diventa utile solo quando viene aggiornato tra le mani di chi lo usa. Se prima di iniziare a scrivere decidi fino a quali procedure includere e chi deve riflettere le modifiche e come, le correzioni successive diminuiranno. Per come individuare le procedure consulta anche i [controlli prima di creare un documento di procedure](/sns-affiliate-loop/it/2026/12/11/procedure-checklist/), e per come condividere con le persone coinvolte i [controlli prima di scrivere un verbale](/sns-affiliate-loop/it/2026/12/11/minutes-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Un manuale operativo non finisce quando è creato: diventa utile solo quando viene aggiornato tra le mani di chi lo usa. Se prima di iniziare a scrivere decidi fino a quali procedure includere e chi deve riflettere le modifiche e come, le correzioni successive diminuiranno. Per come individuare le procedure consulta anche i [controlli prima di creare un documento di procedure](/sns-affiliate-loop/it/2026/12/11/procedure-checklist/), e per come condividere con le persone coinvolte i [controlli prima di scrivere un verbale](/sns-affiliate-loop/it/2026/12/11/minutes-checklist/). 
 
 ## Punti da verificare prima della creazione
 

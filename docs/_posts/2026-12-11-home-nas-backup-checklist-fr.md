@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
 affiliate_advertiser: "UGREEN NAS"
 ---
 
-Un NAS domestique peut être envisagé comme destination de sauvegarde des données sur le même réseau. Avant l'achat, si vous définissez l'étendue des données à sauvegarder et la répartition des rôles avec une autre destination, vous assurerez plus facilement un moyen de restauration. Pour les bases de la sauvegarde, consultez aussi « Sauvegarde et restauration du PC pour le travail à domicile », et pour la sauvegarde côté cloud, [« Partage de fichiers pour le travail à domicile »](/sns-affiliate-loop/fr/2026/12/11/cloud-storage-sharing-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
+Un NAS domestique peut être envisagé comme destination de sauvegarde des données sur le même réseau. Avant l'achat, si vous définissez l'étendue des données à sauvegarder et la répartition des rôles avec une autre destination, vous assurerez plus facilement un moyen de restauration. Pour les bases de la sauvegarde, consultez aussi « [Sauvegarde et restauration du PC en télétravail — protéger les données et se préparer aux incidents soudains](/sns-affiliate-loop/fr/2026/12/09/iteration-081-home-office-backup/) », et pour la sauvegarde côté cloud, [« Partage de fichiers pour le travail à domicile »](/sns-affiliate-loop/fr/2026/12/11/cloud-storage-sharing-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

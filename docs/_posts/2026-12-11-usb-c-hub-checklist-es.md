@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Si su ordenador portátil tiene pocos terminales, puede plantearse ampliar los destinos de conexión con un concentrador USB-C. Antes de introducirlo, es importante comprobar los dispositivos que va a conectar, los terminales necesarios y el método para obtener alimentación. En cuanto a revisar cómo colocarlo, consulte también las comprobaciones antes de introducir un soporte para portátil y, en cuanto a los periféricos en conjunto, los periféricos para el teletrabajo en casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si su ordenador portátil tiene pocos terminales, puede plantearse ampliar los destinos de conexión con un concentrador USB-C. Antes de introducirlo, es importante comprobar los dispositivos que va a conectar, los terminales necesarios y el método para obtener alimentación. En cuanto a revisar cómo colocarlo, consulte también [Antes de introducir un soporte para ordenador portátil: disposición y altura](/sns-affiliate-loop/es/2026/12/11/laptop-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

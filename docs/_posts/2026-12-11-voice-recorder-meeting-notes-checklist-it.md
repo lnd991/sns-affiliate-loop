@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP"
 affiliate_advertiser: "Plaud"
 ---
 
-Quando si registra il contenuto di una riunione online, decidere in anticipo come prendere appunti e come gestire le registrazioni facilita la verifica successiva dei contenuti. Per la procedura di verifica dell'audio consulta anche il controllo dell'audio delle riunioni online. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si registra il contenuto di una riunione online, decidere in anticipo come prendere appunti e come gestire le registrazioni facilita la verifica successiva dei contenuti. Per la procedura di verifica dell'audio consulta anche [Controllo dell'audio nelle riunioni web — come individuare la causa di un ascolto difficoltoso](/sns-affiliate-loop/it/2026/12/11/iteration-144-web-meeting-audio-check/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'uso
 

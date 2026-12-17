@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50032-desk-monitor-riser-cable-cover-checklist.svg
 ---
 
-Mettendo un copricavi sotto il supporto monitor potete nascondere i cavi penzolanti, che così intralciano meno i piedi e la pulizia. Tuttavia non basta che «il copricavi entri sotto il supporto». Molti copricavi si infilano dall'estremità, i connettori sono più spessi del cavo stesso e gli alimentatori AC producono calore. Misurando prima dell'acquisto cavi da raggruppare, copricavi, supporto e scrivania, riducete il rischio di dover rifare il passaggio all'arrivo. Per la scelta del supporto consultate [Controlli prima di introdurre un supporto monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il tipo che sostiene lo schermo «Controlli prima di introdurre un supporto monitor», per il tipo che serve solo a raggruppare [Controlli prima di introdurre una guaina per cavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/) e per la canalina «Controlli prima di introdurre una canalina per cavi da monitor». Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Mettendo un copricavi sotto il supporto monitor potete nascondere i cavi penzolanti, che così intralciano meno i piedi e la pulizia. Tuttavia non basta che «il copricavi entri sotto il supporto». Molti copricavi si infilano dall'estremità, i connettori sono più spessi del cavo stesso e gli alimentatori AC producono calore. Misurando prima dell'acquisto cavi da raggruppare, copricavi, supporto e scrivania, riducete il rischio di dover rifare il passaggio all'arrivo. Per la scelta del supporto consultate [Controlli prima di introdurre un supporto monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il tipo che sostiene lo schermo «Controlli prima di introdurre un supporto monitor», per il tipo che serve solo a raggruppare [Controlli prima di introdurre una guaina per cavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/) e per la canalina «Controlli prima di introdurre una canalina per cavi da monitor». 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -23,7 +23,7 @@ Decidete cosa mettere sotto e il peso del monitor, e verificate i seguenti sei p
 | Numero di cavi | Avete elencato per tipo i cavi da far passare e escluso alimentatori che producono calore e cavi sostituiti spesso? |
 | Portata | Leggete se il valore del supporto indica il piano, l'insieme o il ripiano inferiore e lo avete confrontato con il totale di monitor e contenuto del copricavi? |
 | Dimensioni | Le dimensioni esterne del copricavi entrano nell'altezza sotto il supporto e tra le gambe, e l'altezza dello schermo corrisponde al livello degli occhi? |
-| Prezzo | È chiaro l'importo totale con vendita a metraggio o accessori e spedizione, e avete verificato anche le condizioni di reso? |
+| Prezzo | ÁEchiaro l'importo totale con vendita a metraggio o accessori e spedizione, e avete verificato anche le condizioni di reso? |
 
 ## Il diametro interno si decide in base ai connettori, non allo spessore dei cavi
 
@@ -47,7 +47,7 @@ Coprendo i cavi la ventilazione peggiora. Lasciate spazio tra gli alimentatori e
 
 L'altezza sotto il supporto si misura con le dimensioni esterne del copricavi, perché anche con diametro interno sufficiente lo spessore esterno può toccare il sotto del piano. Se la distanza tra le gambe è inferiore alla larghezza del copricavi, non si può mettere.
 
-Alzando il supporto si alza anche lo schermo. L'Agenzia statunitense per la sicurezza e la salute sul lavoro (OSHA) indica come riferimento che il bordo superiore dello schermo sia sotto il livello degli occhi e che il centro sia 15–20 gradi sotto gli occhi. Alzando troppo si assume una postura con il collo sollevato: decidete la posizione dello schermo considerando anche lo spazio occupato dal copricavi.
+Alzando il supporto si alza anche lo schermo. L'Agenzia statunitense per la sicurezza e la salute sul lavoro (OSHA) indica come riferimento che il bordo superiore dello schermo sia sotto il livello degli occhi e che il centro sia 15 E0 gradi sotto gli occhi. Alzando troppo si assume una postura con il collo sollevato: decidete la posizione dello schermo considerando anche lo spazio occupato dal copricavi.
 
 ## Prezzo
 
