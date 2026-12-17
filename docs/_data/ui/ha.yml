@@ -1,0 +1,44 @@
+skip_to_content: Shiga kai tsaye zuwa abun ciki
+nav_articles: Labarai
+nav_search: Binciken labarai
+nav_guide: Jagora
+nav_about: Game da shafin
+nav_privacy: Manufar sirri
+article_label: Labari
+summary_label: Muhimman abubuwa
+toc_label: Jerin batutuwa
+toc_aria: Jerin batutuwa
+reading_suffix: mintunan karatu
+references_anchor: Manazarta
+disclosure: Wannan labarin ya ƙumshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
+ad_label: Talla
+ad_details: Ƙarin bayani
+share_label: Rabawa wannan labarin
+copy_link: Kwafa hanyar haɗi
+copied: An kwafa
+print: Bugawa
+prev_article: Labarin da ya gabata
+next_article: Labari mai zuwa
+related_title: Labarai masu alaƙa
+back_to_list: Komawa ga jerjen labarai
+footer_menu_aria: Menyu na ƙafa
+back_to_top_aria: Komawa sama
+language_suggestion: Ana nuna wannan shafin da Hausa.
+language_switch_label: Canja yare
+categories:
+  - key: desk
+    label: Saita tebur
+  - key: device
+    label: Kwamfuta da na'urori
+  - key: network
+    label: Haɗin intanet
+  - key: learn
+    label: Koyo da ƙwarewa
+  - key: business
+    label: Harkokin kasuwanci
+  - key: ai
+    label: Kayan aikin AI
+  - key: apps
+    label: Aikace-aikace
+  - key: market
+    label: Kasuwa da bayanai
