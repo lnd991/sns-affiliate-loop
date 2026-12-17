@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 หากกำลังพิจารณาซื้อโคมไฟอ่านหนังสือ ก่อนเลือก ควรตรวจสอบตำแหน่งติดตั้งและการปรับความสว่างให้ดี ให้เหมาะกับตำแหน่งวางหนังสือ ดูเพิ่มเติมได้ที่[การตรวจสอบก่อนซื้อที่ตั้งหนังสือ](/sns-affiliate-loop/th/2026/12/11/book-stand-checklist/) แนวคิดเรื่องแสงสว่างทั้งโต๊ะทำงานดูได้จากบทความเรื่องแสงสว่างสำหรับโต๊ะทำงานตอนทำงานที่บ้าน

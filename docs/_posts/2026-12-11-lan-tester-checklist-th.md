@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
+affiliate_advertiser: "GMOとくとくBB"
 ---
 
 เมื่อต้องตรวจสอบการเชื่อมต่อของสาย LAN อาจพิจารณานำเครื่องทดสอบ LAN มาใช้ ก่อนเลือก ควรตรวจสอบขอบเขตของสายที่ต้องทดสอบและวิธีเชื่อมต่อไว้ล่วงหน้า การเตรียมสายอธิบายไว้ใน[สาย LAN ก่อนซื้อ](/sns-affiliate-loop/th/2026/12/11/lan-cable-checklist/) และการจัดระเบียบรอบการเชื่อมต่ออธิบายไว้ในบทความเกี่ยวกับสวิตช์ฮับก่อนซื้อ

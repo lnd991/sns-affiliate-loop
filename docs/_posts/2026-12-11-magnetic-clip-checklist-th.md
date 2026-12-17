@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/magnetic-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-326.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
+affiliate_advertiser: "オフィスコム"
 ---
 
 คลิปแม่เหล็กใช้หนีบเอกสารหรือของชิ้นเล็กแล้วแปะบนพื้นผิวโลหะ ก่อนเลือก หากตรวจสอบความหนาของสิ่งที่ยึดและว่าพื้นผิวที่แปะเป็นโลหะหรือไม่ จะช่วยให้เลือกได้ง่ายขึ้น วิธีที่ยึดด้วยแม่เหล็กอย่างเดียวอธิบายไว้ใน[แม่เหล็กก่อนซื้อ](/sns-affiliate-loop/th/2026/12/11/magnet-checklist/) และวิธีที่เพียงหนีบอธิบายไว้ในบทความเกี่ยวกับคลิปหนีบกระดาษก่อนซื้อ

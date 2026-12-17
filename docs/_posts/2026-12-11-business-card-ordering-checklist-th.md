@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/business-card-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-151.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 นามบัตรสำหรับงาน หากข้อมูลที่พิมพ์ผิดพลาดหรือไฟล์ส่งพิมพ์ไม่สมบูรณ์ จำเป็นต้องทำใหม่ การกำหนดรายการตรวจสอบก่อนสั่งจะช่วยให้จัดการพิสูจน์อักษรและกำหนดส่งได้ง่ายขึ้น ขั้นตอนการสั่งงานพิมพ์ดูได้จาก[ขั้นตอนการตรวจสอบการพิมพ์โปสการ์ดอวยพรปีใหม่สำหรับงาน](/sns-affiliate-loop/th/2026/12/11/business-new-year-card-printing/)

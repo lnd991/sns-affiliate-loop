@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/usb-c-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-194.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+5DHWDU+55QO+62ENL"
+affiliate_advertiser: "e☆イヤホン"
 ---
 
 ในการเชื่อมต่อหรือชาร์จอุปกรณ์ ความยาวและทิศทางขั้วต่อของสาย USB-C ส่งผลต่อความสะดวกในการใช้ สิ่งสำคัญคือตรวจสอบระยะห่างระหว่างอุปกรณ์ที่จะใช้กับที่วางก่อนเลือก การตรวจสอบสภาพการเชื่อมต่อดูได้จาก[บทความการตรวจสอบก่อนใช้ฮับ USB-C](/sns-affiliate-loop/th/2026/12/11/usb-c-hub-checklist/) การตรวจสอบที่ชาร์จดูได้จาก[บทความการตรวจสอบก่อนใช้ที่ชาร์จ USB-C](/sns-affiliate-loop/th/2026/12/11/usb-charger-checklist/)

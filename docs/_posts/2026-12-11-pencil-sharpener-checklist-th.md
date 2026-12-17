@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 หากต้องเหลาดินสออยู่บ่อย การตรวจสอบดินสอที่จะเหลาและตำแหน่งวางก่อนเลือกจะช่วยให้ทำงานได้สะดวกขึ้น การจัดการไส้และแท่งดินสอดูได้จาก[การตรวจสอบก่อนซื้อดินสอ](/sns-affiliate-loop/th/2026/12/11/pencil-checklist/) และอุปกรณ์ลบข้อผิดพลาดดูได้จากบทความการตรวจสอบก่อนซื้อยางลบ ควรดูด้วยว่าตำแหน่งวางเป็นที่ที่ขี้เหลาตกง่ายหรือไม่

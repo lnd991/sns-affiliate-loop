@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/masking-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-290.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 เมื่อต้องยึดโน้ตหรือเอกสารไว้ชั่วคราว อาจพิจารณานำเทปมาสกิ้งมาใช้ ก่อนเลือก สิ่งสำคัญคือตรวจสอบตำแหน่งที่ติดและขนาดไว้ล่วงหน้า การตรวจสอบที่เกี่ยวข้องดูได้ที่การตรวจสอบก่อนใช้กระดาษโน้ต และการตรวจสอบก่อนใช้สมุดโน้ต ประกอบด้วย

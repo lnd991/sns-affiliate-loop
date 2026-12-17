@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ"
 ---
 
 เมื่อต้องตั้งเอกสารเก็บไว้ข้างโต๊ะ อาจพิจารณาซื้อกล่องแฟ้ม ก่อนเลือก ควรยืนยันขอบเขตเอกสารที่จะตั้งและความลึกของกล่องให้ดี วิธีแยกเอกสารอ่านเพิ่มเติมได้ในหัวข้อ "การตรวจสอบก่อนซื้อแฟ้มใส" และวิธีตั้งเอกสารเพื่ออ่านใน [การตรวจสอบก่อนซื้อที่วางแฟ้ม](/sns-affiliate-loop/th/2026/12/11/file-stand-checklist/)

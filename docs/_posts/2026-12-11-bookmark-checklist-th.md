@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 เมื่อต้องทำเครื่องหมายตำแหน่งที่อ่านในหนังสือ อาจพิจารณาซื้อที่คั่นหนังสือ ก่อนเลือก ควรตรวจสอบขอบเขตของหนังสือที่จะคั่นและที่วางให้ดี การเตรียมที่สำหรับเขียนดูได้จากบทความการตรวจสอบก่อนซื้อสมุดโน้ต และวิธีอ่านหนังสือแบบตั้งขึ้นดูได้จาก[การตรวจสอบก่อนซื้อที่ตั้งหนังสือ](/sns-affiliate-loop/th/2026/12/11/book-stand-checklist/)

@@ -8,6 +8,9 @@ lang: th
 permalink: /th/2026/12/11/pencil-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-418.svg
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+2JORXU+408S+5YRHE"
+affiliate_advertiser: "オンスク.JP"
 ---
 
 ที่ต่อดินสอเป็นอุปกรณ์สำหรับเสียบดินสอที่สั้นลงแล้วเพื่อใช้โดยเพิ่มความยาวให้ ก่อนใช้ หากตรวจสอบว่าความหนาและความยาวของดินสอที่เสียบเข้ากันได้หรือไม่ และจับแล้วเข้ากับมือหรือไม่ จะช่วยลดการโยกเยกระหว่างใช้งาน วิธีเลือกดินสอดูได้จาก[การตรวจสอบก่อนซื้อดินสอ](/sns-affiliate-loop/th/2026/12/11/pencil-checklist/) และอุปกรณ์ป้องกันไส้ดูได้จาก[การตรวจสอบก่อนซื้อปลอกดินสอ](/sns-affiliate-loop/th/2026/12/11/pencil-cap-checklist/)
