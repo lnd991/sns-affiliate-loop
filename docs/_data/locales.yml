@@ -135,3 +135,10 @@
   published: true
   rollout_priority: 17
   reading_chars_per_minute: 1000
+- code: th
+  label: ไทย
+  og_locale: th_TH
+  dir: ltr
+  published: true
+  rollout_priority: 18
+  reading_chars_per_minute: 1000
