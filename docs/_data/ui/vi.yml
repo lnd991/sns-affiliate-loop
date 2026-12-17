@@ -1,0 +1,42 @@
+skip_to_content: Chuyển đến nội dung
+nav_articles: Bài viết
+nav_search: Tìm kiếm bài viết
+nav_guide: Hướng dẫn
+nav_about: Giới thiệu
+nav_privacy: Chính sách quyền riêng tư
+article_label: Bài viết
+summary_label: Điểm chính
+toc_label: Mục lục
+toc_aria: Mục lục
+reading_suffix: phút đọc
+references_anchor: tài liệu tham khảo
+disclosure: Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+ad_label: Quảng cáo
+ad_details: Xem chi tiết
+share_label: Chia sẻ bài viết này
+copy_link: Sao chép liên kết
+copied: Đã sao chép
+print: In
+prev_article: Bài trước
+next_article: Bài tiếp theo
+related_title: Bài viết liên quan
+back_to_list: Quay lại danh sách bài viết
+footer_menu_aria: Menu chân trang
+back_to_top_aria: Về đầu trang
+language_suggestion: Bạn đang xem trang này bằng tiếng Việt.
+language_switch_label: Đổi ngôn ngữ
+categories:
+  - key: desk
+    label: Bàn làm việc và công thái học
+  - key: device
+    label: Máy tính và thiết bị
+  - key: network
+    label: Internet và mạng
+  - key: learn
+    label: Học tập
+  - key: business
+    label: Kiến thức kinh doanh cơ bản
+  - key: ai
+    label: Công cụ AI
+  - key: market
+    label: Thị trường và dữ liệu
