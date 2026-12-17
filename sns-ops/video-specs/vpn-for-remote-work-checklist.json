@@ -1,0 +1,40 @@
+{
+  "slug": "vpn-for-remote-work-checklist",
+  "articleUrl": "https://lnd991.github.io/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/",
+  "displayUrl": "lnd991.github.io/sns-affiliate-loop/\n2026/12/11/\nvpn-for-remote-work-checklist/",
+  "accent": "#A855F7",
+  "prDisclosure": "※この動画にはアフィリエイト広告を含みます。",
+  "voice": "Microsoft Haruka Desktop",
+  "scenes": [
+    {
+      "kind": "hook",
+      "headline": "VPN、なんとなく選んでない？",
+      "sub": "契約前に見るポイント",
+      "narration": "VPN、なんとなくで選んでいませんか？契約前に見るポイントを整理します。"
+    },
+    {
+      "kind": "problem",
+      "headline": "接続先と認証情報",
+      "sub": "どこに繋がるか分からない",
+      "narration": "まず確認したいのは、接続先と認証情報です。どこに繋がるのか分からないまま使うと、不安が残ります。"
+    },
+    {
+      "kind": "failure",
+      "headline": "速度と安定性を見落とす",
+      "sub": "使ってから後悔しがち",
+      "narration": "速度や安定性を見落とすと、使ってから後悔しがちです。公衆Wi-Fiでの注意も確認します。"
+    },
+    {
+      "kind": "conclusion",
+      "headline": "接続先・認証・速度",
+      "sub": "先に確認する",
+      "narration": "接続先、認証情報、速度と安定性の順に確認してから選びます。"
+    },
+    {
+      "kind": "cta",
+      "headline": "VPNの記事を読む",
+      "sub": "画面のURLから",
+      "narration": "詳しい確認手順は、画面のURLからブログ記事で公開しています。"
+    }
+  ]
+}

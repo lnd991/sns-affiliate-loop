@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1272.svg
 ---
 
-Usare lo spazio sotto il rialzo per monitor come posto per il caricabatterie libera la scrivania. Tuttavia non basta che «ci stia»: il caricabatterie si scalda, i cavi si piegano e il peso del monitor grava sul supporto. Prima dell'acquisto, misura caricabatterie, monitor e scrivania in tuo possesso e confrontali con le indicazioni del prodotto: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il tipo che sostiene lo schermo «Verifiche prima di installare un supporto per monitor», per scegliere il caricabatterie «Verifiche prima di introdurre un caricabatterie wireless da scrivania», e per misurare l'alimentazione «Verifiche prima di introdurre un misuratore di potenza USB-C». Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Usare lo spazio sotto il rialzo per monitor come posto per il caricabatterie libera la scrivania. Tuttavia non basta che «ci stia»: il caricabatterie si scalda, i cavi si piegano e il peso del monitor grava sul supporto. Prima dell'acquisto, misura caricabatterie, monitor e scrivania in tuo possesso e confrontali con le indicazioni del prodotto: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il tipo che sostiene lo schermo «Verifiche prima di installare un supporto per monitor», per scegliere il caricabatterie «Verifiche prima di introdurre un caricabatterie wireless da scrivania», e per misurare l'alimentazione «Verifiche prima di introdurre un misuratore di potenza USB-C». 
 
 ## Cosa decidere prima
 
@@ -37,7 +37,7 @@ Per i cavi, evita che la base della spina si pieghi. Misura la distanza tra le g
 
 ## Le dimensioni si misurano insieme al monitor
 
-Immagina il monitor appoggiato sul supporto e confronta la profondità del piano e della base. Se la base sporge, può causare oscillazioni o cadute. L'altezza dello schermo ha come riferimento l'altezza degli occhi da seduti. Alzando troppo si assume una postura con il collo sollevato: consulta anche le linee guida sul telelavoro del Ministero della salute, del lavoro e del welfare.
+Immagina il monitor appoggiato sul supporto e confronta la profondità del piano e della base. Se la base sporge, può causare oscillazioni o cadute. L'altezza dello schermo ha come riferimento l'altezza degli occhi da seduti. Alzando troppo si assume una postura con il collo sollevato: consulta anche [Checklist per organizzare la postazione di lavoro da casa: 6 punti secondo le linee guida del Ministero della salute, del lavoro e del welfare](/sns-affiliate-loop/it/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Controlli dopo l'installazione
 

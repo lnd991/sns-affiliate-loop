@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando se fija el borde de un papel o se pega algo de forma provisional, puede plantearse introducir cinta adhesiva transparente. Antes de elegirla, es importante comprobar el ancho de la cinta y la superficie sobre la que se va a pegar. Para la herramienta de corte, consulte también la comprobación antes de introducir un dispensador de cinta; para el método de pegado, la comprobación antes de introducir cinta de doble cara. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando se fija el borde de un papel o se pega algo de forma provisional, puede plantearse introducir cinta adhesiva transparente. Antes de elegirla, es importante comprobar el ancho de la cinta y la superficie sobre la que se va a pegar. Para la herramienta de corte, consulte también [Comprobación antes de introducir un micrófono para PC: ubicación y método de conexión](/sns-affiliate-loop/es/2026/12/11/pc-microphone-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirla
 

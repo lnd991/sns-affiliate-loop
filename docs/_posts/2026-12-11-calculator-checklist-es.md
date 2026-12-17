@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-En el trabajo de comprobación de importes, puede utilizarse una calculadora. Antes de elegirla, es importante comprobar la distribución de las teclas y la visibilidad de la pantalla. Para las comprobaciones relacionadas con los documentos, consulte también Facturas y el sistema de facturación con factura calificada; para la disposición sobre el escritorio, Organización del escritorio para el teletrabajo en casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+En el trabajo de comprobación de importes, puede utilizarse una calculadora. Antes de elegirla, es importante comprobar la distribución de las teclas y la visibilidad de la pantalla. Para las comprobaciones relacionadas con los documentos, consulte ta[Organización de cables en el teletrabajo: consejos para mantener seguros el escritorio y la zona de los pies](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

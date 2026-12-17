@@ -8,7 +8,12 @@ lang: es
 permalink: /es/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Este artículo contiene publicidad de afiliación (enlaces de productos).
 
 En la publicidad de afiliación es importante mantener un estado en el que el lector pueda elegir de forma autónoma y racional. Separe el hecho de que el artículo contiene publicidad, el alcance en el que ha podido comprobar los hechos, el fundamento de la recomendación y las condiciones no verificadas. Aquí no se recomienda ningún producto o servicio concreto y se organiza el orden de comprobación antes de la publicación. Si en este artículo se muestra publicidad, lea esa publicidad separada del juicio expresado en el artículo.
 

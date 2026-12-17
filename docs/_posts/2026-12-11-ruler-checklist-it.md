@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un righello — cosa misurare e dove riporlo"
+title: "Controlli prima di acquistare un righello  Ecosa misurare e dove riporlo"
 description: "Riassumiamo i passi per verificare l'ambito degli oggetti da misurare, il luogo in cui riporlo, l'uso, le dimensioni, il metodo di conservazione e le condizioni di prezzo prima di introdurre un righello."
 category: desk
 translation_key: ruler-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-296.svg
 ---
 
-Quando si misurano oggetti, può capitare di valutare l'acquisto di un righello. Prima di scegliere è importante verificare l'ambito degli oggetti da misurare e il luogo in cui riporlo. Per i controlli correlati consulta anche i [controlli prima di acquistare una taglierina](/sns-affiliate-loop/it/2026/12/11/paper-cutter-checklist/) e i [controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si misurano oggetti, può capitare di valutare l'acquisto di un righello. Prima di scegliere è importante verificare l'ambito degli oggetti da misurare e il luogo in cui riporlo. Per i controlli correlati consulta anche i [controlli prima di acquistare una taglierina](/sns-affiliate-loop/it/2026/12/11/paper-cutter-checklist/) e i [controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

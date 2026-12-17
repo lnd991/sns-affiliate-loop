@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si la voix lors d'une réunion en ligne résonne dans la pièce, vous pouvez envisager d'installer des panneaux d'absorption acoustique. Avant de choisir, il est important de vérifier l'emplacement d'installation et la taille. Pour la vérification globale du son, consultez également « Vérification audio pour les réunions en ligne », et pour la délimitation de l'environnement de travail, consultez également « Concentration en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
+Si la voix lors d'une réunion en ligne résonne dans la pièce, vous pouvez envisager d'installer des panneaux d'absorption acoustique. Avant de choisir, il est important de vérifier l'emplacement d'installation et la taille. Pour la vérification globale du son, consultez également « [Changement de ligne fibre optique en télétravail et démarches administratives — liste de vérification pour le changement d'opérateur](/sns-affiliate-loop/fr/2026/12/09/iteration-082-home-office-line-switch/) », et pour la délimitation de l'environnement de travail, consultez également « [Gestion du temps en télétravail — structuration de la journée et concentration](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di preparare un rapporto di trasferta — incrociare itinerario e spese"
+title: "Controlli prima di preparare un rapporto di trasferta  Eincrociare itinerario e spese"
 description: "Riassumiamo i passi per verificare, prima di stendere un rapporto di trasferta, l'ambito delle voci da scrivere, la sistemazione dell'itinerario, il confronto con le spese, la presenza delle ricevute, il destinatario e le condizioni di prezzo."
 category: business
 translation_key: business-trip-report-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
 ---
 
-Al ritorno da una trasferta, metti a confronto il programma del viaggio con le spese che hai in mano e preparati a spiegare i luoghi visitati, le date e gli importi spesi. Se nel rapporto gli spostamenti e le spese si seguono nello stesso ordine, chi lo legge lo verifica più facilmente. Per il riepilogo delle spese di viaggio consulta anche i controlli prima di preparare una distinta spese, e per organizzare le ricevute i controlli prima di acquistare una cartelletta per ricevute. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Al ritorno da una trasferta, metti a confronto il programma del viaggio con le spese che hai in mano e preparati a spiegare i luoghi visitati, le date e gli importi spesi. Se nel rapporto gli spostamenti e le spese si seguono nello stesso ordine, chi lo legge lo verifica più facilmente. Per il riepilogo delle spese di viaggio consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 
 ## Punti da verificare prima di scrivere
 
@@ -37,7 +37,7 @@ Quando lo hai scritto, ripercorri dall'alto ogni giorno dell'itinerario e verifi
 
 Da leggere anche: Quando il preventivo non torna: riproporre l'offerta sistemando prima le condizioni, non lo sconto
 
-Articoli simili: [Controlli prima di preparare una richiesta di approvazione interna (ringi) — approvatori e allegati](/sns-affiliate-loop/it/2026/12/11/ringi-checklist/), [Controlli prima di scrivere un avviso: data, orario e destinatario delle risposte](/sns-affiliate-loop/it/2026/12/11/notice-letter-checklist/)
+Articoli simili: [Controlli prima di preparare una richiesta di approvazione interna (ringi)  Eapprovatori e allegati](/sns-affiliate-loop/it/2026/12/11/ringi-checklist/), [Controlli prima di scrivere un avviso: data, orario e destinatario delle risposte](/sns-affiliate-loop/it/2026/12/11/notice-letter-checklist/)
 
 ## Fonti
 

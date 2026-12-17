@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-589.svg
 ---
 
-Il contratto è un accordo che rende verificabili in seguito l'ambito del lavoro e le condizioni economiche. Se si inizia solo con un preventivo, una richiesta verbale o uno scambio in chat, dopo la consegna possono nascere divergenze su «questo era incluso o no?». Per la firma del contratto e il controllo della copia vedi [le verifiche prima di archiviare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), per le richieste aggiuntive dopo l'avvio [le verifiche prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per il trattamento della ritenuta d'acconto sul compenso consulta anche la ritenuta d'acconto per liberi professionisti e lavori secondari. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il contratto è un accordo che rende verificabili in seguito l'ambito del lavoro e le condizioni economiche. Se si inizia solo con un preventivo, una richiesta verbale o uno scambio in chat, dopo la consegna possono nascere divergenze su «questo era incluso o no?». Per la firma del contratto e il controllo della copia vedi [le verifiche prima di archiviare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), per le richieste aggiuntive dopo l'avvio [le verifiche prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per il trattamento della ritenuta d'acconto sul compenso consulta anche la ritenuta d'acconto per liberi professionisti e lavori secondari. 
 
 ## Voci da verificare prima del contratto
 

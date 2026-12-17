@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-963.svg
 ---
 
-La document camera, che riprende sul tavolo documenti, appunti scritti a mano o pagine di manuali, si può sostituire con uno smartphone, ma se devi riprendere ripetutamente dalla stessa posizione è più adatta una macchina dedicata. Però se scegli solo in base ai numeri della qualità dell'immagine, dopo l'acquisto emergono problemi come documenti grandi che non entrano, caratteri piccoli che si perdono o nessun posto dove metterla. Prima di comprare, annota le dimensioni di ciò che riprendi, i formati di salvataggio e trasmissione e il posto in cui la metterai. Per le voci da verificare sulle immagini le verifiche prima di scegliere una webcam, per salvare i dati letti e riconoscere i caratteri le verifiche prima di acquistare un'app scanner per documenti, e per il flusso di digitalizzazione dei documenti cartacei anche [le verifiche prima di acquistare uno scanner](/sns-affiliate-loop/it/2026/12/11/scanner-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+La document camera, che riprende sul tavolo documenti, appunti scritti a mano o pagine di manuali, si può sostituire con uno smartphone, ma se devi riprendere ripetutamente dalla stessa posizione è più adatta una macchina dedicata. Però se scegli solo in base ai numeri della qualità dell'immagine, dopo l'acquisto emergono problemi come documenti grandi che non entrano, caratteri piccoli che si perdono o nessun posto dove metterla. Prima di comprare, annota le dimensioni di ciò che riprendi, i formati di salvataggio e trasmissione e il posto in cui la metterai. Per le voci da verificare sulle immagini le verifiche prima di scegliere una webcam, per salvare i dati letti e riconoscere i caratteri le verifiche prima di acquistare un'app scanner per documenti, e per il flusso di digitalizzazione dei documenti cartacei anche [le verifiche prima di acquistare uno scanner](/sns-affiliate-loop/it/2026/12/11/scanner-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -18,10 +18,10 @@ Prima elenca ciò che riprendi (documenti A4, ricevute, quaderni, il lavoro sott
 
 | Voce da verificare | Cosa controllare |
 | --- | --- |
-| Risoluzione | È un valore che permette di distinguere il carattere più piccolo che vuoi leggere, e coincide con le risoluzioni selezionabili nell'app? |
+| Risoluzione | ÁEun valore che permette di distinguere il carattere più piccolo che vuoi leggere, e coincide con le risoluzioni selezionabili nell'app? |
 | Area inquadrata | La dimensione dei documenti che usi, A4, A3 ecc., entra nell'inquadratura compresi i margini? |
 | Illuminazione | C'è una luce integrata e si regola la luminosità, così da ridurre riflessi e sfarfallio sulla carta patinata? |
-| Installazione | È a morsetto o a braccio? Si adatta a spessore e profondità del tavolo e sta stabile? |
+| Installazione | ÁEa morsetto o a braccio? Si adatta a spessore e profondità del tavolo e sta stabile? |
 | Compatibilità software | Funziona con il tuo sistema operativo e le tue app, e nelle app di riunione o registrazione è selezionabile come fotocamera? |
 | Prezzo | Conosci l'importo totale comprensivo di prodotto, spedizione, accessori, garanzia ed eventuali costi extra come il riconoscimento del testo? |
 

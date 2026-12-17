@@ -40,7 +40,7 @@ Avant l'introduction, si vous définissez les points suivants dans cet ordre, l'
 3. Définissez la méthode d'alerte en cas de travail les jours fériés, de travail de nuit ou de travail hors des heures prévues qui se prolonge
 4. Mettez aussi en place des mécanismes de prévention des longues heures de travail, comme l'intervalle entre les journées de travail et un plafond des heures supplémentaires
 
-À ce sujet, consultez aussi « Dépenses du travail à domicile » et « Points à vérifier avant d'ouvrir un site web en activité secondaire ».
+À ce sujet, consultez aussi « [Conception globale de l'environnement de travail à domicile — un lieu qui concilie concentration et créativité](/sns-affiliate-loop/fr/2026/12/09/iteration-122-home-office-environment/) » et « [Points à vérifier avant de créer un site web pour une activité complémentaire — liste de contrôle pour la création de site web](/sns-affiliate-loop/fr/2026/12/09/iteration-080-home-office-website-checklist/) ».
 
 ## Résumé
 

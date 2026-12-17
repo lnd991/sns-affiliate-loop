@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-990.svg
 ---
 
-Quando leggi e-book su tablet, un gira-pagine con pulsanti a portata di mano ti permette di continuare a leggere senza cambiare postura e senza toccare lo schermo ogni volta. Però non basta che «si connetta via Bluetooth» perché funzioni con l'app che vuoi usare. Per il modo di intendere la connessione consulta anche le verifiche prima di scegliere un adattatore Bluetooth; per l'abitudine alla lettura puoi vedere la guida alla scelta di un'app per flashcard, e per i testi lunghi i controlli da fare prima di iniziare a studiare la comprensione del testo. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando leggi e-book su tablet, un gira-pagine con pulsanti a portata di mano ti permette di continuare a leggere senza cambiare postura e senza toccare lo schermo ogni volta. Però non basta che «si connetta via Bluetooth» perché funzioni con l'app che vuoi usare. Per il modo di intendere la connessione consulta anche [Verifiche prima di scegliere un cavo HDMI](/sns-affiliate-loop/it/2026/12/12/hdmi-cable-selection-checklist/). 
 
 ## Elementi da verificare prima dell'acquisto
 

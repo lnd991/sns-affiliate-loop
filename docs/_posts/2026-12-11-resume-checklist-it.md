@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di preparare un curriculum vitae — voci da scrivere e gestione della foto"
+title: "Controlli prima di preparare un curriculum vitae  Evoci da scrivere e gestione della foto"
 description: "Riassumiamo i passi per verificare l'ambito delle voci da scrivere, la gestione della foto, come scrivere titoli di studio ed esperienze, la sezione delle aspirazioni, il formato di consegna e le condizioni di prezzo prima di preparare un curriculum vitae."
 category: business
 translation_key: resume-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-400.svg
 ---
 
-Quando si preparano i documenti per una candidatura, se manca una voce nel curriculum vitae te ne accorgi solo dopo averlo consegnato. Decidere in anticipo le voci da scrivere e la gestione della foto riduce le riscritture. Per il documento che descrive in dettaglio il percorso professionale, consulta i controlli prima di introdurre un curriculum professionale; per la conservazione dei documenti di candidatura, [Controlli prima di introdurre una cartella trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si preparano i documenti per una candidatura, se manca una voce nel curriculum vitae te ne accorgi solo dopo averlo consegnato. Decidere in anticipo le voci da scrivere e la gestione della foto riduce le riscritture. Per il documento che descrive in dettaglio il percorso professionale, consulta i controlli prima di introdurre un curriculum professionale; per la conservazione dei documenti di candidatura, [Controlli prima di introdurre una cartella trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -21,7 +21,7 @@ Prima di scrivere, verifica i punti seguenti.
 | Ambito delle voci da scrivere | Manca qualcosa tra le voci obbligatorie? |
 | Gestione della foto | Sono chiare le dimensioni e la posizione in cui incollarla? |
 | Titoli di studio ed esperienze | Sono decisi l'ordine e il formato di anni e mesi? |
-| Sezione delle aspirazioni personali | È deciso che cosa scrivere? |
+| Sezione delle aspirazioni personali | ÁEdeciso che cosa scrivere? |
 | Formato di consegna | C'è una specifica, ad esempio manoscritto o stampato? |
 | Condizioni di prezzo | Sono chiari i costi della carta e della foto? |
 
@@ -35,7 +35,7 @@ Dopo aver finito di scrivere, rivedi la data e il nome e controlla che la foto n
 - Dopo aver finito, controllare data, nome e incollaggio della foto
 - Se gli spazi non bastano, verificare nelle indicazioni il metodo per riassumere su un foglio separato
 
-Articoli simili: [Controlli prima di preparare un curriculum delle esperienze lavorative — voci da scrivere e periodi da organizzare](/sns-affiliate-loop/it/2026/12/11/work-history-checklist/), [Controlli prima di preparare un rapporto sulle vendite — voci da aggregare e verifiche prima della condivisione](/sns-affiliate-loop/it/2026/12/11/sales-report-checklist/)
+Articoli simili: [Controlli prima di preparare un curriculum delle esperienze lavorative  Evoci da scrivere e periodi da organizzare](/sns-affiliate-loop/it/2026/12/11/work-history-checklist/), [Controlli prima di preparare un rapporto sulle vendite  Evoci da aggregare e verifiche prima della condivisione](/sns-affiliate-loop/it/2026/12/11/sales-report-checklist/)
 
 ## Fonti
 

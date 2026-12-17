@@ -17,7 +17,7 @@ Pour apprendre entre deux tâches en télétravail, les livres électroniques so
 
 ## Choisir les livres
 
-Commencez par décider d'un seul thème directement lié à votre travail actuel. Consultez la table des matières, vérifiez si elle couvre ce que vous voulez savoir et si la longueur permet de terminer la lecture, puis choisissez. Séparer les périodes où vous lisez largement des livres d'actualité et celles où vous lisez pour résoudre un problème pratique précis vous aidera à choisir sans hésiter. Pour le plan d'apprentissage lui-même, consultez aussi l'article sur le plan d'apprentissage en télétravail.
+Commencez par décider d'un seul thème directement lié à votre travail actuel. Consultez la table des matières, vérifiez si elle couvre ce que vous voulez savoir et si la longueur permet de terminer la lecture, puis choisissez. Séparer les périodes où vous lisez largement des livres d'actualité et celles où vous lisez pour résoudre un problème pratique précis vous aidera à choisir sans hésiter. Pour le plan d'apprentissage lui-même, consultez aussi [Plan d'apprentissage pour le télétravail — comment organiser la montée en compétences dans la durée](/sns-affiliate-loop/fr/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Prendre des notes
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous marquez des documents ou des notes, vous pouvez envisager l'achat d'un surligneur. Avant de choisir, il est important de vérifier la zone à marquer et l'emplacement. Pour les vérifications associées, consultez aussi la vérification avant achat d'un carnet et la vérification avant achat de notes autocollantes. Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous marquez des documents ou des notes, vous pouvez envisager l'achat d'un surligneur. Avant de choisir, il est important de vérifier la zone à marquer et l'emplacement. Pour les vérifications associées, consultez aussi [Vérification avant achat de notes autocollantes — zone de collage et taille](/sns-affiliate-loop/fr/2026/12/11/sticky-notes-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-326.svg
 ---
 
-Le clip magnetiche trattengono documenti e piccoli oggetti e si applicano su superfici metalliche. Prima di sceglierle, è più facile decidere se si verificano lo spessore degli oggetti da fissare e se la superficie è metallica. Per fissare solo con una calamita consulta i [controlli prima di acquistare calamite](/sns-affiliate-loop/it/2026/12/11/magnet-checklist/); per il solo trattenere, consulta anche i [controlli prima di acquistare clip per ufficio](/sns-affiliate-loop/it/2026/12/11/binder-clip-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Le clip magnetiche trattengono documenti e piccoli oggetti e si applicano su superfici metalliche. Prima di sceglierle, è più facile decidere se si verificano lo spessore degli oggetti da fissare e se la superficie è metallica. Per fissare solo con una calamita consulta i [controlli prima di acquistare calamite](/sns-affiliate-loop/it/2026/12/11/magnet-checklist/); per il solo trattenere, consulta anche i [controlli prima di acquistare clip per ufficio](/sns-affiliate-loop/it/2026/12/11/binder-clip-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di preparare un curriculum delle esperienze lavorative — voci da scrivere e periodi da organizzare"
+title: "Controlli prima di preparare un curriculum delle esperienze lavorative  Evoci da scrivere e periodi da organizzare"
 description: "Riassumiamo i passi per verificare ambito delle voci, organizzazione dei periodi, come descrivere i risultati, formato da usare, modalità di consegna e condizioni di prezzo prima di preparare un curriculum delle esperienze lavorative."
 category: business
 translation_key: work-history-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-401.svg
 ---
 
-Il curriculum delle esperienze lavorative è un documento per raccontare il lavoro svolto finora. Che periodi e risultati siano ben organizzati fa la differenza su quanto il lettore riesce a capire. Per il documento con le informazioni di base consulta anche i [controlli prima di preparare un curriculum](/sns-affiliate-loop/it/2026/12/11/resume-checklist/), e per conservare i documenti da consegnare i [controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il curriculum delle esperienze lavorative è un documento per raccontare il lavoro svolto finora. Che periodi e risultati siano ben organizzati fa la differenza su quanto il lettore riesce a capire. Per il documento con le informazioni di base consulta anche i [controlli prima di preparare un curriculum](/sns-affiliate-loop/it/2026/12/11/resume-checklist/), e per conservare i documenti da consegnare i [controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

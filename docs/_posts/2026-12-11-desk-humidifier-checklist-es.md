@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-En un escritorio de teletrabajo, puede plantearse introducir un humidificador de escritorio. Antes de colocarlo, es importante comprobar la ubicación, el método de rellenado de agua y la frecuencia de limpieza. Como referencia, consulte también la iluminación para el teletrabajo y el diseño integral del entorno de trabajo en el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+En un escritorio de teletrabajo, puede plantearse introducir un humidificador de escritorio. Antes de colocarlo, es importante comprobar la ubicación, el método de rellenado de agua y la frecuencia de limpieza. Como referencia, consulte también [Lista de comprobación para organizar el entorno de escritorio del teletrabajo: 6 puntos según la guía del Ministerio de Salud, Trabajo y Bienestar de Japón](/sns-affiliate-loop/es/2026/12/09/iteration-067-home-desk-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

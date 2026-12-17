@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un trackpad — collocazione e area di movimento"
+title: "Controlli prima di introdurre un trackpad  Ecollocazione e area di movimento"
 description: "Prima di introdurre un trackpad, riassumiamo i passi per verificare la collocazione, le dimensioni, il metodo di connessione, l'area di movimento, la cura della superficie e le condizioni di prezzo."
 category: desk
 translation_key: trackpad-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-355.svg
 ---
 
-Quando si preferisce operare muovendo le dita invece che con un mouse, il trackpad è un candidato. La stanchezza cambia a seconda dell'area su cui far scorrere le dita e se l'altezza a cui è appoggiato si adatta alla mano. Per scegliere il mouse consulta anche l'articolo su [mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/), e per la disposizione della scrivania i [controlli prima di introdurre un vassoio per tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si preferisce operare muovendo le dita invece che con un mouse, il trackpad è un candidato. La stanchezza cambia a seconda dell'area su cui far scorrere le dita e se l'altezza a cui è appoggiato si adatta alla mano. Per scegliere il mouse consulta anche l'articolo su [mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/), e per la disposizione della scrivania i [controlli prima di introdurre un vassoio per tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -22,7 +22,7 @@ Prima di introdurlo verifica i seguenti punti.
 | Dimensioni | L'area per muovere le dita è sufficiente? |
 | Metodo di connessione | Le istruzioni indicano se è con cavo o senza? |
 | Area di movimento | Puoi impostare l'ampiezza di movimento del cursore? |
-| Cura della superficie | È chiaro come rimuovere la sporcizia? |
+| Cura della superficie | ÁEchiaro come rimuovere la sporcizia? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'introduzione

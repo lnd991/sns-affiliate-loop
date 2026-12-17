@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un portamina (matita meccanica) — spessore della mina e fuoriuscita"
+title: "Controlli prima di acquistare un portamina (matita meccanica)  Espessore della mina e fuoriuscita"
 description: "Riassumiamo i passi per verificare lo spessore delle mine compatibili, la quantità che esce a ogni pressione, il caricamento delle mine, la gestione della clip, lo spazio di appoggio e le condizioni di prezzo prima di acquistare un portamina."
 category: learn
 translation_key: mechanical-pencil-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
 ---
 
-Quando si scrivono caratteri piccoli o si disegnano figure, può capitare di valutare l'acquisto di un portamina. Prima di sceglierlo, è importante verificare lo spessore delle mine compatibili e la quantità che esce a ogni pressione. Per la matita tradizionale puoi consultare anche i controlli prima di acquistare una matita, e per la preparazione del piano di scrittura i controlli prima di acquistare un quaderno. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si scrivono caratteri piccoli o si disegnano figure, può capitare di valutare l'acquisto di un portamina. Prima di sceglierlo, è importante verificare lo spessore delle mine compatibili e la quantità che esce a ogni pressione. Per la matita tradizionale puoi consultare anche i controlli prima di acquistare una matita, e per la preparazione del piano di scrittura i controlli prima di acquistare un quaderno. 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -20,16 +20,16 @@ Prima dell'acquisto verifica le seguenti voci.
 | --- | --- |
 | Spessore delle mine compatibili | Lo spessore di mina adatto al corpo è chiaro nelle istruzioni? |
 | Quantità che esce a ogni pressione | La quantità che esce con una pressione è chiara nelle istruzioni? |
-| Caricamento delle mine | È chiaro l'ordine per caricare le mine nel serbatoio? |
-| Gestione della clip | È chiaro come togliere la clip? |
-| Spazio di appoggio | È stato assicurato uno spazio dove appoggiarlo in verticale? |
+| Caricamento delle mine | ÁEchiaro l'ordine per caricare le mine nel serbatoio? |
+| Gestione della clip | ÁEchiaro come togliere la clip? |
+| Spazio di appoggio | ÁEstato assicurato uno spazio dove appoggiarlo in verticale? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivo da pagare? |
 
 ## Verifica dopo l'acquisto
 
 Dopo l'acquisto, scrivi davvero e verifica se la mina esce senza incepparsi e se la clip entra in tasca. Se la mina tende a incepparsi, controlla se lo spessore è adatto al corpo. Se esce troppa, regola il numero di pressioni.
 
-Come articolo correlato puoi consultare anche i controlli prima di acquistare una penna tecnica da disegno — spessore del tratto e ricarica dell'inchiostro.
+Come articolo correlato puoi consultare anche i controlli prima di acquistare una penna tecnica da disegno  Espessore del tratto e ricarica dell'inchiostro.
 
 ## Riepilogo
 

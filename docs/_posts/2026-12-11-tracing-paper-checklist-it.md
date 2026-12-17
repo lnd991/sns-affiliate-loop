@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre la carta da lucido — area da ricalcare e dimensioni del foglio"
+title: "Controlli prima di introdurre la carta da lucido  Earea da ricalcare e dimensioni del foglio"
 description: "Prima di introdurre la carta da lucido, riassumiamo i passi per verificare l'area da ricalcare e le dimensioni del foglio, la trasparenza, la facilità di scrittura, il metodo di conservazione e le condizioni di prezzo."
 category: learn
 translation_key: tracing-paper-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-371.svg
 ---
 
-Con la carta da lucido, le dimensioni necessarie cambiano in base all'uso, cioè al disegno o al testo che si vuole ricalcare dal foglio sottostante. Misurare l'area da ricalcare e le dimensioni del foglio prima di iniziare riduce gli errori come restare senza carta a metà o uscire dal bordo. Per stimare la quantità da ricalcare consulta anche i [controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per gli strumenti con cui tracciare le linee i [controlli prima di introdurre un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Con la carta da lucido, le dimensioni necessarie cambiano in base all'uso, cioè al disegno o al testo che si vuole ricalcare dal foglio sottostante. Misurare l'area da ricalcare e le dimensioni del foglio prima di iniziare riduce gli errori come restare senza carta a metà o uscire dal bordo. Per stimare la quantità da ricalcare consulta anche i [controlli prima di introdurre un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per gli strumenti con cui tracciare le linee i [controlli prima di introdurre un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si rilegano e conservano documenti, può capitare di valutare l'introduzione di un raccoglitore. Prima della scelta è importante verificare l'intervallo e il formato dei documenti da rilegare. Per la conservazione dei documenti consulta anche i controlli prima dell'acquisto di un portadocumenti, e per la sistemazione verticale dei documenti i controlli prima dell'acquisto di un reggifaldoni. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si rilegano e conservano documenti, può capitare di valutare l'introduzione di un raccoglitore. Prima della scelta è importante verificare l'intervallo e il formato dei documenti da rilegare. Per la conservazione dei documenti consulta anche [Controlli prima dell'acquisto di una scatola per documenti: fascicoli in verticale e posto](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

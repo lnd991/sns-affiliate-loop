@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous reliez un moniteur à un PC, la compatibilité des connecteurs détermine si l'image s'affiche. Avec un câble DisplayPort, il est rassurant de vérifier d'abord si la forme des connecteurs et la longueur du câble conviennent à l'emplacement. Pour un autre type de connecteur, consultez aussi [Câbles HDMI avant l'achat](/sns-affiliate-loop/fr/2026/12/11/hdmi-cable-checklist/), et pour un ancien moniteur « Câbles VGA avant l'achat ». Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous reliez un moniteur à un PC, la compatibilité des connecteurs détermine si l'image s'affiche. Avec un câble DisplayPort, il est rassurant de vérifier d'abord si la forme des connecteurs et la longueur du câble conviennent à l'emplacement. Pour un autre type de connecteur, consultez aussi [Câbles HDMI avant l'achat](/sns-affiliate-loop/fr/2026/12/11/hdmi-cable-checklist/), et pour un ancien moniteur « [Câble LAN avant l'achat — vérifiez la longueur et le passage du câble](/sns-affiliate-loop/fr/2026/12/11/lan-cable-checklist/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

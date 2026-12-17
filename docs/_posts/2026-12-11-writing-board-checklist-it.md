@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un sottomano rigido — carta su cui scrivi e durezza"
+title: "Controlli prima di acquistare un sottomano rigido  Ecarta su cui scrivi e durezza"
 description: "Riassumiamo i passi per verificare dimensione della carta, durezza, antiscivolo, finitura dei bordi, conservazione e condizioni di prezzo prima di acquistare un sottomano rigido."
 category: learn
 translation_key: writing-board-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-377.svg
 ---
 
-Quando scrivi con il quaderno aperto, avere una superficie rigida sotto rende più facile trasmettere la pressione della penna. Per un sottomano rigido, la comodità di scrittura cambia a seconda che dimensione della carta e durezza siano adatte. Per scegliere la carta consulta anche i [controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per gli strumenti di scrittura i [controlli prima di acquistare una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando scrivi con il quaderno aperto, avere una superficie rigida sotto rende più facile trasmettere la pressione della penna. Per un sottomano rigido, la comodità di scrittura cambia a seconda che dimensione della carta e durezza siano adatte. Per scegliere la carta consulta anche i [controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per gli strumenti di scrittura i [controlli prima di acquistare una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -18,7 +18,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Dimensione della carta | È più grande del quaderno o del foglio? |
+| Dimensione della carta | ÁEpiù grande del quaderno o del foglio? |
 | Durezza | Si capisce dalle istruzioni se la durezza non è troppo morbida? |
 | Antiscivolo | Hai verificato che il retro non scivoli sulla scrivania? |
 | Finitura dei bordi | Hai verificato che i bordi non siano taglienti? |

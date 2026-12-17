@@ -38,7 +38,7 @@ La indicación del nivel de tinta restante es una referencia y no equivale neces
 
 ## Registro del coste
 
-Para visibilizar el coste de la tinta, registre el mes de compra y el importe. Si lo conserva junto con el número de páginas impresas, podrá hacerse una idea del coste de impresión mensual. Consulte también, para organizar el conjunto de los periféricos, «Organización de los periféricos y cómo elegir un concentrador USB».
+Para visibilizar el coste de la tinta, registre el mes de compra y el importe. Si lo conserva junto con el número de páginas impresas, podrá hacerse una idea del coste de impresión mensual. Consulte también, para organizar el conjunto de los periféricos, [Organización de periféricos y cómo elegir un concentrador USB: reducir el cableado del escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Resumen
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lors des vérifications de montants, il peut arriver d'utiliser une calculatrice. Avant de choisir, il est important de vérifier la disposition des touches et la lisibilité de l'affichage. Pour la vérification des documents, consultez également les factures et le système japonais d'invoicing, et pour l'organisation du bureau, le rangement du bureau en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
+Lors des vérifications de montants, il peut arriver d'utiliser une calculatrice. Avant de choisir, il est important de vérifier la disposition des touches et la lisibilité de l'affichage. Pour la vérification des documents, consultez également [Organisation du bureau en télétravail — rangement et disposition pour garder le bureau dégagé](/sns-affiliate-loop/fr/2026/12/09/iteration-087-home-office-desk-organization/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Le poinçon peut servir à percer de petits trous dans du papier ou à marquer des plis. La finesse de la pointe et l'équilibre de la prise en main déterminent la facilité à viser l'endroit voulu. Pour les outils qui percent, consultez aussi la vérification avant achat d'une perforatrice, et pour les outils qui coupent, la vérification avant achat d'un cutter. Cet article contient de la publicité d'affiliation (liens produits).
+Le poinçon peut servir à percer de petits trous dans du papier ou à marquer des plis. La finesse de la pointe et l'équilibre de la prise en main déterminent la facilité à viser l'endroit voulu. Pour les outils qui percent, consultez aussi [Vérification avant achat d'une perforatrice — position des trous et gestion des chutes](/sns-affiliate-loop/fr/2026/12/11/hole-punch-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

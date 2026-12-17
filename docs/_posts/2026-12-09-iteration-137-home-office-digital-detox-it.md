@@ -25,7 +25,7 @@ Nel lavoro da casa, sia nel telelavoro sia nel lavoro secondario, il tempo trasc
 
 - **Regola 20-20-20**: ogni 20 minuti guardare per 20 secondi un punto a 20 piedi (circa 6 metri) di distanza, per ridurre l'affaticamento degli occhi.
 - **Contrasto alla luce blu**: di notte usare la funzione di filtro della luce blu o la regolazione della temperatura del colore, per ridurre l'effetto sul sonno.
-- **Postura e pause**: evitare di restare seduti a lungo e alzarsi regolarmente per fare stretching (vedi anche «gestione dello stress nel lavoro da casa»).
+- **Postura e pause**: evitare di restare seduti a lungo e alzarsi regolarmente per fare stretching (vedi anche [Gestione dello stress nel lavoro da casa — come mantenersi in salute fisica e mentale](/sns-affiliate-loop/it/2026/12/09/iteration-124-home-office-stress/)).
 
 ## Valorizzare le attività offline
 

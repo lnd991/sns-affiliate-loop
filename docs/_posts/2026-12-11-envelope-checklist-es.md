@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Al elegir un sobre, si comprueba de antemano si los documentos que va a enviar entran bien, evitará tener que volver a meterlos después de cerrarlo. Anote el tipo y el número de documentos que quiere incluir, decida si los meterá sin doblar o doblados y compárelo con las medidas del sobre. Para organizar documentos, consulte también Antes de usar fundas transparentes, y para guardar documentos de pie, Antes de usar una caja de documentos. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al elegir un sobre, si comprueba de antemano si los documentos que va a enviar entran bien, evitará tener que volver a meterlos después de cerrarlo. Anote el tipo y el número de documentos que quiere incluir, decida si los meterá sin doblar o doblados y compárelo con las medidas del sobre. Para organizar documentos, consulte también [Antes de introducir una funda transparente: documentos que se guardarán y forma de sacarlos](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de usarlo
 

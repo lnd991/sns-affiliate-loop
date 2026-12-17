@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E
 affiliate_advertiser: "Amazon"
 ---
 
-Al conectar o cargar dispositivos, la longitud del cable USB-C y la orientación del conector afectan a la facilidad de uso. Antes de elegirlo, es importante comprobar los dispositivos que se usarán y la distancia hasta el lugar de colocación. Consulte también la comprobación previa a la instalación de un hub USB-C para el entorno de conexión y la comprobación previa a la instalación de un cargador USB-C para el cargador. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al conectar o cargar dispositivos, la longitud del cable USB-C y la orientación del conector afectan a la facilidad de uso. Antes de elegirlo, es importante comprobar los dispositivos que se usarán y la distancia hasta el lugar de colocación. Consulte tam[Comprobación antes de introducir un micrófono para PC: ubicación y método de conexión](/sns-affiliate-loop/es/2026/12/11/pc-microphone-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

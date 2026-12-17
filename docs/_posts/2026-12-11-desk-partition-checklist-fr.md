@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous souhaitez délimiter l'espace autour de votre bureau, vous pouvez envisager l'installation d'un panneau de séparation pour bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour la façon de délimiter votre environnement de travail, consultez aussi « La concentration en télétravail » et, pour la disposition sur le bureau, « L'organisation du bureau en télétravail ». Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous souhaitez délimiter l'espace autour de votre bureau, vous pouvez envisager l'installation d'un panneau de séparation pour bureau. Avant de choisir, il est important de vérifier l'emplacement et la taille. Pour la façon de délimiter votre environnement de travail, consultez aussi « [Gestion du temps en télétravail — structuration de la journée et concentration](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/) » et, pour la disposition sur le bureau, « [Organisation du bureau en télétravail — rangement et disposition pour garder le bureau dégagé](/sns-affiliate-loop/fr/2026/12/09/iteration-087-home-office-desk-organization/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

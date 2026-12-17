@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Un presupuesto es un documento que comunica en una sola hoja el desglose y los importes por concepto, el destinatario y la fecha de validez. Si decide de antemano qué datos incluir, reduce las omisiones en el desglose y el olvido de la fecha límite. Conviene decidir si la validez se escribirá en días contados desde la fecha de emisión o como fecha límite directa. Para la forma de expresar importes, consulte también Facturas y el sistema de facturación, y para organizar los documentos recibidos, Antes de usar una carpeta de recibos. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Un presupuesto es un documento que comunica en una sola hoja el desglose y los importes por concepto, el destinatario y la fecha de validez. Si decide de antemano qué datos incluir, reduce las omisiones en el desglose y el olvido de la fecha límite. Conviene decidir si la validez se escribirá en días contados desde la fecha de emisión o como fecha límite directa. Para la forma de expresar importes, consulte t[Antes de usar sobres: qué documentos entran y de qué tamaño](/sns-affiliate-loop/es/2026/12/11/envelope-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de crearlo
 

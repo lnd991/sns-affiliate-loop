@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-Se vuoi preparare un ambiente in cui lo smartphone si ricarica semplicemente appoggiandolo, è importante verificare i dispositivi compatibili e la posizione. Prima di introdurre la ricarica, controlla i dispositivi da ricaricare e come collegare l'alimentazione. Per la ricarica via cavo consulta anche le verifiche prima di introdurre un caricabatterie USB-C, e per la ricarica in mobilità le verifiche prima di introdurre un power bank. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se vuoi preparare un ambiente in cui lo smartphone si ricarica semplicemente appoggiandolo, è importante verificare i dispositivi compatibili e la posizione. Prima di introdurre la ricarica, controlla i dispositivi da ricaricare e come collegare l'alimentazione. Per la ricarica via cavo consulta anche [Verifiche prima di introdurre un panno per la pulizia](/sns-affiliate-loop/it/2026/12/12/cleaning-cloth-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

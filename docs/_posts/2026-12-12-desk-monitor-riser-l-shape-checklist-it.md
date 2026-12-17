@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1130.svg
 ---
 
-Il rialzo per monitor a L si sviluppa in due direzioni lungo l'angolo della scrivania: è una forma comoda per appoggiare insieme monitor e tastiera o per separare gli oggetti a destra e a sinistra. D'altra parte, se il peso grava su un solo lato tende a flettersi, e se la forma non corrisponde all'angolo si creano spazi vuoti o interferenze con la parete. Per le basi dell'appoggio dello schermo sopra il rialzo leggi le verifiche prima di installare un supporto per monitor; per valutare le misure quando lo metti nell'angolo, le verifiche prima di acquistare un rialzo per monitor da angolo; per scegliere un rialzo largo, le verifiche prima di acquistare un rialzo per monitor wide. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il rialzo per monitor a L si sviluppa in due direzioni lungo l'angolo della scrivania: è una forma comoda per appoggiare insieme monitor e tastiera o per separare gli oggetti a destra e a sinistra. D'altra parte, se il peso grava su un solo lato tende a flettersi, e se la forma non corrisponde all'angolo si creano spazi vuoti o interferenze con la parete. Per le basi dell'appoggio dello schermo sopra il rialzo leggi le verifiche prima di installare un supporto per monitor; per valutare le misure quando lo metti nell'angolo, le verifiche prima di acquistare un rialzo per monitor da angolo; per scegliere un rialzo largo, le verifiche prima di acquistare un rialzo per monitor wide. 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -23,7 +23,7 @@ Per prima cosa annota su carta la lunghezza dei due lati dell'angolo del piano e
 | Flessione | Sono chiari posizione e distanza dei sostegni e spessore del piano? Al centro del lato lungo ci sono piedini o rinforzi? |
 | Adattamento all'angolo | La forma interna dell'angolo corrisponde a quella del rialzo? Non tocca parete o finestra e resta spazio per far passare i cavi? |
 | Antiscivolo | Ci sono antiscivolo o imbottitura sia sul fondo sia sulla superficie d'appoggio del monitor? I materiali non graffiano il piano? |
-| Prezzo | È chiaro il totale da pagare, comprensivo di prezzo, spedizione e accessori? |
+| Prezzo | ÁEchiaro il totale da pagare, comprensivo di prezzo, spedizione e accessori? |
 
 Nella forma a L la flessione è il punto più delicato. In una struttura con sostegni solo all'angolo e alle estremità, il centro dei lati resta scoperto a lungo e tende a inflettersi se sposti il monitor da un lato. Controlla se la pagina del prodotto riporta numero e posizione dei sostegni e spessore del piano, e valuta se un monitor pesante può stare vicino a un sostegno. Per la portata leggi separatamente il valore complessivo e quello per singolo lato e decidi sul totale dato dal monitor più casse e oggetti piccoli. Per la larghezza di installazione è importante verificare che ciascun lato entri da solo, non la somma dei due.
 

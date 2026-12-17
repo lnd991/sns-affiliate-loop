@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si va a escuchar el audio del PC a través de altavoces, puede plantearse instalar altavoces para PC. Antes de elegirlos, es importante comprobar el método de conexión y la ubicación. Consulte también el procedimiento de comprobación del audio en Comprobación del audio en reuniones web y el uso del auricular en Cómo elegir un auricular para el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si va a escuchar el audio del PC a través de altavoces, puede plantearse instalar altavoces para PC. Antes de elegirlos, es importante comprobar el método de conexión y la ubicación. Consulte también [Gestión del coste de impresión en el teletrabajo: cómo elegir la tinta y procedimiento de comprobación](/sns-affiliate-loop/es/2026/12/11/printer-ink-cost-management/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

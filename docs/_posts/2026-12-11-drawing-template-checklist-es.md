@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-La plantilla de figuras es una herramienta con orificios de círculo, triángulo, cuadrado, etc., por los que se pasa el instrumento de escritura y se traza el contorno a lo largo del borde. Si escribe primero las figuras que quiere dibujar y prueba en papel si el cuerpo del bolígrafo pasa por el orificio y si este es demasiado grande y la línea se mueve, le resultará más fácil elegir. Para instrumentos de medición de rectas y ángulos, consulte también la revisión previa de la escuadra de dibujo y la revisión previa del transportador. Este artículo contiene publicidad de afiliación (enlaces a productos).
+La plantilla de figuras es una herramienta con orificios de círculo, triángulo, cuadrado, etc., por los que se pasa el instrumento de escritura y se traza el contorno a lo largo del borde. Si escribe primero las figuras que quiere dibujar y prueba en papel si el cuerpo del bolígrafo pasa por el orificio y si este es demasiado grande y la línea se mueve, le resultará más fácil elegir. Para instrumentos de medición de rectas y ángulos, consult[Antes de comprar un transportador: leer la escala y centrar el vértice](/sns-affiliate-loop/es/2026/12/11/protractor-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

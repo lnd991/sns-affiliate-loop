@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Al reordenar libros en una estantería o sobre el escritorio, puede plantearse introducir un sujetalibros. Antes de elegirlo, es importante comprobar el tamaño de los libros a colocar y el lugar de colocación. Consulte también, como referencia, la comprobación previa a la introducción del soporte para libros y la comprobación previa a la introducción del archivador vertical. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al reordenar libros en una estantería o sobre el escritorio, puede plantearse introducir un sujetalibros. Antes de elegirlo, es importante comprobar el tamaño de los libros a colocar y el lugar de colocación. Consulte tam[Antes de introducir un soporte vertical para archivos: tamaño de los documentos y ubicación](/sns-affiliate-loop/es/2026/12/11/file-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

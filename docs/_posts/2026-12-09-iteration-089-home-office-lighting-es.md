@@ -44,7 +44,7 @@ Durante el día puede aprovechar la luz natural procedente de la ventana, pero s
 
 Aunque regule la iluminación, el trabajo continuo durante muchas horas también provoca cansancio. Si cada 20 minutos hace una pausa de unos 20 segundos mirando a lo lejos, le resultará más fácil aliviar la tensión visual. También es importante procurar no reducir el parpadeo. Si el cansancio o el dolor ocular persisten, no juzgue únicamente por la iluminación y consulte a un centro médico.
 
-Como referencia, consulte también «Luz azul y cuidado de los ojos» y «Altura del escritorio y postura».
+Como referencia, consulte también «Luz azul y cuidado de los ojos» y [Altura del escritorio y postura al sentarse: ajustes para reducir la carga en hombros, cintura y muñecas](/sns-affiliate-loop/es/2026/12/09/iteration-106-home-office-posture/).
 
 ## Resumen
 

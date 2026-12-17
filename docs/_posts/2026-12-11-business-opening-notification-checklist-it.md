@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
 affiliate_advertiser: "弥生のかんたん開業届"
 ---
 
-Se inizi a lavorare come lavoratore autonomo, devi preparare le comunicazioni legate all'apertura dell'attività. Prima di presentarle, verificare le voci da compilare, l'ufficio competente e come conservare le copie rende più semplice procedere. Per iniziare un'attività secondaria da casa consulta anche come iniziare un'attività secondaria da casa, e per l'organizzazione di fatture e spese l'articolo su come registrare le spese e gestire le fatture da freelance. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se inizi a lavorare come lavoratore autonomo, devi preparare le comunicazioni legate all'apertura dell'attività. Prima di presentarle, verificare le voci da compilare, l'ufficio competente e come conservare le copie rende più semplice procedere. Per iniziare un'attività secondaria da casa consulta anche [Iniziare un'attività secondaria da casa — preparativi per l'avvio e primi passi](/sns-affiliate-loop/it/2026/12/09/iteration-118-home-office-side-business/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima della presentazione
 

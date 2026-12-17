@@ -46,7 +46,7 @@ Non si disdice la linea attuale finché non sono completati l'attivazione e la v
 - Condizioni di disdetta della linea attuale
 - Standard LAN del PC da usare
 
-Per approfondire, consulta anche la guida al passaggio della fibra ottica per il lavoro da casa e alle pratiche amministrative, e le misure di sicurezza informatica per il lavoro da casa.
+Per approfondire, consulta anche [Sicurezza informatica nel lavoro da casa — le misure minime da adottare](/sns-affiliate-loop/it/2026/12/09/iteration-075-home-office-security/).
 
 ## Riepilogo
 

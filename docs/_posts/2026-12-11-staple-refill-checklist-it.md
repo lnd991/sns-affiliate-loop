@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare graffette per cucitrice — dimensioni delle graffette e conservazione"
+title: "Controlli prima di acquistare graffette per cucitrice  Edimensioni delle graffette e conservazione"
 description: "Prima di rabboccare le graffette della cucitrice, riassumiamo la procedura per verificare il codice della misura, la compatibilità con il corpo, la lunghezza delle gambe, il verso di inserimento, il metodo di conservazione e le condizioni di prezzo."
 category: business
 translation_key: staple-refill-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-391.svg
 ---
 
-Con le graffette per cucitrice, se il codice della misura adatto al corpo e la lunghezza delle gambe non coincidono, può capitare che non entrino bene. Prima del rabbocco, controlla la misura sulla scatola vuota o sull'indicazione del corpo e decidi anche dove conservare le graffette avanzate: così la prossima volta non avrai dubbi. Per i controlli sul corpo consulta anche i [controlli prima di acquistare una cucitrice](/sns-affiliate-loop/it/2026/12/11/stapler-checklist/), e per gestire le graffette rimosse i [controlli prima di acquistare un levapunti](/sns-affiliate-loop/it/2026/12/11/staple-remover-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Con le graffette per cucitrice, se il codice della misura adatto al corpo e la lunghezza delle gambe non coincidono, può capitare che non entrino bene. Prima del rabbocco, controlla la misura sulla scatola vuota o sull'indicazione del corpo e decidi anche dove conservare le graffette avanzate: così la prossima volta non avrai dubbi. Per i controlli sul corpo consulta anche i [controlli prima di acquistare una cucitrice](/sns-affiliate-loop/it/2026/12/11/stapler-checklist/), e per gestire le graffette rimosse i [controlli prima di acquistare un levapunti](/sns-affiliate-loop/it/2026/12/11/staple-remover-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -21,7 +21,7 @@ Prima del rabbocco, metti fianco a fianco la scatola delle graffette che hai e l
 | Misura delle graffette | La misura indicata sul corpo o nel manuale (No.10, 24/6 ecc.) coincide con quella riportata sulle graffette in tuo possesso? |
 | Compatibilità con il corpo | I modelli compatibili o la misura indicati sulla confezione corrispondono a quelli della cucitrice che usi? |
 | Lunghezza delle graffette | La lunghezza delle gambe è adeguata al numero di fogli da spillare? |
-| Verso di inserimento | È chiara la procedura per inserire il blocco di graffette con le gambe appuntite rivolte verso il basso? |
+| Verso di inserimento | ÁEchiara la procedura per inserire il blocco di graffette con le gambe appuntite rivolte verso il basso? |
 | Metodo di conservazione | C'è un luogo dove riporle nella scatola o custodia, evitando l'umidità? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un notebook — verificare uso e trasporto"
+title: "Controlli prima di acquistare un notebook  Everificare uso e trasporto"
 description: "Riassumiamo i passi per verificare, prima di acquistare un notebook, l'uso previsto, la dimensione dello schermo, i tipi di porte, il peso indicativo, il metodo di ricarica e le condizioni di prezzo, e per scegliere in base a come lo trasporterai."
 category: device
 translation_key: laptop-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-395.svg
 ---
 
-Quando scegli un notebook, annotare prima a cosa serve e dove lo porterai aiuta a restringere i requisiti. In base all'uso cambiano dimensione dello schermo e tipi di porte, e in base alla frequenza degli spostamenti cambiano le priorità su peso e metodo di ricarica. Per la disposizione sulla scrivania consulta i [controlli prima di acquistare un supporto per notebook](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/), e per come appoggiarlo durante l'uso prolungato anche i [controlli prima di acquistare un cuscino di raffreddamento](/sns-affiliate-loop/it/2026/12/11/laptop-cooling-pad-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando scegli un notebook, annotare prima a cosa serve e dove lo porterai aiuta a restringere i requisiti. In base all'uso cambiano dimensione dello schermo e tipi di porte, e in base alla frequenza degli spostamenti cambiano le priorità su peso e metodo di ricarica. Per la disposizione sulla scrivania consulta i [controlli prima di acquistare un supporto per notebook](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/), e per come appoggiarlo durante l'uso prolungato anche i [controlli prima di acquistare un cuscino di raffreddamento](/sns-affiliate-loop/it/2026/12/11/laptop-cooling-pad-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -21,7 +21,7 @@ Prima di acquistare, annota e verifica i seguenti punti.
 | Uso previsto | Hai annotato le attività principali, come creazione di documenti, fogli di calcolo, editing di immagini, visione di video? |
 | Dimensione dello schermo | La dimensione è adatta sia al contenuto del lavoro sia all'ingombro durante il trasporto? |
 | Tipi di porte | Ci sono le porte necessarie per i dispositivi da collegare e, se serve un adattatore, puoi procurartelo? |
-| Peso indicativo | È un peso che puoi portare ogni giorno per la distanza di pendolarismo o spostamenti? |
+| Peso indicativo | ÁEun peso che puoi portare ogni giorno per la distanza di pendolarismo o spostamenti? |
 | Metodo di ricarica | Il caricabatterie in dotazione è compatibile con la presa del corpo macchina e puoi avere un caricabatterie di riserva? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 

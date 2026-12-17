@@ -1,0 +1,54 @@
+{
+  "draft_id": "loop-short-002-chair-desk",
+  "source": "loop",
+  "status": "redubbed",
+  "created_at": "2026-12-16",
+  "received_at": "2026-12-16",
+  "video_file": "sns-ops/inbox/loop/loop-short-002-chair-desk.mp4",
+  "duration_sec": 10,
+  "resolution": "720x1280",
+  "source_audio": "AAC 24kHz mono; original narration + possible BGM (not separable)",
+  "reference_article": {
+    "title": "椅子とデスクの高さ",
+    "url": "https://lnd991.github.io/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/",
+    "slug": "iteration-112-home-office-ergonomics-accessories"
+  },
+  "script": "足、床についてる？ まず椅子から調整です。",
+  "candidate_title": "足が床についていますか？椅子から見直すデスク環境",
+  "candidate_description": "足が浮くと、腰や肩に負担がかかりやすくなります。まず椅子の高さを合わせ、その後にデスクを見直してください。\n記事はこちら: https://lnd991.github.io/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/\n\nPR：広告を含む場合があります。#PR\n\n（投稿先決定後に generate-utm.js で UTM 付き URL に差し替える）",
+  "candidate_platforms": ["youtube-shorts", "instagram-reel", "tiktok"],
+  "audio_plan": {
+    "redub": true,
+    "tts": "Windows Japanese TTS (Haruka) via sns-ops/scripts/tts-haruka.ps1",
+    "strip_original_audio": true,
+    "keep_original_bgm": "unknown until received",
+    "target": "fit TTS inside the original duration without cutting video"
+  },
+  "comparison_variants": [
+    "A: TTS narration (original BGM kept quietly if present)",
+    "B: subtitles only + BGM (no narration)"
+  ],
+  "outputs": {
+    "A_tts": "sns-ops/inbox/loop/out/loop-short-002-chair-desk/loop-short-002-chair-desk--A-tts.mp4",
+    "A_edge_nanami": "sns-ops/inbox/loop/out/loop-short-002-chair-desk/loop-short-002-chair-desk--A-edge-nanami.mp4",
+    "B_subs_only": "sns-ops/inbox/loop/out/loop-short-002-chair-desk/loop-short-002-chair-desk--B-subs-only.mp4",
+    "tts_duration_sec": 5.06,
+    "tts_fits_original_10s": true,
+    "edge_alignment_ms": { "p1_start": 340, "p2_start": 6190, "basis": "first speech onset and the longest internal pause in the original audio" },
+    "bgm_note": "BGM素材がリポジトリに無いため、Bは字幕のみ（無音）。BGMが必要なら素材の指定が必要。"
+  },
+  "sakana_review": {
+    "questions": [
+      "TTS の声・話速・間はこれでよいか",
+      "元 BGM を残すか、消すか",
+      "字幕は既存のものを使うか、台本に合わせて直すか",
+      "A/B どちらを本命にするか"
+    ],
+    "answer": null
+  },
+  "posting": {
+    "status": "not-approved",
+    "approved_by_user": false,
+    "posted_url": null
+  }
+}

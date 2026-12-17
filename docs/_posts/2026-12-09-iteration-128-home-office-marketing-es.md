@@ -24,7 +24,7 @@ El marketing y la captación de clientes en el trabajo en casa y el trabajo secu
 ## Métodos de captación de clientes
 
 - **Captación en línea**: considere la captación en línea mediante el sitio web, el blog, las redes sociales, la publicidad, etc. La captación en línea es viable con el trabajo en casa.
-- **Referencias y red de contactos**: aproveche las referencias y la red de contactos para captar clientes sobre la base de la confianza (véase también Atención al cliente en el trabajo en casa).
+- **Referencias y red de contactos**: aproveche las referencias y la red de contactos para captar clientes sobre la base de la confianza (véase también [Atención al cliente en el teletrabajo: comunicación y registro para mantener la confianza](/sns-affiliate-loop/es/2026/12/09/iteration-127-home-office-client/).
 - **Marketing de contenidos**: proporcione información útil y construya el reconocimiento de la marca y la confianza (véase también Recopilación de información y estudio de mercado para el trabajo secundario).
 
 ## Integración del marketing y el entorno en casa

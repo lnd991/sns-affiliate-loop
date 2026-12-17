@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Autour d'un bureau de télétravail, vous pouvez envisager d'installer un humidificateur de bureau. Avant de le placer, il est important de vérifier l'emplacement, la méthode d'approvisionnement en eau et la fréquence d'entretien. Pour la disposition de l'éclairage, consultez aussi l'éclairage du poste de télétravail, et pour l'aménagement global de l'environnement de travail, consultez aussi la conception globale de l'environnement de travail en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
+Autour d'un bureau de télétravail, vous pouvez envisager d'installer un humidificateur de bureau. Avant de le placer, il est important de vérifier l'emplacement, la méthode d'approvisionnement en eau et la fréquence d'entretien. Pour la disposition de l'éclairage, con[Chaise de télétravail — mesures de sécurité pour l'environnement de bureau](/sns-affiliate-loop/fr/2026/12/09/iteration-077-home-office-chair/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

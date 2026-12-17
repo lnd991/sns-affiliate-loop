@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-510.svg
 ---
 
-Quando si puliscono le impronte e la polvere dello schermo, non va bene qualsiasi panno a portata di mano. Strofinando con un panno che trattiene sporco duro si graffia lo schermo, e un detergente inadatto può scolorire il rivestimento della superficie. Per prima cosa controlliamo sia il manuale dell'oggetto da pulire sia quello del panno. Per la rimozione della polvere vedi [le verifiche prima di introdurre una bomboletta d'aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/), per la cura attorno alla tastiera [le verifiche prima di introdurre una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/), e per la resa dello schermo le verifiche prima di introdurre la calibrazione del colore del monitor. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si puliscono le impronte e la polvere dello schermo, non va bene qualsiasi panno a portata di mano. Strofinando con un panno che trattiene sporco duro si graffia lo schermo, e un detergente inadatto può scolorire il rivestimento della superficie. Per prima cosa controlliamo sia il manuale dell'oggetto da pulire sia quello del panno. Per la rimozione della polvere vedi [le verifiche prima di introdurre una bomboletta d'aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/), per la cura attorno alla tastiera [le verifiche prima di introdurre una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/), e per la resa dello schermo le verifiche prima di introdurre la calibrazione del colore del monitor. 
 
 ## Voci da verificare prima dell'introduzione
 
@@ -18,10 +18,10 @@ Anche per un panno appena acquistato, se lavarlo una volta dipende dalle indicaz
 
 | Voce da verificare | Cosa controllare |
 | --- | --- |
-| Materiale e tessitura | È un panno morbido a trama fine, come la microfibra? La superficie non è ruvida? |
+| Materiale e tessitura | ÁEun panno morbido a trama fine, come la microfibra? La superficie non è ruvida? |
 | Indicazioni di schermo e dispositivo | Il manuale indica se si può usare un panno e quali solventi non usare? |
 | Etichette e cuciture | Ci sono etichette rigide o cuciture in rilievo sul lato esterno che toccano lo schermo? |
-| Polvere e corpi estranei | Il panno non ha sabbia o sporco duro? È stato controllato in un luogo luminoso prima dell'uso? |
+| Polvere e corpi estranei | Il panno non ha sabbia o sporco duro? ÁEstato controllato in un luogo luminoso prima dell'uso? |
 | Come inumidirlo | Acqua o soluzione detergente non vanno spruzzate direttamente sullo schermo, ma applicate in piccola quantità sul panno? |
 | Lavaggio e conservazione | Sono state verificate le indicazioni di lavaggio, l'uso di ammorbidente, il metodo di asciugatura e il luogo di conservazione? |
 

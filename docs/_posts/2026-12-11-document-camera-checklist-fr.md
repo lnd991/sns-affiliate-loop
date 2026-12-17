@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Pour filmer des documents ou des objets vers l'écran, on envisage parfois une caméra de documents. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour le choix des appareils à connecter, consultez aussi « Webcam pour le télétravail », et pour préparer la lecture de documents, [Scanner avant l'achat](/sns-affiliate-loop/fr/2026/12/11/scanner-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
+Pour filmer des documents ou des objets vers l'écran, on envisage parfois une caméra de documents. Avant de choisir, il est important de vérifier l'emplacement et la méthode de connexion. Pour le choix des appareils à connecter, consultez aussi « [Webcam et environnement de visioconférence pour le télétravail à domicile — une bonne impression grâce à l'image et au son](/sns-affiliate-loop/fr/2026/12/09/iteration-092-home-office-webcam/) », et pour préparer la lecture de documents, [Scanner avant l'achat](/sns-affiliate-loop/fr/2026/12/11/scanner-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

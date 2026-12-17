@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Al resumir con dibujos lo aprendido, resulta más fácil organizarse si se tiene un cuaderno donde acumular las ideas sin preocuparse por el orden. En un cuaderno de bocetos, la sensación al dibujar cambia según si coinciden los materiales y el grosor del papel, así que decídalos de antemano. Para el utensilio que se coloca debajo del papel, consulte también Antes de introducir una tabla de escribir, y para sujetar las hojas a medio hacer, Antes de introducir un portapapeles. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al resumir con dibujos lo aprendido, resulta más fácil organizarse si se tiene un cuaderno donde acumular las ideas sin preocuparse por el orden. En un cuaderno de bocetos, la sensación al dibujar cambia según si coinciden los materiales y el grosor del papel, así que decídalos de antemano. Para el utensilio que se coloca debajo del papel, consulte t[Antes de introducir un gimbal para smartphone: tamaño del smartphone que se va a montar y método de conexión](/sns-affiliate-loop/es/2026/12/11/smartphone-gimbal-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

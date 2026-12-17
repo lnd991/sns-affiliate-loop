@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Si va a utilizar una tableta para consultar información o introducir datos, es posible que se plantee introducir una. Antes de elegirla, es importante comprobar su tamaño y su método de conexión. En cuanto a cómo colocarla, consulte también las comprobaciones antes de adquirir un soporte para tableta y, para colocar dispositivos pequeños, las comprobaciones antes de adquirir un soporte para smartphone. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si va a utilizar una tableta para consultar información o introducir datos, es posible que se plantee introducir una. Antes de elegirla, es importante comprobar su tamaño y su método de conexión. En cuanto a cómo colocarla, consulte también [Comprobaciones antes de introducir un soporte para smartphone: colocación y disposición para la carga](/sns-affiliate-loop/es/2026/12/11/smartphone-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

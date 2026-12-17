@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Tappetino da taglio: verifiche prima dell'acquisto — scala graduata e dimensioni"
+title: "Tappetino da taglio: verifiche prima dell'acquisto  Escala graduata e dimensioni"
 description: "Prima di introdurre un tappetino da taglio, riassumiamo i passi per verificare l'ambito degli oggetti da tagliare, le dimensioni, l'uso della scala graduata, lo spessore del substrato, la conservazione e le condizioni di prezzo."
 category: desk
 translation_key: cutting-mat-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
 ---
 
-Quando si taglia la carta, avere un substrato che protegga la scrivania dai graffi dà tranquillità. Con un tappetino da taglio la facilità d'uso cambia a seconda della corrispondenza tra posizione della scala graduata e dimensioni del proprio lavoro. Per gli strumenti da taglio, consulta anche le verifiche prima dell'acquisto sul taglierino; per gli strumenti per tracciare linee, le verifiche prima dell'acquisto sui righelli. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si taglia la carta, avere un substrato che protegga la scrivania dai graffi dà tranquillità. Con un tappetino da taglio la facilità d'uso cambia a seconda della corrispondenza tra posizione della scala graduata e dimensioni del proprio lavoro. Per gli strumenti da taglio, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

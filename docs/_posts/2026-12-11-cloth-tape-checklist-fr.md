@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Pour fermer un carton ou maintenir provisoirement un câble posé au sol, le ruban adhésif en toile sert souvent. Décider à l'avance du type de surface à coller et de la coupe à la main ou avec un outil réduit les repositions. Le ruban à base de tissu se déchire à la main, mais son bord de coupe est facilement en biais : on détermine donc le sens et la longueur de coupe avant usage. Avant de regrouper un colis, consultez aussi la vérification avant achat de papier kraft, et pour l'emballage d'envoi, la vérification avant achat d'enveloppes. Cet article contient de la publicité d'affiliation (liens produits).
+Pour fermer un carton ou maintenir provisoirement un câble posé au sol, le ruban adhésif en toile sert souvent. Décider à l'avance du type de surface à coller et de la coupe à la main ou avec un outil réduit les repositions. Le ruban à base de tissu se déchire à la main, mais son bord de coupe est facilement en biais : on détermine donc le sens et la longueur de coupe avant usage. Avant de regrouper un colis, consultez aussi [Vérification avant achat de papier pour copie — usage et épaisseur du papier](/sns-affiliate-loop/fr/2026/12/11/copy-paper-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'achat
 

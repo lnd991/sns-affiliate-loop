@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez vérifier la température ambiante et l'humidité, vous pouvez envisager l'installation d'un thermo-hygromètre. Avant de choisir, il est important de vérifier l'emplacement et la lecture de l'affichage. Pour les appareils liés à l'humidité, consultez également la vérification avant l'achat d'un humidificateur de bureau, et pour les appareils liés à l'air, la vérification avant l'achat d'un petit purificateur d'air. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous souhaitez vérifier la température ambiante et l'humidité, vous pouvez envisager l'installation d'un thermo-hygromètre. Avant de choisir, il est important de vérifier l'emplacement et la lecture de l'affichage. Pour les appareils liés à l'humidité, consultez également [Humidificateur de bureau avant l'achat — emplacement autour du bureau et entretien](/sns-affiliate-loop/fr/2026/12/11/desk-humidifier-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

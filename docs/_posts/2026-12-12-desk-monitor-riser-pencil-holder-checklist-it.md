@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1441.svg
 ---
 
-Il rialzo per monitor è uno strumento che alza lo schermo e crea sotto di sé uno spazio per tastiera e piccoli oggetti. Se ci si sistema sotto un portamatite, la scrivania si usa meglio, ma se l'altezza non basta la punta della matita urta il lato inferiore del piano, e se lo si mette in fondo bisogna allungare la mano ogni volta che si prende qualcosa. Prima di comprare, misurare matite e portamatite che si hanno e le misure interne del rialzo permette di evitare spiacevoli sorprese alla consegna. Per le basi del rialzo stesso vedere la guida di verifica del supporto per monitor, per i contenitori degli strumenti di scrittura quella del bicchiere portapenne, e per scegliere il solo portamatite quella del portapenne da scrivania. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il rialzo per monitor è uno strumento che alza lo schermo e crea sotto di sé uno spazio per tastiera e piccoli oggetti. Se ci si sistema sotto un portamatite, la scrivania si usa meglio, ma se l'altezza non basta la punta della matita urta il lato inferiore del piano, e se lo si mette in fondo bisogna allungare la mano ogni volta che si prende qualcosa. Prima di comprare, misurare matite e portamatite che si hanno e le misure interne del rialzo permette di evitare spiacevoli sorprese alla consegna. Per le basi del rialzo stesso vedere la guida di verifica del supporto per monitor, per i contenitori degli strumenti di scrittura quella del bicchiere portapenne, e per scegliere il solo portamatite quella del portapenne da scrivania. 
 
 ## Cosa misurare prima
 

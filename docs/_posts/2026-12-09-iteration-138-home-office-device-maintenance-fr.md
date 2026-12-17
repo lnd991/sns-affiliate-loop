@@ -18,7 +18,7 @@ Dans le travail à domicile, y compris en télétravail et en activité secondai
 ## Critères de choix des appareils
 
 - **Choix adapté à l'usage** : selon le contenu du travail à domicile (travail administratif, montage vidéo, programmation, etc.), déterminer les spécifications nécessaires.
-- **Utilisation d'appareils d'occasion ou réutilisés** : afin de réduire les coûts tout en préservant la qualité, envisager aussi des PC d'occasion et des produits réutilisés (voir aussi « Utiliser un PC d'occasion pour le travail »).
+- **Utilisation d'appareils d'occasion ou réutilisés** : afin de réduire les coûts tout en préservant la qualité, envisager aussi des PC d'occasion et des produits réutilisés (voir aussi « [Avant d'utiliser un PC d'occasion pour le travail — vérifiez les exigences et la fin du support de Windows 11](/sns-affiliate-loop/fr/2026/12/09/iteration-066-used-pc-windows11/) »).
 - **Extensibilité et réparabilité** : vérifier s'il est possible d'ajouter de la mémoire ou du stockage, et si les pièces de réparation sont facilement disponibles.
 
 ## Maintenance et prolongation de la durée de vie

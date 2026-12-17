@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Per verificare importi può capitare di usare una calcolatrice. Prima della scelta è importante controllare la disposizione dei tasti e la visibilità del display. Per i controlli sui documenti consulta anche Fatture e sistema invoice, e per l'organizzazione sulla scrivania anche Organizzazione della scrivania per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Per verificare importi può capitare di usare una calcolatrice. Prima della scelta è importante controllare la disposizione dei tasti e la visibilità del display. Per i controlli sui documenti consulta anc[Illuminazione della scrivania per il lavoro da casa: luminosità e disposizione a misura di occhi](/sns-affiliate-loop/it/2026/12/09/iteration-089-home-office-lighting/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

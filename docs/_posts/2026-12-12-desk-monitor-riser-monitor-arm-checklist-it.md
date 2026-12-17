@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1369.svg
 ---
 
-Con un braccio per monitor lo spazio sotto lo schermo si libera, e se ci si mette un rialzo per monitor si guadagna posto per tastiera e piccoli oggetti. Tuttavia, la configurazione che infila la base del braccio sotto il rialzo è proprio quella in cui rialzo e braccio tendono a toccarsi o il morsetto non riesce più a stringere. Prima di comprare, conviene misurare braccio, monitor e scrivania che si hanno e confrontarli con le specifiche. Per scegliere il braccio in sé vedere anche la guida di verifica del braccio per monitor, per la protezione dai graffi sotto il morsetto quella del cuscinetto per morsetto, e per le basi del rialzo quella del supporto per monitor. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Con un braccio per monitor lo spazio sotto lo schermo si libera, e se ci si mette un rialzo per monitor si guadagna posto per tastiera e piccoli oggetti. Tuttavia, la configurazione che infila la base del braccio sotto il rialzo è proprio quella in cui rialzo e braccio tendono a toccarsi o il morsetto non riesce più a stringere. Prima di comprare, conviene misurare braccio, monitor e scrivania che si hanno e confrontarli con le specifiche. Per scegliere il braccio in sé vedere anche la guida di verifica del braccio per monitor, per la protezione dai graffi sotto il morsetto quella del cuscinetto per morsetto, e per le basi del rialzo quella del supporto per monitor. 
 
 ## Cosa misurare prima
 

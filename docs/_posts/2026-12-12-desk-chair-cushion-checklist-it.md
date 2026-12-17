@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-977.svg
 ---
 
-Se resti seduto a lungo sulla sedia, la seduta può essere dura e farti male ai glutei oppure, al contrario, affondare troppo e farti perdere la postura. In questi casi si valuta un cuscino per sedia, ma se durezza e spessore non sono adatti alla tua seduta finisci per stare peggio. Prima dell'acquisto, misura lo stato attuale della seduta e l'altezza che assumi quando sei seduto. Per il carico sulla zona lombare consulta [le verifiche prima di introdurre un supporto lombare per sedia](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), per il carico sui gomiti [le verifiche prima di introdurre un cuscinetto per braccioli](/sns-affiliate-loop/it/2026/12/12/chair-armrest-pad-checklist/), e per l'altezza dei piedi anche le verifiche prima di scegliere un poggiapiedi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se resti seduto a lungo sulla sedia, la seduta può essere dura e farti male ai glutei oppure, al contrario, affondare troppo e farti perdere la postura. In questi casi si valuta un cuscino per sedia, ma se durezza e spessore non sono adatti alla tua seduta finisci per stare peggio. Prima dell'acquisto, misura lo stato attuale della seduta e l'altezza che assumi quando sei seduto. Per il carico sulla zona lombare consulta [le verifiche prima di introdurre un supporto lombare per sedia](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), per il carico sui gomiti [le verifiche prima di introdurre un cuscinetto per braccioli](/sns-affiliate-loop/it/2026/12/12/chair-armrest-pad-checklist/), e per l'altezza dei piedi anche le verifiche prima di scegliere un poggiapiedi. 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -21,7 +21,7 @@ Prima di comprare, controlla in ordine i sei punti seguenti.
 | Durezza della seduta | Premendo con la mano, non affonda troppo e non è così dura da risultare fastidiosa? |
 | Spessore | Dopo aver appoggiato il cuscino, regolando l'altezza della sedia riesci a mantenere l'altezza giusta rispetto alla scrivania? |
 | Stabilità antiscivolo | La base ha un antiscivolo e la posizione non cambia anche se ti muovi? |
-| Traspirabilità | È un materiale che non fa sudare troppo anche dopo lunghe sedute, e la fodera si può togliere e lavare? |
+| Traspirabilità | ÁEun materiale che non fa sudare troppo anche dopo lunghe sedute, e la fodera si può togliere e lavare? |
 | Uso prolungato | La struttura non si schiaccia facilmente, riprende la forma, e puoi provare il comfort? |
 | Prezzo | Conosci l'importo totale (prezzo, spedizione e fodera) e le condizioni di reso e garanzia? |
 

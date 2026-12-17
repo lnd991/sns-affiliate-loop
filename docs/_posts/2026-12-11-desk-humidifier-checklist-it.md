@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa può capitare di valutare l'introduzione di un umidificatore da scrivania. Prima di posizionarlo è importante verificare la posizione, il metodo di riempimento e la frequenza di manutenzione. Per il posizionamento dell'illuminazione consulta anche l'articolo sull'illuminazione per il lavoro da casa, e per l'allestimento complessivo dell'ambiente di lavoro l'articolo sulla progettazione complessiva dell'ambiente di lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa può capitare di valutare l'introduzione di un umidificatore da scrivania. Prima di posizionarlo è importante verificare la posizione, il metodo di riempimento e la frequenza di manutenzione. Per il posizionamento dell'illuminazione consulta [Progettare l'ambiente di lavoro per il lavoro da casa — un luogo che concilia concentrazione e creatività](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

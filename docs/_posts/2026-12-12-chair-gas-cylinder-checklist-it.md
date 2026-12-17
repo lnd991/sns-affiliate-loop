@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-736.svg
 ---
 
-Il cilindro a gas è il componente che sostiene l'altezza della sedia. Se si abbassa ogni volta che ti siedi, se si abbassa anche dopo aver rilasciato la leva o se emette rumori anomali, non continuare a usarla: distingui le cause e controllale una per una. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Il cilindro a gas è il componente che sostiene l'altezza della sedia. Se si abbassa ogni volta che ti siedi, se si abbassa anche dopo aver rilasciato la leva o se emette rumori anomali, non continuare a usarla: distingui le cause e controllale una per una. 
 
 ## Distinguere i sintomi
 

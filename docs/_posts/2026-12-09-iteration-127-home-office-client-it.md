@@ -24,7 +24,7 @@ Quando si gestiscono i clienti da casa, le registrazioni delle comunicazioni e d
 ## Gestione dei clienti nel lavoro da casa
 
 - **Report periodici**: fornire rapporti periodici sullo stato di avanzamento e mantenere il rapporto con il cliente.
-- **Raccolta di feedback**: raccogliere il feedback del cliente e applicarlo ai miglioramenti (vedi anche raccolta di informazioni e ricerca di mercato per il lavoro secondario).
+- **Raccolta di feedback**: raccogliere il feedback del cliente e applicarlo ai miglioramenti (vedi anche [Raccolta di informazioni e ricerca di mercato per il lavoro secondario — ordine di ricerca e valutazione delle fonti](/sns-affiliate-loop/it/2026/12/09/iteration-119-home-office-research/).
 - **Gestione dei problemi**: se si verifica un problema, intervenire rapidamente e con onestà.
 
 ## Integrazione con l'ambiente di lavoro da casa

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre un goniometro — come leggere la scala e come allineare il centro"
+title: "Controlli prima di introdurre un goniometro  Ecome leggere la scala e come allineare il centro"
 description: "Riassumiamo i passi per verificare con una figura reale, prima di introdurre un goniometro, l'intervallo di angoli da misurare e l'unità della scala, come allineare il centro, il formato, la trasparenza e le condizioni di prezzo."
 category: learn
 translation_key: protractor-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-378.svg
 ---
 
-Nel goniometro si allinea il centro con il vertice dell'angolo da misurare, e il modo di leggere cambia a seconda di quale lato coincide con la scala dello 0. Anzitutto si decide l'intervallo di angoli da misurare e si annotano sulla figura se è un semicerchio o un cerchio intero e se si usa la scala interna o quella esterna, così non ci si confonde. Per lo strumento con cui tracciare linee rette consulta anche i controlli prima di introdurre un righello, e per la carta su cui disegnare le figure i [controlli prima di introdurre la carta millimetrata](/sns-affiliate-loop/it/2026/12/11/graph-paper-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Nel goniometro si allinea il centro con il vertice dell'angolo da misurare, e il modo di leggere cambia a seconda di quale lato coincide con la scala dello 0. Anzitutto si decide l'intervallo di angoli da misurare e si annotano sulla figura se è un semicerchio o un cerchio intero e se si usa la scala interna o quella esterna, così non ci si confonde. Per lo strumento con cui tracciare linee rette consulta anche i controlli prima di introdurre un righello, e per la carta su cui disegnare le figure i [controlli prima di introdurre la carta millimetrata](/sns-affiliate-loop/it/2026/12/11/graph-paper-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 

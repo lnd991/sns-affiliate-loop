@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Si les connecteurs de votre ordinateur portable sont peu nombreux, vous pouvez envisager d'augmenter les points de connexion à l'aide d'un hub USB-C. Avant d'adopter, il est important de vérifier les appareils à connecter, les connecteurs nécessaires et le mode d'alimentation. Pour revoir la façon de poser l'ordinateur, consultez aussi la vérification avant l'adoption d'un support pour ordinateur portable ; pour l'ensemble des périphériques pour le travail à domicile, consultez aussi les périphériques pour le travail à domicile. Cet article contient de la publicité d'affiliation (liens produits).
+Si les connecteurs de votre ordinateur portable sont peu nombreux, vous pouvez envisager d'augmenter les points de connexion à l'aide d'un hub USB-C. Avant d'adopter, il est important de vérifier les appareils à connecter, les connecteurs nécessaires et le mode d'alimentation. Pour revoir la façon de poser l'ordinateur, consultez aussi [Vérifications avant l'adoption d'un support pour ordinateur portable — pose et hauteur](/sns-affiliate-loop/fr/2026/12/11/laptop-stand-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

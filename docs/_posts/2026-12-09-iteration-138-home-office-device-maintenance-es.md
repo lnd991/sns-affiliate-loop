@@ -18,7 +18,7 @@ En el trabajo desde casa y las actividades secundarias, los dispositivos como el
 ## Criterios para elegir dispositivos
 
 - **Selección adecuada para el uso**: según el contenido del trabajo en casa (tareas administrativas, edición de vídeo, programación, etc.), se determina el rendimiento necesario.
-- **Uso de equipos de segunda mano y reutilizados**: para reducir costes manteniendo la calidad, también se consideran los PC de segunda mano y los productos reutilizados (véase también «Usar un PC de segunda mano para el trabajo»).
+- **Uso de equipos de segunda mano y reutilizados**: para reducir costes manteniendo la calidad, también se consideran los PC de segunda mano y los productos reutilizados (véase también [Antes de usar un PC usado para el trabajo: compruebe los requisitos de Windows 11 y los plazos de soporte](/sns-affiliate-loop/es/2026/12/09/iteration-066-used-pc-windows11/)).
 - **Ampliabilidad y facilidad de reparación**: se comprueba si se puede ampliar la memoria o el almacenamiento y si es fácil conseguir piezas de repuesto.
 
 ## Mantenimiento y prolongación de la vida útil

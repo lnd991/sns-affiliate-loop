@@ -47,7 +47,7 @@ Si vous superposez un tapis de bureau et un repose-poignets, la hauteur peut dev
 - Si la souris glisse trop sur le tapis de bureau, utilisez en complément un tapis de souris
 - Lavez régulièrement la housse et essuyez la poussière
 
-À titre complémentaire, référez-vous également à « Comment choisir une souris et un clavier » et à « Hauteur du bureau et posture ».
+À titre complémentaire, référez-vous également à « [Souris et clavier pour le télétravail — comment choisir en réduisant la charge sur les poignets et les épaules](/sns-affiliate-loop/fr/2026/12/09/iteration-088-home-office-input-devices/) » et à « [Hauteur du bureau et posture assise — ajuster pour réduire la charge sur les épaules, le dos et les poignets](/sns-affiliate-loop/fr/2026/12/09/iteration-106-home-office-posture/) ».
 
 ## Résumé
 

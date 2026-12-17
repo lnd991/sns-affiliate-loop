@@ -23,7 +23,7 @@ En el trabajo en casa y en las actividades paralelas realizadas desde casa, la c
 
 ## Práctica de la colaboración a distancia
 
-- **Reuniones periódicas**: celebrar reuniones en línea periódicas y compartir el progreso y los problemas (véase también Cómo llevar a cabo reuniones en línea).
+- **Reuniones periódicas**: celebrar reuniones en línea periódicas y compartir el progreso y los problemas (véase también [Elección de auriculares con micrófono para el teletrabajo: mejore el audio de las reuniones en línea](/sns-affiliate-loop/es/2026/12/09/iteration-098-home-office-headset/).
 - **Compartir archivos y documentos**: unificar el almacenamiento en la nube y la gestión de documentos para facilitar el intercambio de archivos (véase también [Gestión de datos en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/)).
 - **Gestión de tareas**: utilizar herramientas de gestión de proyectos y de tareas para visualizar las tareas y los plazos (véase también [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)).
 

@@ -1,0 +1,40 @@
+{
+  "slug": "laptop-replacement-timing",
+  "articleUrl": "https://lnd991.github.io/sns-affiliate-loop/2026/12/15/laptop-replacement-timing/",
+  "displayUrl": "lnd991.github.io/sns-affiliate-loop/\n2026/12/15/\nlaptop-replacement-timing/",
+  "accent": "#38BDF8",
+  "prDisclosure": "",
+  "voice": "Microsoft Haruka Desktop",
+  "scenes": [
+    {
+      "kind": "hook",
+      "headline": "ノートPC、\n買い替えどき？",
+      "sub": "症状から先に考えます",
+      "narration": "ノートPC、そろそろ買い替え？その前に、症状から考えてみましょう。"
+    },
+    {
+      "kind": "problem",
+      "headline": "なんとなく遅い",
+      "sub": "買い替えで解決するとは限らない",
+      "narration": "なんとなく遅いと感じても、買い替えで本当に解決するとは限りません。"
+    },
+    {
+      "kind": "failure",
+      "headline": "原因を切り分けない",
+      "sub": "直せた問題まで捨ててしまう",
+      "narration": "原因を切り分けずに買い替えると、設定や部品で直せた問題まで捨ててしまいます。"
+    },
+    {
+      "kind": "conclusion",
+      "headline": "症状・サポート期限・修理代",
+      "sub": "この順に確認する",
+      "narration": "まず症状を記録し、OSのサポート期限を確認し、修理と比べてから判断します。"
+    },
+    {
+      "kind": "cta",
+      "headline": "ノートPCの記事を読む",
+      "sub": "画面のURLから",
+      "narration": "詳しい確認手順は、画面のURLからブログ記事で公開しています。"
+    }
+  ]
+}

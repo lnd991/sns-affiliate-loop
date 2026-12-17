@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CNGMK2+35XE+HW2Q9"
 affiliate_advertiser: "弥生のかんたん開業届"
 ---
 
-Si va a empezar a trabajar como trabajador autónomo, deberá preparar las notificaciones relacionadas con la apertura del negocio. Antes de presentarlas, si comprueba los datos que debe indicar, el destino de presentación y el método de conservación de la copia, el trámite avanzará más fácilmente. Como referencia, consulte también cómo empezar un trabajo secundario desde casa y la organización relacionada con la facturación para trabajadores autónomos independientes. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si va a empezar a trabajar como trabajador autónomo, deberá preparar las notificaciones relacionadas con la apertura del negocio. Antes de presentarlas, si comprueba los datos que debe indicar, el destino de presentación y el método de conservación de la copia, el trámite avanzará más fácilmente. Como referencia, consulte también [Empezar un trabajo secundario desde casa — preparación para iniciar un negocio y primer paso](/sns-affiliate-loop/es/2026/12/09/iteration-118-home-office-side-business/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la presentación
 

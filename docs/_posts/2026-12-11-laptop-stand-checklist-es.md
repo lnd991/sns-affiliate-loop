@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si utiliza un ordenador portátil en el escritorio, la posición de la pantalla cambia según cómo lo coloque. Antes de introducir un soporte, es importante comprobar el tipo de disposición y la altura, y asegurarse de que el calor se disipe. Consulte también la iluminación para el trabajo desde casa y el diseño integral del entorno de trabajo en casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si utiliza un ordenador portátil en el escritorio, la posición de la pantalla cambia según cómo lo coloque. Antes de introducir un soporte, es importante comprobar el tipo de disposición y la altura, y asegurarse de que el calor se disipe. Consulte también [Diseño integral del entorno de trabajo en casa: un lugar que combina concentración y creatividad](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

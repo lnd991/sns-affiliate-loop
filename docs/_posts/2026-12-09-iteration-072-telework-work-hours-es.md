@@ -40,7 +40,7 @@ Si antes de la introducción decide lo siguiente en este orden, la gestión se m
 3. Defina el método de advertencia cuando continúen el trabajo en días festivos, el trabajo nocturno o las horas extraordinarias.
 4. Prepare también mecanismos para evitar jornadas prolongadas, como el intervalo entre jornadas y un límite para las horas extraordinarias.
 
-Como referencia, consulte también los gastos del trabajo desde casa y lo que debe comprobarse antes de crear una página web con un trabajo secundario.
+Como referencia, consulte también [Creación de una página web y páginas de captación para un trabajo secundario desde casa — Cómo crear su base de publicación](/sns-affiliate-loop/es/2026/12/09/iteration-141-home-office-hp/).
 
 ## Resumen
 

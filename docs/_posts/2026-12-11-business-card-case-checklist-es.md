@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Antes de elegir un estuche para tarjetas de visita, es importante comprobar las tarjetas que guardará en él y el lugar de almacenamiento. Consulte también el procedimiento para pedir tarjetas de visita de trabajo en relación con el pedido de tarjetas, y las comprobaciones antes de instalar un estuche para documentos en relación con el almacenamiento de documentos. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Antes de elegir un estuche para tarjetas de visita, es importante comprobar las tarjetas que guardará en él y el lugar de almacenamiento. Consulte también [Comprobaciones antes de instalar un soporte para monitor: altura y ubicación](/sns-affiliate-loop/es/2026/12/11/monitor-riser-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

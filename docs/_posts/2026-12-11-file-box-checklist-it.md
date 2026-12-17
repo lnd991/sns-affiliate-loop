@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
 ---
 
-Quando si mettono i documenti in verticale accanto alla scrivania, può capitare di valutare l'acquisto di una scatola per documenti. Prima di sceglierla è importante verificare l'ambito dei documenti da mettere in verticale e la profondità della scatola. Per come separare i documenti consulta anche i controlli prima dell'acquisto di una cartella trasparente, e per come leggere i documenti in verticale i controlli prima dell'acquisto di un porta-documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si mettono i documenti in verticale accanto alla scrivania, può capitare di valutare l'acquisto di una scatola per documenti. Prima di sceglierla è importante verificare l'ambito dei documenti da mettere in verticale e la profondità della scatola. Per come separare i documenti consulta anche i controlli prima dell'acquisto di una cartella trasparente, e per come leggere i documenti in verticale i controlli prima dell'acquisto di un porta-documenti. 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -20,9 +20,9 @@ Prima dell'acquisto verifica i seguenti punti.
 | --- | --- |
 | Ambito dei documenti da mettere in verticale | Sono decisi tipi e quantità di documenti da riporre? |
 | Profondità | La profondità adatta all'altezza dei documenti è chiara nella guida? |
-| Presenza di divisori | È chiaro se ci sono separatori interni? |
+| Presenza di divisori | ÁEchiaro se ci sono separatori interni? |
 | Posto | Sono disponibili pavimento o scaffale dove appoggiare la scatola? |
-| Come estrarre i documenti | È chiaro in che verso si estraggono i documenti? |
+| Come estrarre i documenti | ÁEchiaro in che verso si estraggono i documenti? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

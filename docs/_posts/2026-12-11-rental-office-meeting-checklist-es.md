@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
 affiliate_advertiser: "Regus"
 ---
 
-Puede recurrir a una oficina en alquiler o a una sala de reuniones alquilable como lugar para reuniones con clientes o trabajo concentrado. Antes de solicitarla, conviene comprobar el uso y las condiciones de uso para evitar problemas el día de la utilización. Para cómo atender a los clientes, consulte también «Atención a clientes en el trabajo desde casa»; y para organizar los registros, consulte también «Contabilización de gastos y trámites de facturación para autónomos». Este artículo contiene publicidad de afiliación (enlaces a productos).
+Puede recurrir a una oficina en alquiler o a una sala de reuniones alquilable como lugar para reuniones con clientes o trabajo concentrado. Antes de solicitarla, conviene comprobar el uso y las condiciones de uso para evitar problemas el día de la utilización. Para cómo atender a los clientes, consulte también [Marketing para el trabajo secundario en casa — cómo comunicar el valor que lleva a captar clientes](/sns-affiliate-loop/es/2026/12/09/iteration-128-home-office-marketing/); y para organizar los registros, consulte también [Contabilización de gastos y procedimientos de facturación para autónomos: la práctica que protege sus ingresos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes del uso
 

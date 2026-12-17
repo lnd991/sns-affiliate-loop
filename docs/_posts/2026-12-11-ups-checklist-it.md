@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%
 affiliate_advertiser: "Amazon"
 ---
 
-Se si vuole evitare che i dispositivi si arrestino durante un'interruzione di corrente, si può valutare l'introduzione di un UPS. Prima della scelta è importante verificare i dispositivi da collegare e la posizione. Per i controlli generali sull'alimentazione consulta anche l'articolo sull'alimentazione e le prese per il lavoro da casa, e per un altro modo di collocare l'alimentazione l'articolo sui controlli prima di introdurre una batteria portatile. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se si vuole evitare che i dispositivi si arrestino durante un'interruzione di corrente, si può valutare l'introduzione di un UPS. Prima della scelta è importante verificare i dispositivi da collegare e la posizione. Per i controlli generali sull'alimentazione consulta anche [Controlli prima di introdurre un mouse bungee](/sns-affiliate-loop/it/2026/12/12/desk-mouse-bungee-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

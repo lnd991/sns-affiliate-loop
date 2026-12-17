@@ -1,0 +1,40 @@
+{
+  "slug": "freelance-invoice-software-checklist",
+  "articleUrl": "https://lnd991.github.io/sns-affiliate-loop/2026/12/12/freelance-invoice-software-checklist/",
+  "displayUrl": "lnd991.github.io/sns-affiliate-loop/\n2026/12/12/\nfreelance-invoice-software-checklist/",
+  "accent": "#F59E0B",
+  "prDisclosure": "※この動画にはアフィリエイト広告を含みます。",
+  "voice": "Microsoft Haruka Desktop",
+  "scenes": [
+    {
+      "kind": "hook",
+      "headline": "請求書ソフト、どれを選ぶ？",
+      "sub": "機能を先に書き出す",
+      "narration": "請求書ソフト、どれを選ぶか迷いますよね。まずは必要な機能を書き出してみましょう。"
+    },
+    {
+      "kind": "problem",
+      "headline": "機能が多くて迷う",
+      "sub": "料金だけで決めがち",
+      "narration": "機能が多くて迷うときは、料金だけで決めると、あとで足りない機能に気づきがちです。"
+    },
+    {
+      "kind": "failure",
+      "headline": "保存と連携を見落とす",
+      "sub": "あとで手作業が増える",
+      "narration": "保存と検索、会計ソフトとの連携を見落とすと、あとで手作業が増えてしまいます。"
+    },
+    {
+      "kind": "conclusion",
+      "headline": "発行・保存・連携・料金",
+      "sub": "自分の仕事に当てはめる",
+      "narration": "発行、テンプレート、自動計算、保存と検索、連携、料金の順に、自分の仕事に当てはめて確認します。"
+    },
+    {
+      "kind": "cta",
+      "headline": "請求書ソフトの記事を読む",
+      "sub": "画面のURLから",
+      "narration": "詳しいチェックリストは、画面のURLからブログ記事で公開しています。"
+    }
+  ]
+}

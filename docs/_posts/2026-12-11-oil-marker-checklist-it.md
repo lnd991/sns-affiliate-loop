@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
 ---
 
-Per marcare documenti e attrezzi può capitare di valutare l'acquisto di un pennarello indelebile. Prima di scegliere è importante controllare l'ambito degli oggetti da marcare e la collocazione. Per controlli correlati consulta anche quelli [prima dell'acquisto di un evidenziatore](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/) e quelli [prima dell'acquisto di una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Per marcare documenti e attrezzi può capitare di valutare l'acquisto di un pennarello indelebile. Prima di scegliere è importante controllare l'ambito degli oggetti da marcare e la collocazione. Per controlli correlati consulta anche quelli [prima dell'acquisto di un evidenziatore](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/) e quelli [prima dell'acquisto di una penna a sfera](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -35,7 +35,7 @@ Dopo l'acquisto prova a marcare davvero qualcosa e controlla se è facile da usa
 - Dopo l'acquisto provare a marcare davvero e controllare se è facile da usare nel luogo in cui lo tieni
 - Se è difficile da usare per marcare, rivedere l'ambito degli oggetti da marcare o il modo d'uso
 
-Articoli simili: [Controlli prima di acquistare inchiostro per penna stilografica — metodo di rabbocco e conservazione](/sns-affiliate-loop/it/2026/12/11/fountain-pen-ink-checklist/), [Controlli prima di acquistare fogli mobili: spaziatura dei fori e anelli](/sns-affiliate-loop/it/2026/12/11/loose-leaf-checklist/)
+Articoli simili: [Controlli prima di acquistare inchiostro per penna stilografica  Emetodo di rabbocco e conservazione](/sns-affiliate-loop/it/2026/12/11/fountain-pen-ink-checklist/), [Controlli prima di acquistare fogli mobili: spaziatura dei fori e anelli](/sns-affiliate-loop/it/2026/12/11/loose-leaf-checklist/)
 
 ## Fonti
 

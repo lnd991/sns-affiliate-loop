@@ -19,7 +19,7 @@ En el trabajo en casa del teletrabajo y los trabajos secundarios, la gestión de
 
 - **Definición de criterios de calidad**: Defina claramente los criterios de calidad del trabajo y el nivel de resultados esperado. Los criterios de calidad varían según la naturaleza de la actividad o el servicio.
 - **Comprobación de calidad**: Establezca listas de comprobación o procesos para verificar la calidad del trabajo. Realice la comprobación de calidad según la fase del trabajo.
-- **Bucle de retroalimentación**: Refleje los resultados de la comprobación de calidad en la retroalimentación y aplíquelos a las mejoras (consulte también la productividad y la calidad en el teletrabajo).
+- **Bucle de retroalimentación**: Refleje los resultados de la comprobación de calidad en la retroalimentación y aplíquelos a las mejoras (consulte también [Productividad y calidad en el teletrabajo: diseño del trabajo para conseguir resultados](/sns-affiliate-loop/es/2026/12/09/iteration-123-home-office-productivity/).
 
 ## Gestión de calidad del trabajo en casa
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous effectuez des consultations et des saisies sur une tablette, vous pouvez envisager son adoption. Avant de choisir, il est important de vérifier la taille et le mode de connexion. Pour la façon de la poser, consultez aussi la vérification avant l'adoption d'un support pour tablette ; pour la façon de poser de petits appareils, consultez aussi la vérification avant l'adoption d'un support pour smartphone. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous effectuez des consultations et des saisies sur une tablette, vous pouvez envisager son adoption. Avant de choisir, il est important de vérifier la taille et le mode de connexion. Pour la façon de la poser, consultez aussi [Vérifications avant l'adoption d'un support pour ordinateur portable — pose et hauteur](/sns-affiliate-loop/fr/2026/12/11/laptop-stand-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'adoption : points à vérifier
 

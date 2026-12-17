@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez aménager la surface de travail de votre bureau, vous pouvez envisager l'installation d'un tapis de bureau. Avant de le poser, il est important de vérifier la superficie du bureau, la taille du tapis et son épaisseur. Pour organiser l'espace autour du bureau, consultez également la vérification avant l'installation d'un humidificateur de bureau ; pour revoir la façon de le placer, consultez la vérification avant l'installation d'un support pour ordinateur portable. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous souhaitez aménager la surface de travail de votre bureau, vous pouvez envisager l'installation d'un tapis de bureau. Avant de le poser, il est important de vérifier la superficie du bureau, la taille du tapis et son épaisseur. Pour organiser l'espace autour du bureau, consultez également [Vérifications avant l'installation d'un antivol pour ordinateur portable — emplacement du port de connexion et câble](/sns-affiliate-loop/fr/2026/12/11/laptop-lock-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

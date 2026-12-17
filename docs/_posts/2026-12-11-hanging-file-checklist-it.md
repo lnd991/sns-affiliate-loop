@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare cartelle sospese — posizione delle linguette e abbinamento con il cassetto"
+title: "Controlli prima di acquistare cartelle sospese  Eposizione delle linguette e abbinamento con il cassetto"
 description: "Riassumiamo i passi per verificare l'ambito dei documenti da inserire, la posizione delle linguette, le misure interne del cassetto, la presenza di binari, il modo di estrarre e le condizioni di prezzo prima di introdurre cartelle sospese."
 category: business
 translation_key: hanging-file-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-343.svg
 ---
 
-Le cartelle sospese sono un sistema di archiviazione in cui si dividono i documenti con linguette e si appendono in un cassetto. Se verifichi prima dell'acquisto dove si attaccano le linguette e se i binari si adattano al cassetto che hai, eviti di doverle sostituire dopo. Per il metodo di disporre i documenti in verticale consulta anche [i controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/); per dividere l'interno del cassetto, [i controlli prima di acquistare un organizzatore per cassetti](/sns-affiliate-loop/it/2026/12/11/drawer-organizer-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Le cartelle sospese sono un sistema di archiviazione in cui si dividono i documenti con linguette e si appendono in un cassetto. Se verifichi prima dell'acquisto dove si attaccano le linguette e se i binari si adattano al cassetto che hai, eviti di doverle sostituire dopo. Per il metodo di disporre i documenti in verticale consulta anche [i controlli prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/); per dividere l'interno del cassetto, [i controlli prima di acquistare un organizzatore per cassetti](/sns-affiliate-loop/it/2026/12/11/drawer-organizer-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

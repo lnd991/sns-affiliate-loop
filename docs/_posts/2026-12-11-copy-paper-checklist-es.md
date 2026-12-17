@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-El papel que se usa para imprimir o para tomar notas se elige con más facilidad cuando el uso está decidido. Con el papel de copia, la transparencia del reverso y la facilidad con que se atasca la impresora cambian según si el uso y el grosor del papel encajan. Para la comprobación del equipo con el que se imprime, consulte también la comprobación antes de introducir una impresora; para elegir el papel en el que se escribe, la comprobación antes de introducir cuadernos. Este artículo contiene publicidad de afiliación (enlaces a productos).
+El papel que se usa para imprimir o para tomar notas se elige con más facilidad cuando el uso está decidido. Con el papel de copia, la transparencia del reverso y la facilidad con que se atasca la impresora cambian según si el uso y el grosor del papel encajan. Para la comprobación del equipo con el que se imprime, consulte también [Compás: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/compass-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirlo
 

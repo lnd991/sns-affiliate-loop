@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si está considerando introducir un proyector, es importante comprobar la ubicación y el método de conexión antes de elegirlo. Como referencia, consulte también la comprobación previa a la introducción de un monitor portátil para la preparación alrededor de la pantalla y la comprobación previa a la introducción de un cable HDMI para la preparación de la conexión. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si está considerando introducir un proyector, es importante comprobar la ubicación y el método de conexión antes de elegirlo. Como referencia, consulte también [Compás: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/compass-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

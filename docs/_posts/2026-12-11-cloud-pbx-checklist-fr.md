@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+4W8BUA+38EU+61JSH"
 affiliate_advertiser: "ナイセンクラウド"
 ---
 
-Le PBX en cloud est utilisé comme un mécanisme permettant d'utiliser les numéros de téléphone professionnels quel que soit l'endroit. Avant son introduction, il est important de vérifier le numéro à utiliser, l'étendue des postes internes et le déroulement des appels entrants et sortants. Pour la réception des appels, consultez également Procédure d'utilisation du renvoi d'appels, et pour l'enregistrement du suivi client, Travail à domicile : suivi des clients. Cet article contient de la publicité d'affiliation (liens produits).
+Le PBX en cloud est utilisé comme un mécanisme permettant d'utiliser les numéros de téléphone professionnels quel que soit l'endroit. Avant son introduction, il est important de vérifier le numéro à utiliser, l'étendue des postes internes et le déroulement des appels entrants et sortants. Pour la réception des appels, consultez é[Procédure d'utilisation du transfert d'appels — comment recevoir les appels professionnels et points à vérifier](/sns-affiliate-loop/fr/2026/12/11/phone-forwarding-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'introduction
 

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X"
 affiliate_advertiser: "bookrun"
 ---
 
-Quando si lavora da casa, la pianificazione di riunioni con clienti e altre persone coinvolte può richiedere tempo. Se si stabiliscono in anticipo come proporre le date candidate e la procedura di verifica, è possibile ridurre il numero di scambi di messaggi. Per l'organizzazione della giornata consulta anche la gestione del tempo per il lavoro da casa, e per la registrazione delle interazioni con i clienti la gestione dei clienti per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora da casa, la pianificazione di riunioni con clienti e altre persone coinvolte può richiedere tempo. Se si stabiliscono in anticipo come proporre le date candidate e la procedura di verifica, è possibile ridurre il numero di scambi di messaggi. Per l'organizzazione della giornata consulta anche [Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima di proporre le date candidate
 

@@ -1,0 +1,33 @@
+{
+  "dailyLimitPerPlatform": 1,
+  "hookMax": 40,
+  "intents": ["高", "中", "低"],
+  "titlePatterns": ["failure-avoidance", "specific", "question-conclusion"],
+  "allowed": ["youtube", "instagram", "tiktok"],
+  "excluded": {
+    "x": "2026-12-16 user decision: hold X; do not use the existing @LndStickam account."
+  },
+  "platforms": {
+    "youtube": {
+      "utmSource": "youtube",
+      "titleMax": 100,
+      "captionMax": 5000,
+      "allowedUtmContent": ["description", "pinned_comment", "community_post"],
+      "note": "Long-form video and Shorts count as one YouTube post per day."
+    },
+    "instagram": {
+      "utmSource": "instagram",
+      "titleMax": 125,
+      "captionMax": 2200,
+      "allowedUtmContent": ["reel_caption", "feed_caption", "story_link", "profile_link"],
+      "note": "Reels, feed, and story count as one Instagram account post per day."
+    },
+    "tiktok": {
+      "utmSource": "tiktok",
+      "titleMax": 150,
+      "captionMax": 2200,
+      "allowedUtmContent": ["caption", "profile_link", "pinned_comment"],
+      "note": "One TikTok post per day."
+    }
+  }
+}

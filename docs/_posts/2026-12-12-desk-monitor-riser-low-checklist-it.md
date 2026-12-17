@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1158.svg
 ---
 
-Un rialzo per monitor di tipo basso è un rialzo con altezza ridotta rispetto al piano, usato quando si vuole alzare lo schermo solo un po' o si vuole riporre la tastiera sotto. Essendo basso ha il baricentro più stabile, ma lo spazio inferiore è limitato: se non si misura prima l'altezza degli oggetti da sistemare, dopo l'acquisto può capitare che non ci stiano. Per il criterio di alzare lo schermo si veda la lista di controllo prima di introdurre un rialzo per monitor, per il rialzo a lastra piana i controlli prima di introdurre un rialzo per monitor di tipo piatto, e per la scelta del supporto che regge lo schermo i controlli prima di introdurre un supporto per monitor. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Un rialzo per monitor di tipo basso è un rialzo con altezza ridotta rispetto al piano, usato quando si vuole alzare lo schermo solo un po' o si vuole riporre la tastiera sotto. Essendo basso ha il baricentro più stabile, ma lo spazio inferiore è limitato: se non si misura prima l'altezza degli oggetti da sistemare, dopo l'acquisto può capitare che non ci stiano. Per il criterio di alzare lo schermo si veda la lista di controllo prima di introdurre un rialzo per monitor, per il rialzo a lastra piana i controlli prima di introdurre un rialzo per monitor di tipo piatto, e per la scelta del supporto che regge lo schermo i controlli prima di introdurre un supporto per monitor. 
 
 ## Punti da verificare prima dell'acquisto
 

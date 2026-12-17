@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Se vuoi riporre il tablet in una custodia, può valere la pena considerare l'acquisto di una custodia per tablet. Prima della scelta è importante controllare le dimensioni del tablet compatibili e come inserirlo. Per la scelta del tablet consulta anche i controlli prima di acquistare un tablet, e per come appoggiarlo i controlli prima di acquistare un supporto per tablet. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se vuoi riporre il tablet in una custodia, può valere la pena considerare l'acquisto di una custodia per tablet. Prima della scelta è importante controllare le dimensioni del tablet compatibili e come inserirlo. Per la scelta del tablet consulta anche [Controlli prima di acquistare un supporto per libri — verificare i materiali da appoggiare e l'angolo](/sns-affiliate-loop/it/2026/12/11/book-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

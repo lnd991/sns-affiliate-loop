@@ -18,7 +18,7 @@ Se si ottengono entrate con il lavoro da casa o un'attività secondaria, la gest
 ## Le basi della gestione delle entrate e delle uscite
 
 - **Rilevazione dei ricavi**: si rilevano periodicamente i ricavi del lavoro secondario e se ne comprendono gli andamenti di vendite e guadagni. Non solo le vendite, ma si rileva anche il saldo (entrate meno uscite).
-- **Rilevazione delle spese**: si rilevano le spese legate al lavoro secondario (attrezzature, spese di comunicazione, spese pubblicitarie, costi vari) (vedi anche Registrazione delle spese e procedure di fatturazione per i liberi professionisti).
+- **Rilevazione delle spese**: si rilevano le spese legate al lavoro secondario (attrezzature, spese di comunicazione, spese pubblicitarie, costi vari) (vedi anche [Deduzione delle spese e fatturazione per i liberi professionisti: la pratica che protegge il reddito](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/).
 - **Calcolo del saldo**: si calcolano entrate e uscite mensili e annuali per comprendere redditività e flusso di cassa.
 
 ## Pianificazione finanziaria

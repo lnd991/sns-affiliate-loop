@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di introdurre una cartella per progetto — pratiche da separare e modo di trasporto"
+title: "Controlli prima di introdurre una cartella per progetto  Epratiche da separare e modo di trasporto"
 description: "Riassumiamo i passi per verificare, prima di introdurre una cartella per progetto, l'intervallo delle pratiche da separare, il numero di divisori, il materiale della copertina, il modo di trasporto, il modo di estrazione e le condizioni di prezzo."
 category: business
 translation_key: project-file-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-346.svg
 ---
 
-Quando i documenti aumentano per ogni pratica, capita di non sapere più cosa si trova dove. In una cartella per progetto, la facilità di organizzare dipende dal fatto che il numero di divisori e il modo di trasporto siano adatti. Per il modo di trasportare insieme i documenti consulta anche i [controlli prima di introdurre una cartella portadocumenti](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/), e per il modo di conservarli separati i [controlli prima di introdurre un raccoglitore trasparente](/sns-affiliate-loop/it/2026/12/11/clear-book-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando i documenti aumentano per ogni pratica, capita di non sapere più cosa si trova dove. In una cartella per progetto, la facilità di organizzare dipende dal fatto che il numero di divisori e il modo di trasporto siano adatti. Per il modo di trasportare insieme i documenti consulta anche i [controlli prima di introdurre una cartella portadocumenti](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/), e per il modo di conservarli separati i [controlli prima di introdurre un raccoglitore trasparente](/sns-affiliate-loop/it/2026/12/11/clear-book-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -18,7 +18,7 @@ Prima di introdurla si verificano i punti seguenti.
 
 | Punto da verificare | Cosa controllare |
 | --- | --- |
-| Intervallo delle pratiche da separare | È deciso il numero di pratiche da seguire contemporaneamente? |
+| Intervallo delle pratiche da separare | ÁEdeciso il numero di pratiche da seguire contemporaneamente? |
 | Numero di divisori | I divisori sono sufficienti rispetto al numero di pratiche? |
 | Materiale della copertina | Si è verificata la rigidità adatta al trasporto? |
 | Modo di trasporto | Sono chiari la presenza o assenza del manico e come reggerla? |

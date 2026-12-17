@@ -44,7 +44,7 @@ Di giorno si può sfruttare la luce naturale della finestra, ma se colpisce dire
 
 Anche con l'illuminazione sistemata, il lavoro continuo e prolungato porta a stanchezza. Una pausa di circa 20 secondi ogni 20 minuti guardando lontano aiuta a rilassare la tensione degli occhi. È importante anche sforzarsi di non ridurre gli ammiccamenti. Se il fastidio o il dolore agli occhi continua, non decidere solo in base all'illuminazione ma consultare una struttura sanitaria.
 
-Per approfondire, consulta anche i contenuti su luce blu e cura degli occhi e su altezza della scrivania e postura.
+Per approfondire, consulta anch[Altezza della scrivania e postura da seduti — regolazioni per ridurre il carico su spalle, schiena e polsi](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/).
 
 ## In sintesi
 

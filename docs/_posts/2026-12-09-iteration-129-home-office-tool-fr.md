@@ -23,7 +23,7 @@ Dans le travail à domicile, y compris les activités secondaires, l'utilisation
 
 ## Méthodes d'utilisation des outils pour le travail à distance
 
-- **Collaboration** : utilisez des outils adaptés à la collaboration avec l'équipe (voir aussi Outils de communication pour le télétravail).
+- **Collaboration** : utilisez des outils adaptés à la collaboration avec l'équipe (voir aussi [Outils de communication pour le télétravail — comment choisir selon l'objectif](/sns-affiliate-loop/fr/2026/12/09/iteration-109-home-office-communication-tools/).
 - **Partage de fichiers** : intégrez le partage de fichiers et la gestion des documents afin de fluidifier la circulation de l'information.
 - **Gestion de projet** : utilisez des outils de gestion de projet pour visualiser les tâches et l'avancement (voir aussi [Gestion du temps dans le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)).
 

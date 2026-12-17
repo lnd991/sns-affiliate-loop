@@ -24,7 +24,7 @@ Lorsqu'on assure la relation client depuis son domicile, les échanges et les co
 ## Relation client en travail à domicile
 
 - **Rapports réguliers** : effectuez des rapports d'avancement réguliers et maintenez la relation avec le client.
-- **Collecte des retours** : recueillez les retours du client et utilisez-les pour améliorer (voir aussi « Collecte d'informations et étude de marché pour une activité secondaire »).
+- **Collecte des retours** : recueillez les retours du client et utilisez-les pour améliorer (voir aussi « [Collecte d'information et étude de marché pour une activité complémentaire — ordre des recherches et évaluation des informations](/sns-affiliate-loop/fr/2026/12/09/iteration-119-home-office-research/) »).
 - **Traitement des problèmes** : lorsqu'un problème survient, réagissez rapidement et honnêtement.
 
 ## Intégration de la relation client à l'environnement de travail à domicile

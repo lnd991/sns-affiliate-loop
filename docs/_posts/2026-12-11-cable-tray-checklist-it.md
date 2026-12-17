@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
 ---
 
-Se vuoi raccogliere i cavi sotto la scrivania, decidere prima dove e come montare il passa-cavi rende più facile la scelta. Dopo aver verificato il metodo di fissaggio sul retro del piano e lo spessore e il numero dei cavi da far passare, confronta le dimensioni. Per l'organizzazione intorno alla scrivania consulta anche [i controlli prima dell'acquisto di una scatola per cavi](/sns-affiliate-loop/it/2026/12/11/cable-box-checklist/), e per il metodo con cui raccogliere i cavi [i controlli prima dell'acquisto di fascette per cavi](/sns-affiliate-loop/it/2026/12/11/cable-tie-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se vuoi raccogliere i cavi sotto la scrivania, decidere prima dove e come montare il passa-cavi rende più facile la scelta. Dopo aver verificato il metodo di fissaggio sul retro del piano e lo spessore e il numero dei cavi da far passare, confronta le dimensioni. Per l'organizzazione intorno alla scrivania consulta anche [i controlli prima dell'acquisto di una scatola per cavi](/sns-affiliate-loop/it/2026/12/11/cable-box-checklist/), e per il metodo con cui raccogliere i cavi [i controlli prima dell'acquisto di fascette per cavi](/sns-affiliate-loop/it/2026/12/11/cable-tie-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -22,7 +22,7 @@ Prima di montarlo verifica i seguenti punti.
 | Metodo di montaggio | Hai deciso se fissare con viti sul retro del piano o stringere con un morsetto? |
 | Spessore del piano | Lo spessore del piano rientra nella gamma supportata dal morsetto? |
 | Dimensioni | La larghezza e la profondità del passa-cavi entrano nello spazio libero sotto il piano? |
-| Facilità di pulizia | È facile da smontare per rimuovere la polvere? |
+| Facilità di pulizia | ÁEfacile da smontare per rimuovere la polvere? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si va a guardar datos como fotografías o documentos, puede plantearse adquirir un HDD externo. Antes de elegirlo, es importante comprobar el alcance de los datos que se guardarán y el método de conexión. Para comparar el almacenamiento externo, consulte también Comprobaciones antes de adquirir un SSD externo; para el tratamiento de los datos dentro del ordenador, Copia de seguridad del PC para el trabajo desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si va a guardar datos como fotografías o documentos, puede plantearse adquirir un HDD externo. Antes de elegirlo, es importante comprobar el alcance de los datos que se guardarán y el método de conexión. Para comparar el almacenamiento externo, consulte también [Papel de copia: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/copy-paper-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos que comprobar antes de la introducción
 

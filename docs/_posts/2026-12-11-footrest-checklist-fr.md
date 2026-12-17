@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous travaillez longtemps à un bureau, vous pouvez envisager l'installation d'un repose-pieds afin d'aménager l'emplacement de vos pieds. Avant de le placer, il est important de vérifier la hauteur de la chaise, la façon de placer les pieds et la méthode de réglage de l'angle. Pour le choix de la chaise, consultez également Chaise pour le télétravail et, pour revoir votre posture, Posture en télétravail. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous travaillez longtemps à un bureau, vous pouvez envisager l'installation d'un repose-pieds afin d'aménager l'emplacement de vos pieds. Avant de le placer, il est important de vérifier la hauteur de la chaise, la façon de placer les pieds et la méthode de réglage de l'angle. Pour le choix de la chaise, consultez également [Chaise de bureau pour le télétravail et ergonomie — confort d'assise et attention au corps](/sns-affiliate-loop/fr/2026/12/09/iteration-091-home-office-chair/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

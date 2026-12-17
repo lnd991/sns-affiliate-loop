@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
 affiliate_advertiser: "文賢"
 ---
 
-I testi di lavoro, se sottoposti a revisione e correzione dopo la stesura, permettono di evitare errori e passaggi di difficile lettura. Lo stesso flusso di verifica si può usare sia per i testi delle attività di comunicazione sia per i messaggi ai clienti. Per la pianificazione dei contenuti da comunicare consulta anche «Come procedere nel content marketing», e per il rapporto con i clienti «Il rapporto con i clienti nel lavoro da casa». Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+I testi di lavoro, se sottoposti a revisione e correzione dopo la stesura, permettono di evitare errori e passaggi di difficile lettura. Lo stesso flusso di verifica si può usare sia per i testi delle attività di comunicazione sia per i messaggi ai clienti. Per la pianificazione dei contenuti da comunicare consulta anche [Content marketing per il lavoro secondario da casa — impostare la pubblicazione dei contenuti](/sns-affiliate-loop/it/2026/12/09/iteration-132-home-office-content-marketing/), e per il rapporto con i clienti [Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare nella correzione
 

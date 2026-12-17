@@ -36,7 +36,7 @@ Al crear los datos de entrega, compruebe los siguientes puntos. Amplíe en panta
 
 ## Comprobación de la corrección de pruebas y del plazo de entrega
 
-Cuando se muestren los datos de corrección de pruebas, compruebe antes de la impresión la grafía del nombre, los datos de contacto y la afiliación carácter por carácter. Si es necesario corregir algo, comuníquelo pronto, dentro de un margen que no afecte al plazo de entrega. Compruebe las tarjetas de visita recibidas, tanto la información indicada como el acabado, antes de utilizarlas. Los datos de contacto indicados en la tarjeta de visita pueden corresponder a información personal, así que preste atención a su tratamiento al guardarlas o eliminarlas. Consulte también los materiales de la Comisión de Protección de Información Personal de Japón sobre el concepto de información personal.
+Cuando se muestren los datos de corrección de pruebas, compruebe antes de la impresión la grafía del nombre, los datos de contacto y la afiliación carácter por carácter. Si es necesario corregir algo, comuníquelo pronto, dentro de un margen que no afecte al plazo de entrega. Compruebe las tarjetas de visita recibidas, tanto la información indicada como el acabado, antes de utilizarlas. Los datos de contacto indicados en la tarjeta de visita pueden corresponder a información personal, así que preste atención a su tratamiento al guardarlas o eliminarlas. Consu[Preparación de un formulario de consulta: comprobación de los campos y del tratamiento de la información personal](/sns-affiliate-loop/es/2026/12/11/inquiry-form-checklist/).
 
 ## Resumen
 

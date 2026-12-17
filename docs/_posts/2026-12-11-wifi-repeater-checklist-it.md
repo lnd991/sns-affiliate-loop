@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un ripetitore Wi-Fi — posizione e dispositivi da collegare"
+title: "Controlli prima di acquistare un ripetitore Wi-Fi  Eposizione e dispositivi da collegare"
 description: "Riassumiamo i passi per verificare posizione, dispositivi da collegare, metodo di connessione, alimentazione, gestione dei cavi e condizioni di prezzo prima di acquistare un ripetitore Wi-Fi."
 category: network
 translation_key: wifi-repeater-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-282.svg
 ---
 
-Quando rivedi la copertura della comunicazione wireless a casa o in ufficio, può capitare di valutare l'acquisto di un ripetitore Wi-Fi. Prima di scegliere è importante controllare la posizione e i dispositivi da collegare. Consulta anche i [controlli prima di introdurre un mesh Wi-Fi](/sns-affiliate-loop/it/2026/12/11/mesh-wifi-checklist/) e i [controlli prima di acquistare un router Wi-Fi mobile](/sns-affiliate-loop/it/2026/12/11/mobile-wifi-router-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando rivedi la copertura della comunicazione wireless a casa o in ufficio, può capitare di valutare l'acquisto di un ripetitore Wi-Fi. Prima di scegliere è importante controllare la posizione e i dispositivi da collegare. Consulta anche i [controlli prima di introdurre un mesh Wi-Fi](/sns-affiliate-loop/it/2026/12/11/mesh-wifi-checklist/) e i [controlli prima di acquistare un router Wi-Fi mobile](/sns-affiliate-loop/it/2026/12/11/mobile-wifi-router-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1273.svg
 ---
 
-Sistemare lo smartphone sotto il rialzo del monitor permette di usare più spazio sulla scrivania e di controllare notifiche e calendario vicino allo sguardo. Però se l'altezza sotto il rialzo non basta o il calore della ricarica si accumula, diventa un posto scomodo. Prima di comprare, misuriamo smartphone, monitor e scrivania e confrontiamoli con quanto indicato sul prodotto. Per il criterio dell'altezza a cui alzare lo schermo vedere la guida di verifica del supporto per monitor, se si usa lo smartphone in verticale quella del supporto per smartphone da scrivania, e se lo si mette in carica quella del supporto di ricarica per smartphone. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Sistemare lo smartphone sotto il rialzo del monitor permette di usare più spazio sulla scrivania e di controllare notifiche e calendario vicino allo sguardo. Però se l'altezza sotto il rialzo non basta o il calore della ricarica si accumula, diventa un posto scomodo. Prima di comprare, misuriamo smartphone, monitor e scrivania e confrontiamoli con quanto indicato sul prodotto. Per il criterio dell'altezza a cui alzare lo schermo vedere la guida di verifica del supporto per monitor, se si usa lo smartphone in verticale quella del supporto per smartphone da scrivania, e se lo si mette in carica quella del supporto di ricarica per smartphone. 
 
 ## Punti da verificare prima dell'acquisto
 

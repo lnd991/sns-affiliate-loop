@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere comprobar la temperatura y la humedad de la habitación, puede plantearse instalar un termohigrómetro. Antes de elegirlo, es importante comprobar la ubicación y la lectura de la pantalla. Consulte también las comprobaciones antes de instalar un humidificador de sobremesa para los aparatos relacionados con la humedad, y las comprobaciones antes de instalar un purificador de aire compacto para los aparatos relacionados con el aire. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere comprobar la temperatura y la humedad de la habitación, puede plantearse instalar un termohigrómetro. Antes de elegirlo, es importante comprobar la ubicación y la lectura de la pantalla. Consulte también [Comprobaciones antes de instalar un purificador de aire pequeño — Ubicación y mantenimiento](/sns-affiliate-loop/es/2026/12/11/air-purifier-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

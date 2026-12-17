@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere organizar la superficie de trabajo del escritorio, puede plantearse instalar una alfombrilla de escritorio. Antes de colocarla, es importante comprobar el espacio del escritorio, el tamaño de la alfombrilla y su grosor. Para organizar el entorno del escritorio, consulte también «Comprobaciones antes de instalar un humidificador de sobremesa» y, para revisar cómo colocarla, «Comprobaciones antes de instalar un soporte para portátil». Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere organizar la superficie de trabajo del escritorio, puede plantearse instalar una alfombrilla de escritorio. Antes de colocarla, es importante comprobar el espacio del escritorio, el tamaño de la alfombrilla y su grosor. Para organizar el entorno del escritorio, consulte también [Comprobaciones antes de introducir un humidificador de escritorio: ubicación y limpieza en el escritorio](/sns-affiliate-loop/es/2026/12/11/desk-humidifier-checklist/) y, para revisar cómo colocarla, [Comprobaciones antes de instalar un soporte para monitor: altura y ubicación](/sns-affiliate-loop/es/2026/12/11/monitor-riser-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

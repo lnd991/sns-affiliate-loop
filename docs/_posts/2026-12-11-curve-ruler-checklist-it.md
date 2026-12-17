@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Righello curvo: verifiche prima dell'acquisto — come appoggiarlo e cura"
+title: "Righello curvo: verifiche prima dell'acquisto  Ecome appoggiarlo e cura"
 description: "Prima di introdurre un righello curvo, riassumiamo i passi per verificare l'ambito delle curve da tracciare, l'ordine di appoggio, i tipi di curva, la flessibilità del materiale, la cura e le condizioni di prezzo."
 category: learn
 translation_key: curve-ruler-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-437.svg
 ---
 
-Ci sono casi in cui si disegna a mano una curva che non si può tracciare con una linea retta, come per mappe o grafici. Con un righello curvo, decidendo la posizione di appoggio prima di tirare la linea, i raccordi risultano più morbidi. Per gli strumenti per tracciare linee rette, consulta anche le verifiche prima dell'acquisto sui righelli; per gli strumenti per verificare gli angoli, le verifiche prima dell'acquisto sulle squadre triangolari. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Ci sono casi in cui si disegna a mano una curva che non si può tracciare con una linea retta, come per mappe o grafici. Con un righello curvo, decidendo la posizione di appoggio prima di tirare la linea, i raccordi risultano più morbidi. Per gli strumenti per tracciare linee rette, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -18,8 +18,8 @@ Prima di acquistarlo, verifica i punti seguenti.
 
 | Voce da verificare | Cosa verificare |
 | --- | --- |
-| Ambito delle curve da tracciare | È stato deciso il tipo di curva da usare? |
-| Ordine di appoggio | È chiaro da dove iniziare a posizionarlo? |
+| Ambito delle curve da tracciare | ÁEstato deciso il tipo di curva da usare? |
+| Ordine di appoggio | ÁEchiaro da dove iniziare a posizionarlo? |
 | Tipi di curva | Le istruzioni mostrano le forme di curva disponibili? |
 | Flessibilità del materiale | Si è verificato che non si spezzi facilmente? |
 | Cura | Si sa come togliere lo sporco? |
@@ -35,7 +35,7 @@ Dopo aver tracciato la linea, controlla che i raccordi non presentino gradini. S
 - Dopo aver tracciato la linea, controllare che i raccordi non presentino gradini
 - Se ci sono gradini, spostare la posizione di appoggio e ridisegnare
 
-Articoli simili: [Correttore liquido: verifiche prima dell'acquisto — come applicarlo e asciugarlo](/sns-affiliate-loop/it/2026/12/11/correction-fluid-checklist/), [Nastro correttore: verifiche prima dell'acquisto — larghezza del nastro e uso della testina](/sns-affiliate-loop/it/2026/12/11/correction-tape-checklist/)
+Articoli simili: [Correttore liquido: verifiche prima dell'acquisto  Ecome applicarlo e asciugarlo](/sns-affiliate-loop/it/2026/12/11/correction-fluid-checklist/), [Nastro correttore: verifiche prima dell'acquisto  Elarghezza del nastro e uso della testina](/sns-affiliate-loop/it/2026/12/11/correction-tape-checklist/)
 
 ## Fonti
 

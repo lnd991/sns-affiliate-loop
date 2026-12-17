@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Yu Gothic,92,&H00FFFFFF,&H000000FF,&H00101828,&H80000000,-1,0,0,0,100,100,0,0,1,5,0,5,60,60,60,1
+Style: Headline,Yu Gothic,76,&H00FFFFFF,&H000000FF,&H00101828,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,5,60,60,60,1
+Style: Sub,Yu Gothic,50,&H00CBD5E1,&H000000FF,&H00101828,&H80000000,0,0,0,0,100,100,0,0,1,3,0,5,60,60,60,1
+Style: Url,Yu Gothic,34,&H00F8BD38,&H000000FF,&H00101828,&H80000000,0,0,0,0,100,100,0,0,1,2,0,5,50,50,50,1
+Style: Small,Yu Gothic,28,&H0094A3B8,&H000000FF,&H00101828,&H80000000,0,0,0,0,100,100,0,0,1,2,0,5,50,50,50,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:07.32,Hook,,0,0,0,,{\an5\pos(540,760)}ノートPC、\N買い替えどき？
+Dialogue: 0,0:00:00.20,0:00:07.32,Sub,,0,0,0,,{\an5\pos(540,1040)}症状から先に考えます
+Dialogue: 0,0:00:07.37,0:00:13.55,Headline,,0,0,0,,{\an5\pos(540,800)}なんとなく遅い
+Dialogue: 0,0:00:07.52,0:00:13.55,Sub,,0,0,0,,{\an5\pos(540,1070)}買い替えで解決するとは限らない
+Dialogue: 0,0:00:13.60,0:00:20.43,Headline,,0,0,0,,{\an5\pos(540,800)}原因を切り分けない
+Dialogue: 0,0:00:13.75,0:00:20.43,Sub,,0,0,0,,{\an5\pos(540,1070)}直せた問題まで捨ててしまう
+Dialogue: 0,0:00:20.48,0:00:28.17,Headline,,0,0,0,,{\an5\pos(540,800)}症状・サポート期限・修理代
+Dialogue: 0,0:00:20.63,0:00:28.17,Sub,,0,0,0,,{\an5\pos(540,1070)}この順に確認する
+Dialogue: 0,0:00:28.22,0:00:35.40,Headline,,0,0,0,,{\an5\pos(540,690)}ノートPCの記事を読む
+Dialogue: 0,0:00:28.37,0:00:35.40,Sub,,0,0,0,,{\an5\pos(540,930)}画面のURLから
+Dialogue: 0,0:00:28.52,0:00:35.40,Url,,0,0,0,,{\an5\pos(540,1230)}lnd991.github.io/sns-affiliate-loop/\N2026/12/15/\Nlaptop-replacement-timing/

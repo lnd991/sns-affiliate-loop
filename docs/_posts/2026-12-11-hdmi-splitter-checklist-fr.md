@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous souhaitez ajouter des appareils affichant sur un écran, vous pouvez envisager un répartiteur HDMI. Avant de choisir, il est important de vérifier d'abord les appareils à connecter et le nombre de sorties. Pour préparer les câbles, consultez aussi la vérification avant l'installation du câble HDMI, et pour la méthode de commutation des appareils, la vérification avant l'installation du commutateur KVM. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous souhaitez ajouter des appareils affichant sur un écran, vous pouvez envisager un répartiteur HDMI. Avant de choisir, il est important de vérifier d'abord les appareils à connecter et le nombre de sorties. Pour préparer les câbles, consultez aussi [Vérifications avant l'installation d'un commutateur KVM — appareils à connecter et méthode de commutation](/sns-affiliate-loop/fr/2026/12/11/kvm-switch-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

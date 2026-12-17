@@ -1,0 +1,169 @@
+---
+layout: null
+lang: tr
+permalink: /tr/
+---
+
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e40af">
+  <title>{{ site.title }} (Türkçe)</title>
+  <meta name="description" content="Ev ofisi kurulumu, masa ekipmanları, bağlantı, öğrenme ve serbest çalışmanın temelleri üzerine pratik Türkçe rehberler.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ site.title }} (Türkçe)">
+  <meta property="og:description" content="Ev ofisi kurulumu, masa ekipmanları, bağlantı, öğrenme ve serbest çalışmanın temelleri üzerine pratik Türkçe rehberler.">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ site.title }} (Türkçe)">
+  <meta name="twitter:description" content="Ev ofisi kurulumu, masa ekipmanları, bağlantı, öğrenme ve serbest çalışmanın temelleri üzerine pratik Türkçe rehberler.">
+  <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include hreflang-home.html %}
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
+  {% include language-head.html %}
+  {% include analytics.html %}
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": {{ page.url | absolute_url | append: '#website' | jsonify }},
+    "name": {{ site.title | jsonify }},
+    "alternateName": "Loop Blog",
+    "url": {{ page.url | absolute_url | jsonify }},
+    "inLanguage": "tr-TR",
+    "description": "Ev ofisi kurulumu, masa ekipmanları, bağlantı, öğrenme ve serbest çalışmanın temelleri üzerine pratik Türkçe rehberler.",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://lnd991.github.io/sns-affiliate-loop/#organization",
+      "name": {{ site.title | jsonify }},
+      "url": "https://lnd991.github.io/sns-affiliate-loop/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+        "width": 512,
+        "height": 512
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="{{ '/tr/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <nav>
+        <a href="{{ '/tr/search.html' | relative_url }}">Makale ara</a>
+        <a href="{{ '/tr/privacy.html' | relative_url }}">Gizlilik Politikası</a>
+        {% include lang-switch.html %}
+      </nav>
+    </div>
+  </header>
+
+  {% assign tr_posts = site.posts | where: "lang", "tr" %}
+  <main id="main">
+    <div class="hero fade-in">
+      <div class="hero-deco" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none">
+          <path d="M60 110a44 44 0 1 1 22 38" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+          <path d="M52 88v26h26" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1>{{ site.title }} (Türkçe)</h1>
+      <p>Ev ofisi kurulumu, masa ekipmanları, bağlantı, öğrenme ve serbest çalışmanın pratik yönleri üzerine seçilmiş rehberlerin Türkçe baskıları. Yeni çeviriler kademeli olarak yayımlanır; süreç İngilizce ile başlar.</p>
+      <div class="site-stats" aria-label="Site istatistikleri">
+        <div><strong>{{ tr_posts | size }}</strong><span>Türkçe makaleler</span></div>
+        <div><strong>{{ site.data.ui.tr.categories | size }}</strong><span>Kategoriler</span></div>
+        <div><strong>{% if tr_posts.first %}{{ tr_posts.first.date | date: "%m-%d" }}{% else %}-{% endif %}</strong><span>Son güncelleme</span></div>
+      </div>
+      <form class="site-search home-search" action="{{ '/tr/search.html' | relative_url }}" method="get" role="search">
+        <label for="site-search-input">Makale ara</label>
+        <input id="site-search-input" name="q" type="search" placeholder="Konuya veya başlığa göre arayın…" autocomplete="off">
+        <button type="submit">Ara</button>
+      </form>
+    </div>
+
+    <section class="guide-nav fade-in" aria-label="Önerilen rehberler">
+      {% for category in site.data.ui.tr.categories limit:3 %}
+      {% assign cat_count = tr_posts | where: "category", category.key | size %}
+      {% if cat_count > 0 %}
+      <a class="category-{{ category.key }}" href="{{ '/tr/search.html' | relative_url }}?category={{ category.key }}">
+        <span>{{ forloop.index | prepend: '0' }}</span>
+        <strong>{{ category.label }}</strong>
+        <small>{{ cat_count }} makale</small>
+      </a>
+      {% endif %}
+      {% endfor %}
+    </section>
+
+    <nav class="topic-filter fade-in" aria-label="Makale kategorileri">
+      <a class="active" href="{{ '/tr/search.html' | relative_url }}">Tümü <span>{{ tr_posts | size }}</span></a>
+      {% for category in site.data.ui.tr.categories %}
+      {% assign cat_count = tr_posts | where: "category", category.key | size %}
+      {% if cat_count > 0 %}
+      <a class="category-{{ category.key }}" href="{{ '/tr/search.html' | relative_url }}?category={{ category.key }}">{{ category.label }} <span>{{ cat_count }}</span></a>
+      {% endif %}
+      {% endfor %}
+    </nav>
+
+    <ul class="post-list fade-in" id="topic-posts">
+      {% for post in tr_posts %}
+            {% assign topic = post.category | default: site.data.editorial.default_category %}
+      {% assign post_minutes = post.content | strip_html | size | divided_by: 1000 | plus: 1 %}
+      {% assign topic_label = topic %}
+      {% for category in site.data.ui.tr.categories %}
+        {% if category.key == topic %}{% assign topic_label = category.label %}{% break %}{% endif %}
+      {% endfor %}
+      <li class="post-card category-{{ topic }}">
+        <a href="{{ post.url | relative_url }}">
+          {% if post.image %}
+          <img class="thumb" src="{{ post.image | relative_url }}?v=20261211" alt="" loading="lazy" width="720" height="405">
+          {% endif %}
+          <div class="body">
+            <span class="card-cat">{{ topic_label }}</span>
+            <h2>{{ post.title }}</h2>
+            <div class="card-meta">
+              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+              <span aria-hidden="true">·</span>
+              <span>{{ post_minutes }} dk okuma</span>
+            </div>
+          </div>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+
+    <section class="guide-banner fade-in" aria-labelledby="guide-banner-title">
+      <h2 id="guide-banner-title">Ev ofisi kurulum rehberi</h2>
+      <p>Türkçe makaleler, kurulumunuzla ilgili olanları bulabilmeniz için konuya göre gruplandırılmıştır.</p>
+      <a class="button-link" href="{{ '/tr/guide.html' | relative_url }}">Rehberi görüntüle</a>
+    </section>
+
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <p class="footer-brand">{{ site.title }}</p>
+      <nav class="footer-nav" aria-label="Alt bilgi menüsü">
+        <a href="{{ '/tr/' | relative_url }}">Makaleler</a>
+        <a href="{{ '/tr/guide.html' | relative_url }}">Rehber</a>
+        <a href="{{ '/tr/search.html' | relative_url }}">Makale ara</a>
+        <a href="{{ '/tr/about.html' | relative_url }}">Hakkında</a>
+        <a href="{{ '/tr/privacy.html' | relative_url }}">Gizlilik Politikası</a>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -18,7 +18,7 @@ Dans le télétravail et les activités secondaires, pour concilier productivit�
 ## Principes de conception du travail
 
 - **Définition d'un objectif clair** : définissez clairement l'objectif de chaque tâche et ce qui constitue un résultat. Un objectif ambigu entraîne une baisse de la productivité et de la qualité.
-- **Planification réaliste** : établissez un plan réaliste tenant compte du temps et des ressources. Un plan excessif entraîne une baisse de qualité et un épuisement (voir aussi Gestion du temps en télétravail, Gestion de l'information et des connaissances en télétravail).
+- **Planification réaliste** : établissez un plan réaliste tenant compte du temps et des ressources. Un plan excessif entraîne une baisse de qualité et un épuisement (voir aussi [Gestion de l'information et gestion des connaissances en télétravail — transformer vos recherches en atout](/sns-affiliate-loop/fr/2026/12/09/iteration-121-home-office-knowledge/).
 - **Priorisation** : donnez la priorité aux tâches importantes et gérez correctement les tâches ni urgentes ni importantes.
 
 ## Amélioration de la productivité

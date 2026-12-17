@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Quando il notebook ha pochi connettori, si valuta un hub USB-C per aumentare le porte disponibili. Prima di installarlo è importante verificare i dispositivi da collegare, i connettori necessari e il modo di alimentarlo. Per rivedere il posizionamento consulta anche i controlli prima di installare un supporto per notebook, e per una verifica complessiva delle periferiche vedi anche le periferiche per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando il notebook ha pochi connettori, si valuta un hub USB-C per aumentare le porte disponibili. Prima di installarlo è importante verificare i dispositivi da collegare, i connettori necessari e il modo di alimentarlo. Per rivedere il posizionamento consulta anche [Controlli prima di installare un supporto per tablet — verifica di dimensioni e posizione](/sns-affiliate-loop/it/2026/12/11/tablet-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'installazione
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Sandalye matı almadan önce kontrol — boyut ve zemin malzemesi"
+title: "Sandalye matı almadan önce kontrol  Eboyut ve zemin malzemesi"
 description: "Sandalye matı almadan önce boyut, zemin malzemesi, sandalyenin hareketi, yerleşim yeri ve fiyat koşullarını nasıl kontrol edeceğinizi adım adım özetliyoruz."
 category: desk
 translation_key: chair-mat-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-210.svg
 ---
 
-Sandalyenizin hareketine göre zemini düzenlemek istiyorsanız sandalye matı düşünebilirsiniz. Seçmeden önce boyutu ve zemin malzemesini kontrol etmek önemlidir. Ayak yerleşimi için ayak dayama almadan önce yapılacak kontrolleri, sandalye seçimi için de evden çalışma sandalyesi makalesini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satış ortaklığı bağlantısını içermez.
+Sandalyenizin hareketine göre zemini düzenlemek istiyorsanız sandalye matı düşünebilirsiniz. Seçmeden önce boyutu ve zemin malzemesini kontrol etmek önemlidir. Ayak yerleşimi için ayak dayama almadan önce yapılacak kontrolleri, sandalye seçimi için de evden çalışma sandalyesi makalesini okuyabilirsiniz. Bu Türkçe sürüm, Japonca sürümdeki satıŁEortaklığı bağlantısını içermez.
 
 ## Almadan önceki kontrol maddeleri
 
@@ -27,7 +27,7 @@ Almadan önce şu maddeleri kontrol edin.
 
 ## Aldıktan sonraki kontrol
 
-Aldıktan sonra sandalyeyi hareket ettirip matın kayıp kaymadığını kontrol edin. Kayarsa konumunu ayarlayın. Temizlik zor olursa seriliş şeklini gözden geçirin.
+Aldıktan sonra sandalyeyi hareket ettirip matın kayıp kaymadığını kontrol edin. Kayarsa konumunu ayarlayın. Temizlik zor olursa seriliŁEşeklini gözden geçirin.
 
 İlgili makale olarak serbest çalışmada fatura sistemi ve giderler ile vergi açısından kontrol noktalarını da inceleyebilirsiniz.
 
@@ -42,8 +42,9 @@ Aldıktan sonra sandalyeyi hareket ettirip matın kayıp kaymadığını kontrol
 - Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Haksız Hediye ve Yanıltıcı Gösterim Yasası Hakkında»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)
 - Japonya Sağlık, Çalışma ve Refah Bakanlığı «Tele Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)
 
-## 参考資料
+## 参老E��E��
 
-- 消費者庁「景品表示法について」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)
+- 消費老E��「景品表示法につぁE��、E [ペ�Eジ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)
+- 厚生労働省「テレワークの適刁E��導�E及�E実施の推進のためのガイドライン、E [ペ�Eジ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)
+
 

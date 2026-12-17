@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous envisagez d'installer un projecteur, il est important de vérifier l'emplacement et la méthode de connexion avant de choisir. Pour la préparation autour de l'écran, voir aussi les vérifications avant l'installation d'un moniteur portable, et pour la préparation des connexions, les vérifications avant l'achat d'un câble HDMI. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous envisagez d'installer un projecteur, il est important de vérifier l'emplacement et la méthode de connexion avant de choisir. Pour la préparation autour de l'écran, voir aussi [Vérifications avant l'installation d'un antivol pour ordinateur portable — emplacement du port de connexion et câble](/sns-affiliate-loop/fr/2026/12/11/laptop-lock-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

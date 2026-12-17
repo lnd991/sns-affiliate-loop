@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si vous préparez une destination d'enregistrement pour vos données de travail, vous pouvez envisager d'adopter un SSD externe. Avant de choisir, il est important de vérifier le connecteur à brancher et la portée des données à enregistrer. Pour la procédure de sauvegarde, consultez également « Sauvegarde et restauration du PC », et pour la destination de stockage en réseau, la vérification avant l'achat d'un NAS à domicile. Cet article contient de la publicité d'affiliation (liens produits).
+Si vous préparez une destination d'enregistrement pour vos données de travail, vous pouvez envisager d'adopter un SSD externe. Avant de choisir, il est important de vérifier le connecteur à brancher et la portée des données à enregistrer. Pour la procédure de sauvegarde, consultez également « [Sauvegarde et restauration du PC en télétravail — protéger les données et se préparer aux incidents soudains](/sns-affiliate-loop/fr/2026/12/09/iteration-081-home-office-backup/) », et pour la destination de stockage en réseau, la vérification avant l'achat d'un NAS à domicile. Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'achat : points à vérifier
 

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX"
 affiliate_advertiser: "Regus"
 ---
 
-Vous pouvez utiliser un bureau locatif ou une salle de réunion louée comme lieu de réunion avec des clients ou de travail concentré. Si vous vérifiez l'usage prévu et les conditions d'utilisation avant de réserver, vous pouvez éviter les problèmes le jour de l'utilisation. Pour la conduite de la relation client en télétravail à domicile, consultez également « Gestion des clients en télétravail à domicile », et pour l'organisation des documents, « Comptabilisation des frais et procédures de facturation pour les indépendants ». Cet article contient de la publicité d'affiliation (liens produits).
+Vous pouvez utiliser un bureau locatif ou une salle de réunion louée comme lieu de réunion avec des clients ou de travail concentré. Si vous vérifiez l'usage prévu et les conditions d'utilisation avant de réserver, vous pouvez éviter les problèmes le jour de l'utilisation. Pour la conduite de la relation client en télétravail à domicile, consultez également « [Gestion du temps de travail en télétravail et prévention des longues heures de travail](/sns-affiliate-loop/fr/2026/12/09/iteration-072-telework-work-hours/) », et pour l'organisation des documents, « [Comptabilisation des frais et procédures de facturation pour les freelances — la pratique pour protéger vos revenus](/sns-affiliate-loop/fr/2026/12/09/iteration-115-home-office-freelance-business/) ». Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'utilisation : points à vérifier
 

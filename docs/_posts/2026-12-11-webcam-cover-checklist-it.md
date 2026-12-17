@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si copre la fotocamera al termine di una chiamata, può essere utile valutare una copertura per webcam. Prima della scelta è importante controllare il montaggio e il metodo di apertura. Per i controlli intorno alla fotocamera consulta anche la webcam per il lavoro da casa, e per la gestione delle informazioni la sicurezza informatica per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si copre la fotocamera al termine di una chiamata, può essere utile valutare una copertura per webcam. Prima della scelta è importante controllare il montaggio e il metodo di apertura. Per i controlli intorno alla fotocamera consulta anche [Sicurezza informatica nel lavoro da casa — le misure minime da adottare](/sns-affiliate-loop/it/2026/12/09/iteration-075-home-office-security/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'installazione
 

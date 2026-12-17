@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1382.svg
 ---
 
-Mettere un passacavi sotto il rialzo per monitor permette di riunire ciabatta, alimentatori e cavi in eccesso e di usare più spazio sulla scrivania. Tuttavia non basta che «il vano ci stia»: dai passacavi entrano ed escono i cavi, gli alimentatori si scaldano e il peso del monitor grava sul supporto. Prima dell'acquisto, misura dimensioni e peso di monitor, vano e scrivania e confrontali con le indicazioni del prodotto: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il tipo che sostiene lo schermo «Verifiche prima di installare un supporto per monitor», per il solo vano «Verifiche prima di introdurre un passacavi per monitor», e per l'organizzazione dei cavi anche [Verifiche prima di introdurre un kit di gestione cavi da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Mettere un passacavi sotto il rialzo per monitor permette di riunire ciabatta, alimentatori e cavi in eccesso e di usare più spazio sulla scrivania. Tuttavia non basta che «il vano ci stia»: dai passacavi entrano ed escono i cavi, gli alimentatori si scaldano e il peso del monitor grava sul supporto. Prima dell'acquisto, misura dimensioni e peso di monitor, vano e scrivania e confrontali con le indicazioni del prodotto: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il tipo che sostiene lo schermo «Verifiche prima di installare un supporto per monitor», per il solo vano «Verifiche prima di introdurre un passacavi per monitor», e per l'organizzazione dei cavi anche [Verifiche prima di introdurre un kit di gestione cavi da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-management-kit-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -41,7 +41,7 @@ Gli alimentatori AC e le ciabatte si scaldano durante l'uso. Sotto il supporto e
 
 ## Le dimensioni dipendono da monitor e scrivania
 
-Scegli l'altezza del supporto in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi. Alzando troppo il supporto si assume una postura con il collo sollevato.
+Scegli l'altezza del supporto in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi. Alzando troppo il supporto si assume una postura con il collo sollevato.
 
 Misura anche se la base sta sul piano, se la larghezza del supporto non sporge dalla scrivania e se lo spazio davanti alla tastiera non si riduce per il vano. Se la distanza tra le gambe è inferiore alla larghezza del vano, non puoi collocarlo.
 

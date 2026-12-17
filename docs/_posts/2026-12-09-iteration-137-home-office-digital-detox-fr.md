@@ -25,7 +25,7 @@ Lors d'un travail à domicile, en télétravail ou en activité secondaire à do
 
 - **Règle 20-20-20** : toutes les 20 minutes, regardez un point situé à 20 pieds (environ 6 mètres) pendant 20 secondes pour réduire la fatigue oculaire.
 - **Protection contre la lumière bleue** : la nuit, utilisez la fonction de réduction de la lumière bleue ou le réglage de la température de couleur pour limiter l'impact sur le sommeil.
-- **Posture et pauses** : évitez le travail assis prolongé et levez-vous régulièrement pour faire des étirements (voir aussi la gestion du stress en télétravail).
+- **Posture et pauses** : évitez le travail assis prolongé et levez-vous régulièrement pour faire des étirements (voir aussi [Gestion du stress en télétravail — une façon de vivre en préservant sa santé physique et mentale](/sns-affiliate-loop/fr/2026/12/09/iteration-124-home-office-stress/).
 
 ## Enrichir les activités hors ligne
 

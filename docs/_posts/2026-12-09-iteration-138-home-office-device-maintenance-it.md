@@ -18,7 +18,7 @@ Nel lavoro da casa, anche come attività secondaria, PC e periferiche costituisc
 ## Criteri per la scelta dei dispositivi
 
 - **Scelta in base all'uso**: valutare le specifiche necessarie in base al contenuto del lavoro da casa (attività d'ufficio, montaggio video, programmazione, ecc.).
-- **Uso di prodotti usati o ricondizionati**: per contenere i costi garantendo la qualità, considerare tra le opzioni anche PC usati e prodotti ricondizionati (vedi anche Prima di usare un PC usato per lavoro).
+- **Uso di prodotti usati o ricondizionati**: per contenere i costi garantendo la qualità, considerare tra le opzioni anche PC usati e prodotti ricondizionati (vedi anche [Prima di usare un PC usato per il lavoro — verificare i requisiti di Windows 11 e la fine del supporto](/sns-affiliate-loop/it/2026/12/09/iteration-066-used-pc-windows11/).
 - **Espandibilità e riparabilità**: verificare se è possibile aggiungere memoria o archiviazione e se è facile reperire i pezzi di ricambio.
 
 ## Manutenzione e prolungamento della durata

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+D3K36+5M94+5YJRM"
 affiliate_advertiser: "インスタベース"
 ---
 
-Vous pouvez utiliser un espace locatif comme lieu pour un petit rassemblement ou une réunion. Avant de réserver, vérifier le nombre de personnes, la durée d'utilisation et les équipements facilitera la préparation le jour même. Pour l'utilisation d'une salle de réunion, consultez également les vérifications avant l'utilisation d'un bureau locatif et d'une salle de réunion locative, et pour la préparation des questions liées à l'adresse, les vérifications avant l'utilisation d'un bureau virtuel. Cet article contient de la publicité d'affiliation (liens produits).
+Vous pouvez utiliser un espace locatif comme lieu pour un petit rassemblement ou une réunion. Avant de réserver, vérifier le nombre de personnes, la durée d'utilisation et les équipements facilitera la préparation le jour même. Pour l'utilisation d'une salle de réunion, consultez également [Vérifications avant l'utilisation d'un bureau locatif et d'une salle de réunion louée — comment choisir le lieu de réunion](/sns-affiliate-loop/fr/2026/12/11/rental-office-meeting-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Points à vérifier avant l'utilisation
 

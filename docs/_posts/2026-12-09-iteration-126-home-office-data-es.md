@@ -19,7 +19,7 @@ En el trabajo desde casa, incluido el trabajo secundario desde casa, los datos l
 
 - **Clasificación de los datos**: clasifique los datos según su tipo y uso, como datos laborales, datos de aprendizaje y datos creativos.
 - **Guardado y organización**: guarde los datos en un lugar adecuado y manténgalos en un estado que permita buscarlos. Unifique las reglas de nombres de archivo y etiquetas.
-- **Copia de seguridad**: realice copias de seguridad periódicas de los datos importantes para protegerlos (véase también la seguridad de red en el teletrabajo).
+- **Copia de seguridad**: realice copias de seguridad periódicas de los datos importantes para protegerlos (véase también [Seguridad de red en el teletrabajo: cómo proteger la VPN y la conexión doméstica](/sns-affiliate-loop/es/2026/12/09/iteration-116-home-office-network-security/).
 
 ## Gestión de datos en el trabajo desde casa
 

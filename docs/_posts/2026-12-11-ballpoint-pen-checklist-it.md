@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una penna a sfera — verificare cosa scrivere e dove riporla"
+title: "Controlli prima di acquistare una penna a sfera  Everificare cosa scrivere e dove riporla"
 description: "Riassumiamo i passi per verificare l'ambito di ciò che si scrive, il luogo in cui riporre la penna, il metodo di sostituzione, le dimensioni, la conservazione e le condizioni di prezzo prima di acquistare una penna a sfera."
 category: learn
 translation_key: ballpoint-pen-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
 ---
 
-Quando si scrive su quaderni o documenti, può capitare di valutare l'acquisto di una penna a sfera. Prima di scegliere è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporla. Per preparare lo spazio in cui scrivere consulta anche i controlli prima di acquistare un quaderno, e per riporre gli strumenti di scrittura i controlli prima di acquistare un astuccio per penne. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si scrive su quaderni o documenti, può capitare di valutare l'acquisto di una penna a sfera. Prima di scegliere è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporla. Per preparare lo spazio in cui scrivere consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -19,17 +19,17 @@ Prima dell'acquisto verifica le seguenti voci.
 | Voce da verificare | Cosa controllare |
 | --- | --- |
 | Ambito di ciò che si scrive | Sono decisi il contenuto e la quantità di ciò che si scrive? |
-| Luogo in cui riporla | È garantito lo spazio in cui mettere la penna a sfera? |
-| Metodo di sostituzione | È chiara la procedura per sostituire la ricarica? |
+| Luogo in cui riporla | ÁEgarantito lo spazio in cui mettere la penna a sfera? |
+| Metodo di sostituzione | ÁEchiara la procedura per sostituire la ricarica? |
 | Dimensioni | Le dimensioni che entrano nel luogo in cui riporla sono chiare nella documentazione? |
-| Metodo di conservazione | È chiaro un metodo di conservazione che eviti di appoggiarla coricata? |
+| Metodo di conservazione | ÁEchiaro un metodo di conservazione che eviti di appoggiarla coricata? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
 
 Dopo l'acquisto scrivi effettivamente e verifica se è facile da usare e se entra nel luogo in cui la riponga. Se è difficile scrivere, rivedi l'ambito di ciò che scrivi. Se il luogo non è adatto, regola la posizione in cui la metti.
 
-Come articolo correlato puoi consultare anche i controlli prima di acquistare una penna tecnica — spessore del tratto e ricarica dell'inchiostro.
+Come articolo correlato puoi consultare anche i controlli prima di acquistare una penna tecnica  Espessore del tratto e ricarica dell'inchiostro.
 
 ## Riepilogo
 

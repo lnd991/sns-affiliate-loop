@@ -23,7 +23,7 @@ Pour le travail à domicile dans le télétravail et les activités secondaires,
 
 ## Traitement des frais
 
-- **Enregistrement des frais** : Enregistrez précisément les frais et effectuez le traitement fiscal (voir aussi Comptabilisation des frais et procédures de facturation pour les freelances).
+- **Enregistrement des frais** : Enregistrez précisément les frais et effectuez le traitement fiscal (voir aussi [Comptabilisation des frais et procédures de facturation pour les freelances — la pratique pour protéger vos revenus](/sns-affiliate-loop/fr/2026/12/09/iteration-115-home-office-freelance-business/).
 - **Plan de financement et frais** : Intégrez le plan de financement (voir aussi Gestion des recettes et des dépenses et plan de financement pour une activité secondaire) et les frais, et gérez la trésorerie.
 
 ## Travail à domicile et système japonais de factures qualifiées

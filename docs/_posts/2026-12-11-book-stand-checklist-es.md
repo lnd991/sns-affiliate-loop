@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando trabaja con libros o documentos abiertos, puede plantearse introducir un atril para libros. Antes de elegirlo, es importante comprobar el tamaño de los documentos que colocará y el lugar en el escritorio. Para la colocación alrededor de la pantalla, consulte también las comprobaciones previas a la introducción de un soporte para smartphone, y para el avance del aprendizaje, consulte también el hábito de aprendizaje en el teletrabajo y el trabajo por cuenta propia. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando trabaja con libros o documentos abiertos, puede plantearse introducir un atril para libros. Antes de elegirlo, es importante comprobar el tamaño de los documentos que colocará y el lugar en el escritorio. Para la colocación alrededor de la pantalla, consulte también [Compás: comprobaciones antes de introducirlo](/sns-affiliate-loop/es/2026/12/11/compass-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

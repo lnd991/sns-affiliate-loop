@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando se agrupan documentos, a veces se considera la posibilidad de introducir clips dobles. Antes de elegirlos, es importante confirmar el alcance de los documentos que se agruparán y el lugar donde se guardarán. Para guardar los clips, consulte también la comprobación antes de introducir un estuche de clips, y para saber cómo sujetar documentos, la comprobación antes de introducir una grapadora. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando se agrupan documentos, a veces se considera la posibilidad de introducir clips dobles. Antes de elegirlos, es importante confirmar el alcance de los documentos que se agruparán y el lugar donde se guardarán. Para guardar los clips, consulte también [Comprobaciones antes de introducir una laminadora: documentos a laminar y ubicación](/sns-affiliate-loop/es/2026/12/11/laminator-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirlos
 

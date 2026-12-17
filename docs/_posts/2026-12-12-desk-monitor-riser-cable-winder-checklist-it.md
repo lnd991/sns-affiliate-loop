@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50049-desk-monitor-riser-cable-winder-checklist.svg
 ---
 
-Mettere un avvolgicavo sotto il rialzo per monitor permette di riporre i cavi in eccesso senza lasciarli penzolare. Ma non si sceglie l'avvolgicavo solo in base al «ci sta»: il tamburo ha un limite di avvolgimento, con alcuni fissaggi il supporto si sposta ogni volta che tiri, e il peso del monitor grava sul supporto. Prima dell'acquisto, misura i cavi da avvolgere, il supporto e il monitor e confrontali con le indicazioni del prodotto: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il contenitore dei cavi «Verifiche prima di introdurre un passacavi per monitor», per il modo di riunire i cavi [Verifiche prima di introdurre una guaina per cavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/), e per il tipo che sostiene lo schermo «Verifiche prima di installare un supporto per monitor». Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Mettere un avvolgicavo sotto il rialzo per monitor permette di riporre i cavi in eccesso senza lasciarli penzolare. Ma non si sceglie l'avvolgicavo solo in base al «ci sta»: il tamburo ha un limite di avvolgimento, con alcuni fissaggi il supporto si sposta ogni volta che tiri, e il peso del monitor grava sul supporto. Prima dell'acquisto, misura i cavi da avvolgere, il supporto e il monitor e confrontali con le indicazioni del prodotto: ridurrai le correzioni dopo la consegna. Per scegliere il supporto consulta [Verifiche prima di installare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il contenitore dei cavi «Verifiche prima di introdurre un passacavi per monitor», per il modo di riunire i cavi [Verifiche prima di introdurre una guaina per cavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/), e per il tipo che sostiene lo schermo «Verifiche prima di installare un supporto per monitor». 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -31,7 +31,7 @@ Non solo le dimensioni esterne del catalogo: misura quanto sporge verso il basso
 
 ## Spessore e lunghezza si ricavano a ritroso dalla capacità del tamburo
 
-La quantità che entra nel tamburo dipende dalla somma delle sezioni dei cavi. La sezione si stima con raggio × raggio × 3,14; un cavo di alimentazione grosso occupa più spazio di un sottile cavo USB, e a parità di lunghezza si riduce il numero avvolgibile. Disponi i cavi da avvolgere, annota diametro e lunghezza, poi confronta con la capacità dichiarata. Per prudenza, fermati all'incirca all'80% del dichiarato: eviti il rischio che si blocchino e non si estraggano più.
+La quantità che entra nel tamburo dipende dalla somma delle sezioni dei cavi. La sezione si stima con raggio ÁEraggio ÁE3,14; un cavo di alimentazione grosso occupa più spazio di un sottile cavo USB, e a parità di lunghezza si riduce il numero avvolgibile. Disponi i cavi da avvolgere, annota diametro e lunghezza, poi confronta con la capacità dichiarata. Per prudenza, fermati all'incirca all'80% del dichiarato: eviti il rischio che si blocchino e non si estraggano più.
 
 ## Il fissaggio si sceglie in base a «montaggio/smontaggio» e «trazione»
 
@@ -47,7 +47,7 @@ La portata del supporto si giudica sulla somma di monitor e base appoggiati sul 
 
 ## Dimensioni e prezzo
 
-Scegli l'altezza del supporto in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi, e una distanza tra schermo e occhi di 50–100 cm. Misura anche se le dimensioni esterne del supporto stanno nella profondità della scrivania e se la base non sporge.
+Scegli l'altezza del supporto in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi, e una distanza tra schermo e occhi di 50 E00 cm. Misura anche se le dimensioni esterne del supporto stanno nella profondità della scrivania e se la base non sporge.
 
 Confronta il prezzo con il totale di supporto, avvolgicavo, eventuale ferramenta e fascette, spedizione e tasse. Poiché il prezzo dell'avvolgicavo varia spesso con la capacità e il modello, annota prima la lunghezza necessaria e poi scegli. Controlla anche le condizioni di reso.
 

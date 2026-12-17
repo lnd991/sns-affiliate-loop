@@ -29,7 +29,7 @@ Le informazioni e le conoscenze trattate nel lavoro da casa e nel lavoro seconda
 
 ## Ambiente domestico e gestione della conoscenza
 
-- **Ambiente di concentrazione**: la gestione della conoscenza, se svolta insieme al lavoro in un ambiente di concentrazione (vedi anche l'articolo sulla concentrazione nel lavoro da casa), consente un'elaborazione più profonda.
+- **Ambiente di concentrazione**: la gestione della conoscenza, se svolta insieme al lavoro in un ambiente di concentrazione (v[Come scegliere BGM e rumore bianco per la concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/focus-bgm-white-noise/).
 - **Gestione del tempo**: si riserva del tempo alla gestione della conoscenza cercando di conciliarla con l'attività principale e con il lavoro secondario (vedi anche l'articolo sulla gestione delle entrate e delle spese e sulla pianificazione finanziaria del lavoro secondario).
 
 ## Riepilogo

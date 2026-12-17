@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un adattatore di conversione — verificare i terminali da collegare e i dispositivi compatibili"
+title: "Controlli prima di acquistare un adattatore di conversione  Everificare i terminali da collegare e i dispositivi compatibili"
 description: "Riassumiamo i passi per verificare il tipo di terminale da collegare, i dispositivi compatibili, il metodo di collegamento, le dimensioni, la conservazione e le condizioni di prezzo prima di acquistare un adattatore di conversione."
 category: device
 translation_key: adapter-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-278.svg
 ---
 
-Quando si collegano un computer o delle periferiche, può capitare di valutare l'acquisto di un adattatore di conversione. Prima di scegliere è importante verificare il tipo di terminale da collegare e i dispositivi compatibili. Per i controlli sui collegamenti consulta anche i controlli prima di acquistare un hub USB-C, e per i collegamenti video i controlli prima di acquistare un cavo HDMI. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si collegano un computer o delle periferiche, può capitare di valutare l'acquisto di un adattatore di conversione. Prima di scegliere è importante verificare il tipo di terminale da collegare e i dispositivi compatibili. Per i controlli sui collegamenti consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -22,7 +22,7 @@ Prima dell'acquisto verifica le seguenti voci.
 | Dispositivi compatibili | Hai verificato nella documentazione dei dispositivi compatibili? |
 | Metodo di collegamento | La procedura di collegamento è chiara nella documentazione? |
 | Dimensioni | Sono chiare le dimensioni che permettono di sistemarlo intorno ai dispositivi? |
-| Metodo di conservazione | È chiaro il luogo in cui riporlo quando non lo si usa? |
+| Metodo di conservazione | ÁEchiaro il luogo in cui riporlo quando non lo si usa? |
 | Condizioni di prezzo | Sono chiari il modo in cui è indicato il prezzo e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto

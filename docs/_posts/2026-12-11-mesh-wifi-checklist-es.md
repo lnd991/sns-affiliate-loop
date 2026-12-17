@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere revisar el entorno de comunicaciones en casa o en el trabajo, puede plantearse introducir una red Wi-Fi en malla. Antes de elegirla, es importante comprobar el lugar de colocación y los dispositivos a conectar. Para conectar los dispositivos periféricos, consulte también «Comprobaciones antes de introducir un concentrador de conmutación» y, para disponer de comunicaciones fuera de casa, [«Comprobaciones antes de introducir un router Wi-Fi móvil»](/sns-affiliate-loop/es/2026/12/11/mobile-wifi-router-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere revisar el entorno de comunicaciones en casa o en el trabajo, puede plantearse introducir una red Wi-Fi en malla. Antes de elegirla, es importante comprobar el lugar de colocación y los dispositivos a conectar. Para conectar los dispositivos periféricos, consulte también [Comprobaciones antes de introducir un concentrador USB-C: dispositivos a conectar y terminales](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/) y, para disponer de comunicaciones fuera de casa, [«Comprobaciones antes de introducir un router Wi-Fi móvil»](/sns-affiliate-loop/es/2026/12/11/mobile-wifi-router-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

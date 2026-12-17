@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-633.svg
 ---
 
-Quando si lavora in piedi o si passa molto tempo alla scrivania e si avverte fastidio ai piedi, si tende a stendere sotto la scrivania un tappetino morbido. Tuttavia un tappetino troppo spesso sbilancia l'altezza rispetto al tavolo, e uno scivoloso si sposta durante il lavoro. Prima di comprare, annota la tua postura di lavoro e l'ambiente sotto i piedi. Per i consigli su come continuare a lavorare in piedi vedi le verifiche prima di introdurre l'abitudine alla scrivania in piedi, per il piano di lavoro le [verifiche prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), e per il supporto ai piedi la guida alla scelta di un poggiapiedi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando si lavora in piedi o si passa molto tempo alla scrivania e si avverte fastidio ai piedi, si tende a stendere sotto la scrivania un tappetino morbido. Tuttavia un tappetino troppo spesso sbilancia l'altezza rispetto al tavolo, e uno scivoloso si sposta durante il lavoro. Prima di comprare, annota la tua postura di lavoro e l'ambiente sotto i piedi. Per i consigli su come continuare a lavorare in piedi vedi le verifiche prima di introdurre l'abitudine alla scrivania in piedi, per il piano di lavoro le [verifiche prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), e per il supporto ai piedi la guida alla scelta di un poggiapiedi. 
 
 ## Voci da verificare prima dell'introduzione
 

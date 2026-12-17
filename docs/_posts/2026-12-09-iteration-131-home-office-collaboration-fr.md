@@ -23,7 +23,7 @@ Dans le travail à domicile, y compris dans le cadre d'une activité secondaire,
 
 ## Pratique de la collaboration à distance
 
-- **Des réunions régulières** : tenir régulièrement des réunions en ligne et partager l'avancement et les sujets en cours (voir aussi Comment mener une réunion en ligne).
+- **Des réunions régulières** : tenir régulièrement des réunions en ligne et partager l'avancement et les sujets en cours (voir aussi [Comment mener une réunion en ligne — préparation, prise de parole et suivi](/sns-affiliate-loop/fr/2026/12/09/iteration-107-home-office-communication/).
 - **Le partage de fichiers et de documents** : unifier le stockage en cloud et la gestion documentaire pour fluidifier le partage de fichiers (voir aussi [Gestion des données en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-126-home-office-data/)).
 - **La gestion des tâches** : utiliser des outils de gestion de projet ou de tâches pour rendre les tâches et les délais visibles (voir aussi [Gestion du temps en télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-108-home-office-scheduling/)).
 

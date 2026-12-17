@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Loop 試作ショート 音声 A/B</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 24px; background: #111418; color: #e8eaed; font-family: "Yu Gothic", "Segoe UI", sans-serif; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p.note { margin: 0 0 24px; color: #9aa0a6; font-size: 13px; }
+  .item { margin: 0 0 28px; padding: 16px; background: #1b1f24; border-radius: 10px; }
+  .item h2 { font-size: 15px; margin: 0 0 12px; font-weight: 600; }
+  .item h2 small { color: #9aa0a6; font-weight: 400; margin-left: 8px; }
+  .pair { display: flex; gap: 16px; flex-wrap: wrap; }
+  figure { margin: 0; }
+  figcaption { font-size: 13px; margin: 0 0 6px; color: #c6c9cc; }
+  video { width: 300px; max-width: 100%; border-radius: 8px; background: #000; display: block; }
+  .b { color: #f0b86e; }
+  .old { font-size: 12px; color: #9aa0a6; margin-top: 6px; }
+  .old a { color: #8ab4f8; }
+</style>
+</head>
+<body>
+  <h1>Loop 試作ショート 音声 A/B</h1>
+  <p class="note">A = 日本語TTS（Haruka）ナレーション版 / B = 字幕のみ（無音）。BGM素材が無いため B に BGM は入っていません。動画は既定でミュートです。音を聞くときは各プレーヤーのミュートを解除してください。</p>
+
+  <section class="item">
+    <h2>1. リストレストの高さ <small>参照: wrist-rest-mouse-checklist</small></h2>
+    <div class="pair">
+      <figure>
+        <figcaption>A: Edge Nanami（元音声のタイミングに合わせる）</figcaption>
+        <video controls muted preload="metadata" src="loop-short-001-wrist-rest/loop-short-001-wrist-rest--A-edge-nanami.mp4"></video>
+        <div class="old">旧Haruka版: <a href="loop-short-001-wrist-rest/loop-short-001-wrist-rest--A-tts.mp4">A-tts.mp4</a></div>
+      </figure>
+      <figure>
+        <figcaption class="b">B: 字幕のみ（無音）</figcaption>
+        <video controls muted preload="metadata" src="loop-short-001-wrist-rest/loop-short-001-wrist-rest--B-subs-only.mp4"></video>
+      </figure>
+    </div>
+  </section>
+
+  <section class="item">
+    <h2>2. 椅子とデスクの高さ <small>参照: iteration-112-home-office-ergonomics-accessories</small></h2>
+    <div class="pair">
+      <figure>
+        <figcaption>A: Edge Nanami（元音声のタイミングに合わせる）</figcaption>
+        <video controls muted preload="metadata" src="loop-short-002-chair-desk/loop-short-002-chair-desk--A-edge-nanami.mp4"></video>
+        <div class="old">旧Haruka版: <a href="loop-short-002-chair-desk/loop-short-002-chair-desk--A-tts.mp4">A-tts.mp4</a></div>
+      </figure>
+      <figure>
+        <figcaption class="b">B: 字幕のみ（無音）</figcaption>
+        <video controls muted preload="metadata" src="loop-short-002-chair-desk/loop-short-002-chair-desk--B-subs-only.mp4"></video>
+      </figure>
+    </div>
+  </section>
+
+  <section class="item">
+    <h2>3. デスクライトの映り込み <small>参照: iteration-112-home-office-ergonomics-accessories（照明）</small></h2>
+    <div class="pair">
+      <figure>
+        <figcaption>A: Edge Nanami（元音声のタイミングに合わせる）</figcaption>
+        <video controls muted preload="metadata" src="loop-short-003-desk-light/loop-short-003-desk-light--A-edge-nanami.mp4"></video>
+        <div class="old">旧Haruka版: <a href="loop-short-003-desk-light/loop-short-003-desk-light--A-tts.mp4">A-tts.mp4</a></div>
+      </figure>
+      <figure>
+        <figcaption class="b">B: 字幕のみ（無音）</figcaption>
+        <video controls muted preload="metadata" src="loop-short-003-desk-light/loop-short-003-desk-light--B-subs-only.mp4"></video>
+      </figure>
+    </div>
+  </section>
+</body>
+</html>

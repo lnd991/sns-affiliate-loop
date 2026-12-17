@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50054-desk-monitor-riser-cable-guide-checklist.svg
 ---
 
-Se si fa passare una guida cavi sotto il rialzo per monitor, i cavi di alimentazione, video e USB seguono un percorso definito e la scrivania resta più ordinata. Tuttavia, se si sceglie la guida solo in base al fatto che «ci entra», può succedere di non poter aggiungere altri cavi in seguito o che il cavo si blocchi alla base della spina. Prima dell'acquisto, misura i cavi che hai già, il monitor e la scrivania e confronta i dati con la scheda prodotto: ridurrai le correzioni necessarie dopo la consegna. Per la scelta del supporto che sostiene lo schermo vedi le verifiche prima di introdurre un supporto per monitor; per le differenze rispetto al tipo a vaschetta vedi le verifiche prima di introdurre una vaschetta portacavi per monitor; se preferisci raggruppare i cavi prima di farli passare consulta anche [le verifiche prima di introdurre una guaina portacavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se si fa passare una guida cavi sotto il rialzo per monitor, i cavi di alimentazione, video e USB seguono un percorso definito e la scrivania resta più ordinata. Tuttavia, se si sceglie la guida solo in base al fatto che «ci entra», può succedere di non poter aggiungere altri cavi in seguito o che il cavo si blocchi alla base della spina. Prima dell'acquisto, misura i cavi che hai già, il monitor e la scrivania e confronta i dati con la scheda prodotto: ridurrai le correzioni necessarie dopo la consegna. Per la scelta del supporto che sostiene lo schermo vedi le verifiche prima di introdurre un supporto per monitor; per le differenze rispetto al tipo a vaschetta vedi le verifiche prima di introdurre una vaschetta portacavi per monitor; se preferisci raggruppare i cavi prima di farli passare consulta anche [le verifiche prima di introdurre una guaina portacavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
 
 ## Voci da verificare prima dell'introduzione
 
@@ -43,7 +43,7 @@ La portata del rialzo può riferirsi al monitor sul piano, al rialzo intero o al
 
 ## Le dimensioni: decidere con monitor e scrivania
 
-Scegli l'altezza del rialzo in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15–20 gradi sotto l'altezza degli occhi. Se è troppo alto, il collo si solleva. Misura anche se la base entra nel piano, se la larghezza del rialzo sborda dalla scrivania e se lo spazio davanti alla tastiera si riduce per via della guida. Se la distanza tra le gambe è inferiore alla larghezza della guida, non ci sta.
+Scegli l'altezza del rialzo in modo che il bordo superiore dello schermo non superi l'altezza degli occhi. L'OSHA indica come riferimento una posizione in cui il centro dello schermo è 15 E0 gradi sotto l'altezza degli occhi. Se è troppo alto, il collo si solleva. Misura anche se la base entra nel piano, se la larghezza del rialzo sborda dalla scrivania e se lo spazio davanti alla tastiera si riduce per via della guida. Se la distanza tra le gambe è inferiore alla larghezza della guida, non ci sta.
 
 ## Prezzo
 

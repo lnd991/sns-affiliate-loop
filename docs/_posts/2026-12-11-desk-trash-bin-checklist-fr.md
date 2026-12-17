@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lorsque vous souhaitez regrouper les déchets autour de votre bureau, vous pouvez envisager l'installation d'une poubelle de bureau. Avant de choisir, il est important de vérifier la taille et l'emplacement. Pour l'aménagement sur le bureau, voir aussi l'organisation du bureau en télétravail à domicile, et pour le traitement des documents papier, les vérifications avant l'achat d'un broyeur de documents. Cet article contient de la publicité d'affiliation (liens produits).
+Lorsque vous souhaitez regrouper les déchets autour de votre bureau, vous pouvez envisager l'installation d'une poubelle de bureau. Avant de choisir, il est important de vérifier la taille et l'emplacement. Pour l'aménagement sur le bureau, voir aussi [Vérifications avant l'achat d'une mallette pour documents — documents à ranger et taille](/sns-affiliate-loop/fr/2026/12/11/document-case-checklist/). Cet article contient de la publicité d'affiliation (liens produits).
 
 ## Avant l'installation : points à vérifier
 

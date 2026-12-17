@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BFEJSI+5TB0+609HT"
 affiliate_advertiser: "Audible"
 ---
 
-El audiolibro es un método para escuchar el contenido de un libro durante los desplazamientos o entre tareas. Para no terminar solo escuchando, si decide el tiempo de escucha y cómo tomar notas, le será más fácil aprovechar el contenido en el trabajo. Como referencia sobre el hábito de lectura en papel o en libros electrónicos, consulte también Consejos para seguir aprendiendo con libros electrónicos, y sobre el plan de aprendizaje, consulte también Plan de aprendizaje para el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+El audiolibro es un método para escuchar el contenido de un libro durante los desplazamientos o entre tareas. Para no terminar solo escuchando, si decide el tiempo de escucha y cómo tomar notas, le será más fácil aprovechar el contenido en el trabajo. Como referencia sobre el hábito de lectura en papel o en libros electrónicos, consulte también [Cómo seguir aprendiendo con libros electrónicos: lectura y notas en el teletrabajo](/sns-affiliate-loop/es/2026/12/11/ebook-learning-habit/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de escuchar
 

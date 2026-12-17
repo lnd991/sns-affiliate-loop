@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se si desidera posizionare la tastiera sotto la scrivania, può essere utile valutare un vassoio per tastiera. Prima della scelta è importante controllare la posizione di montaggio e l'altezza. Per la scelta dei dispositivi di input consulta anche l'articolo su mouse e tastiera per il lavoro da casa, e per verificare l'ambiente della scrivania la checklist per organizzare l'ambiente di lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se si desidera posizionare la tastiera sotto la scrivania, può essere utile valutare un vassoio per tastiera. Prima della scelta è importante controllare la posizione di montaggio e l'altezza. Per la scelta dei dispositivi di input consulta anche [La sedia per il lavoro da casa: misure di sicurezza per l'ambiente della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

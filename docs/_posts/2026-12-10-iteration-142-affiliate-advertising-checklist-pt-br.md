@@ -8,7 +8,12 @@ lang: pt-BR
 permalink: /pt-br/2026/12/10/iteration-142-affiliate-advertising-checklist/
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
+
+Este artigo contém publicidade de afiliados (links de produtos).
 
 Para anúncios de afiliados, é importante manter o leitor em condições de escolher de forma autônoma e racional. Separamos a existência do anúncio no artigo, o escopo que pôde ser verificado, a base da recomendação e as condições não confirmadas. Aqui não recomendamos produtos ou serviços específicos e organizamos a ordem de verificação antes da publicação. Se este artigo em si exibir anúncios, leia esses anúncios separadamente do julgamento do artigo.
 

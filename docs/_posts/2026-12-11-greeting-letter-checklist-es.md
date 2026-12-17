@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Una carta de saludo es un documento en el que se reúnen en un texto breve las palabras de temporada y el respeto hacia el destinatario. Si antes de empezar a escribir decide qué va a escribir y cuándo la va a enviar, el texto y el momento encajarán. Para la estructura del texto, consulte también Antes de enviar una carta de agradecimiento, y para los elementos de un aviso, Antes de enviar una carta de aviso. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Una carta de saludo es un documento en el que se reúnen en un texto breve las palabras de temporada y el respeto hacia el destinatario. Si antes de empezar a escribir decide qué va a escribir y cuándo la va a enviar, el texto y el momento encajarán. Para la estructura del texto, consulte tam[Antes de introducir un atril para libros: tamaño de los documentos y ángulo](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de crearla
 

@@ -10,7 +10,7 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-452.svg
 ---
 
-Avere configurato un backup e riuscire a tornare ai dati necessari sono due cose diverse. Nelle prove di ripristino si riportano i dati in un'altra posizione senza danneggiare quelli attuali, si aprono i file e si verificano contenuto e permessi. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Avere configurato un backup e riuscire a tornare ai dati necessari sono due cose diverse. Nelle prove di ripristino si riportano i dati in un'altra posizione senza danneggiare quelli attuali, si aprono i file e si verificano contenuto e permessi. 
 
 ## Obiettivo e traguardo
 
@@ -61,5 +61,5 @@ Più dell'esistenza del backup, conta poter documentare di saper tornare, al mom
 
 ## Fonti
 
-- Agenzia giapponese per la promozione delle tecnologie informatiche (IPA) «Contromisure di sicurezza informatica nella vita quotidiana» — backup periodici e regola 321: [Pagina](https://www.ipa.go.jp/security/anshin/measures/everyday.html) (verificato il: 2026-12-12)
-- JPCERT Coordination Center «FAQ da leggere quando si subisce un attacco ransomware intrusivo» — ripristino dopo il danno: [Pagina](https://www.jpcert.or.jp/magazine/security/ransom-faq.html) (verificato il: 2026-12-12)
+- Agenzia giapponese per la promozione delle tecnologie informatiche (IPA) «Contromisure di sicurezza informatica nella vita quotidiana»  Ebackup periodici e regola 321: [Pagina](https://www.ipa.go.jp/security/anshin/measures/everyday.html) (verificato il: 2026-12-12)
+- JPCERT Coordination Center «FAQ da leggere quando si subisce un attacco ransomware intrusivo»  Eripristino dopo il danno: [Pagina](https://www.jpcert.or.jp/magazine/security/ransom-faq.html) (verificato il: 2026-12-12)

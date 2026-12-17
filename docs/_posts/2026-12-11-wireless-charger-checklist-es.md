@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando prepare un entorno en el que un teléfono inteligente pueda cargarse simplemente colocándolo, es importante comprobar los dispositivos compatibles y la ubicación. Antes de introducirlo, confirme el dispositivo que va a cargar y cómo se obtendrá la electricidad. Asimismo, consulte también Comprobaciones antes de introducir un cargador USB-C para la carga por cable y Comprobaciones antes de introducir una batería móvil para la carga cuando sale. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando prepare un entorno en el que un teléfono inteligente pueda cargarse simplemente colocándolo, es importante comprobar los dispositivos compatibles y la ubicación. Antes de introducirlo, confirme el dispositivo que va a cargar y cómo se obtendrá la electricidad. Asimismo, consulte también [Comprobaciones antes de introducir una tableta: tamaño y conexión](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la introducción
 

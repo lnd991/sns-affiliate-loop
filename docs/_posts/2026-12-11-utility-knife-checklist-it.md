@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare un taglierino — verificare come si estrae la lama e come gestire le lame di ricambio"
+title: "Controlli prima di acquistare un taglierino  Everificare come si estrae la lama e come gestire le lame di ricambio"
 description: "Riassumiamo i passi per verificare il tipo di materiale da tagliare, come si estrae la lama, come si spezza, la conservazione delle lame di ricambio, il luogo di riposo e le condizioni di prezzo prima di acquistare un taglierino."
 category: desk
 translation_key: utility-knife-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-368.svg
 ---
 
-Quando volete tagliare la carta in linea retta, la praticità di un taglierino dipende da come si estrae la lama. Se decidete in anticipo se il materiale da tagliare corrisponde alla lunghezza della lama, è più difficile che dobbiate applicare una forza eccessiva. Per il piano su cui tagliare in linea retta consultate anche [i controlli prima di acquistare un tappetino da taglio](/sns-affiliate-loop/it/2026/12/11/cutting-mat-checklist/), e per lo strumento con cui tracciare le linee [quelli prima di acquistare un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Quando volete tagliare la carta in linea retta, la praticità di un taglierino dipende da come si estrae la lama. Se decidete in anticipo se il materiale da tagliare corrisponde alla lunghezza della lama, è più difficile che dobbiate applicare una forza eccessiva. Per il piano su cui tagliare in linea retta consultate anche [i controlli prima di acquistare un tappetino da taglio](/sns-affiliate-loop/it/2026/12/11/cutting-mat-checklist/), e per lo strumento con cui tracciare le linee [quelli prima di acquistare un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Controlli prima di acquistare una libreria — verificare i libri da riporre e dove metterla"
+title: "Controlli prima di acquistare una libreria  Everificare i libri da riporre e dove metterla"
 description: "Riassumiamo i passi per verificare, prima di acquistare una libreria, l'ambito dei libri da riporre, la posizione, le dimensioni, il numero di ripiani, il metodo di montaggio e le condizioni di prezzo."
 category: desk
 translation_key: bookshelf-checklist
@@ -10,7 +10,7 @@ date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
 ---
 
-Se vuoi riporre i libri tutti insieme, può essere utile valutare l'acquisto di una libreria. Prima della scelta è importante controllare quali libri metterai e dove la collocherai. Per reggere i libri in verticale consulta anche i controlli prima dell'acquisto di un fermalibri, e per riporre i documenti in verticale i controlli prima dell'acquisto di un supporto per documenti. Questa edizione italiana non include il link di affiliazione dell'edizione giapponese.
+Se vuoi riporre i libri tutti insieme, può essere utile valutare l'acquisto di una libreria. Prima della scelta è importante controllare quali libri metterai e dove la collocherai. Per reggere i libri in verticale consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -22,7 +22,7 @@ Prima dell'acquisto verifica i seguenti punti.
 | Posizione | Hai lo spazio dove collocare la libreria? |
 | Dimensioni | Le istruzioni indicano se le dimensioni entrano nello spazio disponibile? |
 | Numero di ripiani | Le istruzioni indicano il numero di ripiani? |
-| Montaggio | È chiaro come si monta? |
+| Montaggio | ÁEchiaro come si monta? |
 | Condizioni di prezzo | Sono chiari il prezzo indicato e l'importo totale effettivamente da pagare? |
 
 ## Verifica dopo l'acquisto
